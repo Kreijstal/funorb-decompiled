@@ -117,7 +117,7 @@ final class ArchiveSourceManager {
         int[] var6 = null;
         int var7 = 0;
         int var8 = 0;
-        og var9 = null;
+        SubtilePosition var9 = null;
         double var10 = 0.0;
         double var12 = 0.0;
         double var14 = 0.0;
@@ -188,7 +188,7 @@ final class ArchiveSourceManager {
                         break regionExit1;
                       case 1:
                         var19.normalizeGridCoordinates(8573);
-                        var19.field_l.a(2, (byte) 94, var19.field_c);
+                        var19.field_l.offsetAlongHeading(2, (byte) 94, var19.field_c);
                         var19.field_e = var19.field_e + 1;
                         if (var19.field_e <= 16) {
                           break regionExit1;
@@ -237,7 +237,7 @@ final class ArchiveSourceManager {
                             if (var23 == 6) {
                               var19.normalizeGridCoordinates(8573);
                               if (2 != var4[var19.field_j.getClampedTileIndex(-4)]) {
-                                var19.field_l.a(1, (byte) 94, var19.field_c);
+                                var19.field_l.offsetAlongHeading(1, (byte) 94, var19.field_c);
                               }
                               var19.field_e = var19.field_e + 1;
                               if (!(16 >= var19.field_e)) {
@@ -249,7 +249,7 @@ final class ArchiveSourceManager {
                                 var19.field_l.field_a = var19.field_l.field_a - 0.05 * Math.cos(3.141592653589793 * var19.field_c / 128.0);
                                 var19.normalizeGridCoordinates(8573);
                                 if (2 > var4[var19.field_j.getClampedTileIndex(-4)]) {
-                                  var19.field_l.a(1, (byte) 94, var19.field_c);
+                                  var19.field_l.offsetAlongHeading(1, (byte) 94, var19.field_c);
                                 }
                                 var19.field_e = var19.field_e + 1;
                                 if (!(16 >= var19.field_e)) {
@@ -260,7 +260,7 @@ final class ArchiveSourceManager {
                                   var23 != 26) {
                                   if (var23 == 8) {
                                     if (var4[var19.field_j.getClampedTileIndex(-4)] != 2) {
-                                      var19.field_l.a(var19.field_h, (byte) 94, var19.field_c);
+                                      var19.field_l.offsetAlongHeading(var19.field_h, (byte) 94, var19.field_c);
                                     }
                                     var19.normalizeGridCoordinates(8573);
                                     var19.field_e = var19.field_e + 1;
@@ -354,7 +354,7 @@ final class ArchiveSourceManager {
             if (-1 == AlphaWidgetContainer.field_F[var18].field_i) {
               ib.field_c = ib.field_c - 1;
               AlphaWidgetContainer.field_F[var18].field_c = AlphaWidgetContainer.field_F[ib.field_c].field_c;
-              AlphaWidgetContainer.field_F[var18].field_l.a(AlphaWidgetContainer.field_F[ib.field_c].field_l, -28860);
+              AlphaWidgetContainer.field_F[var18].field_l.copyFrom(AlphaWidgetContainer.field_F[ib.field_c].field_l, -28860);
               AlphaWidgetContainer.field_F[var18].field_j.copyCoordinatesFrom((byte) 46, AlphaWidgetContainer.field_F[ib.field_c].field_j);
               AlphaWidgetContainer.field_F[var18].field_h = AlphaWidgetContainer.field_F[ib.field_c].field_h;
               AlphaWidgetContainer.field_F[var18].field_e = AlphaWidgetContainer.field_F[ib.field_c].field_e;

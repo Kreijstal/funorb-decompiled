@@ -540,7 +540,7 @@ final class MembershipExpansionPanel {
           cl.field_i.ensureIndexLoaded(-15879) &&
           cl.field_i.tryLoadGroupByName(-8088, "arialish12") &&
           cl.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
-          im.field_g = qm.a("members_expansion_screen", param0 + 67, "frame", jk.field_c);
+          im.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", jk.field_c);
           CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
           AudioChannelLevels.field_e = ArchiveIndex.a("arialish12", cl.field_i, 84, jk.field_c, "");
           ra.field_e = th.a(jk.field_c, 126, "", cl.field_i, "pump32");

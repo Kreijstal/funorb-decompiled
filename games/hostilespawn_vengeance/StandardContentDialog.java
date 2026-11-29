@@ -168,7 +168,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ti.field_f.setCoordinates(-1, 8360, -1);
           AccountSessionSnapshot.field_a = null;
-          AccountSessionSnapshot.field_a = new id(GridPoint.field_h[bm.field_c][rl.field_c]);
+          AccountSessionSnapshot.field_a = new MissionMap(GridPoint.field_h[bm.field_c][rl.field_c]);
           TextHotspotBounds.a(AccountSessionSnapshot.field_a, true);
           if (0 > ti.field_f.field_e) {
             System.err.println("Map failed to set player position.");
@@ -211,7 +211,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             if (rl.field_c == 3) {
               wh.field_b[AccountValidationError.field_a].field_c = 0.0;
               wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(55, 8360, 83);
-              wh.field_b[AccountValidationError.field_a].field_l.a(0.0, 0.0, 1);
+              wh.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
               wh.field_b[AccountValidationError.field_a].field_e = 0;
               wh.field_b[AccountValidationError.field_a].field_h = 1;
               wh.field_b[AccountValidationError.field_a].field_i = 0;
@@ -222,7 +222,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 for (var7Lifetime1 = 0; var7Lifetime1 < 3; var7Lifetime1++) {
                   wh.field_b[AccountValidationError.field_a].field_c = 0.0;
                   wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(var6Lifetime1 + 35, 8360, 36 + var7Lifetime1);
-                  wh.field_b[AccountValidationError.field_a].field_l.a(0.0, 0.0, 1);
+                  wh.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
                   wh.field_b[AccountValidationError.field_a].field_e = 0;
                   wh.field_b[AccountValidationError.field_a].field_h = 3;
                   wh.field_b[AccountValidationError.field_a].field_i = 1;
@@ -231,7 +231,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
             }
           }
-          AccountSessionSnapshot.field_a.a(-2, 1);
+          AccountSessionSnapshot.field_a.updateLocalLightingAndCollision(-2, 1);
           ha.field_t = -1;
           FullscreenFocusCanvas.field_d = 0;
           if (bm.field_c == 0) {

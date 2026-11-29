@@ -10,12 +10,12 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static RgbSprite field_a;
 
     final static void a(int param0, boolean param1, GridPoint param2, GridPoint param3, int param4, double param5, GridPoint param6, WorldEntity param7, double param8, int param9, int param10) {
-        og dupTemp$0 = null;
-        og dupTemp$1 = null;
-        og dupTemp$2 = null;
-        og dupTemp$3 = null;
-        og dupTemp$4 = null;
-        og dupTemp$5 = null;
+        SubtilePosition dupTemp$0 = null;
+        SubtilePosition dupTemp$1 = null;
+        SubtilePosition dupTemp$2 = null;
+        SubtilePosition dupTemp$3 = null;
+        SubtilePosition dupTemp$4 = null;
+        SubtilePosition dupTemp$5 = null;
         RuntimeException stackIn_143_0 = null;
         StringBuilder stackIn_143_1 = null;
         String stackIn_144_2 = null;
@@ -236,30 +236,30 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 for (var21Lifetime2 = -10; var21Lifetime2 <= 10; var21Lifetime2 += 2) {
                   AlphaWidgetContainer.field_F[ib.field_c].field_c = param7.field_c + 1.5 * (double)var21Lifetime2;
                   AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3);
-                  AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param7.field_l, -28860);
+                  AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param7.field_l, -28860);
                   AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_i = 9;
-                  AlphaWidgetContainer.field_F[ib.field_c].field_l.a(20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                  AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                   ib.field_c = ib.field_c + 1;
                 }
                 AlphaWidgetContainer.field_F[ib.field_c].field_c = param7.field_c;
                 AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param7.field_l, -28860);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param7.field_l, -28860);
                 AlphaWidgetContainer.field_F[ib.field_c].field_e = 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                 AlphaWidgetContainer.field_F[ib.field_c].field_i = 21;
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(6, (byte) 94, 64.0 + AlphaWidgetContainer.field_F[ib.field_c].field_c);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(60, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(6, (byte) 94, 64.0 + AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(60, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                 ib.field_c = ib.field_c + 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_c = param7.field_c;
                 AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param7.field_l, -28860);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param7.field_l, -28860);
                 AlphaWidgetContainer.field_F[ib.field_c].field_e = 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                 AlphaWidgetContainer.field_F[ib.field_c].field_i = 21;
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(6, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c + 192.0);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(60, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(6, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c + 192.0);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(60, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                 ib.field_c = ib.field_c + 1;
                 if (uj.field_l != 1) {
                   return;
@@ -294,7 +294,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 AlphaWidgetContainer.field_F[ib.field_c].field_c = param7.field_c;
                 var20 = 48;
                 AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param7.field_l, -28860);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param7.field_l, -28860);
                 dupTemp$0 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
                 dupTemp$0.field_f = dupTemp$0.field_f + var16_double;
                 dupTemp$1 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
@@ -302,12 +302,12 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
                 AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                 AlphaWidgetContainer.field_F[ib.field_c].field_i = 9;
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(var20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(var20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                 AlphaWidgetContainer.field_F[ib.field_c].turnTowardHeading(225, AlphaWidgetContainer.field_F[ib.field_c].field_c + 5.0 * Math.random() - 2.5, 50);
                 ib.field_c = ib.field_c + 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_c = param7.field_c;
                 AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param7.field_l, -28860);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param7.field_l, -28860);
                 dupTemp$2 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
                 dupTemp$2.field_f = dupTemp$2.field_f + var16_double;
                 dupTemp$3 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
@@ -315,12 +315,12 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 AlphaWidgetContainer.field_F[ib.field_c].field_e = 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                 AlphaWidgetContainer.field_F[ib.field_c].field_i = 1;
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(6, (byte) 94, 64.0 + AlphaWidgetContainer.field_F[ib.field_c].field_c);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(var20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(6, (byte) 94, 64.0 + AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(var20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                 ib.field_c = ib.field_c + 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_c = param7.field_c;
                 AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param7.field_l, -28860);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param7.field_l, -28860);
                 dupTemp$4 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
                 dupTemp$4.field_f = dupTemp$4.field_f + var16_double;
                 dupTemp$5 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
@@ -328,8 +328,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 AlphaWidgetContainer.field_F[ib.field_c].field_e = 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                 AlphaWidgetContainer.field_F[ib.field_c].field_i = 1;
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(6, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c + 192.0);
-                AlphaWidgetContainer.field_F[ib.field_c].field_l.a(var20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(6, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c + 192.0);
+                AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(var20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                 ib.field_c = ib.field_c + 1;
                 return;
               }
@@ -404,7 +404,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           PendingScoreSubmission.field_s = (BitmapFont) ((Object) th.a(param3, 25, "arezzo14", param1, "commonui"));
           ProgressDialog.field_eb = (BitmapFont) ((Object) th.a(param3, 9, "arezzo14bold", param1, "commonui"));
           var17 = new RgbSprite(param2.getFileByName("", "button.gif", param0 ^ 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
-          qm.a("commonui", 0, "dropdown", param3);
+          SceneryObject.loadNamedIndexedSprite("commonui", 0, "dropdown", param3);
           var5 = ArchiveSourceManager.a(true, "commonui", param3, "screen_options");
           DisplayMode.field_h = new IndexedSprite[4];
           nl.field_e = new IndexedSprite[4];

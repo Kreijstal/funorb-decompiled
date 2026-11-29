@@ -84,7 +84,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         GridPoint var5 = null;
         int var6 = 0;
         WorldEntity var6_ref_oj = null;
-        qm var7 = null;
+        SceneryObject var7 = null;
         int var8 = 0;
         int var4Lifetime1;
         int var4Lifetime2;

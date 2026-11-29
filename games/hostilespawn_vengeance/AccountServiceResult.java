@@ -94,7 +94,7 @@ final class AccountServiceResult {
           }
           AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
           AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-          AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param1.field_l, -28860);
+          AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param1.field_l, -28860);
           AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
           AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
           AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;

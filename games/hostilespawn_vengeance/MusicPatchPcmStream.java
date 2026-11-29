@@ -1338,7 +1338,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("connectionrestored", 24);
                 if (null != var2) {
-                  id.field_l = PcmResampler.a(124, var2);
+                  MissionMap.field_l = PcmResampler.a(124, var2);
                 }
                 var2 = InvasionMissionScript.a("warning_ifyouquit", 24);
                 if (null != var2) {
@@ -1846,7 +1846,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("create_alert_mismatch", 24);
                 if (var2 != null) {
-                  qm.field_Q = PcmResampler.a(123, var2);
+                  SceneryObject.field_Q = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.a("create_passwordvalid", 24);
                 if (null != var2) {

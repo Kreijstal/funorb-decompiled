@@ -136,7 +136,7 @@ final class CursorNodeHashTable {
             var8 = (double)param3.field_j.field_g + param3.field_l.field_a;
             var10 = 0;
             while (param3.field_e == 0) {
-              param3.field_l.a(2, (byte) 94, param3.field_c);
+              param3.field_l.offsetAlongHeading(2, (byte) 94, param3.field_c);
               param3.normalizeGridCoordinates(8573);
               param0[param1] = 0;
               if (param0[param3.field_j.getClampedTileIndex(-4)] == 2) {

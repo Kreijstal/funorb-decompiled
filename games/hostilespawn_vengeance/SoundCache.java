@@ -319,7 +319,7 @@ final class SoundCache {
           var5 = TextHotspotBounds.field_m[0];
           if (hg.field_e == 1) {
             var6_ref_oc = new GridPoint();
-            AccountSessionSnapshot.field_a.a(-2, 1);
+            AccountSessionSnapshot.field_a.updateLocalLightingAndCollision(-2, 1);
             var10 = var5.field_j;
             if (FullscreenNoticeType.field_c == 0) {
               var11 = var10.field_e;
@@ -508,7 +508,7 @@ final class SoundCache {
             qa.a(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);
             DelayedPacket.d(-114);
             if (null != pf.field_I) {
-              id.field_A.drawCentred(pf.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
+              MissionMap.field_A.drawCentred(pf.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
             }
             BridgeMissionScript.g(-125);
             decompiledFrameRemainder0 = (null == q.field_g ||

@@ -74,7 +74,7 @@ final class u {
         }
     }
 
-    final static void a(int param0, GridPoint param1, boolean param2, int param3, og param4, int param5) {
+    final static void a(int param0, GridPoint param1, boolean param2, int param3, SubtilePosition param4, int param5) {
         int var8 = 0;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -93,8 +93,8 @@ final class u {
           for (var8 = 0; var8 < 256; var8 = var8 + var6_int) {
             AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(var7 + var8);
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param4, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.b(12.0, (double)var8, 118);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4, -28860);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(12.0, (double)var8, 118);
             AlphaWidgetContainer.field_F[ib.field_c].normalizeSubtilePosition((byte) 117);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
@@ -102,8 +102,8 @@ final class u {
             ib.field_c = ib.field_c + 1;
             AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(var8 + var7);
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param4, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.b(12.0, (double)var8, 126);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4, -28860);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(12.0, (double)var8, 126);
             AlphaWidgetContainer.field_F[ib.field_c].normalizeSubtilePosition((byte) 117);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;

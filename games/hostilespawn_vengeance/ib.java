@@ -115,7 +115,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("level_set_vengeance", (byte) -122);
                 if (null != var2) {
-                  og.field_e = PcmResampler.a(125, var2);
+                  SubtilePosition.field_e = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("highscores_levelset,0", (byte) -126);
                 if (null != var2) {
@@ -227,7 +227,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("misdat7", (byte) -122);
                 if (null != var2) {
-                  id.field_b = PcmResampler.a(126, var2);
+                  MissionMap.field_b = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("misdat6", (byte) -126);
                 if (var2 != null) {

@@ -205,7 +205,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var8 = 0;
         int var9 = 0;
         int var10_int = 0;
-        og var10 = null;
+        SubtilePosition var10 = null;
         int var11_int = 0;
         boolean[] var11 = null;
         int var12_int = 0;
@@ -284,8 +284,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
             CrossfadingMidiPcmStream.field_v.setStereoWidth(PcmOutputWorker.moveFloatTowardTarget((byte) -10, GameCanvas.field_a, var1_float, 0.07000000029802322f));
           }
           var1_floatLifetime1 = CrossfadingMidiPcmStream.field_v.getInputGain();
-          if (var1_floatLifetime1 != qm.field_O) {
-            CrossfadingMidiPcmStream.field_v.setInputGain(PcmOutputWorker.moveFloatTowardTarget((byte) -96, qm.field_O, var1_floatLifetime1, 0.07000000029802322f));
+          if (var1_floatLifetime1 != SceneryObject.field_O) {
+            CrossfadingMidiPcmStream.field_v.setInputGain(PcmOutputWorker.moveFloatTowardTarget((byte) -96, SceneryObject.field_O, var1_floatLifetime1, 0.07000000029802322f));
           }
           var1_floatLifetime2 = CrossfadingMidiPcmStream.field_v.getFeedbackGain();
           if (var1_floatLifetime2 != ea.field_d) {
@@ -364,7 +364,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             if (!ni.field_e &&
               ii.b((byte) 30)) {
-              qm.field_O = 0.5f;
+              SceneryObject.field_O = 0.5f;
               GameCanvas.field_a = 1.0f;
               ea.field_d = 0.6000000238418579f;
               vb.field_Jb = 0.800000011920929f;
@@ -376,7 +376,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               vb.field_Jb = 0.8999999761581421f;
               BreachMissionScript.field_n = 0.20000000298023224f;
               GameCanvas.field_a = 0.30000001192092896f;
-              qm.field_O = 0.5f;
+              SceneryObject.field_O = 0.5f;
             }
           }
           var10 = var5.field_l;
@@ -494,7 +494,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 for (var14Lifetime1 = 0; 10 > var14Lifetime1; var14Lifetime1++) {
                   AlphaWidgetContainer.field_F[ib.field_c].field_c = Math.random() * 255.0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, var13_ref_oc);
-                  AlphaWidgetContainer.field_F[ib.field_c].field_l.a(var10, -28860);
+                  AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(var10, -28860);
                   AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_i = 8;
@@ -527,7 +527,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   dupTemp$0.field_e = dupTemp$0.field_e + (int)(50.0 * Math.random() - 25.0);
                   dupTemp$1 = AlphaWidgetContainer.field_F[ib.field_c].field_j;
                   dupTemp$1.field_g = dupTemp$1.field_g + (int)(-25.0 + Math.random() * 50.0);
-                  AlphaWidgetContainer.field_F[ib.field_c].field_l.a(var10, -28860);
+                  AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(var10, -28860);
                   AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_i = 8;

@@ -397,6 +397,6 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
 
     static {
         field_J = new IntrusiveDeque();
-        og discarded$0 = new og();
+        SubtilePosition discarded$0 = new SubtilePosition();
     }
 }

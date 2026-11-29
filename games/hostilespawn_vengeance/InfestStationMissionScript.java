@@ -180,7 +180,7 @@ final class InfestStationMissionScript extends MissionScript {
             if (AccountSessionSnapshot.field_a.field_g[((WorldEntity) (var4)).field_j.getClampedTileIndex(-4)] > 0 &&
               AccountSessionSnapshot.field_a.field_g[((WorldEntity) (var4)).field_j.getClampedTileIndex(-4)] == AccountSessionSnapshot.field_a.field_g[this.field_z.field_j.getClampedTileIndex(-4)]) {
               if (this.field_z.field_i == 27) {
-                this.field_z.c((byte) 45);
+                this.field_z.switchToDeathSprite((byte) 45);
               }
               this.field_r.field_l = -1;
               this.field_B = false;

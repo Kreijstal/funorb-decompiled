@@ -51,7 +51,7 @@ final class q {
             if (EncodedNameCredentials.field_l.isMidiReady(323697071)) {
               return;
             }
-            id.field_t = null;
+            MissionMap.field_t = null;
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "q.C(" + param0 + ')');

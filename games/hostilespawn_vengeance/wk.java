@@ -127,13 +127,13 @@ final class wk {
             var5.field_i = 16;
             var5.field_c = var2.field_c + (double)var3;
             var5.field_j.copyCoordinatesFrom((byte) 46, var2.field_j);
-            var5.field_l.a(var2.field_l, -28860);
+            var5.field_l.copyFrom(var2.field_l, -28860);
             var5.field_e = 0;
             var5.field_l.field_f = var5.field_l.field_f - 0.5;
             var5.field_h = 0;
             var5.field_l.field_a = var5.field_l.field_a - 0.5;
-            var5.field_l.a(6, (byte) 94, var5.field_c + 192.0);
-            var5.field_l.a(20, (byte) 94, var5.field_c);
+            var5.field_l.offsetAlongHeading(6, (byte) 94, var5.field_c + 192.0);
+            var5.field_l.offsetAlongHeading(20, (byte) 94, var5.field_c);
             ib.field_c = ib.field_c + 1;
           }
           if (param0 == 192) {

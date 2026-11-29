@@ -117,11 +117,11 @@ final class ia {
           }
           for (var6 = 0; var6 < var5; var6++) {
             boolean decompiledFrameRemainder0 = true;
-            param0.field_l.b(var3_double, param0.field_c, 98);
+            param0.field_l.offsetAlongHeading(var3_double, param0.field_c, 98);
             param0.normalizeGridCoordinates(8573);
             var7 = param0.field_j.getClampedTileIndex(param2 ^ 14804);
             if (param1[var7] == 2) {
-              param0.field_l.b(-var3_double, param0.field_c, 126);
+              param0.field_l.offsetAlongHeading(-var3_double, param0.field_c, 126);
               param0.normalizeGridCoordinates(8573);
               if (param1[-AccountSessionSnapshot.field_a.field_d + var7] != 2 &&
                 64.0 <= param0.field_c &&

@@ -206,7 +206,7 @@ final class ac {
               var10 = AccountSessionSnapshot.field_a.field_c[param5];
               AccountSessionSnapshot.field_a.field_c[param5] = 0;
               var17.field_e = var17.field_e - 1;
-              var17.a(4, param3 ^ -5164, AccountSessionSnapshot.field_a);
+              var17.moveWithObjectCollision(4, param3 ^ -5164, AccountSessionSnapshot.field_a);
               var17.turnTowardHeading(225, 1.0 + var17.field_c, 50);
               AccountSessionSnapshot.field_a.field_c[param5] = var10;
             }
@@ -220,7 +220,7 @@ final class ac {
             if (var18.field_i == -1) {
               AccountValidationError.field_a = AccountValidationError.field_a - 1;
               var16.field_c = wh.field_b[AccountValidationError.field_a].field_c;
-              var16.field_l.a(wh.field_b[AccountValidationError.field_a].field_l, -28860);
+              var16.field_l.copyFrom(wh.field_b[AccountValidationError.field_a].field_l, -28860);
               var16.field_j.copyCoordinatesFrom((byte) 46, wh.field_b[AccountValidationError.field_a].field_j);
               var16.field_h = wh.field_b[AccountValidationError.field_a].field_h;
               var16.field_e = wh.field_b[AccountValidationError.field_a].field_e;

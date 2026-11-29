@@ -156,7 +156,7 @@ final class ng extends IntrusiveNode {
                 param1.field_e = 1;
                 param1.field_i = -1;
               }
-              param1.field_l.a(2, (byte) 94, param1.field_c);
+              param1.field_l.offsetAlongHeading(2, (byte) 94, param1.field_c);
               param1.normalizeGridCoordinates(8573);
               param4[param2] = 0;
               if (param4[param1.field_j.getClampedTileIndex(-4)] == 2) {

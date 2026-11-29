@@ -68,7 +68,7 @@ final class MusicPatch extends IntrusiveNode {
         RuntimeException var2 = null;
         try {
           param0.field_e = param0.field_e - 1;
-          param0.field_l.a(1, (byte) 94, param0.field_c);
+          param0.field_l.offsetAlongHeading(1, (byte) 94, param0.field_c);
           if (param1 != 70) {
             field_h = (char[]) null;
           }

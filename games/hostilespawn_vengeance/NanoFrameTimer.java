@@ -51,7 +51,7 @@ final class NanoFrameTimer extends FrameTimer {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
-        qm var13 = null;
+        SceneryObject var13 = null;
         WorldEntity var14 = null;
         var11 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -78,7 +78,7 @@ final class NanoFrameTimer extends FrameTimer {
                       } else {
                         if (var13.field_i != 30) {
                           if (var13.field_i == 230) {
-                            qm.field_P.a(true, 128, (int)var13.field_c, -8 + var5, -8 + var6);
+                            SceneryObject.field_P.a(true, 128, (int)var13.field_c, -8 + var5, -8 + var6);
                           }
                         } else {
                           KerrusDebriefAndSceneryResources.field_f[TickCounterAndSoundEffects.field_c / 2 % KerrusDebriefAndSceneryResources.field_f.length].a(true, 128, (int)var13.field_c, var5, var6);

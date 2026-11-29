@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qm extends WorldEntity {
+final class SceneryObject extends WorldEntity {
     static String field_Q;
     static RgbSprite field_P;
     static int field_R;
     static float field_O;
 
-    final static IndexedSprite a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite loadNamedIndexedSprite(String param0, int param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -62,22 +62,22 @@ final class qm extends WorldEntity {
         int var1 = -80 % ((param0 - 55) / 38);
     }
 
-    final static void a(boolean param0) {
+    final static void initializeSharedWidgetResources(boolean param0) {
         GamePacketDiagnostics.field_e = wl.getDefaultWidgetTheme(11);
         if (!param0) {
           im.field_e = new ModalDialogHost();
           pc.a(true, true, param0);
           return;
         }
-        qm.clearDeclaredStaticReferences(46);
+        SceneryObject.clearDeclaredStaticReferences(46);
         im.field_e = new ModalDialogHost();
         pc.a(true, true, param0);
     }
 
-    qm() {
+    SceneryObject() {
     }
 
-    qm(id param0, GridPoint param1, int param2, int param3, int param4, boolean param5) {
+    SceneryObject(MissionMap param0, GridPoint param1, int param2, int param3, int param4, boolean param5) {
         RuntimeException var7 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -86,7 +86,7 @@ final class qm extends WorldEntity {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.a(param5, param4, 21963, param2, param3, param1);
+          this.initializeEntity(param5, param4, 21963, param2, param3, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

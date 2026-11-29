@@ -104,10 +104,10 @@ final class IntHashTable {
               var6[0][var10] = ValidationStatusWidget.field_M[var11];
               var18[0][4 * var10] = qa.field_d[var11];
               var18[0][4 * var10 + 1] = StandardContentDialog.field_mb[var11];
-              var18[0][4 * var10 + 2] = og.field_b[var11];
+              var18[0][4 * var10 + 2] = SubtilePosition.field_b[var11];
               var18[0][3 + 4 * var10] = PasswordValidator.field_t[var11];
               if (pc.a(14088, ValidationStatusWidget.field_M[var11]) &&
-                0 == PasswordValidator.field_t[var11] + (og.field_b[var11] + StandardContentDialog.field_mb[var11])) {
+                0 == PasswordValidator.field_t[var11] + (SubtilePosition.field_b[var11] + StandardContentDialog.field_mb[var11])) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -122,10 +122,10 @@ final class IntHashTable {
               var6[1][var13] = ValidationStatusWidget.field_M[var11Lifetime1];
               var18[1][var13 * 4] = qa.field_d[var11Lifetime1];
               var18[1][var13 * 4 + 1] = StandardContentDialog.field_mb[var11Lifetime1];
-              var18[1][2 + var13 * 4] = og.field_b[var11Lifetime1];
+              var18[1][2 + var13 * 4] = SubtilePosition.field_b[var11Lifetime1];
               var18[1][var13 * 4 + 3] = PasswordValidator.field_t[var11Lifetime1];
               if (pc.a(14088, ValidationStatusWidget.field_M[var11Lifetime1]) &&
-                StandardContentDialog.field_mb[var11Lifetime1] + og.field_b[var11Lifetime1] + PasswordValidator.field_t[var11Lifetime1] == 0) {
+                StandardContentDialog.field_mb[var11Lifetime1] + SubtilePosition.field_b[var11Lifetime1] + PasswordValidator.field_t[var11Lifetime1] == 0) {
                 var6[1][var13] = null;
                 var13--;
               }

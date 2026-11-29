@@ -29,13 +29,13 @@ class AmbientSoundLoop {
             if (!var6.field_b) {
               stackIn_6_0 = null;
             } else {
-              stackIn_6_0 = var6.g(-28);
+              stackIn_6_0 = var6.getCurrentSprite(-28);
             }
             var9 = stackIn_6_0;
             var1 = var9;
             if (var1 != null) {
-              var2 = var6.f((byte) 120);
-              var3 = var6.f(121);
+              var2 = var6.getScreenX((byte) 120);
+              var3 = var6.getScreenY(121);
               if (var2 >= -96 &&
                 var3 >= -96 &&
                 var2 <= 736 &&

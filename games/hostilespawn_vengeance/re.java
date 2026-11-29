@@ -231,7 +231,7 @@ final class re {
         if (!stackIn_35_0) {
           if (this.field_x == -1 &&
             this.field_J == -1) {
-            id.field_A.drawCentred(PendingScoreSubmission.field_i.toUpperCase(), 320, 177, 8421376, -1);
+            MissionMap.field_A.drawCentred(PendingScoreSubmission.field_i.toUpperCase(), 320, 177, 8421376, -1);
             decompiledFrameRemainder0 = (var9 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -304,11 +304,11 @@ final class re {
               }
             }
             if (var9 != 0) {
-              id.field_A.drawCentred(u.field_a.toUpperCase(), 320, 199, 8421376, -1);
+              MissionMap.field_A.drawCentred(u.field_a.toUpperCase(), 320, 199, 8421376, -1);
             }
           }
         } else {
-          id.field_A.drawCentred(u.field_a.toUpperCase(), 320, 199, 8421376, -1);
+          MissionMap.field_A.drawCentred(u.field_a.toUpperCase(), 320, 199, 8421376, -1);
         }
 
     }
@@ -2832,7 +2832,7 @@ final class re {
             if (var10 == 0) {
               stackIn_27_1 = KerrusDebriefAndSceneryResources.field_b;
             } else {
-              stackIn_27_1 = og.field_e;
+              stackIn_27_1 = SubtilePosition.field_e;
             }
             stackIn_26_0.field_fb = ((String) (Object) stackIn_27_1).toUpperCase();
             var12_ref_le.field_jb = false;
@@ -3942,7 +3942,7 @@ final class re {
             }
           }
           if (rl.field_c == 5) {
-            var4 = id.field_b;
+            var4 = MissionMap.field_b;
             if (VolumeRampingMidiPcmStream.field_U[0] == 5 ||
               5 == VolumeRampingMidiPcmStream.field_U[1]) {
               var4 = DropTargetWidgetContainer.field_E;
@@ -4598,7 +4598,7 @@ final class re {
         }
         UiWidget.field_w = 30.0f;
         vb.field_Jb = 0.8999999761581421f;
-        qm.field_O = 0.5f;
+        SceneryObject.field_O = 0.5f;
         ea.field_d = 0.5f;
         GameCanvas.field_a = 0.30000001192092896f;
         BreachMissionScript.field_n = 0.20000000298023224f;
@@ -4607,8 +4607,8 @@ final class re {
           CrossfadingMidiPcmStream.field_v.setStereoWidth(PcmOutputWorker.moveFloatTowardTarget((byte) -67, GameCanvas.field_a, var5, 0.07000000029802322f));
         }
         var5Lifetime1 = CrossfadingMidiPcmStream.field_v.getInputGain();
-        if (var5Lifetime1 != qm.field_O) {
-          CrossfadingMidiPcmStream.field_v.setInputGain(PcmOutputWorker.moveFloatTowardTarget((byte) -68, qm.field_O, var5Lifetime1, 0.07000000029802322f));
+        if (var5Lifetime1 != SceneryObject.field_O) {
+          CrossfadingMidiPcmStream.field_v.setInputGain(PcmOutputWorker.moveFloatTowardTarget((byte) -68, SceneryObject.field_O, var5Lifetime1, 0.07000000029802322f));
         }
         var5Lifetime2 = CrossfadingMidiPcmStream.field_v.getFeedbackGain();
         if (param3 != -99) {
@@ -5023,7 +5023,7 @@ final class re {
             this.field_d == 17) {
             var3 = 256;
           }
-          id.field_A.drawRightAlignedAlpha(eg.field_j.toUpperCase(), 600, 55, 8421376, -1, var3);
+          MissionMap.field_A.drawRightAlignedAlpha(eg.field_j.toUpperCase(), 600, 55, 8421376, -1, var3);
         }
     }
 

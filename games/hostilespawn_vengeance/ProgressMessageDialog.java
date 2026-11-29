@@ -89,7 +89,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_ob.setColours(2121792, 4210752, -1);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_lb, id.field_l);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_lb, MissionMap.field_l);
         if (param0 < -33) {
           var2.addActionButton(22770, 15, DualLinkDeque.field_h);
           this.replaceContent(var2, (byte) 110);

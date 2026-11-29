@@ -260,14 +260,14 @@ final class ml {
                 var13.field_c = var13.field_c + 256.0;
               }
               var13.field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
-              var13.field_l.a(param3.field_l, -28860);
+              var13.field_l.copyFrom(param3.field_l, -28860);
               var13.field_h = 0;
               var13.field_i = 37;
               var13.field_e = 0;
               ib.field_c = ib.field_c + 1;
             }
           } else {
-            param3.field_l.a(6, (byte) 94, param3.field_c);
+            param3.field_l.offsetAlongHeading(6, (byte) 94, param3.field_c);
           }
           param3.normalizeGridCoordinates(8573);
           param4[param6] = 0;
@@ -288,7 +288,7 @@ final class ml {
                   var14.field_c = var14.field_c + 256.0;
                 }
                 var14.field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
-                var14.field_l.a(param3.field_l, -28860);
+                var14.field_l.copyFrom(param3.field_l, -28860);
                 ib.field_c = ib.field_c + 1;
                 var14.field_i = 37;
                 var14.field_e = 0;

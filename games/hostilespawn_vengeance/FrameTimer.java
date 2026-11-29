@@ -98,8 +98,8 @@ abstract class FrameTimer {
         try {
           var4_int = param1.field_e / param0;
           if (var4_int >= 0 &&
-            id.field_p.length > var4_int) {
-            id.field_p[var4_int].a(true, 128, (int)param1.field_c, param3, param2);
+            MissionMap.field_p.length > var4_int) {
+            MissionMap.field_p[var4_int].a(true, 128, (int)param1.field_c, param3, param2);
             return;
           }
           return;
@@ -125,7 +125,7 @@ abstract class FrameTimer {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var8 = null;
-        og var9 = null;
+        SubtilePosition var9 = null;
         int var10 = 0;
         GridPoint var11 = null;
         var10 = HostileSpawn.field_I ? 1 : 0;
@@ -134,11 +134,11 @@ abstract class FrameTimer {
             return;
           }
           var11 = new GridPoint(param1.field_j);
-          var9 = new og(param1.field_l);
+          var9 = new SubtilePosition(param1.field_l);
           param1.field_e = 0;
           param3[param4] = 0;
           while (param1.field_e == 0) {
-            param1.field_l.a(2, (byte) 94, param1.field_c);
+            param1.field_l.offsetAlongHeading(2, (byte) 94, param1.field_c);
             param1.normalizeGridCoordinates(8573);
             if (2 == param3[param1.field_j.getClampedTileIndex(-4)]) {
               param1.field_e = 1;
@@ -149,7 +149,7 @@ abstract class FrameTimer {
             param1.field_i = 13;
             param1.field_e = 0;
             param1.field_j.copyCoordinatesFrom((byte) 46, var11);
-            param1.field_l.a(var9, -28860);
+            param1.field_l.copyFrom(var9, -28860);
             break;
           }
           param3[param4] = 3;

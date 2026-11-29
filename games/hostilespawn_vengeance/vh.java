@@ -111,7 +111,7 @@ final class vh {
           if (1 == param2.field_w) {
             var3_doubleLifetime1 = LabeledWidgetContainer.a(-12149, param2, param0);
             param2.turnTowardHeading(param1 ^ 228, var3_doubleLifetime1, 3);
-            MatchingFieldValidator.field_r = param2.a(AccountSessionSnapshot.field_a, 128, param2.field_o);
+            MatchingFieldValidator.field_r = param2.moveWithBlockingTileSearch(AccountSessionSnapshot.field_a, 128, param2.field_o);
             var5 = param2.field_j.getClampedTileIndex(param1 - 9);
             wh.a(true, var5);
             wh.a(true, var5 - 1);
@@ -138,7 +138,7 @@ final class vh {
             if (param2.field_z != re.field_D[5].length) {
               return;
             }
-            param2.c((byte) -86);
+            param2.switchToDeathSprite((byte) -86);
             for (var3_intLifetime1 = 0; 10 > var3_intLifetime1; var3_intLifetime1++) {
               TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, rl.field_c);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;

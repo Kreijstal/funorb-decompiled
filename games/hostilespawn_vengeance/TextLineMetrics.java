@@ -44,7 +44,7 @@ final class TextLineMetrics {
           DualLinkNodeDeque.field_e = param1;
         }
         StandardContentDialog.field_mb[SingleChildWidgetContainer.field_z] = param5;
-        og.field_b[SingleChildWidgetContainer.field_z] = param3;
+        SubtilePosition.field_b[SingleChildWidgetContainer.field_z] = param3;
         PasswordValidator.field_t[SingleChildWidgetContainer.field_z] = param4;
         int var6 = param3 + (param5 + param4);
         if (param2 <= 64) {

@@ -70,7 +70,7 @@ final class DualLinkDeque implements Iterable {
             }
             var9_int++;
             if (2 != param1[param2.field_j.getClampedTileIndex(-4)]) {
-              param2.field_l.a(5, (byte) 94, param2.field_c);
+              param2.field_l.offsetAlongHeading(5, (byte) 94, param2.field_c);
               AccountSessionSnapshot.field_a.field_u[param2.field_j.getClampedTileIndex(-4)] = 48;
               param2.normalizeGridCoordinates(8573);
               var11 = (double)param2.field_j.field_e + param2.field_l.field_f;

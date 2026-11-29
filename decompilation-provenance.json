@@ -10924,17 +10924,17 @@
       "inputTreeSha256": "7c43a30e1a665109a7dd73ec74076bee6cd233bdeeb3ec9d66c47c942b6842c0",
       "sources": {
         "files": 335,
-        "sha256": "c074b4dfc5483ca17a8e60a52b4f862779287b94b0ba49260198b5acec9aa566"
+        "sha256": "24953e022440e081cb7e9f1fca52ba9b7bfaedf63edca73876aa80a5a46a2f6d"
       },
       "dictionary": {
         "path": "decompilation/hostilespawn_vengeance-naming.json",
-        "sha256": "c95bd8ae77be9c52821daf01ce333228f54a19b38c613b247fcdf34c96487e0b"
+        "sha256": "1e0fce4ffa4a5c3ef54c307900264057e083eeae332c337b0766da62de47c2db"
       },
       "readingGuide": {
         "path": "games/hostilespawn_vengeance/README.md",
-        "sha256": "67f8d00dc5b8b3b6f7722b981dae0d2c9adadd15868d9f20eee18f1f0eb5c3e4"
+        "sha256": "7f0bb3db0d8e66388ddc85ca0e9326934b561550a35cbb94eeda3656f1e4b21d"
       },
-      "rulesSha256": "c6ebf783a256e88c870d6fdc974729e1e30aa678413ab3ae32c96db8d00e9bf0",
+      "rulesSha256": "f395164eb6913af14258cd21620599949bd011d97f60d4635a435681262379f3",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12528,7 +12528,7 @@
         },
         "publishedSources": {
           "files": 335,
-          "sha256": "c074b4dfc5483ca17a8e60a52b4f862779287b94b0ba49260198b5acec9aa566"
+          "sha256": "24953e022440e081cb7e9f1fca52ba9b7bfaedf63edca73876aa80a5a46a2f6d"
         }
       },
       "kickabout": {

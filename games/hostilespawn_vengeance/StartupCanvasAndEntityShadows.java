@@ -39,14 +39,14 @@ final class StartupCanvasAndEntityShadows {
             if (var5.field_i != 4 &&
               24 != var5.field_i) {
               if (var5.field_b) {
-                stackIn_12_0 = var5.g(-28);
+                stackIn_12_0 = var5.getCurrentSprite(-28);
               } else {
                 stackIn_12_0 = null;
               }
               var1 = stackIn_12_0;
               if (var1 != null) {
-                var2 = var5.f((byte) 109);
-                var3 = var5.f(-102);
+                var2 = var5.getScreenX((byte) 109);
+                var3 = var5.getScreenY(-102);
                 if (var2 >= -96 &&
                   -96 <= var3 &&
                   var2 <= 736 &&

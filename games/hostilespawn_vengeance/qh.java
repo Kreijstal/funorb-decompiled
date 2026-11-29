@@ -391,9 +391,9 @@ final class qh {
           !(StandardContentDialog.field_mb.length >= param0)) {
           StandardContentDialog.field_mb = new int[param0 * 2];
         }
-        if (og.field_b == null ||
-          !(param0 <= og.field_b.length)) {
-          og.field_b = new int[param0 * 2];
+        if (SubtilePosition.field_b == null ||
+          !(param0 <= SubtilePosition.field_b.length)) {
+          SubtilePosition.field_b = new int[param0 * 2];
         }
         if (null == PasswordValidator.field_t ||
           !(PasswordValidator.field_t.length >= param0)) {

@@ -44,7 +44,7 @@ class WorldEntity extends WorldObject {
         return this.field_A;
     }
 
-    final RgbSprite g(int param0) {
+    final RgbSprite getCurrentSprite(int param0) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -91,7 +91,7 @@ class WorldEntity extends WorldObject {
         return null;
     }
 
-    final int f(int param0) {
+    final int getScreenY(int param0) {
         int var2 = 84 % ((67 - param0) / 51);
         return (int)(((double)this.field_j.field_g + this.field_l.field_a) * 24.0 - (double)uj.field_p.field_g);
     }
@@ -105,7 +105,7 @@ class WorldEntity extends WorldObject {
         return stackIn_13_0;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4, GridPoint param5) {
+    final void initializeEntity(boolean param0, int param1, int param2, int param3, int param4, GridPoint param5) {
         RgbSprite[] stackIn_106_0 = null;
         RuntimeException stackIn_531_0 = null;
         StringBuilder stackIn_531_1 = null;
@@ -124,7 +124,7 @@ class WorldEntity extends WorldObject {
           this.field_i = param3;
           this.field_C = l.a(-28, this.field_i);
           this.field_j.copyCoordinatesFrom((byte) 46, param5);
-          this.field_l.a(0.0, 0.0, 1);
+          this.field_l.setCoordinates(0.0, 0.0, 1);
           this.field_G = 0;
           this.field_e = 0;
           this.field_h = 0;
@@ -1158,11 +1158,11 @@ class WorldEntity extends WorldObject {
     final void turnTowardHeading(int param0, double param1, int param2) {
         super.turnTowardHeading(param0 + 0, param1, param2);
         if (param0 != 225) {
-          this.g(-95);
+          this.getCurrentSprite(-95);
         }
     }
 
-    final boolean[] b(int param0, int param1, id param2) {
+    final boolean[] moveWithEntityCollision(int param0, int param1, MissionMap param2) {
         boolean[] var4 = null;
         RuntimeException var4_ref = null;
         boolean[] stackIn_6_0 = null;
@@ -1172,12 +1172,12 @@ class WorldEntity extends WorldObject {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -27757) {
-            this.g(-55);
+            this.getCurrentSprite(-55);
           }
           if (this.field_b) {
-            var4 = this.field_l.a(this.field_j, this.field_c, 1, param1, param2);
+            var4 = this.field_l.moveWithBlockingTileSearch(this.field_j, this.field_c, 1, param1, param2);
           } else {
-            var4 = this.field_l.a(param1, this.field_c, this.field_j, false, param2);
+            var4 = this.field_l.moveWithAdjacentTileCollision(param1, this.field_c, this.field_j, false, param2);
           }
           this.normalizeSubtilePosition((byte) 117);
           stackIn_6_0 = var4;
@@ -1196,7 +1196,7 @@ class WorldEntity extends WorldObject {
         }
     }
 
-    final void c(byte param0) {
+    final void switchToDeathSprite(byte param0) {
         int var2 = DequeWidgetContainer.a(18475, this.field_i);
         if (var2 >= 0) {
           this.field_e = 250;
@@ -1215,14 +1215,14 @@ class WorldEntity extends WorldObject {
         throw new RuntimeException("Cannot splat unit type " + this.field_i);
     }
 
-    final int f(byte param0) {
+    final int getScreenX(byte param0) {
         if (param0 <= 106) {
           this.field_s = false;
         }
         return (int)(24.0 * ((double)this.field_j.field_e + this.field_l.field_f) - (double)(uj.field_p.field_e + 24));
     }
 
-    final boolean[] a(id param0, int param1, int param2) {
+    final boolean[] moveWithBlockingTileSearch(MissionMap param0, int param1, int param2) {
         double var4_double = 0.0;
         RuntimeException var4 = null;
         boolean[] var6 = null;
@@ -1243,7 +1243,7 @@ class WorldEntity extends WorldObject {
               var4_double = var4_double + 128.0;
             }
           }
-          var6 = this.field_l.a(this.field_j, var4_double, 1, param2, param0);
+          var6 = this.field_l.moveWithBlockingTileSearch(this.field_j, var4_double, 1, param2, param0);
           this.normalizeSubtilePosition((byte) 117);
           stackIn_8_0 = var6;
           return stackIn_8_0;
@@ -1317,12 +1317,12 @@ class WorldEntity extends WorldObject {
         return stackIn_74_0;
     }
 
-    final RgbSprite[][] e(int param0) {
+    final RgbSprite[][] getDirectionalSpriteFrames(int param0) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
         if (param0 < 124) {
-          this.c((byte) 93);
+          this.switchToDeathSprite((byte) 93);
         }
         var2 = this.field_i;
         if (var2 == 1) {
@@ -1397,14 +1397,14 @@ class WorldEntity extends WorldObject {
           }
           if (param0.field_I <= 0) {
             param0.e((byte) -49);
-            param0.c((byte) -94);
+            param0.switchToDeathSprite((byte) -94);
             if (160 > ValidationStatusWidget.field_Q) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
               FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 61, 47, jc.field_c, 3);
             }
             for (var9_int = 0; 3 > var9_int; var9_int++) {
               TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1, 3, rl.field_c);
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_l.a(0.9, 0.9, 1);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_l.setCoordinates(0.9, 0.9, 1);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             FullscreenFocusCanvas.a(25, false);
@@ -1468,7 +1468,7 @@ class WorldEntity extends WorldObject {
         this.field_N = false;
         this.field_p = 0;
         try {
-          this.a(false, 0, 21963, param1, param2, param0);
+          this.initializeEntity(false, 0, 21963, param1, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "oj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

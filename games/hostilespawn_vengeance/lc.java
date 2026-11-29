@@ -68,7 +68,7 @@ final class lc {
                       rl.field_c == 3) {
                       ti.a(231, (byte) -113, 24);
                     }
-                    TextHotspotBounds.field_m[var4].c((byte) -99);
+                    TextHotspotBounds.field_m[var4].switchToDeathSprite((byte) -99);
                   }
                 }
                 var4++;
@@ -113,7 +113,7 @@ final class lc {
           KerrusDebriefAndSceneryResources.field_a = StandardContentDialog.a(false, "");
           KerrusDebriefAndSceneryResources.field_a.a(param3 ^ 21648, false);
           ProxyAuthenticationRequiredException.a(0, param4, param1, param2);
-          qm.a(false);
+          SceneryObject.initializeSharedWidgetResources(false);
           ki.field_f = MembershipExpansionPanel.field_q;
           if (param3 != 12789) {
             return;

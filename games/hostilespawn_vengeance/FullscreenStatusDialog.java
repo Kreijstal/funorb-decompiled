@@ -346,7 +346,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (param1 == id.field_s) {
+          if (param1 == MissionMap.field_s) {
             var3 = MissionMusicFader.field_z;
           } else {
             if (ByteArrayPoolSupport.field_g != param1) {

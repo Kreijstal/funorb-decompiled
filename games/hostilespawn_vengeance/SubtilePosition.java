@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class og {
+final class SubtilePosition {
     static String field_e;
     static int field_c;
     static int[] field_b;
@@ -9,7 +9,7 @@ final class og {
     double field_a;
     static RgbSprite field_d;
 
-    final void a(int param0, byte param1, double param2) {
+    final void offsetAlongHeading(int param0, byte param1, double param2) {
         param2 = param2 * 0.02454369260617026;
         if (param1 == 94) {
           this.field_f = this.field_f + (double)(-param0) * Math.sin(param2) / 20.0;
@@ -17,12 +17,12 @@ final class og {
           return;
         }
         GridPoint var6 = (GridPoint) null;
-        og.a((byte) 120, (GridPoint) null);
+        SubtilePosition.a((byte) 120, (GridPoint) null);
         this.field_f = this.field_f + (double)(-param0) * Math.sin(param2) / 20.0;
         this.field_a = this.field_a + Math.cos(param2) * (double)(-param0) / 20.0;
     }
 
-    final boolean[] a(int param0, double param1, GridPoint param2, boolean param3, id param4) {
+    final boolean[] moveWithAdjacentTileCollision(int param0, double param1, GridPoint param2, boolean param3, MissionMap param4) {
         RuntimeException var7 = null;
         boolean[] stackIn_2_0 = null;
         boolean[] stackIn_4_0 = null;
@@ -34,7 +34,7 @@ final class og {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param3) {
-            stackIn_4_0 = this.a(25302, false, param1, param0, param4, 1, param2);
+            stackIn_4_0 = this.moveWithCollision(25302, false, param1, param0, param4, 1, param2);
             return stackIn_4_0;
           }
           stackIn_2_0 = (boolean[]) null;
@@ -59,7 +59,7 @@ final class og {
         }
     }
 
-    final boolean[] a(double param0, GridPoint param1, int param2, id param3, byte param4) {
+    final boolean[] moveWithDestinationTileCollision(double param0, GridPoint param1, int param2, MissionMap param3, byte param4) {
         RuntimeException var7 = null;
         boolean[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -72,7 +72,7 @@ final class og {
           if (param4 >= -63) {
             this.field_f = 2.317784439522071;
           }
-          stackIn_3_0 = this.a(25302, false, param0, param2, param3, 0, param1);
+          stackIn_3_0 = this.moveWithCollision(25302, false, param0, param2, param3, 0, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -94,7 +94,7 @@ final class og {
         }
     }
 
-    final void a(og param0, int param1) {
+    final void copyFrom(SubtilePosition param0, int param1) {
         try {
           this.field_f = param0.field_f;
           this.field_a = param0.field_a;
@@ -106,7 +106,7 @@ final class og {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendAchievementAndScoreQueries(int param0, int param1) {
         int var3 = 0;
         ne var4 = null;
         PendingScoreLookup var5 = null;
@@ -120,7 +120,7 @@ final class og {
             var4 = (ne) (AccountNameAvailabilityValidator.field_v.nextForward(12684));
           }
           if (param0 != -22248) {
-            og.a(-73, 61);
+            SubtilePosition.resendAchievementAndScoreQueries(-73, 61);
           }
           var5 = (PendingScoreLookup) (ke.field_B.beginForward(-47));
           while (var5 != null) {
@@ -135,7 +135,7 @@ final class og {
         }
     }
 
-    final boolean[] a(GridPoint param0, double param1, int param2, int param3, id param4) {
+    final boolean[] moveWithBlockingTileSearch(GridPoint param0, double param1, int param2, int param3, MissionMap param4) {
         RuntimeException var7 = null;
         boolean[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -146,9 +146,9 @@ final class og {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 1) {
-            this.a(-128, (byte) 30, 0.14322233202140824);
+            this.offsetAlongHeading(-128, (byte) 30, 0.14322233202140824);
           }
-          stackIn_3_0 = this.a(25302, true, param1, param3, param4, 1, param0);
+          stackIn_3_0 = this.moveWithCollision(25302, true, param1, param3, param4, 1, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -170,10 +170,10 @@ final class og {
         }
     }
 
-    final void a(double param0, double param1, int param2) {
+    final void setCoordinates(double param0, double param1, int param2) {
         this.field_a = param0;
         if (param2 != 1) {
-          og.a(47, -122);
+          SubtilePosition.resendAchievementAndScoreQueries(47, -122);
           this.field_f = param1;
           return;
         }
@@ -221,7 +221,7 @@ final class og {
         }
     }
 
-    final boolean[] a(int param0, boolean param1, double param2, int param3, id param4, int param5, GridPoint param6) {
+    final boolean[] moveWithCollision(int param0, boolean param1, double param2, int param3, MissionMap param4, int param5, GridPoint param6) {
         int stackIn_25_0 = 0;
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
@@ -256,13 +256,13 @@ final class og {
         int var30 = 0;
         int var31 = 0;
         int var32 = 0;
-        id var33 = null;
+        MissionMap var33 = null;
         var32 = HostileSpawn.field_I ? 1 : 0;
         try {
           var9_double = 3.141592653589793 * param2 / 128.0;
           if (param0 != 25302) {
-            var33 = (id) null;
-            this.a(-112, 0.23920950584503275, (GridPoint) null, true, (id) null);
+            var33 = (MissionMap) null;
+            this.moveWithAdjacentTileCollision(-112, 0.23920950584503275, (GridPoint) null, true, (MissionMap) null);
           }
           var11 = Math.sin(var9_double) * (double)(-param3) / 40.0;
           if (var11 > -0.01 &&
@@ -307,21 +307,21 @@ final class og {
             var27 = var26_int + var25;
             var28 = var25 + var19;
             if (param1) {
-              stackIn_33_0 = param4.b(param5, 5857, var27);
+              stackIn_33_0 = param4.findBlockingTileWithRadius(param5, 5857, var27);
             } else {
-              stackIn_33_0 = param4.c(param5, -2, var27);
+              stackIn_33_0 = param4.getCollisionWithAdjacentTiles(param5, -2, var27);
             }
             var29 = stackIn_33_0;
             if (param1) {
-              stackIn_36_0 = param4.b(param5, param0 ^ 29751, var26_int);
+              stackIn_36_0 = param4.findBlockingTileWithRadius(param5, param0 ^ 29751, var26_int);
             } else {
-              stackIn_36_0 = param4.c(param5, param0 ^ -25304, var26_int);
+              stackIn_36_0 = param4.getCollisionWithAdjacentTiles(param5, param0 ^ -25304, var26_int);
             }
             var30 = stackIn_36_0;
             if (param1) {
-              stackIn_39_0 = param4.b(param5, 5857, var28);
+              stackIn_39_0 = param4.findBlockingTileWithRadius(param5, 5857, var28);
             } else {
-              stackIn_39_0 = param4.c(param5, -2, var28);
+              stackIn_39_0 = param4.getCollisionWithAdjacentTiles(param5, -2, var28);
             }
             var31 = stackIn_39_0;
             if (var29 > 1) {
@@ -390,14 +390,14 @@ final class og {
         return "(" + GridPoint.formatTwoDecimals(-1, this.field_f) + "," + GridPoint.formatTwoDecimals(-1, this.field_a) + ")";
     }
 
-    final void b(double param0, double param1, int param2) {
+    final void offsetAlongHeading(double param0, double param1, int param2) {
         if (param2 > 92) {
           param1 = param1 * 0.02454369260617026;
           this.field_f = this.field_f + Math.sin(param1) * -param0 / 20.0;
           this.field_a = this.field_a + Math.cos(param1) * -param0 / 20.0;
           return;
         }
-        this.a(41, (byte) -101, 1.4898316096248228);
+        this.offsetAlongHeading(41, (byte) -101, 1.4898316096248228);
         param1 = param1 * 0.02454369260617026;
         this.field_f = this.field_f + Math.sin(param1) * -param0 / 20.0;
         this.field_a = this.field_a + Math.cos(param1) * -param0 / 20.0;
@@ -413,12 +413,12 @@ final class og {
         field_c = -117;
     }
 
-    og() {
+    SubtilePosition() {
         this.field_f = 0.0;
         this.field_a = 0.0;
     }
 
-    og(og param0) {
+    SubtilePosition(SubtilePosition param0) {
         try {
           this.field_f = param0.field_f;
           this.field_a = param0.field_a;
@@ -429,6 +429,6 @@ final class og {
 
     static {
         field_e = "Vengeance";
-        og discarded$0 = new og();
+        SubtilePosition discarded$0 = new SubtilePosition();
     }
 }

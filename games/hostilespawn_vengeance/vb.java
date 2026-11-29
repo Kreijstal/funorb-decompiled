@@ -34,6 +34,6 @@ final class vb extends le {
         field_Jb = 0.0f;
         field_Fb = "Explore the medical bay and find a way down to the next level.";
         field_Hb = "<col=ffffff>Railgun</col><br>The railgun is powered by fuel-cell packs and accelerates a narrow slug up to speeds of Mach 40. It is designed to penetrate multiple targets over great distances.";
-        og discarded$0 = new og();
+        SubtilePosition discarded$0 = new SubtilePosition();
     }
 }

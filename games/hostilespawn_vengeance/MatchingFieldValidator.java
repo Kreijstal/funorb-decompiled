@@ -208,7 +208,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus(-112) == nd.field_d &&
                 !param1.equals(this.field_w.field_n)) {
-                stackIn_5_0 = qm.field_Q;
+                stackIn_5_0 = SceneryObject.field_Q;
                 return stackIn_5_0;
               }
               stackIn_7_0 = var3.getValidationMessage(-60);
@@ -219,7 +219,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param1.equals(this.field_w.field_n)) {
             return null;
           }
-          stackIn_11_0 = qm.field_Q;
+          stackIn_11_0 = SceneryObject.field_Q;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

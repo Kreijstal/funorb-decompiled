@@ -8,7 +8,7 @@ class WorldObject {
     static RgbSprite field_d;
     static PendingHighscoreLookup[] field_m;
     static String[] field_k;
-    og field_l;
+    SubtilePosition field_l;
     boolean field_b;
     boolean field_f;
     int field_h;
@@ -62,7 +62,7 @@ class WorldObject {
         }
     }
 
-    final boolean[] a(int param0, int param1, id param2) {
+    final boolean[] moveWithObjectCollision(int param0, int param1, MissionMap param2) {
         boolean[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -75,12 +75,12 @@ class WorldObject {
         try {
           if (this.field_i != param1) {
             if (!this.field_b) {
-              var4 = this.field_l.a(param0, this.field_c, this.field_j, false, param2);
+              var4 = this.field_l.moveWithAdjacentTileCollision(param0, this.field_c, this.field_j, false, param2);
             } else {
-              var4 = this.field_l.a(this.field_j, this.field_c, 1, param0, param2);
+              var4 = this.field_l.moveWithBlockingTileSearch(this.field_j, this.field_c, 1, param0, param2);
             }
           } else {
-            var4 = this.field_l.a(this.field_c, this.field_j, param0, param2, (byte) -71);
+            var4 = this.field_l.moveWithDestinationTileCollision(this.field_c, this.field_j, param0, param2, (byte) -71);
           }
           this.normalizeSubtilePosition((byte) 117);
           stackIn_7_0 = var4;
@@ -101,8 +101,8 @@ class WorldObject {
 
     final boolean a(byte param0) {
         if (param0 != 54) {
-          id var3 = (id) null;
-          this.a(-16, -122, (id) null);
+          MissionMap var3 = (MissionMap) null;
+          this.moveWithObjectCollision(-16, -122, (MissionMap) null);
           return false;
         }
         return false;
@@ -345,7 +345,7 @@ class WorldObject {
 
     WorldObject() {
         this.field_j = new GridPoint();
-        this.field_l = new og();
+        this.field_l = new SubtilePosition();
         this.field_h = 0;
         this.field_i = 0;
         this.field_e = 0;

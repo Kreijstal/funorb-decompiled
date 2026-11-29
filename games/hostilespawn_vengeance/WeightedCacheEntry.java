@@ -154,7 +154,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                   param3.field_e = 1;
                   param3.field_i = -1;
                 }
-                param3.field_l.a(2, (byte) 94, param3.field_c);
+                param3.field_l.offsetAlongHeading(2, (byte) 94, param3.field_c);
                 param3.normalizeGridCoordinates(param2 + 8573);
                 param0[param1] = 0;
                 if (param0[param3.field_j.getClampedTileIndex(param2 - 4)] == 2) {

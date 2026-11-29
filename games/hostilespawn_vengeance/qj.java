@@ -253,7 +253,7 @@ final class qj extends IntrusiveNode {
         GridPoint var6 = null;
         WorldEntity var7 = null;
         GridPoint var8 = null;
-        og var9 = null;
+        SubtilePosition var9 = null;
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;

@@ -7,7 +7,7 @@ final class InvasionMissionScript extends MissionScript {
     private GridPoint field_f;
     private GridPoint[] field_x;
     static RgbSprite[] field_h;
-    static qm[] field_w;
+    static SceneryObject[] field_w;
     static RgbSprite[] field_e;
     static String[] field_j;
     static int field_g;
@@ -22,7 +22,7 @@ final class InvasionMissionScript extends MissionScript {
     private int field_m;
     private boolean field_l;
     private MissionTextPrompt field_o;
-    private qm field_i;
+    private SceneryObject field_i;
 
     final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var2;
@@ -207,14 +207,14 @@ final class InvasionMissionScript extends MissionScript {
         if (this.field_m + ImageProducerRasterBuffer.field_p > 0) {
           SoftwareRasterizer.fillRectangleAlpha(100, 40, 90, 20, 0, 128);
           SoftwareRasterizer.drawRectangleOutline(100, 40, 90, 20, 16776960);
-          id.field_A.drawString(InteractiveWidget.field_z + ImageProducerRasterBuffer.field_p, 105, 55, 16776960, -1);
+          MissionMap.field_A.drawString(InteractiveWidget.field_z + ImageProducerRasterBuffer.field_p, 105, 55, 16776960, -1);
         }
         var3 = 81 / ((-48 - param0) / 38);
         if (this.field_m > 0 ||
           ha.field_t == 16) {
           SoftwareRasterizer.fillRectangleAlpha(410, 40, 140, 20, 0, 128);
           SoftwareRasterizer.drawRectangleOutline(410, 40, 140, 20, 16776960);
-          id.field_A.drawString(KeyboardInput.field_a + this.field_m, 415, 55, 16776960, -1);
+          MissionMap.field_A.drawString(KeyboardInput.field_a + this.field_m, 415, 55, 16776960, -1);
         }
     }
 
@@ -267,7 +267,7 @@ final class InvasionMissionScript extends MissionScript {
         var3 = var10.field_j;
         if (this.field_i != null) {
           this.field_i.field_j.copyCoordinatesFrom((byte) 46, var3);
-          this.field_i.field_l.a(var10.field_l.field_a - 0.5, var10.field_l.field_f - 0.5, param0 ^ -2);
+          this.field_i.field_l.setCoordinates(var10.field_l.field_a - 0.5, var10.field_l.field_f - 0.5, param0 ^ -2);
           this.field_i.field_c = var10.field_c;
           if (!(32.0 > var10.field_c) &&
             !(var10.field_c > 224.0)) {
@@ -281,7 +281,7 @@ final class InvasionMissionScript extends MissionScript {
           } else {
             this.field_i.field_c = 0.0;
           }
-          this.field_i.field_l.a(25, (byte) 94, var10.field_c);
+          this.field_i.field_l.offsetAlongHeading(25, (byte) 94, var10.field_c);
           this.field_i.normalizeSubtilePosition((byte) 117);
         }
         if (ImageProducerRasterBuffer.field_p > 1) {
@@ -332,7 +332,7 @@ final class InvasionMissionScript extends MissionScript {
                 var6_int = (int)ProxySocketFactory.a((double)var3.field_e, (double)this.field_k[var8].field_e, param0 + 17, (double)var3.field_g, (double)this.field_k[var8].field_g);
                 this.field_n = var8;
                 LoginCredentials.a((double)(this.field_k[var8].field_e + 1), 0, (double)(this.field_k[var8].field_g + 1), true, var6_int);
-                this.field_i = new qm(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
+                this.field_i = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
                 this.field_i.field_c = var10.field_c;
                 fieldTemp$0 = DualLinkNode.field_o;
                 DualLinkNode.field_o = DualLinkNode.field_o + 1;

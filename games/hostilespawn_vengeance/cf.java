@@ -44,15 +44,15 @@ class cf extends DualLinkNode {
         int var1Lifetime1;
         if (EncodedNameCredentials.field_m == null) {
           var1 = -33 % ((param0 + 22) / 61);
-          ModalDialog.field_P = qm.b(1, 1);
-          InteractiveWidget.field_F = qm.b(1, 2);
-          ArchiveNetworkClient.field_h = qm.b(1, 7);
-          StartupAudioAndSamplePlayback.field_a = qm.b(1, 3);
-          DequeWidgetContainer.field_C = qm.b(1, 4);
-          IsaacGenerator.field_h = qm.b(1, 5);
-          bi.field_h = qm.b(1, 6);
-          MissionMusicFader.field_t = qm.b(1, 12);
-          RegistrationAgreementPane.field_J = qm.b(1, 8);
+          ModalDialog.field_P = SceneryObject.b(1, 1);
+          InteractiveWidget.field_F = SceneryObject.b(1, 2);
+          ArchiveNetworkClient.field_h = SceneryObject.b(1, 7);
+          StartupAudioAndSamplePlayback.field_a = SceneryObject.b(1, 3);
+          DequeWidgetContainer.field_C = SceneryObject.b(1, 4);
+          IsaacGenerator.field_h = SceneryObject.b(1, 5);
+          bi.field_h = SceneryObject.b(1, 6);
+          MissionMusicFader.field_t = SceneryObject.b(1, 12);
+          RegistrationAgreementPane.field_J = SceneryObject.b(1, 8);
           if (nl.field_c == 0) {
             AsyncUrlDownload.a((byte) 118);
           }
@@ -65,15 +65,15 @@ class cf extends DualLinkNode {
         EncodedNameCredentials.field_m = null;
         MissionScript.resetGameTiming(8036);
         var1Lifetime1 = -33 % ((param0 + 22) / 61);
-        ModalDialog.field_P = qm.b(1, 1);
-        InteractiveWidget.field_F = qm.b(1, 2);
-        ArchiveNetworkClient.field_h = qm.b(1, 7);
-        StartupAudioAndSamplePlayback.field_a = qm.b(1, 3);
-        DequeWidgetContainer.field_C = qm.b(1, 4);
-        IsaacGenerator.field_h = qm.b(1, 5);
-        bi.field_h = qm.b(1, 6);
-        MissionMusicFader.field_t = qm.b(1, 12);
-        RegistrationAgreementPane.field_J = qm.b(1, 8);
+        ModalDialog.field_P = SceneryObject.b(1, 1);
+        InteractiveWidget.field_F = SceneryObject.b(1, 2);
+        ArchiveNetworkClient.field_h = SceneryObject.b(1, 7);
+        StartupAudioAndSamplePlayback.field_a = SceneryObject.b(1, 3);
+        DequeWidgetContainer.field_C = SceneryObject.b(1, 4);
+        IsaacGenerator.field_h = SceneryObject.b(1, 5);
+        bi.field_h = SceneryObject.b(1, 6);
+        MissionMusicFader.field_t = SceneryObject.b(1, 12);
+        RegistrationAgreementPane.field_J = SceneryObject.b(1, 8);
         if (nl.field_c == 0) {
           AsyncUrlDownload.a((byte) 118);
         }
@@ -121,7 +121,7 @@ class cf extends DualLinkNode {
               var6.field_z = var6.field_z + 1;
             }
             if (var6.field_z > 2) {
-              var6.c((byte) 74);
+              var6.switchToDeathSprite((byte) 74);
               BufferedRandomAccessFile.a(3, var6);
             }
           } else {

@@ -59,7 +59,7 @@ final class ScoreLookupAndRoutefindingState {
 
     final static void removeNearbySceneryItem(GridPoint param0, boolean param1) {
         int var2_int = 0;
-        qm var3 = null;
+        SceneryObject var3 = null;
         int var4 = 0;
         GridPoint var5 = null;
         RuntimeException stackIn_15_0 = null;

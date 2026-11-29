@@ -155,7 +155,7 @@ final class BreachMissionScript extends MissionScript {
                 } else {
                   AccountSessionSnapshot.field_a.field_c[AccountSessionSnapshot.field_a.field_d + var6] = 4;
                   AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var6] = 4;
-                  InvasionMissionScript.field_w[DualLinkNode.field_o] = new qm(AccountSessionSnapshot.field_a, this.field_h[var3Lifetime1], 147, rl.field_c, 0, false);
+                  InvasionMissionScript.field_w[DualLinkNode.field_o] = new SceneryObject(AccountSessionSnapshot.field_a, this.field_h[var3Lifetime1], 147, rl.field_c, 0, false);
                   DualLinkNode.field_o = DualLinkNode.field_o + 1;
                 }
               }

@@ -44,8 +44,8 @@ final class MissionMusicFader extends AudioPresetFader {
     }
 
     final static void a(double param0, GridPoint param1, int param2, double param3, WorldEntity param4, int param5, int param6) {
-        og dupTemp$0 = null;
-        og dupTemp$1 = null;
+        SubtilePosition dupTemp$0 = null;
+        SubtilePosition dupTemp$1 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -77,7 +77,7 @@ final class MissionMusicFader extends AudioPresetFader {
             param4.field_F = param4.field_F - 1;
             AlphaWidgetContainer.field_F[ib.field_c].field_c = 256.0 * Math.random();
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param4.field_l, -28860);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4.field_l, -28860);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 1;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 1;
@@ -85,7 +85,7 @@ final class MissionMusicFader extends AudioPresetFader {
             dupTemp$0.field_f = dupTemp$0.field_f + 0.5;
             dupTemp$1 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
             dupTemp$1.field_a = dupTemp$1.field_a + 0.5;
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a((int)(Math.random() * 10.0), (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading((int)(Math.random() * 10.0), (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
             ib.field_c = ib.field_c + 1;
           }
           if ((7 & TickCounterAndSoundEffects.field_c) == 0 &&

@@ -653,7 +653,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (pb.field_Kb == 1) {
           if (nl.field_c != 0) {
-            GameCanvas.field_d = qm.b(1, tb.field_P);
+            GameCanvas.field_d = SceneryObject.b(1, tb.field_P);
           }
           im.field_c = ByteStorage.a(param1 ^ 9811, Bzip2State.field_e, true, false, 1);
           RichTextLayout.field_m = ByteStorage.a(96, EncodedNameCredentials.field_k, true, false, 1);
@@ -710,7 +710,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (pb.field_Kb == 10) {
           if (0 != nl.field_c) {
-            EncodedNameCredentials.field_m = qm.b(param1 ^ 9769, AccountValidationError.field_d);
+            EncodedNameCredentials.field_m = SceneryObject.b(param1 ^ 9769, AccountValidationError.field_d);
           }
           pb.field_Kb = 11;
         }

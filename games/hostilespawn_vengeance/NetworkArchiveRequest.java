@@ -120,7 +120,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           oa.field_d.field_i = 13;
           oa.field_d.field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-          oa.field_d.field_l.a(param1.field_l.field_a - 0.5, param1.field_l.field_f - 0.5, 1);
+          oa.field_d.field_l.setCoordinates(param1.field_l.field_a - 0.5, param1.field_l.field_f - 0.5, 1);
           if (0.0 > oa.field_d.field_l.field_a) {
             oa.field_d.field_l.field_a = oa.field_d.field_l.field_a + 1.0;
             oa.field_d.field_j.field_g = oa.field_d.field_j.field_g - 1;
@@ -132,7 +132,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           oa.field_d.field_c = LabeledWidgetContainer.a(-12149, param1, param0);
           var3_double = param0.field_l.field_f + (double)param0.field_j.field_e;
           var5 = param0.field_l.field_a + (double)param0.field_j.field_g;
-          oa.field_d.field_l.a(20, (byte) 94, oa.field_d.field_c);
+          oa.field_d.field_l.offsetAlongHeading(20, (byte) 94, oa.field_d.field_c);
           var7 = 0;
           var8 = param0.field_j.getClampedTileIndex(-4);
           var9 = AccountSessionSnapshot.field_a.field_c[var8];
@@ -145,7 +145,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             var7 = AccountSessionSnapshot.field_a.field_c[oa.field_d.field_j.getClampedTileIndex(-4)];
             if (var7 != 2 &&
               !oa.field_d.isWithinPickupReach(var3_double, var5, 29821)) {
-              oa.field_d.field_l.a(2, (byte) 94, oa.field_d.field_c);
+              oa.field_d.field_l.offsetAlongHeading(2, (byte) 94, oa.field_d.field_c);
               continue;
             }
             break;

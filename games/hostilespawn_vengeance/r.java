@@ -39,14 +39,14 @@ final class r {
           AccountSessionSnapshot.field_a.field_c[param4.field_j.getClampedTileIndex(-4)] = 0;
           param2.field_c = param4.field_c;
           param2.field_j.copyCoordinatesFrom((byte) 46, param4.field_j);
-          param2.field_l.a(param4.field_l, param3 - 28855);
+          param2.field_l.copyFrom(param4.field_l, param3 - 28855);
           param2.field_h = 0;
           param2.field_l.field_a = param2.field_l.field_a - 0.5;
           param2.field_e = 0;
           param2.field_l.field_f = param2.field_l.field_f - 0.5;
           param2.field_i = GzipDecompressor.field_f[param1];
-          param2.field_l.a(6, (byte) 94, param2.field_c + 192.0);
-          param2.field_l.a(20, (byte) 94, param2.field_c);
+          param2.field_l.offsetAlongHeading(6, (byte) 94, param2.field_c + 192.0);
+          param2.field_l.offsetAlongHeading(20, (byte) 94, param2.field_c);
           var5_int = 0;
           if (param3 != -5) {
             field_d = (int[]) null;

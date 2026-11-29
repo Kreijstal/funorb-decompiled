@@ -221,11 +221,11 @@ class IntrusiveNode {
               var9 = AlphaWidgetContainer.field_F[ib.field_c];
               var9.field_c = (double)var4_intLifetime1;
               var9.field_j.setCoordinates((int)(-4.0 + 6.0 * Math.random()) + param0 % var2_int, 8360, (int)(-4.0 + 6.0 * Math.random()) + param0 / var2_int);
-              var9.field_l.a(0.0, 0.0, 1);
+              var9.field_l.setCoordinates(0.0, 0.0, 1);
               var9.field_i = 8;
               var9.field_e = 0;
               var9.field_h = var3Lifetime2;
-              var9.field_l.a(var3Lifetime2 * 4, (byte) 94, var9.field_c);
+              var9.field_l.offsetAlongHeading(var3Lifetime2 * 4, (byte) 94, var9.field_c);
               var9.turnTowardHeading(225, var9.field_c + 20.0 * Math.random() - 10.0, 50);
               ib.field_c = ib.field_c + 1;
             }

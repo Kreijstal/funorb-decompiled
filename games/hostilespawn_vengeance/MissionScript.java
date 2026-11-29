@@ -134,7 +134,7 @@ class MissionScript {
         int var2 = 19 / ((-48 - param0) / 38);
     }
 
-    final static void updateDoorState(og param0, int param1, GridPoint param2, WorldEntity param3, boolean param4) {
+    final static void updateDoorState(SubtilePosition param0, int param1, GridPoint param2, WorldEntity param3, boolean param4) {
         int stackIn_4_0 = 0;
         int stackIn_11_0 = 0;
         WorldEntity stackIn_63_0 = null;

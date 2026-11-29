@@ -16,13 +16,13 @@ final class DelayedPacket extends IntrusiveNode {
     static eg field_o;
     static boolean field_t;
 
-    final static void a(int param0, int param1, GridPoint param2, boolean param3, og param4, GridPoint param5, int param6, int param7, boolean param8, WorldEntity param9, int param10, int param11, int param12, int param13, int param14, int param15, GridPoint param16) {
+    final static void a(int param0, int param1, GridPoint param2, boolean param3, SubtilePosition param4, GridPoint param5, int param6, int param7, boolean param8, WorldEntity param9, int param10, int param11, int param12, int param13, int param14, int param15, GridPoint param16) {
         int fieldTemp$0 = 0;
-        og dupTemp$1 = null;
-        og dupTemp$2 = null;
-        og dupTemp$3 = null;
+        SubtilePosition dupTemp$1 = null;
+        SubtilePosition dupTemp$2 = null;
+        SubtilePosition dupTemp$3 = null;
         GridPoint dupTemp$4 = null;
-        og dupTemp$5 = null;
+        SubtilePosition dupTemp$5 = null;
         GridPoint dupTemp$6 = null;
         int fieldTemp$7 = 0;
         int stackIn_15_0 = 0;
@@ -196,7 +196,7 @@ final class DelayedPacket extends IntrusiveNode {
                               StartupAudioAndSamplePlayback.playSoundEffect(3, jc.field_c, 62, true);
                               AlphaWidgetContainer.field_F[ib.field_c].field_c = param9.field_c;
                               AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param2);
-                              AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param4, -28860);
+                              AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4, -28860);
                               dupTemp$1 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
                               dupTemp$1.field_f = dupTemp$1.field_f - 0.5;
                               dupTemp$2 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
@@ -216,15 +216,15 @@ final class DelayedPacket extends IntrusiveNode {
                               AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
                               AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                               AlphaWidgetContainer.field_F[ib.field_c].field_i = 13;
-                              AlphaWidgetContainer.field_F[ib.field_c].field_l.a(20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
+                              AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                               ib.field_c = ib.field_c + 1;
                               if (Math.random() < 0.5) {
                                 param9.field_c = param9.field_c + 64.0;
-                                param9.b(-27757, (int)(Math.random() * 10.0), AccountSessionSnapshot.field_a);
+                                param9.moveWithEntityCollision(-27757, (int)(Math.random() * 10.0), AccountSessionSnapshot.field_a);
                                 param9.field_c = param9.field_c - 64.0;
                               } else {
                                 param9.field_c = param9.field_c - 64.0;
-                                param9.b(-27757, (int)(Math.random() * 10.0), AccountSessionSnapshot.field_a);
+                                param9.moveWithEntityCollision(-27757, (int)(Math.random() * 10.0), AccountSessionSnapshot.field_a);
                                 param9.field_c = param9.field_c + 64.0;
                               }
                             }
@@ -308,9 +308,9 @@ final class DelayedPacket extends IntrusiveNode {
                     }
                   } else {
                     if (var22 == 5) {
-                      param9.field_l.a(25302, true, param9.field_K, param9.field_t, AccountSessionSnapshot.field_a, 1, param9.field_j);
+                      param9.field_l.moveWithCollision(25302, true, param9.field_K, param9.field_t, AccountSessionSnapshot.field_a, 1, param9.field_j);
                       param9.normalizeSubtilePosition((byte) 117);
-                      var22_ref_bd____ = param9.e(127);
+                      var22_ref_bd____ = param9.getDirectionalSpriteFrames(127);
                       var23 = 3;
                       if (var22_ref_bd____ != null &&
                         var22_ref_bd____[5] != null) {
@@ -331,7 +331,7 @@ final class DelayedPacket extends IntrusiveNode {
                             ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                           }
                         }
-                        param9.c((byte) -123);
+                        param9.switchToDeathSprite((byte) -123);
                         BufferedRandomAccessFile.a(3, param9);
                       }
                     }
@@ -381,13 +381,13 @@ final class DelayedPacket extends IntrusiveNode {
                   var26 = -1 + param12;
                   stackIn_123_0 = (3 == param9.field_i) ? 0 : 1;
                   var27 = stackIn_123_0;
-                  stackIn_126_0 = (1 >= AccountSessionSnapshot.field_a.b(var27, 5857, var23)) ? 0 : 1;
+                  stackIn_126_0 = (1 >= AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, var23)) ? 0 : 1;
                   var28 = stackIn_126_0;
-                  stackIn_129_0 = (1 >= AccountSessionSnapshot.field_a.b(var27, 5857, var24)) ? 0 : 1;
+                  stackIn_129_0 = (1 >= AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, var24)) ? 0 : 1;
                   var29 = stackIn_129_0;
-                  stackIn_132_0 = (AccountSessionSnapshot.field_a.b(var27, 5857, var25) <= 1) ? 0 : 1;
+                  stackIn_132_0 = (AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, var25) <= 1) ? 0 : 1;
                   var30 = stackIn_132_0;
-                  stackIn_135_0 = (AccountSessionSnapshot.field_a.b(var27, 5857, var26) <= 1) ? 0 : 1;
+                  stackIn_135_0 = (AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, var26) <= 1) ? 0 : 1;
                   var31 = stackIn_135_0;
                   if (var28 == 0 &&
                     var29 == 0 &&
@@ -398,10 +398,10 @@ final class DelayedPacket extends IntrusiveNode {
                     stackIn_142_0 = 1;
                   }
                   var32 = stackIn_142_0;
-                  if (var32 == 0 && (!(1 >= AccountSessionSnapshot.field_a.b(var27, 5857, -1 + var23)) ||
-                    !(AccountSessionSnapshot.field_a.b(var27, 5857, 1 + var23) <= 1) ||
-                    !(AccountSessionSnapshot.field_a.b(var27, 5857, var24 - 1) <= 1) ||
-                    !(AccountSessionSnapshot.field_a.b(var27, 5857, var24 + 1) <= 1))) {
+                  if (var32 == 0 && (!(1 >= AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, -1 + var23)) ||
+                    !(AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, 1 + var23) <= 1) ||
+                    !(AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, var24 - 1) <= 1) ||
+                    !(AccountSessionSnapshot.field_a.findBlockingTileWithRadius(var27, 5857, var24 + 1) <= 1))) {
                     var32 = 1;
                   }
                   var33 = 0;
@@ -534,7 +534,7 @@ final class DelayedPacket extends IntrusiveNode {
                       }
                     }
                     param9.turnTowardHeading(225, var18, 3);
-                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, param6);
+                    MatchingFieldValidator.field_r = param9.moveWithBlockingTileSearch(AccountSessionSnapshot.field_a, 128, param6);
                     if (MatchingFieldValidator.field_r[0] ||
                       MatchingFieldValidator.field_r[1]) {
                       param9.field_D = 50;
@@ -679,7 +679,7 @@ final class DelayedPacket extends IntrusiveNode {
                     var38 = param6;
                     var39 = var38 / 2;
                     var38 = var38 - var39;
-                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var39);
+                    MatchingFieldValidator.field_r = param9.moveWithBlockingTileSearch(AccountSessionSnapshot.field_a, 128, var39);
                     if ((MatchingFieldValidator.field_r[0] ||
                       MatchingFieldValidator.field_r[1]) && (param9.field_i == 27 &&
                       !param9.field_s)) {
@@ -689,13 +689,13 @@ final class DelayedPacket extends IntrusiveNode {
                     }
                     var39 = var38 / 2;
                     param9.turnTowardHeading(225, var18, 1);
-                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var39);
+                    MatchingFieldValidator.field_r = param9.moveWithBlockingTileSearch(AccountSessionSnapshot.field_a, 128, var39);
                     var38 = var38 - var39;
                     if (!MatchingFieldValidator.field_r[0] &&
                       !MatchingFieldValidator.field_r[1]) {
                     }
                     param9.turnTowardHeading(225, var18, 1);
-                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var38);
+                    MatchingFieldValidator.field_r = param9.moveWithBlockingTileSearch(AccountSessionSnapshot.field_a, 128, var38);
                     if (!MatchingFieldValidator.field_r[0] &&
                       !MatchingFieldValidator.field_r[1]) {
                     }
@@ -709,7 +709,7 @@ final class DelayedPacket extends IntrusiveNode {
                   param9.field_t = param6;
                   param9.field_K = param9.field_c;
                 }
-                MatchingFieldValidator.field_r = param9.a(param6, 3, AccountSessionSnapshot.field_a);
+                MatchingFieldValidator.field_r = param9.moveWithObjectCollision(param6, 3, AccountSessionSnapshot.field_a);
                 if (!MatchingFieldValidator.field_r[0] &&
                   !MatchingFieldValidator.field_r[1]) {
                   if (!(!(0.01 > Math.random()))) {
@@ -980,7 +980,7 @@ final class DelayedPacket extends IntrusiveNode {
         int var6_int = 0;
         RuntimeException var6 = null;
         GridPoint var7 = null;
-        og var8 = null;
+        SubtilePosition var8 = null;
         double var9 = 0.0;
         int var11 = 0;
         int var12 = 0;
@@ -1001,7 +1001,7 @@ final class DelayedPacket extends IntrusiveNode {
           var11 = AccountSessionSnapshot.field_a.field_r[param3] ? 1 : 0;
           while (param0.field_e == 0) {
             if (var6_int < 104) {
-              var8.a(5, (byte) 94, var9);
+              var8.offsetAlongHeading(5, (byte) 94, var9);
               var6_int++;
               param0.normalizeGridCoordinates(param1 + 8689);
               var12 = var7.getClampedTileIndex(-4);
@@ -1097,7 +1097,7 @@ final class DelayedPacket extends IntrusiveNode {
           var4_int = param0.getGroupIdByName((byte) -2, param2);
           if (param1 < 88) {
             var6 = (GridPoint) null;
-            DelayedPacket.a(36, -95, (GridPoint) null, true, (og) null, (GridPoint) null, 63, -21, false, (WorldEntity) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
+            DelayedPacket.a(36, -95, (GridPoint) null, true, (SubtilePosition) null, (GridPoint) null, 63, -21, false, (WorldEntity) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
           }
           var5 = param0.getFileIdByName(var4_int, param3, -1);
           stackIn_3_0 = ne.a(44, param0, var5, var4_int);

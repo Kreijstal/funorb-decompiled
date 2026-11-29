@@ -13,11 +13,11 @@ final class HostileRevenantMissionScript extends MissionScript {
     private GridPoint field_q;
     static int field_f;
     private boolean field_s;
-    private qm field_n;
+    private SceneryObject field_n;
     private GridPoint field_t;
     private int field_e;
     private GridPoint[] field_d;
-    private qm field_o;
+    private SceneryObject field_o;
     private int field_g;
     private MissionTextPrompt field_m;
 
@@ -68,7 +68,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         var3 = var11.field_j;
         if (this.field_o != null) {
           this.field_o.field_j.copyCoordinatesFrom((byte) 46, var3);
-          this.field_o.field_l.a(var11.field_l.field_a - 0.5, var11.field_l.field_f - 0.5, param0 + 2);
+          this.field_o.field_l.setCoordinates(var11.field_l.field_a - 0.5, var11.field_l.field_f - 0.5, param0 + 2);
           this.field_o.field_c = var11.field_c;
           if (!(32.0 > var11.field_c) &&
             !(var11.field_c > 224.0)) {
@@ -82,7 +82,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           } else {
             this.field_o.field_c = 0.0;
           }
-          this.field_o.field_l.a(25, (byte) 94, var11.field_c);
+          this.field_o.field_l.offsetAlongHeading(25, (byte) 94, var11.field_c);
           this.field_o.normalizeSubtilePosition((byte) 117);
         }
         if (ha.field_t == 3 &&
@@ -103,7 +103,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             AccountSessionSnapshot.field_a.field_c[var6 + 1] = 4;
             fieldTemp$0 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
-            InvasionMissionScript.field_w[fieldTemp$0] = new qm(AccountSessionSnapshot.field_a, this.field_k, 145, rl.field_c, 0, false);
+            InvasionMissionScript.field_w[fieldTemp$0] = new SceneryObject(AccountSessionSnapshot.field_a, this.field_k, 145, rl.field_c, 0, false);
             tb.field_N = 150;
             StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 31, true);
           } else {
@@ -166,7 +166,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           var4Lifetime2 = SocketArchiveNetworkClient.a(var3, (byte) -90, this.field_p);
           if (4 > var4Lifetime2) {
             LoginCredentials.a((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
-            this.field_o = new qm(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
+            this.field_o = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
             this.field_o.field_c = var11.field_c;
             fieldTemp$2 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
@@ -203,11 +203,11 @@ final class HostileRevenantMissionScript extends MissionScript {
                 var12 = AlphaWidgetContainer.field_F[ib.field_c];
                 var12.field_c = (double)var6Lifetime1;
                 var12.field_j.copyCoordinatesFrom((byte) 46, this.field_n.field_j);
-                var12.field_l.a(0.0, 0.0, 1);
+                var12.field_l.setCoordinates(0.0, 0.0, 1);
                 var12.field_i = 8;
                 var12.field_h = var5Lifetime2;
                 var12.field_e = 0;
-                var12.field_l.a(4 * var5Lifetime2, (byte) 94, var12.field_c);
+                var12.field_l.offsetAlongHeading(4 * var5Lifetime2, (byte) 94, var12.field_c);
                 var12.turnTowardHeading(225, -10.0 + (var12.field_c + Math.random() * 20.0), 50);
                 ib.field_c = ib.field_c + 1;
               }

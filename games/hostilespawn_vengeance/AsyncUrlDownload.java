@@ -220,7 +220,7 @@ final class AsyncUrlDownload implements Runnable {
         u.field_f[33] = AccountSessionSnapshot.field_h;
         u.field_f[24] = ViewportSizingController.field_l;
         u.field_f[10] = m.field_m[2];
-        u.field_f[31] = og.field_e;
+        u.field_f[31] = SubtilePosition.field_e;
         u.field_f[21] = IntrusiveNodeHashTable.field_d;
         u.field_f[9] = m.field_m[1];
         u.field_f[30] = KerrusDebriefAndSceneryResources.field_b;
@@ -268,17 +268,17 @@ final class AsyncUrlDownload implements Runnable {
             AlphaWidgetContainer.field_F[ib.field_c].field_c = 256.0 * Math.random();
             var4_int++;
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param1.field_l, -28860);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param1.field_l, -28860);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = -var4_int;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 6;
             ib.field_c = ib.field_c + 1;
-            param1.field_l.a(5, (byte) 94, param1.field_c);
+            param1.field_l.offsetAlongHeading(5, (byte) 94, param1.field_c);
             param1.normalizeGridCoordinates(8573);
             param2[param0] = 0;
             if (2 == param2[param1.field_j.getClampedTileIndex(-4)]) {
               param1.field_e = 1;
-              param1.field_l.a(15, (byte) 94, param1.field_c);
+              param1.field_l.offsetAlongHeading(15, (byte) 94, param1.field_c);
             }
             for (var6 = 1; rc.field_e > var6; var6++) {
               var7 = 0;

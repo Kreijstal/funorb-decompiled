@@ -110,7 +110,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               ne.field_o = stackIn_11_0;
               rc.field_a = sa.field_c;
               var2.field_i = 0;
-              hm.a(og.field_c, rl.field_b, s.field_b, ea.field_c, 4122);
+              hm.a(SubtilePosition.field_c, rl.field_b, s.field_b, ea.field_c, 4122);
               RichTextLayout.d(-1, -22370);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -411,11 +411,11 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           Object var10 = null;
           var9 = HostileSpawn.field_I ? 1 : 0;
           try {
-            if (param1 == qm.field_R) {
+            if (param1 == SceneryObject.field_R) {
               return;
             }
             var2_int = 15;
-            qm.field_R = param1;
+            SceneryObject.field_R = param1;
             var3 = 15;
             if (null == ImageProducerRasterBuffer.field_q) {
               stackIn_6_0 = GameAppletShell.field_h;

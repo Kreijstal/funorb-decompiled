@@ -376,13 +376,13 @@ final class hh {
           var7 = TextHotspotBounds.field_m[0].field_j.getClampedTileIndex(-4);
           for (var8_int = 0; var8_int < 10; var8_int++) {
             regionExit1: {
-              param1.field_l.b(var5, param1.field_c, 127);
+              param1.field_l.offsetAlongHeading(var5, param1.field_c, 127);
               param1.normalizeGridCoordinates(8573);
               var9 = param1.field_j.getClampedTileIndex(-4);
               if (var7 != var9 && (2 == param2[var9] ||
                 param2[var9] == 4 ||
                 param2[var9] == 3)) {
-                param1.field_l.b(-var5, param1.field_c, 114);
+                param1.field_l.offsetAlongHeading(-var5, param1.field_c, 114);
                 param1.normalizeGridCoordinates(8573);
                 var10 = 0;
                 var11_int = 0;
@@ -523,7 +523,7 @@ final class hh {
             }
             AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param1.field_l, -28860);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param1.field_l, -28860);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;

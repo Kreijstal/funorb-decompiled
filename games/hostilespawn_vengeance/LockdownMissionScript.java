@@ -98,7 +98,7 @@ final class LockdownMissionScript extends MissionScript {
             param2[param1] = 0;
             while (true) {
               var14++;
-              param0.field_l.a(2, (byte) 94, param0.field_c);
+              param0.field_l.offsetAlongHeading(2, (byte) 94, param0.field_c);
               param0.normalizeGridCoordinates(8573);
               if (param2[param0.field_j.getClampedTileIndex(-4)] == 2) {
                 var13 = 1;
@@ -254,7 +254,7 @@ final class LockdownMissionScript extends MissionScript {
                   var36 = var57;
                   var36.field_i = 36;
                   var57.field_j.copyCoordinatesFrom((byte) 46, ((WorldEntity) (var20)).field_j);
-                  var57.field_l.a(((WorldEntity) (var20)).field_l, -28860);
+                  var57.field_l.copyFrom(((WorldEntity) (var20)).field_l, -28860);
                   var57.field_l.field_a = var57.field_l.field_a - 0.5;
                   var57.field_l.field_f = var57.field_l.field_f - 0.5;
                   var36.field_c = var7;
@@ -263,7 +263,7 @@ final class LockdownMissionScript extends MissionScript {
                     var57.field_l.field_a = var57.field_l.field_a + 1.0;
                     var57.field_l.field_f = var57.field_l.field_f + 1.0;
                   }
-                  var57.field_l.a(15, (byte) 94, var7);
+                  var57.field_l.offsetAlongHeading(15, (byte) 94, var7);
                   var57.normalizeGridCoordinates(8573);
                   var36.field_e = 8;
                 }
@@ -278,7 +278,7 @@ final class LockdownMissionScript extends MissionScript {
                 param0.field_l.field_a = var11 - (double)(int)var11;
                 param0.field_j.field_g = (int)var11;
                 param0.field_j.field_e = (int)var9;
-                param0.field_l.b(var21 * 2.0, param0.field_c, 105);
+                param0.field_l.offsetAlongHeading(var21 * 2.0, param0.field_c, 105);
               } else {
                 param0.normalizeSubtilePosition((byte) 117);
                 param0.field_c = 255.0 * Math.random();
@@ -631,10 +631,10 @@ final class LockdownMissionScript extends MissionScript {
         int var2Lifetime1;
         var4 = HostileSpawn.field_I ? 1 : 0;
         if (MedicalMissionScript.field_h) {
-          var2 = id.field_A.stringWidth(bm.field_e[11]) + 10;
+          var2 = MissionMap.field_A.stringWidth(bm.field_e[11]) + 10;
           SoftwareRasterizer.fillRectangleAlpha(100, 40, var2, 20, 0, 128);
           SoftwareRasterizer.drawRectangleOutline(100, 40, var2, 20, 16776960);
-          id.field_A.drawString(bm.field_e[11], 105, 55, 16776960, -1);
+          MissionMap.field_A.drawString(bm.field_e[11], 105, 55, 16776960, -1);
         }
         if (this.field_j.field_l > 0 &&
           !this.field_j.drawIfVisible((byte) -75)) {

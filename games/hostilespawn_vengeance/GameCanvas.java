@@ -52,7 +52,7 @@ final class GameCanvas extends java.awt.Canvas {
               if (param3.field_e <= 4) {
                 param2[param0] = 0;
                 for (var5 = 0; 5 > var5; var5++) {
-                  param3.field_l.a(1, (byte) 94, param3.field_c);
+                  param3.field_l.offsetAlongHeading(1, (byte) 94, param3.field_c);
                   param3.normalizeGridCoordinates(param1 + 19685);
                   if (2 != param2[param3.field_j.getClampedTileIndex(-4)]) {
                     continue;
@@ -62,7 +62,7 @@ final class GameCanvas extends java.awt.Canvas {
                   } else {
                     param3.field_e = param3.field_e + 1;
                   }
-                  param3.field_l.a(-1, (byte) 94, param3.field_c);
+                  param3.field_l.offsetAlongHeading(-1, (byte) 94, param3.field_c);
                   param3.normalizeGridCoordinates(8573);
                   break;
                 }
@@ -187,7 +187,7 @@ final class GameCanvas extends java.awt.Canvas {
             }
             AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param3.field_l, -28860);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param3.field_l, -28860);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
@@ -199,7 +199,7 @@ final class GameCanvas extends java.awt.Canvas {
           } else {
             AlphaWidgetContainer.field_F[ib.field_c].field_c = param3.field_c;
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param3.field_l, -28860);
+            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param3.field_l, -28860);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 5;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 17;

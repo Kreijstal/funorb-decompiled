@@ -11,7 +11,7 @@ final class AccountSessionSnapshot {
     int field_e;
     String field_s;
     int field_i;
-    static id field_a;
+    static MissionMap field_a;
     static RgbSprite field_g;
     static RgbSprite field_j;
     static String field_h;

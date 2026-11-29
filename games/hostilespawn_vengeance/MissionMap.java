@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class id implements Serializable {
+final class MissionMap implements Serializable {
     int[] field_k;
     int[] field_h;
     int field_d;
@@ -33,7 +33,7 @@ final class id implements Serializable {
     static RgbSprite field_w;
     static String field_b;
 
-    private final void a(byte[] param0, int param1) {
+    private final void readMissionMap(byte[] param0, int param1) {
         int var4 = 0;
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
@@ -55,10 +55,10 @@ final class id implements Serializable {
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param0.length != 60000) {
-            this.a((byte) 92, param0);
+            this.readVersionedMap((byte) 92, param0);
             return;
           }
-          this.a(106, 100, 100);
+          this.allocateTileGrid(106, 100, 100);
           var3_int = 0;
           for (var4 = 0; this.field_n > var4; var4++) {
             incrementValue$0 = var3_int;
@@ -114,7 +114,7 @@ final class id implements Serializable {
         }
     }
 
-    final int b(int param0, int param1, int param2) {
+    final int findBlockingTileWithRadius(int param0, int param1, int param2) {
         int var4;
         int var4Lifetime1;
         int var4Lifetime2;
@@ -180,7 +180,7 @@ final class id implements Serializable {
         return 75;
     }
 
-    final void a(int param0, int param1) {
+    final void updateLocalLightingAndCollision(int param0, int param1) {
         int var11 = 0;
         int var12 = 0;
         int var4;
@@ -274,7 +274,7 @@ final class id implements Serializable {
         field_A = null;
     }
 
-    private final void a(byte param0, byte[] param1) {
+    private final void readVersionedMap(byte param0, byte[] param1) {
         boolean[] stackIn_16_0 = null;
         int stackIn_16_1 = 0;
         boolean stackIn_17_2 = false;
@@ -301,11 +301,11 @@ final class id implements Serializable {
           var10 = new PacketBuffer(param1);
           var4 = var10.readUnsignedByte(32270);
           if (param0 <= 81) {
-            this.a(-10, 78);
+            this.updateLocalLightingAndCollision(-10, 78);
           }
           var5 = var10.readUnsignedShort(8);
           var6 = var10.readUnsignedShort(8);
-          this.a(62, var6, var5);
+          this.allocateTileGrid(62, var6, var5);
           if (var4 < 3) {
             var10.readUnsignedByte(32270);
           }
@@ -376,7 +376,7 @@ final class id implements Serializable {
         }
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void allocateTileGrid(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = HostileSpawn.field_I ? 1 : 0;
         this.field_a = param1;
@@ -418,7 +418,7 @@ final class id implements Serializable {
         }
     }
 
-    final int c(int param0, int param1, int param2) {
+    final int getCollisionWithAdjacentTiles(int param0, int param1, int param2) {
         int var4 = 0;
         if (param1 > ~this.field_c[param2]) {
           var4 = this.field_c[param2];
@@ -440,10 +440,10 @@ final class id implements Serializable {
         return var4;
     }
 
-    id(byte[] param0) {
+    MissionMap(byte[] param0) {
         this.field_x = new PositionalAmbientSoundLoop[]{};
         try {
-          this.a(param0, 127);
+          this.readMissionMap(param0, 127);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
