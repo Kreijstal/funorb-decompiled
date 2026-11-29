@@ -85,7 +85,7 @@ final class DialogHostState {
             var3_int = 1;
             if (param0 == 10) {
               var3_int = 0;
-              d.d((byte) -77);
+              CacheEntry.d((byte) -77);
             }
             if (var3_int != 0) {
               if (LruNodeCache.field_f) {

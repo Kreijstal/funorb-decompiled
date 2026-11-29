@@ -158,7 +158,7 @@ final class MonochromeRowCache {
             try {
               var3 = -58 % ((param1 - 38) / 51);
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(og.a(var2, param0, (byte) -122), "_top");
+              param0.getAppletContext().showDocument(RankingRequest.applyAppletSessionSettingsToUrl(var2, param0, (byte) -122), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

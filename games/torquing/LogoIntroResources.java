@@ -43,11 +43,11 @@ final class LogoIntroResources {
     final static void a(int param0, int param1, int param2) {
         if (param0 >= -64) {
           field_e = (int[]) null;
-          jo.field_b = param2;
+          RankingRequestWriter.field_b = param2;
           CrossedWaveMaskTextureOperation.field_A = param1;
           return;
         }
-        jo.field_b = param2;
+        RankingRequestWriter.field_b = param2;
         CrossedWaveMaskTextureOperation.field_A = param1;
     }
 

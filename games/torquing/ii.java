@@ -67,7 +67,7 @@ final class ii extends IntrusiveNode {
             ji.a((byte) -99, param0);
             return;
           }
-          re.a(true, false, param1);
+          IntrusiveDequeCursor.a(true, false, param1);
           ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, param2 - 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

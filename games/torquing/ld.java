@@ -160,7 +160,7 @@ final class ld implements WidgetRenderer {
             }
             cn.field_b = 1;
             var3 = var1.readString((byte) 116);
-            og.field_m = ((String) (var3)).intern();
+            RankingRequest.field_m = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte((byte) -101);
             rf.a(var4, 64);
             return;

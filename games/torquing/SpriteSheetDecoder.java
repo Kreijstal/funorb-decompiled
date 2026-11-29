@@ -179,7 +179,7 @@ final class SpriteSheetDecoder {
           if (param0 >= -44) {
             return;
           }
-          og.detachKeyboardListeners((java.awt.Component) ((Object) param1), -1);
+          RankingRequest.detachKeyboardListeners((java.awt.Component) ((Object) param1), -1);
           LevelCompletionUpdate.detachMouseInput(-90, (java.awt.Component) ((Object) param1));
           if (null != SlopeMagnitudeTextureOperation.field_u) {
             SlopeMagnitudeTextureOperation.field_u.detach(0, (java.awt.Component) ((Object) param1));

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re {
+final class IntrusiveDequeCursor {
     static int field_c;
     static double[] field_d;
     private IntrusiveDeque field_a;
     private IntrusiveNode field_b;
     static String field_e;
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode beginBackward(byte param0) {
         IntrusiveNode var2 = this.field_a.sentinel.previous;
         if (param0 < 21) {
           field_d = (double[]) null;
@@ -21,7 +21,7 @@ final class re {
         return var2;
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_7_0 = null;
@@ -37,7 +37,7 @@ final class re {
             var3 = this.field_a.sentinel.previous;
           }
           if (param0 != 13771) {
-            this.a(-112);
+            this.beginForward(-112);
           }
           if (this.field_a.sentinel != var3) {
             this.field_b = var3.previous;
@@ -97,7 +97,7 @@ final class re {
           }
           if (param1 != 0) {
             var5 = (ResourceArchive) null;
-            re.a((ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
+            IntrusiveDequeCursor.a((ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -232,7 +232,7 @@ final class re {
         }
     }
 
-    final IntrusiveNode a(boolean param0) {
+    final IntrusiveNode nextForward(boolean param0) {
         if (!param0) {
           return (IntrusiveNode) null;
         }
@@ -245,14 +245,14 @@ final class re {
         return var2;
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_a.sentinel.next;
         if (this.field_a.sentinel == var2) {
           this.field_b = null;
           return null;
         }
         if (param0 != 17514) {
-          this.a((byte) 73);
+          this.beginBackward((byte) 73);
         }
         this.field_b = var2.next;
         return var2;
@@ -266,7 +266,7 @@ final class re {
         field_e = null;
     }
 
-    final IntrusiveNode b(boolean param0) {
+    final IntrusiveNode nextBackward(boolean param0) {
         IntrusiveNode var2 = this.field_b;
         if (this.field_a.sentinel == var2) {
           this.field_b = null;
@@ -274,12 +274,12 @@ final class re {
         }
         this.field_b = var2.previous;
         if (!param0) {
-          this.a(true);
+          this.nextForward(true);
         }
         return var2;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_5_0 = null;
@@ -301,7 +301,7 @@ final class re {
           }
           this.field_b = var3.next;
           if (param1 != -27392) {
-            re.setTextureSamplingDimensions(7, 38, 13);
+            IntrusiveDequeCursor.setTextureSamplingDimensions(7, 38, 13);
           }
           stackIn_9_0 = var3;
           return stackIn_9_0;
@@ -319,7 +319,7 @@ final class re {
         }
     }
 
-    re(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {

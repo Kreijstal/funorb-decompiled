@@ -6,7 +6,7 @@ abstract class oo {
     static int field_b;
 
     final static void a(boolean param0, int param1) {
-        re.a(true, true, param0);
+        IntrusiveDequeCursor.a(true, true, param0);
         if (param1 != -25564) {
           field_b = -29;
         }

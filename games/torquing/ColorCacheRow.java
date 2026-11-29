@@ -279,7 +279,7 @@ final class ColorCacheRow extends IntrusiveNode {
             }
             ii.field_k = stackIn_116_0 + stackIn_117_1;
           }
-          a.field_d = jo.field_b - (ii.field_k >> 1);
+          a.field_d = RankingRequestWriter.field_b - (ii.field_k >> 1);
           DottedFocusRenderer.field_e = new int[NormalMapTextureOperation.field_z.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = a.field_d;

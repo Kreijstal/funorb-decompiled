@@ -209,7 +209,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               var6_int = var4_ref_bm.field_q;
               ArchiveFileKeyRequest.field_m[0].field_c = null;
               ArchiveFileKeyRequest.field_m[0].field_e = false;
-              ArchiveFileKeyRequest.field_m[0].field_d = re.field_e;
+              ArchiveFileKeyRequest.field_m[0].field_d = IntrusiveDequeCursor.field_e;
               var7 = var4_ref_bm.field_o;
               for (var8_int = 1; var8_int < var5; var8_int++) {
                 ArchiveFileKeyRequest.field_m[var8_int].field_d = var27.readString((byte) 124);
@@ -256,7 +256,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
                   }
                   if (var21 != null &&
                     SpriteBase.matchesCurrentDisplayName(var21, -17310)) {
-                    var8[1][var13] = re.field_e;
+                    var8[1][var13] = IntrusiveDequeCursor.field_e;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var27.position = var24;

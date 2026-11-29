@@ -61,9 +61,9 @@ final class IntHashTable {
               OutgoingPacketState.field_d.writeByte(90, 14);
               OutgoingPacketState.field_d.writeByte(90, LevelEntity.field_i.getCredentialKind(false).field_a);
               DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -122, -1);
-              ef.field_a = en.field_v;
+              ef.field_a = StrongCacheEntry.field_v;
             }
-            if (en.field_v == ef.field_a &&
+            if (StrongCacheEntry.field_v == ef.field_a &&
               BufferedSocket.a(1, 0)) {
               var6_intLifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               if (0 != var6_intLifetime1) {
@@ -146,8 +146,8 @@ final class IntHashTable {
                 }
               }
               if (decompiledFrameCompleted0) {
-                re.field_e = ScaledVectorShape.field_d.readString((byte) 126);
-                AchievementUnlockEvent.field_j = hf.a((CharSequence) ((Object) re.field_e), param2 + 82);
+                IntrusiveDequeCursor.field_e = ScaledVectorShape.field_d.readString((byte) 126);
+                AchievementUnlockEvent.field_j = hf.a((CharSequence) ((Object) IntrusiveDequeCursor.field_e), param2 + 82);
                 pa.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
                 ef.field_a = w.field_cb;
               }

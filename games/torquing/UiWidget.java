@@ -80,7 +80,7 @@ class UiWidget extends IntrusiveNode {
               this.handleWheel(AccountIdentifierState.field_g, param3, param2, n.field_t, this, param1, k.field_e);
             }
             if (0 != DualLinkNode.field_o) {
-              if (!this.pointerPressed(DualLinkNode.field_o, param1, param2, re.field_c, NormalMapTextureOperation.field_s, this, (byte) 73)) {
+              if (!this.pointerPressed(DualLinkNode.field_o, param1, param2, IntrusiveDequeCursor.field_c, NormalMapTextureOperation.field_s, this, (byte) 73)) {
                 if (var5_int != 0) {
                   this.blur((byte) 91);
                   if (var7 != 0) {
@@ -168,10 +168,10 @@ class UiWidget extends IntrusiveNode {
         var19 = Torquing.field_u;
         try {
           VectorMath3D.computeQuaternionRate(param7, 6, param7, 10, param8, 6, param5);
-          param8[4] = re.field_d[1] + param1[1];
+          param8[4] = IntrusiveDequeCursor.field_d[1] + param1[1];
           if (!param6) {
-            param8[5] = re.field_d[2] + param1[2];
-            param8[3] = re.field_d[0] + param1[0];
+            param8[5] = IntrusiveDequeCursor.field_d[2] + param1[2];
+            param8[3] = IntrusiveDequeCursor.field_d[0] + param1[0];
           }
           if (param6 ||
             var19 != 0) {

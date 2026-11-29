@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class en extends d {
+final class StrongCacheEntry extends CacheEntry {
     private Object field_u;
     static AccountConnectionPhase field_v;
 
-    en(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_u = param0;
@@ -14,12 +14,12 @@ final class en extends d {
         }
     }
 
-    final static void e(byte param0) {
+    final static void readRankingResponse(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         Object var3 = null;
-        og var3_ref = null;
+        RankingRequest var3_ref = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -41,10 +41,10 @@ final class en extends d {
         try {
           var14 = ScaledVectorShape.field_d;
           var2 = var14.readUnsignedByte((byte) -101);
-          var3_ref = (og) (bh.field_c.beginBackward(0));
+          var3_ref = (RankingRequest) (bh.field_c.beginBackward(0));
           while (var3_ref != null) {
             if (var2 != var3_ref.field_j) {
-              var3_ref = (og) (bh.field_c.nextBackward(-24059));
+              var3_ref = (RankingRequest) (bh.field_c.nextBackward(-24059));
               continue;
             }
             break;
@@ -59,13 +59,13 @@ final class en extends d {
           var4 = var14.readUnsignedByte((byte) -101);
           if (0 != var4) {
             var5 = var3_ref.field_l;
-            IterableNodeHashTable.field_d[0] = re.field_e;
+            IterableNodeHashTable.field_d[0] = IntrusiveDequeCursor.field_e;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               IterableNodeHashTable.field_d[var6_int] = var14.readString((byte) 124);
             }
             jn.a(var5, 3328, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              ke.a(225225318, var14);
+              ke.readPackedRankingMetrics(225225318, var14);
               if (var6_intLifetime1 == 0) {
                 MandelbrotTextureOperation.a(CrossGradientTextureOperation.field_w, StandardContentDialog.field_bb, false, RasterStateStack.field_c, MatchingFieldValidator.field_p, var6_intLifetime1);
               } else {
@@ -123,16 +123,16 @@ final class en extends d {
         }
     }
 
-    final Object b(int param0) {
+    final Object getValue(int param0) {
         if (param0 != 12) {
           return (Object) null;
         }
         return this.field_u;
     }
 
-    final boolean c(byte param0) {
+    final boolean isSoftReference(byte param0) {
         if (param0 != 37) {
-          this.b(-74);
+          this.getValue(-74);
           return false;
         }
         return false;

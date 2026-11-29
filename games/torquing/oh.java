@@ -14,11 +14,11 @@ final class oh {
         if (param0 != 84) {
           return;
         }
-        if (null == d.field_r) {
+        if (null == CacheEntry.field_r) {
           UiWidget.c(-68);
           return;
         }
-        d.field_r.freezeNormalProgressAnimation((byte) 86);
+        CacheEntry.field_r.freezeNormalProgressAnimation((byte) 86);
         UiWidget.c(-68);
     }
 

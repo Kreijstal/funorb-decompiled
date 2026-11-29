@@ -39,7 +39,7 @@ abstract class ua {
             }
             var2 = 1;
           }
-          DottedFocusRenderer.field_g.updatePointerSelection(true, qd.a(16452, n.field_t, k.field_e), qd.a(16452, NormalMapTextureOperation.field_s, re.field_c));
+          DottedFocusRenderer.field_g.updatePointerSelection(true, qd.a(16452, n.field_t, k.field_e), qd.a(16452, NormalMapTextureOperation.field_s, IntrusiveDequeCursor.field_c));
           if (DottedFocusRenderer.field_g.isClickOrConfirmRequested((byte) -60)) {
             var1_int = 1;
           }

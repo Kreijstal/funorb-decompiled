@@ -81,17 +81,17 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final static void j(byte param0) {
         DialogHostState.field_a.closeAllDialogs(6);
         if (param0 == -34) {
-          if (d.field_r == null) {
-            d.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
+          if (CacheEntry.field_r == null) {
+            CacheEntry.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
           }
-          DialogHostState.field_a.showDialog(d.field_r, (byte) 112);
+          DialogHostState.field_a.showDialog(CacheEntry.field_r, (byte) 112);
           return;
         }
         field_P = (String) null;
-        if (d.field_r == null) {
-          d.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
+        if (CacheEntry.field_r == null) {
+          CacheEntry.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
         }
-        DialogHostState.field_a.showDialog(d.field_r, (byte) 112);
+        DialogHostState.field_a.showDialog(CacheEntry.field_r, (byte) 112);
     }
 
     static {

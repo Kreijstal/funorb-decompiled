@@ -221,8 +221,8 @@ final class TriangleShadowMask {
         if (param0 != 1) {
           return;
         }
-        re.field_e = ScaledVectorShape.field_d.readString((byte) 113);
-        CharSequence var2 = (CharSequence) ((Object) re.field_e);
+        IntrusiveDequeCursor.field_e = ScaledVectorShape.field_d.readString((byte) 113);
+        CharSequence var2 = (CharSequence) ((Object) IntrusiveDequeCursor.field_e);
         AchievementUnlockEvent.field_j = hf.a(var2, 112);
     }
 

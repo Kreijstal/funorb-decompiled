@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jo {
+final class RankingRequestWriter {
     static String field_a;
     static int field_b;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 16720) {
-          og var2 = (og) null;
-          jo.a(true, -106, (og) null);
+          RankingRequest var2 = (RankingRequest) null;
+          RankingRequestWriter.sendRankingRequest(true, -106, (RankingRequest) null);
         }
     }
 
-    final static void a(boolean param0, int param1, og param2) {
+    final static void sendRankingRequest(boolean param0, int param1, RankingRequest param2) {
         IsaacPacketBuffer var3 = null;
         try {
           if (!param0) {

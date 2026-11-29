@@ -81,7 +81,7 @@ final class ArchiveIndex {
           }
           LevelCompletionUpdate.field_q = AccountValidationSupport.createEmailAvailabilityRequest(-121, "");
           LevelCompletionUpdate.field_q.complete(84, false);
-          re.a(param4, true, param3, param1);
+          IntrusiveDequeCursor.a(param4, true, param3, param1);
           QuickChatPhraseCache.initializeDialogHost(1);
           bh.field_a = MonochromeRowCache.field_h;
           Model.field_o = MonochromeRowCache.field_h;

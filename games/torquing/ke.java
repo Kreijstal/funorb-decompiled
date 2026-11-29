@@ -85,7 +85,7 @@ final class ke {
         field_a = null;
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void readPackedRankingMetrics(int param0, PacketBuffer param1) {
         StandardContentDialog.field_bb = param1.readUnsignedShort(7088) << 5;
         int var2_int = param1.readUnsignedByte((byte) -101);
         if (param0 != 225225318) {

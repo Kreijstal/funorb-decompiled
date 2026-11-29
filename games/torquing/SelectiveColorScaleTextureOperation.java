@@ -84,7 +84,7 @@ final class SelectiveColorScaleTextureOperation extends TextureOperation {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(og.a(var2, param1, (byte) -122), "_top");
+              param1.getAppletContext().showDocument(RankingRequest.applyAppletSessionSettingsToUrl(var2, param1, (byte) -122), "_top");
               if (!param0) {
                 var3 = (java.applet.Applet) null;
                 SelectiveColorScaleTextureOperation.openSubscriptionPage(false, (java.applet.Applet) null);

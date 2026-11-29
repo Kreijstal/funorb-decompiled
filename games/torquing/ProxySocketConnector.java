@@ -130,7 +130,7 @@ final class ProxySocketConnector extends SocketConnector {
           n.field_x = false;
           DualLinkNode.field_o = PlayerBall.field_l;
           NormalMapTextureOperation.field_s = SocketJs5Transport.field_u;
-          re.field_c = PolygonShadowCaster.field_r;
+          IntrusiveDequeCursor.field_c = PolygonShadowCaster.field_r;
           PlayerBall.field_l = 0;
         }
     }

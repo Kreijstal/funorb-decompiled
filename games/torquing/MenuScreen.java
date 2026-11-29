@@ -883,8 +883,8 @@ final class MenuScreen {
         if ((this.field_h == 2 ||
           this.field_h == 3) &&
           (decompiledFrameRemainder0 = (1 == DualLinkNode.field_o)) &&
-          (decompiledFrameRemainder0 = !(re.field_c <= -8 + lp.field_c)) &&
-          (decompiledFrameRemainder0 = !((8 + (MatchingFieldValidator.field_m.field_x + lp.field_c)) <= re.field_c))) {
+          (decompiledFrameRemainder0 = !(IntrusiveDequeCursor.field_c <= -8 + lp.field_c)) &&
+          (decompiledFrameRemainder0 = !((8 + (MatchingFieldValidator.field_m.field_x + lp.field_c)) <= IntrusiveDequeCursor.field_c))) {
           if ((!((-8 + InvertTextureOperation.field_v) < NormalMapTextureOperation.field_s) ||
             !(NormalMapTextureOperation.field_s < (InvertTextureOperation.field_v + FullscreenStatusDialog.field_N.charWidth('<')))) &&
             (decompiledFrameRemainder0 = !(-8 + ClientMusicState.field_f >= NormalMapTextureOperation.field_s)) &&
@@ -917,8 +917,8 @@ final class MenuScreen {
           boolean decompiledFrameCompleted1 = true;
           var2 = stackIn_27_0;
           var3 = 72;
-          if (re.field_c >= var3 &&
-            re.field_c < (var3 + ArchiveLoadStage.field_b[0].field_u)) {
+          if (IntrusiveDequeCursor.field_c >= var3 &&
+            IntrusiveDequeCursor.field_c < (var3 + ArchiveLoadStage.field_b[0].field_u)) {
             var4 = 168;
             var5 = 0;
             while (var2 >= var5) {
@@ -952,8 +952,8 @@ final class MenuScreen {
           }
           var6 = stackIn_43_0;
           var3Lifetime1 = 157;
-          if (re.field_c >= var3Lifetime1 &&
-            re.field_c < FullscreenStatusDialog.field_N.field_t + var3Lifetime1 + FullscreenStatusDialog.field_N.field_x + 6) {
+          if (IntrusiveDequeCursor.field_c >= var3Lifetime1 &&
+            IntrusiveDequeCursor.field_c < FullscreenStatusDialog.field_N.field_t + var3Lifetime1 + FullscreenStatusDialog.field_N.field_x + 6) {
             var7 = 168;
             var8 = 0;
             while (var8 <= var6) {
@@ -979,9 +979,9 @@ final class MenuScreen {
         }
         if (stackIn_55_0 != stackIn_55_1) {
           this.field_j = NormalMapTextureOperation.field_s;
-          this.field_b = re.field_c;
+          this.field_b = IntrusiveDequeCursor.field_c;
         }
-        this.field_a.updatePointerSelection(true, this.findOptionAt(n.field_t, 88, k.field_e), this.findOptionAt(NormalMapTextureOperation.field_s, 126, re.field_c));
+        this.field_a.updatePointerSelection(true, this.findOptionAt(n.field_t, 88, k.field_e), this.findOptionAt(NormalMapTextureOperation.field_s, 126, IntrusiveDequeCursor.field_c));
         if (param0 != 60) {
           return;
         }
@@ -1390,7 +1390,7 @@ final class MenuScreen {
         }
         var16 = stackIn_83_0;
         if (var16 != 0) {
-          var15 = al.field_f;
+          var15 = WeightedLruCache.field_f;
         }
         qh.field_c.drawParagraph(var15, 65, var14 - 3, 184, 1000, 0, -1, 0, 0, (3 + dd.field_c.field_x * 3) / 2);
         var17 = Integer.toString(100 * ef.field_d[var7]);
@@ -2528,7 +2528,7 @@ final class MenuScreen {
             var12 = Integer.toString(ie.field_b.field_s);
             qh.field_c.drawRightAligned(var12, 517, 34 + MatchingFieldValidator.field_m.field_x, 2, -1);
             var4 = 135;
-            var5 = re.countSetBits(252645135, SocketConnector.field_f);
+            var5 = IntrusiveDequeCursor.countSetBits(252645135, SocketConnector.field_f);
             if (-48 + var5 * 48 < 338) {
               stackIn_26_0 = 48;
             } else {
@@ -3032,7 +3032,7 @@ final class MenuScreen {
                       break scanLoop2;
                     }
                     var12 = 2;
-                    var14 = re.field_e;
+                    var14 = IntrusiveDequeCursor.field_e;
                     var13 = ie.field_b.field_s;
                     var15 = "";
                   }

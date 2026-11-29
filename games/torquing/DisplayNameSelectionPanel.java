@@ -73,7 +73,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             this.updatePointer(-56, (UiWidget) null, 62, 24);
           }
           if (this.field_E == param1) {
-            og.a(6);
+            RankingRequest.a(6);
             return;
           }
           if (this.field_B != param1) {

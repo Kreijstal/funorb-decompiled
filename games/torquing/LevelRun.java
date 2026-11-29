@@ -70,9 +70,9 @@ final class LevelRun {
         var9 = Torquing.field_u;
         try {
           ArchiveIndex.a(-109);
-          re.field_d[1] = 80.0;
+          IntrusiveDequeCursor.field_d[1] = 80.0;
           this.field_x = 0;
-          re.field_d[0] = 0.0;
+          IntrusiveDequeCursor.field_d[0] = 0.0;
           var10 = this.field_d.field_q;
           var2 = var10;
           this.field_D = new LevelObject[var10.length];
@@ -123,8 +123,8 @@ final class LevelRun {
           this.field_K = -1.0;
           var5 = this.field_d.getTerrainModel(-100, false).field_k;
           for (var6 = var5.field_k - 1; var6 >= 0; var6--) {
-            if (this.field_h < re.field_d[1] * (double)var5.field_y[var6]) {
-              this.field_h = re.field_d[1] * (double)var5.field_y[var6];
+            if (this.field_h < IntrusiveDequeCursor.field_d[1] * (double)var5.field_y[var6]) {
+              this.field_h = IntrusiveDequeCursor.field_d[1] * (double)var5.field_y[var6];
             }
           }
           return;
@@ -865,7 +865,7 @@ final class LevelRun {
             try {
               var2_int = 35 % ((param1 + 53) / 50);
               var3 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(og.a(var3, param0, (byte) -70), "_top");
+              param0.getAppletContext().showDocument(RankingRequest.applyAppletSessionSettingsToUrl(var3, param0, (byte) -70), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (Exception) (Object) decompiledCaughtException;
@@ -1351,12 +1351,12 @@ final class LevelRun {
             var25.setFromAxisAngle(0.0, 0.0, 1.0, (byte) 87, 3.141592653589793 * (double)(2 * -this.field_x) / 2048.0);
             LoginCredentials.field_a.multiplyAndNormalize(var25, 65536);
             LoginCredentials.field_a.writeFixedPointRotationMatrix(ProxySocketConnector.field_i, (byte) 113);
-            re.field_d[0] = 80.0 * (double)TriangleRasterizer.field_l[this.field_x] / 65535.0;
-            re.field_d[1] = (double)TriangleRasterizer.field_o[this.field_x] * 80.0 / 65535.0;
+            IntrusiveDequeCursor.field_d[0] = 80.0 * (double)TriangleRasterizer.field_l[this.field_x] / 65535.0;
+            IntrusiveDequeCursor.field_d[1] = (double)TriangleRasterizer.field_o[this.field_x] * 80.0 / 65535.0;
             this.field_h = Double.NEGATIVE_INFINITY;
             var8_ref_pj = this.field_d.getTerrainModel(-100, false).field_k;
             for (var9_int = -1 + var8_ref_pj.field_k; var9_int >= 0; var9_int--) {
-              this.field_h = Math.max(this.field_h, re.field_d[1] * (double)var8_ref_pj.field_y[var9_int] + (1000.0 + (double)var8_ref_pj.field_j[var9_int] * re.field_d[0]) + (double)var8_ref_pj.field_v[var9_int] * re.field_d[2]);
+              this.field_h = Math.max(this.field_h, IntrusiveDequeCursor.field_d[1] * (double)var8_ref_pj.field_y[var9_int] + (1000.0 + (double)var8_ref_pj.field_j[var9_int] * IntrusiveDequeCursor.field_d[0]) + (double)var8_ref_pj.field_v[var9_int] * IntrusiveDequeCursor.field_d[2]);
             }
           }
           var3 = Math.min(Math.max(var3, -10), 10);

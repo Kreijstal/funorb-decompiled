@@ -430,7 +430,7 @@ final class PlayerBall extends LevelEntity {
           this.field_n[2] = 0.0;
           this.updateMeshTransformFromPose(param4 ^ 0);
           this.field_h.updateTransformedMeshVertices(this.field_h.field_g[this.field_c], this.field_f);
-          stackIn_4_0 = VectorMath3D.dotProduct3(this.field_g, 0, re.field_d, 0);
+          stackIn_4_0 = VectorMath3D.dotProduct3(this.field_g, 0, IntrusiveDequeCursor.field_d, 0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

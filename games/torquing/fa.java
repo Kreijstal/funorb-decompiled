@@ -25,20 +25,20 @@ final class fa {
         return var4;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendRankingRequests(int param0, int param1) {
         int var3 = 0;
-        og var4 = null;
+        RankingRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Torquing.field_u;
         try {
-          var4 = (og) (bh.field_c.beginBackward(param1 + 21386));
+          var4 = (RankingRequest) (bh.field_c.beginBackward(param1 + 21386));
           if (param1 != -21386) {
             return;
           }
           while (var4 != null) {
-            jo.a(true, param0, var4);
-            var4 = (og) (bh.field_c.nextBackward(param1 - 2673));
+            RankingRequestWriter.sendRankingRequest(true, param0, var4);
+            var4 = (RankingRequest) (bh.field_c.nextBackward(param1 - 2673));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

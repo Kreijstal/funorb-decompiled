@@ -176,7 +176,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (param0 != 0) {
                 return;
               }
-              var3 = og.a(var3, param2, (byte) -75);
+              var3 = RankingRequest.applyAppletSessionSettingsToUrl(var3, param2, (byte) -75);
               a.a(true, var3.toString(), param2, 3);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

@@ -2166,7 +2166,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_account_success");
                 if (null != var2) {
-                  d.field_q = SecondaryNodeDeque.a(var2, false);
+                  CacheEntry.field_q = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invalid_name");
                 if (null != var2) {
@@ -2358,7 +2358,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_soundeffects");
                 if (null != var2) {
-                  jo.field_a = SecondaryNodeDeque.a(var2, false);
+                  RankingRequestWriter.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_music");
                 if (null != var2) {
@@ -2792,7 +2792,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "secretachievement");
                 if (var2 != null) {
-                  al.field_f = SecondaryNodeDeque.a(var2, false);
+                  WeightedLruCache.field_f = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "no_highscores");
                 if (var2 != null) {
@@ -3132,7 +3132,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_exitfs_quit");
                 if (var2 != null) {
-                  al.field_c = SecondaryNodeDeque.a(var2, false);
+                  WeightedLruCache.field_c = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_quit");
                 if (var2 != null) {
@@ -3782,11 +3782,11 @@ final class SocketJs5Transport extends Js5Transport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          if (d.field_r == null) {
-            d.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
-            DialogHostState.field_a.showDialog(d.field_r, (byte) 97);
+          if (CacheEntry.field_r == null) {
+            CacheEntry.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
+            DialogHostState.field_a.showDialog(CacheEntry.field_r, (byte) 97);
           }
-          d.field_r.setProgress(param2, 116, param3, param0);
+          CacheEntry.field_r.setProgress(param2, 116, param3, param0);
           SoftwareRasterizer.clearRaster();
           if (param1 != -98) {
             field_u = 78;

@@ -21,7 +21,7 @@ class to extends DualLinkNode {
                 to.a(82);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(og.a(var2, param0, (byte) -95), "_top");
+              param0.getAppletContext().showDocument(RankingRequest.applyAppletSessionSettingsToUrl(var2, param0, (byte) -95), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

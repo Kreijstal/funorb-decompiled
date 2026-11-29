@@ -203,8 +203,8 @@ final class HslAdjustTextureOperation extends TextureOperation {
             var3 = 357 - StandardContentDialog.field_db.field_u / 2;
             var4 = 0;
             if (0 != DualLinkNode.field_o &&
-              re.field_c > var3 &&
-              re.field_c < var3 + StandardContentDialog.field_db.field_t) {
+              IntrusiveDequeCursor.field_c > var3 &&
+              IntrusiveDequeCursor.field_c < var3 + StandardContentDialog.field_db.field_t) {
               if (NormalMapTextureOperation.field_s > -StandardContentDialog.field_db.field_s + 269 &&
                 NormalMapTextureOperation.field_s < 269) {
                 FullscreenFocusCanvas.field_c = false;
@@ -235,7 +235,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
           if (!param1) {
             return 0;
           }
-          WavePatternTextureOperation.field_s.updatePointerSelection(true, n.a(n.field_t, false, k.field_e), n.a(NormalMapTextureOperation.field_s, false, re.field_c));
+          WavePatternTextureOperation.field_s.updatePointerSelection(true, n.a(n.field_t, false, k.field_e), n.a(NormalMapTextureOperation.field_s, false, IntrusiveDequeCursor.field_c));
           if (WavePatternTextureOperation.field_s.isClickOrConfirmRequested((byte) -60)) {
             if (WavePatternTextureOperation.field_s.field_g == 0) {
               stackIn_63_0 = 3;

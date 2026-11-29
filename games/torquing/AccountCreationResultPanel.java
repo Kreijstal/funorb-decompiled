@@ -91,7 +91,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_hb = true;
           if (param1.success) {
-            var4 = d.field_q;
+            var4 = CacheEntry.field_q;
           } else {
             if (null != param1.suggestions) {
               var4 = ShapeRasterTextureOperation.field_u;

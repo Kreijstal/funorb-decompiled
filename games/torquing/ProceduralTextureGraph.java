@@ -61,7 +61,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
             this.field_t[var10_int].initializeRowCaches(param7, param5 + 17749, param2);
           }
           LoginPanel.updateTextureGammaTable((byte) -122, param3);
-          re.setTextureSamplingDimensions(param2, 0, param7);
+          IntrusiveDequeCursor.setTextureSamplingDimensions(param2, 0, param7);
           var26 = new int[param7 * param2];
           var10 = var26;
           if (param4) {

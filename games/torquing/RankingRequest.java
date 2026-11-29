@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class og extends IntrusiveNode {
+final class RankingRequest extends IntrusiveNode {
     static IntrusiveNodeHashTable field_k;
     static String field_m;
     int field_l;
@@ -23,16 +23,16 @@ final class og extends IntrusiveNode {
         int var1 = 51 / ((param0 - 47) / 32);
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_m = null;
         field_k = null;
         if (param0 <= 124) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          og.a((java.net.URL) null, (java.applet.Applet) null, (byte) 62);
+          RankingRequest.applyAppletSessionSettingsToUrl((java.net.URL) null, (java.applet.Applet) null, (byte) 62);
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, java.applet.Applet param1, byte param2) {
+    final static java.net.URL applyAppletSessionSettingsToUrl(java.net.URL param0, java.applet.Applet param1, byte param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_10_0 = null;
@@ -80,7 +80,7 @@ final class og extends IntrusiveNode {
         }
     }
 
-    private og() throws Throwable {
+    private RankingRequest() throws Throwable {
         throw new Error();
     }
 

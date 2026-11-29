@@ -103,14 +103,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var6 = Torquing.field_u;
         try {
           if (0 == param2) {
-            d.a("terms.ws", (byte) 31);
+            CacheEntry.a("terms.ws", (byte) 31);
           } else {
             if (1 != param2) {
               if (param2 == 2) {
-                d.a("conduct.ws", (byte) 31);
+                CacheEntry.a("conduct.ws", (byte) 31);
               }
             } else {
-              d.a("privacy.ws", (byte) 31);
+              CacheEntry.a("privacy.ws", (byte) 31);
             }
           }
           if (param0 >= 106) {

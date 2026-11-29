@@ -105,10 +105,10 @@ final class ThresholdTextureOperation extends TextureOperation {
         if (!param0) {
           return (String) null;
         }
-        if (null == re.field_e) {
+        if (null == IntrusiveDequeCursor.field_e) {
           return "";
         }
-        return re.field_e;
+        return IntrusiveDequeCursor.field_e;
     }
 
     final void decodeParameter(PacketBuffer param0, int param1, int param2) {

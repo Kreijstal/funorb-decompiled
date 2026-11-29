@@ -96,9 +96,9 @@ final class hj {
               var14Lifetime1 = 1;
             }
           }
-          RasterStateStack.field_b[2] = re.field_d[2] + param8[2];
-          RasterStateStack.field_b[1] = re.field_d[1] + param8[1];
-          RasterStateStack.field_b[0] = re.field_d[0] + param8[param2];
+          RasterStateStack.field_b[2] = IntrusiveDequeCursor.field_d[2] + param8[2];
+          RasterStateStack.field_b[1] = IntrusiveDequeCursor.field_d[1] + param8[1];
+          RasterStateStack.field_b[0] = IntrusiveDequeCursor.field_d[0] + param8[param2];
           var15Lifetime1 = 0.4 * param5 * param5;
           var17 = -VectorMath3D.dotProduct3(RasterStateStack.field_b, 0, param6, 6);
           var19 = param6[5] * var17;

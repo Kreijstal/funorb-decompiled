@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class d extends DualLinkNode {
+abstract class CacheEntry extends DualLinkNode {
     int field_t;
     static int field_s;
     static String field_q;
@@ -13,7 +13,7 @@ abstract class d extends DualLinkNode {
         int var1 = 112 % ((param0 + 54) / 34);
     }
 
-    d(int param0) {
+    CacheEntry(int param0) {
         this.field_t = param0;
     }
 
@@ -26,7 +26,7 @@ abstract class d extends DualLinkNode {
           MandelbrotTextureOperation.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
           return;
         }
-        d.releaseDeclaredStaticReferences(8);
+        CacheEntry.releaseDeclaredStaticReferences(8);
         MandelbrotTextureOperation.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
     }
 
@@ -42,9 +42,9 @@ abstract class d extends DualLinkNode {
         }
     }
 
-    abstract Object b(int param0);
+    abstract Object getValue(int param0);
 
-    abstract boolean c(byte param0);
+    abstract boolean isSoftReference(byte param0);
 
     static {
         field_q = "Account created successfully!";

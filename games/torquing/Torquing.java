@@ -119,7 +119,7 @@ public final class Torquing extends NetworkGameClient {
           qi.clearStaticReferences(104);
           PacketBuffer.clearBufferStatics((byte) 59);
           km.clearStaticReferences((byte) -123);
-          jo.a(16720);
+          RankingRequestWriter.clearStaticReferences(16720);
           SpriteSheetDecoder.a((byte) 81);
           dj.clearStaticReferences((byte) -62);
           ff.clearStaticReferences(-61);
@@ -261,12 +261,12 @@ public final class Torquing extends NetworkGameClient {
           SingleChildWidgetContainer.clearDeclaredStaticReferences((byte) 69);
           ResizableModalDialog.clearStaticReferences(-126);
           WidgetContainer.f((byte) 2);
-          re.clearStaticReferences(21007);
+          IntrusiveDequeCursor.clearStaticReferences(21007);
           r.clearStaticReferences(param0 + 33423357);
           QuickChatPhrase.clearStaticReferences(29841);
           AccountValidationSupport.clearStaticReferences(2);
           QuickChatPhraseCache.clearStaticReferences(118);
-          al.clearStaticReferences((byte) 20);
+          WeightedLruCache.clearStaticReferences((byte) 20);
           ie.clearStaticReferences(-1674);
           ne.clearStaticReferences(param0 + 4508);
           ef.clearStaticReferences(param0 - 1);
@@ -342,8 +342,8 @@ public final class Torquing extends NetworkGameClient {
           k.clearStaticReferences(param0 + 98);
           IterableNodeHashTable.clearStaticReferences((byte) 93);
           SecondaryNodeDeque.clearStaticReferences(-83);
-          d.releaseDeclaredStaticReferences(param0 ^ -99);
-          en.clearStaticReferences(1);
+          CacheEntry.releaseDeclaredStaticReferences(param0 ^ -99);
+          StrongCacheEntry.clearStaticReferences(1);
           ProxySocketConnector.clearStaticReferences(false);
           lp.a(0);
           in.clearStaticReferences((byte) -28);
@@ -365,7 +365,7 @@ public final class Torquing extends NetworkGameClient {
           DottedFocusRenderer.clearStaticReferences(param0 ^ 6);
           AlphaWidgetContainer.clearStaticReferences((byte) -118);
           ae.clearStaticReferences((byte) 112);
-          og.a((byte) 125);
+          RankingRequest.clearStaticReferences((byte) 125);
           ArchiveLoadStage.clearStaticReferences(-28607);
           AchievementStateRequest.clearStaticReferences(false);
           AchievementProgressUpdate.clearStaticReferences(-39);
@@ -994,7 +994,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (null != EmailValidationError.field_c) {
-            IsaacPacketBuffer.a(35.0f, param1 ^ -29, jo.field_a);
+            IsaacPacketBuffer.a(35.0f, param1 ^ -29, RankingRequestWriter.field_a);
             this.renderFrame((byte) 73);
             LoginRequestBuilder.field_a = new SoundCache(EmailValidationError.field_c, ClientMusicState.field_e);
             DisplayNameSelectionPanel.field_F[26] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_bounce").toPcmSample();
@@ -1026,7 +1026,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (ClientMusicState.field_e != null) {
-            IsaacPacketBuffer.a(37.0f, -88, jo.field_a);
+            IsaacPacketBuffer.a(37.0f, -88, RankingRequestWriter.field_a);
             this.renderFrame((byte) 73);
             DisplayNameSelectionPanel.field_F[7] = VorbisSample.loadByName(ClientMusicState.field_e, "", "torq_cuckoo_clock").decodeAllToPcm();
             DisplayNameSelectionPanel.field_F[8] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_uhoh").decodeAllToPcm();

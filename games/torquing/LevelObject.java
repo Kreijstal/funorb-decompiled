@@ -123,7 +123,7 @@ final class LevelObject extends LevelEntity {
           }
           return var2;
         }
-        var2Lifetime1 = (Model) (og.field_k.findByKey((long)this.field_k, (byte) 117));
+        var2Lifetime1 = (Model) (RankingRequest.field_k.findByKey((long)this.field_k, (byte) 117));
         if (var2Lifetime1 == null) {
           var7 = new Model(MouseWheelInput.field_c[this.field_r], true, false, true, true);
           var9 = var7;
@@ -165,7 +165,7 @@ final class LevelObject extends LevelEntity {
               var9.field_l.field_m[var5] = (short)UiWidget.intOr(ie.bitwiseAnd((int) var7.field_l.field_m[var5], var4Lifetime1), var3Lifetime1);
             }
           }
-          og.field_k.put(false, (long)this.field_k, var9);
+          RankingRequest.field_k.put(false, (long)this.field_k, var9);
         }
         return var2Lifetime1;
     }
@@ -403,7 +403,7 @@ final class LevelObject extends LevelEntity {
         int var9;
         var9 = Torquing.field_u;
         var2 = -108 % ((-61 - param0) / 36);
-        if (0 == al.field_e[this.field_r]) {
+        if (0 == WeightedLruCache.field_e[this.field_r]) {
           var3 = this.getObjectModel(-2).field_l;
           var4 = 0;
           for (var5 = 0; var3.field_f > var5; var5++) {
@@ -414,9 +414,9 @@ final class LevelObject extends LevelEntity {
               var4 = var8;
             }
           }
-          al.field_e[this.field_r] = (int)(0.99 + Math.sqrt((double)var4));
+          WeightedLruCache.field_e[this.field_r] = (int)(0.99 + Math.sqrt((double)var4));
         }
-        return al.field_e[this.field_r];
+        return WeightedLruCache.field_e[this.field_r];
     }
 
     final double stepObjectMotion(int param0, double param1) {
@@ -428,7 +428,7 @@ final class LevelObject extends LevelEntity {
           this.updateMeshTransformFromPose(0);
           this.field_h.updateTransformedMeshVertices(this.getObjectModel(-2), this.field_f);
         }
-        return VectorMath3D.dotProduct3(this.field_g, 0, re.field_d, 0);
+        return VectorMath3D.dotProduct3(this.field_g, 0, IntrusiveDequeCursor.field_d, 0);
     }
 
     final void resetToLevelPlacement(byte param0) {

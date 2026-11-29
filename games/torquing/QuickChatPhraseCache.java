@@ -5,7 +5,7 @@ final class QuickChatPhraseCache {
     private ResourceArchive field_d;
     private ResourceArchive field_e;
     static String field_b;
-    private al field_c;
+    private WeightedLruCache field_c;
     static DiskCacheWorker field_a;
 
     final static void initializeDialogHost(int param0) {
@@ -19,7 +19,7 @@ final class QuickChatPhraseCache {
 
     final QuickChatPhrase getPhrase(int param0, int param1) {
         byte[] var4 = null;
-        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_c.a(param1 - 32891, (long)param0));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_c.get(param1 - 32891, (long)param0));
         byte[] var4Lifetime1;
         if (param1 != 32767) {
           this.field_e = (ResourceArchive) null;
@@ -34,20 +34,20 @@ final class QuickChatPhraseCache {
           var3 = new QuickChatPhrase();
           if (var4 == null) {
             if (32768 > param0) {
-              this.field_c.a((long)param0, var3, (byte) 116);
+              this.field_c.put((long)param0, var3, (byte) 116);
               return var3;
             }
             var3.markResponseIdsAsGlobal((byte) -91);
-            this.field_c.a((long)param0, var3, (byte) 116);
+            this.field_c.put((long)param0, var3, (byte) 116);
             return var3;
           }
           var3.decodePhrase(new PacketBuffer(var4), (byte) 38);
           if (32768 <= param0) {
             var3.markResponseIdsAsGlobal((byte) -91);
-            this.field_c.a((long)param0, var3, (byte) 116);
+            this.field_c.put((long)param0, var3, (byte) 116);
             return var3;
           }
-          this.field_c.a((long)param0, var3, (byte) 116);
+          this.field_c.put((long)param0, var3, (byte) 116);
           return var3;
         }
         if (var3 != null) {
@@ -62,19 +62,19 @@ final class QuickChatPhraseCache {
         if (var4Lifetime1 != null) {
           var7.decodePhrase(new PacketBuffer(var4Lifetime1), (byte) 38);
           if (32768 > param0) {
-            this.field_c.a((long)param0, var7, (byte) 116);
+            this.field_c.put((long)param0, var7, (byte) 116);
             return var7;
           }
           var7.markResponseIdsAsGlobal((byte) -91);
-          this.field_c.a((long)param0, var7, (byte) 116);
+          this.field_c.put((long)param0, var7, (byte) 116);
           return var7;
         }
         if (32768 > param0) {
-          this.field_c.a((long)param0, var7, (byte) 116);
+          this.field_c.put((long)param0, var7, (byte) 116);
           return var7;
         }
         var7.markResponseIdsAsGlobal((byte) -91);
-        this.field_c.a((long)param0, var7, (byte) 116);
+        this.field_c.put((long)param0, var7, (byte) 116);
         return var7;
     }
 

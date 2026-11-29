@@ -162,7 +162,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               ViewportSizingController.openRegistrationPanel(11);
             }
           } else {
-            og.a(9);
+            RankingRequest.a(9);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -49,7 +49,7 @@ final class ArchiveClientState {
           ip.field_d = ip.field_d.toUpperCase();
           jn.field_b = jn.field_b.toUpperCase();
           ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
-          al.field_c = al.field_c.toUpperCase();
+          WeightedLruCache.field_c = WeightedLruCache.field_c.toUpperCase();
           ScaledVectorShape.field_f = ScaledVectorShape.field_f.toUpperCase();
           EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
           DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
@@ -91,7 +91,7 @@ final class ArchiveClientState {
         ip.field_d = ip.field_d.toUpperCase();
         jn.field_b = jn.field_b.toUpperCase();
         ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
-        al.field_c = al.field_c.toUpperCase();
+        WeightedLruCache.field_c = WeightedLruCache.field_c.toUpperCase();
         ScaledVectorShape.field_f = ScaledVectorShape.field_f.toUpperCase();
         EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
         DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();

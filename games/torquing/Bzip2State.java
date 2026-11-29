@@ -85,7 +85,7 @@ final class Bzip2State {
                 field_p = -23L;
               }
               var4 = param1.getCodeBase();
-              var3 = og.a(var4, param1, (byte) -85).getFile();
+              var3 = RankingRequest.applyAppletSessionSettingsToUrl(var4, param1, (byte) -85).getFile();
               JavaScriptBridge.callWithArguments(param1, new Object[]{"home", var3 + "home.ws"}, 28989, "updatelinks");
               JavaScriptBridge.callWithArguments(param1, new Object[]{"gamelist", var3 + "togamelist.ws"}, 28989, "updatelinks");
               JavaScriptBridge.callWithArguments(param1, new Object[]{"serverlist", var3 + "toserverlist.ws"}, 28989, "updatelinks");

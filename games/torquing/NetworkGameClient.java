@@ -404,7 +404,7 @@ abstract class NetworkGameClient extends GameApplet {
                         this.readSessionCookieUpdate((byte) 90);
                       }
                     } else {
-                      en.e((byte) 50);
+                      StrongCacheEntry.readRankingResponse((byte) 50);
                     }
                   } else {
                     PasswordValidator.e(10078);
@@ -464,7 +464,7 @@ abstract class NetworkGameClient extends GameApplet {
             DropTargetWidgetContainer.a(true, 6);
           }
           if (FullscreenNoticeType.field_d[6]) {
-            fa.a(7, -21386);
+            fa.resendRankingRequests(7, -21386);
           }
           if (FullscreenNoticeType.field_d[8]) {
             MeshSlotEffect.resetMouseInputQueue(112);

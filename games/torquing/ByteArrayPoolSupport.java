@@ -59,11 +59,11 @@ final class ByteArrayPoolSupport {
               return var2_ref_byte__;
             }
             if (param1 == 30000 &&
-              d.field_s > 0) {
-              fieldTemp$20 = d.field_s - 1;
-              d.field_s = d.field_s - 1;
+              CacheEntry.field_s > 0) {
+              fieldTemp$20 = CacheEntry.field_s - 1;
+              CacheEntry.field_s = CacheEntry.field_s - 1;
               var2_ref_byte__ = GrayscaleTintTextureOperation.field_t[fieldTemp$20];
-              GrayscaleTintTextureOperation.field_t[d.field_s] = null;
+              GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
               return var2_ref_byte__;
             }
             if (null == l.field_d) {
@@ -98,11 +98,11 @@ final class ByteArrayPoolSupport {
             return var2_ref_byte__Lifetime6;
           }
           if (param1 == 30000 &&
-            d.field_s > 0) {
-            fieldTemp$15 = d.field_s - 1;
-            d.field_s = d.field_s - 1;
+            CacheEntry.field_s > 0) {
+            fieldTemp$15 = CacheEntry.field_s - 1;
+            CacheEntry.field_s = CacheEntry.field_s - 1;
             var2_ref_byte__Lifetime7 = GrayscaleTintTextureOperation.field_t[fieldTemp$15];
-            GrayscaleTintTextureOperation.field_t[d.field_s] = null;
+            GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
             return var2_ref_byte__Lifetime7;
           }
           if (null == l.field_d) {
@@ -147,11 +147,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param1];
           }
-          if (d.field_s > 0) {
-            fieldTemp$5 = d.field_s - 1;
-            d.field_s = d.field_s - 1;
+          if (CacheEntry.field_s > 0) {
+            fieldTemp$5 = CacheEntry.field_s - 1;
+            CacheEntry.field_s = CacheEntry.field_s - 1;
             var2_ref_byte__Lifetime2 = GrayscaleTintTextureOperation.field_t[fieldTemp$5];
-            GrayscaleTintTextureOperation.field_t[d.field_s] = null;
+            GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
             return var2_ref_byte__Lifetime2;
           }
           if (null == l.field_d) {
@@ -194,11 +194,11 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param1];
         }
-        if (d.field_s > 0) {
-          fieldTemp$12 = d.field_s - 1;
-          d.field_s = d.field_s - 1;
+        if (CacheEntry.field_s > 0) {
+          fieldTemp$12 = CacheEntry.field_s - 1;
+          CacheEntry.field_s = CacheEntry.field_s - 1;
           var2_ref_byte__Lifetime4 = GrayscaleTintTextureOperation.field_t[fieldTemp$12];
-          GrayscaleTintTextureOperation.field_t[d.field_s] = null;
+          GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
           return var2_ref_byte__Lifetime4;
         }
         if (null != l.field_d) {

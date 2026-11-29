@@ -36,7 +36,7 @@ abstract class FrameTimer {
         var4 = Torquing.field_u;
         try {
           var3_int = param1.field_kb - param2.field_kb;
-          if (param1.field_jb == og.field_m) {
+          if (param1.field_jb == RankingRequest.field_m) {
             var3_int -= 200;
           } else {
             if (param1.field_jb == null) {
@@ -46,7 +46,7 @@ abstract class FrameTimer {
           if (param0 <= 66) {
             FrameTimer.clearStaticReferences(-19);
           }
-          if (param2.field_jb != og.field_m) {
+          if (param2.field_jb != RankingRequest.field_m) {
             if (null == param2.field_jb) {
               var3_int -= 200;
             }
