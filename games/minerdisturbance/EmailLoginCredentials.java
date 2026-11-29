@@ -207,7 +207,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, byte param1, String param2, String param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadNamedCoverageBitmapFont(ResourceArchive param0, byte param1, String param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -230,7 +230,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             return stackIn_2_0;
           }
           var6 = param4.getFileIdByName(param3, var5_int, -103);
-          stackIn_4_0 = pk.a(var6, param4, (byte) 82, var5_int, param0);
+          stackIn_4_0 = DisplaySupport.loadCoverageBitmapFontById(var6, param4, (byte) 82, var5_int, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -278,7 +278,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     final static boolean d(int param0) {
         if (param0 <= 42) {
           ResourceArchive var2 = (ResourceArchive) null;
-          EmailLoginCredentials.a((ResourceArchive) null, (byte) -68, (String) null, (String) null, (ResourceArchive) null);
+          EmailLoginCredentials.loadNamedCoverageBitmapFont((ResourceArchive) null, (byte) -68, (String) null, (String) null, (ResourceArchive) null);
         }
         return MusicPatchNode.field_C;
     }

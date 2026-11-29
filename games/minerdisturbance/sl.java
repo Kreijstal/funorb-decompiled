@@ -12,7 +12,7 @@ final class sl extends IntrusiveNode {
     int field_s;
     static String field_v;
 
-    final static void a(int param0, int param1, int param2, int param3, pb param4, int param5, int param6, int param7) {
+    final static void drawLitMeshFaces(int param0, int param1, int param2, int param3, SoftwareMesh param4, int param5, int param6, int param7) {
         int stackIn_18_0 = 0;
         int[] stackIn_20_0 = null;
         int stackIn_21_1 = 0;
@@ -57,7 +57,7 @@ final class sl extends IntrusiveNode {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        pb var44 = null;
+        SoftwareMesh var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -76,7 +76,7 @@ final class sl extends IntrusiveNode {
           if (var44.field_x != null &&
             1 < var44.field_E) {
             var60 = var44.field_x;
-            PlaceIronOreEditorTool.a(0, var60, MidiPcmStream.field_V, 0, 0);
+            PlaceIronOreEditorTool.groupBucketedFacesByPriority(0, var60, MidiPcmStream.field_V, 0, 0);
           } else {
             ClearFluidEditorTool.compactFaceDepthBuckets((byte) -29);
           }
@@ -234,8 +234,8 @@ final class sl extends IntrusiveNode {
           Bzip2State.field_v.field_d = 5;
         }
         if (param0 <= 91) {
-          pb var2 = (pb) null;
-          sl.a(24, -111, 101, 55, (pb) null, -25, -121, -35);
+          SoftwareMesh var2 = (SoftwareMesh) null;
+          sl.drawLitMeshFaces(24, -111, 101, 55, (SoftwareMesh) null, -25, -121, -35);
         }
         return Bzip2State.field_v;
     }

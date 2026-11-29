@@ -152,7 +152,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_I != param2) {
             return;
           }
-          pb.d(-94);
+          SoftwareMesh.d(-94);
           this.field_J.closeDialog(2121792);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

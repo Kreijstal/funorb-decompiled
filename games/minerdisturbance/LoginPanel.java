@@ -326,7 +326,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     final static void q(int param0) {
-        PlaceMythEditorTool.a(u.b(-4440) < mk.b(45) ? true : false, (byte) -119);
+        PlaceMythEditorTool.requestFullscreenAndShowStatus(u.b(-4440) < mk.b(45) ? true : false, (byte) -119);
         if (param0 > -59) {
           field_I = 80;
         }

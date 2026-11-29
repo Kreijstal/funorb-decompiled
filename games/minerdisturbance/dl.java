@@ -20,7 +20,7 @@ final class dl {
         }
     }
 
-    final static String b(byte param0) {
+    final static String formatUnlockedAchievementBits(byte param0) {
         if (param0 > -8) {
           field_a = (String) null;
           return bi.a(sj.field_d, true);
@@ -74,7 +74,7 @@ final class dl {
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, int param2, byte param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontById(ResourceArchive param0, int param1, int param2, byte param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
@@ -86,7 +86,7 @@ final class dl {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!Bzip2State.a(param1, 258, param2, param4)) {
+          if (!Bzip2State.decodeSpriteSheetFromArchive(param1, 258, param2, param4)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }

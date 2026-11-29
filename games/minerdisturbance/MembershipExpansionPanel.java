@@ -147,9 +147,9 @@ final class MembershipExpansionPanel {
             var3 = this.field_n * (var7.field_j + 60) / IntrusiveNodeHashTable.field_g;
             var4 = var3 - 30;
             if (this.field_o) {
-              MidiNoteMask.a(-256 * var4 / 30, (var7.field_j - var4) * 256 / 30, var7, 58, param0 - 72, 9);
+              MidiNoteMask.drawIndexedSpriteWithHorizontalOpacityGradient(-256 * var4 / 30, (var7.field_j - var4) * 256 / 30, var7, 58, param0 - 72, 9);
             } else {
-              MidiNoteMask.a((-var4 + var7.field_j) * 256 / 30, -256 * var4 / 30, var7, 58, param0 - 72, 9);
+              MidiNoteMask.drawIndexedSpriteWithHorizontalOpacityGradient((-var4 + var7.field_j) * 256 / 30, -256 * var4 / 30, var7, 58, param0 - 72, 9);
             }
           }
         }
@@ -195,7 +195,7 @@ final class MembershipExpansionPanel {
           var7 = param2.getParameter("currency");
           if (var7 != null &&
             StripedProgressWidget.a(-19804, (CharSequence) ((Object) var7))) {
-            this.field_m = md.parseDecimalInt((CharSequence) ((Object) var7), param3);
+            this.field_m = NamedSpriteLoader.parseDecimalInt((CharSequence) ((Object) var7), param3);
           } else {
             this.field_m = 2;
           }
@@ -280,13 +280,13 @@ final class MembershipExpansionPanel {
           AccountCreationResultPanel.field_xb.ensureIndexLoaded((byte) 95) &&
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "arialish12") &&
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "pump32")) {
-          RegistrationAgreementPane.field_K = pb.a("members_expansion_screen", wk.field_c, "frame", (byte) -77);
+          RegistrationAgreementPane.field_K = SoftwareMesh.loadNamedIndexedSprite("members_expansion_screen", wk.field_c, "frame", (byte) -77);
           ah.field_d = jn.a("arrow", -29553, "members_expansion_screen", wk.field_c);
-          MineDepthProfile.field_m = rd.a("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
-          DualLinkNode.field_r = EmailLoginCredentials.a(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
-          pk.field_c = bb.a("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
+          MineDepthProfile.field_m = rd.loadNamedBinaryBitmapFont("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
+          DualLinkNode.field_r = EmailLoginCredentials.loadNamedCoverageBitmapFont(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
+          DisplaySupport.field_c = bb.a("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
           ClientException.field_f = bb.a("button_text", wk.field_c, param0 - 235, "members_expansion_screen");
-          PcmResampler.field_g = md.a("button_highlights", wk.field_c, 10, "members_expansion_screen");
+          PcmResampler.field_g = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("button_highlights", wk.field_c, 10, "members_expansion_screen");
           wk.field_c = null;
           AccountCreationResultPanel.field_xb = null;
         }
@@ -326,7 +326,7 @@ final class MembershipExpansionPanel {
         }
         this.field_a.draw(16, 302);
         MineDepthProfile.field_m.drawParagraph(this.field_j[this.field_s], 9, 257, 622, 33, 16754688, -1, 1, 1, 0);
-        pk.field_c.draw(30, 330);
+        DisplaySupport.field_c.draw(30, 330);
         MineDepthProfile.field_m.drawParagraph(af.field_o[0], 17, 428, 111, 35, 16754688, -1, 1, 1, 0);
         MineDepthProfile.field_m.drawParagraph(af.field_o[1], 138, 428, 111, 35, 16754688, -1, 1, 1, 0);
         MineDepthProfile.field_m.drawParagraph(af.field_o[2], 259, 428, 111, 35, 16754688, -1, 1, 1, 0);

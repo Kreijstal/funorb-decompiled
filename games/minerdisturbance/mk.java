@@ -22,11 +22,11 @@ final class mk implements WidgetRenderer {
         field_b = null;
     }
 
-    final static IndexedSprite a(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = null;
         if (param0 > 76) {
           var1 = new IndexedSprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], af.field_p);
-          LoginCredentialKind.a((byte) 24);
+          LoginCredentialKind.clearSpriteDecodeBuffers((byte) 24);
           return var1;
         }
         return (IndexedSprite) null;

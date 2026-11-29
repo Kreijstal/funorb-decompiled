@@ -66,7 +66,7 @@ final class MineHintPopup extends IntrusiveNode {
         }
     }
 
-    final static void a(pb param0, int param1, int[] param2, int[] param3, boolean param4, boolean param5, boolean param6) {
+    final static void projectMeshAndBucketFaces(SoftwareMesh param0, int param1, int[] param2, int[] param3, boolean param4, boolean param5, boolean param6) {
         int stackIn_61_0 = 0;
         int stackIn_61_1 = 0;
         int stackIn_70_0 = 0;
@@ -189,7 +189,7 @@ final class MineHintPopup extends IntrusiveNode {
                   EmailLoginCredentials.field_l[var23Lifetime2] = -2147483648;
                 }
                 if (param5) {
-                  kk.field_b[var23Lifetime2] = var27Lifetime1 >> MineMenuPage.field_d;
+                  DecodedSpriteFrames.field_b[var23Lifetime2] = var27Lifetime1 >> MineMenuPage.field_d;
                   dm.field_d[var23Lifetime2] = var28Lifetime1 >> MineMenuPage.field_d;
                   TextLayout.field_d[var23Lifetime2] = var29Lifetime1;
                 }
@@ -214,7 +214,7 @@ final class MineHintPopup extends IntrusiveNode {
                   var25Lifetime1Lifetime1 = param0.field_D[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_o[var23Lifetime2];
                   IterableNodeHashTable.field_g[var23Lifetime2] = var9 + (var25Lifetime1Lifetime1 * var15 + var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1 >> 16);
-                  kk.field_c[var23Lifetime2] = (var16 * var25Lifetime1Lifetime1 + (var24Lifetime1Lifetime1 * var13 + var19 * var26Lifetime1Lifetime1) >> 16) + var10;
+                  DecodedSpriteFrames.field_c[var23Lifetime2] = (var16 * var25Lifetime1Lifetime1 + (var24Lifetime1Lifetime1 * var13 + var19 * var26Lifetime1Lifetime1) >> 16) + var10;
                   mj.field_n[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 + (var17 * var25Lifetime1Lifetime1 + var20 * var26Lifetime1Lifetime1) >> 16) + var11;
                   var24Lifetime1Lifetime1 = param0.field_p[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param0.field_N[var23Lifetime2];
@@ -226,7 +226,7 @@ final class MineHintPopup extends IntrusiveNode {
                   var25Lifetime1Lifetime1 = param0.field_L[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_k[var23Lifetime2];
                   qg.field_n[var23Lifetime2] = var9 + (var15 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1 >> 16);
-                  pk.field_f[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19 >> 16) + var10;
+                  DisplaySupport.field_f[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19 >> 16) + var10;
                   ClearFluidEditorTool.field_a[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var17 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
@@ -277,7 +277,7 @@ final class MineHintPopup extends IntrusiveNode {
             stackIn_70_1 = var7_int;
             break;
           }
-          SoundCache.a(stackIn_70_0 != 0, stackIn_70_1, var8, param0, 0);
+          SoundCache.bucketVisibleMeshFacesByDepth(stackIn_70_0 != 0, stackIn_70_1, var8, param0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -349,7 +349,7 @@ final class MineHintPopup extends IntrusiveNode {
           this.field_x = this.field_x + 0.019999999552965164f;
           this.field_G = this.field_G + this.field_F;
           if (param1 < 21) {
-            MineHintPopup.a((pb) null, 112, (int[]) null, (int[]) null, true, false, true);
+            MineHintPopup.projectMeshAndBucketFaces((SoftwareMesh) null, 112, (int[]) null, (int[]) null, true, false, true);
           }
           this.field_q = this.field_q - 1;
           if (1.0f < this.field_x) {
@@ -518,11 +518,11 @@ final class MineHintPopup extends IntrusiveNode {
             }
             var11Lifetime1 = 60 + var7 - var9Lifetime1;
             var12Lifetime1 = -var10Lifetime1 + 60 + this.field_A;
-            ArchiveIndex.a(this.field_C + var4 + var12Lifetime1 / 2, var10Lifetime1, var3 + (this.field_z + var11Lifetime1 / 2), var9Lifetime1, (byte) 31, ah.field_c);
+            ArchiveIndex.drawNineSliceFrame(this.field_C + var4 + var12Lifetime1 / 2, var10Lifetime1, var3 + (this.field_z + var11Lifetime1 / 2), var9Lifetime1, (byte) 31, ah.field_c);
           }
           if (stackIn_53_0 == 0 ||
             var28 != 0) {
-            ArchiveIndex.a(var4 + this.field_C, 60 + this.field_A, var3 + this.field_z, var7 + 60, (byte) 93, IndexedSpriteState.field_d);
+            ArchiveIndex.drawNineSliceFrame(var4 + this.field_C, 60 + this.field_A, var3 + this.field_z, var7 + 60, (byte) 93, IndexedSpriteState.field_d);
           }
           var9Lifetime2 = 0;
           var10Lifetime2 = 30 + this.field_z + var3;

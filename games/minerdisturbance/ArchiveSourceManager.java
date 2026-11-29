@@ -163,16 +163,16 @@ final class ArchiveSourceManager {
           int var2 = 0;
           Throwable decompiledCaughtException = null;
           if (null != AwtRasterBuffer.field_i && (0 > param1 ||
-            pb.field_c == GuestPlayConfirmationForm.field_Q)) {
+            SoftwareMesh.field_c == GuestPlayConfirmationForm.field_Q)) {
             var2 = -19 % ((-8 - param0) / 45);
             if (sn.field_c.position == 0 &&
-              10000L + ck.field_d < sf.correctedCurrentTimeMillis((byte) 116)) {
+              10000L + SpriteFrameLoader.field_d < sf.correctedCurrentTimeMillis((byte) 116)) {
               sn.field_c.writeCipheredByte((byte) -69, param1);
             }
             if (sn.field_c.position > 0) {
               try {
                 AwtRasterBuffer.field_i.queueWrite((byte) 124, sn.field_c.payload, sn.field_c.position, 0);
-                ck.field_d = sf.correctedCurrentTimeMillis((byte) 115);
+                SpriteFrameLoader.field_d = sf.correctedCurrentTimeMillis((byte) 115);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

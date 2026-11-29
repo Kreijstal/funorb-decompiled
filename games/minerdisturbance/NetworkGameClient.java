@@ -138,7 +138,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ModalDialogHost.d((byte) 22);
         }
         if (null != pf.field_e) {
-          ki.field_n = pf.field_e.pollRotation((byte) -124);
+          AchievementQuery.field_n = pf.field_e.pollRotation((byte) -124);
         }
         if (MusicPatchPcmStream.b((byte) -110)) {
           var3 = ViewportSizingController.getTickRate((byte) -116) * 1200;
@@ -241,9 +241,9 @@ abstract class NetworkGameClient extends GameAppletShell {
             PacketBuffer.field_r = TextHotspotBounds.a(1, RadialSelectorWidget.field_Q);
           }
           hj.field_i = eb.a(true, fn.field_p, false, 1, true);
-          pb.field_r = eb.a(true, DropTargetWidgetContainer.field_N, false, 1, true);
+          SoftwareMesh.field_r = eb.a(true, DropTargetWidgetContainer.field_N, false, 1, true);
           StrongCacheValueEntry.field_C = eb.a(true, IntHashTable.field_c, false, 1, true);
-          RadialSelectorWidget.field_P = pb.field_r;
+          RadialSelectorWidget.field_P = SoftwareMesh.field_r;
           af.field_u = 2;
           field_q = hj.field_i;
         }
@@ -265,13 +265,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (3 == af.field_u &&
-          DefaultTextWidgetRenderer.areStartupUiAssetsReady(pb.field_r, 4, hj.field_i, StrongCacheValueEntry.field_C) &&
+          DefaultTextWidgetRenderer.areStartupUiAssetsReady(SoftwareMesh.field_r, 4, hj.field_i, StrongCacheValueEntry.field_C) &&
           eb.a(StrongCacheValueEntry.field_C, (byte) 124)) {
           FullscreenStatusDialog.h((byte) 123);
           ArchiveRequest.g(-1719110238);
           ResourceArchive.field_c = BufferedSocket.field_e;
           jb.field_q = false;
-          mj.a(PlaceBonesEditorTool.field_e, hj.field_i, 43, StrongCacheValueEntry.field_C, pb.field_r);
+          mj.a(PlaceBonesEditorTool.field_e, hj.field_i, 43, StrongCacheValueEntry.field_C, SoftwareMesh.field_r);
           if (nc.field_e ||
             null != RichTextLayout.field_q) {
             stackIn_96_0 = param1 + 1123;
@@ -288,7 +288,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             MineHintPopup.field_I = ModalDialogHost.f((byte) -67);
           }
           fi.a((byte) 104, StrongCacheValueEntry.field_C, hj.field_o, MineHintPopup.field_I);
-          pb.field_r = null;
+          SoftwareMesh.field_r = null;
           hj.field_i = null;
           StrongCacheValueEntry.field_C = null;
           DisplayMode.a(true, (java.applet.Applet) (this));
@@ -330,9 +330,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           fa.field_a) {
-          AwtRasterBuffer.a(ef.field_c, 0);
-          this.c(-111);
-          ab.a((byte) -13, ef.field_c);
+          AwtRasterBuffer.detachCanvasInputListeners(ef.field_c, 0);
+          this.recreateGameCanvas(-111);
+          CanvasSupport.attachCanvasInputListeners((byte) -13, ef.field_c);
         }
         if (mk.field_b[8]) {
           cm.e(param1 + 5875);
@@ -515,7 +515,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               AccountServiceResult.a(127);
             } else {
               if (fh.field_b != 0) {
-                il.a(ki.field_n, (byte) -109);
+                il.a(AchievementQuery.field_n, (byte) -109);
               } else {
                 discarded$2 = this.processAccountUiActions(true, false, false);
               }
@@ -549,7 +549,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         MineGridAndClientState.initializeAppletClientComponents(this.field_t, qa.field_a, kb.field_c, this.field_s, this.field_o, param1, 20, this.field_B, this.field_y);
         km.initializePunctuationKeyMappings((byte) 109);
         pf.field_e = StrongCacheValueEntry.createMouseWheelInput((byte) 119);
-        ab.a((byte) -13, ef.field_c);
+        CanvasSupport.attachCanvasInputListeners((byte) -13, ef.field_c);
         DropTargetWidgetContainer.field_N = param5;
         IntHashTable.field_c = param7;
         fn.field_p = param4;
@@ -577,7 +577,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = MinerDisturbance.field_ab;
-          var4 = ResourceArchive.pollAccountScreen(ki.field_n, kb.field_c, param2, 65);
+          var4 = ResourceArchive.pollAccountScreen(AchievementQuery.field_n, kb.field_c, param2, 65);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -773,7 +773,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   }
                 }
               } else {
-                ki.a(-15003);
+                AchievementQuery.handleAchievementResponse(-15003);
               }
             }
           }

@@ -40,7 +40,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
         if (param0 > -27) {
           ClearFluidEditorTool.buildDecodedRgbSpriteFrames(-122);
         }
-        LoginCredentialKind.a((byte) 96);
+        LoginCredentialKind.clearSpriteDecodeBuffers((byte) 96);
         return var1;
     }
 

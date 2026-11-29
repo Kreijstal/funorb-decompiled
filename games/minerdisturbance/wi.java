@@ -53,7 +53,7 @@ final class wi extends DefaultTextWidgetRenderer {
           var7 = stackIn_15_0;
           stackIn_18_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_18_0;
-          pk.a(param1 + param2.field_u, this.field_E, var7, false, param3 + param2.field_t + (param2.field_q - this.field_E[0].field_A >> 1), param2.field_v);
+          DisplaySupport.drawTintedHorizontalThreeSlice(param1 + param2.field_u, this.field_E, var7, false, param3 + param2.field_t + (param2.field_q - this.field_E[0].field_A >> 1), param2.field_v);
           this.field_k.drawParagraph(param2.field_s, param2.field_u + param1, param3 + param2.field_t - 2, param2.field_v, param2.field_q, var8, -1, 1, 1, this.field_k.field_I);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

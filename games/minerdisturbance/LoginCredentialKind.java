@@ -14,7 +14,7 @@ final class LoginCredentialKind {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0) {
+    final static void clearSpriteDecodeBuffers(byte param0) {
         MusicPatchEnvelope.field_e = null;
         bg.field_d = null;
         int var1 = 25 % ((-35 - param0) / 32);

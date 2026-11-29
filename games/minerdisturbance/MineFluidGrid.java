@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MineFluidGrid {
-    static ac field_e;
+    static NineSliceFrame field_e;
     private boolean field_o;
     private boolean[] field_b;
     static String field_f;

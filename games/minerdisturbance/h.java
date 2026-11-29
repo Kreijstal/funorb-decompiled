@@ -327,10 +327,10 @@ final class h {
           } else {
             if (var2 == 1) {
               var3 = var10.readInt((byte) 119);
-              var4_ref_hf = (hf) (kk.field_a.beginForward(109));
+              var4_ref_hf = (hf) (DecodedSpriteFrames.field_a.beginForward(109));
               while (var4_ref_hf != null) {
                 if (var3 != var4_ref_hf.field_o) {
-                  var4_ref_hf = (hf) (kk.field_a.nextForward((byte) 56));
+                  var4_ref_hf = (hf) (DecodedSpriteFrames.field_a.nextForward((byte) 56));
                   continue;
                 }
                 break;

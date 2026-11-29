@@ -38,7 +38,7 @@ final class hb {
         int var1 = 97 / ((-10 - param0) / 39);
     }
 
-    final static Sprite a(int param0, int param1, int param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, int param2) {
         Sprite var6 = null;
         Sprite var3 = null;
         int var4 = 0;

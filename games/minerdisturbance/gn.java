@@ -33,12 +33,12 @@ final class gn {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, boolean param3) {
+    final static Sprite[] createSinglePixelBorderNineSlice(int param0, int param1, int param2, boolean param3) {
         if (param3) {
           byte[] var5 = (byte[]) null;
           gn.computeCrc32Prefix(-10, (byte[]) null, false);
         }
-        return HighscoreRequest.a(param2, 1, param1, param0, (byte) 127);
+        return HighscoreRequest.createSolidColorNineSlice(param2, 1, param1, param0, (byte) 127);
     }
 
     final static DisplayMode[] enumerateDisplayModes(int param0, PlatformTaskDispatcher param1) {

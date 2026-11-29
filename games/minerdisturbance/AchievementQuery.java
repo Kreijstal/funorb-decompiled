@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki extends IntrusiveNode {
+final class AchievementQuery extends IntrusiveNode {
     static int field_n;
     int[] field_p;
     boolean field_o;
 
-    final static void a(int param0) {
+    final static void handleAchievementResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -19,9 +19,9 @@ final class ki extends IntrusiveNode {
         int[] var9 = null;
         int[] var10 = null;
         sl var11 = null;
-        ki var12 = null;
+        AchievementQuery var12 = null;
         CipherPacketBuffer var13 = null;
-        ki var14 = null;
+        AchievementQuery var14 = null;
         var8 = MinerDisturbance.field_ab;
         try {
           if (param0 != -15003) {
@@ -39,7 +39,7 @@ final class ki extends IntrusiveNode {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) 118);
             }
-            var12 = (ki) (StatefulWidgetRenderer.field_v.beginForward(110));
+            var12 = (AchievementQuery) (StatefulWidgetRenderer.field_v.beginForward(110));
             if (var12 == null) {
               si.a(param0 + 14967);
               return;
@@ -63,7 +63,7 @@ final class ki extends IntrusiveNode {
             si.a(-110);
             return;
           }
-          var14 = (ki) (StatefulWidgetRenderer.field_v.beginForward(64));
+          var14 = (AchievementQuery) (StatefulWidgetRenderer.field_v.beginForward(64));
           if (var14 == null) {
             si.a(-79);
             return;
@@ -79,7 +79,7 @@ final class ki extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(int param0, ResourceArchive param1, int param2, byte param3) {
+    final static Sprite[] loadRgbSpriteFramesById(int param0, ResourceArchive param1, int param2, byte param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         Sprite[] stackIn_6_0 = null;
@@ -88,12 +88,12 @@ final class ki extends IntrusiveNode {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!Bzip2State.a(param0, param3 ^ -261, param2, param1)) {
+          if (!Bzip2State.decodeSpriteSheetFromArchive(param0, param3 ^ -261, param2, param1)) {
             return null;
           }
           if (param3 != -7) {
             var5 = (ResourceArchive) null;
-            ki.a(-56, (ResourceArchive) null, -11, (byte) 16);
+            AchievementQuery.loadRgbSpriteFramesById(-56, (ResourceArchive) null, -11, (byte) 16);
           }
           stackIn_6_0 = ClearFluidEditorTool.buildDecodedRgbSpriteFrames(-29);
           return stackIn_6_0;
@@ -111,7 +111,7 @@ final class ki extends IntrusiveNode {
         }
     }
 
-    ki() {
+    AchievementQuery() {
         this.field_o = false;
     }
 

@@ -116,7 +116,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             return (BinaryBitmapFont) (stackIn_5_0);
           }
           var2 = new BinaryBitmapFont(param1, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, ClientException.field_b);
-          LoginCredentialKind.a((byte) 106);
+          LoginCredentialKind.clearSpriteDecodeBuffers((byte) 106);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -136,7 +136,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     final static void h(byte param0) {
         int var1 = 120 % ((param0 + 7) / 60);
         MouseInputHandler.field_a = null;
-        pk.field_a = null;
+        DisplaySupport.field_a = null;
     }
 
     private final void closeStatusNotice(int param0) {

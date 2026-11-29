@@ -15,7 +15,7 @@ final class IsaacRandom {
     static Boolean field_a;
     static Sprite field_c;
     static int[] field_m;
-    static ac field_j;
+    static NineSliceFrame field_j;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 <= 0) {
@@ -35,7 +35,7 @@ final class IsaacRandom {
         }
         try {
           if (11 == fh.field_b) {
-            pk.clearDeclaredStaticReferences(114);
+            DisplaySupport.clearDeclaredStaticReferences(114);
           }
           mn.a((byte) -63, MouseWheelInput.field_d, ul.field_a, ResourceArchive.field_c);
           LoginPanel.drawRasterToCanvas(param1, 0, 0, 310);

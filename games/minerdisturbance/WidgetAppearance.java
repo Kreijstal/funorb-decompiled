@@ -26,7 +26,7 @@ final class WidgetAppearance {
         try {
           var5 = (wb) (hj.field_k.beginForward(102));
           while (var5 != null) {
-            ab.a(-20680, param1, var5);
+            CanvasSupport.a(-20680, param1, var5);
             var5 = (wb) (hj.field_k.nextForward((byte) 56));
           }
           var3 = -120 % ((14 - param0) / 44);
@@ -78,7 +78,7 @@ final class WidgetAppearance {
         String var7 = null;
         int var6_intLifetime1;
         try {
-          ArchiveIndex.a(param1.field_t + param3, param1.field_q, param0 + param1.field_u, param1.field_v, (byte) 55, this.field_d);
+          ArchiveIndex.drawNineSliceFrame(param1.field_t + param3, param1.field_q, param0 + param1.field_u, param1.field_v, (byte) 55, this.field_d);
           if (null != this.field_e) {
             var6_int = param1.field_u + (param0 + this.field_c);
             var7_int = this.field_k + (param1.field_t + param3);

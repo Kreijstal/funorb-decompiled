@@ -314,8 +314,8 @@ class UiWidget extends IntrusiveNode {
             0 != ContentTransitionDialog.field_ab) {
             this.blur(4966);
             if (var7 != 0) {
-              if (0 != ki.field_n) {
-                this.handleWheel(param1, ki.field_n, NodeHashTableIterator.field_e, nk.field_w, (byte) -123, this, param2);
+              if (0 != AchievementQuery.field_n) {
+                this.handleWheel(param1, AchievementQuery.field_n, NodeHashTableIterator.field_e, nk.field_w, (byte) -123, this, param2);
               }
               if (ContentTransitionDialog.field_ab != 0) {
                 if (this.pointerPressed(wi.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
@@ -337,7 +337,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
         } else {
-          if (0 != ki.field_n) {
+          if (0 != AchievementQuery.field_n) {
             if (var5 == 0) {
               if (ContentTransitionDialog.field_ab != 0 &&
                 this.pointerPressed(wi.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
@@ -376,7 +376,7 @@ class UiWidget extends IntrusiveNode {
               IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
               return param0;
             }
-            this.handleWheel(param1, ki.field_n, NodeHashTableIterator.field_e, nk.field_w, (byte) -123, this, param2);
+            this.handleWheel(param1, AchievementQuery.field_n, NodeHashTableIterator.field_e, nk.field_w, (byte) -123, this, param2);
           }
           regionExit1: {
             if (ContentTransitionDialog.field_ab != 0) {

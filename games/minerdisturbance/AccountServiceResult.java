@@ -132,7 +132,7 @@ final class AccountServiceResult {
             return false;
           }
           dupTemp$1 = sf.correctedCurrentTimeMillis((byte) -121);
-          ck.field_d = dupTemp$1;
+          SpriteFrameLoader.field_d = dupTemp$1;
           PlaceSnowEditorTool.field_c = dupTemp$1;
           if (dk.field_b.status != 1) {
             GuestPlayConfirmationForm.field_Q = dk.field_c;

@@ -138,7 +138,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-107, "ticketing_xunread");
                 if (var2 != null) {
-                  pb.field_A = FullscreenStatusDialog.a(var2, 90);
+                  SoftwareMesh.field_A = FullscreenStatusDialog.a(var2, 90);
                 }
                 var2 = PasswordValidator.a(-125, "ticketing_gotowebsite");
                 if (var2 != null) {
@@ -1859,7 +1859,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(102, "loading_levels");
                 if (null != var2) {
-                  td.field_a = FullscreenStatusDialog.a(var2, 97);
+                  NamedRgbSpriteLoader.field_a = FullscreenStatusDialog.a(var2, 97);
                 }
                 var2 = PasswordValidator.a(-109, "loading_extradata");
                 if (var2 != null) {
@@ -2685,7 +2685,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(54, "fs_accept_afteraccept");
                 if (null != var2) {
-                  ab.field_a = FullscreenStatusDialog.a(var2, param0 ^ 9245);
+                  CanvasSupport.field_a = FullscreenStatusDialog.a(var2, param0 ^ 9245);
                 }
                 var2 = PasswordValidator.a(param0 - 9158, "fs_button_cancel");
                 if (null != var2) {
@@ -2789,15 +2789,15 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-104, "hs_mode_name,0");
                 if (var2 != null) {
-                  ck.field_c[0] = FullscreenStatusDialog.a(var2, -128);
+                  SpriteFrameLoader.field_c[0] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = PasswordValidator.a(-120, "hs_mode_name,1");
                 if (var2 != null) {
-                  ck.field_c[1] = FullscreenStatusDialog.a(var2, 102);
+                  SpriteFrameLoader.field_c[1] = FullscreenStatusDialog.a(var2, 102);
                 }
                 var2 = PasswordValidator.a(param0 - 9152, "hs_mode_name,2");
                 if (null != var2) {
-                  ck.field_c[2] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, -9310));
+                  SpriteFrameLoader.field_c[2] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, -9310));
                 }
                 var2 = PasswordValidator.a(param0 - 9378, "rating_mode_name,0");
                 if (null != var2) {

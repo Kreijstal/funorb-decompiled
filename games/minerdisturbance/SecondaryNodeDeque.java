@@ -45,7 +45,7 @@ final class SecondaryNodeDeque implements Iterable {
           }
           var3 = new ArgbSprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var13);
         }
-        LoginCredentialKind.a((byte) 40);
+        LoginCredentialKind.clearSpriteDecodeBuffers((byte) 40);
         return (Sprite) (var3);
     }
 

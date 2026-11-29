@@ -129,7 +129,7 @@ final class MineEntity {
               if (this.field_m > 10) {
                 var7 = 61;
               }
-              var6 = pk.field_h[var7];
+              var6 = DisplaySupport.field_h[var7];
             } else {
               if (var4Lifetime1 != 0) {
                 stackIn_27_0 = MusicPatch.field_o[var5 + 4];

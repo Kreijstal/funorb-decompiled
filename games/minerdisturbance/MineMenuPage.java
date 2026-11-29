@@ -43,42 +43,42 @@ final class MineMenuPage {
         var5 = (lj.field_t + ProgressMessageDialog.field_sb + (nk.field_w + GameAppletShell.field_e)) % 8;
         if (var5 != 0) {
           if (var5 == 1) {
-            MidiPcmStream.field_X = MidiPcmStream.field_X + ac.field_b;
+            MidiPcmStream.field_X = MidiPcmStream.field_X + NineSliceFrame.field_b;
             GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M - 1;
           } else {
             if (var5 != 2) {
               if (var5 != 3) {
                 if (var5 == 4) {
-                  ac.field_b = ac.field_b + 1;
+                  NineSliceFrame.field_b = NineSliceFrame.field_b + 1;
                   FillOilEditorTool.field_g = FillOilEditorTool.field_g + GuestPlayConfirmationForm.field_M;
                 } else {
                   if (var5 != 5) {
                     if (var5 == 6) {
                       FillOilEditorTool.field_g = FillOilEditorTool.field_g - GuestPlayConfirmationForm.field_M;
-                      ac.field_b = ac.field_b - 1;
+                      NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
                     } else {
                       if (var5 == 7) {
-                        FillOilEditorTool.field_g = FillOilEditorTool.field_g - ac.field_b;
+                        FillOilEditorTool.field_g = FillOilEditorTool.field_g - NineSliceFrame.field_b;
                         GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M - 1;
                       }
                     }
                   } else {
                     GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M + 1;
-                    FillOilEditorTool.field_g = FillOilEditorTool.field_g + ac.field_b;
+                    FillOilEditorTool.field_g = FillOilEditorTool.field_g + NineSliceFrame.field_b;
                   }
                 }
               } else {
                 GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M + 1;
-                MidiPcmStream.field_X = MidiPcmStream.field_X - ac.field_b;
+                MidiPcmStream.field_X = MidiPcmStream.field_X - NineSliceFrame.field_b;
               }
             } else {
-              ac.field_b = ac.field_b + 1;
+              NineSliceFrame.field_b = NineSliceFrame.field_b + 1;
               MidiPcmStream.field_X = MidiPcmStream.field_X - GuestPlayConfirmationForm.field_M;
             }
           }
         } else {
           MidiPcmStream.field_X = MidiPcmStream.field_X + GuestPlayConfirmationForm.field_M;
-          ac.field_b = ac.field_b - 1;
+          NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
         }
         var5 = (lj.field_t + (ProgressMessageDialog.field_sb + (nk.field_w + GameAppletShell.field_e))) % 4;
         if (var5 != 0) {
@@ -209,7 +209,7 @@ final class MineMenuPage {
                                                     var5 != 20) {
                                                     if (var5 == 4) {
                                                       if (!(!this.field_o.isActivationRequested((byte) -45))) {
-                                                        MusicPatchEnvelope.a((byte) 73);
+                                                        MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) 73);
                                                         try {
                                                           SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.getActiveApplet(param0 - 555));
                                                         } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -404,7 +404,7 @@ final class MineMenuPage {
               } else {
                 if (this.field_o.isActivationRequested((byte) 10)) {
                   if (null != kf.field_d) {
-                    MusicPatchEnvelope.a((byte) -122);
+                    MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) -122);
                   } else {
                     LoginPanel.q(-64);
                   }
@@ -946,7 +946,7 @@ final class MineMenuPage {
         } else {
           var10 = var10 - 5 * var8;
         }
-        ArchiveIndex.a(90, var10 + 50, var6 - 30, 450, (byte) 53, IndexedSpriteState.field_d);
+        ArchiveIndex.drawNineSliceFrame(90, var10 + 50, var6 - 30, 450, (byte) 53, IndexedSpriteState.field_d);
         if (3 == param0) {
           var7Lifetime1 -= 32;
           var6 += 32;
@@ -1286,11 +1286,11 @@ final class MineMenuPage {
           return 33;
         }
         for (var4 = 0; var4 < this.field_r.length; var4++) {
-          var5 = pk.field_b.maxLineWidth(GameAppletShell.field_g[var4], 640);
+          var5 = DisplaySupport.field_b.maxLineWidth(GameAppletShell.field_g[var4], 640);
           if (this.field_m - var5 / 2 <= param2 &&
             var5 / 2 + this.field_m > param2 &&
             param1 >= var4 * this.field_l + this.field_q &&
-            param1 < pk.field_b.field_I + var4 * this.field_l + this.field_q + pk.field_b.field_E) {
+            param1 < DisplaySupport.field_b.field_I + var4 * this.field_l + this.field_q + DisplaySupport.field_b.field_E) {
             return var4;
           }
         }
@@ -1370,7 +1370,7 @@ final class MineMenuPage {
             var7 = 1;
           }
         }
-        var8 = pk.field_b;
+        var8 = DisplaySupport.field_b;
         var20 = GameAppletShell.field_g[var6];
         var9 = var20;
         var9Lifetime1 = var20;
@@ -1416,10 +1416,10 @@ final class MineMenuPage {
             if (0 == var6 &&
               this.field_n == 2) {
               var10 = this.field_m + param0;
-              var11 = var11 + (pk.field_b.field_I + pk.field_b.field_E);
+              var11 = var11 + (DisplaySupport.field_b.field_I + DisplaySupport.field_b.field_E);
             }
           } else {
-            var11 = var11 - (pk.field_b.field_I + pk.field_b.field_E);
+            var11 = var11 - (DisplaySupport.field_b.field_I + DisplaySupport.field_b.field_E);
           }
         } else {
           var11 = this.field_l * param3 + this.field_q;
@@ -1681,15 +1681,15 @@ final class MineMenuPage {
           return 4;
         }
         if ((var4 != 0 ||
-          !(param2 > pk.field_b.field_I + this.field_q + pk.field_b.field_E)) &&
+          !(param2 > DisplaySupport.field_b.field_I + this.field_q + DisplaySupport.field_b.field_E)) &&
           (this.field_n == 1 ||
           this.field_q <= param2)) {
           if (1 == this.field_n &&
-            pk.field_b.field_E + (this.field_q - pk.field_b.field_I) > param2) {
+            DisplaySupport.field_b.field_E + (this.field_q - DisplaySupport.field_b.field_I) > param2) {
             return -1;
           }
           if (var4 != 0 &&
-            param2 > 3 * (pk.field_b.field_I + pk.field_b.field_E) + this.field_q) {
+            param2 > 3 * (DisplaySupport.field_b.field_I + DisplaySupport.field_b.field_E) + this.field_q) {
             return -1;
           }
           var5 = this.field_r.length;
@@ -1710,16 +1710,16 @@ final class MineMenuPage {
           }
           if (this.field_n == 1 &&
             this.field_q > param2) {
-            var7 = pk.field_b.maxLineWidth(GameAppletShell.field_g[18], 640);
+            var7 = DisplaySupport.field_b.maxLineWidth(GameAppletShell.field_g[18], 640);
             if (-(var7 / 2) + this.field_m < param1 &&
               param1 < this.field_m + var7 / 2) {
               return 3;
             }
           }
           if (var4 != 0 &&
-            param2 <= this.field_q + (pk.field_b.field_E + pk.field_b.field_I) * 3 &&
-            param2 > pk.field_b.field_E + (pk.field_b.field_I + this.field_q)) {
-            var7Lifetime1 = pk.field_b.maxLineWidth(GameAppletShell.field_g[0], 640);
+            param2 <= this.field_q + (DisplaySupport.field_b.field_E + DisplaySupport.field_b.field_I) * 3 &&
+            param2 > DisplaySupport.field_b.field_E + (DisplaySupport.field_b.field_I + this.field_q)) {
+            var7Lifetime1 = DisplaySupport.field_b.maxLineWidth(GameAppletShell.field_g[0], 640);
             if (param1 > -(var7Lifetime1 / 2) + this.field_m &&
               this.field_m + var7Lifetime1 / 2 > param1) {
               return 3;
@@ -1732,7 +1732,7 @@ final class MineMenuPage {
             return -122;
           }
           while (var5 > var8) {
-            var9 = pk.field_b.maxLineWidth(GameAppletShell.field_g[this.field_r[var8]], 640);
+            var9 = DisplaySupport.field_b.maxLineWidth(GameAppletShell.field_g[this.field_r[var8]], 640);
             if (var7Lifetime2 - var9 / 2 < param1 &&
               param1 < var7Lifetime2 + var9 / 2) {
               return var8;
@@ -1818,7 +1818,7 @@ final class MineMenuPage {
         if (285 > var11) {
           var11 = var11 + ak.field_a[1].field_A;
         }
-        ArchiveIndex.a(80, var11, var9 + (var8 - var10) / 2, var10, (byte) 113, ak.field_a);
+        ArchiveIndex.drawNineSliceFrame(80, var11, var9 + (var8 - var10) / 2, var10, (byte) 113, ak.field_a);
         ff.field_f.draw(var9 + (var8 - ff.field_f.field_x) / 2, 85);
         if (0 != var5) {
           stackIn_46_0 = PlaceRockEditorTool.field_a;
@@ -1859,8 +1859,8 @@ final class MineMenuPage {
         try {
           if (!param3.field_t) {
             var7 = nj.field_d;
-            var8 = 100 + pk.field_b.field_I + 76;
-            pk.field_b.drawCentred(var7, param2 / 2 + param4, var8, 16689702, -1);
+            var8 = 100 + DisplaySupport.field_b.field_I + 76;
+            DisplaySupport.field_b.drawCentred(var7, param2 / 2 + param4, var8, 16689702, -1);
           } else {
             if (null != param3.field_p) {
               var7_int = 0;
@@ -1885,11 +1885,11 @@ final class MineMenuPage {
                       var13 = 1;
                       var9.drawRightAligned(1 + var14_int + ". ", param4 + 45, var12, 16610816, -1);
                       var9.drawString(var16, 45 + param4, var12, 16610816, -1);
-                      var9.drawRightAligned(ab.a(0, kb.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 16610816, -1);
+                      var9.drawRightAligned(CanvasSupport.a(0, kb.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 16610816, -1);
                     } else {
                       var9.drawRightAligned(var14_int + 1 + ". ", 45 + param4, var12, 1, -1);
                       var9.drawString(var16, 45 + param4, var12, 1, -1);
-                      var9.drawRightAligned(ab.a(0, kb.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 1, -1);
+                      var9.drawRightAligned(CanvasSupport.a(0, kb.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 1, -1);
                     }
                   }
                   var12 += 17;
@@ -1899,18 +1899,18 @@ final class MineMenuPage {
                   var10_int != 0) {
                   var14 = ti.field_J + " " + this.getScoreRankTitle(256, ha.field_b, param1);
                   var9.drawString(var14, param4 + 45, var12, 16724225, -1);
-                  var9.drawRightAligned(ab.a(0, kb.field_c, true, (long)Math.abs(ha.field_b), true), param2 + (param4 - 35), var12, 16724225, -1);
+                  var9.drawRightAligned(CanvasSupport.a(0, kb.field_c, true, (long)Math.abs(ha.field_b), true), param2 + (param4 - 35), var12, 16724225, -1);
                 }
               }
               if (var7_int == 0) {
                 var10 = ae.field_b;
-                var11 = 76 + pk.field_b.field_I + 100;
-                pk.field_b.drawCentred(var10, param4 + param2 / 2, var11, 16689702, -1);
+                var11 = 76 + DisplaySupport.field_b.field_I + 100;
+                DisplaySupport.field_b.drawCentred(var10, param4 + param2 / 2, var11, 16689702, -1);
               }
             } else {
               var7 = ff.field_d;
-              var8 = pk.field_b.field_I + 100 + 76;
-              pk.field_b.drawCentred(var7, param4 + param2 / 2, var8, 16689702, -1);
+              var8 = DisplaySupport.field_b.field_I + 100 + 76;
+              DisplaySupport.field_b.drawCentred(var7, param4 + param2 / 2, var8, 16689702, -1);
             }
           }
           if (param0 != 23) {
@@ -2073,13 +2073,13 @@ final class MineMenuPage {
         if (param1 >= -79) {
           return;
         }
-        ArchiveIndex.a(var4, var6 + 30, var3 - 20, 40 + var5, (byte) 80, IndexedSpriteState.field_d);
+        ArchiveIndex.drawNineSliceFrame(var4, var6 + 30, var3 - 20, 40 + var5, (byte) 80, IndexedSpriteState.field_d);
         int var7 = ce.field_d.field_I + ce.field_d.field_E;
         var4 += 50;
-        pk.field_b.drawCentred(si.field_e, 320 + param0, var4, 0, -1);
+        DisplaySupport.field_b.drawCentred(si.field_e, 320 + param0, var4, 0, -1);
         var4 = var4 + var7;
         ce.field_d.drawParagraph(AwtRasterBuffer.field_j, var3 + 10, var4, -20 + var5, 300, 0, -1, 1, 0, 14);
-        ArchiveIndex.a(285, 90, var3 - 20, var5 + 40, (byte) 47, IndexedSpriteState.field_d);
+        ArchiveIndex.drawNineSliceFrame(285, 90, var3 - 20, var5 + 40, (byte) 47, IndexedSpriteState.field_d);
         ce.field_d.drawParagraph(MineEditorTools.field_a, var3 + 10, 310, var5 - 20, 300, 0, -1, 1, 0, 14);
     }
 
@@ -2087,10 +2087,10 @@ final class MineMenuPage {
         int var3 = this.field_e;
         int var4 = var3 + (-param1 + 755);
         StatefulWidgetRenderer.field_x.draw(var3 + (-param1 + 640 + (320 - (StatefulWidgetRenderer.field_x.field_x >> 1))), 15);
-        ArchiveIndex.a(param0, 235, var4, 410, (byte) 113, IndexedSpriteState.field_d);
+        ArchiveIndex.drawNineSliceFrame(param0, 235, var4, 410, (byte) 113, IndexedSpriteState.field_d);
         String var5 = ae.field_b;
-        int var6 = 176 + pk.field_b.field_I;
-        pk.field_b.drawCentred(var5, var3 + (-param1 + 640) + 320, var6, 16689702, -1);
+        int var6 = 176 + DisplaySupport.field_b.field_I;
+        DisplaySupport.field_b.drawCentred(var5, var3 + (-param1 + 640) + 320, var6, 16689702, -1);
         ce.field_d.drawParagraph(ArchiveProvider.field_d, var3 + (130 - param1) + 640, 260, 380, 30, 1, -1, 1, 1, 0);
     }
 

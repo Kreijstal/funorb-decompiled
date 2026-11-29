@@ -105,7 +105,7 @@ final class SoundCache {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, pb param3, int param4) {
+    final static void bucketVisibleMeshFacesByDepth(boolean param0, int param1, int param2, SoftwareMesh param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_10_0 = false;
         int stackIn_28_0 = 0;
@@ -144,7 +144,7 @@ final class SoundCache {
         try {
           var5_int = d.bitLength((param2 - param1) * 3, -31479);
           var6 = param1 * 3;
-          ab.a(-20707);
+          CanvasSupport.clearFaceDepthBucketCounts(-20707);
           var7 = var5_int - 10;
           if (param3.field_E > 0 &&
             null != param3.field_x) {
@@ -256,7 +256,7 @@ final class SoundCache {
           AccountRequestState.field_b = false;
           kj.field_a.readUnsignedByte((byte) -54);
           if (!param0) {
-            SoundCache.a(true, 81, 23, (pb) null, -39);
+            SoundCache.bucketVisibleMeshFacesByDepth(true, 81, 23, (SoftwareMesh) null, -39);
           }
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ri.G(" + param0 + ')');

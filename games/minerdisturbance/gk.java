@@ -7,7 +7,7 @@ class gk extends DefaultTextWidgetRenderer {
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {
         try {
           if (param4) {
-            MusicPatchEnvelope.a(param2.field_q, param2.field_v, param0 - 12153, param1 + param2.field_u, param3 + param2.field_t);
+            MusicPatchEnvelope.drawGradientBorder(param2.field_q, param2.field_v, param0 - 12153, param1 + param2.field_u, param3 + param2.field_t);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -15,17 +15,17 @@ class gk extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static ki b(int param0, int param1) {
-        ki var2 = null;
-        ki var2Lifetime1;
+    final static AchievementQuery requestAchievementFlags(int param0, int param1) {
+        AchievementQuery var2 = null;
+        AchievementQuery var2Lifetime1;
         if (param1 == 1) {
-          var2 = new ki();
+          var2 = new AchievementQuery();
           StatefulWidgetRenderer.field_v.addLast((byte) 103, var2);
           MineEditorShortcut.a(param1 + 0, param0);
           return var2;
         }
-        gk.b(-117, -125);
-        var2Lifetime1 = new ki();
+        gk.requestAchievementFlags(-117, -125);
+        var2Lifetime1 = new AchievementQuery();
         StatefulWidgetRenderer.field_v.addLast((byte) 103, var2Lifetime1);
         MineEditorShortcut.a(param1 + 0, param0);
         return var2Lifetime1;

@@ -14,7 +14,7 @@ abstract class AwtRasterBuffer {
     static String field_j;
     static boolean field_b;
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

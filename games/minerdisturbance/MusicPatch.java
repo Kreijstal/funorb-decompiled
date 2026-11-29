@@ -126,7 +126,7 @@ final class MusicPatch extends IntrusiveNode {
           null != GrowableIntArray.field_j) {
           if (!GrowableIntArray.field_j.hasSeenHint(param2, param1, (byte) 113)) {
             GrowableIntArray.field_j.markHintSeen(param2, param1, -117);
-            ck.saveMineHintHistory(-30833);
+            SpriteFrameLoader.saveMineHintHistory(-30833);
           }
         } else {
           PlaceMythEditorTool.field_c.markHintSeen(param2, param1, -123);

@@ -155,7 +155,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_2_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_2_0;
           }
-          if (!td.a(var3, (byte) -76, var4)) {
+          if (!NamedRgbSpriteLoader.a(var3, (byte) -76, var4)) {
             stackIn_5_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_5_0;
           }

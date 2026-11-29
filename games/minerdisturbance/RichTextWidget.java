@@ -271,9 +271,9 @@ class RichTextWidget extends InteractiveWidget {
 
     final static void c(byte param0) {
         int var1 = -9 / ((param0 - 56) / 37);
-        MusicPatchEnvelope.a((byte) -99);
+        MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) -99);
         if (ef.field_c != null) {
-          AwtRasterBuffer.a(ef.field_c, 0);
+          AwtRasterBuffer.detachCanvasInputListeners(ef.field_c, 0);
         }
         MineEditorTools.c(109);
         BufferedSocket.a(-118);

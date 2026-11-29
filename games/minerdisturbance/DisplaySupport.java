@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pk {
+final class DisplaySupport {
     static BinaryBitmapFont field_b;
     static Sprite field_d;
     static java.awt.Image field_a;
@@ -12,7 +12,7 @@ final class pk {
     static ResourceArchive field_g;
     static volatile long field_e;
 
-    final static void a(int param0, Sprite[] param1, int param2, boolean param3, int param4, int param5) {
+    final static void drawTintedHorizontalThreeSlice(int param0, Sprite[] param1, int param2, boolean param3, int param4, int param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -74,7 +74,7 @@ final class pk {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, ResourceArchive param1, byte param2, int param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadCoverageBitmapFontById(int param0, ResourceArchive param1, byte param2, int param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         CoverageBitmapFont stackIn_6_0 = null;
@@ -85,7 +85,7 @@ final class pk {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!Bzip2State.a(param0, 258, param3, param1)) {
+          if (!Bzip2State.decodeSpriteSheetFromArchive(param0, 258, param3, param1)) {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
@@ -114,7 +114,7 @@ final class pk {
         }
     }
 
-    final static java.awt.Frame a(byte param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
+    final static java.awt.Frame tryEnterFullscreenMode(byte param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
         Object stackIn_24_0 = null;
         Object stackIn_34_0 = null;
         java.awt.Frame stackIn_36_0 = null;

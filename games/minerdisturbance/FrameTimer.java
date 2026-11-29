@@ -28,7 +28,7 @@ abstract class FrameTimer {
 
     abstract void resetTiming(boolean param0);
 
-    final static IndexedSprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -38,8 +38,8 @@ abstract class FrameTimer {
           if (param2 != 20839) {
             FrameTimer.clearStaticReferences((byte) -67);
           }
-          if (Bzip2State.a(param3, param2 ^ 20581, param0, param1)) {
-            return GrowableIntArray.a(-113);
+          if (Bzip2State.decodeSpriteSheetFromArchive(param3, param2 ^ 20581, param0, param1)) {
+            return GrowableIntArray.buildDecodedIndexedSpriteFrames(-113);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -73,7 +73,7 @@ abstract class FrameTimer {
               return false;
             }
             var3 = (ResourceArchive) null;
-            FrameTimer.a(107, (ResourceArchive) null, -97, 126);
+            FrameTimer.loadIndexedSpriteFramesById(107, (ResourceArchive) null, -97, 126);
             return false;
           }
           return true;

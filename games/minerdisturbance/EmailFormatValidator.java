@@ -49,8 +49,8 @@ final class EmailFormatValidator extends TextFieldValidator {
           DirectByteStorage.field_c = DirectByteStorage.field_c + 1;
           nk.field_w = sa.field_o;
           NodeHashTableIterator.field_e = DiskCacheWorker.field_a;
-          field_i = kk.field_d;
-          kk.field_d = false;
+          field_i = DecodedSpriteFrames.field_d;
+          DecodedSpriteFrames.field_d = false;
           ContentTransitionDialog.field_ab = ProxySocketConnector.field_n;
           wi.field_w = DualLinkNode.field_n;
           GameAppletShell.field_e = DiskArchiveRequest.field_G;
@@ -77,11 +77,11 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (!hj.field_i.tryLoadGroupByName(false, "commonui")) {
           return ShowMinerAndLightAction.field_c + " - " + hj.field_i.getGroupLoadPercentByName("commonui", param0 + 22834) + "%";
         }
-        if (!pb.field_r.ensureIndexLoaded((byte) 99)) {
+        if (!SoftwareMesh.field_r.ensureIndexLoaded((byte) 99)) {
           return GameCanvas.field_a;
         }
-        if (!pb.field_r.tryLoadGroupByName(false, "commonui")) {
-          return mb.field_a + " - " + pb.field_r.getGroupLoadPercentByName("commonui", -121) + "%";
+        if (!SoftwareMesh.field_r.tryLoadGroupByName(false, "commonui")) {
+          return mb.field_a + " - " + SoftwareMesh.field_r.getGroupLoadPercentByName("commonui", -121) + "%";
         }
         if (!StrongCacheValueEntry.field_C.ensureIndexLoaded((byte) 85)) {
           return FullscreenFocusCanvas.field_e;

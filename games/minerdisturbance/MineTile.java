@@ -1713,7 +1713,7 @@ final class MineTile {
               if (var5 == 0) {
                 var12_ref_ea = DefaultTextWidgetRenderer.field_m[-PlaceGoldOreEditorTool.field_c];
               } else {
-                var12_ref_ea = pk.field_h[PlaceGoldOreEditorTool.field_c];
+                var12_ref_ea = DisplaySupport.field_h[PlaceGoldOreEditorTool.field_c];
               }
             } else {
               var12_ref_ea = TextHotspotBounds.field_x[PlaceGoldOreEditorTool.field_c];
@@ -1744,7 +1744,7 @@ final class MineTile {
               var5 != 0 &&
               field_I[NanoFrameTimer.field_k][hf.field_t].field_A) {
               if (ArchiveNetworkClient.field_h != 5) {
-                var8_ref_ea = pk.field_h[PlaceGoldOreEditorTool.field_c];
+                var8_ref_ea = DisplaySupport.field_h[PlaceGoldOreEditorTool.field_c];
               } else {
                 var8_ref_ea = TextHotspotBounds.field_x[PlaceGoldOreEditorTool.field_c];
               }

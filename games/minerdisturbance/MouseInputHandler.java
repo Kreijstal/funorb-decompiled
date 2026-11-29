@@ -25,7 +25,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               GuestPlayConfirmationForm.field_J = 2;
             }
             var2_int = param0.getModifiers();
-            kk.field_d = true;
+            DecodedSpriteFrames.field_d = true;
             if ((4 & var2_int) != 0) {
             }
             if ((var2_int & 8) != 0) {
@@ -80,7 +80,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             DirectByteStorage.field_c = 0;
             sa.field_o = param0.getX();
             DiskCacheWorker.field_a = param0.getY();
-            kk.field_d = true;
+            DecodedSpriteFrames.field_d = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -106,7 +106,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             DirectByteStorage.field_c = 0;
             sa.field_o = -1;
             DiskCacheWorker.field_a = -1;
-            kk.field_d = true;
+            DecodedSpriteFrames.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kh.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -181,7 +181,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             DirectByteStorage.field_c = 0;
             sa.field_o = param0.getX();
             DiskCacheWorker.field_a = param0.getY();
-            kk.field_d = true;
+            DecodedSpriteFrames.field_d = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -278,7 +278,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (TextHotspotBounds.field_y != null) {
             DirectByteStorage.field_c = 0;
             GuestPlayConfirmationForm.field_J = 0;
-            kk.field_d = true;
+            DecodedSpriteFrames.field_d = true;
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {
             }
@@ -311,7 +311,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             DirectByteStorage.field_c = 0;
             sa.field_o = param0.getX();
             DiskCacheWorker.field_a = param0.getY();
-            kk.field_d = true;
+            DecodedSpriteFrames.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kh.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');

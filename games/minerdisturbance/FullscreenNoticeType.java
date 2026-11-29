@@ -5,7 +5,7 @@ final class FullscreenNoticeType {
     static String field_b;
     static Sprite[] field_a;
     static int field_c;
-    static ki field_d;
+    static AchievementQuery field_d;
 
     public final String toString() {
         throw new IllegalStateException();

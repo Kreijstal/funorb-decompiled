@@ -167,7 +167,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !RichTextWidget.field_J) {
             FullscreenStatusDialog.field_cb = true;
             if (dh.field_e &&
-              -pk.field_e + sf.correctedCurrentTimeMillis((byte) 113) > 1000L) {
+              -DisplaySupport.field_e + sf.correctedCurrentTimeMillis((byte) 113) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < TextLayout.field_h) {
@@ -301,7 +301,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (StripedProgressWidget.a(-19804, (CharSequence) ((Object) var4)) &&
-                        !(md.parseDecimalInt((CharSequence) ((Object) var4), true) >= 10)) {
+                        !(NamedSpriteLoader.parseDecimalInt((CharSequence) ((Object) var4), true) >= 10)) {
                         this.showErrorPage((byte) -128, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -358,8 +358,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 mb.recordMaximumHeapMegabytes((byte) -71);
-                this.c(-10);
-                ResourceArchive.field_e = ab.a((byte) -98, nk.field_x, (java.awt.Component) ((Object) ef.field_c), MineMenuPage.field_a);
+                this.recreateGameCanvas(-10);
+                ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, nk.field_x, (java.awt.Component) ((Object) ef.field_c), MineMenuPage.field_a);
                 this.initializeClient(47);
                 eb.field_d = AccountRegistrationPanel.f((byte) -2);
                 do {
@@ -614,7 +614,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final synchronized void c(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         int var3 = 0;
         java.awt.Insets var4 = null;
@@ -671,7 +671,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           pe.field_rb = true;
           FullscreenStatusDialog.field_cb = true;
           fa.field_a = false;
-          pk.field_e = sf.correctedCurrentTimeMillis((byte) 113);
+          DisplaySupport.field_e = sf.correctedCurrentTimeMillis((byte) 113);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

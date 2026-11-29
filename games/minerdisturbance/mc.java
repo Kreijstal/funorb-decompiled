@@ -350,14 +350,14 @@ final class mc {
           var1 = a.field_d;
           if (var1 > 0) {
             if (1 != var1) {
-              ProxySocketConnector.field_i = oa.substituteIndexedPlaceholders((byte) -99, pb.field_A, new String[]{Integer.toString(var1)});
+              ProxySocketConnector.field_i = oa.substituteIndexedPlaceholders((byte) -99, SoftwareMesh.field_A, new String[]{Integer.toString(var1)});
             } else {
               ProxySocketConnector.field_i = qg.field_g;
             }
             ProxySocketConnector.field_i = in.a(new CharSequence[]{(CharSequence) ((Object) ProxySocketConnector.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) eb.field_a)}, -1);
           }
           sj.field_h.closeDialog(2121792);
-          pb.a(53);
+          SoftwareMesh.a(53);
         }
     }
 
@@ -878,9 +878,9 @@ final class mc {
             var9_int = 40 + ((16 + var3Lifetime1) * var8_int + this.field_v);
             var10 = var7 * (var2Lifetime1 + 4) + 80;
             if (this.field_a == var5) {
-              var11 = -var3Lifetime1 + pk.field_d.field_x >> 1;
-              var12 = -var2Lifetime1 + pk.field_d.field_A >> 1;
-              pk.field_d.draw(var9_int - var11, var10 - var12);
+              var11 = -var3Lifetime1 + DisplaySupport.field_d.field_x >> 1;
+              var12 = -var2Lifetime1 + DisplaySupport.field_d.field_A >> 1;
+              DisplaySupport.field_d.draw(var9_int - var11, var10 - var12);
             }
             var5++;
             var8_int++;
@@ -1038,8 +1038,8 @@ final class mc {
         var11Lifetime2 = -101 / ((-70 - param0) / 32);
         ResourceArchive.field_e.setAsRasterTarget((byte) -45);
         this.field_r.drawScaled(39 + (var7Lifetime2 - (this.field_p[21] >> 1)), 315, MembershipExpansionPanel.field_r.field_x + this.field_p[21], MembershipExpansionPanel.field_r.field_A);
-        ArchiveIndex.a(316, 113, var7Lifetime2 + 190, 414, (byte) 83, he.field_b);
-        ArchiveIndex.a(391, 38, var7Lifetime2 + 39, 142, (byte) 109, he.field_b);
+        ArchiveIndex.drawNineSliceFrame(316, 113, var7Lifetime2 + 190, 414, (byte) 83, he.field_b);
+        ArchiveIndex.drawNineSliceFrame(391, 38, var7Lifetime2 + 39, 142, (byte) 109, he.field_b);
         if (this.field_v == 0) {
           var12 = -1;
           if (this.field_a >= 0 &&
@@ -1083,7 +1083,7 @@ final class mc {
                                               if (var12 != 18) {
                                                 if (var12 == 19) {
                                                   RichTextWidget.field_K[18].drawOpaque(487, 326);
-                                                  var13_ref = ck.field_e;
+                                                  var13_ref = SpriteFrameLoader.field_e;
                                                 } else {
                                                   if (20 == var12) {
                                                     RichTextWidget.field_K[19].drawOpaque(487, 326);

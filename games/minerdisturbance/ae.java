@@ -27,7 +27,7 @@ final class ae {
             return true;
           }
           if (wi.field_s != this) {
-            return pb.field_c == this ? true : false;
+            return SoftwareMesh.field_c == this ? true : false;
           }
           return true;
         }
@@ -37,7 +37,7 @@ final class ae {
         if (wi.field_s == this) {
           return true;
         }
-        if (pb.field_c != this) {
+        if (SoftwareMesh.field_c != this) {
           return false;
         }
         return true;

@@ -81,7 +81,7 @@ final class ge {
             field_d = (String) null;
           }
           var2 = new CoverageBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
-          LoginCredentialKind.a((byte) -111);
+          LoginCredentialKind.clearSpriteDecodeBuffers((byte) -111);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

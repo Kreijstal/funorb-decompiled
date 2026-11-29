@@ -304,7 +304,7 @@ final class fn extends IntrusiveNode {
         if (!kj.a(false) &&
           ResizableModalDialog.q(89)) {
           qa.a(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, pe.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
-          FullscreenNoticeType.field_d = gk.b(4, 1);
+          FullscreenNoticeType.field_d = gk.requestAchievementFlags(4, 1);
           return;
         }
         ArchiveProvider.field_c.addLast((byte) -116, new sl(param0, param1, pe.field_sb, PlaceIceEditorTool.field_b, GrowableIntArray.field_b, PlaceBouldersEditorTool.field_b));

@@ -40,7 +40,7 @@ final class Bzip2State {
     byte field_d;
     int field_i;
 
-    final static boolean a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, int param1, int param2, ResourceArchive param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         String var5 = null;
@@ -168,7 +168,7 @@ final class Bzip2State {
           return;
         }
         ResourceArchive var10 = (ResourceArchive) null;
-        Bzip2State.a(-102, -75, -127, (ResourceArchive) null);
+        Bzip2State.decodeSpriteSheetFromArchive(-102, -75, -127, (ResourceArchive) null);
         if (param3 > param5) {
           if (param0 > param3) {
             h.a(param3, param5, SoftwareRasterizer.field_f, param6, param0, param4, -13612, param7, param2);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ck {
+final class SpriteFrameLoader {
     static String field_b;
     static String[] field_c;
     static String field_e;
@@ -15,11 +15,11 @@ final class ck {
         field_a = null;
         if (param0 != -100) {
           ResourceArchive var2 = (ResourceArchive) null;
-          ck.a(-35, -80, 96, (ResourceArchive) null);
+          SpriteFrameLoader.loadRgbOrArgbSpriteFramesById(-35, -80, 96, (ResourceArchive) null);
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFramesById(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -27,13 +27,13 @@ final class ck {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!Bzip2State.a(param0, 258, param2, param3)) {
+          if (!Bzip2State.decodeSpriteSheetFromArchive(param0, 258, param2, param3)) {
             return null;
           }
           if (param1 != 64) {
             field_b = (String) null;
           }
-          stackIn_6_0 = kk.a(94);
+          stackIn_6_0 = DecodedSpriteFrames.buildDecodedRgbOrArgbSpriteFrames(94);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -49,10 +49,10 @@ final class ck {
         }
     }
 
-    final static Sprite[] a(byte param0, int param1) {
+    final static Sprite[] createSolidCenterNineSlice(byte param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[4] = hb.a(64, 32768, param1);
+        var3[4] = hb.createSolidSquareSprite(64, 32768, param1);
         if (param0 == 126) {
           return var2;
         }

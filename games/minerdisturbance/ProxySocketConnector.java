@@ -211,7 +211,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 <= 5) {
           ProxySocketConnector.b(-73);
         }
-        pb.field_K = param1;
+        SoftwareMesh.field_K = param1;
         CsvAndClientPacketSupport.field_b = param2;
         LabeledWidgetContainer.field_J = param3;
     }

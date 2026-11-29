@@ -7,7 +7,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
     static int field_b;
     static int field_d;
 
-    final static void a(int param0, byte[] param1, int[] param2, int param3, int param4) {
+    final static void groupBucketedFacesByPriority(int param0, byte[] param1, int[] param2, int param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -238,7 +238,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               var12 = (CharSequence) ((Object) ti.field_J);
               in.field_b = LoginPanel.a(-95, var12);
               a.field_d = kj.field_a.readUnsignedByte((byte) -54);
-              GuestPlayConfirmationForm.field_Q = pb.field_c;
+              GuestPlayConfirmationForm.field_Q = SoftwareMesh.field_c;
               if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == WeightedLruCache.field_i) {
                 ak.field_b.rememberLoginMethod(RichTextLayout.getActiveApplet(-122), 447616545);
               } else {

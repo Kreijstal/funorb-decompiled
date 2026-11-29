@@ -27,12 +27,12 @@ final class MusicPatchEnvelope {
         field_k = null;
     }
 
-    final static void a(byte param0) {
+    final static void leaveFullscreenAndRestoreCanvasFocus(byte param0) {
         if (kf.field_d == null) {
           return;
         }
-        AwtRasterBuffer.a(kf.field_d, 0);
-        kf.field_d.a(false, qa.field_a);
+        AwtRasterBuffer.detachCanvasInputListeners(kf.field_d, 0);
+        kf.field_d.disposeFullscreenFrame(false, qa.field_a);
         kf.field_d = null;
         if (CachedArchiveSource.field_o != null) {
           CachedArchiveSource.field_o.restoreWindowedSize(-86);
@@ -41,7 +41,7 @@ final class MusicPatchEnvelope {
         int var1 = 24 % ((-32 - param0) / 49);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawGradientBorder(int param0, int param1, int param2, int param3, int param4) {
         int var8 = 0;
         int var5_int = 0;
         int var6 = 0;

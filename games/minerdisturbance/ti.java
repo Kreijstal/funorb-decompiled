@@ -98,7 +98,7 @@ final class ti extends InteractiveWidget {
           var3[var4_int] = af.field_p[c.bitwiseAnd(255, (int) var2[var4_int])];
         }
         Sprite var4 = new Sprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var3);
-        LoginCredentialKind.a((byte) -106);
+        LoginCredentialKind.clearSpriteDecodeBuffers((byte) -106);
         return var4;
     }
 

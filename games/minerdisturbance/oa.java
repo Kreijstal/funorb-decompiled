@@ -63,7 +63,7 @@ final class oa {
                 continue;
               }
               var5++;
-              var8 = md.parseDecimalInt((CharSequence) ((Object) var7_ref_String), true);
+              var8 = NamedSpriteLoader.parseDecimalInt((CharSequence) ((Object) var7_ref_String), true);
               var4 = var4 + (param2[var8].length() - var5 + var6_int);
               continue;
             }
@@ -100,7 +100,7 @@ final class oa {
               continue;
             }
             var5Lifetime1++;
-            var10 = md.parseDecimalInt((CharSequence) ((Object) var9), true);
+            var10 = NamedSpriteLoader.parseDecimalInt((CharSequence) ((Object) var9), true);
             discarded$1 = var6.append(param1.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$2 = var6.append(param2[var10]);

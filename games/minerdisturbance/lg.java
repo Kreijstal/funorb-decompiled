@@ -715,7 +715,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMaestro");
                 if (var2 != null) {
-                  ck.field_b = FullscreenStatusDialog.a(var2, -123);
+                  SpriteFrameLoader.field_b = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMega");
                 if (var2 != null) {
@@ -1313,7 +1313,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseLava");
                 if (null != var2) {
-                  pb.field_z = FullscreenStatusDialog.a(var2, 24);
+                  SoftwareMesh.field_z = FullscreenStatusDialog.a(var2, 24);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCausePoison");
                 if (var2 != null) {
@@ -1465,7 +1465,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialDynamite,0,0");
                 if (null != var2) {
-                  pb.field_R[0][0] = FullscreenStatusDialog.a(var2, 33);
+                  SoftwareMesh.field_R[0][0] = FullscreenStatusDialog.a(var2, 33);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialDynamiteInWater,0,0");
                 if (null != var2) {
@@ -1805,7 +1805,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopExtendedAqualung");
                 if (null != var2) {
-                  ck.field_e = FullscreenStatusDialog.a(var2, -120);
+                  SpriteFrameLoader.field_e = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopJetpack");
                 if (null != var2) {
@@ -1869,7 +1869,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "optionsPlaySuperVolcano");
                 if (null != var2) {
-                  md.field_a = FullscreenStatusDialog.a(var2, -125);
+                  NamedSpriteLoader.field_a = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "optionsOptions");
                 if (null != var2) {
@@ -1992,7 +1992,7 @@ final class lg {
             return (PalettedBitmapFont) (stackIn_5_0);
           }
           var2 = new PalettedBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
-          LoginCredentialKind.a((byte) 70);
+          LoginCredentialKind.clearSpriteDecodeBuffers((byte) 70);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

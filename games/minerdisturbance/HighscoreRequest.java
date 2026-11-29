@@ -12,22 +12,22 @@ final class HighscoreRequest extends IntrusiveNode {
     int field_v;
     String[][] field_p;
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, byte param4) {
+    final static Sprite[] createSolidColorNineSlice(int param0, int param1, int param2, int param3, byte param4) {
         Sprite[] var7 = new Sprite[9];
         Sprite[] var5 = var7;
-        Sprite dupTemp$0 = hb.a(param1, 32768, param2);
+        Sprite dupTemp$0 = hb.createSolidSquareSprite(param1, 32768, param2);
         var7[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = hb.a(param1, 32768, param3);
+        Sprite dupTemp$1 = hb.createSolidSquareSprite(param1, 32768, param3);
         var7[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         int var6 = -81 % ((param4 - 40) / 61);
         if (param0 != 0) {
-          var7[4] = hb.a(64, 32768, param0);
+          var7[4] = hb.createSolidSquareSprite(64, 32768, param0);
         }
         return var5;
     }

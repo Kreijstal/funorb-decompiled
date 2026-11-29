@@ -17,7 +17,7 @@ final class pe extends WidgetStyleProperties {
         field_qb = null;
     }
 
-    final static FullscreenFocusCanvas a(byte param0, int param1, int param2, int param3, int param4, PlatformTaskDispatcher param5) {
+    final static FullscreenFocusCanvas createFullscreenFocusCanvas(byte param0, int param1, int param2, int param3, int param4, PlatformTaskDispatcher param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         FullscreenFocusCanvas var7 = null;
@@ -30,7 +30,7 @@ final class pe extends WidgetStyleProperties {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = pk.a((byte) 72, param4, param1, param3, param5, param2);
+          var8 = DisplaySupport.tryEnterFullscreenMode((byte) 72, param4, param1, param3, param5, param2);
           var6 = var8;
           if (param0 >= -70) {
             stackIn_2_0 = (FullscreenFocusCanvas) null;
@@ -62,7 +62,7 @@ final class pe extends WidgetStyleProperties {
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, int param1, int param2, byte param3, boolean param4, java.awt.Component param5, MidiPcmStream param6, int param7) {
+    final static void initializeGameAudioOutputs(PlatformTaskDispatcher param0, int param1, int param2, byte param3, boolean param4, java.awt.Component param5, MidiPcmStream param6, int param7) {
         try {
           AudioOutput.configureAudio(param7, param4, 10);
           mj.field_o = AudioOutput.createOutput(param0, param5, 0, param1);

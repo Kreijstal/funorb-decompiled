@@ -19,7 +19,7 @@ final class jn extends IntrusiveNode {
         if (param0 != 0) {
           field_p = (String) null;
         }
-        ck.saveMineHintHistory(-30833);
+        SpriteFrameLoader.saveMineHintHistory(-30833);
     }
 
     final static void a(byte param0) {

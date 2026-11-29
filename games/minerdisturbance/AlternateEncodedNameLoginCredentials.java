@@ -9,7 +9,7 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
     static long field_o;
     static int field_m;
 
-    final static PalettedBitmapFont a(String param0, ResourceArchive param1, int param2, String param3, ResourceArchive param4) {
+    final static PalettedBitmapFont loadNamedPalettedBitmapFont(String param0, ResourceArchive param1, int param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -32,7 +32,7 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
           }
           var5_int = param1.getGroupIdByName(-39, param3);
           var6 = param1.getFileIdByName(param0, var5_int, param2 - 121);
-          stackIn_4_0 = PlaceMythEditorTool.a(-10, var5_int, param1, var6, param4);
+          stackIn_4_0 = PlaceMythEditorTool.loadPalettedBitmapFontById(-10, var5_int, param1, var6, param4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
         field_n = (String[][]) null;
     }
 
-    final static void b(byte param0) {
+    final static void disposeGameAudioOutputs(byte param0) {
         if (param0 > 67) {
           if (mj.field_o != null) {
             mj.field_o.dispose();
@@ -83,7 +83,7 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
           }
           return;
         }
-        AlternateEncodedNameLoginCredentials.b((byte) 89);
+        AlternateEncodedNameLoginCredentials.disposeGameAudioOutputs((byte) 89);
         if (mj.field_o != null) {
           mj.field_o.dispose();
         }

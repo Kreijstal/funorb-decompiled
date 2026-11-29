@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab {
+final class CanvasSupport {
     static String field_c;
     static bg field_b;
     static String field_a;
@@ -101,7 +101,7 @@ final class ab {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearFaceDepthBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -136,7 +136,7 @@ final class ab {
         }
     }
 
-    final static AwtRasterBuffer a(byte param0, int param1, java.awt.Component param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(byte param0, int param1, java.awt.Component param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -155,7 +155,7 @@ final class ab {
               var4 = Class.forName("BufferedImageRasterBuffer");
               if (param0 >= -76) {
                 var6 = (wb) null;
-                ab.a(-60, -22, (wb) null);
+                CanvasSupport.a(-60, -22, (wb) null);
               }
               var5 = (AwtRasterBuffer) (var4.newInstance());
               var5.initialize(param2, param3, 13961, param1);
@@ -188,7 +188,7 @@ final class ab {
         }
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(byte param0, java.awt.Canvas param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -233,7 +233,7 @@ final class ab {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -14839) {
-          ab.clearStaticReferences(85);
+          CanvasSupport.clearStaticReferences(85);
         }
         field_a = null;
         field_b = null;

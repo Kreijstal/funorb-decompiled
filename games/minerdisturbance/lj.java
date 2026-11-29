@@ -41,9 +41,9 @@ final class lj extends IntrusiveNode {
         }
     }
 
-    final static pb a(CipherPacketBuffer param0, byte param1) {
+    final static SoftwareMesh a(CipherPacketBuffer param0, byte param1) {
         int var7 = 0;
-        pb stackIn_25_0 = null;
+        SoftwareMesh stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -52,7 +52,7 @@ final class lj extends IntrusiveNode {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        pb var5 = null;
+        SoftwareMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         CipherPacketBuffer var9 = null;
@@ -68,7 +68,7 @@ final class lj extends IntrusiveNode {
           }
           var3 = MineDepthProfile.readBooleanBit(param0, (byte) 100) ? 1 : 0;
           var4 = MineDepthProfile.readBooleanBit(param0, (byte) 100) ? 1 : 0;
-          var5 = new pb();
+          var5 = new SoftwareMesh();
           var5.field_y = (short)param0.readBits((byte) -71, 16);
           var5.field_n = MusicPatchPcmStream.a(param0, 16, -125, var5.field_n);
           var5.field_M = MusicPatchPcmStream.a(param0, 16, -87, var5.field_M);

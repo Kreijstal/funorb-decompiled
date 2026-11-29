@@ -409,7 +409,7 @@ class PacketBuffer extends IntrusiveNode {
           fn.decodeMineHintHistory(dm.field_f.field_t, true);
           si.field_a = true;
           GrowableIntArray.field_j.mergeSeenHintFlags(35, PlaceMythEditorTool.field_c);
-          ck.saveMineHintHistory(param0 - 30839);
+          SpriteFrameLoader.saveMineHintHistory(param0 - 30839);
         }
     }
 

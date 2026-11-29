@@ -465,7 +465,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_35_0 = null;
         String stackIn_40_0 = null;
         boolean stackIn_41_1 = false;
-        ac stackIn_45_0 = null;
+        NineSliceFrame stackIn_45_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -476,7 +476,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        ac var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -500,7 +500,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
                 var5 = LabeledWidgetContainer.field_J;
               }
             } else {
-              var5 = pb.field_K;
+              var5 = SoftwareMesh.field_K;
             }
             var6 = ne.field_K[var3];
             if (ti.field_M == 2 &&
@@ -552,7 +552,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               }
               var9 = stackIn_45_0;
               if (var9 != null) {
-                var9.a(nk.field_u + (sn.field_d << 1), var1_int, var7Lifetime1 + (FillWaterEditorTool.field_a << 1), 26202, var8Lifetime1 - FillWaterEditorTool.field_a);
+                var9.drawFrame(nk.field_u + (sn.field_d << 1), var1_int, var7Lifetime1 + (FillWaterEditorTool.field_a << 1), 26202, var8Lifetime1 - FillWaterEditorTool.field_a);
               }
               var1_int = var1_int + sn.field_d;
             }

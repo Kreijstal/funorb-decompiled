@@ -8,7 +8,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     int field_S;
     static String field_T;
     int field_K;
-    static ac field_O;
+    static NineSliceFrame field_O;
     int field_J;
     static int field_Q;
     int field_N;

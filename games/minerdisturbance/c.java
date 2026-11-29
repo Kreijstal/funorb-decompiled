@@ -130,7 +130,7 @@ final class c {
           return;
         }
         if (null == FullscreenNoticeType.field_d) {
-          FullscreenNoticeType.field_d = gk.b(4, 1);
+          FullscreenNoticeType.field_d = gk.requestAchievementFlags(4, 1);
         }
         if (InteractiveWidget.field_D) {
           if (param0 > -94) {

@@ -56,10 +56,10 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException var2_ref = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          var4 = (hf) (kk.field_a.beginForward(96));
+          var4 = (hf) (DecodedSpriteFrames.field_a.beginForward(96));
           while (var4 != null) {
             MineHintAndSpriteState.a(var4, param1, param0 - 195);
-            var4 = (hf) (kk.field_a.nextForward((byte) 56));
+            var4 = (hf) (DecodedSpriteFrames.field_a.nextForward((byte) 56));
           }
           if (param0 != 85) {
             KeyboardInputHandler.a(-40, 0);

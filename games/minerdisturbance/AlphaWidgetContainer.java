@@ -13,7 +13,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        pb var4_ref_pb = null;
+        SoftwareMesh var4_ref_pb = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -28,7 +28,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var14 = 0;
         int var15 = 0;
         int var16 = 0;
-        pb var17 = null;
+        SoftwareMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -52,7 +52,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_pb = CenterCameraOnMinerAction.field_b[var3];
-            var4_ref_pb.a(true);
+            var4_ref_pb.computeBoundsIfNeeded(true);
             WidgetStyleProperties.updateStartupLogoRotation(3300, var3);
             var5 = var4_ref_pb.field_H + var4_ref_pb.field_v >> 1;
             var6 = var4_ref_pb.field_h + var4_ref_pb.field_l >> 1;
@@ -106,8 +106,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             for (var18 = 0; var18 < 3; var18++) {
               PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + pa.field_b[var15][var18];
             }
-            MineHintPopup.a(var17, -363953584, EncodedNameLoginCredentials.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
-            sl.a(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);
+            MineHintPopup.projectMeshAndBucketFaces(var17, -363953584, EncodedNameLoginCredentials.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
+            sl.drawLitMeshFaces(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);
             var15++;
           }
           return;

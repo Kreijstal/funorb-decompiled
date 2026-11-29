@@ -206,7 +206,7 @@ abstract class CacheValueEntry extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = -121 / ((-15 - param2) / 55);
-          if (Bzip2State.a(param0, 258, param3, param1)) {
+          if (Bzip2State.decodeSpriteSheetFromArchive(param0, 258, param3, param1)) {
             stackIn_4_0 = SecondaryNodeDeque.c(255);
             return stackIn_4_0;
           }

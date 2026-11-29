@@ -49,10 +49,10 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
           if (!hj.field_i.tryLoadGroupByName(false, "commonui")) {
             return 40;
           }
-          if (!pb.field_r.ensureIndexLoaded((byte) 89)) {
+          if (!SoftwareMesh.field_r.ensureIndexLoaded((byte) 89)) {
             return 50;
           }
-          if (!pb.field_r.tryLoadGroupByName(false, "commonui")) {
+          if (!SoftwareMesh.field_r.tryLoadGroupByName(false, "commonui")) {
             return 60;
           }
           if (!StrongCacheValueEntry.field_C.ensureIndexLoaded((byte) 94)) {
@@ -80,10 +80,10 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
         if (!hj.field_i.tryLoadGroupByName(false, "commonui")) {
           return 57;
         }
-        if (!pb.field_r.ensureIndexLoaded((byte) 104)) {
+        if (!SoftwareMesh.field_r.ensureIndexLoaded((byte) 104)) {
           return 71;
         }
-        if (!pb.field_r.tryLoadGroupByName(false, "commonui")) {
+        if (!SoftwareMesh.field_r.tryLoadGroupByName(false, "commonui")) {
           return 80;
         }
         if (!StrongCacheValueEntry.field_C.ensureIndexLoaded((byte) 115)) {

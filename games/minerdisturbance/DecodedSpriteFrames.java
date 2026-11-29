@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kk {
+final class DecodedSpriteFrames {
     static IntrusiveDeque field_a;
     static int[] field_b;
     static int[] field_c;
     static volatile boolean field_d;
 
-    final static Sprite[] a(int param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSpriteFrames(int param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -27,7 +27,7 @@ final class kk {
         var8 = MinerDisturbance.field_ab;
         var1 = new Sprite[sc.field_d];
         if (param0 < 83) {
-          kk.a(45);
+          DecodedSpriteFrames.buildDecodedRgbOrArgbSpriteFrames(45);
         }
         for (var2 = 0; sc.field_d > var2; var2++) {
           var3 = qk.field_b[var2] * MusicPatchEnvelope.field_e[var2];
@@ -53,7 +53,7 @@ final class kk {
             var1[var2] = (Sprite) ((Object) new ArgbSprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var17));
           }
         }
-        LoginCredentialKind.a((byte) -120);
+        LoginCredentialKind.clearSpriteDecodeBuffers((byte) -120);
         return var1;
     }
 
@@ -62,7 +62,7 @@ final class kk {
         field_b = null;
         field_c = null;
         if (param0 < 40) {
-          kk.a(103);
+          DecodedSpriteFrames.buildDecodedRgbOrArgbSpriteFrames(103);
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class md {
+final class NamedSpriteLoader {
     static String field_a;
 
     final static int parseDecimalInt(CharSequence param0, boolean param1) {
@@ -40,7 +40,7 @@ final class md {
         }
     }
 
-    final static Sprite[] a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static Sprite[] loadNamedRgbOrArgbSpriteFrames(String param0, ResourceArchive param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -61,7 +61,7 @@ final class md {
           }
           var4_int = param1.getGroupIdByName(126, param3);
           var5 = param1.getFileIdByName(param0, var4_int, param2 - 107);
-          stackIn_4_0 = ck.a(var5, param2 + 54, var4_int, param1);
+          stackIn_4_0 = SpriteFrameLoader.loadRgbOrArgbSpriteFramesById(var5, param2 + 54, var4_int, param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

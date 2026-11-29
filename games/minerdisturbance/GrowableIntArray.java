@@ -15,14 +15,14 @@ final class GrowableIntArray {
     static int field_b;
     static int field_d;
 
-    final static void a(int param0, ac param1, int param2, int param3, ac param4, int param5) {
+    final static void configureNoticeFrameStyle(int param0, NineSliceFrame param1, int param2, int param3, NineSliceFrame param4, int param5) {
         try {
           RadialSelectorWidget.field_O = param1;
           sn.field_d = param5;
           IsaacRandom.field_j = param4;
           if (param2 != -1) {
-            ac var7 = (ac) null;
-            GrowableIntArray.a(-42, (ac) null, -120, -123, (ac) null, -33);
+            NineSliceFrame var7 = (NineSliceFrame) null;
+            GrowableIntArray.configureNoticeFrameStyle(-42, (NineSliceFrame) null, -120, -123, (NineSliceFrame) null, -33);
           }
           FillWaterEditorTool.field_a = param3;
           SpriteState.field_z = param0;
@@ -53,7 +53,7 @@ final class GrowableIntArray {
         return var3;
     }
 
-    final static IndexedSprite[] a(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = MinerDisturbance.field_ab;
         IndexedSprite[] var1 = new IndexedSprite[sc.field_d];
@@ -63,7 +63,7 @@ final class GrowableIntArray {
         for (var2 = 0; var2 < sc.field_d; var2++) {
           var1[var2] = new IndexedSprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], ClientException.field_b[var2], af.field_p);
         }
-        LoginCredentialKind.a((byte) -76);
+        LoginCredentialKind.clearSpriteDecodeBuffers((byte) -76);
         return var1;
     }
 

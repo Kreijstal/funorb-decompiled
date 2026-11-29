@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb {
+final class SoftwareMesh {
     int[] field_o;
     int[] field_k;
     short field_I;
@@ -48,7 +48,7 @@ final class pb {
     static String[][] field_R;
     static ResourceArchive field_r;
 
-    private final void b(int param0) {
+    private final void invalidateBounds(int param0) {
         if (param0 != 0) {
           this.field_v = -28;
         }
@@ -73,7 +73,7 @@ final class pb {
         return -1;
     }
 
-    final static IndexedSprite a(String param0, ResourceArchive param1, String param2, byte param3) {
+    final static IndexedSprite loadNamedIndexedSprite(String param0, ResourceArchive param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -92,7 +92,7 @@ final class pb {
           }
           var4_int = param1.getGroupIdByName(param3 ^ -52, param0);
           var5 = param1.getFileIdByName(param2, var4_int, -76);
-          stackIn_3_0 = ac.a(23917, param1, var4_int, var5);
+          stackIn_3_0 = NineSliceFrame.loadFirstIndexedSpriteById(23917, param1, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -120,7 +120,7 @@ final class pb {
         }
     }
 
-    final void a(boolean param0) {
+    final void computeBoundsIfNeeded(boolean param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -194,7 +194,7 @@ final class pb {
         field_c = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void translateVerticesFromIndex(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = MinerDisturbance.field_ab;
         for (var5 = param2; var5 < this.field_y; var5++) {
@@ -202,24 +202,24 @@ final class pb {
           this.field_M[var5] = (short)(this.field_M[var5] + param1);
           this.field_Q[var5] = (short)(this.field_Q[var5] + param0);
         }
-        this.b(0);
+        this.invalidateBounds(0);
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, byte param4) {
         int var6 = 0;
         int var7 = MinerDisturbance.field_ab;
         if (param4 != -81) {
-          this.a(21, -115, 39, 65);
+          this.translateVerticesFromIndex(21, -115, 39, 65);
         }
         for (var6 = 0; var6 < this.field_y; var6++) {
           this.field_n[var6] = (short)(this.field_n[var6] * param1 / param0);
           this.field_M[var6] = (short)(this.field_M[var6] * param3 / param0);
           this.field_Q[var6] = (short)(this.field_Q[var6] * param2 / param0);
         }
-        this.b(param4 ^ -81);
+        this.invalidateBounds(param4 ^ -81);
     }
 
-    pb() {
+    SoftwareMesh() {
         this.field_t = false;
         this.field_E = (byte) 0;
     }

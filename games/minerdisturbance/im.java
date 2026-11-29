@@ -41,7 +41,7 @@ final class im {
         int var7 = 0;
         var7 = MinerDisturbance.field_ab;
         try {
-          if (GuestPlayConfirmationForm.field_Q != pb.field_c) {
+          if (GuestPlayConfirmationForm.field_Q != SoftwareMesh.field_c) {
             return false;
           }
           var2_long = sf.correctedCurrentTimeMillis((byte) 116);

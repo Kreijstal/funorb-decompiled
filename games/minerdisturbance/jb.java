@@ -59,7 +59,7 @@ final class jb extends IntrusiveNode {
           var33 = var27;
           var7 = 420;
           if (var27 == null) {
-            ArchiveIndex.a(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, IndexedSpriteState.field_d);
+            ArchiveIndex.drawNineSliceFrame(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, IndexedSpriteState.field_d);
             return false;
           }
           var8 = 0;
@@ -84,10 +84,10 @@ final class jb extends IntrusiveNode {
           if (kb.field_c == 3) {
             var7 = 480;
           }
-          ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
+          ArchiveIndex.drawNineSliceFrame(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
             !PlaceSilverOreEditorTool.a(var30, -1)) {
-            pk.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
+            DisplaySupport.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
             return false;
           }
           stackIn_33_0 = (cm.field_o != 1) ? 0 : 1;
@@ -188,14 +188,14 @@ final class jb extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var15 == 4) {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
@@ -346,7 +346,7 @@ final class jb extends IntrusiveNode {
           var33 = var27;
           var7 = 420;
           if (var27 == null) {
-            ArchiveIndex.a(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, IndexedSpriteState.field_d);
+            ArchiveIndex.drawNineSliceFrame(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, IndexedSpriteState.field_d);
             return false;
           }
           var8 = 0;
@@ -371,10 +371,10 @@ final class jb extends IntrusiveNode {
           if (kb.field_c == 3) {
             var7 = 480;
           }
-          ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
+          ArchiveIndex.drawNineSliceFrame(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
             !PlaceSilverOreEditorTool.a(var30, -1)) {
-            pk.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
+            DisplaySupport.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
             return false;
           }
           stackIn_33_0 = (cm.field_o != 1) ? 0 : 1;
@@ -475,14 +475,14 @@ final class jb extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var15 == 4) {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});

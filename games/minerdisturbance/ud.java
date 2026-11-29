@@ -15,7 +15,7 @@ final class ud {
         field_f = null;
     }
 
-    final static void a(ac param0, int param1, int param2, int param3) {
+    final static void a(NineSliceFrame param0, int param1, int param2, int param3) {
         try {
           if (param3 < 51) {
             field_e = 50;

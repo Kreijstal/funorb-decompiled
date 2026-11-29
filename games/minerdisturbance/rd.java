@@ -78,7 +78,7 @@ final class rd {
         int var1 = -52 / ((param0 + 31) / 32);
     }
 
-    final static BinaryBitmapFont a(String param0, int param1, ResourceArchive param2, ResourceArchive param3, String param4) {
+    final static BinaryBitmapFont loadNamedBinaryBitmapFont(String param0, int param1, ResourceArchive param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -99,7 +99,7 @@ final class rd {
           if (param1 >= -64) {
             rd.clearStaticReferences((byte) -105);
           }
-          stackIn_3_0 = dl.a(param2, var6, var5_int, (byte) 122, param3);
+          stackIn_3_0 = dl.loadBinaryBitmapFontById(param2, var6, var5_int, (byte) 122, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

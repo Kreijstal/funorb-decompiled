@@ -4,7 +4,7 @@
 final class CenterCameraOnMinerAction implements MineEditorAction {
     static java.applet.Applet field_d;
     static String field_a;
-    static pb[] field_b;
+    static SoftwareMesh[] field_b;
     static ArchiveNetworkClient field_c;
 
     public final String getEditorActionLabel(byte param0) {

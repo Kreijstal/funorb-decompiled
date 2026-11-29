@@ -232,7 +232,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
         SecondaryNodeHashTable.field_g = 9;
         if (param0) {
           ResourceArchive var3 = (ResourceArchive) null;
-          PlaceMythEditorTool.a(106, 69, (ResourceArchive) null, 17, (ResourceArchive) null);
+          PlaceMythEditorTool.loadPalettedBitmapFontById(106, 69, (ResourceArchive) null, 17, (ResourceArchive) null);
         }
     }
 
@@ -241,20 +241,20 @@ final class PlaceMythEditorTool implements MineEditorAction {
         return "Add Myth";
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void requestFullscreenAndShowStatus(boolean param0, byte param1) {
         int var2;
         int var3;
         var3 = MinerDisturbance.field_ab;
         if (field_a > 0) {
           if (null == CachedArchiveSource.field_o) {
-            kf.field_d = pe.a((byte) -124, 640, 0, 480, 0, qa.field_a);
+            kf.field_d = pe.createFullscreenFocusCanvas((byte) -124, 640, 0, 480, 0, qa.field_a);
           } else {
             kf.field_d = CachedArchiveSource.field_o.enterFullscreen((byte) -70);
             ClearRockEditorTool.a((byte) -128, 2);
           }
           if (null != kf.field_d) {
             var2 = 2;
-            ab.a((byte) -13, kf.field_d);
+            CanvasSupport.attachCanvasInputListeners((byte) -13, kf.field_d);
           } else {
             var2 = 3;
           }
@@ -270,7 +270,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
         }
     }
 
-    final static PalettedBitmapFont a(int param0, int param1, ResourceArchive param2, int param3, ResourceArchive param4) {
+    final static PalettedBitmapFont loadPalettedBitmapFontById(int param0, int param1, ResourceArchive param2, int param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         PalettedBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -283,7 +283,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
           if (param0 != -10) {
             field_a = 81;
           }
-          if (!Bzip2State.a(param3, 258, param1, param2)) {
+          if (!Bzip2State.decodeSpriteSheetFromArchive(param3, 258, param1, param2)) {
             return null;
           }
           stackIn_6_0 = lg.buildDecodedSpriteBitmapFont(param4.getFile(false, param1, param3), param0 - 6623);

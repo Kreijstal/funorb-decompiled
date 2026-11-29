@@ -112,7 +112,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, Sprite[] param5) {
+    final static void drawNineSliceFrame(int param0, int param1, int param2, int param3, byte param4, Sprite[] param5) {
         int var21 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -514,7 +514,7 @@ final class ArchiveIndex {
         try {
           if (param0 != -36) {
             var3 = (Sprite[]) null;
-            ArchiveIndex.a(25, -9, -119, -32, (byte) 41, (Sprite[]) null);
+            ArchiveIndex.drawNineSliceFrame(25, -9, -119, -32, (byte) 41, (Sprite[]) null);
           }
           for (var1_int = 0; var1_int < 35; var1_int++) {
             if (MineHintHistory.field_b[var1_int][cm.field_o] &&
