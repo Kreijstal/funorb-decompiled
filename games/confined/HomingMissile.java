@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gm extends AcceleratingProjectile {
+final class HomingMissile extends AcceleratingProjectile {
     static BitmapFont field_cb;
     static int[] field_bb;
     private DynamicLight field_db;
     private TunnelEntity field_eb;
 
-    gm(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5) {
+    HomingMissile(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5) {
         super(param0, param1, 0.4, 0.02, 8.0, param2, param3, param4, param5, UiWidget.field_G);
         this.field_db = new DynamicLight((TunnelEntity) (this));
         try {
@@ -68,7 +68,7 @@ final class gm extends AcceleratingProjectile {
           var12 = var13;
           var11 = var12;
           double[] var3 = var11;
-          this.field_ab.a((byte) 112, var13);
+          this.field_ab.writeRotationMatrix((byte) 112, var13);
           var4 = var13[9];
           var6 = var13[10];
           this.field_db.field_t = -(this.field_C * var4 * 0.8) + this.field_E;
@@ -107,14 +107,14 @@ final class gm extends AcceleratingProjectile {
         fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
     }
 
-    gm(GameSession param0, PlayerShip param1) {
+    HomingMissile(GameSession param0, PlayerShip param1) {
         super(param0, param1, 0.4, 0.02, 64.0, UiWidget.field_G);
         double[] var4 = null;
         this.field_db = new DynamicLight((TunnelEntity) (this));
         try {
           var4 = new double[12];
           double[] var3 = var4;
-          this.field_ab.a((byte) 81, var4);
+          this.field_ab.writeRotationMatrix((byte) 81, var4);
           this.field_eb = param1.a(var4[9], var4[10], var4[11], false);
           if (null != this.field_eb) {
             this.field_eb.addMissileTargetLock(17086);
@@ -127,7 +127,7 @@ final class gm extends AcceleratingProjectile {
 
     public static void clearDeclaredStaticReferences(int param0) {
         if (param0 != 15) {
-          gm.clearDeclaredStaticReferences(-41);
+          HomingMissile.clearDeclaredStaticReferences(-41);
           field_cb = null;
           field_bb = null;
           return;
@@ -176,7 +176,7 @@ final class gm extends AcceleratingProjectile {
           var16 = var17;
           var15 = var16;
           var7 = var15;
-          this.field_ab.a((byte) 123, var17);
+          this.field_ab.writeRotationMatrix((byte) 123, var17);
           var8 = var17[9];
           var10 = var17[10];
           var12 = var17[11];

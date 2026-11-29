@@ -666,7 +666,7 @@ final class ProxySocketConnector extends SocketConnector {
         try {
           MouseWheelInput.a(26613, param1);
           MovingTunnelEntity.a(param1, (byte) 70);
-          pb.b(126);
+          SecondaryNodeHashTable.initializeLogoGammaTable(126);
           AccountAndLogoSupport.buildStartupLogoGlowSprite((byte) -85);
           GuestPlayConfirmationForm.field_H = 0 - mg.field_g;
         } catch (RuntimeException runtimeException) {

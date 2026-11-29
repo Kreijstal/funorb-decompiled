@@ -22,7 +22,7 @@ final class af extends DampedProjectile {
         }
     }
 
-    af(GameSession param0, MovingTunnelEntity param1, da param2) {
+    af(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
           kj.a(EnemyFighter.field_Hb, 96, param1);
@@ -123,7 +123,7 @@ final class af extends DampedProjectile {
     }
 
     final void handleDestruction(int param0) {
-        this.a((byte) -123, da.field_g, 1.5);
+        this.a((byte) -123, Quaternion.field_g, 1.5);
         if (param0 != 26402) {
           this.handleDestruction(55);
         }

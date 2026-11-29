@@ -49,14 +49,14 @@ final class uc extends DampedProjectile {
           this.a((byte) 112, ji.field_a, 1.5);
           this.a(AccountNameAvailabilityValidator.field_k, false);
           for (var2 = 0; var2 < 5; var2++) {
-            ri.a((IntrusiveNode) (this), 0, new mm(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2]));
+            ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2]));
           }
           return;
         }
         this.a((byte) 112, ji.field_a, 1.5);
         this.a(AccountNameAvailabilityValidator.field_k, false);
         for (var2Lifetime1 = 0; var2Lifetime1 < 5; var2Lifetime1++) {
-          ri.a((IntrusiveNode) (this), 0, new mm(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2Lifetime1]));
+          ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2Lifetime1]));
         }
     }
 
@@ -74,7 +74,7 @@ final class uc extends DampedProjectile {
         }
     }
 
-    uc(GameSession param0, MovingTunnelEntity param1, da param2) {
+    uc(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
           kj.a(NuclearMissile.field_eb, 96, param1);

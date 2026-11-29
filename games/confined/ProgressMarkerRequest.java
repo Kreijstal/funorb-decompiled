@@ -61,7 +61,7 @@ final class ProgressMarkerRequest extends IntrusiveNode {
 
     final static void a(int param0, int param1, PcmSample param2, TunnelEntity param3) {
         try {
-          da.a(param0, 0, param2, false, param3);
+          Quaternion.playSpatialOneShot(param0, 0, param2, false, param3);
           int var4_int = -74 / ((param1 + 76) / 32);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

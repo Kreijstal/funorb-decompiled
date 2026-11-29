@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vk {
+final class TrackerModule {
     int[] field_k;
     int[] field_F;
     byte[][] field_l;
@@ -40,7 +40,7 @@ final class vk {
     static String field_x;
     int[] field_K;
 
-    private final void a(boolean param0) {
+    private final void loadPendingSamples(boolean param0) {
         int var3 = 0;
         int var2;
         int var5;
@@ -51,7 +51,7 @@ final class vk {
         }
         var2 = 1;
         if (param0) {
-          this.a(true);
+          this.loadPendingSamples(true);
         }
         for (var3 = 0; var3 < this.field_e.length; var3++) {
           if (null == this.field_e[var3]) {
@@ -159,7 +159,7 @@ final class vk {
         }
     }
 
-    vk(PacketBuffer param0, SoundCache param1) {
+    TrackerModule(PacketBuffer param0, SoundCache param1) {
         int var3_int = 0;
         int var4 = 0;
         int dupTemp$0 = 0;
@@ -331,7 +331,7 @@ final class vk {
               }
             }
           }
-          this.a(false);
+          this.loadPendingSamples(false);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "vk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

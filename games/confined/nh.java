@@ -102,7 +102,7 @@ final class nh {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (fg) (ij.field_t.a((long)var2.hashCode(), -1));
+          var3 = (fg) (ij.field_t.findFirstByKey((long)var2.hashCode(), -1));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = hh.a(param1 + 0, var7);
@@ -113,7 +113,7 @@ final class nh {
               stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (fg) (ij.field_t.a(param1 ^ 114));
+            var3 = (fg) (ij.field_t.findNextByKey(param1 ^ 114));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

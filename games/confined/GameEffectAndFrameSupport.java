@@ -50,10 +50,10 @@ final class GameEffectAndFrameSupport {
           field_c = true;
         }
         if (param1 % 10L == 0L) {
-          wd.sleepIgnoringInterrupts(-1L + param1, -1);
-          wd.sleepIgnoringInterrupts(1L, 119);
+          SecondaryNodeDeque.sleepIgnoringInterrupts(-1L + param1, -1);
+          SecondaryNodeDeque.sleepIgnoringInterrupts(1L, 119);
         } else {
-          wd.sleepIgnoringInterrupts(param1, 125);
+          SecondaryNodeDeque.sleepIgnoringInterrupts(param1, 125);
         }
     }
 

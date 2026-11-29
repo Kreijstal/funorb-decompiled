@@ -159,7 +159,7 @@ final class pe extends IntrusiveNode {
           if (param1 >= -63) {
             field_o = (PcmSample) null;
           }
-          if (wd.field_f != lk.field_d) {
+          if (SecondaryNodeDeque.field_f != lk.field_d) {
             return false;
           }
           var2_long = ri.correctedCurrentTimeMillis(-3);

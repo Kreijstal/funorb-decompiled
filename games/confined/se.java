@@ -99,9 +99,9 @@ final class se {
             }
             stackIn_11_3 = var33;
             if (!param3) {
-              stackIn_12_4 = mm.field_cb;
+              stackIn_12_4 = ClusterMissileShell.field_cb;
             } else {
-              stackIn_12_4 = mm.field_gb;
+              stackIn_12_4 = ClusterMissileShell.field_gb;
             }
             SoftwareRasterizer.addRadialGlow(stackIn_8_0, stackIn_8_1, stackIn_9_2, stackIn_11_3, stackIn_12_4);
           }

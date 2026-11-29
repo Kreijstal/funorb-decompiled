@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik extends AcceleratingProjectile {
+final class ClusterMissile extends AcceleratingProjectile {
     static int[] field_cb;
     private DynamicLight field_bb;
 
@@ -18,7 +18,7 @@ final class ik extends AcceleratingProjectile {
           var11 = var12;
           double[] var3 = var11;
           int var4 = 21 % ((param1 + 2) / 62);
-          this.field_ab.a((byte) 33, var13);
+          this.field_ab.writeRotationMatrix((byte) 33, var13);
           var5 = var13[9];
           var7 = var13[10];
           this.field_bb.field_o = -(var7 * this.field_C) + this.field_t;
@@ -101,7 +101,7 @@ final class ik extends AcceleratingProjectile {
         }
     }
 
-    ik(GameSession param0, PlayerShip param1) {
+    ClusterMissile(GameSession param0, PlayerShip param1) {
         super(param0, param1, 0.4, 0.02, 64.0, un.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
@@ -130,7 +130,7 @@ final class ik extends AcceleratingProjectile {
             }
             if (param1 != -1) {
               var5 = (String) null;
-              ik.openHttpUrlOnWindows((String) null, 56);
+              ClusterMissile.openHttpUrlOnWindows((String) null, 56);
             }
             if (!param0.startsWith("http://") &&
               !param0.startsWith("https://")) {
@@ -169,7 +169,7 @@ final class ik extends AcceleratingProjectile {
         }
     }
 
-    ik(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5) {
+    ClusterMissile(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5) {
         super(param0, param1, 0.4, 0.02, 16.0, param2, param3, param4, param5, un.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
@@ -206,7 +206,7 @@ final class ik extends AcceleratingProjectile {
           var16 = var17;
           var15 = var16;
           var7 = var15;
-          this.field_ab.a((byte) 89, var17);
+          this.field_ab.writeRotationMatrix((byte) 89, var17);
           var8 = var17[9];
           if (param2 > -5) {
             return;
@@ -255,7 +255,7 @@ final class ik extends AcceleratingProjectile {
         fl.a(this.a((byte) 108, StripedProgressWidget.field_J, 1.5), 4);
         this.a(mg.field_b, false);
         for (var2 = 0; var2 < 5; var2++) {
-          ri.a((IntrusiveNode) (this), param0 - 26402, new mm(this.field_A, (MovingTunnelEntity) (this), this.field_ab, mg.field_b[var2]));
+          ri.a((IntrusiveNode) (this), param0 - 26402, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_ab, mg.field_b[var2]));
         }
         if (param0 != 26402) {
           PrimaryNodeDeque var4 = (PrimaryNodeDeque) null;

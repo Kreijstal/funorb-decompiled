@@ -4,7 +4,7 @@
 public abstract class GameAppletShell extends java.applet.Applet implements Runnable, java.awt.event.FocusListener, java.awt.event.WindowListener {
     static String field_i;
     static String field_g;
-    static vk field_c;
+    static TrackerModule field_c;
     static String field_d;
     boolean field_e;
     public static int field_k;
@@ -30,7 +30,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException var2_ref = null;
         try {
           if (rj.field_e == this &&
-            !da.field_b) {
+            !Quaternion.field_b) {
             AccountRequestState.field_f = true;
             if (si.field_b &&
               ri.correctedCurrentTimeMillis(-3) - kj.field_a > 1000L) {
@@ -166,7 +166,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final synchronized void g(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -293,11 +293,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static vk a(byte param0, int param1, ResourceArchive param2, int param3, SoundCache param4) {
+    final static TrackerModule loadTrackerModuleById(byte param0, int param1, ResourceArchive param2, int param3, SoundCache param4) {
         byte[] var5 = null;
         RuntimeException var5_ref = null;
         Object stackIn_5_0 = null;
-        vk stackIn_7_0 = null;
+        TrackerModule stackIn_7_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -310,11 +310,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var5 = param2.getFile((byte) -2, param3, param1);
           if (null != var5) {
-            stackIn_7_0 = new vk(new PacketBuffer(var5), param4);
+            stackIn_7_0 = new TrackerModule(new PacketBuffer(var5), param4);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
-          return (vk) (stackIn_5_0);
+          return (TrackerModule) (stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;
@@ -346,7 +346,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           if (rj.field_e == this &&
-            !da.field_b) {
+            !Quaternion.field_b) {
             hk.field_d = ri.correctedCurrentTimeMillis(-3);
             GameEffectAndFrameSupport.sleepMillis(1, 5000L);
             hh.field_c = null;
@@ -519,7 +519,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 g.recordMaximumHeapMegabytes(-1);
-                this.g(125);
+                this.recreateGameCanvas(125);
                 RegistrationAgreementPane.field_S = on.a((java.awt.Component) ((Object) fb.field_b), AccountAndLogoSupport.field_b, ChargeCannonProjectile.field_ab, 1359);
                 this.initializeClient(-3998);
                 ProjectileRay.field_gb = ProxySocketConnector.e(1);
@@ -679,7 +679,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final void stop() {
         if (this != rj.field_e ||
-          da.field_b) {
+          Quaternion.field_b) {
           return;
         }
         try {
@@ -775,7 +775,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final void start() {
         if (rj.field_e != this ||
-          da.field_b) {
+          Quaternion.field_b) {
           return;
         }
         try {
@@ -846,7 +846,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           if (param1 != 10) {
-            field_c = (vk) null;
+            field_c = (TrackerModule) null;
           }
           stackIn_7_0 = WingPod.a(false, param0.getFile((byte) -2, param4, param2));
           return stackIn_7_0;
@@ -883,10 +883,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           var3 = this;
           synchronized (var3) {
-            if (da.field_b) {
+            if (Quaternion.field_b) {
               return;
             }
-            da.field_b = true;
+            Quaternion.field_b = true;
           }
           if (null != kc.field_d) {
             kc.field_d.destroy();
@@ -916,7 +916,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           this.clearClientResources(192);
           if (param0 != 29121) {
-            this.g(103);
+            this.recreateGameCanvas(103);
           }
           if (ValidatedTextField.field_cb != null) {
             try {

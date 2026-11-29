@@ -24,11 +24,11 @@ final class un {
         if (this.field_e < 512) {
           this.field_e = this.field_e + 1;
         } else {
-          this.field_c.field_B.field_jb.a((byte) 85, this.field_f);
+          this.field_c.field_B.field_jb.writeRotationMatrix((byte) 85, this.field_f);
           this.field_g.a(26214, this.field_f, 0.000009765625 * (double)this.field_e);
           return;
         }
-        this.field_c.field_B.field_jb.a((byte) 85, this.field_f);
+        this.field_c.field_B.field_jb.writeRotationMatrix((byte) 85, this.field_f);
         this.field_g.a(26214, this.field_f, 0.000009765625 * (double)this.field_e);
     }
 

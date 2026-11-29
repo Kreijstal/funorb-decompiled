@@ -176,7 +176,7 @@ final class AsyncUrlDownload implements Runnable {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_f.startsWith("win") &&
-              ik.openHttpUrlOnWindows(param1, -1)) {
+              ClusterMissile.openHttpUrlOnWindows(param1, -1)) {
               return;
             }
             try {

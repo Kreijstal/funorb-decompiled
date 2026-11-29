@@ -80,7 +80,7 @@ final class tb {
           boolean decompiledFrameRemainder0 = true;
           if (null != kl.field_G) {
             if (0 <= param0) {
-              decompiledFrameRemainder0 = (wd.field_f == lk.field_d);
+              decompiledFrameRemainder0 = (SecondaryNodeDeque.field_f == lk.field_d);
               if ((decompiledFrameRemainder0) && (0 == CursorNodeHashTable.field_a.position &&
                 (DiskCacheWorker.field_a + 10000L) < ri.correctedCurrentTimeMillis(-3))) {
                 CursorNodeHashTable.field_a.writeCipheredByte(true, param0);
@@ -213,7 +213,7 @@ final class tb {
         RuntimeException var3_ref = null;
         var5 = Confined.field_J ? 1 : 0;
         try {
-          var3 = vk.a(param2, param1, (byte) -2);
+          var3 = TrackerModule.a(param2, param1, (byte) -2);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;

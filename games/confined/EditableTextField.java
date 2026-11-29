@@ -417,7 +417,7 @@ class EditableTextField extends InteractiveWidget {
           return ByteArrayPoolSupport.field_a + " - " + BossShip.field_Wb.getGroupLoadPercentByName(-8087, "commonui") + "%";
         }
         if (!NetworkGameClient.field_r.ensureIndexLoaded(0)) {
-          return pb.field_a;
+          return SecondaryNodeHashTable.field_a;
         }
         if (!NetworkGameClient.field_r.tryLoadGroupByName("commonui", 0)) {
           return ByteStorage.field_d + " - " + NetworkGameClient.field_r.getGroupLoadPercentByName(param0 - 8087, "commonui") + "%";

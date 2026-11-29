@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb {
+final class SecondaryNodeHashTable {
     private DualLinkNode field_d;
     private long field_c;
     private int field_f;
@@ -9,7 +9,7 @@ final class pb {
     static ResourceArchive field_e;
     static String field_a;
 
-    final void a(long param0, DualLinkNode param1, int param2) {
+    final void put(long param0, DualLinkNode param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (null != param1.field_q) {
@@ -29,7 +29,7 @@ final class pb {
         }
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode findFirstByKey(long param0, int param1) {
         DualLinkNode var5 = null;
         int var6 = Confined.field_J ? 1 : 0;
         this.field_c = param0;
@@ -57,7 +57,7 @@ final class pb {
         field_a = null;
     }
 
-    pb(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;
@@ -72,12 +72,12 @@ final class pb {
         }
     }
 
-    final static void a(ji param0, byte param1, ji param2, int param3, int param4, int param5) {
+    final static void configureMenuFrameStyles(ji param0, byte param1, ji param2, int param3, int param4, int param5) {
         try {
           SocketConnector.field_d = param3;
           if (param1 >= -63) {
             ji var7 = (ji) null;
-            pb.a((ji) null, (byte) -101, (ji) null, 96, -46, -6);
+            SecondaryNodeHashTable.configureMenuFrameStyles((ji) null, (byte) -101, (ji) null, 96, -46, -6);
           }
           db.field_v = param0;
           nj.field_T = param2;
@@ -88,7 +88,7 @@ final class pb {
         }
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var4 = null;
         int var5 = Confined.field_J ? 1 : 0;
         if (this.field_d == null) {
@@ -108,7 +108,7 @@ final class pb {
         return null;
     }
 
-    final static void b(int param0) {
+    final static void initializeLogoGammaTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;

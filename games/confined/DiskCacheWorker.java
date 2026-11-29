@@ -7,7 +7,7 @@ final class DiskCacheWorker implements Runnable {
     static RgbSprite[] field_e;
     static boolean field_d;
     static boolean field_f;
-    private wd field_i;
+    private SecondaryNodeDeque field_i;
     static int field_h;
     static String field_k;
     private boolean field_g;
@@ -28,7 +28,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_g) {
             var2 = this.field_i;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_i.c(false));
+              var7 = (DiskArchiveRequest) (this.field_i.removeFirst(false));
               if (var7 != null) {
                 this.field_b = this.field_b - 1;
                 decompiledRegionSelector0 = 1;
@@ -163,7 +163,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_i;
           synchronized (var3) {
-            this.field_i.a(param0, (byte) 115);
+            this.field_i.addLast(param0, (byte) 115);
             this.field_b = this.field_b + 1;
             this.field_i.notifyAll();
             if (param1 < 53) {
@@ -215,7 +215,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var5 = this.field_i;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_i.d(62));
+            var6 = (DiskArchiveRequest) (this.field_i.beginForward(62));
             while (var6 != null) {
               if (~var6.field_r == ~(long)param0 &&
                 param1 == var6.field_B &&
@@ -225,7 +225,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_10_0 = var4;
                 return stackIn_10_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_i.a((byte) -30));
+              var6 = (DiskArchiveRequest) (this.field_i.nextForward((byte) -30));
             }
           }
           var4.field_C = param1.read(param2 ^ 49, param0);
@@ -418,7 +418,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_i = new wd();
+        this.field_i = new SecondaryNodeDeque();
         this.field_b = 0;
         this.field_g = false;
         try {

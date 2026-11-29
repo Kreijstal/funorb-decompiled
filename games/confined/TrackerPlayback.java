@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dd extends PcmMixerListener {
+final class TrackerPlayback extends PcmMixerListener {
     private int[] field_qb;
     private int[] field_gb;
     private int field_s;
@@ -22,7 +22,7 @@ final class dd extends PcmMixerListener {
     private boolean[] field_V;
     private int[] field_eb;
     private int field_M;
-    private vk field_J;
+    private TrackerModule field_J;
     private int[] field_Z;
     private int field_ub;
     private int[] field_T;
@@ -54,7 +54,7 @@ final class dd extends PcmMixerListener {
     private int field_C;
     private RawPcmStream[] field_t;
     private int[] field_mb;
-    private vk field_P;
+    private TrackerModule field_P;
     private int field_ob;
     private int[] field_o;
     private int field_jb;
@@ -70,7 +70,7 @@ final class dd extends PcmMixerListener {
     }
 
     final int onScheduledEvent(PcmStreamMixer param0) {
-        if (this.e() &&
+        if (this.advancePlaybackTick() &&
           !this.field_X) {
           return -1;
         }
@@ -79,14 +79,14 @@ final class dd extends PcmMixerListener {
         return var4 / (this.field_pb * this.field_w);
     }
 
-    private final void c(int param0) {
+    private final void fadeOutChannel(int param0) {
         if (this.field_t[param0] != null) {
           this.field_t[param0].fadeOutAndUnlink(AudioOutput.field_k >> 7);
           this.field_t[param0] = null;
         }
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void rampChannelVolumeAndPan(int param0, int param1, int param2) {
         if (this.field_t[param0] != null) {
           if (param1 < 0) {
             param1 = 0;
@@ -106,7 +106,7 @@ final class dd extends PcmMixerListener {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    private final void startChannelSample(int param0, int param1, int param2, int param3, int param4, int param5) {
         PcmSample stackIn_14_0 = null;
         int stackIn_14_1 = 0;
         int stackIn_15_2 = 0;
@@ -117,7 +117,7 @@ final class dd extends PcmMixerListener {
         Throwable decompiledCaughtException = null;
         RawPcmStream var7 = null;
         Object var8 = null;
-        this.c(param0);
+        this.fadeOutChannel(param0);
         if (param3 > field_rb[7999] &&
           param3 < field_rb[0]) {
           if (param4 >= 0) {
@@ -164,7 +164,7 @@ final class dd extends PcmMixerListener {
         }
     }
 
-    private final void g() {
+    private final void resetPlaybackState() {
         int var1 = 0;
         int var1Lifetime1;
         this.field_s = 0;
@@ -227,7 +227,7 @@ final class dd extends PcmMixerListener {
         this.field_u = 1;
     }
 
-    private final boolean e() {
+    private final boolean advancePlaybackTick() {
         int var10 = 0;
         int var1;
         int var2;
@@ -305,10 +305,10 @@ final class dd extends PcmMixerListener {
               var16 = this.field_D;
               if (this.field_P != null) {
                 for (var17 = 0; var17 < this.field_J.field_t; var17++) {
-                  this.c(var17);
+                  this.fadeOutChannel(var17);
                 }
                 this.field_J = this.field_P;
-                this.f();
+                this.allocateChannelState();
                 this.field_u = 2;
               }
               this.field_S = var15;
@@ -612,7 +612,7 @@ final class dd extends PcmMixerListener {
                       var1 = this.field_J.field_s[var19];
                     }
                   }
-                  this.a(var15, var19, var1, var26, var20, var21);
+                  this.startChannelSample(var15, var19, var1, var26, var20, var21);
                   this.field_hb[var15] = 0;
                 } else {
                   if (var18 <= 96) {
@@ -627,7 +627,7 @@ final class dd extends PcmMixerListener {
                     }
                   } else {
                     if (this.field_qb[var15] != 1) {
-                      this.c(var15);
+                      this.fadeOutChannel(var15);
                     } else {
                       this.field_o[var15] = 0;
                     }
@@ -678,7 +678,7 @@ final class dd extends PcmMixerListener {
                   if (var22 != 6) {
                     if (this.field_sb[var15] != 0) {
                       var25 = field_rb[this.field_I[var15]];
-                      this.a(var15, var25);
+                      this.setChannelPlaybackRate(var15, var25);
                     }
                     this.field_hb[var15] = 0;
                     this.field_sb[var15] = 0;
@@ -786,7 +786,7 @@ final class dd extends PcmMixerListener {
                       this.field_I[var15] = 0;
                     }
                     var25 = field_rb[this.field_I[var15]];
-                    this.a(var15, var25);
+                    this.setChannelPlaybackRate(var15, var25);
                     break;
                   case 226:
                     if (var23 != 0) {
@@ -803,7 +803,7 @@ final class dd extends PcmMixerListener {
                       this.field_I[var15] = 0;
                     }
                     var25 = field_rb[this.field_I[var15]];
-                    this.a(var15, var25);
+                    this.setChannelPlaybackRate(var15, var25);
                     break;
                   case 33:
                     if (var23 / 16 != 1) {
@@ -822,7 +822,7 @@ final class dd extends PcmMixerListener {
                         this.field_I[var15] = 0;
                       }
                       var25 = field_rb[this.field_I[var15]];
-                      this.a(var15, var25);
+                      this.setChannelPlaybackRate(var15, var25);
                     } else {
                       var23 = var23 & 15;
                       if (var23 != 0) {
@@ -839,7 +839,7 @@ final class dd extends PcmMixerListener {
                         this.field_I[var15] = 0;
                       }
                       var25 = field_rb[this.field_I[var15]];
-                      this.a(var15, var25);
+                      this.setChannelPlaybackRate(var15, var25);
                     }
                     break;
                   default:
@@ -885,7 +885,7 @@ final class dd extends PcmMixerListener {
                 this.field_hb[var15] = (this.field_hb[var15] + this.field_q[var15]) % 68;
                 var2 = field_cb[this.field_hb[var15]] * this.field_G[var15] >> 8;
                 var16 = this.field_I[var15] + var2;
-                this.a(var15, field_rb[var16]);
+                this.setChannelPlaybackRate(var15, field_rb[var16]);
               }
               if (this.field_ab[var15] > 0) {
                 this.field_I[var15] = this.field_I[var15] - this.field_ab[var15] * 4;
@@ -897,7 +897,7 @@ final class dd extends PcmMixerListener {
                   this.field_I[var15] = 0;
                 }
                 var16 = field_rb[this.field_I[var15]];
-                this.a(var15, var16);
+                this.setChannelPlaybackRate(var15, var16);
               }
               if (this.field_nb[var15] > 0) {
                 this.field_I[var15] = this.field_I[var15] + this.field_nb[var15] * 4;
@@ -909,7 +909,7 @@ final class dd extends PcmMixerListener {
                   this.field_I[var15] = 0;
                 }
                 var16 = field_rb[this.field_I[var15]];
-                this.a(var15, var16);
+                this.setChannelPlaybackRate(var15, var16);
               }
               if (this.field_T[var15] > 0) {
                 if (this.field_I[var15] < this.field_B[var15]) {
@@ -932,7 +932,7 @@ final class dd extends PcmMixerListener {
                   this.field_I[var15] = 0;
                 }
                 var16 = field_rb[this.field_I[var15]];
-                this.a(var15, var16);
+                this.setChannelPlaybackRate(var15, var16);
               }
             }
           }
@@ -1007,7 +1007,7 @@ final class dd extends PcmMixerListener {
                 }
               }
             }
-            this.a(var15, var16, var17);
+            this.rampChannelVolumeAndPan(var15, var16, var17);
           }
         }
         this.field_s = this.field_s + 1;
@@ -1017,13 +1017,13 @@ final class dd extends PcmMixerListener {
         return var14 != 0;
     }
 
-    final synchronized void b(int param0, int param1) {
+    final synchronized void queueOrderChange(int param0, int param1) {
         this.field_x = param1;
         this.field_jb = param0;
         this.field_D = 0;
     }
 
-    private final void f() {
+    private final void allocateChannelState() {
         this.field_gb = new int[this.field_J.field_t];
         this.field_O = new int[this.field_J.field_t];
         this.field_I = new int[this.field_J.field_t];
@@ -1058,23 +1058,23 @@ final class dd extends PcmMixerListener {
         this.field_K = new int[this.field_J.field_t];
         this.field_V = new boolean[this.field_J.field_t];
         this.field_t = new RawPcmStream[this.field_J.field_t];
-        this.g();
+        this.resetPlaybackState();
     }
 
-    private final void a(int param0, int param1) {
+    private final void setChannelPlaybackRate(int param0, int param1) {
         if (this.field_t[param0] != null) {
           this.field_t[param0].setSampleStepMagnitude(param1 * 256 / AudioOutput.field_k);
         }
     }
 
-    final void d() {
+    final void resetWhileDetached() {
         if (this.field_n != null) {
           throw new RuntimeException();
         }
-        this.g();
+        this.resetPlaybackState();
     }
 
-    final synchronized void b(int param0) {
+    final synchronized void setPlaybackVolume(int param0) {
         this.field_ob = param0;
     }
 
@@ -1092,7 +1092,7 @@ final class dd extends PcmMixerListener {
         }
     }
 
-    dd(vk param0) {
+    TrackerPlayback(TrackerModule param0) {
         this.field_D = -1;
         this.field_lb = 0;
         this.field_w = 256;
@@ -1107,7 +1107,7 @@ final class dd extends PcmMixerListener {
         this.field_jb = -1;
         this.field_ob = 64;
         this.field_J = param0;
-        this.f();
+        this.allocateChannelState();
     }
 
     static {

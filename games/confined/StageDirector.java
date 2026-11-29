@@ -228,7 +228,7 @@ final class StageDirector {
         var6 = Confined.field_J ? 1 : 0;
         if (param1 &&
           WingPod.field_R != null) {
-          WingPod.field_R.b(DirectByteStorage.field_j[this.field_o], 32);
+          WingPod.field_R.queueOrderChange(DirectByteStorage.field_j[this.field_o], 32);
         }
         if (this.field_o == 20 &&
           !this.field_i.field_t) {

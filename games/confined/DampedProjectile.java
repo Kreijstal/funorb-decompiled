@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class DampedProjectile extends MovingTunnelEntity {
-    da field_S;
-    private da field_Q;
+    Quaternion field_S;
+    private Quaternion field_Q;
     private int field_T;
     static byte[] field_V;
     static String field_W;
@@ -62,7 +62,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
         this.field_L = this.field_L * 0.95;
         this.field_G = this.field_G * 0.95;
         this.field_K = this.field_K * 0.95;
-        this.field_S.a(param0 ^ -11818, this.field_Q);
+        this.field_S.multiplyRotation(param0 ^ -11818, this.field_Q);
         super.updateForTunnelSegment(param0, param1);
         if (!(this.field_D < 0.0)) {
           return;
@@ -91,26 +91,26 @@ abstract class DampedProjectile extends MovingTunnelEntity {
         }
     }
 
-    DampedProjectile(GameSession param0, MovingTunnelEntity param1, da param2, double param3, double param4, double param5) {
+    DampedProjectile(GameSession param0, MovingTunnelEntity param1, Quaternion param2, double param3, double param4, double param5) {
         super(param0, param1.field_E, param1.field_t, param1.field_D, param3, param4);
         double[] var13 = null;
         double[] var12 = null;
         double[] var11 = null;
         this.field_T = 1;
-        this.field_Q = new da();
+        this.field_Q = new Quaternion();
         try {
           this.field_X = param1;
           this.field_G = param1.field_G;
           this.field_Y = param5;
           this.field_K = param1.field_K;
           this.field_L = param1.field_L;
-          this.field_S = new da(param2);
+          this.field_S = new Quaternion(param2);
           var13 = new double[12];
           var12 = var13;
           var11 = var12;
           double[] var10 = var11;
-          param2.a((byte) 62, var13);
-          this.field_Q.a(0.04, var13[8], var13[6], var13[7], 7);
+          param2.writeRotationMatrix((byte) 62, var13);
+          this.field_Q.setFromAxisAngle(0.04, var13[8], var13[6], var13[7], 7);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }

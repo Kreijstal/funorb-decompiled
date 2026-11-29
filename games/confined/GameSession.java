@@ -42,8 +42,8 @@ final class GameSession {
     un field_K;
     StageDirector field_J;
     private int field_G;
-    private wd field_k;
-    private wd field_O;
+    private SecondaryNodeDeque field_k;
+    private SecondaryNodeDeque field_O;
     private double field_q;
 
     private final void resolveForwardProjectileCollisions(int param0) {
@@ -158,25 +158,25 @@ final class GameSession {
         while (var2 != null) {
           if (null != var3) {
             if (!(var2.field_I < var3.field_I)) {
-              this.field_k.a(var3, (byte) 126);
+              this.field_k.addLast(var3, (byte) 126);
               var3 = (ProjectedBeam) (this.field_F.nextForward(2123));
               continue;
             }
-            this.field_k.a(var2, (byte) 115);
+            this.field_k.addLast(var2, (byte) 115);
             var2 = (ProjectedBeam) (this.field_b.nextForward(2123));
             continue;
           }
           break;
         }
         while (null != var2) {
-          this.field_k.a(var2, (byte) 116);
+          this.field_k.addLast(var2, (byte) 116);
           var2 = (ProjectedBeam) (this.field_b.nextForward(2123));
         }
         if (param0 != 22189) {
           return;
         }
         while (var3 != null) {
-          this.field_k.a(var3, (byte) 114);
+          this.field_k.addLast(var3, (byte) 114);
           var3 = (ProjectedBeam) (this.field_F.nextForward(param0 ^ 24294));
         }
         this.field_q = 1.7976931348623157e+308;
@@ -208,7 +208,7 @@ final class GameSession {
         var16 = var17;
         var15 = var16;
         var2 = var15;
-        this.field_m.field_X.a((byte) 52, var17);
+        this.field_m.field_X.writeRotationMatrix((byte) 52, var17);
         PcmOutputWorker.field_g = -4.0 * var17[11];
         IntrusiveDeque.field_a = -4.0 * var17[9];
         AccountRegistrationPanel.field_Z = var17[10] * -4.0;
@@ -283,8 +283,8 @@ final class GameSession {
           this.drawShockwaveCrossSection(var6, 0, (byte) 77);
         }
         this.drawEffectsThroughDepth(true, var5 != 0, -1.7976931348623157e+308, false);
-        this.field_k.a(true);
-        this.field_O.a(true);
+        this.field_k.clear(true);
+        this.field_O.clear(true);
         if (this.field_a != null &&
           this.field_a.field_z) {
           this.field_a = null;
@@ -479,7 +479,7 @@ final class GameSession {
         double var8_double;
         Object var10;
         int var11;
-        wd var12;
+        SecondaryNodeDeque var12;
         Object var10Lifetime1;
         var11 = Confined.field_J ? 1 : 0;
         var12 = this.buildEntityQueueByNearDepth((byte) -26);
@@ -488,7 +488,7 @@ final class GameSession {
         var4 = null;
         var5 = null;
         var6 = 0;
-        var7 = (TunnelEntity) (var12.d(28));
+        var7 = (TunnelEntity) (var12.beginForward(28));
         while (this.field_x.field_a > var6) {
           var8_double = this.field_x.field_r[var6];
           while (var3 != null) {
@@ -503,12 +503,12 @@ final class GameSession {
                     if (var7.participatesInTunnelCollisions(8)) {
                       if (var5 != null &&
                         !(((TunnelEntity) (var5)).field_C + ((TunnelEntity) (var5)).field_D <= var7.field_C + var7.field_D)) {
-                        var7 = (TunnelEntity) (var12.a((byte) -122));
+                        var7 = (TunnelEntity) (var12.nextForward((byte) -122));
                         continue;
                       }
                       var5 = var7;
                     }
-                    var7 = (TunnelEntity) (var12.a((byte) -122));
+                    var7 = (TunnelEntity) (var12.nextForward((byte) -122));
                     continue;
                   }
                   break;
@@ -538,7 +538,7 @@ final class GameSession {
                 var7.field_D + var7.field_C >= ((TunnelEntity) (var5)).field_C + ((TunnelEntity) (var5)).field_D)) {
                 var5 = var7;
               }
-              var7 = (TunnelEntity) (var12.a((byte) -111));
+              var7 = (TunnelEntity) (var12.nextForward((byte) -111));
               continue;
             }
             break;
@@ -562,7 +562,7 @@ final class GameSession {
                   var7.field_D + var7.field_C >= ((TunnelEntity) (var4)).field_C + ((TunnelEntity) (var4)).field_D)) {
                   var4 = var7;
                 }
-                var7 = (TunnelEntity) (var12.a((byte) -126));
+                var7 = (TunnelEntity) (var12.nextForward((byte) -126));
                 continue;
               }
               break;
@@ -859,19 +859,19 @@ final class GameSession {
         if (param1) {
           var6 = (int)(this.attenuateBrightnessWithinShockwave(256.0, 109) + 0.5);
         }
-        var7 = (ProjectedBeam) (this.field_k.c(-106));
+        var7 = (ProjectedBeam) (this.field_k.beginBackward(-106));
         while (var7 != null) {
           if (var7.field_I > param2) {
             var7.projectBeamEndpoints(-1704);
             var7.drawBeamStartCap(var6, -111);
             var7.field_N = 0;
-            this.field_O.a(var7, (byte) 126);
-            var7 = (ProjectedBeam) (this.field_k.a(0));
+            this.field_O.addLast(var7, (byte) 126);
+            var7 = (ProjectedBeam) (this.field_k.nextBackward(0));
             continue;
           }
           break;
         }
-        var7Lifetime1 = (ProjectedBeam) (this.field_O.d(-100));
+        var7Lifetime1 = (ProjectedBeam) (this.field_O.beginForward(-100));
         while (var7Lifetime1 != null) {
           var8 = var7Lifetime1.field_N;
           if (param2 < var7Lifetime1.field_F) {
@@ -893,7 +893,7 @@ final class GameSession {
           } else {
             var7Lifetime1.drawBeamEndCap(var6, (byte) 27);
           }
-          var7Lifetime1 = (ProjectedBeam) (this.field_O.a((byte) -115));
+          var7Lifetime1 = (ProjectedBeam) (this.field_O.nextForward((byte) -115));
         }
         this.field_q = param2;
         return;
@@ -906,17 +906,17 @@ final class GameSession {
         return this.attenuateBrightnessToDepth(param1, 0, this.field_E + this.field_A);
     }
 
-    private final wd buildEntityQueueByNearDepth(byte param0) {
+    private final SecondaryNodeDeque buildEntityQueueByNearDepth(byte param0) {
         TunnelEntity var3;
         TunnelEntity var4;
         int var5;
         int var6;
-        wd var7;
+        SecondaryNodeDeque var7;
         TunnelEntity var3Lifetime1;
         TunnelEntity var4Lifetime1;
         TunnelEntity var3Lifetime2;
         var6 = Confined.field_J ? 1 : 0;
-        var7 = new wd();
+        var7 = new SecondaryNodeDeque();
         while (true) {
           var3 = (TunnelEntity) (this.field_g.beginBackward(false));
           if (var3 == null) {
@@ -957,7 +957,7 @@ final class GameSession {
         }
         var3Lifetime1 = (TunnelEntity) (this.field_g.beginForward(-124));
         while (var3Lifetime1 != null) {
-          var7.a(var3Lifetime1, (byte) 120);
+          var7.addLast(var3Lifetime1, (byte) 120);
           var3Lifetime1 = (TunnelEntity) (this.field_g.nextForward(2123));
         }
         return var7;
@@ -1515,8 +1515,8 @@ final class GameSession {
         this.field_K = null;
         this.field_G = 0;
         this.field_J = new StageDirector(this);
-        this.field_k = new wd();
-        this.field_O = new wd();
+        this.field_k = new SecondaryNodeDeque();
+        this.field_O = new SecondaryNodeDeque();
         this.field_x = new TunnelMesh(WingPod.field_V[0], WeightedObjectCache.field_g[0], 17, 4.0, DequeCursor.field_a[0], 0.0);
         this.field_B = new PlayerShip(this);
         this.field_g.addLast((IntrusiveNode) (this.field_B), (byte) -113);

@@ -72,7 +72,7 @@ class SpatialSoundSource extends IntrusiveNode {
           var13 = 256;
         }
         var38 = new double[12];
-        var34.field_jb.a((byte) 71, var38);
+        var34.field_jb.writeRotationMatrix((byte) 71, var38);
         var15 = var38[3];
         var17 = var38[4];
         var19 = var38[5];
@@ -203,7 +203,7 @@ class SpatialSoundSource extends IntrusiveNode {
           var14 = 256;
         }
         var31 = new double[12];
-        var3.field_jb.a((byte) 53, var31);
+        var3.field_jb.writeRotationMatrix((byte) 53, var31);
         var16 = var31[3];
         var18 = var31[4];
         var20 = var31[5];

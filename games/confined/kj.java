@@ -20,7 +20,7 @@ final class kj {
 
     final static void a(PcmSample param0, int param1, TunnelEntity param2) {
         try {
-          da.a(param1, param1 - 96, param0, false, param2);
+          Quaternion.playSpatialOneShot(param1, param1 - 96, param0, false, param2);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

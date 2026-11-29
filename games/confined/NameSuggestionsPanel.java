@@ -67,7 +67,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_H[var4_int] = SingleChildWidgetContainer.a(72, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
             }
-            var4 = new hk(gm.field_cb, 0, 1);
+            var4 = new hk(HomingMissile.field_cb, 0, 1);
             this.field_Q = new InteractiveWidget[var3_int + 1];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_Q[var5] = new InteractiveWidget(this.field_H[var5], (WidgetEventListener) (this));
@@ -185,7 +185,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param2 < 36) {
           field_O = (String) null;
           if (param1 == 0) {
-            var5 = gm.field_cb;
+            var5 = HomingMissile.field_cb;
             if (this.field_H != null) {
               var5.drawParagraph(qd.field_a, this.field_q + param3, this.field_m + param0, this.field_F, 20, 16777215, -1, 0, 0, var5.field_C + var5.field_D);
             }
@@ -194,7 +194,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           return;
         }
         if (param1 == 0) {
-          var5Lifetime1 = gm.field_cb;
+          var5Lifetime1 = HomingMissile.field_cb;
           if (this.field_H != null) {
             var5Lifetime1.drawParagraph(qd.field_a, this.field_q + param3, this.field_m + param0, this.field_F, 20, 16777215, -1, 0, 0, var5Lifetime1.field_C + var5Lifetime1.field_D);
           }

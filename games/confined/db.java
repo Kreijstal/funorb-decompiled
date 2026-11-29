@@ -8,7 +8,7 @@ class db extends DefaultTextWidgetRenderer {
     static int[] field_x;
 
     db(int param0) {
-        this(gm.field_cb, param0);
+        this(HomingMissile.field_cb, param0);
     }
 
     db(BitmapFont param0, int param1) {

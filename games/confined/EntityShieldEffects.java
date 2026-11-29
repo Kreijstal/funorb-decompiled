@@ -88,7 +88,7 @@ final class EntityShieldEffects {
         SpatialSoundSource var20 = null;
         int var18 = Confined.field_J ? 1 : 0;
         int var3 = (int)(1024.0 * this.field_n.field_C * this.field_n.field_C);
-        kl var4 = new kl(this.field_n.field_A, this.field_n.field_E, this.field_n.field_t, this.field_n.field_D, 1.0, var3, this.field_f ? mm.field_gb : mm.field_cb, param0);
+        kl var4 = new kl(this.field_n.field_A, this.field_n.field_E, this.field_n.field_t, this.field_n.field_D, 1.0, var3, this.field_f ? ClusterMissileShell.field_gb : ClusterMissileShell.field_cb, param0);
         for (var5 = 0; var3 > var5; var5++) {
           var6 = -0.999 + Math.random() * 0.998;
           var8 = Math.sqrt(1.0 - var6 * var6) * this.field_n.field_C;
@@ -409,10 +409,10 @@ final class EntityShieldEffects {
         int var5Lifetime1;
         int var5Lifetime2;
         if (!param2) {
-          if (ik.field_cb[param1] > ik.field_cb[param3]) {
+          if (ClusterMissile.field_cb[param1] > ClusterMissile.field_cb[param3]) {
             return true;
           }
-          if (ik.field_cb[param3] > ik.field_cb[param1]) {
+          if (ClusterMissile.field_cb[param3] > ClusterMissile.field_cb[param1]) {
             return false;
           }
           if (AchievementUnlockEvent.field_n[param3] < AchievementUnlockEvent.field_n[param1]) {
@@ -440,10 +440,10 @@ final class EntityShieldEffects {
         if (AchievementUnlockEvent.field_n[param1] < AchievementUnlockEvent.field_n[param3]) {
           return false;
         }
-        if (ik.field_cb[param3] < ik.field_cb[param1]) {
+        if (ClusterMissile.field_cb[param3] < ClusterMissile.field_cb[param1]) {
           return true;
         }
-        if (ik.field_cb[param3] > ik.field_cb[param1]) {
+        if (ClusterMissile.field_cb[param3] > ClusterMissile.field_cb[param1]) {
           return false;
         }
         if (param0 < -77) {

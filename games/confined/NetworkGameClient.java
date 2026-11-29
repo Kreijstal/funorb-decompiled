@@ -247,7 +247,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           field_r = NuclearMissile.a(CanvasHostSupport.field_e, false, true, 1, true);
           tf.field_k = NuclearMissile.a(TunnelMesh.field_z, false, true, 1, true);
           ArchiveIndex.field_c = 2;
-          pb.field_e = BossShip.field_Wb;
+          SecondaryNodeHashTable.field_e = BossShip.field_Wb;
         }
         if (ArchiveIndex.field_c == 2) {
           if (null != IntrusiveNodeHashTableIterator.field_f &&
@@ -333,7 +333,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (!param1 &&
           OverlayStateSupport.field_a) {
           fa.detachCanvasInputListeners(fb.field_b, 100);
-          this.g(122);
+          this.recreateGameCanvas(122);
           OverlayStateSupport.attachCanvasInputListeners(fb.field_b, (byte) -102);
         }
         if (AwtRasterBuffer.field_a[8]) {

@@ -17,7 +17,7 @@ final class qm extends db {
     }
 
     qm(int param0) {
-        this(gm.field_cb, param0);
+        this(HomingMissile.field_cb, param0);
     }
 
     final String resolveDisplayText(UiWidget param0, int param1) {

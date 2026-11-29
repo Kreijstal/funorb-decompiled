@@ -3,8 +3,8 @@
  */
 abstract class EnemyShip extends MovingTunnelEntity {
     static int field_rb;
-    da field_Eb;
-    da field_tb;
+    Quaternion field_Eb;
+    Quaternion field_tb;
     EntityShieldEffects field_fb;
     tf field_nb;
     DynamicLight field_ib;
@@ -360,7 +360,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
         double[] var26 = var27;
         double[] var25 = var26;
         double[] var8 = var25;
-        this.field_Eb.a((byte) 75, var27);
+        this.field_Eb.writeRotationMatrix((byte) 75, var27);
         double var9 = var27[9] * this.field_Cb + (var27[3] * this.field_bb + var27[6] * this.field_U);
         double var11 = this.field_Cb * var27[10] + (var27[4] * this.field_bb + var27[7] * this.field_U);
         double var13 = this.field_Cb * var27[11] + (var27[5] * this.field_bb + var27[8] * this.field_U);
@@ -379,14 +379,14 @@ abstract class EnemyShip extends MovingTunnelEntity {
           if (0.1 < var23) {
             var23 = 0.1;
           }
-          hd.field_e.a(var23, var19, var15, var17, 7);
-          this.field_Eb.a(-100, hd.field_e);
+          hd.field_e.setFromAxisAngle(var23, var19, var15, var17, 7);
+          this.field_Eb.multiplyRotation(-100, hd.field_e);
         }
     }
 
     final void tickEnemyShipMotion(byte param0, int param1) {
         this.field_fb.tickShieldEffects(this.field_nb, 3);
-        this.field_Eb.a(-51, this.field_tb);
+        this.field_Eb.multiplyRotation(-51, this.field_tb);
         this.field_K = this.field_K * 0.998;
         this.field_L = this.field_L * 0.998;
         this.field_G = this.field_G * 0.998;
@@ -455,7 +455,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
         double[] var33 = var34;
         double[] var32 = var33;
         double[] var14 = var32;
-        this.field_Eb.a((byte) 41, var34);
+        this.field_Eb.writeRotationMatrix((byte) 41, var34);
         double var15 = var34[6] * param0 + param5 * var34[3] + var34[9] * param6;
         int var21 = -66 % ((54 - param2) / 63);
         double var17 = param6 * var34[10] + (param0 * var34[7] + var34[4] * param5);
@@ -469,8 +469,8 @@ abstract class EnemyShip extends MovingTunnelEntity {
           var22 = var22 / var28;
           var24 = var24 / var28;
           var30 = Math.atan2(var28, var19 * param3 + (param1 * var15 + var17 * param4));
-          hd.field_e.a(var30, var26, var22, var24, 7);
-          this.field_Eb.a(-13, hd.field_e);
+          hd.field_e.setFromAxisAngle(var30, var26, var22, var24, 7);
+          this.field_Eb.multiplyRotation(-13, hd.field_e);
         }
         var26 = param3;
         var22 = param1;
@@ -480,14 +480,14 @@ abstract class EnemyShip extends MovingTunnelEntity {
         var22 = var22 * var28;
         var26 = var26 * var28;
         var30Lifetime1 = 6.283185307179586 * Math.random();
-        hd.field_e.a(var30Lifetime1, var26, var22, var24, 7);
-        this.field_Eb.a(-40, hd.field_e);
+        hd.field_e.setFromAxisAngle(var30Lifetime1, var26, var22, var24, 7);
+        this.field_Eb.multiplyRotation(-40, hd.field_e);
     }
 
     EnemyShip(GameSession param0, double param1, double param2, double param3, double param4, double param5, double param6, double param7, double param8, boolean param9, int param10, double param11, double param12) {
         super(param0, param1, param2, param3, param7, param8);
-        this.field_Eb = new da();
-        this.field_tb = new da();
+        this.field_Eb = new Quaternion();
+        this.field_tb = new Quaternion();
         this.field_nb = new tf((MovingTunnelEntity) (this));
         this.field_ib = new DynamicLight((TunnelEntity) (this));
         this.field_yb = false;
@@ -574,7 +574,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
           var7 = -this.field_D + this.field_A.field_B.field_Lb.field_j;
           this.turnShipAxisToward(var3, false, var7, var5);
         }
-        this.field_Eb.a(-101, this.field_tb);
+        this.field_Eb.multiplyRotation(-101, this.field_tb);
         if (!this.field_S) {
           this.field_V = 0;
           this.updateShipSteering(param1, (byte) 120);

@@ -26,10 +26,10 @@ final class IntArrayReadRequest extends IntrusiveNode {
     }
 
     final static void buildNextPaletteChunk(int param0) {
-        if (da.field_h > 0) {
+        if (Quaternion.field_h > 0) {
           TriangleRasterizer.buildColorPaletteRange(nl.field_c, nl.field_c + 64);
           nl.field_c = 64 + nl.field_c & 511;
-          da.field_h = da.field_h - 64;
+          Quaternion.field_h = Quaternion.field_h - 64;
         }
         if (param0 != 511) {
           field_s = (String) null;

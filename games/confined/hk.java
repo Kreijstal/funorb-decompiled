@@ -162,7 +162,7 @@ final class hk implements WidgetRenderer {
     }
 
     public hk() {
-        this.field_e = gm.field_cb;
+        this.field_e = HomingMissile.field_cb;
         this.field_c = 1;
         this.field_g = 1;
     }

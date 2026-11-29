@@ -162,7 +162,7 @@ final class EnemyFighter extends EnemyShip {
         double[] var11 = var12;
         double[] var10 = var11;
         double[] var2 = var10;
-        this.field_Eb.a((byte) 20, var12);
+        this.field_Eb.writeRotationMatrix((byte) 20, var12);
         double[] var3 = DisplayMode.field_a[this.field_Sb];
         if (param0 != 96) {
           EnemyFighter.clearDeclaredStaticReferences(-108);
@@ -175,9 +175,9 @@ final class EnemyFighter extends EnemyShip {
           return (TunnelEntity) ((Object) new th(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
         }
         if (this.field_zb != 1) {
-          return (TunnelEntity) ((Object) new ik(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
+          return (TunnelEntity) ((Object) new ClusterMissile(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
         }
-        return (TunnelEntity) ((Object) new gm(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
+        return (TunnelEntity) ((Object) new HomingMissile(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
     }
 
     private final void configureCombinedOscillation(double param0, double param1, double param2, double param3, byte param4) {
@@ -295,7 +295,7 @@ final class EnemyFighter extends EnemyShip {
             (this.field_Sb == 0 ||
             this.field_Sb == 4)) {
             var8 = new double[12];
-            this.field_Eb.a((byte) 110, var8);
+            this.field_Eb.writeRotationMatrix((byte) 110, var8);
             this.a(false, var8, 0, mc.field_b);
             this.field_ib.field_o = ud.field_o;
             this.field_ib.field_t = rn.field_c;
@@ -478,7 +478,7 @@ final class EnemyFighter extends EnemyShip {
         double var4Lifetime1;
         double var6Lifetime1;
         double var8Lifetime1;
-        this.field_Eb.a((byte) 49, var10);
+        this.field_Eb.writeRotationMatrix((byte) 49, var10);
         if (param0 > 15) {
           var3 = DisplayMode.field_a[this.field_Sb];
           var4 = var3[this.field_Fb];
@@ -615,7 +615,7 @@ final class EnemyFighter extends EnemyShip {
                   var26_double = 1.998 * Math.random() - 0.999;
                   var28 = Math.sqrt(1.0 - var26_double * var26_double);
                   var30 = 2.0 * (Math.random() * 3.141592653589793);
-                  this.field_tb.a(Math.random() * 0.2, var26_double, var28 * Math.sin(var30), var28 * Math.cos(var30), 7);
+                  this.field_tb.setFromAxisAngle(Math.random() * 0.2, var26_double, var28 * Math.sin(var30), var28 * Math.cos(var30), 7);
                 }
                 return;
               }
@@ -639,7 +639,7 @@ final class EnemyFighter extends EnemyShip {
           var30Lifetime1 = 6.283185307179586 * Math.random();
           var32 = var28Lifetime1 * Math.cos(var30Lifetime1);
           var34 = Math.sin(var30Lifetime1) * var28Lifetime1;
-          this.field_tb.a(0.2, var26_doubleLifetime1, var32, var34, 7);
+          this.field_tb.setFromAxisAngle(0.2, var26_doubleLifetime1, var32, var34, 7);
           var36 = Math.sqrt(var32 * var32 + var26_doubleLifetime1 * var26_doubleLifetime1);
           if (0.0001 > var36) {
             var26_doubleLifetime1 = 0.0;
@@ -648,7 +648,7 @@ final class EnemyFighter extends EnemyShip {
             var26_doubleLifetime1 = var26_doubleLifetime1 / var36;
             var32 = var32 / var36;
           }
-          this.field_Eb.a(-Math.atan2(var36, var34), var32, -var26_doubleLifetime1, 0.0, 7);
+          this.field_Eb.setFromAxisAngle(-Math.atan2(var36, var34), var32, -var26_doubleLifetime1, 0.0, 7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

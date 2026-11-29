@@ -535,7 +535,7 @@ final class GameMenuDialog {
           !param0) &&
           this.field_p.isActivationRequested((byte) 55)) {
           IntrusiveNodeHashTable.field_k = false;
-          da.field_e.resetPointerSelection(param0, (byte) -123);
+          Quaternion.field_e.resetPointerSelection(param0, (byte) -123);
           this.playActivationSound((byte) -120);
           return true;
         }
@@ -1037,7 +1037,7 @@ final class GameMenuDialog {
           if (SpatialSoundSource.field_r == 13) {
             this.playActivationSound((byte) -125);
             IntrusiveNodeHashTable.field_k = false;
-            da.field_e.resetPointerSelection(false, (byte) -126);
+            Quaternion.field_e.resetPointerSelection(false, (byte) -126);
             return;
           }
           if ((SpatialSoundSource.field_r == 96 ||
@@ -1112,7 +1112,7 @@ final class GameMenuDialog {
         if (!(this.field_p.field_i < 0)) {
           var2 = 256 * (this.field_h[this.field_p.field_i].field_j + this.field_h[this.field_p.field_i].field_f / 2) / 640;
         }
-        cj.a(16, 50, 4, da.field_j, var2);
+        cj.a(16, 50, 4, Quaternion.field_j, var2);
     }
 
     private final boolean handleMainMenuInput(int param0, boolean param1) {
@@ -1274,16 +1274,16 @@ final class GameMenuDialog {
             } else {
               hd.field_f = 0;
             }
-            WingPod.field_R.b(hd.field_f * 64 >> 7);
+            WingPod.field_R.setPlaybackVolume(hd.field_f * 64 >> 7);
           }
           if (this.field_p.isHomePressed(0)) {
             hd.field_f = 0;
-            WingPod.field_R.b(hd.field_f * 64 >> 7);
+            WingPod.field_R.setPlaybackVolume(hd.field_f * 64 >> 7);
             this.playActivationSound((byte) -126);
           }
           if (this.field_p.isEndPressed((byte) -128)) {
             hd.field_f = 128;
-            WingPod.field_R.b(64 * hd.field_f >> 7);
+            WingPod.field_R.setPlaybackVolume(64 * hd.field_f >> 7);
             this.playActivationSound((byte) -128);
           }
           if (this.field_p.isLeftPressed((byte) 105)) {
@@ -1291,7 +1291,7 @@ final class GameMenuDialog {
             if (0 > hd.field_f) {
               hd.field_f = 0;
             }
-            WingPod.field_R.b(64 * hd.field_f >> 7);
+            WingPod.field_R.setPlaybackVolume(64 * hd.field_f >> 7);
             this.playActivationSound((byte) -124);
           }
           if (this.field_p.isRightPressed(114)) {
@@ -1299,7 +1299,7 @@ final class GameMenuDialog {
             if (128 < hd.field_f) {
               hd.field_f = 128;
             }
-            WingPod.field_R.b(64 * hd.field_f >> 7);
+            WingPod.field_R.setPlaybackVolume(64 * hd.field_f >> 7);
             this.playActivationSound((byte) -128);
           }
         }

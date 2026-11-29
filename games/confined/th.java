@@ -68,7 +68,7 @@ final class th extends AcceleratingProjectile {
           var16 = var17;
           var15 = var16;
           var7 = var15;
-          this.field_ab.a((byte) 91, var17);
+          this.field_ab.writeRotationMatrix((byte) 91, var17);
           var8 = var17[9];
           if (param2 >= -5) {
             field_bb = (PcmSample) null;
@@ -124,7 +124,7 @@ final class th extends AcceleratingProjectile {
           var12 = var13;
           var11 = var12;
           double[] var3 = var11;
-          this.field_ab.a((byte) 42, var13);
+          this.field_ab.writeRotationMatrix((byte) 42, var13);
           var4 = var13[9];
           int var6 = -29 / ((param1 + 2) / 62);
           var7 = var13[10];

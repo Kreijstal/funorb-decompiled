@@ -1144,7 +1144,7 @@ final class wb {
             }
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  mm.field_hb = EmailValidationError.a(param0 ^ 6, var2);
+                  ClusterMissileShell.field_hb = EmailValidationError.a(param0 ^ 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("reloadgame", (byte) 74);
                 if (null != var2) {
@@ -1876,7 +1876,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("waitingfor_fonts", (byte) 122);
                 if (null != var2) {
-                  pb.field_a = EmailValidationError.a(param0 - 6, var2);
+                  SecondaryNodeHashTable.field_a = EmailValidationError.a(param0 - 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("waitingfor_soundeffects", (byte) 48);
                 if (null != var2) {
@@ -1948,7 +1948,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("loading_textures", (byte) 109);
                 if (var2 != null) {
-                  vk.field_x = EmailValidationError.a(0, var2);
+                  TrackerModule.field_x = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("loading_animations", (byte) 59);
                 if (null != var2) {

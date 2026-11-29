@@ -53,9 +53,9 @@ final class ClientException extends RuntimeException {
         RuntimeException var2 = null;
         try {
           var2_int = 1;
-          if (da.field_e != param0 &&
-            da.field_e.field_e > 0) {
-            var2_int = var2_int != 0 & da.field_e.advanceClosingAnimation(false) ? 1 : 0;
+          if (Quaternion.field_e != param0 &&
+            Quaternion.field_e.field_e > 0) {
+            var2_int = var2_int != 0 & Quaternion.field_e.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (null != hh.field_d &&
             hh.field_d != param0 &&

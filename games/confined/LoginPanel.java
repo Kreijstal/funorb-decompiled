@@ -82,7 +82,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         if (this.field_H != null) {
-          gm.field_cb.drawParagraph(this.field_H, 20 + (param3 + this.field_q), this.field_m + param0 + 15, -40 + this.field_F, this.field_z, 16777215, -1, 1, 0, gm.field_cb.field_C);
+          HomingMissile.field_cb.drawParagraph(this.field_H, 20 + (param3 + this.field_q), this.field_m + param0 + 15, -40 + this.field_F, this.field_z, 16777215, -1, 1, 0, HomingMissile.field_cb.field_C);
         }
         if (param2 < 36) {
           LoginPanel.releaseDeclaredStaticReferences(-83);
@@ -292,7 +292,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_U.field_C = cj.field_c;
           }
           this.field_m = 15;
-          var7 = gm.field_cb;
+          var7 = HomingMissile.field_cb;
           if (this.field_H != null) {
             this.field_m = this.field_m + (5 + var7.textHeight(this.field_H, this.field_F - 40, var7.field_C));
           }

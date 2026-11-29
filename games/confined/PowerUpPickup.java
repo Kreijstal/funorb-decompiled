@@ -245,7 +245,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         IncomingChatMessage.field_m[mc.field_c] = param5;
         int var6 = param0 + (param1 + param5);
         int var7 = 0 != var6 ? 1000 * param1 / var6 : 0;
-        ik.field_cb[mc.field_c] = var7;
+        ClusterMissile.field_cb[mc.field_c] = var7;
         if (var7 < ResourceArchive.field_f) {
           ResourceArchive.field_f = var7;
         }
@@ -379,7 +379,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                       if (6 != var4) {
                         if (var4 == 8) {
                           param1.field_U = 1500;
-                          kc.a(wd.field_e, (TunnelEntity) (this), 122, true);
+                          kc.a(SecondaryNodeDeque.field_e, (TunnelEntity) (this), 122, true);
                           this.d(10797);
                         } else {
                           if (var4 == 7) {
@@ -734,7 +734,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
     }
 
-    final void a(int param0, WingPod param1) {
+    final void onWingPodContact(int param0, WingPod param1) {
         try {
           this.a((byte) -116, this.field_A.field_B);
           if (param0 != 640) {
@@ -745,7 +745,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
     }
 
-    final void a(PlayerShip param0, byte param1) {
+    final void onPlayerShipContact(PlayerShip param0, byte param1) {
         try {
           if (param1 != 80) {
             this.field_Q = true;
@@ -773,7 +773,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           var17 = var18;
           var16 = var17;
           double[] var5 = var16;
-          param0.field_B.field_jb.a((byte) 113, var18);
+          param0.field_B.field_jb.writeRotationMatrix((byte) 113, var18);
           var6 = (Math.random() + 1.0) * 0.2;
           var8 = 0.002 * Math.sqrt(Math.random()) / var6;
           var10 = 6.283185307179586 * Math.random();

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class WingPod extends MovingTunnelEntity {
-    static dd field_R;
+    static TrackerPlayback field_R;
     static int[] field_V;
     tf field_Z;
     EntityShieldEffects field_ab;
@@ -124,7 +124,7 @@ final class WingPod extends MovingTunnelEntity {
           return;
         }
         try {
-          param0.a(640, this);
+          param0.onWingPodContact(640, this);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "h.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -216,7 +216,7 @@ final class WingPod extends MovingTunnelEntity {
         DropTargetWidgetContainer.field_K = false;
         cb.field_b = null;
         if (param0 != -31574) {
-          field_R = (dd) null;
+          field_R = (TrackerPlayback) null;
         }
         if (IntrusiveNode.field_f) {
           ki.field_c.showConnectionFailure((byte) 92);
@@ -314,7 +314,7 @@ final class WingPod extends MovingTunnelEntity {
         var29 = Confined.field_J ? 1 : 0;
         var30 = this.field_A.field_B;
         var34 = new double[12];
-        var30.field_jb.a((byte) 122, var34);
+        var30.field_jb.writeRotationMatrix((byte) 122, var34);
         var5 = var34[9];
         var7 = var34[10];
         var9 = var34[11];

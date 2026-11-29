@@ -81,7 +81,7 @@ final class PcmOutputWorker implements Runnable {
             for (var11 = param0; var11 < param3; var11++) {
               var12 = ContentTransitionDialog.field_rb[var11];
               if (!param6) {
-                stackIn_23_0 = ik.field_cb[var12];
+                stackIn_23_0 = ClusterMissile.field_cb[var12];
               } else {
                 stackIn_23_0 = AchievementUnlockEvent.field_n[var12];
               }

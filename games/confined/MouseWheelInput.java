@@ -189,7 +189,7 @@ abstract class MouseWheelInput {
                   var25Lifetime1Lifetime1 = param6.field_M[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param6.field_i[var23Lifetime2];
                   GameEffectAndFrameSupport.field_e[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var15 + var12 * var24Lifetime1Lifetime1) >> 16) + var9;
-                  gm.field_bb[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + (var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
+                  HomingMissile.field_bb[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + (var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
                   ResourceArchive.field_c[var23Lifetime2] = (var26Lifetime1Lifetime1 * var20 + var17 * var25Lifetime1Lifetime1 + var14 * var24Lifetime1Lifetime1 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param6.field_H[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param6.field_N[var23Lifetime2];

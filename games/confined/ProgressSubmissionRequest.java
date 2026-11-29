@@ -14,7 +14,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
     int field_n;
 
     final static void c(int param0) {
-        da.field_i = false;
+        Quaternion.field_i = false;
         if (param0 == -52) {
           e.field_c.readUnsignedByte(32);
           return;

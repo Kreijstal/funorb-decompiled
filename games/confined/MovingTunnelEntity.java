@@ -220,7 +220,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           this.field_L = this.field_L + var14 * param6;
           this.field_K = this.field_K + var14 * param2;
           this.field_G = this.field_G + param4 * var14;
-          this.a(param0 - 232, var14);
+          this.applyCollisionDamage(param0 - 232, var14);
         }
         if (param0 != 256) {
           field_J = (String) null;
@@ -276,7 +276,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    void a(int param0, double param1) {
+    void applyCollisionDamage(int param0, double param1) {
         this.applyDamage(14170, false, 64.0 * param1);
         int var4 = -30 % ((-16 - param0) / 34);
     }
@@ -428,8 +428,8 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             param0.field_G = param0.field_G + var7 * (var21 * param1);
             param0.field_L = param0.field_L + var21 * param1 * var9;
             param0.field_K = param0.field_K + var21 * param1 * var5_double;
-            this.a(62, var19 * param1);
-            param0.a(94, param1 * var21);
+            this.applyCollisionDamage(62, var19 * param1);
+            param0.applyCollisionDamage(94, param1 * var21);
           }
           this.field_G = this.field_G + var15;
           this.field_L = this.field_L + var17;
@@ -442,7 +442,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final void a(da param0, boolean param1) {
+    final void a(Quaternion param0, boolean param1) {
         double stackIn_10_0 = 0.0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -461,7 +461,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         double var20 = 0.0;
         double var22 = 0.0;
         double var24 = 0.0;
-        da var26 = null;
+        Quaternion var26 = null;
         double[] var27 = null;
         double[] var28 = null;
         double[] var29 = null;
@@ -471,13 +471,13 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           var28 = var29;
           var27 = var28;
           var3 = var27;
-          param0.a((byte) 20, var29);
+          param0.writeRotationMatrix((byte) 20, var29);
           var4 = var29[9];
           var6 = var29[10];
           var8 = var29[11];
           if (!param1) {
-            var26 = (da) null;
-            this.a((da) null, true);
+            var26 = (Quaternion) null;
+            this.a((Quaternion) null, true);
           }
           var10 = IndexedSpriteState.field_f;
           var12 = pa.field_a;
@@ -506,8 +506,8 @@ abstract class MovingTunnelEntity extends TunnelEntity {
               var24 = 0.02;
             }
             var18 = var18 / var16Lifetime1;
-            hd.field_e.a(var24, var22, var18, var20, 7);
-            param0.a(-91, hd.field_e);
+            hd.field_e.setFromAxisAngle(var24, var22, var18, var20, 7);
+            param0.multiplyRotation(-91, hd.field_e);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

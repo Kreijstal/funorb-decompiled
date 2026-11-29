@@ -3,17 +3,17 @@
  */
 final class TunnelCamera extends TunnelEntity {
     static String field_Q;
-    da field_W;
+    Quaternion field_W;
     static BinaryBitmapFont field_I;
     double field_O;
     static PcmStreamMixer field_G;
-    da field_X;
+    Quaternion field_X;
     static String field_K;
     double field_T;
     double field_L;
     static ModalDialogHost field_Z;
     static PrimaryNodeDeque field_J;
-    private da field_S;
+    private Quaternion field_S;
     double field_H;
     double field_N;
     double field_U;
@@ -408,12 +408,12 @@ final class TunnelCamera extends TunnelEntity {
         var3 = this.field_A.field_B;
         var32 = new double[12];
         if (var28.field_a >= 2) {
-          this.field_X.a((byte) 116, var3.field_jb, 0.05);
+          this.field_X.interpolateRotation((byte) 116, var3.field_jb, 0.05);
         } else {
-          this.field_X.a((byte) 80, var32);
+          this.field_X.writeRotationMatrix((byte) 80, var32);
           var5_int = 0;
           var6 = 0;
-          if (da.field_e == null) {
+          if (Quaternion.field_e == null) {
             if (mc.field_e[96]) {
               var5_int--;
             }
@@ -428,17 +428,17 @@ final class TunnelCamera extends TunnelEntity {
             }
           }
           if (var5_int != 0) {
-            hd.field_e.a((double)var5_int * -0.002, var32[8], var32[6], var32[7], 7);
-            this.field_S.a(-98, hd.field_e);
+            hd.field_e.setFromAxisAngle((double)var5_int * -0.002, var32[8], var32[6], var32[7], 7);
+            this.field_S.multiplyRotation(-98, hd.field_e);
           }
           if (var6 != 0) {
-            hd.field_e.a(0.002 * (double)var6, var32[5], var32[3], var32[4], param0 ^ 3225);
-            this.field_S.a(param0 - 3255, hd.field_e);
+            hd.field_e.setFromAxisAngle(0.002 * (double)var6, var32[5], var32[3], var32[4], param0 ^ 3225);
+            this.field_S.multiplyRotation(param0 - 3255, hd.field_e);
           }
-          this.field_S.a(0.95, (byte) -65);
-          this.field_X.a(-83, this.field_S);
+          this.field_S.scaleRotationAngle(0.95, (byte) -65);
+          this.field_X.multiplyRotation(-83, this.field_S);
         }
-        this.field_X.a((byte) 20, var32);
+        this.field_X.writeRotationMatrix((byte) 20, var32);
         var5 = var32[3];
         var7 = var32[4];
         var9 = var32[5];
@@ -471,7 +471,7 @@ final class TunnelCamera extends TunnelEntity {
           this.participatesInEntityCollisions((byte) 61);
         }
         if (md.a(-111)) {
-          this.field_A.field_B.field_jb.a((byte) 107, var32);
+          this.field_A.field_B.field_jb.writeRotationMatrix((byte) 107, var32);
           this.field_N = var32[11];
           this.field_V = var32[6];
           this.field_F = var32[8];
@@ -621,8 +621,8 @@ final class TunnelCamera extends TunnelEntity {
 
     TunnelCamera(GameSession param0, double param1, double param2, double param3) {
         super(param0, param1, param2, param3, 0.2);
-        this.field_X = new da();
-        this.field_S = new da();
+        this.field_X = new Quaternion();
+        this.field_S = new Quaternion();
         this.field_U = 1.0;
         this.field_V = 0.0;
         this.field_ab = 0.0;

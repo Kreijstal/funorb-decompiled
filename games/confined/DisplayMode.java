@@ -81,7 +81,7 @@ final class DisplayMode {
     final static kc a(int param0) {
         if (FullscreenNoticeType.field_b == null) {
           FullscreenNoticeType.field_b = new kc();
-          FullscreenNoticeType.field_b.a(false, gm.field_cb);
+          FullscreenNoticeType.field_b.a(false, HomingMissile.field_cb);
           FullscreenNoticeType.field_b.field_e = 0;
           FullscreenNoticeType.field_b.field_c = 14;
           FullscreenNoticeType.field_b.field_l = 4;

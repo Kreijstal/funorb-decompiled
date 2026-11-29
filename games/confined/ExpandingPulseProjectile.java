@@ -348,9 +348,9 @@ final class ExpandingPulseProjectile extends HomingProjectile {
             }
             stackIn_15_3 = var23;
             if (this.isAlliedWithPlayer(-62)) {
-              stackIn_16_4 = mm.field_gb;
+              stackIn_16_4 = ClusterMissileShell.field_gb;
             } else {
-              stackIn_16_4 = mm.field_cb;
+              stackIn_16_4 = ClusterMissileShell.field_cb;
             }
             SoftwareRasterizer.addRadialGlow(stackIn_12_0, stackIn_12_1, stackIn_13_2, stackIn_15_3, stackIn_16_4);
             stackIn_18_0 = var20;

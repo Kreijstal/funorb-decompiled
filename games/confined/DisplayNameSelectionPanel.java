@@ -57,7 +57,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param2, 120 + param3, 25, param0, false, 120, param1, gm.field_cb, 16777215, param5);
+          var10 = new LabeledWidgetContainer(20, param2, 120 + param3, 25, param0, false, 120, param1, HomingMissile.field_cb, 16777215, param5);
           this.addChild(var10, 10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param0)).getFieldValidator((byte) -9), param4, 126, param2 + var10.field_z, param3 + 25, param6);
           var9.field_t = (WidgetEventListener) (this);
@@ -134,7 +134,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_O = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(fa.field_Q, 0, 0, 0, 0, 16777215, -1, 3, 0, gm.field_cb.field_C, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(fa.field_Q, 0, 0, 0, 0, 16777215, -1, 3, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(Confined.field_G, var1, (WidgetEventListener) null);
         this.field_Q = new InteractiveWidget(ta.field_a, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(AwtRasterBuffer.field_d, (WidgetEventListener) null);

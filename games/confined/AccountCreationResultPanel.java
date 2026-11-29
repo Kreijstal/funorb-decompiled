@@ -8,7 +8,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private boolean field_Gb;
     static String field_Cb;
     static int field_Eb;
-    static pb field_Db;
+    static SecondaryNodeHashTable field_Db;
 
     private final void showAccountCreationResult(byte param0, boolean param1, AccountServiceResult param2) {
         RuntimeException stackIn_33_0 = null;

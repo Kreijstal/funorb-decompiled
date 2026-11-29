@@ -173,7 +173,7 @@ final class GrowableIntArray {
               var32 = 65280 & var30;
               var33 = (var28 * var31 & -16711707) >>> 8 | (16711867 & var28 * var32) >>> 8;
               var33 = var33 + var29 * 65793;
-              da.a(var26, var22, var23, (byte) -122, var27, var24, (var33 & 16711422) >> 1, var25);
+              Quaternion.drawHalfBlendTriangle(var26, var22, var23, (byte) -122, var27, var24, (var33 & 16711422) >> 1, var25);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];

@@ -19,7 +19,7 @@ final class OverlayStateSupport {
         kc.field_o = false;
         KeyboardInput.field_a = null;
         bj.field_m = param0 ? true : false;
-        da.field_e = null;
+        Quaternion.field_e = null;
         EmailValidationError.field_b = null;
         IntrusiveNodeHashTable.field_k = false;
         ji.field_e = null;

@@ -42,9 +42,9 @@ final class fg extends eh {
             !(IncomingChatMessage.field_m.length >= param1)) {
             IncomingChatMessage.field_m = new int[2 * param1];
           }
-          if (null == ik.field_cb ||
-            !(ik.field_cb.length >= param1)) {
-            ik.field_cb = new int[param1 * 2];
+          if (null == ClusterMissile.field_cb ||
+            !(ClusterMissile.field_cb.length >= param1)) {
+            ClusterMissile.field_cb = new int[param1 * 2];
           }
           if (ContentTransitionDialog.field_rb == null ||
             !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -68,9 +68,9 @@ final class fg extends eh {
             }
             if (IncomingChatMessage.field_m == null) {
               IncomingChatMessage.field_m = new int[2 * param1];
-              if (null == ik.field_cb ||
-                !(ik.field_cb.length >= param1)) {
-                ik.field_cb = new int[param1 * 2];
+              if (null == ClusterMissile.field_cb ||
+                !(ClusterMissile.field_cb.length >= param1)) {
+                ClusterMissile.field_cb = new int[param1 * 2];
               }
               if (ContentTransitionDialog.field_rb == null ||
                 !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -82,9 +82,9 @@ final class fg extends eh {
               }
             } else {
               if (IncomingChatMessage.field_m.length >= param1) {
-                if (null == ik.field_cb ||
-                  !(ik.field_cb.length >= param1)) {
-                  ik.field_cb = new int[param1 * 2];
+                if (null == ClusterMissile.field_cb ||
+                  !(ClusterMissile.field_cb.length >= param1)) {
+                  ClusterMissile.field_cb = new int[param1 * 2];
                 }
                 if (ContentTransitionDialog.field_rb == null ||
                   !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -96,9 +96,9 @@ final class fg extends eh {
                 }
               } else {
                 IncomingChatMessage.field_m = new int[2 * param1];
-                if (null == ik.field_cb ||
-                  !(ik.field_cb.length >= param1)) {
-                  ik.field_cb = new int[param1 * 2];
+                if (null == ClusterMissile.field_cb ||
+                  !(ClusterMissile.field_cb.length >= param1)) {
+                  ClusterMissile.field_cb = new int[param1 * 2];
                 }
                 if (ContentTransitionDialog.field_rb == null ||
                   !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -120,9 +120,9 @@ final class fg extends eh {
               }
               if (IncomingChatMessage.field_m == null) {
                 IncomingChatMessage.field_m = new int[2 * param1];
-                if (null == ik.field_cb ||
-                  !(ik.field_cb.length >= param1)) {
-                  ik.field_cb = new int[param1 * 2];
+                if (null == ClusterMissile.field_cb ||
+                  !(ClusterMissile.field_cb.length >= param1)) {
+                  ClusterMissile.field_cb = new int[param1 * 2];
                 }
                 if (ContentTransitionDialog.field_rb == null ||
                   !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -134,9 +134,9 @@ final class fg extends eh {
                 }
               } else {
                 if (IncomingChatMessage.field_m.length >= param1) {
-                  if (null == ik.field_cb ||
-                    !(ik.field_cb.length >= param1)) {
-                    ik.field_cb = new int[param1 * 2];
+                  if (null == ClusterMissile.field_cb ||
+                    !(ClusterMissile.field_cb.length >= param1)) {
+                    ClusterMissile.field_cb = new int[param1 * 2];
                   }
                   if (ContentTransitionDialog.field_rb == null ||
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -148,9 +148,9 @@ final class fg extends eh {
                   }
                 } else {
                   IncomingChatMessage.field_m = new int[2 * param1];
-                  if (null == ik.field_cb ||
-                    !(ik.field_cb.length >= param1)) {
-                    ik.field_cb = new int[param1 * 2];
+                  if (null == ClusterMissile.field_cb ||
+                    !(ClusterMissile.field_cb.length >= param1)) {
+                    ClusterMissile.field_cb = new int[param1 * 2];
                   }
                   if (ContentTransitionDialog.field_rb == null ||
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -171,9 +171,9 @@ final class fg extends eh {
                 }
                 if (IncomingChatMessage.field_m == null) {
                   IncomingChatMessage.field_m = new int[2 * param1];
-                  if (null == ik.field_cb ||
-                    !(ik.field_cb.length >= param1)) {
-                    ik.field_cb = new int[param1 * 2];
+                  if (null == ClusterMissile.field_cb ||
+                    !(ClusterMissile.field_cb.length >= param1)) {
+                    ClusterMissile.field_cb = new int[param1 * 2];
                   }
                   if (ContentTransitionDialog.field_rb == null ||
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -185,9 +185,9 @@ final class fg extends eh {
                   }
                 } else {
                   if (IncomingChatMessage.field_m.length >= param1) {
-                    if (null == ik.field_cb ||
-                      !(ik.field_cb.length >= param1)) {
-                      ik.field_cb = new int[param1 * 2];
+                    if (null == ClusterMissile.field_cb ||
+                      !(ClusterMissile.field_cb.length >= param1)) {
+                      ClusterMissile.field_cb = new int[param1 * 2];
                     }
                     if (ContentTransitionDialog.field_rb == null ||
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -199,9 +199,9 @@ final class fg extends eh {
                     }
                   } else {
                     IncomingChatMessage.field_m = new int[2 * param1];
-                    if (null == ik.field_cb ||
-                      !(ik.field_cb.length >= param1)) {
-                      ik.field_cb = new int[param1 * 2];
+                    if (null == ClusterMissile.field_cb ||
+                      !(ClusterMissile.field_cb.length >= param1)) {
+                      ClusterMissile.field_cb = new int[param1 * 2];
                     }
                     if (ContentTransitionDialog.field_rb == null ||
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -222,9 +222,9 @@ final class fg extends eh {
                 }
                 if (IncomingChatMessage.field_m == null) {
                   IncomingChatMessage.field_m = new int[2 * param1];
-                  if (null == ik.field_cb ||
-                    !(ik.field_cb.length >= param1)) {
-                    ik.field_cb = new int[param1 * 2];
+                  if (null == ClusterMissile.field_cb ||
+                    !(ClusterMissile.field_cb.length >= param1)) {
+                    ClusterMissile.field_cb = new int[param1 * 2];
                   }
                   if (ContentTransitionDialog.field_rb == null ||
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -236,9 +236,9 @@ final class fg extends eh {
                   }
                 } else {
                   if (IncomingChatMessage.field_m.length >= param1) {
-                    if (null == ik.field_cb ||
-                      !(ik.field_cb.length >= param1)) {
-                      ik.field_cb = new int[param1 * 2];
+                    if (null == ClusterMissile.field_cb ||
+                      !(ClusterMissile.field_cb.length >= param1)) {
+                      ClusterMissile.field_cb = new int[param1 * 2];
                     }
                     if (ContentTransitionDialog.field_rb == null ||
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
@@ -250,9 +250,9 @@ final class fg extends eh {
                     }
                   } else {
                     IncomingChatMessage.field_m = new int[2 * param1];
-                    if (null == ik.field_cb ||
-                      !(ik.field_cb.length >= param1)) {
-                      ik.field_cb = new int[param1 * 2];
+                    if (null == ClusterMissile.field_cb ||
+                      !(ClusterMissile.field_cb.length >= param1)) {
+                      ClusterMissile.field_cb = new int[param1 * 2];
                     }
                     if (ContentTransitionDialog.field_rb == null ||
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {

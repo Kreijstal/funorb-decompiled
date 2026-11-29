@@ -13,7 +13,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (null == kl.field_G) {
           return false;
         }
-        if (wd.field_f == lk.field_d) {
+        if (SecondaryNodeDeque.field_f == lk.field_d) {
           return true;
         }
         return false;

@@ -165,9 +165,9 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (2 < g.field_m) {
           g.field_m = 2;
         }
-        wd.field_c = 3 & param1;
-        if (!(wd.field_c <= 2)) {
-          wd.field_c = 2;
+        SecondaryNodeDeque.field_c = 3 & param1;
+        if (!(SecondaryNodeDeque.field_c <= 2)) {
+          SecondaryNodeDeque.field_c = 2;
         }
     }
 

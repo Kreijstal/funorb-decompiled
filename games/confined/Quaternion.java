@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class da {
+final class Quaternion {
     static boolean field_b;
     private double field_c;
     private double field_f;
@@ -14,7 +14,7 @@ final class da {
     private double field_k;
     static GameMenuDialog field_e;
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendTriangle(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
         int var9 = Confined.field_J ? 1 : 0;
         if (param3 > -75) {
           return;
@@ -42,7 +42,7 @@ final class da {
         ShockwaveBlast.a(param7, param6, param4, param2, param1, SoftwareRasterizer.field_h, param5, param0, (byte) 112);
     }
 
-    final void a(double param0, byte param1) {
+    final void scaleRotationAngle(double param0, byte param1) {
         double var6 = 0.0;
         double var8 = 0.0;
         double var10 = 0.0;
@@ -81,17 +81,17 @@ final class da {
         this.field_d = var4 * var12Lifetime1;
     }
 
-    public static void b(int param0) {
+    public static void clearRotationSupportStatics(int param0) {
         field_j = null;
         field_g = null;
         field_a = null;
         field_e = null;
         if (param0 != -12961) {
-          da.a(69, -21, 50, (byte) -48, 34, -124, -53, 1);
+          Quaternion.drawHalfBlendTriangle(69, -21, 50, (byte) -48, 34, -124, -53, 1);
         }
     }
 
-    final void a(byte param0, da param1, double param2) {
+    final void interpolateRotation(byte param0, Quaternion param1, double param2) {
         double var5_double = 0.0;
         RuntimeException var5 = null;
         double var7 = 0.0;
@@ -99,7 +99,7 @@ final class da {
         double var11 = 0.0;
         double var13 = 0.0;
         int var15 = 0;
-        da var16 = null;
+        Quaternion var16 = null;
         double stackIn_6_0 = 0.0;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
@@ -135,8 +135,8 @@ final class da {
             this.field_c = this.field_c + (param1.field_c - this.field_c) * param2;
           }
           if (param0 != 116) {
-            var16 = (da) null;
-            this.a(87, (da) null);
+            var16 = (Quaternion) null;
+            this.multiplyRotation(87, (Quaternion) null);
           }
           var9Lifetime1 = this.field_d * this.field_d + (this.field_c * this.field_c + (this.field_f * this.field_f + this.field_k * this.field_k));
           if (1e-7 > var9Lifetime1) {
@@ -166,7 +166,7 @@ final class da {
         }
     }
 
-    final void a(int[] param0, int param1) {
+    final void writeFixedPointRotationMatrix(int[] param0, int param1) {
         double var3_double = 0.0;
         double var5 = 0.0;
         double var7 = 0.0;
@@ -203,7 +203,7 @@ final class da {
         }
     }
 
-    final void a(byte param0, double[] param1) {
+    final void writeRotationMatrix(byte param0, double[] param1) {
         double var3_double = this.field_k * this.field_k;
         double var5 = this.field_f * this.field_k;
         double var7 = this.field_c * this.field_k;
@@ -232,7 +232,7 @@ final class da {
         }
     }
 
-    final void a(double param0, double param1, double param2, double param3, int param4) {
+    final void setFromAxisAngle(double param0, double param1, double param2, double param3, int param4) {
         param0 = param0 * 0.5;
         double var10 = Math.sin(param0);
         double var12 = Math.cos(param0);
@@ -249,7 +249,7 @@ final class da {
         this.field_c = var10 * param3;
     }
 
-    final void a(int param0, da param1) {
+    final void multiplyRotation(int param0, Quaternion param1) {
         double var9 = 0.0;
         double var3_double = -(param1.field_f * this.field_f) + this.field_k * param1.field_k - this.field_c * param1.field_c - this.field_d * param1.field_d;
         double var5 = -(this.field_c * param1.field_d) + (this.field_d * param1.field_c + (param1.field_f * this.field_k + this.field_f * param1.field_k));
@@ -272,14 +272,14 @@ final class da {
         }
     }
 
-    final void a(int param0) {
+    final void resetRotation(int param0) {
         this.field_k = 1.0;
         this.field_d = (double)param0;
         this.field_f = 0.0;
         this.field_c = 0.0;
     }
 
-    final static void a(int param0, int param1, PcmSample param2, boolean param3, TunnelEntity param4) {
+    final static void playSpatialOneShot(int param0, int param1, PcmSample param2, boolean param3, TunnelEntity param4) {
         SpatialSoundSource var5 = null;
         try {
           var5 = new SpatialSoundSource(param4, param2, param1);
@@ -292,11 +292,11 @@ final class da {
         }
     }
 
-    da() {
+    Quaternion() {
         this.field_k = 1.0;
     }
 
-    da(da param0) {
+    Quaternion(Quaternion param0) {
         try {
           this.field_c = param0.field_c;
           this.field_k = param0.field_k;

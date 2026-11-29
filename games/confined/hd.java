@@ -4,7 +4,7 @@
 final class hd {
     static String field_a;
     static int field_b;
-    static da field_e;
+    static Quaternion field_e;
     static boolean field_d;
     static int field_f;
     static String field_c;
@@ -95,7 +95,7 @@ final class hd {
 
     static {
         field_a = "Login: ";
-        field_e = new da();
+        field_e = new Quaternion();
         field_c = "Fullscreen play is an option available to subscribing members only. For more details see the website.";
         field_f = 128;
     }

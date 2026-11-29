@@ -15,10 +15,10 @@ final class IntrusiveNodeHashTableIterator implements Iterator {
         TriangleRasterizer.setRandomizedGamma(ua.a(true));
         if (param0 >= -104) {
           IntrusiveNodeHashTableIterator.clearStaticReferences((byte) -125);
-          da.field_h = 512;
+          Quaternion.field_h = 512;
           return;
         }
-        da.field_h = 512;
+        Quaternion.field_h = 512;
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -197,7 +197,7 @@ final class BeamSoundSource extends SpatialSoundSource {
           var21 = 256;
         }
         var50 = new double[12];
-        var46.field_jb.a((byte) 85, var50);
+        var46.field_jb.writeRotationMatrix((byte) 85, var50);
         var23 = var50[3];
         var25 = var50[4];
         var27 = var50[5];

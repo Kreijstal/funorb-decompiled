@@ -179,7 +179,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var6.addActionButton(0, ui.field_d, 7);
           } else {
             if (param1 == 4) {
-              var6.addActionButton(0, mm.field_hb, 8);
+              var6.addActionButton(0, ClusterMissileShell.field_hb, 8);
             } else {
               if (param1 == 6) {
                 var6.addActionButton(0, NetworkArchiveRequest.field_y, 9);

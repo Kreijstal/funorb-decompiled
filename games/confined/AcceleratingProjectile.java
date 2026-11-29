@@ -10,7 +10,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
     static String field_Z;
     static String field_W;
     double field_X;
-    da field_ab;
+    Quaternion field_ab;
     int field_S;
     private int field_V;
 
@@ -79,7 +79,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           this.field_K = param1.field_K;
           this.field_L = param1.field_L;
           this.field_Y = param1;
-          this.field_ab = new da();
+          this.field_ab = new Quaternion();
           var17_double = -this.field_E + param0.field_B.field_Lb.field_i;
           var19 = param0.field_B.field_Lb.field_f - this.field_t;
           var21 = param0.field_B.field_Lb.field_j - this.field_D;
@@ -90,7 +90,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
             var25 = var25 / var27;
             var23 = var23 / var27;
             var29 = Math.atan2(var27, var21);
-            this.field_ab.a(var29, 0.0, var23, var25, 7);
+            this.field_ab.setFromAxisAngle(var29, 0.0, var23, var25, 7);
           }
           var23Lifetime1 = var17_double;
           var25Lifetime1 = var19;
@@ -104,8 +104,8 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           var25Lifetime1 = var25Lifetime1 * var27Lifetime1;
           var23Lifetime1 = var23Lifetime1 * var27Lifetime1;
           var31 = Math.random() * 6.283185307179586;
-          hd.field_e.a(var31, var29Lifetime1, var23Lifetime1, var25Lifetime1, 7);
-          this.field_ab.a(-57, hd.field_e);
+          hd.field_e.setFromAxisAngle(var31, var29Lifetime1, var23Lifetime1, var25Lifetime1, 7);
+          this.field_ab.multiplyRotation(-57, hd.field_e);
           new SpatialSoundSource((TunnelEntity) (this), param9).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ')');
@@ -254,12 +254,12 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           this.field_L = param1.field_L;
           this.field_K = param1.field_K;
           this.field_G = param1.field_G;
-          this.field_ab = new da(param1.field_jb);
+          this.field_ab = new Quaternion(param1.field_jb);
           var13 = new double[12];
           var12 = var13;
           var11 = var12;
           double[] var10 = var11;
-          this.field_ab.a((byte) 81, var13);
+          this.field_ab.writeRotationMatrix((byte) 81, var13);
           this.field_E = this.field_E + var13[9] * param1.field_C;
           this.field_t = this.field_t + param1.field_C * var13[10];
           this.field_D = this.field_D + var13[11] * param1.field_C;
@@ -384,7 +384,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         double[] var7 = var8;
         double[] var6 = var7;
         double[] var3 = var6;
-        this.field_ab.a((byte) 72, var8);
+        this.field_ab.writeRotationMatrix((byte) 72, var8);
         double var4 = this.field_Y.isAlliedWithPlayer(-62) ? 0.99 : 0.97;
         this.field_G = (this.field_G + var8[10] * 0.01) * var4;
         this.field_L = var4 * (0.01 * var8[11] + this.field_L);

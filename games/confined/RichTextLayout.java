@@ -1001,7 +1001,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime94 = ChargeCannonProjectile.readLocalizedGameTextBytes("upgradeControls", (byte) 43);
           if (null != var2Lifetime94) {
-            da.field_a = EmailValidationError.a(0, var2Lifetime94);
+            Quaternion.field_a = EmailValidationError.a(0, var2Lifetime94);
           }
           var2Lifetime95 = ChargeCannonProjectile.readLocalizedGameTextBytes("missiles", (byte) 83);
           if (var2Lifetime95 != null) {
@@ -1105,7 +1105,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime120 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_ClusterMissiles", (byte) 69);
           if (var2Lifetime120 != null) {
-            mm.field_fb = EmailValidationError.a(0, var2Lifetime120);
+            ClusterMissileShell.field_fb = EmailValidationError.a(0, var2Lifetime120);
           }
           var2Lifetime121 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_DisruptionCannon", (byte) 98);
           if (var2Lifetime121 != null) {
@@ -1309,7 +1309,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime171 = ChargeCannonProjectile.readLocalizedGameTextBytes("powerShots", (byte) 76);
           if (var2Lifetime171 != null) {
-            wd.field_e = EmailValidationError.a(0, var2Lifetime171);
+            SecondaryNodeDeque.field_e = EmailValidationError.a(0, var2Lifetime171);
           }
           var2Lifetime172 = ChargeCannonProjectile.readLocalizedGameTextBytes("homingEnergyWeapons", (byte) 92);
           if (var2Lifetime172 != null) {

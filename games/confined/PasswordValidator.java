@@ -49,7 +49,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_4_0 = fb.field_e;
             return stackIn_4_0;
           }
-          if (!wd.a(0, var3, var4)) {
+          if (!SecondaryNodeDeque.isStrongPasswordForAccount(0, var3, var4)) {
             stackIn_8_0 = fb.field_e;
             return stackIn_8_0;
           }

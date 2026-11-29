@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd {
+final class SecondaryNodeDeque {
     static byte[][] field_d;
     private DualLinkNode field_b;
     private DualLinkNode field_a;
@@ -9,7 +9,7 @@ final class wd {
     static String field_e;
     static int field_c;
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         int var3 = 29 / ((-69 - param0) / 34);
         DualLinkNode var2 = this.field_a;
         if (this.field_b == var2) {
@@ -20,7 +20,7 @@ final class wd {
         return var2;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode nextBackward(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != 0) {
@@ -42,7 +42,7 @@ final class wd {
         return null;
     }
 
-    final DualLinkNode d(int param0) {
+    final DualLinkNode beginForward(int param0) {
         DualLinkNode var2 = this.field_b.field_o;
         int var3 = -78 / ((param0 + 30) / 50);
         if (this.field_b == var2) {
@@ -53,11 +53,11 @@ final class wd {
         return var2;
     }
 
-    final DualLinkNode c(boolean param0) {
+    final DualLinkNode removeFirst(boolean param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0) {
-          this.a(-10);
+          this.nextBackward(-10);
           var2 = this.field_b.field_o;
           if (var2 == this.field_b) {
             return null;
@@ -73,7 +73,7 @@ final class wd {
         return null;
     }
 
-    final void a(boolean param0) {
+    final void clear(boolean param0) {
         DualLinkNode var2 = null;
         int var3 = Confined.field_J ? 1 : 0;
         while (true) {
@@ -91,7 +91,7 @@ final class wd {
         this.field_a = null;
     }
 
-    final int b(boolean param0) {
+    final int size(boolean param0) {
         int var2 = 0;
         DualLinkNode var3 = null;
         int var4 = Confined.field_J ? 1 : 0;
@@ -116,7 +116,7 @@ final class wd {
         return var2Lifetime1;
     }
 
-    public wd() {
+    public SecondaryNodeDeque() {
         this.field_b = new DualLinkNode();
         this.field_b.field_o = this.field_b;
         this.field_b.field_q = this.field_b;
@@ -141,7 +141,7 @@ final class wd {
         }
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode beginBackward(int param0) {
         DualLinkNode var2 = this.field_b.field_q;
         if (this.field_b == var2) {
           this.field_a = null;
@@ -154,7 +154,7 @@ final class wd {
         return (DualLinkNode) null;
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean isStrongPasswordForAccount(int param0, String param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
@@ -205,7 +205,7 @@ final class wd {
         }
     }
 
-    final void a(DualLinkNode param0, byte param1) {
+    final void addLast(DualLinkNode param0, byte param1) {
         try {
           if (null != param0.field_q) {
             param0.unlinkSecondary(true);
@@ -220,12 +220,12 @@ final class wd {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearSecondaryDequeStatics(int param0) {
         field_e = null;
         field_d = (byte[][]) null;
         field_f = null;
         if (param0 != -17765) {
-          wd.sleepIgnoringInterrupts(34L, 30);
+          SecondaryNodeDeque.sleepIgnoringInterrupts(34L, 30);
         }
     }
 

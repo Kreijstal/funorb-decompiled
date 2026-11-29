@@ -10,7 +10,7 @@ final class ij extends IntrusiveNode {
     static String[] field_p;
     private int field_x;
     static int[] field_r;
-    static pb field_t;
+    static SecondaryNodeHashTable field_t;
     private int[] field_m;
     int[][] field_w;
     static MenuSelectionInput field_q;

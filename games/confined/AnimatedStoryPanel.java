@@ -1048,7 +1048,7 @@ final class AnimatedStoryPanel {
           }
           var24Lifetime2 = stackIn_68_0;
           DropTargetWidgetContainer.field_M[2].drawDownscaledAreaAveraged(var21Lifetime1, var22, -var21Lifetime1 + var23, var24Lifetime2 - var22);
-          SoftwareRasterizer.addRadialGlow((int)(var19 * 16.0), 832, (int)(var9 * 5.0 * 16.0), 255, mm.field_cb);
+          SoftwareRasterizer.addRadialGlow((int)(var19 * 16.0), 832, (int)(var9 * 5.0 * 16.0), 255, ClusterMissileShell.field_cb);
           var25Lifetime2 = 0;
           while (var25Lifetime2 < 7) {
             var26 = (double)this.field_a * 0.6 / (double)DequeWidgetContainer.field_I[var25Lifetime2] + d.field_c[var25Lifetime2] - var17;
@@ -1092,13 +1092,13 @@ final class AnimatedStoryPanel {
               var34.drawDownscaledAreaAveraged(var21Lifetime2, var22Lifetime1, var23Lifetime1 - var21Lifetime2, -var22Lifetime1 + var24Lifetime3);
             }
             if (3 == var25Lifetime2) {
-              SoftwareRasterizer.addRadialGlow((int)(var28 * 16.0), (int)(16.0 * var30), (int)(var32 * 16.0), 96, mm.field_gb);
+              SoftwareRasterizer.addRadialGlow((int)(var28 * 16.0), (int)(16.0 * var30), (int)(var32 * 16.0), 96, ClusterMissileShell.field_gb);
             }
             if (var25Lifetime2 == 4) {
-              SoftwareRasterizer.addRadialGlow((int)(var28 * 16.0), (int)(var30 * 16.0), (int)(var32 * 16.0), 128, mm.field_cb);
+              SoftwareRasterizer.addRadialGlow((int)(var28 * 16.0), (int)(var30 * 16.0), (int)(var32 * 16.0), 128, ClusterMissileShell.field_cb);
             }
             if (5 == var25Lifetime2) {
-              SoftwareRasterizer.addRadialGlow((int)(var28 * 16.0), (int)(var30 * 16.0), (int)(16.0 * var32), 64, mm.field_cb);
+              SoftwareRasterizer.addRadialGlow((int)(var28 * 16.0), (int)(var30 * 16.0), (int)(16.0 * var32), 64, ClusterMissileShell.field_cb);
             }
             var25Lifetime2++;
           }

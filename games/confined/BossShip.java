@@ -299,7 +299,7 @@ final class BossShip extends EnemyShip {
           this.field_zb = param0.field_J.field_p;
           this.beginBossCombatPhase(-1, 0);
           if (WingPod.field_R != null) {
-            WingPod.field_R.b(MatchingFieldValidator.field_m[param3], 32);
+            WingPod.field_R.queueOrderChange(MatchingFieldValidator.field_m[param3], 32);
           }
           this.field_cc = new SpatialSoundSource((TunnelEntity) (this), ResourceArchive.field_b[param3]);
           this.field_cc.field_w = this.field_C;
@@ -340,14 +340,14 @@ final class BossShip extends EnemyShip {
         var6 = var7;
         var5 = var6;
         var2 = var5;
-        this.field_Eb.a((byte) 91, var7);
+        this.field_Eb.writeRotationMatrix((byte) 91, var7);
         if (this.field_zb == 0) {
           var3 = new th(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 1], vl.field_c[this.field_Zb][2 + this.field_Tb]);
         } else {
           if (this.field_zb == 1) {
-            var3 = new gm(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2]);
+            var3 = new HomingMissile(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2]);
           } else {
-            var3 = new ik(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 1], vl.field_c[this.field_Zb][this.field_Tb + 2]);
+            var3 = new ClusterMissile(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 1], vl.field_c[this.field_Zb][this.field_Tb + 2]);
           }
         }
         this.field_Tb = (this.field_Tb + 3) % vl.field_c[this.field_Zb].length;
@@ -574,7 +574,7 @@ final class BossShip extends EnemyShip {
           var9Lifetime1 = this.field_xb * 1.5;
           if (var9Lifetime1 * var9Lifetime1 > var7Lifetime1 * var7Lifetime1 + (var5Lifetime2 * var5Lifetime2 + var3Lifetime1 * var3Lifetime1)) {
             var21 = new double[12];
-            this.field_Eb.a((byte) 95, var21);
+            this.field_Eb.writeRotationMatrix((byte) 95, var21);
             for (var12 = 0; vl.field_c[this.field_Zb].length > var12; var12 += 3) {
               this.a(false, var21, var12, vl.field_c[this.field_Zb]);
               this.field_ib.field_t = rn.field_c;
@@ -606,7 +606,7 @@ final class BossShip extends EnemyShip {
           this.field_Kb.field_w = 2.0 * this.field_C;
           this.field_Kb.field_m = 192;
           if (null != WingPod.field_R) {
-            WingPod.field_R.b(DirectByteStorage.field_j[1 + this.field_A.field_J.field_o], 32);
+            WingPod.field_R.queueOrderChange(DirectByteStorage.field_j[1 + this.field_A.field_J.field_o], 32);
           }
           if (this.field_A.field_J.field_o == 24) {
             this.field_A.field_i = true;
@@ -702,7 +702,7 @@ final class BossShip extends EnemyShip {
         }
         double[] var4 = new double[12];
         double[] var2 = var4;
-        this.field_Eb.a((byte) 26, var4);
+        this.field_Eb.writeRotationMatrix((byte) 26, var4);
         EnemyEnergyBolt var3 = new EnemyEnergyBolt(this.field_A, (MovingTunnelEntity) (this), var4, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2], this.field_Y, this.field_db);
         this.field_Tb = (3 + this.field_Tb) % vl.field_c[this.field_Zb].length;
         return (TunnelEntity) ((Object) var3);

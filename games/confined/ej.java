@@ -84,7 +84,7 @@ final class ej {
             return true;
           }
           if (this != BoundedRandomAccessFile.field_a) {
-            return wd.field_f == this ? true : false;
+            return SecondaryNodeDeque.field_f == this ? true : false;
           }
           return true;
         }
@@ -94,7 +94,7 @@ final class ej {
         if (this == BoundedRandomAccessFile.field_a) {
           return true;
         }
-        if (wd.field_f != this) {
+        if (SecondaryNodeDeque.field_f != this) {
           return false;
         }
         return true;

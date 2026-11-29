@@ -10,12 +10,12 @@ final class NuclearMissile extends AcceleratingProjectile {
     static byte[] field_db;
     static PcmSample field_eb;
 
-    final static vk loadMusicTrackByName(SoundCache param0, byte param1, ResourceArchive param2, String param3, String param4) {
+    final static TrackerModule loadMusicTrackByName(SoundCache param0, byte param1, ResourceArchive param2, String param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
-        vk stackIn_2_0 = null;
-        vk stackIn_4_0 = null;
+        TrackerModule stackIn_2_0 = null;
+        TrackerModule stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -30,10 +30,10 @@ final class NuclearMissile extends AcceleratingProjectile {
           var5_int = param2.getGroupIdByName(-51, param4);
           var6 = param2.getFileIdByName(var5_int, param3, param1 ^ 126);
           if (param1 == -65) {
-            stackIn_4_0 = GameAppletShell.a((byte) -89, var6, param2, var5_int, param0);
+            stackIn_4_0 = GameAppletShell.loadTrackerModuleById((byte) -89, var6, param2, var5_int, param0);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (vk) null;
+          stackIn_2_0 = (TrackerModule) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -90,7 +90,7 @@ final class NuclearMissile extends AcceleratingProjectile {
           var12 = var13;
           var11 = var12;
           double[] var3 = var11;
-          this.field_ab.a((byte) 47, var13);
+          this.field_ab.writeRotationMatrix((byte) 47, var13);
           var4 = var13[9];
           var6 = var13[10];
           this.field_cb.field_t = -(this.field_C * var4) + this.field_E;
@@ -139,7 +139,7 @@ final class NuclearMissile extends AcceleratingProjectile {
           var16 = var17;
           var15 = var16;
           var7 = var15;
-          this.field_ab.a((byte) 43, var17);
+          this.field_ab.writeRotationMatrix((byte) 43, var17);
           var8 = var17[9];
           var10 = var17[10];
           var12 = var17[11];

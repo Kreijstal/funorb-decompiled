@@ -125,10 +125,10 @@ final class DynamicLight extends IntrusiveNode {
               }
               if (!param0) {
                 stackIn_45_0 = (0 != (var7 & 8));
-                da.field_i = stackIn_45_0;
+                Quaternion.field_i = stackIn_45_0;
                 stackIn_48_0 = (0 != (4 & var7));
                 EditableTextField.field_W = stackIn_48_0;
-                if (!da.field_i) {
+                if (!Quaternion.field_i) {
                 }
               }
               if (RichTextWidget.field_W) {
@@ -145,7 +145,7 @@ final class DynamicLight extends IntrusiveNode {
               var11 = (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m);
               ProjectedBeam.field_J = hh.a(0, var11);
               field_q = e.field_c.readUnsignedByte(32);
-              lk.field_d = wd.field_f;
+              lk.field_d = SecondaryNodeDeque.field_f;
               if (PacketBuffer.field_o.getLoginMethod((byte) -113) != IntrusiveNodeHashTable.field_a) {
                 if (PacketBuffer.field_o.getLoginMethod((byte) 126) == DefaultTextWidgetRenderer.field_e) {
                   CachedArchiveSource.field_n.rememberLoginMethod(EmailLoginCredentials.getActiveApplet(false), (byte) 49);

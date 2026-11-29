@@ -6,9 +6,9 @@ final class RockObstacle extends MovingTunnelEntity {
     private int field_V;
     private double field_S;
     static String field_U;
-    private da field_W;
+    private Quaternion field_W;
     private int field_R;
-    private da field_Q;
+    private Quaternion field_Q;
 
     final boolean canBeTargetedBy(boolean param0, TunnelEntity param1) {
         RuntimeException var3 = null;
@@ -118,7 +118,7 @@ final class RockObstacle extends MovingTunnelEntity {
           }
         }
         if (param0 != 26402) {
-          this.a(84, -0.09469503278387087);
+          this.applyCollisionDamage(84, -0.09469503278387087);
         }
         this.field_A.addScore((byte) 50, HighscoreGroup.field_f[this.field_V]);
     }
@@ -128,8 +128,8 @@ final class RockObstacle extends MovingTunnelEntity {
         double var13_double = 0.0;
         double var15 = 0.0;
         double var17 = 0.0;
-        this.field_W = new da();
-        this.field_Q = new da();
+        this.field_W = new Quaternion();
+        this.field_Q = new Quaternion();
         try {
           this.field_V = param6;
           this.field_R = (int)(Math.random() * 3.99);
@@ -137,7 +137,7 @@ final class RockObstacle extends MovingTunnelEntity {
           var13_double = -0.999 + Math.random() * 1.998;
           var15 = Math.sqrt(1.0 - var13_double * var13_double);
           var17 = 2.0 * (Math.random() * 3.141592653589793);
-          this.field_Q.a(0.1 * Math.random(), var13_double, var15 * Math.sin(var17), Math.cos(var17) * var15, 7);
+          this.field_Q.setFromAxisAngle(0.1 * Math.random(), var13_double, var15 * Math.sin(var17), Math.cos(var17) * var15, 7);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "u.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
@@ -149,7 +149,7 @@ final class RockObstacle extends MovingTunnelEntity {
         }
         try {
           if (param2 > -5) {
-            this.field_Q = (da) null;
+            this.field_Q = (Quaternion) null;
           }
           this.a(DisplayNameSelectionPanel.field_R[this.field_V][this.field_R], this.field_W, param4, (byte) 64, param1, param0, param3, 128);
         } catch (RuntimeException runtimeException) {
@@ -189,12 +189,12 @@ final class RockObstacle extends MovingTunnelEntity {
         return true;
     }
 
-    final void a(int param0, double param1) {
+    final void applyCollisionDamage(int param0, double param1) {
         int var4 = 92 % ((-16 - param0) / 34);
     }
 
     final void updateForTunnelSegment(int param0, int param1) {
-        this.field_W.a(param0 ^ -11789, this.field_Q);
+        this.field_W.multiplyRotation(param0 ^ -11789, this.field_Q);
         super.updateForTunnelSegment(param0, param1);
         if (0.0 > this.field_D) {
           this.field_s = 2;

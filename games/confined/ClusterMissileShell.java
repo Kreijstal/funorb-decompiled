@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mm extends AcceleratingProjectile {
+final class ClusterMissileShell extends AcceleratingProjectile {
     static int[][] field_bb;
     private TunnelEntity field_ib;
     private DynamicLight field_db;
@@ -35,7 +35,7 @@ final class mm extends AcceleratingProjectile {
           var12 = var13;
           var11 = var12;
           double[] var3 = var11;
-          this.field_ab.a((byte) 54, var13);
+          this.field_ab.writeRotationMatrix((byte) 54, var13);
           var4 = var13[9];
           var6 = var13[10];
           this.field_db.field_t = -(this.field_C * var4) + this.field_E;
@@ -54,7 +54,7 @@ final class mm extends AcceleratingProjectile {
         }
     }
 
-    mm(GameSession param0, MovingTunnelEntity param1, da param2, TunnelEntity param3) {
+    ClusterMissileShell(GameSession param0, MovingTunnelEntity param1, Quaternion param2, TunnelEntity param3) {
         super(param0, 0.2, 0.003, 16.0, param1, SpriteGeometry.field_y);
         double[] var39 = null;
         double[] var38 = null;
@@ -81,12 +81,12 @@ final class mm extends AcceleratingProjectile {
         double var20Lifetime2;
         this.field_db = new DynamicLight((TunnelEntity) (this));
         try {
-          this.field_ab = new da(param2);
+          this.field_ab = new Quaternion(param2);
           var39 = new double[12];
           var38 = var39;
           var37 = var38;
           double[] var5 = var37;
-          this.field_ab.a((byte) 66, var39);
+          this.field_ab.writeRotationMatrix((byte) 66, var39);
           var6 = var39[9];
           var8 = var39[10];
           var10 = var39[11];
@@ -116,16 +116,16 @@ final class mm extends AcceleratingProjectile {
             var20Lifetime1 = var39[6];
           }
           var28 = Math.atan2(var26, var18Lifetime1);
-          hd.field_e.a(-var28, var24, var20Lifetime1, var22, 7);
-          this.field_ab.a(-43, hd.field_e);
+          hd.field_e.setFromAxisAngle(-var28, var24, var20Lifetime1, var22, 7);
+          this.field_ab.multiplyRotation(-43, hd.field_e);
           var24Lifetime1 = -0.999 + Math.random() * 1.998;
           var30 = Math.sqrt(1.0 - var24Lifetime1 * var24Lifetime1);
           var32 = 2.0 * (Math.random() * 3.141592653589793);
           var20Lifetime2 = Math.sin(var32) * var30;
           var22Lifetime1 = Math.cos(var32) * var30;
-          hd.field_e.a(0.1 * Math.random(), var24Lifetime1, var20Lifetime2, var22Lifetime1, 7);
-          this.field_ab.a(-60, hd.field_e);
-          this.field_ab.a((byte) 30, var39);
+          hd.field_e.setFromAxisAngle(0.1 * Math.random(), var24Lifetime1, var20Lifetime2, var22Lifetime1, 7);
+          this.field_ab.multiplyRotation(-60, hd.field_e);
+          this.field_ab.writeRotationMatrix((byte) 30, var39);
           var34 = 0.05 + 0.05 * Math.random();
           this.field_L = var34 * var39[11];
           this.field_ib = param3;
@@ -136,7 +136,7 @@ final class mm extends AcceleratingProjectile {
         }
     }
 
-    final void a(mm param0, boolean param1) {
+    final void onClusterShellContact(ClusterMissileShell param0, boolean param1) {
         if (this.field_Y == param0.field_Y) {
           return;
         }
@@ -153,7 +153,7 @@ final class mm extends AcceleratingProjectile {
     final void handleDestruction(int param0) {
         ka var2 = this.a((byte) -126, kj.field_b, 1.5);
         if (param0 != 26402) {
-          mm.clearDeclaredStaticReferences(42);
+          ClusterMissileShell.clearDeclaredStaticReferences(42);
         }
         var2.field_M.field_w = 0.5;
     }
@@ -185,7 +185,7 @@ final class mm extends AcceleratingProjectile {
           var16 = var17;
           var15 = var16;
           var7 = var15;
-          this.field_ab.a((byte) 105, var17);
+          this.field_ab.writeRotationMatrix((byte) 105, var17);
           var8 = var17[9];
           var10 = var17[10];
           var12 = var17[11];
@@ -228,7 +228,7 @@ final class mm extends AcceleratingProjectile {
         }
     }
 
-    final static void a(int param0, int param1, RgbSprite[] param2, RgbSprite[] param3, RgbSprite[] param4, int param5, byte param6, int param7, int param8, int param9, int param10, int param11, BitmapFont param12, int param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureMenuThemeFromSprites(int param0, int param1, RgbSprite[] param2, RgbSprite[] param3, RgbSprite[] param4, int param5, byte param6, int param7, int param8, int param9, int param10, int param11, BitmapFont param12, int param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -312,7 +312,7 @@ final class mm extends AcceleratingProjectile {
           }
         }
         if (param0 != 11878) {
-          mm.clearDeclaredStaticReferences(-44);
+          ClusterMissileShell.clearDeclaredStaticReferences(-44);
         }
         super.updateForTunnelSegment(param0 ^ 0, param1);
     }
@@ -323,7 +323,7 @@ final class mm extends AcceleratingProjectile {
             PrimaryNodeDeque var4 = (PrimaryNodeDeque) null;
             this.collectEntityLights((PrimaryNodeDeque) null, (byte) 122);
           }
-          param0.a(this, false);
+          param0.onClusterShellContact(this, false);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mm.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -104,7 +104,7 @@ class PacketBuffer extends IntrusiveNode {
           var2 = var1.readUnsignedByte(param0 + 84);
           if (0 == var2) {
             if (null == ij.field_t) {
-              ij.field_t = new pb(128);
+              ij.field_t = new SecondaryNodeHashTable(128);
               Confined.field_E = 0;
             }
             stackIn_11_0 = (1 != var1.readUnsignedByte(32)) ? 0 : 1;
@@ -122,12 +122,12 @@ class PacketBuffer extends IntrusiveNode {
             if (var5_ref == null) {
               var5_ref = nh.a(var6_ref, 0);
               if (null != var5_ref) {
-                ij.field_t.a((long)var7_ref.hashCode(), var5_ref, 117);
+                ij.field_t.put((long)var7_ref.hashCode(), var5_ref, 117);
               }
             }
             if (null == var5_ref) {
               var5_ref = new fg();
-              ij.field_t.a((long)var7_ref.hashCode(), var5_ref, param0 ^ -71);
+              ij.field_t.put((long)var7_ref.hashCode(), var5_ref, param0 ^ -71);
               fieldTemp$1 = Confined.field_E;
               Confined.field_E = Confined.field_E + 1;
               var5_ref.field_lb = fieldTemp$1;
@@ -165,7 +165,7 @@ class PacketBuffer extends IntrusiveNode {
             return;
           }
           if (AccountCreationResultPanel.field_Db == null) {
-            AccountCreationResultPanel.field_Db = new pb(128);
+            AccountCreationResultPanel.field_Db = new SecondaryNodeHashTable(128);
             RichTextLayout.field_k = 0;
           }
           var3Lifetime1 = var1.readString(true);
@@ -178,12 +178,12 @@ class PacketBuffer extends IntrusiveNode {
           if (var6 == null) {
             var6 = TunnelEntity.a(var5, true);
             if (var6 != null) {
-              AccountCreationResultPanel.field_Db.a((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 123);
+              AccountCreationResultPanel.field_Db.put((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 123);
             }
           }
           if (var6 == null) {
             var6 = new fg();
-            AccountCreationResultPanel.field_Db.a((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 117);
+            AccountCreationResultPanel.field_Db.put((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 117);
             fieldTemp$0 = RichTextLayout.field_k;
             RichTextLayout.field_k = RichTextLayout.field_k + 1;
             var6.field_lb = fieldTemp$0;

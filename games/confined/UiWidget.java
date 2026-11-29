@@ -174,7 +174,7 @@ class UiWidget extends IntrusiveNode {
             CachedArchiveSource.a(2652240, 70, (byte) 53, 484, 484, 142);
             CachedArchiveSource.a(7370619, 120, (byte) 52, 166, 166, 104);
             CachedArchiveSource.a(7370619, 104, (byte) 36, 180, 166, 104);
-            pn.field_a.drawString(da.field_a, 188, 110, 9805732, -1);
+            pn.field_a.drawString(Quaternion.field_a, 188, 110, 9805732, -1);
             pn.field_a.drawString(FullscreenNoticeType.field_d, 220, 142, 9805732, -1);
             pn.field_a.drawString(MatchingFieldValidator.field_h, 232, 166, 9805732, -1);
             var4 = pn.field_a.stringWidth(pn.field_b);
@@ -314,7 +314,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 5, 96);
             kc.a(false, 194, 17, 76);
             QuickChatPhraseDefinition.drawRotatingModelPreview(259, 100, 128, 96, 0.2, ri.field_c);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, ClusterMissileShell.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{kc.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(EnemyFighter.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(di.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -358,7 +358,7 @@ class UiWidget extends IntrusiveNode {
             pn.field_a.drawRightAligned(CachedArchiveSource.field_F + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
             pn.field_a.drawString("10000, 20000, 30000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
-            pn.field_a.drawRightAligned(wd.field_e + ": ", 400, 12 + var2_intLifetime3, 16777215, -1);
+            pn.field_a.drawRightAligned(SecondaryNodeDeque.field_e + ": ", 400, 12 + var2_intLifetime3, 16777215, -1);
             pn.field_a.drawString("20000, 40000, 60000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
             pn.field_a.drawRightAligned(RichTextWidget.field_Q + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);

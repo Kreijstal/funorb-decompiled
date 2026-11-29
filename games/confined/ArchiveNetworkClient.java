@@ -3,12 +3,12 @@
  */
 abstract class ArchiveNetworkClient {
     static String[] field_c;
-    wd field_o;
+    SecondaryNodeDeque field_o;
     static PacketBuffer field_b;
     static int field_k;
-    wd field_j;
-    wd field_g;
-    wd field_n;
+    SecondaryNodeDeque field_j;
+    SecondaryNodeDeque field_g;
+    SecondaryNodeDeque field_n;
     int field_l;
     PacketBuffer field_i;
     long field_h;
@@ -25,10 +25,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(int param0) {
         if (param0 == -28475) {
-          return this.field_o.b(true) + this.field_j.b(true);
+          return this.field_o.size(true) + this.field_j.size(true);
         }
         this.getPrefetchRequestCount((byte) -99);
-        return this.field_o.b(true) + this.field_j.b(true);
+        return this.field_o.size(true) + this.field_j.size(true);
     }
 
     public static void b(byte param0) {
@@ -61,13 +61,13 @@ abstract class ArchiveNetworkClient {
           if (this.getPrefetchRequestCount((byte) -5) >= 20) {
             throw new RuntimeException();
           }
-          this.field_g.a(var8, (byte) -22);
+          this.field_g.addLast(var8, (byte) -22);
           return var8;
         }
         if (this.getPriorityRequestCount(-28475) >= 20) {
           throw new RuntimeException();
         }
-        this.field_o.a(var8, (byte) -118);
+        this.field_o.addLast(var8, (byte) -118);
         return var8;
     }
 
@@ -77,7 +77,7 @@ abstract class ArchiveNetworkClient {
         if (param0 <= -123) {
           return this.getPrefetchRequestCount((byte) -5) >= 20 ? true : false;
         }
-        this.field_n = (wd) null;
+        this.field_n = (SecondaryNodeDeque) null;
         return this.getPrefetchRequestCount((byte) -5) >= 20 ? true : false;
     }
 
@@ -112,10 +112,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(byte param0) {
         if (param0 == -5) {
-          return this.field_g.b(true) + this.field_n.b(true);
+          return this.field_g.size(true) + this.field_n.size(true);
         }
         this.field_h = -5L;
-        return this.field_g.b(true) + this.field_n.b(true);
+        return this.field_g.size(true) + this.field_n.size(true);
     }
 
     abstract void attachSocket(boolean param0, Object param1, byte param2);
@@ -349,10 +349,10 @@ abstract class ArchiveNetworkClient {
     abstract void close(int param0);
 
     ArchiveNetworkClient() {
-        this.field_o = new wd();
-        this.field_j = new wd();
-        this.field_g = new wd();
-        this.field_n = new wd();
+        this.field_o = new SecondaryNodeDeque();
+        this.field_j = new SecondaryNodeDeque();
+        this.field_g = new SecondaryNodeDeque();
+        this.field_n = new SecondaryNodeDeque();
         this.field_i = new PacketBuffer(6);
         this.field_d = (byte) 0;
         this.field_a = 0;

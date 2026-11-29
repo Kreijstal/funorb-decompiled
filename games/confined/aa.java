@@ -22,14 +22,14 @@ final class aa {
         AccountCreationResultPanel.field_Bb = MatchStatisticsRequest.openCachedArchiveById(8, -14245);
         PrimaryNodeDeque.field_b = MatchStatisticsRequest.openCachedArchiveById(9, -14245);
         ReflectionCheckRequest.field_n = new ArchiveLoadingProgress(50);
-        ReflectionCheckRequest.field_n.addNamedArchiveGroup(param0, fi.field_b, ByteArrayPoolSupport.field_a, pb.field_e, "basic");
+        ReflectionCheckRequest.field_n.addNamedArchiveGroup(param0, fi.field_b, ByteArrayPoolSupport.field_a, SecondaryNodeHashTable.field_e, "basic");
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, ka.field_N, un.field_b, NameSuggestionsPanel.field_P);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, GameCanvas.field_a, d.field_f, DualLinkNode.field_n);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, NetworkGameClient.field_u, d.field_f, DualLinkNode.field_n);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, PasswordValidator.field_j, d.field_f, DualLinkNode.field_n);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, ih.field_d, fi.field_b, ByteArrayPoolSupport.field_a);
-        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, EditableTextField.field_U, pb.field_a, ByteStorage.field_d);
-        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, StrongCacheEntry.field_C, PrimaryNodeDeque.field_g, vk.field_x);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, EditableTextField.field_U, SecondaryNodeHashTable.field_a, ByteStorage.field_d);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, StrongCacheEntry.field_C, PrimaryNodeDeque.field_g, TrackerModule.field_x);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, GameEffectAndFrameSupport.field_b, TextLineMetrics.field_g, af.field_U);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, AccountCreationResultPanel.field_Bb, TextLineMetrics.field_g, af.field_U);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, PrimaryNodeDeque.field_b, uc.field_cb, ResizableModalDialog.field_bb);

@@ -68,7 +68,7 @@ abstract class TunnelEntity extends DualLinkNode {
 
     abstract void onCameraContact(int param0, TunnelCamera param1);
 
-    final void a(int param0, boolean param1, double param2, byte param3, MeshData param4, da param5, TunnelCamera param6, DynamicLight param7, PrimaryNodeDeque param8, int param9) {
+    final void a(int param0, boolean param1, double param2, byte param3, MeshData param4, Quaternion param5, TunnelCamera param6, DynamicLight param7, PrimaryNodeDeque param8, int param9) {
         MeshData stackIn_6_0 = null;
         int stackIn_7_1 = 0;
         RuntimeException stackIn_21_0 = null;
@@ -103,7 +103,7 @@ abstract class TunnelEntity extends DualLinkNode {
           }
           if (param9 != 256) {
             var29 = new double[12];
-            param5.a((byte) 77, var29);
+            param5.writeRotationMatrix((byte) 77, var29);
             var12 = this.a((double)(256 - param9) * 0.00390625, param4, var29, 2, param6, param2, param7, param8);
           } else {
             var13_double = -((this.field_D - param6.field_O) / param2) + 1.0;
@@ -125,7 +125,7 @@ abstract class TunnelEntity extends DualLinkNode {
           var13[0] = (int)(this.field_E * (double)param0);
           var13[2] = (int)(this.field_D * (double)param0);
           var13[1] = (int)((double)param0 * this.field_t);
-          param5.a(var27, -99);
+          param5.writeFixedPointRotationMatrix(var27, -99);
           var14 = SoftwareRasterizer.field_h;
           SoftwareRasterizer.field_h = WhirlpoolHasher.field_e.field_z;
           var12.projectAndDrawWithTransforms(param6.getFixedPointViewTransform(param0, false), var27);
@@ -388,7 +388,7 @@ abstract class TunnelEntity extends DualLinkNode {
         }
     }
 
-    final void a(double[] param0, TunnelEntity param1, double param2, da param3, double[] param4, int param5) {
+    final void a(double[] param0, TunnelEntity param1, double param2, Quaternion param3, double[] param4, int param5) {
         int var9 = 0;
         int var10 = 0;
         double var11 = 0.0;
@@ -428,7 +428,7 @@ abstract class TunnelEntity extends DualLinkNode {
           var39 = var43;
           var38 = var39;
           var50 = var38;
-          param3.a((byte) 62, var43);
+          param3.writeRotationMatrix((byte) 62, var43);
           var9 = 0;
           var10 = -125 % ((param5 + 73) / 32);
           while (var9 < param0.length) {
@@ -454,9 +454,9 @@ abstract class TunnelEntity extends DualLinkNode {
                 var30 = var18 * var15 - var11 * var22;
                 var32 = var11 * var20 - var18 * var13;
                 var34 = 1.0 / Math.sqrt(var30 * var30 + var28 * var28 + var32 * var32);
-                hd.field_e.a(var26, var34 * var32, var28 * var34, var34 * var30, 7);
+                hd.field_e.setFromAxisAngle(var26, var34 * var32, var28 * var34, var34 * var30, 7);
                 var52 = new double[12];
-                hd.field_e.a((byte) 72, var52);
+                hd.field_e.writeRotationMatrix((byte) 72, var52);
                 var20 = var11 * var52[4] + var52[7] * var13 + var15 * var52[10];
                 var22 = var52[5] * var11 + var52[8] * var13 + var52[11] * var15;
                 var18 = var52[6] * var13 + var52[3] * var11 + var52[9] * var15;
@@ -551,7 +551,7 @@ abstract class TunnelEntity extends DualLinkNode {
         }
     }
 
-    final void a(MeshData param0, da param1, DynamicLight param2, byte param3, double param4, PrimaryNodeDeque param5, TunnelCamera param6, int param7) {
+    final void a(MeshData param0, Quaternion param1, DynamicLight param2, byte param3, double param4, PrimaryNodeDeque param5, TunnelCamera param6, int param7) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -572,7 +572,7 @@ abstract class TunnelEntity extends DualLinkNode {
         double[] var19 = null;
         try {
           var19 = new double[12];
-          param1.a((byte) 41, var19);
+          param1.writeRotationMatrix((byte) 41, var19);
           var10 = this.a(param5, param2, param6, param0, var19, 3036, param4);
           var17 = new int[12];
           var15 = var17;
@@ -583,7 +583,7 @@ abstract class TunnelEntity extends DualLinkNode {
           }
           var13[1] = (int)((double)param7 * this.field_t);
           var13[2] = (int)(this.field_D * (double)param7);
-          param1.a(var17, -127);
+          param1.writeFixedPointRotationMatrix(var17, -127);
           var10.projectAndDrawWithTransforms(param6.getFixedPointViewTransform(param7, false), var17);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -644,7 +644,7 @@ abstract class TunnelEntity extends DualLinkNode {
         }
     }
 
-    final void a(int param0, MeshData param1, int param2, da param3, int param4, DynamicLight param5, double param6, TunnelCamera param7, PrimaryNodeDeque param8) {
+    final void a(int param0, MeshData param1, int param2, Quaternion param3, int param4, DynamicLight param5, double param6, TunnelCamera param7, PrimaryNodeDeque param8) {
         try {
           this.a(param4, false, param6, (byte) 44, param1, param3, param7, param5, param8, param0);
           if (param2 != 27902) {
@@ -656,7 +656,7 @@ abstract class TunnelEntity extends DualLinkNode {
         }
     }
 
-    void a(mm param0, boolean param1) {
+    void onClusterShellContact(ClusterMissileShell param0, boolean param1) {
         try {
           this.onAcceleratingProjectileContact(102, param0);
           if (param1) {
@@ -1065,7 +1065,7 @@ abstract class TunnelEntity extends DualLinkNode {
             stackIn_10_0 = null;
             return (fg) (stackIn_10_0);
           }
-          var3 = (fg) (AccountCreationResultPanel.field_Db.a((long)var2.hashCode(), -1));
+          var3 = (fg) (AccountCreationResultPanel.field_Db.findFirstByKey((long)var2.hashCode(), -1));
           if (!param1) {
             field_x = (PcmSample) null;
           }
@@ -1076,7 +1076,7 @@ abstract class TunnelEntity extends DualLinkNode {
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (fg) (AccountCreationResultPanel.field_Db.a(-11));
+            var3 = (fg) (AccountCreationResultPanel.field_Db.findNextByKey(-11));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1195,7 +1195,7 @@ abstract class TunnelEntity extends DualLinkNode {
         }
     }
 
-    void a(PlayerShip param0, byte param1) {
+    void onPlayerShipContact(PlayerShip param0, byte param1) {
         try {
           this.onMovingEntityContact(true, (MovingTunnelEntity) (param0));
           if (param1 != 80) {
@@ -1206,12 +1206,12 @@ abstract class TunnelEntity extends DualLinkNode {
         }
     }
 
-    void a(int param0, WingPod param1) {
+    void onWingPodContact(int param0, WingPod param1) {
         try {
           this.onMovingEntityContact(true, (MovingTunnelEntity) (param1));
           if (param0 != 640) {
             PrimaryNodeDeque var4 = (PrimaryNodeDeque) null;
-            this.a(107, (MeshData) null, 5, (da) null, -102, (DynamicLight) null, -0.8503192618374721, (TunnelCamera) null, (PrimaryNodeDeque) null);
+            this.a(107, (MeshData) null, 5, (Quaternion) null, -102, (DynamicLight) null, -0.8503192618374721, (TunnelCamera) null, (PrimaryNodeDeque) null);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.VA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

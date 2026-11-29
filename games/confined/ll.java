@@ -49,7 +49,7 @@ final class ll {
           var4 = var3;
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
-            var7 = ik.validateEmailDomainLabel((byte) -126, var6);
+            var7 = ClusterMissile.validateEmailDomainLabel((byte) -126, var6);
             if (var7 != null) {
               stackIn_18_0 = var7;
               return stackIn_18_0;

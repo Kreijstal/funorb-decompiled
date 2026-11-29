@@ -268,7 +268,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           ue.a(param5, param11, param2, param9, 243);
           ud.a(param15, (byte) -12, param18);
           var21_int = -30 % ((-19 - param12) / 55);
-          pb.a(param13, (byte) -71, param8, param16, param10, param14);
+          SecondaryNodeHashTable.configureMenuFrameStyles(param13, (byte) -71, param8, param16, param10, param14);
           kc.a(13421772, param3, param1, param20);
           SingleChildWidgetContainer.a(param19, (byte) -18, param6, param4);
           return;

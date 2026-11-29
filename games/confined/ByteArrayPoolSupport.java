@@ -109,8 +109,8 @@ final class ByteArrayPoolSupport {
           if (fi.field_c > 0) {
             fieldTemp$31 = fi.field_c - 1;
             fi.field_c = fi.field_c - 1;
-            var2_ref_byte__ = wd.field_d[fieldTemp$31];
-            wd.field_d[fi.field_c] = null;
+            var2_ref_byte__ = SecondaryNodeDeque.field_d[fieldTemp$31];
+            SecondaryNodeDeque.field_d[fi.field_c] = null;
             return var2_ref_byte__;
           }
           if (param0 != 5000) {

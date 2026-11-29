@@ -151,7 +151,7 @@ final class EnemyEnergyBolt extends HomingProjectile {
           var22 = var42[4];
           var24 = var42[5];
           var45 = new double[12];
-          param0.field_B.field_jb.a((byte) 55, var45);
+          param0.field_B.field_jb.writeRotationMatrix((byte) 55, var45);
           var27 = var45[9] * var20 + var22 * var45[10] + var24 * var45[11];
           var22 = var22 - var45[10] * var27;
           var24 = var24 - var45[11] * var27;
