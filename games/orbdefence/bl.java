@@ -23,32 +23,32 @@ final class bl {
 
     final void a(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var18 = null;
-        sj var4 = null;
+        StatefulWidgetPainter var4 = null;
         RgbSprite[] var5 = null;
         ArgbSprite var17 = null;
         ArgbSprite var19 = null;
         int var7_int = 0;
-        sj var6 = null;
-        sj var7 = null;
+        StatefulWidgetPainter var6 = null;
+        StatefulWidgetPainter var7 = null;
         ab discarded$0 = null;
         ck discarded$1 = null;
-        sj var8 = null;
+        StatefulWidgetPainter var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
         RgbSprite dupTemp$2 = null;
-        sj var11 = null;
-        sj var12 = null;
+        StatefulWidgetPainter var11 = null;
+        StatefulWidgetPainter var12 = null;
         RgbSprite var13 = null;
-        sj var14 = null;
-        sj var20 = null;
+        StatefulWidgetPainter var14 = null;
+        StatefulWidgetPainter var20 = null;
         int var15 = OrbDefence.field_D ? 1 : 0;
-        sj var14Lifetime1;
-        sj var14Lifetime2;
+        StatefulWidgetPainter var14Lifetime1;
+        StatefulWidgetPainter var14Lifetime2;
         try {
           var18 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, param0.field_B + param0.field_H + 2);
           var18.field_s = 16777215;
           this.field_f = (WidgetRenderer) ((Object) var18);
-          var4 = new sj();
+          var4 = new StatefulWidgetPainter();
           var18.copyStyleTo((byte) 81, var4);
           this.field_h = 3;
           this.field_i = -1;
@@ -61,9 +61,9 @@ final class bl {
           this.field_d = 3;
           var4.field_d = 11711154;
           this.field_j = param0;
-          var4.a(0, true).a((byte) 123, 15658734).a(vf.a(7829367, 10066329, 8947848, (byte) -106), 0);
-          var4.a(1, true).a(vf.a(13421772, 10066329, 11184810, (byte) -118), 0);
-          var4.a(3, true).a(vf.a(10066329, 7829367, 8947848, (byte) -90), 0).a(1, 0).b(1, 2);
+          var4.createStateStyle(0, true).setTextColor((byte) 123, 15658734).setFrameSprites(vf.a(7829367, 10066329, 8947848, (byte) -106), 0);
+          var4.createStateStyle(1, true).setFrameSprites(vf.a(13421772, 10066329, 11184810, (byte) -118), 0);
+          var4.createStateStyle(3, true).setFrameSprites(vf.a(10066329, 7829367, 8947848, (byte) -90), 0).setContentHorizontalOffset(1, 0).setContentVerticalOffset(1, 2);
           var5 = new RgbSprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -71,15 +71,15 @@ final class bl {
             var17.field_v[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var19);
-          var4.a(4, true).a(true, (byte) -57).a(var5, 0);
-          var4.a(5, true).a(ByteArrayPoolSupport.a(false, 0, 0, 0, 65793), 0).a(true, (byte) -57).a((byte) 114, -1);
+          var4.createStateStyle(4, true).setPaintBeforeApplying(true, (byte) -57).setFrameSprites(var5, 0);
+          var4.createStateStyle(5, true).setFrameSprites(ByteArrayPoolSupport.a(false, 0, 0, 0, 65793), 0).setPaintBeforeApplying(true, (byte) -57).setTextColor((byte) 114, -1);
           this.field_l = (WidgetRenderer) ((Object) var4);
-          var6 = new sj(var4, true);
+          var6 = new StatefulWidgetPainter(var4, true);
           var6.field_h = 0;
-          var7 = new sj(var4, true);
+          var7 = new StatefulWidgetPainter(var4, true);
           var7.field_h = 0;
-          var7.a(124, bg.a(-84, 8947848));
-          var7.a(1, true).a(bg.a(-126, 11184810), 0).a((byte) 113, 2236962);
+          var7.setAllStateFrameSprites(124, bg.a(-84, 8947848));
+          var7.createStateStyle(1, true).setFrameSprites(bg.a(-126, 11184810), 0).setTextColor((byte) 113, 2236962);
           this.field_e = (WidgetRenderer) ((Object) new ci(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           if (param1 != -2699) {
             String var16 = (String) null;
@@ -87,10 +87,10 @@ final class bl {
           }
           discarded$0 = new ab(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new ck(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new sj();
+          var8 = new StatefulWidgetPainter();
           var18.copyStyleTo((byte) 81, var8);
-          var8.a(0, true).a(vf.a(10066329, 7829367, 15658734, (byte) -94), 0).a((byte) 116, 1118481).c(-1, param1 + 2701);
-          var8.a(4, true).a(true, (byte) -57).a(var5, 0);
+          var8.createStateStyle(0, true).setFrameSprites(vf.a(10066329, 7829367, 15658734, (byte) -94), 0).setTextColor((byte) 116, 1118481).setTextShadowColor(-1, param1 + 2701);
+          var8.createStateStyle(4, true).setPaintBeforeApplying(true, (byte) -57).setFrameSprites(var5, 0);
           this.field_q = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
           var9[4] = new RgbSprite(2, 1);
@@ -99,23 +99,23 @@ final class bl {
           dupTemp$2 = var9[4];
           dupTemp$2.field_v = new int[]{6710886, 7829367};
           var10[4].field_v = new int[]{6710886, 7829367};
-          var11 = new sj();
-          var12 = new sj();
-          var11.a(0, var9, 87);
-          var12.a(0, var10, 94);
+          var11 = new StatefulWidgetPainter();
+          var12 = new StatefulWidgetPainter();
+          var11.setStateFrameSprites(0, var9, 87);
+          var12.setStateFrameSprites(0, var10, 94);
           var13 = new RgbSprite(7, 4);
           var13.field_v = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new sj(var4, true);
-          var14.a(param1 ^ 2698, var13.copy());
+          var14 = new StatefulWidgetPainter(var4, true);
+          var14.setAllStateContentSprites(param1 ^ 2698, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new sj(var4, true);
-          var14Lifetime1.a(param1 + 2698, var13.copy());
+          var14Lifetime1 = new StatefulWidgetPainter(var4, true);
+          var14Lifetime1.setAllStateContentSprites(param1 + 2698, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new sj(var4, true);
-          var14Lifetime2.a(-1, var13.copy());
+          var14Lifetime2 = new StatefulWidgetPainter(var4, true);
+          var14Lifetime2.setAllStateContentSprites(-1, var13.copy());
           var13.rotateClockwise();
-          var20 = new sj(var4, true);
-          var20.a(-1, var13);
+          var20 = new StatefulWidgetPainter(var4, true);
+          var20.setAllStateContentSprites(-1, var13);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "bl.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

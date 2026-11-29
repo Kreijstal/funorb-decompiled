@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ja {
+final class GameMenuPage {
     private MenuSelectionInput field_f;
     private int field_c;
     private int field_g;
@@ -13,7 +13,7 @@ final class ja {
     static boolean field_e;
     private int field_h;
 
-    private final boolean e(int param0, int param1) {
+    private final boolean isMenuOptionVisible(int param0, int param1) {
         int var3 = -15 % ((param1 - 65) / 58);
         if (this.field_a == 3) {
           if (param0 == 0 &&
@@ -30,7 +30,7 @@ final class ja {
         return true;
     }
 
-    private final void c(byte param0) {
+    private final void handleMenuNavigationKey(byte param0) {
         int var3 = 0;
         var3 = OrbDefence.field_D ? 1 : 0;
         if (RegistrationAgreementPane.field_K == 41) {
@@ -95,7 +95,7 @@ final class ja {
             97 != RegistrationAgreementPane.field_K) {
             return;
           }
-          while (!this.e(this.field_f.field_h, -58)) {
+          while (!this.isMenuOptionVisible(this.field_f.field_h, -58)) {
             this.field_f.handleHorizontalNavigation((byte) -123);
             if (var3 == 0) {
               continue;
@@ -111,7 +111,7 @@ final class ja {
         this.field_f.handleVerticalNavigation((byte) -74);
         if (RegistrationAgreementPane.field_K == 98 ||
           RegistrationAgreementPane.field_K == 99) {
-          while (!this.e(this.field_f.field_h, -30)) {
+          while (!this.isMenuOptionVisible(this.field_f.field_h, -30)) {
             this.field_f.handleVerticalNavigation((byte) -74);
             if (var3 != 0) {
               break;
@@ -121,7 +121,7 @@ final class ja {
 
     }
 
-    private final void a(boolean param0) {
+    private final void drawLevelSelectionPanel(boolean param0) {
         RgbSprite stackIn_15_0 = null;
         int stackIn_15_1 = 0;
         int stackIn_15_2 = 0;
@@ -153,7 +153,7 @@ final class ja {
         int var10 = 0;
         int var11 = 0;
         var11 = OrbDefence.field_D ? 1 : 0;
-        var2 = this.a((byte) -12);
+        var2 = this.drawMenuBackdrop((byte) -12);
         var3 = 123;
         var4 = 123;
         var5 = 394;
@@ -164,14 +164,14 @@ final class ja {
         SoftwareRasterizer.drawRectangleOutline(var3 + var7, var4 + var7, var5 - var7 * 2, -(2 * var7) + var6, var2);
         var7++;
         if (param0) {
-          this.b(false);
+          this.updateMenuPage(false);
         }
         SoftwareRasterizer.drawRectangleOutline(var7 + var3, var4 + var7, var5 - var7 * 2, var6 - var7 * 2, 0);
         var7++;
         var8 = var7 + var4;
         do {
           if ((-var7 + (var4 + var6)) <= var8) {
-            this.a(-29253, lc.field_u);
+            this.drawGlowingMenuTitle(-29253, lc.field_u);
             var8 = 100;
             break;
           }
@@ -246,7 +246,7 @@ final class ja {
         return;
     }
 
-    private final int b(int param0, byte param1) {
+    private final int getOptionTop(int param0, byte param1) {
         if (this.field_a == 2 &&
           !n.b((byte) -120)) {
           if (param0 < 3) {
@@ -300,18 +300,18 @@ final class ja {
         return 382 - (-((IterableNodeHashTable.field_e[this.field_a] + 12) * param0) + 4);
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getOptionHeight(int param0, byte param1) {
         if (param1 < 105) {
           field_e = false;
         }
         return 30;
     }
 
-    final void a(byte param0, int param1, boolean param2) {
+    final void initializeMenuSelection(byte param0, int param1, boolean param2) {
         if (this.field_f.field_h != -1) {
           param1 = this.field_f.field_h;
         }
-        this.field_f.initializeSelection(param1, this.a(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param2);
+        this.field_f.initializeSelection(param1, this.findOptionAt(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param2);
         int var4 = 14 % ((param0 + 59) / 40);
     }
 
@@ -321,7 +321,7 @@ final class ja {
         int var1 = 95 / ((param0 + 25) / 33);
     }
 
-    final void b(boolean param0) {
+    final void updateMenuPage(boolean param0) {
         boolean stackIn_13_0 = false;
         int stackIn_32_0 = 0;
         int stackIn_37_0 = 0;
@@ -376,22 +376,22 @@ final class ja {
               ProxyAuthenticationRequiredException.field_e = stackIn_32_0;
               continue;
             }
-            this.c((byte) 126);
+            this.handleMenuNavigationKey((byte) 126);
             if (this.field_f.field_h == -1) {
               continue;
             }
-            this.a(this.field_f.field_h, false, false);
+            this.handleMenuOption(this.field_f.field_h, false, false);
             continue;
           }
           break;
         }
         if (decompiledNaturalLoopExit0) {
-          this.field_f.updatePointerSelection(this.a(bg.field_c, -21016, AccountCreationResultPanel.field_fb), -1, this.a(DiskCacheWorker.field_d, -21016, ua.field_a));
+          this.field_f.updatePointerSelection(this.findOptionAt(bg.field_c, -21016, AccountCreationResultPanel.field_fb), -1, this.findOptionAt(DiskCacheWorker.field_d, -21016, ua.field_a));
           stackIn_37_0 = this.field_f.field_h;
           stackIn_37_1 = -1;
         }
         if (stackIn_37_0 != stackIn_37_1) {
-          this.a(this.field_f.field_h, param0, true);
+          this.handleMenuOption(this.field_f.field_h, param0, true);
         }
         if (0 != gi.field_e) {
           this.field_i = AccountCreationResultPanel.field_fb;
@@ -400,7 +400,7 @@ final class ja {
         return;
     }
 
-    private final int c(int param0, int param1) {
+    private final int getOptionLeft(int param0, int param1) {
         if (this.field_a == 2 &&
           !n.b((byte) -95)) {
           if (3 > param1) {
@@ -445,7 +445,7 @@ final class ja {
               param1.getAppletContext().showDocument(f.a(param1, var2, -114), "_top");
               if (param0 > -96) {
                 var3 = (java.applet.Applet) null;
-                ja.openQuitPage(106, (java.applet.Applet) null);
+                GameMenuPage.openQuitPage(106, (java.applet.Applet) null);
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -472,7 +472,7 @@ final class ja {
         }
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findOptionAt(int param0, int param1, int param2) {
         int discarded$1 = 0;
         int var4;
         int var5;
@@ -480,20 +480,20 @@ final class ja {
         boolean stackIn_14_0 = false;
         var6 = OrbDefence.field_D ? 1 : 0;
         if (param1 != -21016) {
-          discarded$1 = this.c(-111, -21);
+          discarded$1 = this.getOptionLeft(-111, -21);
         }
         var4 = 0;
         while (var4 < vh.field_q[this.field_a].length) {
-          var5 = this.b(var4, (byte) 53);
-          stackIn_14_0 = this.e(var4, 126);
+          var5 = this.getOptionTop(var4, (byte) 53);
+          stackIn_14_0 = this.isMenuOptionVisible(var4, 126);
           if (var6 != 0) {
             return stackIn_14_0 ? 1 : 0;
           }
           if (stackIn_14_0 &&
-            this.c(-29187, var4) <= param2 &&
-            param2 < this.d(param1 ^ 21067, var4) &&
+            this.getOptionLeft(-29187, var4) <= param2 &&
+            param2 < this.getOptionRight(param1 ^ 21067, var4) &&
             param0 >= var5 &&
-            param0 < this.a(var4, (byte) 117) + var5) {
+            param0 < this.getOptionHeight(var4, (byte) 117) + var5) {
             return var4;
           }
           var4++;
@@ -501,7 +501,7 @@ final class ja {
         return -1;
     }
 
-    private final void a(int param0, boolean param1, boolean param2) {
+    private final void handleMenuOption(int param0, boolean param1, boolean param2) {
         int stackIn_76_0 = 0;
         int stackIn_81_0 = 0;
         boolean stackIn_86_0 = false;
@@ -945,7 +945,7 @@ final class ja {
               break regionExit1;
             }
             var6Lifetime3 = FrameTimer.field_c + 128 + 9;
-            var7 = (-var6Lifetime3 + this.c(-29187, param0) + this.d(-118, param0) >> 1) + (FrameTimer.field_c + 8);
+            var7 = (-var6Lifetime3 + this.getOptionLeft(-29187, param0) + this.getOptionRight(-118, param0) >> 1) + (FrameTimer.field_c + 8);
             var8 = ua.field_a - var7 << 1;
             if (var8 <= 0) {
               ce.a(0, (byte) -118);
@@ -1000,7 +1000,7 @@ final class ja {
               break regionExit1;
             }
             var6Lifetime2 = 9 + (FrameTimer.field_c + 128);
-            var7Lifetime1 = 8 + (-var6Lifetime2 + (this.c(-29187, param0) + this.d(-95, param0)) >> 1) + FrameTimer.field_c;
+            var7Lifetime1 = 8 + (-var6Lifetime2 + (this.getOptionLeft(-29187, param0) + this.getOptionRight(-95, param0)) >> 1) + FrameTimer.field_c;
             var8Lifetime1 = ua.field_a - var7Lifetime1 << 1;
             if (var8Lifetime1 > 0) {
               if (var8Lifetime1 < 256) {
@@ -1162,11 +1162,11 @@ final class ja {
             if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
-            if (!this.e(param0, -114)) {
+            if (!this.isMenuOptionVisible(param0, -114)) {
               break regionExit1;
             }
             na.field_a = na.field_a - 1;
-            if (this.e(param0, -44)) {
+            if (this.isMenuOptionVisible(param0, -44)) {
               break regionExit1;
             }
             this.field_f.field_h = 2;
@@ -1178,11 +1178,11 @@ final class ja {
             if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
-            if (!this.e(param0, 126)) {
+            if (!this.isMenuOptionVisible(param0, 126)) {
               break regionExit1;
             }
             na.field_a = na.field_a + 1;
-            if (this.e(param0, 125)) {
+            if (this.isMenuOptionVisible(param0, 125)) {
               break regionExit1;
             }
             this.field_f.field_h = 0;
@@ -1194,7 +1194,7 @@ final class ja {
             if (PacketBuffer.field_k != null) {
               lb.a(!param1);
             }
-            ja.openQuitPage(-99, AsyncUrlDownload.b((byte) -120));
+            GameMenuPage.openQuitPage(-99, AsyncUrlDownload.b((byte) -120));
           }
         }
         if (param1) {
@@ -1202,7 +1202,7 @@ final class ja {
         }
     }
 
-    final void a(boolean param0, byte param1) {
+    final void restoreDefaultOptionSelection(boolean param0, byte param1) {
         int var3 = 0;
         if (param1 <= 8) {
           this.field_f = (MenuSelectionInput) null;
@@ -1222,14 +1222,14 @@ final class ja {
         if (3 == this.field_a) {
           var3 = 2;
         }
-        this.field_f.initializeSelection(var3, this.a(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param0);
+        this.field_f.initializeSelection(var3, this.findOptionAt(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param0);
         this.field_h = -1;
         if (this.field_a == 7) {
           vk.a(0, param0);
         }
     }
 
-    private final void a(int param0) {
+    private final void drawHighscorePanel(int param0) {
         int stackIn_51_0 = 0;
         int stackIn_51_1 = 0;
         int stackIn_93_0 = 0;
@@ -1279,7 +1279,7 @@ final class ja {
         int var18Lifetime2Lifetime1;
         int var19Lifetime2Lifetime1;
         var28 = OrbDefence.field_D ? 1 : 0;
-        var3 = this.a((byte) -12);
+        var3 = this.drawMenuBackdrop((byte) -12);
         var4 = 123;
         var5 = 108;
         var6 = 394;
@@ -1323,7 +1323,7 @@ final class ja {
         boolean decompiledFrameRemainder2 = true;
         boolean decompiledFrameRemainder1 = true;
         boolean decompiledFrameCompleted1 = true;
-        this.a(-29253, var8);
+        this.drawGlowingMenuTitle(-29253, var8);
         if (!n.b((byte) 67)) {
           var9_int = 0;
           while (var9_int < 6) {
@@ -1371,7 +1371,7 @@ final class ja {
                 !(DiskCacheWorker.field_d < var11_int) &&
                 !(ua.field_a >= (var10 + 80)) &&
                 !((60 + var11_int) <= DiskCacheWorker.field_d) &&
-                of.field_G == 1) {
+                CheckboxWidget.field_G == 1) {
                 SingleChildWidgetContainer.field_x = null;
                 n.field_a = var9_int;
               }
@@ -1472,9 +1472,9 @@ final class ja {
                       hg.field_ab.drawQuarterSizeAveraged(-11 + var16 + ((var19Lifetime2Lifetime1 - 320) / 4 + (8 * (100 - (var25 - 2 * var26)) + (int)(Math.sin((double)var2 + 0.005 * (double)ji.correctedCurrentTimeMillis(-78)) * 8.0))), var15 - 14);
                       var26++;
                     }
-                    jd.field_c.drawCentred(this.b(var25, -70), (-320 + var19Lifetime2Lifetime1) / 4 + var16, var15 - 1, 0, 0);
-                    jd.field_c.drawCentred(this.b(var25, -86), var16 + ((var19Lifetime2Lifetime1 - 320) / 4 - 1), var15, 0, 0);
-                    jd.field_c.drawCentred(this.b(var25, -75), (var19Lifetime2Lifetime1 - 320) / 4 + var16, var15, var22Lifetime1, -1);
+                    jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -70), (-320 + var19Lifetime2Lifetime1) / 4 + var16, var15 - 1, 0, 0);
+                    jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -86), var16 + ((var19Lifetime2Lifetime1 - 320) / 4 - 1), var15, 0, 0);
+                    jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -75), (var19Lifetime2Lifetime1 - 320) / 4 + var16, var15, var22Lifetime1, -1);
                     decompiledFrameRemainder4 = false;
                   }
                   else {
@@ -1483,18 +1483,18 @@ final class ja {
                       var26Lifetime1 = 11 + (-1 + var25) / 11 * 11;
                       var27 = DefaultTextWidgetRenderer.field_f[n.field_a][-1 + var26Lifetime1];
                       ab.field_g[12 * var27].drawQuarterSizeAveraged(-11 + (var19Lifetime2Lifetime1 - 320) / 4 - (-var16 - (int)(8.0 * Math.sin(0.005 * (double)ji.correctedCurrentTimeMillis(122) + (double)var2))), var15 - 16);
-                      jd.field_c.drawCentred(this.b(var25, -114), var16 + (var19Lifetime2Lifetime1 - 320) / 4, var15 - 1, 0, 0);
-                      jd.field_c.drawCentred(this.b(var25, -124), -1 + var16 + (-320 + var19Lifetime2Lifetime1) / 4, var15, 0, 0);
-                      jd.field_c.drawCentred(this.b(var25, -81), var16 + (-320 + var19Lifetime2Lifetime1) / 4, var15, var22Lifetime1, -1);
+                      jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -114), var16 + (var19Lifetime2Lifetime1 - 320) / 4, var15 - 1, 0, 0);
+                      jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -124), -1 + var16 + (-320 + var19Lifetime2Lifetime1) / 4, var15, 0, 0);
+                      jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -81), var16 + (-320 + var19Lifetime2Lifetime1) / 4, var15, var22Lifetime1, -1);
                     } else {
-                      jd.field_c.drawCentred(this.b(var25, -126), -1 + (var16 + (-320 + var19Lifetime2Lifetime1) / 4), var15, 0, 0);
-                      jd.field_c.drawCentred(this.b(var25, -80), (-320 + var19Lifetime2Lifetime1) / 4 + var16, -1 + var15, 0, 0);
-                      jd.field_c.drawCentred(this.b(var25, -75), var16 + (-320 + var19Lifetime2Lifetime1) / 4, var15, var22Lifetime1, -1);
+                      jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -126), -1 + (var16 + (-320 + var19Lifetime2Lifetime1) / 4), var15, 0, 0);
+                      jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -80), (-320 + var19Lifetime2Lifetime1) / 4 + var16, -1 + var15, 0, 0);
+                      jd.field_c.drawCentred(this.formatScoreResultLabel(var25, -75), var16 + (-320 + var19Lifetime2Lifetime1) / 4, var15, var22Lifetime1, -1);
                     }
                   }
-                  jd.field_c.drawRightAligned(this.a(var23 / 105, -1001), var19Lifetime2Lifetime1 - 1, var15, 0, 0);
-                  jd.field_c.drawRightAligned(this.a(var23 / 105, -1001), var19Lifetime2Lifetime1, var15 - 1, 0, 0);
-                  jd.field_c.drawRightAligned(this.a(var23 / 105, -1001), var19Lifetime2Lifetime1, var15, var22Lifetime1, -1);
+                  jd.field_c.drawRightAligned(this.formatGroupedScore(var23 / 105, -1001), var19Lifetime2Lifetime1 - 1, var15, 0, 0);
+                  jd.field_c.drawRightAligned(this.formatGroupedScore(var23 / 105, -1001), var19Lifetime2Lifetime1, var15 - 1, 0, 0);
+                  jd.field_c.drawRightAligned(this.formatGroupedScore(var23 / 105, -1001), var19Lifetime2Lifetime1, var15, var22Lifetime1, -1);
                   var9 = "";
                 }
                 var15 += 20;
@@ -1506,8 +1506,8 @@ final class ja {
                 ~n.field_a == ~il.field_f.field_b)) {
                 SoftwareRasterizer.fillRoundedRectangleAlpha(148, var15 - 12, 344, 16, 6, 16759807, 64);
                 jd.field_c.drawString(gb.field_h, 168, var15, 16759807, -1);
-                jd.field_c.drawCentred(this.b(wf.field_c.field_x, -88), 348, var15, 16759807, -1);
-                jd.field_c.drawRightAligned(this.a(wf.field_c.field_e[0].field_d, -1001), 462, var15, 16759807, -1);
+                jd.field_c.drawCentred(this.formatScoreResultLabel(wf.field_c.field_x, -88), 348, var15, 16759807, -1);
+                jd.field_c.drawRightAligned(this.formatGroupedScore(wf.field_c.field_e[0].field_d, -1001), 462, var15, 16759807, -1);
               }
             }
           }
@@ -1534,7 +1534,7 @@ final class ja {
         jd.field_c.drawCentred(var9Lifetime1, 320, 220 + RegistrationAgreementPane.field_I.field_H + 140, 16777215, -1);
     }
 
-    private final void a(byte param0, boolean param1, int param2) {
+    private final void drawMenuOption(byte param0, boolean param1, int param2) {
         int stackIn_13_0 = 0;
         int stackIn_99_0 = 0;
         int stackIn_99_1 = 0;
@@ -1561,18 +1561,18 @@ final class ja {
         int var18Lifetime1;
         var19 = OrbDefence.field_D ? 1 : 0;
         if (param0 != 16) {
-          this.a(true, (byte) 123);
+          this.restoreDefaultOptionSelection(true, (byte) 123);
         }
-        var4 = this.b(param2, (byte) 24);
-        var5 = this.c(param0 ^ -29203, param2);
-        var6 = this.d(-97, param2);
+        var4 = this.getOptionTop(param2, (byte) 24);
+        var5 = this.getOptionLeft(param0 ^ -29203, param2);
+        var6 = this.getOptionRight(-97, param2);
         var7 = vh.field_q[this.field_a][param2];
         var8 = MusicPatchPcmStream.field_n[var7];
         if (var8 == null) {
           var8 = "ERROR: missing text";
         }
-        var9 = -var5 + this.d(param0 - 128, param2);
-        var10 = this.a(param2, (byte) 123);
+        var9 = -var5 + this.getOptionRight(param0 - 128, param2);
+        var10 = this.getOptionHeight(param2, (byte) 123);
         if (param1) {
         }
         if (var7 >= 8 &&
@@ -1670,7 +1670,7 @@ final class ja {
               me.field_n.drawQuarterSizeAveraged(8 + TextHotspotBounds.field_t.stringWidth(var8.toLowerCase()) + var5, -4 + var4);
               decompiledFrameRemainder0 = (var11 == 16759807);
               if (decompiledFrameRemainder0) {
-                jd.field_c.drawParagraph(of.field_I, 340, 210, 160, 80, 16711680, 0, 1, 1, 18);
+                jd.field_c.drawParagraph(CheckboxWidget.field_I, 340, 210, 160, 80, 16711680, 0, 1, 1, 18);
                 decompiledFrameRemainder0 = (var19 != 0);
               }
             }
@@ -1757,7 +1757,7 @@ final class ja {
         }
     }
 
-    private final String a(int param0, int param1) {
+    private final String formatGroupedScore(int param0, int param1) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -1806,29 +1806,29 @@ final class ja {
         return param0 + var3Lifetime2;
     }
 
-    private final int d(int param0, int param1) {
+    private final int getOptionRight(int param0, int param1) {
         if (param0 >= -92) {
-          ja.clearStaticReferences(-40);
+          GameMenuPage.clearStaticReferences(-40);
         }
         if (this.field_a == 2 &&
           !n.b((byte) 68)) {
-          return this.c(-29187, param1) + 180;
+          return this.getOptionLeft(-29187, param1) + 180;
         }
         if (this.field_a == 2 &&
           n.b((byte) 68)) {
           return vb.field_g[this.field_a] + 100;
         }
         if (this.field_a == 3) {
-          return this.c(-29187, param1) + 200;
+          return this.getOptionLeft(-29187, param1) + 200;
         }
         if (this.field_a != 4 &&
           this.field_a != 5) {
           return vb.field_g[this.field_a];
         }
-        return 400 + this.c(-29187, param1);
+        return 400 + this.getOptionLeft(-29187, param1);
     }
 
-    private final int a(byte param0) {
+    private final int drawMenuBackdrop(byte param0) {
         int stackIn_31_0 = 0;
         int stackIn_40_0 = 0;
         int stackIn_51_0 = 0;
@@ -1933,8 +1933,8 @@ final class ja {
             var17 = var15_int + (var7 + (10 + (var6 - (var4 >> 4))));
             var18 = -52 * (var7 + var15_int) / (var7 + var8) + 60;
             SoftwareRasterizer.drawHorizontalLineAlpha(-var13 + var5, var17, 2 * var13, 16777215, var18);
-            km.a(var18, 121, 16777215, var17, -var14 + var5, 0, var14 - var13);
-            km.a(0, 80, 16777215, var17, var5 + var13, var18, -var13 + var14);
+            IntrusiveDequeCursor.drawHorizontalAlphaGradient(var18, 121, 16777215, var17, -var14 + var5, 0, var14 - var13);
+            IntrusiveDequeCursor.drawHorizontalAlphaGradient(0, 80, 16777215, var17, var5 + var13, var18, -var13 + var14);
             var15_int++;
             continue;
           }
@@ -1956,8 +1956,8 @@ final class ja {
             var17Lifetime1 = var15_intLifetime1 + 10 + (var6 - (var4 >> 4) + var7);
             var18Lifetime1 = (var7 + var15_intLifetime1) * -52 / (var7 + var8) + 60;
             SoftwareRasterizer.drawHorizontalLineAlpha(-var14 + var5, var17Lifetime1, var14 * 2, 16777215, var18Lifetime1);
-            km.a(var18Lifetime1, 125, 16777215, var17Lifetime1, -var13Lifetime1 + var5, 0, var13Lifetime1 - var14);
-            km.a(0, param0 + 90, 16777215, var17Lifetime1, var14 + var5, var18Lifetime1, var13Lifetime1 - var14);
+            IntrusiveDequeCursor.drawHorizontalAlphaGradient(var18Lifetime1, 125, 16777215, var17Lifetime1, -var13Lifetime1 + var5, 0, var13Lifetime1 - var14);
+            IntrusiveDequeCursor.drawHorizontalAlphaGradient(0, param0 + 90, 16777215, var17Lifetime1, var14 + var5, var18Lifetime1, var13Lifetime1 - var14);
             var15_intLifetime1++;
             continue;
           }
@@ -1991,7 +1991,7 @@ final class ja {
         return var2;
     }
 
-    private final void b(int param0) {
+    private final void drawTutorialPanel(int param0) {
         int stackIn_15_0 = 0;
         boolean stackIn_18_0 = false;
         BinaryBitmapFont stackIn_21_0 = null;
@@ -2042,7 +2042,7 @@ final class ja {
         int var15Lifetime1Lifetime1;
         int var15Lifetime1Lifetime2;
         var20 = OrbDefence.field_D ? 1 : 0;
-        var3 = this.a((byte) -12);
+        var3 = this.drawMenuBackdrop((byte) -12);
         var4 = 53;
         var5 = 108;
         var6 = 534;
@@ -2057,7 +2057,7 @@ final class ja {
         var8 = var2 + var5;
         do {
           if (var8 >= (-var2 + var7 + var5)) {
-            this.a(-29253, TextFieldValidator.field_l);
+            this.drawGlowingMenuTitle(-29253, TextFieldValidator.field_l);
             var8 = 18;
             break;
           }
@@ -2341,7 +2341,7 @@ final class ja {
         return;
     }
 
-    private final String b(int param0, int param1) {
+    private final String formatScoreResultLabel(int param0, int param1) {
         int discarded$0 = 0;
         if (param0 == 100) {
           return bi.field_d;
@@ -2353,7 +2353,7 @@ final class ja {
           return TextHotspotBounds.field_r;
         }
         if (param1 > -65) {
-          discarded$0 = this.d(-118, -13);
+          discarded$0 = this.getOptionRight(-118, -13);
         }
         if (param0 == 103) {
           return AgeValidator.field_o;
@@ -2364,7 +2364,7 @@ final class ja {
         return Integer.toString(param0);
     }
 
-    final void b(byte param0) {
+    final void drawMenuPage(byte param0) {
         int discarded$0 = 0;
         BinaryBitmapFont stackIn_36_0 = null;
         int stackIn_36_1 = 0;
@@ -2419,7 +2419,7 @@ final class ja {
             BufferedSocket.field_a.setAsRasterTarget(-40);
             fk.field_b = var3_ref_hj;
           }
-          var3 = this.a((byte) -12);
+          var3 = this.drawMenuBackdrop((byte) -12);
           var4 = IntrusiveDeque.field_a[this.field_a];
           var5 = wd.field_o[this.field_a] - 24;
           var6 = vb.field_g[this.field_a] - IntrusiveDeque.field_a[this.field_a];
@@ -2450,7 +2450,7 @@ final class ja {
         }
         if ((decompiledFrameRemainder1) &&
           (1 == this.field_a)) {
-          var2Lifetime4 = this.a((byte) -12);
+          var2Lifetime4 = this.drawMenuBackdrop((byte) -12);
           IntrusiveDeque.field_a[this.field_a] = IntrusiveDeque.field_a[0];
           vb.field_g[this.field_a] = vb.field_g[0];
           var3Lifetime2 = IntrusiveDeque.field_a[this.field_a];
@@ -2485,23 +2485,23 @@ final class ja {
         SoftwareRasterizer.clearRaster();
         BufferedSocket.field_a.setAsRasterTarget(-40);
         if (this.field_a == 8) {
-          this.a(false);
+          this.drawLevelSelectionPanel(false);
           decompiledFrameRemainder0 = (var10 != 0);
         }
         if (decompiledFrameRemainder0) {
           if (this.field_a == 2) {
-            this.a(120);
+            this.drawHighscorePanel(120);
             decompiledFrameRemainder0 = (var10 != 0);
           }
           if (decompiledFrameRemainder0) {
             if (3 == this.field_a) {
-              this.b(-95);
+              this.drawTutorialPanel(-95);
               decompiledFrameRemainder0 = (var10 != 0);
             }
             if (decompiledFrameRemainder0) {
               if (4 != this.field_a) {
                 if (this.field_a == 5) {
-                  this.a((byte) 127, true);
+                  this.drawAchievementsPanel((byte) 127, true);
                   decompiledFrameRemainder0 = (var10 != 0);
                 }
                 if (decompiledFrameRemainder0) {
@@ -2511,7 +2511,7 @@ final class ja {
                     return;
                   }
                   if (decompiledFrameRemainder0) {
-                    discarded$0 = this.a((byte) -12);
+                    discarded$0 = this.drawMenuBackdrop((byte) -12);
                     wd.field_o[this.field_a] = 230;
                     il.field_f.field_i = wf.field_c.field_e[0].field_d;
                     var2Lifetime1 = RegistrationAgreementPane.field_I.field_H + 160;
@@ -2522,7 +2522,7 @@ final class ja {
                     stackIn_36_2 = false;
                     stackIn_37_3 = (0 != il.field_f.field_i);
                     stackIn_40_4 = (TextLayout.field_f != 0);
-                    ((BinaryBitmapFont) (Object) stackIn_36_0).drawCentred(sa.getSaveResultsLoginPromptWithIntGuard(stackIn_36_1, stackIn_36_2, stackIn_37_3, stackIn_40_4), 320, var3Lifetime1 + var2Lifetime1, 16777215, -1);
+                    ((BinaryBitmapFont) (Object) stackIn_36_0).drawCentred(WidgetStyleLayer.getSaveResultsLoginPromptWithIntGuard(stackIn_36_1, stackIn_36_2, stackIn_37_3, stackIn_40_4), 320, var3Lifetime1 + var2Lifetime1, 16777215, -1);
                     stackIn_42_0 = RegistrationAgreementPane.field_I;
                     stackIn_42_1 = false;
                     stackIn_43_2 = (TextLayout.field_f != 0);
@@ -2534,12 +2534,12 @@ final class ja {
                     stackIn_52_3 = (TextLayout.field_f != 0);
                     ((BinaryBitmapFont) (Object) stackIn_48_0).drawCentred(GrowableIntArray.a(stackIn_48_1, stackIn_49_2, stackIn_52_3, false), 320, 60 + 8 * var3Lifetime1 + var2Lifetime1, 16777215, -1);
                     if (var10 != 0) {
-                      this.a((byte) 125, false);
+                      this.drawAchievementsPanel((byte) 125, false);
                     }
                   }
                 }
               } else {
-                this.a((byte) 125, false);
+                this.drawAchievementsPanel((byte) 125, false);
               }
             }
           }
@@ -2548,14 +2548,14 @@ final class ja {
         var2Lifetime2 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (!(this.field_f.field_i > var2Lifetime2)))) {
-          stackOut_56_0 = this.e(var2Lifetime2, 126);
+          stackOut_56_0 = this.isMenuOptionVisible(var2Lifetime2, 126);
           stackIn_64_0 = stackOut_56_0 ? 1 : 0;
           stackIn_57_0 = stackOut_56_0;
           if (var10 == 0) {
             if (stackIn_57_0) {
               stackIn_60_1 = 16;
               stackIn_61_2 = (~var2Lifetime2 == ~this.field_f.field_h);
-              this.a((byte) stackIn_60_1, stackIn_61_2, var2Lifetime2);
+              this.drawMenuOption((byte) stackIn_60_1, stackIn_61_2, var2Lifetime2);
             }
             var2Lifetime2++;
             continue;
@@ -2571,7 +2571,7 @@ final class ja {
         return;
     }
 
-    private final void a(byte param0, boolean param1) {
+    private final void drawAchievementsPanel(byte param0, boolean param1) {
         int stackIn_8_0 = 0;
         int stackIn_61_0 = 0;
         int stackIn_61_1 = 0;
@@ -2614,7 +2614,7 @@ final class ja {
         int var22Lifetime1;
         int var23Lifetime1;
         var24 = OrbDefence.field_D ? 1 : 0;
-        var4 = this.a((byte) -12);
+        var4 = this.drawMenuBackdrop((byte) -12);
         var5 = 53;
         var6 = 108;
         var7 = 534;
@@ -2639,7 +2639,7 @@ final class ja {
         if (param1) {
           var9 = field_d;
         }
-        this.a(-29253, var9);
+        this.drawGlowingMenuTitle(-29253, var9);
         var10 = new boolean[]{false, false, false, true, false, false, false, false, true, false, false, false, false, false, false, false, false, false, true, true, true, true, true, false};
         var11 = new boolean[]{true, false, false, false, false, false, false, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false};
         var12 = new boolean[]{false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, false, false, false, false, false, false};
@@ -2862,7 +2862,7 @@ final class ja {
         return;
     }
 
-    private final void a(int param0, String param1) {
+    private final void drawGlowingMenuTitle(int param0, String param1) {
         int var3_int = 0;
         vj.field_b.bindAsRenderTarget();
         if (param0 != -29253) {
@@ -2880,7 +2880,7 @@ final class ja {
         }
     }
 
-    ja(int param0) {
+    GameMenuPage(int param0) {
         this.field_i = -1;
         this.field_h = -1;
         this.field_a = param0;

@@ -284,16 +284,16 @@ final class gb {
             }
             fd.field_e = new String[var4];
             ArrayBlockSupport.copyObjectRange(li.field_c, 0, fd.field_e, 0, var4);
-            sj.field_u = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(li.field_c, var4 + 1, sj.field_u, 0, -1 + (-var4 + var3_int));
+            StatefulWidgetPainter.field_u = new String[-1 + var3_int - var4];
+            ArrayBlockSupport.copyObjectRange(li.field_c, var4 + 1, StatefulWidgetPainter.field_u, 0, -1 + (-var4 + var3_int));
             if (fd.field_e.length <= UiWidget.field_o.length) {
               stackIn_33_0 = UiWidget.field_o.length;
             } else {
               stackIn_33_0 = fd.field_e.length;
             }
             var5 = stackIn_33_0;
-            if (sj.field_u.length > AccountNameAvailabilityValidator.field_t.length) {
-              stackIn_36_0 = sj.field_u.length;
+            if (StatefulWidgetPainter.field_u.length > AccountNameAvailabilityValidator.field_t.length) {
+              stackIn_36_0 = StatefulWidgetPainter.field_u.length;
             } else {
               stackIn_36_0 = AccountNameAvailabilityValidator.field_t.length;
             }
@@ -304,7 +304,7 @@ final class gb {
             for (var8 = 0; var7 > var8; var8++) {
               DraggableWidgetContainer.field_B[var8] = -1;
             }
-            FullscreenFocusCanvas.field_d[0] = sa.field_g;
+            FullscreenFocusCanvas.field_d[0] = WidgetStyleLayer.field_g;
             DraggableWidgetContainer.field_B[1] = 0;
             FullscreenFocusCanvas.field_d[1] = lc.field_s;
             FullscreenStatusDialog.field_O = new int[2];
@@ -330,10 +330,10 @@ final class gb {
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
               stackIn_48_0 = FullscreenFocusCanvas.field_d;
               stackIn_48_1 = 7 + var5 + var8Lifetime3;
-              stackIn_48_2 = sj.field_u.length;
+              stackIn_48_2 = StatefulWidgetPainter.field_u.length;
               stackIn_48_3 = var8Lifetime3;
               if (stackIn_48_2 > stackIn_48_3) {
-                stackIn_51_2 = sj.field_u[var8Lifetime3];
+                stackIn_51_2 = StatefulWidgetPainter.field_u[var8Lifetime3];
               } else {
                 stackIn_51_2 = "";
               }

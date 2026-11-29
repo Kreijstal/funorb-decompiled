@@ -96,7 +96,7 @@ final class hb {
             var5_ref_qf.unlink(param0 ^ 554553457);
             return;
           }
-          MouseWheelInput.a((byte) -13, (Throwable) null, "LR1: " + sj.b(true));
+          MouseWheelInput.a((byte) -13, (Throwable) null, "LR1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
           th.a(106);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -147,10 +147,10 @@ final class hb {
           return;
         }
         if (0L == param0 % 10L) {
-          km.sleepIgnoringInterrupts(param0 - 1L, -25680);
-          km.sleepIgnoringInterrupts(1L, -25680);
+          IntrusiveDequeCursor.sleepIgnoringInterrupts(param0 - 1L, -25680);
+          IntrusiveDequeCursor.sleepIgnoringInterrupts(1L, -25680);
         } else {
-          km.sleepIgnoringInterrupts(param0, -25680);
+          IntrusiveDequeCursor.sleepIgnoringInterrupts(param0, -25680);
         }
     }
 

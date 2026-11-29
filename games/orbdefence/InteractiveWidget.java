@@ -197,11 +197,11 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(param0, param1, param2, param3);
           if (this.field_v != 0) {
-            if (this.field_v == of.field_G) {
+            if (this.field_v == CheckboxWidget.field_G) {
               return;
             }
             if (this.containsPointer((byte) 3, ua.field_a, DiskCacheWorker.field_d, param3, param2) &&
-              0 == of.field_G) {
+              0 == CheckboxWidget.field_G) {
               this.activateFromInput(84, DiskCacheWorker.field_d - param3, this.field_v, -param2 + ua.field_a);
             }
             this.pointerReleased(param3, ua.field_a, (byte) -103, param1, param2, DiskCacheWorker.field_d);

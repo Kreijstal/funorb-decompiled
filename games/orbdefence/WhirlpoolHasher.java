@@ -200,7 +200,7 @@ final class WhirlpoolHasher {
               return;
             }
             if (4 != var2) {
-              MouseWheelInput.a((byte) -13, (Throwable) null, "F1: " + sj.b(true));
+              MouseWheelInput.a((byte) -13, (Throwable) null, "F1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
               th.a(113);
               return;
             }
@@ -484,7 +484,7 @@ final class WhirlpoolHasher {
             }
             if (ProgressMessageDialog.field_bb == ModalDialogHost.field_E) {
               if (!param4) {
-                InteractiveWidget.field_A = sj.a(true, param3, false, param5);
+                InteractiveWidget.field_A = StatefulWidgetPainter.createLoginCredentialsFromText(true, param3, false, param5);
               }
               if (param4 ||
                 var9 != 0) {
@@ -675,8 +675,8 @@ final class WhirlpoolHasher {
                 return stackIn_156_0;
               }
               var6_intLifetime3 = eg.field_v;
-              eg.field_v = sj.field_x;
-              sj.field_x = var6_intLifetime3;
+              eg.field_v = StatefulWidgetPainter.field_x;
+              StatefulWidgetPainter.field_x = var6_intLifetime3;
               FullscreenFocusCanvas.field_a = true;
             }
             stackIn_159_0 = -1;

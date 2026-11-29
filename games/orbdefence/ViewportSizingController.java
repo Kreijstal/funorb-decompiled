@@ -351,8 +351,8 @@ final class ViewportSizingController {
               return stackIn_62_0;
             }
             var9Lifetime3 = eg.field_v;
-            eg.field_v = sj.field_x;
-            sj.field_x = var9Lifetime3;
+            eg.field_v = StatefulWidgetPainter.field_x;
+            StatefulWidgetPainter.field_x = var9Lifetime3;
             FullscreenFocusCanvas.field_a = true;
           }
           stackIn_65_0 = -1;

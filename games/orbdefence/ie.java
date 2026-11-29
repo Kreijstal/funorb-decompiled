@@ -31,7 +31,7 @@ class ie extends DualLinkNode {
           ae.field_a = param0;
           bh.field_e = param2;
           tl.field_g = null;
-          of.field_H = param6;
+          CheckboxWidget.field_H = param6;
           qc.field_g = PacketBuffer.field_m;
           ModalDialogHost.field_G = param3;
           mb.field_c = param5;

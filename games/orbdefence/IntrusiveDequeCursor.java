@@ -1,27 +1,27 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class km {
+final class IntrusiveDequeCursor {
     private IntrusiveDeque field_c;
     static String field_b;
     private IntrusiveNode field_a;
 
-    final static boolean a(boolean param0) {
+    final static boolean isFullscreenOrFixedDisplay(boolean param0) {
         if (param0) {
-          km.a(62);
+          IntrusiveDequeCursor.markAppletStarted(62);
           return null != PacketBuffer.field_k ? true : EmailFormatValidator.field_o;
         }
         return null != PacketBuffer.field_k ? true : EmailFormatValidator.field_o;
     }
 
-    final static void a(int param0) {
+    final static void markAppletStarted(int param0) {
         wl.setAppletStartupMarker(AsyncUrlDownload.b((byte) -120), (byte) 67);
         if (param0 != 16711935) {
-          km.a(83);
+          IntrusiveDequeCursor.markAppletStarted(83);
         }
     }
 
-    final IntrusiveNode b(boolean param0) {
+    final IntrusiveNode nextBackward(boolean param0) {
         IntrusiveNode var2 = this.field_a;
         if (this.field_c.sentinel == var2) {
           this.field_a = null;
@@ -34,7 +34,7 @@ final class km {
         return (IntrusiveNode) null;
     }
 
-    final IntrusiveNode b(IntrusiveNode param0, byte param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, byte param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_5_0 = null;
@@ -76,7 +76,7 @@ final class km {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setSlideshowTiming(byte param0, int param1) {
         og.field_b = 100 * param1 / 150;
         og.field_o = 400 * param1 / 150;
         if (param0 <= -18) {
@@ -85,7 +85,7 @@ final class km {
         }
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode nextForward(byte param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 >= -69) {
@@ -107,7 +107,7 @@ final class km {
         return null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawHorizontalAlphaGradient(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int incrementValue$2 = 0;
         int var7_int = 0;
         int var8 = 0;
@@ -147,7 +147,7 @@ final class km {
         }
     }
 
-    final static void b(int param0) {
+    final static void clearKeyboardInputReference(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -174,7 +174,7 @@ final class km {
           } catch (InterruptedException interruptedException) {
           }
           if (param1 != -25680) {
-            km.b(-100);
+            IntrusiveDequeCursor.clearKeyboardInputReference(-100);
             return;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -184,7 +184,7 @@ final class km {
         }
     }
 
-    final IntrusiveNode d(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = this.field_c.sentinel.field_e;
         if (param0 != 27935) {
           this.field_c = (IntrusiveDeque) null;
@@ -203,14 +203,14 @@ final class km {
         return null;
     }
 
-    public static void e(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         field_b = null;
         if (param0 <= 89) {
-          km.a((byte) 49, 77);
+          IntrusiveDequeCursor.setSlideshowTiming((byte) 49, 77);
         }
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, byte param1) {
+    final IntrusiveNode beginBackwardAt(IntrusiveNode param0, byte param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -226,7 +226,7 @@ final class km {
             var3 = this.field_c.sentinel.field_e;
           }
           if (param1 != -1) {
-            km.a(true);
+            IntrusiveDequeCursor.isFullscreenOrFixedDisplay(true);
           }
           if (this.field_c.sentinel == var3) {
             this.field_a = null;
@@ -250,7 +250,7 @@ final class km {
         }
     }
 
-    km(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -258,7 +258,7 @@ final class km {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_c.sentinel.field_c;
         if (var2 == this.field_c.sentinel) {
           this.field_a = null;

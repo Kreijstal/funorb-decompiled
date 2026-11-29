@@ -243,7 +243,7 @@ final class me extends IntrusiveNode {
         UiWidget.field_o = null;
         StandardContentDialog.field_db = false;
         fd.field_e = null;
-        sj.field_u = null;
+        StatefulWidgetPainter.field_u = null;
         if (!param0) {
           field_i = (String) null;
         }

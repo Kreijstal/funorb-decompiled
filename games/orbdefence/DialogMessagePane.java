@@ -175,7 +175,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             dk.field_a = param10;
             DisplayNameSelectionPanel.field_G = param9;
             ti.field_eb = param5;
-            sj.field_x = param8;
+            StatefulWidgetPainter.field_x = param8;
             if (param13 <= 23) {
               return;
             }

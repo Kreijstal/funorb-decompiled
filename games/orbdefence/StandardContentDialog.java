@@ -317,7 +317,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
               var4_ref_ef.unlink(57);
             } else {
-              MouseWheelInput.a((byte) -13, (Throwable) null, "A1: " + sj.b(true));
+              MouseWheelInput.a((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
               th.a(119);
             }
           }

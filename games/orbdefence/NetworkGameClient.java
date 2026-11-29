@@ -100,7 +100,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = OrbDefence.field_D ? 1 : 0;
-          var4 = tl.a(of.field_K, ArchiveRequest.field_m, param2, (byte) -67);
+          var4 = tl.a(CheckboxWidget.field_K, ArchiveRequest.field_m, param2, (byte) -67);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -159,7 +159,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            ja.openQuitPage(param1 ^ 104, AsyncUrlDownload.b((byte) -120));
+            GameMenuPage.openQuitPage(param1 ^ 104, AsyncUrlDownload.b((byte) -120));
           }
           if (6 == var4 &&
             pa.field_b) {
@@ -296,7 +296,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 IterableNodeHashTable.c(117);
                                 return;
                               }
-                              MouseWheelInput.a((byte) -13, (Throwable) null, "MGS1: " + sj.b(true));
+                              MouseWheelInput.a((byte) -13, (Throwable) null, "MGS1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
                               th.a(104);
                               return;
                             }
@@ -326,7 +326,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return;
         }
-        MouseWheelInput.a((byte) -13, (Throwable) null, "MGS2: " + sj.b(true));
+        MouseWheelInput.a((byte) -13, (Throwable) null, "MGS2: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
         th.a(102);
     }
 
@@ -461,7 +461,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           cf.a((byte) 109);
         }
         if (null != mj.field_i) {
-          of.field_K = mj.field_i.pollRotation(1);
+          CheckboxWidget.field_K = mj.field_i.pollRotation(1);
         }
         if (p.a(23236)) {
           var3 = 1200 * ok.a((byte) 84);
@@ -740,7 +740,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (10 <= vh.field_n) {
             if (AccountRegistrationPanel.l(-108)) {
               if (TextFieldValidator.field_k != 0) {
-                EditableTextField.a(false, of.field_K);
+                EditableTextField.a(false, CheckboxWidget.field_K);
               } else {
                 discarded$5 = this.processAccountUiActions(false, -1, false);
               }

@@ -11,14 +11,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void advanceDialogs(int param0) {
         int var5 = OrbDefence.field_D ? 1 : 0;
-        km var2 = new km(this.field_B);
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_B);
         int var4 = -70 / ((param0 - 85) / 32);
-        ModalDialog var3 = (ModalDialog) (var2.d(27935));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(27935));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(false)) {
             var3.unlink(57);
           }
-          var3 = (ModalDialog) (var2.b(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
         this.field_y = (UiWidget) ((Object) this.getTopOpenDialog(3469));
     }
@@ -36,13 +36,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final UiWidget getFocusedChild(boolean param0) {
         int var4 = OrbDefence.field_D ? 1 : 0;
-        km var2 = new km(this.field_B);
-        ModalDialog var3 = (ModalDialog) (var2.d(27935));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_B);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(27935));
         while (var3 != null) {
           if (var3.field_A) {
             return var3.getFocusedChild((byte) -109);
           }
-          var3 = (ModalDialog) (var2.b(!param0 ? true : false));
+          var3 = (ModalDialog) (var2.nextBackward(!param0 ? true : false));
         }
         if (!param0) {
           return null;
@@ -56,24 +56,24 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != 7920) {
           this.field_B = (IntrusiveDeque) null;
         }
-        km var2 = new km(this.field_B);
-        ModalDialog var3 = (ModalDialog) (var2.d(27935));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_B);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(27935));
         while (var3 != null) {
           var3.field_A = false;
-          var3 = (ModalDialog) (var2.b(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
         this.field_y = null;
     }
 
     final ModalDialog getTopOpenDialog(int param0) {
         int var4 = OrbDefence.field_D ? 1 : 0;
-        km var2 = new km(this.field_B);
-        ModalDialog var3 = (ModalDialog) (var2.d(param0 + 24466));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_B);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(param0 + 24466));
         while (var3 != null) {
           if (var3.field_A) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.b(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
         if (param0 == 3469) {
           return null;
@@ -93,13 +93,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 > -5) {
           this.advanceDialogs(-56);
         }
-        km var2 = new km(this.field_B);
-        ModalDialog var3 = (ModalDialog) (var2.d(27935));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_B);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(27935));
         while (var3 != null) {
           if (var3.snapDialogAnimation(194)) {
             var3.unlink(57);
           }
-          var3 = (ModalDialog) (var2.b(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
     }
 
@@ -117,15 +117,15 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (null != this.field_j) {
           this.field_j.paintWidget(param0, param3, (UiWidget) (this), param2 - 1052969, true);
         }
-        km var5 = new km(this.field_B);
-        UiWidget var6 = (UiWidget) (var5.c(param2 ^ -1040926));
+        IntrusiveDequeCursor var5 = new IntrusiveDequeCursor(this.field_B);
+        UiWidget var6 = (UiWidget) (var5.beginForward(param2 ^ -1040926));
         if (param2 != 1048575) {
           UiWidget var8 = (UiWidget) null;
           this.showDialog((byte) -95, (UiWidget) null);
         }
         while (var6 != null) {
           var6.drawWidget(param0 + this.field_n, param1, param2 ^ 0, param3 + this.field_s);
-          var6 = (UiWidget) (var5.a((byte) -84));
+          var6 = (UiWidget) (var5.nextForward((byte) -84));
         }
     }
 

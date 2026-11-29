@@ -1151,7 +1151,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "invalidpass");
                 if (var2 != null) {
-                  km.field_b = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
+                  IntrusiveDequeCursor.field_b = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "retry");
                 if (null != var2) {
@@ -1554,7 +1554,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_displayname_hint");
                 if (var2 != null) {
-                  ja.field_b = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  GameMenuPage.field_b = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_password_tooltip");
                 if (var2 != null) {
@@ -2528,27 +2528,27 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "quickchat_shortcut_keys,0");
                 if (var2 != null) {
-                  of.field_N[0] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  CheckboxWidget.field_N[0] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "quickchat_shortcut_keys,1");
                 if (var2 != null) {
-                  of.field_N[1] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  CheckboxWidget.field_N[1] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "quickchat_shortcut_keys,2");
                 if (var2 != null) {
-                  of.field_N[2] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  CheckboxWidget.field_N[2] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "quickchat_shortcut_keys,3");
                 if (null != var2) {
-                  of.field_N[3] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  CheckboxWidget.field_N[3] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "quickchat_shortcut_keys,4");
                 if (var2 != null) {
-                  of.field_N[4] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  CheckboxWidget.field_N[4] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "quickchat_shortcut_keys,5");
                 if (var2 != null) {
-                  of.field_N[5] = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
+                  CheckboxWidget.field_N[5] = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "keychar_the_character_under_questionmark");
                 if (null != var2) {
@@ -2676,7 +2676,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_accept_beforeaccept");
                 if (null != var2) {
-                  sa.field_g = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  WidgetStyleLayer.field_g = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_button_accept");
                 if (null != var2) {

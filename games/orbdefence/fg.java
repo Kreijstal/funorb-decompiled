@@ -33,7 +33,7 @@ class fg extends DefaultTextWidgetRenderer {
           }
           dupTemp$0 = ji.correctedCurrentTimeMillis(-85);
           p.field_a = dupTemp$0;
-          of.field_L = dupTemp$0;
+          CheckboxWidget.field_L = dupTemp$0;
           if (IndexedSpriteState.field_f.status != 1) {
             ProgressMessageDialog.field_bb = MatchingFieldValidator.field_p;
           } else {

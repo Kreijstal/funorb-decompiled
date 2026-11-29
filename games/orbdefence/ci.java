@@ -45,14 +45,14 @@ final class ci implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         UiWidget var11 = null;
-        of var12 = null;
+        CheckboxWidget var12 = null;
         try {
-          if (param2 instanceof of) {
+          if (param2 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiWidget) (param2);
           } else {
             stackIn_3_0 = null;
           }
-          var12 = (of) (stackIn_3_0);
+          var12 = (CheckboxWidget) (stackIn_3_0);
           if (var12 != null) {
             param4 = param4 & var12.field_F;
           }

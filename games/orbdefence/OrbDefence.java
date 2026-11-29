@@ -27,7 +27,7 @@ public final class OrbDefence extends NetworkGameClient {
         stackIn_6_2 = (PacketBuffer.field_k != null);
         this.serviceFramework(stackIn_5_1, stackIn_6_2);
         if (gi.field_b) {
-          this.g((byte) -123);
+          this.openStartupResourceArchives((byte) -123);
           gi.field_b = false;
         }
         if (eg.c((byte) -126)) {
@@ -36,13 +36,13 @@ public final class OrbDefence extends NetworkGameClient {
             if (!fe.c((byte) -117)) {
               return;
             }
-            discarded$0 = this.a(false, (byte) 97);
+            discarded$0 = this.loadGameAssets(false, (byte) 97);
             return;
           }
         }
         if (!f.field_j) {
-          EditableTextField.a(false, of.field_K);
-          if (this.a(true, (byte) 97)) {
+          EditableTextField.a(false, CheckboxWidget.field_K);
+          if (this.loadGameAssets(true, (byte) 97)) {
             f.field_j = true;
           }
         } else {
@@ -71,15 +71,15 @@ public final class OrbDefence extends NetworkGameClient {
                     lb.a(true);
                   }
                   if (2 == var2) {
-                    ja.openQuitPage(-106, AsyncUrlDownload.b((byte) -120));
+                    GameMenuPage.openQuitPage(-106, AsyncUrlDownload.b((byte) -120));
                   }
                 }
               } else {
-                this.e(false);
+                this.advanceMenuAndGameplay(false);
               }
             } else {
               if (lc.field_r != 0) {
-                this.e(false);
+                this.advanceMenuAndGameplay(false);
               } else {
                 var2 = TextFieldValidator.i(0);
                 if (var2 == 2) {
@@ -94,7 +94,7 @@ public final class OrbDefence extends NetworkGameClient {
                   }
                 }
                 if (!rl.a((byte) 114)) {
-                  nc.field_cb[kf.field_c].a(true, (byte) 93);
+                  nc.field_cb[kf.field_c].restoreDefaultOptionSelection(true, (byte) 93);
                 }
               }
             }
@@ -122,7 +122,7 @@ public final class OrbDefence extends NetworkGameClient {
         }
     }
 
-    final static void d(boolean param0) {
+    final static void initializeLogoRasterization(boolean param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -156,7 +156,7 @@ public final class OrbDefence extends NetworkGameClient {
         }
     }
 
-    private final void g(byte param0) {
+    private final void openStartupResourceArchives(byte param0) {
         if (eg.field_x != null) {
           AccountRequestState.a(eg.field_x, (byte) 63);
           eg.field_x = null;
@@ -172,7 +172,7 @@ public final class OrbDefence extends NetworkGameClient {
         MidiNoteMask.a(j.field_b, -29608, GameAppletShell.field_d);
     }
 
-    final static void a(byte[] param0, byte param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, byte param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_21_0 = 0;
@@ -407,7 +407,7 @@ public final class OrbDefence extends NetworkGameClient {
         FullscreenFocusCanvas.clearStaticReferences(29967);
         ViewportSizingController.clearStaticReferences((byte) 65);
         SoundCache.clearStaticReferences(13461);
-        ja.clearStaticReferences(-92);
+        GameMenuPage.clearStaticReferences(-92);
         nk.clearStaticReferences((byte) 15);
         ql.clearStaticReferences((byte) 50);
         ArchiveNetworkClient.clearStaticReferences(1);
@@ -455,7 +455,7 @@ public final class OrbDefence extends NetworkGameClient {
         IndexedSpriteState.clearStaticReferences((byte) 125);
         fe.clearStaticReferences((byte) 126);
         f.a((byte) -69);
-        km.e(125);
+        IntrusiveDequeCursor.clearDeclaredStaticReferences(125);
         pd.clearStaticReferences((byte) -19);
         lb.clearStaticReferences((byte) -98);
         kd.clearStaticReferences((byte) 119);
@@ -506,7 +506,7 @@ public final class OrbDefence extends NetworkGameClient {
         ByteArrayPoolSupport.a(109);
         qk.clearStaticReferences((byte) -122);
         ci.clearStaticReferences(1);
-        sj.clearStaticReferences((byte) 64);
+        StatefulWidgetPainter.clearStaticReferences((byte) 64);
         ab.clearStaticReferences(false);
         ck.clearStaticReferences(22499);
         TextLayout.clearStaticReferences(0);
@@ -547,7 +547,7 @@ public final class OrbDefence extends NetworkGameClient {
         NameSuggestionsPanel.releaseDeclaredStaticReferences(29858);
         RichTextWidget.releaseDeclaredStaticReferences(-3213);
         ValidationStatusWidget.discardDeclaredStaticReferences(79);
-        of.clearStaticReferences((byte) -83);
+        CheckboxWidget.clearStaticReferences((byte) -83);
         TextFieldValidator.g(-104);
         qb.clearStaticReferences((byte) -83);
         RegistrationAgreementPane.resetStaticState((byte) -19);
@@ -602,7 +602,7 @@ public final class OrbDefence extends NetworkGameClient {
         qf.clearDeclaredStaticReferences(32);
         vb.clearDeclaredStaticReferences(-26818);
         ef.clearStaticReferences(param0);
-        sa.a((byte) -105);
+        WidgetStyleLayer.clearWidgetStyleTextReferences((byte) -105);
         TextLineMetrics.a(-1);
         AccountNameAvailabilityValidator.clearStaticReferences((byte) -97);
         PasswordValidator.resetStaticState((byte) -15);
@@ -630,7 +630,7 @@ public final class OrbDefence extends NetworkGameClient {
         var6 = field_D ? 1 : 0;
         var7 = tb.a((byte) 114);
         if (eg.c((byte) -126)) {
-          nd.a((byte) -54, var7, km.a(false));
+          nd.a((byte) -54, var7, IntrusiveDequeCursor.isFullscreenOrFixedDisplay(false));
           return;
         }
         if (!f.field_j) {
@@ -650,7 +650,7 @@ public final class OrbDefence extends NetworkGameClient {
                 il.field_f != null) {
                 il.field_f.a(2, false);
               }
-              nc.field_cb[ValidationStatusWidget.field_S].b((byte) -119);
+              nc.field_cb[ValidationStatusWidget.field_S].drawMenuPage((byte) -119);
             } else {
               il.field_f.a(2, false);
             }
@@ -661,7 +661,7 @@ public final class OrbDefence extends NetworkGameClient {
                 null != il.field_f) {
                 il.field_f.a(2, false);
               }
-              nc.field_cb[kf.field_c].b((byte) -120);
+              nc.field_cb[kf.field_c].drawMenuPage((byte) -120);
             } else {
               il.field_f.a(2, false);
             }
@@ -673,7 +673,7 @@ public final class OrbDefence extends NetworkGameClient {
               il.field_f != null) {
               il.field_f.a(2, false);
             }
-            nc.field_cb[kf.field_c].b((byte) 6);
+            nc.field_cb[kf.field_c].drawMenuPage((byte) 6);
           } else {
             il.field_f.a(2, true);
           }
@@ -741,7 +741,7 @@ public final class OrbDefence extends NetworkGameClient {
         this.a(false, true, true, false, false);
     }
 
-    private final boolean a(boolean param0, byte param1) {
+    private final boolean loadGameAssets(boolean param0, byte param1) {
         int[] array$1 = null;
         int var4_int = 0;
         int var7_int = 0;
@@ -947,11 +947,11 @@ public final class OrbDefence extends NetworkGameClient {
         if (null == bh.field_d) {
           if (BoundedRandomAccessFile.b(10489)) {
             for (var3Lifetime1 = 0; var3Lifetime1 < 9; var3Lifetime1++) {
-              nc.field_cb[var3Lifetime1] = new ja(var3Lifetime1);
+              nc.field_cb[var3Lifetime1] = new GameMenuPage(var3Lifetime1);
             }
             kf.field_c = 0;
             TextHotspotBounds.setTargetFrameRate(false, 50);
-            km.a((byte) -62, 50);
+            IntrusiveDequeCursor.setSlideshowTiming((byte) -62, 50);
             TextFieldValidator.a(ee.field_b[12], param1 ^ 99, false, 1, true, 2);
             bl.field_p = 0;
           }
@@ -1074,7 +1074,7 @@ public final class OrbDefence extends NetworkGameClient {
         this.startWithDefaultSize(11, "orbdefence", (byte) 20);
     }
 
-    private final void e(boolean param0) {
+    private final void advanceMenuAndGameplay(boolean param0) {
         int fieldTemp$0 = 0;
         int var3;
         var3 = field_D ? 1 : 0;
@@ -1138,7 +1138,7 @@ public final class OrbDefence extends NetworkGameClient {
         } else {
           if (~kf.field_c == ~ValidationStatusWidget.field_S) {
             if (kf.field_c != -1) {
-              nc.field_cb[kf.field_c].b(param0);
+              nc.field_cb[kf.field_c].updateMenuPage(param0);
             } else {
               il.field_f.b(28803, true);
             }

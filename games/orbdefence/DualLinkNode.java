@@ -55,7 +55,7 @@ class DualLinkNode extends IntrusiveNode {
         if (ValidationStatusWidget.field_S == 7) {
           var4 = -1;
         }
-        nc.field_cb[ValidationStatusWidget.field_S].a((byte) -108, var4, param2);
+        nc.field_cb[ValidationStatusWidget.field_S].initializeMenuSelection((byte) -108, var4, param2);
         if (ValidationStatusWidget.field_S != 7) {
           if (param1 != 2) {
             field_j = -61;

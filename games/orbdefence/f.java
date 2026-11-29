@@ -803,7 +803,7 @@ final class f {
         RuntimeException decompiledCaughtException = null;
         kb var2 = null;
         RuntimeException var2_ref = null;
-        km var3_ref_km = null;
+        IntrusiveDequeCursor var3_ref_km = null;
         int var3 = 0;
         kb var4_ref_kb = null;
         int var4 = 0;
@@ -811,7 +811,7 @@ final class f {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
-        km var3_ref_kmLifetime1;
+        IntrusiveDequeCursor var3_ref_kmLifetime1;
         int stackIn_53_0Lifetime1;
         int stackIn_53_1Lifetime1;
         int stackIn_65_0Lifetime1;
@@ -832,8 +832,8 @@ final class f {
                   boolean decompiledFrameRemainder0 = true;
                   if (var2.field_F <= 0) {
                     if (null == var2.field_s) {
-                      var3_ref_km = new km(this.field_o);
-                      var4_ref_kb = (kb) (var3_ref_km.d(27935));
+                      var3_ref_km = new IntrusiveDequeCursor(this.field_o);
+                      var4_ref_kb = (kb) (var3_ref_km.beginBackward(27935));
                       while (var4_ref_kb != null) {
                         stackIn_15_0 = var2;
                         stackIn_15_1 = var4_ref_kb;
@@ -842,14 +842,14 @@ final class f {
                           var4_ref_kb.d(param0 ^ -10);
                           var4_ref_kb.field_C = -1;
                         }
-                        var4_ref_kb = (kb) (var3_ref_km.b(true));
+                        var4_ref_kb = (kb) (var3_ref_km.nextBackward(true));
                       }
                       decompiledFrameRemainder0 = false;
                     }
                     else {
-                      var3_ref_kmLifetime1 = new km(this.field_o);
+                      var3_ref_kmLifetime1 = new IntrusiveDequeCursor(this.field_o);
                       var4 = 0;
-                      var5 = (kb) (var3_ref_kmLifetime1.d(27935));
+                      var5 = (kb) (var3_ref_kmLifetime1.beginBackward(27935));
                       while (var5 != null) {
                         stackIn_15_0 = var5;
                         stackIn_15_1 = var2;
@@ -858,7 +858,7 @@ final class f {
                           var4 = 1;
                           break;
                         }
-                        var5 = (kb) (var3_ref_kmLifetime1.b(true));
+                        var5 = (kb) (var3_ref_kmLifetime1.nextBackward(true));
                       }
                     }
                   } else {

@@ -101,7 +101,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (var6 == null) {
             return false;
           }
-          OrbDefence.a(var6, (byte) -93);
+          OrbDefence.decodeIndexedSpriteSheet(var6, (byte) -93);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

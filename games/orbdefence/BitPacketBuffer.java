@@ -134,7 +134,7 @@ final class BitPacketBuffer extends PacketBuffer {
             oj.field_q.field_A) {
             if (param2 == 8) {
               if (vh.field_j) {
-                param0 = km.field_b;
+                param0 = IntrusiveDequeCursor.field_b;
               } else {
                 param0 = ii.field_e;
               }

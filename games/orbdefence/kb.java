@@ -1213,7 +1213,7 @@ final class kb extends IntrusiveNode {
         int var5 = 0;
         pd var5_ref_pd = null;
         int var6 = 0;
-        km var6_ref_km = null;
+        IntrusiveDequeCursor var6_ref_km = null;
         int var7 = 0;
         kb var8_ref_kb = null;
         int var8 = 0;
@@ -1308,9 +1308,9 @@ final class kb extends IntrusiveNode {
                   this.field_f.field_f.field_e[var6] = false;
                   var6 = var6 + var5;
                 } while (var10 == 0);
-                var6_ref_km = new km(this.field_f.field_o);
+                var6_ref_km = new IntrusiveDequeCursor(this.field_f.field_o);
                 var7 = 0;
-                var8_ref_kb = (kb) (var6_ref_km.d(27935));
+                var8_ref_kb = (kb) (var6_ref_km.beginBackward(27935));
                 while (var8_ref_kb != null) {
                   stackOut_61_0 = var8_ref_kb;
                   stackIn_236_0 = stackOut_61_0;
@@ -1322,7 +1322,7 @@ final class kb extends IntrusiveNode {
                     var8_ref_kb.field_s == this.field_s) {
                     var7 = 1;
                   } else {
-                    var8_ref_kb = (kb) (var6_ref_km.b(true));
+                    var8_ref_kb = (kb) (var6_ref_km.nextBackward(true));
                     continue;
                   }
                   break;

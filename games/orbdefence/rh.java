@@ -15,7 +15,7 @@ final class rh {
         if (ValidationStatusWidget.field_S < 0) {
           return;
         }
-        nc.field_cb[ValidationStatusWidget.field_S].a(param2, (byte) 53);
+        nc.field_cb[ValidationStatusWidget.field_S].restoreDefaultOptionSelection(param2, (byte) 53);
     }
 
     public static void clearStaticReferences(byte param0) {

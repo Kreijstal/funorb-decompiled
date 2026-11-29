@@ -90,7 +90,7 @@ final class AccountRequestState {
                   var2_int = param1 - NetworkArchiveRequest.field_t.position;
                 }
                 p.field_d.readFully(NetworkArchiveRequest.field_t.position, var2_int, -24, NetworkArchiveRequest.field_t.payload);
-                of.field_L = ji.correctedCurrentTimeMillis(-19);
+                CheckboxWidget.field_L = ji.correctedCurrentTimeMillis(-19);
                 NetworkArchiveRequest.field_t.position = NetworkArchiveRequest.field_t.position + var2_int;
                 if (NetworkArchiveRequest.field_t.position < param1) {
                   return false;
@@ -449,79 +449,79 @@ final class AccountRequestState {
           }
           var2Lifetime32 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,0");
           if (var2Lifetime32 != null) {
-            sa.field_d[0] = ProxyAuthenticationRequiredException.a(var2Lifetime32, -12465);
+            WidgetStyleLayer.field_d[0] = ProxyAuthenticationRequiredException.a(var2Lifetime32, -12465);
           }
           var2Lifetime33 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,1");
           if (var2Lifetime33 != null) {
-            sa.field_d[1] = ProxyAuthenticationRequiredException.a(var2Lifetime33, -12465);
+            WidgetStyleLayer.field_d[1] = ProxyAuthenticationRequiredException.a(var2Lifetime33, -12465);
           }
           var2Lifetime34 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,2");
           if (null != var2Lifetime34) {
-            sa.field_d[2] = ProxyAuthenticationRequiredException.a(var2Lifetime34, -12465);
+            WidgetStyleLayer.field_d[2] = ProxyAuthenticationRequiredException.a(var2Lifetime34, -12465);
           }
           var2Lifetime35 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,3");
           if (var2Lifetime35 != null) {
-            sa.field_d[3] = ProxyAuthenticationRequiredException.a(var2Lifetime35, -12465);
+            WidgetStyleLayer.field_d[3] = ProxyAuthenticationRequiredException.a(var2Lifetime35, -12465);
           }
           var2Lifetime36 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,4");
           if (var2Lifetime36 != null) {
-            sa.field_d[4] = ProxyAuthenticationRequiredException.a(var2Lifetime36, -12465);
+            WidgetStyleLayer.field_d[4] = ProxyAuthenticationRequiredException.a(var2Lifetime36, -12465);
           }
           var2Lifetime37 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,5");
           if (var2Lifetime37 != null) {
-            sa.field_d[5] = ProxyAuthenticationRequiredException.a(var2Lifetime37, -12465);
+            WidgetStyleLayer.field_d[5] = ProxyAuthenticationRequiredException.a(var2Lifetime37, -12465);
           }
           var2Lifetime38 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,6");
           if (null != var2Lifetime38) {
-            sa.field_d[6] = ProxyAuthenticationRequiredException.a(var2Lifetime38, -12465);
+            WidgetStyleLayer.field_d[6] = ProxyAuthenticationRequiredException.a(var2Lifetime38, -12465);
           }
           var2Lifetime39 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,7");
           if (var2Lifetime39 != null) {
-            sa.field_d[7] = ProxyAuthenticationRequiredException.a(var2Lifetime39, -12465);
+            WidgetStyleLayer.field_d[7] = ProxyAuthenticationRequiredException.a(var2Lifetime39, -12465);
           }
           var2Lifetime40 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,8");
           if (null != var2Lifetime40) {
-            sa.field_d[8] = ProxyAuthenticationRequiredException.a(var2Lifetime40, -12465);
+            WidgetStyleLayer.field_d[8] = ProxyAuthenticationRequiredException.a(var2Lifetime40, -12465);
           }
           var2Lifetime41 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,9");
           if (null != var2Lifetime41) {
-            sa.field_d[9] = ProxyAuthenticationRequiredException.a(var2Lifetime41, -12465);
+            WidgetStyleLayer.field_d[9] = ProxyAuthenticationRequiredException.a(var2Lifetime41, -12465);
           }
           var2Lifetime42 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,10");
           if (var2Lifetime42 != null) {
-            sa.field_d[10] = ProxyAuthenticationRequiredException.a(var2Lifetime42, -12465);
+            WidgetStyleLayer.field_d[10] = ProxyAuthenticationRequiredException.a(var2Lifetime42, -12465);
           }
           var2Lifetime43 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,11");
           if (null != var2Lifetime43) {
-            sa.field_d[11] = ProxyAuthenticationRequiredException.a(var2Lifetime43, -12465);
+            WidgetStyleLayer.field_d[11] = ProxyAuthenticationRequiredException.a(var2Lifetime43, -12465);
           }
           var2Lifetime44 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,12");
           if (var2Lifetime44 != null) {
-            sa.field_d[12] = ProxyAuthenticationRequiredException.a(var2Lifetime44, -12465);
+            WidgetStyleLayer.field_d[12] = ProxyAuthenticationRequiredException.a(var2Lifetime44, -12465);
           }
           var2Lifetime45 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,13");
           if (var2Lifetime45 != null) {
-            sa.field_d[13] = ProxyAuthenticationRequiredException.a(var2Lifetime45, -12465);
+            WidgetStyleLayer.field_d[13] = ProxyAuthenticationRequiredException.a(var2Lifetime45, -12465);
           }
           var2Lifetime46 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,14");
           if (null != var2Lifetime46) {
-            sa.field_d[14] = ProxyAuthenticationRequiredException.a(var2Lifetime46, -12465);
+            WidgetStyleLayer.field_d[14] = ProxyAuthenticationRequiredException.a(var2Lifetime46, -12465);
           }
           var2Lifetime47 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,15");
           if (null != var2Lifetime47) {
-            sa.field_d[15] = ProxyAuthenticationRequiredException.a(var2Lifetime47, -12465);
+            WidgetStyleLayer.field_d[15] = ProxyAuthenticationRequiredException.a(var2Lifetime47, -12465);
           }
           var2Lifetime48 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,16");
           if (var2Lifetime48 != null) {
-            sa.field_d[16] = ProxyAuthenticationRequiredException.a(var2Lifetime48, -12465);
+            WidgetStyleLayer.field_d[16] = ProxyAuthenticationRequiredException.a(var2Lifetime48, -12465);
           }
           var2Lifetime49 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,17");
           if (null != var2Lifetime49) {
-            sa.field_d[17] = ProxyAuthenticationRequiredException.a(var2Lifetime49, -12465);
+            WidgetStyleLayer.field_d[17] = ProxyAuthenticationRequiredException.a(var2Lifetime49, -12465);
           }
           var2Lifetime50 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,18");
           if (var2Lifetime50 != null) {
-            sa.field_d[18] = ProxyAuthenticationRequiredException.a(var2Lifetime50, -12465);
+            WidgetStyleLayer.field_d[18] = ProxyAuthenticationRequiredException.a(var2Lifetime50, -12465);
           }
           var2Lifetime51 = ViewportSizingController.loadGameTextBytes(1, "overtenthousand");
           if (var2Lifetime51 != null) {
@@ -717,7 +717,7 @@ final class AccountRequestState {
           }
           var2Lifetime99 = ViewportSizingController.loadGameTextBytes(1, "achievethisgame");
           if (var2Lifetime99 != null) {
-            ja.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime99, -12465);
+            GameMenuPage.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime99, -12465);
           }
           var2Lifetime100 = ViewportSizingController.loadGameTextBytes(1, "achieve");
           if (var2Lifetime100 != null) {
@@ -781,7 +781,7 @@ final class AccountRequestState {
           }
           var2Lifetime115 = ViewportSizingController.loadGameTextBytes(1, "memberonlylevel");
           if (null != var2Lifetime115) {
-            of.field_I = ProxyAuthenticationRequiredException.a(var2Lifetime115, -12465);
+            CheckboxWidget.field_I = ProxyAuthenticationRequiredException.a(var2Lifetime115, -12465);
           }
           var2Lifetime116 = ViewportSizingController.loadGameTextBytes(1, "levelselect");
           if (null != var2Lifetime116) {

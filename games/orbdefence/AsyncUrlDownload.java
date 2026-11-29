@@ -61,7 +61,7 @@ final class AsyncUrlDownload implements Runnable {
           ContentTransitionDialog.a(GameAppletShell.field_f, 106);
         }
         fd.b(-82);
-        km.b(-100);
+        IntrusiveDequeCursor.clearKeyboardInputReference(-100);
         IntHashTable.a(109);
         if (AsyncUrlDownload.a((byte) -36)) {
           uk.field_b.writeCipheredByte(1, -53);

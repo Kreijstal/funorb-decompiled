@@ -92,7 +92,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   var4 = tb.field_a;
                   this.field_kb = true;
                 } else {
-                  km.a(16711935);
+                  IntrusiveDequeCursor.markAppletStarted(16711935);
                   var4 = tb.field_a;
                   this.field_kb = true;
                 }

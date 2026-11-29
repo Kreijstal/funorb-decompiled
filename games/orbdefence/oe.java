@@ -161,7 +161,7 @@ final class oe extends DualLinkNode {
         var2 = var8;
         var3 = var8.readUnsignedByte((byte) 90);
         stackIn_3_0 = ((128 & var3) != 0);
-        ja.field_e = stackIn_3_0;
+        GameMenuPage.field_e = stackIn_3_0;
         DebouncedFieldValidator.field_d = var3 & 127;
         bh.field_c = var8.readUnsignedByte((byte) 90);
         GameAppletShell.field_l = var8.readLong((byte) -89);

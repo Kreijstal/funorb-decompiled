@@ -245,7 +245,7 @@ final class MenuSelectionInput {
         }
         if (this.field_b == 0) {
           if (~gi.field_e == param1) {
-            if (of.field_G != 0) {
+            if (CheckboxWidget.field_G != 0) {
               if (this.field_b == 0) {
                 if (!this.field_g &&
                   !kd.field_d) {
@@ -270,14 +270,14 @@ final class MenuSelectionInput {
             this.field_b = 0;
           }
         } else {
-          if (0 != of.field_G) {
+          if (0 != CheckboxWidget.field_G) {
             if (this.field_l <= 0) {
               this.field_l = AccountRequestState.field_c;
             }
             this.field_l = this.field_l - 1;
           }
           if (~gi.field_e == param1 &&
-            of.field_G == 0) {
+            CheckboxWidget.field_G == 0) {
             this.field_b = 0;
           }
         }

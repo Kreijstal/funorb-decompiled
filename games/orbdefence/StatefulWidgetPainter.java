@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sj extends DefaultTextWidgetRenderer {
+final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
     static int field_x;
     static String[] field_u;
-    private sa field_w;
-    private sa[] field_v;
+    private WidgetStyleLayer field_w;
+    private WidgetStyleLayer[] field_v;
 
-    final static String b(boolean param0) {
+    final static String formatIncomingPacketDiagnostics(boolean param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -46,22 +46,22 @@ final class sj extends DefaultTextWidgetRenderer {
         return var1;
     }
 
-    public sj() {
-        this.field_v = new sa[6];
-        this.field_w = new sa();
-        sa dupTemp$0 = new sa();
+    public StatefulWidgetPainter() {
+        this.field_v = new WidgetStyleLayer[6];
+        this.field_w = new WidgetStyleLayer();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_v[0] = dupTemp$0;
-        sa var1 = dupTemp$0;
-        var1.b((byte) -31);
+        WidgetStyleLayer var1 = dupTemp$0;
+        var1.resetStyle((byte) -31);
     }
 
-    final void a(int param0, RgbSprite param1) {
+    final void setAllStateContentSprites(int param0, RgbSprite param1) {
         int var4 = 0;
-        sa[] var3 = null;
-        sa var5 = null;
+        WidgetStyleLayer[] var3 = null;
+        WidgetStyleLayer var5 = null;
         int var6 = 0;
-        sj var7 = null;
-        sa[] var8 = null;
+        StatefulWidgetPainter var7 = null;
+        WidgetStyleLayer[] var8 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -70,8 +70,8 @@ final class sj extends DefaultTextWidgetRenderer {
         var6 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != -1) {
-            var7 = (sj) null;
-            this.a(true, -7, (sj) null);
+            var7 = (StatefulWidgetPainter) null;
+            this.copyStateStylesTo(true, -7, (StatefulWidgetPainter) null);
           }
           var8 = this.field_v;
           var3 = var8;
@@ -96,19 +96,19 @@ final class sj extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(boolean param0, int param1, sj param2) {
+    private final void copyStateStylesTo(boolean param0, int param1, StatefulWidgetPainter param2) {
         int var4_int = 0;
-        sa dupTemp$0 = null;
-        sa stackIn_9_0 = null;
+        WidgetStyleLayer dupTemp$0 = null;
+        WidgetStyleLayer stackIn_9_0 = null;
         int stackIn_9_1 = 0;
-        sa stackIn_10_2 = null;
+        WidgetStyleLayer stackIn_10_2 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        sa var5 = null;
-        sa var6 = null;
+        WidgetStyleLayer var5 = null;
+        WidgetStyleLayer var6 = null;
         int var7 = 0;
         var7 = OrbDefence.field_D ? 1 : 0;
         try {
@@ -128,11 +128,11 @@ final class sj extends DefaultTextWidgetRenderer {
                 if (var6 != null) {
                   stackIn_10_2 = var6;
                 } else {
-                  dupTemp$0 = new sa();
+                  dupTemp$0 = new WidgetStyleLayer();
                   param2.field_v[var4_int] = dupTemp$0;
                   stackIn_10_2 = dupTemp$0;
                 }
-                ((sa) (Object) stackIn_9_0).a((byte) stackIn_9_1, stackIn_10_2);
+                ((WidgetStyleLayer) (Object) stackIn_9_0).copyStyleTo((byte) stackIn_9_1, stackIn_10_2);
               }
             }
             return;
@@ -153,7 +153,7 @@ final class sj extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static sh a(boolean param0, String param1, boolean param2, String param3) {
+    final static sh createLoginCredentialsFromText(boolean param0, String param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -170,7 +170,7 @@ final class sj extends DefaultTextWidgetRenderer {
           var4_long = 0L;
           if (!param0) {
             var7 = (String) null;
-            sj.a(true, (String) null, false, (String) null);
+            StatefulWidgetPainter.createLoginCredentialsFromText(true, (String) null, false, (String) null);
           }
           var6 = null;
           if (param1.indexOf('@') == -1) {
@@ -201,7 +201,7 @@ final class sj extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(int param0, RgbSprite[] param1, int param2) {
+    final void setStateFrameSprites(int param0, RgbSprite[] param1, int param2) {
         int var4_int = 0;
         if (param2 <= 85) {
           return;
@@ -209,7 +209,7 @@ final class sj extends DefaultTextWidgetRenderer {
         try {
           var4_int = param0;
           if (null == this.field_v[var4_int]) {
-            this.field_v[var4_int] = new sa();
+            this.field_v[var4_int] = new WidgetStyleLayer();
           }
           this.field_v[param0].field_b = param1;
         } catch (RuntimeException runtimeException) {
@@ -217,21 +217,21 @@ final class sj extends DefaultTextWidgetRenderer {
         }
     }
 
-    sj(sj param0, boolean param1) {
+    StatefulWidgetPainter(StatefulWidgetPainter param0, boolean param1) {
         this();
         try {
-          param0.a(param1, -19056, this);
+          param0.copyStateStylesTo(param1, -19056, this);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "sj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(int param0, RgbSprite[] param1) {
+    final void setAllStateFrameSprites(int param0, RgbSprite[] param1) {
         int var4 = 0;
-        sa[] var3 = null;
-        sa var5 = null;
+        WidgetStyleLayer[] var3 = null;
+        WidgetStyleLayer var5 = null;
         int var6 = 0;
-        sa[] var7 = null;
+        WidgetStyleLayer[] var7 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -265,11 +265,11 @@ final class sj extends DefaultTextWidgetRenderer {
         }
     }
 
-    final sa a(int param0, boolean param1) {
+    final WidgetStyleLayer createStateStyle(int param0, boolean param1) {
         if (!param1) {
-          return (sa) null;
+          return (WidgetStyleLayer) null;
         }
-        sa dupTemp$0 = new sa();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_v[param0] = dupTemp$0;
         return dupTemp$0;
     }
@@ -286,14 +286,14 @@ final class sj extends DefaultTextWidgetRenderer {
         String stackIn_33_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        sa var7 = null;
-        sa var9 = null;
+        WidgetStyleLayer var7 = null;
+        WidgetStyleLayer var9 = null;
         String var10 = null;
         InteractiveWidget var11 = null;
-        sa var12 = null;
-        sa var13 = null;
-        sa var14 = null;
-        sa var15 = null;
+        WidgetStyleLayer var12 = null;
+        WidgetStyleLayer var13 = null;
+        WidgetStyleLayer var14 = null;
+        WidgetStyleLayer var15 = null;
         try {
           if (!(param2 instanceof InteractiveWidget)) {
             stackIn_3_0 = null;
@@ -306,28 +306,28 @@ final class sj extends DefaultTextWidgetRenderer {
             param4 = param4 & var11.field_F;
           }
           var7 = this.field_v[0];
-          this.field_w.b((byte) -31);
-          var7.a(false, param0, param1, this.field_w, this, param2);
+          this.field_w.resetStyle((byte) -31);
+          var7.applyStyleOverrides(false, param0, param1, this.field_w, this, param2);
           if (param3 != -4394) {
             var10 = (String) null;
-            sj.a(true, (String) null, false, (String) null);
+            StatefulWidgetPainter.createLoginCredentialsFromText(true, (String) null, false, (String) null);
           }
           if (var11 != null) {
             if (var11.field_D) {
               var12 = this.field_v[1];
               if (var12 != null) {
-                var12.a(false, param0, param1, this.field_w, this, param2);
+                var12.applyStyleOverrides(false, param0, param1, this.field_w, this, param2);
               }
             }
             if (var11.field_t) {
               var13 = this.field_v[3];
               if (var11.field_v != 0 &&
                 var13 != null) {
-                var13.a(false, param0, param1, this.field_w, this, param2);
+                var13.applyStyleOverrides(false, param0, param1, this.field_w, this, param2);
               } else {
                 var9 = this.field_v[2];
                 if (var9 != null) {
-                  var9.a(false, param0, param1, this.field_w, this, param2);
+                  var9.applyStyleOverrides(false, param0, param1, this.field_w, this, param2);
                 }
               }
             }
@@ -335,16 +335,16 @@ final class sj extends DefaultTextWidgetRenderer {
           if (param2.isFocused(param3 ^ 4473)) {
             var14 = this.field_v[5];
             if (var14 != null) {
-              var14.a(false, param0, param1, this.field_w, this, param2);
+              var14.applyStyleOverrides(false, param0, param1, this.field_w, this, param2);
             }
           }
           if (!param4) {
             var15 = this.field_v[4];
             if (var15 != null) {
-              var15.a(false, param0, param1, this.field_w, this, param2);
+              var15.applyStyleOverrides(false, param0, param1, this.field_w, this, param2);
             }
           }
-          this.field_w.a(this, param0, param1, param2, param3 + 28577);
+          this.field_w.drawWidgetAppearance(this, param0, param1, param2, param3 + 28577);
           ValidatedTextField.g((byte) -105);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

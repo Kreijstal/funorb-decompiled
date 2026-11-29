@@ -65,7 +65,7 @@ final class og {
     }
 
     og(boolean param0) {
-        this.field_l = ja.field_e;
+        this.field_l = GameMenuPage.field_e;
         this.field_k = vj.field_a;
         this.field_e = bh.field_c;
         this.field_d = DebouncedFieldValidator.field_d;
@@ -82,7 +82,7 @@ final class og {
 
     static {
         field_n = new int[4];
-        km.a((byte) -84, 50);
+        IntrusiveDequeCursor.setSlideshowTiming((byte) -84, 50);
         field_j = "Play the game without logging in just yet";
     }
 }

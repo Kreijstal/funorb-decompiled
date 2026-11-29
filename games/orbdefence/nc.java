@@ -5,7 +5,7 @@ final class nc extends sf {
     static String field_Z;
     static java.math.BigInteger field_ab;
     static qd field_bb;
-    static ja[] field_cb;
+    static GameMenuPage[] field_cb;
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         DiskCacheWorker.field_f = param1;
@@ -57,6 +57,6 @@ final class nc extends sf {
     static {
         field_ab = new java.math.BigInteger("6757747274818513864204534133465045479284128469717186816691454417744823753827902036844748836683348383638677747113757906301249837209713747402067689777172847");
         field_bb = new qd();
-        field_cb = new ja[9];
+        field_cb = new GameMenuPage[9];
     }
 }

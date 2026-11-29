@@ -66,12 +66,12 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
 
     final static void b(int param0) {
         vh.field_q[4] = new int[]{5};
-        nc.field_cb[4] = new ja(4);
+        nc.field_cb[4] = new GameMenuPage(4);
         kg.a(30, 468, 32, (byte) -128, new int[]{8, 9, 10, 5}, 2, 400);
-        nc.field_cb[2] = new ja(2);
+        nc.field_cb[2] = new GameMenuPage(2);
         if (param0 >= tc.field_b) {
           vh.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
-          nc.field_cb[8] = new ja(8);
+          nc.field_cb[8] = new GameMenuPage(8);
           if (tc.field_b <= 0) {
             return;
           }
@@ -83,7 +83,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
         if (!MatchingFieldValidator.a((byte) 94, wc.field_c)) {
           vh.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
-          nc.field_cb[8] = new ja(8);
+          nc.field_cb[8] = new GameMenuPage(8);
           if (tc.field_b <= 0) {
             return;
           }
@@ -94,9 +94,9 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           return;
         }
         kg.a(50, 288, 32, (byte) -96, new int[]{1, 12, 13, 4, 3, 25, 7}, 1, 200);
-        nc.field_cb[1] = new ja(1);
+        nc.field_cb[1] = new GameMenuPage(1);
         vh.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
-        nc.field_cb[8] = new ja(8);
+        nc.field_cb[8] = new GameMenuPage(8);
         if (tc.field_b <= 0) {
           return;
         }

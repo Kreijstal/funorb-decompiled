@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static long field_L;
     static String field_I;
     static String[] field_N;
@@ -9,7 +9,7 @@ final class of extends InteractiveWidget {
     static int field_K;
     static int field_G;
 
-    of(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_D = param2 ? true : false;
@@ -18,7 +18,7 @@ final class of extends InteractiveWidget {
         }
     }
 
-    private of(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_j = mb.field_a.field_e;
@@ -43,7 +43,7 @@ final class of extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, param3);
     }
 
-    private of(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, mb.field_a.field_l, param1);
         try {
           this.field_j = mb.field_a.field_e;

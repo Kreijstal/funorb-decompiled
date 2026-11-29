@@ -582,7 +582,7 @@ final class nk {
                 SoftwareRasterizer.fillRectangleAlpha(var11 + 6, var12 + 6, var10 - 12, var10 - 12, 16777215, 128);
                 var6 = 0;
                 var5 = var8;
-                if (of.field_G == 1 &&
+                if (CheckboxWidget.field_G == 1 &&
                   var8 != this.field_f) {
                   this.field_f = var8;
                   MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
@@ -1088,7 +1088,7 @@ final class nk {
             RegistrationAgreementPane.field_I.drawRightAligned(MusicPatchPcmStream.field_n[25], 635, 50, 16777215, -1);
           }
         }
-        if (1 != of.field_G) {
+        if (1 != CheckboxWidget.field_G) {
           this.field_j = false;
         }
         if (this.field_m != -1) {
@@ -1096,12 +1096,12 @@ final class nk {
             !(this.field_m >= 16)));
           if (!decompiledSharedTail1) {
             var15 = 300;
-            var16 = jd.field_c.textHeight(sa.field_d[this.field_m], var15, 16);
+            var16 = jd.field_c.textHeight(WidgetStyleLayer.field_d[this.field_m], var15, 16);
             var17 = -var15 + 640;
             var18 = -var16 + 480 - 120;
             var19 = 8;
             MatchingFieldValidator.a(101, -(2 * var19) + var18, -(2 * var19) + var17, var16 + 2 * var19, var15 + var19 * 2);
-            jd.field_c.drawParagraph(sa.field_d[this.field_m], var17 - var19, -var19 + var18, var15, var16, 16777215, 0, 0, 1, 16);
+            jd.field_c.drawParagraph(WidgetStyleLayer.field_d[this.field_m], var17 - var19, -var19 + var18, var15, var16, 16777215, 0, 0, 1, 16);
             if (ua.field_a >= var17 - 2 * var19 &&
               DiskCacheWorker.field_d >= (-(var19 * 2) + var18) &&
               ua.field_a < (var15 + var17) &&
@@ -2011,7 +2011,7 @@ final class nk {
           if (this.field_o == 400 &&
             0 < wf.field_c.field_f.field_k &&
             44 >= wf.field_c.field_x &&
-            of.field_G == 0 &&
+            CheckboxWidget.field_G == 0 &&
             !IterableNodeHashTable.field_a[13]) {
             this.field_o = 399;
           }
@@ -2479,7 +2479,7 @@ final class nk {
                   }
                 }
               }
-              if (of.field_G == 1 &&
+              if (CheckboxWidget.field_G == 1 &&
                 !this.field_j &&
                 DiskCacheWorker.field_d < 360 &&
                 DiskCacheWorker.field_d > 60) {
@@ -2745,7 +2745,7 @@ final class nk {
                         break regionExit2;
                       }
                       if (gi.field_e != 1) {
-                        if (of.field_G != 1) {
+                        if (CheckboxWidget.field_G != 1) {
                           break regionExit2;
                         }
                         if (!IterableNodeHashTable.field_a[81]) {

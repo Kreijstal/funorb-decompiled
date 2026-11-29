@@ -40,7 +40,7 @@ final class hf extends IntrusiveNode {
           fb.a(-2, param1);
           RasterBuffer.a(param1, -237);
           f.a(param1, -17763);
-          OrbDefence.d(false);
+          OrbDefence.initializeLogoRasterization(false);
           DequeWidgetContainer.j(0);
           ji.field_b = -DualLinkDequeIterator.field_h + 0;
         } catch (RuntimeException runtimeException) {

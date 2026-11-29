@@ -72,8 +72,8 @@ final class j {
                 }
                 var6 = stackIn_27_0;
               }
-              if (AccountNameAvailabilityValidator.field_t.length < sj.field_u.length) {
-                stackIn_31_0 = sj.field_u.length;
+              if (AccountNameAvailabilityValidator.field_t.length < StatefulWidgetPainter.field_u.length) {
+                stackIn_31_0 = StatefulWidgetPainter.field_u.length;
               } else {
                 stackIn_31_0 = AccountNameAvailabilityValidator.field_t.length;
               }

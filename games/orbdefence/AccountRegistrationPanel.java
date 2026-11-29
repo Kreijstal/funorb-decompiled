@@ -5,7 +5,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     NameSuggestionsPanel field_M;
     static String field_H;
     static boolean field_N;
-    private of field_P;
+    private CheckboxWidget field_P;
     private ValidatedTextField field_O;
     static int field_C;
     private ValidatedTextField field_G;
@@ -86,7 +86,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_P = new of("", (WidgetEventListener) null, var1 != 0);
+        this.field_P = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_K = new InteractiveWidget(SoundCache.field_f, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(bi.field_b, (WidgetEventListener) null);
         this.field_B.field_i = bg.field_b;
@@ -120,7 +120,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, var3, "", 170, SocketArchiveNetworkClient.field_u, (byte) -81, this.field_G) + 5);
         var3 = var3 + this.addLabeledField(var3, this.field_D, 170, (byte) -82, TextFieldValidator.field_h);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, pf.field_c, lm.field_b, this.field_J, false) + 5);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, bh.field_a, ja.field_b, this.field_B, false) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, bh.field_a, GameMenuPage.field_b, this.field_B, false) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 170, ArchiveSourceManager.field_c, this.field_E, 25);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_m, 25, this.field_P, true, this.field_m - 120, 5, StandardContentDialog.field_bb, 11579568, rh.field_d);
         this.addChild(var4, (byte) 74);

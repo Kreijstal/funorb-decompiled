@@ -42,7 +42,7 @@ final class uh {
 
     final static String b(int param0) {
         if (PacketBuffer.field_m == qc.field_g) {
-          return of.field_H;
+          return CheckboxWidget.field_H;
         }
         if (param0 != 4) {
           return (String) null;

@@ -468,19 +468,19 @@ class UiWidget extends IntrusiveNode {
             gi.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = of.field_G;
+          ud.field_j = CheckboxWidget.field_G;
           fg.a(101, this.getTooltipText(-8235));
           return param2;
         }
-        if (of.field_K == 0) {
+        if (CheckboxWidget.field_K == 0) {
           if (gi.field_e == 0) {
-            if (of.field_G != 0) {
-              ud.field_j = of.field_G;
+            if (CheckboxWidget.field_G != 0) {
+              ud.field_j = CheckboxWidget.field_G;
               fg.a(101, this.getTooltipText(-8235));
               return param2;
             }
             if (ud.field_j == 0) {
-              ud.field_j = of.field_G;
+              ud.field_j = CheckboxWidget.field_G;
               fg.a(101, this.getTooltipText(-8235));
               return param2;
             }
@@ -497,7 +497,7 @@ class UiWidget extends IntrusiveNode {
               gi.field_e != 0) {
               this.blur(0);
             }
-            ud.field_j = of.field_G;
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
@@ -508,13 +508,13 @@ class UiWidget extends IntrusiveNode {
               this.blur(0);
               if (var7 != 0) {
                 param2 = false;
-                if (of.field_G != 0) {
-                  ud.field_j = of.field_G;
+                if (CheckboxWidget.field_G != 0) {
+                  ud.field_j = CheckboxWidget.field_G;
                   fg.a(101, this.getTooltipText(-8235));
                   return param2;
                 }
                 if (ud.field_j == 0) {
-                  ud.field_j = of.field_G;
+                  ud.field_j = CheckboxWidget.field_G;
                   fg.a(101, this.getTooltipText(-8235));
                   return param2;
                 }
@@ -529,19 +529,19 @@ class UiWidget extends IntrusiveNode {
                 if (gi.field_e != 0) {
                   this.blur(0);
                 }
-                ud.field_j = of.field_G;
+                ud.field_j = CheckboxWidget.field_G;
                 fg.a(101, this.getTooltipText(-8235));
                 return param2;
               }
             }
           }
-          if (of.field_G != 0) {
-            ud.field_j = of.field_G;
+          if (CheckboxWidget.field_G != 0) {
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
           if (ud.field_j == 0) {
-            ud.field_j = of.field_G;
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
@@ -558,14 +558,14 @@ class UiWidget extends IntrusiveNode {
             gi.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = of.field_G;
+          ud.field_j = CheckboxWidget.field_G;
           fg.a(101, this.getTooltipText(-8235));
           return param2;
         }
         if (var5 != 0) {
-          this.handleWheel(param1, param3, param0, of.field_K, ua.field_a, DiskCacheWorker.field_d, this);
+          this.handleWheel(param1, param3, param0, CheckboxWidget.field_K, ua.field_a, DiskCacheWorker.field_d, this);
           if (gi.field_e == 0) {
-            if (of.field_G == 0 &&
+            if (CheckboxWidget.field_G == 0 &&
               ud.field_j != 0) {
               this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
               var15 = DelegatingCanvas.field_c;
@@ -581,7 +581,7 @@ class UiWidget extends IntrusiveNode {
                 this.blur(0);
               }
             }
-            ud.field_j = of.field_G;
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
@@ -591,7 +591,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(0);
             if (var7 != 0) {
               param2 = false;
-              if (of.field_G == 0 &&
+              if (CheckboxWidget.field_G == 0 &&
                 ud.field_j != 0) {
                 this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
                 var16 = DelegatingCanvas.field_c;
@@ -606,18 +606,18 @@ class UiWidget extends IntrusiveNode {
                   this.blur(0);
                 }
               }
-              ud.field_j = of.field_G;
+              ud.field_j = CheckboxWidget.field_G;
               fg.a(101, this.getTooltipText(-8235));
               return param2;
             }
           }
-          if (of.field_G != 0) {
-            ud.field_j = of.field_G;
+          if (CheckboxWidget.field_G != 0) {
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
           if (ud.field_j == 0) {
-            ud.field_j = of.field_G;
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
@@ -634,18 +634,18 @@ class UiWidget extends IntrusiveNode {
             gi.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = of.field_G;
+          ud.field_j = CheckboxWidget.field_G;
           fg.a(101, this.getTooltipText(-8235));
           return param2;
         }
         if (gi.field_e == 0) {
-          if (of.field_G != 0) {
-            ud.field_j = of.field_G;
+          if (CheckboxWidget.field_G != 0) {
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
           if (ud.field_j == 0) {
-            ud.field_j = of.field_G;
+            ud.field_j = CheckboxWidget.field_G;
             fg.a(101, this.getTooltipText(-8235));
             return param2;
           }
@@ -662,7 +662,7 @@ class UiWidget extends IntrusiveNode {
             gi.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = of.field_G;
+          ud.field_j = CheckboxWidget.field_G;
           fg.a(101, this.getTooltipText(-8235));
           return param2;
         }
@@ -670,13 +670,13 @@ class UiWidget extends IntrusiveNode {
           param2 = false;
         } else {
         }
-        if (of.field_G != 0) {
-          ud.field_j = of.field_G;
+        if (CheckboxWidget.field_G != 0) {
+          ud.field_j = CheckboxWidget.field_G;
           fg.a(101, this.getTooltipText(-8235));
           return param2;
         }
         if (ud.field_j == 0) {
-          ud.field_j = of.field_G;
+          ud.field_j = CheckboxWidget.field_G;
           fg.a(101, this.getTooltipText(-8235));
           return param2;
         }
@@ -693,7 +693,7 @@ class UiWidget extends IntrusiveNode {
           gi.field_e != 0) {
           this.blur(0);
         }
-        ud.field_j = of.field_G;
+        ud.field_j = CheckboxWidget.field_G;
         fg.a(101, this.getTooltipText(-8235));
         return param2;
     }
