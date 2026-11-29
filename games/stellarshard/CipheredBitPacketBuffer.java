@@ -106,7 +106,7 @@ final class CipheredBitPacketBuffer extends PacketBuffer {
             CipheredBitPacketBuffer.findFreeScorePopupSlot(28);
           }
           for (var1_int = 0; var1_int < 1000; var1_int++) {
-            if (null == hf.field_e[var1_int]) {
+            if (null == EmailLoginCredentials.field_e[var1_int]) {
               stackIn_8_0 = var1_int;
               return stackIn_8_0;
             }

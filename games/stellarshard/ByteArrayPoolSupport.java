@@ -31,7 +31,7 @@ final class ByteArrayPoolSupport {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = nh.a(var6, false);
+          var2 = Base37LoginCredentials.normalizeAccountName(var6, false);
           if (param1 != -98) {
             field_a = 46;
           }
@@ -41,7 +41,7 @@ final class ByteArrayPoolSupport {
           var3 = (fd) (GameApplet.field_n.a((long)var2.hashCode(), param1 - 18));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_rb);
-            var4 = nh.a(var7, false);
+            var4 = Base37LoginCredentials.normalizeAccountName(var7, false);
             if (var4 == null) {
               var4 = var3.field_rb;
             }
@@ -107,12 +107,12 @@ final class ByteArrayPoolSupport {
         if (PcmOutputWorker.field_i != null) {
           for (var2 = 0; var2 < GrowableIntArray.field_a.length; var2++) {
             if (GrowableIntArray.field_a[var2] == param0 &&
-              tc.field_s[var2] > 0) {
-              dupTemp$3 = tc.field_s[var2] - 1;
+              StatefulSpriteWidgetRenderer.field_s[var2] > 0) {
+              dupTemp$3 = StatefulSpriteWidgetRenderer.field_s[var2] - 1;
               arrayValue$4 = PcmOutputWorker.field_i[var2];
-              tc.field_s[var2] = dupTemp$3;
+              StatefulSpriteWidgetRenderer.field_s[var2] = dupTemp$3;
               var3 = arrayValue$4[dupTemp$3];
-              PcmOutputWorker.field_i[var2][tc.field_s[var2]] = null;
+              PcmOutputWorker.field_i[var2][StatefulSpriteWidgetRenderer.field_s[var2]] = null;
               return var3;
             }
           }

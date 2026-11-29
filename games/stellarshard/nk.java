@@ -11,10 +11,10 @@ final class nk {
     static int[] field_a;
     int field_f;
 
-    final static hc a(int param0) {
+    final static WidgetThemeAndTooltipStyle a(int param0) {
         if (ue.field_e == null) {
-          ue.field_e = new hc();
-          ue.field_e.a(1, si.field_V);
+          ue.field_e = new WidgetThemeAndTooltipStyle();
+          ue.field_e.initializeDefaultWidgetTheme(1, si.field_V);
           ue.field_e.field_c = 0;
           ue.field_e.field_p = 2763306;
           ue.field_e.field_i = 7697781;

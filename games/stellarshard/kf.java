@@ -17,7 +17,7 @@ final class kf implements WidgetRenderer {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
-        n var5 = null;
+        StartupLogoMesh var5 = null;
         var4 = stellarshard.field_B;
         try {
           while (true) {
@@ -34,8 +34,8 @@ final class kf implements WidgetRenderer {
           param0.setVisible(false);
           param0.dispose();
           if (param1 != 16711935) {
-            var5 = (n) null;
-            kf.a(-121, 1, -112, -24, -75, 3, (n) null, -21);
+            var5 = (StartupLogoMesh) null;
+            kf.a(-121, 1, -112, -24, -75, 3, (StartupLogoMesh) null, -21);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -75,7 +75,7 @@ final class kf implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, n param6, int param7) {
+    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, StartupLogoMesh param6, int param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -121,7 +121,7 @@ final class kf implements WidgetRenderer {
         int var40 = 0;
         int[] var41 = null;
         int var44 = 0;
-        n var45 = null;
+        StartupLogoMesh var45 = null;
         int[] var50 = null;
         int[] var55 = null;
         byte[] var61 = null;
@@ -150,7 +150,7 @@ final class kf implements WidgetRenderer {
           var41 = var50;
           var8 = var41;
           var65 = new int[param6.field_D];
-          var64 = hc.field_f;
+          var64 = WidgetThemeAndTooltipStyle.field_f;
           var63 = le.field_m;
           var62 = fl.field_d;
           for (var13 = 0; param6.field_D > var13; var13++) {
@@ -183,24 +183,24 @@ final class kf implements WidgetRenderer {
           var14Lifetime1 = -37 / ((param0 + 16) / 33);
           var44 = 0;
           var13Lifetime1 = var44;
-          while (var44 < ld.field_A) {
+          while (var44 < StrongObjectCacheEntry.field_A) {
             var14Lifetime2 = ArchiveRequest.field_z[var44];
             var15Lifetime1 = param6.field_l[var14Lifetime2];
             var16 = param6.field_z[var14Lifetime2];
             var17 = param6.field_m[var14Lifetime2];
-            if (hc.field_f.length > param6.field_M[var14Lifetime2]) {
+            if (WidgetThemeAndTooltipStyle.field_f.length > param6.field_M[var14Lifetime2]) {
               stackIn_24_0 = param6.field_M[var14Lifetime2];
             } else {
               stackIn_24_0 = -1;
             }
             var18 = stackIn_24_0;
-            if (hc.field_f.length > param6.field_h[var14Lifetime2]) {
+            if (WidgetThemeAndTooltipStyle.field_f.length > param6.field_h[var14Lifetime2]) {
               stackIn_27_0 = param6.field_h[var14Lifetime2];
             } else {
               stackIn_27_0 = -1;
             }
             var19 = stackIn_27_0;
-            if (hc.field_f.length > param6.field_v[var14Lifetime2]) {
+            if (WidgetThemeAndTooltipStyle.field_f.length > param6.field_v[var14Lifetime2]) {
               stackIn_30_0 = param6.field_v[var14Lifetime2];
             } else {
               stackIn_30_0 = -1;
@@ -216,11 +216,11 @@ final class kf implements WidgetRenderer {
               stackIn_37_0 = null;
             }
             var21 = stackIn_37_0;
-            var22 = nh.field_d[var15Lifetime1];
+            var22 = Base37LoginCredentials.field_d[var15Lifetime1];
             var23 = od.field_s[var15Lifetime1];
-            var24 = nh.field_d[var16];
+            var24 = Base37LoginCredentials.field_d[var16];
             var25 = od.field_s[var16];
-            var26 = nh.field_d[var17];
+            var26 = Base37LoginCredentials.field_d[var17];
             var27 = od.field_s[var17];
             if (var18 == var19 &&
               var19 == var20) {

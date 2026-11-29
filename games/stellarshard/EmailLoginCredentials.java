@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hf extends sk {
+final class EmailLoginCredentials extends LoginCredentials {
     static IntrusiveDeque field_i;
     private String field_d;
     static String field_g;
@@ -10,8 +10,8 @@ final class hf extends sk {
     static boolean field_f;
     static ScorePopup[] field_e;
 
-    final static void c(int param0) {
-        if (ni.field_d == 0 - tc.field_p) {
+    final static void advanceStartupLogoAnimation(int param0) {
+        if (ni.field_d == 0 - StatefulSpriteWidgetRenderer.field_p) {
           ni.field_d = ni.field_d + 1;
           if (param0 == 250) {
             return;
@@ -19,7 +19,7 @@ final class hf extends sk {
           field_f = true;
           return;
         }
-        if (-tc.field_p + 250 != ni.field_d) {
+        if (-StatefulSpriteWidgetRenderer.field_p + 250 != ni.field_d) {
           ni.field_d = ni.field_d + 1;
           if (param0 == 250) {
             return;
@@ -34,7 +34,7 @@ final class hf extends sk {
         field_f = true;
     }
 
-    final static void a(fk param0, int param1, int param2) {
+    final static void queueAchievementUnlock(fk param0, int param1, int param2) {
         if (param1 <= 1) {
           return;
         }
@@ -46,7 +46,7 @@ final class hf extends sk {
         }
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeCredentials(int param0, PacketBuffer param1) {
         try {
           param1.writePrefixedString(102, this.field_h);
           param1.writeBase38String(false, this.field_d);
@@ -58,7 +58,7 @@ final class hf extends sk {
         }
     }
 
-    final static java.applet.Applet a(byte param0) {
+    final static java.applet.Applet getActiveApplet(byte param0) {
         if (GameApplet.field_c != null) {
           return GameApplet.field_c;
         }
@@ -69,7 +69,7 @@ final class hf extends sk {
         return (java.applet.Applet) ((Object) ProxySocketConnector.field_j);
     }
 
-    public static void b(int param0) {
+    public static void clearEmailCredentialSupportReferences(int param0) {
         if (param0 == -27159) {
           field_j = null;
           field_e = null;
@@ -77,22 +77,22 @@ final class hf extends sk {
           field_g = null;
           return;
         }
-        hf.c(-14);
+        EmailLoginCredentials.advanceStartupLogoAnimation(-14);
         field_j = null;
         field_e = null;
         field_i = null;
         field_g = null;
     }
 
-    final ua a(int param0) {
+    final LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 160) {
-          hf.c(76);
-          return hc.field_s;
+          EmailLoginCredentials.advanceStartupLogoAnimation(76);
+          return WidgetThemeAndTooltipStyle.field_s;
         }
-        return hc.field_s;
+        return WidgetThemeAndTooltipStyle.field_s;
     }
 
-    hf(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_h = param0;
           this.field_d = param1;
@@ -101,7 +101,7 @@ final class hf extends sk {
         }
     }
 
-    final static boolean a(int param0, boolean param1, int param2, byte param3) {
+    final static boolean rankingRowPrecedes(int param0, boolean param1, int param2, byte param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -132,7 +132,7 @@ final class hf extends sk {
             }
             return !(param0 <= param2);
           }
-          hf.b(-31);
+          EmailLoginCredentials.clearEmailCredentialSupportReferences(-31);
           var5Lifetime3 = vc.field_f[param0] + PcmOutputWorker.field_g[param0] + wb.field_e[param0];
           if (var5Lifetime3 > var4) {
             return true;
@@ -165,7 +165,7 @@ final class hf extends sk {
           }
           return !(param0 <= param2);
         }
-        hf.b(-31);
+        EmailLoginCredentials.clearEmailCredentialSupportReferences(-31);
         var5Lifetime2 = vc.field_f[param0] + PcmOutputWorker.field_g[param0] + wb.field_e[param0];
         if (var5Lifetime2 > var4Lifetime1) {
           return true;

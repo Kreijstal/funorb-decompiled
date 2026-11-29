@@ -433,7 +433,7 @@ final class LevelScreen extends ib {
                 if (param1 != 9) {
                   return;
                 }
-                n.field_L = 255;
+                StartupLogoMesh.field_L = 255;
                 if (AsyncUrlDownload.field_e) {
                   this.field_l = -1;
                   if (var4 != 0) {
@@ -455,7 +455,7 @@ final class LevelScreen extends ib {
               }
               ProxyAuthenticationRequiredException.field_c = 2;
               oc.field_d = false;
-              n.field_L = 255;
+              StartupLogoMesh.field_L = 255;
               if (!AsyncUrlDownload.field_e) {
                 this.field_l = 9;
                 if (var4 == 0) {
@@ -479,7 +479,7 @@ final class LevelScreen extends ib {
                 if (param1 != 9) {
                   return;
                 }
-                n.field_L = 255;
+                StartupLogoMesh.field_L = 255;
                 if (!AsyncUrlDownload.field_e) {
                   this.field_l = 6;
                   if (var4 != 0) {
@@ -522,7 +522,7 @@ final class LevelScreen extends ib {
                   this.field_l = -1;
                 }
                 ProxyAuthenticationRequiredException.field_c = 0;
-                n.field_L = 255;
+                StartupLogoMesh.field_L = 255;
                 gh.field_d = null;
                 if (!DualLinkNode.a(-1)) {
                   if (0 < ue.field_a) {
@@ -615,7 +615,7 @@ final class LevelScreen extends ib {
                         if (decompiledFrameRemainder0) {
                           if (param1 == 2) {
                             if (1 != ProxyAuthenticationRequiredException.field_c) {
-                              n.field_L = 255;
+                              StartupLogoMesh.field_L = 255;
                             }
                             ProxyAuthenticationRequiredException.field_c = 1;
                             if (!AsyncUrlDownload.field_e) {
@@ -631,7 +631,7 @@ final class LevelScreen extends ib {
                             if (param1 == 7) {
                               if (!DualLinkDequeIterator.field_i) {
                                 if (ProxyAuthenticationRequiredException.field_c != 3) {
-                                  n.field_L = 255;
+                                  StartupLogoMesh.field_L = 255;
                                 }
                                 if (AsyncUrlDownload.field_e) {
                                   this.field_l = -1;
@@ -664,10 +664,10 @@ final class LevelScreen extends ib {
                               if ((decompiledFrameRemainder0) &&
                                 (decompiledFrameRemainder0 = !(DualLinkDequeIterator.field_i))) {
                                 if (!DualLinkNode.a(-1)) {
-                                  gh.field_d = bk.a(3, 10, 1, param0 ^ 441, 5);
+                                  gh.field_d = AccountNameValidationResult.getOrRequestRankingTable(3, 10, 1, param0 ^ 441, 5);
                                 }
                                 if (2 != ProxyAuthenticationRequiredException.field_c) {
-                                  n.field_L = 255;
+                                  StartupLogoMesh.field_L = 255;
                                 }
                                 ProxyAuthenticationRequiredException.field_c = 2;
                                 if (AsyncUrlDownload.field_e) {
@@ -712,7 +712,7 @@ final class LevelScreen extends ib {
                               DualLinkDequeIterator.field_e = null;
                               qd.field_j.requestFocus();
                             }
-                            df.openQuitPage(false, hf.a((byte) -93));
+                            df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
                           }
                         }
                       } else {
@@ -726,7 +726,7 @@ final class LevelScreen extends ib {
                             DualLinkDequeIterator.field_e = null;
                             qd.field_j.requestFocus();
                           }
-                          df.openQuitPage(false, hf.a((byte) -93));
+                          df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
                         }
                       }
                     }
@@ -739,14 +739,14 @@ final class LevelScreen extends ib {
                   DualLinkDequeIterator.field_e = null;
                   qd.field_j.requestFocus();
                 }
-                df.openQuitPage(false, hf.a((byte) -93));
+                df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
               }
               if (var4 == 0) {
                 return;
               }
             }
             if (param1 == 9) {
-              n.field_L = 255;
+              StartupLogoMesh.field_L = 255;
               ProxyAuthenticationRequiredException.field_c = 0;
               if (AsyncUrlDownload.field_e) {
                 this.field_l = -1;
@@ -777,7 +777,7 @@ final class LevelScreen extends ib {
                 }
                 this.field_l = stackIn_27_1;
               }
-              n.field_L = 255;
+              StartupLogoMesh.field_L = 255;
               ProxyAuthenticationRequiredException.field_c = 0;
               if (var4 == 0) {
                 return;
@@ -808,7 +808,7 @@ final class LevelScreen extends ib {
         this.field_p = 0;
         try {
           nj.field_f = new int[10];
-          n.field_L = 255;
+          StartupLogoMesh.field_L = 255;
           ProxyAuthenticationRequiredException.field_c = 0;
           this.field_l = 0;
           if (!DualLinkDequeIterator.field_i &&
@@ -1296,7 +1296,7 @@ final class LevelScreen extends ib {
           if ((decompiledFrameRemainder3) &&
             (ProxyAuthenticationRequiredException.field_c == 7)) {
             if (DualLinkNode.a(-1)) {
-              n.field_L = 255;
+              StartupLogoMesh.field_L = 255;
               ProxyAuthenticationRequiredException.field_c = RadialSelectorWidget.field_O;
               decompiledFrameRemainder3 = (var14 != 0);
             }
@@ -1428,9 +1428,9 @@ final class LevelScreen extends ib {
             ((BinaryBitmapFont) (Object) stackIn_104_0).drawCentred(ch.a(stackIn_105_1, stackIn_109_2, stackIn_113_3, 0), 320, var4 + var3, 10742263, -1);
             stackIn_116_1 = 320;
             stackIn_116_2 = -4;
-            stackIn_117_3 = (ld.field_F == 0);
+            stackIn_117_3 = (StrongObjectCacheEntry.field_F == 0);
             if (this.a(stackIn_116_1, stackIn_116_2, stackIn_117_3, var4 * 3 + var3, AsyncUrlDownload.field_e, ContentTransitionDialog.field_T, 5883647) &&
-              n.field_L <= 0) {
+              StartupLogoMesh.field_L <= 0) {
               am.a(5, 4, -122);
             }
             stackIn_126_0 = var2;
@@ -1441,7 +1441,7 @@ final class LevelScreen extends ib {
             ((BinaryBitmapFont) (Object) stackIn_126_0).drawCentred(pe.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_127_1, stackIn_131_2, stackIn_134_3, stackIn_135_4), 320, 30 + (3 * var4 + var3), 10742263, -1);
             stackIn_138_1 = 320;
             stackIn_138_2 = param0 ^ -87;
-            stackIn_139_3 = (ld.field_F == 1);
+            stackIn_139_3 = (StrongObjectCacheEntry.field_F == 1);
             if (this.a(stackIn_138_1, stackIn_138_2, stackIn_139_3, 30 + var4 / 2 + (var3 + 4 * var4), AsyncUrlDownload.field_e, sg.field_b, 5883647)) {
               oc.field_d = false;
               ProxyAuthenticationRequiredException.field_a = 0;
@@ -1450,7 +1450,7 @@ final class LevelScreen extends ib {
               ue.field_c.clear((byte) -8);
               tf.field_a.clear((byte) -8);
               qi.level = 0;
-              n.field_L = 255;
+              StartupLogoMesh.field_L = 255;
               ProxyAuthenticationRequiredException.field_c = 8;
             }
             stackIn_145_0 = var2;
@@ -1459,7 +1459,7 @@ final class LevelScreen extends ib {
             stackIn_153_3 = 6;
             stackIn_154_4 = !(tf.field_a.isEmpty(param0 - 85));
             ((BinaryBitmapFont) (Object) stackIn_145_0).drawCentred(stellarshard.a(stackIn_146_1, stackIn_150_2, stackIn_153_3, stackIn_154_4), 320, 4 * var4 + var3 + 60, 10742263, -1);
-            SoftwareRasterizer.fillRectangleAlpha(112, 190, 416, 80 + var4 * 5, 16777215, n.field_L);
+            SoftwareRasterizer.fillRectangleAlpha(112, 190, 416, 80 + var4 * 5, 16777215, StartupLogoMesh.field_L);
           }
           if (decompiledFrameCompleted1) {
             stackIn_156_0 = ~ProxyAuthenticationRequiredException.field_c;
@@ -1552,7 +1552,7 @@ final class LevelScreen extends ib {
             qj.field_a.drawCentred(var5_ref_StringLifetime1, var2_intLifetime1Lifetime1, 1 + var3Lifetime1Lifetime4, 0, -1);
             qj.field_a.drawCentred(var5_ref_StringLifetime1, var2_intLifetime1Lifetime1, var3Lifetime1Lifetime4 - 1, 0, -1);
             qj.field_a.drawCentred(var5_ref_StringLifetime1, var2_intLifetime1Lifetime1, var3Lifetime1Lifetime4, 16777215, -1);
-            SoftwareRasterizer.fillRectangleAlpha(12, 96, 616, 336, 16777215, n.field_L);
+            SoftwareRasterizer.fillRectangleAlpha(12, 96, 616, 336, 16777215, StartupLogoMesh.field_L);
           }
           boolean decompiledFrameCompleted0 = true;
           if (ProxyAuthenticationRequiredException.field_c == 2) {
@@ -1575,7 +1575,7 @@ final class LevelScreen extends ib {
             }
             if (decompiledFrameRemainder1) {
               if (gh.field_d == null) {
-                gh.field_d = bk.a(3, 10, 1, 17, 5);
+                gh.field_d = AccountNameValidationResult.getOrRequestRankingTable(3, 10, 1, 17, 5);
               }
               boolean decompiledFrameRemainder0 = true;
               if (!gh.field_d.field_s) {
@@ -1713,7 +1713,7 @@ final class LevelScreen extends ib {
               }
             }
             if (decompiledFrameCompleted0) {
-              SoftwareRasterizer.fillRectangleAlpha(128, 105, 384, 295, 16777215, n.field_L);
+              SoftwareRasterizer.fillRectangleAlpha(128, 105, 384, 295, 16777215, StartupLogoMesh.field_L);
             }
           }
           if (ProxyAuthenticationRequiredException.field_c == 3) {
@@ -1824,7 +1824,7 @@ final class LevelScreen extends ib {
                           uf.field_g.draw(132, var9Lifetime2);
                         }
                         var9Lifetime2 = var9Lifetime2 + qj.field_a.field_N;
-                        qj.field_a.drawParagraph(hc.field_t[var7Lifetime2] + "<br><br>" + bb.field_h + ArchiveProvider.field_d[var7Lifetime2] + "<br><br>" + dd.field_b + am.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
+                        qj.field_a.drawParagraph(WidgetThemeAndTooltipStyle.field_t[var7Lifetime2] + "<br><br>" + bb.field_h + ArchiveProvider.field_d[var7Lifetime2] + "<br><br>" + dd.field_b + am.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
                         var10Lifetime1 = am.field_d[var7Lifetime2];
                         var11 = 0;
                         while (var10Lifetime1 > var11) {
@@ -1859,7 +1859,7 @@ final class LevelScreen extends ib {
               }
               break;
             }
-            SoftwareRasterizer.fillRectangleAlpha(stackIn_407_0, stackIn_407_1, 424, 328, 16777215, n.field_L);
+            SoftwareRasterizer.fillRectangleAlpha(stackIn_407_0, stackIn_407_1, 424, 328, 16777215, StartupLogoMesh.field_L);
           }
           super.a(param0);
           return;

@@ -11,7 +11,7 @@ abstract class ByteStorage {
     final static void a(java.awt.Canvas param0, int param1) {
         try {
           if (11 == eg.field_d) {
-            tc.d(1);
+            StatefulSpriteWidgetRenderer.checkRendererInitializationGuard(1);
           }
           if (param1 >= -96) {
             field_a = 100;

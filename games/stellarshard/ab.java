@@ -17,7 +17,7 @@ final class ab {
 
     final static void a(ResourceArchive param0, boolean param1, int param2, PcmStreamMixer param3) {
         try {
-          tc.field_p = param2 * MatchingFieldValidator.f((byte) -106) / 1000;
+          StatefulSpriteWidgetRenderer.field_p = param2 * MatchingFieldValidator.f((byte) -106) / 1000;
           hj.a(param0, 23987);
           EditableTextField.a(36, param0);
           k.a(param0, 3);
@@ -26,7 +26,7 @@ final class ab {
           }
           TextFieldValidator.e(25536);
           th.a((byte) -84);
-          ni.field_d = 0 - tc.field_p;
+          ni.field_d = 0 - StatefulSpriteWidgetRenderer.field_p;
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "ab.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

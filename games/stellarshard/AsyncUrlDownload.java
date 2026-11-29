@@ -93,7 +93,7 @@ final class AsyncUrlDownload implements Runnable {
         if (DualLinkNode.field_q != null) {
           return (java.awt.Container) ((Object) DualLinkNode.field_q);
         }
-        return (java.awt.Container) ((Object) hf.a((byte) -112));
+        return (java.awt.Container) ((Object) EmailLoginCredentials.getActiveApplet((byte) -112));
     }
 
     final synchronized boolean pollDownloadCompletion(int param0) {

@@ -63,12 +63,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (this.field_eb) {
                 stackIn_12_3 = EmailFormatValidator.field_l;
               } else {
-                stackIn_12_3 = bk.field_e;
+                stackIn_12_3 = AccountNameValidationResult.field_e;
               }
               ((DialogMessagePane) (Object) stackIn_11_0).addActionButton(stackIn_11_1, stackIn_11_2, stackIn_12_3);
             }
           } else {
-            var6.addActionButton(-31805, 11, gj.field_s);
+            var6.addActionButton(-31805, 11, ObjectCacheEntry.field_s);
             var6.addActionButton(-31805, 17, CachedArchiveSource.field_z);
           }
           if (param2 != 77) {
@@ -193,7 +193,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.field_eb = true;
           }
           if (!this.field_fb) {
-            gf.a(hf.a((byte) -6), "tochangedisplayname.ws", 16729);
+            gf.a(EmailLoginCredentials.getActiveApplet((byte) -6), "tochangedisplayname.ws", 16729);
             return;
           }
           rh.a(3, (byte) -72);
@@ -284,14 +284,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return (fd) (stackIn_9_0);
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = nh.a(var6, false);
+          var2 = Base37LoginCredentials.normalizeAccountName(var6, false);
           if (var2 == null) {
             return null;
           }
           var3 = (fd) (GameApplet.field_k.a((long)var2.hashCode(), -119));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_rb);
-            var4 = nh.a(var7, false);
+            var4 = Base37LoginCredentials.normalizeAccountName(var7, false);
             if (var4.equals(var2)) {
               stackIn_19_0 = var3;
               return stackIn_19_0;

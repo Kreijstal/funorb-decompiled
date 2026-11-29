@@ -56,7 +56,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_D.field_v = (WidgetEventListener) (this);
         this.field_I.field_v = (WidgetEventListener) (this);
         this.field_D.field_x = DelegatingCanvas.field_c;
-        this.field_I.field_x = ua.field_f;
+        this.field_I.field_x = LoginCredentialKind.field_f;
         this.addChild(4, this.field_F);
         this.addChild(4, this.field_D);
         this.addChild(4, this.field_I);

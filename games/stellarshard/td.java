@@ -43,7 +43,7 @@ final class td {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
-          if (!SecondaryNodeQueue.field_f.a(true)) {
+          if (!SecondaryNodeQueue.field_f.hasValidationResponse(true)) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }

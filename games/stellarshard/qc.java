@@ -25,7 +25,7 @@ final class qc {
         try {
           GzipDecompressor.field_b = GzipDecompressor.field_b + 65536;
           while (65536 <= wi.a(GzipDecompressor.field_b, (byte) 98, cj.field_d)) {
-            gj.field_v = gj.field_v + 1;
+            ObjectCacheEntry.field_v = ObjectCacheEntry.field_v + 1;
             GzipDecompressor.field_b = GzipDecompressor.field_b - cj.field_d;
           }
           if (param0 > -110) {
@@ -57,7 +57,7 @@ final class qc {
               }
             }
             if (cj.field_a <= CipheredBitPacketBuffer.field_w) {
-              tc.field_w = nk.field_c;
+              StatefulSpriteWidgetRenderer.field_w = nk.field_c;
               if (nj.field_g) {
                 nk.field_c = nk.field_c + 1;
                 if (var2_int <= nk.field_c) {
@@ -202,7 +202,7 @@ final class qc {
           PcmResampler.field_g = true;
           NetworkGameClient.field_s = param0;
           if (NetworkGameClient.field_s == 0) {
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, ValidationStatusIcon.field_G);
+            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ValidationStatusIcon.field_G);
             var4 = 3 + var3_int;
             RegistrationAgreementPane.field_J = new int[var4];
             stellarshard.field_L = new String[var4];
@@ -211,7 +211,7 @@ final class qc {
             }
             pk.field_j = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
-              stellarshard.field_L[var5] = hc.field_m[var5];
+              stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
             }
             stellarshard.field_L[-3 + var4] = "";
             stellarshard.field_L[-2 + var4] = AgeValidator.field_l;
@@ -221,7 +221,7 @@ final class qc {
             RegistrationAgreementPane.field_J[var4 - 1] = 1;
             pk.field_j[1] = 5;
           } else if (NetworkGameClient.field_s == 1) {
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, ValidationStatusIcon.field_G);
+            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ValidationStatusIcon.field_G);
             var4 = 2 + var3_int;
             stellarshard.field_L = new String[var4];
             RegistrationAgreementPane.field_J = new int[var4];
@@ -230,7 +230,7 @@ final class qc {
             }
             pk.field_j = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              stellarshard.field_L[var5] = hc.field_m[var5];
+              stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
             }
             stellarshard.field_L[-2 + var4] = "";
             stellarshard.field_L[var4 - 1] = td.field_a;
@@ -239,9 +239,9 @@ final class qc {
           } else if (NetworkGameClient.field_s != 2) {
             if (NetworkGameClient.field_s == 3) {
               if (DebouncedFieldValidator.field_d.privilegedTasksEnabled) {
-                var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, ModalDialogHost.field_E);
+                var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ModalDialogHost.field_E);
               } else {
-                var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, ld.field_D);
+                var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, StrongObjectCacheEntry.field_D);
               }
               var4 = var3_int + 2;
               stellarshard.field_L = new String[var4];
@@ -251,14 +251,14 @@ final class qc {
               }
               pk.field_j = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                stellarshard.field_L[var5] = hc.field_m[var5];
+                stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 2] = "";
               stellarshard.field_L[-1 + var4] = td.field_a;
               RegistrationAgreementPane.field_J[var4 - 1] = 0;
               pk.field_j[0] = 5;
             } else if (NetworkGameClient.field_s == 4) {
-              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, wh.field_d);
+              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, wh.field_d);
               var4 = var3_int + 2;
               RegistrationAgreementPane.field_J = new int[var4];
               stellarshard.field_L = new String[var4];
@@ -267,7 +267,7 @@ final class qc {
               }
               pk.field_j = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                stellarshard.field_L[var5] = hc.field_m[var5];
+                stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 2] = "";
               stellarshard.field_L[var4 - 1] = td.field_a;
@@ -277,7 +277,7 @@ final class qc {
               if (NetworkGameClient.field_s != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, df.field_k);
+              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, df.field_k);
               var4 = var3_int + 3;
               stellarshard.field_L = new String[var4];
               RegistrationAgreementPane.field_J = new int[var4];
@@ -286,7 +286,7 @@ final class qc {
               }
               pk.field_j = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                stellarshard.field_L[var5] = hc.field_m[var5];
+                stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 3] = "";
               stellarshard.field_L[var4 - 2] = CipheredBitPacketBuffer.field_v;
@@ -297,10 +297,10 @@ final class qc {
               pk.field_j[1] = 5;
             }
           } else {
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, h.substituteIndexedPlaceholders(le.field_q, 0, new String[]{"<br><%0><br>"}));
+            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, h.substituteIndexedPlaceholders(le.field_q, 0, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(hc.field_m[var5])) {
+              if (!"<%0>".equals(WidgetThemeAndTooltipStyle.field_m[var5])) {
                 continue;
               }
               var4 = var5;
@@ -310,13 +310,13 @@ final class qc {
               throw new IllegalStateException();
             }
             RichTextLayout.field_g = new String[var4];
-            ArrayBlockSupport.copyObjectRange(hc.field_m, 0, RichTextLayout.field_g, 0, var4);
+            ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, 0, RichTextLayout.field_g, 0, var4);
             ArchiveNetworkClient.field_e = new String[-var4 + (var3_int - 1)];
-            ArrayBlockSupport.copyObjectRange(hc.field_m, var4 + 1, ArchiveNetworkClient.field_e, 0, var3_int + (-var4 - 1));
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, h.substituteIndexedPlaceholders(DraggableWidgetContainer.field_K, 0, new String[]{"<br><%0><br>"}));
+            ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, var4 + 1, ArchiveNetworkClient.field_e, 0, var3_int + (-var4 - 1));
+            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, h.substituteIndexedPlaceholders(DraggableWidgetContainer.field_K, 0, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
-              if (!"<%0>".equals(hc.field_m[var5])) {
+              if (!"<%0>".equals(WidgetThemeAndTooltipStyle.field_m[var5])) {
                 continue;
               }
               var4 = var5;
@@ -326,9 +326,9 @@ final class qc {
               throw new IllegalStateException();
             }
             bb.field_k = new String[var4];
-            ArrayBlockSupport.copyObjectRange(hc.field_m, 0, bb.field_k, 0, var4);
+            ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, 0, bb.field_k, 0, var4);
             IndexedSpriteState.field_g = new String[-var4 + (var3_int - 1)];
-            ArrayBlockSupport.copyObjectRange(hc.field_m, 1 + var4, IndexedSpriteState.field_g, 0, -var4 + (var3_int - 1));
+            ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, 1 + var4, IndexedSpriteState.field_g, 0, -var4 + (var3_int - 1));
             if (RichTextLayout.field_g.length < bb.field_k.length) {
               stackIn_50_0 = bb.field_k.length;
             } else {
@@ -382,7 +382,7 @@ final class qc {
             }
             jj.field_p = ih.correctedCurrentTimeMillis((byte) -98);
           }
-          ua.field_i.field_i = pk.field_j.length;
+          LoginCredentialKind.field_i.field_i = pk.field_j.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < stellarshard.field_L.length; var4Lifetime1++) {
             stackIn_87_0 = -39;
@@ -414,7 +414,7 @@ final class qc {
           }
           dd.field_e = DualLinkDequeIterator.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           od.field_r = -(var3_intLifetime1 >> 1) + DualLinkDequeIterator.field_b;
-          fl.field_a = ua.field_i.field_i * (nh.field_h + nh.field_f << 1);
+          fl.field_a = LoginCredentialKind.field_i.field_i * (Base37LoginCredentials.field_h + Base37LoginCredentials.field_f << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < stellarshard.field_L.length; var4Lifetime2++) {
             stackIn_110_0 = fl.field_a;
             if (RegistrationAgreementPane.field_J[var4Lifetime2] >= 0) {
@@ -432,23 +432,23 @@ final class qc {
             var6Lifetime1 = RegistrationAgreementPane.field_J[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
               var7Lifetime2 = GameEntity.measureSelectedFontTextWidthWithIntGuard(-21, stellarshard.field_L[var4Lifetime3], true);
-              var5Lifetime3 = var5Lifetime3 + nh.field_f;
+              var5Lifetime3 = var5Lifetime3 + Base37LoginCredentials.field_f;
               var8Lifetime1 = DualLinkDequeIterator.field_b - (var7Lifetime2 >> 1);
               vl.field_o[var4Lifetime3] = new int[4];
               vl.field_o[var4Lifetime3][0] = var8Lifetime1 - le.field_k;
               vl.field_o[var4Lifetime3][1] = var5Lifetime3;
               vl.field_o[var4Lifetime3][2] = var7Lifetime2 + (le.field_k << 1);
-              vl.field_o[var4Lifetime3][3] = IsaacRandom.field_a + (nh.field_h << 1);
-              var5Lifetime3 = var5Lifetime3 + (nh.field_f + ((nh.field_h << 1) + IsaacRandom.field_a));
+              vl.field_o[var4Lifetime3][3] = IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1);
+              var5Lifetime3 = var5Lifetime3 + (Base37LoginCredentials.field_f + ((Base37LoginCredentials.field_h << 1) + IsaacRandom.field_a));
             } else {
               var5Lifetime3 = var5Lifetime3 + l.field_e;
             }
             var4Lifetime3++;
           }
           if (NetworkGameClient.field_s != 2) {
-            ua.field_i.a(KeyHandler.a(KeyHandler.field_a, ni.field_e, -112), 0, param1, false);
+            LoginCredentialKind.field_i.a(KeyHandler.a(KeyHandler.field_a, ni.field_e, -112), 0, param1, false);
           } else {
-            ua.field_i.a(-1, -1, param1, false);
+            LoginCredentialKind.field_i.a(-1, -1, param1, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -469,7 +469,7 @@ final class qc {
         if (param0 != 1) {
           field_a = true;
         }
-        return gj.field_t;
+        return ObjectCacheEntry.field_t;
     }
 
     final static boolean a(int param0, char param1) {

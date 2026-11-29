@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc extends DefaultTextWidgetRenderer {
+final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
     private SpriteBackedWidgetStyle[] field_x;
     static int field_r;
     static int field_p;
@@ -12,7 +12,7 @@ final class tc extends DefaultTextWidgetRenderer {
     static int[] field_s;
     static String field_q;
 
-    final static String c(int param0) {
+    final static String getAccountLoginIdentifier(int param0) {
         if (dj.field_a == IndexedSpriteState.field_l) {
           return PasswordValidator.field_p;
         }
@@ -22,13 +22,13 @@ final class tc extends DefaultTextWidgetRenderer {
         if (param0 != -5) {
           field_p = -104;
         }
-        if (!SecondaryNodeQueue.field_f.a(true)) {
+        if (!SecondaryNodeQueue.field_f.hasValidationResponse(true)) {
           return SoundCache.field_c;
         }
         return FullscreenFocusCanvas.field_a;
     }
 
-    final SpriteBackedWidgetStyle a(byte param0, int param1) {
+    final SpriteBackedWidgetStyle createStateStyle(byte param0, int param1) {
         int var3 = -43 % ((param0 - 73) / 41);
         SpriteBackedWidgetStyle dupTemp$0 = new SpriteBackedWidgetStyle();
         this.field_x[param1] = dupTemp$0;
@@ -47,10 +47,10 @@ final class tc extends DefaultTextWidgetRenderer {
         }
     }
 
-    tc(tc param0, boolean param1) {
+    StatefulSpriteWidgetRenderer(StatefulSpriteWidgetRenderer param0, boolean param1) {
         this();
         try {
-          param0.a(param1, -59, this);
+          param0.copyStateStylesTo(param1, -59, this);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "tc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -65,7 +65,7 @@ final class tc extends DefaultTextWidgetRenderer {
         field_q = null;
     }
 
-    final void a(int param0, Sprite[] param1) {
+    final void setFrameSpritesForAllStates(int param0, Sprite[] param1) {
         int var4 = 0;
         SpriteBackedWidgetStyle[] var3 = null;
         SpriteBackedWidgetStyle var5 = null;
@@ -104,7 +104,7 @@ final class tc extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void d(int param0) {
+    final static void checkRendererInitializationGuard(int param0) {
         if (param0 != 1) {
           field_p = 121;
         }
@@ -147,7 +147,7 @@ final class tc extends DefaultTextWidgetRenderer {
         return -1;
     }
 
-    public tc() {
+    public StatefulSpriteWidgetRenderer() {
         this.field_x = new SpriteBackedWidgetStyle[6];
         this.field_t = new SpriteBackedWidgetStyle();
         SpriteBackedWidgetStyle dupTemp$0 = new SpriteBackedWidgetStyle();
@@ -156,7 +156,7 @@ final class tc extends DefaultTextWidgetRenderer {
         var1.resetStyle((byte) 62);
     }
 
-    final void a(int param0, int param1, Sprite[] param2) {
+    final void setStateFrameSprites(int param0, int param1, Sprite[] param2) {
         int var4_int = 0;
         int var4_intLifetime1;
         try {
@@ -171,7 +171,7 @@ final class tc extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(boolean param0, Sprite param1) {
+    final void setContentSpriteForAllStates(boolean param0, Sprite param1) {
         int var4 = 0;
         SpriteBackedWidgetStyle[] var3 = null;
         SpriteBackedWidgetStyle var5 = null;
@@ -232,7 +232,7 @@ final class tc extends DefaultTextWidgetRenderer {
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
           if (param4 != 4549) {
-            tc.c(22);
+            StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(22);
           }
           IntrusiveNode.a(126, param3.field_p + (param1 + param3.field_w), param3.field_k + param2, param2 + param3.field_k + param3.field_t, param1 + param3.field_w);
           if (var10 != null) {
@@ -290,7 +290,7 @@ final class tc extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(boolean param0, int param1, tc param2) {
+    private final void copyStateStylesTo(boolean param0, int param1, StatefulSpriteWidgetRenderer param2) {
         int var5 = 0;
         SpriteBackedWidgetStyle dupTemp$0 = null;
         SpriteBackedWidgetStyle stackIn_8_0 = null;

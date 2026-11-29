@@ -1561,7 +1561,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(111, "reloadgame");
                 if (var2 != null) {
-                  gj.field_s = GuestPlayConfirmationForm.a(param1 - 1, var2);
+                  ObjectCacheEntry.field_s = GuestPlayConfirmationForm.a(param1 - 1, var2);
                 }
                 var2 = ca.a(91, "toserverlist");
                 if (null != var2) {
@@ -1655,7 +1655,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(119, "back");
                 if (null != var2) {
-                  bk.field_e = GuestPlayConfirmationForm.a(0, var2);
+                  AccountNameValidationResult.field_e = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 ^ 102, "exitfullscreenmode");
                 if (var2 != null) {
@@ -2023,7 +2023,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(param1 + 124, "login_justplay_tooltip");
                 if (null != var2) {
-                  ua.field_f = GuestPlayConfirmationForm.a(0, var2);
+                  LoginCredentialKind.field_f = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(103, "login_back_tooltip");
                 if (null != var2) {
@@ -2339,7 +2339,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(param1 + 122, "loading_soundeffects");
                 if (var2 != null) {
-                  hc.field_k = GuestPlayConfirmationForm.a(0, var2);
+                  WidgetThemeAndTooltipStyle.field_k = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(110, "loading_music");
                 if (var2 != null) {
@@ -2371,7 +2371,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(106, "unpacking_graphics");
                 if (null != var2) {
-                  ua.field_g = GuestPlayConfirmationForm.a(0, var2);
+                  LoginCredentialKind.field_g = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(125, "unpacking_models");
                 if (null != var2) {
@@ -2617,7 +2617,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(param1 ^ 92, "cont");
                 if (null != var2) {
-                  tc.field_q = GuestPlayConfirmationForm.a(0, var2);
+                  StatefulSpriteWidgetRenderer.field_q = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(100, "continue_spectating");
                 if (null != var2) {
@@ -3085,15 +3085,15 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(104, "members_expansion_benefits,0");
                 if (var2 != null) {
-                  ld.field_x[0] = GuestPlayConfirmationForm.a(0, var2);
+                  StrongObjectCacheEntry.field_x[0] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(104, "members_expansion_benefits,1");
                 if (var2 != null) {
-                  ld.field_x[1] = GuestPlayConfirmationForm.a(0, var2);
+                  StrongObjectCacheEntry.field_x[1] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(118, "members_expansion_benefits,2");
                 if (null != var2) {
-                  ld.field_x[2] = GuestPlayConfirmationForm.a(0, var2);
+                  StrongObjectCacheEntry.field_x[2] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(96, "members_expansion_price_top");
                 if (null != var2) {
@@ -3213,7 +3213,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(92, "fs_unavailable_try_signed_applet");
                 if (var2 != null) {
-                  ld.field_D = GuestPlayConfirmationForm.a(0, var2);
+                  StrongObjectCacheEntry.field_D = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 ^ 125, "fs_focus");
                 if (var2 != null) {

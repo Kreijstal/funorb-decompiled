@@ -125,7 +125,7 @@ final class rl {
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              n.a(240, (byte) -41, 320);
+              StartupLogoMesh.drawStartupLogoAnimation(240, (byte) -41, 320);
               RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -80);
             }
           }

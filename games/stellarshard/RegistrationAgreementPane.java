@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RegistrationAgreementPane extends WidgetContainer implements TextHotspotListener, WidgetActivationListener {
-    static n[] field_B;
+    static StartupLogoMesh[] field_B;
     private RichTextWidget field_G;
     private InteractiveWidget field_D;
     static double field_I;
@@ -71,7 +71,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var6 = 0;
         try {
           this.field_H = param0;
-          this.field_D = new InteractiveWidget(tc.field_q, (WidgetEventListener) null);
+          this.field_D = new InteractiveWidget(StatefulSpriteWidgetRenderer.field_q, (WidgetEventListener) null);
           this.field_D.field_u = (WidgetRenderer) ((Object) new b());
           var7 = h.substituteIndexedPlaceholders(nj.field_s, 0, new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(0)});
           var3 = 20;

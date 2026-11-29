@@ -19,7 +19,7 @@ final class rh {
         }
     }
 
-    final static void a(boolean param0, n param1, byte param2, int param3, int param4) {
+    final static void a(boolean param0, StartupLogoMesh param1, byte param2, int param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_32_0 = 0;
@@ -59,7 +59,7 @@ final class rh {
         var19 = stellarshard.field_B;
         try {
           if (param2 != -115) {
-            rh.a(true, (n) null, (byte) 64, 68, 93);
+            rh.a(true, (StartupLogoMesh) null, (byte) 64, 68, 93);
           }
           var5_int = IntrusiveDequeCursor.bitLength((param4 - param3) * 3, 4);
           var6 = 3 * param3;
@@ -67,9 +67,9 @@ final class rh {
           SecondaryNodeQueue.clearMeshFaceBucketCounts(false);
           if (0 < param1.field_N &&
             null != param1.field_g) {
-            nh.c(-83);
+            Base37LoginCredentials.clearMeshFaceDepthBuckets(-83);
           }
-          ld.field_A = 0;
+          StrongObjectCacheEntry.field_A = 0;
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var8 < param1.field_C)))) {
@@ -81,10 +81,10 @@ final class rh {
             stackIn_13_0 = stackOut_12_0;
             if (var19 == 0) {
               if (stackIn_13_0) {
-                var12 = nh.field_d[var9];
+                var12 = Base37LoginCredentials.field_d[var9];
                 var13 = od.field_s[var9];
-                var14 = nh.field_d[var10] - var12;
-                var15 = nh.field_d[var11] - var12;
+                var14 = Base37LoginCredentials.field_d[var10] - var12;
+                var15 = Base37LoginCredentials.field_d[var11] - var12;
                 var16 = -var13 + od.field_s[var10];
                 var17 = -var13 + od.field_s[var11];
               }
@@ -128,7 +128,7 @@ final class rh {
                           dupTemp$0 = param1.field_g[var8];
                           tg.field_a[dupTemp$0] = tg.field_a[dupTemp$0] + 1;
                         }
-                        ld.field_A = ld.field_A + 1;
+                        StrongObjectCacheEntry.field_A = StrongObjectCacheEntry.field_A + 1;
                         break;
                       }
                     }

@@ -77,7 +77,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               }
             }
             var15 = stackIn_19_0;
-            n.field_i.a(this.getUnalignedTextOriginX(param0, var14, param4, false), this.field_o, this.field_o >>> 24, param0.field_n + (param2 + param0.field_k) + this.field_c + var13.field_b, var13.field_c, var15 - var14, (byte) 76);
+            StartupLogoMesh.field_i.fillWidgetRectangleAlpha(this.getUnalignedTextOriginX(param0, var14, param4, false), this.field_o, this.field_o >>> 24, param0.field_n + (param2 + param0.field_k) + this.field_c + var13.field_b, var13.field_c, var15 - var14, (byte) 76);
           }
           DefaultTextWidgetRenderer.b((byte) -58);
           return;
@@ -132,7 +132,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             IntrusiveNode.a(61, param4 - (-param3.field_w - param3.field_p), param3.field_k + param2, param2 - (-param3.field_k - param3.field_t), param3.field_w + param4);
-            n.field_i.a(this.field_n, var11, 10066329, var10, var10, var12);
+            StartupLogoMesh.field_i.drawWidgetLine(this.field_n, var11, 10066329, var10, var10, var12);
             DefaultTextWidgetRenderer.b((byte) -58);
           }
           if (!param1) {

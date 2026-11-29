@@ -28,7 +28,7 @@ final class ta extends IntrusiveNode {
     final static void a(boolean param0, int param1) {
         GzipDecompressor.field_b = 0;
         CipheredBitPacketBuffer.field_w = cj.field_c;
-        gj.field_v = 0;
+        ObjectCacheEntry.field_v = 0;
         nk.field_c = 0;
         ValidationStatusWidget.field_L = new qd(2);
         if (param1 == 713) {

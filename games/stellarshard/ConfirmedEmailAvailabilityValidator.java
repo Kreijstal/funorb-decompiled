@@ -29,7 +29,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final cg getValidationStatus(byte param0, String param1) {
-        bk var3 = null;
+        AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
         cg stackIn_2_0 = null;
         cg stackIn_7_0 = null;
@@ -45,12 +45,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param1.equals(this.field_l)) {
             var3 = DelegatingCanvas.a(param1, true);
-            if (!var3.a(true)) {
+            if (!var3.hasValidationResponse(true)) {
               stackIn_7_0 = TextLayout.field_d;
               return stackIn_7_0;
             }
             this.field_l = param1;
-            this.field_k = var3.b(17);
+            this.field_k = var3.isNameAvailable(17);
           }
           if (param0 < 10) {
             this.field_m = (MatchingFieldValidator) null;

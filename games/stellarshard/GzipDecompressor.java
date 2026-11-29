@@ -151,7 +151,7 @@ final class GzipDecompressor {
           }
           var4 = param3;
           mk.a(var4, true);
-          ed.field_d = gj.createAccountSuggestionsResult(true, param3);
+          ed.field_d = ObjectCacheEntry.createAccountSuggestionsResult(true, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

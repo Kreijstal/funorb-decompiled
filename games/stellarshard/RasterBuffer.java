@@ -10,7 +10,7 @@ abstract class RasterBuffer {
     int field_f;
     static int field_a;
 
-    final static void a(n param0, byte param1, int[] param2, boolean param3, boolean param4, int[] param5, boolean param6) {
+    final static void a(StartupLogoMesh param0, byte param1, int[] param2, boolean param3, boolean param4, int[] param5, boolean param6) {
         int stackIn_60_0 = 0;
         int stackIn_60_1 = 0;
         int stackIn_69_0 = 0;
@@ -110,7 +110,7 @@ abstract class RasterBuffer {
               stackIn_60_1 = var30Lifetime1;
               if (var31 != 0) {
                 if (stackIn_60_0 < stackIn_60_1) {
-                  stackIn_69_0 = ~hc.field_f.length;
+                  stackIn_69_0 = ~WidgetThemeAndTooltipStyle.field_f.length;
                   break scanLoop1;
                 }
                 decompiledFrameRemainder0 = false;
@@ -119,7 +119,7 @@ abstract class RasterBuffer {
                 if (stackIn_60_0 > stackIn_60_1) {
                   ContentTransitionDialog.field_P[var24Lifetime2] = -2147483648;
                 } else {
-                  nh.field_d[var24Lifetime2] = var22Lifetime2 + var28Lifetime1 / var30Lifetime1;
+                  Base37LoginCredentials.field_d[var24Lifetime2] = var22Lifetime2 + var28Lifetime1 / var30Lifetime1;
                   od.field_s[var24Lifetime2] = var23Lifetime2 + var29Lifetime1 / var30Lifetime1;
                   if (var7_int > var30Lifetime1) {
                     var7_int = var30Lifetime1;
@@ -166,7 +166,7 @@ abstract class RasterBuffer {
                   var25Lifetime1Lifetime1 = param0.field_o[var24Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_J[var24Lifetime2];
                   var27Lifetime1Lifetime1 = param0.field_q[var24Lifetime2];
-                  ua.field_e[var24Lifetime2] = (var25Lifetime1Lifetime1 * var13 + var16 * var26Lifetime1Lifetime1 + var19 * var27Lifetime1Lifetime1 >> 16) + var10;
+                  LoginCredentialKind.field_e[var24Lifetime2] = (var25Lifetime1Lifetime1 * var13 + var16 * var26Lifetime1Lifetime1 + var19 * var27Lifetime1Lifetime1 >> 16) + var10;
                   nk.field_a[var24Lifetime2] = var11 + (var20 * var27Lifetime1Lifetime1 + var14 * var25Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var17 >> 16);
                   KeyHandler.field_b[var24Lifetime2] = var12 + (var25Lifetime1Lifetime1 * var15 - (-(var26Lifetime1Lifetime1 * var18) - var27Lifetime1Lifetime1 * var21) >> 16);
                   var24Lifetime2++;
@@ -196,7 +196,7 @@ abstract class RasterBuffer {
                   if (stackIn_60_0Lifetime1 >= stackIn_60_1Lifetime1) {
                     break;
                   }
-                  stackIn_69_0 = ~hc.field_f.length;
+                  stackIn_69_0 = ~WidgetThemeAndTooltipStyle.field_f.length;
                   if (var31 != 0) {
                     break scanLoop1;
                   }
@@ -206,7 +206,7 @@ abstract class RasterBuffer {
                   var20 = param0.field_r[var19];
                   var21 = param0.field_e[var19];
                   var22Lifetime2 = param0.field_K[var19];
-                  hc.field_f[var19] = var13 * var21 + var20 * var10 + var16 * var22Lifetime2 >> 16;
+                  WidgetThemeAndTooltipStyle.field_f[var19] = var13 * var21 + var20 * var10 + var16 * var22Lifetime2 >> 16;
                   le.field_m[var19] = var17 * var22Lifetime2 + (var14 * var21 + var20 * var11) >> 16;
                   fl.field_d[var19] = var20 * var12 - (-(var15 * var21) - var18 * var22Lifetime2) >> 16;
                   var19++;
@@ -272,7 +272,7 @@ abstract class RasterBuffer {
           if (null != PcmOutputWorker.field_d) {
             PcmOutputWorker.field_d.freezeNormalProgressAnimation(29960);
           }
-          ld.e((byte) -111);
+          StrongObjectCacheEntry.resetTooltipState((byte) -111);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

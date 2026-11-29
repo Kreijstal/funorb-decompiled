@@ -63,7 +63,7 @@ final class kl extends IntrusiveNode {
             if (var4 < 0) {
               var5 = NameSuggestionsPanel.field_G;
             } else {
-              if (var4 == ua.field_i.field_f) {
+              if (var4 == LoginCredentialKind.field_i.field_f) {
                 var5 = field_k;
               } else {
                 var5 = lg.field_b;
@@ -112,24 +112,24 @@ final class kl extends IntrusiveNode {
             var7Lifetime1 = GameEntity.measureSelectedFontTextWidthWithIntGuard(stackIn_40_0, stackIn_40_1, stackIn_41_2);
             var8Lifetime1 = DualLinkDequeIterator.field_b - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
-              if (var4 == ua.field_i.field_f) {
-                stackIn_46_0 = ld.field_y;
+              if (var4 == LoginCredentialKind.field_i.field_f) {
+                stackIn_46_0 = StrongObjectCacheEntry.field_y;
               } else {
                 stackIn_46_0 = pk.field_a;
               }
               var9 = stackIn_46_0;
-              var1_int = var1_int + nh.field_f;
+              var1_int = var1_int + Base37LoginCredentials.field_f;
               if (var9 != null) {
-                var9.a(true, var7Lifetime1 + (le.field_k << 1), IsaacRandom.field_a + (nh.field_h << 1), var1_int, var8Lifetime1 - le.field_k);
+                var9.a(true, var7Lifetime1 + (le.field_k << 1), IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), var1_int, var8Lifetime1 - le.field_k);
               }
-              var1_int = var1_int + nh.field_h;
+              var1_int = var1_int + Base37LoginCredentials.field_h;
             }
             if (var4 < 0) {
               pe.field_c.drawString(var6, var8Lifetime1, var1_int + mc.field_a, var5, -1);
               var1_int = var1_int + l.field_e;
             } else {
               AccountRegistrationPanel.field_E.drawString(var6, var8Lifetime1, var1_int + RadialSelectorWidget.field_M, var5, -1);
-              var1_int = var1_int + (IsaacRandom.field_a + (nh.field_f + nh.field_h));
+              var1_int = var1_int + (IsaacRandom.field_a + (Base37LoginCredentials.field_f + Base37LoginCredentials.field_h));
             }
           }
           return;

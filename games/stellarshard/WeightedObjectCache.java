@@ -74,8 +74,8 @@ final class WeightedObjectCache {
     }
 
     private final void putWeighted(int param0, int param1, long param2, Object param3) {
-        gj var6 = null;
-        ld var6_ref = null;
+        ObjectCacheEntry var6 = null;
+        StrongObjectCacheEntry var6_ref = null;
         int var7 = stellarshard.field_B;
         try {
           if (param1 > this.field_c) {
@@ -87,36 +87,36 @@ final class WeightedObjectCache {
           this.remove(param2, (byte) 110);
           this.field_d = this.field_d - param1;
           while (0 > this.field_d) {
-            var6 = (gj) (this.field_f.b((byte) 103));
+            var6 = (ObjectCacheEntry) (this.field_f.b((byte) 103));
             this.removeEntry(var6, (byte) 124);
           }
-          var6_ref = new ld(param3, param1);
+          var6_ref = new StrongObjectCacheEntry(param3, param1);
           this.field_a.put((byte) 30, var6_ref, param2);
           this.field_f.a(true, var6_ref);
-          ((gj) ((Object) var6_ref)).field_o = 0L;
+          ((ObjectCacheEntry) ((Object) var6_ref)).field_o = 0L;
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "wa.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
     final Object get(long param0, byte param1) {
-        ld var6 = null;
-        gj var7 = (gj) (this.field_a.get(param0, -1));
+        StrongObjectCacheEntry var6 = null;
+        ObjectCacheEntry var7 = (ObjectCacheEntry) (this.field_a.get(param0, -1));
         if (var7 == null) {
           return null;
         }
-        Object var5 = var7.e(-118);
+        Object var5 = var7.getValue(-118);
         if (var5 == null) {
           var7.unlink(20);
           var7.unlinkSecondary((byte) 36);
           this.field_d = this.field_d + var7.field_u;
           return null;
         }
-        if (var7.f(0)) {
-          var6 = new ld(var5, var7.field_u);
+        if (var7.isSoftReference(0)) {
+          var6 = new StrongObjectCacheEntry(var5, var7.field_u);
           this.field_a.put((byte) 81, var6, var7.key);
           this.field_f.a(true, var6);
-          ((gj) ((Object) var6)).field_o = 0L;
+          ((ObjectCacheEntry) ((Object) var6)).field_o = 0L;
           var7.unlink(20);
           var7.unlinkSecondary((byte) 36);
           if (param1 != 58) {
@@ -134,7 +134,7 @@ final class WeightedObjectCache {
         return var5;
     }
 
-    private final void removeEntry(gj param0, byte param1) {
+    private final void removeEntry(ObjectCacheEntry param0, byte param1) {
         if (param1 < 116) {
           return;
         }
@@ -150,7 +150,7 @@ final class WeightedObjectCache {
     }
 
     private final void remove(long param0, byte param1) {
-        gj var4 = (gj) (this.field_a.get(param0, -1));
+        ObjectCacheEntry var4 = (ObjectCacheEntry) (this.field_a.get(param0, -1));
         if (param1 > 106) {
           this.removeEntry(var4, (byte) 118);
           return;

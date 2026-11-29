@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class sk {
+abstract class LoginCredentials {
     static int field_b;
     static double[] field_a;
     static boolean[] field_c;
@@ -9,12 +9,12 @@ abstract class sk {
     public static void clearStaticReferences(boolean param0) {
         field_c = null;
         if (!param0) {
-          sk.clearStaticReferences(false);
+          LoginCredentials.clearStaticReferences(false);
         }
         field_a = null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         boolean stackIn_9_0 = false;
         if (param1 > -102) {
           return false;
@@ -23,7 +23,7 @@ abstract class sk {
         return stackIn_9_0;
     }
 
-    final static boolean a(boolean param0, int param1, CharSequence param2) {
+    final static boolean hasValidDisplayNameCharacters(boolean param0, int param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -56,9 +56,9 @@ abstract class sk {
         }
     }
 
-    abstract ua a(int param0);
+    abstract LoginCredentialKind getCredentialKind(int param0);
 
-    abstract void a(int param0, PacketBuffer param1);
+    abstract void writeCredentials(int param0, PacketBuffer param1);
 
     static {
         field_a = new double[12];

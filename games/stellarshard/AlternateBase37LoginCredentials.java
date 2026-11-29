@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ff extends nh {
+final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
     static int field_k;
 
-    final ua a(int param0) {
+    final LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 160) {
           field_k = -55;
           return RichTextWidget.field_J;
@@ -12,18 +12,18 @@ final class ff extends nh {
         return RichTextWidget.field_J;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeSavedDataQueryPacket(int param0, int param1) {
         CipheredBitPacketBuffer var2 = StandardContentDialog.field_fb;
         var2.writeCipheredByte(param1, 950);
         var2.writeByte(false, param0);
         var2.writeByte(false, 0);
     }
 
-    ff(long param0, String param1) {
+    AlternateBase37LoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final static nj a(boolean param0, byte param1) {
+    final static nj readChatMessagePacket(boolean param0, byte param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_23_0 = null;
@@ -53,10 +53,10 @@ final class ff extends nh {
         }
         stackIn_9_0 = (var9.readUnsignedByte(4) != 1) ? 0 : 1;
         var4 = stackIn_9_0;
-        ld.field_z = var9.readString((byte) 122);
+        StrongObjectCacheEntry.field_z = var9.readString((byte) 122);
         var5 = -101 % ((param1 - 46) / 36);
         if (var4 == 0) {
-          oe.field_d = ld.field_z;
+          oe.field_d = StrongObjectCacheEntry.field_z;
         } else {
           oe.field_d = var9.readString((byte) 110);
         }

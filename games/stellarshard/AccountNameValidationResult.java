@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk {
+final class AccountNameValidationResult {
     private boolean field_d;
     private String field_a;
     static String field_e;
@@ -14,21 +14,21 @@ final class bk {
         field_e = null;
     }
 
-    final static void a(int param0, String param1, boolean param2, String param3) {
+    final static void showLoginDialogWithCredentials(int param0, String param1, boolean param2, String param3) {
         try {
           FullscreenFocusCanvas.field_a = param3;
           wb.field_c = param1;
           WhirlpoolHasher.a(param2, 12757, NameSuggestionsPanel.field_H);
           if (param0 != 12) {
             String var5 = (String) null;
-            bk.a(20, (String) null, true, (String) null);
+            AccountNameValidationResult.showLoginDialogWithCredentials(20, (String) null, true, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "bk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, PacketBuffer param3, int param4) {
+    final static void writeUpdateServerHandshake(int param0, boolean param1, int param2, PacketBuffer param3, int param4) {
         try {
           param3.writeByte(param1, 12);
           param3.writeShort(17, -117);
@@ -40,12 +40,12 @@ final class bk {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void setValidationResponse(boolean param0, boolean param1) {
         this.field_d = param0 ? true : false;
         this.field_c = param1 ? true : false;
     }
 
-    final boolean b(int param0) {
+    final boolean isNameAvailable(int param0) {
         if (param0 != 17) {
           this.field_c = true;
           return this.field_d;
@@ -53,14 +53,14 @@ final class bk {
         return this.field_d;
     }
 
-    final String c(int param0) {
+    final String getRequestedName(int param0) {
         if (param0 >= -106) {
           return (String) null;
         }
         return this.field_a;
     }
 
-    final static hk a(int param0, int param1, int param2, int param3, int param4) {
+    final static hk getOrRequestRankingTable(int param0, int param1, int param2, int param3, int param4) {
         int var6 = stellarshard.field_B;
         hk var5 = (hk) (DefaultTextWidgetRenderer.field_g.beginForward(param3 - 133));
         while (var5 != null) {
@@ -81,14 +81,14 @@ final class bk {
         return (hk) null;
     }
 
-    final boolean a(boolean param0) {
+    final boolean hasValidationResponse(boolean param0) {
         if (!param0) {
           return false;
         }
         return this.field_c;
     }
 
-    bk(String param0) {
+    AccountNameValidationResult(String param0) {
         this.field_d = false;
         this.field_c = false;
         try {

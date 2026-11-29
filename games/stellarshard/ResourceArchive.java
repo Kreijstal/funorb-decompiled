@@ -228,9 +228,9 @@ final class ResourceArchive {
         }
     }
 
-    final static n decodeLogoMesh(int param0, CipheredBitPacketBuffer param1) {
+    final static StartupLogoMesh decodeLogoMesh(int param0, CipheredBitPacketBuffer param1) {
         int var7 = 0;
-        n stackIn_23_0 = null;
+        StartupLogoMesh stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -239,7 +239,7 @@ final class ResourceArchive {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        n var5 = null;
+        StartupLogoMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = stellarshard.field_B;
@@ -250,7 +250,7 @@ final class ResourceArchive {
           }
           var3 = ImageProducerRasterBuffer.a(param1, (byte) -124) ? 1 : 0;
           var4 = ImageProducerRasterBuffer.a(param1, (byte) -44) ? 1 : 0;
-          var5 = new n();
+          var5 = new StartupLogoMesh();
           var5.field_n = (short)param1.readBits(16, 8);
           var5.field_f = ArchiveSourceManager.a((byte) 87, var5.field_f, param0, param1);
           var5.field_b = ArchiveSourceManager.a((byte) 120, var5.field_b, 16, param1);

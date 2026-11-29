@@ -18,7 +18,7 @@ final class PcmOutputWorker implements Runnable {
         try {
           var3 = (fk) (tf.field_a.beginForward(-92));
           while (var3 != null) {
-            hf.a(var3, 58, 5);
+            EmailLoginCredentials.queueAchievementUnlock(var3, 58, 5);
             var3 = (fk) (tf.field_a.nextForward((byte) 109));
           }
           if (param0 != -125) {

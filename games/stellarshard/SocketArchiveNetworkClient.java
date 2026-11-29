@@ -94,7 +94,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           var10 = stellarshard.field_B;
           try {
             if (ob.field_b == null &&
-              !nh.a(-1, param5)) {
+              !Base37LoginCredentials.pollGameConnectionRequest(-1, param5)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -107,7 +107,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
               StandardContentDialog.field_fb.position = 0;
               StandardContentDialog.field_fb.writeByte(false, 14);
-              StandardContentDialog.field_fb.writeByte(false, le.field_n.a(160).field_h);
+              StandardContentDialog.field_fb.writeByte(false, le.field_n.getCredentialKind(160).field_h);
               ue.a((byte) 114, -1);
               GzipDecompressor.field_d = de.field_a;
             }
@@ -188,31 +188,31 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
               ArchiveProvider.field_b = EditableTextField.field_N.readString((byte) 97);
               var12 = (CharSequence) ((Object) ArchiveProvider.field_b);
-              wb.field_b = nh.a(var12, false);
+              wb.field_b = Base37LoginCredentials.normalizeAccountName(var12, false);
               ag.field_c = EditableTextField.field_N.readUnsignedByte(4);
               GzipDecompressor.field_d = LoginPanel.field_O;
-              if (le.field_n.a(160) != hc.field_s) {
-                if (le.field_n.a(160) == MatchingFieldValidator.field_o) {
-                  ak.field_d.rememberLoginMethod(hf.a((byte) -34), (byte) 73);
+              if (le.field_n.getCredentialKind(160) != WidgetThemeAndTooltipStyle.field_s) {
+                if (le.field_n.getCredentialKind(160) == MatchingFieldValidator.field_o) {
+                  ak.field_d.rememberLoginMethod(EmailLoginCredentials.getActiveApplet((byte) -34), (byte) 73);
                 }
               } else {
-                AgeValidator.field_k.rememberLoginMethod(hf.a((byte) -8), (byte) 73);
+                AgeValidator.field_k.rememberLoginMethod(EmailLoginCredentials.getActiveApplet((byte) -8), (byte) 73);
               }
               ta.field_u = false;
               if (var7_ref_String != null) {
-                dj.writeAppletSettingsCookie(false, hf.a((byte) -112), var7_ref_String);
+                dj.writeAppletSettingsCookie(false, EmailLoginCredentials.getActiveApplet((byte) -112), var7_ref_String);
               }
               if (0 >= mk.field_k &&
                 !ta.field_n) {
                 try {
-                  JavaScriptBridge.callWithoutArguments("unzap", hf.a((byte) -24), (byte) 78);
+                  JavaScriptBridge.callWithoutArguments("unzap", EmailLoginCredentials.getActiveApplet((byte) -24), (byte) 78);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{cj.decodeBase37DisplayName(WhirlpoolHasher.field_a, (byte) -66)}, false, "zap", hf.a((byte) -62));
+                  JavaScriptBridge.callWithArguments(new Object[]{cj.decodeBase37DisplayName(WhirlpoolHasher.field_a, (byte) -66)}, false, "zap", EmailLoginCredentials.getActiveApplet((byte) -62));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -711,21 +711,21 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var9_intLifetime3;
         var10 = stellarshard.field_B;
         try {
-          if (nh.field_g != null &&
-            nh.field_g.ensureIndexLoaded((byte) -36) &&
-            nh.field_g.tryLoadGroupByName("benefits", (byte) -109) &&
+          if (Base37LoginCredentials.field_g != null &&
+            Base37LoginCredentials.field_g.ensureIndexLoaded((byte) -36) &&
+            Base37LoginCredentials.field_g.tryLoadGroupByName("benefits", (byte) -109) &&
             DialogMessagePane.field_E != null &&
             DialogMessagePane.field_E.ensureIndexLoaded((byte) -36) &&
             DialogMessagePane.field_E.tryLoadGroupByName("benefits", (byte) -109)) {
-            tk.field_c = qd.a(nh.field_g, "headline", "benefits", (byte) 81);
-            ValidatedTextField.field_T = qd.a(nh.field_g, "blurbpane", "benefits", (byte) 78);
-            MouseWheelInput.field_a = qd.a(nh.field_g, "button", "benefits", (byte) 78);
-            dd.field_a = qd.a(nh.field_g, "signup_text", "benefits", (byte) 57);
-            IsaacRandom.field_e = qd.a(nh.field_g, "menu_text", "benefits", (byte) 42);
-            ModalDialog.field_F = qd.a(nh.field_g, "button_frame", "benefits", (byte) 59);
-            MatchingFieldValidator.field_l = qd.a(nh.field_g, "arrow", "benefits", (byte) 118);
-            IndexedSpriteState.field_h = (BitmapFont) ((Object) EditableTextField.a("benefits", "large_font", nh.field_g, -109, DialogMessagePane.field_E));
-            fj.field_f = (BitmapFont) ((Object) EditableTextField.a("benefits", "small_font", nh.field_g, -116, DialogMessagePane.field_E));
+            tk.field_c = qd.a(Base37LoginCredentials.field_g, "headline", "benefits", (byte) 81);
+            ValidatedTextField.field_T = qd.a(Base37LoginCredentials.field_g, "blurbpane", "benefits", (byte) 78);
+            MouseWheelInput.field_a = qd.a(Base37LoginCredentials.field_g, "button", "benefits", (byte) 78);
+            dd.field_a = qd.a(Base37LoginCredentials.field_g, "signup_text", "benefits", (byte) 57);
+            IsaacRandom.field_e = qd.a(Base37LoginCredentials.field_g, "menu_text", "benefits", (byte) 42);
+            ModalDialog.field_F = qd.a(Base37LoginCredentials.field_g, "button_frame", "benefits", (byte) 59);
+            MatchingFieldValidator.field_l = qd.a(Base37LoginCredentials.field_g, "arrow", "benefits", (byte) 118);
+            IndexedSpriteState.field_h = (BitmapFont) ((Object) EditableTextField.a("benefits", "large_font", Base37LoginCredentials.field_g, -109, DialogMessagePane.field_E));
+            fj.field_f = (BitmapFont) ((Object) EditableTextField.a("benefits", "small_font", Base37LoginCredentials.field_g, -116, DialogMessagePane.field_E));
             var27 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_b;
@@ -735,7 +735,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             MatchingFieldValidator.field_l.drawGrayModulated(2, 2, ArchiveRequest.field_x);
             IntrusiveDeque.a(var11, 1, 0, var11.field_y, 2, 0, var11.field_v, true);
             MatchingFieldValidator.field_l = var11;
-            bk.field_b = MatchingFieldValidator.field_l.copyMirroredHorizontally();
+            AccountNameValidationResult.field_b = MatchingFieldValidator.field_l.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
             var6 = var12.field_v / 2;
             var12.bindAsRenderTarget();
@@ -762,7 +762,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             CachedArchiveSource.field_y = 231 + (MouseWheelInput.field_a.field_v - ModalDialog.field_F.field_v) / 2;
             cm.field_a = (MouseWheelInput.field_a.field_v - ModalDialog.field_F.field_v) / 2 + 434;
             af.field_l = (MouseWheelInput.field_a.field_y - ModalDialog.field_F.field_y) / 2 + 390;
-            nh.field_g = null;
+            Base37LoginCredentials.field_g = null;
             RasterBuffer.field_a = 390 + (-ModalDialog.field_F.field_y + MouseWheelInput.field_a.field_y) / 2;
           }
           if (ve.field_a == null) {
@@ -894,7 +894,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var2_ref_pb.draw(0, 0);
             stackIn_48_0 = 40;
             stackIn_48_1 = 40;
-            stackIn_48_2 = gj.field_v;
+            stackIn_48_2 = ObjectCacheEntry.field_v;
             if (ValidationStatusWidget.field_L.field_f == 0) {
               stackIn_49_3 = 4;
             } else {
@@ -927,10 +927,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (null != MatchingFieldValidator.field_l) {
             var2Lifetime4 = 357 - MatchingFieldValidator.field_l.field_x / 2;
             MatchingFieldValidator.field_l.draw(-MatchingFieldValidator.field_l.field_w + 269, var2Lifetime4);
-            bk.field_b.draw(586, var2Lifetime4);
+            AccountNameValidationResult.field_b.draw(586, var2Lifetime4);
             if (var2Lifetime4 < KeyHandler.field_a &&
               KeyHandler.field_a < MatchingFieldValidator.field_l.field_y + var2Lifetime4) {
-              var3Lifetime5 = 40 + (ih.b(gj.field_v << 4, 64763) * 40 >> 16);
+              var3Lifetime5 = 40 + (ih.b(ObjectCacheEntry.field_v << 4, 64763) * 40 >> 16);
               if (var3Lifetime5 <= 0) {
                 kc.a(36);
                 DraggableWidgetContainer.field_C[nk.field_c].draw(269, 340);
@@ -945,10 +945,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               } else {
                 if (ni.field_e > 586 &&
                   586 + MatchingFieldValidator.field_l.field_v > ni.field_e) {
-                  bk.field_b.drawAdditive(585, -1 + var2Lifetime4, var3Lifetime5);
-                  bk.field_b.drawAdditive(587, -1 + var2Lifetime4, var3Lifetime5);
-                  bk.field_b.drawAdditive(585, 1 + var2Lifetime4, var3Lifetime5);
-                  bk.field_b.drawAdditive(587, 1 + var2Lifetime4, var3Lifetime5);
+                  AccountNameValidationResult.field_b.drawAdditive(585, -1 + var2Lifetime4, var3Lifetime5);
+                  AccountNameValidationResult.field_b.drawAdditive(587, -1 + var2Lifetime4, var3Lifetime5);
+                  AccountNameValidationResult.field_b.drawAdditive(585, 1 + var2Lifetime4, var3Lifetime5);
+                  AccountNameValidationResult.field_b.drawAdditive(587, 1 + var2Lifetime4, var3Lifetime5);
                 }
               }
             }

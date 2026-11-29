@@ -232,7 +232,7 @@ abstract class TextLayout {
     }
 
     final static void a(byte param0, boolean param1) {
-        SecondaryNodeQueue.field_f.a(param1, true);
+        SecondaryNodeQueue.field_f.setValidationResponse(param1, true);
         int var2 = 101 % ((param0 + 86) / 33);
     }
 

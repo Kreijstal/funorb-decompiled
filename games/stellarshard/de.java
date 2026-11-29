@@ -78,7 +78,7 @@ final class de {
             for (var8Lifetime1 = param0; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = fj.field_b[var8Lifetime1];
               var10Lifetime1 = fj.field_b[var8Lifetime1 + 1];
-              if (hf.a(var10Lifetime1, param5, var9Lifetime1, (byte) 41)) {
+              if (EmailLoginCredentials.rankingRowPrecedes(var10Lifetime1, param5, var9Lifetime1, (byte) 41)) {
                 fj.field_b[var8Lifetime1] = var10Lifetime1;
                 fj.field_b[1 + var8Lifetime1] = var9Lifetime1;
               }
@@ -92,10 +92,10 @@ final class de {
         }
     }
 
-    final static bk a(String param0, int param1) {
+    final static AccountNameValidationResult a(String param0, int param1) {
         RuntimeException var2 = null;
         String var3 = null;
-        bk stackIn_3_0 = null;
+        AccountNameValidationResult stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -105,7 +105,7 @@ final class de {
             var3 = (String) null;
             de.a((String) null, 4);
           }
-          stackIn_3_0 = new bk(param0);
+          stackIn_3_0 = new AccountNameValidationResult(param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

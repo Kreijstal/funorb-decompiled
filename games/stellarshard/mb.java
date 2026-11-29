@@ -55,7 +55,7 @@ final class mb {
           vc.field_b = new int[sb.field_b];
           DisplayNameSelectionPanel.field_D = new byte[sb.field_b][];
           ak.field_c = new int[sb.field_b];
-          sk.field_c = new boolean[sb.field_b];
+          LoginCredentials.field_c = new boolean[sb.field_b];
           RasterBuffer.field_c = new int[sb.field_b];
           var17.position = param1.length + (-7 - sb.field_b * 8);
           StripedProgressWidget.field_G = var17.readUnsignedShort((byte) 86);
@@ -74,11 +74,11 @@ final class mb {
             ih.field_d[var4Lifetime3] = var17.readUnsignedShort((byte) 83);
           }
           var17.position = -(3 * (-1 + var3)) + param1.length + (-7 - sb.field_b * 8);
-          gj.field_w = new int[var3];
+          ObjectCacheEntry.field_w = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
-            gj.field_w[var4Lifetime4] = var17.readUnsignedMedium(true);
-            if (gj.field_w[var4Lifetime4] == 0) {
-              gj.field_w[var4Lifetime4] = 1;
+            ObjectCacheEntry.field_w[var4Lifetime4] = var17.readUnsignedMedium(true);
+            if (ObjectCacheEntry.field_w[var4Lifetime4] == 0) {
+              ObjectCacheEntry.field_w[var4Lifetime4] = 1;
             }
           }
           var17.position = param0;
@@ -139,7 +139,7 @@ final class mb {
                 }
               }
             }
-            sk.field_c[var4Lifetime5] = var10 != 0;
+            LoginCredentials.field_c[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

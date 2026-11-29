@@ -150,13 +150,13 @@ final class h {
         }
     }
 
-    final static sk a(String param0, byte param1, boolean param2, String param3) {
+    final static LoginCredentials a(String param0, byte param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         PacketBuffer var7 = null;
         CharSequence var8 = null;
-        sk stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -216,12 +216,12 @@ final class h {
         try {
           var5 = (le) (RadialSelectorWidget.field_G.beginForward(-126));
           while (var5 != null) {
-            nh.a(var5, (byte) -30, param1);
+            Base37LoginCredentials.writeByteArrayRequestPacket(var5, (byte) -30, param1);
             var5 = (le) (RadialSelectorWidget.field_G.nextForward((byte) -32));
           }
           var2 = IntrusiveNode.field_b.beginForward(-109);
           while (var2 != null) {
-            ff.a(1, param1);
+            AlternateBase37LoginCredentials.writeSavedDataQueryPacket(1, param1);
             var2 = IntrusiveNode.field_b.nextForward((byte) 103);
           }
           if (param0 > -25) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class gj extends DualLinkNode {
+abstract class ObjectCacheEntry extends DualLinkNode {
     static int field_v;
     int field_u;
     static PcmSampleStream field_r;
@@ -28,7 +28,7 @@ abstract class gj extends DualLinkNode {
         try {
           if (!param0) {
             var3 = (String[]) null;
-            gj.createAccountSuggestionsResult(false, (String[]) null);
+            ObjectCacheEntry.createAccountSuggestionsResult(false, (String[]) null);
           }
           var2 = new AccountServiceResult(false);
           var2.suggestions = param1;
@@ -48,7 +48,7 @@ abstract class gj extends DualLinkNode {
         }
     }
 
-    final static boolean a(GameEntity param0, int param1, boolean param2, GameEntity param3) {
+    final static boolean entitySpriteBoundsOverlap(GameEntity param0, int param1, boolean param2, GameEntity param3) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -61,7 +61,7 @@ abstract class gj extends DualLinkNode {
         try {
           var4_int = param3.c((byte) 48);
           if (param1 != 0) {
-            gj.clearDeclaredStaticReferences((byte) -22);
+            ObjectCacheEntry.clearDeclaredStaticReferences((byte) -22);
           }
           var5 = param0.c((byte) 39);
           if (param0.x + (double)var5 > param3.x - (double)var4_int &&
@@ -96,11 +96,11 @@ abstract class gj extends DualLinkNode {
         }
     }
 
-    abstract boolean f(int param0);
+    abstract boolean isSoftReference(int param0);
 
-    abstract Object e(int param0);
+    abstract Object getValue(int param0);
 
-    gj(int param0) {
+    ObjectCacheEntry(int param0) {
         this.field_u = param0;
     }
 

@@ -171,7 +171,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        n var4_ref_n = null;
+        StartupLogoMesh var4_ref_n = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -190,7 +190,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        n var17 = null;
+        StartupLogoMesh var17 = null;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -209,7 +209,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_n = RegistrationAgreementPane.field_B[var3];
-            var4_ref_n.b((byte) -53);
+            var4_ref_n.ensureMeshBounds((byte) -53);
             BoundedRandomAccessFile.a(var3, -128);
             var5 = var4_ref_n.field_t + var4_ref_n.field_F >> 1;
             var6 = var4_ref_n.field_x + var4_ref_n.field_G >> 1;

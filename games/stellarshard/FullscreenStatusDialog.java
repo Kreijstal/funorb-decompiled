@@ -17,7 +17,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (param1 == ke.field_c) {
-            var3 = ld.field_D;
+            var3 = StrongObjectCacheEntry.field_D;
           } else {
             if (param1 == nb.field_K) {
               this.field_t = this.field_t + 10;

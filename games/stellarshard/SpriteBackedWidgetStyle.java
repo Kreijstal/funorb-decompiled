@@ -47,7 +47,7 @@ final class SpriteBackedWidgetStyle {
         return this;
     }
 
-    final void applyStyleOverrides(tc param0, SpriteBackedWidgetStyle param1, int param2, int param3, UiWidget param4, int param5) {
+    final void applyStyleOverrides(StatefulSpriteWidgetRenderer param0, SpriteBackedWidgetStyle param1, int param2, int param3, UiWidget param4, int param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -255,7 +255,7 @@ final class SpriteBackedWidgetStyle {
         this.field_f = -2147483648;
     }
 
-    final void drawWidgetAppearance(int param0, tc param1, UiWidget param2, int param3, int param4) {
+    final void drawWidgetAppearance(int param0, StatefulSpriteWidgetRenderer param1, UiWidget param2, int param3, int param4) {
         BitmapFont stackIn_19_0 = null;
         String stackIn_19_1 = null;
         int stackIn_20_2 = 0;

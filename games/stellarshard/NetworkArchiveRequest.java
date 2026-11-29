@@ -22,13 +22,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     final static void a(int param0, qc param1, int param2, int param3, int param4, qc param5) {
         le.field_k = param3;
-        nh.field_h = param2;
+        Base37LoginCredentials.field_h = param2;
         if (param0 != 14835) {
           return;
         }
         try {
-          nh.field_f = param4;
-          ld.field_y = param5;
+          Base37LoginCredentials.field_f = param4;
+          StrongObjectCacheEntry.field_y = param5;
           pk.field_a = param1;
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "ph.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
@@ -92,12 +92,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, var7 + (-(6 * param0.length()) + 304) / 2, var8 + 22);
             }
-            if (hf.field_j == null) {
+            if (EmailLoginCredentials.field_j == null) {
               return;
             }
             var9.setFont(RegistrationAgreementPane.field_F);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(hf.field_j, TextFieldValidator.field_j / 2 - hf.field_j.length() * 6 / 2, -26 + td.field_d / 2);
+            var9.drawString(EmailLoginCredentials.field_j, TextFieldValidator.field_j / 2 - EmailLoginCredentials.field_j.length() * 6 / 2, -26 + td.field_d / 2);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

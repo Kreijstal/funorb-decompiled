@@ -49,7 +49,7 @@ final class pk {
             return;
           }
           if (105 >= param2) {
-            DelegatingCanvas.field_d = gj.createAccountSuggestionsResult(true, param1);
+            DelegatingCanvas.field_d = ObjectCacheEntry.createAccountSuggestionsResult(true, param1);
             return;
           }
           DelegatingCanvas.field_d = ArchiveNetworkClient.createAccountErrorResult(param2, true, param0);

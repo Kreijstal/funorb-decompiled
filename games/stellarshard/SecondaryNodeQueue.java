@@ -6,7 +6,7 @@ final class SecondaryNodeQueue {
     static int field_c;
     static long field_b;
     private DualLinkNode field_d;
-    static bk field_f;
+    static AccountNameValidationResult field_f;
     private DualLinkNode field_g;
     static String field_e;
 

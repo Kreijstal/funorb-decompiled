@@ -231,12 +231,12 @@ final class GameEntity {
           this.velocityX = this.velocityX * 0.99;
         }
         if (this.kind == -1) {
-          ff.field_k = ff.field_k + 16;
+          AlternateBase37LoginCredentials.field_k = AlternateBase37LoginCredentials.field_k + 16;
           if (this.field_j > 0) {
             this.field_j = this.field_j - 1;
           }
-          if (ff.field_k > 256) {
-            ff.field_k = 0;
+          if (AlternateBase37LoginCredentials.field_k > 256) {
+            AlternateBase37LoginCredentials.field_k = 0;
           }
           if (DiskArchiveRequest.field_I > 0) {
             DiskArchiveRequest.field_I = DiskArchiveRequest.field_I - 1;
@@ -679,14 +679,14 @@ final class GameEntity {
             var3 = IntrusiveNode.a(var3, "%40", "@", 85);
             var3 = IntrusiveNode.a(var3, "%26", "&", 71);
             var8 = IntrusiveNode.a(var3, "%23", "#", 63);
-            if (tc.field_u == null) {
+            if (StatefulSpriteWidgetRenderer.field_u == null) {
               return;
             }
             stackIn_13_0 = ArchiveNetworkClient.field_d;
             stackIn_13_1 = 5284;
             stackIn_13_2 = null;
             stackIn_13_3 = null;
-            stackIn_13_4 = tc.field_u.getCodeBase();
+            stackIn_13_4 = StatefulSpriteWidgetRenderer.field_u.getCodeBase();
             stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(lg.field_d).append("&u=");
             if (BoundedRandomAccessFile.field_c != null) {
               stackIn_14_2 = null;
@@ -1221,7 +1221,7 @@ final class GameEntity {
             null == IsaacRandom.field_j) {
             SoftwareRasterizer.drawRectangleOutline(-(ArchiveRequest.field_s / 2) + var2, var3 - ArchiveRequest.field_s / 2, 96 + ArchiveRequest.field_s, 96 + ArchiveRequest.field_s, 16711680);
             stackIn_215_0 = qj.field_a;
-            stackIn_215_1 = hc.field_h;
+            stackIn_215_1 = WidgetThemeAndTooltipStyle.field_h;
             stackIn_215_2 = var2 + 48;
             stackIn_215_3 = var3;
             stackIn_216_4 = (5 <= ArchiveRequest.field_s) ? 16711680 : 16777215;
@@ -1232,7 +1232,7 @@ final class GameEntity {
             IsaacRandom.field_j == null) {
             SoftwareRasterizer.drawRectangleOutline(-(ArchiveRequest.field_s / 2) + var2, var3 - ArchiveRequest.field_s / 2, 96 + ArchiveRequest.field_s, 96 + ArchiveRequest.field_s, 16711680);
             stackIn_223_0 = qj.field_a;
-            stackIn_223_1 = hc.field_h;
+            stackIn_223_1 = WidgetThemeAndTooltipStyle.field_h;
             stackIn_223_2 = var2 + 48;
             stackIn_223_3 = var3;
             stackIn_224_4 = (ArchiveRequest.field_s < 5) ? 16777215 : 16711680;
@@ -1526,7 +1526,7 @@ final class GameEntity {
           boolean decompiledFrameRemainder0 = true;
           if (DisplayMode.entities[var2] != null && (!DisplayMode.entities[var2].a((byte) -109) ||
             this.kind == -1) && (!this.a((byte) -48) ||
-            DisplayMode.entities[var2].kind == -1) && gj.a(DisplayMode.entities[var2], 0, false, this)) {
+            DisplayMode.entities[var2].kind == -1) && ObjectCacheEntry.entitySpriteBoundsOverlap(DisplayMode.entities[var2], 0, false, this)) {
             if ((DisplayMode.entities[var2].kind == -1) &&
               (decompiledFrameRemainder0 = !(DisplayMode.entities[var2].field_g <= 0)) &&
               (decompiledFrameRemainder0 = (StripedProgressWidget.field_H != 2))) {
@@ -1952,7 +1952,7 @@ final class GameEntity {
           dupTemp$4 = new ScorePopup(var4, this, var5);
           var15 = dupTemp$4;
           var7_ref_sd = dupTemp$4;
-          hf.field_e[CipheredBitPacketBuffer.findFreeScorePopupSlot(-1001)] = var15;
+          EmailLoginCredentials.field_e[CipheredBitPacketBuffer.findFreeScorePopupSlot(-1001)] = var15;
           if (4 == StripedProgressWidget.field_H &&
             ResizableModalDialog.field_K < 1000) {
             ResizableModalDialog.field_K = ResizableModalDialog.field_K + var4;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld extends gj {
+final class StrongObjectCacheEntry extends ObjectCacheEntry {
     static ResourceArchive field_G;
     static String[] field_x;
     static qc field_y;
@@ -13,14 +13,14 @@ final class ld extends gj {
     static int field_E;
     static String field_D;
 
-    final boolean f(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 != 0) {
           return false;
         }
         return false;
     }
 
-    final Object e(int param0) {
+    final Object getValue(int param0) {
         if (param0 > -114) {
           field_z = (String) null;
           return this.field_B;
@@ -28,7 +28,7 @@ final class ld extends gj {
         return this.field_B;
     }
 
-    ld(Object param0, int param1) {
+    StrongObjectCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_B = param0;
@@ -46,11 +46,11 @@ final class ld extends gj {
           field_G = null;
           return;
         }
-        ld.clearStaticReferences(64);
+        StrongObjectCacheEntry.clearStaticReferences(64);
         field_G = null;
     }
 
-    final static void e(byte param0) {
+    final static void resetTooltipState(byte param0) {
         if (param0 != -111) {
           return;
         }

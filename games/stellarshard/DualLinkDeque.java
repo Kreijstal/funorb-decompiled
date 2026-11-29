@@ -143,11 +143,11 @@ final class DualLinkDeque implements Iterable {
 
     final static void a(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5, String param6, int param7, int param8) {
         try {
-          n.field_d = param1;
-          ld.field_C = param2;
+          StartupLogoMesh.field_d = param1;
+          StrongObjectCacheEntry.field_C = param2;
           ll.field_b = param3;
           fd.field_nb = param5;
-          sk.field_b = param7;
+          LoginCredentials.field_b = param7;
           l.field_b = param8;
           vc.field_g = param6;
           fa.field_p = param4;

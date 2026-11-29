@@ -150,7 +150,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     final static void a(String param0, String param1, boolean param2) {
         try {
-          bk.a(12, param0, false, param1);
+          AccountNameValidationResult.showLoginDialogWithCredentials(12, param0, false, param1);
           if (!param2) {
             field_k = (int[]) null;
           }

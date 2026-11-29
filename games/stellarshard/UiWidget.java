@@ -179,7 +179,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, n.field_i.field_r, param1);
+        this(param0, StartupLogoMesh.field_i.field_r, param1);
     }
 
     int getMaximumRenderLayer(boolean param0) {
@@ -719,7 +719,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        n.field_i.a(var5, h.field_c, am.field_f, (byte) 127);
+        StartupLogoMesh.field_i.drawTooltip(var5, h.field_c, am.field_f, (byte) 127);
     }
 
     StringBuilder appendDebugTree(int param0, boolean param1, StringBuilder param2, Hashtable param3) {

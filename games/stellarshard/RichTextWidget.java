@@ -6,7 +6,7 @@ class RichTextWidget extends InteractiveWidget {
     private IntrusiveDeque field_H;
     static int field_F;
     private TextHotspotBounds field_K;
-    static ua field_J;
+    static LoginCredentialKind field_J;
     static String field_I;
 
     String getTooltipText(int param0) {
@@ -292,7 +292,7 @@ class RichTextWidget extends InteractiveWidget {
         field_J = null;
         field_I = null;
         if (!param0) {
-          field_J = (ua) null;
+          field_J = (LoginCredentialKind) null;
         }
     }
 
@@ -314,6 +314,6 @@ class RichTextWidget extends InteractiveWidget {
 
     static {
         Quaternion discarded$0 = new Quaternion();
-        field_J = new ua(0);
+        field_J = new LoginCredentialKind(0);
     }
 }

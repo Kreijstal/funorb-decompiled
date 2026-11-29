@@ -23,8 +23,8 @@ final class vd {
           var1_int = 0;
           var2 = 0;
           while (PcmResampler.c(55)) {
-            ua.field_i.a(0);
-            if (ua.field_i.c(-107)) {
+            LoginCredentialKind.field_i.a(0);
+            if (LoginCredentialKind.field_i.c(-107)) {
               var1_int = 1;
             }
             if (SectorCacheStore.field_f != 13) {
@@ -32,14 +32,14 @@ final class vd {
             }
             var2 = 1;
           }
-          ua.field_i.a(KeyHandler.a(KeyHandler.field_a, ni.field_e, -94), KeyHandler.a(oc.field_e, FullscreenNoticeType.field_b, -119), -1);
-          if (ua.field_i.c(-62)) {
+          LoginCredentialKind.field_i.a(KeyHandler.a(KeyHandler.field_a, ni.field_e, -94), KeyHandler.a(oc.field_e, FullscreenNoticeType.field_b, -119), -1);
+          if (LoginCredentialKind.field_i.c(-62)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            ua.field_i.field_f >= 0) {
-            var3 = pk.field_j[ua.field_i.field_f];
+            LoginCredentialKind.field_i.field_f >= 0) {
+            var3 = pk.field_j[LoginCredentialKind.field_i.field_f];
             if (var3 == 2 ||
               var3 == 5) {
               ContentTransitionDialog.l(-12128);

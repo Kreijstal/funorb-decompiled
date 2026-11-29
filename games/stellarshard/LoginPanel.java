@@ -62,7 +62,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (!this.field_N) {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = bk.field_e;
+              stackIn_19_3 = AccountNameValidationResult.field_e;
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
@@ -93,7 +93,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           if (!this.field_P) {
             if (this.field_N) {
-              this.field_J.field_x = ua.field_f;
+              this.field_J.field_x = LoginCredentialKind.field_f;
               this.field_J.field_u = (WidgetRenderer) ((Object) new ll());
             } else {
               this.field_J.field_u = (WidgetRenderer) ((Object) new ll());
@@ -107,7 +107,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_k = this.field_k + (5 + var7.textHeight(this.field_G, -40 + this.field_p, var7.field_N));
           }
           var8 = k.field_c;
-          var9 = AccountServiceResult.readRememberedLoginMethod(hf.a((byte) -15), (byte) -122);
+          var9 = AccountServiceResult.readRememberedLoginMethod(EmailLoginCredentials.getActiveApplet((byte) -15), (byte) -122);
           if (AgeValidator.field_k == var9) {
             var8 = dd.field_h;
           } else {

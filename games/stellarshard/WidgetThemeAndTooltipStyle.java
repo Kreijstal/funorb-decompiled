@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hc {
+final class WidgetThemeAndTooltipStyle {
     WidgetRenderer field_r;
     private boolean field_a;
     WidgetRenderer field_u;
     int field_c;
-    static ua field_s;
+    static LoginCredentialKind field_s;
     int field_i;
     int field_l;
     private int field_n;
@@ -24,14 +24,14 @@ final class hc {
     static String field_h;
     int field_q;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6) {
+    final void fillWidgetRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, byte param6) {
         if (param6 < 64) {
           this.field_j = (WidgetRenderer) null;
         }
         SoftwareRasterizer.fillRectangleAlpha(param0, param3, param5, param4, param1, param2);
     }
 
-    private final void a(int param0, String param1, int param2, int param3) {
+    private final void drawWrappedTooltip(int param0, String param1, int param2, int param3) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -113,15 +113,15 @@ final class hc {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawWidgetLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param4, param1, param3, param5, param0);
         if (param2 != 10066329) {
           BitmapFont var8 = (BitmapFont) null;
-          this.a(-79, (BitmapFont) null);
+          this.initializeDefaultWidgetTheme(-79, (BitmapFont) null);
         }
     }
 
-    private final void a(byte param0, String param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(byte param0, String param1, int param2, int param3) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -133,7 +133,7 @@ final class hc {
         int var8 = 0;
         try {
           if (param0 >= -83) {
-            hc.clearStaticReferences(92);
+            WidgetThemeAndTooltipStyle.clearStaticReferences(92);
           }
           var5_int = this.field_g.stringWidth(param1);
           var6 = this.field_g.field_r + this.field_g.field_x;
@@ -163,10 +163,10 @@ final class hc {
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3, byte param4) {
+    final static void initializeAccountInterface(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3, byte param4) {
         try {
           SecondaryNodeQueue.field_f = de.a("", -47);
-          SecondaryNodeQueue.field_f.a(false, true);
+          SecondaryNodeQueue.field_f.setValidationResponse(false, true);
           BufferedSocket.a(param0, param2, param1, (byte) -108);
           int var5_int = 37 % ((param4 + 36) / 42);
           pe.b(4);
@@ -177,7 +177,7 @@ final class hc {
         }
     }
 
-    final void a(String param0, int param1, int param2, byte param3) {
+    final void drawTooltip(String param0, int param1, int param2, byte param3) {
         String var6 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -186,13 +186,13 @@ final class hc {
         RuntimeException var5 = null;
         try {
           if (this.field_a) {
-            this.a(param2, param0, 63, param1);
+            this.drawWrappedTooltip(param2, param0, 63, param1);
           } else {
-            this.a((byte) -95, param0, param1, param2);
+            this.drawSingleLineTooltip((byte) -95, param0, param1, param2);
           }
           if (param3 < 126) {
             var6 = (String) null;
-            this.a(-31, (String) null, -105, 118);
+            this.drawWrappedTooltip(-31, (String) null, -105, 118);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -209,34 +209,34 @@ final class hc {
         }
     }
 
-    final void a(int param0, BitmapFont param1) {
+    final void initializeDefaultWidgetTheme(int param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var17 = null;
-        tc var4 = null;
+        StatefulSpriteWidgetRenderer var4 = null;
         Sprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        tc var6 = null;
-        tc var7 = null;
+        StatefulSpriteWidgetRenderer var6 = null;
+        StatefulSpriteWidgetRenderer var7 = null;
         hh discarded$0 = null;
         df discarded$1 = null;
-        tc var8 = null;
+        StatefulSpriteWidgetRenderer var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
         Sprite dupTemp$2 = null;
-        tc var11 = null;
-        tc var12 = null;
+        StatefulSpriteWidgetRenderer var11 = null;
+        StatefulSpriteWidgetRenderer var12 = null;
         Sprite var13 = null;
-        tc var14 = null;
-        tc var19 = null;
+        StatefulSpriteWidgetRenderer var14 = null;
+        StatefulSpriteWidgetRenderer var19 = null;
         int var15 = stellarshard.field_B;
-        tc var14Lifetime1;
-        tc var14Lifetime2;
+        StatefulSpriteWidgetRenderer var14Lifetime1;
+        StatefulSpriteWidgetRenderer var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param1, 2, 2, 2236962, 1, param0, 1, param1.field_N - (-param1.field_r - 2));
           this.field_r = (WidgetRenderer) ((Object) var17);
           var17.field_i = 16777215;
-          var4 = new tc();
+          var4 = new StatefulSpriteWidgetRenderer();
           var17.copyStyleTo(var4, (byte) -34);
           this.field_n = 15658734;
           this.field_c = 3;
@@ -249,9 +249,9 @@ final class hc {
           this.field_q = -1;
           var4.field_n = 15658734;
           this.field_e = 3;
-          var4.a((byte) 119, 0).setTextColor(param0 ^ -2, 15658734).setFrameSprites((byte) 102, cj.a(7829367, 10066329, 8947848, -17768));
-          var4.a((byte) 10, 1).setFrameSprites((byte) 104, cj.a(13421772, 10066329, 11184810, -17768));
-          var4.a((byte) 115, 3).setFrameSprites((byte) 100, cj.a(10066329, 7829367, 8947848, -17768)).setContentHorizontalOffset(1, false).setContentVerticalOffset(-2147483648, 1);
+          var4.createStateStyle((byte) 119, 0).setTextColor(param0 ^ -2, 15658734).setFrameSprites((byte) 102, cj.a(7829367, 10066329, 8947848, -17768));
+          var4.createStateStyle((byte) 10, 1).setFrameSprites((byte) 104, cj.a(13421772, 10066329, 11184810, -17768));
+          var4.createStateStyle((byte) 115, 3).setFrameSprites((byte) 100, cj.a(10066329, 7829367, 8947848, -17768)).setContentHorizontalOffset(1, false).setContentVerticalOffset(-2147483648, 1);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -259,22 +259,22 @@ final class hc {
             var16.field_z[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.a((byte) 116, 4).setReplaceUnderlyingStyle((byte) 126, true).setFrameSprites((byte) 120, var5);
-          var4.a((byte) -113, 5).setFrameSprites((byte) 120, FullscreenNoticeType.a(0, 0, 0, 65793, (byte) -80)).setReplaceUnderlyingStyle((byte) 124, true).setTextColor(-1, -1);
+          var4.createStateStyle((byte) 116, 4).setReplaceUnderlyingStyle((byte) 126, true).setFrameSprites((byte) 120, var5);
+          var4.createStateStyle((byte) -113, 5).setFrameSprites((byte) 120, FullscreenNoticeType.a(0, 0, 0, 65793, (byte) -80)).setReplaceUnderlyingStyle((byte) 124, true).setTextColor(-1, -1);
           this.field_b = (WidgetRenderer) ((Object) var4);
-          var6 = new tc(var4, true);
+          var6 = new StatefulSpriteWidgetRenderer(var4, true);
           var6.field_h = 0;
-          var7 = new tc(var4, true);
+          var7 = new StatefulSpriteWidgetRenderer(var4, true);
           var7.field_h = 0;
-          var7.a(-74, he.a((byte) -121, 8947848));
-          var7.a((byte) 120, 1).setFrameSprites((byte) 89, he.a((byte) -120, 11184810)).setTextColor(-1, 2236962);
+          var7.setFrameSpritesForAllStates(-74, he.a((byte) -121, 8947848));
+          var7.createStateStyle((byte) 120, 1).setFrameSprites((byte) 89, he.a((byte) -120, 11184810)).setTextColor(-1, 2236962);
           this.field_j = (WidgetRenderer) ((Object) new bb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new hh(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new df(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new tc();
+          var8 = new StatefulSpriteWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -34);
-          var8.a((byte) -104, 0).setFrameSprites((byte) 108, cj.a(10066329, 7829367, 15658734, -17768)).setTextColor(-1, 1118481).setTextShadow(false, -1);
-          var8.a((byte) 115, 4).setReplaceUnderlyingStyle((byte) 124, true).setFrameSprites((byte) 110, var5);
+          var8.createStateStyle((byte) -104, 0).setFrameSprites((byte) 108, cj.a(10066329, 7829367, 15658734, -17768)).setTextColor(-1, 1118481).setTextShadow(false, -1);
+          var8.createStateStyle((byte) 115, 4).setReplaceUnderlyingStyle((byte) 124, true).setFrameSprites((byte) 110, var5);
           this.field_d = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
           var9[4] = new Sprite(2, 1);
@@ -283,23 +283,23 @@ final class hc {
           dupTemp$2 = var9[4];
           dupTemp$2.field_z = new int[]{6710886, 7829367};
           var10[4].field_z = new int[]{6710886, 7829367};
-          var11 = new tc();
-          var12 = new tc();
-          var11.a(0, -72, var9);
-          var12.a(0, param0 - 56, var10);
+          var11 = new StatefulSpriteWidgetRenderer();
+          var12 = new StatefulSpriteWidgetRenderer();
+          var11.setStateFrameSprites(0, -72, var9);
+          var12.setStateFrameSprites(0, param0 - 56, var10);
           var13 = new Sprite(7, 4);
           var13.field_z = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new tc(var4, true);
-          var14.a(true, var13.copy());
+          var14 = new StatefulSpriteWidgetRenderer(var4, true);
+          var14.setContentSpriteForAllStates(true, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new tc(var4, true);
-          var14Lifetime1.a(true, var13.copy());
+          var14Lifetime1 = new StatefulSpriteWidgetRenderer(var4, true);
+          var14Lifetime1.setContentSpriteForAllStates(true, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new tc(var4, true);
-          var14Lifetime2.a(true, var13.copy());
+          var14Lifetime2 = new StatefulSpriteWidgetRenderer(var4, true);
+          var14Lifetime2.setContentSpriteForAllStates(true, var13.copy());
           var13.rotateClockwise();
-          var19 = new tc(var4, true);
-          var19.a(true, var13);
+          var19 = new StatefulSpriteWidgetRenderer(var4, true);
+          var19.setContentSpriteForAllStates(true, var13);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "hc.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -317,12 +317,12 @@ final class hc {
         field_k = null;
     }
 
-    public hc() {
+    public WidgetThemeAndTooltipStyle() {
         this.field_a = true;
     }
 
     static {
-        field_s = new ua(3);
+        field_s = new LoginCredentialKind(3);
         field_m = new String[16];
         field_f = new int[8192];
         field_h = "Splits into 4";

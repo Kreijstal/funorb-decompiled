@@ -102,7 +102,7 @@ final class vc {
             }
             if (kc.field_b == 1) {
               if (DraggableWidgetContainer.field_A.status == 2) {
-                stackIn_15_0 = tc.a(-1, (byte) 127);
+                stackIn_15_0 = StatefulSpriteWidgetRenderer.a(-1, (byte) 127);
                 return stackIn_15_0;
               }
               if (1 == DraggableWidgetContainer.field_A.status) {
@@ -112,9 +112,9 @@ final class vc {
             if (kc.field_b == 2) {
               k.field_b = new BufferedSocket((java.net.Socket) (DraggableWidgetContainer.field_A.result), fa.field_p);
               var3 = new PacketBuffer(13);
-              bk.a(fd.field_nb, false, sk.field_b, var3, ld.field_C);
+              AccountNameValidationResult.writeUpdateServerHandshake(fd.field_nb, false, LoginCredentials.field_b, var3, StrongObjectCacheEntry.field_C);
               var3.writeByte(false, 15);
-              var3.writeInt(0, n.field_d);
+              var3.writeInt(0, StartupLogoMesh.field_d);
               k.field_b.enqueueWrite(var3.payload, 0, 120, 13);
               kc.field_b = kc.field_b + 1;
               fj.field_j = ih.correctedCurrentTimeMillis((byte) -98) + 30000L;
@@ -124,13 +124,13 @@ final class vc {
               if (k.field_b.availableBytes(-95) > 0) {
                 var2 = k.field_b.readByteOrEof(0);
                 if (var2 != 0) {
-                  stackIn_28_0 = tc.a(var2, (byte) 125);
+                  stackIn_28_0 = StatefulSpriteWidgetRenderer.a(var2, (byte) 125);
                   return stackIn_28_0;
                 }
                 kc.field_b = kc.field_b + 1;
               } else {
                 if (fj.field_j < ih.correctedCurrentTimeMillis((byte) -98)) {
-                  stackIn_25_0 = tc.a(-2, (byte) 126);
+                  stackIn_25_0 = StatefulSpriteWidgetRenderer.a(-2, (byte) 126);
                   return stackIn_25_0;
                 }
               }
@@ -148,7 +148,7 @@ final class vc {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return tc.a(-3, (byte) 125);
+            return StatefulSpriteWidgetRenderer.a(-3, (byte) 125);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

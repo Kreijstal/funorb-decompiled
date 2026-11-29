@@ -25,7 +25,7 @@ final class am {
         MatchingFieldValidator.field_p = param1;
         RadialSelectorWidget.field_O = param0;
         int var3 = 21 % ((-58 - param2) / 59);
-        n.field_L = 255;
+        StartupLogoMesh.field_L = 255;
         ProxyAuthenticationRequiredException.field_c = 6;
     }
 

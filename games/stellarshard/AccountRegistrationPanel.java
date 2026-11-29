@@ -145,19 +145,19 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var4 = param2.length();
           if (var4 >= 1 &&
             var4 <= 12) {
-            var5 = nh.a(param2, false);
+            var5 = Base37LoginCredentials.normalizeAccountName(param2, false);
             if (var5 == null) {
               return false;
             }
             if (var5.length() < 1) {
               return false;
             }
-            if (!sk.a(var5.charAt(0), -107) &&
-              !sk.a(var5.charAt(var5.length() - 1), -114)) {
+            if (!LoginCredentials.isAccountNameSeparator(var5.charAt(0), -107) &&
+              !LoginCredentials.isAccountNameSeparator(var5.charAt(var5.length() - 1), -114)) {
               var6 = 0;
               for (var7 = 0; param2.length() > var7; var7++) {
                 var8 = param2.charAt(var7);
-                if (sk.a((char) var8, -112)) {
+                if (LoginCredentials.isAccountNameSeparator((char) var8, -112)) {
                   var6++;
                 } else {
                   var6 = 0;

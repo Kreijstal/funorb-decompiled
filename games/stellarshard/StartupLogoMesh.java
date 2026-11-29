@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n {
+final class StartupLogoMesh {
     short[] field_E;
     short[] field_l;
     int field_k;
@@ -30,7 +30,7 @@ final class n {
     short[] field_s;
     int[] field_y;
     int field_F;
-    static hc field_i;
+    static WidgetThemeAndTooltipStyle field_i;
     int[] field_q;
     static int field_L;
     short[] field_f;
@@ -45,7 +45,7 @@ final class n {
     short[] field_M;
     short[] field_h;
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, byte param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -129,7 +129,7 @@ final class n {
         }
     }
 
-    final void b(byte param0) {
+    final void ensureMeshBounds(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -200,7 +200,7 @@ final class n {
         }
     }
 
-    private final void a(byte param0) {
+    private final void invalidateMeshBounds(byte param0) {
         try {
           int var2_int = -17 / ((param0 + 40) / 34);
           this.field_p = false;
@@ -209,7 +209,7 @@ final class n {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, int param4) {
         RuntimeException runtimeException = null;
         int var6_int = 0;
         int var7 = 0;
@@ -229,7 +229,7 @@ final class n {
           if (param0 != -12966) {
             this.field_A = (int[]) null;
           }
-          this.a((byte) -93);
+          this.invalidateMeshBounds((byte) -93);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -238,7 +238,7 @@ final class n {
         }
     }
 
-    final static Sprite a(Sprite param0, byte param1, boolean param2) {
+    final static Sprite decodePalettePackedSprite(Sprite param0, byte param1, boolean param2) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -393,7 +393,7 @@ final class n {
         }
     }
 
-    final static void d(byte param0) {
+    final static void handleContactListPacket(byte param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_12_0 = 0;
@@ -434,7 +434,7 @@ final class n {
             }
             var5_ref = ByteArrayPoolSupport.a(var4_ref_String, (byte) -98);
             var6_ref = var1.readString((byte) 83);
-            var7_ref = nh.a((CharSequence) ((Object) var4_ref_String), false);
+            var7_ref = Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_String), false);
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
@@ -497,12 +497,12 @@ final class n {
           if (var6 == null) {
             var6 = ProgressMessageDialog.a(true, var5);
             if (var6 != null) {
-              GameApplet.field_k.a(var6, (long)nh.a((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
+              GameApplet.field_k.a(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
             }
           }
           if (null == var6) {
             var6 = new fd();
-            GameApplet.field_k.a(var6, (long)nh.a((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
+            GameApplet.field_k.a(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
             fieldTemp$0 = ProxySocketConnector.field_i;
             ProxySocketConnector.field_i = ProxySocketConnector.field_i + 1;
             var6.field_ob = fieldTemp$0;
@@ -549,7 +549,7 @@ final class n {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearLogoMeshSupportReferences(byte param0) {
         if (param0 > -1) {
           return;
         }
@@ -560,7 +560,7 @@ final class n {
         }
     }
 
-    final void a(byte param0, int param1, int param2, int param3) {
+    final void translateVertices(byte param0, int param1, int param2, int param3) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -580,7 +580,7 @@ final class n {
               return;
             }
           }
-          this.a((byte) -94);
+          this.invalidateMeshBounds((byte) -94);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -589,7 +589,7 @@ final class n {
         }
     }
 
-    final static am a(int param0) {
+    final static am buildAccountNameLookupIdentifier(int param0) {
         String var1 = null;
         RuntimeException var1_ref = null;
         am stackIn_9_0 = null;
@@ -598,12 +598,12 @@ final class n {
           if (param0 != 20) {
             field_d = 56;
           }
-          var1 = tc.c(-5);
+          var1 = StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5);
           if (null != var1 &&
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          stackIn_9_0 = new am(tc.c(-5), DirectByteStorage.a((byte) 105));
+          stackIn_9_0 = new am(StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5), DirectByteStorage.a((byte) 105));
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -612,7 +612,7 @@ final class n {
         }
     }
 
-    n() {
+    StartupLogoMesh() {
         this.field_N = (byte) 0;
         this.field_p = false;
     }

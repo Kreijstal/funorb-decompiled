@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class LoginCredentialKind {
     static int[] field_e;
     static String field_g;
     static boolean field_b;
@@ -28,11 +28,11 @@ final class ua {
         throw new IllegalStateException();
     }
 
-    ua(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_h = param0;
     }
 
-    final static void a(int param0, int param1, Sprite param2, int param3, int param4, int param5) {
+    final static void drawSpriteWithHorizontalOpacityGradient(int param0, int param1, Sprite param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;

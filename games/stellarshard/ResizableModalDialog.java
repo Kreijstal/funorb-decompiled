@@ -139,14 +139,14 @@ abstract class ResizableModalDialog extends ModalDialog {
         ak.field_c = null;
         if (param0 <= -33) {
           ih.field_d = null;
-          gj.field_w = null;
+          ObjectCacheEntry.field_w = null;
           RasterBuffer.field_c = null;
           vc.field_b = null;
           return;
         }
         field_K = 80;
         ih.field_d = null;
-        gj.field_w = null;
+        ObjectCacheEntry.field_w = null;
         RasterBuffer.field_c = null;
         vc.field_b = null;
     }

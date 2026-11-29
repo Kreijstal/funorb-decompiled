@@ -32,7 +32,7 @@ final class tk {
         if (!param0) {
           return;
         }
-        var4 = 2 * (gj.field_v % ModalDialog.field_F.field_v);
+        var4 = 2 * (ObjectCacheEntry.field_v % ModalDialog.field_F.field_v);
         if (ModalDialog.field_F.field_v <= var4) {
           var4 = -var4 + ModalDialog.field_F.field_v + ModalDialog.field_F.field_v;
         }

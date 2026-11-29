@@ -7,7 +7,7 @@ final class pe {
     static String field_a;
 
     final static void b(int param0) {
-        n.field_i = nk.a(-20);
+        StartupLogoMesh.field_i = nk.a(-20);
         IsaacRandom.field_d = new ModalDialogHost();
         th.a(true, true, param0);
     }

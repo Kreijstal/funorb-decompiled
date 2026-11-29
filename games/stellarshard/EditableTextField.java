@@ -300,7 +300,7 @@ class EditableTextField extends InteractiveWidget {
     final static void a(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
-        n var5 = null;
+        StartupLogoMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         CipheredBitPacketBuffer var8 = null;
@@ -319,7 +319,7 @@ class EditableTextField extends InteractiveWidget {
           var3 = var10.readUnsignedByte(4);
           var10.beginBitAccess(8);
           e.field_d = IntrusiveNodeHashTable.a(var10, -1);
-          RegistrationAgreementPane.field_B = new n[var3];
+          RegistrationAgreementPane.field_B = new StartupLogoMesh[var3];
           bi.field_s = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
             RegistrationAgreementPane.field_B[var4] = ResourceArchive.decodeLogoMesh(16, var8);
@@ -332,11 +332,11 @@ class EditableTextField extends InteractiveWidget {
           }
           while (var9 < var3) {
             var5 = RegistrationAgreementPane.field_B[var9];
-            var5.a(-12966, 6, 1, 6, 6);
-            var5.b((byte) -53);
+            var5.scaleVertices(-12966, 6, 1, 6, 6);
+            var5.ensureMeshBounds((byte) -53);
             var6 = new int[]{var5.field_F + var5.field_t >> 1, var5.field_x + var5.field_G >> 1, var5.field_u + var5.field_k >> 1};
             bi.field_s[var9] = var6;
-            var5.a((byte) 108, -var6[1], -var6[2], -var6[0]);
+            var5.translateVertices((byte) 108, -var6[1], -var6[2], -var6[0]);
             var9++;
           }
           return;
@@ -361,7 +361,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_F = -1;
         try {
           this.field_M = param2;
-          this.field_u = n.field_i.field_d;
+          this.field_u = StartupLogoMesh.field_i.field_d;
           this.setText((byte) 20, param0, true);
           this.field_G = true;
           this.field_J = ih.correctedCurrentTimeMillis((byte) -98);

@@ -173,7 +173,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, n.field_i.field_b, param1);
+        this(param0, StartupLogoMesh.field_i.field_b, param1);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -274,7 +274,7 @@ class InteractiveWidget extends UiWidget {
         this.field_A = true;
         this.field_B = false;
         this.field_E = true;
-        this.field_u = n.field_i.field_u;
+        this.field_u = StartupLogoMesh.field_i.field_u;
     }
 
     static {

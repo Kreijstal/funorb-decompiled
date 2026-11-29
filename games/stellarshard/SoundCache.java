@@ -76,7 +76,7 @@ final class SoundCache {
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == ob.field_b &&
-            !nh.a(-1, false)) {
+            !Base37LoginCredentials.pollGameConnectionRequest(-1, false)) {
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
@@ -101,7 +101,7 @@ final class SoundCache {
               StandardContentDialog.field_fb.writeByte(false, 18);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
               var10 = StandardContentDialog.field_fb.position;
-              var11_ref_StringLifetime4 = dd.readSavedAppletSettings(0, hf.a((byte) -118));
+              var11_ref_StringLifetime4 = dd.readSavedAppletSettings(0, EmailLoginCredentials.getActiveApplet((byte) -118));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -147,7 +147,7 @@ final class SoundCache {
               GzipDecompressor.field_d = stellarshard.field_E;
             } else {
               if (var9Lifetime1 == 248) {
-                aa.setAppletStartupMarker(hf.a((byte) -64), false);
+                aa.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -64), false);
                 NodeHashTableIterator.field_a = StandardContentDialog.field_eb;
                 IntrusiveDeque.c(-2290);
                 ta.field_u = false;
@@ -187,7 +187,7 @@ final class SoundCache {
             if (TextHotspotBounds.field_t == 255) {
               var9_ref_String = EditableTextField.field_N.readNullableString(0);
               if (var9_ref_String != null) {
-                dj.writeAppletSettingsCookie(false, hf.a((byte) -101), var9_ref_String);
+                dj.writeAppletSettingsCookie(false, EmailLoginCredentials.getActiveApplet((byte) -101), var9_ref_String);
               }
             } else {
               NodeHashTableIterator.field_a = EditableTextField.field_N.readString((byte) 96);

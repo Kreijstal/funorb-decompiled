@@ -129,9 +129,9 @@ final class nd extends InteractiveWidget {
     }
 
     private nd(String param0, WidgetEventListener param1) {
-        this(param0, n.field_i.field_b, param1);
+        this(param0, StartupLogoMesh.field_i.field_b, param1);
         try {
-          this.field_u = n.field_i.field_j;
+          this.field_u = StartupLogoMesh.field_i.field_j;
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "nd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -310,7 +310,7 @@ final class nd extends InteractiveWidget {
     private nd(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_u = n.field_i.field_j;
+          this.field_u = StartupLogoMesh.field_i.field_j;
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "nd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

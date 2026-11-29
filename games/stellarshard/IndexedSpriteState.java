@@ -295,7 +295,7 @@ abstract class IndexedSpriteState {
             }
           }
           var7 = new ScorePopup(-var2_int, param0, 16777215);
-          hf.field_e[CipheredBitPacketBuffer.findFreeScorePopupSlot(-1001)] = var7;
+          EmailLoginCredentials.field_e[CipheredBitPacketBuffer.findFreeScorePopupSlot(-1001)] = var7;
           param0.field_g = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

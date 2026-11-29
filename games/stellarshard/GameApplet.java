@@ -50,7 +50,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               ArchiveNetworkClient.field_f = 0;
               TextFieldValidator.field_j = param5;
               LabeledWidgetContainer.field_H = param5;
-              tc.field_u = hf.a((byte) -96);
+              StatefulSpriteWidgetRenderer.field_u = EmailLoginCredentials.getActiveApplet((byte) -96);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param6, param1, true);
               DebouncedFieldValidator.field_d = dupTemp$0;
               ArchiveNetworkClient.field_d = dupTemp$0;
@@ -134,7 +134,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_g = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments("loggedout", hf.a((byte) -7), (byte) 78);
+              JavaScriptBridge.callWithoutArguments("loggedout", EmailLoginCredentials.getActiveApplet((byte) -7), (byte) 78);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -361,7 +361,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           qi.field_b = 1 + qi.field_b & 31;
           var6 = this;
           synchronized (var6) {
-            ua.field_b = ArchiveIndex.field_f;
+            LoginCredentialKind.field_b = ArchiveIndex.field_f;
             if (param0 >= -102) {
               this.processClientTick((byte) 48);
             }
@@ -610,7 +610,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           qd.field_j.addFocusListener((java.awt.event.FocusListener) (this));
           qd.field_j.requestFocus();
           ArchiveIndex.field_f = true;
-          ua.field_b = true;
+          LoginCredentialKind.field_b = true;
           DropTargetWidgetContainer.field_F = true;
           if (param0 != 31178) {
             return;

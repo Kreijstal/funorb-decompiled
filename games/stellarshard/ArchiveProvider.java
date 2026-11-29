@@ -8,12 +8,12 @@ abstract class ArchiveProvider {
     static String field_b;
     static char[] field_a;
 
-    final static sk a(long param0, String param1, int param2, String param3, boolean param4) {
+    final static LoginCredentials a(long param0, String param1, int param2, String param3, boolean param4) {
         RuntimeException var6 = null;
-        sk stackIn_2_0 = null;
-        hf stackIn_6_0 = null;
-        ff stackIn_9_0 = null;
-        nh stackIn_11_0 = null;
+        LoginCredentials stackIn_2_0 = null;
+        EmailLoginCredentials stackIn_6_0 = null;
+        AlternateBase37LoginCredentials stackIn_9_0 = null;
+        Base37LoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -22,20 +22,20 @@ abstract class ArchiveProvider {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 >= -57) {
-            stackIn_2_0 = (sk) null;
+            stackIn_2_0 = (LoginCredentials) null;
             return stackIn_2_0;
           }
           if (param0 == 0L &&
             param1 != null) {
-            stackIn_6_0 = new hf(param1, param3);
-            return (sk) ((Object) stackIn_6_0);
+            stackIn_6_0 = new EmailLoginCredentials(param1, param3);
+            return (LoginCredentials) ((Object) stackIn_6_0);
           }
           if (!param4) {
-            stackIn_11_0 = new nh(param0, param3);
-            return (sk) ((Object) stackIn_11_0);
+            stackIn_11_0 = new Base37LoginCredentials(param0, param3);
+            return (LoginCredentials) ((Object) stackIn_11_0);
           }
-          stackIn_9_0 = new ff(param0, param3);
-          return (sk) ((Object) stackIn_9_0);
+          stackIn_9_0 = new AlternateBase37LoginCredentials(param0, param3);
+          return (LoginCredentials) ((Object) stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

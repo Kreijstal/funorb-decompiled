@@ -74,7 +74,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         return null;
     }
 
-    final static void a(int param0, boolean param1, sk param2, int param3, boolean param4) {
+    final static void a(int param0, boolean param1, LoginCredentials param2, int param3, boolean param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -96,7 +96,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           AccountRequestState.field_c.writeInt(0, dj.field_b[3]);
           ca.a(AccountRequestState.field_c, -23074);
           AccountRequestState.field_c.writeShort(param3, -113);
-          param2.a(95, AccountRequestState.field_c);
+          param2.writeCredentials(95, AccountRequestState.field_c);
           StandardContentDialog.field_fb.position = 0;
           var5_int = -4 / ((param0 + 7) / 61);
           if (!param4) {
@@ -122,7 +122,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var7 = var7 | 16;
           }
           StandardContentDialog.field_fb.writeByte(false, var7);
-          var8 = dd.readSavedAppletSettings(0, hf.a((byte) -103));
+          var8 = dd.readSavedAppletSettings(0, EmailLoginCredentials.getActiveApplet((byte) -103));
           if (var8 == null) {
             var8 = "";
           }

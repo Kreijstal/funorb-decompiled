@@ -30,7 +30,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param2 != 118) {
             field_ob = (String) null;
           }
-          nh.field_g = param1;
+          Base37LoginCredentials.field_g = param1;
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "jg.WB(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -90,13 +90,13 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (!param0.success) {
             if (!this.field_lb) {
               if (5 == param0.statusCode) {
-                var5.addActionButton(param1 - 22910, 11, gj.field_s);
+                var5.addActionButton(param1 - 22910, 11, ObjectCacheEntry.field_s);
                 var5.addActionButton(-31805, 17, CachedArchiveSource.field_z);
               } else {
-                var5.addActionButton(-31805, -1, bk.field_e);
+                var5.addActionButton(-31805, -1, AccountNameValidationResult.field_e);
               }
             } else {
-              var5.addListenerButton((WidgetEventListener) (this), tc.field_q, (byte) 118);
+              var5.addListenerButton((WidgetEventListener) (this), StatefulSpriteWidgetRenderer.field_q, (byte) 118);
             }
             if (param0.statusCode == 3) {
               var5.addActionButton(-31805, 7, gh.field_a);
@@ -110,7 +110,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), param1 ^ -30938);
               return;
             }
-            var5.addListenerButton((WidgetEventListener) (this), tc.field_q, (byte) -125);
+            var5.addListenerButton((WidgetEventListener) (this), StatefulSpriteWidgetRenderer.field_q, (byte) -125);
           }
           this.replaceContent(var5, 23143);
           return;

@@ -5,7 +5,7 @@ final class le extends IntrusiveNode {
     static String field_l;
     static int field_k;
     static String field_q;
-    static sk field_n;
+    static LoginCredentials field_n;
     int field_o;
     byte[] field_p;
     static int[] field_m;
@@ -195,59 +195,59 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime14 = ImageProducerRasterBuffer.a(false, "achievement_criteria,0");
           if (null != var2Lifetime14) {
-            hc.field_t[0] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime14);
+            WidgetThemeAndTooltipStyle.field_t[0] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime14);
           }
           var2Lifetime15 = ImageProducerRasterBuffer.a(false, "achievement_criteria,1");
           if (null != var2Lifetime15) {
-            hc.field_t[1] = GuestPlayConfirmationForm.a(0, var2Lifetime15);
+            WidgetThemeAndTooltipStyle.field_t[1] = GuestPlayConfirmationForm.a(0, var2Lifetime15);
           }
           var2Lifetime16 = ImageProducerRasterBuffer.a(false, "achievement_criteria,2");
           if (var2Lifetime16 != null) {
-            hc.field_t[2] = GuestPlayConfirmationForm.a(ih.bitwiseXor(param1, 26949), var2Lifetime16);
+            WidgetThemeAndTooltipStyle.field_t[2] = GuestPlayConfirmationForm.a(ih.bitwiseXor(param1, 26949), var2Lifetime16);
           }
           var2Lifetime17 = ImageProducerRasterBuffer.a(false, "achievement_criteria,3");
           if (var2Lifetime17 != null) {
-            hc.field_t[3] = GuestPlayConfirmationForm.a(ih.bitwiseXor(param1, 26949), var2Lifetime17);
+            WidgetThemeAndTooltipStyle.field_t[3] = GuestPlayConfirmationForm.a(ih.bitwiseXor(param1, 26949), var2Lifetime17);
           }
           var2Lifetime18 = ImageProducerRasterBuffer.a(false, "achievement_criteria,4");
           if (var2Lifetime18 != null) {
-            hc.field_t[4] = GuestPlayConfirmationForm.a(ih.bitwiseXor(param1, 26949), var2Lifetime18);
+            WidgetThemeAndTooltipStyle.field_t[4] = GuestPlayConfirmationForm.a(ih.bitwiseXor(param1, 26949), var2Lifetime18);
           }
           var2Lifetime19 = ImageProducerRasterBuffer.a(false, "achievement_criteria,5");
           if (var2Lifetime19 != null) {
-            hc.field_t[5] = GuestPlayConfirmationForm.a(0, var2Lifetime19);
+            WidgetThemeAndTooltipStyle.field_t[5] = GuestPlayConfirmationForm.a(0, var2Lifetime19);
           }
           var2Lifetime20 = ImageProducerRasterBuffer.a(false, "achievement_criteria,6");
           if (null != var2Lifetime20) {
-            hc.field_t[6] = GuestPlayConfirmationForm.a(0, var2Lifetime20);
+            WidgetThemeAndTooltipStyle.field_t[6] = GuestPlayConfirmationForm.a(0, var2Lifetime20);
           }
           var2Lifetime21 = ImageProducerRasterBuffer.a(false, "achievement_criteria,7");
           if (var2Lifetime21 != null) {
-            hc.field_t[7] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime21);
+            WidgetThemeAndTooltipStyle.field_t[7] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime21);
           }
           var2Lifetime22 = ImageProducerRasterBuffer.a(false, "achievement_criteria,8");
           if (var2Lifetime22 != null) {
-            hc.field_t[8] = GuestPlayConfirmationForm.a(0, var2Lifetime22);
+            WidgetThemeAndTooltipStyle.field_t[8] = GuestPlayConfirmationForm.a(0, var2Lifetime22);
           }
           var2Lifetime23 = ImageProducerRasterBuffer.a(false, "achievement_criteria,9");
           if (var2Lifetime23 != null) {
-            hc.field_t[9] = GuestPlayConfirmationForm.a(0, var2Lifetime23);
+            WidgetThemeAndTooltipStyle.field_t[9] = GuestPlayConfirmationForm.a(0, var2Lifetime23);
           }
           var2Lifetime24 = ImageProducerRasterBuffer.a(false, "achievement_criteria,10");
           if (var2Lifetime24 != null) {
-            hc.field_t[10] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime24);
+            WidgetThemeAndTooltipStyle.field_t[10] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime24);
           }
           var2Lifetime25 = ImageProducerRasterBuffer.a(false, "achievement_criteria,11");
           if (var2Lifetime25 != null) {
-            hc.field_t[11] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime25);
+            WidgetThemeAndTooltipStyle.field_t[11] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime25);
           }
           var2Lifetime26 = ImageProducerRasterBuffer.a(false, "achievement_criteria,12");
           if (null != var2Lifetime26) {
-            hc.field_t[12] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime26);
+            WidgetThemeAndTooltipStyle.field_t[12] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime26);
           }
           var2Lifetime27 = ImageProducerRasterBuffer.a(false, "achievement_criteria,13");
           if (var2Lifetime27 != null) {
-            hc.field_t[13] = GuestPlayConfirmationForm.a(0, var2Lifetime27);
+            WidgetThemeAndTooltipStyle.field_t[13] = GuestPlayConfirmationForm.a(0, var2Lifetime27);
           }
           var2Lifetime28 = ImageProducerRasterBuffer.a(false, "levelcolonno");
           if (null != var2Lifetime28) {
@@ -259,7 +259,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime30 = ImageProducerRasterBuffer.a(false, "splitsinto4");
           if (null != var2Lifetime30) {
-            hc.field_h = GuestPlayConfirmationForm.a(0, var2Lifetime30);
+            WidgetThemeAndTooltipStyle.field_h = GuestPlayConfirmationForm.a(0, var2Lifetime30);
           }
           var2Lifetime31 = ImageProducerRasterBuffer.a(false, "shootsround");
           if (null != var2Lifetime31) {
@@ -427,7 +427,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime72 = ImageProducerRasterBuffer.a(false, "gameending");
           if (var2Lifetime72 != null) {
-            hf.field_g = GuestPlayConfirmationForm.a(0, var2Lifetime72);
+            EmailLoginCredentials.field_g = GuestPlayConfirmationForm.a(0, var2Lifetime72);
           }
           var2Lifetime73 = ImageProducerRasterBuffer.a(false, "congrats");
           if (var2Lifetime73 != null) {

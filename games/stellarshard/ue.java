@@ -8,7 +8,7 @@ final class ue {
     static IntrusiveDeque field_c;
     static int field_b;
     static int field_d;
-    static hc field_e;
+    static WidgetThemeAndTooltipStyle field_e;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 >= -69) {
@@ -27,13 +27,13 @@ final class ue {
         if (param0 <= -119) {
           ArchiveProvider.field_b = EditableTextField.field_N.readString((byte) 95);
           var3 = (CharSequence) ((Object) ArchiveProvider.field_b);
-          wb.field_b = nh.a(var3, false);
+          wb.field_b = Base37LoginCredentials.normalizeAccountName(var3, false);
           return;
         }
         field_c = (IntrusiveDeque) null;
         ArchiveProvider.field_b = EditableTextField.field_N.readString((byte) 95);
         CharSequence var2 = (CharSequence) ((Object) ArchiveProvider.field_b);
-        wb.field_b = nh.a(var2, false);
+        wb.field_b = Base37LoginCredentials.normalizeAccountName(var2, false);
     }
 
     final static void a(byte param0, int param1) {

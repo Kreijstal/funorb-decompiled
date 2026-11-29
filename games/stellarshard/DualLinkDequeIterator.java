@@ -48,15 +48,15 @@ final class DualLinkDequeIterator implements Iterator {
           }
           if (1 <= var3_int &&
             var3_int <= 12) {
-            var4 = nh.a(param0, false);
+            var4 = Base37LoginCredentials.normalizeAccountName(param0, false);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!sk.a(var4.charAt(0), -122) &&
-                !sk.a(var4.charAt(-1 + var4.length()), -105)) {
+              if (!LoginCredentials.isAccountNameSeparator(var4.charAt(0), -122) &&
+                !LoginCredentials.isAccountNameSeparator(var4.charAt(-1 + var4.length()), -105)) {
                 var5 = 0;
                 for (var6 = 0; var6 < param0.length(); var6++) {
                   var7 = param0.charAt(var6);
-                  if (sk.a((char) var7, -113)) {
+                  if (LoginCredentials.isAccountNameSeparator((char) var7, -113)) {
                     var5++;
                   } else {
                     var5 = 0;
@@ -118,7 +118,7 @@ final class DualLinkDequeIterator implements Iterator {
           if (od.isAsciiLetterOrDigit(param1, false)) {
             return true;
           }
-          var10 = nh.field_e;
+          var10 = Base37LoginCredentials.field_e;
           var9 = var10;
           var7 = var9;
           var2 = var7;

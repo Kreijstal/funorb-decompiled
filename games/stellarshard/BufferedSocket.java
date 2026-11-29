@@ -43,9 +43,9 @@ final class BufferedSocket implements Runnable {
         DiskArchiveRequest.a("dropdown", param2, (byte) -89, "commonui");
         IndexedSprite[] var5 = bf.a("screen_options", (byte) 37, "commonui", param2);
         StripedProgressWidget.field_F = new IndexedSprite[4];
-        ua.field_c = new IndexedSprite[4];
+        LoginCredentialKind.field_c = new IndexedSprite[4];
         sb.field_c = new IndexedSprite[4];
-        IndexedSprite[][] var6 = new IndexedSprite[][]{sb.field_c, ua.field_c, StripedProgressWidget.field_F};
+        IndexedSprite[][] var6 = new IndexedSprite[][]{sb.field_c, LoginCredentialKind.field_c, StripedProgressWidget.field_F};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;
@@ -294,7 +294,7 @@ final class BufferedSocket implements Runnable {
               for (var5_int = 0; ue.field_b > var5_int; var5_int++) {
                 EditableTextField.field_N.payload[var5_int] = var4_ref_fa.field_l[var5_int];
               }
-              ld.field_E = t.field_e;
+              StrongObjectCacheEntry.field_E = t.field_e;
               t.field_e = InteractiveWidget.field_y;
               InteractiveWidget.field_y = TextHotspotBounds.field_t;
               TextHotspotBounds.field_t = var4_ref_fa.field_o;
@@ -318,7 +318,7 @@ final class BufferedSocket implements Runnable {
               return false;
             }
             if (hk.field_n == 0) {
-              ld.field_E = t.field_e;
+              StrongObjectCacheEntry.field_E = t.field_e;
               t.field_e = InteractiveWidget.field_y;
               InteractiveWidget.field_y = TextHotspotBounds.field_t;
               TextHotspotBounds.field_t = hk.field_k;

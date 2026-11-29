@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class nh extends sk {
+class Base37LoginCredentials extends LoginCredentials {
     static ResourceArchive field_g;
     static int[] field_d;
     static char[] field_e;
@@ -12,7 +12,7 @@ class nh extends sk {
     static int field_h;
     private long field_j;
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean pollGameConnectionRequest(int param0, boolean param1) {
         long dupTemp$2 = 0L;
         if (null == am.field_c) {
           am.field_c = il.field_v.requestDirectSocket(df.field_j, (byte) 34, ue.field_d);
@@ -30,18 +30,18 @@ class nh extends sk {
         return true;
     }
 
-    ua a(int param0) {
+    LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 160) {
-          nh.c(-105);
+          Base37LoginCredentials.clearMeshFaceDepthBuckets(-105);
         }
         return MatchingFieldValidator.field_o;
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeCredentials(int param0, PacketBuffer param1) {
         try {
           param1.writeLong((byte) 122, this.field_j);
           if (param0 != 95) {
-            this.a(-10);
+            this.getCredentialKind(-10);
           }
           param1.writeBase38String(false, this.field_i);
         } catch (RuntimeException runtimeException) {
@@ -58,7 +58,7 @@ class nh extends sk {
         }
     }
 
-    final static void a(le param0, byte param1, int param2) {
+    final static void writeByteArrayRequestPacket(le param0, byte param1, int param2) {
         int var4 = 0;
         CipheredBitPacketBuffer var5 = StandardContentDialog.field_fb;
         var5.writeCipheredByte(param2, 950);
@@ -84,7 +84,7 @@ class nh extends sk {
         }
     }
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String normalizeAccountName(CharSequence param0, boolean param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
@@ -112,7 +112,7 @@ class nh extends sk {
           var2_int = 0;
           var3 = param0.length();
           while (var2_int < var3) {
-            if (sk.a(param0.charAt(var2_int), -109)) {
+            if (LoginCredentials.isAccountNameSeparator(param0.charAt(var2_int), -109)) {
               var2_int++;
               continue;
             }
@@ -123,7 +123,7 @@ class nh extends sk {
             return stackIn_10_0;
           }
           while (var3 > var2_int) {
-            if (sk.a(param0.charAt(var3 - 1), -118)) {
+            if (LoginCredentials.isAccountNameSeparator(param0.charAt(var3 - 1), -118)) {
               var3--;
               continue;
             }
@@ -166,7 +166,7 @@ class nh extends sk {
         }
     }
 
-    final static void c(int param0) {
+    final static void clearMeshFaceDepthBuckets(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -201,7 +201,7 @@ class nh extends sk {
         }
     }
 
-    nh(long param0, String param1) {
+    Base37LoginCredentials(long param0, String param1) {
         try {
           this.field_j = param0;
           this.field_i = param1;

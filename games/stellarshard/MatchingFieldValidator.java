@@ -6,7 +6,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static Sprite field_m;
     static Sprite field_l;
     private EditableTextField field_q;
-    static ua field_o;
+    static LoginCredentialKind field_o;
     static String field_k;
     static String field_n;
 
@@ -122,7 +122,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             wk.field_b[var1_intLifetime1] = null;
           }
           for (var1_intLifetime2 = 0; var1_intLifetime2 < 1000; var1_intLifetime2++) {
-            hf.field_e[var1_intLifetime2] = null;
+            EmailLoginCredentials.field_e[var1_intLifetime2] = null;
           }
           gh.field_b = 0;
           e.field_e = -1;
@@ -184,7 +184,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     }
 
     static {
-        field_o = new ua(2);
+        field_o = new LoginCredentialKind(2);
         field_k = "Unpacking models";
         field_n = "Data server full or too many connections from your address. Please try again in a few minutes.";
     }

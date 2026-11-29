@@ -13,7 +13,7 @@ final class IterableNodeHashTable implements Iterable {
     static int field_c;
 
     final static void a(byte param0) {
-        bk.a(12, kc.field_c, true, sb.field_a);
+        AccountNameValidationResult.showLoginDialogWithCredentials(12, kc.field_c, true, sb.field_a);
         ak.field_a = true;
         if (param0 <= 62) {
           String var2 = (String) null;

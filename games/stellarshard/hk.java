@@ -29,7 +29,7 @@ final class hk extends IntrusiveNode {
             return true;
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_4_0 = wb.field_b.equals(nh.a(var3, false));
+          stackIn_4_0 = wb.field_b.equals(Base37LoginCredentials.normalizeAccountName(var3, false));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
