@@ -424,22 +424,22 @@ final class bf {
             if (null != this.field_r) {
               this.field_r[this.field_R].draw((int)this.field_o, (int)this.field_N);
               if (DrPhlogistonSavesTheEarth.field_D) {
-                param1.c((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
+                param1.drawTinted((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
                 if (this.field_y != null) {
-                  this.field_y[this.field_K].c((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
+                  this.field_y[this.field_K].drawTinted((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
                 }
                 if (null != this.field_r) {
-                  this.field_r[this.field_R].c((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
+                  this.field_r[this.field_R].drawTinted((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
                 }
               }
             }
           } else {
-            param1.c((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
+            param1.drawTinted((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
             if (this.field_y != null) {
-              this.field_y[this.field_K].c((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
+              this.field_y[this.field_K].drawTinted((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
             }
             if (null != this.field_r) {
-              this.field_r[this.field_R].c((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
+              this.field_r[this.field_R].drawTinted((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
             }
           }
           if (this.field_f != null &&

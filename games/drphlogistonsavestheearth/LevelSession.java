@@ -116,7 +116,7 @@ final class LevelSession {
               var2 = 0;
               do {
                 if (var2 >= 2) {
-                  be.b(sh.field_b, (int)((double)((-640 + var3) * -var9) / var7), 0);
+                  SpriteAndRasterEffects.drawRedChannelMask(sh.field_b, (int)((double)((-640 + var3) * -var9) / var7), 0);
                   break;
                 }
                 hc.field_K[var2].drawAdditive((int)((double)((var3 - 640) * -var9) / var7), 0, 450);
@@ -189,7 +189,7 @@ final class LevelSession {
                     continue;
                   }
                 } else {
-                  be.a(sh.field_b, (int)((double)(-var9 * (var3 - 640)) / var7), 0);
+                  SpriteAndRasterEffects.drawGreenChannelMask(sh.field_b, (int)((double)(-var9 * (var3 - 640)) / var7), 0);
                 }
                 break;
               }
@@ -203,8 +203,8 @@ final class LevelSession {
               var3 = vi.field_g.field_d;
               vi.field_g.drawAlpha((int)((double)(-var9 * (var3 - 640)) / var7), 0, 128);
               var3 = MusicPatchNode.field_w.field_d * 2;
-              MusicPatchNode.field_w.d((int)((double)((-640 + var3) * -var9) / var7), 0);
-              MusicPatchNode.field_w.d((int)(-((double)((-640 + var3) * var9) / var7) + (double)(var3 / 2)), 0);
+              MusicPatchNode.field_w.drawWithIndexedSkipRuns((int)((double)((-640 + var3) * -var9) / var7), 0);
+              MusicPatchNode.field_w.drawWithIndexedSkipRuns((int)(-((double)((-640 + var3) * var9) / var7) + (double)(var3 / 2)), 0);
               if (var16 == 0) {
                 return;
               }
@@ -214,8 +214,8 @@ final class LevelSession {
               var3 = ArchiveNetworkClient.field_e.field_d;
               ArchiveNetworkClient.field_e.drawAlpha((int)((double)(-var9 * (-640 + var3)) / var7), 0, 128);
               var3 = b.field_k.field_d * 2;
-              b.field_k.d((int)((double)(-var9 * (var3 - 640)) / var7), 0);
-              b.field_k.d((int)(-((double)((var3 - 640) * var9) / var7) + (double)(var3 / 2)), 0);
+              b.field_k.drawWithIndexedSkipRuns((int)((double)(-var9 * (var3 - 640)) / var7), 0);
+              b.field_k.drawWithIndexedSkipRuns((int)(-((double)((var3 - 640) * var9) / var7) + (double)(var3 / 2)), 0);
               if (var16 == 0) {
                 return;
               }
@@ -225,7 +225,7 @@ final class LevelSession {
             ha.field_b.drawAlpha((int)((double)((var3 - 640) * -var9) / var7), 0, 128);
             var3 = 2 * MatchingFieldValidator.field_v.field_d;
             MatchingFieldValidator.field_v.draw((int)((double)((var3 - 640) * -var9) / var7), 0);
-            MatchingFieldValidator.field_v.c((int)((double)(var3 / 2) - (double)((-640 + var3) * var9) / var7), 0);
+            MatchingFieldValidator.field_v.drawFlippedHorizontal((int)((double)(var3 / 2) - (double)((-640 + var3) * var9) / var7), 0);
             return;
           }
         } else {
@@ -239,10 +239,10 @@ final class LevelSession {
             this.b((byte) 51, var4);
           }
           this.a((byte) 0, var4);
-          MouseWheelInput.field_f.d(var4, 0);
+          MouseWheelInput.field_f.drawWithIndexedSkipRuns(var4, 0);
           var3 = 2 * WhirlpoolHasher.field_o.field_d;
-          WhirlpoolHasher.field_o.d((int)((double)((var3 - 640) * -var9) / var7), 0);
-          WhirlpoolHasher.field_o.d((int)(-((double)(var9 * (-640 + var3)) / var7) + (double)(var3 / 2)), 0);
+          WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)((var3 - 640) * -var9) / var7), 0);
+          WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)(-((double)(var9 * (-640 + var3)) / var7) + (double)(var3 / 2)), 0);
           if (var16 == 0) {
             return;
           }
@@ -258,10 +258,10 @@ final class LevelSession {
             this.b((byte) -120, var4);
           }
           this.a((byte) 0, var4);
-          sg.field_e.d(var4, 0);
+          sg.field_e.drawWithIndexedSkipRuns(var4, 0);
           var3 = WhirlpoolHasher.field_o.field_d * 2;
-          WhirlpoolHasher.field_o.d((int)((double)(-var9 * (-640 + var3)) / var7), 0);
-          WhirlpoolHasher.field_o.d((int)((double)(var3 / 2) - (double)(var9 * (var3 - 640)) / var7), 0);
+          WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)(-var9 * (-640 + var3)) / var7), 0);
+          WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)(var3 / 2) - (double)(var9 * (var3 - 640)) / var7), 0);
           if (var16 == 0) {
             return;
           }
@@ -269,7 +269,7 @@ final class LevelSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 258, 13932);
         if (sd.field_e != 0 &&
           0 <= DrPhlogistonSavesTheEarth.field_K) {
-          var11_ref_gg = new gg(ib.field_a, ch.field_y, 70, 0.0, 1.0, 1.0, 1, 1.5, 0.99, 1);
+          var11_ref_gg = new gg(ib.field_a, StatefulWidgetStyle.field_y, 70, 0.0, 1.0, 1.0, 1, 1.5, 0.99, 1);
           var11_ref_gg.field_o = var9 >> 3;
           var12 = DrPhlogistonSavesTheEarth.field_K * 128;
           var13 = 64 * DrPhlogistonSavesTheEarth.field_K;
@@ -291,10 +291,10 @@ final class LevelSession {
           this.b((byte) -105, var4);
         }
         this.a((byte) 0, var4);
-        uk.field_h.d(var4, 0);
+        uk.field_h.drawWithIndexedSkipRuns(var4, 0);
         var3 = 2 * WhirlpoolHasher.field_o.field_d;
-        WhirlpoolHasher.field_o.d((int)((double)((var3 - 640) * -var9) / var7), 0);
-        WhirlpoolHasher.field_o.d((int)((double)(var3 / 2) - (double)((var3 - 640) * var9) / var7), 0);
+        WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)((var3 - 640) * -var9) / var7), 0);
+        WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)(var3 / 2) - (double)((var3 - 640) * var9) / var7), 0);
         return;
 
     }
@@ -837,7 +837,7 @@ final class LevelSession {
             } else {
               stackIn_24_1 = 18;
             }
-            ((IndexedSprite) (Object) stackIn_26_0).e(-(stackIn_24_1 * var10_int) + 320, 438);
+            ((IndexedSprite) (Object) stackIn_26_0).drawOpaque(-(stackIn_24_1 * var10_int) + 320, 438);
             var10_int++;
             continue;
           }
@@ -848,9 +848,9 @@ final class LevelSession {
           stackIn_26_1 = 161;
           stackIn_26_2 = 438;
         }
-        ((IndexedSprite) (Object) stackIn_26_0).e(stackIn_26_1, stackIn_26_2);
+        ((IndexedSprite) (Object) stackIn_26_0).drawOpaque(stackIn_26_1, stackIn_26_2);
         if (this.field_w >= 0) {
-          DraggableWidgetContainer.field_S[this.field_w].e(383, 438);
+          DraggableWidgetContainer.field_S[this.field_w].drawOpaque(383, 438);
         }
         LabeledWidgetContainer.field_R[DisplayNameSelectionPanel.field_J].draw(408, 429);
         SoftwareRasterizer.saveClip(this.field_t);
@@ -982,7 +982,7 @@ final class LevelSession {
           var5 = ArchiveIndex.field_e;
           var2 = var5;
           if (this.field_y) {
-            var5.c(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f, 128, this.field_r);
+            var5.drawTinted(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f, 128, this.field_r);
             this.field_y = false;
             if (var4 != 0) {
               var5.draw(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f);
@@ -1197,10 +1197,10 @@ final class LevelSession {
                 var6 = rh.field_b;
                 ArrayBlockSupport.copyIntRange(SoftwareRasterizer.field_l, 0, var6.field_B, 0, var6.field_B.length);
               } else {
-                rh.field_b = be.b();
+                rh.field_b = SpriteAndRasterEffects.copyRasterToRgbSprite();
               }
               rh.field_b.bindAsRenderTarget();
-              be.a(0, 0, 640, 480, 22070844, 255);
+              SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, 255);
               ArchiveRequest.field_C.setAsRasterTarget(117);
               ek.a(-78, false, 1);
               return;
@@ -1586,7 +1586,7 @@ final class LevelSession {
             cb.field_b.drawCentred(a.field_f, 320, 45 + var4, 16777215, 0);
             break;
           }
-          DraggableWidgetContainer.field_S[var5_int].e(var3 + 94, -var2 + (48 + (var4 + 53 - DraggableWidgetContainer.field_S[0].field_c * -var5_int)));
+          DraggableWidgetContainer.field_S[var5_int].drawOpaque(var3 + 94, -var2 + (48 + (var4 + 53 - DraggableWidgetContainer.field_S[0].field_c * -var5_int)));
           var5_int++;
         } while (var6 == 0);
         if (!param0) {
@@ -2568,8 +2568,8 @@ final class LevelSession {
           if (255 < var2) {
             var2 = 255;
           }
-          be.a(64 + var2 / 2, -(var2 / 2 + 64), -(var2 / 2 + 64));
-          be.b(var2 * 2 + 128);
+          SpriteAndRasterEffects.offsetRasterColorChannels(64 + var2 / 2, -(var2 / 2 + 64), -(var2 / 2 + 64));
+          SpriteAndRasterEffects.adjustRasterContrast(var2 * 2 + 128);
           decompiledFrameRemainder0 = (var6 != 0);
         }
         if (decompiledFrameRemainder0) {
@@ -2584,7 +2584,7 @@ final class LevelSession {
             }
           }
           if (ValidationStatusIcon.field_J >= 50) {
-            be.a(0, 0, 640, 430, 22070844, 255);
+            SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 430, 22070844, 255);
             var2Lifetime1 = ValidationStatusIcon.field_J * 2;
             if (255 < var2Lifetime1) {
               var2Lifetime1 = 255;
@@ -2618,10 +2618,10 @@ final class LevelSession {
             }
             cb.field_b.drawCentredAlpha(bj.field_b, 320, 320, 16711680, -1, var3);
             if (var6 != 0) {
-              be.a(0, 0, 640, 430, 22070844, ValidationStatusIcon.field_J * 5);
+              SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 430, 22070844, ValidationStatusIcon.field_J * 5);
             }
           } else {
-            be.a(0, 0, 640, 430, 22070844, ValidationStatusIcon.field_J * 5);
+            SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 430, 22070844, ValidationStatusIcon.field_J * 5);
           }
         }
         if (param0 != 7) {
@@ -2693,7 +2693,7 @@ final class LevelSession {
           } else {
             var4 = var5 / 2 - 32;
           }
-          di.field_b[var7.field_h].b(8, var4);
+          di.field_b[var7.field_h].drawQuarterSizeAveraged(8, var4);
           a.field_g.drawString(ByteArrayPoolSupport.field_b[var7.field_h], 48, a.field_g.field_x + var4, 16777215, -1);
         }
     }
@@ -3518,8 +3518,8 @@ final class LevelSession {
           scanLoop1: while (true) {
             ib.field_a = hi.a(640, 4, this.field_l);
             var3++;
-            ch.field_y = hi.a(75, param0 + 4, this.field_l);
-            var2 = var2 != 0 | FullscreenFocusCanvas.field_e.isOpaqueAtScreenPosition(0, 0, ib.field_a, ch.field_y) ? 1 : 0;
+            StatefulWidgetStyle.field_y = hi.a(75, param0 + 4, this.field_l);
+            var2 = var2 != 0 | FullscreenFocusCanvas.field_e.isOpaqueAtScreenPosition(0, 0, ib.field_a, StatefulWidgetStyle.field_y) ? 1 : 0;
             do {
               if (var3 < 100 &&
                 var2 == 0) {

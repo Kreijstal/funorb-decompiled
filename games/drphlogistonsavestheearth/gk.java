@@ -33,7 +33,7 @@ final class gk {
           }
           if (param0.field_g != 0 ||
             param0.field_d != 0) {
-            for (var2_int = 0; sf.field_e > var2_int; var2_int++) {
+            for (var2_int = 0; TooltipAndWidgetTheme.field_e > var2_int; var2_int++) {
               var3 = TextLineMetrics.field_c[var2_int];
               if (2 == var3.field_a &&
                 var3.field_g == param0.field_g &&
@@ -47,7 +47,7 @@ final class gk {
           }
           if (null == param0.field_e) {
           }
-          ja.a(param0, (byte) -60);
+          MutableModelMesh.appendBoundedChatHistory(param0, (byte) -60);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

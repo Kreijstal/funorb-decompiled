@@ -133,7 +133,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        ja.field_Q.a(DraggableWidgetContainer.field_Q, var5, -126, oh.field_e);
+        MutableModelMesh.field_Q.drawTooltip(DraggableWidgetContainer.field_Q, var5, -126, oh.field_e);
     }
 
     void setBounds(int param0, int param1, int param2, int param3, int param4) {
@@ -631,7 +631,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, ja.field_Q.field_i, param1);
+        this(param0, MutableModelMesh.field_Q.field_i, param1);
     }
 
     final void refreshLayout(byte param0) {
@@ -908,7 +908,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        ja var5 = null;
+        MutableModelMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
@@ -924,7 +924,7 @@ class UiWidget extends IntrusiveNode {
           var9.beginBitAccess((byte) 65);
           dm.field_B = FrameTimer.a(103, var9);
           FullscreenFocusCanvas.field_b = new int[var3][];
-          r.field_c = new ja[var3];
+          r.field_c = new MutableModelMesh[var3];
           var4 = 0;
           do {
             if (var3 <= var4) {
@@ -937,11 +937,11 @@ class UiWidget extends IntrusiveNode {
           var4 = 0;
           while (var4 < var3) {
             var5 = r.field_c[var4];
-            var5.a(6, 6, 6, (byte) -65, 1);
-            var5.b(32767);
+            var5.scaleVertices(6, 6, 6, (byte) -65, 1);
+            var5.computeMeshBoundsIfNeeded(32767);
             var6 = new int[]{var5.field_I + var5.field_s >> 1, var5.field_N + var5.field_d >> 1, var5.field_j + var5.field_C >> 1};
             FullscreenFocusCanvas.field_b[var4] = var6;
-            var5.a(-var6[0], -var6[2], 0, -var6[1]);
+            var5.translateVertices(-var6[0], -var6[2], 0, -var6[1]);
             var4++;
             if (var7 != 0) {
               return;

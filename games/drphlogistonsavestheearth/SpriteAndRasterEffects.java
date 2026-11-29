@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class be {
+final class SpriteAndRasterEffects {
     private static int[] field_a;
     private static int[] field_c;
     private static int[] field_b;
 
-    final static void b(RgbSprite param0, int param1, int param2) {
+    final static void drawRedChannelMask(RgbSprite param0, int param1, int param2) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -47,12 +47,12 @@ final class be {
           if (var5 <= 0) {
             return;
           }
-          be.a(SoftwareRasterizer.field_l, param0.field_B, 0, var4, var3, var6, var5, var7, var8);
+          SpriteAndRasterEffects.blitNonzeroSamplesToRedChannel(SoftwareRasterizer.field_l, param0.field_B, 0, var4, var3, var6, var5, var7, var8);
           return;
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, double param4, int param5, double param6) {
+    final static void drawFanningArcTrail(int param0, int param1, int param2, int param3, double param4, int param5, double param6) {
         int var23 = 0;
         double var24 = 0.0;
         double var26 = 0.0;
@@ -82,7 +82,7 @@ final class be {
         }
     }
 
-    final static void a(RgbSprite param0, int param1, int param2) {
+    final static void drawGreenChannelMask(RgbSprite param0, int param1, int param2) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -123,16 +123,16 @@ final class be {
           if (var5 <= 0) {
             return;
           }
-          be.b(SoftwareRasterizer.field_l, param0.field_B, 0, var4, var3, var6, var5, var7, var8);
+          SpriteAndRasterEffects.blitNonzeroSamplesToGreenChannel(SoftwareRasterizer.field_l, param0.field_B, 0, var4, var3, var6, var5, var7, var8);
           return;
         }
     }
 
-    private final static IndexedSprite a(IndexedSprite param0, int param1, int param2, int param3, int param4) {
-        return be.a(param0, param0.field_h << 3, param0.field_c << 3, param1 << 4, param2 << 4, param3, param4);
+    private final static IndexedSprite rotateIndexedSpriteAboutCenter(IndexedSprite param0, int param1, int param2, int param3, int param4) {
+        return SpriteAndRasterEffects.resampleRotatedIndexedSprite(param0, param0.field_h << 3, param0.field_c << 3, param1 << 4, param2 << 4, param3, param4);
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void offsetRasterColorChannels(int param0, int param1, int param2) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -154,7 +154,7 @@ final class be {
         }
     }
 
-    final static IndexedSprite[] a(IndexedSprite param0, int param1) {
+    final static IndexedSprite[] repeatSpriteReference(IndexedSprite param0, int param1) {
         int var3 = 0;
         IndexedSprite[] var2 = new IndexedSprite[param1];
         for (var3 = 0; var3 < param1; var3++) {
@@ -163,7 +163,7 @@ final class be {
         return var2;
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    private final static void blitNonzeroSamplesToRedChannel(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var10 = 0;
         int incrementValue$3 = 0;
         int incrementValue$5 = 0;
@@ -225,7 +225,7 @@ final class be {
         }
     }
 
-    final static void b(int param0) {
+    final static void adjustRasterContrast(int param0) {
         int var1 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -247,7 +247,7 @@ final class be {
         }
     }
 
-    private final static IndexedSprite a(IndexedSprite param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final static IndexedSprite resampleRotatedIndexedSprite(IndexedSprite param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var9_int = 0;
         int incrementValue$8 = 0;
         int incrementValue$6 = 0;
@@ -748,7 +748,7 @@ final class be {
         return var7;
     }
 
-    private final static void b(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    private final static void blitNonzeroSamplesToGreenChannel(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var10 = 0;
         int incrementValue$3 = 0;
         int incrementValue$5 = 0;
@@ -816,17 +816,17 @@ final class be {
         field_a = null;
     }
 
-    final static IndexedSprite[] b(IndexedSprite param0, int param1) {
+    final static IndexedSprite[] buildRotatedSpriteFrames(IndexedSprite param0, int param1) {
         int var3 = 0;
         IndexedSprite[] var2 = new IndexedSprite[param1];
         for (var3 = 0; var3 < param1; var3++) {
-          var2[var3] = be.a(param0, param0.field_h, param0.field_c, var3 * 65536 / param1 & 65535, 4096);
+          var2[var3] = SpriteAndRasterEffects.rotateIndexedSpriteAboutCenter(param0, param0.field_h, param0.field_c, var3 * 65536 / param1 & 65535, 4096);
         }
         ArchiveRequest.field_C.setAsRasterTarget(101);
         return var2;
     }
 
-    final static void a(IndexedSprite param0, int param1, double param2) {
+    final static void drawRippledSpriteReflection(IndexedSprite param0, int param1, double param2) {
         int var7 = 0;
         int var8 = 0;
         double var9 = 0.0;
@@ -836,7 +836,7 @@ final class be {
         int[] var4 = param0.field_l;
         byte[] var5 = param0.field_m;
         SoftwareRasterizer.setClip(0, 0, SoftwareRasterizer.field_k, param1);
-        param0.e(0, 0);
+        param0.drawOpaque(0, 0);
         SoftwareRasterizer.resetClip();
         int var6 = param1 * SoftwareRasterizer.field_k;
         for (var7 = param1; var7 < SoftwareRasterizer.field_c; var7++) {
@@ -850,11 +850,11 @@ final class be {
             var6++;
             var12++;
           }
-          be.a(0, var7, SoftwareRasterizer.field_k, -65793 * var8);
+          SpriteAndRasterEffects.offsetRasterSpanColorChannels(0, var7, SoftwareRasterizer.field_k, -65793 * var8);
         }
     }
 
-    final static void a(int param0) {
+    final static void interpolateRasterRows(int param0) {
         int var2 = 0;
         int var1 = 0;
         int var3;
@@ -913,7 +913,7 @@ final class be {
         return;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void blendRasterRegionWithLuminanceTint(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -949,13 +949,13 @@ final class be {
         }
     }
 
-    final static RgbSprite b() {
+    final static RgbSprite copyRasterToRgbSprite() {
         RgbSprite var0 = new RgbSprite(SoftwareRasterizer.field_k, SoftwareRasterizer.field_c);
         ArrayBlockSupport.copyIntRange(SoftwareRasterizer.field_l, 0, var0.field_B, 0, var0.field_B.length);
         return var0;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void offsetRasterSpanColorChannels(int param0, int param1, int param2, int param3) {
         int var8 = 0;
         int incrementValue$0 = 0;
         int stackIn_12_0 = 0;
@@ -1022,7 +1022,7 @@ final class be {
         return;
     }
 
-    final static IndexedSprite a(IndexedSprite param0) {
+    final static IndexedSprite mirrorIndexedSpriteSideBySide(IndexedSprite param0) {
         int var4 = 0;
         int var3 = 0;
         int var3Lifetime1;

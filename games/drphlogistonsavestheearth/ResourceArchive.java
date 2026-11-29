@@ -972,7 +972,7 @@ final class ResourceArchive {
               var3.writeInt(TextLineMetrics.field_j, (byte) 107);
               ea.field_a.queueWrite(13, -30537, var3.payload, 0);
               InteractiveWidget.field_C = InteractiveWidget.field_C + 1;
-              BoundedRandomAccessFile.field_a = la.correctedCurrentTimeMillis(false) + 30000L;
+              BoundedRandomAccessFile.field_a = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 30000L;
             }
             if (3 == InteractiveWidget.field_C) {
               if (0 < ea.field_a.availableBytes((byte) 41)) {
@@ -983,7 +983,7 @@ final class ResourceArchive {
                 }
                 InteractiveWidget.field_C = InteractiveWidget.field_C + 1;
               } else {
-                if (BoundedRandomAccessFile.field_a < la.correctedCurrentTimeMillis(false)) {
+                if (BoundedRandomAccessFile.field_a < InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false)) {
                   stackIn_24_0 = uj.a((byte) 85, -2);
                   return stackIn_24_0;
                 }

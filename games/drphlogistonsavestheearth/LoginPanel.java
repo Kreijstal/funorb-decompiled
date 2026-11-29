@@ -443,21 +443,21 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3 = -10 / ((param0 + 62) / 33);
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (rd.field_D > la.field_b) {
-              la.field_b = la.field_b + 1;
-              if (rd.field_F < la.field_b && (null == ClientException.field_e ||
+            if (rd.field_D > InterfaceThemeAndRosterSupport.field_b) {
+              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b + 1;
+              if (rd.field_F < InterfaceThemeAndRosterSupport.field_b && (null == ClientException.field_e ||
                 null == ClientException.field_e[MusicPatch.field_k])) {
-                la.field_b = la.field_b - 1;
+                InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (rd.field_D <= la.field_b &&
+                if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b &&
                   ClientException.field_e[(1 + MusicPatch.field_k) % var2_int] == null) {
-                  la.field_b = la.field_b - 1;
+                  InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 }
               }
             }
-            if (rd.field_D <= la.field_b) {
+            if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b) {
               ModalDialog.field_L = MusicPatch.field_k;
               if (!ie.field_B) {
                 MusicPatch.field_k = MusicPatch.field_k - 1;
@@ -470,9 +470,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   MusicPatch.field_k = MusicPatch.field_k - var2_int;
                 }
               }
-              la.field_b = la.field_b - rd.field_D;
+              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - rd.field_D;
             }
-            if (la.field_b > rd.field_F) {
+            if (InterfaceThemeAndRosterSupport.field_b > rd.field_F) {
               ie.field_B = true;
             }
           }
@@ -486,26 +486,26 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 FullscreenStatusDialog.field_gb < 269) {
                 ie.field_B = false;
                 var5 = 1;
-                la.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
               }
               if (FullscreenStatusDialog.field_gb > 586 &&
                 FullscreenStatusDialog.field_gb < ByteArrayPoolSupport.field_c.field_y + 586) {
                 var5 = 1;
-                la.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
                 ie.field_B = true;
               }
             }
             if (var5 == 0 &&
-              rd.field_F < la.field_b &&
+              rd.field_F < InterfaceThemeAndRosterSupport.field_b &&
               ob.field_g > var4 &&
               ob.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (-ByteArrayPoolSupport.field_c.field_y + 269 < ck.field_c &&
                 ck.field_c < 269) {
-                la.field_b = rd.field_F;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
               }
               if (ck.field_c > 586 &&
                 ByteArrayPoolSupport.field_c.field_y + 586 > ck.field_c) {
-                la.field_b = rd.field_F;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
               }
             }
           }
@@ -602,21 +602,21 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3 = -10 / ((param0 + 62) / 33);
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (rd.field_D > la.field_b) {
-              la.field_b = la.field_b + 1;
-              if (rd.field_F < la.field_b && (null == ClientException.field_e ||
+            if (rd.field_D > InterfaceThemeAndRosterSupport.field_b) {
+              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b + 1;
+              if (rd.field_F < InterfaceThemeAndRosterSupport.field_b && (null == ClientException.field_e ||
                 null == ClientException.field_e[MusicPatch.field_k])) {
-                la.field_b = la.field_b - 1;
+                InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (rd.field_D <= la.field_b &&
+                if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b &&
                   ClientException.field_e[(1 + MusicPatch.field_k) % var2_int] == null) {
-                  la.field_b = la.field_b - 1;
+                  InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 }
               }
             }
-            if (rd.field_D <= la.field_b) {
+            if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b) {
               ModalDialog.field_L = MusicPatch.field_k;
               if (!ie.field_B) {
                 MusicPatch.field_k = MusicPatch.field_k - 1;
@@ -629,9 +629,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   MusicPatch.field_k = MusicPatch.field_k - var2_int;
                 }
               }
-              la.field_b = la.field_b - rd.field_D;
+              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - rd.field_D;
             }
-            if (la.field_b > rd.field_F) {
+            if (InterfaceThemeAndRosterSupport.field_b > rd.field_F) {
               ie.field_B = true;
             }
           }
@@ -645,26 +645,26 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 FullscreenStatusDialog.field_gb < 269) {
                 ie.field_B = false;
                 var5 = 1;
-                la.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
               }
               if (FullscreenStatusDialog.field_gb > 586 &&
                 FullscreenStatusDialog.field_gb < ByteArrayPoolSupport.field_c.field_y + 586) {
                 var5 = 1;
-                la.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
                 ie.field_B = true;
               }
             }
             if (var5 == 0 &&
-              rd.field_F < la.field_b &&
+              rd.field_F < InterfaceThemeAndRosterSupport.field_b &&
               ob.field_g > var4 &&
               ob.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (-ByteArrayPoolSupport.field_c.field_y + 269 < ck.field_c &&
                 ck.field_c < 269) {
-                la.field_b = rd.field_F;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
               }
               if (ck.field_c > 586 &&
                 ByteArrayPoolSupport.field_c.field_y + 586 > ck.field_c) {
-                la.field_b = rd.field_F;
+                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
               }
             }
           }

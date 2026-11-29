@@ -35,7 +35,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         try {
           var3 = new IndexedSprite[1];
           var4 = -95 / ((param1 - 56) / 32);
-          var3[0] = be.a(param0);
+          var3[0] = SpriteAndRasterEffects.mirrorIndexedSpriteSideBySide(param0);
           var3[0].normalizeCanvas();
           stackIn_1_0 = var3;
           return stackIn_1_0;
@@ -430,13 +430,13 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           }
           eb.field_e[0].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 10836, 21672);
-          MouseWheelInput.field_f.a(0, 0, 256, 64);
+          MouseWheelInput.field_f.drawScaled(0, 0, 256, 64);
           eb.field_e[1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 262656, 11754240);
-          sg.field_e.a(0, 0, 256, 64);
+          sg.field_e.drawScaled(0, 0, 256, 64);
           eb.field_e[2].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 258, 13932);
-          uk.field_h.a(0, 0, 256, 64);
+          uk.field_h.drawScaled(0, 0, 256, 64);
           eb.field_e[3].bindAsRenderTarget();
           nb.field_b.drawOpaque(0, 0);
           EditableTextField.field_R[0].draw(0, 0);
@@ -446,17 +446,17 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           PacketBuffer.field_i[0].draw(10, 5);
           eb.field_e[5].bindAsRenderTarget();
           nb.field_b.drawOpaque(0, 0);
-          be.a(sh.field_b, -715, -75);
+          SpriteAndRasterEffects.drawGreenChannelMask(sh.field_b, -715, -75);
           eb.field_e[6].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 7091712, 131328);
-          vi.field_g.a(0, 0, 256, 64);
+          vi.field_g.drawScaled(0, 0, 256, 64);
           var2_int = -13 % ((param0 - 56) / 56);
           eb.field_e[7].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 27648, 512);
-          vi.field_g.a(0, 0, 256, 64);
+          vi.field_g.drawScaled(0, 0, 256, 64);
           eb.field_e[8].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 27648, 512);
-          vi.field_g.a(-30, 0, 256, 64);
+          vi.field_g.drawScaled(-30, 0, 256, 64);
           md.field_f = new RgbSprite(64, 64);
           md.field_f.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 2897296, 0);
@@ -465,7 +465,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           wi.field_a.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 2897296, 0);
           cb.field_b.drawCentred("?", 32, 32, 16777215, 1);
-          BufferedRandomAccessFile.field_d.b(32, 32);
+          BufferedRandomAccessFile.field_d.drawQuarterSizeAveraged(32, 32);
           ArchiveRequest.field_C.setAsRasterTarget(103);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -490,7 +490,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ij.a(15596);
           GameClientShell.clearStaticReferences(26395);
           ClientException.clearStaticReferences(false);
-          GameAppletShell.c(-1);
+          GameAppletShell.clearAppletShellStatics(-1);
           AsyncUrlDownload.clearStaticReferences(125);
           KeyboardInput.resetStaticState((byte) 119);
           MouseInput.clearStaticReferences(45);
@@ -500,7 +500,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           pc.clearStaticReferences(13302);
           bc.clearStaticReferences(66);
           PacketBuffer.clearDeclaredStaticReferences(4);
-          la.a((byte) 0);
+          InterfaceThemeAndRosterSupport.clearThemeSupportSprite((byte) 0);
           lf.clearStaticReferences(-127);
           le.clearStaticReferences(param0);
           oe.clearStaticReferences(5);
@@ -568,7 +568,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           LoginPanel.j(-11179);
           DisplayNameSelectionPanel.resetStaticState(-988);
           a.clearStaticReferences(2);
-          sf.resetStaticState(param0);
+          TooltipAndWidgetTheme.resetStaticState(param0);
           ub.clearStaticReferences((byte) -119);
           s.a(7);
           PcmOutputWorker.clearStaticReferences(256);
@@ -583,7 +583,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           VorbisFloor.clearStaticReferences();
           ha.clearStaticReferences((byte) 69);
           IndexedSpriteState.clearStaticReferences(0);
-          be.clearStaticReferences();
+          SpriteAndRasterEffects.clearStaticReferences();
           hi.resetStaticState(109);
           aa.clearStaticReferences(1);
           ee.resetStaticState(1);
@@ -609,7 +609,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           uc.clearStaticReferences();
           sh.clearStaticReferences((byte) 119);
           ej.clearStaticReferences(12018);
-          ja.clearStaticReferences(93);
+          MutableModelMesh.clearStaticReferences(93);
           fc.clearStaticReferences(-60);
           af.clearStaticReferences(4);
           pd.clearStaticReferences(false);
@@ -627,7 +627,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ByteArrayPoolSupport.a(-63);
           ki.clearStaticReferences(true);
           hb.clearStaticReferences((byte) 101);
-          ch.clearStaticReferences((byte) 94);
+          StatefulWidgetStyle.clearStaticReferences((byte) 94);
           lg.resetStaticState((byte) -119);
           fm.clearStaticReferences(-109);
           UiWidget.clearDeclaredStaticReferences((byte) -102);
@@ -717,7 +717,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ek.clearDeclaredStaticReferences(-126);
           uj.clearDeclaredStaticReferences(1);
           jl.d(65535);
-          kj.clearStaticReferences(14970);
+          WidgetStyleLayer.clearStaticReferences(14970);
           TextLineMetrics.clearStaticReferences((byte) 91);
           PasswordValidator.clearDeclaredStaticReferences(0);
           EmailFormatValidator.clearStaticReferences((byte) 125);
@@ -945,8 +945,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               } else {
                 sd.field_a.y(6212);
               }
-              be.a(ue.field_b * 15 + 1);
-              be.a(0, 0, 640, 480, 14713896, ue.field_b * 10);
+              SpriteAndRasterEffects.interpolateRasterRows(ue.field_b * 15 + 1);
+              SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 14713896, ue.field_b * 10);
               if (var4 != 0) {
                 lf.field_b = 0;
                 if (r.field_d != -1) {
@@ -955,8 +955,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                 } else {
                   sd.field_a.y(6212);
                 }
-                be.a(15 * (-ue.field_b + 32 + 1));
-                be.a(0, 0, 640, 480, 22070844, -(10 * ue.field_b) + 320);
+                SpriteAndRasterEffects.interpolateRasterRows(15 * (-ue.field_b + 32 + 1));
+                SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, -(10 * ue.field_b) + 320);
               }
             } else {
               lf.field_b = 0;
@@ -968,8 +968,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               } else {
                 sd.field_a.y(6212);
               }
-              be.a(15 * (-ue.field_b + 32 + 1));
-              be.a(0, 0, 640, 480, 22070844, -(10 * ue.field_b) + 320);
+              SpriteAndRasterEffects.interpolateRasterRows(15 * (-ue.field_b + 32 + 1));
+              SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, -(10 * ue.field_b) + 320);
             }
             if (ue.field_b == 0 &&
               r.field_d == 11) {
@@ -1176,14 +1176,14 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             while (2 > var3) {
               rc.field_a[var2_int][var3] = new RgbSprite(DefaultTextWidgetRenderer.field_f[var2_int][var3].field_h / 4, DefaultTextWidgetRenderer.field_f[var2_int][var3].field_c / 4);
               rc.field_a[var2_int][var3].bindAsRenderTarget();
-              DefaultTextWidgetRenderer.field_f[var2_int][var3].b(0, 0);
+              DefaultTextWidgetRenderer.field_f[var2_int][var3].drawQuarterSizeAveraged(0, 0);
               var3++;
             }
             var2_int++;
           }
           DebouncedFieldValidator.field_a = new RgbSprite(al.field_c.field_h / 4, al.field_c.field_c / 4);
           DebouncedFieldValidator.field_a.bindAsRenderTarget();
-          al.field_c.b(0, 0);
+          al.field_c.drawQuarterSizeAveraged(0, 0);
           ArchiveRequest.field_C.setAsRasterTarget(98);
           rh.field_h = hh.field_d[2];
           return;
@@ -1211,7 +1211,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           }
           var4_int = param2.length - 1;
           while (0 <= var4_int) {
-            param2[var4_int].d(param0[var4_int].field_k - param2[var4_int].field_k);
+            param2[var4_int].padWithinSpriteCanvas(param0[var4_int].field_k - param2[var4_int].field_k);
             var4_int--;
             if (var5 != 0) {
               return;
@@ -1795,8 +1795,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           t.field_a = eh.a("", (byte) -65, kf.field_d, "claw");
           bb.field_b = t.field_a.copy();
           bb.field_b.flipHorizontally();
-          la.field_a = t.field_a.copy();
-          la.field_a.flipVertically();
+          InterfaceThemeAndRosterSupport.field_a = t.field_a.copy();
+          InterfaceThemeAndRosterSupport.field_a.flipVertically();
           MusicPatchEnvelope.field_o = bb.field_b.copy();
           MusicPatchEnvelope.field_o.flipVertically();
           ek.field_m = eh.a("", (byte) -115, kf.field_d, "claw_h_bar");
@@ -1825,9 +1825,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           al.field_a[1] = eh.a("", (byte) -27, kf.field_d, "tutorial_dp_det");
           al.field_a[2] = eh.a("", (byte) -103, kf.field_d, "tutorial_cp_happy");
           al.field_a[3] = eh.a("", (byte) -113, kf.field_d, "tutorial_cp_det");
-          ResizableModalDialog.field_W = la.a("", kf.field_d, "frame", -82);
-          ch.field_z = la.a("", kf.field_d, "frame_button", -53);
-          ee.field_c = la.a("", kf.field_d, "frame_button_dn", -54);
+          ResizableModalDialog.field_W = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", kf.field_d, "frame", -82);
+          StatefulWidgetStyle.field_z = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", kf.field_d, "frame_button", -53);
+          ee.field_c = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", kf.field_d, "frame_button_dn", -54);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "DrPhlogistonSavesTheEarth.BB(" + param0 + ')');
         }
@@ -1859,14 +1859,14 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               PcmResampler.field_f = ij.a("alienparamine", (byte) 112, kf.field_d, "");
               NameSuggestionsPanel.field_M = ij.a("alienminer", (byte) 77, kf.field_d, "");
               IntrusiveDeque.field_g = ij.a("alienminer_door", (byte) 63, kf.field_d, "");
-              we.field_b = be.b(eh.a("", (byte) -36, kf.field_d, "alienasteroid_1"), 64);
-              ee.field_b = be.b(eh.a("", (byte) -92, kf.field_d, "alienasteroid_2"), 64);
-              FullscreenStatusDialog.field_lb = be.b(eh.a("", (byte) -81, kf.field_d, "alienasteroid_3"), 64);
+              we.field_b = SpriteAndRasterEffects.buildRotatedSpriteFrames(eh.a("", (byte) -36, kf.field_d, "alienasteroid_1"), 64);
+              ee.field_b = SpriteAndRasterEffects.buildRotatedSpriteFrames(eh.a("", (byte) -92, kf.field_d, "alienasteroid_2"), 64);
+              FullscreenStatusDialog.field_lb = SpriteAndRasterEffects.buildRotatedSpriteFrames(eh.a("", (byte) -81, kf.field_d, "alienasteroid_3"), 64);
               PasswordValidator.field_s = ij.a("alienbattlecarrier", (byte) 54, kf.field_d, "");
               ib.field_r = ij.a("alienbattlecarrier_side_arms", (byte) 85, kf.field_d, "");
               TextLineMetrics.field_i = ij.a("alienbattlecarrier_middle_arms", (byte) 90, kf.field_d, "");
               ImageProducerRasterBuffer.field_k = ij.a("alienbunker", (byte) 123, kf.field_d, "");
-              ub.field_a = be.a(eh.a("", (byte) -111, kf.field_d, "alienbunker_rubble"), ImageProducerRasterBuffer.field_k.length);
+              ub.field_a = SpriteAndRasterEffects.repeatSpriteReference(eh.a("", (byte) -111, kf.field_d, "alienbunker_rubble"), ImageProducerRasterBuffer.field_k.length);
               ib.field_j = new IndexedSprite[ImageProducerRasterBuffer.field_k.length];
               rh.field_l = new IndexedSprite[ImageProducerRasterBuffer.field_k.length];
               break;
@@ -1886,23 +1886,23 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             ImageProducerRasterBuffer.field_k[var2_int].normalizeCanvas();
             ub.field_a[var2_int].normalizeCanvas();
             ib.field_j[var2_int] = ImageProducerRasterBuffer.field_k[var2_int].copy();
-            ib.field_j[var2_int].c(128);
+            ib.field_j[var2_int].scalePaletteBrightness(128);
             rh.field_l[var2_int] = ub.field_a[var2_int].copy();
-            rh.field_l[var2_int].c(128);
+            rh.field_l[var2_int].scalePaletteBrightness(128);
             var2_int++;
           } while (var3 == 0);
           if (param0 >= -110) {
             this.field_C = false;
           }
-          AccountRequestState.field_a = be.a(eh.a("", (byte) -80, kf.field_d, "alienbunker_big_rubble"), wk.field_m.length);
+          AccountRequestState.field_a = SpriteAndRasterEffects.repeatSpriteReference(eh.a("", (byte) -80, kf.field_d, "alienbunker_big_rubble"), wk.field_m.length);
           this.a(85, AccountRequestState.field_a);
-          uk.field_b = be.a(eh.a("", (byte) -34, kf.field_d, "alienbunker_big_fire_mask"), wk.field_m.length);
+          uk.field_b = SpriteAndRasterEffects.repeatSpriteReference(eh.a("", (byte) -34, kf.field_d, "alienbunker_big_fire_mask"), wk.field_m.length);
           this.a(99, uk.field_b);
           LevelSession.field_db = ij.a("aliencombattank", (byte) 105, kf.field_d, "");
           var2_int = 0;
           do {
             if (!(LevelSession.field_db.length > var2_int)) {
-              jj.field_a = be.a(eh.a("", (byte) -110, kf.field_d, "aliencombattank_rubble"), LevelSession.field_db.length);
+              jj.field_a = SpriteAndRasterEffects.repeatSpriteReference(eh.a("", (byte) -110, kf.field_d, "aliencombattank_rubble"), LevelSession.field_db.length);
               break;
             }
             LevelSession.field_db[var2_int].normalizeCanvas();
@@ -1920,7 +1920,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           var2_int = 0;
           do {
             if (!(var2_int < mk.field_e.length)) {
-              nc.field_I = be.a(eh.a("", (byte) -42, kf.field_d, "alienbattletank_rubble"), mk.field_e.length);
+              nc.field_I = SpriteAndRasterEffects.repeatSpriteReference(eh.a("", (byte) -42, kf.field_d, "alienbattletank_rubble"), mk.field_e.length);
               break;
             }
             mk.field_e[var2_int].normalizeCanvas();
@@ -1966,15 +1966,15 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           this.a(kk.field_b[0], 0, lf.field_e[0]);
           this.a(kk.field_b[1], 0, lf.field_e[1]);
           ResizableModalDialog.field_bb = ij.a("scenery_tile_mothership_docking_platform", (byte) 82, kf.field_d, "");
-          sf.field_m = ij.a("scenery_tile_mothership_gun_turret_base", (byte) 83, kf.field_d, "");
-          sf.field_m[0].normalizeCanvas();
-          lc.field_i = be.b(eh.a("", (byte) -26, kf.field_d, "scenery_tile_mothership_gun_turret"), 32);
+          TooltipAndWidgetTheme.field_m = ij.a("scenery_tile_mothership_gun_turret_base", (byte) 83, kf.field_d, "");
+          TooltipAndWidgetTheme.field_m[0].normalizeCanvas();
+          lc.field_i = SpriteAndRasterEffects.buildRotatedSpriteFrames(eh.a("", (byte) -26, kf.field_d, "scenery_tile_mothership_gun_turret"), 32);
           ByteStorage.field_b = new IndexedSprite[1];
-          ByteStorage.field_b[0] = sf.field_m[0].copy();
+          ByteStorage.field_b[0] = TooltipAndWidgetTheme.field_m[0].copy();
           ByteStorage.field_b[0].flipVertically();
           ByteStorage.field_b[0].normalizeCanvas();
-          sj.field_f = sf.field_m;
-          DropTargetWidgetContainer.field_I = be.b(eh.a("", (byte) -47, kf.field_d, "scenery_tile_mothership_missile_launcher"), 32);
+          sj.field_f = TooltipAndWidgetTheme.field_m;
+          DropTargetWidgetContainer.field_I = SpriteAndRasterEffects.buildRotatedSpriteFrames(eh.a("", (byte) -47, kf.field_d, "scenery_tile_mothership_missile_launcher"), 32);
           IntHashTable.field_g = this.a(-1745, 4, eh.a("", (byte) -78, kf.field_d, "scenery_tile_mothership_docking_platform_broken"));
           ValidatedTextField.field_W = ij.a("scenery_tile_mothership_gun_turret_broken", (byte) 114, kf.field_d, "");
           MarkerSliderWidget.field_I = new IndexedSprite[1];
@@ -2006,7 +2006,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           this.a(98, ph.field_c[1]);
           this.a(82, ph.field_c[2]);
           this.a(102, ResizableModalDialog.field_bb);
-          this.a(86, sf.field_m);
+          this.a(86, TooltipAndWidgetTheme.field_m);
           this.a(107, sj.field_f);
           this.a(81, IntHashTable.field_g);
           this.a(99, ValidatedTextField.field_W);
@@ -2301,7 +2301,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           b.field_k = eh.a("", (byte) -45, kf.field_d, "midground_alien_8");
           MatchingFieldValidator.field_v = eh.a("", (byte) -77, kf.field_d, "midground_alien_9");
           ArchiveIndex.field_e = eh.a("", (byte) -116, kf.field_d, "playership");
-          ArchiveIndex.field_e.d(3);
+          ArchiveIndex.field_e.padWithinSpriteCanvas(3);
           MusicPatchEnvelope.field_e = ArchiveIndex.field_e.field_k;
           MusicPatchPcmStream.field_l = ArchiveIndex.field_e.field_d;
           MusicPatchPcmStream.field_p = MusicPatchPcmStream.field_l / 2;
@@ -2406,8 +2406,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           MusicPatchEnvelope.field_r[0].normalizeCanvas();
           SocketArchiveNetworkClient.field_n = ij.a("scenery_tile_earth_bath_09_fire_mask", (byte) 102, kf.field_d, "");
           SocketArchiveNetworkClient.field_n[0].normalizeCanvas();
-          kj.field_g = ij.a("scenery_tile_earth_bath_10_fire_mask", (byte) 120, kf.field_d, "");
-          kj.field_g[0].normalizeCanvas();
+          WidgetStyleLayer.field_g = ij.a("scenery_tile_earth_bath_10_fire_mask", (byte) 120, kf.field_d, "");
+          WidgetStyleLayer.field_g[0].normalizeCanvas();
           TextFieldValidator.field_k = ij.a("scenery_tile_earth_bath_11_fire_mask", (byte) 125, kf.field_d, "");
           TextFieldValidator.field_k[0].normalizeCanvas();
           ij.field_e = new IndexedSprite[1];

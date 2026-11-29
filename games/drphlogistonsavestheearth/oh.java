@@ -9,7 +9,7 @@ final class oh {
     static int field_d;
 
     final static void a(byte param0) {
-        sf.a(4, 11649);
+        TooltipAndWidgetTheme.setPendingDialogAction(4, 11649);
         if (param0 != 75) {
           field_c = (sa) null;
         }

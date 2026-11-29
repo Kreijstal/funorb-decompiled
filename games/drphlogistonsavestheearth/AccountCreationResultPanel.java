@@ -66,7 +66,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult((byte) -92, kj.createAccountErrorResult(param0, 4, MusicPatch.field_i), true);
+        this.showAccountCreationResult((byte) -92, WidgetStyleLayer.createAccountErrorResult(param0, 4, MusicPatch.field_i), true);
     }
 
     private final void showAccountCreationResult(byte param0, AccountServiceResult param1, boolean param2) {

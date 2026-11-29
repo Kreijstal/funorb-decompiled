@@ -66,16 +66,16 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         SoftwareRasterizer.fillRectangleVerticalGradient(-var5 + 311, param4, 18 + 2 * var5, param1, 13875857, 15987691);
         SoftwareRasterizer.drawHorizontalLineAlpha(-var5 + 311, param4, 2 * (var5 + 9), 0, 25);
         SoftwareRasterizer.drawHorizontalLineAlpha(-var5 + 311, param4 + param1, var5 * 2 + 18, 0, 25);
-        ek.field_m.a(0, -10 + param4, -var5 + 253, ek.field_m.field_c);
-        ek.field_m.a(388 + var5, param4 - 10, 253, ek.field_m.field_c);
-        ek.field_m.a(0, -70 + (param1 + param4), 253 - var5, ek.field_m.field_c);
-        ek.field_m.a(388 + var5, -70 + (param4 + param1), 261, ek.field_m.field_c);
+        ek.field_m.drawScaled(0, -10 + param4, -var5 + 253, ek.field_m.field_c);
+        ek.field_m.drawScaled(388 + var5, param4 - 10, 253, ek.field_m.field_c);
+        ek.field_m.drawScaled(0, -70 + (param1 + param4), 253 - var5, ek.field_m.field_c);
+        ek.field_m.drawScaled(388 + var5, -70 + (param4 + param1), 261, ek.field_m.field_c);
         t.field_a.draw(253 - var5, -10 + param4);
-        bb.field_b.draw(var5 + 388 - la.field_a.field_h, -10 + param4);
-        la.field_a.draw(-var5 + 253, -51 + param4 + param1);
+        bb.field_b.draw(var5 + 388 - InterfaceThemeAndRosterSupport.field_a.field_h, -10 + param4);
+        InterfaceThemeAndRosterSupport.field_a.draw(-var5 + 253, -51 + param4 + param1);
         MusicPatchEnvelope.field_o.draw(-MusicPatchEnvelope.field_o.field_h + var5 + 388, -51 + param4 + param1);
-        SocketArchiveNetworkClient.field_t.a(-var5 + 253, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
-        tb.field_d.a(-la.field_a.field_h + 388 + var5, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
+        SocketArchiveNetworkClient.field_t.drawScaled(-var5 + 253, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
+        tb.field_d.drawScaled(-InterfaceThemeAndRosterSupport.field_a.field_h + 388 + var5, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
     }
 
     final static void a(boolean param0, int param1) {
@@ -127,7 +127,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_M[var6_int];
             if (var7 != -1) {
-              sf.a(this.field_M[var6_int], 11649);
+              TooltipAndWidgetTheme.setPendingDialogAction(this.field_M[var6_int], 11649);
             } else {
               this.field_P.closeDialog(true);
             }

@@ -119,7 +119,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_19_0;
-              ja.field_Q.a(false, this.field_b, -var14 + var15, this.field_b >>> 24, param3.field_q + this.field_d + (param3.field_m + param1) + var13.field_e, var13.field_b, this.getUnalignedTextOriginX(param4, var14, param3, 123));
+              MutableModelMesh.field_Q.fillUiRectangleAlpha(false, this.field_b, -var14 + var15, this.field_b >>> 24, param3.field_q + this.field_d + (param3.field_m + param1) + var13.field_e, var13.field_b, this.getUnalignedTextOriginX(param4, var14, param3, 123));
             }
             SocketArchiveNetworkClient.d((byte) -68);
             return;
@@ -675,7 +675,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             ib.a(param0 + param2.field_m, param0 + param2.field_m + param2.field_k, (byte) 71, param2.field_w + param1 + param2.field_o, param2.field_o + param1);
-            ja.field_Q.a((byte) 95, var12, var10, var10, this.field_l, var11);
+            MutableModelMesh.field_Q.drawUiLine((byte) 95, var12, var10, var10, this.field_l, var11);
             SocketArchiveNetworkClient.d((byte) -116);
           }
           if (param4 == -90) {

@@ -484,7 +484,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime73 = NodeHashTableIterator.a("CONTINUE", 123);
           if (var2Lifetime73 != null) {
-            ja.field_f = mj.a((byte) 43, var2Lifetime73);
+            MutableModelMesh.field_f = mj.a((byte) 43, var2Lifetime73);
           }
           var2Lifetime74 = NodeHashTableIterator.a("DIFFICULTY", param1 ^ 133);
           if (null != var2Lifetime74) {
@@ -664,7 +664,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime118 = NodeHashTableIterator.a("INSTRUCTIONS_SELECT_WEAPON", 126);
           if (null != var2Lifetime118) {
-            ch.field_w = mj.a((byte) -106, var2Lifetime118);
+            StatefulWidgetStyle.field_w = mj.a((byte) -106, var2Lifetime118);
           }
           var2Lifetime119 = NodeHashTableIterator.a("INSTRUCTIONS_CYCLE_WEAPON", 127);
           if (var2Lifetime119 != null) {

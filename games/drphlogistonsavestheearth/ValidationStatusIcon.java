@@ -145,14 +145,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (var8 != ai.field_A &&
           var8 != RadialSelectorWidget.field_P) {
           if (u.field_b == var8) {
-            var14 = ja.field_n[2];
+            var14 = MutableModelMesh.field_n[2];
             var14.drawAdditive(var5 - (var14.field_y >> 1), -(var14.field_w >> 1) + var6, 256);
           } else if (var8 == ce.field_e) {
-            var13 = ja.field_n[1];
+            var13 = MutableModelMesh.field_n[1];
             var13.drawAdditive(var5 - (var13.field_y >> 1), var6 - (var13.field_w >> 1), 256);
           }
         } else {
-          var12 = ja.field_n[0];
+          var12 = MutableModelMesh.field_n[0];
           var9 = var12.field_z << 1;
           var10 = var12.field_C << 1;
           if (null != mj.field_v &&

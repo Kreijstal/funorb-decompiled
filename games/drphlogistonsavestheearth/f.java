@@ -115,7 +115,7 @@ final class f extends IntrusiveNode {
               }
             }
             if (sg.field_d == MarkerSliderWidget.field_O &&
-              GameAppletShell.d(-29427)) {
+              GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
               ld.field_b = LabeledWidgetContainer.field_N.readLong((byte) -53);
               WhirlpoolHasher.field_j = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.readUnsignedByte(31760);
@@ -187,7 +187,7 @@ final class f extends IntrusiveNode {
               return stackIn_75_0;
             }
             if (MarkerSliderWidget.field_O == ProgressDialog.field_qb &&
-              GameAppletShell.d(-29427)) {
+              GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
               eg.a((byte) 126);
               if (t.field_b == 7 &&
                 !dk.field_b) {

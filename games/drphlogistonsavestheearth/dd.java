@@ -69,7 +69,7 @@ final class dd extends u {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, ja param7) {
+    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, MutableModelMesh param7) {
         int stackIn_17_0 = 0;
         int[] stackIn_19_0 = null;
         int stackIn_20_1 = 0;
@@ -114,7 +114,7 @@ final class dd extends u {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        ja var44 = null;
+        MutableModelMesh var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -133,7 +133,7 @@ final class dd extends u {
           if (var44.field_O != null &&
             var44.field_G > 1) {
             var60 = var44.field_O;
-            GameAppletShell.a(var60, 63, DualLinkNode.field_h, 0, 0);
+            GameAppletShell.groupBucketedMeshFacesByPriority(var60, 63, DualLinkNode.field_h, 0, 0);
           } else {
             AccountRequestState.a(0);
           }

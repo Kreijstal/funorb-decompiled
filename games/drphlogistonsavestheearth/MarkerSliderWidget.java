@@ -114,9 +114,9 @@ final class MarkerSliderWidget extends InteractiveWidget {
         return this.field_N;
     }
 
-    final static ja a(BitPacketBuffer param0, byte param1) {
+    final static MutableModelMesh a(BitPacketBuffer param0, byte param1) {
         int var7 = 0;
-        ja stackIn_25_0 = null;
+        MutableModelMesh stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -125,7 +125,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        ja var5 = null;
+        MutableModelMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -136,7 +136,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
           }
           var3 = ti.a(param0, false) ? 1 : 0;
           var4 = ti.a(param0, false) ? 1 : 0;
-          var5 = new ja();
+          var5 = new MutableModelMesh();
           var5.field_q = (short)param0.readBits(16, (byte) -99);
           var5.field_J = uj.a(param0, (byte) 45, 16, var5.field_J);
           var5.field_w = uj.a(param0, (byte) -122, 16, var5.field_w);

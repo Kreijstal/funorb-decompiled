@@ -71,7 +71,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        ja var4_ref_ja = null;
+        MutableModelMesh var4_ref_ja = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -90,7 +90,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        ja var17 = null;
+        MutableModelMesh var17 = null;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -112,7 +112,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_ja = r.field_c[var3];
-            var4_ref_ja.b(32767);
+            var4_ref_ja.computeMeshBoundsIfNeeded(32767);
             ue.a(var3, (byte) 65);
             var5 = var4_ref_ja.field_s + var4_ref_ja.field_I >> 1;
             var6 = var4_ref_ja.field_d + var4_ref_ja.field_N >> 1;

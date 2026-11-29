@@ -18,8 +18,8 @@ final class DelegatingCanvas extends java.awt.Canvas {
           DualLinkNode.field_r.field_w + tb.field_c > param0) {
           return 0;
         }
-        if (param2 >= ch.field_A &&
-          param2 < ch.field_A + DualLinkNode.field_r.field_y &&
+        if (param2 >= StatefulWidgetStyle.field_A &&
+          param2 < StatefulWidgetStyle.field_A + DualLinkNode.field_r.field_y &&
           param0 >= AccountRegistrationPanel.field_N &&
           AccountRegistrationPanel.field_N + DualLinkNode.field_r.field_w > param0) {
           return 1;

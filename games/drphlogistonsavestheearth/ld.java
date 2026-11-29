@@ -23,7 +23,7 @@ final class ld {
         var2 = (int)(Math.exp((double)(-lf.field_b) / 25.0) * -400.0);
         AccountRegistrationPanel.field_O.drawOpaque(0, var2 / 2 + 200);
         this.c(200 + var2 / 2, param0 ^ -66);
-        MouseWheelInput.field_f.d(0, 200 + var2 / 2);
+        MouseWheelInput.field_f.drawWithIndexedSkipRuns(0, 200 + var2 / 2);
         this.a(DropTargetWidgetContainer.field_L, 220, var2, -50);
         DialogMessagePane.a(NodeHashTableIterator.field_e, 75, lf.field_b, false, 380);
         for (var3 = 0; var3 < 3; var3++) {
@@ -81,7 +81,7 @@ final class ld {
           var6 = (int)(2.55 * (double)var9[var3]);
           if (0 < var6) {
             AccountRegistrationPanel.field_W[var3].drawAlpha(-50 + var9[var3] / 2, var9[var3] / 2 - 50, var6);
-            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, kj.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
+            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
         }
     }
@@ -144,7 +144,7 @@ final class ld {
           var6 = (int)((double)var10[var3] * 2.55);
           if (var6 > 0) {
             mk.field_g[var3].drawAlpha(-50 + var10[var3] / 2, var10[var3] / 2 - 50, var6);
-            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, kj.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
+            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
         }
         if (DefaultTextWidgetRenderer.field_n[sd.field_a.levelNumber][7] < ul.field_d &&
@@ -246,7 +246,7 @@ final class ld {
             var6 = 0;
           }
           param1[0].drawAlpha(var5, var6, var3_int);
-          cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][0], 225, kj.field_f[sd.field_a.levelNumber][0], 405, 640, var3_int * 65793, -1, 0, 0, cb.field_b.field_x);
+          cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][0], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][0], 405, 640, var3_int * 65793, -1, 0, 0, cb.field_b.field_x);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -316,11 +316,11 @@ final class ld {
         } else {
           if (var3Lifetime1 == 2 &&
             sd.field_e == 2) {
-            be.a(rh.field_h, 360, (double)lf.field_b / 6.0);
+            SpriteAndRasterEffects.drawRippledSpriteReflection(rh.field_h, 360, (double)lf.field_b / 6.0);
             var4 = (int)(Math.exp((double)(-lf.field_b) / 25.0) * -200.0);
             this.a(cj.field_g, 0, var4, -50);
           } else {
-            hh.field_d[var3Lifetime1].e(0, 0);
+            hh.field_d[var3Lifetime1].drawOpaque(0, 0);
             var4 = (int)(Math.exp((double)(-lf.field_b) / 25.0) * -200.0);
             this.a(cj.field_g, 0, var4, -50);
           }
@@ -387,7 +387,7 @@ final class ld {
         if (param0 != -8448) {
           discarded$0 = this.a((byte) 16, 0);
         }
-        lg.field_f = kj.field_b[this.field_c];
+        lg.field_f = WidgetStyleLayer.field_b[this.field_c];
         NodeHashTableIterator.field_e = RegistrationAgreementPane.field_O[this.field_c];
         var3 = this.field_c;
         switch (var3) {
@@ -395,7 +395,7 @@ final class ld {
             AccountRegistrationPanel.field_O.drawOpaque(0, 0);
             this.c(0, param0 + 8367);
             ph.field_h.draw(0, 0);
-            uk.field_h.d(-43, 35);
+            uk.field_h.drawWithIndexedSkipRuns(-43, 35);
             DialogMessagePane.a(NodeHashTableIterator.field_e, 311, lf.field_b, false, 155);
             qj.field_f.draw(0, 0);
             break;
@@ -434,7 +434,7 @@ final class ld {
               }
               AccountRegistrationPanel.field_O.drawOpaque(0, 0);
               this.c(0, -93);
-              uk.field_h.d(-120, 35);
+              uk.field_h.drawWithIndexedSkipRuns(-120, 35);
               bg.d(param0 ^ 2947);
               return;
             }
@@ -500,7 +500,7 @@ final class ld {
         var3 = EmailFormatValidator.field_q;
         AccountRegistrationPanel.field_O.drawOpaque(0, var2 / 2 + 200);
         this.c(200 + var2 / 2, -96);
-        MouseWheelInput.field_f.d(0, 200 + var2 / 2);
+        MouseWheelInput.field_f.drawWithIndexedSkipRuns(0, 200 + var2 / 2);
         this.a(oj.field_d, 170, var2, -50);
         stackIn_3_0 = (ej.field_h != 0);
         stackIn_6_1 = (sd.field_a.field_H == 0) ? false : true;
@@ -861,7 +861,7 @@ final class ld {
         int var11Lifetime1;
         var13 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         AccountRegistrationPanel.field_O.drawOpaque(0, 0);
-        MouseWheelInput.field_f.d(0, 90);
+        MouseWheelInput.field_f.drawWithIndexedSkipRuns(0, 90);
         if (lf.field_b >= 100) {
           stackIn_3_0 = 100;
         } else {
@@ -890,7 +890,7 @@ final class ld {
         AccountRequestState.field_d.draw(83, var4);
         lk.field_k.draw(116, var4);
         ArchiveRequest.field_D.draw(149, var4);
-        cb.field_b.drawString(ch.field_w, var5, var6 + var4, 4210752, -1);
+        cb.field_b.drawString(StatefulWidgetStyle.field_w, var5, var6 + var4, 4210752, -1);
         SoftwareRasterizer.drawHorizontalLineAlpha(50, var4 + 33, 540, 0, 25);
         var4 += 40;
         if (param0 >= -9) {
@@ -1002,7 +1002,7 @@ final class ld {
           var6 = (int)((double)var9[var3] * 2.55);
           if (var6 > 0) {
             pc.field_b[var3].drawAlpha(-50 + var9[var3] / 2, -50 + var9[var3] / 2, var6);
-            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, kj.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
+            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
           var3--;
         }
@@ -1871,7 +1871,7 @@ final class ld {
         var4 = (int)(-400.0 * Math.exp((double)(-lf.field_b) / 25.0));
         AccountRegistrationPanel.field_O.drawOpaque(0, var4 / 2 + 200);
         this.c(200 + var4 / 2, 62);
-        MouseWheelInput.field_f.d(0, var4 / 2 + 200);
+        MouseWheelInput.field_f.drawWithIndexedSkipRuns(0, var4 / 2 + 200);
         stackIn_5_0 = (!oh.a(0)) ? 0 : 20;
         var5 = stackIn_5_0;
         var6 = var5 + 220;
@@ -1900,19 +1900,19 @@ final class ld {
         for (var14 = 0; ByteArrayPoolSupport.field_b.length > var14; var14++) {
           regionExit1: {
             if ((1 << var14 & var11) != 0) {
-              di.field_b[var14].b(var9, var10);
+              di.field_b[var14].drawQuarterSizeAveraged(var9, var10);
             } else {
               if (param0) {
                 break regionExit1;
               }
               if (!ie.field_u[var14]) {
                 if (hb.field_g <= 0) {
-                  BufferedRandomAccessFile.field_d.b(var9, var10);
+                  BufferedRandomAccessFile.field_d.drawQuarterSizeAveraged(var9, var10);
                 } else {
-                  MarkerSliderWidget.field_P.b(var9, var10);
+                  MarkerSliderWidget.field_P.drawQuarterSizeAveraged(var9, var10);
                 }
               } else {
-                MarkerSliderWidget.field_P.b(var9, var10);
+                MarkerSliderWidget.field_P.drawQuarterSizeAveraged(var9, var10);
               }
             }
             if (ck.field_c >= var9 &&
@@ -1983,7 +1983,7 @@ final class ld {
           var17 = 7 + (-(ce.field_b.field_c / 4) + var25.field_x + (var25.field_E + var4) + 150);
           var18 = var25.stringWidth(bj.field_d) + 390;
           for (var19 = 0; qh.field_a[var14Lifetime1] > var19; var19++) {
-            ce.field_b.b(5 * var19 + var18, var17);
+            ce.field_b.drawQuarterSizeAveraged(5 * var19 + var18, var17);
           }
           var19Lifetime1 = var25.field_x - 3;
           var20 = 310;
@@ -2062,7 +2062,7 @@ final class ld {
           var9 = DebouncedFieldValidator.field_a;
         }
         boolean decompiledFrameRemainder0 = true;
-        var8.e(0, 0);
+        var8.drawOpaque(0, 0);
         var10 = (int)(Math.exp((double)(-lf.field_b) / 25.0) * -400.0);
         this.a(gg.field_d, 223, var10, -50);
         var9.drawOpaque(115, var5 + (140 + var10));

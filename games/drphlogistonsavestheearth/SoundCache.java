@@ -14,7 +14,7 @@ final class SoundCache {
     final static void a(byte param0) {
         sg.field_a = false;
         MouseWheelInput.field_c = false;
-        sf.a(-1, 11649);
+        TooltipAndWidgetTheme.setPendingDialogAction(-1, 11649);
         lc.field_h = DequeWidgetContainer.field_D;
         TextHotspotBounds.field_q = DequeWidgetContainer.field_D;
         if (param0 == -107) {

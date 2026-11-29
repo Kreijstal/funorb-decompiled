@@ -31,7 +31,7 @@ final class wi {
           }
           if (param0 != IndexedSpriteState.field_b) {
             var1_int = IndexedSpriteState.field_b;
-            sf.a(-1, param0 + 11650);
+            TooltipAndWidgetTheme.setPendingDialogAction(-1, param0 + 11650);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
           }

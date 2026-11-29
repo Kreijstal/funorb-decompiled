@@ -104,7 +104,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var5 = var4;
-          if (kj.a(var5, (byte) 59)) {
+          if (WidgetStyleLayer.hasInvalidPasswordLength(var5, (byte) 59)) {
             stackIn_7_0 = WhirlpoolHasher.field_e;
             return stackIn_7_0;
           }

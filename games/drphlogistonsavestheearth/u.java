@@ -38,7 +38,7 @@ abstract class u {
           if (AgeValidator.b((byte) 99, param0)) {
             return false;
           }
-          if (kj.a(param0, (byte) 59)) {
+          if (WidgetStyleLayer.hasInvalidPasswordLength(param0, (byte) 59)) {
             return false;
           }
           if (param1) {

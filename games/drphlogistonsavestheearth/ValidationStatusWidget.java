@@ -114,18 +114,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (ai.field_A != var6 &&
             var6 != RadialSelectorWidget.field_P) {
             if (var6 == u.field_b) {
-              var20 = ja.field_n[2];
+              var20 = MutableModelMesh.field_n[2];
               var20.drawAdditive(var9, var10 - (var20.field_w >> 1), 256);
               return;
             }
             if (ce.field_e != var6) {
               return;
             }
-            var19 = ja.field_n[1];
+            var19 = MutableModelMesh.field_n[1];
             var19.drawAdditive(var9, var10 - (var19.field_w >> 1), 256);
             return;
           }
-          var21 = ja.field_n[0];
+          var21 = MutableModelMesh.field_n[0];
           var11 = var21.field_z << 1;
           var12 = var21.field_C << 1;
           if (null == this.field_Z) {
@@ -164,18 +164,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (ai.field_A != var6 &&
             var6 != RadialSelectorWidget.field_P) {
             if (var6 == u.field_b) {
-              var25 = ja.field_n[2];
+              var25 = MutableModelMesh.field_n[2];
               var25.drawAdditive(var9Lifetime1, var10Lifetime1 - (var25.field_w >> 1), 256);
               return;
             }
             if (ce.field_e != var6) {
               return;
             }
-            var24 = ja.field_n[1];
+            var24 = MutableModelMesh.field_n[1];
             var24.drawAdditive(var9Lifetime1, var10Lifetime1 - (var24.field_w >> 1), 256);
             return;
           }
-          var26 = ja.field_n[0];
+          var26 = MutableModelMesh.field_n[0];
           var11Lifetime1 = var26.field_z << 1;
           var12Lifetime1 = var26.field_C << 1;
           if (null == this.field_Z) {
@@ -215,18 +215,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (ai.field_A != var6Lifetime1 &&
             var6Lifetime1 != RadialSelectorWidget.field_P) {
             if (var6Lifetime1 == u.field_b) {
-              var35 = ja.field_n[2];
+              var35 = MutableModelMesh.field_n[2];
               var35.drawAdditive(var9Lifetime2, var10Lifetime2 - (var35.field_w >> 1), 256);
               return;
             }
             if (ce.field_e != var6Lifetime1) {
               return;
             }
-            var34 = ja.field_n[1];
+            var34 = MutableModelMesh.field_n[1];
             var34.drawAdditive(var9Lifetime2, var10Lifetime2 - (var34.field_w >> 1), 256);
             return;
           }
-          var36 = ja.field_n[0];
+          var36 = MutableModelMesh.field_n[0];
           var16 = var36;
           var11Lifetime2 = var36.field_z << 1;
           var12Lifetime2 = var36.field_C << 1;
@@ -260,18 +260,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (ai.field_A != var6Lifetime2 &&
           var6Lifetime2 != RadialSelectorWidget.field_P) {
           if (var6Lifetime2 == u.field_b) {
-            var30 = ja.field_n[2];
+            var30 = MutableModelMesh.field_n[2];
             var30.drawAdditive(var9Lifetime3, var10Lifetime3 - (var30.field_w >> 1), 256);
             return;
           }
           if (ce.field_e != var6Lifetime2) {
             return;
           }
-          var29 = ja.field_n[1];
+          var29 = MutableModelMesh.field_n[1];
           var29.drawAdditive(var9Lifetime3, var10Lifetime3 - (var29.field_w >> 1), 256);
           return;
         }
-        var31 = ja.field_n[0];
+        var31 = MutableModelMesh.field_n[0];
         var11Lifetime3 = var31.field_z << 1;
         var12Lifetime3 = var31.field_C << 1;
         if (null == this.field_Z) {

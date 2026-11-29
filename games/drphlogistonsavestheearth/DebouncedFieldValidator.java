@@ -36,12 +36,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         if (param0 != -12317) {
           field_e = -119;
-          if (!(this.field_d + 350L <= la.correctedCurrentTimeMillis(false))) {
+          if (!(this.field_d + 350L <= InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false))) {
             return ai.field_A;
           }
           return this.evaluateValidationStatus((byte) -98);
         }
-        if (!(this.field_d + 350L <= la.correctedCurrentTimeMillis(false))) {
+        if (!(this.field_d + 350L <= InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false))) {
           return ai.field_A;
         }
         return this.evaluateValidationStatus((byte) -98);
@@ -53,12 +53,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         if (param0 != -16034) {
           this.getValidationStatus(8);
-          if (this.field_d + 350L <= la.correctedCurrentTimeMillis(false)) {
+          if (this.field_d + 350L <= InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false)) {
             return this.evaluateValidationMessage((byte) -66);
           }
           return null;
         }
-        if (this.field_d + 350L <= la.correctedCurrentTimeMillis(false)) {
+        if (this.field_d + 350L <= InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false)) {
           return this.evaluateValidationMessage((byte) -66);
         }
         return null;
@@ -146,7 +146,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     }
 
     public final void recordInputChange(byte param0) {
-        this.field_d = la.correctedCurrentTimeMillis(false);
+        this.field_d = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
         if (param0 != 87) {
           TextLineMetrics var3 = (TextLineMetrics) null;
           DebouncedFieldValidator.a(true, 28, (String) null, (BitmapFont) null, (TextLineMetrics) null);

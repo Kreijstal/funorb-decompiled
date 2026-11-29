@@ -239,7 +239,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           return;
         }
         if (this.field_r &&
-          this.field_o <= la.correctedCurrentTimeMillis(false)) {
+          this.field_o <= InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false)) {
           var2 = (ArchiveRequest) (this.field_v.first(-1));
           while (var2 != null) {
             if (!var2.field_u) {
@@ -254,7 +254,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_v.next((byte) -114));
           }
-          this.field_o = la.correctedCurrentTimeMillis(false) + 1000L;
+          this.field_o = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 1000L;
         }
     }
 

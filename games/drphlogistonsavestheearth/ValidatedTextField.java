@@ -69,12 +69,12 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var3 = TextLineMetrics.field_g[ViewportSizingController.field_k.field_f];
             if (var3 == 2 ||
               5 == var3) {
-              ch.c(3);
+              StatefulWidgetStyle.resetMenuAndDialogState(3);
             }
           } else {
             if (var2 != 0 &&
               NodeHashTableIterator.field_g != 2) {
-              ch.c(3);
+              StatefulWidgetStyle.resetMenuAndDialogState(3);
             }
           }
           if (param0 != 46) {
@@ -82,7 +82,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           if (var3 == 0 &&
             2 == NodeHashTableIterator.field_g) {
-            var4 = -aa.field_d + la.correctedCurrentTimeMillis(false);
+            var4 = -aa.field_d + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;

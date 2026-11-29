@@ -101,11 +101,11 @@ final class GrowableIntArray {
             return;
           }
           if (100 > param0) {
-            kf.field_a = kj.createAccountErrorResult(param0, 4, param2);
+            kf.field_a = WidgetStyleLayer.createAccountErrorResult(param0, 4, param2);
             return;
           }
           if (param0 > 105) {
-            kf.field_a = kj.createAccountErrorResult(param0, 4, param2);
+            kf.field_a = WidgetStyleLayer.createAccountErrorResult(param0, 4, param2);
             return;
           }
           var4 = param1;

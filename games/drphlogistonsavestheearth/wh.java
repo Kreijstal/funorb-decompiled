@@ -64,7 +64,7 @@ abstract class wh extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, boolean param1, byte param2, ja param3, int param4) {
+    final static void a(int param0, boolean param1, byte param2, MutableModelMesh param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_11_0 = false;
         int stackIn_32_0 = 0;
@@ -237,7 +237,7 @@ abstract class wh extends DualLinkNode {
                 return;
               }
             }
-            jj.field_d = kj.createAccountErrorResult(param0, 4, param1);
+            jj.field_d = WidgetStyleLayer.createAccountErrorResult(param0, 4, param1);
             if (var5 == 0) {
               return;
             }

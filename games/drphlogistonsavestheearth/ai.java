@@ -14,7 +14,7 @@ final class ai extends DualLinkNode {
     static String field_x;
 
     final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
-        ja.field_t[gg.field_b] = param3;
+        MutableModelMesh.field_t[gg.field_b] = param3;
         bj.field_a[gg.field_b] = gg.field_b;
         rc.field_i[gg.field_b] = param2;
         if (!(param2 >= MusicPatchNode.field_B)) {

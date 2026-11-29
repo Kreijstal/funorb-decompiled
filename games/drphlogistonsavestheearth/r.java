@@ -3,7 +3,7 @@
  */
 final class r {
     static RgbSprite field_b;
-    static ja[] field_c;
+    static MutableModelMesh[] field_c;
     static String field_a;
     static int field_d;
     static IndexedSprite[] field_e;

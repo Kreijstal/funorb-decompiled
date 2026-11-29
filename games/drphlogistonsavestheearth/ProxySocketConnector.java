@@ -277,7 +277,7 @@ final class ProxySocketConnector extends SocketConnector {
           ProxySocketConnector.clearDeclaredStaticReferences(-43);
         }
         sd.a((byte) -124);
-        sf.a(4, 11649);
+        TooltipAndWidgetTheme.setPendingDialogAction(4, 11649);
     }
 
     ProxySocketConnector() {

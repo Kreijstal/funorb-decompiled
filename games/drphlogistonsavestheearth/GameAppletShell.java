@@ -35,7 +35,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          sf.field_j = 0L;
+          TooltipAndWidgetTheme.field_j = 0L;
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "li.start()");
         }
@@ -50,7 +50,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         int var6_int = 0;
         java.awt.Insets var6 = null;
         try {
-          var2_long = la.correctedCurrentTimeMillis(false);
+          var2_long = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           var4 = ph.field_g[lf.field_a];
           ph.field_g[lf.field_a] = var2_long;
           lf.field_a = 31 & lf.field_a + 1;
@@ -205,14 +205,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 b.recordMaximumHeapMegabytes(-117);
-                this.f(118);
+                this.rebuildGameCanvas(118);
                 ArchiveRequest.field_C = al.a((byte) -73, fg.field_h, (java.awt.Component) ((Object) DiskCacheWorker.field_g), ByteStorage.field_a);
                 this.initializeClient(32);
                 BufferedSocket.field_e = ProxyAuthenticationRequiredException.a(65280);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (sf.field_j != 0L) {
-                    stackIn_100_0 = compareLongs(~la.correctedCurrentTimeMillis(false), ~sf.field_j);
+                  if (TooltipAndWidgetTheme.field_j != 0L) {
+                    stackIn_100_0 = compareLongs(~InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false), ~TooltipAndWidgetTheme.field_j);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_100_0 <= 0)) {
@@ -341,7 +341,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean pollLengthPrefixedAccountPacket(int param0) {
         RuntimeException var1 = null;
         boolean stackIn_18_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -384,10 +384,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !ai.field_B) {
             eh.field_a = true;
             if (MidiPcmStream.field_x &&
-              -DebouncedFieldValidator.field_c + la.correctedCurrentTimeMillis(false) > 1000L) {
+              -DebouncedFieldValidator.field_c + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
-                if (kj.field_a > var2.width) {
+                if (WidgetStyleLayer.field_a > var2.width) {
                   return;
                 }
                 if (var2.height < IsaacRandom.field_c) {
@@ -419,7 +419,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (hh.field_e == this &&
             !ai.field_B) {
-            sf.field_j = 4000L + la.correctedCurrentTimeMillis(false);
+            TooltipAndWidgetTheme.field_j = 4000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             return;
           }
           return;
@@ -430,7 +430,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static void a(byte[] param0, int param1, int[] param2, int param3, int param4) {
+    final static void groupBucketedMeshFacesByPriority(byte[] param0, int param1, int[] param2, int param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -659,7 +659,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final synchronized void f(int param0) {
+    final synchronized void rebuildGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -717,7 +717,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 <= 108) {
             return;
           }
-          DebouncedFieldValidator.field_c = la.correctedCurrentTimeMillis(false);
+          DebouncedFieldValidator.field_c = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -737,7 +737,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         return true;
     }
 
-    public static void c(int param0) {
+    public static void clearAppletShellStatics(int param0) {
         try {
           field_h = null;
           field_i = null;
@@ -831,7 +831,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = la.correctedCurrentTimeMillis(false);
+          var2_long = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           var4 = wi.field_b[BufferedRandomAccessFile.field_f];
           wi.field_b[BufferedRandomAccessFile.field_f] = var2_long;
           if (0L != var4 &&
@@ -862,7 +862,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          sf.field_j = la.correctedCurrentTimeMillis(false);
+          TooltipAndWidgetTheme.field_j = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           kk.sleepMillis(5000L, true);
           DiskCacheWorker.field_h = null;
           this.shutdownApplet(0, false);
@@ -908,7 +908,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 field_i = (RgbSprite) null;
               }
               fg.field_h = param6;
-              kj.field_a = param6;
+              WidgetStyleLayer.field_a = param6;
               LevelSession.field_K = nb.a(-84);
               dupTemp$0 = new PlatformTaskDispatcher(param3, param5, param1, true);
               sb.field_d = dupTemp$0;

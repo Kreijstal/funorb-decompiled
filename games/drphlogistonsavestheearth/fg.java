@@ -71,11 +71,11 @@ final class fg {
         }
     }
 
-    final static sf a(int param0) {
+    final static TooltipAndWidgetTheme a(int param0) {
         if (param0 == 1) {
           if (null == th.field_c) {
-            th.field_c = new sf();
-            th.field_c.a(42, DualLinkNode.field_i);
+            th.field_c = new TooltipAndWidgetTheme();
+            th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
             th.field_c.field_n = 5;
             th.field_c.field_g = u.field_d;
             th.field_c.field_s = 6;
@@ -90,8 +90,8 @@ final class fg {
         CharSequence var2 = (CharSequence) null;
         fg.a((CharSequence) null, 84);
         if (null == th.field_c) {
-          th.field_c = new sf();
-          th.field_c.a(42, DualLinkNode.field_i);
+          th.field_c = new TooltipAndWidgetTheme();
+          th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
           th.field_c.field_n = 5;
           th.field_c.field_g = u.field_d;
           th.field_c.field_s = 6;

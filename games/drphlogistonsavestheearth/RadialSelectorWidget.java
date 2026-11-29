@@ -89,7 +89,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
             String var3 = (String) null;
             RadialSelectorWidget.a(100, (String) null);
           }
-          sf.a(12, 11649);
+          TooltipAndWidgetTheme.setPendingDialogAction(12, 11649);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

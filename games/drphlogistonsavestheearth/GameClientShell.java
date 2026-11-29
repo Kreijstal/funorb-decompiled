@@ -63,7 +63,7 @@ abstract class GameClientShell extends GameAppletShell {
             AlphaWidgetContainer.a(EmailFormatValidator.field_u, 2, 120);
             fj.e(115);
             dd.field_j = true;
-            ab.field_a = la.correctedCurrentTimeMillis(false) + 15000L;
+            ab.field_a = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 15000L;
           }
         }
         if (mh.field_d == -1 ||
@@ -79,7 +79,7 @@ abstract class GameClientShell extends GameAppletShell {
           }
           if (mh.field_d != -1 &&
             mh.field_d != 0) {
-            ab.field_a = 15000L + la.correctedCurrentTimeMillis(false);
+            ab.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           }
         }
         if (mh.field_d != -1 &&
@@ -129,7 +129,7 @@ abstract class GameClientShell extends GameAppletShell {
         if ((-1 != mh.field_d &&
           0 != mh.field_d ||
           sb.b(-11)) &&
-          la.correctedCurrentTimeMillis(false) >= ab.field_a) {
+          InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) >= ab.field_a) {
           dd.field_j = false;
           if (mh.field_d != -1 &&
             mh.field_d != 0) {
@@ -239,7 +239,7 @@ abstract class GameClientShell extends GameAppletShell {
         if (!param0 &&
           ValidationStatusWidget.field_U) {
           hb.a(-5, DiskCacheWorker.field_g);
-          this.f(118);
+          this.rebuildGameCanvas(118);
           ej.a(DiskCacheWorker.field_g, (byte) 95);
         }
         if (AgeValidator.field_p[8]) {
@@ -309,7 +309,7 @@ abstract class GameClientShell extends GameAppletShell {
           MusicPatchPcmStream.e(11);
           AlphaWidgetContainer.a(MusicPatchNode.field_p, var2, 105);
           dd.field_j = true;
-          ab.field_a = 15000L + la.correctedCurrentTimeMillis(param0);
+          ab.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(param0);
           return var2;
         }
         if (af.field_b != 11) {
@@ -423,7 +423,7 @@ abstract class GameClientShell extends GameAppletShell {
                             if (var2 != 11 &&
                               var2 != 12) {
                               if (13 == var2) {
-                                la.a(1);
+                                InterfaceThemeAndRosterSupport.handleContactRosterPacket(1);
                                 return;
                               }
                               if (var2 == 17) {
@@ -461,7 +461,7 @@ abstract class GameClientShell extends GameAppletShell {
                 LabeledWidgetContainer.k(-3);
               }
             } else {
-              sf.a((byte) -4);
+              TooltipAndWidgetTheme.handleHighscoreResponsePacket((byte) -4);
             }
           }
           return;
@@ -692,7 +692,7 @@ abstract class GameClientShell extends GameAppletShell {
                   AlphaWidgetContainer.a(MusicPatchNode.field_p, var5_intLifetime2, 79);
                   MusicPatchNode.field_p = null;
                 } else {
-                  sf.field_l = ld.field_b;
+                  TooltipAndWidgetTheme.field_l = ld.field_b;
                   wh.b(true);
                   gf.field_G = false;
                   af.field_b = 10;

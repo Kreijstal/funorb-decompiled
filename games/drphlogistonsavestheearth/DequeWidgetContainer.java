@@ -409,7 +409,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             }
           }
           if (AlphaWidgetContainer.field_L == MarkerSliderWidget.field_O &&
-            GameAppletShell.d(-29427)) {
+            GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
             if (t.field_b != 255) {
               MusicPatchNode.field_p = LabeledWidgetContainer.field_N.readString((byte) -63);
             } else {

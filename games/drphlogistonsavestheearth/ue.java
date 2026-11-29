@@ -97,7 +97,7 @@ final class ue implements WidgetRenderer {
           var6_int = param2.field_o + param4;
           var7 = param2.field_m + param3;
           MouseInput.a(param2.field_w, var6_int, var7, param2.field_k, 106);
-          var8 = ja.field_n[1];
+          var8 = MutableModelMesh.field_n[1];
           if (param2 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param2)).field_A) {
             var8.drawAdditive(1 + var6_int + (-var8.field_z + param2.field_w >> 1), var7 - (-1 - (param2.field_k - var8.field_C >> 1)), 256);
@@ -188,7 +188,7 @@ final class ue implements WidgetRenderer {
           var4 = 1;
           var5 = 1;
         }
-        lc.field_u = ja.a(var4 * var2, var5 * var2, 32767);
+        lc.field_u = MutableModelMesh.buildFixedPointRotationBasis(var4 * var2, var5 * var2, 32767);
     }
 
     static {

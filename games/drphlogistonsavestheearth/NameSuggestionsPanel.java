@@ -1449,7 +1449,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_suggestions", param0 - 7);
                 if (null != var2) {
-                  ch.field_t = mj.a((byte) -98, var2);
+                  StatefulWidgetStyle.field_t = mj.a((byte) -98, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_more_suggestions", 0);
                 if (null != var2) {
@@ -1537,7 +1537,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_password_confirm_tooltip", 0);
                 if (null != var2) {
-                  ch.field_u = mj.a((byte) -128, var2);
+                  StatefulWidgetStyle.field_u = mj.a((byte) -128, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_email_tooltip", 0);
                 if (var2 != null) {
@@ -2723,7 +2723,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_full_access_1", param0 - 7);
                 if (null != var2) {
-                  ja.field_g = mj.a((byte) -105, var2);
+                  MutableModelMesh.field_g = mj.a((byte) -105, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_full_access_2", 0);
                 if (var2 != null) {
@@ -3196,7 +3196,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           }
           var5 = DualLinkNode.field_i;
           if (this.field_J != null) {
-            var5.drawParagraph(ch.field_t, param0 + this.field_o, this.field_m + param3, this.field_w, 20, 16777215, -1, 0, 0, var5.field_S + var5.field_x);
+            var5.drawParagraph(StatefulWidgetStyle.field_t, param0 + this.field_o, this.field_m + param3, this.field_w, 20, 16777215, -1, 0, 0, var5.field_S + var5.field_x);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3229,7 +3229,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   var2_int = -LabeledWidgetContainer.field_N.position + param0;
                 }
                 uj.field_j.readFully((byte) -14, LabeledWidgetContainer.field_N.payload, LabeledWidgetContainer.field_N.position, var2_int);
-                StandardContentDialog.field_rb = la.correctedCurrentTimeMillis(false);
+                StandardContentDialog.field_rb = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
                 LabeledWidgetContainer.field_N.position = LabeledWidgetContainer.field_N.position + var2_int;
                 if (param0 > LabeledWidgetContainer.field_N.position) {
                   return false;

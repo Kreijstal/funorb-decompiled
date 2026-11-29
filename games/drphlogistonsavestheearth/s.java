@@ -100,9 +100,9 @@ final class s {
               var2_int = 1;
             }
           }
-          la.a(cb.field_b, cb.field_b.field_E, param0, 240, (byte) -38, EmailFormatValidator.field_q.field_E, 18, ch.field_z, var2_int, ee.field_c, EmailFormatValidator.field_q.field_E, 320, 2, 8, EmailFormatValidator.field_q, 30);
+          InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites(cb.field_b, cb.field_b.field_E, param0, 240, (byte) -38, EmailFormatValidator.field_q.field_E, 18, StatefulWidgetStyle.field_z, var2_int, ee.field_c, EmailFormatValidator.field_q.field_E, 320, 2, 8, EmailFormatValidator.field_q, 30);
           if (param1 >= -117) {
-            s.a(false, (int[]) null, true, (int[]) null, true, (ja) null, -15);
+            s.a(false, (int[]) null, true, (int[]) null, true, (MutableModelMesh) null, -15);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -112,7 +112,7 @@ final class s {
         }
     }
 
-    final static void a(boolean param0, int[] param1, boolean param2, int[] param3, boolean param4, ja param5, int param6) {
+    final static void a(boolean param0, int[] param1, boolean param2, int[] param3, boolean param4, MutableModelMesh param5, int param6) {
         int stackIn_63_0 = 0;
         int stackIn_63_1 = 0;
         int stackIn_72_0 = 0;
@@ -390,7 +390,7 @@ final class s {
           return;
         }
         try {
-          hg.field_ob[15] = ja.field_f;
+          hg.field_ob[15] = MutableModelMesh.field_f;
           hg.field_ob[33] = rk.field_f;
           hg.field_ob[21] = EmailFormatValidator.field_r[1];
           hg.field_ob[22] = EmailFormatValidator.field_r[2];

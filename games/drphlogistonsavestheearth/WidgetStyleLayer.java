@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kj {
+final class WidgetStyleLayer {
     private int field_i;
     RgbSprite[] field_c;
     RgbSprite field_e;
@@ -15,7 +15,7 @@ final class kj {
     private int field_l;
     private int field_h;
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasInvalidPasswordLength(String param0, byte param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -45,11 +45,11 @@ final class kj {
         }
     }
 
-    final kj a(int param0, int param1) {
+    final WidgetStyleLayer setVerticalContentOffset(int param0, int param1) {
         this.field_l = param1;
         if (param0 != -4130) {
-          kj var4 = (kj) null;
-          this.a((byte) 61, (kj) null);
+          WidgetStyleLayer var4 = (WidgetStyleLayer) null;
+          this.copyStyleTo((byte) 61, (WidgetStyleLayer) null);
           return this;
         }
         return this;
@@ -59,14 +59,14 @@ final class kj {
         field_g = null;
         field_f = (int[][]) null;
         if (param0 != 14970) {
-          kj.clearStaticReferences(89);
+          WidgetStyleLayer.clearStaticReferences(89);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final void a(byte param0, kj param1) {
+    final void copyStyleTo(byte param0, WidgetStyleLayer param1) {
         try {
           param1.field_h = this.field_h;
           if (param0 != -7) {
@@ -84,24 +84,24 @@ final class kj {
         }
     }
 
-    final kj b(int param0, int param1) {
+    final WidgetStyleLayer setTextColor(int param0, int param1) {
         if (param0 != 256) {
-          return (kj) null;
+          return (WidgetStyleLayer) null;
         }
         this.field_h = param1;
         return this;
     }
 
-    final kj a(RgbSprite[] param0, int param1) {
+    final WidgetStyleLayer setFrameSprites(RgbSprite[] param0, int param1) {
         RuntimeException var3 = null;
-        kj stackIn_2_0 = null;
+        WidgetStyleLayer stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -47) {
-            stackIn_2_0 = (kj) null;
+            stackIn_2_0 = (WidgetStyleLayer) null;
             return stackIn_2_0;
           }
           this.field_c = param0;
@@ -120,26 +120,26 @@ final class kj {
         }
     }
 
-    final kj a(byte param0, int param1) {
+    final WidgetStyleLayer setHorizontalContentOffset(byte param0, int param1) {
         this.field_i = param1;
         if (param0 < 65) {
-          return (kj) null;
+          return (WidgetStyleLayer) null;
         }
         return this;
     }
 
-    final kj a(byte param0, boolean param1) {
+    final WidgetStyleLayer setDrawBaseBeforeOverrides(byte param0, boolean param1) {
         if (param0 > 84) {
           this.field_j = param1 ? true : false;
           return this;
         }
         String var4 = (String) null;
-        kj.createAccountErrorResult(13, 21, (String) null);
+        WidgetStyleLayer.createAccountErrorResult(13, 21, (String) null);
         this.field_j = param1 ? true : false;
         return this;
     }
 
-    final void a(int param0, ch param1, boolean param2, int param3, UiWidget param4, kj param5) {
+    final void applyStyleOverrides(int param0, StatefulWidgetStyle param1, boolean param2, int param3, UiWidget param4, WidgetStyleLayer param5) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -151,8 +151,8 @@ final class kj {
         RuntimeException var7 = null;
         try {
           if (this.field_j) {
-            param5.a(param1, param4, true, param3, param0);
-            param5.b(0);
+            param5.drawWidgetStyleLayer(param1, param4, true, param3, param0);
+            param5.resetStyle(0);
           }
           if (this.field_c != null) {
             param5.field_c = this.field_c;
@@ -170,7 +170,7 @@ final class kj {
             param5.field_e = this.field_e;
           }
           if (!param2) {
-            kj.clearStaticReferences(13);
+            WidgetStyleLayer.clearStaticReferences(13);
           }
           if (this.field_k >= -1) {
             param5.field_k = this.field_k;
@@ -239,7 +239,7 @@ final class kj {
         }
     }
 
-    final void b(int param0) {
+    final void resetStyle(int param0) {
         this.field_k = -1;
         this.field_c = null;
         this.field_h = param0;
@@ -249,15 +249,15 @@ final class kj {
         this.field_i = 0;
     }
 
-    final kj c(int param0, int param1) {
+    final WidgetStyleLayer setTextShadowColor(int param0, int param1) {
         this.field_k = param0;
         if (param1 < 13) {
-          return (kj) null;
+          return (WidgetStyleLayer) null;
         }
         return this;
     }
 
-    final void a(ch param0, UiWidget param1, boolean param2, int param3, int param4) {
+    final void drawWidgetStyleLayer(StatefulWidgetStyle param0, UiWidget param1, boolean param2, int param3, int param4) {
         BitmapFont stackIn_20_0;
         String stackIn_20_1;
         int stackIn_20_2;
@@ -357,7 +357,7 @@ final class kj {
         }
     }
 
-    kj() {
+    WidgetStyleLayer() {
         this.field_i = -2147483648;
         this.field_e = null;
         this.field_k = -2;

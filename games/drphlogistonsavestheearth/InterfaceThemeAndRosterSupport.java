@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la {
+final class InterfaceThemeAndRosterSupport {
     static IndexedSprite field_a;
     static int field_b;
 
-    final static RgbSprite[] a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static RgbSprite[] loadTrimmedNineSliceFramesByName(String param0, ResourceArchive param1, String param2, int param3) {
         RgbSprite[] var4 = null;
         RuntimeException var4_ref = null;
         RgbSprite[] stackIn_4_0 = null;
@@ -54,18 +54,18 @@ final class la {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearThemeSupportSprite(byte param0) {
         try {
           field_a = null;
           if (param0 != 0) {
-            la.a((BitmapFont) null, -9, true, -84, (byte) -88, -64, -25, (RgbSprite[]) null, 62, (RgbSprite[]) null, -111, 124, -88, -112, (BitmapFont) null, -41);
+            InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites((BitmapFont) null, -9, true, -84, (byte) -88, -64, -25, (RgbSprite[]) null, 62, (RgbSprite[]) null, -111, 124, -88, -112, (BitmapFont) null, -41);
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "la.A(" + param0 + ')');
         }
     }
 
-    final static void a(int param0, int param1, gk param2, int param3, gk param4, int param5) {
+    final static void configureOverlayLayout(int param0, int param1, gk param2, int param3, gk param4, int param5) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -103,7 +103,7 @@ final class la {
         }
     }
 
-    final static void a(BitmapFont param0, int param1, boolean param2, int param3, byte param4, int param5, int param6, RgbSprite[] param7, int param8, RgbSprite[] param9, int param10, int param11, int param12, int param13, BitmapFont param14, int param15) {
+    final static void configureMenuThemeFromSprites(BitmapFont param0, int param1, boolean param2, int param3, byte param4, int param5, int param6, RgbSprite[] param7, int param8, RgbSprite[] param9, int param10, int param11, int param12, int param13, BitmapFont param14, int param15) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -119,7 +119,7 @@ final class la {
           hm.a(param3, param10, cb.field_a, a.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new gk(param9), di.field_d, new gk(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, b.field_h, param1);
           DropTargetWidgetContainer.a((byte) 49, param2, param8);
           if (param4 >= -36) {
-            la.a(-76);
+            InterfaceThemeAndRosterSupport.handleContactRosterPacket(-76);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -177,7 +177,7 @@ final class la {
         }
     }
 
-    final static void a(int param0) {
+    final static void handleContactRosterPacket(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_12_0 = 0;

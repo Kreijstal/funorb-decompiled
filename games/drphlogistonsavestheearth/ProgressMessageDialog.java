@@ -28,7 +28,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             GuestPlayConfirmationForm.a(-27, "tochangedisplayname.ws", nb.a(71));
             return;
           }
-          sf.a(3, 11649);
+          TooltipAndWidgetTheme.setPendingDialogAction(3, 11649);
           this.closeDialog(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

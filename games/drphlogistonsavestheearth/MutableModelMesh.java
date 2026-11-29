@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ja {
+final class MutableModelMesh {
     short[] field_A;
     short[] field_J;
     byte field_G;
@@ -14,7 +14,7 @@ final class ja {
     int field_j;
     short field_q;
     short[] field_B;
-    static sf field_Q;
+    static TooltipAndWidgetTheme field_Q;
     short[] field_v;
     short[] field_L;
     byte[] field_O;
@@ -47,7 +47,7 @@ final class ja {
     int[] field_i;
     static String field_f;
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void translateVertices(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         for (var5 = param2; this.field_q > var5; var5++) {
@@ -55,10 +55,10 @@ final class ja {
           this.field_w[var5] = (short)(this.field_w[var5] + param3);
           this.field_P[var5] = (short)(this.field_P[var5] + param1);
         }
-        this.c(param2 ^ 17503);
+        this.invalidateMeshBounds(param2 ^ 17503);
     }
 
-    final static void a(fg param0, byte param1) {
+    final static void appendBoundedChatHistory(fg param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var4 = 0;
@@ -81,7 +81,7 @@ final class ja {
             fm.field_e[var2_int] = 0;
           }
           var2_intLifetime1 = 96 / ((80 - param1) / 36);
-          for (var3 = 0; var3 < sf.field_e; var3++) {
+          for (var3 = 0; var3 < TooltipAndWidgetTheme.field_e; var3++) {
             if (param0.field_a == TextLineMetrics.field_c[var3].field_a) {
               dupTemp$3 = TextLineMetrics.field_c[var3].a((byte) -93);
               fm.field_e[dupTemp$3] = fm.field_e[dupTemp$3] + 1;
@@ -90,7 +90,7 @@ final class ja {
           dupTemp$0 = param0.a((byte) -99);
           fm.field_e[dupTemp$0] = fm.field_e[dupTemp$0] + 1;
           var3Lifetime1 = 0;
-          for (var4 = 0; var4 < sf.field_e; var4++) {
+          for (var4 = 0; var4 < TooltipAndWidgetTheme.field_e; var4++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_a == TextLineMetrics.field_c[var4].field_a) {
               var5 = TextLineMetrics.field_c[var4].a((byte) -79);
@@ -105,9 +105,9 @@ final class ja {
               TextLineMetrics.field_c[incrementValue$2] = TextLineMetrics.field_c[var4];
             }
           }
-          sf.field_e = var3Lifetime1;
-          fieldTemp$1 = sf.field_e;
-          sf.field_e = sf.field_e + 1;
+          TooltipAndWidgetTheme.field_e = var3Lifetime1;
+          fieldTemp$1 = TooltipAndWidgetTheme.field_e;
+          TooltipAndWidgetTheme.field_e = TooltipAndWidgetTheme.field_e + 1;
           TextLineMetrics.field_c[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -133,12 +133,12 @@ final class ja {
         field_n = null;
     }
 
-    final static int[] a(int param0, int param1, int param2) {
+    final static int[] buildFixedPointRotationBasis(int param0, int param1, int param2) {
         int var3 = SecondaryNodeDeque.sampleFixedPointSine(-20870, param0);
         int var4 = u.a(param0, (byte) 74);
         if (param2 != 32767) {
           fg var11 = (fg) null;
-          ja.a((fg) null, (byte) -56);
+          MutableModelMesh.appendBoundedChatHistory((fg) null, (byte) -56);
         }
         int var5 = SecondaryNodeDeque.sampleFixedPointSine(-20870, param1);
         int var6 = u.a(param1, (byte) 74);
@@ -149,7 +149,7 @@ final class ja {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final void b(int param0) {
+    final void computeMeshBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -203,7 +203,7 @@ final class ja {
         this.field_N = var6;
     }
 
-    final void a(int param0, int param1, int param2, byte param3, int param4) {
+    final void scaleVertices(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = 0;
         int var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         for (var6 = 0; var6 < this.field_q; var6++) {
@@ -214,17 +214,17 @@ final class ja {
         if (param3 > -32) {
           this.field_d = 30;
         }
-        this.c(17503);
+        this.invalidateMeshBounds(17503);
     }
 
-    private final void c(int param0) {
+    private final void invalidateMeshBounds(int param0) {
         if (param0 != 17503) {
           this.field_C = 87;
         }
         this.field_F = false;
     }
 
-    ja() {
+    MutableModelMesh() {
         this.field_F = false;
         this.field_G = (byte) 0;
     }

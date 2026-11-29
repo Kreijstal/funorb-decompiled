@@ -352,7 +352,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               stackIn_73_0[stackIn_73_1] = stackIn_76_2;
             }
-            aa.field_d = la.correctedCurrentTimeMillis(false);
+            aa.field_d = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           }
           ViewportSizingController.field_k.field_e = TextLineMetrics.field_g.length;
           var3_intLifetime1 = 0;
@@ -463,7 +463,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var7Lifetime2 = var9;
               var7Lifetime3 = var9;
               if (param2 >= 0L) {
-                var7Lifetime4 = var9 + "; Expires=" + bf.formatCookieExpiryDate(param2 * 1000L + la.correctedCurrentTimeMillis(false), (byte) -29) + "; Max-Age=" + param2;
+                var7Lifetime4 = var9 + "; Expires=" + bf.formatCookieExpiryDate(param2 * 1000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false), (byte) -29) + "; Max-Age=" + param2;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }

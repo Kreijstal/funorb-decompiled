@@ -35,10 +35,10 @@ final class sg {
     final static void a(boolean param0) {
         if (!param0) {
           sg.clearStaticReferences((byte) 45);
-          sf.a(17, 11649);
+          TooltipAndWidgetTheme.setPendingDialogAction(17, 11649);
           return;
         }
-        sf.a(17, 11649);
+        TooltipAndWidgetTheme.setPendingDialogAction(17, 11649);
     }
 
     static {

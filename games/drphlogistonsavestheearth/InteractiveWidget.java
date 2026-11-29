@@ -41,7 +41,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, ja.field_Q.field_b, param1);
+        this(param0, MutableModelMesh.field_Q.field_b, param1);
     }
 
     final void blur(byte param0) {
@@ -266,7 +266,7 @@ class InteractiveWidget extends UiWidget {
         this.field_E = true;
         this.field_B = true;
         this.field_F = false;
-        this.field_l = ja.field_Q.field_a;
+        this.field_l = MutableModelMesh.field_Q.field_a;
     }
 
     final StringBuilder appendDebugTree(int param0, Hashtable param1, StringBuilder param2, int param3) {

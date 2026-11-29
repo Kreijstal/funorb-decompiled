@@ -267,7 +267,7 @@ final class lc extends IntrusiveNode {
     }
 
     final static void c(byte param0) {
-        ja.field_Q = fg.a(1);
+        MutableModelMesh.field_Q = fg.a(1);
         PcmResampler.field_c = new ModalDialogHost();
         int var1 = -73 % ((param0 - 47) / 52);
         FullscreenFocusCanvas.a((byte) -29, true, true);

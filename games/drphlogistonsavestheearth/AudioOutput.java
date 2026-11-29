@@ -76,7 +76,7 @@ class AudioOutput {
           if (this.field_e) {
             return;
           }
-          var1 = la.correctedCurrentTimeMillis(false);
+          var1 = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           try {
             if (var1 > this.field_p + 6000L) {
               this.field_p = var1 - 6000L;
@@ -84,7 +84,7 @@ class AudioOutput {
             while (var1 > this.field_p + 5000L) {
               this.skipFrames(256);
               this.field_p = this.field_p + (long)(256000 / field_d);
-              var1 = la.correctedCurrentTimeMillis(false);
+              var1 = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -305,7 +305,7 @@ class AudioOutput {
         if (this.field_l != null) {
           this.field_l.mixInto(param0, 0, param1);
         }
-        this.field_p = la.correctedCurrentTimeMillis(false);
+        this.field_p = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
     }
 
     final static void configureAudio(int param0, boolean param1, int param2) {
@@ -325,7 +325,7 @@ class AudioOutput {
             this.flushDevice();
           } catch (Exception exception) {
             this.closeDevice();
-            this.field_j = la.correctedCurrentTimeMillis(false) + 2000L;
+            this.field_j = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 2000L;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -423,7 +423,7 @@ class AudioOutput {
     AudioOutput() {
         this.field_e = false;
         this.field_c = 32;
-        this.field_p = la.correctedCurrentTimeMillis(false);
+        this.field_p = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
         this.field_q = 0;
         this.field_k = 0;
         this.field_n = 0;

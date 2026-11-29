@@ -71,9 +71,9 @@ final class GzipDecompressor {
     }
 
     final static void a(int param0, int param1, int param2) {
-        if (null == ja.field_t ||
-          !(ja.field_t.length >= param0)) {
-          ja.field_t = new int[2 * param0];
+        if (null == MutableModelMesh.field_t ||
+          !(MutableModelMesh.field_t.length >= param0)) {
+          MutableModelMesh.field_t = new int[2 * param0];
         }
         if (null == rc.field_i ||
           !(rc.field_i.length >= param0)) {

@@ -5,7 +5,7 @@ final class th {
     static boolean[] field_d;
     static volatile int field_e;
     static ld[] field_a;
-    static sf field_c;
+    static TooltipAndWidgetTheme field_c;
     static IndexedSprite[] field_b;
 
     final static void a(int param0, int param1, int param2, PcmSample param3) {
@@ -206,7 +206,7 @@ final class th {
           if (MarkerSliderWidget.field_O != SectorCacheStore.field_d) {
             return false;
           }
-          var2_long = la.correctedCurrentTimeMillis(param0);
+          var2_long = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(param0);
           if (lc.field_v != 0 &&
             DialogMessagePane.field_N < 0) {
             var4_ref_wk = (wk) (AccountServiceResult.field_f.beginForward(-11151));
@@ -235,7 +235,7 @@ final class th {
               LabeledWidgetContainer.field_N.position = 0;
               gf.field_C = param1[DialogMessagePane.field_N];
             }
-            if (!GameAppletShell.d(-29427)) {
+            if (!GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
               return false;
             }
             if (lc.field_v == 0) {

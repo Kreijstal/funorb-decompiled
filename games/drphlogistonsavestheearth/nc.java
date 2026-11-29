@@ -15,7 +15,7 @@ final class nc extends InteractiveWidget {
     private nc(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_l = ja.field_Q.field_h;
+          this.field_l = MutableModelMesh.field_Q.field_h;
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -27,9 +27,9 @@ final class nc extends InteractiveWidget {
     }
 
     private nc(String param0, WidgetEventListener param1) {
-        this(param0, ja.field_Q.field_b, param1);
+        this(param0, MutableModelMesh.field_Q.field_b, param1);
         try {
-          this.field_l = ja.field_Q.field_h;
+          this.field_l = MutableModelMesh.field_Q.field_h;
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

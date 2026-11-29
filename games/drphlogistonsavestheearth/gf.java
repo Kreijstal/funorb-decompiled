@@ -258,10 +258,10 @@ final class gf {
     }
 
     final static void b(byte param0) {
-        kj.field_b[2] = 240;
+        WidgetStyleLayer.field_b[2] = 240;
         RegistrationAgreementPane.field_O[2] = 180;
-        kj.field_b[4] = 80;
-        kj.field_b[10] = 80;
+        WidgetStyleLayer.field_b[4] = 80;
+        WidgetStyleLayer.field_b[10] = 80;
         RegistrationAgreementPane.field_O[4] = 56;
         if (param0 != 86) {
           field_s = (String) null;
@@ -344,7 +344,7 @@ final class gf {
         }
         var17 = this.field_I;
         if (var17 == 21) {
-          be.a((int)this.field_w, (int)this.field_H, (int)this.field_i, (int)this.field_m, 0.15, 255, 0.8);
+          SpriteAndRasterEffects.drawFanningArcTrail((int)this.field_w, (int)this.field_H, (int)this.field_i, (int)this.field_m, 0.15, 255, 0.8);
         } else {
           if (var17 == 28) {
             var7 = -this.field_F + this.field_m;

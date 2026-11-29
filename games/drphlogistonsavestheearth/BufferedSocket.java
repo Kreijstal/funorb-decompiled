@@ -294,7 +294,7 @@ final class BufferedSocket implements Runnable {
           if (param3 > -65) {
             BufferedSocket.clearStaticReferences(-58);
           }
-          ch.field_B = param1;
+          StatefulWidgetStyle.field_B = param1;
           lg.field_i = param0;
           h.a(true);
         } catch (RuntimeException runtimeException) {
