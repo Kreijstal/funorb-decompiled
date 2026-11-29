@@ -49,7 +49,7 @@ final class ri {
         }
         CachedTextureProvider.clearSharedMouseHandler((byte) -58);
         BufferedSocket.b((byte) 18);
-        vm.h((byte) 37);
+        EnemyEnergyBolt.closeArchiveAndCacheServices((byte) 37);
         if (param0 <= 101) {
           return;
         }

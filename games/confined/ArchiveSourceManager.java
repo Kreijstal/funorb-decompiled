@@ -20,11 +20,11 @@ final class ArchiveSourceManager {
         int[] var5 = null;
         int var6 = 0;
         int var7 = Confined.field_J ? 1 : 0;
-        RgbSprite[] var1 = new RgbSprite[wc.field_hc];
+        RgbSprite[] var1 = new RgbSprite[BossShip.field_hc];
         if (param0 > -65) {
           ArchiveSourceManager.a(-63);
         }
-        for (var2 = 0; wc.field_hc > var2; var2++) {
+        for (var2 = 0; BossShip.field_hc > var2; var2++) {
           var3 = TextLineMetrics.field_f[var2] * InteractiveWidget.field_I[var2];
           var4 = rj.field_f[var2];
           var5 = new int[var3];

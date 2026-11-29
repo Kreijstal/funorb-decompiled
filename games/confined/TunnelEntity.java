@@ -342,7 +342,7 @@ abstract class TunnelEntity extends DualLinkNode {
 
     abstract void onProjectileHit(ProjectileRay param0, int param1);
 
-    void a(TunnelCamera param0, boolean param1) {
+    void drawOffscreenIndicator(TunnelCamera param0, boolean param1) {
         try {
           if (param1) {
             this.field_A = (GameSession) null;
@@ -637,7 +637,7 @@ abstract class TunnelEntity extends DualLinkNode {
         try {
           pa.a(this.field_E, this.field_C, (byte) -11, param1, this.field_D, this.field_t, param0, param4, param2);
           if (param3 != 91) {
-            this.j(9);
+            this.getTargetSelectionPenalty(9);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.TD(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
@@ -1097,7 +1097,7 @@ abstract class TunnelEntity extends DualLinkNode {
 
     abstract boolean canBeHitByLightningArcFrom(TunnelEntity param0, byte param1);
 
-    void f(byte param0) {
+    void removeMissileTargetLock(byte param0) {
         if (param0 >= -112) {
           field_u = (String) null;
         }
@@ -1156,7 +1156,7 @@ abstract class TunnelEntity extends DualLinkNode {
 
     abstract boolean participatesInEntityCollisions(byte param0);
 
-    double j(int param0) {
+    double getTargetSelectionPenalty(int param0) {
         if (param0 != -7672) {
           this.field_E = 1.278893838032176;
         }
@@ -1189,7 +1189,7 @@ abstract class TunnelEntity extends DualLinkNode {
 
     abstract void onDampedProjectileContact(byte param0, DampedProjectile param1);
 
-    void h(int param0) {
+    void addMissileTargetLock(int param0) {
         if (param0 != 17086) {
           field_u = (String) null;
         }

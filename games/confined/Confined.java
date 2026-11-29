@@ -41,7 +41,7 @@ public final class Confined extends NetworkGameClient {
           hh.clearStaticReferences((byte) -99);
           aj.clearStaticReferences(-10619);
           d.clearStaticReferences((byte) 46);
-          oc.clearStaticReferences(-113);
+          IncomingChatMessage.clearStaticReferences(-113);
           ta.clearStaticReferences(27616);
           ab.resetStaticState((byte) -117);
           gb.resetStaticState((byte) 90);
@@ -60,7 +60,7 @@ public final class Confined extends NetworkGameClient {
           AnimatedStoryPanel.clearStaticReferences((byte) 80);
           sg.resetStaticState((byte) 109);
           TunnelEntity.clearDeclaredStaticReferences((byte) 45);
-          rd.clearDeclaredStaticReferences(-122);
+          EnemyFighter.clearDeclaredStaticReferences(-122);
           MovingTunnelEntity.clearStaticReferences(2);
           DualLinkNode.b(9898);
           IntrusiveNode.a(14);
@@ -84,11 +84,11 @@ public final class Confined extends NetworkGameClient {
           EntityShieldEffects.clearStaticReferences((byte) -93);
           tf.clearStaticReferences(58);
           SpatialSoundSource.clearStaticReferences(14714);
-          u.clearStaticReferences((byte) -118);
+          RockObstacle.clearStaticReferences((byte) -118);
           SpriteGeometry.clearStaticReferences(-1444);
           TriangleRasterizer.clearStaticReferences();
           PolygonScanlineRasterizer.clearStaticReferences();
-          wc.n(0);
+          BossShip.clearBossAndArchiveStatics(0);
           TunnelMesh.clearTunnelMeshGlobals((byte) 83);
           DequeCursor.resetStaticState(8);
           kl.clearStaticReferences(-16420);
@@ -137,7 +137,7 @@ public final class Confined extends NetworkGameClient {
           ArchiveProvider.clearStaticReferences(15866);
           ne.clearStaticReferences((byte) 39);
           PlayerEnergyBolt.releaseDeclaredStaticReferences(119);
-          vm.clearStaticReferences(true);
+          EnemyEnergyBolt.clearStaticReferences(true);
           ChargeCannonProjectile.releaseDeclaredStaticReferences(param0 ^ -30194);
           ue.clearDeclaredStaticReferences(param0 - 152);
           GameMenuOption.clearStaticReferences(true);
@@ -411,7 +411,7 @@ public final class Confined extends NetworkGameClient {
                 var2_int != 1) {
                 break;
               }
-              id.c(-1, 3);
+              EnemyShip.resendPendingHighscoreRequests(-1, 3);
               ViewportSizingController.resendPendingServiceRequests(4, -127);
               ud.a(5, 118);
               break;
@@ -527,7 +527,7 @@ public final class Confined extends NetworkGameClient {
               if (((8192 & HighscoresRequest.field_v.field_J.field_q) != 0) &&
                 (null == HighscoresRequest.field_v.field_Q) &&
                 (!of.field_a) &&
-                ((id.field_rb & 32) == 0)) {
+                ((EnemyShip.field_rb & 32) == 0)) {
                 TunnelCamera.field_I.drawCentred(ng.field_a, 320, 40, 7381104, -1);
                 if (var23 != 0) {
                   var4 = (int)(-HighscoresRequest.field_v.field_B.field_D + HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t]) + 1;
@@ -880,8 +880,8 @@ public final class Confined extends NetworkGameClient {
             GameSession.field_f.scaleToRadius(204);
             ArchiveProvider.field_a = MeshData.load(ka.field_N, "", "missiles/cluster-shell");
             ArchiveProvider.field_a.scaleToRadius(102);
-            u.field_T = MeshData.load(ka.field_N, "", "missiles/nuclear");
-            u.field_T.scaleToRadius(256);
+            RockObstacle.field_T = MeshData.load(ka.field_N, "", "missiles/nuclear");
+            RockObstacle.field_T.scaleToRadius(256);
             ri.field_c = MeshData.load(ka.field_N, "", "mines/basic");
             ri.field_c.scaleToRadius(25);
             DiskArchiveRequest.field_A = MeshData.load(ka.field_N, "", "mines/cluster");
@@ -1135,10 +1135,10 @@ public final class Confined extends NetworkGameClient {
             SingleChildWidgetContainer.g(-4258);
             return;
           }
-          if (null == rd.field_Hb) {
+          if (null == EnemyFighter.field_Hb) {
             jc.a(GameMenuDialog.field_r, 10265, 86.0f);
             this.renderClientFrame(51200);
-            rd.field_Hb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "normal-mine-dropped").toPcmSample();
+            EnemyFighter.field_Hb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "normal-mine-dropped").toPcmSample();
             NuclearMissile.field_eb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-mine-dropped").toPcmSample();
             da.field_g = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "normal-mine-explode").toPcmSample();
             ji.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-mine-explode").toPcmSample();
@@ -1152,7 +1152,7 @@ public final class Confined extends NetworkGameClient {
             se.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-electrocute-trying").toPcmSample();
             BeamSoundSource.field_F = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "electrocute-thunder").toPcmSample();
             ProgressSubmissionRequest.field_p = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-charge").toPcmSample();
-            vm.field_cb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-fire").toPcmSample();
+            EnemyEnergyBolt.field_cb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-fire").toPcmSample();
             pn.field_k = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-ambient").toPcmSample();
             GameEffectAndFrameSupport.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-hit").toPcmSample();
             th.field_bb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "disruption-charge").toPcmSample();
@@ -1259,10 +1259,10 @@ public final class Confined extends NetworkGameClient {
           if (param0 <= 35) {
             Confined.createDecodedIndexedSprites((byte) 93);
           }
-          var1 = new IndexedSprite[wc.field_hc];
+          var1 = new IndexedSprite[BossShip.field_hc];
           var2 = 0;
           do {
-            if (!(var2 < wc.field_hc)) {
+            if (!(var2 < BossShip.field_hc)) {
               StageDirector.clearIndexedSpriteDecodeBuffers(false);
               break;
             }
@@ -1460,7 +1460,7 @@ public final class Confined extends NetworkGameClient {
               ProgressSubmissionRequest.a(false, 36);
               HighscoresRequest.field_v.stopSceneSoundSources(-87);
               HighscoresRequest.field_v = new GameSession();
-              id.field_rb = -1;
+              EnemyShip.field_rb = -1;
               pa.field_b = -1;
               DelegatingCanvas.field_a = false;
               of.field_a = false;
@@ -1614,7 +1614,7 @@ public final class Confined extends NetworkGameClient {
           EmailLoginCredentials.advanceHudMessageAnimations((byte) 74);
           HighscoresRequest.field_v.tickGameSession(0);
           CanvasHostSupport.field_b = true;
-          id.field_rb = 63 & id.field_rb + 1;
+          EnemyShip.field_rb = 63 & EnemyShip.field_rb + 1;
           if ((pa.field_b < 0) &&
             (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_i)) &&
             (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_B.field_z)) &&
@@ -1622,7 +1622,7 @@ public final class Confined extends NetworkGameClient {
             (decompiledFrameRemainder0 = (HighscoresRequest.field_v.field_B.field_Bb.field_d == 0))) {
             pa.field_b = 0;
             cb.field_a.playSample(aj.field_a, 100, AnimatedStoryPanel.field_i * (fa.field_S * 6) >> 11);
-            id.field_rb = -1;
+            EnemyShip.field_rb = -1;
             var2_intLifetime3 = HighscoresRequest.field_v.field_J.field_o;
             if (HighscoresRequest.field_v.field_x.field_t > 0 &&
               HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t] > HighscoresRequest.field_v.field_B.field_D) {
@@ -1652,12 +1652,12 @@ public final class Confined extends NetworkGameClient {
               if (pa.field_b == 0) {
                 cb.field_a.playSample(aj.field_a, 100, AnimatedStoryPanel.field_i * fa.field_S * 6 >> 11);
               }
-              id.field_rb = -1;
+              EnemyShip.field_rb = -1;
             }
           }
           if (HighscoresRequest.field_v.field_x.field_t > 0 &&
             HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t] > HighscoresRequest.field_v.field_B.field_D) {
-            id.field_rb = -1;
+            EnemyShip.field_rb = -1;
           }
           if (ej.field_b &&
             null != rm.field_f) {

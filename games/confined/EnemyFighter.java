@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rd extends id {
-    private u field_Pb;
+final class EnemyFighter extends EnemyShip {
+    private RockObstacle field_Pb;
     boolean field_Ob;
     static PcmSample field_Hb;
     static String field_Jb;
-    rd field_Tb;
+    EnemyFighter field_Tb;
     private int field_Sb;
     int field_Qb;
     static volatile int field_Nb;
@@ -18,32 +18,32 @@ final class rd extends id {
     private boolean[] field_Kb;
     private int field_Lb;
 
-    final void a(double param0, double param1, int param2, int param3, double param4, double param5, int param6, double param7, double param8, double param9) {
+    final void chooseFighterMovementPattern(double param0, double param1, int param2, int param3, double param4, double param5, int param6, double param7, double param8, double param9) {
         int var18 = 0;
         int var19 = Confined.field_J ? 1 : 0;
         int var18Lifetime1;
         int var18Lifetime2;
         int var18Lifetime3;
         if (param3 == 0) {
-          this.a(this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), param9, (byte) 99, 6.283185307179586 * param5);
+          this.configureRadialMotion(this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), param9, (byte) 99, 6.283185307179586 * param5);
           var18 = -15 % ((-3 - param6) / 32);
           return;
         }
         if (param3 == 1) {
-          this.a(this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), param9, param5 * 6.283185307179586, (byte) 107);
+          this.configureCircularMotion(this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), param9, param5 * 6.283185307179586, (byte) 107);
           var18Lifetime1 = -15 % ((-3 - param6) / 32);
           return;
         }
         if (2 == param3) {
-          this.a(param5 * 6.283185307179586, 0.5 * param9, 2.0, this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), (byte) -68);
+          this.configureCombinedOscillation(param5 * 6.283185307179586, 0.5 * param9, 2.0, this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), (byte) -68);
           var18Lifetime2 = -15 % ((-3 - param6) / 32);
           return;
         }
-        this.a(param8, param9, param7, param0, param5, (byte) 89, param1, this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), param4);
+        this.configureTunnelOscillation(param8, param9, param7, param0, param5, (byte) 89, param1, this.field_A.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), param4);
         var18Lifetime3 = -15 % ((-3 - param6) / 32);
     }
 
-    private final void a(double param0, double param1, byte param2, double param3) {
+    private final void configureRadialMotion(double param0, double param1, byte param2, double param3) {
         this.field_qb = param1;
         this.field_Db = 0.0;
         this.field_ub = 0.0;
@@ -59,7 +59,7 @@ final class rd extends id {
         this.field_cb = 0.0;
     }
 
-    private final void a(double param0, double param1, double param2, byte param3) {
+    private final void configureCircularMotion(double param0, double param1, double param2, byte param3) {
         this.field_Z = 0.0;
         this.field_ub = param0;
         this.field_cb = 0.0;
@@ -76,7 +76,7 @@ final class rd extends id {
         this.field_X = 1.5707963267948966;
     }
 
-    final void a(TunnelCamera param0, boolean param1) {
+    final void drawOffscreenIndicator(TunnelCamera param0, boolean param1) {
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -140,7 +140,7 @@ final class rd extends id {
             }
           }
           if (param1) {
-            this.f((byte) 63);
+            this.removeMissileTargetLock((byte) 63);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -157,7 +157,7 @@ final class rd extends id {
         }
     }
 
-    final TunnelEntity i(byte param0) {
+    final TunnelEntity createMissile(byte param0) {
         double[] var12 = new double[12];
         double[] var11 = var12;
         double[] var10 = var11;
@@ -165,7 +165,7 @@ final class rd extends id {
         this.field_Eb.a((byte) 20, var12);
         double[] var3 = DisplayMode.field_a[this.field_Sb];
         if (param0 != 96) {
-          rd.clearDeclaredStaticReferences(-108);
+          EnemyFighter.clearDeclaredStaticReferences(-108);
         }
         double var4 = var3[this.field_Fb];
         double var6 = var3[1 + this.field_Fb];
@@ -180,7 +180,7 @@ final class rd extends id {
         return (TunnelEntity) ((Object) new gm(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
     }
 
-    private final void a(double param0, double param1, double param2, double param3, byte param4) {
+    private final void configureCombinedOscillation(double param0, double param1, double param2, double param3, byte param4) {
         this.field_hb = param0;
         this.field_Db = param1 * param2;
         this.field_qb = param1;
@@ -200,7 +200,7 @@ final class rd extends id {
         this.field_X = 0.0;
     }
 
-    final static int a(String param0, int param1, int param2, String param3, boolean param4, String param5, int param6) {
+    final static int pollAccountCreation(String param0, int param1, int param2, String param3, boolean param4, String param5, int param6) {
         AccountTextValue var7 = null;
         RuntimeException var7_ref = null;
         AccountTextValue var8 = null;
@@ -247,36 +247,36 @@ final class rd extends id {
         }
     }
 
-    final void d(byte param0, int param1) {
+    final void synchronizeFormationMotion(byte param0, int param1) {
         int var4 = 0;
         Object var3;
-        rd var4_ref_rd;
+        EnemyFighter var4_ref_rd;
         int var5;
         var5 = Confined.field_J ? 1 : 0;
         var3 = this;
         while (true) {
-          var4_ref_rd = ((rd) (var3)).field_Tb;
+          var4_ref_rd = ((EnemyFighter) (var3)).field_Tb;
           if (var4_ref_rd != null) {
-            ((rd) (var3)).field_ub = var4_ref_rd.field_ub;
-            ((rd) (var3)).field_cb = var4_ref_rd.field_cb;
-            ((rd) (var3)).field_Db = var4_ref_rd.field_Db;
-            ((rd) (var3)).field_X = var4_ref_rd.field_X;
-            ((rd) (var3)).field_qb = var4_ref_rd.field_qb;
-            ((rd) (var3)).field_hb = var4_ref_rd.field_hb;
-            ((rd) (var3)).field_R = var4_ref_rd.field_R;
-            ((rd) (var3)).field_Z = var4_ref_rd.field_Z;
+            ((EnemyFighter) (var3)).field_ub = var4_ref_rd.field_ub;
+            ((EnemyFighter) (var3)).field_cb = var4_ref_rd.field_cb;
+            ((EnemyFighter) (var3)).field_Db = var4_ref_rd.field_Db;
+            ((EnemyFighter) (var3)).field_X = var4_ref_rd.field_X;
+            ((EnemyFighter) (var3)).field_qb = var4_ref_rd.field_qb;
+            ((EnemyFighter) (var3)).field_hb = var4_ref_rd.field_hb;
+            ((EnemyFighter) (var3)).field_R = var4_ref_rd.field_R;
+            ((EnemyFighter) (var3)).field_Z = var4_ref_rd.field_Z;
             var3 = var4_ref_rd;
             continue;
           }
           break;
         }
         for (var4 = 0; this.field_Gb > var4; var4++) {
-          ((rd) (var3)).m(12);
+          ((EnemyFighter) (var3)).advanceTunnelMotionAngles(12);
         }
         if (param0 == -123) {
           return;
         }
-        this.h(-114);
+        this.addMissileTargetLock(-114);
         return;
     }
 
@@ -322,7 +322,7 @@ final class rd extends id {
         }
     }
 
-    final void h(int param0) {
+    final void addMissileTargetLock(int param0) {
         this.field_Lb = this.field_Lb + 1;
         if (param0 == 17086) {
           return;
@@ -330,7 +330,7 @@ final class rd extends id {
         this.field_Mb = -128;
     }
 
-    private rd(GameSession param0, double param1, double param2, double param3, double param4, double param5, int param6, int param7, boolean param8, int param9, boolean param10, double param11, int param12, boolean param13, double param14, boolean param15, boolean param16, int param17, boolean param18, rd param19, int param20, u param21, boolean param22, boolean[] param23) {
+    private EnemyFighter(GameSession param0, double param1, double param2, double param3, double param4, double param5, int param6, int param7, boolean param8, int param9, boolean param10, double param11, int param12, boolean param13, double param14, boolean param15, boolean param16, int param17, boolean param18, EnemyFighter param19, int param20, RockObstacle param21, boolean param22, boolean[] param23) {
         super(param0, param1, param2, param3, Math.random() * 0.4 - 0.2, -0.2 + Math.random() * 0.4, -0.2 + 0.4 * Math.random(), param4, param5, false, param9, param11, 0.005);
         SpatialSoundSource discarded$0 = null;
         boolean stackIn_4_1 = false;
@@ -382,7 +382,7 @@ final class rd extends id {
           stackIn_20_1 = (param18);
           this.field_vb = stackIn_20_1;
           if (param18) {
-            this.l(22475);
+            this.initializeShipLightning(22475);
           }
           this.field_Tb = param19;
           this.field_Pb = param21;
@@ -459,7 +459,7 @@ final class rd extends id {
         field_Jb = (String) null;
     }
 
-    final void f(byte param0) {
+    final void removeMissileTargetLock(byte param0) {
         this.field_Lb = this.field_Lb - 1;
         if (param0 <= -112) {
           return;
@@ -467,7 +467,7 @@ final class rd extends id {
         this.field_Fb = 56;
     }
 
-    final TunnelEntity h(byte param0) {
+    final TunnelEntity createEnergyBolt(byte param0) {
         double[] var3 = null;
         double var4 = 0.0;
         double var6 = 0.0;
@@ -485,20 +485,20 @@ final class rd extends id {
           var6 = var3[this.field_Fb + 1];
           var8 = var3[this.field_Fb + 2];
           this.field_Fb = (this.field_Fb + 3) % var3.length;
-          return (TunnelEntity) ((Object) new vm(this.field_A, (MovingTunnelEntity) (this), var10, var4, var6, var8, this.field_Y, this.field_db));
+          return (TunnelEntity) ((Object) new EnemyEnergyBolt(this.field_A, (MovingTunnelEntity) (this), var10, var4, var6, var8, this.field_Y, this.field_db));
         }
-        this.a(-0.20656177354580776, 0.5060040522939452, 0.05774250501221265, 0.8961713050329917, (byte) 20);
+        this.configureCombinedOscillation(-0.20656177354580776, 0.5060040522939452, 0.05774250501221265, 0.8961713050329917, (byte) 20);
         var3Lifetime1 = DisplayMode.field_a[this.field_Sb];
         var4Lifetime1 = var3Lifetime1[this.field_Fb];
         var6Lifetime1 = var3Lifetime1[this.field_Fb + 1];
         var8Lifetime1 = var3Lifetime1[this.field_Fb + 2];
         this.field_Fb = (this.field_Fb + 3) % var3Lifetime1.length;
-        return (TunnelEntity) ((Object) new vm(this.field_A, (MovingTunnelEntity) (this), var10, var4Lifetime1, var6Lifetime1, var8Lifetime1, this.field_Y, this.field_db));
+        return (TunnelEntity) ((Object) new EnemyEnergyBolt(this.field_A, (MovingTunnelEntity) (this), var10, var4Lifetime1, var6Lifetime1, var8Lifetime1, this.field_Y, this.field_db));
     }
 
-    final boolean o(int param0) {
+    final boolean isInactiveFighter(int param0) {
         if (param0 != 640) {
-          this.h((byte) -101);
+          this.createEnergyBolt((byte) -101);
           if (!this.field_z) {
             return this.field_S ? true : false;
           }
@@ -513,7 +513,7 @@ final class rd extends id {
         return true;
     }
 
-    rd(GameSession param0, double param1, double param2, double param3, boolean param4, int param5, int param6, rd param7, int param8, boolean param9, int param10, int param11, boolean param12, boolean param13, double param14, boolean param15, boolean param16, u param17, boolean param18, boolean[] param19, int param20) {
+    EnemyFighter(GameSession param0, double param1, double param2, double param3, boolean param4, int param5, int param6, EnemyFighter param7, int param8, boolean param9, int param10, int param11, boolean param12, boolean param13, double param14, boolean param15, boolean param16, RockObstacle param17, boolean param18, boolean[] param19, int param20) {
         this(null, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, false, 0, false, 0.0, 0, false, 0.0, false, false, 0, false, param7, param8, param17, param18, param19);
         Object stackIn_2_0;
         GameSession stackIn_2_1;
@@ -624,11 +624,11 @@ final class rd extends id {
                 this.field_yb = true;
                 return;
               }
-              this.a(0.0, 1.0, false, 0.0);
+              this.aimAtPlayer(0.0, 1.0, false, 0.0);
               return;
             }
             if (param4) {
-              this.b(0.0, true, 0.0, 1.0);
+              this.aimAlongTunnel(0.0, true, 0.0, 1.0);
               return;
             }
             this.field_gb = true;
@@ -768,7 +768,7 @@ final class rd extends id {
         }
     }
 
-    final double j(int param0) {
+    final double getTargetSelectionPenalty(int param0) {
         if (param0 != -7672) {
           field_Hb = (PcmSample) null;
           return (double)(this.field_Lb << 16);
@@ -788,19 +788,19 @@ final class rd extends id {
         int var3Lifetime2;
         var4 = Confined.field_J ? 1 : 0;
         if (param0 != 26402) {
-          this.h((byte) -69);
+          this.createEnergyBolt((byte) -69);
           var6 = this.a((byte) -71, ic.field_c[this.field_Sb], 1.5);
           var6.field_M.field_w = this.field_C * 2.0;
           if (this.field_A.field_K == null) {
             while (null != this.field_Tb) {
-              if (this.field_Tb.o(640)) {
+              if (this.field_Tb.isInactiveFighter(640)) {
                 this.field_Tb = this.field_Tb.field_Tb;
                 continue;
               }
               break;
             }
             while (this.field_eb != null) {
-              if (this.field_eb.o(640)) {
+              if (this.field_eb.isInactiveFighter(640)) {
                 this.field_eb = this.field_eb.field_eb;
                 continue;
               }
@@ -882,7 +882,7 @@ final class rd extends id {
         while (true) {
           if (null == this.field_Tb) {
             while (this.field_eb != null) {
-              if (this.field_eb.o(640)) {
+              if (this.field_eb.isInactiveFighter(640)) {
                 this.field_eb = this.field_eb.field_eb;
                 continue;
               }
@@ -922,14 +922,14 @@ final class rd extends id {
             }
             return;
           }
-          if (this.field_Tb.o(640)) {
+          if (this.field_Tb.isInactiveFighter(640)) {
             this.field_Tb = this.field_Tb.field_Tb;
             continue;
           }
           break;
         }
         while (this.field_eb != null) {
-          if (this.field_eb.o(640)) {
+          if (this.field_eb.isInactiveFighter(640)) {
             this.field_eb = this.field_eb.field_eb;
             continue;
           }
@@ -970,7 +970,7 @@ final class rd extends id {
         return;
     }
 
-    final void a(int param0, byte param1) {
+    final void updateShipSteering(int param0, byte param1) {
         double stackIn_12_1 = 0.0;
         double stackIn_13_2 = 0.0;
         double stackIn_21_0 = 0.0;
@@ -1008,7 +1008,7 @@ final class rd extends id {
         double var9Lifetime3;
         var23 = Confined.field_J ? 1 : 0;
         while (this.field_Tb != null) {
-          if (this.field_Tb.o(640)) {
+          if (this.field_Tb.isInactiveFighter(640)) {
             this.field_Gb = this.field_Gb + this.field_Tb.field_Gb;
             this.field_Tb = this.field_Tb.field_Tb;
             continue;
@@ -1038,7 +1038,7 @@ final class rd extends id {
               this.field_L = this.field_L + this.field_A.field_Q.field_L * 0.01;
             }
             if (this.field_Pb == null) {
-              this.b((byte) 108, param0);
+              this.steerAlongTunnelPath((byte) 108, param0);
             } else {
               var3Lifetime3 = this.field_Pb.field_E - this.field_A.field_B.field_Lb.field_i;
               var5Lifetime3 = -this.field_A.field_B.field_Lb.field_f + this.field_Pb.field_t;
@@ -1074,12 +1074,12 @@ final class rd extends id {
               this.field_L = this.field_L + var9Lifetime3 * var21;
             }
             if (param1 < 94) {
-              this.j(-120);
+              this.getTargetSelectionPenalty(-120);
             }
             return;
           }
           this.field_Pb = null;
-          this.a((byte) 125, param0);
+          this.randomizeTunnelMotionFromPosition((byte) 125, param0);
         }
         if (null != this.field_Tb) {
           var3Lifetime1 = this.field_Tb.field_D + (double)this.field_Gb * (this.field_Tb.field_C + this.field_C) * 0.2;
@@ -1099,9 +1099,9 @@ final class rd extends id {
         }
         if (!this.field_Rb) {
           if (this.field_Pb == null) {
-            this.b((byte) 108, param0);
+            this.steerAlongTunnelPath((byte) 108, param0);
             if (param1 < 94) {
-              this.j(-120);
+              this.getTargetSelectionPenalty(-120);
             }
             return;
           }
@@ -1140,7 +1140,7 @@ final class rd extends id {
         } else {
           if (null == this.field_A.field_Q) {
             if (this.field_Pb == null) {
-              this.b((byte) 108, param0);
+              this.steerAlongTunnelPath((byte) 108, param0);
             } else {
               var3Lifetime2 = this.field_Pb.field_E - this.field_A.field_B.field_Lb.field_i;
               var5Lifetime2 = -this.field_A.field_B.field_Lb.field_f + this.field_Pb.field_t;
@@ -1176,13 +1176,13 @@ final class rd extends id {
               this.field_L = this.field_L + var9Lifetime1 * var21Lifetime1;
             }
             if (param1 < 94) {
-              this.j(-120);
+              this.getTargetSelectionPenalty(-120);
             }
             return;
           }
           this.field_L = this.field_L + this.field_A.field_Q.field_L * 0.01;
           if (this.field_Pb == null) {
-            this.b((byte) 108, param0);
+            this.steerAlongTunnelPath((byte) 108, param0);
           } else {
             var3Lifetime2 = this.field_Pb.field_E - this.field_A.field_B.field_Lb.field_i;
             var5Lifetime2 = -this.field_A.field_B.field_Lb.field_f + this.field_Pb.field_t;
@@ -1221,7 +1221,7 @@ final class rd extends id {
         if (param1 >= 94) {
           return;
         }
-        this.j(-120);
+        this.getTargetSelectionPenalty(-120);
     }
 
     final void updateForTunnelSegment(int param0, int param1) {

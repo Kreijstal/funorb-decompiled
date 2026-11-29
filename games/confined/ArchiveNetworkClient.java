@@ -83,7 +83,7 @@ abstract class ArchiveNetworkClient {
 
     final static void a(PacketBuffer param0, java.math.BigInteger param1, PacketBuffer param2, int param3, java.math.BigInteger param4) {
         try {
-          id.a(param2, param1, 44, param3, param0.payload, param4, param0.position);
+          EnemyShip.writeRsaXteaEnvelope(param2, param1, 44, param3, param0.payload, param4, param0.position);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "jf.M(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -156,7 +156,7 @@ abstract class ArchiveNetworkClient {
         if (!(GuestPlayConfirmationForm.field_H <= 200)) {
           var5 = (-GuestPlayConfirmationForm.field_H + 250 << 8) / 50;
         }
-        vm.a(ResourceArchive.field_a, -8409);
+        EnemyEnergyBolt.pushSpriteRasterTarget(ResourceArchive.field_a, -8409);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
         of.a(false);

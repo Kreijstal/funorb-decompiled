@@ -4,7 +4,7 @@
 final class GameSession {
     TunnelCamera field_m;
     static String field_p;
-    wc field_Q;
+    BossShip field_Q;
     static boolean field_I;
     static boolean field_D;
     static String field_e;
@@ -292,7 +292,7 @@ final class GameSession {
         if (md.a(-85)) {
           var8Lifetime1 = (TunnelEntity) (this.field_g.beginBackward(false));
           while (var8Lifetime1 != null) {
-            var8Lifetime1.a(this.field_m, false);
+            var8Lifetime1.drawOffscreenIndicator(this.field_m, false);
             var8Lifetime1 = (TunnelEntity) (this.field_g.nextBackward((byte) 74));
           }
         }
@@ -1193,7 +1193,7 @@ final class GameSession {
                 }
                 if (var4_ref_pm != this.field_B &&
                   !(var4_ref_pm instanceof WingPod)) {
-                  if (var4_ref_pm instanceof wc) {
+                  if (var4_ref_pm instanceof BossShip) {
                     var13.applyDamage(14170, false, var14 * 8.0);
                   } else {
                     var13.applyDamage(14170, false, var14 * 64.0);

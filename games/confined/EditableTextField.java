@@ -410,11 +410,11 @@ class EditableTextField extends InteractiveWidget {
           }
           return b.field_k;
         }
-        if (!wc.field_Wb.ensureIndexLoaded(0)) {
+        if (!BossShip.field_Wb.ensureIndexLoaded(0)) {
           return fi.field_b;
         }
-        if (!wc.field_Wb.tryLoadGroupByName("commonui", 0)) {
-          return ByteArrayPoolSupport.field_a + " - " + wc.field_Wb.getGroupLoadPercentByName(-8087, "commonui") + "%";
+        if (!BossShip.field_Wb.tryLoadGroupByName("commonui", 0)) {
+          return ByteArrayPoolSupport.field_a + " - " + BossShip.field_Wb.getGroupLoadPercentByName(-8087, "commonui") + "%";
         }
         if (!NetworkGameClient.field_r.ensureIndexLoaded(0)) {
           return pb.field_a;

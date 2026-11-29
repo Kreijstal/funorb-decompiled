@@ -53,9 +53,9 @@ abstract class ByteStorage {
           hd.field_d = param2;
           ji.field_d = null;
           ModalDialog.field_Q = ValidatedTextField.field_fb;
-          wc.field_Ob = param6;
+          BossShip.field_Ob = param6;
           kc.field_n = param4;
-          rd.field_Jb = param1;
+          EnemyFighter.field_Jb = param1;
           GameMenuDialog.field_o = param5;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

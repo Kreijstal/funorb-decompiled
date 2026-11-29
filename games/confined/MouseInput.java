@@ -10,7 +10,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != tf.field_a) {
             ka.field_L = 0;
             r.field_a = -1;
-            rd.field_Nb = -1;
+            EnemyFighter.field_Nb = -1;
             th.field_cb = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -73,7 +73,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != tf.field_a) {
             ka.field_L = 0;
             r.field_a = param0.getX();
-            rd.field_Nb = param0.getY();
+            EnemyFighter.field_Nb = param0.getY();
             th.field_cb = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -86,7 +86,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != tf.field_a) {
             ka.field_L = 0;
             r.field_a = param0.getX();
-            rd.field_Nb = param0.getY();
+            EnemyFighter.field_Nb = param0.getY();
             th.field_cb = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -180,7 +180,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           }
           ka.field_L = 0;
           r.field_a = param0.getX();
-          rd.field_Nb = param0.getY();
+          EnemyFighter.field_Nb = param0.getY();
           th.field_cb = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

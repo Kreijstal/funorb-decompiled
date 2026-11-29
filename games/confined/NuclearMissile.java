@@ -146,13 +146,13 @@ final class NuclearMissile extends AcceleratingProjectile {
           stackIn_8_0 = (!(param3.field_N * var12 + (param3.field_H * var10 + param3.field_P * var8) > 0.0)) ? 0 : 1;
           var14 = stackIn_8_0;
           if (var14 != 0) {
-            this.a(u.field_T, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.a(RockObstacle.field_T, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
           pa.a(-(this.field_C * var8) + this.field_E, 0.5 * this.field_C, (byte) -11, 256, -(this.field_C * var12) + this.field_D, -(this.field_C * var10) + this.field_t, wb.field_a, param1, param3);
           if (var14 != 0) {
             return;
           }
-          this.a(u.field_T, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+          this.a(RockObstacle.field_T, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -87,7 +87,7 @@ final class hh {
         }
     }
 
-    final static void a(oc param0, int param1) {
+    final static void a(IncomingChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var4 = 0;

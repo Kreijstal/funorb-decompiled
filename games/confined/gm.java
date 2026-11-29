@@ -12,7 +12,7 @@ final class gm extends AcceleratingProjectile {
         this.field_db = new DynamicLight((TunnelEntity) (this));
         try {
           this.field_eb = (TunnelEntity) ((Object) param0.field_B);
-          this.field_eb.h(17086);
+          this.field_eb.addMissileTargetLock(17086);
           kj.a(EditableTextField.field_P, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
@@ -36,10 +36,10 @@ final class gm extends AcceleratingProjectile {
             this.b(this.field_eb, (byte) 106);
             this.a(this.field_ab, true);
           } else {
-            this.field_eb.f((byte) -119);
+            this.field_eb.removeMissileTargetLock((byte) -119);
             this.field_eb = this.a(var5, var7, var9, false);
             if (null != this.field_eb) {
-              this.field_eb.h(17086);
+              this.field_eb.addMissileTargetLock(17086);
               this.b(this.field_eb, (byte) 106);
               this.a(this.field_ab, true);
             }
@@ -52,7 +52,7 @@ final class gm extends AcceleratingProjectile {
         if (this.field_eb == null) {
           return;
         }
-        this.field_eb.f((byte) -123);
+        this.field_eb.removeMissileTargetLock((byte) -123);
         this.field_eb = null;
     }
 
@@ -92,7 +92,7 @@ final class gm extends AcceleratingProjectile {
           DynamicLight var3 = (DynamicLight) null;
           this.drawInTunnel((PrimaryNodeDeque) null, 0.183731807417079, -74, (TunnelCamera) null, (DynamicLight) null);
           if (null != this.field_eb) {
-            this.field_eb.f((byte) -125);
+            this.field_eb.removeMissileTargetLock((byte) -125);
             fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
             return;
           }
@@ -103,7 +103,7 @@ final class gm extends AcceleratingProjectile {
           fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
-        this.field_eb.f((byte) -125);
+        this.field_eb.removeMissileTargetLock((byte) -125);
         fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
     }
 
@@ -117,7 +117,7 @@ final class gm extends AcceleratingProjectile {
           this.field_ab.a((byte) 81, var4);
           this.field_eb = param1.a(var4[9], var4[10], var4[11], false);
           if (null != this.field_eb) {
-            this.field_eb.h(17086);
+            this.field_eb.addMissileTargetLock(17086);
           }
           kj.a(EditableTextField.field_P, 96, param1);
         } catch (RuntimeException runtimeException) {

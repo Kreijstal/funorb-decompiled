@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class vm extends HomingProjectile {
+final class EnemyEnergyBolt extends HomingProjectile {
     static PcmSample field_cb;
     static String field_ab;
     private int field_db;
@@ -22,11 +22,11 @@ final class vm extends HomingProjectile {
         }
     }
 
-    final static void a(RgbSprite param0, int param1) {
+    final static void pushSpriteRasterTarget(RgbSprite param0, int param1) {
         try {
           AlternateNameLoginCredentials.pushRasterState(128);
           if (param1 != -8409) {
-            vm.a(72, false);
+            EnemyEnergyBolt.readIncomingChatMessage(72, false);
           }
           SoftwareRasterizer.setRasterBuffer(param0.field_z, param0.field_t, param0.field_x);
         } catch (RuntimeException runtimeException) {
@@ -64,7 +64,7 @@ final class vm extends HomingProjectile {
         }
     }
 
-    final static void h(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var1_int = 0;
           IOException iOException = null;
@@ -77,8 +77,8 @@ final class vm extends HomingProjectile {
             if (om.field_s != null) {
               om.field_s.close(-121);
             }
-            if (null != oc.field_l) {
-              oc.field_l.shutdown((byte) -104);
+            if (null != IncomingChatMessage.field_l) {
+              IncomingChatMessage.field_l.shutdown((byte) -104);
             }
             if (null != ProgressMarkerRequest.field_q) {
               try {
@@ -116,7 +116,7 @@ final class vm extends HomingProjectile {
         }
     }
 
-    vm(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5, double param6, boolean param7) {
+    EnemyEnergyBolt(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5, double param6, boolean param7) {
         super(param0, param1.field_E, param1.field_t, param1.field_D, 0.1, 0.01, param1, 4.0, 0.004);
         double[] var42 = null;
         double[] var40 = null;
@@ -189,7 +189,7 @@ final class vm extends HomingProjectile {
         }
     }
 
-    final static oc a(int param0, boolean param1) {
+    final static IncomingChatMessage readIncomingChatMessage(int param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_22_0 = null;
@@ -232,7 +232,7 @@ final class vm extends HomingProjectile {
         if (param1) {
           var5 = var8.readUnsignedShort((byte) 25);
           try {
-            var9 = wc.field_Ub.getPhrase(1, var5);
+            var9 = BossShip.field_Ub.getPhrase(1, var5);
             NanoFrameTimer.field_j = var9.getPhraseDisplayText((byte) -114);
             if (!ej.field_d.equals(ConfirmedEmailAvailabilityValidator.field_m)) {
               stackIn_22_0 = var9.field_s;
@@ -251,7 +251,7 @@ final class vm extends HomingProjectile {
           NanoFrameTimer.field_j = tb.readHuffmanCompressedText(80, var8, param0 - 119);
           lk.field_b = null;
         }
-        return new oc(param1);
+        return new IncomingChatMessage(param1);
     }
 
     public static void clearStaticReferences(boolean param0) {

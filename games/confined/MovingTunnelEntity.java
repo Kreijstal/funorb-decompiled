@@ -171,7 +171,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             var3_double = -this.field_E + param0.field_E;
             var5 = param0.field_t - this.field_t;
             var7 = -this.field_D + param0.field_D;
-            var9 = var7 * var7 + (var3_double * var3_double + var5 * var5) + param0.j(-7672);
+            var9 = var7 * var7 + (var3_double * var3_double + var5 * var5) + param0.getTargetSelectionPenalty(-7672);
             if (!(var9 < ProgressSubmissionRequest.field_t)) {
               return;
             }

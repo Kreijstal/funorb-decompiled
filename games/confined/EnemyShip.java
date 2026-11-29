@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class id extends MovingTunnelEntity {
+abstract class EnemyShip extends MovingTunnelEntity {
     static int field_rb;
     da field_Eb;
     da field_tb;
@@ -20,7 +20,7 @@ abstract class id extends MovingTunnelEntity {
     int field_Ab;
     private double field_Q;
     double field_Db;
-    rd field_eb;
+    EnemyFighter field_eb;
     boolean field_db;
     boolean field_kb;
     private double field_Cb;
@@ -44,7 +44,7 @@ abstract class id extends MovingTunnelEntity {
     int field_Bb;
     int field_W;
 
-    final void a(byte param0, int param1) {
+    final void randomizeTunnelMotionFromPosition(byte param0, int param1) {
         double stackIn_3_1 = 0.0;
         double var3;
         double var5;
@@ -112,14 +112,14 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    abstract TunnelEntity h(byte param0);
+    abstract TunnelEntity createEnergyBolt(byte param0);
 
     final void shiftWorldOrigin(double param0, byte param1, double param2, double param3) {
         super.shiftWorldOrigin(param0, param1, param2, param3);
         this.field_nb.a(param0, param3, param2, 100);
     }
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, int param2, int param3, byte[] param4, java.math.BigInteger param5, int param6) {
+    final static void writeRsaXteaEnvelope(PacketBuffer param0, java.math.BigInteger param1, int param2, int param3, byte[] param4, java.math.BigInteger param5, int param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -229,33 +229,33 @@ abstract class id extends MovingTunnelEntity {
         return this.field_nb.a(16777215);
     }
 
-    final void d(int param0, int param1) {
+    final void placeShipOnTunnelPath(int param0, int param1) {
         double var3 = this.field_ub + this.field_Z * Math.sin(this.field_cb);
         if (param1 >= -52) {
-          this.a(110, (byte) -60);
+          this.updateShipSteering(110, (byte) -60);
         }
         this.field_A.field_x.interpolateCrossSectionCenter(3, param0, this.field_D);
         this.field_E = this.field_A.field_x.field_B + var3 * Math.sin(this.field_hb);
         this.field_t = this.field_A.field_x.field_G - var3 * Math.cos(this.field_hb);
-        this.m(12);
+        this.advanceTunnelMotionAngles(12);
         var3 = this.field_ub + this.field_Z * Math.sin(this.field_cb);
         this.field_A.field_x.interpolateCrossSectionCenter(3, param0, this.field_L + this.field_D);
         this.field_K = this.field_A.field_x.field_B + var3 * Math.sin(this.field_hb) - this.field_E;
         this.field_G = this.field_A.field_x.field_G - Math.cos(this.field_hb) * var3 - this.field_t;
         if (this.field_yb) {
-          this.a(0.0, 1.0, false, 0.0);
+          this.aimAtPlayer(0.0, 1.0, false, 0.0);
         }
         if (this.field_gb) {
-          this.b(0.0, true, 0.0, 1.0);
+          this.aimAlongTunnel(0.0, true, 0.0, 1.0);
         }
     }
 
-    final void a(double param0, double param1, boolean param2, double param3) {
+    final void aimAtPlayer(double param0, double param1, boolean param2, double param3) {
         this.field_yb = true;
         double var8 = this.field_A.field_B.field_Lb.field_i - this.field_E;
         double var10 = -this.field_t + this.field_A.field_B.field_Lb.field_f;
         double var12 = this.field_A.field_B.field_Lb.field_j - this.field_D;
-        this.a(param3, var8, (byte) 121, var12, var10, param0, param1);
+        this.alignShipAxis(param3, var8, (byte) 121, var12, var10, param0, param1);
         if (param2) {
           TunnelEntity var14 = (TunnelEntity) null;
           this.canBeTargetedBy(false, (TunnelEntity) null);
@@ -280,7 +280,7 @@ abstract class id extends MovingTunnelEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            this.a(0.3696081545462991, -1.49477050488514, 0.3668563040992294, -1.7765318072222878, -0.8734525371023923, (byte) -19, 1.6304989655706312, 1.0689660871787772, 0.6101916020456307);
+            this.configureTunnelOscillation(0.3696081545462991, -1.49477050488514, 0.3668563040992294, -1.7765318072222878, -0.8734525371023923, (byte) -19, 1.6304989655706312, 1.0689660871787772, 0.6101916020456307);
           }
           stackIn_6_0 = (this.field_ob < 128) && (param1.isAlliedWithPlayer(-63));
           return stackIn_6_0;
@@ -298,7 +298,7 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    final static GameCanvas a(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
+    final static GameCanvas createFullscreenCanvas(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         GameCanvas var7 = null;
@@ -319,7 +319,7 @@ abstract class id extends MovingTunnelEntity {
           }
           if (param0 != 2401) {
             var8 = (PlatformTaskDispatcher) null;
-            id.a(62, (PlatformTaskDispatcher) null, 51, -70, 79, 121);
+            EnemyShip.createFullscreenCanvas(62, (PlatformTaskDispatcher) null, 51, -70, 79, 121);
           }
           var7 = new GameCanvas();
           var7.field_e = var9;
@@ -343,9 +343,9 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    abstract TunnelEntity i(byte param0);
+    abstract TunnelEntity createMissile(byte param0);
 
-    abstract void a(int param0, byte param1);
+    abstract void updateShipSteering(int param0, byte param1);
 
     final boolean canBeHitByProjectileRay(int param0) {
         if (param0 != 5) {
@@ -354,7 +354,7 @@ abstract class id extends MovingTunnelEntity {
         return true;
     }
 
-    private final void a(double param0, boolean param1, double param2, double param3) {
+    private final void turnShipAxisToward(double param0, boolean param1, double param2, double param3) {
         double var23 = 0.0;
         double[] var27 = new double[12];
         double[] var26 = var27;
@@ -365,7 +365,7 @@ abstract class id extends MovingTunnelEntity {
         double var11 = this.field_Cb * var27[10] + (var27[4] * this.field_bb + var27[7] * this.field_U);
         double var13 = this.field_Cb * var27[11] + (var27[5] * this.field_bb + var27[8] * this.field_U);
         if (param1) {
-          this.d(123, -65);
+          this.placeShipOnTunnelPath(123, -65);
         }
         double var15 = -(var13 * param3) + param2 * var11;
         double var17 = -(var9 * param2) + param0 * var13;
@@ -384,7 +384,7 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    final void c(byte param0, int param1) {
+    final void tickEnemyShipMotion(byte param0, int param1) {
         this.field_fb.tickShieldEffects(this.field_nb, 3);
         this.field_Eb.a(-51, this.field_tb);
         this.field_K = this.field_K * 0.998;
@@ -401,7 +401,7 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    final void l(int param0) {
+    final void initializeShipLightning(int param0) {
         this.field_mb = new LightningArc((TunnelEntity) (this), IntArrayReadRequest.field_r);
         this.field_pb = new SpatialSoundSource((TunnelEntity) (this), BeamSoundSource.field_F);
         if (param0 != 22475) {
@@ -445,7 +445,7 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    private final void a(double param0, double param1, byte param2, double param3, double param4, double param5, double param6) {
+    private final void alignShipAxis(double param0, double param1, byte param2, double param3, double param4, double param5, double param6) {
         double var30 = 0.0;
         double var30Lifetime1;
         this.field_bb = param5;
@@ -484,7 +484,7 @@ abstract class id extends MovingTunnelEntity {
         this.field_Eb.a(-40, hd.field_e);
     }
 
-    id(GameSession param0, double param1, double param2, double param3, double param4, double param5, double param6, double param7, double param8, boolean param9, int param10, double param11, double param12) {
+    EnemyShip(GameSession param0, double param1, double param2, double param3, double param4, double param5, double param6, double param7, double param8, boolean param9, int param10, double param11, double param12) {
         super(param0, param1, param2, param3, param7, param8);
         this.field_Eb = new da();
         this.field_tb = new da();
@@ -516,22 +516,22 @@ abstract class id extends MovingTunnelEntity {
         return this.field_fb.applyDamageThroughShield(0, false, param1, param2);
     }
 
-    id(GameSession param0, double param1, double param2, double param3, int param4, double param5, double param6) {
+    EnemyShip(GameSession param0, double param1, double param2, double param3, int param4, double param5, double param6) {
         this(param0, 0.0, 0.0, param1, 0.0, 0.0, 0.0, param2, param3, true, param4, param5, param6);
         try {
-          this.l(22475);
+          this.initializeShipLightning(22475);
           this.field_lb = 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
-    final void b(byte param0, int param1) {
+    final void steerAlongTunnelPath(byte param0, int param1) {
         double var3 = this.field_ub + this.field_Z * Math.sin(this.field_cb);
         this.field_A.field_x.interpolateCrossSectionCenter(3, param1, this.field_D);
         double var5 = this.field_A.field_x.field_B + var3 * Math.sin(this.field_hb);
         double var7 = this.field_A.field_x.field_G - Math.cos(this.field_hb) * var3;
-        this.m(12);
+        this.advanceTunnelMotionAngles(12);
         var3 = this.field_ub + this.field_Z * Math.sin(this.field_cb);
         this.field_A.field_x.interpolateCrossSectionCenter(3, param1, this.field_L + this.field_D);
         double var9 = this.field_A.field_x.field_B + Math.sin(this.field_hb) * var3 - var5 + (var5 - this.field_E) * 0.1;
@@ -549,9 +549,9 @@ abstract class id extends MovingTunnelEntity {
         this.field_K = this.field_K + var13 * var9;
     }
 
-    final void b(double param0, boolean param1, double param2, double param3) {
+    final void aimAlongTunnel(double param0, boolean param1, double param2, double param3) {
         this.field_gb = param1 ? true : false;
-        this.a(param0, 0.0, (byte) 119, -1.0, 0.0, param2, param3);
+        this.alignShipAxis(param0, 0.0, (byte) 119, -1.0, 0.0, param2, param3);
     }
 
     void updateForTunnelSegment(int param0, int param1) {
@@ -572,12 +572,12 @@ abstract class id extends MovingTunnelEntity {
           var3 = -this.field_E + this.field_A.field_B.field_Lb.field_i;
           var5 = this.field_A.field_B.field_Lb.field_f - this.field_t;
           var7 = -this.field_D + this.field_A.field_B.field_Lb.field_j;
-          this.a(var3, false, var7, var5);
+          this.turnShipAxisToward(var3, false, var7, var5);
         }
         this.field_Eb.a(-101, this.field_tb);
         if (!this.field_S) {
           this.field_V = 0;
-          this.a(param1, (byte) 120);
+          this.updateShipSteering(param1, (byte) 120);
           if (this.field_ab) {
             var3Lifetime1 = 0.01 * (this.field_xb + this.field_A.field_B.field_Lb.field_j - this.field_D);
             if (var3Lifetime1 >= 0.0) {
@@ -593,7 +593,7 @@ abstract class id extends MovingTunnelEntity {
           this.a(false, this.field_T, param0 + 15993);
         }
         if (this.field_gb) {
-          this.a(this.field_K, false, -0.05 + this.field_L, this.field_G);
+          this.turnShipAxisToward(this.field_K, false, -0.05 + this.field_L, this.field_G);
         }
         this.field_L = this.field_L * 0.98;
         this.field_K = this.field_K * 0.98;
@@ -605,7 +605,7 @@ abstract class id extends MovingTunnelEntity {
           if (this.field_Bb == 0) {
             this.field_Bb = this.field_wb;
             this.field_nb.b(118);
-            ri.a((IntrusiveNode) (this), 0, this.h((byte) 59));
+            ri.a((IntrusiveNode) (this), 0, this.createEnergyBolt((byte) 59));
           }
         }
         if (0 < this.field_sb) {
@@ -613,7 +613,7 @@ abstract class id extends MovingTunnelEntity {
           if (this.field_W == 0) {
             this.field_W = this.field_sb;
             this.field_nb.b(118);
-            ri.a((IntrusiveNode) (this), param0 - 11878, this.i((byte) 96));
+            ri.a((IntrusiveNode) (this), param0 - 11878, this.createMissile((byte) 96));
           }
         }
         if (this.field_jb <= 0) {
@@ -655,7 +655,7 @@ abstract class id extends MovingTunnelEntity {
           this.field_nb.b(118);
         }
         while (this.field_eb != null) {
-          if (this.field_eb.o(640)) {
+          if (this.field_eb.isInactiveFighter(640)) {
             this.field_eb = this.field_eb.field_eb;
             continue;
           }
@@ -669,7 +669,7 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    final static void c(int param0, int param1) {
+    final static void resendPendingHighscoreRequests(int param0, int param1) {
         HighscoresRequest var2 = null;
         int var3 = 0;
         PlatformTaskDispatcher var4 = null;
@@ -685,7 +685,7 @@ abstract class id extends MovingTunnelEntity {
           }
           if (param0 != -1) {
             var4 = (PlatformTaskDispatcher) null;
-            id.a(-71, (PlatformTaskDispatcher) null, 89, -73, -25, -28);
+            EnemyShip.createFullscreenCanvas(-71, (PlatformTaskDispatcher) null, 89, -73, -25, -28);
           }
           var2 = (HighscoresRequest) (RichTextWidget.field_T.beginForward(59));
           while (var2 != null) {
@@ -700,7 +700,7 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    final void m(int param0) {
+    final void advanceTunnelMotionAngles(int param0) {
         int var4 = Confined.field_J ? 1 : 0;
         double var2 = this.field_Db * Math.sin(this.field_X);
         if (param0 != 12) {
@@ -729,7 +729,7 @@ abstract class id extends MovingTunnelEntity {
         }
     }
 
-    final void a(double param0, double param1, double param2, double param3, double param4, byte param5, double param6, double param7, double param8) {
+    final void configureTunnelOscillation(double param0, double param1, double param2, double param3, double param4, byte param5, double param6, double param7, double param8) {
         param4 = param4 * 6.283185307179586;
         double var18 = param1 * Math.sin(param4);
         if (param5 < 24) {

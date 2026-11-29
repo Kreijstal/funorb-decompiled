@@ -87,7 +87,7 @@ final class hk implements WidgetRenderer {
           int[] var2 = (int[]) null;
           hk.a((byte) 1, -31, (int[]) null, 56, (int[]) null);
         }
-        return wc.field_Ob;
+        return BossShip.field_Ob;
     }
 
     final static void a(byte param0, int param1, int[] param2, int param3, int[] param4) {

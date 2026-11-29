@@ -12,7 +12,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
     static CachedTextureProvider field_W;
     private boolean field_Q;
 
-    PowerUpPickup(GameSession param0, rd param1) {
+    PowerUpPickup(GameSession param0, EnemyFighter param1) {
         this(param0, param1, 0, param1.field_Rb);
         int var3_int = 0;
         int var4 = 0;
@@ -242,7 +242,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
         SingleChildWidgetContainer.field_I[mc.field_c] = param1;
         LoginCredentials.field_b[mc.field_c] = param0;
-        oc.field_m[mc.field_c] = param5;
+        IncomingChatMessage.field_m[mc.field_c] = param5;
         int var6 = param0 + (param1 + param5);
         int var7 = 0 != var6 ? 1000 * param1 / var6 : 0;
         ik.field_cb[mc.field_c] = var7;
@@ -452,7 +452,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                       }
                                       else {
                                         if (var3_int != 0) {
-                                          stackIn_120_0 = vm.field_ab;
+                                          stackIn_120_0 = EnemyEnergyBolt.field_ab;
                                         } else {
                                           stackIn_120_0 = PlayerShip.field_Ib;
                                         }

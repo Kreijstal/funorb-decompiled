@@ -79,7 +79,7 @@ final class AccountNameAndFrameSupport {
 
     final static String getAccountNameText(int param0) {
         if (ModalDialog.field_Q == ValidatedTextField.field_fb) {
-          return rd.field_Jb;
+          return EnemyFighter.field_Jb;
         }
         if (!fb.field_a.c(param0 + 17236)) {
           return fb.field_a.a(108);

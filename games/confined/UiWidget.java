@@ -226,10 +226,10 @@ class UiWidget extends IntrusiveNode {
             CachedArchiveSource.a(2652240, 144, (byte) 110, 135, 135, 158);
             CachedArchiveSource.a(2652240, 144, (byte) 115, 170, 170, 264);
             CachedArchiveSource.a(2652240, 256, (byte) 33, 222, 222, 264);
-            var2_intLifetime1 = pn.field_a.stringWidth(u.field_U);
+            var2_intLifetime1 = pn.field_a.stringWidth(RockObstacle.field_U);
             var3Lifetime1 = (768 - var2_intLifetime1) / 2;
             CachedArchiveSource.a(2652240, 264, (byte) 14, var3Lifetime1 - 8, 170, 264);
-            pn.field_a.drawString(u.field_U, var3Lifetime1, 270, 4243584, -1);
+            pn.field_a.drawString(RockObstacle.field_U, var3Lifetime1, 270, 4243584, -1);
             CachedArchiveSource.a(2652240, 264, (byte) 34, 546, var2_intLifetime1 + (var3Lifetime1 + 8), 264);
             CachedArchiveSource.a(2652240, 264, (byte) 37, 546, 546, 256);
             pn.field_a.drawString(sg.field_u, 76, 308, 4243584, -1);
@@ -316,7 +316,7 @@ class UiWidget extends IntrusiveNode {
             QuickChatPhraseDefinition.drawRotatingModelPreview(259, 100, 128, 96, 0.2, ri.field_c);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{kc.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(rd.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(EnemyFighter.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(di.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$19 = param0;

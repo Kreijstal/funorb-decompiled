@@ -74,9 +74,9 @@ final class MatchStatisticsRequest extends IntrusiveNode {
               var19[0][4 * var10] = AchievementUnlockEvent.field_n[var11];
               var19[0][4 * var10 + 1] = SingleChildWidgetContainer.field_I[var11];
               var19[0][4 * var10 + 2] = LoginCredentials.field_b[var11];
-              var19[0][4 * var10 + 3] = oc.field_m[var11];
+              var19[0][4 * var10 + 3] = IncomingChatMessage.field_m[var11];
               if (AccountAndLogoSupport.matchesLocalDisplayName(LoginCredentials.field_f[var11], -110) &&
-                LoginCredentials.field_b[var11] + SingleChildWidgetContainer.field_I[var11] + oc.field_m[var11] == 0) {
+                LoginCredentials.field_b[var11] + SingleChildWidgetContainer.field_I[var11] + IncomingChatMessage.field_m[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -92,9 +92,9 @@ final class MatchStatisticsRequest extends IntrusiveNode {
               var19[1][4 * var14] = AchievementUnlockEvent.field_n[var11Lifetime1];
               var19[1][var14 * 4 + 1] = SingleChildWidgetContainer.field_I[var11Lifetime1];
               var19[1][2 + 4 * var14] = LoginCredentials.field_b[var11Lifetime1];
-              var19[1][4 * var14 + 3] = oc.field_m[var11Lifetime1];
+              var19[1][4 * var14 + 3] = IncomingChatMessage.field_m[var11Lifetime1];
               if (AccountAndLogoSupport.matchesLocalDisplayName(LoginCredentials.field_f[var11Lifetime1], param0 ^ 44) &&
-                LoginCredentials.field_b[var11Lifetime1] + SingleChildWidgetContainer.field_I[var11Lifetime1] + oc.field_m[var11Lifetime1] == 0) {
+                LoginCredentials.field_b[var11Lifetime1] + SingleChildWidgetContainer.field_I[var11Lifetime1] + IncomingChatMessage.field_m[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }
@@ -131,7 +131,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         if (param1 >= -109) {
           field_p = (String) null;
         }
-        return oc.pollAccountUiAction(1);
+        return IncomingChatMessage.pollAccountUiAction(1);
     }
 
     public static void clearMatchStatisticsStatics(boolean param0) {

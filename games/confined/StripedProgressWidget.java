@@ -50,10 +50,10 @@ final class StripedProgressWidget extends UiWidget {
           return 0;
         }
         if (DelayedServerPacket.field_m == 0) {
-          if (!wc.field_Wb.ensureIndexLoaded(0)) {
+          if (!BossShip.field_Wb.ensureIndexLoaded(0)) {
             return 20;
           }
-          if (!wc.field_Wb.tryLoadGroupByName("commonui", 0)) {
+          if (!BossShip.field_Wb.tryLoadGroupByName("commonui", 0)) {
             return 40;
           }
           if (!NetworkGameClient.field_r.ensureIndexLoaded(param0 ^ 109)) {
@@ -80,10 +80,10 @@ final class StripedProgressWidget extends UiWidget {
               return 29;
             }
           }
-          if (!wc.field_Wb.ensureIndexLoaded(param0 - 109)) {
+          if (!BossShip.field_Wb.ensureIndexLoaded(param0 - 109)) {
             return 43;
           }
-          if (!wc.field_Wb.tryLoadGroupByName("commonui", 0)) {
+          if (!BossShip.field_Wb.tryLoadGroupByName("commonui", 0)) {
             return 57;
           }
           if (!NetworkGameClient.field_r.ensureIndexLoaded(0)) {
@@ -175,7 +175,7 @@ final class StripedProgressWidget extends UiWidget {
           discarded$0 = this.createCapMask(-60);
         }
         RgbSprite var14 = new RgbSprite(2 * this.field_P, this.field_z);
-        vm.a(var14, -8409);
+        EnemyEnergyBolt.pushSpriteRasterTarget(var14, -8409);
         int var5 = this.field_z >> 1;
         for (var6 = 0; this.field_z > var6; var6++) {
           var7 = (2 * this.field_P - 1) * (var6 >> 1) % (2 * this.field_P);
@@ -217,7 +217,7 @@ final class StripedProgressWidget extends UiWidget {
           var7 = -39 % ((param0 - 61) / 63);
           StripedProgressWidget.b(false);
           if (SoftwareRasterizer.field_c <= this.field_K.field_u + param2) {
-            vm.a(this.field_L, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(this.field_L, -8409);
             param1.draw(-this.field_H, 0);
             param1.draw(-this.field_H + this.field_P * 2, 0);
             this.field_U.drawMultiply(0, 0);
@@ -225,7 +225,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_L.draw(param2, param3);
           }
           if (SoftwareRasterizer.field_i >= var5_int - this.field_K.field_u) {
-            vm.a(this.field_L, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(this.field_L, -8409);
             for (var7Lifetime1 = -this.field_K.field_u + this.field_F + this.field_H; 2 * this.field_P < var7Lifetime1; var7Lifetime1 = var7Lifetime1 - this.field_P * 2) {
             }
             param1.draw(-var7Lifetime1, 0);
@@ -257,7 +257,7 @@ final class StripedProgressWidget extends UiWidget {
         int var10 = Confined.field_J ? 1 : 0;
         int var2 = this.field_z >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_z);
-        vm.a(var3, -8409);
+        EnemyEnergyBolt.pushSpriteRasterTarget(var3, -8409);
         int var4 = 0;
         int var5 = 1 % ((47 - param0) / 59);
         while (this.field_z > var4) {

@@ -60,7 +60,7 @@ final class AccountAndLogoSupport {
         int var5 = Confined.field_J ? 1 : 0;
         try {
           var1 = new RgbSprite(540, 140);
-          vm.a(var1, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(var1, -8409);
           TriangleRasterizer.useRasterClip();
           int var2 = -113 / ((param0 - 32) / 49);
           SoftwareRasterizer.clearRaster();

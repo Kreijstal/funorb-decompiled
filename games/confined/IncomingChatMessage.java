@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc {
+final class IncomingChatMessage {
     int field_a;
     int field_d;
     int[] field_h;
@@ -144,7 +144,7 @@ final class oc {
         field_m = null;
     }
 
-    oc(boolean param0) {
+    IncomingChatMessage(boolean param0) {
         this.field_i = qd.field_d;
         this.field_j = ArchiveRequest.field_x;
         if (!param0) {

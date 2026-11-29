@@ -314,7 +314,7 @@ final class TunnelCamera extends TunnelEntity {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          if (param1 instanceof wc) {
+          if (param1 instanceof BossShip) {
             this.resolveCameraOverlap((byte) 124, param1);
           } else {
             param1.field_N = true;
@@ -494,9 +494,9 @@ final class TunnelCamera extends TunnelEntity {
         }
     }
 
-    final static void addChatMessageIfNew(boolean param0, oc param1) {
+    final static void addChatMessageIfNew(boolean param0, IncomingChatMessage param1) {
         int var2_int = 0;
-        oc var3 = null;
+        IncomingChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -562,8 +562,8 @@ final class TunnelCamera extends TunnelEntity {
     final void onProjectileHit(ProjectileRay param0, int param1) {
         try {
           if (param1 < 122) {
-            oc var4 = (oc) null;
-            TunnelCamera.addChatMessageIfNew(true, (oc) null);
+            IncomingChatMessage var4 = (IncomingChatMessage) null;
+            TunnelCamera.addChatMessageIfNew(true, (IncomingChatMessage) null);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "vg.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

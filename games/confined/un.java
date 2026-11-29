@@ -49,7 +49,7 @@ final class un {
     }
 
     final static void c(int param0) {
-        CachedArchiveSource.a(param0 ^ 18996, rd.field_Jb, (String) null);
+        CachedArchiveSource.a(param0 ^ 18996, EnemyFighter.field_Jb, (String) null);
         if (param0 != -18997) {
           field_h = (PcmSample) null;
         }

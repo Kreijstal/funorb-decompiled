@@ -148,14 +148,14 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (StandardContentDialog.a(101, var5)) {
-            stackIn_6_0 = vm.field_bb;
+            stackIn_6_0 = EnemyEnergyBolt.field_bb;
             return stackIn_6_0;
           }
           if (TunnelMesh.containsNonAsciiAlphanumeric(param1, var5)) {
             stackIn_10_0 = ModalDialog.field_T;
             return stackIn_10_0;
           }
-          if (wc.isRepeatedCharacterString(var5, -81)) {
+          if (BossShip.isRepeatedCharacterString(var5, -81)) {
             stackIn_13_0 = AlternateNameLoginCredentials.field_m;
             return stackIn_13_0;
           }
@@ -176,7 +176,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_28_0;
           }
           if (!DirectByteStorage.a(var6, 0, var5)) {
-            return vm.field_bb;
+            return EnemyEnergyBolt.field_bb;
           }
           stackIn_32_0 = fg.field_pb;
           return stackIn_32_0;

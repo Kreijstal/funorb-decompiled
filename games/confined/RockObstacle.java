@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u extends MovingTunnelEntity {
+final class RockObstacle extends MovingTunnelEntity {
     static MeshData field_T;
     private int field_V;
     private double field_S;
@@ -67,7 +67,7 @@ final class u extends MovingTunnelEntity {
         double var4;
         int var6;
         int var7;
-        u var9;
+        RockObstacle var9;
         double var10;
         double var12;
         double var14;
@@ -98,7 +98,7 @@ final class u extends MovingTunnelEntity {
           }
           this.field_A.addScore((byte) 50, var7 * var6);
           for (var8 = 0; -var6 + 4 > var8; var8++) {
-            var9 = new u(this.field_A, this.field_E, this.field_t, this.field_D, 0.6299605249474366 * this.field_C, var2, this.field_V + 1);
+            var9 = new RockObstacle(this.field_A, this.field_E, this.field_t, this.field_D, 0.6299605249474366 * this.field_C, var2, this.field_V + 1);
             var10 = 1.998 * Math.random() - 0.999;
             var12 = Math.sqrt(1.0 - var10 * var10) * 0.04;
             var14 = 6.283185307179586 * Math.random();
@@ -123,7 +123,7 @@ final class u extends MovingTunnelEntity {
         this.field_A.addScore((byte) 50, HighscoreGroup.field_f[this.field_V]);
     }
 
-    private u(GameSession param0, double param1, double param2, double param3, double param4, double param5, int param6) {
+    private RockObstacle(GameSession param0, double param1, double param2, double param3, double param4, double param5, int param6) {
         super(param0, param1, param2, param3, param4, param5);
         double var13_double = 0.0;
         double var15 = 0.0;
@@ -165,7 +165,7 @@ final class u extends MovingTunnelEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 72) {
-            u.clearStaticReferences((byte) 61);
+            RockObstacle.clearStaticReferences((byte) 61);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -210,7 +210,7 @@ final class u extends MovingTunnelEntity {
         }
     }
 
-    u(GameSession param0, double param1, double param2, double param3) {
+    RockObstacle(GameSession param0, double param1, double param2, double param3) {
         this(param0, param1, param2, param3, 0.4, 1.0, 0);
         double var8_double = 0.0;
         double var10 = 0.0;

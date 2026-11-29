@@ -150,7 +150,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           field_O = (String) null;
           if (DequeWidgetContainer.field_K == null) {
             DequeWidgetContainer.field_K = new RgbSprite(this.field_F, this.field_z);
-            vm.a(DequeWidgetContainer.field_K, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, (byte) -90, 0);
             super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
@@ -160,7 +160,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           if (this.field_F > DequeWidgetContainer.field_K.field_u) {
             DequeWidgetContainer.field_K = new RgbSprite(this.field_F, this.field_z);
-            vm.a(DequeWidgetContainer.field_K, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, (byte) -90, 0);
             super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
@@ -169,7 +169,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return;
           }
           if (DequeWidgetContainer.field_K.field_w >= this.field_z) {
-            vm.a(DequeWidgetContainer.field_K, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, (byte) -90, 0);
             super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
@@ -178,7 +178,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return;
           }
           DequeWidgetContainer.field_K = new RgbSprite(this.field_F, this.field_z);
-          vm.a(DequeWidgetContainer.field_K, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
@@ -188,7 +188,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (DequeWidgetContainer.field_K == null) {
           DequeWidgetContainer.field_K = new RgbSprite(this.field_F, this.field_z);
-          vm.a(DequeWidgetContainer.field_K, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
@@ -198,7 +198,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (this.field_F > DequeWidgetContainer.field_K.field_u) {
           DequeWidgetContainer.field_K = new RgbSprite(this.field_F, this.field_z);
-          vm.a(DequeWidgetContainer.field_K, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
@@ -207,7 +207,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         if (DequeWidgetContainer.field_K.field_w >= this.field_z) {
-          vm.a(DequeWidgetContainer.field_K, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
@@ -216,7 +216,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         DequeWidgetContainer.field_K = new RgbSprite(this.field_F, this.field_z);
-        vm.a(DequeWidgetContainer.field_K, -8409);
+        EnemyEnergyBolt.pushSpriteRasterTarget(DequeWidgetContainer.field_K, -8409);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) -90, 0);
         super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);

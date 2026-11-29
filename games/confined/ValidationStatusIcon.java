@@ -127,11 +127,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (FrameTimer.field_g != null &&
               FrameTimer.field_g.field_u >= var9 &&
               var10 <= FrameTimer.field_g.field_w) {
-              vm.a(FrameTimer.field_g, -8409);
+              EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
               SoftwareRasterizer.clearRaster();
             } else {
               FrameTimer.field_g = new RgbSprite(var9, var10);
-              vm.a(FrameTimer.field_g, -8409);
+              EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
             }
             var15.drawRotatedAbout(112, 144, var15.field_t << 4, var15.field_x << 4, -this.field_R << 10, 4096);
             StripedProgressWidget.b(false);
@@ -157,18 +157,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10Lifetime2 = var16.field_x << 1;
           if (FrameTimer.field_g == null) {
             FrameTimer.field_g = new RgbSprite(var9Lifetime2, var10Lifetime2);
-            vm.a(FrameTimer.field_g, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
           } else {
             if (FrameTimer.field_g.field_u < var9Lifetime2) {
               FrameTimer.field_g = new RgbSprite(var9Lifetime2, var10Lifetime2);
-              vm.a(FrameTimer.field_g, -8409);
+              EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
             } else {
               if (var10Lifetime2 <= FrameTimer.field_g.field_w) {
-                vm.a(FrameTimer.field_g, -8409);
+                EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
                 SoftwareRasterizer.clearRaster();
               } else {
                 FrameTimer.field_g = new RgbSprite(var9Lifetime2, var10Lifetime2);
-                vm.a(FrameTimer.field_g, -8409);
+                EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
               }
             }
           }
@@ -199,18 +199,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var10Lifetime1 = var22.field_x << 1;
         if (FrameTimer.field_g == null) {
           FrameTimer.field_g = new RgbSprite(var9Lifetime1, var10Lifetime1);
-          vm.a(FrameTimer.field_g, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
         } else {
           if (FrameTimer.field_g.field_u < var9Lifetime1) {
             FrameTimer.field_g = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            vm.a(FrameTimer.field_g, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
           } else {
             if (var10Lifetime1 <= FrameTimer.field_g.field_w) {
-              vm.a(FrameTimer.field_g, -8409);
+              EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
               SoftwareRasterizer.clearRaster();
             } else {
               FrameTimer.field_g = new RgbSprite(var9Lifetime1, var10Lifetime1);
-              vm.a(FrameTimer.field_g, -8409);
+              EnemyEnergyBolt.pushSpriteRasterTarget(FrameTimer.field_g, -8409);
             }
           }
         }

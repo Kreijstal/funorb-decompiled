@@ -13,7 +13,7 @@ final class nh {
           ka.field_L = ka.field_L + 1;
           Confined.field_I = pe.field_n;
           IndexedSpriteState.field_l = r.field_a;
-          RadialSelectorWidget.field_R = rd.field_Nb;
+          RadialSelectorWidget.field_R = EnemyFighter.field_Nb;
           GameSession.field_D = th.field_cb;
           th.field_cb = param0;
           ValidationStatusWidget.field_X = ModalDialogHost.field_K;

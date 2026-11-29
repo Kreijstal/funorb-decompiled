@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wc extends id {
+final class BossShip extends EnemyShip {
     private int field_Lb;
     private int field_ec;
     private SpatialSoundSource field_Fb;
@@ -38,10 +38,10 @@ final class wc extends id {
     private boolean field_dc;
     static ResourceArchive field_Wb;
 
-    public static void n(int param0) {
+    public static void clearBossAndArchiveStatics(int param0) {
         if (param0 != 0) {
           String var2 = (String) null;
-          wc.isRepeatedCharacterString((String) null, 83);
+          BossShip.isRepeatedCharacterString((String) null, 83);
         }
         field_Wb = null;
         field_jc = null;
@@ -49,7 +49,7 @@ final class wc extends id {
         field_Ub = null;
     }
 
-    private final void f(int param0, int param1) {
+    private final void beginBossCombatPhase(int param0, int param1) {
         boolean stackIn_3_1 = false;
         boolean stackIn_6_1 = false;
         boolean stackIn_11_1 = false;
@@ -102,15 +102,15 @@ final class wc extends id {
         }
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void advanceBossCombatPhase(boolean param0, int param1) {
         if (!param0) {
           return;
         }
-        this.a((byte) 125, param1);
-        this.f(-1, (this.field_Nb + 1) % this.field_Hb);
+        this.randomizeTunnelMotionFromPosition((byte) 125, param1);
+        this.beginBossCombatPhase(-1, (this.field_Nb + 1) % this.field_Hb);
     }
 
-    private final void e(int param0, int param1) {
+    private final void setBossActionFrame(int param0, int param1) {
         int var3 = 117 / ((param0 - 57) / 56);
         this.field_Xb = param1;
         this.field_kc = -1 + tf.field_c[this.field_Zb][param1];
@@ -178,7 +178,7 @@ final class wc extends id {
         }
     }
 
-    wc(GameSession param0, int param1, double param2, int param3, int param4) {
+    BossShip(GameSession param0, int param1, double param2, int param3, int param4) {
         super(param0, param2, 1.5, 5.0, param4, 14.0, 0.001);
         int fieldTemp$0 = 0;
         int stackIn_9_1 = 0;
@@ -201,11 +201,11 @@ final class wc extends id {
         this.field_Tb = 0;
         this.field_fc = 0;
         try {
-          this.a(Math.random(), param0.field_J.field_b, Math.random(), Math.random(), Math.random(), (byte) 27, Math.random(), param0.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), Math.random());
-          this.d(param1, -96);
+          this.configureTunnelOscillation(Math.random(), param0.field_J.field_b, Math.random(), Math.random(), Math.random(), (byte) 27, Math.random(), param0.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), Math.random());
+          this.placeShipOnTunnelPath(param1, -96);
           this.field_nb.b(118);
           this.field_Zb = param3;
-          this.a(EmailValidationError.field_c[3 * param3], EmailValidationError.field_c[2 + 3 * param3], false, EmailValidationError.field_c[1 + 3 * param3]);
+          this.aimAtPlayer(EmailValidationError.field_c[3 * param3], EmailValidationError.field_c[2 + 3 * param3], false, EmailValidationError.field_c[1 + 3 * param3]);
           var7_int = vl.field_c[param3].length / 3;
           this.field_bc = new double[3 * var7_int];
           this.field_ic = new ProjectileRay[var7_int];
@@ -213,8 +213,8 @@ final class wc extends id {
             this.field_ic[var8_int] = new ProjectileRay((TunnelEntity) (this), ArchiveIndex.field_b, 117 * var8_int);
             this.field_bc[2 + 3 * var8_int] = -1.0;
           }
-          this.g(-122, 0);
-          this.e(115, 0);
+          this.setBossBaseAnimationFrame(-122, 0);
+          this.setBossActionFrame(115, 0);
           this.field_Y = param0.field_J.field_B;
           this.field_gc = 0;
           this.field_Yb = 0;
@@ -297,7 +297,7 @@ final class wc extends id {
             }
           }
           this.field_zb = param0.field_J.field_p;
-          this.f(-1, 0);
+          this.beginBossCombatPhase(-1, 0);
           if (WingPod.field_R != null) {
             WingPod.field_R.b(MatchingFieldValidator.field_m[param3], 32);
           }
@@ -325,7 +325,7 @@ final class wc extends id {
         }
     }
 
-    final TunnelEntity i(byte param0) {
+    final TunnelEntity createMissile(byte param0) {
         double[] var2;
         Object var3;
         int var4;
@@ -363,7 +363,7 @@ final class wc extends id {
         double var5;
         double var7;
         int var7_int;
-        rd var8;
+        EnemyFighter var8;
         double var9;
         int var9_int;
         double var11;
@@ -392,7 +392,7 @@ final class wc extends id {
               var13_double = Math.cos(var9) * var7;
               ri.a((IntrusiveNode) (this), 0, new ka(this.field_A, this.field_E + var11, var13_double + this.field_t, this.field_D + var5, 0.5, (PcmSample) null));
             }
-            this.c((byte) -24, param1);
+            this.tickEnemyShipMotion((byte) -24, param1);
             return;
           }
           this.field_Kb.field_t = null;
@@ -427,7 +427,7 @@ final class wc extends id {
         if (0 != this.field_Mb) {
           this.field_Mb = this.field_Mb - 1;
         } else {
-          this.g(-124, (1 + this.field_Qb) % MovingTunnelEntity.field_I[this.field_Zb]);
+          this.setBossBaseAnimationFrame(-124, (1 + this.field_Qb) % MovingTunnelEntity.field_I[this.field_Zb]);
         }
         if (param0 != 11878) {
           return;
@@ -441,9 +441,9 @@ final class wc extends id {
             !this.field_Rb) {
             if (!(0 >= this.field_Xb)) {
               if ((7 & 1 << this.field_Zb) != 0) {
-                this.e(115, -1 + this.field_Xb);
+                this.setBossActionFrame(115, -1 + this.field_Xb);
               } else {
-                this.e(param0 - 11752, (this.field_Xb + 1) % tf.field_b[this.field_Zb]);
+                this.setBossActionFrame(param0 - 11752, (this.field_Xb + 1) % tf.field_b[this.field_Zb]);
               }
             }
             decompiledFrameRemainder0 = false;
@@ -481,7 +481,7 @@ final class wc extends id {
                   new SpatialSoundSource((TunnelEntity) (this), var17, 0).field_w = 4.0 * this.field_C;
                 }
               }
-              this.e(114, 1 + this.field_Xb);
+              this.setBossActionFrame(114, 1 + this.field_Xb);
             }
           }
         }
@@ -490,7 +490,7 @@ final class wc extends id {
           this.field_S = false;
           if (this.field_Sb <= 0) {
             if (this.field_Ib == 0) {
-              this.a(true, param1);
+              this.advanceBossCombatPhase(true, param1);
             }
           } else {
             this.field_Sb = this.field_Sb - 1;
@@ -532,19 +532,19 @@ final class wc extends id {
                 }
                 var5Lifetime1 = this.field_D - this.field_C;
                 var7_int = (int)(Math.random() * (double)DisplayNameSelectionPanel.field_L[var4].length);
-                var8 = this.field_A.field_J.createStageEnemy(var5Lifetime1, 0, this.field_E, this.field_t, true, DisplayNameSelectionPanel.field_L[var4][var7_int], (u) null, this.field_A.field_J.field_o, 583, var4, (rd) null, true, new boolean[]{true});
+                var8 = this.field_A.field_J.createStageEnemy(var5Lifetime1, 0, this.field_E, this.field_t, true, DisplayNameSelectionPanel.field_L[var4][var7_int], (RockObstacle) null, this.field_A.field_J.field_o, 583, var4, (EnemyFighter) null, true, new boolean[]{true});
                 for (var9_int = param1; var9_int > 0; var9_int--) {
                   if (this.field_A.field_x.field_r[var9_int] > var5Lifetime1) {
                     continue;
                   }
                   break;
                 }
-                var8.a((byte) 126, var9_int);
+                var8.randomizeTunnelMotionFromPosition((byte) 126, var9_int);
                 ri.a((IntrusiveNode) (this), 0, var8);
                 this.field_A.field_o = this.field_A.field_o + 1;
                 this.field_Sb = 40;
               } else {
-                this.a(true, param1);
+                this.advanceBossCombatPhase(true, param1);
               }
             }
           }
@@ -560,7 +560,7 @@ final class wc extends id {
                 if (!this.field_A.field_B.field_X) {
                   di.a(-30867, 241, 14);
                 }
-                this.a(true, param1);
+                this.advanceBossCombatPhase(true, param1);
               }
             }
           }
@@ -621,18 +621,18 @@ final class wc extends id {
           }
         }
         if (param0 != 26402) {
-          this.g(-4, 112);
+          this.setBossBaseAnimationFrame(-4, 112);
         }
     }
 
-    final void a(int param0, byte param1) {
+    final void updateShipSteering(int param0, byte param1) {
         if (param1 < 94) {
           return;
         }
-        this.b((byte) -30, param0);
+        this.steerAlongTunnelPath((byte) -30, param0);
     }
 
-    private final void g(int param0, int param1) {
+    private final void setBossBaseAnimationFrame(int param0, int param1) {
         this.field_Qb = param1;
         if (param0 > -28) {
           this.field_Yb = 70;
@@ -662,7 +662,7 @@ final class wc extends id {
         try {
           if (param1 >= -11) {
             var5 = (String) null;
-            wc.isRepeatedCharacterString((String) null, 26);
+            BossShip.isRepeatedCharacterString((String) null, 26);
           }
           var2_int = param0.charAt(0);
           for (var3 = 1; var3 < param0.length(); var3++) {
@@ -696,14 +696,14 @@ final class wc extends id {
         }
     }
 
-    final TunnelEntity h(byte param0) {
+    final TunnelEntity createEnergyBolt(byte param0) {
         if (param0 <= 15) {
           return (TunnelEntity) null;
         }
         double[] var4 = new double[12];
         double[] var2 = var4;
         this.field_Eb.a((byte) 26, var4);
-        vm var3 = new vm(this.field_A, (MovingTunnelEntity) (this), var4, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2], this.field_Y, this.field_db);
+        EnemyEnergyBolt var3 = new EnemyEnergyBolt(this.field_A, (MovingTunnelEntity) (this), var4, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2], this.field_Y, this.field_db);
         this.field_Tb = (3 + this.field_Tb) % vl.field_c[this.field_Zb].length;
         return (TunnelEntity) ((Object) var3);
     }

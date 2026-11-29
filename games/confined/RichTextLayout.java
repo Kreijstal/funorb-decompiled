@@ -634,7 +634,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime3 = ChargeCannonProjectile.readLocalizedGameTextBytes("keycode_energyweapon4", (byte) 84);
           if (null != var2Lifetime3) {
-            oc.field_e = 255 & var2Lifetime3[0];
+            IncomingChatMessage.field_e = 255 & var2Lifetime3[0];
           }
           var2Lifetime4 = ChargeCannonProjectile.readLocalizedGameTextBytes("keycode_missile1", (byte) 123);
           if (null != var2Lifetime4) {
@@ -1045,7 +1045,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime105 = ChargeCannonProjectile.readLocalizedGameTextBytes("ctrlAlsoStillWorks", (byte) 41);
           if (null != var2Lifetime105) {
-            u.field_U = EmailValidationError.a(0, var2Lifetime105);
+            RockObstacle.field_U = EmailValidationError.a(0, var2Lifetime105);
           }
           var2Lifetime106 = ChargeCannonProjectile.readLocalizedGameTextBytes("pressArrowsToReturnToKeyboardControl", (byte) 66);
           if (null != var2Lifetime106) {
@@ -1113,7 +1113,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime122 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_ExtraLife", (byte) 85);
           if (var2Lifetime122 != null) {
-            rd.field_Ib = EmailValidationError.a(0, var2Lifetime122);
+            EnemyFighter.field_Ib = EmailValidationError.a(0, var2Lifetime122);
           }
           var2Lifetime123 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_Mine", (byte) 118);
           if (var2Lifetime123 != null) {
@@ -1381,7 +1381,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime189 = ChargeCannonProjectile.readLocalizedGameTextBytes("shieldUpgrade", (byte) 103);
           if (var2Lifetime189 != null) {
-            vm.field_ab = EmailValidationError.a(0, var2Lifetime189);
+            EnemyEnergyBolt.field_ab = EmailValidationError.a(0, var2Lifetime189);
           }
           var2Lifetime190 = ChargeCannonProjectile.readLocalizedGameTextBytes("shieldRestored", (byte) 79);
           if (null != var2Lifetime190) {

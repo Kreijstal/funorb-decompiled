@@ -346,7 +346,7 @@ final class GameMenuDialog {
           pn.field_a.drawCentred((String) (var4), 320, 144 + this.field_c, 4243584, -1);
         }
         if (CachedArchiveSource.a(true)) {
-          pn.field_a.drawCentred(oc.field_b, 320, this.field_c + 259, 4243584, -1);
+          pn.field_a.drawCentred(IncomingChatMessage.field_b, 320, this.field_c + 259, 4243584, -1);
         } else {
           if (var5Lifetime1 != 0) {
             pn.field_a.drawCentred(sg.field_s, 320, 259 + this.field_c, 4243584, -1);
@@ -614,7 +614,7 @@ final class GameMenuDialog {
           pn.field_a.drawCentred(InteractiveWidget.field_J, 320, this.field_c + 36, 4243584, -1);
         }
         if (CachedArchiveSource.a(true)) {
-          pn.field_a.drawCentred(oc.field_b, 320, 190 + this.field_c, 4243584, -1);
+          pn.field_a.drawCentred(IncomingChatMessage.field_b, 320, 190 + this.field_c, 4243584, -1);
         }
         if (var2 == 5 &&
           0 != (32 & this.field_l)) {

@@ -1220,7 +1220,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("connectionlost_reconnecting", (byte) 81);
                 if (null != var2) {
-                  wc.field_jc = EmailValidationError.a(param0 - 6, var2);
+                  BossShip.field_jc = EmailValidationError.a(param0 - 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("connectionlost_withreason", (byte) 58);
                 if (var2 != null) {
@@ -1720,7 +1720,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create_alert_passlength", (byte) 66);
                 if (var2 != null) {
-                  vm.field_bb = EmailValidationError.a(param0 ^ 6, var2);
+                  EnemyEnergyBolt.field_bb = EmailValidationError.a(param0 ^ 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create_alert_passcontainsname", (byte) 74);
                 if (null != var2) {
@@ -2937,7 +2937,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("createtouse", (byte) 49);
                 if (null != var2) {
-                  oc.field_b = EmailValidationError.a(0, var2);
+                  IncomingChatMessage.field_b = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("achievementsoffline", (byte) 69);
                 if (null != var2) {

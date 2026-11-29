@@ -25,7 +25,7 @@ final class af extends DampedProjectile {
     af(GameSession param0, MovingTunnelEntity param1, da param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
-          kj.a(rd.field_Hb, 96, param1);
+          kj.a(EnemyFighter.field_Hb, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "af.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -8,7 +8,7 @@ final class kl extends TunnelEntity {
     private int[] field_U;
     static String field_H;
     double[] field_I;
-    static oc[] field_R;
+    static IncomingChatMessage[] field_R;
     static BufferedSocket field_G;
     double[] field_T;
     private int[] field_L;
@@ -347,7 +347,7 @@ final class kl extends TunnelEntity {
           if (param0) {
             return false;
           }
-          field_R = (oc[]) null;
+          field_R = (IncomingChatMessage[]) null;
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

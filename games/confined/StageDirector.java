@@ -499,7 +499,7 @@ final class StageDirector {
         int var19;
         double var19_double;
         int var20;
-        u var21_ref_u;
+        RockObstacle var21_ref_u;
         int var22;
         double var22_double;
         Object var23;
@@ -507,10 +507,10 @@ final class StageDirector {
         int var24_int;
         int var26;
         int var27;
-        rd var27_ref_rd;
+        EnemyFighter var27_ref_rd;
         int var28;
         boolean[] var29;
-        rd var31;
+        EnemyFighter var31;
         int var32;
         int var11Lifetime1;
         int var18Lifetime1;
@@ -542,7 +542,7 @@ final class StageDirector {
         for (var18 = 0; var18 < var11; var18++) {
           var19_double = var14 + var16 * Math.random();
           var12.sampleTunnelInteriorPoint(var19_double, 0.4, 0, var13);
-          var21_ref_u = new u(this.field_i, pn.field_h, fa.field_R, var19_double);
+          var21_ref_u = new RockObstacle(this.field_i, pn.field_h, fa.field_R, var19_double);
           this.field_i.field_g.addLast((IntrusiveNode) (var21_ref_u), (byte) 100);
           if (!this.field_c) {
             var22_double = Math.random() * (double)this.field_y;
@@ -552,7 +552,7 @@ final class StageDirector {
                 var24_int = var24_int + this.field_a[var25];
                 if ((double)var24_int > var22_double) {
                   var26 = (int)(Math.random() * (double)DisplayNameSelectionPanel.field_L[var25].length);
-                  var27_ref_rd = this.createStageEnemy(0.0, 0, 0.0, 0.0, false, DisplayNameSelectionPanel.field_L[var25][var26], var21_ref_u, this.field_o, 583, var25, (rd) null, false, new boolean[]{true});
+                  var27_ref_rd = this.createStageEnemy(0.0, 0, 0.0, 0.0, false, DisplayNameSelectionPanel.field_L[var25][var26], var21_ref_u, this.field_o, 583, var25, (EnemyFighter) null, false, new boolean[]{true});
                   this.field_i.field_g.addLast((IntrusiveNode) (var27_ref_rd), (byte) -93);
                   this.field_a[var25] = this.field_a[var25] - 1;
                   break;
@@ -599,17 +599,17 @@ final class StageDirector {
               var28 = (int)(Math.random() * (double)DisplayNameSelectionPanel.field_L[var22].length);
               var29 = new boolean[]{true};
               for (var30 = 0; var30 < var19; var30++) {
-                var31 = this.createStageEnemy(var24, var27, 0.0, 0.0, false, DisplayNameSelectionPanel.field_L[var22][var28], (u) null, this.field_o, 583, var22, (rd) (var23), false, var29);
+                var31 = this.createStageEnemy(var24, var27, 0.0, 0.0, false, DisplayNameSelectionPanel.field_L[var22][var28], (RockObstacle) null, this.field_o, 583, var22, (EnemyFighter) (var23), false, var29);
                 if (var23 == null) {
-                  var31.a(Math.random(), Math.random(), var26Lifetime1, this.field_f, Math.random(), Math.random(), 76, Math.random(), Math.random(), this.field_b);
+                  var31.chooseFighterMovementPattern(Math.random(), Math.random(), var26Lifetime1, this.field_f, Math.random(), Math.random(), 76, Math.random(), Math.random(), this.field_b);
                 } else {
-                  var31.d((byte) -123, var26Lifetime1);
+                  var31.synchronizeFormationMotion((byte) -123, var26Lifetime1);
                 }
                 this.field_i.field_g.addLast((IntrusiveNode) (var31), (byte) 67);
                 if (var22 == 1) {
                   if ((32768 & this.field_q) != 0) {
                     if (var23 != null) {
-                      var31.field_Bb = (var31.field_wb >> 1) + ((rd) (var23)).field_Bb;
+                      var31.field_Bb = (var31.field_wb >> 1) + ((EnemyFighter) (var23)).field_Bb;
                     }
                     var31.field_wb = (var31.field_wb >> 1) * var19;
                   } else {
@@ -619,7 +619,7 @@ final class StageDirector {
                 if (var22 != 3) {
                   var23 = var31;
                 } else {
-                  var31.d(var26Lifetime1, param0 ^ 65);
+                  var31.placeShipOnTunnelPath(var26Lifetime1, param0 ^ 65);
                 }
                 if (this.field_o <= 1) {
                   this.field_i.field_j = this.field_i.field_j + 1;
@@ -630,8 +630,8 @@ final class StageDirector {
                 }
               }
               while (var23 != null) {
-                ((rd) (var23)).d(var13, -53);
-                var23 = ((rd) (var23)).field_Tb;
+                ((EnemyFighter) (var23)).placeShipOnTunnelPath(var13, -53);
+                var23 = ((EnemyFighter) (var23)).field_Tb;
               }
             }
             this.field_a[var18Lifetime1] = this.field_a[var18Lifetime1] - var19 * var11Lifetime1;
@@ -647,15 +647,15 @@ final class StageDirector {
             this.configureCurrentStage(12631, true);
           } else {
             this.field_i.field_o = 0;
-            this.field_i.field_Q = new wc(this.field_i, var13, var12.field_r[-1 + var12.field_a], this.field_v, this.field_h);
+            this.field_i.field_Q = new BossShip(this.field_i, var13, var12.field_r[-1 + var12.field_a], this.field_v, this.field_h);
             this.field_i.field_g.addLast((IntrusiveNode) (this.field_i.field_Q), (byte) 97);
           }
         }
     }
 
-    final rd createStageEnemy(double param0, int param1, double param2, double param3, boolean param4, int param5, u param6, int param7, int param8, int param9, rd param10, boolean param11, boolean[] param12) {
-        rd stackIn_6_0;
-        rd stackIn_6_1;
+    final EnemyFighter createStageEnemy(double param0, int param1, double param2, double param3, boolean param4, int param5, RockObstacle param6, int param7, int param8, int param9, EnemyFighter param10, boolean param11, boolean[] param12) {
+        EnemyFighter stackIn_6_0;
+        EnemyFighter stackIn_6_1;
         GameSession stackIn_6_2;
         double stackIn_6_3;
         double stackIn_6_4;
@@ -663,21 +663,21 @@ final class StageDirector {
         boolean stackIn_6_6;
         int stackIn_6_7;
         int stackIn_6_8;
-        rd stackIn_6_9;
+        EnemyFighter stackIn_6_9;
         int stackIn_6_10;
-        rd stackIn_7_0 = null;
-        rd stackIn_7_1 = null;
+        EnemyFighter stackIn_7_0 = null;
+        EnemyFighter stackIn_7_1 = null;
         boolean stackIn_7_11 = false;
         int stackIn_11_12;
         int stackIn_12_13 = 0;
-        rd stackIn_16_0 = null;
-        rd stackIn_16_1 = null;
+        EnemyFighter stackIn_16_0 = null;
+        EnemyFighter stackIn_16_1 = null;
         boolean stackIn_16_14 = false;
         boolean stackIn_19_15 = false;
         double stackIn_21_16;
         boolean stackIn_22_17 = false;
         boolean stackIn_25_18;
-        rd stackIn_26_0 = null;
+        EnemyFighter stackIn_26_0 = null;
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -689,20 +689,20 @@ final class StageDirector {
         int var17_int = 0;
         RuntimeException var17 = null;
         boolean[] var18 = null;
-        rd stackIn_7_0Lifetime1;
-        rd stackIn_7_0Lifetime2;
-        rd stackIn_7_1Lifetime1;
-        rd stackIn_7_1Lifetime2;
-        rd stackIn_16_0Lifetime1;
-        rd stackIn_16_0Lifetime2;
-        rd stackIn_16_0Lifetime3;
-        rd stackIn_16_1Lifetime1;
-        rd stackIn_16_1Lifetime2;
-        rd stackIn_16_1Lifetime3;
-        rd stackIn_16_0Lifetime4;
-        rd stackIn_16_1Lifetime4;
-        rd stackIn_7_0Lifetime2Lifetime1;
-        rd stackIn_7_1Lifetime2Lifetime1;
+        EnemyFighter stackIn_7_0Lifetime1;
+        EnemyFighter stackIn_7_0Lifetime2;
+        EnemyFighter stackIn_7_1Lifetime1;
+        EnemyFighter stackIn_7_1Lifetime2;
+        EnemyFighter stackIn_16_0Lifetime1;
+        EnemyFighter stackIn_16_0Lifetime2;
+        EnemyFighter stackIn_16_0Lifetime3;
+        EnemyFighter stackIn_16_1Lifetime1;
+        EnemyFighter stackIn_16_1Lifetime2;
+        EnemyFighter stackIn_16_1Lifetime3;
+        EnemyFighter stackIn_16_0Lifetime4;
+        EnemyFighter stackIn_16_1Lifetime4;
+        EnemyFighter stackIn_7_0Lifetime2Lifetime1;
+        EnemyFighter stackIn_7_1Lifetime2Lifetime1;
         try {
           var17_int = param7 - 20;
           if (param9 == 3) {
@@ -710,7 +710,7 @@ final class StageDirector {
           }
           if (param8 != 583) {
             var18 = (boolean[]) null;
-            this.createStageEnemy(-0.8910612503013482, 106, 0.0031770300817687874, 0.5136535241639608, false, 7, (u) null, 105, -125, -6, (rd) null, true, (boolean[]) null);
+            this.createStageEnemy(-0.8910612503013482, 106, 0.0031770300817687874, 0.5136535241639608, false, 7, (RockObstacle) null, 105, -125, -6, (EnemyFighter) null, true, (boolean[]) null);
           }
           stackIn_6_0 = null;
           stackIn_6_1 = null;
@@ -721,7 +721,7 @@ final class StageDirector {
           stackIn_6_6 = param4;
           stackIn_6_7 = param9;
           stackIn_6_8 = param5;
-          stackIn_6_9 = (rd) (param10);
+          stackIn_6_9 = (EnemyFighter) (param10);
           stackIn_6_10 = param1;
           if ((this.field_q & 16384) == 0) {
             stackIn_7_0 = null;
@@ -794,7 +794,7 @@ final class StageDirector {
             stackIn_16_1Lifetime3 = null;
             stackIn_25_18 = true;
           }
-          stackIn_26_0 = new rd(stackIn_6_2, stackIn_6_3, stackIn_6_4, stackIn_6_5, stackIn_6_6, stackIn_6_7, stackIn_6_8, stackIn_6_9, stackIn_6_10, stackIn_7_11, stackIn_11_12, stackIn_12_13, stackIn_16_14, stackIn_19_15, stackIn_21_16, stackIn_22_17, stackIn_25_18, param6, param11, param12, param7);
+          stackIn_26_0 = new EnemyFighter(stackIn_6_2, stackIn_6_3, stackIn_6_4, stackIn_6_5, stackIn_6_6, stackIn_6_7, stackIn_6_8, stackIn_6_9, stackIn_6_10, stackIn_7_11, stackIn_11_12, stackIn_12_13, stackIn_16_14, stackIn_19_15, stackIn_21_16, stackIn_22_17, stackIn_25_18, param6, param11, param12, param7);
           return stackIn_26_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

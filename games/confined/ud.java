@@ -79,7 +79,7 @@ final class ud extends IntrusiveNode {
             return;
           }
           stackIn_6_0 = 125;
-          stackIn_7_1 = !(13 <= wc.field_Ob);
+          stackIn_7_1 = !(13 <= BossShip.field_Ob);
           ji.field_d = ProgressDialog.createAccountSuccessResultWithIntGuard(stackIn_6_0, stackIn_7_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1160,7 +1160,7 @@ final class PlayerShip extends MovingTunnelEntity {
               if (this.field_rb &&
                 !this.field_A.field_M &&
                 !this.field_Mb &&
-                mc.field_e[oc.field_e]) {
+                mc.field_e[IncomingChatMessage.field_e]) {
                 this.field_Hb = this.field_Hb - 2048;
                 if (0 > this.field_Hb) {
                   this.field_Mb = true;
@@ -1730,7 +1730,7 @@ final class PlayerShip extends MovingTunnelEntity {
           if (!param0) {
             return;
           }
-          if (param1 instanceof wc) {
+          if (param1 instanceof BossShip) {
             this.field_A.field_B.field_X = true;
           }
           super.onMovingEntityContact(param0, param1);

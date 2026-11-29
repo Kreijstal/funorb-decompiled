@@ -34,9 +34,9 @@ final class si {
         byte[] var22;
         int[] var23;
         var9 = Confined.field_J ? 1 : 0;
-        var1 = new RgbSprite[wc.field_hc];
+        var1 = new RgbSprite[BossShip.field_hc];
         var3 = 76 / ((param0 + 87) / 32);
-        for (var2 = 0; var2 < wc.field_hc; var2++) {
+        for (var2 = 0; var2 < BossShip.field_hc; var2++) {
           var4 = InteractiveWidget.field_I[var2] * TextLineMetrics.field_f[var2];
           var22 = rj.field_f[var2];
           if (!pa.field_e[var2]) {
@@ -135,7 +135,7 @@ final class si {
         }
     }
 
-    final static int a(int param0, rd param1) {
+    final static int a(int param0, EnemyFighter param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_19_0 = 0;

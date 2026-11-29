@@ -81,17 +81,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12 = var26.field_x << 1;
           if (null == this.field_eb) {
             this.field_eb = new RgbSprite(var11, var12);
-            vm.a(this.field_eb, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
           } else {
             if (var11 > this.field_eb.field_u) {
               this.field_eb = new RgbSprite(var11, var12);
-              vm.a(this.field_eb, -8409);
+              EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
             } else {
               if (this.field_eb.field_w < var12) {
                 this.field_eb = new RgbSprite(var11, var12);
-                vm.a(this.field_eb, -8409);
+                EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
               } else {
-                vm.a(this.field_eb, -8409);
+                EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -114,11 +114,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_eb &&
             var11Lifetime1 <= this.field_eb.field_u &&
             this.field_eb.field_w >= var12Lifetime1) {
-            vm.a(this.field_eb, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_eb = new RgbSprite(var11Lifetime1, var12Lifetime1);
-            vm.a(this.field_eb, -8409);
+            EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
           }
           var18.drawRotatedAbout(112, 144, var18.field_t << 4, var18.field_x << 4, -this.field_Y << 10, 4096);
           StripedProgressWidget.b(false);
@@ -145,11 +145,11 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (null != this.field_eb &&
           var11Lifetime2 <= this.field_eb.field_u &&
           this.field_eb.field_w >= var12Lifetime2) {
-          vm.a(this.field_eb, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
           SoftwareRasterizer.clearRaster();
         } else {
           this.field_eb = new RgbSprite(var11Lifetime2, var12Lifetime2);
-          vm.a(this.field_eb, -8409);
+          EnemyEnergyBolt.pushSpriteRasterTarget(this.field_eb, -8409);
         }
         var19.drawRotatedAbout(112, 144, var19.field_t << 4, var19.field_x << 4, -this.field_Y << 10, 4096);
         StripedProgressWidget.b(false);

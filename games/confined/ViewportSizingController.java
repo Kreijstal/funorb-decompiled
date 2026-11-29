@@ -168,7 +168,7 @@ final class ViewportSizingController {
         if (param0 != 20742) {
           this.field_a = 67;
         }
-        GameCanvas var2 = id.a(2401, ki.field_d, this.field_a, 0, 0, this.field_k);
+        GameCanvas var2 = EnemyShip.createFullscreenCanvas(2401, ki.field_d, this.field_a, 0, 0, this.field_k);
         if (var2 == null) {
           this.restoreWindowedSize((byte) -105);
         }

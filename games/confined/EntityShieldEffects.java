@@ -424,8 +424,8 @@ final class EntityShieldEffects {
           if (param0 >= -77) {
             EntityShieldEffects.newEmptyProgressValues(-125);
           }
-          var4 = oc.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
-          var5 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + oc.field_m[param1]);
+          var4 = IncomingChatMessage.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
+          var5 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + IncomingChatMessage.field_m[param1]);
           if (var4 < var5) {
             return true;
           }
@@ -447,8 +447,8 @@ final class EntityShieldEffects {
           return false;
         }
         if (param0 < -77) {
-          var4Lifetime1 = oc.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
-          var5Lifetime1 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + oc.field_m[param1]);
+          var4Lifetime1 = IncomingChatMessage.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
+          var5Lifetime1 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + IncomingChatMessage.field_m[param1]);
           if (var4Lifetime1 < var5Lifetime1) {
             return true;
           }
@@ -458,8 +458,8 @@ final class EntityShieldEffects {
           return !(param3 >= param1);
         }
         EntityShieldEffects.newEmptyProgressValues(-125);
-        var4Lifetime2 = oc.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
-        var5Lifetime2 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + oc.field_m[param1]);
+        var4Lifetime2 = IncomingChatMessage.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
+        var5Lifetime2 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + IncomingChatMessage.field_m[param1]);
         if (var4Lifetime2 < var5Lifetime2) {
           return true;
         }

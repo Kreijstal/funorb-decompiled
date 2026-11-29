@@ -220,31 +220,31 @@ final class TunnelMesh {
           var16 = new PacketBuffer(param1);
           var17 = var16;
           var17.position = -2 + param1.length;
-          wc.field_hc = var17.readUnsignedShort((byte) 25);
-          rj.field_f = new byte[wc.field_hc][];
-          un.field_i = new byte[wc.field_hc][];
-          DualLinkNode.field_p = new int[wc.field_hc];
-          ij.field_r = new int[wc.field_hc];
-          TextLineMetrics.field_f = new int[wc.field_hc];
-          InteractiveWidget.field_I = new int[wc.field_hc];
-          pa.field_e = new boolean[wc.field_hc];
-          var17.position = -(8 * wc.field_hc) + param1.length - 7;
+          BossShip.field_hc = var17.readUnsignedShort((byte) 25);
+          rj.field_f = new byte[BossShip.field_hc][];
+          un.field_i = new byte[BossShip.field_hc][];
+          DualLinkNode.field_p = new int[BossShip.field_hc];
+          ij.field_r = new int[BossShip.field_hc];
+          TextLineMetrics.field_f = new int[BossShip.field_hc];
+          InteractiveWidget.field_I = new int[BossShip.field_hc];
+          pa.field_e = new boolean[BossShip.field_hc];
+          var17.position = -(8 * BossShip.field_hc) + param1.length - 7;
           kb.field_a = var17.readUnsignedShort((byte) 25);
           LoginCredentials.field_e = var17.readUnsignedShort((byte) 25);
           var3 = 1 + (255 & var17.readUnsignedByte(32));
-          for (var4 = 0; wc.field_hc > var4; var4++) {
+          for (var4 = 0; BossShip.field_hc > var4; var4++) {
             DualLinkNode.field_p[var4] = var16.readUnsignedShort((byte) 25);
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < wc.field_hc; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < BossShip.field_hc; var4Lifetime1++) {
             ij.field_r[var4Lifetime1] = var17.readUnsignedShort((byte) 25);
           }
-          for (var4Lifetime2 = 0; wc.field_hc > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; BossShip.field_hc > var4Lifetime2; var4Lifetime2++) {
             InteractiveWidget.field_I[var4Lifetime2] = var17.readUnsignedShort((byte) 25);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < wc.field_hc; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < BossShip.field_hc; var4Lifetime3++) {
             TextLineMetrics.field_f[var4Lifetime3] = var17.readUnsignedShort((byte) 25);
           }
-          var17.position = 3 - (3 * var3 - (-(8 * wc.field_hc) + param1.length) + 7);
+          var17.position = 3 - (3 * var3 - (-(8 * BossShip.field_hc) + param1.length) + 7);
           AchievementUnlockEvent.field_p = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             AchievementUnlockEvent.field_p[var4Lifetime4] = var17.readUnsignedMedium(-48);
@@ -256,7 +256,7 @@ final class TunnelMesh {
           if (param0) {
             field_l = (String[]) null;
           }
-          for (var4Lifetime5 = 0; wc.field_hc > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; BossShip.field_hc > var4Lifetime5; var4Lifetime5++) {
             var5 = InteractiveWidget.field_I[var4Lifetime5];
             var6 = TextLineMetrics.field_f[var4Lifetime5];
             var7 = var6 * var5;

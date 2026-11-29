@@ -38,9 +38,9 @@ final class fg extends eh {
             !(LoginCredentials.field_b.length >= param1)) {
             LoginCredentials.field_b = new int[2 * param1];
           }
-          if (oc.field_m == null ||
-            !(oc.field_m.length >= param1)) {
-            oc.field_m = new int[2 * param1];
+          if (IncomingChatMessage.field_m == null ||
+            !(IncomingChatMessage.field_m.length >= param1)) {
+            IncomingChatMessage.field_m = new int[2 * param1];
           }
           if (null == ik.field_cb ||
             !(ik.field_cb.length >= param1)) {
@@ -66,8 +66,8 @@ final class fg extends eh {
               !(LoginCredentials.field_b.length >= param1)) {
               LoginCredentials.field_b = new int[2 * param1];
             }
-            if (oc.field_m == null) {
-              oc.field_m = new int[2 * param1];
+            if (IncomingChatMessage.field_m == null) {
+              IncomingChatMessage.field_m = new int[2 * param1];
               if (null == ik.field_cb ||
                 !(ik.field_cb.length >= param1)) {
                 ik.field_cb = new int[param1 * 2];
@@ -81,7 +81,7 @@ final class fg extends eh {
                 ua.field_a = new boolean[2 * param1];
               }
             } else {
-              if (oc.field_m.length >= param1) {
+              if (IncomingChatMessage.field_m.length >= param1) {
                 if (null == ik.field_cb ||
                   !(ik.field_cb.length >= param1)) {
                   ik.field_cb = new int[param1 * 2];
@@ -95,7 +95,7 @@ final class fg extends eh {
                   ua.field_a = new boolean[2 * param1];
                 }
               } else {
-                oc.field_m = new int[2 * param1];
+                IncomingChatMessage.field_m = new int[2 * param1];
                 if (null == ik.field_cb ||
                   !(ik.field_cb.length >= param1)) {
                   ik.field_cb = new int[param1 * 2];
@@ -118,8 +118,8 @@ final class fg extends eh {
                 !(LoginCredentials.field_b.length >= param1)) {
                 LoginCredentials.field_b = new int[2 * param1];
               }
-              if (oc.field_m == null) {
-                oc.field_m = new int[2 * param1];
+              if (IncomingChatMessage.field_m == null) {
+                IncomingChatMessage.field_m = new int[2 * param1];
                 if (null == ik.field_cb ||
                   !(ik.field_cb.length >= param1)) {
                   ik.field_cb = new int[param1 * 2];
@@ -133,7 +133,7 @@ final class fg extends eh {
                   ua.field_a = new boolean[2 * param1];
                 }
               } else {
-                if (oc.field_m.length >= param1) {
+                if (IncomingChatMessage.field_m.length >= param1) {
                   if (null == ik.field_cb ||
                     !(ik.field_cb.length >= param1)) {
                     ik.field_cb = new int[param1 * 2];
@@ -147,7 +147,7 @@ final class fg extends eh {
                     ua.field_a = new boolean[2 * param1];
                   }
                 } else {
-                  oc.field_m = new int[2 * param1];
+                  IncomingChatMessage.field_m = new int[2 * param1];
                   if (null == ik.field_cb ||
                     !(ik.field_cb.length >= param1)) {
                     ik.field_cb = new int[param1 * 2];
@@ -169,8 +169,8 @@ final class fg extends eh {
                   !(LoginCredentials.field_b.length >= param1)) {
                   LoginCredentials.field_b = new int[2 * param1];
                 }
-                if (oc.field_m == null) {
-                  oc.field_m = new int[2 * param1];
+                if (IncomingChatMessage.field_m == null) {
+                  IncomingChatMessage.field_m = new int[2 * param1];
                   if (null == ik.field_cb ||
                     !(ik.field_cb.length >= param1)) {
                     ik.field_cb = new int[param1 * 2];
@@ -184,7 +184,7 @@ final class fg extends eh {
                     ua.field_a = new boolean[2 * param1];
                   }
                 } else {
-                  if (oc.field_m.length >= param1) {
+                  if (IncomingChatMessage.field_m.length >= param1) {
                     if (null == ik.field_cb ||
                       !(ik.field_cb.length >= param1)) {
                       ik.field_cb = new int[param1 * 2];
@@ -198,7 +198,7 @@ final class fg extends eh {
                       ua.field_a = new boolean[2 * param1];
                     }
                   } else {
-                    oc.field_m = new int[2 * param1];
+                    IncomingChatMessage.field_m = new int[2 * param1];
                     if (null == ik.field_cb ||
                       !(ik.field_cb.length >= param1)) {
                       ik.field_cb = new int[param1 * 2];
@@ -220,8 +220,8 @@ final class fg extends eh {
                   !(LoginCredentials.field_b.length >= param1)) {
                   LoginCredentials.field_b = new int[2 * param1];
                 }
-                if (oc.field_m == null) {
-                  oc.field_m = new int[2 * param1];
+                if (IncomingChatMessage.field_m == null) {
+                  IncomingChatMessage.field_m = new int[2 * param1];
                   if (null == ik.field_cb ||
                     !(ik.field_cb.length >= param1)) {
                     ik.field_cb = new int[param1 * 2];
@@ -235,7 +235,7 @@ final class fg extends eh {
                     ua.field_a = new boolean[2 * param1];
                   }
                 } else {
-                  if (oc.field_m.length >= param1) {
+                  if (IncomingChatMessage.field_m.length >= param1) {
                     if (null == ik.field_cb ||
                       !(ik.field_cb.length >= param1)) {
                       ik.field_cb = new int[param1 * 2];
@@ -249,7 +249,7 @@ final class fg extends eh {
                       ua.field_a = new boolean[2 * param1];
                     }
                   } else {
-                    oc.field_m = new int[2 * param1];
+                    IncomingChatMessage.field_m = new int[2 * param1];
                     if (null == ik.field_cb ||
                       !(ik.field_cb.length >= param1)) {
                       ik.field_cb = new int[param1 * 2];

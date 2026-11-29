@@ -513,7 +513,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           var2 = (!CachedArchiveSource.a(true)) ? 1 : 0;
         } else {
           if (null == gg.field_m) {
-            dn.field_d = id.a(2401, ki.field_d, 640, 0, 0, 480);
+            dn.field_d = EnemyShip.createFullscreenCanvas(2401, ki.field_d, 640, 0, 0, 480);
           } else {
             dn.field_d = gg.field_m.enterFullscreen(20742);
             QuickChatPhraseArchive.notifyBrowserOfResize(2, false);
