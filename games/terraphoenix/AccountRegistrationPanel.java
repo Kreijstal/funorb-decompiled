@@ -5,7 +5,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     static int field_P;
     private RichTextWidget field_T;
     private ValidatedTextField field_R;
-    private df field_W;
+    private ToggleWidget field_W;
     private ValidatedTextField field_J;
     private InteractiveWidget field_M;
     private InteractiveWidget field_O;
@@ -46,7 +46,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             stackIn_13_0 = (byte[]) (param0);
             return stackIn_13_0;
           }
-          stackIn_11_0 = li.copyBytes(0, param0);
+          stackIn_11_0 = MembershipOfferParameters.copyBytes(0, param0);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -110,8 +110,8 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_U = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_R = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_W = new df("", (WidgetEventListener) null, var1 != 0);
-        this.field_O = new InteractiveWidget(fm.field_a, (WidgetEventListener) null);
+        this.field_W = new ToggleWidget("", (WidgetEventListener) null, var1 != 0);
+        this.field_O = new InteractiveWidget(AccountFormAndCountryList.field_a, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(StartupFrameRenderer.field_f, (WidgetEventListener) null);
         this.field_J.field_x = BattleIndicatorBuffer.field_g;
         this.field_S.field_x = WhirlpoolHasher.field_h;
@@ -134,7 +134,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I.listener = (WidgetActionListener) ((Object) dupTemp$0);
         this.field_S.listener = (WidgetActionListener) ((Object) dupTemp$0);
         this.field_R.listener = (WidgetActionListener) ((Object) new BeveledTextFieldStyle(10000536));
-        this.field_W.listener = (WidgetActionListener) ((Object) new kj());
+        this.field_W.listener = (WidgetActionListener) ((Object) new CheckboxHighlightRenderer());
         PasswordFieldStyle dupTemp$1 = new PasswordFieldStyle(10000536);
         this.field_U.listener = (WidgetActionListener) ((Object) dupTemp$1);
         this.field_H.listener = (WidgetActionListener) ((Object) dupTemp$1);
@@ -144,7 +144,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(false, 20, "", this.field_I, AsyncUrlDownload.field_h, var3, 170));
         var3 = var3 + this.addLabeledField(InteractiveWidget.field_E, this.field_H, 170, 16777215, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(ContactListEntry.field_Kb, this.field_U, var3, EditableTextField.field_N, 170, 16777215));
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(im.field_b, this.field_J, var3, ag.field_b, 170, 16777215) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(InputValidationStatus.field_b, this.field_J, var3, SavedAccountLogin.field_b, 170, 16777215) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, false, AccountConnectionState.field_d, this.field_R, var3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.width - 90, 25, this.field_W, true, this.width - 120, 5, DelayedGamePacket.field_l, 11579568, BattleIndicatorBuffer.field_b);
         this.addChild((byte) 95, var4);
@@ -253,7 +253,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var2 = Integer.parseInt(this.field_R.text);
         } catch (NumberFormatException numberFormatException) {
         }
-        return vf.beginAccountCreation(this, this.field_S.text, this.field_W.field_C, var2, false, this.field_J.text, this.field_H.text);
+        return AccountCreationAndTokenLogin.beginAccountCreation(this, this.field_S.text, this.field_W.field_C, var2, false, this.field_J.text, this.field_H.text);
     }
 
     public final void onNameSuggestionSelected(String param0, int param1) {
@@ -425,7 +425,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     private final boolean isFieldReadyForRegistration(FieldValidatorProvider param0, byte param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        im var4 = null;
+        InputValidationStatus var4 = null;
         byte[] var5 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
@@ -444,7 +444,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (var4 == FullscreenNoticeType.field_d) {
             return false;
           }
-          if (var4 == kj.field_d) {
+          if (var4 == CheckboxHighlightRenderer.field_d) {
             return false;
           }
           if (var4 != GameAssetState.field_d) {

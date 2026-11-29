@@ -56,9 +56,9 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     }
 
     final static void resetMenuAndDialogState(int param0) {
-        dg.field_d = false;
+        AppletAndClientServices.field_d = false;
         AccountNameAvailabilityValidator.field_r = null;
-        kj.field_c = null;
+        CheckboxHighlightRenderer.field_c = null;
         if (param0 != 25501) {
           return;
         }
@@ -78,13 +78,13 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     ReflectionCheckRequest() {
     }
 
-    final static oa rejectNumericEmailDomainLabel(int param0, String param1) {
+    final static EmailValidationError rejectNumericEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        oa stackIn_10_0 = null;
+        EmailValidationError stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;

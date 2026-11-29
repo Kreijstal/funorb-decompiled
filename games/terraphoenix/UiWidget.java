@@ -303,7 +303,7 @@ class UiWidget extends IntrusiveNode {
         if (RichTextWidget.field_P == 0) {
           regionExit1: {
             if (DiskArchiveRequest.field_I != 0) {
-              if (this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
+              if (this.pointerPressed(false, AccountFormLabels.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
                 param0 = false;
                 if (var7 == 0) {
                   break regionExit1;
@@ -364,7 +364,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 != 0) {
           this.handleWheel(this, param1, RichTextWidget.field_P, DisplayMode.field_j, param2, MouseWheelInput.field_b, (byte) 37);
           if (DiskArchiveRequest.field_I != 0) {
-            if (this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
+            if (this.pointerPressed(false, AccountFormLabels.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
               param0 = false;
               if (var7 != 0) {
                 this.blur(-23);
@@ -400,7 +400,7 @@ class UiWidget extends IntrusiveNode {
           return param0;
         }
         if (DiskArchiveRequest.field_I != 0 &&
-          this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
+          this.pointerPressed(false, AccountFormLabels.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
           param0 = false;
           if (var7 == 0) {
           }
@@ -653,16 +653,16 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        FrameTimer.field_c.drawTooltip(lb.field_b, var5, ea.field_m, 4473924);
+        FrameTimer.field_c.drawTooltip(EquipmentCategoryLabels.field_b, var5, CheckboxWidgetRenderer.field_m, 4473924);
     }
 
     final static void advanceToAccountLoginStage(byte param0) {
         if (ContactListEntry.field_Jb == 10) {
-          ag.openSavedAccountLogin(8468);
+          SavedAccountLogin.openSavedAccountLogin(8468);
           ContactListEntry.field_Jb = 11;
         } else {
-          if (!TextNameCredentials.a((byte) -108)) {
-            ag.openSavedAccountLogin(8468);
+          if (!TextNameCredentials.isServerSelectionBypassed((byte) -108)) {
+            SavedAccountLogin.openSavedAccountLogin(8468);
             ContactListEntry.field_Jb = 11;
           }
         }

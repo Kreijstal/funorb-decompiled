@@ -203,7 +203,7 @@ final class SoundCache {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeSavedCampaignRequest(int param0, int param1) {
         BitPacketBuffer var2 = TextFieldValidator.field_l;
         var2.writeCipheredByte(-17410, param1);
         var2.writeByte(1, 24);
@@ -305,7 +305,7 @@ final class SoundCache {
         field_g = null;
         field_h = null;
         if (param0 != 18210) {
-          SoundCache.a(-45, 102);
+          SoundCache.writeSavedCampaignRequest(-45, 102);
           field_i = null;
           return;
         }

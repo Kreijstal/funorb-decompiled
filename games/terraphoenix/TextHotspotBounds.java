@@ -31,7 +31,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         this.field_i = param0;
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
+    final static void recolorGreenPixelsInClippedRegion(int param0, byte param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

@@ -91,7 +91,7 @@ final class EquipmentDefinition {
             var9 = param2;
             var10 = param3;
             for (var11 = param5; var11 < param0; var11++) {
-              var12 = pf.field_b[var11];
+              var12 = InstructionPanelArtwork.field_b[var11];
               if (param4) {
                 stackIn_25_0 = ClientSharedState.field_c[var12];
               } else {
@@ -99,13 +99,13 @@ final class EquipmentDefinition {
               }
               var13 = stackIn_25_0;
               if (var13 > var7_int) {
-                pf.field_b[var11] = pf.field_b[var8];
+                InstructionPanelArtwork.field_b[var11] = InstructionPanelArtwork.field_b[var8];
                 if (var13 < var9) {
                   var9 = var13;
                 }
                 incrementValue$0 = var8;
                 var8++;
-                pf.field_b[incrementValue$0] = var12;
+                InstructionPanelArtwork.field_b[incrementValue$0] = var12;
               } else {
                 if (var10 < var13) {
                   var10 = var13;
@@ -118,11 +118,11 @@ final class EquipmentDefinition {
           }
           for (var7_intLifetime1 = -1 + param0; var7_intLifetime1 > param5; var7_intLifetime1--) {
             for (var8Lifetime1 = param5; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
-              var9Lifetime1 = pf.field_b[var8Lifetime1];
-              var10Lifetime1 = pf.field_b[var8Lifetime1 + 1];
-              if (rb.rankingRowPrecedes(var9Lifetime1, param4, (byte) 126, var10Lifetime1)) {
-                pf.field_b[var8Lifetime1] = var10Lifetime1;
-                pf.field_b[1 + var8Lifetime1] = var9Lifetime1;
+              var9Lifetime1 = InstructionPanelArtwork.field_b[var8Lifetime1];
+              var10Lifetime1 = InstructionPanelArtwork.field_b[var8Lifetime1 + 1];
+              if (HighscoreFilterAndRanking.rankingRowPrecedes(var9Lifetime1, param4, (byte) 126, var10Lifetime1)) {
+                InstructionPanelArtwork.field_b[var8Lifetime1] = var10Lifetime1;
+                InstructionPanelArtwork.field_b[1 + var8Lifetime1] = var9Lifetime1;
               }
             }
           }
@@ -191,7 +191,7 @@ final class EquipmentDefinition {
         this.field_j = "";
         this.field_j = LoginPanel.field_L[param0];
         this.field_k = ImageProducerRasterBuffer.field_h[param0];
-        this.field_e = i.field_b[param0];
+        this.field_e = ClientArchiveResources.field_b[param0];
         this.field_i = SoundCache.field_i[param0];
         var2 = param0;
         if (var2 == 0) {
@@ -199,7 +199,7 @@ final class EquipmentDefinition {
           this.field_o = 12;
           this.field_p = 2;
           this.field_g[0] = 80;
-          this.field_r = df.field_M;
+          this.field_r = ToggleWidget.field_M;
           this.field_b[0] = 22;
           this.field_g[1] = 40;
           this.field_g[2] = 5;
@@ -315,7 +315,7 @@ final class EquipmentDefinition {
                       this.field_g[0] = 100;
                       this.field_l = 50;
                       this.field_o = -1;
-                      this.field_r = dm.field_e;
+                      this.field_r = ContactLookupAndConnectionTiming.field_e;
                       this.field_p = 0;
                       this.field_m = 1;
                       this.field_a = 77;
@@ -504,7 +504,7 @@ final class EquipmentDefinition {
                                           this.field_g[0] = 150;
                                           this.field_p = 0;
                                           this.field_o = 1;
-                                          this.field_r = wa.field_q;
+                                          this.field_r = ArmourAssetsAndSpriteOutlines.field_q;
                                           this.field_l = 150;
                                           this.field_c = 5;
                                           this.field_s = 80;
@@ -537,7 +537,7 @@ final class EquipmentDefinition {
                                           } else {
                                             if (17 == var2) {
                                               this.field_o = 0;
-                                              this.field_r = kd.field_a;
+                                              this.field_r = BattleControlTooltips.field_a;
                                               this.field_p = -1;
                                               this.field_l = 50;
                                               this.field_s = 10;

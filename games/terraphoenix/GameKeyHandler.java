@@ -55,18 +55,18 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             }
             if (0 <= MeshMaterial.field_e &&
               var2_int >= 0) {
-              sj.field_g[MeshMaterial.field_e] = var2_int;
+              LoginDialogAndParagraphLayout.field_g[MeshMaterial.field_e] = var2_int;
               MeshMaterial.field_e = MeshMaterial.field_e + 1 & 127;
               if (SquadEquipmentScreen.field_h == MeshMaterial.field_e) {
                 MeshMaterial.field_e = -1;
               }
             }
             if (var2_int >= 0) {
-              var3 = 1 + u.field_g & 127;
+              var3 = 1 + ClientErrorsAndLoadingText.field_g & 127;
               if (var3 != BattleUnit.field_V) {
-                BrowserCookieSupport.field_b[u.field_g] = var2_int;
-                PasswordFieldStyle.field_E[u.field_g] = (char)0;
-                u.field_g = var3;
+                BrowserCookieSupport.field_b[ClientErrorsAndLoadingText.field_g] = var2_int;
+                PasswordFieldStyle.field_E[ClientErrorsAndLoadingText.field_g] = (char)0;
+                ClientErrorsAndLoadingText.field_g = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -162,11 +162,11 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             if (var2_int != 0 &&
               var2_int != 65535 &&
               EquipmentDefinition.isSupportedCp1252KeyCharacter(-10152, (char) var2_int)) {
-              var3 = 127 & u.field_g + 1;
+              var3 = 127 & ClientErrorsAndLoadingText.field_g + 1;
               if (BattleUnit.field_V != var3) {
-                BrowserCookieSupport.field_b[u.field_g] = -1;
-                PasswordFieldStyle.field_E[u.field_g] = (char)var2_int;
-                u.field_g = var3;
+                BrowserCookieSupport.field_b[ClientErrorsAndLoadingText.field_g] = -1;
+                PasswordFieldStyle.field_E[ClientErrorsAndLoadingText.field_g] = (char)var2_int;
+                ClientErrorsAndLoadingText.field_g = var3;
               }
             }
           }
@@ -207,7 +207,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             }
             if (MeshMaterial.field_e >= 0 &&
               0 <= var2_int) {
-              sj.field_g[MeshMaterial.field_e] = ~var2_int;
+              LoginDialogAndParagraphLayout.field_g[MeshMaterial.field_e] = ~var2_int;
               MeshMaterial.field_e = 1 + MeshMaterial.field_e & 127;
               if (SquadEquipmentScreen.field_h == MeshMaterial.field_e) {
                 MeshMaterial.field_e = -1;

@@ -325,17 +325,17 @@ final class GrowableIntArray {
         Object var1 = null;
         var1 = ClientSharedState.mouseHandler;
         synchronized (var1) {
-          EquipmentInstance.field_f = wa.field_p;
+          EquipmentInstance.field_f = ArmourAssetsAndSpriteOutlines.field_p;
           BeveledTextFieldStyle.field_t = BeveledTextFieldStyle.field_t + 1;
-          DisplayMode.field_j = ie.mouseX;
+          DisplayMode.field_j = CredentialBufferState.mouseX;
           if (param0 != 43) {
             field_h = (String) null;
           }
           MouseWheelInput.field_b = ResearchScreen.mouseY;
-          ClientScreenState.field_l = sj.field_c;
-          sj.field_c = false;
+          ClientScreenState.field_l = LoginDialogAndParagraphLayout.field_c;
+          LoginDialogAndParagraphLayout.field_c = false;
           DiskArchiveRequest.field_I = MusicPatchNode.field_z;
-          mm.field_c = IsaacCipher.field_l;
+          AccountFormLabels.field_c = IsaacCipher.field_l;
           StartupMeshRenderer.field_c = MusicPatch.field_i;
           MusicPatchNode.field_z = 0;
         }
@@ -357,10 +357,10 @@ final class GrowableIntArray {
               return 29;
             }
           }
-          if (!bi.field_d.ensureIndexLoaded(~param0)) {
+          if (!AccountEmailAndRegistration.field_d.ensureIndexLoaded(~param0)) {
             return 43;
           }
-          if (!bi.field_d.tryLoadGroupByName(-3, "commonui")) {
+          if (!AccountEmailAndRegistration.field_d.tryLoadGroupByName(-3, "commonui")) {
             return 57;
           }
           if (!PasswordValidator.field_q.ensureIndexLoaded(0)) {
@@ -376,10 +376,10 @@ final class GrowableIntArray {
             return 86;
           }
         } else {
-          if (!bi.field_d.ensureIndexLoaded(0)) {
+          if (!AccountEmailAndRegistration.field_d.ensureIndexLoaded(0)) {
             return 20;
           }
-          if (!bi.field_d.tryLoadGroupByName(param0 ^ 2, "commonui")) {
+          if (!AccountEmailAndRegistration.field_d.tryLoadGroupByName(param0 ^ 2, "commonui")) {
             return 40;
           }
           if (!PasswordValidator.field_q.ensureIndexLoaded(0)) {

@@ -12,12 +12,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static int field_p;
     private String field_t;
 
-    final im getValidationStatus(String param0, int param1) {
+    final InputValidationStatus getValidationStatus(String param0, int param1) {
         TextValidationResult var3 = null;
         RuntimeException var3_ref = null;
-        im stackIn_3_0 = null;
-        im stackIn_9_0 = null;
-        im stackIn_14_0 = null;
+        InputValidationStatus stackIn_3_0 = null;
+        InputValidationStatus stackIn_9_0 = null;
+        InputValidationStatus stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -39,7 +39,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!this.field_u) {
             stackIn_14_0 = FullscreenNoticeType.field_d;
           } else {
-            stackIn_14_0 = dg.field_c;
+            stackIn_14_0 = AppletAndClientServices.field_c;
           }
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -72,7 +72,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (this.getValidationStatus(param0, 0) == FullscreenNoticeType.field_d) {
-            stackIn_6_0 = fl.field_a;
+            stackIn_6_0 = AccountNameResponse.field_a;
             return stackIn_6_0;
           }
           var3_int = -41 % ((param1 - 26) / 56);
@@ -98,7 +98,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
         try {
           ActionButtonStyle.field_s.addFirst(param0, -16611);
-          qc.writeAchievementUpdate(param1, param0, (byte) 118);
+          ClientStartupAndLoginServices.writeAchievementUpdate(param1, param0, (byte) 118);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ha.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

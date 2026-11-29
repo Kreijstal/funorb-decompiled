@@ -88,7 +88,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = ta.parseDecimalInt(var18, 112);
+                                    var16_int = AccountLoginDialogSupport.parseDecimalInt(var18, 112);
                                     var4 = var4 + this.field_I[var16_int].field_f;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -306,7 +306,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = ta.parseDecimalInt(var13, -32);
+                                  var10 = AccountLoginDialogSupport.parseDecimalInt(var13, -32);
                                   var11_ref_td = this.field_I[var10];
                                   if (this.field_L == null) {
                                     stackIn_27_0 = var11_ref_td.field_i;
@@ -551,7 +551,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_z = ie.parseIntInRadix((byte) -75, 16, var7);
+                                field_z = CredentialBufferState.parseIntInRadix((byte) -75, 16, var7);
                               }
                             } else {
                               field_B = -1;
@@ -561,7 +561,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_B = ie.parseIntInRadix((byte) -84, 16, var6);
+                          field_B = CredentialBufferState.parseIntInRadix((byte) -84, 16, var6);
                         }
                       } else {
                         field_v = -1;
@@ -571,21 +571,21 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_v = ie.parseIntInRadix((byte) -114, 16, var5);
+                    field_v = CredentialBufferState.parseIntInRadix((byte) -114, 16, var5);
                   }
                 } else {
                   field_q = field_t;
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_q = ta.parseDecimalInt(var4, 116);
+                field_q = AccountLoginDialogSupport.parseDecimalInt(var4, 116);
               }
             } else {
               field_C = field_x;
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_C = ie.parseIntInRadix((byte) -80, 16, var3);
+            field_C = CredentialBufferState.parseIntInRadix((byte) -80, 16, var3);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -695,7 +695,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = ta.parseDecimalInt(var10, 118);
+                                  var9_int = AccountLoginDialogSupport.parseDecimalInt(var10, 118);
                                   var4 = var4 + this.field_I[var9_int].field_f;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {

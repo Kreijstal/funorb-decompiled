@@ -23,7 +23,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var4 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator(29730);
             if (var4 != null) {
-              if (var4.getValidationStatus(-16323) == dg.field_c &&
+              if (var4.getValidationStatus(-16323) == AppletAndClientServices.field_c &&
                 !param0.equals(this.field_n.text)) {
                 stackIn_7_0 = SecondaryNodeQueue.field_e;
                 return stackIn_7_0;
@@ -60,11 +60,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final im getValidationStatus(String param0, int param1) {
+    final InputValidationStatus getValidationStatus(String param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        im stackIn_5_0 = null;
-        im stackIn_11_0 = null;
+        InputValidationStatus stackIn_5_0 = null;
+        InputValidationStatus stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -73,7 +73,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator(29730);
             if (var3 != null &&
-              var3.getValidationStatus(-16323) != dg.field_c) {
+              var3.getValidationStatus(-16323) != AppletAndClientServices.field_c) {
               stackIn_5_0 = FullscreenNoticeType.field_d;
               return stackIn_5_0;
             }
@@ -82,7 +82,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             field_p = (int[]) null;
           }
           if (param0.equals(this.field_n.text)) {
-            stackIn_11_0 = dg.field_c;
+            stackIn_11_0 = AppletAndClientServices.field_c;
           } else {
             stackIn_11_0 = FullscreenNoticeType.field_d;
           }
@@ -129,7 +129,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var15_int = param12.field_p + param12.field_u;
           var16 = param12.field_u;
           var17 = 19 / ((-26 - param5) / 53);
-          QuickChatPhrase.a(param3, param12, param4, 480, param9, param11, param2, (byte) 77, param13, param1, var16, var15_int, var15_int, param14, param10, param8, param12, param6, var16, param0, param7);
+          QuickChatPhrase.configureNoticeThemeFromSprites(param3, param12, param4, 480, param9, param11, param2, (byte) 77, param13, param1, var16, var15_int, var15_int, param14, param10, param8, param12, param6, var16, param0, param7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

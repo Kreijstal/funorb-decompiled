@@ -44,7 +44,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, StrongCacheEntry.field_x, mm.field_d, false, false);
+        super(param0, StrongCacheEntry.field_x, AccountFormLabels.field_d, false, false);
         try {
           this.field_tb = param1;
         } catch (RuntimeException runtimeException) {
@@ -52,7 +52,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    public static void p(int param0) {
+    public static void clearArchiveChecksumErrorText(int param0) {
         field_ub = null;
         if (param0 <= 29) {
           CharSequence var2 = (CharSequence) null;
@@ -62,12 +62,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(int param0) {
         if (param0 >= 66) {
-          this.showAccountCreationResult(aj.createAccountErrorResult(248, (byte) -47, ValidatedTextField.field_ab), (byte) -110, true);
+          this.showAccountCreationResult(AccountErrorAndNoticeLayout.createAccountErrorResult(248, (byte) -47, ValidatedTextField.field_ab), (byte) -110, true);
           return;
         }
         CharSequence var3 = (CharSequence) null;
         AccountCreationResultPanel.canonicalizeDisplayName((CharSequence) null, -117);
-        this.showAccountCreationResult(aj.createAccountErrorResult(248, (byte) -47, ValidatedTextField.field_ab), (byte) -110, true);
+        this.showAccountCreationResult(AccountErrorAndNoticeLayout.createAccountErrorResult(248, (byte) -47, ValidatedTextField.field_ab), (byte) -110, true);
     }
 
     private final void showAccountCreationResult(AccountServiceResult param0, byte param1, boolean param2) {
@@ -92,7 +92,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   var4 = ValidatedTextField.field_ab;
                   this.field_xb = true;
                 } else {
-                  dm.markAppletStarted((byte) -119);
+                  ContactLookupAndConnectionTiming.markAppletStarted((byte) -119);
                   var4 = ValidatedTextField.field_ab;
                   this.field_xb = true;
                 }
@@ -113,7 +113,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), -86);
               return;
             }
-            var5.addListenerButton((byte) 23, (WidgetEventListener) (this), rj.field_e);
+            var5.addListenerButton((byte) 23, (WidgetEventListener) (this), DialogFadePhase.field_e);
           } else {
             if (!this.field_xb) {
               if (param0.statusCode == 5) {
@@ -123,7 +123,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(-1, AccountIdentifier.field_b, (byte) -120);
               }
             } else {
-              var5.addListenerButton((byte) 23, (WidgetEventListener) (this), rj.field_e);
+              var5.addListenerButton((byte) 23, (WidgetEventListener) (this), DialogFadePhase.field_e);
             }
             if (3 == param0.statusCode) {
               var5.addActionButton(7, TextNameCredentials.field_i, (byte) 118);
@@ -151,7 +151,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(InteractiveWidget param0, int param1, int param2, int param3, int param4) {
         if (this.field_xb) {
-          qc.showLoginDialog(false, true, 123);
+          ClientStartupAndLoginServices.showLoginDialog(false, true, 123);
           return;
         }
         try {

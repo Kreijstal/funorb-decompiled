@@ -27,7 +27,7 @@ final class AccountConnectionPhase {
         try {
           var4 = (ScoreSubmission) (AchievementNotification.field_p.beginBackward(9272));
           while (var4 != null) {
-            mh.writeScoreSubmission(var4, param0, 0);
+            GameScoreAndAchievements.writeScoreSubmission(var4, param0, 0);
             var4 = (ScoreSubmission) (AchievementNotification.field_p.nextBackward((byte) -119));
           }
           if (param1 >= -38) {
@@ -86,7 +86,7 @@ final class AccountConnectionPhase {
         int var3Lifetime1;
         var4 = Terraphoenix.field_V;
         StripedProgressWidget.field_N = 0;
-        bj.field_c = null;
+        HighscoreAndMembershipAssets.field_c = null;
         BattleProjectile.field_l = null;
         var2 = ArmorDefinition.field_h;
         ArmorDefinition.field_h = AlternateNumericNameCredentials.field_s;

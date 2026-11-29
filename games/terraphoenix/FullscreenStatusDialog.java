@@ -128,18 +128,18 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (u.field_d == param1) {
+          if (ClientErrorsAndLoadingText.field_d == param1) {
             var3 = DelayedGamePacket.field_h;
           } else {
             if (ProxySocketConnector.field_e != param1) {
               if (param1 == BattleProjectile.field_r) {
                 this.height = this.height + 30;
-                var3 = va.field_a;
+                var3 = GameArchiveAndMembershipSupport.field_a;
               }
             } else {
               var3 = CachedArchiveSource.field_i;
               this.height = this.height + 10;
-              if (ea.canUseAdaptiveSize(-20512)) {
+              if (CheckboxWidgetRenderer.canUseAdaptiveSize(-20512)) {
                 var3 = PcmPlayerPump.field_a;
                 this.height = this.height + 20;
               }

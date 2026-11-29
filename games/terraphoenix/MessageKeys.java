@@ -98,7 +98,7 @@ final class MessageKeys {
               if (var3_int > var5 &&
                 param2.charAt(var5) == 62) {
                 var5++;
-                var8 = ta.parseDecimalInt((CharSequence) ((Object) var7_ref_String), 112);
+                var8 = AccountLoginDialogSupport.parseDecimalInt((CharSequence) ((Object) var7_ref_String), 112);
                 var4 = var4 + (var6_int - var5 + args[var8].length());
               }
               if (var11 == 0) {
@@ -143,7 +143,7 @@ final class MessageKeys {
               if (var5Lifetime1 < var3_int &&
                 param2.charAt(var5Lifetime1) == 62) {
                 var5Lifetime1++;
-                var10 = ta.parseDecimalInt((CharSequence) ((Object) var9), -103);
+                var10 = AccountLoginDialogSupport.parseDecimalInt((CharSequence) ((Object) var9), -103);
                 discarded$0 = var6.append(param2.substring(var7, var8Lifetime1));
                 discarded$1 = var6.append(args[var10]);
                 var7 = var5Lifetime1;
@@ -225,7 +225,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("error_js5io", false);
                 if (var2 != null) {
-                  lb.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  EquipmentCategoryLabels.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("error_js5connect_full", false);
                 if (null != var2) {
@@ -241,7 +241,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_unable", false);
                 if (var2 != null) {
-                  kj.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  CheckboxHighlightRenderer.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_ineligible", false);
                 if (var2 != null) {
@@ -277,7 +277,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("ticketing_gotowebsite", false);
                 if (var2 != null) {
-                  mm.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountFormLabels.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("ticketing_waitingformessages", false);
                 if (null != var2) {
@@ -1185,7 +1185,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("invaliduserorpass", false);
                 if (var2 != null) {
-                  bi.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountEmailAndRegistration.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("pleasetryagain", false);
                 if (null != var2) {
@@ -1221,7 +1221,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("justplay", false);
                 if (null != var2) {
-                  aj.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountErrorAndNoticeLayout.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("justplay_excl", false);
                 if (null != var2) {
@@ -1291,7 +1291,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("retry", false);
                 if (null != var2) {
-                  rb.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreFilterAndRanking.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("back", false);
                 if (var2 != null) {
@@ -1311,7 +1311,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("warning_ifyouquit", false);
                 if (var2 != null) {
-                  ie.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  CredentialBufferState.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("warning_ifyouquitorleavepage", false);
                 if (var2 != null) {
@@ -1455,7 +1455,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create", false);
                 if (var2 != null) {
-                  fm.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountFormAndCountryList.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_pleasechooseapassword", false);
                 if (var2 != null) {
@@ -1474,7 +1474,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("creatingyouraccount", false);
                 if (null != var2) {
-                  mm.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountFormLabels.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_youmustaccept", false);
                 if (null != var2) {
@@ -1566,7 +1566,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_displayname", false);
                 if (null != var2) {
-                  ag.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SavedAccountLogin.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_password", false);
                 if (var2 != null) {
@@ -1642,7 +1642,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("login_username", false);
                 if (var2 != null) {
-                  mm.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  AccountFormLabels.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("login_email", false);
                 if (var2 != null) {
@@ -1662,7 +1662,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("login_create_tooltip", false);
                 if (var2 != null) {
-                  sj.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginDialogAndParagraphLayout.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("login_justplay_tooltip", false);
                 if (null != var2) {
@@ -1690,7 +1690,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_displayname_hint", false);
                 if (null != var2) {
-                  im.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  InputValidationStatus.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_password_tooltip", false);
                 if (var2 != null) {
@@ -1750,7 +1750,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_username_available", false);
                 if (null != var2) {
-                  lk.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  LoginPrefillAndInputSupport.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_alert_namelength", false);
                 if (var2 != null) {
@@ -1798,11 +1798,11 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_alert_invalidemail", false);
                 if (null != var2) {
-                  pb.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  RasterSnapshotPool.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_alert_email_unavailable", false);
                 if (var2 != null) {
-                  fl.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountNameResponse.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("create_alert_invaliddate", false);
                 if (var2 != null) {
@@ -1938,7 +1938,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("waitingfor_soundeffects", false);
                 if (null != var2) {
-                  me.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  IntegerRecordRequest.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("waitingfor_music", false);
                 if (null != var2) {
@@ -1998,7 +1998,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("loading_extradata", false);
                 if (var2 != null) {
-                  li.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  MembershipOfferParameters.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("loading_languages", false);
                 if (null != var2) {
@@ -2030,7 +2030,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("unpacking_levels", false);
                 if (var2 != null) {
-                  u.field_f = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  ClientErrorsAndLoadingText.field_f = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("unpacking_languages", false);
                 if (var2 != null) {
@@ -2074,7 +2074,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("highscores", false);
                 if (null != var2) {
-                  bj.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreAndMembershipAssets.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("rankings", false);
                 if (var2 != null) {
@@ -2154,7 +2154,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("resumegame", false);
                 if (null != var2) {
-                  va.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  GameArchiveAndMembershipSupport.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("resumetutorial", false);
                 if (var2 != null) {
@@ -2260,7 +2260,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("cont", false);
                 if (null != var2) {
-                  rj.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
+                  DialogFadePhase.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("continue_spectating", false);
                 if (var2 != null) {
@@ -2436,7 +2436,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("orbpoints", false);
                 if (var2 != null) {
-                  i.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
+                  ClientArchiveResources.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("orbcoins", false);
                 if (null != var2) {
@@ -2688,7 +2688,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("keychar_the_character_under_questionmark", false);
                 if (null != var2) {
-                  im.decodeCp1252Byte(var2[0], -24538);
+                  InputValidationStatus.decodeCp1252Byte(var2[0], -24538);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("rating_noratings", false);
                 if (var2 != null) {
@@ -2724,7 +2724,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("benefits_price", false);
                 if (null != var2) {
-                  bj.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreAndMembershipAssets.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("members_expansion_benefits,0", false);
                 if (var2 != null) {
@@ -2868,7 +2868,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("fs_timeout", false);
                 if (null != var2) {
-                  va.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  GameArchiveAndMembershipSupport.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("fs_button_tryagain", false);
                 if (null != var2) {
@@ -2924,23 +2924,23 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("hs_mode_name,0", false);
                 if (var2 != null) {
-                  rb.field_b[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreFilterAndRanking.field_b[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("hs_mode_name,1", false);
                 if (var2 != null) {
-                  rb.field_b[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreFilterAndRanking.field_b[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("hs_mode_name,2", false);
                 if (var2 != null) {
-                  rb.field_b[2] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
+                  HighscoreFilterAndRanking.field_b[2] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("rating_mode_name,0", false);
                 if (var2 != null) {
-                  im.field_d[0] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
+                  InputValidationStatus.field_d[0] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("rating_mode_name,1", false);
                 if (null != var2) {
-                  im.field_d[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  InputValidationStatus.field_d[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("rating_mode_long_name,0", false);
                 if (var2 != null) {
@@ -3040,35 +3040,35 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin3,1", false);
                 if (var2 != null) {
-                  ai.field_d[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ClientNoticeSelectionState.field_d[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin3,2", false);
                 if (var2 != null) {
-                  ai.field_d[2] = BrowserCookieSupport.decodeCp1252Bytes(StartupFrameRenderer.bitwiseXor(param0, 3), var2);
+                  ClientNoticeSelectionState.field_d[2] = BrowserCookieSupport.decodeCp1252Bytes(StartupFrameRenderer.bitwiseXor(param0, 3), var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin3,3", false);
                 if (null != var2) {
-                  ai.field_d[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ClientNoticeSelectionState.field_d[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin3,4", false);
                 if (null != var2) {
-                  ai.field_d[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ClientNoticeSelectionState.field_d[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin3,5", false);
                 if (null != var2) {
-                  ai.field_d[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ClientNoticeSelectionState.field_d[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin3,6", false);
                 if (null != var2) {
-                  ai.field_d[6] = BrowserCookieSupport.decodeCp1252Bytes(StartupFrameRenderer.bitwiseXor(param0, 3), var2);
+                  ClientNoticeSelectionState.field_d[6] = BrowserCookieSupport.decodeCp1252Bytes(StartupFrameRenderer.bitwiseXor(param0, 3), var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin3,7", false);
                 if (null != var2) {
-                  ai.field_d[7] = BrowserCookieSupport.decodeCp1252Bytes(StartupFrameRenderer.bitwiseXor(param0, 3), var2);
+                  ClientNoticeSelectionState.field_d[7] = BrowserCookieSupport.decodeCp1252Bytes(StartupFrameRenderer.bitwiseXor(param0, 3), var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("discard", false);
                 if (null != var2) {
-                  vf.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountCreationAndTokenLogin.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,1", false);
                 if (var2 != null) {
@@ -3238,7 +3238,7 @@ final class MessageKeys {
           if (param0) {
             var4_int++;
           }
-          stackIn_15_0 = ai.field_d[var4_int];
+          stackIn_15_0 = ClientNoticeSelectionState.field_d[var4_int];
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -3262,7 +3262,7 @@ final class MessageKeys {
             field_a = (String[]) null;
           }
           var1.field_p = null;
-          pb.field_a.addFirst(var1, -16611);
+          RasterSnapshotPool.field_a.addFirst(var1, -16611);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

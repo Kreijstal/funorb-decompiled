@@ -70,8 +70,8 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var5Lifetime1 = StartupLogoResources.field_c[11] >> 8;
           var6Lifetime1 = LoginMethodPreference.field_f << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = bk.sampleFixedPointSine((byte) 92, var6Lifetime1) >> 8;
-          var9Lifetime1 = im.sampleFixedPointSine(var6Lifetime1, true) >> 8;
+          var8Lifetime1 = ClientPaneSelection.sampleFixedPointSine((byte) 92, var6Lifetime1) >> 8;
+          var9Lifetime1 = InputValidationStatus.sampleFixedPointSine(var6Lifetime1, true) >> 8;
           if (-1 != DisplayMode.field_j &&
             MouseWheelInput.field_b != -1) {
             var9Lifetime1 = -128;
@@ -123,7 +123,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         FrameTimer.field_a.recordValidationResponse(param1, -125);
     }
 
-    abstract im evaluateValidationStatus(int param0);
+    abstract InputValidationStatus evaluateValidationStatus(int param0);
 
     public final String getValidationMessage(byte param0) {
         if (this.hasMissingInput((byte) 117)) {
@@ -136,12 +136,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationMessage(0);
     }
 
-    public final im getValidationStatus(int param0) {
+    public final InputValidationStatus getValidationStatus(int param0) {
         if (this.hasMissingInput((byte) 117)) {
           return GameAssetState.field_d;
         }
         if (BrowserCookieSupport.correctedCurrentTimeMillis(1000) < (350L + this.field_c)) {
-          return kj.field_d;
+          return CheckboxHighlightRenderer.field_d;
         }
         if (param0 != -16323) {
           this.getValidationMessage((byte) 22);

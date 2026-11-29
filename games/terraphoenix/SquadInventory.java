@@ -14,7 +14,7 @@ final class SquadInventory {
           return;
         }
         try {
-          lb.writeAppletSessionCookie("", param0, -1);
+          EquipmentCategoryLabels.writeAppletSessionCookie("", param0, -1);
           MapTile.reloadAppletPage(param0, -6242);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "rk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

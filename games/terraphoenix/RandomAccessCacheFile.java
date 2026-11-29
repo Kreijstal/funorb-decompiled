@@ -5,7 +5,7 @@ import java.io.*;
 
 final class RandomAccessCacheFile {
     private RandomAccessFile field_d;
-    static oa field_f;
+    static EmailValidationError field_f;
     static String field_c;
     static String[] field_g;
     private long field_a;
@@ -200,15 +200,15 @@ final class RandomAccessCacheFile {
             } else {
               ArchiveProvider.field_c = false;
             }
-            ea.field_m = BufferedSocket.field_k;
-            lb.field_b = BrowserCookieSupport.field_a;
+            CheckboxWidgetRenderer.field_m = BufferedSocket.field_k;
+            EquipmentCategoryLabels.field_b = BrowserCookieSupport.field_a;
           }
           if (!ArchiveProvider.field_c &&
             MusicPatch.field_l > SquadMemberProfile.field_j &&
             ClientScreenState.field_l) {
             SquadMemberProfile.field_j = 0;
-            lb.field_b = BrowserCookieSupport.field_a;
-            ea.field_m = BufferedSocket.field_k;
+            EquipmentCategoryLabels.field_b = BrowserCookieSupport.field_a;
+            CheckboxWidgetRenderer.field_m = BufferedSocket.field_k;
           }
           CampaignSaveRequest.field_j = param1;
           BrowserCookieSupport.field_a = -1;
@@ -301,7 +301,7 @@ final class RandomAccessCacheFile {
           DropTargetWidgetContainer.field_K = new int[LoginMethodPreference.field_b];
           ConfirmedEmailAvailabilityValidator.field_s = new int[LoginMethodPreference.field_b];
           RasterStateSnapshot.field_k = new boolean[LoginMethodPreference.field_b];
-          qc.field_b = new byte[LoginMethodPreference.field_b][];
+          ClientStartupAndLoginServices.field_b = new byte[LoginMethodPreference.field_b][];
           ArchiveRequest.field_p = new int[LoginMethodPreference.field_b];
           var18.position = param0.length + (-7 - LoginMethodPreference.field_b * 8);
           PasswordFieldStyle.field_A = var18.readUnsignedShort(-25578);
@@ -339,7 +339,7 @@ final class RandomAccessCacheFile {
             var21 = new byte[var7];
             var19 = var21;
             var8 = var19;
-            qc.field_b[var4Lifetime5] = var21;
+            ClientStartupAndLoginServices.field_b[var4Lifetime5] = var21;
             var22 = new byte[var7];
             var20 = var22;
             var9 = var20;
@@ -433,6 +433,6 @@ final class RandomAccessCacheFile {
     static {
         field_c = "Terra Phoenix";
         field_g = new String[]{"Sniper", "Squaddie", "Veteran", "Commando", "Officer", "Soldier's Soldier", "Grenadier", "Demolitions", "Secret Agent", "Reconstruction", "Hunter", "Dominator", "Defender of Civilisation", "Technophobe", "Who Dares, Wins", "Squiddie Basher", "Zombie Basher"};
-        field_f = new oa();
+        field_f = new EmailValidationError();
     }
 }

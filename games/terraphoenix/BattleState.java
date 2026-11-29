@@ -155,7 +155,7 @@ final class BattleState {
         int var19Lifetime3Lifetime1;
         var23 = Terraphoenix.field_V;
         try {
-          var7 = u.field_e[param3];
+          var7 = ClientErrorsAndLoadingText.field_e[param3];
           var8 = param1;
           var8 = var8 + param5.field_p;
           var9 = param4;
@@ -615,7 +615,7 @@ final class BattleState {
                   null != this.units[var3_int].field_Z &&
                   this.units[var3_int].field_P > 0) {
                   this.field_q = this.units[var3_int];
-                  sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
+                  LoginDialogAndParagraphLayout.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
                   ArmorDefinition.field_c = 16 * (this.field_q.field_F + this.field_q.field_H) - this.field_q.field_E * 48;
                   AchievementUpdateRequest.field_p = this.field_q.field_E;
                 }
@@ -639,7 +639,7 @@ final class BattleState {
               this.field_m = false;
             }
             if (1 == this.field_N &&
-              gj.handleBattleIndicatorClick(this, this.field_y, (byte) 114, this.field_j)) {
+              GameLoginAndNoticeSupport.handleBattleIndicatorClick(this, this.field_y, (byte) 114, this.field_j)) {
               return;
             }
             if (this.field_j < 365 &&
@@ -651,13 +651,13 @@ final class BattleState {
               var3 = null;
               var4_ref = null;
               if (!ConfirmedEmailAvailabilityValidator.field_o) {
-                var5 = this.map.getTileAtLayer(94, vf.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c);
+                var5 = this.map.getTileAtLayer(94, AccountCreationAndTokenLogin.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c);
                 if (null != this.field_q &&
                   IntrusiveNode.field_c != -1) {
                   var3 = ByteStorage.field_g;
-                  var4_ref = va.field_b;
+                  var4_ref = GameArchiveAndMembershipSupport.field_b;
                   if (IntrusiveNode.field_c == ProxySocketConnector.field_i &&
-                    ~vf.field_a == ~TextLayout.field_e) {
+                    ~AccountCreationAndTokenLogin.field_a == ~TextLayout.field_e) {
                     var3 = ArchiveLoadProgress.field_k;
                     if (null != var5 &&
                       var5.field_w) {
@@ -665,10 +665,10 @@ final class BattleState {
                     }
                   }
                   if (this.field_w) {
-                    var3 = rl.field_c;
+                    var3 = LoginReconnectState.field_c;
                     if (EquipmentInstance.field_f != 0) {
-                      sj.field_b = 32 * IntrusiveNode.field_c - 32 * vf.field_a;
-                      ArmorDefinition.field_c = -(AchievementUpdateRequest.field_p * 48) + vf.field_a * 16 + 16 * IntrusiveNode.field_c;
+                      LoginDialogAndParagraphLayout.field_b = 32 * IntrusiveNode.field_c - 32 * AccountCreationAndTokenLogin.field_a;
+                      ArmorDefinition.field_c = -(AchievementUpdateRequest.field_p * 48) + AccountCreationAndTokenLogin.field_a * 16 + 16 * IntrusiveNode.field_c;
                     }
                     var4_ref = null;
                   }
@@ -692,7 +692,7 @@ final class BattleState {
                   }
                   var6 = this.field_q.field_U;
                   var7 = this.field_q.field_ab;
-                  this.field_q.faceTile(true, IntrusiveNode.field_c, vf.field_a);
+                  this.field_q.faceTile(true, IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a);
                   if (Math.abs(var6 - this.field_q.field_U) >= 2 &&
                     Math.abs(-this.field_q.field_U + var6) <= 6) {
                     this.field_q.field_ab = 0;
@@ -720,7 +720,7 @@ final class BattleState {
                     7 != this.field_q.field_nb.field_g &&
                     this.field_q.field_nb.field_g != 6) {
                     var4_ref = null;
-                    var3 = fl.field_d + "<br>" + ProxySocketConnector.field_f;
+                    var3 = AccountNameResponse.field_d + "<br>" + ProxySocketConnector.field_f;
                   }
                 }
               }
@@ -741,7 +741,7 @@ final class BattleState {
                 if ((decompiledSharedTail0) && (0 < this.field_q.field_jb &&
                   !this.field_w)) {
                   var5_int = this.field_q.field_U;
-                  this.field_q.faceTile(true, IntrusiveNode.field_c, vf.field_a);
+                  this.field_q.faceTile(true, IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a);
                   AchievementProgressRequest.field_i = true;
                   if (~var5_int != ~this.field_q.field_U) {
                     this.field_q.field_jb = this.field_q.field_jb - 1;
@@ -761,7 +761,7 @@ final class BattleState {
                   if (IntrusiveNode.field_c != this.field_q.field_F) {
                     break regionExit1;
                   }
-                  if (~this.field_q.field_H != ~vf.field_a) {
+                  if (~this.field_q.field_H != ~AccountCreationAndTokenLogin.field_a) {
                     break regionExit1;
                   }
                 }
@@ -771,7 +771,7 @@ final class BattleState {
                   regionExit2: {
                     MusicPatch.playIndexedSoundEffectWithIntGuard(45, 22);
                     AchievementProgressRequest.field_i = true;
-                    var5Lifetime1 = this.map.getTileAtLayer(117, vf.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c);
+                    var5Lifetime1 = this.map.getTileAtLayer(117, AccountCreationAndTokenLogin.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c);
                     this.field_m = false;
                     if (this.field_q != null) {
                       if ((!ConfirmedEmailAvailabilityValidator.field_o ||
@@ -779,12 +779,12 @@ final class BattleState {
                         this.field_B == 0 &&
                         IntrusiveNode.field_c >= 8 &&
                         IntrusiveNode.field_c <= 10 &&
-                        vf.field_a == 4 ||
+                        AccountCreationAndTokenLogin.field_a == 4 ||
                         this.field_B == 2 &&
                         !(8 > IntrusiveNode.field_c) &&
                         !(IntrusiveNode.field_c > 10) &&
-                        vf.field_a == 8) && !this.field_w) {
-                        this.field_q.field_n = vf.field_a;
+                        AccountCreationAndTokenLogin.field_a == 8) && !this.field_w) {
+                        this.field_q.field_n = AccountCreationAndTokenLogin.field_a;
                         this.field_q.field_S = true;
                         this.field_q.field_r = null;
                         this.field_q.field_A = 0;
@@ -808,7 +808,7 @@ final class BattleState {
                           this.field_B < 10) {
                           this.field_B = this.field_B + 1;
                         }
-                        this.field_q = this.map.getTileAtLayer(102, vf.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c).unit;
+                        this.field_q = this.map.getTileAtLayer(102, AccountCreationAndTokenLogin.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c).unit;
                         this.updateVisibleEnemyIndicators(-1);
                         this.field_m = false;
                         this.field_L = 0;
@@ -821,7 +821,7 @@ final class BattleState {
                         this.field_q.field_d = 2;
                         this.field_q.field_N = LoginMethodCode.field_d;
                         AchievementProgressRequest.field_i = true;
-                        this.field_q.field_n = vf.field_a;
+                        this.field_q.field_n = AccountCreationAndTokenLogin.field_a;
                         this.field_q.field_S = true;
                         this.field_q.field_A = 0;
                         if (this.field_m) {
@@ -866,14 +866,14 @@ final class BattleState {
                             ProxySocketConnector.field_i = IntrusiveNode.field_c;
                             EmailFormatValidator.field_m = null;
                             this.field_q.field_S = false;
-                            TextLayout.field_e = vf.field_a;
+                            TextLayout.field_e = AccountCreationAndTokenLogin.field_a;
                             AccountRequestState.field_d = -1;
                             if (var9 == 0) {
                               break regionExit2;
                             }
                           }
                           if (ProxySocketConnector.field_i == IntrusiveNode.field_c &&
-                            TextLayout.field_e == vf.field_a) {
+                            TextLayout.field_e == AccountCreationAndTokenLogin.field_a) {
                             if (EmailFormatValidator.field_m != null &&
                               Math.random() * 100.0 < (double)EmailFormatValidator.field_m.getTotalPathCost(param1)) {
                               var6_ref_int__ = new int[]{2, 10, 11};
@@ -895,7 +895,7 @@ final class BattleState {
                             }
                           }
                           ProxySocketConnector.field_i = IntrusiveNode.field_c;
-                          TextLayout.field_e = vf.field_a;
+                          TextLayout.field_e = AccountCreationAndTokenLogin.field_a;
                           AccountRequestState.field_d = -1;
                           this.field_q.field_S = false;
                           this.field_q.tile.unit = null;
@@ -954,7 +954,7 @@ final class BattleState {
                 if (this.field_B == 4) {
                   this.field_B = 5;
                 }
-                this.field_q.field_n = vf.field_a;
+                this.field_q.field_n = AccountCreationAndTokenLogin.field_a;
                 this.field_q.field_N = LoginMethodCode.field_d;
                 this.field_q.field_d = 2;
                 this.field_q.field_S = true;
@@ -964,7 +964,7 @@ final class BattleState {
                 this.field_q.field_A = 0;
                 var5_int = this.field_q.field_U;
                 var6Lifetime4 = this.field_q.field_ab;
-                this.field_q.faceTile(true, IntrusiveNode.field_c, vf.field_a);
+                this.field_q.faceTile(true, IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a);
                 if (Math.abs(-this.field_q.field_U + var5_int) >= 2 &&
                   Math.abs(-this.field_q.field_U + var5_int) <= 6) {
                   this.field_q.field_ab = 0;
@@ -1190,7 +1190,7 @@ final class BattleState {
                     this.field_B < 10) {
                     this.field_B = this.field_B + 1;
                   }
-                  sj.field_b = 32 * (-this.field_q.field_H + this.field_q.field_F);
+                  LoginDialogAndParagraphLayout.field_b = 32 * (-this.field_q.field_H + this.field_q.field_F);
                   AchievementUpdateRequest.field_p = this.field_q.field_E;
                   this.field_L = 0;
                   this.updateVisibleEnemyIndicators(-1);
@@ -1214,7 +1214,7 @@ final class BattleState {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(18, 33);
                 ArmorDefinition.field_c = -(48 * this.field_q.field_E) + (this.field_q.field_F + this.field_q.field_H) * 16;
                 AchievementUpdateRequest.field_p = this.field_q.field_E;
-                sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
+                LoginDialogAndParagraphLayout.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
               }
             }
             boolean decompiledFrameRemainder0 = true;
@@ -1415,7 +1415,7 @@ final class BattleState {
               param0.field_Eb = new String[1];
               param0.field_Eb[0] = ArchiveLoadProgress.field_g;
               if (this.field_m) {
-                param0.field_Eb[0] = kd.field_d;
+                param0.field_Eb[0] = BattleControlTooltips.field_d;
               }
               if (1 == this.field_N) {
                 if (0 != this.field_L &&
@@ -1441,7 +1441,7 @@ final class BattleState {
               var4 < 84 && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 10)) {
               param0.field_Eb = new String[1];
-              param0.field_Eb[0] = kd.field_e;
+              param0.field_Eb[0] = BattleControlTooltips.field_e;
               if (this.field_N == 1) {
                 if (this.field_B == 10) {
                   this.field_B = 11;
@@ -1495,7 +1495,7 @@ final class BattleState {
         var5 = Terraphoenix.field_V;
         try {
           if (param1 == 64 &&
-            mm.field_e >= 2) {
+            AccountFormLabels.field_e >= 2) {
             stackIn_11_1 = !(this.field_I);
             this.field_I = stackIn_11_1;
           }
@@ -1515,7 +1515,7 @@ final class BattleState {
             this.field_w = stackIn_44_1;
           }
           if (param1 == 32 &&
-            mm.field_e >= 2) {
+            AccountFormLabels.field_e >= 2) {
             stackIn_55_0 = !(WidgetNode.field_tb);
             WidgetNode.field_tb = stackIn_55_0;
           }
@@ -1546,7 +1546,7 @@ final class BattleState {
           }
           if (this.field_J &&
             param1 == 36 &&
-            mm.field_e >= 2) {
+            AccountFormLabels.field_e >= 2) {
             this.field_q.field_jb = this.field_q.field_v;
             SocketArchiveNetworkClient.field_q = true;
           }
@@ -1618,7 +1618,7 @@ final class BattleState {
                 null != this.units[var3_intLifetime2].field_Z &&
                 this.units[var3_intLifetime2].field_P > 0) {
                 this.field_q = this.units[var3_intLifetime2];
-                sj.field_b = 32 * (-this.field_q.field_H + this.field_q.field_F);
+                LoginDialogAndParagraphLayout.field_b = 32 * (-this.field_q.field_H + this.field_q.field_F);
                 AchievementUpdateRequest.field_p = this.field_q.field_E;
                 ArmorDefinition.field_c = (this.field_q.field_H + this.field_q.field_F) * 16 - this.field_q.field_E * 48;
               }
@@ -1637,7 +1637,7 @@ final class BattleState {
               param1 == DisplayMode.field_h && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 9)) {
               ArmorDefinition.field_c = 16 * (this.field_q.field_F + this.field_q.field_H) - this.field_q.field_E * 48;
-              sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
+              LoginDialogAndParagraphLayout.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
               AchievementUpdateRequest.field_p = this.field_q.field_E;
             }
             if (param0 != -106) {
@@ -1671,7 +1671,7 @@ final class BattleState {
                 if (!this.map.hasUnitLineOfSight((byte) -93, this.field_q, this.units[this.field_s])) {
                   continue;
                 }
-                sj.field_b = 32 * (-this.units[this.field_s].field_H + this.units[this.field_s].field_F);
+                LoginDialogAndParagraphLayout.field_b = 32 * (-this.units[this.field_s].field_H + this.units[this.field_s].field_F);
                 var4Lifetime1 = 1;
                 ArmorDefinition.field_c = -(48 * this.units[this.field_s].field_E) + (this.units[this.field_s].field_H + this.units[this.field_s].field_F) * 16;
                 AchievementUpdateRequest.field_p = this.units[this.field_s].field_E;
@@ -1679,7 +1679,7 @@ final class BattleState {
             }
             if (decompiledFrameCompleted0) {
               if (this.field_J &&
-                param1 == fl.field_b && (!ConfirmedEmailAvailabilityValidator.field_o ||
+                param1 == AccountNameResponse.field_b && (!ConfirmedEmailAvailabilityValidator.field_o ||
                 this.field_B == 3 ||
                 this.field_B >= 5)) {
                 this.clearBattleTargetingState((byte) -3);
@@ -1723,7 +1723,7 @@ final class BattleState {
                 (decompiledFrameRemainder1 = !(this.field_q.field_jb <= 0))) {
                 this.clearBattleTargetingState((byte) -3);
                 var3_intLifetime2Lifetime1 = this.field_q.field_U;
-                this.field_q.faceTile(true, IntrusiveNode.field_c, vf.field_a);
+                this.field_q.faceTile(true, IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a);
                 decompiledFrameRemainder0 = (~this.field_q.field_U != ~var3_intLifetime2Lifetime1);
                 if (decompiledFrameRemainder0) {
                   stackIn_283_0 = this.field_q;
@@ -1773,7 +1773,7 @@ final class BattleState {
             stackIn_330_1 = param1;
           }
           if (stackIn_330_0 == stackIn_330_1 &&
-            mm.field_e >= 2) {
+            AccountFormLabels.field_e >= 2) {
             this.clearEnemyActionPoints(true);
             this.advanceBattleTurn(this.client, (byte) -67);
           }
@@ -3413,34 +3413,34 @@ final class BattleState {
             }
             if (!param1.field_db) {
               if (param1.field_Bb == 2) {
-                mh.recordAchievementUnlock((byte) 117, 9, 246);
+                GameScoreAndAchievements.recordAchievementUnlock((byte) 117, 9, 246);
               }
               if (param1.field_Bb == 6) {
-                mh.recordAchievementUnlock((byte) 123, 10, 245);
+                GameScoreAndAchievements.recordAchievementUnlock((byte) 123, 10, 245);
               }
               if (param1.field_Bb == 10) {
-                mh.recordAchievementUnlock((byte) 113, 11, 244);
+                GameScoreAndAchievements.recordAchievementUnlock((byte) 113, 11, 244);
               }
               if (param1.field_Bb == 13) {
-                mh.recordAchievementUnlock((byte) 127, 12, 243);
+                GameScoreAndAchievements.recordAchievementUnlock((byte) 127, 12, 243);
                 if (param1.field_fb) {
-                  mh.recordAchievementUnlock((byte) 119, 13, 242);
+                  GameScoreAndAchievements.recordAchievementUnlock((byte) 119, 13, 242);
                 }
                 if (param1.field_ob &&
                   Archive.field_a == 1) {
-                  mh.recordAchievementUnlock((byte) 117, 14, 241);
+                  GameScoreAndAchievements.recordAchievementUnlock((byte) 117, 14, 241);
                 }
                 if (Archive.field_a == 2) {
-                  mh.recordAchievementUnlock((byte) 121, 15, 240);
+                  GameScoreAndAchievements.recordAchievementUnlock((byte) 121, 15, 240);
                 }
               }
             }
             if (param1.field_db) {
               param1.field_M = param1.field_M + 1;
               param1.field_Fb = param1.field_Fb + 1;
-              qc.field_c = qc.field_c + 1;
+              ClientStartupAndLoginServices.field_c = ClientStartupAndLoginServices.field_c + 1;
               if (QuickChatPhrase.hasGameFeatureFlag(0, -64)) {
-                mh.recordAchievementUnlock((byte) 120, 16, 239);
+                GameScoreAndAchievements.recordAchievementUnlock((byte) 120, 16, 239);
               }
             }
             this.field_f = 1;
@@ -3682,10 +3682,10 @@ final class BattleState {
                       }
                     }
                     if (this.units[var6].field_Z.field_B >= 90) {
-                      mh.recordAchievementUnlock((byte) 121, 0, 255);
+                      GameScoreAndAchievements.recordAchievementUnlock((byte) 121, 0, 255);
                     }
                     if (this.units[var6].field_Z.field_t >= 90) {
-                      mh.recordAchievementUnlock((byte) 125, 1, 254);
+                      GameScoreAndAchievements.recordAchievementUnlock((byte) 125, 1, 254);
                     }
                   }
                   decompiledFrameRemainder1 = false;
@@ -3762,7 +3762,7 @@ final class BattleState {
                 }
               } else {
                 this.units[var10Lifetime2].field_Z.field_h = 3;
-                mh.recordAchievementUnlock((byte) 118, 4, 251);
+                GameScoreAndAchievements.recordAchievementUnlock((byte) 118, 4, 251);
                 var9++;
               }
               break;
@@ -3771,16 +3771,16 @@ final class BattleState {
           }
           if (5 != this.field_i) {
             if (param1.field_Y) {
-              mh.recordAchievementUnlock((byte) 125, 5, 250);
+              GameScoreAndAchievements.recordAchievementUnlock((byte) 125, 5, 250);
             }
             if (param1.field_E) {
-              mh.recordAchievementUnlock((byte) 124, 6, 249);
+              GameScoreAndAchievements.recordAchievementUnlock((byte) 124, 6, 249);
             }
             if (param1.field_Ab) {
-              mh.recordAchievementUnlock((byte) 112, 7, 248);
+              GameScoreAndAchievements.recordAchievementUnlock((byte) 112, 7, 248);
             }
             if (param1.field_H) {
-              mh.recordAchievementUnlock((byte) 113, 8, 247);
+              GameScoreAndAchievements.recordAchievementUnlock((byte) 113, 8, 247);
             }
           }
           DraggableWidgetContainer.selectMissionMusicTrack(false, this.field_i);
@@ -3891,10 +3891,10 @@ final class BattleState {
         int var13Lifetime1Lifetime1;
         var19 = Terraphoenix.field_V;
         try {
-          var3_int = li.field_a ? 1 : 0;
+          var3_int = MembershipOfferParameters.field_a ? 1 : 0;
           WhirlpoolHasher.field_l = -1;
           RichTextLayout.field_t = 0;
-          li.field_a = false;
+          MembershipOfferParameters.field_a = false;
           if (!this.field_u) {
             this.map.drawBattleMinimap(24, (byte) -122, 92);
             return;
@@ -3942,7 +3942,7 @@ final class BattleState {
           }
           if ((decompiledNaturalLoopExit0) &&
             (GameApplet.field_m)) {
-            var6 = -(32 * AdminCheatOverlay.field_f.field_H) + (-sj.field_b + (320 + 32 * AdminCheatOverlay.field_f.field_F));
+            var6 = -(32 * AdminCheatOverlay.field_f.field_H) + (-LoginDialogAndParagraphLayout.field_b + (320 + 32 * AdminCheatOverlay.field_f.field_F));
             var7 = AdminCheatOverlay.field_f.field_H * 16 + 16 * AdminCheatOverlay.field_f.field_F + (240 + (-ArmorDefinition.field_c - AdminCheatOverlay.field_f.field_E * 48 / 100) - 32);
             var8 = -320 + var6;
             var8 += 304;
@@ -3959,13 +3959,13 @@ final class BattleState {
           boolean decompiledFrameRemainder2 = true;
           boolean decompiledFrameCompleted7 = true;
           if (var5 != 0) {
-            var4Lifetime1 = -sj.field_b + 320;
-            var4Lifetime1 = var4Lifetime1 + 32 * (-vf.field_a + IntrusiveNode.field_c);
+            var4Lifetime1 = -LoginDialogAndParagraphLayout.field_b + 320;
+            var4Lifetime1 = var4Lifetime1 + 32 * (-AccountCreationAndTokenLogin.field_a + IntrusiveNode.field_c);
             var6Lifetime1 = 240 - ArmorDefinition.field_c;
-            var6Lifetime1 = var6Lifetime1 + 16 * (vf.field_a + IntrusiveNode.field_c);
+            var6Lifetime1 = var6Lifetime1 + 16 * (AccountCreationAndTokenLogin.field_a + IntrusiveNode.field_c);
             var7Lifetime1 = 0;
             while (!(var7Lifetime1 > AchievementUpdateRequest.field_p)) {
-              var8_ref_dl = this.map.getTileAtLayer(-99, vf.field_a, var7Lifetime1, IntrusiveNode.field_c);
+              var8_ref_dl = this.map.getTileAtLayer(-99, AccountCreationAndTokenLogin.field_a, var7Lifetime1, IntrusiveNode.field_c);
               stackIn_573_0 = var8_ref_dl;
               if (var19 != 0) {
                 decompiledFrameCompleted7 = false;
@@ -3996,7 +3996,7 @@ final class BattleState {
                   this.field_q != null) {
                   var10_int = this.field_q.field_U;
                   var11_int = this.field_q.field_ab;
-                  this.field_q.faceTile(param0, IntrusiveNode.field_c, vf.field_a);
+                  this.field_q.faceTile(param0, IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a);
                   if (2 <= Math.abs(var10_int - this.field_q.field_U) &&
                     Math.abs(var10_int - this.field_q.field_U) <= 6) {
                     this.field_q.field_ab = 0;
@@ -4025,7 +4025,7 @@ final class BattleState {
                     decompiledFrameRemainder1 = false;
                   }
                   else {
-                    this.map.drawOutlinedBattleLabel(-36 + var6Lifetime1 - 48 * var7Lifetime1, 16711680, var4Lifetime1, -2, ta.field_a);
+                    this.map.drawOutlinedBattleLabel(-36 + var6Lifetime1 - 48 * var7Lifetime1, 16711680, var4Lifetime1, -2, AccountLoginDialogSupport.field_a);
                   }
                 }
                 if (NumericNameCredentials.field_p[0] == var9_ref &&
@@ -4048,17 +4048,17 @@ final class BattleState {
             if (ProxySocketConnector.field_i > -1 &&
               TextLayout.field_e > -1 &&
               var5 != 0) {
-              var4Lifetime1Lifetime1 = -sj.field_b + 320;
+              var4Lifetime1Lifetime1 = -LoginDialogAndParagraphLayout.field_b + 320;
               var6Lifetime1Lifetime1 = -ArmorDefinition.field_c + 240;
               var4Lifetime1Lifetime1 = var4Lifetime1Lifetime1 + 32 * (ProxySocketConnector.field_i - TextLayout.field_e);
               var6Lifetime1Lifetime1 = var6Lifetime1Lifetime1 + 16 * (TextLayout.field_e + ProxySocketConnector.field_i);
               var7Lifetime1Lifetime1 = this.field_q.field_N;
               if (AccountRequestState.field_d > 0) {
                 var8_ref_ci = NumericNameCredentials.field_p[3];
-                var9 = (int)(24.0 + Math.sin(mm.field_f) * 24.0);
-                ve.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var7Lifetime1Lifetime1 * 144 + var9, var6Lifetime1Lifetime1 + (-(var7Lifetime1Lifetime1 * 48) - var9), var4Lifetime1Lifetime1 - 24);
-                var9 = (int)(Math.cos(mm.field_f) * 24.0 + 24.0);
-                ve.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -var9 - 48 * var7Lifetime1Lifetime1 + var6Lifetime1Lifetime1, -24 + var4Lifetime1Lifetime1);
+                var9 = (int)(24.0 + Math.sin(AccountFormLabels.field_f) * 24.0);
+                BattleSpriteRasterizer.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var7Lifetime1Lifetime1 * 144 + var9, var6Lifetime1Lifetime1 + (-(var7Lifetime1Lifetime1 * 48) - var9), var4Lifetime1Lifetime1 - 24);
+                var9 = (int)(Math.cos(AccountFormLabels.field_f) * 24.0 + 24.0);
+                BattleSpriteRasterizer.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -var9 - 48 * var7Lifetime1Lifetime1 + var6Lifetime1Lifetime1, -24 + var4Lifetime1Lifetime1);
                 var10_int = AccountRequestState.field_d;
                 stackIn_156_0 = this.map;
                 stackIn_156_1 = var6Lifetime1Lifetime1 + (-24 - var7Lifetime1Lifetime1 * 48);
@@ -4070,19 +4070,19 @@ final class BattleState {
                 ((LevelMap) (Object) stackIn_156_0).drawOutlinedBattleLabel(stackIn_156_1, stackIn_157_2, var4Lifetime1Lifetime1, -2, Integer.toString(var10_int));
                 if (var19 != 0) {
                   var8_ref_ci = NumericNameCredentials.field_p[3];
-                  var9 = (int)(24.0 + Math.sin(mm.field_f) * 24.0);
-                  ve.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
-                  var9 = (int)(24.0 + 24.0 * Math.cos(mm.field_f));
-                  ve.drawDepthTestedBattleSprite(var8_ref_ci, -5353, 144 * var7Lifetime1Lifetime1 + var9, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), -24 + var4Lifetime1Lifetime1);
-                  this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, rj.field_f);
+                  var9 = (int)(24.0 + Math.sin(AccountFormLabels.field_f) * 24.0);
+                  BattleSpriteRasterizer.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
+                  var9 = (int)(24.0 + 24.0 * Math.cos(AccountFormLabels.field_f));
+                  BattleSpriteRasterizer.drawDepthTestedBattleSprite(var8_ref_ci, -5353, 144 * var7Lifetime1Lifetime1 + var9, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), -24 + var4Lifetime1Lifetime1);
+                  this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, DialogFadePhase.field_f);
                 }
               } else {
                 var8_ref_ci = NumericNameCredentials.field_p[3];
-                var9 = (int)(24.0 + Math.sin(mm.field_f) * 24.0);
-                ve.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
-                var9 = (int)(24.0 + 24.0 * Math.cos(mm.field_f));
-                ve.drawDepthTestedBattleSprite(var8_ref_ci, -5353, 144 * var7Lifetime1Lifetime1 + var9, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), -24 + var4Lifetime1Lifetime1);
-                this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, rj.field_f);
+                var9 = (int)(24.0 + Math.sin(AccountFormLabels.field_f) * 24.0);
+                BattleSpriteRasterizer.drawDepthTestedBattleSprite(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
+                var9 = (int)(24.0 + 24.0 * Math.cos(AccountFormLabels.field_f));
+                BattleSpriteRasterizer.drawDepthTestedBattleSprite(var8_ref_ci, -5353, 144 * var7Lifetime1Lifetime1 + var9, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), -24 + var4Lifetime1Lifetime1);
+                this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, DialogFadePhase.field_f);
               }
             }
             var6Lifetime1Lifetime1 = 0;
@@ -4258,7 +4258,7 @@ final class BattleState {
                                 LoginCredentials.field_d[15].draw(324, 50 + var8);
                               }
                               if (((EquipmentInstance) (var9_refLifetime2)).field_c <= 0 &&
-                                mm.field_f <= 3.14) {
+                                AccountFormLabels.field_f <= 3.14) {
                                 SoftwareRasterizer.fillRectangleAlpha(324, 50 + var8, 30, 30, 16711680, 128);
                               }
                             }
@@ -4336,7 +4336,7 @@ final class BattleState {
                             ((EquipmentInstance) (var9_refLifetime2)).field_c < ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true)) {
                             LoginCredentials.field_d[7].draw(478, var8 + 50);
                             if (((EquipmentInstance) (var9_refLifetime2)).field_c <= 0 &&
-                              3.14 >= mm.field_f) {
+                              3.14 >= AccountFormLabels.field_f) {
                               SoftwareRasterizer.fillRectangleAlpha(478, var8 + 50, 30, 30, 16711680, 128);
                               if (-464 + (var10_int + 478) <= DisplayMode.field_j &&
                                 -464 + (508 + var10_int) >= DisplayMode.field_j &&
@@ -4524,13 +4524,13 @@ final class BattleState {
                       if (EquipmentInstance.field_f == 1) {
                         if (this.field_B >= 7 &&
                           this.field_B < 10 &&
-                          sj.field_b != 32 * (this.field_q.field_F - this.field_q.field_H) &&
+                          LoginDialogAndParagraphLayout.field_b != 32 * (this.field_q.field_F - this.field_q.field_H) &&
                           16 * (this.field_q.field_F + this.field_q.field_H) != ArmorDefinition.field_c) {
                           this.field_B = this.field_B + 1;
                         }
                         this.field_q = this.units[var11_intLifetime1Lifetime1];
                         AchievementUpdateRequest.field_p = this.field_q.field_E;
-                        sj.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
+                        LoginDialogAndParagraphLayout.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
                         ArmorDefinition.field_c = 16 * (this.field_q.field_F + this.field_q.field_H);
                         this.updateVisibleEnemyIndicators(-1);
                         this.field_L = 0;
@@ -4573,9 +4573,9 @@ final class BattleState {
             }
             if (((decompiledFrameCompleted5) && (decompiledFrameCompleted3) && (decompiledFrameCompleted2)) &&
               (decompiledFrameRemainder2 = !(!WidgetNode.field_tb)) &&
-              (decompiledFrameRemainder2 = !(mm.field_e < 2))) {
+              (decompiledFrameRemainder2 = !(AccountFormLabels.field_e < 2))) {
               FrameTimer.field_f.drawString("QA MODE", 10, 70, 16711823, 0);
-              stackIn_573_0 = this.map.getTileAtLayer(-111, vf.field_a, AchievementUpdateRequest.field_p, IntrusiveNode.field_c);
+              stackIn_573_0 = this.map.getTileAtLayer(-111, AccountCreationAndTokenLogin.field_a, AchievementUpdateRequest.field_p, IntrusiveNode.field_c);
             }
           }
           if ((decompiledFrameRemainder2) &&
@@ -4759,7 +4759,7 @@ final class BattleState {
                     }
                     this.units[var12Lifetime1] = (BattleUnit) (var11);
                     ((BattleUnit) (var11)).tile = var8_ref_dlLifetime1;
-                    ((BattleUnit) (var11)).field_H = vf.field_a;
+                    ((BattleUnit) (var11)).field_H = AccountCreationAndTokenLogin.field_a;
                     ((BattleUnit) (var11)).field_E = AchievementUpdateRequest.field_p;
                     var8_ref_dlLifetime1.unit = (BattleUnit) (var11);
                     ((BattleUnit) (var11)).field_F = IntrusiveNode.field_c;
@@ -4777,7 +4777,7 @@ final class BattleState {
                     if (this.units[var12Lifetime1Lifetime1] != null &&
                       0 >= this.units[var12Lifetime1Lifetime1].field_P) {
                       this.units[var12Lifetime1Lifetime1] = (BattleUnit) (var11);
-                      ((BattleUnit) (var11)).field_H = vf.field_a;
+                      ((BattleUnit) (var11)).field_H = AccountCreationAndTokenLogin.field_a;
                       ((BattleUnit) (var11)).tile = var8_ref_dlLifetime1;
                       ((BattleUnit) (var11)).field_E = AchievementUpdateRequest.field_p;
                       var8_ref_dlLifetime1.unit = (BattleUnit) (var11);
@@ -4828,7 +4828,7 @@ final class BattleState {
             if (stackIn_745_0 < stackIn_745_1) {
               ArmorDefinition.field_c = this.field_k;
               this.field_K = null;
-              sj.field_b = this.field_c;
+              LoginDialogAndParagraphLayout.field_b = this.field_c;
               DelegatingCanvas.field_h = 0;
               AchievementUpdateRequest.field_p = this.field_E;
             }
@@ -4925,7 +4925,7 @@ final class BattleState {
             AgeValidator.field_q.drawTutorialPanel((byte) -100);
           }
           if (var3_int != 0 &&
-            !li.field_a) {
+            !MembershipOfferParameters.field_a) {
             var8Lifetime1 = 0;
             while (true) {
               stackIn_810_0 = this.map;
@@ -5503,7 +5503,7 @@ final class BattleState {
                 stackIn_170_0 = this.field_q;
               }
               AchievementUpdateRequest.field_p = stackIn_170_0.field_E;
-              sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
+              LoginDialogAndParagraphLayout.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
               this.updateVisibleEnemyIndicators(-1);
               this.field_d = this.field_d + 1;
               this.field_m = false;
@@ -5511,8 +5511,8 @@ final class BattleState {
               DelegatingCanvas.field_h = 0;
               this.field_k = ArmorDefinition.field_c;
               this.field_E = AchievementUpdateRequest.field_p;
-              this.field_c = sj.field_b;
-              this.field_K = mc.field_a + this.field_d;
+              this.field_c = LoginDialogAndParagraphLayout.field_b;
+              this.field_K = PanelAndSpriteSupport.field_a + this.field_d;
               this.field_a = this.field_q.field_F;
               this.field_x = this.field_q.field_H;
               break;
@@ -5872,7 +5872,7 @@ final class BattleState {
                 }
                 case 28: {
                     try {
-                        var9 = (int)((double)(-var6) + 2.0 * (Math.random() * (double)var6)) + vf.field_a;
+                        var9 = (int)((double)(-var6) + 2.0 * (Math.random() * (double)var6)) + AccountCreationAndTokenLogin.field_a;
                         if (var9 >= 1) {
                             statePc = 30;
                         } else {
@@ -6424,7 +6424,7 @@ final class BattleState {
                                                         this.field_q = this.units[var4_int];
                                                         ArmorDefinition.field_c = 16 * (this.field_q.field_F + this.field_q.field_H);
                                                         AchievementUpdateRequest.field_p = this.field_q.field_E;
-                                                        sj.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
+                                                        LoginDialogAndParagraphLayout.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
                                                         if (null == this.units[var4_int].field_nb) {
                                                             statePc = 103;
                                                         } else {
@@ -9185,7 +9185,7 @@ final class BattleState {
                         {
                             this.expireBattleMessageById(29518, 7);
                             ValidationStatusIcon.field_M = 8;
-                            this.addUniqueBattleMessage(4, va.field_j, param0 - 13);
+                            this.addUniqueBattleMessage(4, GameArchiveAndMembershipSupport.field_j, param0 - 13);
                             statePc = 509;
                             continue scanLoop1;
                         }
@@ -9227,7 +9227,7 @@ final class BattleState {
                                 } else {
                                     /* Inlined CFG state: 514. */
                                     {
-                                        if (var4.field_b == vk.field_a) {
+                                        if (var4.field_b == AccountDialogInput.field_a) {
                                             statePc = 519;
                                             continue scanLoop1;
                                         } else {
@@ -9237,7 +9237,7 @@ final class BattleState {
                                                 {
                                                 }
                                                 {
-                                                    var4.field_b = vk.field_a;
+                                                    var4.field_b = AccountDialogInput.field_a;
                                                     var4.field_d = 0;
                                                     statePc = 519;
                                                     continue scanLoop1;
@@ -10003,7 +10003,7 @@ final class BattleState {
                                 this.field_a = this.units[var5].field_F;
                                 this.field_x = this.units[var5].field_H;
                                 this.field_k = ArmorDefinition.field_c;
-                                this.field_c = sj.field_b;
+                                this.field_c = LoginDialogAndParagraphLayout.field_b;
                                 this.field_E = AchievementUpdateRequest.field_p;
                                 AchievementUpdateRequest.field_p = this.units[var5].field_E;
                                 this.field_K = ValidatedTextField.field_X;
@@ -10122,7 +10122,7 @@ final class BattleState {
                     try {
                         this.field_a = this.units[var5].field_F;
                         this.field_x = this.units[var5].field_H;
-                        this.field_c = sj.field_b;
+                        this.field_c = LoginDialogAndParagraphLayout.field_b;
                         this.field_k = ArmorDefinition.field_c;
                         this.field_E = AchievementUpdateRequest.field_p;
                         AchievementUpdateRequest.field_p = this.units[var5].field_E;
@@ -11629,7 +11629,7 @@ final class BattleState {
                 }
                 case 872: {
                     try {
-                        if (!li.field_a) {
+                        if (!MembershipOfferParameters.field_a) {
                             statePc = 874;
                             continue scanLoop1;
                         } else {
@@ -12079,7 +12079,7 @@ final class BattleState {
           this.field_b = false;
           this.field_B = -1;
           AchievementUpdateRequest.field_p = 0;
-          li.field_a = false;
+          MembershipOfferParameters.field_a = false;
           this.field_r = false;
           this.field_A = false;
           this.field_e = new MissionResult();
@@ -12439,35 +12439,35 @@ final class BattleState {
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1)) {
-                if (qc.field_c < 4) {
-                  var6 = -qc.field_c + 4;
+                if (ClientStartupAndLoginServices.field_c < 4) {
+                  var6 = -ClientStartupAndLoginServices.field_c + 4;
                 }
-                var2_int = qc.field_c + 6;
+                var2_int = ClientStartupAndLoginServices.field_c + 6;
                 decompiledFrameRemainder5 = (var24 != 0);
               }
               if ((decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2)) {
-                if (4 > qc.field_c) {
-                  var6 = 4 - qc.field_c;
+                if (4 > ClientStartupAndLoginServices.field_c) {
+                  var6 = 4 - ClientStartupAndLoginServices.field_c;
                 }
-                var2_int = 8 + qc.field_c;
+                var2_int = 8 + ClientStartupAndLoginServices.field_c;
                 decompiledFrameRemainder5 = (var24 != 0);
               }
               if ((decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3)) {
-                var2_int = qc.field_c + 10;
+                var2_int = ClientStartupAndLoginServices.field_c + 10;
                 decompiledFrameRemainder5 = (var24 != 0);
               }
               if ((decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4)) {
-                var2_int = 12 + qc.field_c;
+                var2_int = 12 + ClientStartupAndLoginServices.field_c;
                 decompiledFrameRemainder5 = (var24 != 0);
               }
               if (decompiledFrameRemainder5) {
-                var2_int = 14 + qc.field_c;
+                var2_int = 14 + ClientStartupAndLoginServices.field_c;
               }
             }
             this.field_i = 2;
@@ -12501,7 +12501,7 @@ final class BattleState {
                       this.field_q = this.units[var15];
                       ArmorDefinition.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
                       AchievementUpdateRequest.field_p = this.field_q.field_E;
-                      sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
+                      LoginDialogAndParagraphLayout.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
                     }
                     while (true) {
                       var15++;
@@ -12535,7 +12535,7 @@ final class BattleState {
                 AchievementUpdateRequest.field_p = this.field_q.field_E;
                 this.units[3] = null;
                 ArmorDefinition.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
-                sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
+                LoginDialogAndParagraphLayout.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
               }
               boolean decompiledFrameCompleted1 = true;
               if (param0.field_Bb == 1) {
@@ -12589,7 +12589,7 @@ final class BattleState {
                     this.field_q = this.units[var15];
                     AchievementUpdateRequest.field_p = this.field_q.field_E;
                     ArmorDefinition.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
-                    sj.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
+                    LoginDialogAndParagraphLayout.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
                   }
                   var15++;
                 }
@@ -12625,7 +12625,7 @@ final class BattleState {
                       this.field_q = this.units[var15];
                       ArmorDefinition.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
                       AchievementUpdateRequest.field_p = this.field_q.field_E;
-                      sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
+                      LoginDialogAndParagraphLayout.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
                     }
                   }
                   var15++;

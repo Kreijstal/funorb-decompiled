@@ -123,7 +123,7 @@ final class VorbisFloor {
         var2 = this.field_l.length;
         System.arraycopy(this.field_l, 0, field_i, 0, var2);
         var3 = field_h[this.field_a - 1];
-        var4 = je.bitLength(-124, var3 - 1);
+        var4 = DefaultWidgetThemeSupport.bitLength(-124, var3 - 1);
         field_e[0] = VorbisDecoder.readBits(var4);
         field_e[1] = VorbisDecoder.readBits(var4);
         var5 = 2;

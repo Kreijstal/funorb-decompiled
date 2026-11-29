@@ -7,7 +7,7 @@ final class CampaignSaveQueue {
     static Sprite[] field_f;
     static String field_d;
     static DefaultTextWidgetRenderer field_b;
-    static rj field_h;
+    static DialogFadePhase field_h;
     static String field_e;
     static int field_g;
 
@@ -132,7 +132,7 @@ final class CampaignSaveQueue {
           }
           var4 = var15.readUnsignedByte(-16384);
           if (var4 != 0) {
-            GameApplet.field_k[0] = kj.field_f;
+            GameApplet.field_k[0] = CheckboxHighlightRenderer.field_f;
             var5 = var3.field_k;
             for (var6_int = 1; var6_int < var4; var6_int++) {
               GameApplet.field_k[var6_int] = var13.readString(param0 - 1);
@@ -141,26 +141,26 @@ final class CampaignSaveQueue {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ScoreSubmission.decodePackedRankingMetrics(-20936, var15);
               if (0 != var6_intLifetime1) {
-                BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
+                BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, EquipmentCategoryLabels.field_d);
               } else {
-                BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
+                BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, EquipmentCategoryLabels.field_d);
               }
             }
-            df.sortAndLimitRankingRows(param0 + 0, var5);
+            ToggleWidget.sortAndLimitRankingRows(param0 + 0, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
-            var8 = pb.field_b;
+            var8 = RasterSnapshotPool.field_b;
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
-              var11 = pf.field_b[var9];
+              var11 = InstructionPanelArtwork.field_b[var9];
               var6[0][var10] = GameApplet.field_k[var11];
               var19[0][4 * var10] = ClientSharedState.field_c[var11];
-              var19[0][var10 * 4 + 1] = oa.field_a[var11];
-              var19[0][2 + var10 * 4] = oa.field_c[var11];
+              var19[0][var10 * 4 + 1] = EmailValidationError.field_a[var11];
+              var19[0][2 + var10 * 4] = EmailValidationError.field_c[var11];
               var19[0][3 + 4 * var10] = ValidationStatusIcon.field_L[var11];
-              if (me.matchesLocalDisplayName(122, GameApplet.field_k[var11]) &&
-                ValidationStatusIcon.field_L[var11] + oa.field_a[var11] + oa.field_c[var11] == 0) {
+              if (IntegerRecordRequest.matchesLocalDisplayName(122, GameApplet.field_k[var11]) &&
+                ValidationStatusIcon.field_L[var11] + EmailValidationError.field_a[var11] + EmailValidationError.field_c[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -171,14 +171,14 @@ final class CampaignSaveQueue {
             var14 = 0;
             var10Lifetime1 = var14;
             while (var8 > var9Lifetime1) {
-              var11Lifetime1 = pf.field_b[var9Lifetime1 + var5];
+              var11Lifetime1 = InstructionPanelArtwork.field_b[var9Lifetime1 + var5];
               var6[1][var14] = GameApplet.field_k[var11Lifetime1];
               var19[1][4 * var14] = ClientSharedState.field_c[var11Lifetime1];
-              var19[1][1 + var14 * 4] = oa.field_a[var11Lifetime1];
-              var19[1][2 + var14 * 4] = oa.field_c[var11Lifetime1];
+              var19[1][1 + var14 * 4] = EmailValidationError.field_a[var11Lifetime1];
+              var19[1][2 + var14 * 4] = EmailValidationError.field_c[var11Lifetime1];
               var19[1][3 + var14 * 4] = ValidationStatusIcon.field_L[var11Lifetime1];
-              if (me.matchesLocalDisplayName(-88, GameApplet.field_k[var11Lifetime1]) &&
-                0 == oa.field_c[var11Lifetime1] + (oa.field_a[var11Lifetime1] + ValidationStatusIcon.field_L[var11Lifetime1])) {
+              if (IntegerRecordRequest.matchesLocalDisplayName(-88, GameApplet.field_k[var11Lifetime1]) &&
+                0 == EmailValidationError.field_c[var11Lifetime1] + (EmailValidationError.field_a[var11Lifetime1] + ValidationStatusIcon.field_L[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;
               }
@@ -200,7 +200,7 @@ final class CampaignSaveQueue {
     static {
         field_d = "Music: ";
         field_a = new IntrusiveDeque();
-        field_h = new rj();
+        field_h = new DialogFadePhase();
         field_g = 64;
     }
 }

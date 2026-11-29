@@ -39,7 +39,7 @@ class IntrusiveNode {
         try {
           var4 = (AchievementUpdateRequest) (ActionButtonStyle.field_s.beginBackward(param0 - 11568));
           while (var4 != null) {
-            qc.writeAchievementUpdate(param1, var4, (byte) -110);
+            ClientStartupAndLoginServices.writeAchievementUpdate(param1, var4, (byte) -110);
             var4 = (AchievementUpdateRequest) (ActionButtonStyle.field_s.nextBackward((byte) -119));
           }
           var2 = FrameTimer.field_g.beginBackward(param0 ^ 30032);

@@ -5,7 +5,7 @@ import java.util.*;
 
 final class GameAssetState {
     static int[] field_g;
-    static im field_d;
+    static InputValidationStatus field_d;
     static int field_i;
     static String field_j;
     static ViewportSizingController field_b;
@@ -71,7 +71,7 @@ final class GameAssetState {
         field_b = null;
         field_j = "Squiddy";
         field_c = "    4th level";
-        field_d = new im();
+        field_d = new InputValidationStatus();
         field_h = "Vigilante";
         field_f = "Centre on unit";
         field_k = 0;

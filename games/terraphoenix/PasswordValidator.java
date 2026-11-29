@@ -294,14 +294,14 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final im getValidationStatus(String param0, int param1) {
+    final InputValidationStatus getValidationStatus(String param0, int param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        im stackIn_3_0 = null;
-        im stackIn_7_0 = null;
-        im stackIn_10_0 = null;
-        im stackIn_12_0 = null;
+        InputValidationStatus stackIn_3_0 = null;
+        InputValidationStatus stackIn_7_0 = null;
+        InputValidationStatus stackIn_10_0 = null;
+        InputValidationStatus stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -313,12 +313,12 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = FullscreenNoticeType.field_d;
             return stackIn_3_0;
           }
-          if (!qc.passesPasswordRestrictions((byte) 80, var4, var3)) {
+          if (!ClientStartupAndLoginServices.passesPasswordRestrictions((byte) 80, var4, var3)) {
             stackIn_7_0 = FullscreenNoticeType.field_d;
             return stackIn_7_0;
           }
           if (!this.containsEmailComponent(param0, -1)) {
-            stackIn_12_0 = dg.field_c;
+            stackIn_12_0 = AppletAndClientServices.field_c;
             return stackIn_12_0;
           }
           stackIn_10_0 = FullscreenNoticeType.field_d;
@@ -377,7 +377,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (f.isPasswordLengthInvalid(var5, -51)) {
+          if (RadialSelectorRenderer.isPasswordLengthInvalid(var5, -51)) {
             stackIn_5_0 = ModalDialog.field_M;
             return stackIn_5_0;
           }

@@ -56,9 +56,9 @@ class EditableTextField extends InteractiveWidget {
     final static String getRequestedPolicyPage(byte param0) {
         if (param0 != -30) {
           EditableTextField.getRegistrationAgreementText((byte) -11);
-          return fg.field_e;
+          return AccountDetailsValidation.field_e;
         }
-        return fg.field_e;
+        return AccountDetailsValidation.field_e;
     }
 
     private final void insertTextAtCaret(String param0, byte param1) {
@@ -467,7 +467,7 @@ class EditableTextField extends InteractiveWidget {
             EditableTextField.getRegistrationAgreementText((byte) -119);
           }
           if (11 == ContactListEntry.field_Jb) {
-            ta.a(54);
+            AccountLoginDialogSupport.checkLoginLoadingStageGuard(54);
           }
           EnemyUnitDefinition.drawLoadingDialog(LoadingProgressState.field_d, SoundCache.field_f, TutorialController.field_e, 101);
           AccountNameAvailabilityValidator.drawRasterToCanvas(0, param1, 0, (byte) 116);
@@ -547,11 +547,11 @@ class EditableTextField extends InteractiveWidget {
     }
 
     final static String getRegistrationAgreementText(byte param0) {
-        if (kj.field_f == null) {
+        if (CheckboxHighlightRenderer.field_f == null) {
           return "";
         }
         int var1 = -71 / ((67 - param0) / 55);
-        return kj.field_f;
+        return CheckboxHighlightRenderer.field_f;
     }
 
     final boolean handleKey(char param0, UiWidget param1, int param2, int param3) {

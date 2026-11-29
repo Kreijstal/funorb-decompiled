@@ -14,13 +14,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final im getValidationStatus(String param0, int param1) {
+    final InputValidationStatus getValidationStatus(String param0, int param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        im stackIn_5_0 = null;
-        im stackIn_12_0 = null;
-        im stackIn_17_0 = null;
+        InputValidationStatus stackIn_5_0 = null;
+        InputValidationStatus stackIn_12_0 = null;
+        InputValidationStatus stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -35,7 +35,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var3 = ta.pollAccountNameCheck(true, param0);
+            var3 = AccountLoginDialogSupport.pollAccountNameCheck(true, param0);
             if (var3 != null &&
               var3.message == null) {
               this.checkedName = param0;
@@ -48,7 +48,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (!this.nameAvailable) {
             stackIn_17_0 = FullscreenNoticeType.field_d;
           } else {
-            stackIn_17_0 = dg.field_c;
+            stackIn_17_0 = AppletAndClientServices.field_c;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -87,7 +87,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var5 = ta.pollAccountNameCheck(true, param0);
+            var5 = AccountLoginDialogSupport.pollAccountNameCheck(true, param0);
             if (var5 == null) {
               return null;
             }
@@ -98,7 +98,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = var5.success;
           }
           if (this.nameAvailable) {
-            stackIn_15_0 = lk.field_e;
+            stackIn_15_0 = LoginPrefillAndInputSupport.field_e;
             return stackIn_15_0;
           }
           stackIn_13_0 = MatchingFieldValidator.field_m;
@@ -161,38 +161,38 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           AlphaWidgetContainer.field_I.snapAndPruneDialogs((byte) -28);
           if (ProgressSubmission.field_n == null) {
             if (param0 >= 29) {
-              ProxyAuthenticationRequiredException.b(107);
+              ProxyAuthenticationRequiredException.resetTooltipState(107);
               return;
             }
             field_r = (String[]) null;
-            ProxyAuthenticationRequiredException.b(107);
+            ProxyAuthenticationRequiredException.resetTooltipState(107);
             return;
           }
           ProgressSubmission.field_n.freezeNormalProgressAnimation((byte) -81);
           if (param0 < 29) {
             field_r = (String[]) null;
-            ProxyAuthenticationRequiredException.b(107);
+            ProxyAuthenticationRequiredException.resetTooltipState(107);
             return;
           }
-          ProxyAuthenticationRequiredException.b(107);
+          ProxyAuthenticationRequiredException.resetTooltipState(107);
           return;
         }
         if (ProgressSubmission.field_n != null) {
           ProgressSubmission.field_n.freezeNormalProgressAnimation((byte) -81);
           if (param0 >= 29) {
-            ProxyAuthenticationRequiredException.b(107);
+            ProxyAuthenticationRequiredException.resetTooltipState(107);
             return;
           }
           field_r = (String[]) null;
-          ProxyAuthenticationRequiredException.b(107);
+          ProxyAuthenticationRequiredException.resetTooltipState(107);
           return;
         }
         if (param0 >= 29) {
-          ProxyAuthenticationRequiredException.b(107);
+          ProxyAuthenticationRequiredException.resetTooltipState(107);
           return;
         }
         field_r = (String[]) null;
-        ProxyAuthenticationRequiredException.b(107);
+        ProxyAuthenticationRequiredException.resetTooltipState(107);
     }
 
     final void invalidateCheckedName(int param0) {
@@ -226,23 +226,23 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         var10 = Terraphoenix.field_V;
         try {
           var7_int = ActionButtonStyle.alignLengthToEightBytes((byte) 122, param5);
-          if (vk.field_b == null) {
-            vk.field_b = new java.security.SecureRandom();
+          if (AccountDialogInput.field_b == null) {
+            AccountDialogInput.field_b = new java.security.SecureRandom();
           }
           var12 = new int[4];
           var11 = var12;
           var8 = var11;
           for (var9 = 0; 4 > var9; var9++) {
-            var8[var9] = vk.field_b.nextInt();
+            var8[var9] = AccountDialogInput.field_b.nextInt();
           }
-          if (ie.field_b == null ||
-            !(ie.field_b.payload.length >= var7_int)) {
-            ie.field_b = new PacketBuffer(var7_int);
+          if (CredentialBufferState.field_b == null ||
+            !(CredentialBufferState.field_b.payload.length >= var7_int)) {
+            CredentialBufferState.field_b = new PacketBuffer(var7_int);
           }
-          ie.field_b.position = 0;
-          ie.field_b.writeBytes(-222449912, param6, param5, param0);
-          ie.field_b.padZerosTo(var7_int, -2108648176);
-          ie.field_b.xteaEncrypt(-6716, var12);
+          CredentialBufferState.field_b.position = 0;
+          CredentialBufferState.field_b.writeBytes(-222449912, param6, param5, param0);
+          CredentialBufferState.field_b.padZerosTo(var7_int, -2108648176);
+          CredentialBufferState.field_b.xteaEncrypt(-6716, var12);
           if (null == SingleChildWidgetContainer.field_z ||
             !(100 <= SingleChildWidgetContainer.field_z.payload.length)) {
             SingleChildWidgetContainer.field_z = new PacketBuffer(100);
@@ -256,7 +256,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           SingleChildWidgetContainer.field_z.rsaEncrypt(param4, (byte) -52, param3);
           param1.writeBytes(-222449912, SingleChildWidgetContainer.field_z.payload, SingleChildWidgetContainer.field_z.position, 0);
           var9Lifetime2 = 39 % ((param2 - 0) / 61);
-          param1.writeBytes(-222449912, ie.field_b.payload, ie.field_b.position, 0);
+          param1.writeBytes(-222449912, CredentialBufferState.field_b.payload, CredentialBufferState.field_b.position, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

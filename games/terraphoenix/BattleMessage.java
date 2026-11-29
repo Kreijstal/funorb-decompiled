@@ -13,31 +13,31 @@ final class BattleMessage {
     static Sprite field_i;
 
     final static void appendRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
-        lk.field_a[pb.field_b] = param0;
-        pf.field_b[pb.field_b] = pb.field_b;
-        ClientSharedState.field_c[pb.field_b] = param4;
+        LoginPrefillAndInputSupport.field_a[RasterSnapshotPool.field_b] = param0;
+        InstructionPanelArtwork.field_b[RasterSnapshotPool.field_b] = RasterSnapshotPool.field_b;
+        ClientSharedState.field_c[RasterSnapshotPool.field_b] = param4;
         if (!(param4 >= StripedProgressWidget.field_L)) {
           WidgetStyleLayer.field_a = param4;
         }
         if (!(param4 <= AchievementProgressRequest.field_j)) {
           ClientException.field_d = param4;
         }
-        oa.field_a[pb.field_b] = param3;
-        oa.field_c[pb.field_b] = param5;
-        ValidationStatusIcon.field_L[pb.field_b] = param2;
+        EmailValidationError.field_a[RasterSnapshotPool.field_b] = param3;
+        EmailValidationError.field_c[RasterSnapshotPool.field_b] = param5;
+        ValidationStatusIcon.field_L[RasterSnapshotPool.field_b] = param2;
         int var6 = param5 + param3 + param2;
         int var7 = param1 == ~var6 ? 0 : 1000 * param3 / var6;
-        ContentTransitionDialog.field_bb[pb.field_b] = var7;
+        ContentTransitionDialog.field_bb[RasterSnapshotPool.field_b] = var7;
         if (var7 < WidgetStyleLayer.field_a) {
           WidgetStyleLayer.field_a = var7;
-          pb.field_b = pb.field_b + 1;
+          RasterSnapshotPool.field_b = RasterSnapshotPool.field_b + 1;
           if (var7 > ClientException.field_d) {
             ClientException.field_d = var7;
             return;
           }
           return;
         }
-        pb.field_b = pb.field_b + 1;
+        RasterSnapshotPool.field_b = RasterSnapshotPool.field_b + 1;
         if (var7 <= ClientException.field_d) {
           return;
         }

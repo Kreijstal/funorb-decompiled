@@ -6,7 +6,7 @@ final class EquipmentInstance {
     int field_c;
     static int field_e;
     int field_d;
-    static im field_b;
+    static InputValidationStatus field_b;
     static int field_f;
     int field_g;
 
@@ -24,8 +24,8 @@ final class EquipmentInstance {
           if (param0 > -66) {
             field_f = -86;
           }
-          param1 = je.replaceCharacter(80, "", param1, '_');
-          var3 = wa.reverseString((byte) -117, param1);
+          param1 = DefaultWidgetThemeSupport.replaceCharacter(80, "", param1, '_');
+          var3 = ArmourAssetsAndSpriteOutlines.reverseString((byte) -117, param1);
           stackIn_7_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -354,7 +354,7 @@ final class EquipmentInstance {
 
     static {
         field_e = 500;
-        field_b = new im();
+        field_b = new InputValidationStatus();
         field_f = 0;
     }
 }

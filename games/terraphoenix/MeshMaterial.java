@@ -13,7 +13,7 @@ final class MeshMaterial {
         if (param0 != -28186) {
           MeshMaterial.resetStaticState(86);
         }
-        ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
+        ArchiveRequest.field_B[ClientPaneSelection.getSelectedVisibleMenuIndex(23196)].drawInstructionPage(0, 0, 102);
     }
 
     final static Sprite[] buildDecodedRgbSpriteFrames(int param0) {
@@ -26,10 +26,10 @@ final class MeshMaterial {
         Sprite[] var1 = new Sprite[LoginMethodPreference.field_b];
         for (var2 = 0; LoginMethodPreference.field_b > var2; var2++) {
           var3 = MidiNoteMask.field_m[var2] * ArchiveRequest.field_p[var2];
-          var4 = qc.field_b[var2];
+          var4 = ClientStartupAndLoginServices.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = ProxyAuthenticationRequiredException.field_a[dg.bitwiseAnd((int) var4[var6], 255)];
+            var5[var6] = ProxyAuthenticationRequiredException.field_a[AppletAndClientServices.bitwiseAnd((int) var4[var6], 255)];
           }
           var1[var2] = new Sprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], var5);
         }

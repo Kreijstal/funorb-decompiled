@@ -30,19 +30,19 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         var4 = Terraphoenix.field_V;
         try {
           RasterViewport.syncViewportToRasterClip();
-          me.field_m = new int[260];
+          IntegerRecordRequest.field_m = new int[260];
           NumericNameCredentials.field_l = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
-            me.field_m[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
+            IntegerRecordRequest.field_m[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
           }
           if (param0 > -43) {
             field_H = (String) null;
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (me.field_m.length > var5) {
-            me.field_m[var5] = 255;
+          while (IntegerRecordRequest.field_m.length > var5) {
+            IntegerRecordRequest.field_m[var5] = 255;
             var5++;
           }
           return;
@@ -138,7 +138,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         super(0, 0, 476, 225, (WidgetActionListener) null);
         this.field_F = new InteractiveWidget(IndexedSpriteState.field_j, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(StartupFrameRenderer.field_f, (WidgetEventListener) null);
-        this.field_J = new InteractiveWidget(aj.field_c, (WidgetEventListener) null);
+        this.field_J = new InteractiveWidget(AccountErrorAndNoticeLayout.field_c, (WidgetEventListener) null);
         ActionButtonStyle var1 = new ActionButtonStyle();
         this.field_F.listener = (WidgetActionListener) ((Object) var1);
         this.field_G.listener = (WidgetActionListener) ((Object) var1);
@@ -152,7 +152,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_G.field_r = (WidgetEventListener) (this);
         this.field_F.field_r = (WidgetEventListener) (this);
         this.field_J.field_r = (WidgetEventListener) (this);
-        this.field_F.field_x = sj.field_d;
+        this.field_F.field_x = LoginDialogAndParagraphLayout.field_d;
         this.field_J.field_x = FullscreenNoticeType.field_b;
         this.addChild((byte) 95, this.field_G);
         this.addChild((byte) 95, this.field_F);

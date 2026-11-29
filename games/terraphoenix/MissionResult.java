@@ -147,7 +147,7 @@ final class MissionResult {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            va.field_g = param0;
+            GameArchiveAndMembershipSupport.field_g = param0;
             if (param1 != 3) {
               var6 = (java.awt.Component) null;
               MissionResult.attachKeyboardListeners((java.awt.Component) null, (byte) 83);
@@ -207,13 +207,13 @@ final class MissionResult {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          me.detachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) 126);
+          IntegerRecordRequest.detachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) 126);
           AccountServiceResult.detachMouseListeners(-26, (java.awt.Component) ((Object) param0));
           var2_int = 42 % ((param1 - 61) / 32);
-          if (lk.field_d == null) {
+          if (LoginPrefillAndInputSupport.field_d == null) {
             return;
           }
-          lk.field_d.unregister((java.awt.Component) ((Object) param0), (byte) -105);
+          LoginPrefillAndInputSupport.field_d.unregister((java.awt.Component) ((Object) param0), (byte) -105);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

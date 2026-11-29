@@ -34,7 +34,7 @@ final class DequeCursor {
             }
             if (param0 == 8) {
               if (!ArchiveSourceManager.field_b) {
-                param1 = bi.field_c;
+                param1 = AccountEmailAndRegistration.field_c;
               } else {
                 param1 = TextLineMetrics.field_b;
               }

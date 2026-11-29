@@ -13,7 +13,7 @@ final class QuickChatMenu {
     private int field_i;
     static String[] field_d;
 
-    public static void a(int param0) {
+    public static void clearQuickChatMenuStatics(int param0) {
         field_a = null;
         if (param0 != -3864) {
           Sprite[] var2 = (Sprite[]) null;
@@ -98,7 +98,7 @@ final class QuickChatMenu {
         this.field_j = 0;
         if (param3 != -85) {
           PacketBuffer var6 = (PacketBuffer) null;
-          QuickChatMenu.a((byte) -10, (PlatformTaskDispatcher) null, (PacketBuffer) null, 107);
+          QuickChatMenu.readAndQueueReflectionCheckRequest((byte) -10, (PlatformTaskDispatcher) null, (PacketBuffer) null, 107);
         }
         this.field_c = param1 ? true : false;
         if (!this.field_c) {
@@ -170,7 +170,7 @@ final class QuickChatMenu {
         }
     }
 
-    final static void a(byte param0, PlatformTaskDispatcher param1, PacketBuffer param2, int param3) {
+    final static void readAndQueueReflectionCheckRequest(byte param0, PlatformTaskDispatcher param1, PacketBuffer param2, int param3) {
         try {
           int var11_int = 0;
           int var12_int = 0;

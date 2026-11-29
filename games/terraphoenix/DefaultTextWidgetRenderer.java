@@ -343,7 +343,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
     }
 
     final static void showAccountPrompt(int param0) {
-        bj.field_f.replaceContent(new GuestPlayConfirmationForm(), -110);
+        HighscoreAndMembershipAssets.field_f.replaceContent(new GuestPlayConfirmationForm(), -110);
         if (param0 >= -16) {
           field_k = true;
         }

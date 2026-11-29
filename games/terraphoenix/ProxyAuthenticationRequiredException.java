@@ -13,18 +13,18 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static BufferedRandomAccessFile[] field_b;
     static int[] field_a;
 
-    final static void b(int param0) {
+    final static void resetTooltipState(int param0) {
         ArchiveProvider.field_c = false;
-        ea.field_m = -1;
+        CheckboxWidgetRenderer.field_m = -1;
         SquadMemberProfile.field_j = 0;
         if (param0 > 77) {
           CampaignSaveRequest.field_j = null;
-          lb.field_b = -1;
+          EquipmentCategoryLabels.field_b = -1;
           return;
         }
         ProxyAuthenticationRequiredException.clearStaticReferences(27);
         CampaignSaveRequest.field_j = null;
-        lb.field_b = -1;
+        EquipmentCategoryLabels.field_b = -1;
     }
 
     public static void clearStaticReferences(int param0) {

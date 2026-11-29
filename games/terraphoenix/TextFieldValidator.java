@@ -57,7 +57,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final im evaluateValidationStatus(int param0) {
+    final InputValidationStatus evaluateValidationStatus(int param0) {
         if (param0 != 0) {
           field_e = 120;
         }
@@ -74,7 +74,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_l = null;
     }
 
-    abstract im getValidationStatus(String param0, int param1);
+    abstract InputValidationStatus getValidationStatus(String param0, int param1);
 
     final static QuickChatParameterType findQuickChatParameterType(byte param0, int param1) {
         QuickChatParameterType[] var2;

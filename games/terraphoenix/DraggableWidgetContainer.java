@@ -17,7 +17,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         MidiPcmStream stackIn_3_0 = null;
         MidiPcmStream stackIn_11_0 = null;
         if (!param0) {
-          stackIn_11_0 = uk.field_b;
+          stackIn_11_0 = CampaignSaveResponseAndMusic.field_b;
           if (param1 == 6) {
             ((MidiPcmStream) (Object) stackIn_11_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
           } else {
@@ -33,7 +33,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
         } else {
           field_I = -26;
-          stackIn_3_0 = uk.field_b;
+          stackIn_3_0 = CampaignSaveResponseAndMusic.field_b;
           if (param1 == 6) {
             ((MidiPcmStream) (Object) stackIn_3_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
           } else {

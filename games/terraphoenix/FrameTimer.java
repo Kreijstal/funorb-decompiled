@@ -29,7 +29,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(int param0, long param1);
 
-    public static void c(int param0) {
+    public static void clearFrameClockStatics(int param0) {
         field_d = null;
         field_c = null;
         field_f = null;
@@ -63,7 +63,7 @@ abstract class FrameTimer {
                 var2_int = param1 - LevelEditor.field_j.position;
               }
               AccountConnectionState.field_e.readFully(LevelEditor.field_j.payload, var2_int, LevelEditor.field_j.position, (byte) 114);
-              dm.field_c = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
+              ContactLookupAndConnectionTiming.field_c = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
               LevelEditor.field_j.position = LevelEditor.field_j.position + var2_int;
               if (param1 > LevelEditor.field_j.position) {
                 return false;
@@ -111,7 +111,7 @@ abstract class FrameTimer {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          s.field_a.bindAsRenderTarget();
+          StartupLogoAndShieldArtwork.field_a.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           MessageKeys.popRasterState(!param0 ? true : false);
         } catch (RuntimeException runtimeException) {

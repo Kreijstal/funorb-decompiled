@@ -51,12 +51,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var6;
           if (param2 != 5) {
             if (param2 == 256) {
-              var6.addListenerButton((byte) 23, (WidgetEventListener) (this), rb.field_c);
+              var6.addListenerButton((byte) 23, (WidgetEventListener) (this), HighscoreFilterAndRanking.field_c);
             } else {
               stackIn_15_0 = var6;
               stackIn_15_1 = -1;
               if (this.field_qb) {
-                stackIn_16_2 = rb.field_c;
+                stackIn_16_2 = HighscoreFilterAndRanking.field_c;
               } else {
                 stackIn_16_2 = AccountIdentifier.field_b;
               }
@@ -107,7 +107,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = 37 / ((-5 - param4) / 57);
           if (!this.field_jb) {
-            nl.openAppletRelativePage((byte) 8, "tochangedisplayname.ws", dg.getHostApplet(false));
+            ClientOverlayPaneRenderer.openAppletRelativePage((byte) 8, "tochangedisplayname.ws", AppletAndClientServices.getHostApplet(false));
             return;
           }
           NineSliceFrame.setAccountWorkflowState(3, (byte) 1);
@@ -158,7 +158,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void m(int param0) {
+    final static void queueAlternateLoginAction(int param0) {
         NineSliceFrame.setAccountWorkflowState(17, (byte) 1);
         if (param0 > -54) {
           field_gb = false;
@@ -215,7 +215,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void a(String param0, int param1) {
+    final static void onCountryListResponse(String param0, int param1) {
         try {
           if (param1 != 3) {
             ProgressMessageDialog.discardDeclaredStaticReferences(13);

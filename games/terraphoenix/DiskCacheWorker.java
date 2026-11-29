@@ -21,12 +21,12 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearArchiveWorkerStatics(byte param0) {
         field_e = null;
         field_g = null;
         field_a = null;
         if (param0 != 110) {
-          DiskCacheWorker.b(-27);
+          DiskCacheWorker.storeClientRandomSeed(-27);
         }
     }
 
@@ -206,15 +206,15 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void b(int param0) {
+    final static void storeClientRandomSeed(int param0) {
         try {
           int var1 = 0;
           Exception var1_ref_Exception = null;
           Throwable decompiledCaughtException = null;
-          if (mh.field_b != null) {
+          if (GameScoreAndAchievements.field_b != null) {
             try {
-              mh.field_b.seek(false, 0L);
-              mh.field_b.write(-1, 24, LevelEditor.field_j.payload, LevelEditor.field_j.position);
+              GameScoreAndAchievements.field_b.seek(false, 0L);
+              GameScoreAndAchievements.field_b.write(-1, 24, LevelEditor.field_j.payload, LevelEditor.field_j.position);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1_ref_Exception = (Exception) (Object) decompiledCaughtException;

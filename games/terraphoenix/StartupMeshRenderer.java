@@ -113,7 +113,7 @@ final class StartupMeshRenderer {
             }
             var14Lifetime2 = stackIn_16_0;
             var15 = var62[var13] * param1 + (param3 * var63[var13] + var64[var13] * param7) >> 8;
-            stackIn_18_0 = me.field_m;
+            stackIn_18_0 = IntegerRecordRequest.field_m;
             if (var15 < 0) {
               stackIn_19_1 = -var15;
             } else {
@@ -179,7 +179,7 @@ final class StartupMeshRenderer {
               var32 = var30 & 65280;
               var33 = (var28 * var31 & -16711701) >>> 8 | (16711762 & var32 * var28) >>> 8;
               var33 = var33 + 65793 * var29;
-              ag.drawHalfBlendedTriangle(var24, var25, var22, var23, 29842, var33 >> 1 & 8355711, var27, var26);
+              SavedAccountLogin.drawHalfBlendedTriangle(var24, var25, var22, var23, 29842, var33 >> 1 & 8355711, var27, var26);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -227,11 +227,11 @@ final class StartupMeshRenderer {
         SoftwareRasterizer.intersectClip(var9_int, 0, var10, var11 + param3);
         param2.drawAdditive(-1 + param0, param5 - 1, param8);
         param2.drawAdditive(param0 - 1, param5 + 1, param8);
-        SoftwareRasterizer.restoreClip(rb.field_a);
+        SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
         SoftwareRasterizer.intersectClip(1 + var9_int, 0, var10 + 1, var11 + param3);
         param2.drawAdditive(param0 + 1, -1 + param5, param8);
         param2.drawAdditive(param0 + 1, param5 + 1, param8);
-        SoftwareRasterizer.restoreClip(rb.field_a);
+        SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
         var9_int = -param1 - param6 + (param0 + param2.field_p) + param2.field_r;
         var10 = -param7 + (-param6 + (param2.field_r + param2.field_p + param0));
         SoftwareRasterizer.intersectClip(var9_int, -param3 + var11, var10, 480);
@@ -241,11 +241,11 @@ final class StartupMeshRenderer {
         try {
           param2.drawAdditive(-1 + param0, param5 - 1, param8);
           param2.drawAdditive(param0 - 1, param5 + 1, param8);
-          SoftwareRasterizer.restoreClip(rb.field_a);
+          SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
           SoftwareRasterizer.intersectClip(1 + var9_int, -param3 + var11, var10 + 1, 480);
           param2.drawAdditive(param0 + 1, param5 - 1, param8);
           param2.drawAdditive(1 + param0, param5 + 1, param8);
-          SoftwareRasterizer.restoreClip(rb.field_a);
+          SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "lm.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

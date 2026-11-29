@@ -61,7 +61,7 @@ final class ActionButtonStyle extends DefaultTextWidgetRenderer {
           }
           stackIn_19_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_19_0;
-          bk.drawTintedHorizontalThreeSlice(param0 + param1.y + (-this.field_y[0].field_u + param1.height >> 1), var7, param1.x + param2, param1.width, this.field_y, 0);
+          ClientPaneSelection.drawTintedHorizontalThreeSlice(param0 + param1.y + (-this.field_y[0].field_u + param1.height >> 1), var7, param1.x + param2, param1.width, this.field_y, 0);
           this.field_j.drawParagraph(param1.text, param2 + param1.x, param1.y + (param0 - 2), param1.width, param1.height, var8, -1, 1, 1, this.field_j.field_s);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -88,7 +88,7 @@ final class ActionButtonStyle extends DefaultTextWidgetRenderer {
     }
 
     private ActionButtonStyle(int param0, int param1, int param2) {
-        this.field_y = i.field_c;
+        this.field_y = ClientArchiveResources.field_c;
         this.field_w = param1;
         this.field_u = param2;
         this.field_v = param0;

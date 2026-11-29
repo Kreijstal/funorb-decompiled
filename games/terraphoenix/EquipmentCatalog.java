@@ -18,7 +18,7 @@ final class EquipmentCatalog {
           var2 = (ChatMessage) null;
           EquipmentCatalog.appendUniqueChatMessage((ChatMessage) null, (byte) -95);
         }
-        stackIn_6_0 = (AccountConnectionState.field_e != null) && (mh.field_a.isEstablishedAccountConnectionPhase(true));
+        stackIn_6_0 = (AccountConnectionState.field_e != null) && (GameScoreAndAchievements.field_a.isEstablishedAccountConnectionPhase(true));
         return stackIn_6_0;
     }
 

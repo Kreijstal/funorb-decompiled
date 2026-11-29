@@ -31,14 +31,14 @@ final class BitPacketBuffer extends PacketBuffer {
         while (param1 > var4) {
           incrementValue$0 = var3;
           var3++;
-          var5 = var5 + ((ai.field_a[var4] & this.payload[incrementValue$0]) << param1 - var4);
+          var5 = var5 + ((ClientNoticeSelectionState.field_a[var4] & this.payload[incrementValue$0]) << param1 - var4);
           param1 = param1 - var4;
           var4 = 8;
         }
         if (param1 != var4) {
-          var5 = var5 + (this.payload[var3] >> -param1 + var4 & ai.field_a[param1]);
+          var5 = var5 + (this.payload[var3] >> -param1 + var4 & ClientNoticeSelectionState.field_a[param1]);
         } else {
-          var5 = var5 + (ai.field_a[var4] & this.payload[var3]);
+          var5 = var5 + (ClientNoticeSelectionState.field_a[var4] & this.payload[var3]);
         }
         return var5;
     }
@@ -55,7 +55,7 @@ final class BitPacketBuffer extends PacketBuffer {
         int var3 = Terraphoenix.field_V;
         IndexedSprite[] var1 = new IndexedSprite[LoginMethodPreference.field_b];
         for (var2 = 0; var2 < LoginMethodPreference.field_b; var2++) {
-          var1[var2] = new IndexedSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], qc.field_b[var2], ProxyAuthenticationRequiredException.field_a);
+          var1[var2] = new IndexedSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], ClientStartupAndLoginServices.field_b[var2], ProxyAuthenticationRequiredException.field_a);
         }
         if (param0 != -28336) {
           String var4 = (String) null;
@@ -69,7 +69,7 @@ final class BitPacketBuffer extends PacketBuffer {
         if (param0 > -124) {
           field_p = (QuickChatParameterType) null;
         }
-        return (int)(1000000000L / dm.field_f);
+        return (int)(1000000000L / ContactLookupAndConnectionTiming.field_f);
     }
 
     final void beginBitAccess(int param0) {
@@ -100,12 +100,12 @@ final class BitPacketBuffer extends PacketBuffer {
         var1 = new Sprite[LoginMethodPreference.field_b];
         for (var2 = param0; var2 < LoginMethodPreference.field_b; var2++) {
           var3 = ArchiveRequest.field_p[var2] * MidiNoteMask.field_m[var2];
-          var21 = qc.field_b[var2];
+          var21 = ClientStartupAndLoginServices.field_b[var2];
           if (!RasterStateSnapshot.field_k[var2]) {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var3 > var6; var6++) {
-              var10[var6] = ProxyAuthenticationRequiredException.field_a[dg.bitwiseAnd(255, (int) var21[var6])];
+              var10[var6] = ProxyAuthenticationRequiredException.field_a[AppletAndClientServices.bitwiseAnd(255, (int) var21[var6])];
             }
             var1[var2] = new Sprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], var22);
           } else {
@@ -117,7 +117,7 @@ final class BitPacketBuffer extends PacketBuffer {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = ResizableModalDialog.bitwiseOr(ProxyAuthenticationRequiredException.field_a[dg.bitwiseAnd((int) var21[var7], 255)], dg.bitwiseAnd((int) var16[var7], 255) << 24);
+              var6_ref_int__[var7] = ResizableModalDialog.bitwiseOr(ProxyAuthenticationRequiredException.field_a[AppletAndClientServices.bitwiseAnd((int) var21[var7], 255)], AppletAndClientServices.bitwiseAnd((int) var16[var7], 255) << 24);
             }
             var1[var2] = (Sprite) ((Object) new ArgbSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], var17));
           }

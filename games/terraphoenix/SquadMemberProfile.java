@@ -55,22 +55,22 @@ final class SquadMemberProfile {
           }
           try {
             if (StripedProgressWidget.field_N == 0) {
-              bj.field_c = mc.field_b.requestDirectSocket(ArmorDefinition.field_h, InteractiveWidget.field_B, (byte) 60);
+              HighscoreAndMembershipAssets.field_c = PanelAndSpriteSupport.field_b.requestDirectSocket(ArmorDefinition.field_h, InteractiveWidget.field_B, (byte) 60);
               StripedProgressWidget.field_N = StripedProgressWidget.field_N + 1;
             }
             if (1 == StripedProgressWidget.field_N) {
-              if (bj.field_c.status == 2) {
+              if (HighscoreAndMembershipAssets.field_c.status == 2) {
                 stackIn_14_0 = AccountConnectionPhase.recordArchiveConnectionFailure(-1, (byte) -112);
                 return stackIn_14_0;
               }
-              if (bj.field_c.status == 1) {
+              if (HighscoreAndMembershipAssets.field_c.status == 1) {
                 StripedProgressWidget.field_N = StripedProgressWidget.field_N + 1;
               }
             }
             if (StripedProgressWidget.field_N == 2) {
-              BattleProjectile.field_l = new BufferedSocket((java.net.Socket) (bj.field_c.result), mc.field_b);
+              BattleProjectile.field_l = new BufferedSocket((java.net.Socket) (HighscoreAndMembershipAssets.field_c.result), PanelAndSpriteSupport.field_b);
               var2 = new PacketBuffer(13);
-              EditableTextField.writeClientVersionHeader(BeveledTextFieldStyle.field_y, -25563, var2, AccountCreationResultPanel.field_wb, ai.field_c);
+              EditableTextField.writeClientVersionHeader(BeveledTextFieldStyle.field_y, -25563, var2, AccountCreationResultPanel.field_wb, ClientNoticeSelectionState.field_c);
               var2.writeByte(15, -121);
               var2.writeInt(ArchiveRequest.field_v, 8959);
               BattleProjectile.field_l.enqueueWrite(13, 0, (byte) -97, var2.payload);
@@ -99,8 +99,8 @@ final class SquadMemberProfile {
               stackIn_39_0 = -1;
               return stackIn_39_0;
             }
-            StandardContentDialog.field_kb.attachSocket(-1456343840, BattleProjectile.field_l, dg.field_b);
-            bj.field_c = null;
+            StandardContentDialog.field_kb.attachSocket(-1456343840, BattleProjectile.field_l, AppletAndClientServices.field_b);
+            HighscoreAndMembershipAssets.field_c = null;
             BattleProjectile.field_l = null;
             StripedProgressWidget.field_N = 0;
             stackIn_35_0 = 0;
@@ -130,7 +130,7 @@ final class SquadMemberProfile {
           var2 = var2 + this.field_i.field_d * EquipmentCatalog.field_c[this.field_i.field_g].field_s;
         }
         if (null != this.field_m) {
-          var2 = var2 + sj.field_a[this.field_m.field_f].field_f;
+          var2 = var2 + LoginDialogAndParagraphLayout.field_a[this.field_m.field_f].field_f;
         }
         this.field_x = var2;
         var2 = var2 - this.field_v;
@@ -245,7 +245,7 @@ final class SquadMemberProfile {
 
     final static void drawSharedPanelFrame(int param0) {
         int var1 = LevelEditor.getSharedPanelWidth(-1);
-        int var2 = mc.getSharedPanelHeight(55);
+        int var2 = PanelAndSpriteSupport.getSharedPanelHeight(55);
         FullscreenFocusCanvas.field_a.drawFrame(var1 + (LoginCredentials.field_e << 1), ProgressSubmission.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + CampaignDataRequest.field_m);
         if (param0 != -6513) {
           field_p = (String) null;
@@ -263,7 +263,7 @@ final class SquadMemberProfile {
           this.field_d == 2 ||
           this.field_d == 9) {
           this.field_y = false;
-          var2 = rl.field_b;
+          var2 = LoginReconnectState.field_b;
         }
         this.field_g = (int)(Math.random() * (double)var2.length);
         if (param0 != 85) {
@@ -356,7 +356,7 @@ final class SquadMemberProfile {
         }
         String[] var2 = PasswordValidator.field_r;
         if (!this.field_y) {
-          var2 = rl.field_b;
+          var2 = LoginReconnectState.field_b;
         }
         int var3 = 127 & this.field_g;
         if (var3 > var2.length) {
@@ -405,7 +405,7 @@ final class SquadMemberProfile {
         }
         scanLoop1: while (param1 < AccountRequestState.field_f.stringWidth(var3Lifetime2)) {
           if (var4 > 1) {
-            var3Lifetime2 = mm.characterToString(this.field_n.charAt(0), 0);
+            var3Lifetime2 = AccountFormLabels.characterToString(this.field_n.charAt(0), 0);
             var5 = 1;
             while (var5 < var4) {
               stackIn_17_0 = this.field_n.length();
@@ -459,7 +459,7 @@ final class SquadMemberProfile {
           break;
         }
         if (param1 < AccountRequestState.field_f.stringWidth(var3Lifetime2)) {
-          var8 = mm.characterToString(this.field_z.charAt(0), 0);
+          var8 = AccountFormLabels.characterToString(this.field_z.charAt(0), 0);
           var3Lifetime2 = var8;
           var3Lifetime2 = var8;
           var3Lifetime2 = var8;

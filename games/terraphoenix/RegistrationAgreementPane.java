@@ -17,7 +17,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var6 = 0;
         try {
           this.field_H = param0;
-          this.field_G = new InteractiveWidget(rj.field_e, (WidgetEventListener) null);
+          this.field_G = new InteractiveWidget(DialogFadePhase.field_e, (WidgetEventListener) null);
           this.field_G.listener = (WidgetActionListener) ((Object) new ActionButtonStyle());
           var7 = MessageKeys.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag((byte) -69), this.getAgreementLinkClosingTag(false)}, -1, ArchiveRequest.field_y);
           var3 = 20;
@@ -100,7 +100,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
         AchievementUpdateRequest var8 = new AchievementUpdateRequest(param3, param6, param1, param4, param2, param5);
         ActionButtonStyle.field_s.addFirst(var8, -16611);
-        qc.writeAchievementUpdate(param0, var8, (byte) -7);
+        ClientStartupAndLoginServices.writeAchievementUpdate(param0, var8, (byte) -7);
         return var8;
     }
 
@@ -229,7 +229,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
                     } else {
                       var19 = SoftwareRasterizer.field_i[var8];
                       var20 = 16711935 & (var19 & 16711935) * var17 + (var18 & 16711935) * var16 >> 8;
-                      SoftwareRasterizer.field_i[var8] = var20 + dg.bitwiseAnd(dg.bitwiseAnd(65280, var19) * var17 + dg.bitwiseAnd(65280, var18) * var16 >> 8, 65280);
+                      SoftwareRasterizer.field_i[var8] = var20 + AppletAndClientServices.bitwiseAnd(AppletAndClientServices.bitwiseAnd(65280, var19) * var17 + AppletAndClientServices.bitwiseAnd(65280, var18) * var16 >> 8, 65280);
                     }
                   }
                   var8++;

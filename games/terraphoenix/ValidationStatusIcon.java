@@ -36,10 +36,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
 
     final static boolean isAlternateAccountNameMode(byte param0) {
         if (param0 == 105) {
-          return pe.field_a == SectorCacheStore.field_d ? true : false;
+          return MissionDebriefLabels.field_a == SectorCacheStore.field_d ? true : false;
         }
         ValidationStatusIcon.clearDeclaredStaticReferences((byte) -23);
-        return pe.field_a == SectorCacheStore.field_d ? true : false;
+        return MissionDebriefLabels.field_a == SectorCacheStore.field_d ? true : false;
     }
 
     final String getTooltipText(int param0) {
@@ -143,7 +143,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final void drawWidget(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
-        im var8;
+        InputValidationStatus var8;
         int var9;
         int var10;
         int var11;
@@ -162,7 +162,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var10Lifetime2;
         int var9Lifetime3;
         int var10Lifetime3;
-        im var8Lifetime1;
+        InputValidationStatus var8Lifetime1;
         var11 = Terraphoenix.field_V;
         super.drawWidget(param0, -114, param2, param3);
         if (param2 != 0) {
@@ -172,7 +172,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param1 <= -106) {
           var6 = (this.height >> 1) + (param3 + this.y);
           var8 = this.field_K.getValidationStatus(-16323);
-          if (kj.field_d == var8) {
+          if (CheckboxHighlightRenderer.field_d == var8) {
             var16 = AccountRequestState.field_c[0];
             var9 = var16.field_q << 1;
             var10 = var16.field_u << 1;
@@ -204,7 +204,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               var17.drawAdditive(var5 - (var17.field_r >> 1), var6 - (var17.field_t >> 1), 256);
               return;
             }
-            if (dg.field_c != var8) {
+            if (AppletAndClientServices.field_c != var8) {
               return;
             }
             var18 = AccountRequestState.field_c[1];
@@ -231,7 +231,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         field_O = (String[]) null;
         var6Lifetime1 = (this.height >> 1) + (param3 + this.y);
         var8Lifetime1 = this.field_K.getValidationStatus(-16323);
-        if (kj.field_d == var8Lifetime1) {
+        if (CheckboxHighlightRenderer.field_d == var8Lifetime1) {
           var20 = AccountRequestState.field_c[0];
           var9Lifetime1 = var20.field_q << 1;
           var10Lifetime1 = var20.field_u << 1;
@@ -263,7 +263,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var21.drawAdditive(var5 - (var21.field_r >> 1), var6Lifetime1 - (var21.field_t >> 1), 256);
             return;
           }
-          if (dg.field_c != var8Lifetime1) {
+          if (AppletAndClientServices.field_c != var8Lifetime1) {
             return;
           }
           var22 = AccountRequestState.field_c[1];

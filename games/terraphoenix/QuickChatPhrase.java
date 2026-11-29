@@ -47,7 +47,7 @@ final class QuickChatPhrase extends DualLinkNode {
         return (Terraphoenix.field_O & 1 << param0) != 0 ? true : false;
     }
 
-    final static void a(int param0, BitmapFont param1, int param2, int param3, Sprite[] param4, int param5, Sprite[] param6, byte param7, int param8, int param9, int param10, int param11, int param12, Sprite[] param13, int param14, int param15, BitmapFont param16, int param17, int param18, int param19, int param20) {
+    final static void configureNoticeThemeFromSprites(int param0, BitmapFont param1, int param2, int param3, Sprite[] param4, int param5, Sprite[] param6, byte param7, int param8, int param9, int param10, int param11, int param12, Sprite[] param13, int param14, int param15, BitmapFont param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -62,7 +62,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          gj.configureClientNoticeTheme(new NineSliceFrame(param4), new NineSliceFrame(param13), 0, param3, param1, param11, param17, param12, param8, param20, param19, param9, param10, param5, new NineSliceFrame(param6), param18, param0, param16, param14, param2, param15);
+          GameLoginAndNoticeSupport.configureClientNoticeTheme(new NineSliceFrame(param4), new NineSliceFrame(param13), 0, param3, param1, param11, param17, param12, param8, param20, param19, param9, param10, param5, new NineSliceFrame(param6), param18, param0, param16, param14, param2, param15);
           if (param7 != 77) {
             QuickChatPhrase.getActiveGameCanvas(-5);
           }
@@ -207,7 +207,7 @@ final class QuickChatPhrase extends DualLinkNode {
               }
             }
           } else {
-            this.field_t = nc.splitOnCharacter(14352, param0.readString(-1), '<');
+            this.field_t = ServiceLookupAndEmailCharacters.splitOnCharacter(14352, param0.readString(-1), '<');
           }
           if (param1 <= 111) {
             QuickChatPhrase.hasGameFeatureFlag(13, 47);

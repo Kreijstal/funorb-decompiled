@@ -607,8 +607,8 @@ final class LevelMap {
                 this.state.field_j <= (1 + var3)) {
                 if (this.state.field_N == 1 &&
                   AgeValidator.field_q == null) {
-                  sj.field_b = -(var5 * 32) + 32 * var4;
-                  vf.field_a = -1;
+                  LoginDialogAndParagraphLayout.field_b = -(var5 * 32) + 32 * var4;
+                  AccountCreationAndTokenLogin.field_a = -1;
                   IntrusiveNode.field_c = -1;
                   ArmorDefinition.field_c = var4 * 16 + var5 * 16;
                 }
@@ -2877,7 +2877,7 @@ final class LevelMap {
           if (null != this.state) {
             var4 = this.state.field_F;
           }
-          var5 = 320 - sj.field_b;
+          var5 = 320 - LoginDialogAndParagraphLayout.field_b;
           var6 = -ArmorDefinition.field_c + 240;
           var7 = 0;
           var8 = 1 + this.field_b - 2;
@@ -2894,13 +2894,13 @@ final class LevelMap {
           } else {
             var6 -= 32;
           }
-          if (null != u.field_a) {
-            u.field_a.bindAsRenderTarget();
+          if (null != ClientErrorsAndLoadingText.field_a) {
+            ClientErrorsAndLoadingText.field_a.bindAsRenderTarget();
             SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
             DequeCursor.field_f.setAsRasterTarget(0);
           }
           IntrusiveNode.field_c = -1;
-          vf.field_a = -1;
+          AccountCreationAndTokenLogin.field_a = -1;
           var11 = var7;
           scanLoop1: while (true) {
             if (var8 >= var11) {
@@ -2936,7 +2936,7 @@ final class LevelMap {
                       while (true) {
                         if (var11 != 0 &&
                           var12 != 0) {
-                          pf.drawFaintMapBoundaryScenery(this.state, (byte) 71, var5, var6);
+                          InstructionPanelArtwork.drawFaintMapBoundaryScenery(this.state, (byte) 71, var5, var6);
                         } else {
                           MarkerScaleWidget.drawMapBoundaryScenery((byte) -80, this.state, var5, var6);
                         }
@@ -2944,7 +2944,7 @@ final class LevelMap {
                           decompiledFrameCompleted7 = false;
                           break;
                         }
-                        if (~vf.field_a != ~var12) {
+                        if (~AccountCreationAndTokenLogin.field_a != ~var12) {
                           decompiledFrameCompleted6 = false;
                           break;
                         }
@@ -2954,7 +2954,7 @@ final class LevelMap {
                         }
                         var13 = 0;
                         while (!(AchievementUpdateRequest.field_p < var13)) {
-                          var14 = this.getTileAtLayer(-124, vf.field_a, var13, IntrusiveNode.field_c);
+                          var14 = this.getTileAtLayer(-124, AccountCreationAndTokenLogin.field_a, var13, IntrusiveNode.field_c);
                           stackIn_89_0 = var14;
                           if (stackIn_89_0 != null) {
                             var15 = NumericNameCredentials.field_p[0];
@@ -2978,7 +2978,7 @@ final class LevelMap {
                               var15 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15) {
-                              ve.drawDepthTestedBattleSprite((Sprite) (var15), -5353, var6 + 144 * var13, var6 - var13 * 48, -24 + var5);
+                              BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var15), -5353, var6 + 144 * var13, var6 - var13 * 48, -24 + var5);
                             }
                           } else {
                             var15 = NumericNameCredentials.field_p[0];
@@ -2988,11 +2988,11 @@ final class LevelMap {
                               var15 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15) {
-                              ve.drawDepthTestedBattleSprite((Sprite) (var15), -5353, var6 + 144 * var13, var6 - 48 * var13, var5 - 24);
+                              BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var15), -5353, var6 + 144 * var13, var6 - 48 * var13, var5 - 24);
                             }
                             var16 = null;
                             if (!param1) {
-                              u.field_a.bindAsRenderTarget();
+                              ClientErrorsAndLoadingText.field_a.bindAsRenderTarget();
                               SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
                             } else {
@@ -3007,21 +3007,21 @@ final class LevelMap {
                               SoftwareRasterizer.setPixel(64, 139, 16777215);
                               SoftwareRasterizer.setPixel(95, 124, 16777215);
                               DequeCursor.field_f.setAsRasterTarget(0);
-                              u.field_a.bindAsRenderTarget();
+                              ClientErrorsAndLoadingText.field_a.bindAsRenderTarget();
                               ((Sprite) (var16)).drawOpaque(0, 0);
                               if (this.state != null &&
                                 0 < this.state.field_L) {
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16744576);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16728128);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8388608);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4194304);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16777215);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16744576);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16728128);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 8388608);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 4194304);
                               } else {
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8454016);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4259648);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 32768);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16384);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16777215);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 8454016);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 4259648);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 32768);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16384);
                               }
                               ((Sprite) (var16)).drawSilhouette(0, 0, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
@@ -3045,7 +3045,7 @@ final class LevelMap {
                         if (Math.abs(this.state.field_y - var5) + Math.abs(-var13Lifetime2 + (-var6 + this.state.field_j)) * 2 < 32 &&
                           param1 &&
                           !this.state.field_w) {
-                          vf.field_a = var12;
+                          AccountCreationAndTokenLogin.field_a = var12;
                           IntrusiveNode.field_c = var11;
                           LoginMethodCode.field_d = AchievementUpdateRequest.field_p;
                         }
@@ -3060,12 +3060,12 @@ final class LevelMap {
                           var13Lifetime2 + (var6 - 8) <= this.editor.field_d &&
                           var13Lifetime2 + (var6 + 8) >= this.editor.field_d) {
                           LoginMethodCode.field_d = 0;
-                          vf.field_a = var12;
+                          AccountCreationAndTokenLogin.field_a = var12;
                           IntrusiveNode.field_c = var11;
                           if (~var11 == ~IntrusiveNode.field_c &&
-                            ~vf.field_a == ~var12 &&
+                            ~AccountCreationAndTokenLogin.field_a == ~var12 &&
                             param1) {
-                            SoftwareRasterizer.addRadialGlow(var5 << 4, var6 << 4, 384, 255, bj.field_d);
+                            SoftwareRasterizer.addRadialGlow(var5 << 4, var6 << 4, 384, 255, HighscoreAndMembershipAssets.field_d);
                           }
                         }
                       }
@@ -3080,14 +3080,14 @@ final class LevelMap {
                           stackIn_104_3 = var4;
                           stackIn_104_4 = var6;
                           stackIn_104_5 = 125;
-                          stackIn_105_6 = (var11 == IntrusiveNode.field_c) && (~vf.field_a == ~var12) && (param1);
+                          stackIn_105_6 = (var11 == IntrusiveNode.field_c) && (~AccountCreationAndTokenLogin.field_a == ~var12) && (param1);
                           var3_int = ((MapTile) (Object) stackIn_104_0).drawIsometricTileStack(stackIn_104_1, stackIn_104_2, (BattleProjectile[]) (stackIn_104_3), stackIn_104_4, (byte) stackIn_104_5, stackIn_105_6);
                         }
                         if (IntrusiveNode.field_c != var11) {
                           decompiledFrameCompleted3 = false;
                           break;
                         }
-                        if (~vf.field_a != ~var12) {
+                        if (~AccountCreationAndTokenLogin.field_a != ~var12) {
                           decompiledFrameCompleted2 = false;
                           break;
                         }
@@ -3097,7 +3097,7 @@ final class LevelMap {
                         }
                         var13Lifetime2 = 0;
                         while (!(AchievementUpdateRequest.field_p < var13Lifetime2)) {
-                          var14Lifetime2 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime2, IntrusiveNode.field_c);
+                          var14Lifetime2 = this.getTileAtLayer(-124, AccountCreationAndTokenLogin.field_a, var13Lifetime2, IntrusiveNode.field_c);
                           stackIn_89_0Lifetime2 = var14Lifetime2;
                           if (stackIn_89_0Lifetime2 != null) {
                             var15Lifetime2 = NumericNameCredentials.field_p[0];
@@ -3121,7 +3121,7 @@ final class LevelMap {
                               var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
-                              ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - var13Lifetime2 * 48, -24 + var5);
+                              BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - var13Lifetime2 * 48, -24 + var5);
                             }
                           } else {
                             var15Lifetime2 = NumericNameCredentials.field_p[0];
@@ -3131,11 +3131,11 @@ final class LevelMap {
                               var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
-                              ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - 48 * var13Lifetime2, var5 - 24);
+                              BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - 48 * var13Lifetime2, var5 - 24);
                             }
                             var16Lifetime2 = null;
                             if (!param1) {
-                              u.field_a.bindAsRenderTarget();
+                              ClientErrorsAndLoadingText.field_a.bindAsRenderTarget();
                               SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
                             } else {
@@ -3150,21 +3150,21 @@ final class LevelMap {
                               SoftwareRasterizer.setPixel(64, 139, 16777215);
                               SoftwareRasterizer.setPixel(95, 124, 16777215);
                               DequeCursor.field_f.setAsRasterTarget(0);
-                              u.field_a.bindAsRenderTarget();
+                              ClientErrorsAndLoadingText.field_a.bindAsRenderTarget();
                               ((Sprite) (var16Lifetime2)).drawOpaque(0, 0);
                               if (this.state != null &&
                                 0 < this.state.field_L) {
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16744576);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16728128);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8388608);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4194304);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16777215);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16744576);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16728128);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 8388608);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 4194304);
                               } else {
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8454016);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4259648);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 32768);
-                                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16384);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16777215);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 8454016);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 4259648);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 32768);
+                                NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16384);
                               }
                               ((Sprite) (var16Lifetime2)).drawSilhouette(0, 0, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
@@ -3189,7 +3189,7 @@ final class LevelMap {
                     (decompiledFrameCompleted1) &&
                     (decompiledFrameCompleted0)) {
                     while (IntrusiveNode.field_c == var11) {
-                      if (~vf.field_a != ~var12) {
+                      if (~AccountCreationAndTokenLogin.field_a != ~var12) {
                         break;
                       }
                       if (!param1) {
@@ -3197,7 +3197,7 @@ final class LevelMap {
                       }
                       var13Lifetime1 = 0;
                       while (!(AchievementUpdateRequest.field_p < var13Lifetime1)) {
-                        var14Lifetime1 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime1, IntrusiveNode.field_c);
+                        var14Lifetime1 = this.getTileAtLayer(-124, AccountCreationAndTokenLogin.field_a, var13Lifetime1, IntrusiveNode.field_c);
                         stackIn_89_0Lifetime1 = var14Lifetime1;
                         if (stackIn_89_0Lifetime1 != null) {
                           var15Lifetime1 = NumericNameCredentials.field_p[0];
@@ -3221,7 +3221,7 @@ final class LevelMap {
                             var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
                           if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
-                            ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - var13Lifetime1 * 48, -24 + var5);
+                            BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - var13Lifetime1 * 48, -24 + var5);
                           }
                         } else {
                           var15Lifetime1 = NumericNameCredentials.field_p[0];
@@ -3231,11 +3231,11 @@ final class LevelMap {
                             var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
                           if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
-                            ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - 48 * var13Lifetime1, var5 - 24);
+                            BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - 48 * var13Lifetime1, var5 - 24);
                           }
                           var16Lifetime1 = null;
                           if (!param1) {
-                            u.field_a.bindAsRenderTarget();
+                            ClientErrorsAndLoadingText.field_a.bindAsRenderTarget();
                             SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
                             DequeCursor.field_f.setAsRasterTarget(0);
                           } else {
@@ -3250,21 +3250,21 @@ final class LevelMap {
                             SoftwareRasterizer.setPixel(64, 139, 16777215);
                             SoftwareRasterizer.setPixel(95, 124, 16777215);
                             DequeCursor.field_f.setAsRasterTarget(0);
-                            u.field_a.bindAsRenderTarget();
+                            ClientErrorsAndLoadingText.field_a.bindAsRenderTarget();
                             ((Sprite) (var16Lifetime1)).drawOpaque(0, 0);
                             if (this.state != null &&
                               0 < this.state.field_L) {
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16744576);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16728128);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8388608);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4194304);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16777215);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16744576);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16728128);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 8388608);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 4194304);
                             } else {
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8454016);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4259648);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 32768);
-                              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16384);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16777215);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 8454016);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 4259648);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 32768);
+                              NodeHashTableIterator.outlineSpriteMask((byte) -86, ClientErrorsAndLoadingText.field_a, 16384);
                             }
                             ((Sprite) (var16Lifetime1)).drawSilhouette(0, 0, 0);
                             DequeCursor.field_f.setAsRasterTarget(0);
@@ -3288,8 +3288,8 @@ final class LevelMap {
               var11++;
               continue scanLoop1;
             }
-            if (null != u.field_a) {
-              u.field_a.draw(DebriefDiscardText.field_b, NumericNameCredentials.field_n);
+            if (null != ClientErrorsAndLoadingText.field_a) {
+              ClientErrorsAndLoadingText.field_a.draw(DebriefDiscardText.field_b, NumericNameCredentials.field_n);
             }
             stackIn_189_0 = param0 ? 1 : 0;
             break;
@@ -3355,7 +3355,7 @@ final class LevelMap {
           SoftwareRasterizer.drawRectangleOutline(-2 + var4_int, -2 + var5, 4 + 5 * this.field_b, 5 * this.field_e + 4, 0);
           SoftwareRasterizer.drawRectangleOutline(-1 + var4_int, var5 - 1, 2 + this.field_b * 5, 2 + 5 * this.field_e, 6645093);
           SoftwareRasterizer.fillRectangle(var4_int, var5, this.field_b * 5, this.field_e * 5, 0);
-          vf.field_a = -1;
+          AccountCreationAndTokenLogin.field_a = -1;
           IntrusiveNode.field_c = -1;
           var8 = 5597743;
           var9 = 6473014;
@@ -3376,7 +3376,7 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(SecondaryNodeHashTable.field_e, var6, var7, 16777215, -1);
             AccountRequestState.field_f.drawString(SecondaryNodeHashTable.field_e, 1 + var6, var7, 16777215, -1);
             var7 = var7 + (6 + var16_int);
-            AccountRequestState.field_f.drawString(kj.field_a, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(CheckboxHighlightRenderer.field_a, var6, var7, 16777215, -1);
             var7 = var7 + (var16_int + 6);
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var8);
             AccountRequestState.field_f.drawString(LoginMethodCode.field_e, var6, var7, 16777215, -1);
@@ -3388,7 +3388,7 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(GameAssetState.field_c, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             var7 += 6;
-            AccountRequestState.field_f.drawString(mm.field_g, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(AccountFormLabels.field_g, var6, var7, 16777215, -1);
             var7 = var7 + (var16_int + 6);
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var11);
             AccountRequestState.field_f.drawString(NineSliceFrame.field_c, var6, var7, 16777215, -1);
@@ -3406,13 +3406,13 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(RadialSelectorWidget.field_O, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, -11 + var7, 12, 12, 16777215);
-            AccountRequestState.field_f.drawString(rj.field_b, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(DialogFadePhase.field_b, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             QuickChatParameterType.field_b[0].drawHalfSize(-2 + var6, -13 + var7);
             AccountRequestState.field_f.drawString(StripedProgressWidget.field_H, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             QuickChatParameterType.field_b[6].drawHalfSize(-2 + var6, -13 + var7);
-            AccountRequestState.field_f.drawString(f.field_h, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(RadialSelectorRenderer.field_h, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
           }
           if (param2 != 50) {
@@ -3567,7 +3567,7 @@ final class LevelMap {
                         var22Lifetime1 = 1;
                       }
                       if (var22Lifetime1 != 0) {
-                        var19 = (int)(128.0 + 64.0 * Math.sin((double)(-var18) + (mm.field_f * 2.0 + (double)var17))) * 65793;
+                        var19 = (int)(128.0 + 64.0 * Math.sin((double)(-var18) + (AccountFormLabels.field_f * 2.0 + (double)var17))) * 65793;
                       }
                       if (var19 != 0) {
                         SoftwareRasterizer.fillRectangle(var6Lifetime1, var7Lifetime1, 5, 5, var19);
@@ -3596,7 +3596,7 @@ final class LevelMap {
                         var7Lifetime1 <= this.state.field_j &&
                         5 + var7Lifetime1 > this.state.field_j) {
                         IntrusiveNode.field_c = var17;
-                        vf.field_a = var18;
+                        AccountCreationAndTokenLogin.field_a = var18;
                       }
                       if (var20.field_a ||
                         !var20.field_d) {
@@ -3647,8 +3647,8 @@ final class LevelMap {
               AchievementUpdateRequest.field_p = 0;
             }
             if (param2 == 50) {
-              var7Lifetime1Lifetime1 = -(sj.field_b * 5 / 64) + var5 + 5 * ArmorDefinition.field_c / 32;
-              var6Lifetime1Lifetime1 = sj.field_b * 5 / 64 + (var4_int + 5 * ArmorDefinition.field_c / 32);
+              var7Lifetime1Lifetime1 = -(LoginDialogAndParagraphLayout.field_b * 5 / 64) + var5 + 5 * ArmorDefinition.field_c / 32;
+              var6Lifetime1Lifetime1 = LoginDialogAndParagraphLayout.field_b * 5 / 64 + (var4_int + 5 * ArmorDefinition.field_c / 32);
               var16_intLifetime1 = 48;
               SoftwareRasterizer.setClip(var4_int, var5, var4_int + 5 * this.field_b, this.field_e * 5 + var5);
               SoftwareRasterizer.drawLine(-var16_intLifetime1 + (2 + var6Lifetime1Lifetime1), 2 + var7Lifetime1Lifetime1, 2 + var6Lifetime1Lifetime1, -var16_intLifetime1 + var7Lifetime1Lifetime1 + 2, 16777215);
@@ -3912,7 +3912,7 @@ final class LevelMap {
           regionExit1: {
             this.field_m = 0;
             this.state = param0;
-            sj.field_b = 0;
+            LoginDialogAndParagraphLayout.field_b = 0;
             ArmorDefinition.field_c = 0;
             GameApplet.field_m = false;
             CampaignDataRequest.field_n = 0;

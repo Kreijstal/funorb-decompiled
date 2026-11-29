@@ -59,7 +59,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         var5 = Terraphoenix.field_V;
         try {
           ArchiveProvider.field_d = ArchiveProvider.field_d + 65536;
-          while (65536 <= li.multiplyFixed16(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
+          while (65536 <= MembershipOfferParameters.multiplyFixed16(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
             ClientException.field_e = ClientException.field_e + 1;
             ArchiveProvider.field_d = ArchiveProvider.field_d - ByteStorage.field_e;
           }
@@ -92,7 +92,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             }
             if (ByteStorage.field_f <= ProgressSubmission.field_p) {
               AchievementNotification.field_h = ProgressSubmission.field_q;
-              if (ve.field_c) {
+              if (BattleSpriteRasterizer.field_c) {
                 ProgressSubmission.field_q = ProgressSubmission.field_q + 1;
                 if (var2_int <= ProgressSubmission.field_q) {
                   ProgressSubmission.field_q = ProgressSubmission.field_q - var2_int;
@@ -106,7 +106,7 @@ abstract class ResizableModalDialog extends ModalDialog {
               ProgressSubmission.field_p = ProgressSubmission.field_p - ByteStorage.field_f;
             }
             if (ByteStorage.field_c < ProgressSubmission.field_p) {
-              ve.field_c = true;
+              BattleSpriteRasterizer.field_c = true;
             }
           }
           if (AccountConnectionState.field_a != null) {
@@ -115,15 +115,15 @@ abstract class ResizableModalDialog extends ModalDialog {
             if (DiskArchiveRequest.field_I != 0 &&
               StartupMeshRenderer.field_c > var3 &&
               StartupMeshRenderer.field_c < var3 + AccountConnectionState.field_a.field_t) {
-              if (-AccountConnectionState.field_a.field_r + 269 < mm.field_c &&
-                mm.field_c < 269) {
+              if (-AccountConnectionState.field_a.field_r + 269 < AccountFormLabels.field_c &&
+                AccountFormLabels.field_c < 269) {
                 var4 = 1;
-                ve.field_c = false;
+                BattleSpriteRasterizer.field_c = false;
                 ProgressSubmission.field_p = ByteStorage.field_f;
               }
-              if (586 < mm.field_c &&
-                AccountConnectionState.field_a.field_r + 586 > mm.field_c) {
-                ve.field_c = true;
+              if (586 < AccountFormLabels.field_c &&
+                AccountConnectionState.field_a.field_r + 586 > AccountFormLabels.field_c) {
+                BattleSpriteRasterizer.field_c = true;
                 ProgressSubmission.field_p = ByteStorage.field_f;
                 var4 = 1;
               }
@@ -145,7 +145,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.updatePointerSelection(MembershipMenuHelpers.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, MembershipMenuHelpers.findMembershipButtonAt(10472, mm.field_c, StartupMeshRenderer.field_c));
+          ProgressMessageDialog.field_ob.updatePointerSelection(MembershipMenuHelpers.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, MembershipMenuHelpers.findMembershipButtonAt(10472, AccountFormLabels.field_c, StartupMeshRenderer.field_c));
           if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
@@ -459,7 +459,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             stackIn_11_0 = var3;
             return stackIn_11_0;
           }
-          stackIn_9_0 = li.copyBytes(0, var3);
+          stackIn_9_0 = MembershipOfferParameters.copyBytes(0, var3);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -497,7 +497,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         var5 = Terraphoenix.field_V;
         try {
           ArchiveProvider.field_d = ArchiveProvider.field_d + 65536;
-          while (65536 <= li.multiplyFixed16(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
+          while (65536 <= MembershipOfferParameters.multiplyFixed16(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
             ClientException.field_e = ClientException.field_e + 1;
             ArchiveProvider.field_d = ArchiveProvider.field_d - ByteStorage.field_e;
           }
@@ -530,7 +530,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             }
             if (ByteStorage.field_f <= ProgressSubmission.field_p) {
               AchievementNotification.field_h = ProgressSubmission.field_q;
-              if (ve.field_c) {
+              if (BattleSpriteRasterizer.field_c) {
                 ProgressSubmission.field_q = ProgressSubmission.field_q + 1;
                 if (var2_int <= ProgressSubmission.field_q) {
                   ProgressSubmission.field_q = ProgressSubmission.field_q - var2_int;
@@ -544,7 +544,7 @@ abstract class ResizableModalDialog extends ModalDialog {
               ProgressSubmission.field_p = ProgressSubmission.field_p - ByteStorage.field_f;
             }
             if (ByteStorage.field_c < ProgressSubmission.field_p) {
-              ve.field_c = true;
+              BattleSpriteRasterizer.field_c = true;
             }
           }
           if (AccountConnectionState.field_a != null) {
@@ -553,15 +553,15 @@ abstract class ResizableModalDialog extends ModalDialog {
             if (DiskArchiveRequest.field_I != 0 &&
               StartupMeshRenderer.field_c > var3 &&
               StartupMeshRenderer.field_c < var3 + AccountConnectionState.field_a.field_t) {
-              if (-AccountConnectionState.field_a.field_r + 269 < mm.field_c &&
-                mm.field_c < 269) {
+              if (-AccountConnectionState.field_a.field_r + 269 < AccountFormLabels.field_c &&
+                AccountFormLabels.field_c < 269) {
                 var4 = 1;
-                ve.field_c = false;
+                BattleSpriteRasterizer.field_c = false;
                 ProgressSubmission.field_p = ByteStorage.field_f;
               }
-              if (586 < mm.field_c &&
-                AccountConnectionState.field_a.field_r + 586 > mm.field_c) {
-                ve.field_c = true;
+              if (586 < AccountFormLabels.field_c &&
+                AccountConnectionState.field_a.field_r + 586 > AccountFormLabels.field_c) {
+                BattleSpriteRasterizer.field_c = true;
                 ProgressSubmission.field_p = ByteStorage.field_f;
                 var4 = 1;
               }
@@ -583,7 +583,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.updatePointerSelection(MembershipMenuHelpers.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, MembershipMenuHelpers.findMembershipButtonAt(10472, mm.field_c, StartupMeshRenderer.field_c));
+          ProgressMessageDialog.field_ob.updatePointerSelection(MembershipMenuHelpers.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, MembershipMenuHelpers.findMembershipButtonAt(10472, AccountFormLabels.field_c, StartupMeshRenderer.field_c));
           if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;

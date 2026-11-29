@@ -195,7 +195,7 @@ abstract class TextLayout {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearTextLayoutAndRenderStatics(byte param0) {
         try {
           field_g = null;
           field_h = null;
@@ -296,7 +296,7 @@ abstract class TextLayout {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          fg.field_e = param1;
+          AccountDetailsValidation.field_e = param1;
           NineSliceFrame.setAccountWorkflowState(12, (byte) 1);
           if (param0 != -29) {
             TextLayout.selectLegalDocument((byte) 95, (String) null);
@@ -432,7 +432,7 @@ abstract class TextLayout {
         int var13Lifetime1;
         var19 = Terraphoenix.field_V;
         try {
-          var5_int = je.bitLength(-101, 3 * (-param3 + param0));
+          var5_int = DefaultWidgetThemeSupport.bitLength(-101, 3 * (-param3 + param0));
           var6 = 3 * param3;
           var7 = var5_int - 10;
           NameSuggestionsPanel.clearMeshDepthBucketCounts((byte) -3);

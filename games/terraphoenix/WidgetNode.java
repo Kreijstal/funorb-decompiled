@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetNode extends wa {
+class WidgetNode extends ArmourAssetsAndSpriteOutlines {
     private int field_U;
     Sprite[] field_eb;
     Sprite[] field_V;
@@ -135,17 +135,17 @@ class WidgetNode extends wa {
         var11 = SoftwareRasterizer.field_c;
         SoftwareRasterizer.intersectClip(this.field_vb, this.field_Bb, this.field_x + this.field_vb, this.field_Bb + this.field_lb);
         var12 = 0;
-        if (!mm.field_b &&
+        if (!AccountFormLabels.field_b &&
           param4 &&
           DiskArchiveRequest.field_I != 0 &&
-          mm.field_c >= SoftwareRasterizer.field_b &&
-          mm.field_c < SoftwareRasterizer.field_f &&
+          AccountFormLabels.field_c >= SoftwareRasterizer.field_b &&
+          AccountFormLabels.field_c < SoftwareRasterizer.field_f &&
           SoftwareRasterizer.field_d <= StartupMeshRenderer.field_c &&
           SoftwareRasterizer.field_c > StartupMeshRenderer.field_c) {
           this.field_pb = DiskArchiveRequest.field_I;
           var12 = 1;
           this.field_Y = -this.field_Bb + StartupMeshRenderer.field_c;
-          this.field_Q = -this.field_vb + mm.field_c;
+          this.field_Q = -this.field_vb + AccountFormLabels.field_c;
           this.field_N = DiskArchiveRequest.field_I;
         } else {
           this.field_pb = 0;
@@ -168,7 +168,7 @@ class WidgetNode extends wa {
           }
         }
         if (var12 != 0) {
-          mm.field_b = true;
+          AccountFormLabels.field_b = true;
         }
         if (this.field_D) {
           BattleProjectile.field_w = true;
@@ -213,7 +213,7 @@ class WidgetNode extends wa {
 
     final void updateRootWidget(int param0, boolean param1) {
         BattleProjectile.field_w = !param1 ? true : false;
-        mm.field_b = !param1 ? true : false;
+        AccountFormLabels.field_b = !param1 ? true : false;
         this.updateWidgetTree(0, SoftwareRasterizer.field_j, (byte) -8, SoftwareRasterizer.field_k, true, 0);
         if (param0 >= -7) {
           this.field_ob = (Sprite) null;

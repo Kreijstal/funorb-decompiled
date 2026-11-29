@@ -9,7 +9,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private UiWidget field_Y;
     private int field_eb;
     private int field_db;
-    private rj field_fb;
+    private DialogFadePhase field_fb;
     private int field_cb;
     static int[] field_bb;
 

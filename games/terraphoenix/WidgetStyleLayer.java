@@ -164,7 +164,7 @@ final class WidgetStyleLayer {
               }
               var3 = var3 + context;
             }
-            u.printClientError(var3, 113);
+            ClientErrorsAndLoadingText.printClientError(var3, 113);
             var8 = FullscreenNoticeType.replaceLiteralText(var3, 0, ":", "%3a");
             var9 = FullscreenNoticeType.replaceLiteralText(var8, 0, "@", "%40");
             var4 = -44 % ((3 - obfuscationGuard) / 63);
@@ -177,7 +177,7 @@ final class WidgetStyleLayer {
             stackIn_13_1 = null;
             stackIn_13_2 = null;
             stackIn_13_3 = IndexedSpriteState.field_b.getCodeBase();
-            stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(ve.field_b).append("&u=");
+            stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(BattleSpriteRasterizer.field_b).append("&u=");
             if (null != HuffmanDecoder.field_f) {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
@@ -185,7 +185,7 @@ final class WidgetStyleLayer {
             } else {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
-              stackIn_14_5 = "" + pf.field_c;
+              stackIn_14_5 = "" + InstructionPanelArtwork.field_c;
             }
             var5 = ((PlatformTaskDispatcher) (Object) stackIn_13_0).requestUrl(new java.net.URL(stackIn_13_3, ((StringBuilder) (Object) stackIn_13_4).append(stackIn_14_5).append("&v1=").append(PlatformTaskDispatcher.field_j).append("&v2=").append(PlatformTaskDispatcher.field_d).append("&e=").append(var11).toString()), -71);
             while (var5.status == 0) {

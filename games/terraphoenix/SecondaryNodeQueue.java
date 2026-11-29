@@ -5,7 +5,7 @@ final class SecondaryNodeQueue {
     private DualLinkNode field_f;
     static boolean field_a;
     private DualLinkNode field_d;
-    static rj field_b;
+    static DialogFadePhase field_b;
     static String field_e;
     static int[] field_c;
 
@@ -18,7 +18,7 @@ final class SecondaryNodeQueue {
           if (param0 != -93) {
             field_e = (String) null;
           }
-          bj.field_f.replaceContent(QuickChatPhrase.field_s, param0 + 12);
+          HighscoreAndMembershipAssets.field_f.replaceContent(QuickChatPhrase.field_s, param0 + 12);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "hl.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -37,7 +37,7 @@ final class SecondaryNodeQueue {
           }
           return var2;
         }
-        field_b = (rj) null;
+        field_b = (DialogFadePhase) null;
         var3Lifetime1 = this.field_f.secondaryNext;
         while (this.field_f != var3Lifetime1) {
           var2++;
@@ -102,7 +102,7 @@ final class SecondaryNodeQueue {
         try {
           var4_int = -49 % ((param2 - 44) / 37);
           if (DualLinkNode.decodeArchivedSpriteSheet(param3, param1, param0, true)) {
-            return mc.buildFirstDecodedRgbSprite((byte) 113);
+            return PanelAndSpriteSupport.buildFirstDecodedRgbSprite((byte) 113);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -135,7 +135,7 @@ final class SecondaryNodeQueue {
         if (param0 == 6273) {
           return var2;
         }
-        field_b = (rj) null;
+        field_b = (DialogFadePhase) null;
         return var2;
     }
 
@@ -160,7 +160,7 @@ final class SecondaryNodeQueue {
 
     static {
         field_a = false;
-        field_b = new rj();
+        field_b = new DialogFadePhase();
         field_e = "This entry doesn't match";
         field_c = new int[8192];
     }

@@ -143,7 +143,7 @@ final class AccountConnectionState {
               var3 = (BitPacketBuffer) null;
               AccountConnectionState.readLogoMaterials(47, (BitPacketBuffer) null);
             }
-            JavaScriptBridge.callWithArguments(dg.getHostApplet(false), "resizing", new Object[]{new Integer(param0)}, 10056);
+            JavaScriptBridge.callWithArguments(AppletAndClientServices.getHostApplet(false), "resizing", new Object[]{new Integer(param0)}, 10056);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;
@@ -176,7 +176,7 @@ final class AccountConnectionState {
           }
           var4_int = param0.getGroupIdByName(-1, param3);
           var5 = param0.getFileIdByName(-104, var4_int, param2);
-          stackIn_3_0 = pb.loadSpriteFramesById(var4_int, false, var5, param0);
+          stackIn_3_0 = RasterSnapshotPool.loadSpriteFramesById(var4_int, false, var5, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -19,7 +19,7 @@ final class HuffmanDecoder {
         RuntimeException decompiledCaughtException = null;
         var4 = Terraphoenix.field_V;
         try {
-          if (!li.hasValidAccountNameStructure(param0, param2, 18116)) {
+          if (!MembershipOfferParameters.hasValidAccountNameStructure(param0, param2, 18116)) {
             return false;
           }
           var3_int = param1;
@@ -312,10 +312,10 @@ final class HuffmanDecoder {
               param3 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (ag.field_a == null) {
-                ag.field_a = DisplayNameSelectionPanel.field_G.createImage(304, 34);
+              if (SavedAccountLogin.field_a == null) {
+                SavedAccountLogin.field_a = DisplayNameSelectionPanel.field_G.createImage(304, 34);
               }
-              var10 = ag.field_a.getGraphics();
+              var10 = SavedAccountLogin.field_a.getGraphics();
               var10.setColor(param3);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, param2 * 3, 30);
@@ -328,7 +328,7 @@ final class HuffmanDecoder {
               }
               var10.setColor(java.awt.Color.white);
               var10.drawString(param1, (304 - param1.length() * 6) / 2, 22);
-              var9.drawImage(ag.field_a, -152 + ClientScreenState.field_j / 2, -18 + WeightedCacheEntry.field_p / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(SavedAccountLogin.field_a, -152 + ClientScreenState.field_j / 2, -18 + WeightedCacheEntry.field_p / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;

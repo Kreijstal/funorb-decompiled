@@ -31,7 +31,7 @@ final class IntrusiveDeque {
     }
 
     final static void releaseStartupImageReferences(int param0) {
-        ag.field_a = null;
+        SavedAccountLogin.field_a = null;
         if (param0 >= -94) {
           field_e = (String) null;
           GzipDecompressor.field_e = null;

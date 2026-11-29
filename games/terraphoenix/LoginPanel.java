@@ -117,7 +117,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           this.field_N = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_R = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_O) {
-            this.field_F = new InteractiveWidget(rb.field_c, (WidgetEventListener) null);
+            this.field_F = new InteractiveWidget(HighscoreFilterAndRanking.field_c, (WidgetEventListener) null);
             this.field_G = new InteractiveWidget(LoadingProgressState.field_c, (WidgetEventListener) null);
             this.field_N.field_A = false;
           } else {
@@ -131,7 +131,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = aj.field_c;
+              stackIn_18_3 = AccountErrorAndNoticeLayout.field_c;
             }
             this.field_G = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_M) {
@@ -150,10 +150,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           this.field_N.field_x = FullscreenStatusDialog.field_Z;
           if (this.field_K != null) {
-            this.field_K.field_x = sj.field_d;
+            this.field_K.field_x = LoginDialogAndParagraphLayout.field_d;
           }
           if (this.field_O) {
-            this.field_G.field_x = ie.field_c;
+            this.field_G.field_x = CredentialBufferState.field_c;
           } else {
             if (this.field_Q) {
               this.field_G.field_x = FullscreenNoticeType.field_b;
@@ -168,12 +168,12 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (var7.textHeight(this.field_I, this.width - 40, var7.field_s) + 5);
           }
           var8 = WidgetContainer.field_D;
-          var9 = vk.readRememberedLoginMethod(false, dg.getHostApplet(false));
+          var9 = AccountDialogInput.readRememberedLoginMethod(false, AppletAndClientServices.getHostApplet(false));
           if (var9 == RasterBuffer.field_g) {
             var8 = LoadingProgressState.field_b;
           } else {
             if (GameShell.field_u == var9) {
-              var8 = mm.field_a;
+              var8 = AccountFormLabels.field_a;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.y, this.width - 20, 25, this.field_N, false, 80, 3, var7, 16777215, var8);
@@ -241,7 +241,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    public static void a(int param0) {
+    public static void clearLoginPanelKeyAndWeaponLabels(int param0) {
         field_L = null;
         if (param0 != 8) {
           NineSliceFrame var2 = (NineSliceFrame) null;
@@ -284,7 +284,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     public final void onTextChanged(EditableTextField param0, byte param1) {
         try {
           if (param1 != 83) {
-            LoginPanel.a(-1);
+            LoginPanel.clearLoginPanelKeyAndWeaponLabels(-1);
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "uh.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -301,7 +301,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         return this.field_N.text;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(int param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -375,12 +375,12 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (param0 != this.field_K) {
               if (this.field_G == param0) {
                 if (this.field_O) {
-                  ProgressMessageDialog.m(-74);
+                  ProgressMessageDialog.queueAlternateLoginAction(-74);
                 } else {
                   if (this.field_Q) {
                     DefaultTextWidgetRenderer.showAccountPrompt(-24);
                   } else {
-                    ie.setLoginWorkflowStage(4);
+                    CredentialBufferState.setLoginWorkflowStage(4);
                   }
                 }
               }

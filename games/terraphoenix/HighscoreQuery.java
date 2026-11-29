@@ -152,7 +152,7 @@ final class HighscoreQuery extends IntrusiveNode {
                 if (param6) {
                   TextLayout.field_h[var23Lifetime2] = var27Lifetime1 >> NumericNameCredentials.field_l;
                   AlphaWidgetContainer.field_A[var23Lifetime2] = var28Lifetime1 >> NumericNameCredentials.field_l;
-                  qa.field_a[var23Lifetime2] = var29Lifetime1;
+                  LogoProjectionScratchState.field_a[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
                 continue;
@@ -267,13 +267,13 @@ final class HighscoreQuery extends IntrusiveNode {
     }
 
     final static void initializeClientDialogRoot(byte param0) {
-        FrameTimer.field_c = je.getDefaultWidgetTheme(param0 ^ -16);
+        FrameTimer.field_c = DefaultWidgetThemeSupport.getDefaultWidgetTheme(param0 ^ -16);
         AlphaWidgetContainer.field_I = new ModalDialogHost();
         if (param0 != -11) {
           return;
         }
         try {
-          qc.showLoginDialog(true, true, 106);
+          ClientStartupAndLoginServices.showLoginDialog(true, true, 106);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "nd.E(" + param0 + ')');
         }
@@ -311,12 +311,12 @@ final class HighscoreQuery extends IntrusiveNode {
           if (LoginCredentials.field_b != null) {
             LoginCredentials.field_b.closeDialog((byte) -126);
           }
-          var1 = lk.getLoginPrefillIdentifier(-62);
+          var1 = LoginPrefillAndInputSupport.getLoginPrefillIdentifier(-62);
           QuickChatPhrase.field_s = new LoginPanel(var1, (String) null, true, false, false);
           var2 = -47 % ((-58 - param0) / 40);
-          AlphaWidgetContainer.field_I.showDialog((UiWidget) (bj.field_f), (byte) -1);
-          bj.field_f.replaceContent(QuickChatPhrase.field_s, -67);
-          bj.field_f.finishResize(-2065096856);
+          AlphaWidgetContainer.field_I.showDialog((UiWidget) (HighscoreAndMembershipAssets.field_f), (byte) -1);
+          HighscoreAndMembershipAssets.field_f.replaceContent(QuickChatPhrase.field_s, -67);
+          HighscoreAndMembershipAssets.field_f.finishResize(-2065096856);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

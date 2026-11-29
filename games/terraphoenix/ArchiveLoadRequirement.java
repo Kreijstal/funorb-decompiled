@@ -60,12 +60,12 @@ final class ArchiveLoadRequirement {
         try {
           var3_int = 0;
           var4 = CampaignDataRequest.field_m;
-          while (var3_int < rb.field_d.length) {
-            var5 = f.field_a[var3_int];
+          while (var3_int < HighscoreFilterAndRanking.field_d.length) {
+            var5 = RadialSelectorRenderer.field_a[var3_int];
             if (var5 < 0) {
               var4 = var4 + DelegatingCanvas.field_b;
             } else {
-              var6 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
+              var6 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, HighscoreFilterAndRanking.field_d[var3_int]);
               var7 = -(var6 >> 1) + HighscoreQuery.field_r;
               var4 = var4 + FullscreenStatusDialog.field_ab;
               if (WidgetContainer.containsPoint(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (ChatMessage.field_b << 1) + StartupMeshRenderer.field_d)) {
@@ -138,9 +138,9 @@ final class ArchiveLoadRequirement {
           if (param0 < 105) {
             ArchiveLoadRequirement.resetArchiveConnectionErrors(96);
           }
-          if (null != va.field_g &&
-            !va.field_g.equals(param2.getParameter("settings"))) {
-            var3 = va.field_g;
+          if (null != GameArchiveAndMembershipSupport.field_g &&
+            !GameArchiveAndMembershipSupport.field_g.equals(param2.getParameter("settings"))) {
+            var3 = GameArchiveAndMembershipSupport.field_g;
             var4 = var3;
             var4 = var3;
           }

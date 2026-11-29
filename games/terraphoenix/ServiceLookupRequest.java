@@ -116,14 +116,14 @@ final class ServiceLookupRequest extends IntrusiveNode {
             EnemyUnitDefinition.field_f = param0;
             var15_int = 61 % ((-9 - param4) / 59);
             MessageKeys.field_d = param12;
-            wa.field_t = param5;
+            ArmourAssetsAndSpriteOutlines.field_t = param5;
             SoundCache.field_g = param7;
             NumericNameCredentials.field_i = param10;
             if (null == SoundCache.field_g.field_m) {
               return;
             }
             try {
-              mh.field_b = new BufferedRandomAccessFile(SoundCache.field_g.field_m, 64, 0);
+              GameScoreAndAchievements.field_b = new BufferedRandomAccessFile(SoundCache.field_g.field_m, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

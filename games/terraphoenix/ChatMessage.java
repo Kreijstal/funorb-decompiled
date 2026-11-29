@@ -14,7 +14,7 @@ final class ChatMessage {
     int[] field_i;
     static int field_b;
     static int field_a;
-    static rj field_n;
+    static DialogFadePhase field_n;
     static String[] field_e;
 
     public static void clearStaticReferences(byte param0) {
@@ -106,7 +106,7 @@ final class ChatMessage {
         return 2;
     }
 
-    final static int b(byte param0) {
+    final static int getAccountValidationReplyLength(byte param0) {
         if (param0 != 30) {
           field_a = 20;
           return 1;
@@ -116,7 +116,7 @@ final class ChatMessage {
 
     ChatMessage(boolean param0) {
         this.field_f = ProxyAuthenticationRequiredException.field_c;
-        this.field_h = ea.field_n;
+        this.field_h = CheckboxWidgetRenderer.field_n;
         this.field_k = AccountRegistrationPanel.field_Q;
         this.field_d = DiskCacheWorker.field_a;
         this.field_j = ServiceLookupRequest.field_k;
@@ -127,7 +127,7 @@ final class ChatMessage {
         }
         this.field_g = BeveledTextFieldStyle.field_s;
         this.field_m = SoundCache.field_d;
-        this.field_l = im.field_c;
+        this.field_l = InputValidationStatus.field_c;
     }
 
     static {
@@ -151,6 +151,6 @@ final class ChatMessage {
           }
         }
         field_e = new String[]{"Unite your forces", "Capture Objectives", "Destroy the enemy", "Research powerful weaponary", "Liberate the cities", "Defend humanity"};
-        field_n = new rj();
+        field_n = new DialogFadePhase();
     }
 }

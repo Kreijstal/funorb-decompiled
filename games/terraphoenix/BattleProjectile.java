@@ -66,7 +66,7 @@ final class BattleProjectile {
         if (this.field_n) {
           var3 = 240 + (int)(((double)this.field_c + this.field_y / 100.0) * 16.0 + 16.0 * (this.field_p / 100.0 + (double)this.field_m) - (double)ArmorDefinition.field_c + (double)(96 * this.field_x));
           var4 = (int)(48.0 * (((double)(300 * this.field_x) + this.field_t) / 100.0));
-          var2 = (int)((double)(-sj.field_b) + ((this.field_y / 100.0 + (double)this.field_c) * 32.0 - ((double)this.field_m + this.field_p / 100.0) * 32.0)) + 320;
+          var2 = (int)((double)(-LoginDialogAndParagraphLayout.field_b) + ((this.field_y / 100.0 + (double)this.field_c) * 32.0 - ((double)this.field_m + this.field_p / 100.0) * 32.0)) + 320;
           if (this.field_s == 0 &&
             this.field_f < 4) {
             RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 12 - this.field_f * 3, var2, var3, var4, 16777215, false);
@@ -98,7 +98,7 @@ final class BattleProjectile {
           return;
         }
         var3Lifetime1 = 240 + (int)((double)(this.field_x * 96) + (((double)this.field_m + this.field_p / 100.0) * 16.0 + ((double)this.field_c + this.field_y / 100.0) * (double)param0 - (double)ArmorDefinition.field_c));
-        var2Lifetime1 = (int)((this.field_y / 100.0 + (double)this.field_c) * 32.0 - (this.field_p / 100.0 + (double)this.field_m) * 32.0 - (double)sj.field_b) + 320;
+        var2Lifetime1 = (int)((this.field_y / 100.0 + (double)this.field_c) * 32.0 - (this.field_p / 100.0 + (double)this.field_m) * 32.0 - (double)LoginDialogAndParagraphLayout.field_b) + 320;
         var4Lifetime1 = (int)(((double)(this.field_x * 300) + this.field_t) / 100.0 * 48.0);
         if (this.field_s == 0) {
           var5 = (this.field_b + -this.field_i) * 32.0 * (double)this.field_o / 1600.0;
@@ -194,11 +194,11 @@ final class BattleProjectile {
         }
         if (this.field_s == 6) {
           var3Lifetime2 = (int)((double)(-ArmorDefinition.field_c) + (-(((double)(this.field_x * 100) + this.field_t) / 100.0 * 48.0) + (16.0 * ((double)this.field_m + this.field_p / 100.0) + 16.0 * ((double)this.field_c + this.field_y / 100.0)))) + 240;
-          var2Lifetime2 = (int)(32.0 * ((double)this.field_c + this.field_y / 100.0) - 32.0 * ((double)this.field_m + this.field_p / 100.0) - (double)sj.field_b) + 320;
+          var2Lifetime2 = (int)(32.0 * ((double)this.field_c + this.field_y / 100.0) - 32.0 * ((double)this.field_m + this.field_p / 100.0) - (double)LoginDialogAndParagraphLayout.field_b) + 320;
           SoftwareRasterizer.fillCircle(var2Lifetime2, var3Lifetime2, 3, 8421504);
         }
         if (7 == this.field_s) {
-          var2Lifetime3 = (int)((double)(-sj.field_b) + (((double)this.field_c + this.field_y / 100.0) * 32.0 - 32.0 * ((double)this.field_m + this.field_p / 100.0))) + 320;
+          var2Lifetime3 = (int)((double)(-LoginDialogAndParagraphLayout.field_b) + (((double)this.field_c + this.field_y / 100.0) * 32.0 - 32.0 * ((double)this.field_m + this.field_p / 100.0))) + 320;
           var3Lifetime3 = 240 + (int)(-(48.0 * (((double)(this.field_x * 100) + this.field_t) / 100.0)) + ((this.field_y / 100.0 + (double)this.field_c) * 16.0 + (this.field_p / 100.0 + (double)this.field_m) * 16.0) - (double)ArmorDefinition.field_c);
           SoftwareRasterizer.fillCircle(var2Lifetime3, var3Lifetime3, 3, 65535);
         }
@@ -228,8 +228,8 @@ final class BattleProjectile {
               }
             } else {
               if (var6.field_b != -1 &&
-                nc.field_a[var6.field_j] != 5) {
-                var6.field_v = nc.field_a[var6.field_j];
+                ServiceLookupAndEmailCharacters.field_a[var6.field_j] != 5) {
+                var6.field_v = ServiceLookupAndEmailCharacters.field_a[var6.field_j];
               }
             }
           } else {
@@ -326,7 +326,7 @@ final class BattleProjectile {
         }
         if (var3 > 0) {
           var5 = 32 * this.field_c - this.field_m * 32;
-          sj.field_b = var5;
+          LoginDialogAndParagraphLayout.field_b = var5;
           AchievementUpdateRequest.field_p = this.field_x;
           var6 = -(this.field_x * 48) + (16 * this.field_c + 16 * this.field_m);
           ArmorDefinition.field_c = var6;
@@ -374,13 +374,13 @@ final class BattleProjectile {
                       this.field_e.field_q = this.field_e.field_q + 1;
                     }
                     if (this.field_e.field_B >= 90) {
-                      mh.recordAchievementUnlock((byte) 117, 0, 255);
+                      GameScoreAndAchievements.recordAchievementUnlock((byte) 117, 0, 255);
                     }
                     if (this.field_e.field_e >= 10) {
-                      mh.recordAchievementUnlock((byte) 126, 2, 253);
+                      GameScoreAndAchievements.recordAchievementUnlock((byte) 126, 2, 253);
                     }
                     if (25 <= this.field_e.field_e) {
-                      mh.recordAchievementUnlock((byte) 127, 3, 252);
+                      GameScoreAndAchievements.recordAchievementUnlock((byte) 127, 3, 252);
                     }
                   }
                 }
@@ -713,13 +713,13 @@ final class BattleProjectile {
         }
         if (this.field_e != null) {
           if (this.field_e.field_B >= 90) {
-            mh.recordAchievementUnlock((byte) 112, 0, 255);
+            GameScoreAndAchievements.recordAchievementUnlock((byte) 112, 0, 255);
           }
           if (this.field_e.field_e >= 10) {
-            mh.recordAchievementUnlock((byte) 113, 2, 253);
+            GameScoreAndAchievements.recordAchievementUnlock((byte) 113, 2, 253);
           }
           if (this.field_e.field_e >= 25) {
-            mh.recordAchievementUnlock((byte) 126, 3, 252);
+            GameScoreAndAchievements.recordAchievementUnlock((byte) 126, 3, 252);
           }
         }
         this.resolveProjectileImpact((byte) -6, false);
@@ -831,8 +831,8 @@ final class BattleProjectile {
             }
           } else {
             if (var8.field_b != -1 &&
-              nc.field_a[var7.field_j] != 5) {
-              var7.field_v = nc.field_a[var7.field_j];
+              ServiceLookupAndEmailCharacters.field_a[var7.field_j] != 5) {
+              var7.field_v = ServiceLookupAndEmailCharacters.field_a[var7.field_j];
             }
           }
         }
@@ -915,7 +915,7 @@ final class BattleProjectile {
               var7 = var5.field_n;
               EquipmentCatalog.field_h[0].field_d = null;
               var8 = var5.field_j;
-              EquipmentCatalog.field_h[0].field_f = kj.field_f;
+              EquipmentCatalog.field_h[0].field_f = CheckboxHighlightRenderer.field_f;
               EquipmentCatalog.field_h[0].field_a = false;
               for (var9_int = 1; var6 > var9_int; var9_int++) {
                 EquipmentCatalog.field_h[var9_int].field_f = var28.readString(-1);
@@ -961,8 +961,8 @@ final class BattleProjectile {
                     }
                   }
                   if (var22 != null &&
-                    me.matchesLocalDisplayName(100, var22)) {
-                    var9[1][var14] = kj.field_f;
+                    IntegerRecordRequest.matchesLocalDisplayName(100, var22)) {
+                    var9[1][var14] = CheckboxHighlightRenderer.field_f;
                     var10[1][var14] = null;
                     var11[1][var14] = var23;
                     var28.position = var25;
@@ -1190,7 +1190,7 @@ final class BattleProjectile {
           BattleState.field_p = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "frame_top", "commonui");
           CampaignSaveQueue.field_f = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "frame_bottom", "commonui");
           AchievementNotification.field_o = IntrusiveNodeHashTable.loadNamedSprite("jagex_logo_grey", "commonui", param0, param3 + 2039);
-          i.field_c = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "button", "commonui");
+          ClientArchiveResources.field_c = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "button", "commonui");
           AccountRequestState.field_c = IterableNodeHashTable.loadNamedSpriteFrames("validation", (byte) -90, "commonui", param0);
           DelayedGamePacket.field_l = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", 8192, param1, param0, "arezzo12"));
           WeightedObjectCache.field_e = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", 8192, param1, param0, "arezzo14"));
@@ -1239,7 +1239,7 @@ final class BattleProjectile {
           var12.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
           MessageKeys.popRasterState(false);
-          i.field_c = new Sprite[]{var16, var12, var11};
+          ClientArchiveResources.field_c = new Sprite[]{var16, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "gi.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

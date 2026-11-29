@@ -14,12 +14,12 @@ final class LoginMethodCode {
         }
         if (LoginCredentials.field_b == null) {
           RichTextLayout.field_s = new DisplayNameSelectionPanel();
-          bj.field_f.replaceContent(RichTextLayout.field_s, -24);
+          HighscoreAndMembershipAssets.field_f.replaceContent(RichTextLayout.field_s, -24);
           return;
         }
         LoginCredentials.field_b.closeDialog((byte) -126);
         RichTextLayout.field_s = new DisplayNameSelectionPanel();
-        bj.field_f.replaceContent(RichTextLayout.field_s, -24);
+        HighscoreAndMembershipAssets.field_f.replaceContent(RichTextLayout.field_s, -24);
     }
 
     public static void clearStaticReferences(byte param0) {

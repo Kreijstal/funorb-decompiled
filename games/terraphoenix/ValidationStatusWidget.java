@@ -68,56 +68,56 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (param0 != 28418) {
             field_S = (String) null;
           }
-          if (sj.field_f != null &&
-            sj.field_f.ensureIndexLoaded(0) &&
-            sj.field_f.tryLoadGroupByName(-3, "benefits") &&
-            null != dm.field_d &&
-            dm.field_d.ensureIndexLoaded(param0 ^ 28418) &&
-            dm.field_d.tryLoadGroupByName(param0 ^ -28417, "benefits")) {
-            dg.field_a = IntrusiveNodeHashTable.loadNamedSprite("headline", "benefits", sj.field_f, -1);
-            NumericNameCredentials.field_m = IntrusiveNodeHashTable.loadNamedSprite("blurbpane", "benefits", sj.field_f, -1);
-            StartupMeshRenderer.field_e = IntrusiveNodeHashTable.loadNamedSprite("button", "benefits", sj.field_f, -1);
-            MidiNoteMask.field_p = IntrusiveNodeHashTable.loadNamedSprite("signup_text", "benefits", sj.field_f, -1);
-            ArmorSelection.field_d = IntrusiveNodeHashTable.loadNamedSprite("menu_text", "benefits", sj.field_f, -1);
-            IntrusiveNode.field_f = IntrusiveNodeHashTable.loadNamedSprite("button_frame", "benefits", sj.field_f, -1);
-            AccountConnectionState.field_a = IntrusiveNodeHashTable.loadNamedSprite("arrow", "benefits", sj.field_f, -1);
-            Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.loadGameBitmapFontByName((byte) 94, dm.field_d, "benefits", sj.field_f, "large_font"));
-            ClientScreenState.field_m = (BitmapFont) ((Object) ByteArrayPoolSupport.loadGameBitmapFontByName((byte) 94, dm.field_d, "benefits", sj.field_f, "small_font"));
+          if (LoginDialogAndParagraphLayout.field_f != null &&
+            LoginDialogAndParagraphLayout.field_f.ensureIndexLoaded(0) &&
+            LoginDialogAndParagraphLayout.field_f.tryLoadGroupByName(-3, "benefits") &&
+            null != ContactLookupAndConnectionTiming.field_d &&
+            ContactLookupAndConnectionTiming.field_d.ensureIndexLoaded(param0 ^ 28418) &&
+            ContactLookupAndConnectionTiming.field_d.tryLoadGroupByName(param0 ^ -28417, "benefits")) {
+            AppletAndClientServices.field_a = IntrusiveNodeHashTable.loadNamedSprite("headline", "benefits", LoginDialogAndParagraphLayout.field_f, -1);
+            NumericNameCredentials.field_m = IntrusiveNodeHashTable.loadNamedSprite("blurbpane", "benefits", LoginDialogAndParagraphLayout.field_f, -1);
+            StartupMeshRenderer.field_e = IntrusiveNodeHashTable.loadNamedSprite("button", "benefits", LoginDialogAndParagraphLayout.field_f, -1);
+            MidiNoteMask.field_p = IntrusiveNodeHashTable.loadNamedSprite("signup_text", "benefits", LoginDialogAndParagraphLayout.field_f, -1);
+            ArmorSelection.field_d = IntrusiveNodeHashTable.loadNamedSprite("menu_text", "benefits", LoginDialogAndParagraphLayout.field_f, -1);
+            IntrusiveNode.field_f = IntrusiveNodeHashTable.loadNamedSprite("button_frame", "benefits", LoginDialogAndParagraphLayout.field_f, -1);
+            AccountConnectionState.field_a = IntrusiveNodeHashTable.loadNamedSprite("arrow", "benefits", LoginDialogAndParagraphLayout.field_f, -1);
+            Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.loadGameBitmapFontByName((byte) 94, ContactLookupAndConnectionTiming.field_d, "benefits", LoginDialogAndParagraphLayout.field_f, "large_font"));
+            ClientScreenState.field_m = (BitmapFont) ((Object) ByteArrayPoolSupport.loadGameBitmapFontByName((byte) 94, ContactLookupAndConnectionTiming.field_d, "benefits", LoginDialogAndParagraphLayout.field_f, "small_font"));
             var27 = SoftwareRasterizer.field_i;
             var2 = SoftwareRasterizer.field_k;
             var3 = SoftwareRasterizer.field_j;
-            SoftwareRasterizer.saveClip(rb.field_a);
+            SoftwareRasterizer.saveClip(HighscoreFilterAndRanking.field_a);
             var11 = new Sprite(4 + AccountConnectionState.field_a.field_r, 4 + AccountConnectionState.field_a.field_t);
             var11.bindAsRenderTarget();
-            AccountConnectionState.field_a.drawGrayModulated(2, 2, me.field_k);
-            wa.expandSpriteOutline(var11, 0, var11.field_t, 93, 1, 0, 2, var11.field_r);
+            AccountConnectionState.field_a.drawGrayModulated(2, 2, IntegerRecordRequest.field_k);
+            ArmourAssetsAndSpriteOutlines.expandSpriteOutline(var11, 0, var11.field_t, 93, 1, 0, 2, var11.field_r);
             AccountConnectionState.field_a = var11;
-            ve.field_a = AccountConnectionState.field_a.copyMirroredHorizontally();
+            BattleSpriteRasterizer.field_a = AccountConnectionState.field_a.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
             var6 = var12.field_r / 2;
             var12.bindAsRenderTarget();
-            Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, param0 - 28419, ModalDialogHost.field_J), var6, 40, 16777215, -1);
-            ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, -1, SquadMemberProfile.field_a), var6, 60, 16777215, -1);
+            Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{ToggleWidget.field_L}, param0 - 28419, ModalDialogHost.field_J), var6, 40, 16777215, -1);
+            ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{ToggleWidget.field_L}, -1, SquadMemberProfile.field_a), var6, 60, 16777215, -1);
             Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, -1, ArchiveProvider.field_b), var6, 110, 16777215, -1);
             ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, param0 - 28419, WidgetStyleLayer.field_j), var6, 130, 16777215, -1);
             Archive.field_i.drawCentred(StartupFrameRenderer.field_c, var6, 180, 16777215, -1);
             ClientScreenState.field_m.drawCentred(DirectByteStorage.field_k, var6, 200, 16777215, -1);
-            wa.expandSpriteOutline(var12, 0, var12.field_t, param0 - 28307, 1, 0, 3, var12.field_r);
+            ArmourAssetsAndSpriteOutlines.expandSpriteOutline(var12, 0, var12.field_t, param0 - 28307, 1, 0, 3, var12.field_r);
             NumericNameCredentials.field_m.bindAsRenderTarget();
             var12.draw(18 - NumericNameCredentials.field_m.field_p, 241 - NumericNameCredentials.field_m.field_v);
             for (var7 = 0; var7 < ProgressSubmission.field_j.length; var7++) {
               ArchiveLoadProgress.field_l[var7].bindAsRenderTarget();
-              ClientScreenState.field_m.drawParagraph(ProgressSubmission.field_j[var7], 3, 3, -6 + ArchiveLoadProgress.field_l[var7].field_r, ArchiveLoadProgress.field_l[var7].field_t - 6, me.field_k, -1, 1, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
-              wa.expandSpriteOutline(ArchiveLoadProgress.field_l[var7], 0, ArchiveLoadProgress.field_l[var7].field_t, 69, 1, 0, 3, ArchiveLoadProgress.field_l[var7].field_r);
+              ClientScreenState.field_m.drawParagraph(ProgressSubmission.field_j[var7], 3, 3, -6 + ArchiveLoadProgress.field_l[var7].field_r, ArchiveLoadProgress.field_l[var7].field_t - 6, IntegerRecordRequest.field_k, -1, 1, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
+              ArmourAssetsAndSpriteOutlines.expandSpriteOutline(ArchiveLoadProgress.field_l[var7], 0, ArchiveLoadProgress.field_l[var7].field_t, 69, 1, 0, 3, ArchiveLoadProgress.field_l[var7].field_r);
             }
             ProgressSubmission.field_j = null;
             Bzip2State.field_s = MidiNoteMask.field_p.copy();
             Bzip2State.field_s.bindAsRenderTarget();
-            TextHotspotBounds.a(SoftwareRasterizer.field_k, (byte) -2, 2 * SoftwareRasterizer.field_j / 3, 0, 64, 0);
+            TextHotspotBounds.recolorGreenPixelsInClippedRegion(SoftwareRasterizer.field_k, (byte) -2, 2 * SoftwareRasterizer.field_j / 3, 0, 64, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
-            SoftwareRasterizer.restoreClip(rb.field_a);
+            SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
             StartupFrameRenderer.field_d = (-IntrusiveNode.field_f.field_t + StartupMeshRenderer.field_e.field_t) / 2 + 390;
-            sj.field_f = null;
+            LoginDialogAndParagraphLayout.field_f = null;
             GameShell.field_C = (-IntrusiveNode.field_f.field_t + StartupMeshRenderer.field_e.field_t) / 2 + 390;
             DirectByteStorage.field_j = (StartupMeshRenderer.field_e.field_r - IntrusiveNode.field_f.field_r) / 2 + 434;
             WeightedObjectCache.field_i = 231 + (-IntrusiveNode.field_f.field_r + StartupMeshRenderer.field_e.field_r) / 2;
@@ -130,12 +130,12 @@ final class ValidationStatusWidget extends RichTextWidget {
             var28 = SoftwareRasterizer.field_i;
             var2Lifetime1 = SoftwareRasterizer.field_k;
             var3Lifetime1 = SoftwareRasterizer.field_j;
-            SoftwareRasterizer.saveClip(rb.field_a);
-            var14 = MessageKeys.substituteIndexedPlaceholders(new String[]{QuickChatPhraseRepository.field_b[EditableTextField.field_S]}, -1, bj.field_b);
-            var5 = Archive.field_i.maxLineWidth(var14, nl.field_a);
-            var6Lifetime1 = Archive.field_i.textHeight(var14, nl.field_a, Archive.field_i.field_s + Archive.field_i.field_p);
-            var7Lifetime1 = StartupMeshRenderer.field_b + (nl.field_a - var5) / 2;
-            var8 = (fg.field_a - var6Lifetime1) / 2 + StartupMesh.field_h;
+            SoftwareRasterizer.saveClip(HighscoreFilterAndRanking.field_a);
+            var14 = MessageKeys.substituteIndexedPlaceholders(new String[]{QuickChatPhraseRepository.field_b[EditableTextField.field_S]}, -1, HighscoreAndMembershipAssets.field_b);
+            var5 = Archive.field_i.maxLineWidth(var14, ClientOverlayPaneRenderer.field_a);
+            var6Lifetime1 = Archive.field_i.textHeight(var14, ClientOverlayPaneRenderer.field_a, Archive.field_i.field_s + Archive.field_i.field_p);
+            var7Lifetime1 = StartupMeshRenderer.field_b + (ClientOverlayPaneRenderer.field_a - var5) / 2;
+            var8 = (AccountDetailsValidation.field_a - var6Lifetime1) / 2 + StartupMesh.field_h;
             var7Lifetime1 -= 3;
             var5 += 6;
             if (var7Lifetime1 < 0) {
@@ -179,8 +179,8 @@ final class ValidationStatusWidget extends RichTextWidget {
             BattleIndicatorBuffer.field_e.normalizeCanvas();
             var9 = new Sprite(BattleIndicatorBuffer.field_e.field_q, BattleIndicatorBuffer.field_e.field_u);
             var9.bindAsRenderTarget();
-            Archive.field_i.drawParagraph(var14, StartupMeshRenderer.field_b, StartupMesh.field_h, nl.field_a, fg.field_a, 16777215, -1, 1, 1, Archive.field_i.field_p + Archive.field_i.field_s);
-            wa.expandSpriteOutline(var9, 0, var9.field_u, -86, 1, 0, 3, var9.field_q);
+            Archive.field_i.drawParagraph(var14, StartupMeshRenderer.field_b, StartupMesh.field_h, ClientOverlayPaneRenderer.field_a, AccountDetailsValidation.field_a, 16777215, -1, 1, 1, Archive.field_i.field_p + Archive.field_i.field_s);
+            ArmourAssetsAndSpriteOutlines.expandSpriteOutline(var9, 0, var9.field_u, -86, 1, 0, 3, var9.field_q);
             BattleIndicatorBuffer.field_e.bindAsRenderTarget();
             var9.draw(0, 0);
             GameApplet.field_b = new Sprite(640, 480);
@@ -189,49 +189,49 @@ final class ValidationStatusWidget extends RichTextWidget {
             BattleIndicatorBuffer.field_e = null;
             GameApplet.field_b.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
-            SoftwareRasterizer.restoreClip(rb.field_a);
+            SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
           }
           if (null != CampaignDataRequest.field_p &&
             null != ClientScreenState.field_m) {
             var29 = SoftwareRasterizer.field_i;
             var2Lifetime2 = SoftwareRasterizer.field_k;
             var3Lifetime2 = SoftwareRasterizer.field_j;
-            SoftwareRasterizer.saveClip(rb.field_a);
+            SoftwareRasterizer.saveClip(HighscoreFilterAndRanking.field_a);
             var16 = new Sprite(412, 43);
             var5_ref_String = MessageKeys.substituteIndexedPlaceholders(new String[]{CampaignDataRequest.field_p}, param0 - 28419, AccountNameAvailabilityValidator.field_p);
             CampaignDataRequest.field_p = null;
             var16.bindAsRenderTarget();
             ClientScreenState.field_m.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_r, -6 + var16.field_t, 16777215, -1, 0, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
-            wa.expandSpriteOutline(var16, 0, var16.field_t, -101, 1, 0, 3, var16.field_r);
+            ArmourAssetsAndSpriteOutlines.expandSpriteOutline(var16, 0, var16.field_t, -101, 1, 0, 3, var16.field_r);
             Archive.field_d.bindAsRenderTarget();
             var16.draw(199 - Archive.field_d.field_p, 83 - Archive.field_d.field_v);
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
-            SoftwareRasterizer.restoreClip(rb.field_a);
+            SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
           }
           if (ProgressSubmission.field_h != null &&
             ClientScreenState.field_m != null) {
             var30 = SoftwareRasterizer.field_i;
             var2Lifetime3 = SoftwareRasterizer.field_k;
             var3Lifetime3 = SoftwareRasterizer.field_j;
-            SoftwareRasterizer.saveClip(rb.field_a);
+            SoftwareRasterizer.saveClip(HighscoreFilterAndRanking.field_a);
             var4 = ClientScreenState.field_m.maxLineWidth(MidiNoteMask.field_l, 640) + 6;
             var5Lifetime1 = 20 + (ProgressSubmission.field_h.field_q + var4);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
             var7Lifetime2 = var6Lifetime2 - (-ProgressSubmission.field_h.field_q - 20);
             Archive.field_d.bindAsRenderTarget();
             ClientScreenState.field_m.drawString(MidiNoteMask.field_l, var7Lifetime2 - Archive.field_d.field_p, ClientScreenState.field_m.field_p + 155 - (Archive.field_d.field_v - ClientScreenState.field_m.field_s), 16777215, -1);
-            wa.expandSpriteOutline(Archive.field_d, -4 + var7Lifetime2 - Archive.field_d.field_p, 50, 58, 1, 155 - Archive.field_d.field_v, 3, var4);
+            ArmourAssetsAndSpriteOutlines.expandSpriteOutline(Archive.field_d, -4 + var7Lifetime2 - Archive.field_d.field_p, 50, 58, 1, 155 - Archive.field_d.field_v, 3, var4);
             var8Lifetime1 = -Archive.field_d.field_v + (155 - (-ClientScreenState.field_m.field_p + (-ClientScreenState.field_m.field_s - 3 + ProgressSubmission.field_h.field_u)) / 2);
             ProgressSubmission.field_h.draw(var6Lifetime2 - Archive.field_d.field_p, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
-            SoftwareRasterizer.restoreClip(rb.field_a);
+            SoftwareRasterizer.restoreClip(HighscoreFilterAndRanking.field_a);
             ProgressSubmission.field_h = null;
           }
-          SoftwareRasterizer.saveClip(rb.field_a);
+          SoftwareRasterizer.saveClip(HighscoreFilterAndRanking.field_a);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, PacketBuffer.field_h, SoundCache.field_b);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, PacketBuffer.field_h, SoundCache.field_b);
-          if (dg.field_a != null) {
-            dg.field_a.draw(0, 0);
+          if (AppletAndClientServices.field_a != null) {
+            AppletAndClientServices.field_a.draw(0, 0);
           }
           if (NumericNameCredentials.field_m != null) {
             NumericNameCredentials.field_m.draw(0, 0);
@@ -277,7 +277,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             StartupMeshRenderer.field_e.draw(434, 390);
             ArmorSelection.field_d.draw(0, 0);
             if (1 == ProgressMessageDialog.field_ob.field_h) {
-              TextHotspotBounds.a(StartupMeshRenderer.field_e.field_r - 4, (byte) 123, 7 * StartupMeshRenderer.field_e.field_t / 12, 436, 64, 392);
+              TextHotspotBounds.recolorGreenPixelsInClippedRegion(StartupMeshRenderer.field_e.field_r - 4, (byte) 123, 7 * StartupMeshRenderer.field_e.field_t / 12, 436, 64, 392);
             }
             stackIn_65_0 = GameShell.field_C;
             stackIn_65_1 = -80;
@@ -287,7 +287,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != AccountConnectionState.field_a) {
             var1_int = 357 - AccountConnectionState.field_a.field_u / 2;
             AccountConnectionState.field_a.draw(-AccountConnectionState.field_a.field_q + 269, var1_int);
-            ve.field_a.draw(586, var1_int);
+            BattleSpriteRasterizer.field_a.draw(586, var1_int);
             if (var1_int < MouseWheelInput.field_b &&
               MouseWheelInput.field_b < var1_int + AccountConnectionState.field_a.field_t) {
               var2Lifetime5 = (40 * MessageKeys.sampleMenuSineTable(2, ClientException.field_e << 4) >> 16) + 40;
@@ -301,20 +301,20 @@ final class ValidationStatusWidget extends RichTextWidget {
                 } else {
                   if (DisplayMode.field_j > 586) {
                     if (DisplayMode.field_j >= AccountConnectionState.field_a.field_r + 586) {
-                      mh.drawBenefitsScreenshotPreview((byte) -85);
+                      GameScoreAndAchievements.drawBenefitsScreenshotPreview((byte) -85);
                       ArchiveLoadProgress.field_l[ProgressSubmission.field_q].draw(269, 340);
                       return;
                     }
-                    ve.field_a.drawAdditive(585, -1 + var1_int, var2Lifetime5);
-                    ve.field_a.drawAdditive(587, -1 + var1_int, var2Lifetime5);
-                    ve.field_a.drawAdditive(585, 1 + var1_int, var2Lifetime5);
-                    ve.field_a.drawAdditive(587, 1 + var1_int, var2Lifetime5);
+                    BattleSpriteRasterizer.field_a.drawAdditive(585, -1 + var1_int, var2Lifetime5);
+                    BattleSpriteRasterizer.field_a.drawAdditive(587, -1 + var1_int, var2Lifetime5);
+                    BattleSpriteRasterizer.field_a.drawAdditive(585, 1 + var1_int, var2Lifetime5);
+                    BattleSpriteRasterizer.field_a.drawAdditive(587, 1 + var1_int, var2Lifetime5);
                   }
                 }
               }
             }
           }
-          mh.drawBenefitsScreenshotPreview((byte) -85);
+          GameScoreAndAchievements.drawBenefitsScreenshotPreview((byte) -85);
           ArchiveLoadProgress.field_l[ProgressSubmission.field_q].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -383,7 +383,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         String var5;
-        im var6;
+        InputValidationStatus var6;
         TextWidgetRenderer var8;
         int var9;
         int var10;
@@ -393,10 +393,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         Sprite var14;
         Sprite var15;
         Sprite var16;
-        im var6Lifetime1;
+        InputValidationStatus var6Lifetime1;
         var13 = Terraphoenix.field_V;
         var6 = this.field_X.getValidationStatus(-16323);
-        if (var6 != kj.field_d &&
+        if (var6 != CheckboxHighlightRenderer.field_d &&
           var6 != EquipmentInstance.field_b) {
           var5 = this.field_X.getValidationMessage((byte) 124);
           if (var5 == null) {
@@ -417,12 +417,12 @@ final class ValidationStatusWidget extends RichTextWidget {
         var8 = (TextWidgetRenderer) ((Object) this.listener);
         var9 = param0 + this.x;
         var10 = var8.getTextOriginY((UiWidget) (this), param3, (byte) -72) + (var8.getTextLayout((UiWidget) (this), -19302).getLayoutHeight(5859) >> 1);
-        if (kj.field_d != var6Lifetime1 &&
+        if (CheckboxHighlightRenderer.field_d != var6Lifetime1 &&
           var6Lifetime1 != EquipmentInstance.field_b) {
           if (FullscreenNoticeType.field_d == var6Lifetime1) {
             var14 = AccountRequestState.field_c[2];
             var14.drawAdditive(var9, -(var14.field_t >> 1) + var10, 256);
-          } else if (var6Lifetime1 == dg.field_c) {
+          } else if (var6Lifetime1 == AppletAndClientServices.field_c) {
             var15 = AccountRequestState.field_c[1];
             var15.drawAdditive(var9, -(var15.field_t >> 1) + var10, 256);
           }

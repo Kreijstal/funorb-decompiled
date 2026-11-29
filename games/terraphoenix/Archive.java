@@ -29,7 +29,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_f.field_g.findIndex(1, lb.hashCp1252Text(var4, -2964));
+          var3_int = this.field_f.field_g.findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var4, -2964));
           stackIn_5_0 = this.tryLoadGroup(var3_int, 4);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -66,12 +66,12 @@ final class Archive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_f.field_g.findIndex(1, lb.hashCp1252Text(var6, -2964));
+          var4_int = this.field_f.field_g.findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var6, -2964));
           if (!this.validateGroupId(var4_int, 121)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_f.field_f[var4_int].findIndex(1, lb.hashCp1252Text(var7, -2964));
+          var5 = this.field_f.field_f[var4_int].findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var7, -2964));
           stackIn_7_0 = this.getFile(var4_int, param2 + 21565, var5);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -149,7 +149,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_f.field_g.findIndex(1, lb.hashCp1252Text(var5, -2964));
+          var3_int = this.field_f.field_g.findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var5, -2964));
           var4 = 88 % ((44 - param0) / 46);
           stackIn_4_0 = this.getGroupLoadPercent((byte) -91, var3_int);
           return stackIn_4_0;
@@ -444,7 +444,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_f.field_g.findIndex(1, lb.hashCp1252Text(var4, param0 - 2963));
+          var3_int = this.field_f.field_g.findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var4, param0 - 2963));
           if (param0 >= ~var3_int) {
             return true;
           }
@@ -549,7 +549,7 @@ final class Archive {
           param2 = param2.toLowerCase();
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_f.field_g.findIndex(1, lb.hashCp1252Text(var6, param1 ^ -3068));
+          var4_int = this.field_f.field_g.findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var6, param1 ^ -3068));
           if (!this.validateGroupId(var4_int, -50)) {
             return false;
           }
@@ -557,7 +557,7 @@ final class Archive {
             ((boolean[]) (this.field_k[0]))[5] = false;
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_f.field_f[var4_int].findIndex(param1 ^ 105, lb.hashCp1252Text(var7, -2964));
+          var5 = this.field_f.field_f[var4_int].findIndex(param1 ^ 105, EquipmentCategoryLabels.hashCp1252Text(var7, -2964));
           stackIn_10_0 = this.tryLoadFile(false, var5, var4_int);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -685,7 +685,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_f.field_g.findIndex(1, lb.hashCp1252Text(var4, -2964));
+          var3_int = this.field_f.field_g.findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var4, -2964));
           if (!this.validateGroupId(var3_int, param0 ^ 101)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
@@ -727,7 +727,7 @@ final class Archive {
           }
           param2 = param2.toLowerCase();
           var5 = (CharSequence) ((Object) param2);
-          var4_int = this.field_f.field_f[param1].findIndex(1, lb.hashCp1252Text(var5, -2964));
+          var4_int = this.field_f.field_f[param1].findIndex(1, EquipmentCategoryLabels.hashCp1252Text(var5, -2964));
           if (!this.validateFileId(-12432, var4_int, param1)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;

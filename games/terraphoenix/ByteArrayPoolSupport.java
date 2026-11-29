@@ -84,12 +84,12 @@ final class ByteArrayPoolSupport {
         byte[] var2_ref_byte__Lifetime1;
         byte[] var2_ref_byte__Lifetime2;
         if (param1 == 100 &&
-          0 < nl.field_b) {
+          0 < ClientOverlayPaneRenderer.field_b) {
           fieldTemp$4 = IntrusiveNodeHashTable.field_b;
-          fieldTemp$5 = nl.field_b - 1;
-          nl.field_b = nl.field_b - 1;
+          fieldTemp$5 = ClientOverlayPaneRenderer.field_b - 1;
+          ClientOverlayPaneRenderer.field_b = ClientOverlayPaneRenderer.field_b - 1;
           var2_ref_byte__ = fieldTemp$4[fieldTemp$5];
-          IntrusiveNodeHashTable.field_b[nl.field_b] = null;
+          IntrusiveNodeHashTable.field_b[ClientOverlayPaneRenderer.field_b] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&
@@ -104,8 +104,8 @@ final class ByteArrayPoolSupport {
           WidgetNode.field_cb > 0) {
           fieldTemp$7 = WidgetNode.field_cb - 1;
           WidgetNode.field_cb = WidgetNode.field_cb - 1;
-          var2_ref_byte__Lifetime2 = dg.field_e[fieldTemp$7];
-          dg.field_e[WidgetNode.field_cb] = null;
+          var2_ref_byte__Lifetime2 = AppletAndClientServices.field_e[fieldTemp$7];
+          AppletAndClientServices.field_e[WidgetNode.field_cb] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (null != VerticalScrollbar.field_Kb) {
@@ -182,7 +182,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static void a(Sprite param0, int param1, byte param2, int param3, int param4, int param5) {
+    final static void drawDepthTestedUnitShield(Sprite param0, int param1, byte param2, int param3, int param4, int param5) {
         int var17 = 0;
         int incrementValue$2 = 0;
         int incrementValue$3 = 0;

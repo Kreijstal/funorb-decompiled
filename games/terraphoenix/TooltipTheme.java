@@ -149,7 +149,7 @@ final class TooltipTheme {
         int var7_int = 0;
         StatefulWidgetStyle var6 = null;
         StatefulWidgetStyle var7 = null;
-        f discarded$0 = null;
+        RadialSelectorRenderer discarded$0 = null;
         MarkerScaleStyle discarded$1 = null;
         StatefulWidgetStyle var8 = null;
         Sprite[] var9 = null;
@@ -202,8 +202,8 @@ final class TooltipTheme {
           var7.field_h = 0;
           var7.setSharedFrameSprites(Archive.createSolidColorSpriteArray(8947848, 4), (byte) -24);
           var7.createStateStyleLayer(1, 3).setFrameSprites(Archive.createSolidColorSpriteArray(11184810, 4), (byte) 45).setTextColor(2236962, true);
-          this.field_q = (WidgetActionListener) ((Object) new ea(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new f(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          this.field_q = (WidgetActionListener) ((Object) new CheckboxWidgetRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          discarded$0 = new RadialSelectorRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkerScaleStyle(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();
           var17.copyStyleTo(var8, -32);
@@ -284,7 +284,7 @@ final class TooltipTheme {
     }
 
     final static void setTargetFrameRate(int param0, int param1) {
-        dm.field_f = 1000000000L / (long)param1;
+        ContactLookupAndConnectionTiming.field_f = 1000000000L / (long)param1;
         if (param0 <= 58) {
           TooltipTheme.resetStaticState((byte) 46);
         }

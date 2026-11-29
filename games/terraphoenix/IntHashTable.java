@@ -22,7 +22,7 @@ final class IntHashTable {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (null != AccountConnectionState.field_e && (param0 < 0 ||
-            EquipmentCatalog.field_g == mh.field_a)) {
+            EquipmentCatalog.field_g == GameScoreAndAchievements.field_a)) {
             if (TextFieldValidator.field_l.position == 0 &&
               BrowserCookieSupport.correctedCurrentTimeMillis(1000) > (10000L + GameTextArchiveLoader.field_h)) {
               TextFieldValidator.field_l.writeCipheredByte(-17410, param0);

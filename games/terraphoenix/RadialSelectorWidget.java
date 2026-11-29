@@ -29,7 +29,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var8_int = param1 + (-this.field_R + (-this.x - param3));
           var9 = param6 - (this.field_M + this.y + param2);
           if (var9 * var9 + var8_int * var8_int < this.field_Q * this.field_Q) {
-            var10 = Math.atan2((double)var9, (double)var8_int) - kd.field_b;
+            var10 = Math.atan2((double)var9, (double)var8_int) - BattleControlTooltips.field_b;
             if (!(var10 < 0.0)) {
               if (0.0 < var10) {
                 var10 = var10 + 3.141592653589793 / (double)this.field_K;

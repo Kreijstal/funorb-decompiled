@@ -39,7 +39,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param1 == null) {
             return null;
           }
-          var2 = new CoverageBitmapFont(param1, ConfirmedEmailAvailabilityValidator.field_s, DropTargetWidgetContainer.field_K, field_m, ArchiveRequest.field_p, ProxyAuthenticationRequiredException.field_a, qc.field_b);
+          var2 = new CoverageBitmapFont(param1, ConfirmedEmailAvailabilityValidator.field_s, DropTargetWidgetContainer.field_K, field_m, ArchiveRequest.field_p, ProxyAuthenticationRequiredException.field_a, ClientStartupAndLoginServices.field_b);
           SocketConnector.clearDecodedSpriteSheet((byte) 95);
           stackIn_6_0 = var2;
           return stackIn_6_0;

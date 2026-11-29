@@ -173,7 +173,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyCrc32(int param0) {
         this.position = this.position - 4;
-        int var2 = gj.computeCrc32(this.position, param0, 255, this.payload);
+        int var2 = GameLoginAndNoticeSupport.computeCrc32(this.position, param0, 255, this.payload);
         int var3 = this.readInt((byte) -107);
         if (var3 == var2) {
           return true;
@@ -251,7 +251,7 @@ class PacketBuffer extends IntrusiveNode {
         if (param0 != -124) {
           return;
         }
-        pe.field_a = AccountRequestState.field_a;
+        MissionDebriefLabels.field_a = AccountRequestState.field_a;
         IsaacCipher.field_f = AccountRequestState.field_a;
     }
 
@@ -555,7 +555,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, int param1) {
-        int var3 = gj.computeCrc32(this.position, param0, param1 ^ 8551, this.payload);
+        int var3 = GameLoginAndNoticeSupport.computeCrc32(this.position, param0, param1 ^ 8551, this.payload);
         this.writeInt(var3, 8959);
         if (param1 != 8600) {
           this.position = 47;

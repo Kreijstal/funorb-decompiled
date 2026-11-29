@@ -37,7 +37,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           BattleProjectile.loadCommonInterfaceAssets(param3, param2, param0, param4 - 2018);
           HighscoreQuery.initializeClientDialogRoot((byte) -11);
           IsaacCipher.field_f = AccountRequestState.field_a;
-          pe.field_a = AccountRequestState.field_a;
+          MissionDebriefLabels.field_a = AccountRequestState.field_a;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "am.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -124,8 +124,8 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           MissionResult.attachKeyboardListeners((java.awt.Component) ((Object) param1), (byte) 93);
           ResizableModalDialog.attachMouseListeners((java.awt.Component) ((Object) param1), -24289);
           var2_int = -55 / ((param0 + 23) / 48);
-          if (null != lk.field_d) {
-            lk.field_d.register(0, (java.awt.Component) ((Object) param1));
+          if (null != LoginPrefillAndInputSupport.field_d) {
+            LoginPrefillAndInputSupport.field_d.register(0, (java.awt.Component) ((Object) param1));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -17,7 +17,7 @@ final class DelayedGamePacket extends IntrusiveNode {
           if (null == AccountConnectionState.field_e) {
             return false;
           }
-          if (mh.field_a == EquipmentCatalog.field_g) {
+          if (GameScoreAndAchievements.field_a == EquipmentCatalog.field_g) {
             return true;
           }
           return false;
@@ -25,7 +25,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         if (null == AccountConnectionState.field_e) {
           return false;
         }
-        if (mh.field_a == EquipmentCatalog.field_g) {
+        if (GameScoreAndAchievements.field_a == EquipmentCatalog.field_g) {
           return true;
         }
         return false;

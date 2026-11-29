@@ -39,7 +39,7 @@ final class TextValidationResult {
           }
           var5_int = param3.getGroupIdByName(param1 ^ -8193, param0);
           var6 = param3.getFileIdByName(-94, var5_int, param4);
-          stackIn_4_0 = nl.loadBitmapFontById(param2, param3, (byte) 90, var6, var5_int);
+          stackIn_4_0 = ClientOverlayPaneRenderer.loadBitmapFontById(param2, param3, (byte) 90, var6, var5_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

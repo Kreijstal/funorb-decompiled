@@ -98,12 +98,12 @@ final class LevelEditor {
           boolean decompiledFrameCompleted0 = true;
           if ((null != this.map) &&
             (decompiledFrameRemainder5 = (IntrusiveNode.field_c != -1))) {
-            var3 = this.map.tiles[IntrusiveNode.field_c][vf.field_a];
+            var3 = this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a];
             if (this.field_a != 0) {
               if (var3 == null) {
-                this.map.tiles[IntrusiveNode.field_c][vf.field_a] = new MapTile(IntrusiveNode.field_c, vf.field_a, 0, this.map);
+                this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a] = new MapTile(IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a, 0, this.map);
               }
-              var3 = this.map.tiles[IntrusiveNode.field_c][vf.field_a];
+              var3 = this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a];
             }
             if (WhirlpoolHasher.field_l > 0 &&
               var3 != null) {
@@ -127,7 +127,7 @@ final class LevelEditor {
                 if (var3.field_r >= WhirlpoolHasher.field_l) {
                   break;
                 }
-                var3.field_C = new MapTile(IntrusiveNode.field_c, vf.field_a, 1 + var3.field_r, this.map);
+                var3.field_C = new MapTile(IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a, 1 + var3.field_r, this.map);
                 var3.field_C.field_c = var3;
                 var3 = var3.field_C;
                 if (var5 != 0) {
@@ -157,7 +157,7 @@ final class LevelEditor {
                 boolean decompiledFrameRemainder0 = true;
                 if (this.field_g == 1) {
                   if (var3 == null) {
-                    this.map.tiles[IntrusiveNode.field_c][vf.field_a] = new MapTile(IntrusiveNode.field_c, vf.field_a, 0, this.map);
+                    this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a] = new MapTile(IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a, 0, this.map);
                     decompiledFrameRemainder0 = (var5 != 0);
                   }
                   if (decompiledFrameRemainder0) {
@@ -168,7 +168,7 @@ final class LevelEditor {
                           continue;
                         }
                       } else {
-                        var3.field_C = new MapTile(IntrusiveNode.field_c, vf.field_a, 1 + var3.field_r, this.map);
+                        var3.field_C = new MapTile(IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a, 1 + var3.field_r, this.map);
                       }
                       break;
                     }
@@ -192,7 +192,7 @@ final class LevelEditor {
                           break;
                         }
                       }
-                      this.map.tiles[IntrusiveNode.field_c][vf.field_a] = null;
+                      this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a] = null;
                     }
                     break;
                   }
@@ -281,15 +281,15 @@ final class LevelEditor {
         MapTile var2 = null;
         int var3 = 0;
         var3 = Terraphoenix.field_V;
-        var2 = this.map.tiles[IntrusiveNode.field_c][vf.field_a];
+        var2 = this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a];
         if (param0 <= 121) {
           LevelEditor.clearStaticReferences((byte) 89);
         }
         if (0 != this.field_a) {
           if (var2 == null) {
-            this.map.tiles[IntrusiveNode.field_c][vf.field_a] = new MapTile(IntrusiveNode.field_c, vf.field_a, 0, this.map);
+            this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a] = new MapTile(IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a, 0, this.map);
           }
-          var2 = this.map.tiles[IntrusiveNode.field_c][vf.field_a];
+          var2 = this.map.tiles[IntrusiveNode.field_c][AccountCreationAndTokenLogin.field_a];
         }
         boolean decompiledFrameRemainder0 = true;
         boolean decompiledFrameCompleted0 = true;
@@ -315,7 +315,7 @@ final class LevelEditor {
             if (WhirlpoolHasher.field_l <= var2.field_r) {
               break;
             }
-            var2.field_C = new MapTile(IntrusiveNode.field_c, vf.field_a, 1 + var2.field_r, this.map);
+            var2.field_C = new MapTile(IntrusiveNode.field_c, AccountCreationAndTokenLogin.field_a, 1 + var2.field_r, this.map);
             var2.field_C.field_c = var2;
             var2 = var2.field_C;
             if (var3 != 0) {
@@ -351,7 +351,7 @@ final class LevelEditor {
           this.field_c = 0;
         }
         this.loadSelectedLevel((byte) -118);
-        fg.field_c = "LEVEL CHANGED";
+        AccountDetailsValidation.field_c = "LEVEL CHANGED";
         LabeledWidgetContainer.field_R = 256;
     }
 
@@ -359,12 +359,12 @@ final class LevelEditor {
         if (null == this.map) {
           return;
         }
-        fg.field_c = "MAP SAVING";
+        AccountDetailsValidation.field_c = "MAP SAVING";
         LabeledWidgetContainer.field_R = 256;
         String var2 = PasswordValidator.field_n[this.field_c] + ".lev";
         byte[] var3 = this.map.encodeMapTiles(true);
         ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex(var2, true)] = var3;
-        fg.field_c = "MAP SAVED";
+        AccountDetailsValidation.field_c = "MAP SAVED";
         LabeledWidgetContainer.field_R = 256;
         if (param0 != -13859) {
           this.resizeEditorMap(-93, 17);
@@ -403,13 +403,13 @@ final class LevelEditor {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          fg.field_c = "MAP LOADING";
+          AccountDetailsValidation.field_c = "MAP LOADING";
           LabeledWidgetContainer.field_R = 256;
           this.map = new LevelMap(param1);
           if (param0) {
             this.setTileObjectsToLastOrientation((byte) -127);
           }
-          fg.field_c = "MAP LOADED";
+          AccountDetailsValidation.field_c = "MAP LOADED";
           LabeledWidgetContainer.field_R = 256;
           if (this.map != null) {
             this.map.editor = this;
@@ -619,8 +619,8 @@ final class LevelEditor {
         var3Lifetime2 += 14;
         this.drawOutlinedEditorLabel(false, "WISH TO KEEP", var3Lifetime2, 16711680, var2Lifetime2);
         var3Lifetime2 += 14;
-        if (null != fg.field_c) {
-          FrameTimer.field_f.drawString(fg.field_c, 24, 456, LabeledWidgetContainer.field_R, -1);
+        if (null != AccountDetailsValidation.field_c) {
+          FrameTimer.field_f.drawString(AccountDetailsValidation.field_c, 24, 456, LabeledWidgetContainer.field_R, -1);
         }
     }
 
@@ -632,7 +632,7 @@ final class LevelEditor {
         this.field_m = 0;
         this.field_b = 0;
         this.field_c = 0;
-        fg.field_c = "Editor started";
+        AccountDetailsValidation.field_c = "Editor started";
     }
 
     static {

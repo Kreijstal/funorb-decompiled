@@ -193,20 +193,20 @@ final class DiskArchiveRequest extends ArchiveRequest {
     DiskArchiveRequest() {
     }
 
-    final static oa validateEmailDomain(String param0, int param1) {
+    final static EmailValidationError validateEmailDomain(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        oa var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        oa stackIn_4_0 = null;
-        oa stackIn_8_0 = null;
-        oa stackIn_12_0 = null;
-        oa stackIn_18_0 = null;
-        oa stackIn_21_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_12_0 = null;
+        EmailValidationError stackIn_18_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -222,7 +222,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             stackIn_8_0 = ArmorDefinition.field_j;
             return stackIn_8_0;
           }
-          var3 = nc.splitOnCharacter(14352, param0, (char)param1);
+          var3 = ServiceLookupAndEmailCharacters.splitOnCharacter(14352, param0, (char)param1);
           if (var3.length < 2) {
             stackIn_12_0 = RandomAccessCacheFile.field_f;
             return stackIn_12_0;

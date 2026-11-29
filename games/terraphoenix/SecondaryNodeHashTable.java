@@ -61,11 +61,11 @@ final class SecondaryNodeHashTable {
           }
           return CampaignSaveQueue.field_e;
         }
-        if (!bi.field_d.ensureIndexLoaded(0)) {
+        if (!AccountEmailAndRegistration.field_d.ensureIndexLoaded(0)) {
           return StrongCacheEntry.field_w;
         }
-        if (!bi.field_d.tryLoadGroupByName(-3, "commonui")) {
-          return GameTextArchiveLoader.field_d + " - " + bi.field_d.getGroupLoadPercentByName(-120, "commonui") + "%";
+        if (!AccountEmailAndRegistration.field_d.tryLoadGroupByName(-3, "commonui")) {
+          return GameTextArchiveLoader.field_d + " - " + AccountEmailAndRegistration.field_d.getGroupLoadPercentByName(-120, "commonui") + "%";
         }
         if (!PasswordValidator.field_q.ensureIndexLoaded(0)) {
           return field_a;
@@ -79,14 +79,14 @@ final class SecondaryNodeHashTable {
         if (ResearchScreen.field_g.tryLoadAllGroups((byte) -128)) {
           return MusicPatchPcmStream.field_o;
         }
-        return li.field_b + " - " + ResearchScreen.field_g.getArchiveLoadPercent((byte) 127) + "%";
+        return MembershipOfferParameters.field_b + " - " + ResearchScreen.field_g.getArchiveLoadPercent((byte) 127) + "%";
     }
 
     final static boolean pollMasterArchiveIndex(int param0) {
         if (param0 != -353) {
           return false;
         }
-        return i.field_a.loadMasterIndex(true);
+        return ClientArchiveResources.field_a.loadMasterIndex(true);
     }
 
     final DualLinkNode get(int param0, long param1) {

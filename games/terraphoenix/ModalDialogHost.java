@@ -80,7 +80,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, vk.field_c, StrongCacheEntry.field_v, (WidgetActionListener) null, (WidgetEventListener) null);
+        super(0, 0, AccountDialogInput.field_c, StrongCacheEntry.field_v, (WidgetActionListener) null, (WidgetEventListener) null);
         this.field_A = new IntrusiveDeque();
     }
 

@@ -4,7 +4,7 @@
 final class CampaignScoreState {
     static int field_e;
     static String field_f;
-    static oa field_a;
+    static EmailValidationError field_a;
     static String field_c;
     static Boolean field_d;
     static int field_b;
@@ -55,7 +55,7 @@ final class CampaignScoreState {
 
     static {
         field_f = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
-        field_a = new oa();
+        field_a = new EmailValidationError();
         field_b = 608;
     }
 }

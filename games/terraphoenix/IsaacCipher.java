@@ -54,10 +54,10 @@ final class IsaacCipher {
             }
           }
           this.field_b = this.field_b + this.field_a[128 + var2 & 255];
-          dupTemp$1 = this.field_e + (this.field_a[dg.bitwiseAnd(var3, 1020) >> 2] + this.field_b);
+          dupTemp$1 = this.field_e + (this.field_a[AppletAndClientServices.bitwiseAnd(var3, 1020) >> 2] + this.field_b);
           var4 = dupTemp$1;
           this.field_a[var2] = dupTemp$1;
-          dupTemp$2 = this.field_a[dg.bitwiseAnd(var4, 261306) >> 8 >> 2] + var3;
+          dupTemp$2 = this.field_a[AppletAndClientServices.bitwiseAnd(var4, 261306) >> 8 >> 2] + var3;
           this.field_e = dupTemp$2;
           this.field_i[var2] = dupTemp$2;
         }

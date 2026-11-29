@@ -103,7 +103,7 @@ final class SquadEquipmentScreen {
         if (!FrameTimer.field_a.hasValidationResponse(-113)) {
           return FrameTimer.field_a.getSubmittedText(-123);
         }
-        if (pe.field_a == SectorCacheStore.field_d) {
+        if (MissionDebriefLabels.field_a == SectorCacheStore.field_d) {
           return FrameTimer.field_a.getSubmittedText(-121);
         }
         return VerticalScrollbar.field_Hb;
@@ -146,17 +146,17 @@ final class SquadEquipmentScreen {
         try {
           param1.field_yb = false;
           SoftwareRasterizer.setClip(0, 0, 640, 56 + this.field_f / 4);
-          vk.field_d.drawOpaque(0, this.field_f / 4 + 0);
+          AccountDialogInput.field_d.drawOpaque(0, this.field_f / 4 + 0);
           SoftwareRasterizer.setClip(0, 56, 356 + this.field_f, 369);
-          vk.field_d.drawOpaque(0 + this.field_f, 0);
+          AccountDialogInput.field_d.drawOpaque(0 + this.field_f, 0);
           SoftwareRasterizer.setClip(0, 369, 356 + this.field_f, 480);
           SoftwareRasterizer.fillRectangle(0, 0, 640, 480, 0);
           SoftwareRasterizer.setClip(356 - this.field_f, 56, 640, 369);
-          vk.field_d.drawOpaque(0 - this.field_f, 0);
+          AccountDialogInput.field_d.drawOpaque(0 - this.field_f, 0);
           SoftwareRasterizer.setClip(-this.field_f + 356, 369, 640, 480);
           SoftwareRasterizer.fillRectangle(0, 0, 640, 480, 0);
           SoftwareRasterizer.setClip(0, -this.field_f + 369, 640, 480);
-          vk.field_d.drawOpaque(0, -this.field_f + 0);
+          AccountDialogInput.field_d.drawOpaque(0, -this.field_f + 0);
           SoftwareRasterizer.resetClip();
           IncomingPacketState.field_b.draw(624 - IncomingPacketState.field_b.field_r, -IncomingPacketState.field_b.field_t + 464 - this.field_f);
           if (param1.field_wb == null) {
@@ -174,10 +174,10 @@ final class SquadEquipmentScreen {
           param1.field_I.field_a[1] = 100;
           param1.field_I.field_d[0] = 100;
           EquipmentCatalog.field_c[1].field_q = true;
-          sj.field_a[2].field_e = true;
+          LoginDialogAndParagraphLayout.field_a[2].field_e = true;
           param1.field_gb = 0;
           if (var3_int >= 7) {
-            sj.field_a[1].field_e = false;
+            LoginDialogAndParagraphLayout.field_a[1].field_e = false;
             param1.field_I.field_d[1] = 100;
           }
           if (var3_int >= 3) {
@@ -194,32 +194,32 @@ final class SquadEquipmentScreen {
             var5 = 6;
           }
           for (var6 = 0; var6 < var5; var6++) {
-            qc.field_f[var6 + 1].draw(5 + this.field_f, var4);
+            ClientStartupAndLoginServices.field_f[var6 + 1].draw(5 + this.field_f, var4);
             if (var6 == param1.field_hb) {
-              qc.field_f[0].draw(5 + this.field_f, var4);
+              ClientStartupAndLoginServices.field_f[0].draw(5 + this.field_f, var4);
             }
             if (DisplayMode.field_j >= this.field_f + 5 &&
-              5 + (-this.field_f + qc.field_f[0].field_r) > DisplayMode.field_j &&
+              5 + (-this.field_f + ClientStartupAndLoginServices.field_f[0].field_r) > DisplayMode.field_j &&
               var4 <= MouseWheelInput.field_b &&
-              MouseWheelInput.field_b < var4 + qc.field_f[0].field_t) {
+              MouseWheelInput.field_b < var4 + ClientStartupAndLoginServices.field_f[0].field_t) {
               param1.field_Eb = new String[1];
-              param1.field_Eb[0] = lb.field_c[0];
+              param1.field_Eb[0] = EquipmentCategoryLabels.field_c[0];
               if (var6 == 1) {
-                param1.field_Eb[0] = lb.field_c[1];
+                param1.field_Eb[0] = EquipmentCategoryLabels.field_c[1];
               }
               if (var6 == 2) {
-                param1.field_Eb[0] = lb.field_c[2];
+                param1.field_Eb[0] = EquipmentCategoryLabels.field_c[2];
               }
               if (var6 == 3) {
-                param1.field_Eb[0] = lb.field_c[3];
+                param1.field_Eb[0] = EquipmentCategoryLabels.field_c[3];
               }
               if (var6 == 4) {
-                param1.field_Eb[0] = lb.field_c[4];
+                param1.field_Eb[0] = EquipmentCategoryLabels.field_c[4];
               }
               if (var6 == 5) {
-                param1.field_Eb[0] = lb.field_c[5];
+                param1.field_Eb[0] = EquipmentCategoryLabels.field_c[5];
               }
-              SoftwareRasterizer.drawRectangleOutline(5 + this.field_f, var4, qc.field_f[0].field_r, qc.field_f[0].field_t, 16777215);
+              SoftwareRasterizer.drawRectangleOutline(5 + this.field_f, var4, ClientStartupAndLoginServices.field_f[0].field_r, ClientStartupAndLoginServices.field_f[0].field_t, 16777215);
               if (var6 != this.field_d) {
                 this.field_d = var6;
                 MusicPatch.playIndexedSoundEffectWithIntGuard(67, 28);
@@ -237,22 +237,22 @@ final class SquadEquipmentScreen {
             var4 += 52;
           }
           if (param1.field_hb == 0) {
-            AccountRequestState.field_f.drawCentred(lb.field_c[0], this.field_f + 189, 79, 65280, -1);
+            AccountRequestState.field_f.drawCentred(EquipmentCategoryLabels.field_c[0], this.field_f + 189, 79, 65280, -1);
           }
           if (param1.field_hb == 1) {
-            AccountRequestState.field_f.drawCentred(lb.field_c[1], this.field_f + 189, 79, 65280, -1);
+            AccountRequestState.field_f.drawCentred(EquipmentCategoryLabels.field_c[1], this.field_f + 189, 79, 65280, -1);
           }
           if (param1.field_hb == 2) {
-            AccountRequestState.field_f.drawCentred(lb.field_c[2], 189 + this.field_f, 79, 65280, -1);
+            AccountRequestState.field_f.drawCentred(EquipmentCategoryLabels.field_c[2], 189 + this.field_f, 79, 65280, -1);
           }
           if (param1.field_hb == 3) {
-            AccountRequestState.field_f.drawCentred(lb.field_c[3], this.field_f + 189, 79, 65280, -1);
+            AccountRequestState.field_f.drawCentred(EquipmentCategoryLabels.field_c[3], this.field_f + 189, 79, 65280, -1);
           }
           if (param1.field_hb == 4) {
-            AccountRequestState.field_f.drawCentred(lb.field_c[4], this.field_f + 189, 79, 65280, -1);
+            AccountRequestState.field_f.drawCentred(EquipmentCategoryLabels.field_c[4], this.field_f + 189, 79, 65280, -1);
           }
           if (param1.field_hb == 5) {
-            AccountRequestState.field_f.drawCentred(lb.field_c[5], this.field_f + 189, 79, 65280, -1);
+            AccountRequestState.field_f.drawCentred(EquipmentCategoryLabels.field_c[5], this.field_f + 189, 79, 65280, -1);
           }
           SoftwareRasterizer.setClip(this.field_f + 57, 84, 323 + this.field_f, 364);
           var4 = 84 - param1.field_G;
@@ -369,7 +369,7 @@ final class SquadEquipmentScreen {
                 if (EquipmentCatalog.field_c[var6].field_q &&
                   param1.field_Fb > 0 &&
                   param1.field_I.field_a[var6] < 50) {
-                  qc.field_f[7].drawTransparentWithIntensity(59 + this.field_f, 2 + var4, (int)(120.0 * Math.cos(mm.field_f)) + 120);
+                  ClientStartupAndLoginServices.field_f[7].drawTransparentWithIntensity(59 + this.field_f, 2 + var4, (int)(120.0 * Math.cos(AccountFormLabels.field_f)) + 120);
                   var7 = 1;
                   if (var6 == 3) {
                     var7 = 2;
@@ -455,7 +455,7 @@ final class SquadEquipmentScreen {
                       AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[var6].field_l * 3, 319 + this.field_f, 16 + var4, var7, -1);
                     }
                   } else {
-                    AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[var6].field_l + im.field_a, 319 + this.field_f, 16 + var4, var7, -1);
+                    AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[var6].field_l + InputValidationStatus.field_a, 319 + this.field_f, 16 + var4, var7, -1);
                   }
                   if (EquipmentCatalog.field_c[var6].field_o > 1) {
                     AccountRequestState.field_f.drawRightAligned(StartupMeshRenderer.field_f + EquipmentCatalog.field_c[var6].field_o, 319 + this.field_f, 30 + var4, var7, -1);
@@ -501,8 +501,8 @@ final class SquadEquipmentScreen {
               }
             }
           }
-          for (var6 = sj.field_a.length - 1; var6 >= 0; var6--) {
-            if (sj.field_a[var6].field_l &&
+          for (var6 = LoginDialogAndParagraphLayout.field_a.length - 1; var6 >= 0; var6--) {
+            if (LoginDialogAndParagraphLayout.field_a[var6].field_l &&
               param1.field_hb == 2) {
               boolean decompiledFrameRemainder2 = true;
               if (param1.field_I.field_d[var6] > 0) {
@@ -532,21 +532,21 @@ final class SquadEquipmentScreen {
               if (param1.field_I.field_d[var6] > 50) {
                 param1.field_I.field_d[var6] = 55;
               }
-              if (sj.field_a[var6].field_e &&
+              if (LoginDialogAndParagraphLayout.field_a[var6].field_e &&
                 param1.field_Fb > 0 &&
                 50 > param1.field_I.field_d[var6]) {
-                qc.field_f[7].drawTransparentWithIntensity(this.field_f + 59, var4 + 2, 120 + (int)(120.0 * Math.cos(mm.field_f)));
+                ClientStartupAndLoginServices.field_f[7].drawTransparentWithIntensity(this.field_f + 59, var4 + 2, 120 + (int)(120.0 * Math.cos(AccountFormLabels.field_f)));
                 var7 = 1;
                 if (var6 == 1 &&
-                  sj.field_a[2].field_l) {
+                  LoginDialogAndParagraphLayout.field_a[2].field_l) {
                   var7 = 2;
                 }
                 if (1 == var6 &&
-                  sj.field_a[3].field_l) {
+                  LoginDialogAndParagraphLayout.field_a[3].field_l) {
                   var7 = 4;
                 }
                 if (var6 == 2 &&
-                  sj.field_a[3].field_l) {
+                  LoginDialogAndParagraphLayout.field_a[3].field_l) {
                   var7 = 2;
                 }
                 if (!(param1.field_Fb <= 1) ||
@@ -572,15 +572,15 @@ final class SquadEquipmentScreen {
                 }
               }
               if (0 >= param1.field_I.field_d[var6]) {
-                AccountRequestState.field_f.drawString(sj.field_a[var6].field_m, 65 + this.field_f, var4 + 82, 16711680, -1);
+                AccountRequestState.field_f.drawString(LoginDialogAndParagraphLayout.field_a[var6].field_m, 65 + this.field_f, var4 + 82, 16711680, -1);
                 AccountRequestState.field_f.drawRightAligned(AsyncUrlDownload.field_j, this.field_f + 313, 82 + var4, 16711680, -1);
-                AccountRequestState.field_f.drawRightAligned(ImageProducerRasterBuffer.field_n + (sj.field_a[var6].field_g + sj.field_a[var6].field_d), this.field_f + 319, var4 + 16, 16711680, -1);
+                AccountRequestState.field_f.drawRightAligned(ImageProducerRasterBuffer.field_n + (LoginDialogAndParagraphLayout.field_a[var6].field_g + LoginDialogAndParagraphLayout.field_a[var6].field_d), this.field_f + 319, var4 + 16, 16711680, -1);
               } else {
-                AccountRequestState.field_f.drawString(sj.field_a[var6].field_m, 65 + this.field_f, 82 + var4, 65280, -1);
+                AccountRequestState.field_f.drawString(LoginDialogAndParagraphLayout.field_a[var6].field_m, 65 + this.field_f, 82 + var4, 65280, -1);
                 if (50 > param1.field_I.field_d[var6]) {
                   AccountRequestState.field_f.drawRightAligned(MissionResult.field_c + param1.field_I.field_d[var6], this.field_f + 313, var4 + 82, 65280, -1);
                 }
-                AccountRequestState.field_f.drawRightAligned(ImageProducerRasterBuffer.field_n + (sj.field_a[var6].field_g + sj.field_a[var6].field_d), this.field_f + 319, 16 + var4, 65280, -1);
+                AccountRequestState.field_f.drawRightAligned(ImageProducerRasterBuffer.field_n + (LoginDialogAndParagraphLayout.field_a[var6].field_g + LoginDialogAndParagraphLayout.field_a[var6].field_d), this.field_f + 319, 16 + var4, 65280, -1);
               }
               var4 += 92;
             }
@@ -692,7 +692,7 @@ final class SquadEquipmentScreen {
             }
             if (param1.field_nb[var9] == null) {
               BattleMessage.field_i.draw(var10 + (var11 - BattleMessage.field_i.field_r), -this.field_f + 370);
-              var12 = (120 + (int)(Math.sin(mm.field_f) * 120.0)) * 65793;
+              var12 = (120 + (int)(Math.sin(AccountFormLabels.field_f) * 120.0)) * 65793;
               if (AccountRequestState.field_f.stringWidth(ViewportSizingController.field_v) <= -5 + var8) {
                 AccountRequestState.field_f.drawString(ViewportSizingController.field_v, var11 + 5, -this.field_f + var4, var12, -1);
               } else {
@@ -760,7 +760,7 @@ final class SquadEquipmentScreen {
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_t), var9, 10 + (-this.field_f + 416 + 1), 0, -1);
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_t), var9, 10 + (-this.field_f + 416 - 1), 0, -1);
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_t), var9, 10 + (416 - this.field_f), 16711680, -1);
-            var11 = 65793 * (int)(Math.sin(mm.field_f) * 120.0) + 7895160;
+            var11 = 65793 * (int)(Math.sin(AccountFormLabels.field_f) * 120.0) + 7895160;
             SoftwareRasterizer.setClip(var9, 0, param1.field_nb[param1.field_qb].field_w * 3 + var9, 640);
             WhirlpoolHasher.field_e.drawGrayModulated(var10, 432 - this.field_f, 255);
             if (param1.field_nb[param1.field_qb].field_w != param1.field_nb[param1.field_qb].field_s) {

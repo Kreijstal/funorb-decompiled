@@ -24,8 +24,8 @@ final class GameLoginFlow {
         int var2;
         int var3;
         var3 = Terraphoenix.field_V;
-        if (me.field_o <= 0) {
-          var2 = (bk.isOfflineInterfaceActive(-25704)) ? 0 : 1;
+        if (IntegerRecordRequest.field_o <= 0) {
+          var2 = (ClientPaneSelection.isOfflineInterfaceActive(-25704)) ? 0 : 1;
         } else {
           if (null == GameAssetState.field_b) {
             ClientSharedState.field_b = MouseWheelInput.createFullscreenCanvas(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
@@ -85,7 +85,7 @@ final class GameLoginFlow {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
-            if (va.field_e == mh.field_a) {
+            if (GameArchiveAndMembershipSupport.field_e == GameScoreAndAchievements.field_a) {
               if (param0) {
                 var10 = (String) null;
                 NameSuggestionsPanel.field_K = NetworkArchiveRequest.createLoginCredentials(SpriteState.field_y, false, -95, param2, (String) null);
@@ -96,32 +96,32 @@ final class GameLoginFlow {
               TextFieldValidator.field_l.writeByte(14, 28);
               TextFieldValidator.field_l.writeByte(NameSuggestionsPanel.field_K.getLoginMethod(0).field_c, -115);
               IntHashTable.flushGameConnectionOutput(-1, 0);
-              mh.field_a = s.field_c;
+              GameScoreAndAchievements.field_a = StartupLogoAndShieldArtwork.field_c;
             }
             if (param1 != 29398) {
               GameLoginFlow.getDialogBottom(-111);
             }
-            if (mh.field_a == s.field_c &&
+            if (GameScoreAndAchievements.field_a == StartupLogoAndShieldArtwork.field_c &&
               FrameTimer.tryReadGameConnectionBytes(-113, 1)) {
               var6_int = LevelEditor.field_j.readUnsignedByte(-16384);
               LevelEditor.field_j.position = 0;
               if (0 != var6_int) {
                 WeightedObjectCache.field_b = var6_int;
-                mh.field_a = vf.field_c;
+                GameScoreAndAchievements.field_a = AccountCreationAndTokenLogin.field_c;
                 IncomingPacketState.field_d = -1;
               } else {
-                mh.field_a = DraggableWidgetContainer.field_J;
+                GameScoreAndAchievements.field_a = DraggableWidgetContainer.field_J;
               }
             }
-            if (mh.field_a == DraggableWidgetContainer.field_J &&
+            if (GameScoreAndAchievements.field_a == DraggableWidgetContainer.field_J &&
               FrameTimer.tryReadGameConnectionBytes(-110, 8)) {
-              kd.field_c = LevelEditor.field_j.readLong((byte) 78);
+              BattleControlTooltips.field_c = LevelEditor.field_j.readLong((byte) 78);
               LevelEditor.field_j.position = 0;
-              gj.writeGameLoginPacket(param0, param4, 1, NameSuggestionsPanel.field_K, param5);
-              mh.field_a = DebouncedFieldValidator.field_b;
+              GameLoginAndNoticeSupport.writeGameLoginPacket(param0, param4, 1, NameSuggestionsPanel.field_K, param5);
+              GameScoreAndAchievements.field_a = DebouncedFieldValidator.field_b;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (mh.field_a == DebouncedFieldValidator.field_b &&
+            if (GameScoreAndAchievements.field_a == DebouncedFieldValidator.field_b &&
               FrameTimer.tryReadGameConnectionBytes(-115, 1)) {
               var6_intLifetime1 = LevelEditor.field_j.readUnsignedByte(param1 - 45782);
               AccountRequestState.field_e = null;
@@ -130,7 +130,7 @@ final class GameLoginFlow {
               if (var6_intLifetime1 != 0 &&
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
-                  mh.field_a = vf.field_c;
+                  GameScoreAndAchievements.field_a = AccountCreationAndTokenLogin.field_c;
                   IncomingPacketState.field_d = -1;
                   decompiledFrameRemainder0 = false;
                 }
@@ -142,20 +142,20 @@ final class GameLoginFlow {
                 }
               }
               if (decompiledFrameRemainder0) {
-                mh.field_a = WidgetContainer.field_B;
+                GameScoreAndAchievements.field_a = WidgetContainer.field_B;
                 IncomingPacketState.field_d = -1;
               }
             }
-            if (WidgetContainer.field_B == mh.field_a &&
+            if (WidgetContainer.field_B == GameScoreAndAchievements.field_a &&
               LoginMethodCode.pollLengthPrefixedGamePacket((byte) -61)) {
               SpriteState.field_y = LevelEditor.field_j.readLong((byte) 78);
-              mm.field_e = LevelEditor.field_j.readUnsignedByte(-16384);
+              AccountFormLabels.field_e = LevelEditor.field_j.readUnsignedByte(-16384);
               LevelEditor.field_j.readUnsignedByte(param1 ^ -19754);
-              me.field_o = LevelEditor.field_j.readUnsignedShort(param1 - 54976);
+              IntegerRecordRequest.field_o = LevelEditor.field_j.readUnsignedShort(param1 - 54976);
               var6 = LevelEditor.field_j.readNullableString(param1 ^ -1915102434);
               var7 = LevelEditor.field_j.readUnsignedByte(param1 ^ -19754);
               if (0 != (var7 & 1)) {
-                DiskCacheWorker.b(96);
+                DiskCacheWorker.storeClientRandomSeed(96);
               }
               if (!param0) {
                 stackIn_45_0 = ((4 & var7) != 0);
@@ -175,39 +175,39 @@ final class GameLoginFlow {
                   BattleUnit.field_O[var8] = LevelEditor.field_j.readByte(2);
                 }
               }
-              kj.field_f = LevelEditor.field_j.readString(-1);
-              var11 = (CharSequence) ((Object) kj.field_f);
+              CheckboxHighlightRenderer.field_f = LevelEditor.field_j.readString(-1);
+              var11 = (CharSequence) ((Object) CheckboxHighlightRenderer.field_f);
               IntrusiveDeque.field_e = StripedProgressWidget.normalizeDisplayName((byte) 2, var11);
               MouseInputHandler.field_b = LevelEditor.field_j.readUnsignedByte(-16384);
-              mh.field_a = EquipmentCatalog.field_g;
-              if (NameSuggestionsPanel.field_K.getLoginMethod(0) != rj.field_a) {
+              GameScoreAndAchievements.field_a = EquipmentCatalog.field_g;
+              if (NameSuggestionsPanel.field_K.getLoginMethod(0) != DialogFadePhase.field_a) {
                 if (NameSuggestionsPanel.field_K.getLoginMethod(param1 ^ 29398) == StatefulWidgetStyle.field_s) {
-                  GameShell.field_u.rememberLoginMethod(dg.getHostApplet(false), (byte) 117);
+                  GameShell.field_u.rememberLoginMethod(AppletAndClientServices.getHostApplet(false), (byte) 117);
                 }
               } else {
-                RasterBuffer.field_g.rememberLoginMethod(dg.getHostApplet(false), (byte) 117);
+                RasterBuffer.field_g.rememberLoginMethod(AppletAndClientServices.getHostApplet(false), (byte) 117);
               }
               RichTextWidget.field_Q = false;
               if (var6 != null) {
-                MissionResult.writeAppletSettingsCookie(var6, (byte) 3, dg.getHostApplet(false));
+                MissionResult.writeAppletSettingsCookie(var6, (byte) 3, AppletAndClientServices.getHostApplet(false));
               }
-              if (0 >= me.field_o &&
+              if (0 >= IntegerRecordRequest.field_o &&
                 !ProgressMessageDialog.field_gb) {
                 try {
-                  JavaScriptBridge.callWithoutArguments((byte) -128, "unzap", dg.getHostApplet(false));
+                  JavaScriptBridge.callWithoutArguments((byte) -128, "unzap", AppletAndClientServices.getHostApplet(false));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(dg.getHostApplet(false), "zap", new Object[]{FullscreenStatusDialog.decodeBase37DisplayName(SpriteState.field_y, param1 - 41780)}, 10056);
+                  JavaScriptBridge.callWithArguments(AppletAndClientServices.getHostApplet(false), "zap", new Object[]{FullscreenStatusDialog.decodeBase37DisplayName(SpriteState.field_y, param1 - 41780)}, 10056);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (me.field_o > 0) {
+              if (IntegerRecordRequest.field_o > 0) {
                 DelegatingCanvas.field_c = true;
               }
               TextFieldValidator.field_l.setCipherSeed(GameAssetState.field_g, 16888);
@@ -218,7 +218,7 @@ final class GameLoginFlow {
               stackIn_76_0 = WeightedObjectCache.field_b;
               return stackIn_76_0;
             }
-            if (vf.field_c == mh.field_a &&
+            if (AccountCreationAndTokenLogin.field_c == GameScoreAndAchievements.field_a &&
               LoginMethodCode.pollLengthPrefixedGamePacket((byte) -39)) {
               WidgetContainer.closeAccountConnection(-17464);
               if (WeightedObjectCache.field_b == 7 &&

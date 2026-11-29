@@ -538,49 +538,49 @@ final class BattleUnit {
           }
           if (this.field_Z.field_m.field_f == 1) {
             if (var8 == 0) {
-              stackIn_190_0 = wa.field_r;
+              stackIn_190_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_190_1 = 1 + var3;
               stackIn_191_2 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_190_0[stackIn_190_1 + stackIn_191_2]).copyFlippedHorizontal().draw(0, 0);
             }
             if (1 == var8) {
-              stackIn_196_0 = wa.field_r;
+              stackIn_196_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_196_1 = 0;
               stackIn_196_2 = var3;
               stackIn_197_3 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_196_0[stackIn_196_1 + (stackIn_196_2 + stackIn_197_3)]).draw(0, 0);
             }
             if (2 == var8) {
-              stackIn_202_0 = wa.field_r;
+              stackIn_202_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_202_1 = var3;
               stackIn_202_2 = 1;
               stackIn_203_3 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_202_0[stackIn_202_1 + (stackIn_202_2 + stackIn_203_3)]).draw(0, 0);
             }
             if (var8 == 3) {
-              stackIn_207_0 = wa.field_r;
+              stackIn_207_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_207_1 = var3 + 2;
               stackIn_208_2 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_207_0[stackIn_207_1 + stackIn_208_2]).draw(0, 0);
             }
             if (var8 == 4) {
-              stackIn_212_0 = wa.field_r;
+              stackIn_212_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_213_1 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_212_0[stackIn_213_1 + 3 + var3]).draw(0, 0);
             }
             if (5 == var8) {
-              stackIn_217_0 = wa.field_r;
+              stackIn_217_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_217_1 = var3 + 4;
               stackIn_218_2 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_217_0[stackIn_217_1 + stackIn_218_2]).draw(0, 0);
             }
             if (var8 == 6) {
-              stackIn_223_0 = wa.field_r;
+              stackIn_223_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_224_1 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_223_0[stackIn_224_1 + var3 + 3]).copyFlippedHorizontal().draw(0, 0);
             }
             if (var8 == 7) {
-              stackIn_228_0 = wa.field_r;
+              stackIn_228_0 = ArmourAssetsAndSpriteOutlines.field_r;
               stackIn_228_1 = 2;
               stackIn_228_2 = var3;
               stackIn_229_3 = (var7 == 0) ? 0 : 15;
@@ -589,50 +589,50 @@ final class BattleUnit {
           }
           if (2 == this.field_Z.field_m.field_f) {
             if (var8 == 0) {
-              stackIn_234_0 = f.field_i;
+              stackIn_234_0 = RadialSelectorRenderer.field_i;
               stackIn_234_1 = 1 + var3;
               stackIn_235_2 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_234_0[stackIn_234_1 + stackIn_235_2]).copyFlippedHorizontal().draw(0, 0);
             }
             if (var8 == 1) {
-              stackIn_240_0 = f.field_i;
+              stackIn_240_0 = RadialSelectorRenderer.field_i;
               stackIn_240_1 = 0;
               stackIn_240_2 = var3;
               stackIn_241_3 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_240_0[stackIn_240_1 + (stackIn_240_2 + stackIn_241_3)]).draw(0, 0);
             }
             if (var8 == 2) {
-              stackIn_245_0 = f.field_i;
+              stackIn_245_0 = RadialSelectorRenderer.field_i;
               stackIn_246_1 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_245_0[stackIn_246_1 + (1 + var3)]).draw(0, 0);
             }
             if (var8 == 3) {
-              stackIn_250_0 = f.field_i;
+              stackIn_250_0 = RadialSelectorRenderer.field_i;
               stackIn_250_1 = 2 + var3;
               stackIn_251_2 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_250_0[stackIn_250_1 + stackIn_251_2]).draw(0, 0);
             }
             if (var8 == 4) {
-              stackIn_256_0 = f.field_i;
+              stackIn_256_0 = RadialSelectorRenderer.field_i;
               stackIn_257_1 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_256_0[stackIn_257_1 + (var3 + 3)]).draw(0, 0);
             }
             if (var8 == 5) {
-              stackIn_262_0 = f.field_i;
+              stackIn_262_0 = RadialSelectorRenderer.field_i;
               stackIn_262_1 = var3;
               stackIn_262_2 = 4;
               stackIn_263_3 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_262_0[stackIn_262_1 + (stackIn_262_2 + stackIn_263_3)]).draw(0, 0);
             }
             if (var8 == 6) {
-              stackIn_268_0 = f.field_i;
+              stackIn_268_0 = RadialSelectorRenderer.field_i;
               stackIn_268_1 = 3;
               stackIn_268_2 = -var3;
               stackIn_269_3 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_268_0[stackIn_268_1 - (stackIn_268_2 - stackIn_269_3)]).copyFlippedHorizontal().draw(0, 0);
             }
             if (7 == var8) {
-              stackIn_274_0 = f.field_i;
+              stackIn_274_0 = RadialSelectorRenderer.field_i;
               stackIn_275_1 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_274_0[stackIn_275_1 + var3 + 2]).copyFlippedHorizontal().draw(0, 0);
             }
@@ -717,29 +717,29 @@ final class BattleUnit {
           }
         }
         if (var8 == 0) {
-          me.field_l[1 + 5 * this.field_nb.field_g].copyFlippedHorizontal().draw(0, var4);
+          IntegerRecordRequest.field_l[1 + 5 * this.field_nb.field_g].copyFlippedHorizontal().draw(0, var4);
         }
         if (var8 == 1) {
-          me.field_l[this.field_nb.field_g * 5].draw(0, var4);
+          IntegerRecordRequest.field_l[this.field_nb.field_g * 5].draw(0, var4);
         }
         if (2 == var8) {
-          me.field_l[5 * this.field_nb.field_g + 1].draw(0, var4);
+          IntegerRecordRequest.field_l[5 * this.field_nb.field_g + 1].draw(0, var4);
         }
         if (var8 == 3) {
-          me.field_l[this.field_nb.field_g * 5 + 2].draw(0, var4);
+          IntegerRecordRequest.field_l[this.field_nb.field_g * 5 + 2].draw(0, var4);
         }
         if (var8 == 4) {
-          me.field_l[5 * this.field_nb.field_g + 3].draw(0, var4);
+          IntegerRecordRequest.field_l[5 * this.field_nb.field_g + 3].draw(0, var4);
         }
         if (5 == var8) {
-          me.field_l[this.field_nb.field_g * 5 + 4].draw(0, var4);
+          IntegerRecordRequest.field_l[this.field_nb.field_g * 5 + 4].draw(0, var4);
         }
         var9Lifetime1 = 124 / ((13 - param0) / 46);
         if (var8 == 6) {
-          me.field_l[5 * this.field_nb.field_g + 3].copyFlippedHorizontal().draw(0, var4);
+          IntegerRecordRequest.field_l[5 * this.field_nb.field_g + 3].copyFlippedHorizontal().draw(0, var4);
         }
         if (var8 == 7) {
-          me.field_l[5 * this.field_nb.field_g + 2].copyFlippedHorizontal().draw(0, var4);
+          IntegerRecordRequest.field_l[5 * this.field_nb.field_g + 2].copyFlippedHorizontal().draw(0, var4);
         }
         if (this == this.tile.map.state.field_q) {
           NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 16777215);
@@ -747,7 +747,7 @@ final class BattleUnit {
           NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 4210752);
         }
         if (this.field_F == IntrusiveNode.field_c &&
-          this.field_H == vf.field_a &&
+          this.field_H == AccountCreationAndTokenLogin.field_a &&
           LoginMethodCode.field_d == this.field_E) {
           if (this.field_Z != null) {
             NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 255);
@@ -1176,7 +1176,7 @@ final class BattleUnit {
         }
         if (this.field_U != 5 &&
           this.field_F == IntrusiveNode.field_c &&
-          this.field_H == vf.field_a &&
+          this.field_H == AccountCreationAndTokenLogin.field_a &&
           this.field_E == LoginMethodCode.field_d) {
           NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 16711680);
           NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 8388608);
@@ -1389,7 +1389,7 @@ final class BattleUnit {
           this.reserveReactionActionPoints(93);
         }
         if (IntrusiveNode.field_c == this.field_F &&
-          this.field_H == vf.field_a &&
+          this.field_H == AccountCreationAndTokenLogin.field_a &&
           LoginMethodCode.field_d == this.field_E) {
           NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 16711680);
           NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 8388608);
@@ -1832,7 +1832,7 @@ final class BattleUnit {
           var4 = 0;
         }
         if (IntrusiveNode.field_c == this.field_F &&
-          vf.field_a == this.field_H &&
+          AccountCreationAndTokenLogin.field_a == this.field_H &&
           LoginMethodCode.field_d == this.field_E) {
           NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 16711680);
           NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 8388608);
@@ -1840,28 +1840,28 @@ final class BattleUnit {
         }
         this.drawTintedUnitSprite(var5, 0, 25317, GameShell.field_p, 0);
         if (0 == var6) {
-          me.field_l[5 * this.field_nb.field_g + 1].copyFlippedHorizontal().draw(0, var4);
+          IntegerRecordRequest.field_l[5 * this.field_nb.field_g + 1].copyFlippedHorizontal().draw(0, var4);
         }
         if (var6 == 1) {
-          me.field_l[this.field_nb.field_g * 5].draw(0, var4);
+          IntegerRecordRequest.field_l[this.field_nb.field_g * 5].draw(0, var4);
         }
         if (var6 == 2) {
-          me.field_l[1 + this.field_nb.field_g * 5].draw(0, var4);
+          IntegerRecordRequest.field_l[1 + this.field_nb.field_g * 5].draw(0, var4);
         }
         if (var6 == 3) {
-          me.field_l[2 + 5 * this.field_nb.field_g].draw(0, var4);
+          IntegerRecordRequest.field_l[2 + 5 * this.field_nb.field_g].draw(0, var4);
         }
         if (var6 == 4) {
-          me.field_l[3 + this.field_nb.field_g * 5].draw(0, var4);
+          IntegerRecordRequest.field_l[3 + this.field_nb.field_g * 5].draw(0, var4);
         }
         if (var6 == 5) {
-          me.field_l[5 * this.field_nb.field_g + 4].draw(0, var4);
+          IntegerRecordRequest.field_l[5 * this.field_nb.field_g + 4].draw(0, var4);
         }
         if (var6 == 6) {
-          me.field_l[5 * this.field_nb.field_g + 3].copyFlippedHorizontal().draw(0, var4);
+          IntegerRecordRequest.field_l[5 * this.field_nb.field_g + 3].copyFlippedHorizontal().draw(0, var4);
         }
         if (7 == var6) {
-          me.field_l[2 + 5 * this.field_nb.field_g].copyFlippedHorizontal().draw(0, var4);
+          IntegerRecordRequest.field_l[2 + 5 * this.field_nb.field_g].copyFlippedHorizontal().draw(0, var4);
         }
         DequeCursor.field_f.setAsRasterTarget(0);
         return var2;
@@ -1894,7 +1894,7 @@ final class BattleUnit {
         var10 = Terraphoenix.field_V;
         if (null != this.tile &&
           this == this.tile.unit) {
-          var2 = 320 - sj.field_b;
+          var2 = 320 - LoginDialogAndParagraphLayout.field_b;
           var3 = -ArmorDefinition.field_c + 240;
           var2 = var2 + 32 * (-this.field_H + this.field_F);
           var3 = var3 - this.field_E * 48;
@@ -1910,7 +1910,7 @@ final class BattleUnit {
             !this.field_k &&
             !WidgetNode.field_tb) {
             var3 = -ArmorDefinition.field_c + (240 + this.field_i * 16 - (-(16 * this.field_gb) + 48 * this.field_R));
-            var2 = 32 * this.field_i - sj.field_b + 320 - 32 * this.field_gb;
+            var2 = 32 * this.field_i - LoginDialogAndParagraphLayout.field_b + 320 - 32 * this.field_gb;
             var5 = var2 - 320;
             var6_int = -64 + (var3 - 240);
             var5 += 304;
@@ -1925,7 +1925,7 @@ final class BattleUnit {
             1 == this.field_C &&
             !WidgetNode.field_tb) {
             var3 = 240 - ArmorDefinition.field_c;
-            var2 = 320 - sj.field_b;
+            var2 = 320 - LoginDialogAndParagraphLayout.field_b;
             var3 = var3 - this.field_R * 48;
             var2 = var2 + (-this.field_gb + this.field_i) * 32;
             var3 = var3 + 16 * (this.field_gb + this.field_i);
@@ -2016,13 +2016,13 @@ final class BattleUnit {
               this.field_C == 1) {
               GrowableIntArray.writeUnitSilhouetteDepthMask(144 * this.field_E + var4, (Sprite) (var6), var2 - ((Sprite) (var6)).field_r / 2, var3, 0);
               if (var10 != 0) {
-                ve.drawDepthTestedBattleSprite((Sprite) (var6), -5353, -this.field_G + 144 * this.field_E + var4, this.field_L + (var3 + this.field_G), -(((Sprite) (var6)).field_r / 2) + (var2 + this.field_hb));
+                BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var6), -5353, -this.field_G + 144 * this.field_E + var4, this.field_L + (var3 + this.field_G), -(((Sprite) (var6)).field_r / 2) + (var2 + this.field_hb));
               }
             } else {
-              ve.drawDepthTestedBattleSprite((Sprite) (var6), -5353, -this.field_G + 144 * this.field_E + var4, this.field_L + (var3 + this.field_G), -(((Sprite) (var6)).field_r / 2) + (var2 + this.field_hb));
+              BattleSpriteRasterizer.drawDepthTestedBattleSprite((Sprite) (var6), -5353, -this.field_G + 144 * this.field_E + var4, this.field_L + (var3 + this.field_G), -(((Sprite) (var6)).field_r / 2) + (var2 + this.field_hb));
             }
             if (this.field_cb > 0) {
-              ByteArrayPoolSupport.a(s.field_b, this.field_hb + (-(s.field_b.field_r / 2) + var2), (byte) 0, this.field_cb, this.field_G + this.field_L + var3, -this.field_G + (var4 + this.field_E * 144));
+              ByteArrayPoolSupport.drawDepthTestedUnitShield(StartupLogoAndShieldArtwork.field_b, this.field_hb + (-(StartupLogoAndShieldArtwork.field_b.field_r / 2) + var2), (byte) 0, this.field_cb, this.field_G + this.field_L + var3, -this.field_G + (var4 + this.field_E * 144));
             }
           }
           if (this.field_C != 1) {
@@ -2619,13 +2619,13 @@ final class BattleUnit {
                     var3 = this.field_F * 32 - 32 * this.field_H + this.field_hb;
                     var4 = 16 * this.field_H + this.field_F * 16 - (-this.field_L + this.field_E * 48);
                     AchievementUpdateRequest.field_p = this.field_E;
-                    if (-1000 == sj.field_b) {
+                    if (-1000 == LoginDialogAndParagraphLayout.field_b) {
                       ArmorDefinition.field_c = var4;
-                      sj.field_b = var3;
+                      LoginDialogAndParagraphLayout.field_b = var3;
                     }
-                    sj.field_b = (sj.field_b * 9 + var3) / 10;
+                    LoginDialogAndParagraphLayout.field_b = (LoginDialogAndParagraphLayout.field_b * 9 + var3) / 10;
                     ArmorDefinition.field_c = (9 * ArmorDefinition.field_c + var4) / 10;
-                    if (Math.abs(var3 - sj.field_b) <= 32 &&
+                    if (Math.abs(var3 - LoginDialogAndParagraphLayout.field_b) <= 32 &&
                       Math.abs(-ArmorDefinition.field_c + var4) <= 32) {
                       if ((this.field_d == 0)) {
                         this.field_D = this.field_D + 1;
@@ -2707,13 +2707,13 @@ final class BattleUnit {
               var5_int = this.field_F * 32 - 32 * this.field_H;
               AchievementUpdateRequest.field_p = this.field_E;
               var6 = 16 * this.field_H + (this.field_F * 16 - this.field_E * 48);
-              if (-1000 == sj.field_b) {
+              if (-1000 == LoginDialogAndParagraphLayout.field_b) {
                 ArmorDefinition.field_c = var6;
-                sj.field_b = var5_int;
+                LoginDialogAndParagraphLayout.field_b = var5_int;
               }
-              sj.field_b = (var5_int + sj.field_b * 9) / 10;
+              LoginDialogAndParagraphLayout.field_b = (var5_int + LoginDialogAndParagraphLayout.field_b * 9) / 10;
               ArmorDefinition.field_c = (ArmorDefinition.field_c * 9 + var6) / 10;
-              if (32 >= Math.abs(-sj.field_b + var5_int) &&
+              if (32 >= Math.abs(-LoginDialogAndParagraphLayout.field_b + var5_int) &&
                 Math.abs(-ArmorDefinition.field_c + var6) <= 32) {
                 decompiledFrameRemainder2 = (var7 != 0);
               } else {
@@ -2726,13 +2726,13 @@ final class BattleUnit {
               var5_intLifetime4 = -(32 * this.field_n) + this.field_X * 32;
               var6Lifetime3 = this.field_X * 16 + 16 * this.field_n - this.field_N * 48;
               AchievementUpdateRequest.field_p = this.field_N;
-              if (-1000 == sj.field_b) {
+              if (-1000 == LoginDialogAndParagraphLayout.field_b) {
                 ArmorDefinition.field_c = var6Lifetime3;
-                sj.field_b = var5_intLifetime4;
+                LoginDialogAndParagraphLayout.field_b = var5_intLifetime4;
               }
-              sj.field_b = (var5_intLifetime4 + 9 * sj.field_b) / 10;
+              LoginDialogAndParagraphLayout.field_b = (var5_intLifetime4 + 9 * LoginDialogAndParagraphLayout.field_b) / 10;
               ArmorDefinition.field_c = (var6Lifetime3 + 9 * ArmorDefinition.field_c) / 10;
-              if (!(Math.abs(-sj.field_b + var5_intLifetime4) <= 32) ||
+              if (!(Math.abs(-LoginDialogAndParagraphLayout.field_b + var5_intLifetime4) <= 32) ||
                 !(Math.abs(-ArmorDefinition.field_c + var6Lifetime3) <= 32)) {
                 ContactListEntry.field_Ib = true;
                 ClientScreenState.field_n = 2;
@@ -2748,13 +2748,13 @@ final class BattleUnit {
             var5_intLifetime2 = 32 * this.field_F - this.field_H * 32;
             var6Lifetime1 = -(this.field_E * 48) + 16 * this.field_H + 16 * this.field_F;
             AchievementUpdateRequest.field_p = this.field_N;
-            if (sj.field_b == -1000) {
-              sj.field_b = var5_intLifetime2;
+            if (LoginDialogAndParagraphLayout.field_b == -1000) {
+              LoginDialogAndParagraphLayout.field_b = var5_intLifetime2;
               ArmorDefinition.field_c = var6Lifetime1;
             }
             ArmorDefinition.field_c = (var6Lifetime1 + ArmorDefinition.field_c * 9) / 10;
-            sj.field_b = (var5_intLifetime2 + sj.field_b * 9) / 10;
-            if (!(Math.abs(var5_intLifetime2 - sj.field_b) <= 32) ||
+            LoginDialogAndParagraphLayout.field_b = (var5_intLifetime2 + LoginDialogAndParagraphLayout.field_b * 9) / 10;
+            if (!(Math.abs(var5_intLifetime2 - LoginDialogAndParagraphLayout.field_b) <= 32) ||
               !(Math.abs(var6Lifetime1 - ArmorDefinition.field_c) <= 32)) {
               ClientScreenState.field_n = 10;
               ContactListEntry.field_Ib = true;
@@ -2812,13 +2812,13 @@ final class BattleUnit {
             var4Lifetime2 = 32 * this.field_X - 32 * this.field_n;
             AchievementUpdateRequest.field_p = this.field_N;
             var5_intLifetime1 = -(this.field_N * 48) + this.field_X * 16 + this.field_n * 16;
-            if (sj.field_b == -1000) {
-              sj.field_b = var4Lifetime2;
+            if (LoginDialogAndParagraphLayout.field_b == -1000) {
+              LoginDialogAndParagraphLayout.field_b = var4Lifetime2;
               ArmorDefinition.field_c = var5_intLifetime1;
             }
-            sj.field_b = (9 * sj.field_b + var4Lifetime2) / 10;
+            LoginDialogAndParagraphLayout.field_b = (9 * LoginDialogAndParagraphLayout.field_b + var4Lifetime2) / 10;
             ArmorDefinition.field_c = (var5_intLifetime1 + 9 * ArmorDefinition.field_c) / 10;
-            if (!(32 >= Math.abs(-sj.field_b + var4Lifetime2)) ||
+            if (!(32 >= Math.abs(-LoginDialogAndParagraphLayout.field_b + var4Lifetime2)) ||
               !(Math.abs(var5_intLifetime1 - ArmorDefinition.field_c) <= 32)) {
               ClientScreenState.field_n = 2;
               ContactListEntry.field_Ib = true;
@@ -2832,13 +2832,13 @@ final class BattleUnit {
             var4Lifetime2Lifetime1 = this.field_F * 32 - 32 * this.field_H;
             var5_intLifetime1Lifetime1 = this.field_F * 16 + 16 * this.field_H - this.field_E * 48;
             AchievementUpdateRequest.field_p = this.field_E;
-            if (sj.field_b == -1000) {
-              sj.field_b = var4Lifetime2Lifetime1;
+            if (LoginDialogAndParagraphLayout.field_b == -1000) {
+              LoginDialogAndParagraphLayout.field_b = var4Lifetime2Lifetime1;
               ArmorDefinition.field_c = var5_intLifetime1Lifetime1;
             }
             ArmorDefinition.field_c = (ArmorDefinition.field_c * 9 + var5_intLifetime1Lifetime1) / 10;
-            sj.field_b = (var4Lifetime2Lifetime1 + 9 * sj.field_b) / 10;
-            if (!(Math.abs(var4Lifetime2Lifetime1 - sj.field_b) <= 32) ||
+            LoginDialogAndParagraphLayout.field_b = (var4Lifetime2Lifetime1 + 9 * LoginDialogAndParagraphLayout.field_b) / 10;
+            if (!(Math.abs(var4Lifetime2Lifetime1 - LoginDialogAndParagraphLayout.field_b) <= 32) ||
               !(Math.abs(-ArmorDefinition.field_c + var5_intLifetime1Lifetime1) <= 32)) {
               ClientScreenState.field_n = 10;
               ContactListEntry.field_Ib = true;
@@ -3919,42 +3919,42 @@ final class BattleUnit {
                       }
                       if (decompiledFrameRemainder0) {
                         var4 = (int)(Math.random() * 2.0);
-                        if (qc.field_c + param1 >= 1 &&
+                        if (ClientStartupAndLoginServices.field_c + param1 >= 1 &&
                           50.0 > 100.0 * Math.random()) {
                           var4 = 3;
                         }
-                        if (1 <= param1 + qc.field_c &&
+                        if (1 <= param1 + ClientStartupAndLoginServices.field_c &&
                           var4 != 3 &&
                           Math.random() * 100.0 < 20.0) {
                           var4 = 2;
                         }
-                        if (param1 + qc.field_c >= 3 &&
+                        if (param1 + ClientStartupAndLoginServices.field_c >= 3 &&
                           10.0 > Math.random() * 100.0) {
                           var4 = 4;
                         }
-                        if (4 <= param1 + qc.field_c) {
+                        if (4 <= param1 + ClientStartupAndLoginServices.field_c) {
                           var5 = (int)(2.0 * Math.random());
                         }
-                        if (param1 + qc.field_c >= 5 &&
+                        if (param1 + ClientStartupAndLoginServices.field_c >= 5 &&
                           Math.random() * 100.0 < 50.0) {
                           var4 = 2;
                         }
-                        if (param1 + qc.field_c >= 6 &&
+                        if (param1 + ClientStartupAndLoginServices.field_c >= 6 &&
                           10.0 > Math.random() * 100.0) {
                           var4 = 18;
                         }
-                        if (7 <= param1 + qc.field_c &&
+                        if (7 <= param1 + ClientStartupAndLoginServices.field_c &&
                           Math.random() * 100.0 < 25.0) {
                           var4 = 4;
                         }
-                        if (qc.field_c + param1 >= 8 &&
+                        if (ClientStartupAndLoginServices.field_c + param1 >= 8 &&
                           100.0 * Math.random() < 50.0) {
                           var4 = 2;
                         }
-                        if (9 <= param1 + qc.field_c) {
+                        if (9 <= param1 + ClientStartupAndLoginServices.field_c) {
                           var5 = (int)(4.0 * Math.random());
                         }
-                        if (qc.field_c + param1 >= 10 &&
+                        if (ClientStartupAndLoginServices.field_c + param1 >= 10 &&
                           25.0 > 100.0 * Math.random()) {
                           var4 = 4;
                         }
@@ -4128,9 +4128,9 @@ final class BattleUnit {
           this.field_C = 0;
           this.field_P = this.field_Z.field_t;
           this.field_mb = this.field_P;
-          this.field_u = sj.field_a[this.field_Z.field_m.field_f].field_g;
+          this.field_u = LoginDialogAndParagraphLayout.field_a[this.field_Z.field_m.field_f].field_g;
           this.field_fb = this.field_u;
-          this.field_m = sj.field_a[this.field_Z.field_m.field_f].field_d;
+          this.field_m = LoginDialogAndParagraphLayout.field_a[this.field_Z.field_m.field_f].field_d;
           this.field_J = this.field_m;
           this.field_Z.recalculateEquipmentLoad((byte) 35);
           this.field_jb = this.field_Z.field_w;

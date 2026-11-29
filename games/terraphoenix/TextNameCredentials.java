@@ -16,12 +16,12 @@ final class TextNameCredentials extends LoginCredentials {
     final LoginMethodCode getLoginMethod(int param0) {
         if (param0 != 0) {
           field_h = (Archive) null;
-          return rj.field_a;
+          return DialogFadePhase.field_a;
         }
-        return rj.field_a;
+        return DialogFadePhase.field_a;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isServerSelectionBypassed(byte param0) {
         if (param0 > -71) {
           field_i = (String) null;
           return true;

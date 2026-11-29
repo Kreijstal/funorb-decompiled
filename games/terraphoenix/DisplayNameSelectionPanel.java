@@ -133,7 +133,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        im var5 = null;
+        InputValidationStatus var5 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -146,7 +146,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return true;
           }
           var5 = var3.getValidationStatus(-16323);
-          stackIn_7_0 = (var5 == dg.field_c);
+          stackIn_7_0 = (var5 == AppletAndClientServices.field_c);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -181,7 +181,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         var2.setBounds(var3, (byte) 83, 270, 20, 50);
         this.addChild((byte) 95, var2);
         var3 += 50;
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ag.field_b, im.field_b, 170, var3, this.field_J, -117) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(SavedAccountLogin.field_b, InputValidationStatus.field_b, 170, var3, this.field_J, -117) + 5);
         this.field_K.setBounds(var3, (byte) 46, var5, -var5 + 496 >> 1, 40);
         this.field_O.setBounds(var3 + 15, (byte) 73, 60, 3 + var4, 40);
         this.field_O.field_r = (WidgetEventListener) (this);
@@ -253,7 +253,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (param0 != 50) {
           return;
         }
-        vf.submitLoginWithToken(this.field_J.text, param0 - 17);
+        AccountCreationAndTokenLogin.submitLoginWithToken(this.field_J.text, param0 - 17);
     }
 
     public final void onNameSuggestionSelected(String param0, int param1) {

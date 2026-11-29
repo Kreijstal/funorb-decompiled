@@ -60,7 +60,7 @@ final class SecondaryNodeDeque implements Iterable {
               MeshMaterial.field_e = SquadEquipmentScreen.field_h;
             } else {
               while (SquadEquipmentScreen.field_h != MeshMaterial.field_e) {
-                var2 = sj.field_g[SquadEquipmentScreen.field_h];
+                var2 = LoginDialogAndParagraphLayout.field_g[SquadEquipmentScreen.field_h];
                 SquadEquipmentScreen.field_h = SquadEquipmentScreen.field_h + 1 & 127;
                 if (var2 >= 0) {
                   AsyncUrlDownload.field_e[var2] = true;
@@ -69,7 +69,7 @@ final class SecondaryNodeDeque implements Iterable {
                 AsyncUrlDownload.field_e[~var2] = false;
               }
             }
-            ModalDialogHost.field_M = u.field_g;
+            ModalDialogHost.field_M = ClientErrorsAndLoadingText.field_g;
           }
           if (param0 != 1) {
             SecondaryNodeDeque.clearStaticReferences(122);

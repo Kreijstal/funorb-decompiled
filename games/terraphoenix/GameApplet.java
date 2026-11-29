@@ -67,7 +67,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   return;
                 }
               }
-              ai.field_h = true;
+              ClientNoticeSelectionState.field_h = true;
             }
             return;
           }
@@ -247,7 +247,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (RasterBuffer.canParseDecimalInt((CharSequence) ((Object) var4), true) &&
-                        !(10 <= ta.parseDecimalInt((CharSequence) ((Object) var4), 121))) {
+                        !(10 <= AccountLoginDialogSupport.parseDecimalInt((CharSequence) ((Object) var4), 121))) {
                         this.showErrorPage("wrongjava", true);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -303,11 +303,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                oa.recordMaximumHeapMegabytes((byte) -119);
+                EmailValidationError.recordMaximumHeapMegabytes((byte) -119);
                 this.recreateGameCanvas(0);
-                DequeCursor.field_f = bi.createComponentRasterBuffer(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
+                DequeCursor.field_f = AccountEmailAndRegistration.createComponentRasterBuffer(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
                 this.initializeClient(-120);
-                ea.field_k = qc.createFrameClock(-1);
+                CheckboxWidgetRenderer.field_k = ClientStartupAndLoginServices.createFrameClock(-1);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (DisplayNameSelectionPanel.field_M != 0L) {
@@ -319,7 +319,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ArchiveLoadRequirement.field_d = ea.field_k.waitAndCountTicks(dm.field_f, -121);
+                    ArchiveLoadRequirement.field_d = CheckboxWidgetRenderer.field_k.waitAndCountTicks(ContactLookupAndConnectionTiming.field_f, -121);
                     stackIn_103_0 = 0;
                   }
                   var3 = stackIn_103_0;
@@ -407,7 +407,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_i = param1;
             System.out.println("error_game_" + param0);
             try {
-              JavaScriptBridge.callWithoutArguments((byte) -128, "loggedout", dg.getHostApplet(false));
+              JavaScriptBridge.callWithoutArguments((byte) -128, "loggedout", AppletAndClientServices.getHostApplet(false));
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -564,7 +564,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           AccountConnectionPhase.field_b = 1 + AccountConnectionPhase.field_b & 31;
           var6 = this;
           synchronized (var6) {
-            uk.field_c = ProxyAuthenticationRequiredException.field_d;
+            CampaignSaveResponseAndMusic.field_c = ProxyAuthenticationRequiredException.field_d;
           }
           this.updateClient(true);
           return;
@@ -671,10 +671,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           DisplayNameSelectionPanel.field_G.addFocusListener((java.awt.event.FocusListener) (this));
           DisplayNameSelectionPanel.field_G.requestFocus();
-          uk.field_c = true;
+          CampaignSaveResponseAndMusic.field_c = true;
           ProxyAuthenticationRequiredException.field_d = true;
           IntrusiveNodeHashTable.field_e = true;
-          ai.field_h = false;
+          ClientNoticeSelectionState.field_h = false;
           SpriteState.field_x = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -781,8 +781,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.processClientTick(-55);
               }
               LoginPanel.field_P = 0;
-              ve.field_b = param3;
-              IndexedSpriteState.field_b = dg.getHostApplet(false);
+              BattleSpriteRasterizer.field_b = param3;
+              IndexedSpriteState.field_b = AppletAndClientServices.getHostApplet(false);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param5, param0, true);
               DirectByteStorage.field_l = dupTemp$0;
               ModalDialogHost.field_K = dupTemp$0;
@@ -873,10 +873,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             if (param0 != 9371) {
               field_g = (PcmSample[]) null;
             }
-            if (mh.field_b != null) {
+            if (GameScoreAndAchievements.field_b != null) {
               try {
-                mh.field_b.seek(false, 0L);
-                mh.field_b.readFully(var2, param0 - 2766);
+                GameScoreAndAchievements.field_b.seek(false, 0L);
+                GameScoreAndAchievements.field_b.readFully(var2, param0 - 2766);
                 var3_int = 0;
                 scanLoop1: while (true) {
                   if (var3_int < 24) {
@@ -952,8 +952,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != pe.field_b) {
-            pe.field_b.field_N.setNameSuggestions(-11678, param1);
+          if (null != MissionDebriefLabels.field_b) {
+            MissionDebriefLabels.field_b.field_N.setNameSuggestions(-11678, param1);
           }
           if (RichTextLayout.field_s != null) {
             RichTextLayout.field_s.field_N.setNameSuggestions(-11678, param1);

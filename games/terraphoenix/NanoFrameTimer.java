@@ -15,8 +15,8 @@ final class NanoFrameTimer extends FrameTimer {
           if (param0 < 106) {
             NanoFrameTimer.setMembershipInterfaceArchives(-74, (Archive) null, (Archive) null);
           }
-          sj.field_f = param1;
-          dm.field_d = param2;
+          LoginDialogAndParagraphLayout.field_f = param1;
+          ContactLookupAndConnectionTiming.field_d = param2;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "jd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -87,10 +87,10 @@ final class NanoFrameTimer extends FrameTimer {
             AccountNameAvailabilityValidator.writeCampaignSaveRequest(param1, var4, -118);
             var4 = (CampaignSaveRequest) (CampaignSaveQueue.field_a.nextBackward((byte) -119));
           } while (var3 == 0);
-          var2 = qc.field_a.beginBackward(9272);
+          var2 = ClientStartupAndLoginServices.field_a.beginBackward(9272);
           while (var2 != null) {
-            SoundCache.a(0, param1);
-            var2 = qc.field_a.nextBackward((byte) -119);
+            SoundCache.writeSavedCampaignRequest(0, param1);
+            var2 = ClientStartupAndLoginServices.field_a.nextBackward((byte) -119);
             if (var3 != 0) {
               return;
             }
@@ -250,7 +250,7 @@ final class NanoFrameTimer extends FrameTimer {
               var2_int = 0;
               break;
             }
-            je.field_a[var2_int] = 0;
+            DefaultWidgetThemeSupport.field_a[var2_int] = 0;
             var2_int++;
           } while (var5 == 0);
           scanLoop1: while (true) {
@@ -267,7 +267,7 @@ final class NanoFrameTimer extends FrameTimer {
               else {
                 if (stackIn_11_0 == stackIn_11_1) {
                   dupTemp$0 = DelayedGamePacket.field_i[var2_int].getChatVisibilityCategory(2);
-                  je.field_a[dupTemp$0] = je.field_a[dupTemp$0] + 1;
+                  DefaultWidgetThemeSupport.field_a[dupTemp$0] = DefaultWidgetThemeSupport.field_a[dupTemp$0] + 1;
                 }
                 var2_int++;
                 continue;
@@ -281,7 +281,7 @@ final class NanoFrameTimer extends FrameTimer {
             break;
           }
           dupTemp$1 = param0.getChatVisibilityCategory(2);
-          je.field_a[dupTemp$1] = je.field_a[dupTemp$1] + 1;
+          DefaultWidgetThemeSupport.field_a[dupTemp$1] = DefaultWidgetThemeSupport.field_a[dupTemp$1] + 1;
           var2_int = 0;
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -291,8 +291,8 @@ final class NanoFrameTimer extends FrameTimer {
               boolean decompiledFrameRemainder0 = true;
               if (stackIn_27_0 == ~DelayedGamePacket.field_i[var3].field_l) {
                 var4 = DelayedGamePacket.field_i[var3].getChatVisibilityCategory(2);
-                if (GameTextArchiveLoader.field_f < je.field_a[var4]) {
-                  je.field_a[var4] = je.field_a[var4] - 1;
+                if (GameTextArchiveLoader.field_f < DefaultWidgetThemeSupport.field_a[var4]) {
+                  DefaultWidgetThemeSupport.field_a[var4] = DefaultWidgetThemeSupport.field_a[var4] - 1;
                   decompiledFrameRemainder0 = false;
                 }
               }

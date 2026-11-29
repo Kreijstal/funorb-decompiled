@@ -15,14 +15,14 @@ final class AchievementProgressRequest extends IntrusiveNode {
         CampaignDataRequest var2Lifetime1;
         if (!param0) {
           var2 = new CampaignDataRequest();
-          qc.field_a.addFirst(var2, -16611);
-          SoundCache.a(0, param1);
+          ClientStartupAndLoginServices.field_a.addFirst(var2, -16611);
+          SoundCache.writeSavedCampaignRequest(0, param1);
           return var2;
         }
         AchievementProgressRequest.queueCampaignDataRequest(false, -126);
         var2Lifetime1 = new CampaignDataRequest();
-        qc.field_a.addFirst(var2Lifetime1, -16611);
-        SoundCache.a(0, param1);
+        ClientStartupAndLoginServices.field_a.addFirst(var2Lifetime1, -16611);
+        SoundCache.writeSavedCampaignRequest(0, param1);
         return var2Lifetime1;
     }
 

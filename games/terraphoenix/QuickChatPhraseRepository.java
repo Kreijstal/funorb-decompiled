@@ -80,8 +80,8 @@ final class QuickChatPhraseRepository {
 
     final static void showRegistrationForm(int param0) {
         int var1 = -1 / ((36 - param0) / 61);
-        pe.field_b = new AccountRegistrationPanel();
-        bj.field_f.replaceContent(pe.field_b, -100);
+        MissionDebriefLabels.field_b = new AccountRegistrationPanel();
+        HighscoreAndMembershipAssets.field_f.replaceContent(MissionDebriefLabels.field_b, -100);
     }
 
     private QuickChatPhraseRepository() throws Throwable {

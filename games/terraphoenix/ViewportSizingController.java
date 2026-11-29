@@ -36,7 +36,7 @@ final class ViewportSizingController {
         if (param0 != 7468) {
           return false;
         }
-        stackIn_6_0 = (this.field_c <= CampaignSaveQueue.field_g) && (me.field_o > 0);
+        stackIn_6_0 = (this.field_c <= CampaignSaveQueue.field_g) && (IntegerRecordRequest.field_o > 0);
         return stackIn_6_0;
     }
 
@@ -88,16 +88,16 @@ final class ViewportSizingController {
         }
     }
 
-    final static oa validateEmailDomainLabel(int param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        oa stackIn_3_0 = null;
-        oa stackIn_7_0 = null;
-        oa stackIn_16_0 = null;
-        oa stackIn_19_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -159,7 +159,7 @@ final class ViewportSizingController {
         this.field_m = ClientScreenState.field_j;
         this.field_e = WeightedCacheEntry.field_p;
         this.field_j.resizeViewport(9887, this.field_p, this.field_u);
-        ai.field_h = false;
+        ClientNoticeSelectionState.field_h = false;
         FullscreenFocusCanvas var2 = MouseWheelInput.createFullscreenCanvas(this.field_p, this.field_u, param0, 0, (byte) 109, DirectByteStorage.field_l);
         if (var2 == null) {
           this.restoreWindowedSize(param0 + 97);
@@ -172,7 +172,7 @@ final class ViewportSizingController {
         if (ClientSharedState.field_b != null) {
           return;
         }
-        if (me.field_o <= 0) {
+        if (IntegerRecordRequest.field_o <= 0) {
           this.field_h = false;
         }
         if (this.field_h) {

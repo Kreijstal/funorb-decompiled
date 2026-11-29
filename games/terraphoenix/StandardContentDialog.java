@@ -23,22 +23,22 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             var6 = null;
             var7 = null;
-            if (mc.field_b.field_r != null) {
-              TutorialController.field_x = new BufferedRandomAccessFile(mc.field_b.field_r, 5200, 0);
-              mc.field_b.field_r = null;
-              var6 = new SectorCacheStore(255, TutorialController.field_x, new BufferedRandomAccessFile(mc.field_b.field_q, 12000, 0), 2097152);
+            if (PanelAndSpriteSupport.field_b.field_r != null) {
+              TutorialController.field_x = new BufferedRandomAccessFile(PanelAndSpriteSupport.field_b.field_r, 5200, 0);
+              PanelAndSpriteSupport.field_b.field_r = null;
+              var6 = new SectorCacheStore(255, TutorialController.field_x, new BufferedRandomAccessFile(PanelAndSpriteSupport.field_b.field_q, 12000, 0), 2097152);
             }
             if (TutorialController.field_x != null) {
               if (null == ProxyAuthenticationRequiredException.field_b) {
-                ProxyAuthenticationRequiredException.field_b = new BufferedRandomAccessFile[mc.field_b.field_s.length];
+                ProxyAuthenticationRequiredException.field_b = new BufferedRandomAccessFile[PanelAndSpriteSupport.field_b.field_s.length];
               }
               if (null == ProxyAuthenticationRequiredException.field_b[param4]) {
-                ProxyAuthenticationRequiredException.field_b[param4] = new BufferedRandomAccessFile(mc.field_b.field_s[param4], 12000, 0);
-                mc.field_b.field_s[param4] = null;
+                ProxyAuthenticationRequiredException.field_b[param4] = new BufferedRandomAccessFile(PanelAndSpriteSupport.field_b.field_s[param4], 12000, 0);
+                PanelAndSpriteSupport.field_b.field_s[param4] = null;
               }
               var7 = new SectorCacheStore(param4, TutorialController.field_x, ProxyAuthenticationRequiredException.field_b[param4], 2097152);
             }
-            var8 = i.field_a.getOrCreateArchiveSource(param2, param4, (SectorCacheStore) (var6), (SectorCacheStore) (var7), 115);
+            var8 = ClientArchiveResources.field_a.getOrCreateArchiveSource(param2, param4, (SectorCacheStore) (var6), (SectorCacheStore) (var7), 115);
             if (param3) {
               var8.prefetchAllGroups((byte) 2);
             }

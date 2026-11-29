@@ -69,7 +69,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) -128, "getcookies", param2));
-              var4 = nc.splitOnCharacter(14352, var3, ';');
+              var4 = ServiceLookupAndEmailCharacters.splitOnCharacter(14352, var3, ';');
               var5 = 47 % ((param0 + 47) / 32);
               for (var6 = 0; var6 < var4.length; var6++) {
                 var7 = var4[var6].indexOf('=');
@@ -156,21 +156,21 @@ final class CachedArchiveSource extends ArchiveProvider {
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
-          if (va.field_e == mh.field_a) {
+          if (GameArchiveAndMembershipSupport.field_e == GameScoreAndAchievements.field_a) {
             CampaignScoreState.field_d = null;
             TextFieldValidator.field_l.position = 0;
             if (param0 == null) {
-              nc.field_c.position = 0;
-              nc.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), param5 + 8863);
-              nc.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), 8959);
-              stackIn_21_0 = nc.field_c;
+              ServiceLookupAndEmailCharacters.field_c.position = 0;
+              ServiceLookupAndEmailCharacters.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), param5 + 8863);
+              ServiceLookupAndEmailCharacters.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), 8959);
+              stackIn_21_0 = ServiceLookupAndEmailCharacters.field_c;
               if (!param2.useAlternateIdentifierMode(1)) {
                 stackIn_22_1 = "";
               } else {
                 stackIn_22_1 = var14;
               }
               ((PacketBuffer) (Object) stackIn_21_0).writePrefixedString(stackIn_22_1, -86);
-              stackIn_24_0 = nc.field_c;
+              stackIn_24_0 = ServiceLookupAndEmailCharacters.field_c;
               if (param1.useAlternateIdentifierMode(param5 ^ 97)) {
                 stackIn_25_1 = var8;
               } else {
@@ -180,66 +180,66 @@ final class CachedArchiveSource extends ArchiveProvider {
               TextFieldValidator.field_l.writeByte(16, 59);
               TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 1;
               var9 = TextFieldValidator.field_l.position;
-              ea.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
+              CheckboxWidgetRenderer.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, ServiceLookupAndEmailCharacters.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
               TextFieldValidator.field_l.backpatchByteLength(TextFieldValidator.field_l.position - var9, param5 - 215);
             } else {
               var9 = 0;
               if (param3) {
                 var9 = var9 | 1;
               }
-              nc.field_c.position = 0;
-              nc.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), 8959);
-              nc.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), param5 + 8863);
-              nc.field_c.writePrefixedString(var14, -33);
-              nc.field_c.writePrefixedString(var8, -101);
+              ServiceLookupAndEmailCharacters.field_c.position = 0;
+              ServiceLookupAndEmailCharacters.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), 8959);
+              ServiceLookupAndEmailCharacters.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), param5 + 8863);
+              ServiceLookupAndEmailCharacters.field_c.writePrefixedString(var14, -33);
+              ServiceLookupAndEmailCharacters.field_c.writePrefixedString(var8, -101);
               var15 = (CharSequence) ((Object) param0);
-              nc.field_c.writePrefixedString(NetworkArchiveRequest.normalizeAsciiAccountIdentifier(-31621, var15), -34);
-              nc.field_c.writeShort(-1564407352, param4);
-              nc.field_c.writeByte(param6, -115);
-              nc.field_c.writeByte(var9, -90);
+              ServiceLookupAndEmailCharacters.field_c.writePrefixedString(NetworkArchiveRequest.normalizeAsciiAccountIdentifier(-31621, var15), -34);
+              ServiceLookupAndEmailCharacters.field_c.writeShort(-1564407352, param4);
+              ServiceLookupAndEmailCharacters.field_c.writeByte(param6, -115);
+              ServiceLookupAndEmailCharacters.field_c.writeByte(var9, -90);
               TextFieldValidator.field_l.writeByte(18, param5 ^ 21);
               TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 2;
               var10 = TextFieldValidator.field_l.position;
-              var11_ref_String = LoginMethodPreference.readSavedAppletSettings(param5 ^ -120, dg.getHostApplet(false));
+              var11_ref_String = LoginMethodPreference.readSavedAppletSettings(param5 ^ -120, AppletAndClientServices.getHostApplet(false));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
               TextFieldValidator.field_l.writeString(var11_ref_String, 2295);
-              ea.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, nc.field_c, param5 - 96, MeshMaterial.field_c, TextFieldValidator.field_l);
+              CheckboxWidgetRenderer.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, ServiceLookupAndEmailCharacters.field_c, param5 - 96, MeshMaterial.field_c, TextFieldValidator.field_l);
               TextFieldValidator.field_l.backpatchShortLength(-var10 + TextFieldValidator.field_l.position, -20125);
             }
             IntHashTable.flushGameConnectionOutput(-1, param5 - 96);
-            mh.field_a = ConfirmedEmailAvailabilityValidator.field_n;
+            GameScoreAndAchievements.field_a = ConfirmedEmailAvailabilityValidator.field_n;
           }
-          if (mh.field_a == ConfirmedEmailAvailabilityValidator.field_n &&
+          if (GameScoreAndAchievements.field_a == ConfirmedEmailAvailabilityValidator.field_n &&
             FrameTimer.tryReadGameConnectionBytes(param5 - 213, 1)) {
             var9Lifetime1 = LevelEditor.field_j.readUnsignedByte(-16384);
             LevelEditor.field_j.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               RasterBuffer.field_a = new String[-100 + var9Lifetime1];
-              mh.field_a = SecondaryNodeDeque.field_f;
+              GameScoreAndAchievements.field_a = SecondaryNodeDeque.field_f;
             } else {
               if (var9Lifetime1 == 248) {
-                ByteStorage.setAppletStartupMarker(dg.getHostApplet(false), (byte) 95);
-                AsyncUrlDownload.field_d = kj.field_e;
+                ByteStorage.setAppletStartupMarker(AppletAndClientServices.getHostApplet(false), (byte) 95);
+                AsyncUrlDownload.field_d = CheckboxHighlightRenderer.field_e;
                 WidgetContainer.closeAccountConnection(-17464);
                 RichTextWidget.field_Q = false;
                 stackIn_36_0 = var9Lifetime1;
                 return stackIn_36_0;
               }
               if (var9Lifetime1 != 99) {
-                mh.field_a = BufferedSocket.field_d;
+                GameScoreAndAchievements.field_a = BufferedSocket.field_d;
                 IncomingPacketState.field_d = -1;
                 WeightedObjectCache.field_b = var9Lifetime1;
               } else {
-                FrameTimer.tryReadGameConnectionBytes(-111, ChatMessage.b((byte) 30));
+                FrameTimer.tryReadGameConnectionBytes(-111, ChatMessage.getAccountValidationReplyLength((byte) 30));
                 CampaignScoreState.field_d = new Boolean(DraggableWidgetContainer.readBooleanByte(LevelEditor.field_j, 102));
                 LevelEditor.field_j.position = 0;
               }
             }
           }
-          if (mh.field_a == SecondaryNodeDeque.field_f) {
+          if (GameScoreAndAchievements.field_a == SecondaryNodeDeque.field_f) {
             var9Lifetime2 = 2;
             if (FrameTimer.tryReadGameConnectionBytes(-99, var9Lifetime2)) {
               var10Lifetime1 = LevelEditor.field_j.readUnsignedShort(-25578);
@@ -256,14 +256,14 @@ final class CachedArchiveSource extends ArchiveProvider {
               }
             }
           }
-          if (BufferedSocket.field_d == mh.field_a &&
+          if (BufferedSocket.field_d == GameScoreAndAchievements.field_a &&
             LoginMethodCode.pollLengthPrefixedGamePacket((byte) -98)) {
             if (WeightedObjectCache.field_b != 255) {
               AsyncUrlDownload.field_d = LevelEditor.field_j.readString(-1);
             } else {
               var9_ref_String = LevelEditor.field_j.readNullableString(-1915115064);
               if (var9_ref_String != null) {
-                MissionResult.writeAppletSettingsCookie(var9_ref_String, (byte) 3, dg.getHostApplet(false));
+                MissionResult.writeAppletSettingsCookie(var9_ref_String, (byte) 3, AppletAndClientServices.getHostApplet(false));
               }
             }
             WidgetContainer.closeAccountConnection(param5 ^ -17496);
@@ -549,9 +549,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              qc.field_d.reset();
-              qc.field_d.update(var5, 0, -2 + var18.length);
-              var6_int = (int)qc.field_d.getValue();
+              ClientStartupAndLoginServices.field_d.reset();
+              ClientStartupAndLoginServices.field_d.update(var5, 0, -2 + var18.length);
+              var6_int = (int)ClientStartupAndLoginServices.field_d.getValue();
               if (var6_int != this.field_j.field_h[param1]) {
                 throw new RuntimeException();
               }
@@ -597,9 +597,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             var18.length > 2) {
-            qc.field_d.reset();
-            qc.field_d.update(var5, 0, -2 + var18.length);
-            var6_int = (int)qc.field_d.getValue();
+            ClientStartupAndLoginServices.field_d.reset();
+            ClientStartupAndLoginServices.field_d.update(var5, 0, -2 + var18.length);
+            var6_int = (int)ClientStartupAndLoginServices.field_d.getValue();
             if (this.field_j.field_h[param1] != var6_int) {
               throw new RuntimeException();
             }

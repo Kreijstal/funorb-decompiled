@@ -66,9 +66,9 @@ final class IterableNodeHashTable implements Iterable {
     final static long getGameConnectionElapsedMillis(int param0) {
         if (param0 != 1) {
           field_d = (String) null;
-          return BrowserCookieSupport.correctedCurrentTimeMillis(1000) - dm.field_c;
+          return BrowserCookieSupport.correctedCurrentTimeMillis(1000) - ContactLookupAndConnectionTiming.field_c;
         }
-        return BrowserCookieSupport.correctedCurrentTimeMillis(1000) - dm.field_c;
+        return BrowserCookieSupport.correctedCurrentTimeMillis(1000) - ContactLookupAndConnectionTiming.field_c;
     }
 
     public static void clearSharedTableText(int param0) {

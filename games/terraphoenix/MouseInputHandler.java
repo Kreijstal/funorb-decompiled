@@ -9,9 +9,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (ClientSharedState.mouseHandler != null) {
             BeveledTextFieldStyle.field_t = 0;
-            ie.mouseX = -1;
+            CredentialBufferState.mouseX = -1;
             ResearchScreen.mouseY = -1;
-            sj.field_c = true;
+            LoginDialogAndParagraphLayout.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "db.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -22,9 +22,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (null != ClientSharedState.mouseHandler) {
             BeveledTextFieldStyle.field_t = 0;
-            ie.mouseX = param0.getX();
+            CredentialBufferState.mouseX = param0.getX();
             ResearchScreen.mouseY = param0.getY();
-            sj.field_c = true;
+            LoginDialogAndParagraphLayout.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "db.mouseMoved(" + (param0 != null ? "{...}" : "null") + ')');
@@ -41,7 +41,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ClientSharedState.mouseHandler == null) {
             return;
           }
-          wa.field_p = 0;
+          ArmourAssetsAndSpriteOutlines.field_p = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -72,10 +72,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             BrowserCookieSupport.correctedCurrentTimeMillis(1000);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               MusicPatchNode.field_z = 2;
-              wa.field_p = 2;
+              ArmourAssetsAndSpriteOutlines.field_p = 2;
             } else {
               MusicPatchNode.field_z = 1;
-              wa.field_p = 1;
+              ArmourAssetsAndSpriteOutlines.field_p = 1;
             }
             var2_int = param0.getModifiers();
             if ((var2_int & 4) != 0) {
@@ -84,7 +84,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             if ((var2_int & 16) != 0) {
             }
-            sj.field_c = true;
+            LoginDialogAndParagraphLayout.field_c = true;
           }
           if (!param0.isPopupTrigger()) {
             return;
@@ -125,8 +125,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (ClientSharedState.mouseHandler != null) {
             BeveledTextFieldStyle.field_t = 0;
-            wa.field_p = 0;
-            sj.field_c = true;
+            ArmourAssetsAndSpriteOutlines.field_p = 0;
+            LoginDialogAndParagraphLayout.field_c = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) == 0) {
             }
@@ -161,9 +161,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (null != ClientSharedState.mouseHandler) {
             BeveledTextFieldStyle.field_t = 0;
-            ie.mouseX = param0.getX();
+            CredentialBufferState.mouseX = param0.getX();
             ResearchScreen.mouseY = param0.getY();
-            sj.field_c = true;
+            LoginDialogAndParagraphLayout.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "db.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -174,9 +174,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (ClientSharedState.mouseHandler != null) {
             BeveledTextFieldStyle.field_t = 0;
-            ie.mouseX = param0.getX();
+            CredentialBufferState.mouseX = param0.getX();
             ResearchScreen.mouseY = param0.getY();
-            sj.field_c = true;
+            LoginDialogAndParagraphLayout.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "db.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');

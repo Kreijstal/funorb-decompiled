@@ -63,7 +63,7 @@ final class LoginMethodPreference {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments((byte) -128, "getcookies", param1));
-              var5 = nc.splitOnCharacter(14352, var4, ';');
+              var5 = ServiceLookupAndEmailCharacters.splitOnCharacter(14352, var4, ';');
               for (var6 = 0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&
@@ -79,10 +79,10 @@ final class LoginMethodPreference {
             if (param0 > -17) {
               field_a = (String) null;
             }
-            if (va.field_g == null) {
+            if (GameArchiveAndMembershipSupport.field_g == null) {
               return param1.getParameter("settings");
             }
-            stackIn_15_0 = va.field_g;
+            stackIn_15_0 = GameArchiveAndMembershipSupport.field_g;
             return stackIn_15_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

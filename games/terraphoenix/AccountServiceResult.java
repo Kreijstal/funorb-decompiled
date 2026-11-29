@@ -125,8 +125,8 @@ final class AccountServiceResult {
           var1_int = param0 ? 1 : 0;
           var2 = 0;
           while (DefaultTextWidgetRenderer.pollKeyboardEvent(1)) {
-            ai.field_i.handleVerticalSelectionKey((byte) -87);
-            if (ai.field_i.isClickOrConfirmRequested((byte) -127)) {
+            ClientNoticeSelectionState.field_i.handleVerticalSelectionKey((byte) -87);
+            if (ClientNoticeSelectionState.field_i.isClickOrConfirmRequested((byte) -127)) {
               var1_int = 1;
             }
             if (KeyboardState.field_c != 13) {
@@ -134,15 +134,15 @@ final class AccountServiceResult {
             }
             var2 = 1;
           }
-          ai.field_i.updatePointerSelection(ArchiveLoadRequirement.findNoticeMenuItemAt(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, ArchiveLoadRequirement.findNoticeMenuItemAt(-110, StartupMeshRenderer.field_c, mm.field_c));
-          if (ai.field_i.isClickOrConfirmRequested((byte) -118)) {
+          ClientNoticeSelectionState.field_i.updatePointerSelection(ArchiveLoadRequirement.findNoticeMenuItemAt(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, ArchiveLoadRequirement.findNoticeMenuItemAt(-110, StartupMeshRenderer.field_c, AccountFormLabels.field_c));
+          if (ClientNoticeSelectionState.field_i.isClickOrConfirmRequested((byte) -118)) {
             var1_int = 1;
           }
           boolean decompiledFrameRemainder0 = true;
           var3 = 0;
           if (var1_int != 0 &&
-            ai.field_i.field_h >= 0) {
-            var3 = ViewportSizingController.field_l[ai.field_i.field_h];
+            ClientNoticeSelectionState.field_i.field_h >= 0) {
+            var3 = ViewportSizingController.field_l[ClientNoticeSelectionState.field_i.field_h];
             if (var3 == 2) {
               ReflectionCheckRequest.resetMenuAndDialogState(25501);
               decompiledFrameRemainder0 = false;
@@ -154,7 +154,7 @@ final class AccountServiceResult {
               }
               else {
                 if (var3 == 0 &&
-                  pe.field_e == 2) {
+                  MissionDebriefLabels.field_e == 2) {
                   var4 = BrowserCookieSupport.correctedCurrentTimeMillis(1000) - DropTargetWidgetContainer.field_I;
                   var6 = (int)((-var4 + 10999L) / 1000L);
                   if (var6 <= 0) {
@@ -167,11 +167,11 @@ final class AccountServiceResult {
             }
           }
           if ((decompiledFrameRemainder0) && (var2 != 0 &&
-            pe.field_e != 2)) {
+            MissionDebriefLabels.field_e != 2)) {
             ReflectionCheckRequest.resetMenuAndDialogState(25501);
           }
           if (var3 == 0 &&
-            pe.field_e == 2) {
+            MissionDebriefLabels.field_e == 2) {
             var4Lifetime1 = BrowserCookieSupport.correctedCurrentTimeMillis(1000) - DropTargetWidgetContainer.field_I;
             var6Lifetime1 = (int)((-var4Lifetime1 + 10999L) / 1000L);
             if (var6Lifetime1 <= 0) {
@@ -200,7 +200,7 @@ final class AccountServiceResult {
         try {
           param1.removeMouseMotionListener(ClientSharedState.mouseHandler);
           param1.removeFocusListener(ClientSharedState.mouseHandler);
-          wa.field_p = 0;
+          ArmourAssetsAndSpriteOutlines.field_p = 0;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pd.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -36,7 +36,7 @@ final class ArchiveIndex {
         if (param0 < 111) {
           ArchiveIndex.resetStaticState((byte) 11);
         }
-        IndexedSprite var1 = new IndexedSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[0], DropTargetWidgetContainer.field_K[0], MidiNoteMask.field_m[0], ArchiveRequest.field_p[0], qc.field_b[0], ProxyAuthenticationRequiredException.field_a);
+        IndexedSprite var1 = new IndexedSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[0], DropTargetWidgetContainer.field_K[0], MidiNoteMask.field_m[0], ArchiveRequest.field_p[0], ClientStartupAndLoginServices.field_b[0], ProxyAuthenticationRequiredException.field_a);
         SocketConnector.clearDecodedSpriteSheet((byte) 79);
         return var1;
     }

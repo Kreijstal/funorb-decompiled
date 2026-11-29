@@ -89,13 +89,13 @@ final class TutorialController {
           var3 = -(this.field_A.field_q.field_E * 48) + 16 * (this.field_A.field_q.field_H + this.field_A.field_q.field_F);
           if (this.field_l == this.field_d &&
             this.field_d == 1 &&
-            Math.abs(-var2 + sj.field_b) + Math.abs(ArmorDefinition.field_c - var3) > 32) {
+            Math.abs(-var2 + LoginDialogAndParagraphLayout.field_b) + Math.abs(ArmorDefinition.field_c - var3) > 32) {
             this.field_w = 5;
             this.field_B = 2;
           }
           if (this.field_d == this.field_l &&
             2 == this.field_d &&
-            Math.abs(sj.field_b - var2) + Math.abs(-var3 + ArmorDefinition.field_c) == 0) {
+            Math.abs(LoginDialogAndParagraphLayout.field_b - var2) + Math.abs(-var3 + ArmorDefinition.field_c) == 0) {
             this.field_B = 3;
             this.field_w = 5;
           }
@@ -528,11 +528,11 @@ final class TutorialController {
         }
         if (34 == this.field_l) {
           ArmorDefinition.field_c = (9 * ArmorDefinition.field_c + 768) / 10;
-          sj.field_b = (-488 + 9 * sj.field_b) / 10;
+          LoginDialogAndParagraphLayout.field_b = (-488 + 9 * LoginDialogAndParagraphLayout.field_b) / 10;
         }
         if (this.field_l == 35 ||
           38 == this.field_l) {
-          sj.field_b = (sj.field_b * 9 - 496) / 10;
+          LoginDialogAndParagraphLayout.field_b = (LoginDialogAndParagraphLayout.field_b * 9 - 496) / 10;
           ArmorDefinition.field_c = (ArmorDefinition.field_c * 9 + 896) / 10;
         }
         if (this.field_o != "") {
@@ -707,9 +707,9 @@ final class TutorialController {
           9 == this.field_l) {
           var2 = 134;
           var3 = 664;
-          sj.field_b = (var2 + sj.field_b * 9) / 10;
+          LoginDialogAndParagraphLayout.field_b = (var2 + LoginDialogAndParagraphLayout.field_b * 9) / 10;
           ArmorDefinition.field_c = (var3 + ArmorDefinition.field_c * 9) / 10;
-          if (Math.abs(-var2 + sj.field_b) + Math.abs(ArmorDefinition.field_c - var3) < 32) {
+          if (Math.abs(-var2 + LoginDialogAndParagraphLayout.field_b) + Math.abs(ArmorDefinition.field_c - var3) < 32) {
             this.field_B = 1 + this.field_l;
             this.field_l = this.field_B;
             this.field_d = this.field_l;
@@ -723,7 +723,7 @@ final class TutorialController {
           var4.field_jb = var4.field_v;
           var3Lifetime1 = (var4.field_H + var4.field_F) * 16 - 48 * var4.field_E;
           ArmorDefinition.field_c = (var3Lifetime1 + ArmorDefinition.field_c * 9) / 10;
-          sj.field_b = (var2Lifetime1 + 9 * sj.field_b) / 10;
+          LoginDialogAndParagraphLayout.field_b = (var2Lifetime1 + 9 * LoginDialogAndParagraphLayout.field_b) / 10;
         }
     }
 
@@ -858,7 +858,7 @@ final class TutorialController {
         }
         if (!this.field_s &&
           this.field_v == -1) {
-          var2 = 320 - sj.field_b + (this.field_r * 32 - this.field_C * 32);
+          var2 = 320 - LoginDialogAndParagraphLayout.field_b + (this.field_r * 32 - this.field_C * 32);
           var3 = -ArmorDefinition.field_c + 16 * this.field_C + this.field_r * 16 + 240;
           var4 = 1052688 * this.field_j + 11513775;
           if (-1 != this.field_r) {

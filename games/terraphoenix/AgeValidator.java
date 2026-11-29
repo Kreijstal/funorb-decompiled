@@ -23,13 +23,13 @@ final class AgeValidator extends TextFieldValidator {
         return NetworkArchiveRequest.field_D;
     }
 
-    final im getValidationStatus(String param0, int param1) {
+    final InputValidationStatus getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        im stackIn_3_0 = null;
-        im stackIn_8_0 = null;
+        InputValidationStatus stackIn_3_0 = null;
+        InputValidationStatus stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -41,10 +41,10 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = ta.parseDecimalInt(var5, 121);
+          var3_int = AccountLoginDialogSupport.parseDecimalInt(var5, 121);
           if (var3_int > param1 &&
             var3_int <= 130) {
-            return dg.field_c;
+            return AppletAndClientServices.field_c;
           }
           stackIn_8_0 = FullscreenNoticeType.field_d;
           return stackIn_8_0;
@@ -66,27 +66,27 @@ final class AgeValidator extends TextFieldValidator {
         if (param2) {
           AgeValidator.pollAccountSocketConnection(false, (byte) -3);
         }
-        if (lk.field_a == null ||
-          !(param0 <= lk.field_a.length)) {
-          lk.field_a = new int[2 * param0];
+        if (LoginPrefillAndInputSupport.field_a == null ||
+          !(param0 <= LoginPrefillAndInputSupport.field_a.length)) {
+          LoginPrefillAndInputSupport.field_a = new int[2 * param0];
         }
         if (null != ClientSharedState.field_c &&
           param0 <= ClientSharedState.field_c.length) {
-          if (null == oa.field_a ||
-            !(oa.field_a.length >= param0)) {
-            oa.field_a = new int[2 * param0];
+          if (null == EmailValidationError.field_a ||
+            !(EmailValidationError.field_a.length >= param0)) {
+            EmailValidationError.field_a = new int[2 * param0];
           }
-          if (null == oa.field_c) {
-            oa.field_c = new int[2 * param0];
+          if (null == EmailValidationError.field_c) {
+            EmailValidationError.field_c = new int[2 * param0];
             if (null == ValidationStatusIcon.field_L ||
               !(param0 <= ValidationStatusIcon.field_L.length)) {
               ValidationStatusIcon.field_L = new int[2 * param0];
             }
             if (ContentTransitionDialog.field_bb == null) {
               ContentTransitionDialog.field_bb = new int[param0 * 2];
-              if (null == pf.field_b ||
-                !(param1 + param0 <= pf.field_b.length)) {
-                pf.field_b = new int[2 * (param1 + param0)];
+              if (null == InstructionPanelArtwork.field_b ||
+                !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+                InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
               }
               if (MapTile.field_y == null ||
                 !(MapTile.field_y.length >= param0)) {
@@ -95,18 +95,18 @@ final class AgeValidator extends TextFieldValidator {
             } else {
               if (ContentTransitionDialog.field_bb.length < param0) {
                 ContentTransitionDialog.field_bb = new int[param0 * 2];
-                if (null == pf.field_b ||
-                  !(param1 + param0 <= pf.field_b.length)) {
-                  pf.field_b = new int[2 * (param1 + param0)];
+                if (null == InstructionPanelArtwork.field_b ||
+                  !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+                  InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
                 }
                 if (MapTile.field_y == null ||
                   !(MapTile.field_y.length >= param0)) {
                   MapTile.field_y = new boolean[param0 * 2];
                 }
               } else {
-                if (null == pf.field_b ||
-                  !(param1 + param0 <= pf.field_b.length)) {
-                  pf.field_b = new int[2 * (param1 + param0)];
+                if (null == InstructionPanelArtwork.field_b ||
+                  !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+                  InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
                 }
                 if (MapTile.field_y == null) {
                   MapTile.field_y = new boolean[param0 * 2];
@@ -118,8 +118,8 @@ final class AgeValidator extends TextFieldValidator {
               }
             }
           } else {
-            if (oa.field_c.length < param0) {
-              oa.field_c = new int[2 * param0];
+            if (EmailValidationError.field_c.length < param0) {
+              EmailValidationError.field_c = new int[2 * param0];
               if (null == ValidationStatusIcon.field_L ||
                 !(param0 <= ValidationStatusIcon.field_L.length)) {
                 ValidationStatusIcon.field_L = new int[2 * param0];
@@ -128,9 +128,9 @@ final class AgeValidator extends TextFieldValidator {
                 !(ContentTransitionDialog.field_bb.length >= param0)) {
                 ContentTransitionDialog.field_bb = new int[param0 * 2];
               }
-              if (null == pf.field_b ||
-                !(param1 + param0 <= pf.field_b.length)) {
-                pf.field_b = new int[2 * (param1 + param0)];
+              if (null == InstructionPanelArtwork.field_b ||
+                !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+                InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
               }
             } else {
               if (null == ValidationStatusIcon.field_L ||
@@ -139,21 +139,21 @@ final class AgeValidator extends TextFieldValidator {
               }
               if (ContentTransitionDialog.field_bb == null) {
                 ContentTransitionDialog.field_bb = new int[param0 * 2];
-                if (null == pf.field_b ||
-                  !(param1 + param0 <= pf.field_b.length)) {
-                  pf.field_b = new int[2 * (param1 + param0)];
+                if (null == InstructionPanelArtwork.field_b ||
+                  !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+                  InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
                 }
               } else {
                 if (ContentTransitionDialog.field_bb.length >= param0) {
-                  if (null == pf.field_b ||
-                    !(param1 + param0 <= pf.field_b.length)) {
-                    pf.field_b = new int[2 * (param1 + param0)];
+                  if (null == InstructionPanelArtwork.field_b ||
+                    !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+                    InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
                   }
                 } else {
                   ContentTransitionDialog.field_bb = new int[param0 * 2];
-                  if (null == pf.field_b ||
-                    !(param1 + param0 <= pf.field_b.length)) {
-                    pf.field_b = new int[2 * (param1 + param0)];
+                  if (null == InstructionPanelArtwork.field_b ||
+                    !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+                    InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
                   }
                 }
               }
@@ -169,17 +169,17 @@ final class AgeValidator extends TextFieldValidator {
           WidgetStyleLayer.field_a = 2147483647;
           StripedProgressWidget.field_L = 2147483647;
           ClientException.field_d = -2147483648;
-          pb.field_b = 0;
+          RasterSnapshotPool.field_b = 0;
           AchievementProgressRequest.field_j = -2147483648;
           return;
         }
         ClientSharedState.field_c = new int[2 * param0];
-        if (null == oa.field_a ||
-          !(oa.field_a.length >= param0)) {
-          oa.field_a = new int[2 * param0];
+        if (null == EmailValidationError.field_a ||
+          !(EmailValidationError.field_a.length >= param0)) {
+          EmailValidationError.field_a = new int[2 * param0];
         }
-        if (null != oa.field_c &&
-          oa.field_c.length >= param0) {
+        if (null != EmailValidationError.field_c &&
+          EmailValidationError.field_c.length >= param0) {
           if (null == ValidationStatusIcon.field_L ||
             !(param0 <= ValidationStatusIcon.field_L.length)) {
             ValidationStatusIcon.field_L = new int[2 * param0];
@@ -188,9 +188,9 @@ final class AgeValidator extends TextFieldValidator {
             !(ContentTransitionDialog.field_bb.length >= param0)) {
             ContentTransitionDialog.field_bb = new int[param0 * 2];
           }
-          if (null == pf.field_b ||
-            !(param1 + param0 <= pf.field_b.length)) {
-            pf.field_b = new int[2 * (param1 + param0)];
+          if (null == InstructionPanelArtwork.field_b ||
+            !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+            InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
           }
           if (MapTile.field_y == null ||
             !(MapTile.field_y.length >= param0)) {
@@ -199,20 +199,20 @@ final class AgeValidator extends TextFieldValidator {
           WidgetStyleLayer.field_a = 2147483647;
           StripedProgressWidget.field_L = 2147483647;
           ClientException.field_d = -2147483648;
-          pb.field_b = 0;
+          RasterSnapshotPool.field_b = 0;
           AchievementProgressRequest.field_j = -2147483648;
           return;
         }
-        oa.field_c = new int[2 * param0];
+        EmailValidationError.field_c = new int[2 * param0];
         if (null == ValidationStatusIcon.field_L) {
           ValidationStatusIcon.field_L = new int[2 * param0];
           if (ContentTransitionDialog.field_bb == null ||
             !(ContentTransitionDialog.field_bb.length >= param0)) {
             ContentTransitionDialog.field_bb = new int[param0 * 2];
           }
-          if (null == pf.field_b ||
-            !(param1 + param0 <= pf.field_b.length)) {
-            pf.field_b = new int[2 * (param1 + param0)];
+          if (null == InstructionPanelArtwork.field_b ||
+            !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+            InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
           }
           if (MapTile.field_y == null ||
             !(MapTile.field_y.length >= param0)) {
@@ -226,9 +226,9 @@ final class AgeValidator extends TextFieldValidator {
             !(ContentTransitionDialog.field_bb.length >= param0)) {
             ContentTransitionDialog.field_bb = new int[param0 * 2];
           }
-          if (null == pf.field_b ||
-            !(param1 + param0 <= pf.field_b.length)) {
-            pf.field_b = new int[2 * (param1 + param0)];
+          if (null == InstructionPanelArtwork.field_b ||
+            !(param1 + param0 <= InstructionPanelArtwork.field_b.length)) {
+            InstructionPanelArtwork.field_b = new int[2 * (param1 + param0)];
           }
           if (MapTile.field_y == null ||
             !(MapTile.field_y.length >= param0)) {
@@ -238,7 +238,7 @@ final class AgeValidator extends TextFieldValidator {
         WidgetStyleLayer.field_a = 2147483647;
         StripedProgressWidget.field_L = 2147483647;
         ClientException.field_d = -2147483648;
-        pb.field_b = 0;
+        RasterSnapshotPool.field_b = 0;
         AchievementProgressRequest.field_j = -2147483648;
     }
 
@@ -334,7 +334,7 @@ final class AgeValidator extends TextFieldValidator {
           int stackIn_12_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == WidgetStyleLayer.field_k) {
-            WidgetStyleLayer.field_k = SoundCache.field_g.requestDirectSocket(MidiNoteMask.field_i, wa.field_t, (byte) 60);
+            WidgetStyleLayer.field_k = SoundCache.field_g.requestDirectSocket(MidiNoteMask.field_i, ArmourAssetsAndSpriteOutlines.field_t, (byte) 60);
           }
           if (param1 <= 82) {
             AgeValidator.getLoginPasswordText(false);
@@ -344,16 +344,16 @@ final class AgeValidator extends TextFieldValidator {
           }
           dupTemp$1 = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           GameTextArchiveLoader.field_h = dupTemp$1;
-          dm.field_c = dupTemp$1;
+          ContactLookupAndConnectionTiming.field_c = dupTemp$1;
           if (1 != WidgetStyleLayer.field_k.status) {
-            mh.field_a = HighscorePlayerEntry.field_b;
+            GameScoreAndAchievements.field_a = HighscorePlayerEntry.field_b;
           } else {
             try {
               AccountConnectionState.field_e = new BufferedSocket((java.net.Socket) (WidgetStyleLayer.field_k.result), SoundCache.field_g);
               TextFieldValidator.field_l.position = 0;
               var4 = LevelEditor.field_j;
               var5 = var4;
-              mh.field_a = va.field_e;
+              GameScoreAndAchievements.field_a = GameArchiveAndMembershipSupport.field_e;
               stackIn_12_0 = (!param0) ? -1 : -2;
               WeightedCacheEntry.field_r = stackIn_12_0;
               ReflectionCheckRequest.field_n = stackIn_12_0;
@@ -364,7 +364,7 @@ final class AgeValidator extends TextFieldValidator {
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              mh.field_a = HighscorePlayerEntry.field_b;
+              GameScoreAndAchievements.field_a = HighscorePlayerEntry.field_b;
               WidgetStyleLayer.field_k = null;
               return true;
             }

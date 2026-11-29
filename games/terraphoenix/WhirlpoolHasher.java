@@ -74,7 +74,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_d[var3Lifetime1] = ScoreSubmission.bitwiseXor(this.field_d[var3Lifetime1], ScoreSubmission.field_n[var4][dg.bitwiseAnd(255, (int)(this.field_j[dg.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
+              this.field_d[var3Lifetime1] = ScoreSubmission.bitwiseXor(this.field_d[var3Lifetime1], ScoreSubmission.field_n[var4][AppletAndClientServices.bitwiseAnd(255, (int)(this.field_j[AppletAndClientServices.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -89,7 +89,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_d[var3Lifetime1Lifetime2] = ScoreSubmission.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], ScoreSubmission.field_n[var7][dg.bitwiseAnd(255, (int)(this.field_g[dg.bitwiseAnd(7, -var7 + var3Lifetime1Lifetime2)] >>> var5Lifetime1))]);
+              this.field_d[var3Lifetime1Lifetime2] = ScoreSubmission.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], ScoreSubmission.field_n[var7][AppletAndClientServices.bitwiseAnd(255, (int)(this.field_g[AppletAndClientServices.bitwiseAnd(7, -var7 + var3Lifetime1Lifetime2)] >>> var5Lifetime1))]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -118,7 +118,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Terraphoenix.field_V;
         try {
-          this.field_b[this.field_i] = (byte)ResizableModalDialog.bitwiseOr((int) this.field_b[this.field_i], 128 >>> dg.bitwiseAnd(this.field_f, 7));
+          this.field_b[this.field_i] = (byte)ResizableModalDialog.bitwiseOr((int) this.field_b[this.field_i], 128 >>> AppletAndClientServices.bitwiseAnd(this.field_f, 7));
           this.field_i = this.field_i + 1;
           if (this.field_i > 32) {
             while (64 > this.field_i) {
@@ -222,7 +222,7 @@ final class WhirlpoolHasher {
                 this.field_f = 0;
                 this.field_i = 0;
               }
-              this.field_b[this.field_i] = (byte)dg.bitwiseAnd(var8 << -var7 + 8, 255);
+              this.field_b[this.field_i] = (byte)AppletAndClientServices.bitwiseAnd(var8 << -var7 + 8, 255);
               param1 = param1 - 8L;
               this.field_f = this.field_f + var7;
               var5_int++;
@@ -245,7 +245,7 @@ final class WhirlpoolHasher {
               this.field_i = 0;
               this.field_f = 0;
             }
-            this.field_b[this.field_i] = (byte)dg.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_b[this.field_i] = (byte)AppletAndClientServices.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_f = this.field_f + (int)param1;
           } else {
             this.field_f = (int)((long)this.field_f + param1);

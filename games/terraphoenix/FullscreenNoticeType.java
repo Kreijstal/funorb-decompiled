@@ -2,28 +2,28 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FullscreenNoticeType {
-    static im field_d;
+    static InputValidationStatus field_d;
     static int field_c;
     static String field_b;
     static String field_a;
 
-    final static boolean a(boolean param0) {
+    final static boolean updateReconnectAndCheckLoginDialog(boolean param0) {
         if (!param0) {
-          FullscreenNoticeType.a(94);
-          return rl.b(0);
+          FullscreenNoticeType.clearFullscreenNoticeStatics(94);
+          return LoginReconnectState.refreshReconnectDeadlineAndCheckLoginStage(0);
         }
-        return rl.b(0);
+        return LoginReconnectState.refreshReconnectDeadlineAndCheckLoginStage(0);
     }
 
     public final String toString() {
         throw new IllegalStateException();
     }
 
-    public static void a(int param0) {
+    public static void clearFullscreenNoticeStatics(int param0) {
         field_b = null;
         field_a = null;
         if (param0 <= 126) {
-          FullscreenNoticeType.a(false);
+          FullscreenNoticeType.updateReconnectAndCheckLoginDialog(false);
           field_d = null;
           return;
         }
@@ -67,7 +67,7 @@ final class FullscreenNoticeType {
 
     static {
         field_b = "Play the game without logging in just yet";
-        field_d = new im();
+        field_d = new InputValidationStatus();
         field_a = "You are not currently logged in to the<nbsp>game.";
     }
 }

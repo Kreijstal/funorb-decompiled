@@ -4,7 +4,7 @@
 abstract class ArchiveRequest extends DualLinkNode {
     volatile boolean field_A;
     boolean field_x;
-    static oa field_w;
+    static EmailValidationError field_w;
     boolean field_C;
     static QuickChatParameterType field_u;
     static int field_v;
@@ -68,7 +68,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     }
 
     static {
-        field_w = new oa();
+        field_w = new EmailValidationError();
         field_y = "As you are under 13, we won't save your email address on our systems. Your email address will still be used to log in, but you won't recieve any emails from Jagex. For more information, please check the relevant parts of our <%0><hotspot=0>Terms and Conditions</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
         field_s = "OBJECTIVE FAILED";
         field_t = "Undo troop placement";

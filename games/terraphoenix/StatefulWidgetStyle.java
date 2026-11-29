@@ -175,7 +175,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             var3 = (CharSequence) null;
             StatefulWidgetStyle.getDisplayNameValidationError((CharSequence) null, (byte) 93);
           }
-          stackIn_3_0 = im.getDisplayNameCharacterError(param0, (byte) -14, false);
+          stackIn_3_0 = InputValidationStatus.getDisplayNameCharacterError(param0, (byte) -14, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

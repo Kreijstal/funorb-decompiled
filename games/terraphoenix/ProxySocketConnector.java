@@ -38,7 +38,7 @@ final class ProxySocketConnector extends SocketConnector {
                 return true;
               }
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) -128, "getcookies", param0));
-              var4 = nc.splitOnCharacter(14352, var3, ';');
+              var4 = ServiceLookupAndEmailCharacters.splitOnCharacter(14352, var3, ';');
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -71,17 +71,17 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearProxyConnectorStatics(int param0) {
         if (param0 != -5) {
           BitPacketBuffer var2 = (BitPacketBuffer) null;
-          ProxySocketConnector.a(67, (BitPacketBuffer) null);
+          ProxySocketConnector.writeReflectionCheckReply(67, (BitPacketBuffer) null);
         }
         field_h = null;
         field_f = null;
         field_e = null;
     }
 
-    final static void a(int param0, BitPacketBuffer param1) {
+    final static void writeReflectionCheckReply(int param0, BitPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -324,7 +324,7 @@ final class ProxySocketConnector extends SocketConnector {
           var4 = (java.net.InetSocketAddress) ((Object) var3);
           if (param1 != 15736) {
             var14 = (BitPacketBuffer) null;
-            ProxySocketConnector.a(-77, (BitPacketBuffer) null);
+            ProxySocketConnector.writeReflectionCheckReply(-77, (BitPacketBuffer) null);
           }
           if (param0.type() != java.net.Proxy.Type.HTTP) {
             if (param0.type() != java.net.Proxy.Type.SOCKS) {
@@ -572,7 +572,7 @@ final class ProxySocketConnector extends SocketConnector {
           }
         }
         if (!obfuscationGuard) {
-          ProxySocketConnector.b(56);
+          ProxySocketConnector.clearProxyConnectorStatics(56);
         }
         if (var7 != null) {
           throw ProxySocketConnector.<RuntimeException>throwUnchecked((Throwable) var7);

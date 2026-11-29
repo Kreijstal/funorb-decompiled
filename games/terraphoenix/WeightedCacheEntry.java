@@ -378,7 +378,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         if (param1 != -1) {
           field_p = -67;
         }
-        return RichTextWidget.field_O[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + uk.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return RichTextWidget.field_O[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + CampaignSaveResponseAndMusic.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     WeightedCacheEntry(int param0) {
@@ -386,7 +386,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     }
 
     final static int pollArchiveSources(int param0) {
-        i.field_a.pollArchiveSources(param0);
+        ClientArchiveResources.field_a.pollArchiveSources(param0);
         if (!StandardContentDialog.field_kb.pollNetwork(true)) {
           return SquadMemberProfile.pollArchiveConnection(param0 ^ -108);
         }

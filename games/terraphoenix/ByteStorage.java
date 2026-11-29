@@ -10,7 +10,7 @@ abstract class ByteStorage {
     static String field_g;
     static IndexedSprite[] field_a;
 
-    final static void a(byte param0) {
+    final static void checkMenuAnimationGuard(byte param0) {
         if (param0 > -100) {
           field_f = -51;
         }
@@ -27,7 +27,7 @@ abstract class ByteStorage {
             return;
           }
           for (var1_int = 0; 4 > var1_int; var1_int++) {
-            sj.field_a[var1_int] = new ArmorDefinition(var1_int);
+            LoginDialogAndParagraphLayout.field_a[var1_int] = new ArmorDefinition(var1_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

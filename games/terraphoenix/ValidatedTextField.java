@@ -91,9 +91,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final static boolean isClientNoticeVisible(int param0) {
         if (param0 <= 70) {
           ValidatedTextField.clearNoticeControlStatics(false);
-          return dg.field_d;
+          return AppletAndClientServices.field_d;
         }
-        return dg.field_d;
+        return AppletAndClientServices.field_d;
     }
 
     final static AccountServiceResult createAccountSuggestionsResult(boolean param0, String[] param1) {

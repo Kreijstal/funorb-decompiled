@@ -24,7 +24,7 @@ final class PcmResampler {
         RuntimeException decompiledCaughtException = null;
         var2 = Terraphoenix.field_V;
         try {
-          AlphaWidgetContainer.field_I.processPointerInput(true, FullscreenNoticeType.field_c, wd.field_a, 115);
+          AlphaWidgetContainer.field_I.processPointerInput(true, FullscreenNoticeType.field_c, PunctuationKeyMappings.field_a, 115);
           AlphaWidgetContainer.field_I.advanceDialogs((byte) 126);
           if (param0 != 1) {
             stackIn_3_0 = -58;
@@ -43,7 +43,7 @@ final class PcmResampler {
             stackIn_13_0 = 3;
             return stackIn_13_0;
           }
-          if (pe.field_a == SectorCacheStore.field_d) {
+          if (MissionDebriefLabels.field_a == SectorCacheStore.field_d) {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }

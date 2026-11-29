@@ -76,12 +76,12 @@ final class ScoreSubmission extends IntrusiveNode {
     final static void decodePackedRankingMetrics(int param0, PacketBuffer param1) {
         NumericNameCredentials.field_j = param1.readUnsignedShort(-25578) << 5;
         int var2_int = param1.readUnsignedByte(-16384);
-        lb.field_d = var2_int << 18 & 1835008;
+        EquipmentCategoryLabels.field_d = var2_int << 18 & 1835008;
         NumericNameCredentials.field_j = NumericNameCredentials.field_j + (var2_int >> 3);
-        lb.field_d = lb.field_d + (param1.readUnsignedShort(param0 - 4642) << 2);
+        EquipmentCategoryLabels.field_d = EquipmentCategoryLabels.field_d + (param1.readUnsignedShort(param0 - 4642) << 2);
         var2_int = param1.readUnsignedByte(param0 + 4552);
         SingleChildWidgetContainer.field_D = (63 & var2_int) << 15;
-        lb.field_d = lb.field_d + (var2_int >> 6);
+        EquipmentCategoryLabels.field_d = EquipmentCategoryLabels.field_d + (var2_int >> 6);
         SingleChildWidgetContainer.field_D = SingleChildWidgetContainer.field_D + (param1.readUnsignedByte(-16384) << 7);
         var2_int = param1.readUnsignedByte(-16384);
         SingleChildWidgetContainer.field_D = SingleChildWidgetContainer.field_D + (var2_int >> 1);

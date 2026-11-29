@@ -40,7 +40,7 @@ final class CampaignDataRequest extends IntrusiveNode {
     final static void resendPendingProgressRequests(int param0, int param1) {
         int var3 = 0;
         ProgressSubmission var4 = null;
-        me var5 = null;
+        IntegerRecordRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Terraphoenix.field_V;
@@ -53,10 +53,10 @@ final class CampaignDataRequest extends IntrusiveNode {
           if (param1 != -31890) {
             field_l = (String[]) null;
           }
-          var5 = (me) (SquadMemberProfile.field_r.beginBackward(9272));
+          var5 = (IntegerRecordRequest) (SquadMemberProfile.field_r.beginBackward(9272));
           while (var5 != null) {
-            rj.writeIntegerRecordRequest(param0, -119, var5);
-            var5 = (me) (SquadMemberProfile.field_r.nextBackward((byte) -119));
+            DialogFadePhase.writeIntegerRecordRequest(param0, -119, var5);
+            var5 = (IntegerRecordRequest) (SquadMemberProfile.field_r.nextBackward((byte) -119));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -66,15 +66,15 @@ final class CampaignDataRequest extends IntrusiveNode {
         }
     }
 
-    final static oa validateEmailLocalPart(byte param0, String param1) {
-        oa stackIn_3_0 = null;
-        oa stackIn_6_0 = null;
-        oa stackIn_10_0 = null;
+    final static EmailValidationError validateEmailLocalPart(byte param0, String param1) {
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_10_0 = null;
         int stackIn_19_0 = 0;
-        oa stackIn_24_0 = null;
-        oa stackIn_30_0 = null;
-        oa stackIn_41_0 = null;
-        oa stackIn_45_0 = null;
+        EmailValidationError stackIn_24_0 = null;
+        EmailValidationError stackIn_30_0 = null;
+        EmailValidationError stackIn_41_0 = null;
+        EmailValidationError stackIn_45_0 = null;
         RuntimeException stackIn_51_0 = null;
         StringBuilder stackIn_51_1 = null;
         String stackIn_52_2 = null;
@@ -123,7 +123,7 @@ final class CampaignDataRequest extends IntrusiveNode {
           }
           var3Lifetime1 = 0;
           if (param0 != 42) {
-            stackIn_30_0 = (oa) null;
+            stackIn_30_0 = (EmailValidationError) null;
             return stackIn_30_0;
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < var2_int; var4Lifetime1++) {
@@ -142,7 +142,7 @@ final class CampaignDataRequest extends IntrusiveNode {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (nc.field_b.indexOf(var5Lifetime1) == -1) {
+              if (ServiceLookupAndEmailCharacters.field_b.indexOf(var5Lifetime1) == -1) {
                 stackIn_45_0 = CampaignScoreState.field_a;
                 return stackIn_45_0;
               }

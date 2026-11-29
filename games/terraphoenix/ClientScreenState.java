@@ -63,7 +63,7 @@ final class ClientScreenState extends IntrusiveNode {
     }
 
     final static void pushRasterState(byte param0) {
-        RasterStateSnapshot var1 = (RasterStateSnapshot) (pb.field_a.removeFirst((byte) 105));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (RasterSnapshotPool.field_a.removeFirst((byte) 105));
         int var2 = 53 % ((5 - param0) / 43);
         if (var1 == null) {
           var1 = new RasterStateSnapshot();
@@ -119,102 +119,102 @@ final class ClientScreenState extends IntrusiveNode {
         int var8Lifetime1Lifetime1;
         var10 = Terraphoenix.field_V;
         try {
-          dg.field_d = true;
+          AppletAndClientServices.field_d = true;
           var3_int = -105 % ((72 - param0) / 48);
-          pe.field_e = param2;
-          if (0 == pe.field_e) {
+          MissionDebriefLabels.field_e = param2;
+          if (0 == MissionDebriefLabels.field_e) {
             var4 = DebouncedFieldValidator.wrapNoticeText(DelegatingCanvas.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = var4 + 3;
-            rb.field_d = new String[var5];
-            f.field_a = new int[var5];
+            HighscoreFilterAndRanking.field_d = new String[var5];
+            RadialSelectorRenderer.field_a = new int[var5];
             for (var6 = 0; var6 < var5; var6++) {
-              f.field_a[var6] = -1;
+              RadialSelectorRenderer.field_a[var6] = -1;
             }
             ViewportSizingController.field_l = new int[2];
             for (var6 = 0; var4 > var6; var6++) {
-              rb.field_d[var6] = ModalDialog.field_F[var6];
+              HighscoreFilterAndRanking.field_d[var6] = ModalDialog.field_F[var6];
             }
-            rb.field_d[var5 - 3] = "";
-            rb.field_d[var5 - 2] = BufferedRandomAccessFile.field_g;
-            f.field_a[-2 + var5] = 0;
+            HighscoreFilterAndRanking.field_d[var5 - 3] = "";
+            HighscoreFilterAndRanking.field_d[var5 - 2] = BufferedRandomAccessFile.field_g;
+            RadialSelectorRenderer.field_a[-2 + var5] = 0;
             ViewportSizingController.field_l[0] = 4;
-            rb.field_d[var5 - 1] = RasterBuffer.field_e;
-            f.field_a[var5 - 1] = 1;
+            HighscoreFilterAndRanking.field_d[var5 - 1] = RasterBuffer.field_e;
+            RadialSelectorRenderer.field_a[var5 - 1] = 1;
             ViewportSizingController.field_l[1] = 5;
-          } else if (pe.field_e == 1) {
+          } else if (MissionDebriefLabels.field_e == 1) {
             var4 = DebouncedFieldValidator.wrapNoticeText(DelegatingCanvas.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = 2 + var4;
-            f.field_a = new int[var5];
-            rb.field_d = new String[var5];
+            RadialSelectorRenderer.field_a = new int[var5];
+            HighscoreFilterAndRanking.field_d = new String[var5];
             for (var6 = 0; var5 > var6; var6++) {
-              f.field_a[var6] = -1;
+              RadialSelectorRenderer.field_a[var6] = -1;
             }
             ViewportSizingController.field_l = new int[1];
             for (var6 = 0; var4 > var6; var6++) {
-              rb.field_d[var6] = ModalDialog.field_F[var6];
+              HighscoreFilterAndRanking.field_d[var6] = ModalDialog.field_F[var6];
             }
-            rb.field_d[-2 + var5] = "";
-            rb.field_d[var5 - 1] = RasterBuffer.field_e;
-            f.field_a[-1 + var5] = 0;
+            HighscoreFilterAndRanking.field_d[-2 + var5] = "";
+            HighscoreFilterAndRanking.field_d[var5 - 1] = RasterBuffer.field_e;
+            RadialSelectorRenderer.field_a[-1 + var5] = 0;
             ViewportSizingController.field_l[0] = 5;
-          } else if (2 != pe.field_e) {
-            if (3 == pe.field_e) {
+          } else if (2 != MissionDebriefLabels.field_e) {
+            if (3 == MissionDebriefLabels.field_e) {
               if (DirectByteStorage.field_l.privilegedTasksEnabled) {
                 var4 = DebouncedFieldValidator.wrapNoticeText(SecondaryNodeDeque.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               } else {
                 var4 = DebouncedFieldValidator.wrapNoticeText(DelayedGamePacket.field_h, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               }
               var5 = 2 + var4;
-              rb.field_d = new String[var5];
-              f.field_a = new int[var5];
+              HighscoreFilterAndRanking.field_d = new String[var5];
+              RadialSelectorRenderer.field_a = new int[var5];
               for (var6 = 0; var6 < var5; var6++) {
-                f.field_a[var6] = -1;
+                RadialSelectorRenderer.field_a[var6] = -1;
               }
               ViewportSizingController.field_l = new int[1];
               for (var6 = 0; var6 < var4; var6++) {
-                rb.field_d[var6] = ModalDialog.field_F[var6];
+                HighscoreFilterAndRanking.field_d[var6] = ModalDialog.field_F[var6];
               }
-              rb.field_d[var5 - 2] = "";
-              rb.field_d[-1 + var5] = RasterBuffer.field_e;
-              f.field_a[var5 - 1] = 0;
+              HighscoreFilterAndRanking.field_d[var5 - 2] = "";
+              HighscoreFilterAndRanking.field_d[-1 + var5] = RasterBuffer.field_e;
+              RadialSelectorRenderer.field_a[var5 - 1] = 0;
               ViewportSizingController.field_l[0] = 5;
-            } else if (pe.field_e == 4) {
+            } else if (MissionDebriefLabels.field_e == 4) {
               var4 = DebouncedFieldValidator.wrapNoticeText(CachedArchiveSource.field_i, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               var5 = var4 + 2;
-              f.field_a = new int[var5];
-              rb.field_d = new String[var5];
+              RadialSelectorRenderer.field_a = new int[var5];
+              HighscoreFilterAndRanking.field_d = new String[var5];
               for (var6 = 0; var5 > var6; var6++) {
-                f.field_a[var6] = -1;
+                RadialSelectorRenderer.field_a[var6] = -1;
               }
               ViewportSizingController.field_l = new int[1];
               for (var6 = 0; var6 < var4; var6++) {
-                rb.field_d[var6] = ModalDialog.field_F[var6];
+                HighscoreFilterAndRanking.field_d[var6] = ModalDialog.field_F[var6];
               }
-              rb.field_d[var5 - 2] = "";
-              rb.field_d[-1 + var5] = RasterBuffer.field_e;
-              f.field_a[-1 + var5] = 0;
+              HighscoreFilterAndRanking.field_d[var5 - 2] = "";
+              HighscoreFilterAndRanking.field_d[-1 + var5] = RasterBuffer.field_e;
+              RadialSelectorRenderer.field_a[-1 + var5] = 0;
               ViewportSizingController.field_l[0] = 5;
             } else {
-              if (5 != pe.field_e) {
+              if (5 != MissionDebriefLabels.field_e) {
                 throw new IllegalArgumentException();
               }
-              var4 = DebouncedFieldValidator.wrapNoticeText(va.field_a, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+              var4 = DebouncedFieldValidator.wrapNoticeText(GameArchiveAndMembershipSupport.field_a, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               var5 = 3 + var4;
-              rb.field_d = new String[var5];
-              f.field_a = new int[var5];
+              HighscoreFilterAndRanking.field_d = new String[var5];
+              RadialSelectorRenderer.field_a = new int[var5];
               for (var6 = 0; var6 < var5; var6++) {
-                f.field_a[var6] = -1;
+                RadialSelectorRenderer.field_a[var6] = -1;
               }
               ViewportSizingController.field_l = new int[2];
               for (var6 = 0; var6 < var4; var6++) {
-                rb.field_d[var6] = ModalDialog.field_F[var6];
+                HighscoreFilterAndRanking.field_d[var6] = ModalDialog.field_F[var6];
               }
-              rb.field_d[var5 - 3] = "";
-              rb.field_d[-2 + var5] = LevelEditor.field_h;
-              f.field_a[var5 - 2] = 0;
+              HighscoreFilterAndRanking.field_d[var5 - 3] = "";
+              HighscoreFilterAndRanking.field_d[-2 + var5] = LevelEditor.field_h;
+              RadialSelectorRenderer.field_a[var5 - 2] = 0;
               ViewportSizingController.field_l[0] = 3;
-              rb.field_d[-1 + var5] = RasterBuffer.field_e;
-              f.field_a[var5 - 1] = 1;
+              HighscoreFilterAndRanking.field_d[-1 + var5] = RasterBuffer.field_e;
+              RadialSelectorRenderer.field_a[var5 - 1] = 1;
               ViewportSizingController.field_l[1] = 5;
             }
           } else {
@@ -232,8 +232,8 @@ final class ClientScreenState extends IntrusiveNode {
             }
             AccountNameAvailabilityValidator.field_r = new String[var5];
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 0, AccountNameAvailabilityValidator.field_r, 0, var5);
-            kj.field_c = new String[-1 + (var4 - var5)];
-            ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 1 + var5, kj.field_c, 0, -1 + var4 - var5);
+            CheckboxHighlightRenderer.field_c = new String[-1 + (var4 - var5)];
+            ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 1 + var5, CheckboxHighlightRenderer.field_c, 0, -1 + var4 - var5);
             var4 = DebouncedFieldValidator.wrapNoticeText(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, GameLoginFlow.field_b), SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = -1;
             for (var6 = 0; var4 > var6; var6++) {
@@ -256,31 +256,31 @@ final class ClientScreenState extends IntrusiveNode {
               stackIn_58_0 = ArchiveIndex.field_c.length;
             }
             var6 = stackIn_58_0;
-            if (TextValidationResult.field_d.length > kj.field_c.length) {
+            if (TextValidationResult.field_d.length > CheckboxHighlightRenderer.field_c.length) {
               stackIn_61_0 = TextValidationResult.field_d.length;
             } else {
-              stackIn_61_0 = kj.field_c.length;
+              stackIn_61_0 = CheckboxHighlightRenderer.field_c.length;
             }
             var7 = stackIn_61_0;
             var8 = 7 + var6 + var7;
-            rb.field_d = new String[var8];
-            f.field_a = new int[var8];
+            HighscoreFilterAndRanking.field_d = new String[var8];
+            RadialSelectorRenderer.field_a = new int[var8];
             for (var9 = 0; var8 > var9; var9++) {
-              f.field_a[var9] = -1;
+              RadialSelectorRenderer.field_a[var9] = -1;
             }
-            rb.field_d[0] = BattleIndicatorBuffer.field_c;
+            HighscoreFilterAndRanking.field_d[0] = BattleIndicatorBuffer.field_c;
             ViewportSizingController.field_l = new int[2];
-            rb.field_d[1] = BattleUnit.field_o;
-            f.field_a[1] = 0;
-            f.field_a[3] = 1;
-            rb.field_d[5] = "";
+            HighscoreFilterAndRanking.field_d[1] = BattleUnit.field_o;
+            RadialSelectorRenderer.field_a[1] = 0;
+            RadialSelectorRenderer.field_a[3] = 1;
+            HighscoreFilterAndRanking.field_d[5] = "";
             ViewportSizingController.field_l[1] = 2;
-            rb.field_d[4] = ProxySocketConnector.field_h;
-            rb.field_d[3] = ContactListEntry.field_Ob;
-            rb.field_d[2] = SquadMemberProfile.field_l;
+            HighscoreFilterAndRanking.field_d[4] = ProxySocketConnector.field_h;
+            HighscoreFilterAndRanking.field_d[3] = ContactListEntry.field_Ob;
+            HighscoreFilterAndRanking.field_d[2] = SquadMemberProfile.field_l;
             ViewportSizingController.field_l[0] = 5;
             for (var9Lifetime2 = 0; var9Lifetime2 < var6; var9Lifetime2++) {
-              stackIn_68_0 = rb.field_d;
+              stackIn_68_0 = HighscoreFilterAndRanking.field_d;
               stackIn_68_1 = 6 + var9Lifetime2;
               if (0 <= ArchiveIndex.field_c.length + var9Lifetime2 - var6) {
                 stackIn_69_2 = ArchiveIndex.field_c[ArchiveIndex.field_c.length + var9Lifetime2 - var6];
@@ -289,10 +289,10 @@ final class ClientScreenState extends IntrusiveNode {
               }
               stackIn_68_0[stackIn_68_1] = stackIn_69_2;
             }
-            rb.field_d[6 + var6] = null;
-            f.field_a[var6 + 6] = -2;
+            HighscoreFilterAndRanking.field_d[6 + var6] = null;
+            RadialSelectorRenderer.field_a[var6 + 6] = -2;
             for (var9Lifetime3 = 0; var7 > var9Lifetime3; var9Lifetime3++) {
-              stackIn_73_0 = rb.field_d;
+              stackIn_73_0 = HighscoreFilterAndRanking.field_d;
               stackIn_73_1 = var6 + 7 + var9Lifetime3;
               stackIn_73_2 = ~var9Lifetime3;
               stackIn_73_3 = ~TextValidationResult.field_d.length;
@@ -305,17 +305,17 @@ final class ClientScreenState extends IntrusiveNode {
             }
             DropTargetWidgetContainer.field_I = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           }
-          ai.field_i.field_g = ViewportSizingController.field_l.length;
+          ClientNoticeSelectionState.field_i.field_g = ViewportSizingController.field_l.length;
           var4Lifetime1 = 0;
-          for (var5Lifetime1 = 0; rb.field_d.length > var5Lifetime1; var5Lifetime1++) {
+          for (var5Lifetime1 = 0; HighscoreFilterAndRanking.field_d.length > var5Lifetime1; var5Lifetime1++) {
             stackIn_89_0 = 87;
-            stackIn_90_1 = !(0 > f.field_a[var5Lifetime1]);
-            var6Lifetime1 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(stackIn_89_0, stackIn_90_1, rb.field_d[var5Lifetime1]);
+            stackIn_90_1 = !(0 > RadialSelectorRenderer.field_a[var5Lifetime1]);
+            var6Lifetime1 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(stackIn_89_0, stackIn_90_1, HighscoreFilterAndRanking.field_d[var5Lifetime1]);
             if (var4Lifetime1 < var6Lifetime1) {
               var4Lifetime1 = var6Lifetime1;
             }
           }
-          if (2 == pe.field_e) {
+          if (2 == MissionDebriefLabels.field_e) {
             var11 = AccountNameAvailabilityValidator.field_r;
             var5_ref_String__ = var11;
             for (var6Lifetime2 = 0; var11.length > var6Lifetime2; var6Lifetime2++) {
@@ -325,7 +325,7 @@ final class ClientScreenState extends IntrusiveNode {
                 var4Lifetime1 = var8Lifetime1;
               }
             }
-            var5_ref_String__Lifetime1 = kj.field_c;
+            var5_ref_String__Lifetime1 = CheckboxHighlightRenderer.field_c;
             for (var6Lifetime2Lifetime1 = 0; var6Lifetime2Lifetime1 < var5_ref_String__Lifetime1.length; var6Lifetime2Lifetime1++) {
               var13 = var5_ref_String__Lifetime1[var6Lifetime2Lifetime1];
               var8Lifetime1Lifetime1 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, false, var13);
@@ -336,10 +336,10 @@ final class ClientScreenState extends IntrusiveNode {
           }
           ProgressSubmission.field_o = HighscoreQuery.field_r - (var4Lifetime1 >> 1);
           ProxySocketConnector.field_g = -(var4Lifetime1 >> 1) + (var4Lifetime1 + HighscoreQuery.field_r);
-          BufferedRandomAccessFile.field_e = (ChatMessage.field_b + FullscreenStatusDialog.field_ab << 1) * ai.field_i.field_g;
-          for (var5Lifetime2 = 0; var5Lifetime2 < rb.field_d.length; var5Lifetime2++) {
+          BufferedRandomAccessFile.field_e = (ChatMessage.field_b + FullscreenStatusDialog.field_ab << 1) * ClientNoticeSelectionState.field_i.field_g;
+          for (var5Lifetime2 = 0; var5Lifetime2 < HighscoreFilterAndRanking.field_d.length; var5Lifetime2++) {
             stackIn_112_0 = BufferedRandomAccessFile.field_e;
-            if (0 > f.field_a[var5Lifetime2]) {
+            if (0 > RadialSelectorRenderer.field_a[var5Lifetime2]) {
               stackIn_113_1 = DelegatingCanvas.field_b;
             } else {
               stackIn_113_1 = StartupMeshRenderer.field_d;
@@ -347,13 +347,13 @@ final class ClientScreenState extends IntrusiveNode {
             BufferedRandomAccessFile.field_e = stackIn_112_0 + stackIn_113_1;
           }
           CampaignDataRequest.field_m = -(BufferedRandomAccessFile.field_e >> 1) + DiskArchiveRequest.field_E;
-          BrowserCookieSupport.field_d = new int[rb.field_d.length][];
+          BrowserCookieSupport.field_d = new int[HighscoreFilterAndRanking.field_d.length][];
           var5Lifetime3 = 0;
           var6Lifetime3 = CampaignDataRequest.field_m;
-          while (rb.field_d.length > var5Lifetime3) {
-            var7Lifetime1 = f.field_a[var5Lifetime3];
+          while (HighscoreFilterAndRanking.field_d.length > var5Lifetime3) {
+            var7Lifetime1 = RadialSelectorRenderer.field_a[var5Lifetime3];
             if (var7Lifetime1 >= 0) {
-              var8Lifetime2 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var5Lifetime3]);
+              var8Lifetime2 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, HighscoreFilterAndRanking.field_d[var5Lifetime3]);
               var9Lifetime1 = -(var8Lifetime2 >> 1) + HighscoreQuery.field_r;
               var6Lifetime3 = var6Lifetime3 + FullscreenStatusDialog.field_ab;
               BrowserCookieSupport.field_d[var5Lifetime3] = new int[4];
@@ -367,10 +367,10 @@ final class ClientScreenState extends IntrusiveNode {
             }
             var5Lifetime3++;
           }
-          if (pe.field_e == 2) {
-            ai.field_i.initializeMenuSelection(-1, param1, -1, -85);
+          if (MissionDebriefLabels.field_e == 2) {
+            ClientNoticeSelectionState.field_i.initializeMenuSelection(-1, param1, -1, -85);
           } else {
-            ai.field_i.initializeMenuSelection(0, param1, ArchiveLoadRequirement.findNoticeMenuItemAt(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
+            ClientNoticeSelectionState.field_i.initializeMenuSelection(0, param1, ArchiveLoadRequirement.findNoticeMenuItemAt(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

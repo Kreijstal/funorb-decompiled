@@ -27,17 +27,17 @@ abstract class LoginCredentials {
     final static void showOfflineLoginDialog(boolean param0, byte param1) {
         if (param1 != -126) {
           field_e = 80;
-          qc.showLoginDialog(param0, false, 115);
+          ClientStartupAndLoginServices.showLoginDialog(param0, false, 115);
           return;
         }
-        qc.showLoginDialog(param0, false, 115);
+        ClientStartupAndLoginServices.showLoginDialog(param0, false, 115);
     }
 
     final static void openOfflineLoginPanelAtStage(int param0) {
         if (!ResizableModalDialog.field_R) {
           throw new IllegalStateException();
         }
-        wd.field_b = true;
+        PunctuationKeyMappings.field_b = true;
         LoginCredentials.showOfflineLoginDialog(true, (byte) -126);
         ContactListEntry.field_Jb = param0;
     }

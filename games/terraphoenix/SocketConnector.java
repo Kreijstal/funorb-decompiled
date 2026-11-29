@@ -41,7 +41,7 @@ abstract class SocketConnector {
         ProxyAuthenticationRequiredException.field_a = null;
         MidiNoteMask.field_m = null;
         ConfirmedEmailAvailabilityValidator.field_s = null;
-        qc.field_b = (byte[][]) null;
+        ClientStartupAndLoginServices.field_b = (byte[][]) null;
         if (param0 <= 68) {
           return;
         }

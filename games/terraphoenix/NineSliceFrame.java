@@ -57,12 +57,12 @@ final class NineSliceFrame {
         if (param1 != 0) {
           field_c = (String) null;
         }
-        im.field_c = 127 & var3;
+        InputValidationStatus.field_c = 127 & var3;
         stackIn_5_0 = ((128 & var3) != 0);
         BeveledTextFieldStyle.field_s = stackIn_5_0;
         SoundCache.field_d = var8.readUnsignedByte(-16384);
         AccountRegistrationPanel.field_Q = var8.readLong((byte) 78);
-        if (im.field_c != 2) {
+        if (InputValidationStatus.field_c != 2) {
           ServiceLookupRequest.field_k = 0;
           ProxyAuthenticationRequiredException.field_c = 0;
         } else {
@@ -77,25 +77,25 @@ final class NineSliceFrame {
         } else {
           DiskCacheWorker.field_a = CampaignScoreState.field_c;
         }
-        if (im.field_c == 1) {
+        if (InputValidationStatus.field_c == 1) {
           var8.readUnsignedShort(-25578);
           var8.readString(-1);
         } else {
-          if (im.field_c == 4) {
+          if (InputValidationStatus.field_c == 4) {
             var8.readUnsignedShort(-25578);
             var8.readString(-1);
           }
         }
         if (!param0) {
-          ea.field_n = AdminCheatOverlay.readHuffmanCompressedText(80, var8, param1 ^ -48);
+          CheckboxWidgetRenderer.field_n = AdminCheatOverlay.readHuffmanCompressedText(80, var8, param1 ^ -48);
           AdminCheatOverlay.field_e = null;
           return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(-25578);
         try {
-          var9 = fl.field_c.getQuickChatPhrase(true, var5);
-          ea.field_n = var9.getPhrasePreviewText(false);
-          if (!DiskCacheWorker.field_a.equals(kj.field_f)) {
+          var9 = AccountNameResponse.field_c.getQuickChatPhrase(true, var5);
+          CheckboxWidgetRenderer.field_n = var9.getPhrasePreviewText(false);
+          if (!DiskCacheWorker.field_a.equals(CheckboxHighlightRenderer.field_f)) {
             stackIn_24_0 = var9.field_r;
           } else {
             stackIn_24_0 = null;
@@ -106,7 +106,7 @@ final class NineSliceFrame {
           var6 = (Exception) (Object) decompiledCaughtException;
           WidgetStyleLayer.reportClientError((Throwable) ((Object) var6), "CC1", -77);
           AdminCheatOverlay.field_e = null;
-          ea.field_n = null;
+          CheckboxWidgetRenderer.field_n = null;
           return new ChatMessage(param0);
         }
         return new ChatMessage(param0);
@@ -134,7 +134,7 @@ final class NineSliceFrame {
           }
           var9 = new ScoreSubmission(param1, param5, param0, param6, param8, param7, param2);
           AchievementNotification.field_p.addFirst(var9, -16611);
-          mh.writeScoreSubmission(var9, param3, 0);
+          GameScoreAndAchievements.writeScoreSubmission(var9, param3, 0);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

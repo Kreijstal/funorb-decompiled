@@ -66,7 +66,7 @@ final class PasswordFieldStyle extends BeveledTextFieldStyle {
           }
           var4 = (ServiceLookupRequest) (FrameTimer.field_d.beginBackward(9272));
           while (var4 != null) {
-            nc.writeServiceLookupRequest(var4, 75, param1);
+            ServiceLookupAndEmailCharacters.writeServiceLookupRequest(var4, 75, param1);
             var4 = (ServiceLookupRequest) (FrameTimer.field_d.nextBackward((byte) -119));
           }
           return;

@@ -61,7 +61,7 @@ final class MusicPatch extends IntrusiveNode {
           return;
         }
         if (GameApplet.field_g[param1] != null) {
-          WidgetContainer.field_E.playSample(GameApplet.field_g[param1], 100, SectorCacheStore.field_e * pe.field_f[param1] / 128);
+          WidgetContainer.field_E.playSample(GameApplet.field_g[param1], 100, SectorCacheStore.field_e * MissionDebriefLabels.field_f[param1] / 128);
         }
     }
 
@@ -463,7 +463,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt((byte) 13);
             }
-            this.field_p[var23] = (short)(this.field_p[var23] + (dg.bitwiseAnd(2, var22 - 1) << 14));
+            this.field_p[var23] = (short)(this.field_p[var23] + (AppletAndClientServices.bitwiseAnd(2, var22 - 1) << 14));
             var20Lifetime2--;
             this.field_o[var23] = var22;
           }
@@ -730,7 +730,7 @@ final class MusicPatch extends IntrusiveNode {
           return;
         }
         if (GameApplet.field_g[param1] != null) {
-          WidgetContainer.field_E.playSample(GameApplet.field_g[param1], 100, SectorCacheStore.field_e * pe.field_f[param1] / 128);
+          WidgetContainer.field_E.playSample(GameApplet.field_g[param1], 100, SectorCacheStore.field_e * MissionDebriefLabels.field_f[param1] / 128);
         }
     }
 }
