@@ -21,7 +21,7 @@ final class gk {
             try {
               var3 = new java.net.URL(param1.getCodeBase(), param0);
               var3 = AlternateBase37LoginCredentials.applySessionOverridesToUrl(param1, var3, false);
-              ib.a(true, var3.toString(), param1, (byte) -25);
+              ib.openExternalUrl(true, var3.toString(), param1, (byte) -25);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = (Exception) (Object) decompiledCaughtException;
@@ -137,7 +137,7 @@ final class gk {
               var19[0][1 + 4 * var10] = ii.field_q[var11];
               var19[0][4 * var10 + 2] = qf.field_a[var11];
               var19[0][3 + var10 * 4] = SpriteBackedWidgetStyle.field_b[var11];
-              if (TextLayout.a(false, Model.field_C[var11]) &&
+              if (TextLayout.matchesLocalDisplayName(false, Model.field_C[var11]) &&
                 qf.field_a[var11] + ii.field_q[var11] + SpriteBackedWidgetStyle.field_b[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -155,7 +155,7 @@ final class gk {
               var19[1][var14 * 4 + 1] = ii.field_q[var11Lifetime1];
               var19[1][2 + var14 * 4] = qf.field_a[var11Lifetime1];
               var19[1][var14 * 4 + 3] = SpriteBackedWidgetStyle.field_b[var11Lifetime1];
-              if (TextLayout.a(false, Model.field_C[var11Lifetime1]) &&
+              if (TextLayout.matchesLocalDisplayName(false, Model.field_C[var11Lifetime1]) &&
                 qf.field_a[var11Lifetime1] + ii.field_q[var11Lifetime1] + SpriteBackedWidgetStyle.field_b[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;

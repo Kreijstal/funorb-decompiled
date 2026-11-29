@@ -21,13 +21,13 @@ class Base37LoginCredentials extends LoginCredentials {
     final static Sprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         int var5 = TrackController.field_F ? 1 : 0;
-        int var1 = PendingAchievementSubmission.field_p[0] * j.field_f[0];
+        int var1 = PendingAchievementSubmission.field_p[0] * AccountNameValidationResult.field_f[0];
         byte[] var2 = qk.field_M[0];
         int[] var3 = new int[var1];
         for (var4_int = param0; var4_int < var1; var4_int++) {
           var3[var4_int] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var2[var4_int], 255)];
         }
-        Sprite var4 = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[0], vb.field_a[0], PendingAchievementSubmission.field_p[0], j.field_f[0], var3);
+        Sprite var4 = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[0], vb.field_a[0], PendingAchievementSubmission.field_p[0], AccountNameValidationResult.field_f[0], var3);
         HuffmanTextDecoder.clearSpriteDecodeBuffers(76);
         return var4;
     }

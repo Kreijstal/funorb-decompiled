@@ -5,7 +5,7 @@ import java.io.*;
 
 abstract class ByteStorage {
     static AccountServiceResult field_c;
-    static oi field_e;
+    static EmailValidationResult field_e;
     static byte[] field_a;
     static String field_d;
     static IntrusiveDeque field_b;
@@ -86,7 +86,7 @@ abstract class ByteStorage {
 
     final static boolean a(int param0) {
         if (param0 != 520) {
-          field_e = (oi) null;
+          field_e = (EmailValidationResult) null;
           if (-1 == ConfirmedEmailAvailabilityValidator.field_o) {
             if (!DiskArchiveStore.a(1, false)) {
               return false;
@@ -122,7 +122,7 @@ abstract class ByteStorage {
 
     static {
         field_a = new byte[520];
-        field_e = new oi();
+        field_e = new EmailValidationResult();
         field_d = "Change display name";
         field_b = new IntrusiveDeque();
     }

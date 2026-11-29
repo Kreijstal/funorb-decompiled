@@ -103,7 +103,7 @@ final class TextLineMetrics {
         this.field_b = new int[param2 + 1];
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readLocalizedClientTextBytes(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;

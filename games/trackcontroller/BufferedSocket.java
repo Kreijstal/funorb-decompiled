@@ -167,7 +167,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedGlyphs(int param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -186,7 +186,7 @@ final class BufferedSocket implements Runnable {
             var3 = (CharSequence) null;
             BufferedSocket.encodeCp1252Bytes((byte) -122, (CharSequence) null);
           }
-          var2 = new CoverageBitmapFont(param1, ka.field_f, vb.field_a, PendingAchievementSubmission.field_p, j.field_f, CrossfadingMidiPcmStream.field_z, qk.field_M);
+          var2 = new CoverageBitmapFont(param1, ka.field_f, vb.field_a, PendingAchievementSubmission.field_p, AccountNameValidationResult.field_f, CrossfadingMidiPcmStream.field_z, qk.field_M);
           HuffmanTextDecoder.clearSpriteDecodeBuffers(26);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -273,7 +273,7 @@ final class BufferedSocket implements Runnable {
           var4 = TrackController.field_F ? 1 : 0;
           if (param0 != 16777215) {
             var5 = (byte[]) null;
-            BufferedSocket.a(-6, (byte[]) null);
+            BufferedSocket.createBitmapFontFromDecodedGlyphs(-6, (byte[]) null);
           }
           if (this.field_j) {
             return;
@@ -582,7 +582,7 @@ final class BufferedSocket implements Runnable {
         }
         if (!param0) {
           byte[] var3 = (byte[]) null;
-          BufferedSocket.a(113, (byte[]) null);
+          BufferedSocket.createBitmapFontFromDecodedGlyphs(113, (byte[]) null);
           return;
         }
     }

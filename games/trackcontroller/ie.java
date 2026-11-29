@@ -4,7 +4,7 @@
 final class ie {
     static String field_a;
 
-    final static LoginCredentials a(long param0, String param1, boolean param2, String param3, byte param4) {
+    final static LoginCredentials createLoginCredentials(long param0, String param1, boolean param2, String param3, byte param4) {
         RuntimeException var6 = null;
         LoginCredentials stackIn_2_0 = null;
         AlternateBase37LoginCredentials stackIn_9_0 = null;
@@ -52,7 +52,7 @@ final class ie {
         }
     }
 
-    final static int a(int param0) {
+    final static int getClientLoadingPercent(int param0) {
         if (param0 < 38) {
           field_a = (String) null;
         }
@@ -112,7 +112,7 @@ final class ie {
         return 100;
     }
 
-    final static IndexedSprite[] a(String param0, Archive param1, String param2, int param3) {
+    final static IndexedSprite[] loadNamedIndexedSpriteFrames(String param0, Archive param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -129,7 +129,7 @@ final class ie {
         try {
           if (param3 <= 38) {
             var6 = (String) null;
-            ie.a(11L, (String) null, false, (String) null, (byte) 116);
+            ie.createLoginCredentials(11L, (String) null, false, (String) null, (byte) 116);
           }
           var4_int = param1.getGroupIdByName(true, param0);
           var5 = param1.getFileIdByName(param2, var4_int, -1);
@@ -168,7 +168,7 @@ final class ie {
         field_a = null;
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasContactWithName(String param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

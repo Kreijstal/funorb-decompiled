@@ -50,16 +50,16 @@ final class kf {
         }
     }
 
-    final static oi a(String param0, boolean param1) {
+    final static EmailValidationResult a(String param0, boolean param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        oi stackIn_4_0 = null;
-        oi stackIn_8_0 = null;
-        oi stackIn_11_0 = null;
-        oi stackIn_20_0 = null;
-        oi stackIn_24_0 = null;
+        EmailValidationResult stackIn_4_0 = null;
+        EmailValidationResult stackIn_8_0 = null;
+        EmailValidationResult stackIn_11_0 = null;
+        EmailValidationResult stackIn_20_0 = null;
+        EmailValidationResult stackIn_24_0 = null;
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -77,7 +77,7 @@ final class kf {
             return stackIn_8_0;
           }
           if (!param1) {
-            stackIn_11_0 = (oi) null;
+            stackIn_11_0 = (EmailValidationResult) null;
             return stackIn_11_0;
           }
           for (var3 = 0; var2_int > var3; var3++) {

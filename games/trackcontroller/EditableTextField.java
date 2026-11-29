@@ -497,7 +497,7 @@ class EditableTextField extends ButtonWidget {
           var3_int = param0.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = r.a(param0, -11133);
+            var4 = r.normalizeAccountName(param0, -11133);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!GuestPlayConfirmationForm.a(var4.charAt(0), -33) &&

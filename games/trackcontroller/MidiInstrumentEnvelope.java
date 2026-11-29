@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uh {
+final class MidiInstrumentEnvelope {
     int field_f;
     static int field_e;
     static String field_d;
@@ -21,7 +21,7 @@ final class uh {
         field_d = null;
     }
 
-    final static String a(int param0, char param1, byte param2) {
+    final static String repeatCharacter(int param0, char param1, byte param2) {
         char[] var6 = null;
         int var4 = 0;
         int var5 = TrackController.field_F ? 1 : 0;
@@ -36,7 +36,7 @@ final class uh {
         return (String) null;
     }
 
-    final static void a(int param0, NineSliceFrame param1, int param2, int param3, int param4, NineSliceFrame param5) {
+    final static void configureSharedChoiceFrames(int param0, NineSliceFrame param1, int param2, int param3, int param4, NineSliceFrame param5) {
         try {
           AlternateBase37LoginCredentials.field_f = param0;
           FullscreenNoticeType.field_a = param5;
@@ -71,7 +71,7 @@ final class uh {
             return stackIn_8_0;
           }
           if (param1 < 15) {
-            uh.integerPower(4, (byte) 36, 66);
+            MidiInstrumentEnvelope.integerPower(4, (byte) 36, 66);
           }
           stackIn_12_0 = var3_int;
           return stackIn_12_0;

@@ -42,7 +42,7 @@ final class q {
             if (field_a != 2) {
               return 0;
             }
-            if (ie.a(this.field_d, 2)) {
+            if (ie.hasContactWithName(this.field_d, 2)) {
               return 1;
             }
             return 0;
@@ -52,7 +52,7 @@ final class q {
         if (field_a != 2) {
           return 0;
         }
-        if (!ie.a(this.field_d, 2)) {
+        if (!ie.hasContactWithName(this.field_d, 2)) {
           return 0;
         }
         return 1;
@@ -76,7 +76,7 @@ final class q {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            RasterBuffer.a(78, var1);
+            RasterBuffer.writeReflectionCheckResult(78, var1);
             LevelView.field_C.backpatchByteLength(param0, -var2 + var1.position);
           }
           return;

@@ -70,8 +70,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var1 = HyperlinkRenderer.field_a;
           var2 = var1.readUnsignedByte(param0 ^ 16255);
           if (0 == var2) {
-            if (ug.field_cb == null) {
-              ug.field_cb = new SecondaryNodeHashTableWithCursor(128);
+            if (InheritableWidgetStyle.field_cb == null) {
+              InheritableWidgetStyle.field_cb = new SecondaryNodeHashTableWithCursor(128);
               SoundCache.field_c = 0;
             }
             stackIn_15_0 = (var1.readUnsignedByte(16383) != 1) ? 0 : 1;
@@ -82,19 +82,19 @@ final class SecondaryNodeDequeIterator implements Iterator {
             }
             var5_ref = AccountServiceResult.a((byte) 125, var4_ref_String);
             var6_ref = var1.readString(0);
-            var7_ref = r.a((CharSequence) ((Object) var4_ref_String), -11133);
+            var7_ref = r.normalizeAccountName((CharSequence) ((Object) var4_ref_String), -11133);
             if (var7_ref == null) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
               var5_ref = AccountServiceResult.a((byte) 124, var6_ref);
               if (var5_ref != null) {
-                ug.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ -182);
+                InheritableWidgetStyle.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ -182);
               }
             }
             if (var5_ref == null) {
               var5_ref = new SocialContactEntry();
-              ug.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ 240);
+              InheritableWidgetStyle.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ 240);
               fieldTemp$1 = SoundCache.field_c;
               SoundCache.field_c = SoundCache.field_c + 1;
               var5_ref.field_R = fieldTemp$1;
@@ -142,12 +142,12 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (var6 == null) {
             var6 = QuickChatPhraseDefinition.a(param0 - 78, var5);
             if (var6 != null) {
-              ag.field_d.put(var6, (long)r.a((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
+              ag.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
             }
           }
           if (var6 == null) {
             var6 = new SocialContactEntry();
-            ag.field_d.put(var6, (long)r.a((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
+            ag.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
             fieldTemp$0 = ei.field_o;
             ei.field_o = ei.field_o + 1;
             var6.field_R = fieldTemp$0;

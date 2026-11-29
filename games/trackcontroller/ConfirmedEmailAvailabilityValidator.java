@@ -94,7 +94,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final ud getValidationStatus(int param0, String param1) {
-        j var3 = null;
+        AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
         ud stackIn_2_0 = null;
         ud stackIn_6_0 = null;
@@ -115,12 +115,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param1.equals(this.field_u)) {
             var3 = ca.a(param1, 647);
-            if (!var3.b((byte) 79)) {
+            if (!var3.hasValidationResponse((byte) 79)) {
               stackIn_12_0 = AsyncRequest.field_t;
               return stackIn_12_0;
             }
             this.field_u = param1;
-            this.field_n = var3.c((byte) -100);
+            this.field_n = var3.isNameAvailable((byte) -100);
           }
           if (this.field_n) {
             stackIn_17_0 = TrackController.field_G;

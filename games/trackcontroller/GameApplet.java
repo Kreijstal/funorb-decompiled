@@ -45,7 +45,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public abstract void init();
 
-    final static Sprite[] a(byte param0, int param1) {
+    final static Sprite[] createCenterOnlyFrameSprites(byte param0, int param1) {
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;
         Sprite[] stackIn_4_0 = null;
@@ -54,7 +54,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           var2 = new Sprite[9];
           var2[4] = NodeHashTableIterator.a(param1, 64, (byte) 117);
           if (param0 <= 115) {
-            GameApplet.a((byte) -81, -92);
+            GameApplet.createCenterOnlyFrameSprites((byte) -81, -92);
           }
           stackIn_4_0 = var2;
           return stackIn_4_0;
@@ -126,12 +126,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param0 != 6) {
             GameApplet.g(-74);
           }
-          if (!LabeledWidgetContainer.field_Q.b((byte) 114)) {
-            stackIn_8_0 = LabeledWidgetContainer.field_Q.a((byte) 63);
+          if (!LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 114)) {
+            stackIn_8_0 = LabeledWidgetContainer.field_Q.getRequestedName((byte) 63);
             return stackIn_8_0;
           }
           if (IntHashTable.field_b == ProgressDialog.field_X) {
-            stackIn_13_0 = LabeledWidgetContainer.field_Q.a((byte) 63);
+            stackIn_13_0 = LabeledWidgetContainer.field_Q.getRequestedName((byte) 63);
             return stackIn_13_0;
           }
           stackIn_15_0 = qg.field_c;
@@ -166,7 +166,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final synchronized void f(int param0) {
+    final synchronized void replaceGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -516,8 +516,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (AsyncUrlDownload.a(false, (CharSequence) ((Object) var4)) &&
-                        !(uk.a((CharSequence) ((Object) var4), 10) >= 10)) {
+                      if (AsyncUrlDownload.isDecimalInteger(false, (CharSequence) ((Object) var4)) &&
+                        !(uk.parseDecimalInteger((CharSequence) ((Object) var4), 10) >= 10)) {
                         this.showErrorPage("wrongjava", (byte) 100);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -574,8 +574,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 RandomAccessCacheFile.recordMaximumHeapMegabytes((byte) 46);
-                this.f(-121);
-                ia.field_b = tf.a(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
+                this.replaceGameCanvas(-121);
+                ia.field_b = tf.createComponentRasterBuffer(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
                 this.initialise((byte) 122);
                 MidiInstrumentNoteUsage.field_i = qk.j(-17514);
                 do {
@@ -627,9 +627,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowActivated(java.awt.event.WindowEvent param0) {
     }
 
-    final static void a(byte param0, String param1) {
+    final static void printClientError(byte param0, String param1) {
         if (param0 != 53) {
-          GameApplet.a((byte) 113, (String) null);
+          GameApplet.printClientError((byte) 113, (String) null);
         }
         System.out.println("Error: " + bb.a(param1, (byte) -82, "\n", "%0a"));
     }

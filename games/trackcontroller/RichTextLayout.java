@@ -233,7 +233,7 @@ final class RichTextLayout extends TextLayout {
         if (!param0) {
           RichTextLayout.clearDeclaredStaticReferences(-89);
         }
-        j.field_c = param1;
+        AccountNameValidationResult.field_c = param1;
     }
 
     final static void a(int param0, boolean param1) {
@@ -254,7 +254,7 @@ final class RichTextLayout extends TextLayout {
         try {
           var1 = new Sprite(540, 140);
           SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 124, var1);
-          ig.a();
+          RasterProjectionViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           fb.field_a = 0;
           PacketBuffer.a((byte) -108);

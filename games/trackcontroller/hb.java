@@ -39,7 +39,7 @@ final class hb {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = j.formatCompactExceptionTrace(false, param0);
+              var3 = AccountNameValidationResult.formatCompactExceptionTrace(false, param0);
             }
             if (param2 != null) {
               if (param0 != null) {
@@ -47,7 +47,7 @@ final class hb {
               }
               var3 = var3 + param2;
             }
-            GameApplet.a((byte) 53, var3);
+            GameApplet.printClientError((byte) 53, var3);
             var7 = bb.a(var3, (byte) -82, "%3a", ":");
             var8 = bb.a(var7, (byte) -82, "%40", "@");
             var9 = bb.a(var8, (byte) -82, "%26", "&");
@@ -116,7 +116,7 @@ final class hb {
           var3 = param1.readBits(0, param0);
           var4 = new MeshMaterial[var3];
           for (var5 = 0; var3 > var5; var5++) {
-            if (ValidatedTextField.a((byte) -68, param1)) {
+            if (ValidatedTextField.readBooleanBit((byte) -68, param1)) {
               var6 = new MeshMaterial();
               param1.readBits(0, 24);
               param1.readBits(0, 24);

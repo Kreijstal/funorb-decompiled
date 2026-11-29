@@ -17,7 +17,7 @@ final class ql extends dd {
             var4 = (UiWidget) null;
             this.resolveDisplayText((byte) -78, (UiWidget) null);
           }
-          stackIn_3_0 = uh.a(param1.field_s.length(), '*', (byte) 20);
+          stackIn_3_0 = MidiInstrumentEnvelope.repeatCharacter(param1.field_s.length(), '*', (byte) 20);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

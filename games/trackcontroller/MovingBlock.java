@@ -22,7 +22,7 @@ final class MovingBlock extends IntrusiveNode {
         int var2 = 0;
         int var3 = 112 / ((-44 - param0) / 39);
         while (var2 < StatefulWidgetTheme.field_o) {
-          var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], qk.field_M[var2], CrossfadingMidiPcmStream.field_z);
+          var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], qk.field_M[var2], CrossfadingMidiPcmStream.field_z);
           var2++;
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(112);
@@ -233,7 +233,7 @@ final class MovingBlock extends IntrusiveNode {
               }
               if (var9Lifetime1 == 99) {
                 DiskArchiveStore.a(TextLineMetrics.a(93), false);
-                SpriteBackedWidgetStyle.field_c = new Boolean(bg.a(HyperlinkRenderer.field_a, -2));
+                SpriteBackedWidgetStyle.field_c = new Boolean(bg.readBooleanByte(HyperlinkRenderer.field_a, -2));
                 HyperlinkRenderer.field_a.position = 0;
               } else {
                 uk.field_c = var9Lifetime1;

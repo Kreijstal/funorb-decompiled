@@ -9,7 +9,7 @@ abstract class TextLayout {
     TextLineMetrics[] field_b;
     static DiskCacheWorker field_a;
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean matchesLocalDisplayName(boolean param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -22,7 +22,7 @@ abstract class TextLayout {
             field_c = (String) null;
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = dd.field_p.equals(r.a(var3, -11133));
+          stackIn_3_0 = dd.field_p.equals(r.normalizeAccountName(var3, -11133));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

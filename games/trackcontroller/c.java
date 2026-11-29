@@ -5,20 +5,20 @@ final class c {
     static ud field_a;
     static String field_b;
 
-    final static j a(String param0, int param1) {
+    final static AccountNameValidationResult createAccountNameValidationResult(String param0, int param1) {
         RuntimeException var2 = null;
-        j stackIn_2_0 = null;
-        j stackIn_4_0 = null;
+        AccountNameValidationResult stackIn_2_0 = null;
+        AccountNameValidationResult stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 30692) {
-            stackIn_4_0 = new j(param0);
+            stackIn_4_0 = new AccountNameValidationResult(param0);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (j) null;
+          stackIn_2_0 = (AccountNameValidationResult) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -34,12 +34,12 @@ final class c {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearValidationFactoryReferences(byte param0) {
         field_b = null;
         field_a = null;
         if (param0 < 42) {
           String var2 = (String) null;
-          c.a((String) null, -27);
+          c.createAccountNameValidationResult((String) null, -27);
         }
     }
 

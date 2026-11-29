@@ -13,7 +13,7 @@ final class ac {
         field_b = null;
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasInvalidPasswordLength(String param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

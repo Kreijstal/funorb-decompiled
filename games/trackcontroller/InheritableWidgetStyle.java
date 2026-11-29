@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ug extends ii {
+class InheritableWidgetStyle extends ii {
     private boolean field_E;
     private int field_w;
     private boolean field_v;
@@ -70,7 +70,7 @@ class ug extends ii {
         try {
           if (param2 != 2147483647) {
             var5 = (java.awt.Component) null;
-            ug.attachKeyboardListeners(26, (java.awt.Component) null);
+            InheritableWidgetStyle.attachKeyboardListeners(26, (java.awt.Component) null);
           }
           if (!param1.ensureIndexLoaded(param2 ^ -2147483600)) {
             stackIn_5_0 = (String) (param0);
@@ -109,15 +109,15 @@ class ug extends ii {
         field_cb = null;
         if (param0 > -84) {
           String var2 = (String) null;
-          ug.a((String) null, (Archive) null, -13, (String) null);
+          InheritableWidgetStyle.a((String) null, (Archive) null, -13, (String) null);
         }
     }
 
-    ug(long param0, ug param1) {
+    InheritableWidgetStyle(long param0, InheritableWidgetStyle param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private final void a(ug param0, int param1) {
+    private final void mergeDefinedStyleProperties(InheritableWidgetStyle param0, int param1) {
         RuntimeException stackIn_95_0 = null;
         StringBuilder stackIn_95_1 = null;
         String stackIn_96_2 = null;
@@ -238,7 +238,7 @@ class ug extends ii {
             }
           }
           if (param1 != 256) {
-            ug.g(103);
+            InheritableWidgetStyle.g(103);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -255,7 +255,7 @@ class ug extends ii {
         }
     }
 
-    private ug(long param0, ug param1, int param2, int param3, int param4, int param5, String param6) {
+    private InheritableWidgetStyle(long param0, InheritableWidgetStyle param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_w = -2147483648;
         this.field_P = 256;
         this.field_Z = -2147483648;
@@ -271,7 +271,7 @@ class ug extends ii {
         this.field_gb = -1;
         try {
           this.key = param0;
-          this.a(param1, 256);
+          this.mergeDefinedStyleProperties(param1, 256);
           if (param6 != null) {
             this.field_L = param6;
           }

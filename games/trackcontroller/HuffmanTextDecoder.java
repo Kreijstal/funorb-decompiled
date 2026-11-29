@@ -23,12 +23,12 @@ final class HuffmanTextDecoder {
         vb.field_a = null;
         if (param0 >= 21) {
           qk.field_M = (byte[][]) null;
-          j.field_f = null;
+          AccountNameValidationResult.field_f = null;
           return;
         }
         field_b = (Archive) null;
         qk.field_M = (byte[][]) null;
-        j.field_f = null;
+        AccountNameValidationResult.field_f = null;
     }
 
     final int decodeHuffmanBytes(byte[] param0, int param1, int param2, int param3, int param4, byte[] param5) {

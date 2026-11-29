@@ -37,7 +37,7 @@ final class e {
         var19 = TrackController.field_F ? 1 : 0;
         try {
           if (param1 >= 0 &&
-            ig.field_d > param8) {
+            RasterProjectionViewport.field_d > param8) {
             if (param0 < 0 &&
               param4 < 0 &&
               0 > param5) {
@@ -46,9 +46,9 @@ final class e {
             if (param7 != -26361) {
               e.a(64, -25, 3);
             }
-            if (ig.field_g <= param0 &&
-              param4 >= ig.field_g &&
-              ig.field_g <= param5) {
+            if (RasterProjectionViewport.field_g <= param0 &&
+              param4 >= RasterProjectionViewport.field_g &&
+              RasterProjectionViewport.field_g <= param5) {
               return;
             }
             var14 = param1 - param8;
@@ -110,19 +110,19 @@ final class e {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = ig.field_i[param8];
+                var16Lifetime2 = RasterProjectionViewport.field_i[param8];
                 while (param3 > param8) {
                   var17 = var9_int >> 16;
-                  if (var17 < ig.field_g) {
+                  if (var17 < RasterProjectionViewport.field_g) {
                     var18 = (var10 >> 16) - (var9_int >> 16);
                     if (var18 == 0) {
                       if (var17 >= 0 &&
-                        var17 < ig.field_g) {
+                        var17 < RasterProjectionViewport.field_g) {
                         ta.a(param6, param7 ^ -19323, param2, var17 + var16Lifetime2, var18);
                       }
                     } else {
-                      if (ig.field_g <= var17 + var18) {
-                        var18 = -1 - var17 + ig.field_g;
+                      if (RasterProjectionViewport.field_g <= var17 + var18) {
+                        var18 = -1 - var17 + RasterProjectionViewport.field_g;
                       }
                       if (0 <= var17) {
                         ta.a(param6, 11650, param2, var16Lifetime2 + var17, var18);
@@ -132,7 +132,7 @@ final class e {
                     }
                   }
                   param8++;
-                  if (ig.field_d <= param8) {
+                  if (RasterProjectionViewport.field_d <= param8) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.stride;
@@ -161,14 +161,14 @@ final class e {
               var10 = var10 + var12 * param8;
               param8 = 0;
             }
-            var15Lifetime1 = ig.field_i[param8];
+            var15Lifetime1 = RasterProjectionViewport.field_i[param8];
             while (param1 > param8) {
               var16Lifetime1 = var9_int >> 16;
-              if (ig.field_g > var16Lifetime1) {
+              if (RasterProjectionViewport.field_g > var16Lifetime1) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 != 0) {
-                  if (ig.field_g <= var17Lifetime1 + var16Lifetime1) {
-                    var17Lifetime1 = -1 + (ig.field_g - var16Lifetime1);
+                  if (RasterProjectionViewport.field_g <= var17Lifetime1 + var16Lifetime1) {
+                    var17Lifetime1 = -1 + (RasterProjectionViewport.field_g - var16Lifetime1);
                   }
                   if (var16Lifetime1 >= 0) {
                     ta.a(param6, 11650, param2, var16Lifetime1 + var15Lifetime1, var17Lifetime1);
@@ -177,13 +177,13 @@ final class e {
                   }
                 } else {
                   if (0 <= var16Lifetime1 &&
-                    var16Lifetime1 < ig.field_g) {
+                    var16Lifetime1 < RasterProjectionViewport.field_g) {
                     ta.a(param6, param7 + 38011, param2, var15Lifetime1 + var16Lifetime1, var17Lifetime1);
                   }
                 }
               }
               param8++;
-              if (param8 >= ig.field_d) {
+              if (param8 >= RasterProjectionViewport.field_d) {
                 return;
               }
               var10 = var10 + var12;

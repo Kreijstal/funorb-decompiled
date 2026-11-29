@@ -7,7 +7,7 @@ final class oj {
     static String field_c;
     static QuickChatParameterType field_a;
 
-    final static void a(int param0, boolean param1, boolean param2, Model param3, int[] param4, int[] param5, boolean param6) {
+    final static void projectMeshAndQueueFaces(int param0, boolean param1, boolean param2, Model param3, int[] param4, int[] param5, boolean param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         RuntimeException stackIn_67_0 = null;
@@ -83,8 +83,8 @@ final class oj {
           var9 = var21Lifetime1 * param5[3] + (var22Lifetime1 * param5[4] + var23Lifetime1 * param5[5]) >> 16 - ArchiveSource.field_b;
           var11 = var23Lifetime1 * param5[11] + param5[9] * var21Lifetime1 + param5[10] * var22Lifetime1 >> 16;
           var10 = var21Lifetime1 * param5[6] + (var22Lifetime1 * param5[7] + var23Lifetime1 * param5[8]) >> -ArchiveSource.field_b + 16;
-          var21Lifetime2 = ig.field_h;
-          var22Lifetime2 = ig.field_a;
+          var21Lifetime2 = RasterProjectionViewport.field_h;
+          var22Lifetime2 = RasterProjectionViewport.field_a;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             if (param3.field_q > var23Lifetime2) {
@@ -139,7 +139,7 @@ final class oj {
                   var24Lifetime1 = param3.field_f[var23Lifetime2];
                   var25Lifetime1 = param3.field_D[var23Lifetime2];
                   var26Lifetime1 = param3.field_B[var23Lifetime2];
-                  u.field_l[var23Lifetime2] = (var26Lifetime1 * var18 + (var25Lifetime1 * var15 + var24Lifetime1 * var12) >> 16) + var9;
+                  TrackAnimationParticle.field_l[var23Lifetime2] = (var26Lifetime1 * var18 + (var25Lifetime1 * var15 + var24Lifetime1 * var12) >> 16) + var9;
                   WidgetThemeAndTooltipStyle.field_s[var23Lifetime2] = (var26Lifetime1 * var19 + (var16 * var25Lifetime1 + var13 * var24Lifetime1) >> 16) + var10;
                   ValidatedTextField.field_X[var23Lifetime2] = (var25Lifetime1 * var17 + (var14 * var24Lifetime1 + var26Lifetime1 * var20) >> 16) + var11;
                   var24Lifetime1 = param3.field_v[var23Lifetime2];
@@ -216,7 +216,7 @@ final class oj {
         }
     }
 
-    final static SocketConnector a(String param0, int param1, int param2) {
+    final static SocketConnector createProxySocketConnector(String param0, int param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_4_0 = null;
@@ -247,14 +247,14 @@ final class oj {
         }
     }
 
-    final static void a(int param0) {
+    final static void exitFullscreenAndRestoreCanvas(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (null == AccountCreationResultPanel.field_rb) {
             return;
           }
-          r.a(-32652, AccountCreationResultPanel.field_rb);
+          r.detachCanvasInputListeners(-32652, AccountCreationResultPanel.field_rb);
           AccountCreationResultPanel.field_rb.exitFullscreen(rg.field_c, 5474);
           AccountCreationResultPanel.field_rb = null;
           if (param0 > -74) {

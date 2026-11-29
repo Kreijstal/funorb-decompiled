@@ -12,7 +12,7 @@ final class AccountServiceResult {
     final static void a(int param0) {
         jf.e(640);
         SavedRasterState.field_o = true;
-        u.field_i = true;
+        TrackAnimationParticle.field_i = true;
         AlphaWidgetContainer.field_E.closeAllDialogs(24910);
         MidiPlayer.a(oj.field_c, false, -16257);
         if (param0 != -27958) {
@@ -48,29 +48,29 @@ final class AccountServiceResult {
         RuntimeException var2_ref = null;
         var5 = TrackController.field_F ? 1 : 0;
         try {
-          if (ug.field_cb == null) {
+          if (InheritableWidgetStyle.field_cb == null) {
             return null;
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = r.a(var6, -11133);
+          var2 = r.normalizeAccountName(var6, -11133);
           if (param0 < 122) {
             field_d = (String) null;
           }
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (SocialContactEntry) (ug.field_cb.getFirstNodeWithMatchingKey(-1, (long)var2.hashCode()));
+          var3 = (SocialContactEntry) (InheritableWidgetStyle.field_cb.getFirstNodeWithMatchingKey(-1, (long)var2.hashCode()));
           while (true) {
             if (var3 == null) {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_jb);
-            var4 = r.a(var7, -11133);
+            var4 = r.normalizeAccountName(var7, -11133);
             if (var4 == null) {
               var4 = var3.field_jb;
             }
             if (!var4.equals(var2)) {
-              var3 = (SocialContactEntry) (ug.field_cb.nextNodeWithMatchingKey(-1));
+              var3 = (SocialContactEntry) (InheritableWidgetStyle.field_cb.nextNodeWithMatchingKey(-1));
               continue;
             }
             break;

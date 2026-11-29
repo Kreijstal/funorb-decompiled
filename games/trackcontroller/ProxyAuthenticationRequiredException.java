@@ -11,7 +11,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static FullscreenFocusCanvas a(int param0, int param1, int param2, byte param3, PlatformTaskDispatcher param4, int param5) {
+    final static FullscreenFocusCanvas createFullscreenCanvas(int param0, int param1, int param2, byte param3, PlatformTaskDispatcher param4, int param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         FullscreenFocusCanvas var7 = null;
@@ -35,7 +35,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var7.addFocusListener(var7);
           if (param3 < 15) {
             var8 = (PlatformTaskDispatcher) null;
-            ProxyAuthenticationRequiredException.a(-91, -4, 110, (byte) 50, (PlatformTaskDispatcher) null, 31);
+            ProxyAuthenticationRequiredException.createFullscreenCanvas(-91, -4, 110, (byte) 50, (PlatformTaskDispatcher) null, 31);
           }
           var7.requestFocus();
           stackIn_6_0 = var7;

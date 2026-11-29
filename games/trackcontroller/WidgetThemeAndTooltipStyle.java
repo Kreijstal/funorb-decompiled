@@ -24,21 +24,21 @@ final class WidgetThemeAndTooltipStyle {
     static int[] field_s;
     int field_d;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillWidgetRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param1 != 10066329) {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(param6, param0, param2, param5, param4, param3);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawWidgetLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param0 <= 73) {
           return;
         }
         SoftwareRasterizer.drawLine(param5, param4, param1, param2, param3);
     }
 
-    private final void a(String param0, boolean param1, int param2, int param3) {
+    private final void drawWrappedTooltip(String param0, boolean param1, int param2, int param3) {
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -120,7 +120,7 @@ final class WidgetThemeAndTooltipStyle {
         }
     }
 
-    final void a(byte param0, int param1, int param2, String param3) {
+    final void drawTooltip(byte param0, int param1, int param2, String param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -128,9 +128,9 @@ final class WidgetThemeAndTooltipStyle {
         RuntimeException var5 = null;
         try {
           if (!this.field_r) {
-            this.a(false, param1, param2, param3);
+            this.drawSingleLineTooltip(false, param1, param2, param3);
           } else {
-            this.a(param3, true, param2, param1);
+            this.drawWrappedTooltip(param3, true, param2, param1);
           }
           if (param0 != -86) {
             this.field_n = -89;
@@ -250,7 +250,7 @@ final class WidgetThemeAndTooltipStyle {
         }
     }
 
-    private final void a(boolean param0, int param1, int param2, String param3) {
+    private final void drawSingleLineTooltip(boolean param0, int param1, int param2, String param3) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -292,7 +292,7 @@ final class WidgetThemeAndTooltipStyle {
         }
     }
 
-    final void a(int param0, BitmapFont param1) {
+    final void initializeDefaultWidgetTheme(int param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var17 = null;
         StatefulWidgetTheme var4 = null;
         Sprite[] var5 = null;
@@ -349,8 +349,8 @@ final class WidgetThemeAndTooltipStyle {
           var6.field_f = 0;
           var7 = new StatefulWidgetTheme(var4, true);
           var7.field_f = 0;
-          var7.setSharedFrameSprites(-75, GameApplet.a((byte) 125, 8947848));
-          var7.createStateStyle((byte) 118, 1).setFrameSprites(124, GameApplet.a((byte) 121, 11184810)).a(2236962, false);
+          var7.setSharedFrameSprites(-75, GameApplet.createCenterOnlyFrameSprites((byte) 125, 8947848));
+          var7.createStateStyle((byte) 118, 1).setFrameSprites(124, GameApplet.createCenterOnlyFrameSprites((byte) 121, 11184810)).a(2236962, false);
           this.field_j = (WidgetRenderer) ((Object) new ij(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RotarySelectorRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new jd(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
@@ -388,7 +388,7 @@ final class WidgetThemeAndTooltipStyle {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearWidgetThemeReferences(int param0) {
         field_f = null;
         field_s = null;
         if (param0 != 3) {

@@ -69,7 +69,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         field_Y = null;
     }
 
-    final static boolean a(byte param0, BitPacketBuffer param1) {
+    final static boolean readBooleanBit(byte param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

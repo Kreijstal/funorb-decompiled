@@ -262,7 +262,7 @@ final class MidiPlayer extends PcmStream {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        uh var4 = null;
+        MidiInstrumentEnvelope var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -740,7 +740,7 @@ final class MidiPlayer extends PcmStream {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
-        uh var7 = null;
+        MidiInstrumentEnvelope var7 = null;
         int var8 = 0;
         double var9 = 0.0;
         int var11 = 0;
@@ -986,13 +986,13 @@ final class MidiPlayer extends PcmStream {
           MidiPlayer.a((String) null, false, 38);
         }
         for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
-          var3 = j.field_f[var2] * PendingAchievementSubmission.field_p[var2];
+          var3 = AccountNameValidationResult.field_f[var2] * PendingAchievementSubmission.field_p[var2];
           var4 = qk.field_M[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], var5);
+          var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var5);
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(119);
         return var1;
@@ -1071,8 +1071,8 @@ final class MidiPlayer extends PcmStream {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        uh var9 = null;
-        uh var10 = null;
+        MidiInstrumentEnvelope var9 = null;
+        MidiInstrumentEnvelope var10 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
         int stackIn_21_0 = 0;

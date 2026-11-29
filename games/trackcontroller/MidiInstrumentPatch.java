@@ -8,7 +8,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
     private int[] field_n;
     int field_m;
     byte[] field_r;
-    uh[] field_p;
+    MidiInstrumentEnvelope[] field_p;
     static boolean field_i;
     byte[] field_j;
     PcmSample[] field_o;
@@ -126,7 +126,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
     MidiInstrumentPatch(byte[] param0) {
         int var11_int = 0;
         int incrementValue$0 = 0;
-        uh dupTemp$8 = null;
+        MidiInstrumentEnvelope dupTemp$8 = null;
         int incrementValue$5 = 0;
         int var25_int = 0;
         int incrementValue$3 = 0;
@@ -148,11 +148,11 @@ final class MidiInstrumentPatch extends IntrusiveNode {
         byte[] var11 = null;
         int var12 = 0;
         int var13_int = 0;
-        uh[] var13 = null;
+        MidiInstrumentEnvelope[] var13 = null;
         int var14 = 0;
         int var15_int = 0;
         byte[] var15 = null;
-        uh var15_ref = null;
+        MidiInstrumentEnvelope var15_ref = null;
         byte[] var16 = null;
         int var16_int = 0;
         int var17 = 0;
@@ -167,7 +167,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
         int var26 = 0;
         int var27 = 0;
         int var28_int = 0;
-        uh var28 = null;
+        MidiInstrumentEnvelope var28 = null;
         int var29 = 0;
         int var30 = 0;
         int var31 = 0;
@@ -178,27 +178,27 @@ final class MidiInstrumentPatch extends IntrusiveNode {
         int var37 = 0;
         PacketBuffer var38 = null;
         byte[] var39 = null;
-        uh var40 = null;
+        MidiInstrumentEnvelope var40 = null;
         byte[] var41 = null;
         byte[] var42 = null;
         byte[] var43 = null;
         byte[] var44 = null;
-        uh var45 = null;
+        MidiInstrumentEnvelope var45 = null;
         byte[] var46 = null;
         byte[] var47 = null;
-        uh var48 = null;
-        uh var49 = null;
-        uh var50 = null;
-        uh var51 = null;
-        uh var52 = null;
+        MidiInstrumentEnvelope var48 = null;
+        MidiInstrumentEnvelope var49 = null;
+        MidiInstrumentEnvelope var50 = null;
+        MidiInstrumentEnvelope var51 = null;
+        MidiInstrumentEnvelope var52 = null;
         byte[] var53 = null;
         byte[] var54 = null;
         byte[] var55 = null;
         byte[] var56 = null;
         byte[] var57 = null;
         byte[] var58 = null;
-        uh var28Lifetime1;
-        uh var28Lifetime2;
+        MidiInstrumentEnvelope var28Lifetime1;
+        MidiInstrumentEnvelope var28Lifetime2;
         int var5Lifetime1;
         int var8Lifetime1;
         int var19Lifetime1;
@@ -259,7 +259,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
           this.field_l = new byte[128];
           this.field_q = new short[128];
           this.field_n = new int[128];
-          this.field_p = new uh[128];
+          this.field_p = new MidiInstrumentEnvelope[128];
           this.field_o = new PcmSample[128];
           var38 = new PacketBuffer(param0);
           for (var3 = 0; var38.payload[var3 + var38.position] != 0; var3++) {
@@ -320,9 +320,9 @@ final class MidiInstrumentPatch extends IntrusiveNode {
           } else {
             var12 = var9;
           }
-          var13 = new uh[var12];
+          var13 = new MidiInstrumentEnvelope[var12];
           for (var14Lifetime1 = 0; var13.length > var14Lifetime1; var14Lifetime1++) {
-            dupTemp$8 = new uh();
+            dupTemp$8 = new MidiInstrumentEnvelope();
             var13[var14Lifetime1] = dupTemp$8;
             var40 = dupTemp$8;
             var15_ref = var40;
@@ -441,7 +441,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
                 }
               }
               var20Lifetime5--;
-              this.field_p[var26] = (uh) (var25);
+              this.field_p[var26] = (MidiInstrumentEnvelope) (var25);
             }
           }
           var21Lifetime4 = 0;

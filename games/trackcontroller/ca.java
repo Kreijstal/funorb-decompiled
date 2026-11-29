@@ -17,9 +17,9 @@ final class ca {
         }
     }
 
-    final static j a(String param0, int param1) {
+    final static AccountNameValidationResult a(String param0, int param1) {
         RuntimeException var2 = null;
-        j stackIn_7_0 = null;
+        AccountNameValidationResult stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -28,9 +28,9 @@ final class ca {
           if (param1 != 647) {
             field_d = (String) null;
           }
-          if (LabeledWidgetContainer.field_Q.b((byte) 86) &&
-            !param0.equals(LabeledWidgetContainer.field_Q.a((byte) 63))) {
-            LabeledWidgetContainer.field_Q = c.a(param0, 30692);
+          if (LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 86) &&
+            !param0.equals(LabeledWidgetContainer.field_Q.getRequestedName((byte) 63))) {
+            LabeledWidgetContainer.field_Q = c.createAccountNameValidationResult(param0, 30692);
           }
           stackIn_7_0 = LabeledWidgetContainer.field_Q;
           return stackIn_7_0;

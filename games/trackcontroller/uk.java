@@ -16,7 +16,7 @@ final class uk {
         return pa.idleTicks;
     }
 
-    final static int a(CharSequence param0, int param1) {
+    final static int parseDecimalInteger(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -43,7 +43,7 @@ final class uk {
         }
     }
 
-    final static BinaryBitmapFont a(String param0, Archive param1, Archive param2, String param3, int param4) {
+    final static BinaryBitmapFont loadBitmapFontByName(String param0, Archive param1, Archive param2, String param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -104,7 +104,7 @@ final class uk {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        uk.a((CharSequence) null, -37);
+        uk.parseDecimalInteger((CharSequence) null, -37);
         field_e = null;
         field_d = null;
     }

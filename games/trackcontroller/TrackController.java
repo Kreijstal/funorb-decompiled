@@ -111,7 +111,7 @@ public final class TrackController extends GameShell {
               if (ib.field_a == -4) {
                 stackIn_21_0 = (ProgressMessageDialog.s(96)) ? 0 : 1;
                 ib.field_a = stackIn_21_0;
-                oi.a(26, DualLinkNode.field_l, 26, DisplayNameSelectionPanel.font, DisplayNameSelectionPanel.font, 10, 320, 20, 240, DualLinkNode.field_l, -3748, true, 18, 0, 0);
+                EmailValidationResult.configureOverlayThemeAndDisplay(26, DualLinkNode.field_l, 26, DisplayNameSelectionPanel.font, DisplayNameSelectionPanel.font, 10, 320, 20, 240, DualLinkNode.field_l, -3748, true, 18, 0, 0);
               }
               if (ib.field_a == -3) {
                 if (ProgressMessageDialog.s(123)) {
@@ -165,7 +165,7 @@ public final class TrackController extends GameShell {
           this.shutdown(-78);
         }
         if (null != AccountCreationResultPanel.field_rb) {
-          oj.a(-111);
+          oj.exitFullscreenAndRestoreCanvas(-111);
         }
         ei.shutDownClientServices(-18601);
     }
@@ -298,7 +298,7 @@ public final class TrackController extends GameShell {
         Archive.clearStaticReferences(-1);
         bg.clearStaticReferences(61);
         vb.clearStaticReferences(true);
-        ib.a((byte) -78);
+        ib.clearUiSupportReferences((byte) -78);
         ii.clearStaticReferences(-5146);
         ia.clearStaticReferences(true);
         GameKeyHandler.clearStaticReferences(param0 ^ 5);
@@ -317,7 +317,7 @@ public final class TrackController extends GameShell {
         PacketBuffer.clearBufferStatics(3);
         qg.b(false);
         ai.clearStaticReferences((byte) 116);
-        o.b((byte) 88);
+        o.clearQuickChatClassReference((byte) 88);
         uj.clearStaticReferences(param0 ^ 105);
         dk.clearStaticReferences(true);
         tf.clearStaticReferences(-1);
@@ -370,7 +370,7 @@ public final class TrackController extends GameShell {
         LoginPanel.clearStaticReferences(false);
         DisplayNameSelectionPanel.clearStaticReferences(-122);
         kh.clearStaticReferences(61);
-        WidgetThemeAndTooltipStyle.b(3);
+        WidgetThemeAndTooltipStyle.clearWidgetThemeReferences(3);
         mj.clearStaticReferences(-2069072125);
         ab.resetStaticState((byte) 98);
         gk.a(69);
@@ -379,9 +379,9 @@ public final class TrackController extends GameShell {
         SpriteState.clearStaticReferences((byte) 12);
         LevelGrid.a((byte) 107);
         MovingBlock.clearStaticReferences((byte) 41);
-        u.clearStaticReferences((byte) 105);
+        TrackAnimationParticle.clearStaticReferences((byte) 105);
         SynthesizerVoice.clearStaticReferences();
-        c.a((byte) 107);
+        c.clearValidationFactoryReferences((byte) 107);
         PcmOutputWorker.clearStaticReferences(param0 ^ -3863);
         BitPacketBuffer.clearStaticReferences(false);
         jk.clearStaticReferences(-99);
@@ -408,7 +408,7 @@ public final class TrackController extends GameShell {
         FullscreenStatusDialog.resetStaticState(true);
         bd.clearStaticReferences(44);
         DefaultTextWidgetRenderer.clearStaticReferences((byte) -56);
-        ig.clearStaticReferences();
+        RasterProjectionViewport.clearStaticReferences();
         VorbisDecoder.clearStaticReferences();
         mf.resetStaticState((byte) -103);
         MeshMaterial.clearStaticReferences((byte) 118);
@@ -418,7 +418,7 @@ public final class TrackController extends GameShell {
         fb.resetStaticState(param0 ^ 30493);
         ak.clearStaticReferences(119);
         kg.resetStaticState(-1);
-        ug.g(param0 ^ -13);
+        InheritableWidgetStyle.g(param0 ^ -13);
         SecondaryNodeHashTableWithCursor.a(false);
         DelegatingCanvas.clearStaticReferences(param0 ^ -18);
         sb.clearStaticReferences((byte) 123);
@@ -455,7 +455,7 @@ public final class TrackController extends GameShell {
         PackedTrackCellDirection.clearStaticReferences((byte) -63);
         WhirlpoolDigest.clearStaticReferences((byte) -125);
         MidiInstrumentPatch.resetStaticState(-24011);
-        uh.clearStaticReferences((byte) 104);
+        MidiInstrumentEnvelope.clearStaticReferences((byte) 104);
         LabeledWidgetContainer.clearStaticReferences(true);
         ValidatedTextField.f((byte) -71);
         EditableTextField.clearStaticReferences(-85);
@@ -502,7 +502,7 @@ public final class TrackController extends GameShell {
         PendingAchievementSubmission.clearStaticReferences(29211);
         AccountRequestState.releaseStatics(-128);
         AccountServiceResult.b(71);
-        j.clearStaticReferences(-75);
+        AccountNameValidationResult.clearStaticReferences(-75);
         ba.a((byte) 113);
         wa.clearStaticReferences(param0 - 202);
         DialogMessagePane.clearStaticReferences(112);
@@ -524,7 +524,7 @@ public final class TrackController extends GameShell {
         TextHotspotBounds.clearStaticReferences(param0 - 5759);
         ud.clearStaticReferences(true);
         DebouncedFieldValidator.clearStaticReferences(0);
-        oi.clearStaticReferences(-13);
+        EmailValidationResult.clearStaticReferences(-13);
         this.field_t = null;
     }
 
@@ -552,7 +552,7 @@ public final class TrackController extends GameShell {
         ii.serviceAudioAndPruneFinishedEffects((byte) -62);
         if (AccountCreationResultPanel.field_rb != null &&
           AccountCreationResultPanel.field_rb.field_b) {
-          oj.a(-78);
+          oj.exitFullscreenAndRestoreCanvas(-78);
           ed.a((byte) -94);
         }
         stackIn_5_1 = 103;
@@ -587,12 +587,12 @@ public final class TrackController extends GameShell {
                   var2 = this.pollAccountUiActions(stackIn_47_1, 119);
                   if (var2 == 1) {
                     if (AccountCreationResultPanel.field_rb != null) {
-                      oj.a(-108);
+                      oj.exitFullscreenAndRestoreCanvas(-108);
                     }
                   } else {
                     if (var2 == 2) {
                       if (null != AccountCreationResultPanel.field_rb) {
-                        oj.a(-84);
+                        oj.exitFullscreenAndRestoreCanvas(-84);
                       }
                       AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.b((byte) 77), (byte) -9);
                     }
@@ -604,14 +604,14 @@ public final class TrackController extends GameShell {
                 } else {
                   var2 = ProgressDialog.s(-1);
                   if (var2 == 3) {
-                    oi.a(26, DualLinkNode.field_l, 26, DisplayNameSelectionPanel.font, DisplayNameSelectionPanel.font, 10, 320, 20, 240, DualLinkNode.field_l, -3748, true, 18, 0, 0);
+                    EmailValidationResult.configureOverlayThemeAndDisplay(26, DualLinkNode.field_l, 26, DisplayNameSelectionPanel.font, DisplayNameSelectionPanel.font, 10, 320, 20, 240, DualLinkNode.field_l, -3748, true, 18, 0, 0);
                   } else {
                     if (2 != var2) {
                       if (var2 == 4) {
                         StrongObjectCacheEntry.a(-4, -4, (byte) -110);
                       }
                     } else {
-                      oj.a(-77);
+                      oj.exitFullscreenAndRestoreCanvas(-77);
                     }
                   }
                   if (!ag.b(45)) {
@@ -693,7 +693,7 @@ public final class TrackController extends GameShell {
         }
         ArchiveLoadingStage.field_a = mf.a(1, (byte) 119);
         ArchiveLoadingProgress.field_j = mf.a(2, (byte) 94);
-        j.field_h = mf.a(3, (byte) 80);
+        AccountNameValidationResult.field_h = mf.a(3, (byte) 80);
         MidiInstrumentNoteUsage.field_l = mf.a(4, (byte) -36);
         DiskArchiveRequest.field_C = mf.a(5, (byte) 86);
         si.field_c = mf.a(6, (byte) -77);
@@ -711,7 +711,7 @@ public final class TrackController extends GameShell {
         mf.a(15, true, 22050, rg.field_c, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f), var2);
         this.a(-1, true, true, false, true);
         int var3 = 10 / ((param0 - 61) / 61);
-        j.field_a = 1;
+        AccountNameValidationResult.field_a = 1;
         ContentTransitionDialog.field_db = 5;
         LevelGrid.field_n = 0;
     }
@@ -811,8 +811,8 @@ public final class TrackController extends GameShell {
                     ArchiveLoadingStage.field_a.tryLoadGroupByName("", (byte) -3)) {
                     if (si.field_c.ensureIndexLoaded(-109) &&
                       si.field_c.tryLoadAllGroups((byte) 48)) {
-                      if (j.field_h.ensureIndexLoaded(96) &&
-                        j.field_h.tryLoadAllGroups((byte) 48)) {
+                      if (AccountNameValidationResult.field_h.ensureIndexLoaded(96) &&
+                        AccountNameValidationResult.field_h.tryLoadAllGroups((byte) 48)) {
                         if (MidiInstrumentNoteUsage.field_l.ensureIndexLoaded(121) &&
                           MidiInstrumentNoteUsage.field_l.tryLoadAllGroups((byte) 48) &&
                           DiskArchiveRequest.field_C.ensureIndexLoaded(param0 - 357) &&
@@ -831,7 +831,7 @@ public final class TrackController extends GameShell {
                             ei.padSpriteDimensionsToMultipleOfFour(ii.field_p, -1);
                             dc.field_p = ab.a("basic", -15383, "orbcoin", RichTextWidget.field_L);
                             var3_ref_byte__ = si.field_c.getFileByName("", param0 ^ -468, "tcfont");
-                            var4_ref_ng__ = ie.a("", ArchiveLoadingStage.field_a, "tcfont", param0 - 341);
+                            var4_ref_ng__ = ie.loadNamedIndexedSpriteFrames("", ArchiveLoadingStage.field_a, "tcfont", param0 - 341);
                             var5_ref_oh = (BitmapFont) ((Object) ma.a(6488064, (byte) -123, 2, var4_ref_ng__, var3_ref_byte__, 15252224));
                             DisplayNameSelectionPanel.font = var5_ref_oh;
                             var33 = ((PalettedBitmapFont) (var5_ref_oh)).field_M[0];
@@ -856,8 +856,8 @@ public final class TrackController extends GameShell {
                             ((PalettedBitmapFont) (var5_ref_oh)).field_M[7][1] = 16711680;
                             ((PalettedBitmapFont) (var5_ref_oh)).field_M[8][1] = 15252224;
                             ((PalettedBitmapFont) (var5_ref_oh)).field_M[8][2] = 0;
-                            ba.field_b = (BitmapFont) ((Object) uk.a("comic12", RichTextWidget.field_L, fb.field_b, "", 8));
-                            GameApplet.field_c = (BitmapFont) ((Object) uk.a("kartika13", RichTextWidget.field_L, fb.field_b, "", -43));
+                            ba.field_b = (BitmapFont) ((Object) uk.loadBitmapFontByName("comic12", RichTextWidget.field_L, fb.field_b, "", 8));
+                            GameApplet.field_c = (BitmapFont) ((Object) uk.loadBitmapFontByName("kartika13", RichTextWidget.field_L, fb.field_b, "", -43));
                             RichTextWidget.field_L = null;
                             fb.field_b = null;
                             SpriteBackedWidgetStyle.resetFrameTimingHistory(71);
@@ -869,7 +869,7 @@ public final class TrackController extends GameShell {
                         ud.a(128, 50.0f, FullscreenNoticeType.a(0, MidiInstrumentNoteUsage.field_l, wa.field_j, QuickChatPhraseDefinition.field_w, (byte) 117));
                         return false;
                       }
-                      ud.a(128, 40.0f, wf.a("", IntrusiveNode.field_f, ql.field_q, j.field_h, 23));
+                      ud.a(128, 40.0f, wf.a("", IntrusiveNode.field_f, ql.field_q, AccountNameValidationResult.field_h, 23));
                       return false;
                     }
                     ud.a(param0 - 339, 31.0f, wf.a("", IndexedSpriteState.field_f, DebouncedFieldValidator.field_c, si.field_c, param0 - 394));
@@ -888,24 +888,24 @@ public final class TrackController extends GameShell {
             return false;
           }
           if (ArchiveLoadingStage.field_a == null) {
-            if (null != j.field_h) {
+            if (null != AccountNameValidationResult.field_h) {
               ud.a(param0 ^ 339, 75.0f, ld.field_a);
               this.drawFrame(160);
-              od.field_d = new SoundCache(j.field_h, DiskArchiveRequest.field_C);
-              TextLineMetrics.field_d[0] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_wrong_password").toPcmSample();
-              TextLineMetrics.field_d[1] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_correct_password").toPcmSample();
-              TextLineMetrics.field_d[2] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_train_loop").toPcmSample();
-              TextLineMetrics.field_d[3] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_train_whistle").toPcmSample();
-              TextLineMetrics.field_d[4] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_train_fade").toPcmSample();
-              TextLineMetrics.field_d[6] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_blockpush_1").toPcmSample();
-              TextLineMetrics.field_d[7] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_blockconnect").toPcmSample();
+              od.field_d = new SoundCache(AccountNameValidationResult.field_h, DiskArchiveRequest.field_C);
+              TextLineMetrics.field_d[0] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_wrong_password").toPcmSample();
+              TextLineMetrics.field_d[1] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_correct_password").toPcmSample();
+              TextLineMetrics.field_d[2] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_train_loop").toPcmSample();
+              TextLineMetrics.field_d[3] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_train_whistle").toPcmSample();
+              TextLineMetrics.field_d[4] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_train_fade").toPcmSample();
+              TextLineMetrics.field_d[6] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_blockpush_1").toPcmSample();
+              TextLineMetrics.field_d[7] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_blockconnect").toPcmSample();
               TextLineMetrics.field_d[5] = TextLineMetrics.field_d[7];
-              TextLineMetrics.field_d[8] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_footstep_1_and_2").toPcmSample();
-              TextLineMetrics.field_d[9] = SynthesizedSoundEffect.loadByName(j.field_h, "", "track_slide_4").toPcmSample();
-              TextLineMetrics.field_d[10] = SynthesizedSoundEffect.loadByName(j.field_h, "", "score_count").toPcmSample();
+              TextLineMetrics.field_d[8] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_footstep_1_and_2").toPcmSample();
+              TextLineMetrics.field_d[9] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "track_slide_4").toPcmSample();
+              TextLineMetrics.field_d[10] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "score_count").toPcmSample();
               NameSuggestionsPanel.field_G[10] = 48;
-              TextLineMetrics.field_d[11] = SynthesizedSoundEffect.loadByName(j.field_h, "", "block_disconnect_placeholder").toPcmSample();
-              TextLineMetrics.field_d[12] = SynthesizedSoundEffect.loadByName(j.field_h, "", "cannot_push_placeholder").toPcmSample();
+              TextLineMetrics.field_d[11] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "block_disconnect_placeholder").toPcmSample();
+              TextLineMetrics.field_d[12] = SynthesizedSoundEffect.loadByName(AccountNameValidationResult.field_h, "", "cannot_push_placeholder").toPcmSample();
               var39 = TextLineMetrics.field_d[10].field_j;
               var35 = new byte[AudioOutput.field_h * 5 / 50];
               var30 = var35;
@@ -919,7 +919,7 @@ public final class TrackController extends GameShell {
                   NameSuggestionsPanel.field_G[var5] = 96;
                 }
               }
-              j.field_h = null;
+              AccountNameValidationResult.field_h = null;
               SpriteBackedWidgetStyle.resetFrameTimingHistory(-123);
               return false;
             }
@@ -1010,7 +1010,7 @@ public final class TrackController extends GameShell {
           dc.field_p.drawDownscaledAreaAveraged(0, 0, var3, var3);
           dc.field_p = null;
           ia.field_b.setAsRasterTarget(-91);
-          bb.field_b = ib.a(10, "", ArchiveLoadingStage.field_a, "achievements");
+          bb.field_b = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "achievements");
           var20 = bb.field_b;
           for (var5 = 0; var5 < var20.length; var5++) {
             var21 = var20[var5];
@@ -1030,16 +1030,16 @@ public final class TrackController extends GameShell {
           SoftwareRasterizer.drawRectangleOutline(0, 0, 640, 480, 0);
           ab.a("", -15383, "titlescreen2", ArchiveLoadingStage.field_a).drawTransparent(0, 0);
           ia.field_b.setAsRasterTarget(-91);
-          NameSuggestionsPanel.field_L = ib.a(10, "", ArchiveLoadingStage.field_a, "frame");
-          DualLinkNode.field_l = ib.a(param0 - 457, "", ArchiveLoadingStage.field_a, "buttonframe");
-          QuickChatParameterType.field_a = ib.a(10, "", ArchiveLoadingStage.field_a, "buttonframe38");
+          NameSuggestionsPanel.field_L = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "frame");
+          DualLinkNode.field_l = ib.loadNamedSpriteFrames(param0 - 457, "", ArchiveLoadingStage.field_a, "buttonframe");
+          QuickChatParameterType.field_a = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "buttonframe38");
           for (var4 = 0; var4 < 9; var4++) {
             NameSuggestionsPanel.field_L[var4].field_s = NameSuggestionsPanel.field_L[var4].field_t;
             NameSuggestionsPanel.field_L[var4].field_v = NameSuggestionsPanel.field_L[var4].field_q;
             DualLinkNode.field_l[var4].field_s = DualLinkNode.field_l[var4].field_t;
             DualLinkNode.field_l[var4].field_v = DualLinkNode.field_l[var4].field_q;
           }
-          ii.tileSprites = ib.a(10, "", ArchiveLoadingStage.field_a, "tiles");
+          ii.tileSprites = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "tiles");
           MidiVoice.field_m = new Sprite[9];
           MidiVoice.field_m[4] = ii.tileSprites[0];
           var4 = 0;
@@ -1078,15 +1078,15 @@ public final class TrackController extends GameShell {
             stackIn_93_0 = "";
           }
           var4_ref_String = stackIn_93_0;
-          var22 = ib.a(10, var4_ref_String, ArchiveLoadingStage.field_a, "man");
+          var22 = ib.loadNamedSpriteFrames(10, var4_ref_String, ArchiveLoadingStage.field_a, "man");
           SocketArchiveRequestConnection.avatarSprites = new Sprite[64][4];
           ArrayBlockSupport.copyObjectRange(var22, 0, SocketArchiveRequestConnection.avatarSprites[0], 0, 4);
           ArrayBlockSupport.copyObjectRange(var22, 4, SocketArchiveRequestConnection.avatarSprites[32], 0, 4);
-          j.field_b = ib.a(param0 ^ 473, var4_ref_String, ArchiveLoadingStage.field_a, "man_face");
-          SocketConnector.field_a = ib.a(10, "", ArchiveLoadingStage.field_a, "smoke");
-          kg.field_e = ib.a(10, "", ArchiveLoadingStage.field_a, "tickbox");
-          var25 = ib.a(10, "", ArchiveLoadingStage.field_a, "titlebg");
-          var7 = ib.a(10, "", ArchiveLoadingStage.field_a, "titles");
+          AccountNameValidationResult.field_b = ib.loadNamedSpriteFrames(param0 ^ 473, var4_ref_String, ArchiveLoadingStage.field_a, "man_face");
+          SocketConnector.field_a = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "smoke");
+          kg.field_e = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "tickbox");
+          var25 = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "titlebg");
+          var7 = ib.loadNamedSpriteFrames(10, "", ArchiveLoadingStage.field_a, "titles");
           UiWidget.field_z = new Sprite[1 + var7.length];
           for (var8Lifetime1 = 0; var7.length > var8Lifetime1; var8Lifetime1++) {
             var23Lifetime1 = var7[var8Lifetime1];

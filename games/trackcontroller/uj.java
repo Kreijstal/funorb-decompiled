@@ -25,7 +25,7 @@ final class uj {
         return (String) null;
     }
 
-    final static Sprite[] a(String param0, Archive param1, byte param2, String param3) {
+    final static Sprite[] loadNamedRgbSpriteFrames(String param0, Archive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -43,7 +43,7 @@ final class uj {
           var5 = 108 % ((-60 - param2) / 39);
           var4_int = param1.getGroupIdByName(true, param3);
           var6 = param1.getFileIdByName(param0, var4_int, -1);
-          stackIn_1_0 = jd.a(4764, var6, var4_int, param1);
+          stackIn_1_0 = jd.loadRgbOrArgbSpriteFrames(4764, var6, var4_int, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -82,7 +82,7 @@ final class uj {
         field_b = null;
     }
 
-    final static void a(String param0, long param1, int param2, int param3, int param4, int param5, int param6, int param7, boolean param8, PlatformTaskDispatcher param9, boolean param10, int param11, int param12, boolean param13) {
+    final static void initializeGameConnectionState(String param0, long param1, int param2, int param3, int param4, int param5, int param6, int param7, boolean param8, PlatformTaskDispatcher param9, boolean param10, int param11, int param12, boolean param13) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;

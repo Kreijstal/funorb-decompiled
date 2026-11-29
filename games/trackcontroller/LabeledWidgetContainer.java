@@ -5,7 +5,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static String[] field_I;
     static String field_K;
     static int[] field_R;
-    static j field_Q;
+    static AccountNameValidationResult field_Q;
     static int field_T;
     static String field_J;
     static String field_P;

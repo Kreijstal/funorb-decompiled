@@ -48,7 +48,7 @@ final class gj {
         try {
           var2 = kh.getCookieValue("jagex-last-login-method", 66, param1);
           if (var2 == null) {
-            stackIn_4_0 = oi.field_a;
+            stackIn_4_0 = EmailValidationResult.field_a;
             return stackIn_4_0;
           }
           var3 = SpriteBackedWidgetStyle.getKnownLoginMethods(19664);
@@ -60,7 +60,7 @@ final class gj {
             }
           }
           if (param0 >= 96) {
-            stackIn_16_0 = oi.field_a;
+            stackIn_16_0 = EmailValidationResult.field_a;
             return stackIn_16_0;
           }
           stackIn_14_0 = (LoginMethod) null;

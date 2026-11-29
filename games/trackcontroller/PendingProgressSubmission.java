@@ -125,7 +125,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
           field_p = -49;
         }
         for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
-          var3 = PendingAchievementSubmission.field_p[var2] * j.field_f[var2];
+          var3 = PendingAchievementSubmission.field_p[var2] * AccountNameValidationResult.field_f[var2];
           var20 = qk.field_M[var2];
           if (!IterableNodeHashTable.field_b[var2]) {
             var9 = new int[var3];
@@ -133,7 +133,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
             for (var6_int = 0; var3 > var6_int; var6_int++) {
               var9[var6_int] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var20[var6_int], 255)];
             }
-            var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], var21);
+            var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var21);
           } else {
             var22 = fk.field_d[var2];
             var16 = new int[var3];
@@ -142,7 +142,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
             for (var7 = 0; var3 > var7; var7++) {
               var6[var7] = SingleChildWidgetContainer.bitwiseOr(RandomAccessCacheFile.bitwiseAnd(var22[var7] << 24, -16777216), CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd(255, (int) var20[var7])]);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], var16));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var16));
           }
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(param0 + 46);
@@ -261,7 +261,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
                 break;
               }
               var7_ref_String = param2.substring(2 + var6_int, var5);
-              if (!AsyncUrlDownload.a(false, (CharSequence) ((Object) var7_ref_String))) {
+              if (!AsyncUrlDownload.isDecimalInteger(false, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -271,7 +271,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
                 continue;
               }
               var5++;
-              var8 = uk.a((CharSequence) ((Object) var7_ref_String), 10);
+              var8 = uk.parseDecimalInteger((CharSequence) ((Object) var7_ref_String), 10);
               var4 = var4 + (param1[var8].length() - var5 + var6_int);
               continue;
             }
@@ -297,7 +297,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
               break;
             }
             var9 = param2.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!AsyncUrlDownload.a(false, (CharSequence) ((Object) var9))) {
+            if (!AsyncUrlDownload.isDecimalInteger(false, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {
@@ -307,7 +307,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
               continue;
             }
             var5Lifetime1++;
-            var10 = uk.a((CharSequence) ((Object) var9), 10);
+            var10 = uk.parseDecimalInteger((CharSequence) ((Object) var9), 10);
             discarded$0 = var6.append(param2.substring(var7, var8Lifetime1));
             discarded$1 = var6.append(param1[var10]);
             var7 = var5Lifetime1;

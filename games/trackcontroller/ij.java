@@ -405,7 +405,7 @@ final class ij implements WidgetRenderer {
             ac.field_c[1] = 2;
             mj.field_b[3] = 1;
             LabeledWidgetContainer.field_I[2] = DisplayMode.field_d;
-            LabeledWidgetContainer.field_I[4] = uh.field_d;
+            LabeledWidgetContainer.field_I[4] = MidiInstrumentEnvelope.field_d;
             LabeledWidgetContainer.field_I[3] = uk.field_e;
             LabeledWidgetContainer.field_I[5] = "";
             ac.field_c[0] = 5;
@@ -437,7 +437,7 @@ final class ij implements WidgetRenderer {
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < LabeledWidgetContainer.field_I.length; var4Lifetime1++) {
             stackIn_88_0 = !(mj.field_b[var4Lifetime1] < 0);
-            var5Lifetime1 = ib.a(stackIn_88_0, 10, LabeledWidgetContainer.field_I[var4Lifetime1]);
+            var5Lifetime1 = ib.measureSelectedFontTextWidth(stackIn_88_0, 10, LabeledWidgetContainer.field_I[var4Lifetime1]);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -447,7 +447,7 @@ final class ij implements WidgetRenderer {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = ib.a(false, 10, var11);
+              var7Lifetime1 = ib.measureSelectedFontTextWidth(false, 10, var11);
               if (var7Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -455,7 +455,7 @@ final class ij implements WidgetRenderer {
             var4_ref_String__Lifetime1 = DisplayNameSelectionPanel.field_J;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = ib.a(false, 10, var12);
+              var7Lifetime1Lifetime1 = ib.measureSelectedFontTextWidth(false, 10, var12);
               if (var3_intLifetime1 < var7Lifetime1Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -463,20 +463,20 @@ final class ij implements WidgetRenderer {
           }
           MenuSelectionState.field_b = var3_intLifetime1 + (GuestPlayConfirmationForm.field_F - (var3_intLifetime1 >> 1));
           DisplayNameSelectionPanel.field_D = -(var3_intLifetime1 >> 1) + GuestPlayConfirmationForm.field_F;
-          oi.field_b = GzipDecompressor.field_f.field_i * (NineSliceFrame.field_e + AlternateBase37LoginCredentials.field_f << 1);
+          EmailValidationResult.field_b = GzipDecompressor.field_f.field_i * (NineSliceFrame.field_e + AlternateBase37LoginCredentials.field_f << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < LabeledWidgetContainer.field_I.length; var4Lifetime2++) {
-            stackIn_110_0 = oi.field_b;
+            stackIn_110_0 = EmailValidationResult.field_b;
             if (mj.field_b[var4Lifetime2] < 0) {
               stackIn_111_1 = PendingProgressSubmission.field_l;
             } else {
               stackIn_111_1 = ArchiveIndex.field_m;
             }
-            oi.field_b = stackIn_110_0 + stackIn_111_1;
+            EmailValidationResult.field_b = stackIn_110_0 + stackIn_111_1;
           }
           if (param0 < 48) {
             field_j = (ba) null;
           }
-          MovingBlock.field_q = ViewportSizingController.field_q - (oi.field_b >> 1);
+          MovingBlock.field_q = ViewportSizingController.field_q - (EmailValidationResult.field_b >> 1);
           ud.field_a = new int[LabeledWidgetContainer.field_I.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = MovingBlock.field_q;
@@ -485,7 +485,7 @@ final class ij implements WidgetRenderer {
             if (var6Lifetime1 < 0) {
               var5Lifetime3 = var5Lifetime3 + PendingProgressSubmission.field_l;
             } else {
-              var7Lifetime2 = ib.a(true, 10, LabeledWidgetContainer.field_I[var4Lifetime3]);
+              var7Lifetime2 = ib.measureSelectedFontTextWidth(true, 10, LabeledWidgetContainer.field_I[var4Lifetime3]);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + GuestPlayConfirmationForm.field_F;
               var5Lifetime3 = var5Lifetime3 + NineSliceFrame.field_e;
               ud.field_a[var4Lifetime3] = new int[4];

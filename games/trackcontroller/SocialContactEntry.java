@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SocialContactEntry extends ug {
+final class SocialContactEntry extends InheritableWidgetStyle {
     String field_jb;
     int field_R;
     String field_ib;
@@ -122,7 +122,7 @@ final class SocialContactEntry extends ug {
             null != param3.field_x) {
             AccountServiceResult.a((byte) 125);
           }
-          ug.field_Q = 0;
+          InheritableWidgetStyle.field_Q = 0;
           var9 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(param3.field_E > var9)))) {
@@ -181,7 +181,7 @@ final class SocialContactEntry extends ug {
                           dupTemp$0 = param3.field_x[var9];
                           SingleChildWidgetContainer.field_F[dupTemp$0] = SingleChildWidgetContainer.field_F[dupTemp$0] + 1;
                         }
-                        ug.field_Q = ug.field_Q + 1;
+                        InheritableWidgetStyle.field_Q = InheritableWidgetStyle.field_Q + 1;
                         break;
                       }
                     }
@@ -275,7 +275,7 @@ final class SocialContactEntry extends ug {
           StatefulWidgetTheme.field_o = var2.readUnsignedShort((byte) -46);
           fk.field_d = new byte[StatefulWidgetTheme.field_o][];
           ka.field_f = new int[StatefulWidgetTheme.field_o];
-          j.field_f = new int[StatefulWidgetTheme.field_o];
+          AccountNameValidationResult.field_f = new int[StatefulWidgetTheme.field_o];
           PendingAchievementSubmission.field_p = new int[StatefulWidgetTheme.field_o];
           IterableNodeHashTable.field_b = new boolean[StatefulWidgetTheme.field_o];
           qk.field_M = new byte[StatefulWidgetTheme.field_o][];
@@ -315,7 +315,7 @@ final class SocialContactEntry extends ug {
               CrossfadingMidiPcmStream.field_z = new int[var3];
               break;
             }
-            j.field_f[var4] = var2.readUnsignedShort((byte) -62);
+            AccountNameValidationResult.field_f[var4] = var2.readUnsignedShort((byte) -62);
             var4++;
           } while (var15 == 0);
           var4 = 1;
@@ -346,7 +346,7 @@ final class SocialContactEntry extends ug {
             stackIn_47_0 = var4;
             if (stackIn_47_0 < StatefulWidgetTheme.field_o) {
               var5 = PendingAchievementSubmission.field_p[var4];
-              var6 = j.field_f[var4];
+              var6 = AccountNameValidationResult.field_f[var4];
               var7 = var6 * var5;
               var8 = new byte[var7];
               qk.field_M[var4] = var8;
@@ -452,7 +452,7 @@ final class SocialContactEntry extends ug {
     }
 
     SocialContactEntry() {
-        super(0L, (ug) null);
+        super(0L, (InheritableWidgetStyle) null);
     }
 
     static {

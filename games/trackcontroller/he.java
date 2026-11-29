@@ -12,7 +12,7 @@ final class he {
     static LevelView[] field_f;
 
     final static void a(int param0, int param1, int param2, int param3) {
-        j.field_a = param3;
+        AccountNameValidationResult.field_a = param3;
         if (param1 != 0) {
           field_d = -71;
           LevelGrid.field_n = param0;

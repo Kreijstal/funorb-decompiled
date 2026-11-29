@@ -35,7 +35,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
           var5 = (250 - fb.field_a << 8) / 50;
         }
         SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -35, kj.field_l);
-        ig.a();
+        RasterProjectionViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         PacketBuffer.a((byte) -78);
         if (256 > var5) {

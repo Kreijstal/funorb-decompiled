@@ -24,7 +24,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_s = null;
     }
 
-    final static String a(int param0, CharSequence[] param1) {
+    final static String concatenateText(int param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -51,7 +51,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static QuickChatParameterType[] e(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 == 0) {
           return new QuickChatParameterType[]{ModalDialog.field_C, mj.field_e, ia.field_a, MouseInputHandler.field_b, ProxyAuthenticationRequiredException.field_b, CrossfadingMidiPcmStream.field_n, LevelGrid.field_e, DualLinkNode.field_n, MouseInputHandler.field_d, StatefulWidgetTheme.field_q, PasswordValidator.field_m, uj.field_a, kb.field_e, oj.field_a};
         }

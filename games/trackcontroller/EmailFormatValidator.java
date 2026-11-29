@@ -18,7 +18,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (IntHashTable.field_b == ProgressDialog.field_X) {
             return WeightedObjectCacheEntry.field_p;
           }
-          if (LabeledWidgetContainer.field_Q.b((byte) 121)) {
+          if (LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 121)) {
             return qg.field_c;
           }
           return WeightedObjectCacheEntry.field_p;
@@ -26,7 +26,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (IntHashTable.field_b == ProgressDialog.field_X) {
           return WeightedObjectCacheEntry.field_p;
         }
-        if (LabeledWidgetContainer.field_Q.b((byte) 121)) {
+        if (LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 121)) {
           return qg.field_c;
         }
         return WeightedObjectCacheEntry.field_p;

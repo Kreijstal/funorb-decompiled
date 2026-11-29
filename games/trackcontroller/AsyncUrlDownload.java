@@ -27,7 +27,7 @@ final class AsyncUrlDownload implements Runnable {
         return null;
     }
 
-    final static boolean a(boolean param0, CharSequence param1) {
+    final static boolean isDecimalInteger(boolean param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -163,7 +163,7 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveSocketFailureAndRotatePort(int param0, int param1) {
         int var2;
         int var3;
         var3 = TrackController.field_F ? 1 : 0;
@@ -244,7 +244,7 @@ final class AsyncUrlDownload implements Runnable {
         return -1;
     }
 
-    final static int a(int param0, int param1, CharSequence param2) {
+    final static int parseSignedIntInRadix(int param0, int param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;

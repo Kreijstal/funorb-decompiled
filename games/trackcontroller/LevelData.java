@@ -108,9 +108,9 @@ final class LevelData extends LevelGrid {
           var11 = param1.substring(var5);
           var5Lifetime1 = var11.indexOf('/');
           var27 = (CharSequence) ((Object) var11.substring(0, var5Lifetime1));
-          this.field_r = uk.a(var27, 10);
+          this.field_r = uk.parseDecimalInteger(var27, 10);
           var28 = (CharSequence) ((Object) var11.substring(1 + var5Lifetime1));
-          this.field_v = uk.a(var28, 10);
+          this.field_v = uk.parseDecimalInteger(var28, 10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -139,7 +139,7 @@ final class LevelData extends LevelGrid {
           if (param0) {
             field_p = (String) null;
           }
-          ig.a();
+          RasterProjectionViewport.syncViewportToRasterClip();
           ArchiveSource.field_b = 11;
           Base37LoginCredentials.field_d = new int[260];
           for (var1_int = 0; 256 > var1_int; var1_int++) {

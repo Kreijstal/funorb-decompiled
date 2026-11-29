@@ -248,7 +248,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_4_0);
           }
           var5 = var4;
-          if (ac.a(var5, -23797)) {
+          if (ac.hasInvalidPasswordLength(var5, -23797)) {
             stackIn_8_0 = ClientException.field_c;
             return stackIn_8_0;
           }

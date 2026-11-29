@@ -103,7 +103,7 @@ final class ei extends IntrusiveNode {
           return (String) null;
         }
         if (!SingleChildWidgetContainer.field_G.tryLoadAllGroups((byte) 48)) {
-          return ug.field_t + " - " + SingleChildWidgetContainer.field_G.getArchiveLoadPercent(true) + "%";
+          return InheritableWidgetStyle.field_t + " - " + SingleChildWidgetContainer.field_G.getArchiveLoadPercent(true) + "%";
         }
         return f.field_d;
     }
@@ -156,9 +156,9 @@ final class ei extends IntrusiveNode {
     }
 
     final static void shutDownClientServices(int param0) {
-        oj.a(-108);
+        oj.exitFullscreenAndRestoreCanvas(-108);
         if (null != QuickChatPhraseCache.field_f) {
-          r.a(param0 - 14051, QuickChatPhraseCache.field_f);
+          r.detachCanvasInputListeners(param0 - 14051, QuickChatPhraseCache.field_f);
         }
         PasswordValidator.g(95);
         ij.releaseMouseInputHandler(13809);

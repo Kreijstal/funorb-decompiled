@@ -52,15 +52,15 @@ final class ld {
         var42 = TrackController.field_F ? 1 : 0;
         try {
           if (0 <= param9 &&
-            param11 < ig.field_d) {
+            param11 < RasterProjectionViewport.field_d) {
             if (param4 < 0 &&
               param12 < 0 &&
               param5 < 0) {
               return;
             }
-            if (ig.field_g <= param4 &&
-              ig.field_g <= param12 &&
-              param5 >= ig.field_g) {
+            if (RasterProjectionViewport.field_g <= param4 &&
+              RasterProjectionViewport.field_g <= param12 &&
+              param5 >= RasterProjectionViewport.field_g) {
               return;
             }
             var34 = -param11 + param9;
@@ -129,17 +129,17 @@ final class ld {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = ig.field_i[param11];
+                var36Lifetime2 = RasterProjectionViewport.field_i[param11];
                 while (param8 > param11) {
                   var37 = var17_int >> 16;
-                  if (var37 < ig.field_g) {
+                  if (var37 < RasterProjectionViewport.field_g) {
                     var38 = (var18 >> 16) - (var17_int >> 16);
                     if (0 != var38) {
                       var39 = (-var21 + var22) / var38;
                       var40 = (-var25 + var26) / var38;
                       var41 = (-var29 + var30) / var38;
-                      if (ig.field_g <= var37 + var38) {
-                        var38 = -var37 + (ig.field_g - 1);
+                      if (RasterProjectionViewport.field_g <= var37 + var38) {
+                        var38 = -var37 + (RasterProjectionViewport.field_g - 1);
                       }
                       if (0 > var37) {
                         UiWidget.a(var41, var37 + var38, var21 - var37 * var39, var29 - var41 * var37, var40, var39, param15, -1, var36Lifetime2, -(var40 * var37) + var25);
@@ -148,13 +148,13 @@ final class ld {
                       }
                     } else {
                       if (var37 >= 0 &&
-                        ig.field_g > var37) {
+                        RasterProjectionViewport.field_g > var37) {
                         UiWidget.a(0, var38, var21, var29, 0, 0, param15, -1, var37 + var36Lifetime2, var25);
                       }
                     }
                   }
                   param11++;
-                  if (param11 >= ig.field_d) {
+                  if (param11 >= RasterProjectionViewport.field_d) {
                     return;
                   }
                   var17_int = var17_int + var19;
@@ -285,22 +285,22 @@ final class ld {
               var30 = var30 + param11 * var32;
               param11 = 0;
             }
-            var35Lifetime1 = ig.field_i[param11];
+            var35Lifetime1 = RasterProjectionViewport.field_i[param11];
             while (param9 > param11) {
               var36Lifetime1 = var17_int >> 16;
-              if (var36Lifetime1 < ig.field_g) {
+              if (var36Lifetime1 < RasterProjectionViewport.field_g) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (0 == var37Lifetime1) {
                   if (var36Lifetime1 >= 0 &&
-                    var36Lifetime1 < ig.field_g) {
+                    var36Lifetime1 < RasterProjectionViewport.field_g) {
                     UiWidget.a(0, var37Lifetime1, var21, var29, 0, 0, param15, -1, var35Lifetime1 + var36Lifetime1, var25);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
                   var39Lifetime1 = (var26 - var25) / var37Lifetime1;
                   var40Lifetime1 = (-var29 + var30) / var37Lifetime1;
-                  if (var37Lifetime1 + var36Lifetime1 >= ig.field_g) {
-                    var37Lifetime1 = -1 - var36Lifetime1 + ig.field_g;
+                  if (var37Lifetime1 + var36Lifetime1 >= RasterProjectionViewport.field_g) {
+                    var37Lifetime1 = -1 - var36Lifetime1 + RasterProjectionViewport.field_g;
                   }
                   if (var36Lifetime1 < 0) {
                     UiWidget.a(var40Lifetime1, var36Lifetime1 + var37Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var39Lifetime1, var38Lifetime1, param15, -1, var35Lifetime1, -(var36Lifetime1 * var39Lifetime1) + var25);
@@ -310,7 +310,7 @@ final class ld {
                 }
               }
               param11++;
-              if (ig.field_d <= param11) {
+              if (RasterProjectionViewport.field_d <= param11) {
                 return;
               }
               var18 = var18 + var20;
@@ -348,7 +348,7 @@ final class ld {
     }
 
     final static void a(boolean param0, boolean param1) {
-        LabeledWidgetContainer.field_Q.a(param0, param1);
+        LabeledWidgetContainer.field_Q.setValidationResponse(param0, param1);
         if (!param1) {
           ld.a(false, true);
         }

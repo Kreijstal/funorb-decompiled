@@ -38,7 +38,7 @@ final class ta {
                 return;
               }
               var9 = (byte[]) null;
-              ta.a(-89, (byte[]) null);
+              ta.decodeCp1252Bytes(-89, (byte[]) null);
               return;
             }
             var10 = param2;
@@ -62,7 +62,7 @@ final class ta {
         }
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -91,7 +91,7 @@ final class ta {
         }
     }
 
-    final static int a(kh param0, byte param1, kh param2) {
+    final static int pollAccountDetailsValidation(kh param0, byte param1, kh param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;

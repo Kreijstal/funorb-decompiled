@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class j {
+final class AccountNameValidationResult {
     static Sprite[] field_b;
     static int field_a;
     private boolean field_g;
@@ -14,21 +14,21 @@ final class j {
     private boolean field_i;
     static int field_c;
 
-    final boolean b(byte param0) {
+    final boolean hasValidationResponse(byte param0) {
         if (param0 < 73) {
           return false;
         }
         return this.field_g;
     }
 
-    final boolean c(byte param0) {
+    final boolean isNameAvailable(byte param0) {
         if (param0 > -71) {
           return true;
         }
         return this.field_i;
     }
 
-    final String a(byte param0) {
+    final String getRequestedName(byte param0) {
         if (param0 != 63) {
           return (String) null;
         }
@@ -234,7 +234,7 @@ final class j {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void setValidationResponse(boolean param0, boolean param1) {
         this.field_i = param0 ? true : false;
         this.field_g = param1 ? true : false;
     }
@@ -266,7 +266,7 @@ final class j {
         field_h = null;
     }
 
-    j(String param0) {
+    AccountNameValidationResult(String param0) {
         this.field_g = false;
         this.field_i = false;
         try {

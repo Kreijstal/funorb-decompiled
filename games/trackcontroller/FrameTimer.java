@@ -9,7 +9,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(int param0, long param1);
 
-    final static void a(int param0, PlatformTaskDispatcher param1, int param2, int param3, String param4, int param5, int param6, int param7, int param8) {
+    final static void initializeArchiveServices(int param0, PlatformTaskDispatcher param1, int param2, int param3, String param4, int param5, int param6, int param7, int param8) {
         try {
           kb.field_d = param1;
           StatefulWidgetTheme.field_r = param3;
@@ -46,7 +46,7 @@ abstract class FrameTimer {
         return this.advanceTicks(119, param1);
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void configureFullscreenAndInput(byte param0, boolean param1) {
         int var2;
         int var3;
         int var4;
@@ -68,7 +68,7 @@ abstract class FrameTimer {
           return;
         }
         if (null == AsyncRequest.field_u) {
-          AccountCreationResultPanel.field_rb = ProxyAuthenticationRequiredException.a(0, 480, 640, (byte) 96, rg.field_c, 0);
+          AccountCreationResultPanel.field_rb = ProxyAuthenticationRequiredException.createFullscreenCanvas(0, 480, 640, (byte) 96, rg.field_c, 0);
           if (AccountCreationResultPanel.field_rb == null) {
             var3Lifetime1 = 3;
           } else {

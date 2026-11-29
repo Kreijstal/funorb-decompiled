@@ -11,9 +11,9 @@ class ii extends DualLinkNode {
     final static int b(boolean param0) {
         if (param0) {
           ii.serviceAudioAndPruneFinishedEffects((byte) 79);
-          return oi.field_b;
+          return EmailValidationResult.field_b;
         }
-        return oi.field_b;
+        return EmailValidationResult.field_b;
     }
 
     final static void serviceAudioAndPruneFinishedEffects(byte param0) {

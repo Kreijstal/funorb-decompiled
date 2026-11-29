@@ -678,7 +678,7 @@ class PacketBuffer extends IntrusiveNode {
             for (var18 = 0; var18 < 3; var18++) {
               ba.field_a[var18] = ba.field_a[var18] + kc.field_c[var15][var18];
             }
-            oj.a(9, true, false, var17, ba.field_a, ByteArrayPoolSupport.field_a, false);
+            oj.projectMeshAndQueueFaces(9, true, false, var17, ba.field_a, ByteArrayPoolSupport.field_a, false);
             SpriteBackedWidgetStyle.a(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);
           }
           return;

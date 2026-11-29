@@ -173,7 +173,7 @@ final class GameScreen {
             if (stackIn_13_0 < 0) {
               var4 = var4 + PendingProgressSubmission.field_l;
             } else {
-              var6 = ib.a(true, param1 ^ 10, LabeledWidgetContainer.field_I[var3_int]);
+              var6 = ib.measureSelectedFontTextWidth(true, param1 ^ 10, LabeledWidgetContainer.field_I[var3_int]);
               var7 = -(var6 >> 1) + GuestPlayConfirmationForm.field_F;
               var4 = var4 + NineSliceFrame.field_e;
               if (NanoFrameTimer.a(-SecondaryNodeQueueWithCursor.field_c + var7, param0, param1 ^ 10, (SecondaryNodeQueueWithCursor.field_c << 1) + var6, var4, param2, ArchiveIndex.field_m + (AlternateBase37LoginCredentials.field_f << 1))) {
@@ -382,7 +382,7 @@ final class GameScreen {
                 }
               }
             } else {
-              var2 = oi.field_e;
+              var2 = EmailValidationResult.field_e;
             }
           } else {
             var2 = f.field_d;
@@ -1340,10 +1340,10 @@ final class GameScreen {
               if (!(!this.field_e.b(false))) {
                 si.playIndexedSoundEffectWithIntGuard(-68, 5);
                 if (AccountCreationResultPanel.field_rb != null) {
-                  oj.a(-127);
+                  oj.exitFullscreenAndRestoreCanvas(-127);
                 } else {
                   var6 = param1 ? 1 : 0;
-                  oi.a(26, DualLinkNode.field_l, 26, DisplayNameSelectionPanel.font, DisplayNameSelectionPanel.font, 10, 320, 20, 240, DualLinkNode.field_l, -3748, var6 != 0, 18, 0, 0);
+                  EmailValidationResult.configureOverlayThemeAndDisplay(26, DualLinkNode.field_l, 26, DisplayNameSelectionPanel.font, DisplayNameSelectionPanel.font, 10, 320, 20, 240, DualLinkNode.field_l, -3748, var6 != 0, 18, 0, 0);
                 }
               }
               decompiledFrameRemainder0 = false;
@@ -1428,7 +1428,7 @@ final class GameScreen {
                                                 if (!(!this.field_e.b(false))) {
                                                   si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                   if (AccountCreationResultPanel.field_rb != null) {
-                                                    oj.a(param3 ^ -499);
+                                                    oj.exitFullscreenAndRestoreCanvas(param3 ^ -499);
                                                   }
                                                   AlternateBase37LoginCredentials.openSubscriptionPage(-80, CachedArchiveSource.b((byte) 77));
                                                 }

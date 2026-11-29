@@ -10,7 +10,7 @@ final class CachedArchiveSource extends ArchiveSource {
     static Sprite field_p;
     private int field_m;
     private DiskArchiveStore field_w;
-    static oi field_f;
+    static EmailValidationResult field_f;
     static boolean field_x;
     private byte[] field_d;
     private AsyncRequest field_t;
@@ -640,6 +640,6 @@ final class CachedArchiveSource extends ArchiveSource {
     static {
         field_q = new IntrusiveDeque();
         field_x = false;
-        field_f = new oi();
+        field_f = new EmailValidationResult();
     }
 }

@@ -16,7 +16,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          if (!AsyncUrlDownload.a(false, var5)) {
+          if (!AsyncUrlDownload.isDecimalInteger(false, var5)) {
             stackIn_3_0 = ef.field_b;
             return stackIn_3_0;
           }
@@ -25,7 +25,7 @@ final class AgeValidator extends TextFieldValidator {
             this.getValidationStatus(-109, (String) null);
           }
           var6 = (CharSequence) ((Object) param1);
-          var3_int = uk.a(var6, 10);
+          var3_int = uk.parseDecimalInteger(var6, 10);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return TrackController.field_G;

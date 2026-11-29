@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class LoginMethod {
-    static oi field_c;
+    static EmailValidationResult field_c;
     private String field_e;
     static String field_d;
     static Sprite field_a;
@@ -210,7 +210,7 @@ final class LoginMethod {
             }
             if (1 == rf.field_c) {
               if (FullscreenStatusDialog.field_V.status == 2) {
-                stackIn_17_0 = AsyncUrlDownload.a(40, -1);
+                stackIn_17_0 = AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(40, -1);
                 return stackIn_17_0;
               }
               if (FullscreenStatusDialog.field_V.status == 1) {
@@ -233,13 +233,13 @@ final class LoginMethod {
             if (rf.field_c == 3) {
               if (0 >= QuickChatPhraseDefinition.field_u.availableBytes(0)) {
                 if (ma.field_b < qg.correctedCurrentTimeMillis(false)) {
-                  stackIn_35_0 = AsyncUrlDownload.a(116, -2);
+                  stackIn_35_0 = AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(116, -2);
                   return stackIn_35_0;
                 }
               } else {
                 var1_int = QuickChatPhraseDefinition.field_u.readByteOrEof(-85);
                 if (0 != var1_int) {
-                  stackIn_30_0 = AsyncUrlDownload.a(39, var1_int);
+                  stackIn_30_0 = AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(39, var1_int);
                   return stackIn_30_0;
                 }
                 rf.field_c = rf.field_c + 1;
@@ -258,7 +258,7 @@ final class LoginMethod {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return AsyncUrlDownload.a(91, -3);
+            return AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(91, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -304,6 +304,6 @@ final class LoginMethod {
 
     static {
         field_d = "(Escape)";
-        field_c = new oi();
+        field_c = new EmailValidationResult();
     }
 }

@@ -32,7 +32,7 @@ final class DiskArchiveStore {
           MidiVoice.a(param7, 2, param2, param0);
           vb.a(param1, param16, -74, param11, param5);
           jk.a(param20, -114, param12);
-          uh.a(param8, param10, param17, -97, param13, param14);
+          MidiInstrumentEnvelope.configureSharedChoiceFrames(param8, param10, param17, -97, param13, param14);
           we.a(param19, 104, param15, param18);
           he.a(param9, 0, param3, param6);
           if (param4) {

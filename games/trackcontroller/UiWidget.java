@@ -452,7 +452,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var5 = qg.b(32);
         if (var5 != null) {
-          EditableTextField.field_O.a((byte) -86, r.field_j, PendingHighscoreSubmission.field_m, var5);
+          EditableTextField.field_O.drawTooltip((byte) -86, r.field_j, PendingHighscoreSubmission.field_m, var5);
         }
     }
 

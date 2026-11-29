@@ -5,14 +5,14 @@ final class tf {
     static String field_b;
     static int field_a;
 
-    final static oi a(int param0, String param1) {
-        oi stackIn_4_0 = null;
-        oi stackIn_7_0 = null;
-        oi stackIn_12_0 = null;
+    final static EmailValidationResult validateEmailLocalPart(int param0, String param1) {
+        EmailValidationResult stackIn_4_0 = null;
+        EmailValidationResult stackIn_7_0 = null;
+        EmailValidationResult stackIn_12_0 = null;
         int stackIn_21_0 = 0;
-        oi stackIn_26_0 = null;
-        oi stackIn_40_0 = null;
-        oi stackIn_44_0 = null;
+        EmailValidationResult stackIn_26_0 = null;
+        EmailValidationResult stackIn_40_0 = null;
+        EmailValidationResult stackIn_44_0 = null;
         RuntimeException stackIn_50_0 = null;
         StringBuilder stackIn_50_1 = null;
         String stackIn_51_2 = null;
@@ -98,7 +98,7 @@ final class tf {
         }
     }
 
-    final static RasterBuffer a(int param0, boolean param1, int param2, java.awt.Component param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, boolean param1, int param2, java.awt.Component param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;

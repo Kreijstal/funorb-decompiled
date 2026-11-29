@@ -212,7 +212,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
               this.field_K[var5].setBounds(15, -3050, 16 * var5 + 20, 80, 0);
               this.addChild(false, this.field_K[var5]);
             }
-            this.field_K[var3_int] = new ButtonWidget(j.field_d, (WidgetEventListener) (this));
+            this.field_K[var3_int] = new ButtonWidget(AccountNameValidationResult.field_d, (WidgetEventListener) (this));
             this.field_K[var3_int].field_y = (WidgetRenderer) ((Object) var4);
             this.field_K[var3_int].setBounds(15, -3050, (var3_int + 1) * 16 + 20, 100, 0);
             this.addChild(false, this.field_K[var3_int]);

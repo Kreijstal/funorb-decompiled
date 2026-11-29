@@ -39,7 +39,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var7 = (CharSequence) ((Object) param3);
             var4_long = WeightedObjectCacheEntry.encodeBase37AccountName((byte) -81, var7);
           }
-          stackIn_6_0 = ie.a(var4_long, param2, param1, (String) (var6), (byte) -124);
+          stackIn_6_0 = ie.createLoginCredentials(var4_long, param2, param1, (String) (var6), (byte) -124);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

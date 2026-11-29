@@ -47,17 +47,17 @@ final class ak {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          FrameTimer.field_a = ib.a(10, "commonui", param1, "frame_top");
-          kf.field_d = ib.a(10, "commonui", param1, "frame_bottom");
+          FrameTimer.field_a = ib.loadNamedSpriteFrames(10, "commonui", param1, "frame_top");
+          kf.field_d = ib.loadNamedSpriteFrames(10, "commonui", param1, "frame_bottom");
           MusicPatchPcmStream.field_n = ab.a("commonui", -15383, "jagex_logo_grey", param1);
-          BufferedCacheFile.field_l = ib.a(10, "commonui", param1, "button");
-          TrackController.field_D = uj.a("validation", param1, (byte) -109, "commonui");
+          BufferedCacheFile.field_l = ib.loadNamedSpriteFrames(10, "commonui", param1, "button");
+          TrackController.field_D = uj.loadNamedRgbSpriteFrames("validation", param1, (byte) -109, "commonui");
           fk.field_a = (BitmapFont) ((Object) kh.a(param2, "arezzo12", param1, "commonui", 1));
           gk.field_c = (BitmapFont) ((Object) kh.a(param2, "arezzo14", param1, "commonui", 1));
           p.field_a = (BitmapFont) ((Object) kh.a(param2, "arezzo14bold", param1, "commonui", 1));
           var17 = new Sprite(param0.getFileByName("button.gif", -1, ""), (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
           PendingRankingTableRequest.loadNamedIndexedSprite("dropdown", param1, "commonui", 17);
-          var5 = ie.a("commonui", param1, "screen_options", 124);
+          var5 = ie.loadNamedIndexedSpriteFrames("commonui", param1, "screen_options", 124);
           DraggableWidgetContainer.field_M = new IndexedSprite[4];
           UiWidget.field_j = new IndexedSprite[4];
           WhirlpoolDigest.field_e = new IndexedSprite[4];

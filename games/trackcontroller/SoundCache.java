@@ -230,7 +230,7 @@ final class SoundCache {
         if (param0 < 66) {
           return (String) null;
         }
-        var6 = "(" + o.field_a + " " + u.field_o + " " + DropTargetWidgetContainer.field_L + ") " + uk.field_c;
+        var6 = "(" + o.field_a + " " + TrackAnimationParticle.field_o + " " + DropTargetWidgetContainer.field_L + ") " + uk.field_c;
         var1 = var6;
         if (ConfirmedEmailAvailabilityValidator.field_o > 0) {
           var1 = var6 + ":";

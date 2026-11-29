@@ -196,7 +196,7 @@ final class SpriteBackedWidgetStyle {
           if (var45.field_x != null &&
             1 < var45.field_a) {
             var61 = var45.field_x;
-            pl.a(SingleChildWidgetContainer.field_F, 1240830180, 0, 0, var61);
+            pl.groupMeshFacesByPriority(SingleChildWidgetContainer.field_F, 1240830180, 0, 0, var61);
           } else {
             LabeledWidgetContainer.j(75);
           }
@@ -240,7 +240,7 @@ final class SpriteBackedWidgetStyle {
           }
           var44 = 0;
           var13Lifetime1 = var44;
-          while (ug.field_Q > var44) {
+          while (InheritableWidgetStyle.field_Q > var44) {
             var14Lifetime1 = gk.field_b[var44];
             var15Lifetime1 = param7.field_O[var14Lifetime1];
             var16 = param7.field_g[var14Lifetime1];
@@ -380,7 +380,7 @@ final class SpriteBackedWidgetStyle {
         if (param0 != 19664) {
           SpriteBackedWidgetStyle.a(-67, -64, (byte) 51, -120, 50);
         }
-        return new LoginMethod[]{WidgetThemeAndTooltipStyle.field_o, field_f, oi.field_a};
+        return new LoginMethod[]{WidgetThemeAndTooltipStyle.field_o, field_f, EmailValidationResult.field_a};
     }
 
     final static void a(String param0, int param1) {

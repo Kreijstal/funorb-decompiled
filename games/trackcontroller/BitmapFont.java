@@ -74,7 +74,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = uk.a(var13, 10);
+                                  var10 = uk.parseDecimalInteger(var13, 10);
                                   var11_ref_fd = this.field_L[var10];
                                   if (this.field_D == null) {
                                     stackIn_27_0 = var11_ref_fd.field_k;
@@ -337,7 +337,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_o = AsyncUrlDownload.a(16, 61, var7);
+                                field_o = AsyncUrlDownload.parseSignedIntInRadix(16, 61, var7);
                               }
                             } else {
                               field_B = -1;
@@ -347,7 +347,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_B = AsyncUrlDownload.a(16, -118, var6);
+                          field_B = AsyncUrlDownload.parseSignedIntInRadix(16, -118, var6);
                         }
                       } else {
                         field_w = -1;
@@ -357,21 +357,21 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_w = AsyncUrlDownload.a(16, 37, var5);
+                    field_w = AsyncUrlDownload.parseSignedIntInRadix(16, 37, var5);
                   }
                 } else {
                   field_t = field_s;
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_t = uk.a(var4, 10);
+                field_t = uk.parseDecimalInteger(var4, 10);
               }
             } else {
               field_y = field_x;
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_y = AsyncUrlDownload.a(16, -111, var3);
+            field_y = AsyncUrlDownload.parseSignedIntInRadix(16, -111, var3);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -417,7 +417,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = uk.a(var10, 10);
+                                  var9_int = uk.parseDecimalInteger(var10, 10);
                                   var4 = var4 + this.field_L[var9_int].field_g;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -543,7 +543,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = uk.a(var18, 10);
+                                    var16_int = uk.parseDecimalInteger(var18, 10);
                                     var4 = var4 + this.field_L[var16_int].field_g;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -812,7 +812,7 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var8++;
                                   var19 = (CharSequence) ((Object) var12_ref_String.substring(4));
-                                  var15 = uk.a(var19, 10);
+                                  var15 = uk.parseDecimalInteger(var19, 10);
                                   var16_ref_fd = this.field_L[var15];
                                   if (this.field_D == null) {
                                     stackIn_33_0 = var16_ref_fd.field_k;

@@ -13,7 +13,7 @@ final class ib {
         return param0 | param1;
     }
 
-    final static int a(boolean param0, int param1, String param2) {
+    final static int measureSelectedFontTextWidth(boolean param0, int param1, String param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
@@ -51,7 +51,7 @@ final class ib {
         return param0 ^ param1;
     }
 
-    final static void a(boolean param0, String param1, java.applet.Applet param2, byte param3) {
+    final static void openExternalUrl(boolean param0, String param1, java.applet.Applet param2, byte param3) {
         try {
           RuntimeException var4 = null;
           java.applet.Applet var5 = null;
@@ -78,7 +78,7 @@ final class ib {
               return;
             }
             var5 = (java.applet.Applet) null;
-            ib.a(true, (String) null, (java.applet.Applet) null, (byte) 53);
+            ib.openExternalUrl(true, (String) null, (java.applet.Applet) null, (byte) 53);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -105,7 +105,7 @@ final class ib {
         }
     }
 
-    final static Sprite[] a(int param0, String param1, Archive param2, String param3) {
+    final static Sprite[] loadNamedSpriteFrames(int param0, String param1, Archive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -122,7 +122,7 @@ final class ib {
         try {
           if (param0 != 10) {
             var6 = (String) null;
-            ib.a(false, -91, (String) null);
+            ib.measureSelectedFontTextWidth(false, -91, (String) null);
           }
           var4_int = param2.getGroupIdByName(true, param1);
           var5 = param2.getFileIdByName(param3, var4_int, param0 - 11);
@@ -154,7 +154,7 @@ final class ib {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearUiSupportReferences(byte param0) {
         field_c = null;
         field_e = null;
         if (param0 == -78) {
@@ -162,7 +162,7 @@ final class ib {
           return;
         }
         String var2 = (String) null;
-        ib.a(false, 109, (String) null);
+        ib.measureSelectedFontTextWidth(false, 109, (String) null);
         field_b = null;
     }
 

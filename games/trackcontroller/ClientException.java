@@ -57,7 +57,7 @@ final class ClientException extends RuntimeException {
             var4 = mj.field_b[var3];
             if (var4 >= 0) {
               if (GzipDecompressor.field_f.field_e == var4) {
-                var5 = j.field_a;
+                var5 = AccountNameValidationResult.field_a;
               } else {
                 var5 = LevelGrid.field_n;
               }
@@ -101,7 +101,7 @@ final class ClientException extends RuntimeException {
             if (var4 == -2) {
               var6 = Integer.toString(var2);
             }
-            var7Lifetime1 = ib.a(!(var4 < 0), 10, var6);
+            var7Lifetime1 = ib.measureSelectedFontTextWidth(!(var4 < 0), 10, var6);
             var8Lifetime1 = GuestPlayConfirmationForm.field_F - (var7Lifetime1 >> 1);
             if (0 <= var4) {
               var1_int = var1_int + NineSliceFrame.field_e;
@@ -149,7 +149,7 @@ final class ClientException extends RuntimeException {
         this.field_d = param0;
     }
 
-    final static u a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static TrackAnimationParticle a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_20_0 = 0;
         int stackIn_27_0 = 0;
         int stackIn_31_0 = 0;
@@ -278,7 +278,7 @@ final class ClientException extends RuntimeException {
         }
         var13 = gj.a(2, 104, var13);
         SecondaryNodeQueueWithCursor.field_d[var13].drawTransparent(-(SecondaryNodeQueueWithCursor.field_d[var13].field_t / 2) + var8, -(SecondaryNodeQueueWithCursor.field_d[var13].field_q / 2) + var9);
-        return new u(var8, var9);
+        return new TrackAnimationParticle(var8, var9);
     }
 
     static {

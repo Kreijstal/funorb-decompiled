@@ -59,7 +59,7 @@ final class GrowableIntArray {
             GrowableIntArray.a((Archive) null, -65, (Archive) null, -113, 27);
           }
           if (ArchiveLoadingProgress.decodeArchivedSpriteSheet(param3, param2, param4 + 11949, param1)) {
-            stackIn_6_0 = LevelView.a(param4 + 11446, param0.getFile(param1, param3, (byte) -67));
+            stackIn_6_0 = LevelView.createBitmapFontFromDecodedGlyphs(param4 + 11446, param0.getFile(param1, param3, (byte) -67));
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

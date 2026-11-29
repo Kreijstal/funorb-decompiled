@@ -34,7 +34,7 @@ final class o {
           IntrusiveDeque.field_c[0] = jd.field_h;
           IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
           IntrusiveDeque.field_c[23] = mj.field_f;
-          IntrusiveDeque.field_c[16] = oi.field_c;
+          IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;
           NodeHashTable.field_i = ka.field_e;
           GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
           IntrusiveDeque.field_c[5] = q.field_j;
@@ -53,14 +53,14 @@ final class o {
         IntrusiveDeque.field_c[0] = jd.field_h;
         IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
         IntrusiveDeque.field_c[23] = mj.field_f;
-        IntrusiveDeque.field_c[16] = oi.field_c;
+        IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;
         NodeHashTable.field_i = ka.field_e;
         GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
         IntrusiveDeque.field_c[5] = q.field_j;
         ud.field_b = ag.field_g + StrongObjectCacheEntry.field_s + ".";
     }
 
-    public static void b(byte param0) {
+    public static void clearQuickChatClassReference(byte param0) {
         field_b = null;
         if (param0 <= 13) {
           o.a((byte) 109);

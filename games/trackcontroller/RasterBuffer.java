@@ -11,7 +11,7 @@ abstract class RasterBuffer {
 
     abstract void initialize(int param0, int param1, java.awt.Component param2, int param3);
 
-    final static void a(int param0, BitPacketBuffer param1) {
+    final static void writeReflectionCheckResult(int param0, BitPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -92,7 +92,7 @@ abstract class RasterBuffer {
             }
             if (param0 < 45) {
               var13 = (BitPacketBuffer) null;
-              RasterBuffer.a(92, (BitPacketBuffer) null);
+              RasterBuffer.writeReflectionCheckResult(92, (BitPacketBuffer) null);
             }
             var4 = param1.position;
             param1.writeInt(false, var18.field_w);
@@ -233,7 +233,7 @@ abstract class RasterBuffer {
         SoftwareRasterizer.setRasterBuffer(this.pixels, this.field_c, this.field_a);
     }
 
-    final static boolean a(int param0, Archive param1) {
+    final static boolean tryLoadAllArchiveGroups(int param0, Archive param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

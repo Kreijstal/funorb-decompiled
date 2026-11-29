@@ -35,7 +35,7 @@ final class Bzip2State {
     int field_g;
     int field_s;
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3, int param4) {
+    final static void drawHorizontalThreeSlice(int param0, int param1, int param2, Sprite[] param3, int param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

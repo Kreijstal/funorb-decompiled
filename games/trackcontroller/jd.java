@@ -75,20 +75,20 @@ final class jd implements WidgetRenderer {
         field_g = null;
     }
 
-    final static oi a(String param0, int param1) {
+    final static EmailValidationResult validateEmailDomain(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        oi var7 = null;
+        EmailValidationResult var7 = null;
         int var8 = 0;
-        oi stackIn_4_0 = null;
-        oi stackIn_8_0 = null;
-        oi stackIn_12_0 = null;
-        oi stackIn_17_0 = null;
-        oi stackIn_20_0 = null;
+        EmailValidationResult stackIn_4_0 = null;
+        EmailValidationResult stackIn_8_0 = null;
+        EmailValidationResult stackIn_12_0 = null;
+        EmailValidationResult stackIn_17_0 = null;
+        EmailValidationResult stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -113,7 +113,7 @@ final class jd implements WidgetRenderer {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_20_0 = u.a(var3[var3.length - 1], true);
+              stackIn_20_0 = TrackAnimationParticle.rejectNumericEmailDomainLabel(var3[var3.length - 1], true);
               return stackIn_20_0;
             }
             var6 = var4[var5];
@@ -140,7 +140,7 @@ final class jd implements WidgetRenderer {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, Archive param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFrames(int param0, int param1, int param2, Archive param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         Sprite[] stackIn_5_0 = null;

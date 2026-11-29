@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u extends IntrusiveNode {
+final class TrackAnimationParticle extends IntrusiveNode {
     private int field_m;
     private int field_j;
     static boolean field_i;
@@ -10,7 +10,7 @@ final class u extends IntrusiveNode {
     private int field_n;
     static int field_o;
 
-    final void d(int param0) {
+    final void drawTrackAnimationParticle(int param0) {
         int var5 = 0;
         int var2;
         int var3;
@@ -44,14 +44,14 @@ final class u extends IntrusiveNode {
         return;
     }
 
-    final static oi a(String param0, boolean param1) {
+    final static EmailValidationResult rejectNumericEmailDomainLabel(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Object stackIn_9_0 = null;
-        oi stackIn_12_0 = null;
+        EmailValidationResult stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -79,7 +79,7 @@ final class u extends IntrusiveNode {
             break;
           }
           stackIn_9_0 = null;
-          return (oi) (stackIn_9_0);
+          return (EmailValidationResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -102,12 +102,12 @@ final class u extends IntrusiveNode {
         field_l = null;
     }
 
-    u(int param0, int param1) {
+    TrackAnimationParticle(int param0, int param1) {
         this.field_m = param1;
         this.field_j = param0;
     }
 
-    final boolean e(int param0) {
+    final boolean advanceParticleAnimation(int param0) {
         int var3 = 0;
         int var4 = TrackController.field_F ? 1 : 0;
         int fieldTemp$0 = this.field_n;

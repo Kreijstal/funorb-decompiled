@@ -81,7 +81,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         ql dupTemp$1 = new ql(10000536);
         this.field_E.field_y = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_J.field_y = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -56, new String[]{this.getLinkOpenMarkup(-9700), this.getLinkCloseMarkup(true)}, oi.field_d);
+        String var2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -56, new String[]{this.getLinkOpenMarkup(-9700), this.getLinkCloseMarkup(true)}, EmailValidationResult.field_d);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, we.field_b, 5, var3, this.field_M);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", 20, kl.field_b, this.field_I, 170, -1, var3) + 5);
@@ -116,13 +116,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     }
 
     final static void b(int param0, int param1, int param2) {
-        if (uh.field_b[param1] == null) {
-          uh.field_b[param1] = PcmSampleStream.createForPlaybackRate(TextLineMetrics.field_d[param1], 100, NameSuggestionsPanel.field_G[param1]);
+        if (MidiInstrumentEnvelope.field_b[param1] == null) {
+          MidiInstrumentEnvelope.field_b[param1] = PcmSampleStream.createForPlaybackRate(TextLineMetrics.field_d[param1], 100, NameSuggestionsPanel.field_G[param1]);
         }
-        if (!uh.field_b[param1].isLinked(10000536)) {
-          uh.field_b[param1].setSamplePosition(0);
-          uh.field_b[param1].setLoopCount(param0);
-          bd.a(-31085, uh.field_b[param1]);
+        if (!MidiInstrumentEnvelope.field_b[param1].isLinked(10000536)) {
+          MidiInstrumentEnvelope.field_b[param1].setSamplePosition(0);
+          MidiInstrumentEnvelope.field_b[param1].setLoopCount(param0);
+          bd.registerSoundEffectStream(-31085, MidiInstrumentEnvelope.field_b[param1]);
         }
         if (param2 != 23636) {
           AccountRegistrationPanel.b(-95, 71, -86);
@@ -298,7 +298,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (!pb.a((byte) -88)) {
             if (null != AccountCreationResultPanel.field_rb &&
               AccountCreationResultPanel.field_rb.field_b) {
-              oj.a(-93);
+              oj.exitFullscreenAndRestoreCanvas(-93);
               GameScreen.field_b.showDialog((byte) -84, new FullscreenStatusDialog(GameScreen.field_b, DelegatingCanvas.field_b));
             }
             return;

@@ -483,10 +483,10 @@ final class ActiveLevel extends LevelGrid {
           }
           var8Lifetime2 = DisplayNameSelectionPanel.font.stringWidth(DirectByteStorage.field_f);
           DisplayNameSelectionPanel.font.setColours(8, -1);
-          DisplayNameSelectionPanel.font.drawTextRunWithOffsets(DirectByteStorage.field_f, 466 + (-var8Lifetime2 + j.field_b[0].field_s >> 1), -20 + var6, (int[]) null, ProgressMessageDialog.field_fb);
+          DisplayNameSelectionPanel.font.drawTextRunWithOffsets(DirectByteStorage.field_f, 466 + (-var8Lifetime2 + AccountNameValidationResult.field_b[0].field_s >> 1), -20 + var6, (int[]) null, ProgressMessageDialog.field_fb);
         }
         if (0 != this.field_s) {
-          j.field_b[1].drawTransparent(466, var6);
+          AccountNameValidationResult.field_b[1].drawTransparent(466, var6);
           cl.a(NameSuggestionsPanel.field_L, 457, 124, var6 + 71, 176, 4);
           var7Lifetime1 = this.field_s;
           var8Lifetime1 = EmailLoginCredentials.countSetBits(var7Lifetime1, -1);
@@ -520,10 +520,10 @@ final class ActiveLevel extends LevelGrid {
             bb.field_b[var11].drawQuarterSize(467, 26 + (81 + var13));
             DisplayNameSelectionPanel.font.drawParagraph(wa.field_k[var11], 499, 10 + (var13 + 71) + 26, 124, 1000, 4, -1, 0, 0, 25);
           }
-          j.field_b[2].drawTransparent(466, var6);
+          AccountNameValidationResult.field_b[2].drawTransparent(466, var6);
           return;
         }
-        j.field_b[0].drawTransparent(466, var6);
+        AccountNameValidationResult.field_b[0].drawTransparent(466, var6);
         return;
     }
 
@@ -1284,7 +1284,7 @@ final class ActiveLevel extends LevelGrid {
         if (param0) {
           return;
         }
-        DisplayNameSelectionPanel.font.drawString(LevelView.field_r + this.level.levelIndex + u.field_k, 471, 118, 5, -1);
+        DisplayNameSelectionPanel.font.drawString(LevelView.field_r + this.level.levelIndex + TrackAnimationParticle.field_k, 471, 118, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(this.level.name, 622, 118, 5, -1);
     }
 
@@ -1346,7 +1346,7 @@ final class ActiveLevel extends LevelGrid {
           if (ba.a(param1, false)) {
             return false;
           }
-          if (ac.a(param1, -23797)) {
+          if (ac.hasInvalidPasswordLength(param1, -23797)) {
             return false;
           }
           if (param2.length() == 0) {
@@ -1890,7 +1890,7 @@ final class ActiveLevel extends LevelGrid {
             } else {
               AsyncRequest.field_r = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -75, new String[]{Integer.toString(var1)}, PacketBuffer.field_l);
             }
-            AsyncRequest.field_r = TextHotspotBounds.a(116, new CharSequence[]{(CharSequence) ((Object) AsyncRequest.field_r), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) MouseInputHandler.field_e)});
+            AsyncRequest.field_r = TextHotspotBounds.concatenateText(116, new CharSequence[]{(CharSequence) ((Object) AsyncRequest.field_r), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) MouseInputHandler.field_e)});
           }
           kb.field_a.closeDialog(20252);
           r.f(-635);

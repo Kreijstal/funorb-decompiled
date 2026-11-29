@@ -121,7 +121,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException var3 = null;
         try {
           RotarySelectorRenderer.field_k = false;
-          u.field_i = false;
+          TrackAnimationParticle.field_i = false;
           if (kb.field_a != null &&
             kb.field_a.field_E) {
             var3_int = 1;
@@ -135,11 +135,11 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               LevelView.field_y.setAccountAndClearPassword((byte) 114, qg.field_c);
             }
             if (param1 == 10) {
-              pl.a(0);
+              pl.showDisplayNameSelection(0);
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (u.field_i) {
+              if (TrackAnimationParticle.field_i) {
                 param2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -73, new String[]{param2}, od.field_b);
               }
               if (ArchiveIndex.field_h) {
@@ -185,7 +185,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param0);
-          var3 = BufferedCacheFile.a(-67, var5);
+          var3 = BufferedCacheFile.getDisplayNameValidationError(-67, var5);
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;

@@ -6,7 +6,7 @@ final class DirectByteStorage extends ByteStorage {
     private java.nio.ByteBuffer buffer;
     static String field_f;
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, int param6, int param7, Sprite[] param8, int param9, int param10, int param11, Sprite[] param12, int param13, BitmapFont param14, int param15, int param16, int param17, int param18, BitmapFont param19, int param20) {
+    final static void configureInterfaceThemeFromFrameSprites(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, int param6, int param7, Sprite[] param8, int param9, int param10, int param11, Sprite[] param12, int param13, BitmapFont param14, int param15, int param16, int param17, int param18, BitmapFont param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

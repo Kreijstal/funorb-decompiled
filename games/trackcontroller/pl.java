@@ -7,7 +7,7 @@ final class pl {
     static String field_d;
     static int[] field_a;
 
-    private final static boolean a(byte param0, CharSequence param1, boolean param2) {
+    private final static boolean isValidDisplayName(byte param0, CharSequence param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -50,7 +50,7 @@ final class pl {
         }
     }
 
-    final static void a(int param0) {
+    final static void showDisplayNameSelection(int param0) {
         if (null != kb.field_a) {
           kb.field_a.closeDialog(20252);
         }
@@ -61,7 +61,7 @@ final class pl {
         GameApplet.field_g.replaceContent(HyperlinkRenderer.field_d, -113);
     }
 
-    final static void b(int param0) {
+    final static void handleLeaderboardResponsePacket(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -169,7 +169,7 @@ final class pl {
                     }
                   }
                   if (var21 != null &&
-                    TextLayout.a(false, var21)) {
+                    TextLayout.matchesLocalDisplayName(false, var21)) {
                     var8[1][var13] = IntrusiveDequeCursor.field_a;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -232,7 +232,7 @@ final class pl {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, byte[] param4) {
+    final static void groupMeshFacesByPriority(int[] param0, int param1, int param2, int param3, byte[] param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -316,9 +316,9 @@ final class pl {
         try {
           if (param0 <= 37) {
             var3 = (byte[]) null;
-            pl.a((int[]) null, -51, 81, -104, (byte[]) null);
+            pl.groupMeshFacesByPriority((int[]) null, -51, 81, -104, (byte[]) null);
           }
-          stackIn_3_0 = pl.a((byte) -110, param1, false);
+          stackIn_3_0 = pl.isValidDisplayName((byte) -110, param1, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

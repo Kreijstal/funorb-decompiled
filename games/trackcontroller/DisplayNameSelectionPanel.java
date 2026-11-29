@@ -263,7 +263,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     final static void j(int param0) {
         IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(param0 + param0);
         CharSequence var2 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
-        dd.field_p = r.a(var2, param0 - 11133);
+        dd.field_p = r.normalizeAccountName(var2, param0 - 11133);
     }
 
     final boolean handleKey(byte param0, char param1, UiWidget param2, int param3) {

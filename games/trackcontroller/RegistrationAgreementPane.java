@@ -195,8 +195,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               for (var5_int = 0; ConfirmedEmailAvailabilityValidator.field_o > var5_int; var5_int++) {
                 HyperlinkRenderer.field_a.payload[var5_int] = var4_ref_wa.field_m[var5_int];
               }
-              o.field_a = u.field_o;
-              u.field_o = DropTargetWidgetContainer.field_L;
+              o.field_a = TrackAnimationParticle.field_o;
+              TrackAnimationParticle.field_o = DropTargetWidgetContainer.field_L;
               DropTargetWidgetContainer.field_L = uk.field_c;
               uk.field_c = var4_ref_wa.field_i;
               return true;
@@ -216,8 +216,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               return false;
             }
             if (s.field_b == 0) {
-              o.field_a = u.field_o;
-              u.field_o = DropTargetWidgetContainer.field_L;
+              o.field_a = TrackAnimationParticle.field_o;
+              TrackAnimationParticle.field_o = DropTargetWidgetContainer.field_L;
               DropTargetWidgetContainer.field_L = uk.field_c;
               uk.field_c = AccountRegistrationPanel.field_K;
               AccountRegistrationPanel.field_K = -1;

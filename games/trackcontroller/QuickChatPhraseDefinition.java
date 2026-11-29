@@ -223,7 +223,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           }
           var2_int = -100 % ((-10 - param0) / 50);
           var7 = (CharSequence) ((Object) param1);
-          var3 = r.a(var7, -11133);
+          var3 = r.normalizeAccountName(var7, -11133);
           if (var3 == null) {
             stackIn_10_0 = null;
             return (SocialContactEntry) (stackIn_10_0);
@@ -234,7 +234,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               return null;
             }
             var8 = (CharSequence) ((Object) var4.field_jb);
-            var5 = r.a(var8, -11133);
+            var5 = r.normalizeAccountName(var8, -11133);
             if (!var5.equals(var3)) {
               var4 = (SocialContactEntry) (ag.field_d.nextNodeWithMatchingKey(-1));
               continue;

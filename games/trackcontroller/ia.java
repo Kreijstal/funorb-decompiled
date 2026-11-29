@@ -50,7 +50,7 @@ final class ia {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
-          if (!LabeledWidgetContainer.field_Q.b((byte) 121)) {
+          if (!LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 121)) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }

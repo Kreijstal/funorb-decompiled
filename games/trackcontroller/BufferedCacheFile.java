@@ -164,7 +164,7 @@ final class BufferedCacheFile {
         }
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String getDisplayNameValidationError(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -214,11 +214,11 @@ final class BufferedCacheFile {
         this.flush(-120);
         this.field_m.close(-31576);
         if (param0 != 0) {
-          BufferedCacheFile.c(57);
+          BufferedCacheFile.getConfiguredTickRate(57);
         }
     }
 
-    final static int c(int param0) {
+    final static int getConfiguredTickRate(int param0) {
         if (param0 != -14496) {
           BufferedCacheFile.clearStaticReferences(-115);
         }

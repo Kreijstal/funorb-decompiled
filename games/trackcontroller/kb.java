@@ -12,21 +12,21 @@ final class kb {
     final static void a(boolean param0, int param1, int param2) {
         if (param0) {
           kb.a(true, -128, -84);
-          if (uh.field_b[param2] == null) {
+          if (MidiInstrumentEnvelope.field_b[param2] == null) {
             return;
           }
-          if (uh.field_b[param2].isLinked(10000536)) {
-            fe.a(uh.field_b[param2], 2);
+          if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
+            fe.a(MidiInstrumentEnvelope.field_b[param2], 2);
             SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
             return;
           }
           return;
         }
-        if (uh.field_b[param2] == null) {
+        if (MidiInstrumentEnvelope.field_b[param2] == null) {
           return;
         }
-        if (uh.field_b[param2].isLinked(10000536)) {
-          fe.a(uh.field_b[param2], 2);
+        if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
+          fe.a(MidiInstrumentEnvelope.field_b[param2], 2);
           SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
           return;
         }

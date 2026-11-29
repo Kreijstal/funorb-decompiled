@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PackedTrackCellDirection extends IntrusiveNode {
-    static oi field_j;
+    static EmailValidationResult field_j;
     static ba field_m;
     int field_l;
     static String field_k;
@@ -52,7 +52,7 @@ final class PackedTrackCellDirection extends IntrusiveNode {
     }
 
     static {
-        field_j = new oi();
+        field_j = new EmailValidationResult();
         field_m = new ba();
         field_k = "We closed the connection because the game was left unattended for 20 minutes. Please feel free to reconnect immediately if you are there.";
     }

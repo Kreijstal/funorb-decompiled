@@ -22,7 +22,7 @@ final class MidiVoice extends IntrusiveNode {
     int field_j;
     int field_o;
     int field_w;
-    uh field_k;
+    MidiInstrumentEnvelope field_k;
     int field_G;
     static Sprite field_E;
     int field_r;
@@ -130,17 +130,17 @@ final class MidiVoice extends IntrusiveNode {
         this.field_B = null;
     }
 
-    final static oi a(String param0, int param1) {
+    final static EmailValidationResult a(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        oi var5 = null;
+        EmailValidationResult var5 = null;
         BitmapFont var6 = null;
-        oi stackIn_4_0 = null;
-        oi stackIn_7_0 = null;
-        oi stackIn_12_0 = null;
-        oi stackIn_14_0 = null;
+        EmailValidationResult stackIn_4_0 = null;
+        EmailValidationResult stackIn_7_0 = null;
+        EmailValidationResult stackIn_12_0 = null;
+        EmailValidationResult stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -159,9 +159,9 @@ final class MidiVoice extends IntrusiveNode {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = tf.a(0, var3);
+            var5 = tf.validateEmailLocalPart(0, var3);
             if (var5 == null) {
-              stackIn_14_0 = jd.a(var4, 255);
+              stackIn_14_0 = jd.validateEmailDomain(var4, 255);
               return stackIn_14_0;
             }
             stackIn_12_0 = var5;

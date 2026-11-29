@@ -31,12 +31,12 @@ final class r extends IntrusiveNode {
 
     final static boolean b(boolean param0) {
         if (!param0) {
-          r.e(-40);
+          r.getAudioBufferDurationMillis(-40);
         }
-        return !LabeledWidgetContainer.field_Q.b((byte) 92) ? true : false;
+        return !LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 92) ? true : false;
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeAccountName(CharSequence param0, int param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         String stackIn_10_0 = null;
@@ -114,14 +114,14 @@ final class r extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          j.detachKeyboardListeners((java.awt.Component) ((Object) param1), 103);
+          AccountNameValidationResult.detachKeyboardListeners((java.awt.Component) ((Object) param1), 103);
           fb.detachMouseListeners(param0 + 32539, (java.awt.Component) ((Object) param1));
           if (param0 != -32652) {
             field_i = (BufferedSocket) null;
@@ -144,7 +144,7 @@ final class r extends IntrusiveNode {
         }
     }
 
-    final static int e(int param0) {
+    final static int getAudioBufferDurationMillis(int param0) {
         if (param0 != -12364) {
           return -34;
         }

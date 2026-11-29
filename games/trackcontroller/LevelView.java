@@ -19,7 +19,7 @@ final class LevelView extends LevelGrid {
     private IntrusiveDeque field_x;
     private boolean field_E;
     private int field_A;
-    private u field_p;
+    private TrackAnimationParticle field_p;
 
     final void a(boolean param0) {
         int var2 = 0;
@@ -34,10 +34,10 @@ final class LevelView extends LevelGrid {
           var2 = he.field_e.nextInt() & 16777215;
           this.field_A = this.tickCount + 8 + EmailLoginCredentials.countSetBits(var2, -1);
         }
-        u var4 = (u) (this.field_x.first(2));
+        TrackAnimationParticle var4 = (TrackAnimationParticle) (this.field_x.first(2));
         while (var4 != null) {
-          var4.d(18132);
-          var4 = (u) (this.field_x.next(10));
+          var4.drawTrackAnimationParticle(18132);
+          var4 = (TrackAnimationParticle) (this.field_x.next(10));
         }
     }
 
@@ -102,7 +102,7 @@ final class LevelView extends LevelGrid {
         }
     }
 
-    final static BinaryBitmapFont a(int param0, byte[] param1) {
+    final static BinaryBitmapFont createBitmapFontFromDecodedGlyphs(int param0, byte[] param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -116,7 +116,7 @@ final class LevelView extends LevelGrid {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param1, ka.field_f, vb.field_a, PendingAchievementSubmission.field_p, j.field_f, qk.field_M);
+          var2 = new BinaryBitmapFont(param1, ka.field_f, vb.field_a, PendingAchievementSubmission.field_p, AccountNameValidationResult.field_f, qk.field_M);
           if (param0 != -502) {
             field_v = 93;
           }
@@ -267,18 +267,18 @@ final class LevelView extends LevelGrid {
         boolean stackIn_48_1 = false;
         int var3;
         int var4;
-        u var5;
+        TrackAnimationParticle var5;
         var4 = TrackController.field_F ? 1 : 0;
         super.tick(param0, 101);
         if (param1 < 72) {
           return;
         }
-        var5 = (u) (this.field_x.first(2));
+        var5 = (TrackAnimationParticle) (this.field_x.first(2));
         while (var5 != null) {
-          if (!var5.e(0)) {
+          if (!var5.advanceParticleAnimation(0)) {
             var5.unlink(-26);
           }
-          var5 = (u) (this.field_x.next(10));
+          var5 = (TrackAnimationParticle) (this.field_x.next(10));
         }
         if (!this.field_q) {
           return;
@@ -399,7 +399,7 @@ final class LevelView extends LevelGrid {
         }
         if (param2 != 16384) {
           var12 = (byte[]) null;
-          LevelView.a(-59, (byte[]) null);
+          LevelView.createBitmapFontFromDecodedGlyphs(-59, (byte[]) null);
         }
         var8Lifetime1 = (-var7Lifetime1 + 9) * var7Lifetime1 / 2 + (var6Lifetime1 - 1);
         var9 = 1 << var8Lifetime1;

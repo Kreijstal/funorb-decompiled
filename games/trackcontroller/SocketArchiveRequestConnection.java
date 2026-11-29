@@ -21,7 +21,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
           if (param2 > -108) {
             SocketArchiveRequestConnection.a(79, (byte) -19);
           }
-          stackIn_3_0 = bd.a(-31085, PcmSampleStream.createForPlaybackRate(param0, 100, param1));
+          stackIn_3_0 = bd.registerSoundEffectStream(-31085, PcmSampleStream.createForPlaybackRate(param0, 100, param1));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -90,7 +90,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             if (SoundCache.field_a == gk.field_a) {
               if (param1) {
                 var10 = (String) null;
-                AccountNameAvailabilityValidator.field_o = ie.a(ClientException.field_e, param3, false, (String) null, (byte) -119);
+                AccountNameAvailabilityValidator.field_o = ie.createLoginCredentials(ClientException.field_e, param3, false, (String) null, (byte) -119);
               } else {
                 AccountNameAvailabilityValidator.field_o = LoginPanel.a(20, false, param3, param2);
               }
@@ -176,7 +176,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
               IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(0);
               var11 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
-              dd.field_p = r.a(var11, -11133);
+              dd.field_p = r.normalizeAccountName(var11, -11133);
               si.field_d = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               SoundCache.field_a = ka.field_b;
               if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) != NameSuggestionsPanel.field_M) {

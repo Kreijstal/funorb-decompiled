@@ -5,7 +5,7 @@ final class bd {
     static String[] field_a;
     static GzipDecompressor field_b;
 
-    final static PcmSoundEffectVolumeEntry a(int param0, PcmSampleStream param1) {
+    final static PcmSoundEffectVolumeEntry registerSoundEffectStream(int param0, PcmSampleStream param1) {
         PcmSoundEffectVolumeEntry var2 = null;
         RuntimeException var2_ref = null;
         PcmSoundEffectVolumeEntry stackIn_2_0 = null;
