@@ -16,7 +16,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static int[] field_qb;
     private boolean field_hb;
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, byte param4) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;

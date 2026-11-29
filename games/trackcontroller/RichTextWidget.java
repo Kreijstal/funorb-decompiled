@@ -179,7 +179,7 @@ class RichTextWidget extends ButtonWidget {
           var7 = var5.getTextOriginX(param1, (UiWidget) (this), 0);
           var8 = var5.getTextOriginY((UiWidget) (this), -62, param2);
           do {
-            BufferedSocket.a(var6.field_m + 2, -28846, 2 + var6.field_k, var8 - (-var6.field_r + 2), -2 + (var7 + var6.field_n));
+            BufferedSocket.drawClippedDottedRectangle(var6.field_m + 2, -28846, 2 + var6.field_k, var8 - (-var6.field_r + 2), -2 + (var7 + var6.field_n));
             var6 = var6.field_j;
           } while (var6 != null);
         }

@@ -2790,7 +2790,7 @@ class LinkTextWidget extends InteractiveWidget {
             var8 = var6.getTextOriginX(param3, 0, (UiWidget) (this));
             var9 = var6.getTextOriginY((UiWidget) (this), param1, (byte) -54);
             do {
-              uv.a(var7.field_k + 2, -2 + var9 + var7.field_h, var7.field_j + 2, var8 + var7.field_f - 2, false);
+              uv.drawClippedDottedRectangle(var7.field_k + 2, -2 + var9 + var7.field_h, var7.field_j + 2, var8 + var7.field_f - 2, false);
               var7 = var7.field_i;
             } while (null != var7);
             return;

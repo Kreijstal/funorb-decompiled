@@ -67,7 +67,7 @@ final class fe implements WidgetRenderer {
             var8.drawAdditive(var6_int - (-1 - (param3.field_j - var8.field_r >> 1)), (param3.field_v - var8.field_x >> 1) + (var7 + 1), 256);
           }
           if (param3.isFocused(18337)) {
-            TriangleMesh.a(param3.field_v - 4, var7 + 2, 2 + var6_int, 1, param3.field_j - 4);
+            TriangleMesh.drawClippedDottedRectangle(param3.field_v - 4, var7 + 2, 2 + var6_int, 1, param3.field_j - 4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

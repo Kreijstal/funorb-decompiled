@@ -202,7 +202,7 @@ final class ArrayBlockSupport {
         }
     }
 
-    final static void a(boolean[] param0, int param1, boolean[] param2, int param3, int param4) {
+    final static void copyBooleanArrayRange(boolean[] param0, int param1, boolean[] param2, int param3, int param4) {
         if (param0 != param2) {
           param4 = param4 + param1;
           param4 -= 7;

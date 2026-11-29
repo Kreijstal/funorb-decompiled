@@ -28,7 +28,7 @@ final class fi implements WidgetRenderer {
           if (!param2.isFocused(-81)) {
             return;
           }
-          wh.a(-4 + param2.field_m, false, var6_int + 2, param2.field_r - 4, var7 + 2);
+          wh.drawClippedDottedRectangle(-4 + param2.field_m, false, var6_int + 2, param2.field_r - 4, var7 + 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

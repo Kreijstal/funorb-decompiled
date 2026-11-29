@@ -57,7 +57,7 @@ final class ce {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, int param4) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -209,7 +209,7 @@ final class ce {
         try {
           var9 = new PacketBuffer(param1);
           if (param0 != 1) {
-            ce.a(76, 80, 93, -121, -34);
+            ce.drawClippedDottedRectangle(76, 80, 93, -121, -34);
           }
           var3 = var9.readUnsignedByte(31760);
           var4 = var9.readInt(-4);

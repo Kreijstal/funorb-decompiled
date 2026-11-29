@@ -54,7 +54,7 @@ final class qc implements WidgetRenderer {
             } else {
               var10 = var10 + (-var8 + param2.field_r);
             }
-            wh.a(4 + var7, false, var9 - 2, var8, var10 + 2);
+            wh.drawClippedDottedRectangle(4 + var7, false, var9 - 2, var8, var10 + 2);
           }
           if (param3 == -4394) {
             return;

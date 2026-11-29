@@ -3716,6 +3716,14 @@
       "renamedSymbol": "M:ArrayBlockSupport.copyByteRange([BI[BII)V"
     },
     {
+      "symbol": "M:dk.a([DI[DII)V",
+      "originalName": "a",
+      "to": "copyDoubleArrayRange",
+      "evidence": "Source-purpose review: Copies an array range using forward or backward traversal according to the aliasing and overlap of the two ranges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArrayBlockSupport.copyDoubleArrayRange([DI[DII)V"
+    },
+    {
       "symbol": "M:dk.a([III)V",
       "originalName": "a",
       "to": "clearInts",
@@ -3738,6 +3746,14 @@
       "evidence": "Source-purpose review: Copies an integer range between arrays, copying backward when the source and destination overlap in the same array.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ArrayBlockSupport.copyIntRange([II[III)V"
+    },
+    {
+      "symbol": "M:dk.a([JI[JII)V",
+      "originalName": "a",
+      "to": "copyLongArrayRange",
+      "evidence": "Source-purpose review: Copies an array range using forward or backward traversal according to the aliasing and overlap of the two ranges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArrayBlockSupport.copyLongArrayRange([JI[JII)V"
     },
     {
       "symbol": "M:dk.a([Ljava/lang/Object;I[Ljava/lang/Object;II)V",
@@ -5770,6 +5786,14 @@
       "evidence": "Source-purpose review: Declares the callback that receives viewport resize requests from the sizing controller.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ViewportResizeListener.resizeViewport(III)V"
+    },
+    {
+      "symbol": "M:he.a(IIIII)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:he.drawClippedDottedRectangle(IIIII)V"
     },
     {
       "symbol": "M:he.a(ILjava/lang/String;)Ldn;",
@@ -94258,7 +94282,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#0",
-      "renamedSymbol": "L:he.a(IIIII)V#0",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -94269,7 +94293,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#1",
-      "renamedSymbol": "L:he.a(IIIII)V#1",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -94280,7 +94304,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#10",
-      "renamedSymbol": "L:he.a(IIIII)V#10",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -94291,7 +94315,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#11",
-      "renamedSymbol": "L:he.a(IIIII)V#11",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -94302,7 +94326,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#12",
-      "renamedSymbol": "L:he.a(IIIII)V#12",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -94313,7 +94337,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#13",
-      "renamedSymbol": "L:he.a(IIIII)V#13",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -94324,7 +94348,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#14",
-      "renamedSymbol": "L:he.a(IIIII)V#14",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -94335,7 +94359,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#15",
-      "renamedSymbol": "L:he.a(IIIII)V#15",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -94346,7 +94370,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#16",
-      "renamedSymbol": "L:he.a(IIIII)V#16",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -94357,7 +94381,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#17",
-      "renamedSymbol": "L:he.a(IIIII)V#17",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -94368,7 +94392,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#18",
-      "renamedSymbol": "L:he.a(IIIII)V#18",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -94379,7 +94403,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#19",
-      "renamedSymbol": "L:he.a(IIIII)V#19",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -94390,7 +94414,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#2",
-      "renamedSymbol": "L:he.a(IIIII)V#2",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -94401,7 +94425,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#20",
-      "renamedSymbol": "L:he.a(IIIII)V#20",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -94412,7 +94436,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#21",
-      "renamedSymbol": "L:he.a(IIIII)V#21",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -94423,7 +94447,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#3",
-      "renamedSymbol": "L:he.a(IIIII)V#3",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "stackIn_15_0",
       "renamedName": "stackIn_15_0",
       "declaration": {
@@ -94434,7 +94458,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#4",
-      "renamedSymbol": "L:he.a(IIIII)V#4",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -94445,7 +94469,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#5",
-      "renamedSymbol": "L:he.a(IIIII)V#5",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -94456,7 +94480,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#6",
-      "renamedSymbol": "L:he.a(IIIII)V#6",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -94467,7 +94491,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#7",
-      "renamedSymbol": "L:he.a(IIIII)V#7",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -94478,7 +94502,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#8",
-      "renamedSymbol": "L:he.a(IIIII)V#8",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -94489,7 +94513,7 @@
     },
     {
       "symbol": "L:he.a(IIIII)V#9",
-      "renamedSymbol": "L:he.a(IIIII)V#9",
+      "renamedSymbol": "L:he.drawClippedDottedRectangle(IIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -223651,9 +223675,9 @@
     },
     {
       "symbol": "M:dk.a([DI[DII)V",
-      "renamedSymbol": "M:ArrayBlockSupport.a([DI[DII)V",
+      "renamedSymbol": "M:ArrayBlockSupport.copyDoubleArrayRange([DI[DII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "copyDoubleArrayRange",
       "declaration": {
         "file": "dk.java",
         "start": 1598,
@@ -223695,9 +223719,9 @@
     },
     {
       "symbol": "M:dk.a([JI[JII)V",
-      "renamedSymbol": "M:ArrayBlockSupport.a([JI[JII)V",
+      "renamedSymbol": "M:ArrayBlockSupport.copyLongArrayRange([JI[JII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "copyLongArrayRange",
       "declaration": {
         "file": "dk.java",
         "start": 14419,
@@ -228403,9 +228427,9 @@
     },
     {
       "symbol": "M:he.a(IIIII)V",
-      "renamedSymbol": "M:he.a(IIIII)V",
+      "renamedSymbol": "M:he.drawClippedDottedRectangle(IIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "he.java",
         "start": 4265,
@@ -259643,7 +259667,7 @@
     },
     {
       "symbol": "P:dk.a([DI[DII)V#0",
-      "renamedSymbol": "P:ArrayBlockSupport.a([DI[DII)V#0",
+      "renamedSymbol": "P:ArrayBlockSupport.copyDoubleArrayRange([DI[DII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259654,7 +259678,7 @@
     },
     {
       "symbol": "P:dk.a([DI[DII)V#1",
-      "renamedSymbol": "P:ArrayBlockSupport.a([DI[DII)V#1",
+      "renamedSymbol": "P:ArrayBlockSupport.copyDoubleArrayRange([DI[DII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259665,7 +259689,7 @@
     },
     {
       "symbol": "P:dk.a([DI[DII)V#2",
-      "renamedSymbol": "P:ArrayBlockSupport.a([DI[DII)V#2",
+      "renamedSymbol": "P:ArrayBlockSupport.copyDoubleArrayRange([DI[DII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259676,7 +259700,7 @@
     },
     {
       "symbol": "P:dk.a([DI[DII)V#3",
-      "renamedSymbol": "P:ArrayBlockSupport.a([DI[DII)V#3",
+      "renamedSymbol": "P:ArrayBlockSupport.copyDoubleArrayRange([DI[DII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -259687,7 +259711,7 @@
     },
     {
       "symbol": "P:dk.a([DI[DII)V#4",
-      "renamedSymbol": "P:ArrayBlockSupport.a([DI[DII)V#4",
+      "renamedSymbol": "P:ArrayBlockSupport.copyDoubleArrayRange([DI[DII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -259830,7 +259854,7 @@
     },
     {
       "symbol": "P:dk.a([JI[JII)V#0",
-      "renamedSymbol": "P:ArrayBlockSupport.a([JI[JII)V#0",
+      "renamedSymbol": "P:ArrayBlockSupport.copyLongArrayRange([JI[JII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259841,7 +259865,7 @@
     },
     {
       "symbol": "P:dk.a([JI[JII)V#1",
-      "renamedSymbol": "P:ArrayBlockSupport.a([JI[JII)V#1",
+      "renamedSymbol": "P:ArrayBlockSupport.copyLongArrayRange([JI[JII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259852,7 +259876,7 @@
     },
     {
       "symbol": "P:dk.a([JI[JII)V#2",
-      "renamedSymbol": "P:ArrayBlockSupport.a([JI[JII)V#2",
+      "renamedSymbol": "P:ArrayBlockSupport.copyLongArrayRange([JI[JII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259863,7 +259887,7 @@
     },
     {
       "symbol": "P:dk.a([JI[JII)V#3",
-      "renamedSymbol": "P:ArrayBlockSupport.a([JI[JII)V#3",
+      "renamedSymbol": "P:ArrayBlockSupport.copyLongArrayRange([JI[JII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -259874,7 +259898,7 @@
     },
     {
       "symbol": "P:dk.a([JI[JII)V#4",
-      "renamedSymbol": "P:ArrayBlockSupport.a([JI[JII)V#4",
+      "renamedSymbol": "P:ArrayBlockSupport.copyLongArrayRange([JI[JII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -270764,7 +270788,7 @@
     },
     {
       "symbol": "P:he.a(IIIII)V#0",
-      "renamedSymbol": "P:he.a(IIIII)V#0",
+      "renamedSymbol": "P:he.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -270775,7 +270799,7 @@
     },
     {
       "symbol": "P:he.a(IIIII)V#1",
-      "renamedSymbol": "P:he.a(IIIII)V#1",
+      "renamedSymbol": "P:he.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -270786,7 +270810,7 @@
     },
     {
       "symbol": "P:he.a(IIIII)V#2",
-      "renamedSymbol": "P:he.a(IIIII)V#2",
+      "renamedSymbol": "P:he.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -270797,7 +270821,7 @@
     },
     {
       "symbol": "P:he.a(IIIII)V#3",
-      "renamedSymbol": "P:he.a(IIIII)V#3",
+      "renamedSymbol": "P:he.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -270808,7 +270832,7 @@
     },
     {
       "symbol": "P:he.a(IIIII)V#4",
-      "renamedSymbol": "P:he.a(IIIII)V#4",
+      "renamedSymbol": "P:he.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -350488,7 +350512,7 @@
       "original": "dk.java",
       "renamed": "ArrayBlockSupport.java",
       "inputSha256": "ba8cc5202112506c3e736370263cff364a9781bd51d8d84919331266ea7acc45",
-      "outputSha256": "2c39e506e10f6eb74a3576c302845ff38c71b4d348a0c736c889c293330046f5",
+      "outputSha256": "932392a0d46f400cb853a0b853f0295c54ebc13542307ecd5990d8a84ce1e8a4",
       "edits": [
         {
           "start": 50,
@@ -350496,6 +350520,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 1598,
+          "end": 1599,
+          "symbol": "M:dk.a([DI[DII)V",
+          "original": "a",
+          "renamed": "copyDoubleArrayRange"
         },
         {
           "start": 3706,
@@ -350524,6 +350555,13 @@
           "symbol": "M:dk.a([II[III)V",
           "original": "a",
           "renamed": "copyIntRange"
+        },
+        {
+          "start": 14419,
+          "end": 14420,
+          "symbol": "M:dk.a([JI[JII)V",
+          "original": "a",
+          "renamed": "copyLongArrayRange"
         },
         {
           "start": 16523,
@@ -376455,7 +376493,7 @@
       "original": "he.java",
       "renamed": "he.java",
       "inputSha256": "c39de15db143345dc9c18b9b7b3aea9608b109b3cf092f09e74520be74d6723c",
-      "outputSha256": "aa6d23f86a3e0b25709d4b8d9eff715fedd5c89f1fa12e3f4cc3247166ff554a",
+      "outputSha256": "f947cb098adfc5c8770c0ac11520fb7d1f503bc61d23f40b80365e22fe505749",
       "edits": [
         {
           "start": 122,
@@ -376568,6 +376606,13 @@
           "symbol": "M:rb.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapThrowable"
+        },
+        {
+          "start": 4265,
+          "end": 4266,
+          "symbol": "M:he.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 5113,
@@ -379654,7 +379699,7 @@
       "original": "hl.java",
       "renamed": "hl.java",
       "inputSha256": "5d68e0b16043eefec5530164beddd6dd7348a47b289260203f498a6fb0e277e0",
-      "outputSha256": "4a43710a48107643c254c2388d29977ac27514bebc685f7bbe8fc780509e2bc3",
+      "outputSha256": "56e1dd79b61c46e8760e567fc38d1583c4ea6f54d596e254a0b646829e785f32",
       "edits": [
         {
           "start": 156,
@@ -379685,11 +379730,25 @@
           "renamed": "ArrayBlockSupport"
         },
         {
+          "start": 1465,
+          "end": 1466,
+          "symbol": "M:dk.a([DI[DII)V",
+          "original": "a",
+          "renamed": "copyDoubleArrayRange"
+        },
+        {
           "start": 1723,
           "end": 1725,
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 1726,
+          "end": 1727,
+          "symbol": "M:dk.a([DI[DII)V",
+          "original": "a",
+          "renamed": "copyDoubleArrayRange"
         },
         {
           "start": 1844,
@@ -387631,7 +387690,7 @@
       "original": "je.java",
       "renamed": "je.java",
       "inputSha256": "3751336b6885959d4ee78477879e6684b4f9557a1764f7e73576b9eca6837b60",
-      "outputSha256": "00a0dcd8163df3734e2baa3b028f8b9826cc5473c87c26758432bf805c7d38ff",
+      "outputSha256": "9f9904f5f27b89c5751ece7f0f7c261225717d53d032cdeabd9f802243d8803a",
       "edits": [
         {
           "start": 64,
@@ -387793,6 +387852,13 @@
           "symbol": "F:gm.field_o:I",
           "original": "field_o",
           "renamed": "height"
+        },
+        {
+          "start": 2071,
+          "end": 2072,
+          "symbol": "M:he.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 2668,
@@ -392974,7 +393040,7 @@
       "original": "kb.java",
       "renamed": "kb.java",
       "inputSha256": "ccbbc079815443fb7545e58425228a95c8ba0b00ba2159f0a5f7daa20f1c8872",
-      "outputSha256": "324404a666107bd93f5d64f4436e9eab292fbe99ea30489aaed7786d0afeaa85",
+      "outputSha256": "4537fa2aaf1c015a62ae3222d8708fe16efd9580d293559de48d4d2a85ac8b25",
       "edits": [
         {
           "start": 64,
@@ -393108,6 +393174,13 @@
           "symbol": "M:gm.g(I)Z",
           "original": "g",
           "renamed": "isFocused"
+        },
+        {
+          "start": 1559,
+          "end": 1560,
+          "symbol": "M:he.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 1582,
@@ -434970,7 +435043,7 @@
       "original": "rb.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "cc570a51953517ba5b46380e7a633a6e22b74850adbf5f79b7affaa718f0b908",
-      "outputSha256": "60eaa12283c5b63c01950082e363e33febd2ad46c00c812acba49de27989bb6f",
+      "outputSha256": "01043bb5829374b268705d01e5740d14acd9d1f63742c9dfeb7d75b878f1f7e6",
       "edits": [
         {
           "start": 44,
@@ -435356,6 +435429,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 6519,
+          "end": 6520,
+          "symbol": "M:he.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 6730,
@@ -451818,7 +451898,7 @@
       "original": "ti.java",
       "renamed": "ti.java",
       "inputSha256": "f113a9ba2c3e2095b98d0c86d88e3c4d2ff440e916186a44be76ff89dd0ac03d",
-      "outputSha256": "3465d8669de4f012b796914add39f251de8217496dbbb87bec47eb5eb05d7892",
+      "outputSha256": "d5de8f9e9ad20c505cc357c81ee562446e1229e8ce08f0fa972a4d9995353126",
       "edits": [
         {
           "start": 90,
@@ -451961,11 +452041,25 @@
           "renamed": "ArrayBlockSupport"
         },
         {
+          "start": 4362,
+          "end": 4363,
+          "symbol": "M:dk.a([JI[JII)V",
+          "original": "a",
+          "renamed": "copyLongArrayRange"
+        },
+        {
           "start": 4615,
           "end": 4617,
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 4618,
+          "end": 4619,
+          "symbol": "M:dk.a([JI[JII)V",
+          "original": "a",
+          "renamed": "copyLongArrayRange"
         },
         {
           "start": 5027,
@@ -452012,6 +452106,13 @@
           "renamed": "ArrayBlockSupport"
         },
         {
+          "start": 5665,
+          "end": 5666,
+          "symbol": "M:dk.a([JI[JII)V",
+          "original": "a",
+          "renamed": "copyLongArrayRange"
+        },
+        {
           "start": 5782,
           "end": 5783,
           "symbol": "M:ei.f(I)Lq;",
@@ -452045,6 +452146,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 6693,
+          "end": 6694,
+          "symbol": "M:dk.a([JI[JII)V",
+          "original": "a",
+          "renamed": "copyLongArrayRange"
         },
         {
           "start": 6810,
@@ -452213,6 +452321,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 9575,
+          "end": 9576,
+          "symbol": "M:dk.a([JI[JII)V",
+          "original": "a",
+          "renamed": "copyLongArrayRange"
         },
         {
           "start": 9646,
@@ -463313,7 +463428,7 @@
       "original": "vg.java",
       "renamed": "vg.java",
       "inputSha256": "42bc2293f0815b794fba7a55974656de55f93b66ee5d83e32fa232764055a95b",
-      "outputSha256": "548f2287f3e2db5e87b3cbeaac55b8932df520e9512762850a655f434a56b5a5",
+      "outputSha256": "3104475ef03e0e89e9c53c36f5215ceaa8aa86ee6f8f6fc1c252626226ed6df3",
       "edits": [
         {
           "start": 77,
@@ -463713,6 +463828,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 17401,
+          "end": 17402,
+          "symbol": "M:dk.a([DI[DII)V",
+          "original": "a",
+          "renamed": "copyDoubleArrayRange"
         },
         {
           "start": 17853,
@@ -472416,10 +472538,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torquing"
     },
-    "rulesSha256": "d5f900b7b9f39ab5775850e0a2ccee2cdb384dfaf8896f7fef6bbe65554c348e",
+    "rulesSha256": "4d77a6cd7b3773cbface4494db9a8695eabfb0c7b952c233ab9869857f21fc34",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "d5b607927334e94f96a23b7311ef60890204fe2a23d66a0571322079a17eec67",
-    "outputTreeSha256": "af33e48f6a3b6d491aa9d2643c4643fcb65a9fb78ef7dc9126aaa9ea2e5bb1f8",
+    "outputTreeSha256": "cbd041741dda9ae6a65d43f86a44fcaae7c0b9d9d67f0ef6b427418ed9ae3ecc",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

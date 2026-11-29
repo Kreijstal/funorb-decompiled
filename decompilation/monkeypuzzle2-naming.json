@@ -5164,6 +5164,14 @@
       "renamedSymbol": "M:hj.createAccountSuccessResult(BZ)LAccountServiceResult;"
     },
     {
+      "symbol": "M:hk.a(IIIII)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:hk.drawClippedDottedRectangle(IIIII)V"
+    },
+    {
       "symbol": "M:hk.b(B)V",
       "originalName": "b",
       "to": "clearStaticReferences",
@@ -84460,7 +84468,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#0",
-      "renamedSymbol": "L:hk.a(IIIII)V#0",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -84471,7 +84479,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#1",
-      "renamedSymbol": "L:hk.a(IIIII)V#1",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -84482,7 +84490,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#10",
-      "renamedSymbol": "L:hk.a(IIIII)V#10",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -84493,7 +84501,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#11",
-      "renamedSymbol": "L:hk.a(IIIII)V#11",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -84504,7 +84512,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#12",
-      "renamedSymbol": "L:hk.a(IIIII)V#12",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -84515,7 +84523,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#13",
-      "renamedSymbol": "L:hk.a(IIIII)V#13",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -84526,7 +84534,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#14",
-      "renamedSymbol": "L:hk.a(IIIII)V#14",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -84537,7 +84545,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#15",
-      "renamedSymbol": "L:hk.a(IIIII)V#15",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -84548,7 +84556,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#16",
-      "renamedSymbol": "L:hk.a(IIIII)V#16",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -84559,7 +84567,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#17",
-      "renamedSymbol": "L:hk.a(IIIII)V#17",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -84570,7 +84578,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#18",
-      "renamedSymbol": "L:hk.a(IIIII)V#18",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -84581,7 +84589,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#19",
-      "renamedSymbol": "L:hk.a(IIIII)V#19",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -84592,7 +84600,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#2",
-      "renamedSymbol": "L:hk.a(IIIII)V#2",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -84603,7 +84611,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#20",
-      "renamedSymbol": "L:hk.a(IIIII)V#20",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -84614,7 +84622,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#21",
-      "renamedSymbol": "L:hk.a(IIIII)V#21",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -84625,7 +84633,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#3",
-      "renamedSymbol": "L:hk.a(IIIII)V#3",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -84636,7 +84644,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#4",
-      "renamedSymbol": "L:hk.a(IIIII)V#4",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -84647,7 +84655,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#5",
-      "renamedSymbol": "L:hk.a(IIIII)V#5",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -84658,7 +84666,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#6",
-      "renamedSymbol": "L:hk.a(IIIII)V#6",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -84669,7 +84677,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#7",
-      "renamedSymbol": "L:hk.a(IIIII)V#7",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -84680,7 +84688,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#8",
-      "renamedSymbol": "L:hk.a(IIIII)V#8",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -84691,7 +84699,7 @@
     },
     {
       "symbol": "L:hk.a(IIIII)V#9",
-      "renamedSymbol": "L:hk.a(IIIII)V#9",
+      "renamedSymbol": "L:hk.drawClippedDottedRectangle(IIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -165134,9 +165142,9 @@
     },
     {
       "symbol": "M:hk.a(IIIII)V",
-      "renamedSymbol": "M:hk.a(IIIII)V",
+      "renamedSymbol": "M:hk.drawClippedDottedRectangle(IIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "hk.java",
         "start": 14643,
@@ -200191,7 +200199,7 @@
     },
     {
       "symbol": "P:hk.a(IIIII)V#0",
-      "renamedSymbol": "P:hk.a(IIIII)V#0",
+      "renamedSymbol": "P:hk.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -200202,7 +200210,7 @@
     },
     {
       "symbol": "P:hk.a(IIIII)V#1",
-      "renamedSymbol": "P:hk.a(IIIII)V#1",
+      "renamedSymbol": "P:hk.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -200213,7 +200221,7 @@
     },
     {
       "symbol": "P:hk.a(IIIII)V#2",
-      "renamedSymbol": "P:hk.a(IIIII)V#2",
+      "renamedSymbol": "P:hk.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -200224,7 +200232,7 @@
     },
     {
       "symbol": "P:hk.a(IIIII)V#3",
-      "renamedSymbol": "P:hk.a(IIIII)V#3",
+      "renamedSymbol": "P:hk.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -200235,7 +200243,7 @@
     },
     {
       "symbol": "P:hk.a(IIIII)V#4",
-      "renamedSymbol": "P:hk.a(IIIII)V#4",
+      "renamedSymbol": "P:hk.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -276264,7 +276272,7 @@
       "original": "hk.java",
       "renamed": "hk.java",
       "inputSha256": "528ed500eb5611af13ee8696f50aada6d534ac6a31e1ed3455c07b4aea523533",
-      "outputSha256": "2b0f91e7b6b12d76f29b676e92fc14c17ca62a8403a899d99bebab2ed00412f5",
+      "outputSha256": "7acff72a0b22c458bcf4424b116a85e01f993b3c5ab6353cffd232000e513b89",
       "edits": [
         {
           "start": 61,
@@ -276356,6 +276364,13 @@
           "symbol": "C:ge",
           "original": "ge",
           "renamed": "SoftwareRasterizer"
+        },
+        {
+          "start": 14643,
+          "end": 14644,
+          "symbol": "M:hk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 15443,
@@ -276657,6 +276672,13 @@
           "symbol": "C:ic",
           "original": "ic",
           "renamed": "PlatformTask"
+        },
+        {
+          "start": 20690,
+          "end": 20691,
+          "symbol": "M:hk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 20868,
@@ -280263,7 +280285,7 @@
       "original": "jj.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "30493ffce12f6dd98d5b8af32ee39198d330c4a50f6c8652c9ffe6d28f5cc2be",
-      "outputSha256": "d8033cc865ec58ac9f0a5b2d3c52e65bee049397c244bdac2d12b57d54673792",
+      "outputSha256": "032b36e42f8d8be7086bcdce3677c63c01477cd71cceea8be4c505124b542cb2",
       "edits": [
         {
           "start": 44,
@@ -280908,6 +280930,13 @@
           "symbol": "C:we",
           "original": "we",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 20486,
+          "end": 20487,
+          "symbol": "M:hk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 20682,
@@ -287661,7 +287690,7 @@
       "original": "lc.java",
       "renamed": "lc.java",
       "inputSha256": "91f0ba0e44ff02b5feed6c3dd91791114bfcc283b7dc7137a6637ce7759838e8",
-      "outputSha256": "175b793932c66cf822be87c075df506bb589a21f5a692cacd03103fcb69d6b82",
+      "outputSha256": "560479c4c94637edf192d5551fd19e1c3f90946c382694cea8117fbe0c08d4b7",
       "edits": [
         {
           "start": 64,
@@ -287725,6 +287754,13 @@
           "symbol": "M:ta.a(Ljava/lang/String;)I",
           "original": "a",
           "renamed": "stringWidth"
+        },
+        {
+          "start": 2216,
+          "end": 2217,
+          "symbol": "M:hk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 2995,
@@ -339053,7 +339089,7 @@
       "original": "wi.java",
       "renamed": "wi.java",
       "inputSha256": "b1fd598c45360549bd5f783519586cf31f2a826e47e65c7b4fb83d8181846399",
-      "outputSha256": "400ff7c1819f54028cc6ca3daf3ac9fa9508bffa8d7bebb2ba4f69f56d470a4f",
+      "outputSha256": "9984480248ecf99a3e9e7eb1a57101c57c25b39b5c6e434ff0c1ad54efadb1e8",
       "edits": [
         {
           "start": 64,
@@ -339159,6 +339195,13 @@
           "symbol": "M:we.b(B)Z",
           "original": "b",
           "renamed": "isFocused"
+        },
+        {
+          "start": 2319,
+          "end": 2320,
+          "symbol": "M:hk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         }
       ]
     },
@@ -340070,10 +340113,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/monkeypuzzle2"
     },
-    "rulesSha256": "1d68ec5807df2440d5d0718fbcea2c100feb0665da6291ee2bda96a43f1920e6",
+    "rulesSha256": "85ffb5f172c58c467a73838c3d961cce9952fabe9c27ccaad415b12056c6c0ef",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "93725a16c404bfa404f75b5318d7a2eb01b9193f74e7452660d253489b58f680",
-    "outputTreeSha256": "93b10af4ae00b4ead526ae273e9e09912c82417c26a77afa114d643e6eaf356a",
+    "outputTreeSha256": "7e5c26ee08139fbd6dbe78abeb2e62c268ac349bb51dd83b11e5d5f1e48dce95",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

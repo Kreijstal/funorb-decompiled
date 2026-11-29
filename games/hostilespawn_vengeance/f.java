@@ -49,7 +49,7 @@ final class f implements WidgetRenderer {
             var8.drawAdditive(var6_int + (1 + (param3.field_s - var8.field_u >> 1)), (-var8.field_r + param3.field_x >> 1) + (var7 + 1), 256);
           }
           if (param3.isFocused(-9015)) {
-            bh.a(param3.field_x - 4, 2 + var7, (byte) 65, 2 + var6_int, param3.field_s - 4);
+            bh.drawClippedDottedRectangle(param3.field_x - 4, 2 + var7, (byte) 65, 2 + var6_int, param3.field_s - 4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

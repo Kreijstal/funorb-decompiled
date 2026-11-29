@@ -59,7 +59,7 @@ final class je implements WidgetRenderer {
           } else {
             var10 = var10 + (-var8 + param4.height);
           }
-          he.a(-2 + var9, var8, var10 + 2, 2, 4 + var7);
+          he.drawClippedDottedRectangle(-2 + var9, var8, var10 + 2, 2, 4 + var7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

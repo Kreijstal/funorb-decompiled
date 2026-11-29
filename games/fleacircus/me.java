@@ -61,7 +61,7 @@ final class me implements ComponentLayout {
               var10 = var10 + (param3.field_j - var8 >> 1);
             }
           }
-          ek.a(var8, var9 - 2, 2 + var10, 1, var7 + 4);
+          ek.drawClippedDottedRectangle(var8, var9 - 2, 2 + var10, 1, var7 + 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

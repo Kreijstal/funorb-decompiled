@@ -70,7 +70,7 @@ final class vf implements WidgetRenderer {
           if (!param4.isFocused((byte) -67)) {
             return;
           }
-          rc.a(param4.field_C - 4, false, var6_int + 2, param4.field_y - 4, 2 + var7);
+          rc.drawClippedDottedRectangle(param4.field_C - 4, false, var6_int + 2, param4.field_y - 4, 2 + var7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

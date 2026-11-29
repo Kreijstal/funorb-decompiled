@@ -548,7 +548,7 @@ class RichTextWidget extends ButtonWidget {
           var7 = var5.getTextOriginX(param3, (byte) 113, (UiWidget) (this));
           var8 = var5.getTextOriginY((UiWidget) (this), -94, param2);
           do {
-            hk.a(var6.field_l + var7 - 2, -2 + var8 + var6.field_n, 53, 2 + var6.field_i, var6.field_j + 2);
+            hk.drawClippedDottedRectangle(var6.field_l + var7 - 2, -2 + var8 + var6.field_n, 53, 2 + var6.field_i, var6.field_j + 2);
             var6 = var6.field_e;
           } while (var6 != null);
         }

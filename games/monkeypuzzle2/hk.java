@@ -345,7 +345,7 @@ final class hk extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, int param4) {
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -527,7 +527,7 @@ final class hk extends IntrusiveNode {
             var18.field_k = new PlatformTask[var18.field_e];
             var18.field_f = new byte[var18.field_e][][];
             if (param2 != -1) {
-              hk.a(-56, 123, -43, -34, -46);
+              hk.drawClippedDottedRectangle(-56, 123, -43, -34, -46);
             }
             var18.field_o = new int[var18.field_e];
             var18.field_q = new int[var18.field_e];

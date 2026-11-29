@@ -78,7 +78,7 @@ final class qh implements WidgetActionListener {
               var10 = var10 + (param1.height - var8 >> 1);
             }
           }
-          ed.a(4 + var7, var8, 2 + var10, 52, -2 + var9);
+          ed.drawClippedDottedRectangle(4 + var7, var8, 2 + var10, 52, -2 + var9);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

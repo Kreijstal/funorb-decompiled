@@ -8564,6 +8564,14 @@
       "renamedSymbol": "M:AccountRegistrationPanel.canSubmitRegistration(I)Z"
     },
     {
+      "symbol": "M:pk.a(IIIII)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TriangleMesh.drawClippedDottedRectangle(IIIII)V"
+    },
+    {
       "symbol": "M:pl.a(I)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -123352,7 +123360,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#0",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#0",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -123363,7 +123371,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#1",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#1",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -123374,7 +123382,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#10",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#10",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -123385,7 +123393,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#11",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#11",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -123396,7 +123404,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#12",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#12",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -123407,7 +123415,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#13",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#13",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -123418,7 +123426,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#14",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#14",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -123429,7 +123437,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#15",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#15",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -123440,7 +123448,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#16",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#16",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -123451,7 +123459,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#17",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#17",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -123462,7 +123470,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#18",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#18",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -123473,7 +123481,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#19",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#19",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -123484,7 +123492,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#2",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#2",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -123495,7 +123503,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#20",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#20",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -123506,7 +123514,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#21",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#21",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -123517,7 +123525,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#3",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#3",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "stackIn_15_0",
       "renamedName": "stackIn_15_0",
       "declaration": {
@@ -123528,7 +123536,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#4",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#4",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -123539,7 +123547,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#5",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#5",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -123550,7 +123558,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#6",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#6",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -123561,7 +123569,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#7",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#7",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -123572,7 +123580,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#8",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#8",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -123583,7 +123591,7 @@
     },
     {
       "symbol": "L:pk.a(IIIII)V#9",
-      "renamedSymbol": "L:TriangleMesh.a(IIIII)V#9",
+      "renamedSymbol": "L:TriangleMesh.drawClippedDottedRectangle(IIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -174997,9 +175005,9 @@
     },
     {
       "symbol": "M:pk.a(IIIII)V",
-      "renamedSymbol": "M:TriangleMesh.a(IIIII)V",
+      "renamedSymbol": "M:TriangleMesh.drawClippedDottedRectangle(IIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "pk.java",
         "start": 4175,
@@ -222253,7 +222261,7 @@
     },
     {
       "symbol": "P:pk.a(IIIII)V#0",
-      "renamedSymbol": "P:TriangleMesh.a(IIIII)V#0",
+      "renamedSymbol": "P:TriangleMesh.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -222264,7 +222272,7 @@
     },
     {
       "symbol": "P:pk.a(IIIII)V#1",
-      "renamedSymbol": "P:TriangleMesh.a(IIIII)V#1",
+      "renamedSymbol": "P:TriangleMesh.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -222275,7 +222283,7 @@
     },
     {
       "symbol": "P:pk.a(IIIII)V#2",
-      "renamedSymbol": "P:TriangleMesh.a(IIIII)V#2",
+      "renamedSymbol": "P:TriangleMesh.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -222286,7 +222294,7 @@
     },
     {
       "symbol": "P:pk.a(IIIII)V#3",
-      "renamedSymbol": "P:TriangleMesh.a(IIIII)V#3",
+      "renamedSymbol": "P:TriangleMesh.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -222297,7 +222305,7 @@
     },
     {
       "symbol": "P:pk.a(IIIII)V#4",
-      "renamedSymbol": "P:TriangleMesh.a(IIIII)V#4",
+      "renamedSymbol": "P:TriangleMesh.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -251893,7 +251901,7 @@
       "original": "bc.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "e35d97434c6d99126cedf24def57e6b726127c74e7c02d88c7b43cc814551c7b",
-      "outputSha256": "b249c84701d2663a8400c2de6fea49d2a16a5e58e08b91e70f7789296dc8f44e",
+      "outputSha256": "8e92c6e24b5b722f55b4caca5d0713bac05372ad927b8c98a189108c77395012",
       "edits": [
         {
           "start": 44,
@@ -252496,6 +252504,13 @@
           "symbol": "C:pk",
           "original": "pk",
           "renamed": "TriangleMesh"
+        },
+        {
+          "start": 9061,
+          "end": 9062,
+          "symbol": "M:pk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 9274,
@@ -270576,7 +270591,7 @@
       "original": "fe.java",
       "renamed": "fe.java",
       "inputSha256": "9f05f61c7d7c049c8d5234bfce707d5093bf2bfaf08d05650e27a7b7ccecb7b9",
-      "outputSha256": "165666b181358901f4656f02e7946849f5ff6cf4128854e0014d049dd658beea",
+      "outputSha256": "d8e3cbeaf83fc96288fae22cb3c0a396de5094811131b17dcb8614890df9f304",
       "edits": [
         {
           "start": 64,
@@ -270752,6 +270767,13 @@
           "symbol": "C:pk",
           "original": "pk",
           "renamed": "TriangleMesh"
+        },
+        {
+          "start": 2879,
+          "end": 2880,
+          "symbol": "M:pk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 3487,
@@ -321138,7 +321160,7 @@
       "original": "pk.java",
       "renamed": "TriangleMesh.java",
       "inputSha256": "4e1d44e6820b66169e2cdf71fc94b8d3e34bc976b023e4204066cae6f1786ea2",
-      "outputSha256": "1bde2ee61044b9f8d0ef4edee7092cd9dd8188420301b6f7f2686df99f743b43",
+      "outputSha256": "6666117aa390bc32514b2afb2568fca4c354cb2fed611216140763618f3cff85",
       "edits": [
         {
           "start": 50,
@@ -321160,6 +321182,13 @@
           "symbol": "C:pk",
           "original": "pk",
           "renamed": "TriangleMesh"
+        },
+        {
+          "start": 964,
+          "end": 965,
+          "symbol": "M:pk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 1302,
@@ -321223,6 +321252,13 @@
           "symbol": "M:ld.a(Ljava/lang/Throwable;Ljava/lang/String;)Lde;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4175,
+          "end": 4176,
+          "symbol": "M:pk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 4977,
@@ -344157,7 +344193,7 @@
       "original": "uj.java",
       "renamed": "uj.java",
       "inputSha256": "e0f7c2a73189982969f323637a93b68888e4aa9676544e3f1b47db949d6d3dbc",
-      "outputSha256": "b7b6fab092c11a286a80f9b8727288b8b41a5b2d88a6c9733d1eef94828202a4",
+      "outputSha256": "9cd885f30bd06f96807b002df8b8f0a6865a707d91b7ed4e912c68174660d815",
       "edits": [
         {
           "start": 83,
@@ -344403,6 +344439,13 @@
           "symbol": "C:pk",
           "original": "pk",
           "renamed": "TriangleMesh"
+        },
+        {
+          "start": 5890,
+          "end": 5891,
+          "symbol": "M:pk.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 6460,
@@ -356084,10 +356127,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/lexicominos"
     },
-    "rulesSha256": "ba854e1644c429cfb38b13065968a7e0a7bb300f1d831dd0c27fa5cfedf80846",
+    "rulesSha256": "e265277450c1a751cf60f8abf0c78096d2b36aa9b274ff2ff0747ded0797d68e",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "22949af4d35aeb01947ba88fae8abd75fe844e3600f8cbc9d8c2d882e5f86ef0",
-    "outputTreeSha256": "bc82ecc6c59729277c592e68b1fa68ab9f4720b30c99cee4a7fa7da629cbb59c",
+    "outputTreeSha256": "3301951827c084d1d3e379ec8dc29ed88800d4396365132a36fcf1bd7ccdbca4",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

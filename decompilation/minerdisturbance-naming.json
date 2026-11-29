@@ -10692,6 +10692,14 @@
       "renamedSymbol": "M:DropTargetWidgetContainer.pointerReleased(IIIILUiWidget;I)V"
     },
     {
+      "symbol": "M:se.c(IIIII)V",
+      "originalName": "c",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V"
+    },
+    {
       "symbol": "M:se.n(I)V",
       "originalName": "n",
       "to": "clearDeclaredStaticReferences",
@@ -160731,7 +160739,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#0",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#0",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -160742,7 +160750,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#1",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#1",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -160753,7 +160761,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#10",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#10",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -160764,7 +160772,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#11",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#11",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -160775,7 +160783,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#12",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#12",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -160786,7 +160794,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#13",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#13",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -160797,7 +160805,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#14",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#14",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -160808,7 +160816,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#15",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#15",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -160819,7 +160827,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#16",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#16",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -160830,7 +160838,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#17",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#17",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -160841,7 +160849,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#18",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#18",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -160852,7 +160860,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#19",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#19",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -160863,7 +160871,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#2",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#2",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -160874,7 +160882,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#20",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#20",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -160885,7 +160893,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#21",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#21",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -160896,7 +160904,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#3",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#3",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "stackIn_15_0",
       "renamedName": "stackIn_15_0",
       "declaration": {
@@ -160907,7 +160915,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#4",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#4",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -160918,7 +160926,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#5",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#5",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -160929,7 +160937,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#6",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#6",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -160940,7 +160948,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#7",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#7",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -160951,7 +160959,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#8",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#8",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -160962,7 +160970,7 @@
     },
     {
       "symbol": "L:se.c(IIIII)V#9",
-      "renamedSymbol": "L:DropTargetWidgetContainer.c(IIIII)V#9",
+      "renamedSymbol": "L:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -206018,9 +206026,9 @@
     },
     {
       "symbol": "M:se.c(IIIII)V",
-      "renamedSymbol": "M:DropTargetWidgetContainer.c(IIIII)V",
+      "renamedSymbol": "M:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "se.java",
         "start": 2053,
@@ -263680,7 +263688,7 @@
     },
     {
       "symbol": "P:se.c(IIIII)V#0",
-      "renamedSymbol": "P:DropTargetWidgetContainer.c(IIIII)V#0",
+      "renamedSymbol": "P:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -263691,7 +263699,7 @@
     },
     {
       "symbol": "P:se.c(IIIII)V#1",
-      "renamedSymbol": "P:DropTargetWidgetContainer.c(IIIII)V#1",
+      "renamedSymbol": "P:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -263702,7 +263710,7 @@
     },
     {
       "symbol": "P:se.c(IIIII)V#2",
-      "renamedSymbol": "P:DropTargetWidgetContainer.c(IIIII)V#2",
+      "renamedSymbol": "P:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -263713,7 +263721,7 @@
     },
     {
       "symbol": "P:se.c(IIIII)V#3",
-      "renamedSymbol": "P:DropTargetWidgetContainer.c(IIIII)V#3",
+      "renamedSymbol": "P:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -263724,7 +263732,7 @@
     },
     {
       "symbol": "P:se.c(IIIII)V#4",
-      "renamedSymbol": "P:DropTargetWidgetContainer.c(IIIII)V#4",
+      "renamedSymbol": "P:DropTargetWidgetContainer.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -374973,7 +374981,7 @@
       "original": "nc.java",
       "renamed": "nc.java",
       "inputSha256": "1a391801f1cec69b9f598c37b23f0c3a72cc253020c75a60c457c0066c9caba1",
-      "outputSha256": "6e3e3e7aa3feed21194c7a82877e141f00d30b1d4907d3eef25a8413d18ec554",
+      "outputSha256": "c0ddaa08dc5a7ae237a915004b1273d169470bddea4c495b16186924e3b97871",
       "edits": [
         {
           "start": 64,
@@ -375093,6 +375101,13 @@
           "symbol": "C:se",
           "original": "se",
           "renamed": "DropTargetWidgetContainer"
+        },
+        {
+          "start": 4097,
+          "end": 4098,
+          "symbol": "M:se.c(IIIII)V",
+          "original": "c",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 4643,
@@ -391134,7 +391149,7 @@
       "original": "qh.java",
       "renamed": "qh.java",
       "inputSha256": "bdb05c4043551ed3ec0515c7f1ed5c220df7740c3d49f285e4ccc6c2f4e569d6",
-      "outputSha256": "0300841e7a2b7b1e33a93c7bb6966324b61d5da0bb067b6b97628e041b44fc9d",
+      "outputSha256": "5b030df5484cfa490092ee0499ee1a9c6d7dfcbd13181f0a6ca03120666bc8a0",
       "edits": [
         {
           "start": 64,
@@ -391275,6 +391290,13 @@
           "symbol": "C:se",
           "original": "se",
           "renamed": "DropTargetWidgetContainer"
+        },
+        {
+          "start": 2793,
+          "end": 2794,
+          "symbol": "M:se.c(IIIII)V",
+          "original": "c",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 3377,
@@ -401311,7 +401333,7 @@
       "original": "se.java",
       "renamed": "DropTargetWidgetContainer.java",
       "inputSha256": "31a804e7bd0ed836e501cc93aa9d634dfe19baadbf564ecf0f9c2c84cb8c3ccc",
-      "outputSha256": "5e4cc3c3947960d18f4995ff00282d5c2ef14062166515d743910a521b6cd30c",
+      "outputSha256": "bd9599f6d1a6bce63710180d26ae7f40d2e6923901b6d04359a00a707c6e4953",
       "edits": [
         {
           "start": 50,
@@ -401487,6 +401509,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 2053,
+          "end": 2054,
+          "symbol": "M:se.c(IIIII)V",
+          "original": "c",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 2925,
@@ -406007,7 +406036,7 @@
       "original": "tn.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "d20e184f5892c5d5f9990e38dfb1733a520420bcf7778119d79911f2dbe650a0",
-      "outputSha256": "c24441637cc9fc42a730670f8cc51d2ca33d2972552a46019dcff8fde72bf5ed",
+      "outputSha256": "74eafe797714e52f18a7275d4ae098d89218bcc29d2335d2b3deb079b6ece5c2",
       "edits": [
         {
           "start": 44,
@@ -406351,6 +406380,13 @@
           "symbol": "C:se",
           "original": "se",
           "renamed": "DropTargetWidgetContainer"
+        },
+        {
+          "start": 5659,
+          "end": 5660,
+          "symbol": "M:se.c(IIIII)V",
+          "original": "c",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 5851,
@@ -421092,10 +421128,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/minerdisturbance"
     },
-    "rulesSha256": "483991dc3ddac29060f4d659e9da2df2d0d63461152e548c1fad2f7bba7c9a49",
+    "rulesSha256": "04fa699c6d7a692412861dc9aaa3b3e3d8fe4be5da799d2b0bc0da13ac1b3872",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "ff6d9362791f2ad19a9e37d017e10388ebbd0b667d416d672c04c59a0a462cbf",
-    "outputTreeSha256": "02a788a37e91520085d8a4e52c4ca07da83aa985d80b0b2c7bb036773194f786",
+    "outputTreeSha256": "f9cb1b3a2dc821bd19a234fb2f5826b64c4b2580f36a760c17d39775d902dfc3",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -11,7 +11,7 @@ final class uv extends k {
         return jq.field_k;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, boolean param4) {
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;

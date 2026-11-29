@@ -51,7 +51,7 @@ final class wa implements WidgetRenderer {
             } else {
               var11 = var11 + (-var9 + param4.field_f);
             }
-            ji.a(var8 + 4, var9, -140110815, 2 + var11, var10 - 2);
+            ji.drawClippedDottedRectangle(var8 + 4, var9, -140110815, 2 + var11, var10 - 2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

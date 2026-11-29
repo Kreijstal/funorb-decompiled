@@ -52,7 +52,7 @@ final class pka implements WidgetRenderer {
             } else {
               var10 = var10 + (param1.height - var8);
             }
-            uv.a(var7 + 4, var10 + 2, var8, var9 - 2, false);
+            uv.drawClippedDottedRectangle(var7 + 4, var10 + 2, var8, var9 - 2, false);
           }
           if (param2 == 32679) {
             return;

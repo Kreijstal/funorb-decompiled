@@ -44,7 +44,7 @@ final class dk implements WidgetRenderer {
           if (!param1.isFocused((byte) 28)) {
             return;
           }
-          NetworkGameClient.a(2 + var6_int, -4 + param1.field_s, param1.field_x - 4, var7 + 2, param0 - 33);
+          NetworkGameClient.drawClippedDottedRectangle(2 + var6_int, -4 + param1.field_s, param1.field_x - 4, var7 + 2, param0 - 33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

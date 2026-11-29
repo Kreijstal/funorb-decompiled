@@ -278,7 +278,7 @@ final class ok implements WidgetRenderer {
             } else {
               var10 = var10 + (param3.field_f - var8);
             }
-            AgeValidator.a(var9 - 2, var10 + 2, param1, var8, 4 + var7);
+            AgeValidator.drawClippedDottedRectangle(var9 - 2, var10 + 2, param1, var8, 4 + var7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

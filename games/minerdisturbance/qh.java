@@ -75,7 +75,7 @@ final class qh implements WidgetRenderer {
             var8.drawAdditive((-var8.field_x + param2.field_v >> 1) + 1 + var6_int, var7 - (-1 - (-var8.field_A + param2.field_q >> 1)), 256);
           }
           if (param2.isFocused(73)) {
-            DropTargetWidgetContainer.c(2 + var6_int, 2, 2 + var7, param2.field_v - 4, param2.field_q - 4);
+            DropTargetWidgetContainer.drawClippedDottedRectangle(2 + var6_int, 2, 2 + var7, param2.field_v - 4, param2.field_q - 4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

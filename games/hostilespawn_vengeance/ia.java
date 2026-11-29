@@ -34,7 +34,7 @@ final class ia {
     final void d(int param0) {
         ArrayBlockSupport.copyIntRange(this.field_c, 0, VolumeRampingMidiPcmStream.field_ib, 0, VolumeRampingMidiPcmStream.field_ib.length);
         ArrayBlockSupport.copyIntRange(this.field_d, 0, VolumeRampingMidiPcmStream.field_U, 0, VolumeRampingMidiPcmStream.field_U.length);
-        ArrayBlockSupport.a(this.field_b, 0, VolumeRampingMidiPcmStream.field_Q, 0, VolumeRampingMidiPcmStream.field_Q.length);
+        ArrayBlockSupport.copyBooleanArrayRange(this.field_b, 0, VolumeRampingMidiPcmStream.field_Q, 0, VolumeRampingMidiPcmStream.field_Q.length);
         if (param0 != 64) {
           field_k = (String) null;
         }
@@ -230,7 +230,7 @@ final class ia {
         if (param0 != -32238) {
           return;
         }
-        ArrayBlockSupport.a(VolumeRampingMidiPcmStream.field_Q, 0, this.field_b, 0, VolumeRampingMidiPcmStream.field_Q.length);
+        ArrayBlockSupport.copyBooleanArrayRange(VolumeRampingMidiPcmStream.field_Q, 0, this.field_b, 0, VolumeRampingMidiPcmStream.field_Q.length);
         this.field_f = uf.field_h;
         this.field_j = ImageProducerRasterBuffer.field_p;
     }

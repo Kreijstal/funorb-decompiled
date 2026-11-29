@@ -81,7 +81,7 @@ final class jc implements WidgetListener {
           } else {
             var10 = var10 + (-var8 + param3.height);
           }
-          mr.a(4 + var7, var10 + 2, var8, 0, var9 - 2);
+          mr.drawClippedDottedRectangle(4 + var7, var10 + 2, var8, 0, var9 - 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -144,7 +144,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var9.getTextOriginX((UiWidget) (this), param3, 0);
           var8 = var9.getTextOriginY(param0, 2, (UiWidget) (this));
           do {
-            CachedArchiveSource.a(2 + var6.field_n, 1, -2 + var6.field_r + var7, var8 + (var6.field_m - 2), var6.field_w + 2);
+            CachedArchiveSource.drawClippedDottedRectangle(2 + var6.field_n, 1, -2 + var6.field_r + var7, var8 + (var6.field_m - 2), var6.field_w + 2);
             var6 = var6.field_s;
           } while (var6 != null);
         }

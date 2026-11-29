@@ -71,7 +71,7 @@ final class wi implements WidgetRenderer {
           if (!param1.isFocused((byte) 64)) {
             return;
           }
-          hk.a(2 + var6_int, var7 + 2, 2, param1.field_l - 4, param1.field_p - 4);
+          hk.drawClippedDottedRectangle(2 + var6_int, var7 + 2, 2, param1.field_l - 4, param1.field_p - 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

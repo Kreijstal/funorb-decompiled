@@ -108,7 +108,7 @@ final class wn implements WidgetRenderer {
           if (!param3.isFocused(-122)) {
             return;
           }
-          AgeValidator.a(var6_int + 2, var7 + 2, false, param3.field_f - 4, -4 + param3.field_g);
+          AgeValidator.drawClippedDottedRectangle(var6_int + 2, var7 + 2, false, param3.field_f - 4, -4 + param3.field_g);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

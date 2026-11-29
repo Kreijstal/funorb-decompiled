@@ -33,7 +33,7 @@ final class kb implements WidgetListener {
           if (!param3.isFocused(86)) {
             return;
           }
-          mr.a(-4 + param3.width, var7 + 2, param3.height - 4, 0, var6_int + 2);
+          mr.drawClippedDottedRectangle(-4 + param3.width, var7 + 2, param3.height - 4, 0, var6_int + 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -105,7 +105,7 @@ final class me implements WidgetRenderer {
                 var10 = var10 + (param0.field_l - var8 >> 1);
               }
             }
-            IndexedSpriteState.a((byte) -120, var9 - 2, var8, 4 + var7, var10 + 2);
+            IndexedSpriteState.drawClippedDottedRectangle((byte) -120, var9 - 2, var8, 4 + var7, var10 + 2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

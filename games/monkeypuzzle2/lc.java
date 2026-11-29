@@ -58,7 +58,7 @@ final class lc implements WidgetRenderer {
                 var10 = var10 + (-var8 + param1.field_p >> 1);
               }
             }
-            hk.a(var9 - 2, var10 + 2, 117, 4 + var7, var8);
+            hk.drawClippedDottedRectangle(var9 - 2, var10 + 2, 117, 4 + var7, var8);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

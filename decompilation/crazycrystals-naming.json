@@ -2980,6 +2980,14 @@
       "renamedSymbol": "M:GrowableIntArray.get(II)I"
     },
     {
+      "symbol": "M:ci.a(IIZII)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AgeValidator.drawClippedDottedRectangle(IIZII)V"
+    },
+    {
       "symbol": "M:ci.a(Ljava/lang/String;B)Loi;",
       "originalName": "a",
       "to": "getValidationStatus",
@@ -63992,7 +64000,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#0",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#0",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#0",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -64003,7 +64011,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#1",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#1",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -64014,7 +64022,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#10",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#10",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -64025,7 +64033,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#11",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#11",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -64036,7 +64044,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#12",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#12",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -64047,7 +64055,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#13",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#13",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -64058,7 +64066,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#14",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#14",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -64069,7 +64077,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#15",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#15",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -64080,7 +64088,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#16",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#16",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -64091,7 +64099,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#17",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#17",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -64102,7 +64110,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#18",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#18",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -64113,7 +64121,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#19",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#19",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -64124,7 +64132,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#2",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#2",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -64135,7 +64143,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#20",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#20",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -64146,7 +64154,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#21",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#21",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -64157,7 +64165,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#3",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#3",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#3",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -64168,7 +64176,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#4",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#4",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -64179,7 +64187,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#5",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#5",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -64190,7 +64198,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#6",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#6",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -64201,7 +64209,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#7",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#7",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -64212,7 +64220,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#8",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#8",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -64223,7 +64231,7 @@
     },
     {
       "symbol": "L:ci.a(IIZII)V#9",
-      "renamedSymbol": "L:AgeValidator.a(IIZII)V#9",
+      "renamedSymbol": "L:AgeValidator.drawClippedDottedRectangle(IIZII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -203472,9 +203480,9 @@
     },
     {
       "symbol": "M:ci.a(IIZII)V",
-      "renamedSymbol": "M:AgeValidator.a(IIZII)V",
+      "renamedSymbol": "M:AgeValidator.drawClippedDottedRectangle(IIZII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "ci.java",
         "start": 7866,
@@ -240025,7 +240033,7 @@
     },
     {
       "symbol": "P:ci.a(IIZII)V#0",
-      "renamedSymbol": "P:AgeValidator.a(IIZII)V#0",
+      "renamedSymbol": "P:AgeValidator.drawClippedDottedRectangle(IIZII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -240036,7 +240044,7 @@
     },
     {
       "symbol": "P:ci.a(IIZII)V#1",
-      "renamedSymbol": "P:AgeValidator.a(IIZII)V#1",
+      "renamedSymbol": "P:AgeValidator.drawClippedDottedRectangle(IIZII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -240047,7 +240055,7 @@
     },
     {
       "symbol": "P:ci.a(IIZII)V#2",
-      "renamedSymbol": "P:AgeValidator.a(IIZII)V#2",
+      "renamedSymbol": "P:AgeValidator.drawClippedDottedRectangle(IIZII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -240058,7 +240066,7 @@
     },
     {
       "symbol": "P:ci.a(IIZII)V#3",
-      "renamedSymbol": "P:AgeValidator.a(IIZII)V#3",
+      "renamedSymbol": "P:AgeValidator.drawClippedDottedRectangle(IIZII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -240069,7 +240077,7 @@
     },
     {
       "symbol": "P:ci.a(IIZII)V#4",
-      "renamedSymbol": "P:AgeValidator.a(IIZII)V#4",
+      "renamedSymbol": "P:AgeValidator.drawClippedDottedRectangle(IIZII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -335101,7 +335109,7 @@
       "original": "ci.java",
       "renamed": "AgeValidator.java",
       "inputSha256": "a4f1ae829f3b6df76a4d9791f3d6ec6f871886738525b8aa735efb2cb71a1de3",
-      "outputSha256": "7a0ae1aea12021d7b34f765cae5337aeebf5c309adcab72d9a2bee9228a7b890",
+      "outputSha256": "e5a95c7b37e4df26d85f9e80af72f4ba423f656068cafa53c6cd1c3e1fc7f155",
       "edits": [
         {
           "start": 50,
@@ -335235,6 +335243,13 @@
           "symbol": "M:ci.d(I)V",
           "original": "d",
           "renamed": "clearDeclaredStaticReferences"
+        },
+        {
+          "start": 7866,
+          "end": 7867,
+          "symbol": "M:ci.a(IIZII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 8671,
@@ -401711,7 +401726,7 @@
       "original": "ok.java",
       "renamed": "ok.java",
       "inputSha256": "b11ad4d5fbb2fa723257863293213fb2f43e7c8389df5dff47886d5944442658",
-      "outputSha256": "ed6b7755bb5bec172961b6e88732803d53b58ac62c8fb291b96d29a153f5be9f",
+      "outputSha256": "4c4efa107580f6c809c30ff1c64cd05098afec562c0dd4a838f72d539ce3ee63",
       "edits": [
         {
           "start": 64,
@@ -401929,6 +401944,13 @@
           "symbol": "C:ci",
           "original": "ci",
           "renamed": "AgeValidator"
+        },
+        {
+          "start": 10226,
+          "end": 10227,
+          "symbol": "M:ci.a(IIZII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 10815,
@@ -422274,7 +422296,7 @@
       "original": "rf.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "ae2a4671c3ea0558ef84a61fcbda4415574d737c7bc1474836d924cbefce1890",
-      "outputSha256": "0c9f8a0040c1c0112c5729e5f5f2df9c898e3d27794d4dc8106621988bd8447f",
+      "outputSha256": "42501c7089b700df7ec4c8e8bc60f2b7545e797344887c9147ab78728e4b61c9",
       "edits": [
         {
           "start": 44,
@@ -422814,6 +422836,13 @@
           "symbol": "C:ci",
           "original": "ci",
           "renamed": "AgeValidator"
+        },
+        {
+          "start": 15428,
+          "end": 15429,
+          "symbol": "M:ci.a(IIZII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 15615,
@@ -454733,7 +454762,7 @@
       "original": "wn.java",
       "renamed": "wn.java",
       "inputSha256": "cd6f6480de0a9ff8d1355a2b8170da819439ec7c15a80975832d63955f0b72bf",
-      "outputSha256": "12b4e27d89dfed6165d89f38ade664ba7d5ea495c867600a6f84ca84f051597f",
+      "outputSha256": "dea465a318ad0c04a19af5cf6f62456735c082e6eef5a70af3b90de2188bd07a",
       "edits": [
         {
           "start": 64,
@@ -454818,6 +454847,13 @@
           "symbol": "C:ci",
           "original": "ci",
           "renamed": "AgeValidator"
+        },
+        {
+          "start": 3680,
+          "end": 3681,
+          "symbol": "M:ci.a(IIZII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 4284,
@@ -455126,10 +455162,10 @@
       "commit": "67141d635b7060c02e01505325a82243446974c0",
       "subdirectory": "games/crazycrystals"
     },
-    "rulesSha256": "452a8a59ace54e1dae4d9dc1617f77ff3339c6202f7114f6fd71aa50723de702",
+    "rulesSha256": "457e6984ddff3b2e264e38fdf29a1e1a9ca5df6317c0f600acf60e1d929b103a",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "bb3dfcf46b89f012ae7a499e137086c984daf881763ebd79b778558870ab7fbd",
-    "outputTreeSha256": "1bf23d42ca16335c73f3f93c2a0e23c0945860227552c165d8b4f63eb0be8f21",
+    "outputTreeSha256": "9b2c2f0f760e3d950cc14bd7421577e52f2cfcbbeda7eaed5d327167cc012d78",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

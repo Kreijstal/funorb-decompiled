@@ -106,7 +106,7 @@ final class nc implements WidgetRenderer {
           } else {
             var10 = var10 + (param2.field_q - var8);
           }
-          DropTargetWidgetContainer.c(-2 + var9, 2, var10 + 2, 4 + var7, var8);
+          DropTargetWidgetContainer.drawClippedDottedRectangle(-2 + var9, 2, var10 + 2, 4 + var7, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

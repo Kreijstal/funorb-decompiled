@@ -185,7 +185,7 @@ final class ma implements WidgetRenderer {
             var8.drawAdditiveWithIntensity((param1.field_x - var8.field_s >> 1) + (1 + var6_int), var7 + 1 + (param1.field_u - var8.field_v >> 1), 256);
           }
           if (param1.isFocused(-111)) {
-            BufferedSocket.a(param1.field_u - 4, -28846, param1.field_x - 4, var7 + 2, var6_int + 2);
+            BufferedSocket.drawClippedDottedRectangle(param1.field_u - 4, -28846, param1.field_x - 4, var7 + 2, var6_int + 2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

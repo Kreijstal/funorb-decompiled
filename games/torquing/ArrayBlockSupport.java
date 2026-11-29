@@ -47,7 +47,7 @@ final class ArrayBlockSupport {
         }
     }
 
-    final static void a(double[] param0, int param1, double[] param2, int param3, int param4) {
+    final static void copyDoubleArrayRange(double[] param0, int param1, double[] param2, int param3, int param4) {
         if (param0 != param2) {
           param4 = param4 + param1;
           param4 -= 3;
@@ -422,7 +422,7 @@ final class ArrayBlockSupport {
         }
     }
 
-    final static void a(long[] param0, int param1, long[] param2, int param3, int param4) {
+    final static void copyLongArrayRange(long[] param0, int param1, long[] param2, int param3, int param4) {
         if (param0 != param2) {
           param4 = param4 + param1;
           param4 -= 3;

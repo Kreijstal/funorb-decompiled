@@ -103,7 +103,7 @@ final class ue implements WidgetRenderer {
             var8.drawAdditive(1 + var6_int + (-var8.field_z + param2.field_w >> 1), var7 - (-1 - (param2.field_k - var8.field_C >> 1)), 256);
           }
           if (param2.isFocused(true)) {
-            ce.a(-4 + param2.field_k, 2 + var6_int, -16579, param2.field_w - 4, 2 + var7);
+            ce.drawClippedDottedRectangle(-4 + param2.field_k, 2 + var6_int, -16579, param2.field_w - 4, 2 + var7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

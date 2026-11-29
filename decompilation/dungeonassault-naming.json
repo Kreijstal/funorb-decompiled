@@ -7228,6 +7228,14 @@
       "renamedSymbol": "M:NetworkGameClient.countSetBits(II)I"
     },
     {
+      "symbol": "M:in.a(IIIII)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:NetworkGameClient.drawClippedDottedRectangle(IIIII)V"
+    },
+    {
       "symbol": "M:in.a(ILjava/lang/String;I)V",
       "originalName": "a",
       "to": "startWithDefaultSize",
@@ -135744,7 +135752,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#0",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#0",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -135755,7 +135763,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#1",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#1",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -135766,7 +135774,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#10",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#10",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -135777,7 +135785,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#11",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#11",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -135788,7 +135796,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#12",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#12",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -135799,7 +135807,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#13",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#13",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -135810,7 +135818,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#14",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#14",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -135821,7 +135829,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#15",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#15",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -135832,7 +135840,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#16",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#16",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -135843,7 +135851,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#17",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#17",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -135854,7 +135862,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#18",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#18",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -135865,7 +135873,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#19",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#19",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -135876,7 +135884,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#2",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#2",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -135887,7 +135895,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#20",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#20",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -135898,7 +135906,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#21",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#21",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -135909,7 +135917,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#3",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#3",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -135920,7 +135928,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#4",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#4",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -135931,7 +135939,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#5",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#5",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -135942,7 +135950,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#6",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#6",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -135953,7 +135961,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#7",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#7",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -135964,7 +135972,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#8",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#8",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -135975,7 +135983,7 @@
     },
     {
       "symbol": "L:in.a(IIIII)V#9",
-      "renamedSymbol": "L:NetworkGameClient.a(IIIII)V#9",
+      "renamedSymbol": "L:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -250562,9 +250570,9 @@
     },
     {
       "symbol": "M:in.a(IIIII)V",
-      "renamedSymbol": "M:NetworkGameClient.a(IIIII)V",
+      "renamedSymbol": "M:NetworkGameClient.drawClippedDottedRectangle(IIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "in.java",
         "start": 7534,
@@ -304572,7 +304580,7 @@
     },
     {
       "symbol": "P:in.a(IIIII)V#0",
-      "renamedSymbol": "P:NetworkGameClient.a(IIIII)V#0",
+      "renamedSymbol": "P:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -304583,7 +304591,7 @@
     },
     {
       "symbol": "P:in.a(IIIII)V#1",
-      "renamedSymbol": "P:NetworkGameClient.a(IIIII)V#1",
+      "renamedSymbol": "P:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -304594,7 +304602,7 @@
     },
     {
       "symbol": "P:in.a(IIIII)V#2",
-      "renamedSymbol": "P:NetworkGameClient.a(IIIII)V#2",
+      "renamedSymbol": "P:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -304605,7 +304613,7 @@
     },
     {
       "symbol": "P:in.a(IIIII)V#3",
-      "renamedSymbol": "P:NetworkGameClient.a(IIIII)V#3",
+      "renamedSymbol": "P:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -304616,7 +304624,7 @@
     },
     {
       "symbol": "P:in.a(IIIII)V#4",
-      "renamedSymbol": "P:NetworkGameClient.a(IIIII)V#4",
+      "renamedSymbol": "P:NetworkGameClient.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -364720,7 +364728,7 @@
       "original": "bh.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "f2af38a39b0930897572bf328daf467132b036929f3fb4e045a27abf4fa0c99d",
-      "outputSha256": "5c92c66077f71f30682c8fea1cbae6ea4f73fe6fd6d3d44908e83995e45f21ee",
+      "outputSha256": "97a144c0b53c8ef9409158911c138e9e8157064ecd6db7862944f89d9b2d5061",
       "edits": [
         {
           "start": 44,
@@ -365792,6 +365800,13 @@
           "symbol": "C:in",
           "original": "in",
           "renamed": "NetworkGameClient"
+        },
+        {
+          "start": 13462,
+          "end": 13463,
+          "symbol": "M:in.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 13652,
@@ -382920,7 +382935,7 @@
       "original": "dk.java",
       "renamed": "dk.java",
       "inputSha256": "52d017667621b32345662a611880a8a0f37a11910aaf520ab0faa16912202c41",
-      "outputSha256": "0b74cce5fc044dbf2a63506ac1fc78a8a2dbba23f29506789350ca074752eb12",
+      "outputSha256": "e6a21da0f07527fdfdab301d9c17c888da7c91735d883fb0bb313a84531b9516",
       "edits": [
         {
           "start": 64,
@@ -383019,6 +383034,13 @@
           "symbol": "C:in",
           "original": "in",
           "renamed": "NetworkGameClient"
+        },
+        {
+          "start": 1426,
+          "end": 1427,
+          "symbol": "M:in.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 1979,
@@ -429154,7 +429176,7 @@
       "original": "in.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "7e2ae985ca978fc026920918f3fd478bb3e6b06ab35f1743ebe9fd65ed87a007",
-      "outputSha256": "cfd01d302abf7e3f37b922eb81baacfa52f73d5977f548d7fc12312806c253eb",
+      "outputSha256": "50afb78753a7b232f727d3554853ff53f5c75a88f190f3df06cb68b31a1190a3",
       "edits": [
         {
           "start": 53,
@@ -429519,6 +429541,13 @@
           "symbol": "M:in.e(B)V",
           "original": "e",
           "renamed": "initializePacketLengths"
+        },
+        {
+          "start": 7534,
+          "end": 7535,
+          "symbol": "M:in.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 8327,
@@ -464355,7 +464384,7 @@
       "original": "oa.java",
       "renamed": "oa.java",
       "inputSha256": "00989fe8a006d047d0f3e5761210d51df53031b9c5c5a7da045f652a045017ce",
-      "outputSha256": "32e0c058ce51b4c66642ca9102f6fffeba71c2d0d023dd3fcbb4815bfad1d76f",
+      "outputSha256": "5d10bc575612abbda4ee93120e019a2bce390bc061ffaff1c721ee28d0a49e5e",
       "edits": [
         {
           "start": 64,
@@ -464426,6 +464455,13 @@
           "symbol": "C:in",
           "original": "in",
           "renamed": "NetworkGameClient"
+        },
+        {
+          "start": 2131,
+          "end": 2132,
+          "symbol": "M:in.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 2659,
@@ -522454,10 +522490,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/dungeonassault"
     },
-    "rulesSha256": "b7ea97b20bcbfb4d320266b6e95309cf1f19036e66774b0f39e457afb939131f",
+    "rulesSha256": "5bbd5e49d0eb24e626cb2e7afbcd619996ac3ee3e71a915c80979124918b57c3",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "a6866d170544a3b4d483af393ac4c47c7809a1595df38d037ce257334e659b17",
-    "outputTreeSha256": "a1d6ef01fc853cb2c6a0e16ae9c6614d5192e04fae9293c1902caa3efded6807",
+    "outputTreeSha256": "0ec7a15c43aa8b8bc93fa2f4dfa5ece1cc1d23f0ffe63dc9d41b9c3aa30a25a0",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

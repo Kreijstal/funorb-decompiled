@@ -9,7 +9,7 @@ final class rc {
     static String field_e;
     static String field_b;
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4) {
+    final static void drawClippedDottedRectangle(int param0, boolean param1, int param2, int param3, int param4) {
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -114,7 +114,7 @@ final class rc {
           if (!param1) {
             return;
           }
-          rc.a(-44, false, -98, -67, 79);
+          rc.drawClippedDottedRectangle(-44, false, -98, -67, 79);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

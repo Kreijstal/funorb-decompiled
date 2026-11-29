@@ -2684,6 +2684,14 @@
       "renamedSymbol": "M:BufferedSocket.roundUpPowerOfTwo(II)I"
     },
     {
+      "symbol": "M:bc.a(IIIII)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:BufferedSocket.drawClippedDottedRectangle(IIIII)V"
+    },
+    {
       "symbol": "M:bc.a(I[BII)V",
       "originalName": "a",
       "to": "enqueueWrite",
@@ -42471,7 +42479,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#0",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#0",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -42482,7 +42490,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#1",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#1",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -42493,7 +42501,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#10",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#10",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -42504,7 +42512,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#11",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#11",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -42515,7 +42523,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#12",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#12",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -42526,7 +42534,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#13",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#13",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -42537,7 +42545,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#14",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#14",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -42548,7 +42556,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#15",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#15",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -42559,7 +42567,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#16",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#16",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -42570,7 +42578,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#17",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#17",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -42581,7 +42589,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#18",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#18",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -42592,7 +42600,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#19",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#19",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -42603,7 +42611,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#2",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#2",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -42614,7 +42622,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#20",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#20",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -42625,7 +42633,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#21",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#21",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -42636,7 +42644,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#3",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#3",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "stackIn_15_0",
       "renamedName": "stackIn_15_0",
       "declaration": {
@@ -42647,7 +42655,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#4",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#4",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -42658,7 +42666,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#5",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#5",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -42669,7 +42677,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#6",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#6",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -42680,7 +42688,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#7",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#7",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -42691,7 +42699,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#8",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#8",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -42702,7 +42710,7 @@
     },
     {
       "symbol": "L:bc.a(IIIII)V#9",
-      "renamedSymbol": "L:BufferedSocket.a(IIIII)V#9",
+      "renamedSymbol": "L:BufferedSocket.drawClippedDottedRectangle(IIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -151272,9 +151280,9 @@
     },
     {
       "symbol": "M:bc.a(IIIII)V",
-      "renamedSymbol": "M:BufferedSocket.a(IIIII)V",
+      "renamedSymbol": "M:BufferedSocket.drawClippedDottedRectangle(IIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "bc.java",
         "start": 10447,
@@ -175934,7 +175942,7 @@
     },
     {
       "symbol": "P:bc.a(IIIII)V#0",
-      "renamedSymbol": "P:BufferedSocket.a(IIIII)V#0",
+      "renamedSymbol": "P:BufferedSocket.drawClippedDottedRectangle(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -175945,7 +175953,7 @@
     },
     {
       "symbol": "P:bc.a(IIIII)V#1",
-      "renamedSymbol": "P:BufferedSocket.a(IIIII)V#1",
+      "renamedSymbol": "P:BufferedSocket.drawClippedDottedRectangle(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -175956,7 +175964,7 @@
     },
     {
       "symbol": "P:bc.a(IIIII)V#2",
-      "renamedSymbol": "P:BufferedSocket.a(IIIII)V#2",
+      "renamedSymbol": "P:BufferedSocket.drawClippedDottedRectangle(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -175967,7 +175975,7 @@
     },
     {
       "symbol": "P:bc.a(IIIII)V#3",
-      "renamedSymbol": "P:BufferedSocket.a(IIIII)V#3",
+      "renamedSymbol": "P:BufferedSocket.drawClippedDottedRectangle(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -175978,7 +175986,7 @@
     },
     {
       "symbol": "P:bc.a(IIIII)V#4",
-      "renamedSymbol": "P:BufferedSocket.a(IIIII)V#4",
+      "renamedSymbol": "P:BufferedSocket.drawClippedDottedRectangle(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -237833,7 +237841,7 @@
       "original": "bc.java",
       "renamed": "BufferedSocket.java",
       "inputSha256": "832cff9c92ab4b444ea5fa7acc258d190abecd55aa4e36fdc368093f05920062",
-      "outputSha256": "7468385213e24630bfdb1f2c6b6ffced6b5aecf4b780868b8ed7bc5eb74bd416",
+      "outputSha256": "5cb40779d8d24bfb35e78fdf01fd29d50f2b6ee1c07bcd3e5faa9873f556b74a",
       "edits": [
         {
           "start": 69,
@@ -238058,6 +238066,13 @@
           "symbol": "F:ce.field_e:Ljava/lang/Object;",
           "original": "field_e",
           "renamed": "result"
+        },
+        {
+          "start": 10447,
+          "end": 10448,
+          "symbol": "M:bc.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 11249,
@@ -260540,7 +260555,7 @@
       "original": "el.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "6b903619c114844a922e4321a0995df636a2cf1120dea8a64185dd3d836031cf",
-      "outputSha256": "c81d1e458b9df8de4b95b0619f3319dea23adc2c7e61ea730593d4f1c44b4d73",
+      "outputSha256": "459854a04866326007b6d7e5420b8142b4805df0af1df6e09edf3484334d621c",
       "edits": [
         {
           "start": 44,
@@ -260940,6 +260955,13 @@
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 5344,
+          "end": 5345,
+          "symbol": "M:bc.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 5546,
@@ -290568,7 +290590,7 @@
       "original": "ma.java",
       "renamed": "ma.java",
       "inputSha256": "aea1bf61e71e3cc6c26d47db71237a2282febef4b90f6d36c65142eed86c0347",
-      "outputSha256": "813180aafff2fd1c7b6bd15d53c40db426fec2e3eedcbc4513878370d2fd5592",
+      "outputSha256": "165aca6dab8deae9083885dbb115b68d7ecb17b75c7dd6f39b9f6ff22f97e2a8",
       "edits": [
         {
           "start": 64,
@@ -290828,6 +290850,13 @@
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 6862,
+          "end": 6863,
+          "symbol": "M:bc.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 7421,
@@ -302628,7 +302657,7 @@
       "original": "ne.java",
       "renamed": "ne.java",
       "inputSha256": "206f1be2e60eceb29ceeb040017a921df3a3f27611421d73b688559477eeca12",
-      "outputSha256": "d0b8d3a7027e3ac01c7ead082a704d8782a951aec0d180428bb3436026feab75",
+      "outputSha256": "b8fb24c91a5a20e8e2b587cba40119e134e90c0f559365f55f16a8a62e0ee208",
       "edits": [
         {
           "start": 64,
@@ -302727,6 +302756,13 @@
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 2211,
+          "end": 2212,
+          "symbol": "M:bc.a(IIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 2743,
@@ -354618,10 +354654,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/trackcontroller"
     },
-    "rulesSha256": "1c8a29ad9d3f46a73ef0eaa51ba58ff23e3b023231437f9deb316b76bca22a91",
+    "rulesSha256": "d9433f48cef8c3259212251dd635c411f554ed2c981e1779e31881793750e791",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "78a266fb3e910cf36289bf150b4632ec135a3d86382a63cb13b8e75c7d49ce74",
-    "outputTreeSha256": "ae0eeaf1a8e5e8015051a092566c5c16b9fc7cf499b6e3ff5d9fdc643d010a62",
+    "outputTreeSha256": "d865b54a17438ad82676f9098428d6150405b08543c2fa52392995c033d2db0e",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

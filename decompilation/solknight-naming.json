@@ -2876,6 +2876,14 @@
       "renamedSymbol": "M:ProgressMessageDialog.handleKey(CBILUiWidget;)Z"
     },
     {
+      "symbol": "M:ci.a(IIIIB)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V"
+    },
+    {
       "symbol": "M:ci.a(IIILpj;Z)V",
       "originalName": "a",
       "to": "onWidgetActivated",
@@ -52338,7 +52346,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#0",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#0",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -52349,7 +52357,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#1",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#1",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#1",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -52360,7 +52368,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#10",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#10",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -52371,7 +52379,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#11",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#11",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -52382,7 +52390,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#12",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#12",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -52393,7 +52401,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#13",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#13",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -52404,7 +52412,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#14",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#14",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -52415,7 +52423,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#15",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#15",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -52426,7 +52434,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#16",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#16",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -52437,7 +52445,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#17",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#17",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -52448,7 +52456,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#18",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#18",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -52459,7 +52467,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#19",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#19",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -52470,7 +52478,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#2",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#2",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#2",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -52481,7 +52489,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#20",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#20",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -52492,7 +52500,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#21",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#21",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -52503,7 +52511,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#3",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#3",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#3",
       "originalName": "stackIn_15_0",
       "renamedName": "stackIn_15_0",
       "declaration": {
@@ -52514,7 +52522,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#4",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#4",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -52525,7 +52533,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#5",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#5",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -52536,7 +52544,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#6",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#6",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -52547,7 +52555,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#7",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#7",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -52558,7 +52566,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#8",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#8",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -52569,7 +52577,7 @@
     },
     {
       "symbol": "L:ci.a(IIIIB)V#9",
-      "renamedSymbol": "L:ProgressMessageDialog.a(IIIIB)V#9",
+      "renamedSymbol": "L:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -156717,9 +156725,9 @@
     },
     {
       "symbol": "M:ci.a(IIIIB)V",
-      "renamedSymbol": "M:ProgressMessageDialog.a(IIIIB)V",
+      "renamedSymbol": "M:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "ci.java",
         "start": 455,
@@ -183755,7 +183763,7 @@
     },
     {
       "symbol": "P:ci.a(IIIIB)V#0",
-      "renamedSymbol": "P:ProgressMessageDialog.a(IIIIB)V#0",
+      "renamedSymbol": "P:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -183766,7 +183774,7 @@
     },
     {
       "symbol": "P:ci.a(IIIIB)V#1",
-      "renamedSymbol": "P:ProgressMessageDialog.a(IIIIB)V#1",
+      "renamedSymbol": "P:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -183777,7 +183785,7 @@
     },
     {
       "symbol": "P:ci.a(IIIIB)V#2",
-      "renamedSymbol": "P:ProgressMessageDialog.a(IIIIB)V#2",
+      "renamedSymbol": "P:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -183788,7 +183796,7 @@
     },
     {
       "symbol": "P:ci.a(IIIIB)V#3",
-      "renamedSymbol": "P:ProgressMessageDialog.a(IIIIB)V#3",
+      "renamedSymbol": "P:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -183799,7 +183807,7 @@
     },
     {
       "symbol": "P:ci.a(IIIIB)V#4",
-      "renamedSymbol": "P:ProgressMessageDialog.a(IIIIB)V#4",
+      "renamedSymbol": "P:ProgressMessageDialog.drawClippedDottedRectangle(IIIIB)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -251974,7 +251982,7 @@
       "original": "ci.java",
       "renamed": "ProgressMessageDialog.java",
       "inputSha256": "b91dfd9ba792455638a51b40459ff5b900ad463b4870ed32dd89076b2fdd2046",
-      "outputSha256": "5fee9dc0b2616a34d6a2714def677be6fba222bb92d43c1a4425d9fd1a942e59",
+      "outputSha256": "396d35e5e4e38c98cc2d13e4f98dedfa7a791ce41ae240964016dc61d63d6c75",
       "edits": [
         {
           "start": 44,
@@ -252010,6 +252018,13 @@
           "symbol": "C:c",
           "original": "c",
           "renamed": "StripedProgressWidget"
+        },
+        {
+          "start": 455,
+          "end": 456,
+          "symbol": "M:ci.a(IIIIB)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 1315,
@@ -295233,7 +295248,7 @@
       "original": "kj.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "e670439ebd557740ba6c0102a21b072ba5ec2c18208632e646162fa339ee5279",
-      "outputSha256": "267bd2eb4f856e9f06b5bff50784cec268e228a27174ecd5788685fae852d5e1",
+      "outputSha256": "68254b4ff4784ff980c167ff3aab3409be7d9dc98d34d007184f5d22465867b6",
       "edits": [
         {
           "start": 63,
@@ -295535,6 +295550,13 @@
           "symbol": "C:ci",
           "original": "ci",
           "renamed": "ProgressMessageDialog"
+        },
+        {
+          "start": 6271,
+          "end": 6272,
+          "symbol": "M:ci.a(IIIIB)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 6482,
@@ -326368,7 +326390,7 @@
       "original": "pb.java",
       "renamed": "pb.java",
       "inputSha256": "b81998abd540e5abd4d52f7d0ed3e10d54254a8ed06a0c77d6e49d920303a858",
-      "outputSha256": "f0d07ded37e8c0d9c7a85667376982e780d91e0c293b694e344573a3734124d0",
+      "outputSha256": "7ab0b439815b7425efe2da7682b796fec369e91a76015fd5a4e928c740bed063",
       "edits": [
         {
           "start": 64,
@@ -326544,6 +326566,13 @@
           "symbol": "C:ci",
           "original": "ci",
           "renamed": "ProgressMessageDialog"
+        },
+        {
+          "start": 3134,
+          "end": 3135,
+          "symbol": "M:ci.a(IIIIB)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 3780,
@@ -342228,7 +342257,7 @@
       "original": "ri.java",
       "renamed": "ri.java",
       "inputSha256": "61035faa6c03673078c208413f7268465b352c4532efce7714cdb8ba60a6e88e",
-      "outputSha256": "ada6a9a40b9c14e1c0c9b3dac103f439f24112b2d380aae96368fb8806e3365e",
+      "outputSha256": "8b8f904c59ebca0a558d5663f6791e65d5550daf3c1d9c8ce4da3e2ac04da024",
       "edits": [
         {
           "start": 64,
@@ -342299,6 +342328,13 @@
           "symbol": "C:ci",
           "original": "ci",
           "renamed": "ProgressMessageDialog"
+        },
+        {
+          "start": 2362,
+          "end": 2363,
+          "symbol": "M:ci.a(IIIIB)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 2979,
@@ -365258,10 +365294,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/solknight"
     },
-    "rulesSha256": "c5f0b8c623fcdfc1f5737836102ab0e3116a6aef098c404394c91472562af85f",
+    "rulesSha256": "49bf55e86f33082655b6e22ff2fc43e00c56b2960346ad7bbeaf1d4fecbfbf55",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "ae5b664ddf5bd1b4183b790eaf00a0a79094cc42c115d74a46be3e1fd330195e",
-    "outputTreeSha256": "bd16ddc77833b489664cfa6da24b9235cc601b4993ef81a01cbf8535f98b3df7",
+    "outputTreeSha256": "648d5ab0c62842d321603c85819215d0f1e6391676c4ed57444647f85c2ce271",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

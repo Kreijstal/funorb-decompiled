@@ -299,7 +299,7 @@ final class kf implements WidgetRenderer {
             return;
           }
           if (param3.isFocused(0)) {
-            og.a(2 + var6_int, (byte) 105, -4 + param3.field_p, -4 + param3.field_t, 2 + var7);
+            og.drawClippedDottedRectangle(2 + var6_int, (byte) 105, -4 + param3.field_p, -4 + param3.field_t, 2 + var7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

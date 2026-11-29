@@ -424,7 +424,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var10.getTextOriginX(-527227295, (UiWidget) (this), param2);
           var8 = var10.getTextOriginY(param0, (byte) 50, (UiWidget) (this));
           do {
-            AgeValidator.a(var6.field_f + var7 - 2, -2 + (var6.field_h + var8), false, 2 + var6.field_l, var6.field_j + 2);
+            AgeValidator.drawClippedDottedRectangle(var6.field_f + var7 - 2, -2 + (var6.field_h + var8), false, 2 + var6.field_l, var6.field_j + 2);
             var6 = var6.field_k;
           } while (var6 != null);
         }

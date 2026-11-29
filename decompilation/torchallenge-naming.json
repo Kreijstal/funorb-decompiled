@@ -6148,6 +6148,14 @@
       "renamedSymbol": "M:PcmScheduledEvent.onScheduledEvent(LPcmStreamMixer;)I"
     },
     {
+      "symbol": "M:jc.a(BIIII)V",
+      "originalName": "a",
+      "to": "drawClippedDottedRectangle",
+      "evidence": "Source-purpose review: Writes alternating white pixels along the clipped vertical and horizontal rectangle edges.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V"
+    },
+    {
       "symbol": "M:jc.a(I)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -99711,7 +99719,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#0",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#0",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#0",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -99722,7 +99730,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#1",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#1",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -99733,7 +99741,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#10",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#10",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -99744,7 +99752,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#11",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#11",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -99755,7 +99763,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#12",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#12",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -99766,7 +99774,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#13",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#13",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -99777,7 +99785,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#14",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#14",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -99788,7 +99796,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#15",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#15",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -99799,7 +99807,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#16",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#16",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -99810,7 +99818,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#17",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#17",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -99821,7 +99829,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#18",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#18",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -99832,7 +99840,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#19",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#19",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -99843,7 +99851,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#2",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#2",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -99854,7 +99862,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#20",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#20",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -99865,7 +99873,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#21",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#21",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -99876,7 +99884,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#3",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#3",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#3",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -99887,7 +99895,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#4",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#4",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -99898,7 +99906,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#5",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#5",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -99909,7 +99917,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#6",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#6",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -99920,7 +99928,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#7",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#7",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -99931,7 +99939,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#8",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#8",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -99942,7 +99950,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#9",
-      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#9",
+      "renamedSymbol": "L:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -217631,9 +217639,9 @@
     },
     {
       "symbol": "M:jc.a(BIIII)V",
-      "renamedSymbol": "M:IndexedSpriteState.a(BIIII)V",
+      "renamedSymbol": "M:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawClippedDottedRectangle",
       "declaration": {
         "file": "jc.java",
         "start": 825,
@@ -259750,7 +259758,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#0",
-      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259761,7 +259769,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#1",
-      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259772,7 +259780,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#2",
-      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#2",
+      "renamedSymbol": "P:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259783,7 +259791,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#3",
-      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#3",
+      "renamedSymbol": "P:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -259794,7 +259802,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#4",
-      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#4",
+      "renamedSymbol": "P:IndexedSpriteState.drawClippedDottedRectangle(BIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -329960,7 +329968,7 @@
       "original": "df.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "a2356345b493a788a7e484e7095d5d4b44b88c95ddfb3bcd4cd5eda56e7ff823",
-      "outputSha256": "2921fb7e118e5277873faef90db68232a6faf7ce7706c34c4e3c200760cd91c6",
+      "outputSha256": "f01127ec48ac1aea9dda61061aa967bc1b1fd055605a0b22fecf2e5991030f94",
       "edits": [
         {
           "start": 63,
@@ -330199,6 +330207,13 @@
           "symbol": "C:jc",
           "original": "jc",
           "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 2880,
+          "end": 2881,
+          "symbol": "M:jc.a(BIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 3409,
@@ -356755,7 +356770,7 @@
       "original": "hf.java",
       "renamed": "hf.java",
       "inputSha256": "cf93f7ac7be4582efde312e8be51850a05de39f12944355112ac94ea5634ab55",
-      "outputSha256": "39121b6302165cc2af5ff342c9b0b3fb107bd78b2b031f84bbf78c41b830490f",
+      "outputSha256": "19ba59326d2dcbbb0e8025ec88fe9059e7d2df02316b36820b226328f6b938ee",
       "edits": [
         {
           "start": 64,
@@ -356945,6 +356960,13 @@
           "symbol": "C:jc",
           "original": "jc",
           "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 6819,
+          "end": 6820,
+          "symbol": "M:jc.a(BIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 7359,
@@ -364736,7 +364758,7 @@
       "original": "jc.java",
       "renamed": "IndexedSpriteState.java",
       "inputSha256": "ccdd55ead69a77e13d7593ca600ea984a4cf15fad9c1f46f51c8b8f6ffa4e29d",
-      "outputSha256": "0d1b644ccacd5baa3f50f28d2837af0cb75f8cf1193b14dda69bd4ffe062b0c3",
+      "outputSha256": "2b90901db5b11c5e0c9d30344d0954a9fed23adf7e65e189b4c4f0fce6276a8b",
       "edits": [
         {
           "start": 53,
@@ -364821,6 +364843,13 @@
           "symbol": "C:td",
           "original": "td",
           "renamed": "WhirlpoolHasher"
+        },
+        {
+          "start": 825,
+          "end": 826,
+          "symbol": "M:jc.a(BIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 1635,
@@ -389411,7 +389440,7 @@
       "original": "me.java",
       "renamed": "me.java",
       "inputSha256": "589a6af8a96d0ca5ec21a9360ac694774aaff95ab7a73dae239f301cf6e1d5a2",
-      "outputSha256": "08ee7a1f3c87cc632020c42d0181326a495ae545f5c7b11f31298667207860ff",
+      "outputSha256": "a5290263e3f1726a6c38d0b686a7fb4bee84823c3d4086f196ad27a9354fb141",
       "edits": [
         {
           "start": 64,
@@ -389552,6 +389581,13 @@
           "symbol": "C:jc",
           "original": "jc",
           "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 3679,
+          "end": 3680,
+          "symbol": "M:jc.a(BIIII)V",
+          "original": "a",
+          "renamed": "drawClippedDottedRectangle"
         },
         {
           "start": 4192,
@@ -478524,10 +478560,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torchallenge"
     },
-    "rulesSha256": "953c095d8504b5788d36f15391b5959c427f50c23569c5f57e222cb09c62c9df",
+    "rulesSha256": "705740ca7cb10164143ad8e425ba0ff7ae7a82370094635c814798b2a4dd6f94",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
-    "outputTreeSha256": "98c6d81f36fdee8069adc2e10d6924b9927f2a4af2114fc6934bc7380623e1fa",
+    "outputTreeSha256": "4037609066d33b19491809fcd932c8fe72d1d3dbac4cc70a8e68f8e3a84add94",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

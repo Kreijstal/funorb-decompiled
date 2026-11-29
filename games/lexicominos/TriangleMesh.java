@@ -46,7 +46,7 @@ final class TriangleMesh {
 
     public static void a(int param0) {
         if (param0 != 15569) {
-          TriangleMesh.a(-101, 70, -94, -69, -87);
+          TriangleMesh.drawClippedDottedRectangle(-101, 70, -94, -69, -87);
         }
         field_D = null;
         field_n = null;
@@ -159,7 +159,7 @@ final class TriangleMesh {
         this.b(2933);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, int param4) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;

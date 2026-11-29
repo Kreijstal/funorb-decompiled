@@ -52,7 +52,7 @@ final class hk implements WidgetRenderer {
                 var10 = var10 + (param3.field_z - var8 >> 1);
               }
             }
-            CachedArchiveSource.a(var8, 1, var9 - 2, var10 + 2, var7 + 4);
+            CachedArchiveSource.drawClippedDottedRectangle(var8, 1, var9 - 2, var10 + 2, var7 + 4);
           }
           if (param0 > -97) {
             hk.a((byte) 39);

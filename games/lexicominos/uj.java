@@ -161,7 +161,7 @@ final class uj implements WidgetRenderer {
           } else {
             var10 = var10 + (param3.field_v - var8);
           }
-          TriangleMesh.a(var8, 2 + var10, -2 + var9, 1, var7 + 4);
+          TriangleMesh.drawClippedDottedRectangle(var8, 2 + var10, -2 + var9, 1, var7 + 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

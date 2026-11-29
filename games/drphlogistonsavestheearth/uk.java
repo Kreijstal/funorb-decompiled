@@ -139,7 +139,7 @@ final class uk implements WidgetRenderer {
             } else {
               var10 = var10 + (-var8 + param2.field_k);
             }
-            ce.a(var8, -2 + var9, -16579, var7 + 4, 2 + var10);
+            ce.drawClippedDottedRectangle(var8, -2 + var9, -16579, var7 + 4, 2 + var10);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
