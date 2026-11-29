@@ -116,7 +116,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void updateClient(int param0);
 
-    final static int findSubmittedScoreRow(HighscoreTableRequest param0, bh param1, int param2, int param3) {
+    final static int findSubmittedScoreRow(HighscoreTableRequest param0, HighscoreSubmission param1, int param2, int param3) {
         int stackIn_14_0 = 0;
         int stackIn_37_0 = 0;
         int stackIn_40_0 = 0;
@@ -281,7 +281,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           ol.field_e = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) ol.field_e));
-          ol.field_e.setSize(ki.field_a, gm.field_nb);
+          ol.field_e.setSize(ki.field_a, ContactEntry.field_nb);
           var3 = 81 % ((param0 - 53) / 56);
           ol.field_e.setVisible(true);
           if (var2 == WeightedCacheEntry.field_t) {
@@ -295,7 +295,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           ol.field_e.addFocusListener((java.awt.event.FocusListener) (this));
           ol.field_e.requestFocus();
-          ha.field_k = true;
+          DelayedInboundPacket.field_k = true;
           sd.field_g = true;
           RichTextLayout.field_e = true;
           ContextualRuntimeException.field_h = false;
@@ -329,8 +329,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           try {
             try {
               if (null != pf.field_c) {
-                qk.field_a = qk.field_a + 1;
-                if (qk.field_a >= 3) {
+                SecondaryNodeHashTable.field_a = SecondaryNodeHashTable.field_a + 1;
+                if (SecondaryNodeHashTable.field_a >= 3) {
                   this.showErrorPage(param6 ^ -6472, "alreadyloaded");
                   return;
                 }
@@ -341,7 +341,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (param6 != 3) {
                 this.startApplet(-29, 46, -49, 56, (String) null, -7, 122);
               }
-              gm.field_nb = param2;
+              ContactEntry.field_nb = param2;
               di.field_c = param2;
               AlternateUsernameLoginCredentials.field_p = 0;
               ki.field_a = param0;
@@ -488,8 +488,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_g = (String) null;
           }
           var2_long = lj.correctedCurrentTimeMillis((byte) -113);
-          var4 = bh.field_q[DropTargetWidgetContainer.field_K];
-          bh.field_q[DropTargetWidgetContainer.field_K] = var2_long;
+          var4 = HighscoreSubmission.field_q[DropTargetWidgetContainer.field_K];
+          HighscoreSubmission.field_q[DropTargetWidgetContainer.field_K] = var2_long;
           if (0L != var4 &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
@@ -501,7 +501,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (50 < fieldTemp$1) {
             qc.field_b = qc.field_b - 50;
             RichTextLayout.field_e = true;
-            ol.field_e.setSize(ki.field_a, gm.field_nb);
+            ol.field_e.setSize(ki.field_a, ContactEntry.field_nb);
             ol.field_e.setVisible(true);
             if (WeightedCacheEntry.field_t != null &&
               null == ug.field_b) {
@@ -677,7 +677,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 ea.recordMaximumHeapMegabytes(8216);
                 this.recreateGameCanvas(116);
-                ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) ol.field_e), ki.field_a, gm.field_nb, 1024);
+                ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) ol.field_e), ki.field_a, ContactEntry.field_nb, 1024);
                 this.initializeClient((byte) -14);
                 l.field_b = SecondaryNodeDeque.c(0);
                 do {
@@ -875,7 +875,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            ha.field_k = sd.field_g;
+            DelayedInboundPacket.field_k = sd.field_g;
           }
           this.updateClient(21434);
           return;

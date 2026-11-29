@@ -12,7 +12,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static PlatformTask field_e;
     static String field_d;
 
-    public final wd getValidationStatus(boolean param0) {
+    public final LoginPacketSupport getValidationStatus(boolean param0) {
         if (param0) {
           field_h = (MidiPcmStream) null;
           if (this.hasMissingInput(true)) {
@@ -44,7 +44,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_b = null;
     }
 
-    abstract wd evaluateValidationStatus(byte param0);
+    abstract LoginPacketSupport evaluateValidationStatus(byte param0);
 
     public final String getValidationMessage(int param0) {
         if (this.hasMissingInput(true)) {

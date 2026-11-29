@@ -23,7 +23,7 @@ final class BufferedSocket implements Runnable {
     static MusicTrack field_j;
     private java.net.Socket field_o;
 
-    final static int a(boolean param0) {
+    final static int getTicksSinceKeyboardInput(boolean param0) {
         if (!param0) {
           return -33;
         }
@@ -43,16 +43,16 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void b(int param0) {
+    final static void advanceToNextLevel(int param0) {
         int var2;
-        ql var3;
+        LevelProgressUpdate var3;
         boolean decompiledFrameRemainder0 = true;
         var2 = fleas.field_A ? 1 : 0;
         tj.field_a = tj.field_a + 1;
         if ((!(MusicPatch.field_q > 0) ||
           DiskArchiveRequest.c((byte) 68)) && (fleas.field_E == 0 &&
           tj.field_a >= 15)) {
-          oa.switchMenuScreen(9, true, 15);
+          PendingBinarySubmission.switchMenuScreen(9, true, 15);
           decompiledFrameRemainder0 = false;
         }
         else {
@@ -66,7 +66,7 @@ final class BufferedSocket implements Runnable {
               tg.field_g) {
               RankingRequest.unlockAward(-25389, 15, 240, tj.field_a);
             }
-            oa.switchMenuScreen(9, true, 37);
+            PendingBinarySubmission.switchMenuScreen(9, true, 37);
           } else {
             ValidatedTextField.field_V = -1;
             if (ProxyAuthenticationRequiredException.field_b > 0) {
@@ -80,12 +80,12 @@ final class BufferedSocket implements Runnable {
               RankingRequest.unlockAward(-25389, 10, 245, tj.field_a);
             }
             if (tj.field_a >= AwardListRequest.field_m[fleas.field_E].length) {
-              oa.switchMenuScreen(9, true, 41);
+              PendingBinarySubmission.switchMenuScreen(9, true, 41);
             } else {
               hj.field_a[fleas.field_E] = Math.max(tj.field_a, hj.field_a[fleas.field_E]);
-              var3 = new ql(fleas.field_E, -1 + hj.field_a[fleas.field_E], 0, 0, 0, 0);
+              var3 = new LevelProgressUpdate(fleas.field_E, -1 + hj.field_a[fleas.field_E], 0, 0, 0, 0);
               if (!DiskArchiveRequest.c((byte) 38)) {
-                MouseInputHandler.a(var3, 79, 5);
+                MouseInputHandler.queueLevelProgressUpdate(var3, 79, 5);
                 QuickChatPhraseRepository.startSelectedLevel((byte) -39);
               } else {
                 TextHotspotBounds.field_r.addLast(false, var3);
@@ -271,10 +271,10 @@ final class BufferedSocket implements Runnable {
           ArchiveIndex.field_l = param1.readUnsignedShort((byte) 72) << 5;
           var2_int = param1.readUnsignedByte(false);
           ArchiveIndex.field_l = ArchiveIndex.field_l + (var2_int >> 3);
-          wd.field_c = var2_int << 18 & 1835008;
-          wd.field_c = wd.field_c + (param1.readUnsignedShort((byte) -112) << 2);
+          LoginPacketSupport.field_c = var2_int << 18 & 1835008;
+          LoginPacketSupport.field_c = LoginPacketSupport.field_c + (param1.readUnsignedShort((byte) -112) << 2);
           var2_intLifetime1 = param1.readUnsignedByte(false);
-          wd.field_c = wd.field_c + (var2_intLifetime1 >> 6);
+          LoginPacketSupport.field_c = LoginPacketSupport.field_c + (var2_intLifetime1 >> 6);
           SingleChildWidgetContainer.field_B = 2064384 & var2_intLifetime1 << 15;
           SingleChildWidgetContainer.field_B = SingleChildWidgetContainer.field_B + (param1.readUnsignedByte(false) << 7);
           var2_intLifetime2 = param1.readUnsignedByte(false);
@@ -282,7 +282,7 @@ final class BufferedSocket implements Runnable {
           SingleChildWidgetContainer.field_B = SingleChildWidgetContainer.field_B + (var2_intLifetime2 >> 1);
           ArchiveNetworkClient.field_a = ArchiveNetworkClient.field_a + param1.readUnsignedShort((byte) -88);
           if (param0 != -107) {
-            BufferedSocket.b(13);
+            BufferedSocket.advanceToNextLevel(13);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -405,26 +405,26 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingLevelProgressRequests(int param0, int param1) {
         int var3 = 0;
-        ql var4 = null;
-        fi var5 = null;
+        LevelProgressUpdate var4 = null;
+        LevelProgressRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = fleas.field_A ? 1 : 0;
         try {
-          var4 = (ql) (sd.field_d.beginForward((byte) 47));
+          var4 = (LevelProgressUpdate) (sd.field_d.beginForward((byte) 47));
           while (var4 != null) {
-            qb.a(param0, (byte) 90, var4);
-            var4 = (ql) (sd.field_d.nextForward((byte) -105));
+            qb.writeLevelProgressUpdate(param0, (byte) 90, var4);
+            var4 = (LevelProgressUpdate) (sd.field_d.nextForward((byte) -105));
           }
-          var5 = (fi) (StripedProgressWidget.field_O.beginForward((byte) 47));
+          var5 = (LevelProgressRequest) (StripedProgressWidget.field_O.beginForward((byte) 47));
           if (param1 != -1115925337) {
             BufferedSocket.g(-22);
           }
           while (var5 != null) {
-            MouseInputHandler.a(param0, var5, (byte) -118);
-            var5 = (fi) (StripedProgressWidget.field_O.nextForward((byte) -105));
+            MouseInputHandler.writeLevelProgressRequest(param0, var5, (byte) -118);
+            var5 = (LevelProgressRequest) (StripedProgressWidget.field_O.nextForward((byte) -105));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

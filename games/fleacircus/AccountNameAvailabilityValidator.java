@@ -146,13 +146,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.checkedName = null;
     }
 
-    final wd getValidationStatus(int param0, String param1) {
+    final LoginPacketSupport getValidationStatus(int param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        wd stackIn_5_0 = null;
-        wd stackIn_12_0 = null;
-        wd stackIn_17_0 = null;
+        LoginPacketSupport stackIn_5_0 = null;
+        LoginPacketSupport stackIn_12_0 = null;
+        LoginPacketSupport stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;

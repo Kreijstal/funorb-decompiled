@@ -334,7 +334,7 @@ final class WidgetTheme {
           }
           if (StandardContentDialog.field_kb == StandardContentDialog.field_ob &&
             param0.equals(IterableNodeHashTable.field_d)) {
-            StandardContentDialog.field_kb = ql.field_l;
+            StandardContentDialog.field_kb = LevelProgressUpdate.field_l;
             stackIn_11_0 = LevelDefinition.field_a;
             return stackIn_11_0;
           }

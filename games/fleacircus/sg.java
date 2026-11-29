@@ -119,7 +119,7 @@ final class sg {
         stackIn_3_0 = (0 != (var3 & 128));
         HighscoreTableRequest.field_j = stackIn_3_0;
         MarkerSlider.field_N = 127 & var3;
-        gm.field_ob = var8.readUnsignedByte(false);
+        ContactEntry.field_ob = var8.readUnsignedByte(false);
         ki.field_b = var8.readLong(-83);
         if (MarkerSlider.field_N == 2) {
           AgeValidator.field_o = var8.readUnsignedShort((byte) -60);
@@ -211,7 +211,7 @@ final class sg {
         this.field_b = AgeValidator.field_o;
         this.field_k = HighscoreTableRequest.field_j;
         this.field_m = qi.field_d;
-        this.field_d = gm.field_ob;
+        this.field_d = ContactEntry.field_ob;
     }
 
     static {

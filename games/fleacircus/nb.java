@@ -26,7 +26,7 @@ final class nb {
           if (!DiskArchiveRequest.c((byte) 65)) {
             if (!IntrusiveDeque.field_b) {
               if (ReflectionCheckRequest.field_x == null) {
-                ReflectionCheckRequest.field_x = ed.a(16777215, 4);
+                ReflectionCheckRequest.field_x = LoginProtocolState.requestSavedAwards(16777215, 4);
               }
               if (ReflectionCheckRequest.field_x.field_n) {
                 fleas.field_L = fleas.field_L & ~ReflectionCheckRequest.field_x.field_k;
@@ -39,7 +39,7 @@ final class nb {
               var1_int = 0;
               for (var2 = 0; var2 < 2; var2++) {
                 if (FireworkEmitter.field_a[var2] == null) {
-                  FireworkEmitter.field_a[var2] = TextLineMetrics.a(var2, 1, 5, 124);
+                  FireworkEmitter.field_a[var2] = TextLineMetrics.requestLevelProgress(var2, 1, 5, 124);
                 }
                 if (FireworkEmitter.field_a[var2] != null &&
                   FireworkEmitter.field_a[var2].field_p) {

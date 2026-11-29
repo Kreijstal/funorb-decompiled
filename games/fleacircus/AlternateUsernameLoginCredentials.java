@@ -19,16 +19,16 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         super(param0, param1);
     }
 
-    final static gm findFriendByName(byte param0, String param1) {
+    final static ContactEntry findFriendByName(byte param0, String param1) {
         String var2 = null;
-        gm var3 = null;
+        ContactEntry var3 = null;
         int var4 = 0;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
         Object stackIn_10_0 = null;
-        gm stackIn_17_0 = null;
+        ContactEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -49,9 +49,9 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           var2 = uk.a(-100, var7);
           if (var2 == null) {
             stackIn_10_0 = null;
-            return (gm) (stackIn_10_0);
+            return (ContactEntry) (stackIn_10_0);
           }
-          var3 = (gm) (di.field_b.a((long)var2.hashCode(), 16571));
+          var3 = (ContactEntry) (di.field_b.findFirstByKey((long)var2.hashCode(), 16571));
           var4 = 98 % ((-92 - param0) / 33);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_jb);
@@ -60,7 +60,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (gm) (di.field_b.a(-111));
+            var3 = (ContactEntry) (di.field_b.findNextByKey(-111));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -4,7 +4,7 @@
 final class ea {
     static String field_c;
     static int field_a;
-    static wd field_b;
+    static LoginPacketSupport field_b;
 
     final static void writeAppletSettingsCookie(int param0, java.applet.Applet param1, String param2) {
         try {
@@ -22,7 +22,7 @@ final class ea {
             lj.field_g = param2;
             try {
               if (param0 != 376) {
-                field_b = (wd) null;
+                field_b = (LoginPacketSupport) null;
               }
               var6 = param1.getParameter("cookieprefix");
               var5 = var6;
@@ -36,7 +36,7 @@ final class ea {
               if (0 == param2.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var7 + "; Expires=" + wd.formatCookieExpiryDate((byte) -116, lj.correctedCurrentTimeMillis((byte) -75) + 94608000000L) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + LoginPacketSupport.formatCookieExpiryDate((byte) -116, lj.correctedCurrentTimeMillis((byte) -75) + 94608000000L) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", -28924, param1);
             } catch (Throwable throwable) {
@@ -253,6 +253,6 @@ final class ea {
 
     static {
         field_c = "They cannot be placed where any fleas are standing. Hold the mouse button, and the tile will be placed as soon as the fleas have gone.";
-        field_b = new wd();
+        field_b = new LoginPacketSupport();
     }
 }

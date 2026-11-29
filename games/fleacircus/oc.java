@@ -238,7 +238,7 @@ final class oc {
           }
           if (param2 >= 100 &&
             param2 <= 105) {
-            BoundedRandomAccessFile.field_b = ha.createAccountSuggestionsResult(param1, -21916);
+            BoundedRandomAccessFile.field_b = DelayedInboundPacket.createAccountSuggestionsResult(param1, -21916);
             return;
           }
           BoundedRandomAccessFile.field_b = DiskCacheWorker.createAccountErrorResult((byte) 36, param2, param3);
@@ -284,7 +284,7 @@ final class oc {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!ha.decodeSpriteSheetFromArchive(param0, -32180, param2, param1)) {
+          if (!DelayedInboundPacket.decodeSpriteSheetFromArchive(param0, -32180, param2, param1)) {
             stackIn_2_0 = null;
             return (RgbSprite[]) (stackIn_2_0);
           }

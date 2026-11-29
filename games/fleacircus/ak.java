@@ -27,7 +27,7 @@ final class ak {
         }
     }
 
-    final static String a(boolean param0) {
+    final static String formatPacketDiagnostic(boolean param0) {
         int var2 = 0;
         String var7 = null;
         int var3 = 0;
@@ -89,7 +89,7 @@ final class ak {
         return stackIn_10_0;
     }
 
-    final static int a(int param0, int param1, boolean param2, ad param3, int param4, String param5, ad param6) {
+    final static int pollAccountServiceHandshake(int param0, int param1, boolean param2, LoginHandshakeValue param3, int param4, String param5, LoginHandshakeValue param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_18_0 = null;
@@ -129,10 +129,10 @@ final class ak {
         int var9Lifetime3;
         var13 = fleas.field_A ? 1 : 0;
         try {
-          var14 = param3.b(param1 ^ -15051);
+          var14 = param3.getText(param1 ^ -15051);
           var11_ref_String = var14;
           var11_ref_StringLifetime1 = var14;
-          var8 = param6.b(-127);
+          var8 = param6.getText(-127);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == sg.field_h &&
@@ -151,14 +151,14 @@ final class ak {
               sd.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -102);
               sd.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -98);
               stackIn_18_0 = sd.field_i;
-              if (!param3.a(47)) {
+              if (!param3.shouldIncludeInHandshake(47)) {
                 stackIn_19_1 = "";
               } else {
                 stackIn_19_1 = var14;
               }
               ((PacketBuffer) (Object) stackIn_18_0).writePrefixedString(stackIn_19_1, (byte) -109);
               stackIn_21_0 = sd.field_i;
-              if (!param6.a(42)) {
+              if (!param6.shouldIncludeInHandshake(42)) {
                 stackIn_22_1 = "";
               } else {
                 stackIn_22_1 = var8;
@@ -180,7 +180,7 @@ final class ak {
               sd.field_i.writePrefixedString(var14, (byte) 61);
               sd.field_i.writePrefixedString(var8, (byte) -113);
               var15 = (CharSequence) ((Object) param5);
-              sd.field_i.writePrefixedString(qb.a(var15, (byte) -76), (byte) 75);
+              sd.field_i.writePrefixedString(qb.normalizeAsciiAccountIdentifier(var15, (byte) -76), (byte) 75);
               sd.field_i.writeShort((byte) 111, param4);
               sd.field_i.writeByte(param1 - 15032, param0);
               sd.field_i.writeByte(-11, var9);
@@ -221,7 +221,7 @@ final class ak {
                 be.field_a = var9Lifetime1;
               } else {
                 ArchiveProvider.a(IndexedSpriteState.b(param1 ^ 15059), true);
-                InteractiveWidget.field_A = new Boolean(sd.a(AccountRequestState.field_a, 16448));
+                InteractiveWidget.field_A = new Boolean(sd.readBooleanByte(AccountRequestState.field_a, 16448));
                 AccountRequestState.field_a.position = 0;
               }
             }

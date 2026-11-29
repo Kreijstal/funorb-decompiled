@@ -28,9 +28,9 @@ final class RichTextLayout extends TextLayout {
     }
 
     final static int a(int param0, int param1, String param2, String param3, byte param4, String param5, boolean param6) {
-        ad var7 = null;
+        LoginHandshakeValue var7 = null;
         RuntimeException var7_ref = null;
-        ad var8 = null;
+        LoginHandshakeValue var8 = null;
         int var9 = 0;
         int stackIn_1_0 = 0;
         RuntimeException stackIn_4_0 = null;
@@ -42,10 +42,10 @@ final class RichTextLayout extends TextLayout {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new ad(param5);
-          var8 = new ad(param3);
+          var7 = new LoginHandshakeValue(param5);
+          var8 = new LoginHandshakeValue(param3);
           var9 = -9 / ((param4 + 67) / 33);
-          stackIn_1_0 = ak.a(param1, 15021, param6, var7, param0, param2, var8);
+          stackIn_1_0 = ak.pollAccountServiceHandshake(param1, 15021, param6, var7, param0, param2, var8);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -126,12 +126,12 @@ final class RichTextLayout extends TextLayout {
           return;
         }
         try {
-          ha.field_i = kl.a(252, param0, "commonui", "jagex_logo_grey");
+          DelayedInboundPacket.field_i = kl.a(252, param0, "commonui", "jagex_logo_grey");
           SoundCache.field_h = ArchiveLoadProgress.loadBitmapSpriteFramesByName("button", "commonui", param0, 61);
           GameMenuController.field_h = bg.loadNamedBitmapSpriteFrames("validation", param0, (byte) 7, "commonui");
-          nb.field_c = (BitmapFont) ((Object) fi.a(param0, param1, "commonui", "arezzo12", (byte) 82));
-          ug.field_e = (BitmapFont) ((Object) fi.a(param0, param1, "commonui", "arezzo14", (byte) 82));
-          AlternateUsernameLoginCredentials.field_o = (BitmapFont) ((Object) fi.a(param0, param1, "commonui", "arezzo14bold", (byte) 82));
+          nb.field_c = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo12", (byte) 82));
+          ug.field_e = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14", (byte) 82));
+          AlternateUsernameLoginCredentials.field_o = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14bold", (byte) 82));
           var17 = new RgbSprite(param3.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) ol.field_e));
           SocketConnector.loadFirstIndexedSpriteByName("dropdown", param0, (byte) -42, "commonui");
           var5 = fb.loadIndexedSpriteFramesByName(param0, (byte) 45, "commonui", "screen_options");

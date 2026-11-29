@@ -14,7 +14,7 @@ final class pb {
 
     final static void resendPendingHighscoreRequests(int param0, int param1) {
         int var3 = 0;
-        bh var4 = null;
+        HighscoreSubmission var4 = null;
         HighscoreTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -23,10 +23,10 @@ final class pb {
           if (param1 != 0) {
             field_b = (String) null;
           }
-          var4 = (bh) (MenuControl.field_j.beginForward((byte) 47));
+          var4 = (HighscoreSubmission) (MenuControl.field_j.beginForward((byte) 47));
           while (var4 != null) {
-            s.a(param1 ^ -4471, param0, var4);
-            var4 = (bh) (MenuControl.field_j.nextForward((byte) -105));
+            s.writeHighscoreSubmission(param1 ^ -4471, param0, var4);
+            var4 = (HighscoreSubmission) (MenuControl.field_j.nextForward((byte) -105));
           }
           var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.beginForward((byte) 47));
           while (var5 != null) {
@@ -50,12 +50,12 @@ final class pb {
         RuntimeException var1 = null;
         var4 = fleas.field_A ? 1 : 0;
         try {
-          var1_int = ed.field_c[0];
+          var1_int = LoginProtocolState.field_c[0];
           if (param0 <= 42) {
             return;
           }
-          for (var2 = 1; ed.field_c.length > var2; var2++) {
-            var3 = ed.field_c[var2];
+          for (var2 = 1; LoginProtocolState.field_c.length > var2; var2++) {
+            var3 = LoginProtocolState.field_c[var2];
             ArrayBlockSupport.copyIntRange(DraggableWidgetContainer.field_J, var2 << 4, DraggableWidgetContainer.field_J, var1_int, var3);
             var1_int = var1_int + var3;
           }

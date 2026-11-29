@@ -830,7 +830,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime129 = AlphaWidgetContainer.a(0, "GREEN_SWITCH_TIP");
           if (var2Lifetime129 != null) {
-            fi.field_k = ab.decodeCp1252Bytes(0, var2Lifetime129);
+            LevelProgressRequest.field_k = ab.decodeCp1252Bytes(0, var2Lifetime129);
           }
           var2Lifetime130 = AlphaWidgetContainer.a(0, "SPIKES_TIP");
           if (var2Lifetime130 != null) {
@@ -1054,7 +1054,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime185 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_5_4");
           if (null != var2Lifetime185) {
-            gm.field_ib = ab.decodeCp1252Bytes(0, var2Lifetime185);
+            ContactEntry.field_ib = ab.decodeCp1252Bytes(0, var2Lifetime185);
           }
           var2Lifetime186 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_5_5");
           if (var2Lifetime186 != null) {
@@ -1098,15 +1098,15 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime196 = AlphaWidgetContainer.a(0, "GAME_COMPLETE,0");
           if (var2Lifetime196 != null) {
-            bh.field_u[0] = ab.decodeCp1252Bytes(0, var2Lifetime196);
+            HighscoreSubmission.field_u[0] = ab.decodeCp1252Bytes(0, var2Lifetime196);
           }
           var2Lifetime197 = AlphaWidgetContainer.a(0, "GAME_COMPLETE,1");
           if (var2Lifetime197 != null) {
-            bh.field_u[1] = ab.decodeCp1252Bytes(0, var2Lifetime197);
+            HighscoreSubmission.field_u[1] = ab.decodeCp1252Bytes(0, var2Lifetime197);
           }
           var2Lifetime198 = AlphaWidgetContainer.a(0, "GAME_COMPLETE,2");
           if (var2Lifetime198 != null) {
-            bh.field_u[2] = ab.decodeCp1252Bytes(0, var2Lifetime198);
+            HighscoreSubmission.field_u[2] = ab.decodeCp1252Bytes(0, var2Lifetime198);
           }
           var2Lifetime199 = AlphaWidgetContainer.a(0, "LEVEL_NOT_YET_REACHED_MESSAGE");
           if (var2Lifetime199 != null) {
@@ -1114,7 +1114,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime200 = AlphaWidgetContainer.a(0, "LABEL_BUTTON_BLOCK");
           if (null != var2Lifetime200) {
-            ha.field_p = ab.decodeCp1252Bytes(0, var2Lifetime200);
+            DelayedInboundPacket.field_p = ab.decodeCp1252Bytes(0, var2Lifetime200);
           }
           var2Lifetime201 = AlphaWidgetContainer.a(0, "LABEL_BUTTON_LEFTSLOPE");
           if (var2Lifetime201 != null) {
@@ -1163,7 +1163,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime212 = AlphaWidgetContainer.a(0, "LABEL_LEVELCOMPLETE");
           if (null != var2Lifetime212) {
-            fi.field_l = ab.decodeCp1252Bytes(0, var2Lifetime212);
+            LevelProgressRequest.field_l = ab.decodeCp1252Bytes(0, var2Lifetime212);
           }
           var2Lifetime213 = AlphaWidgetContainer.a(0, "LEVEL_FAIL_MESSAGE");
           if (var2Lifetime213 != null) {

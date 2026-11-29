@@ -46,7 +46,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           }
           var4 = param3;
           m.a(-100, var4);
-          LevelDefinition.field_a = ha.createAccountSuggestionsResult(param3, -21916);
+          LevelDefinition.field_a = DelayedInboundPacket.createAccountSuggestionsResult(param3, -21916);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

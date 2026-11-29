@@ -10,7 +10,7 @@ final class FireworkEmitter {
     int[] field_d;
     static FireworkEmitter field_e;
     static RgbSprite field_b;
-    static fi[] field_a;
+    static LevelProgressRequest[] field_a;
 
     final void updateFireworkBursts(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
@@ -77,6 +77,6 @@ final class FireworkEmitter {
     }
 
     static {
-        field_a = new fi[2];
+        field_a = new LevelProgressRequest[2];
     }
 }

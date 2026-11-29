@@ -4,7 +4,7 @@
 final class fh {
     int field_c;
     int field_d;
-    static ed field_b;
+    static LoginProtocolState field_b;
     static String field_g;
     static String field_a;
     static String field_f;
@@ -15,13 +15,13 @@ final class fh {
         MouseWheelInput.field_d = false;
         CachedArchiveSource.a((byte) -105, -1);
         if (param0 == -55) {
-          WeightedCacheEntry.field_v = ql.field_l;
-          StandardContentDialog.field_kb = ql.field_l;
+          WeightedCacheEntry.field_v = LevelProgressUpdate.field_l;
+          StandardContentDialog.field_kb = LevelProgressUpdate.field_l;
           return;
         }
-        field_b = (ed) null;
-        WeightedCacheEntry.field_v = ql.field_l;
-        StandardContentDialog.field_kb = ql.field_l;
+        field_b = (LoginProtocolState) null;
+        WeightedCacheEntry.field_v = LevelProgressUpdate.field_l;
+        StandardContentDialog.field_kb = LevelProgressUpdate.field_l;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -69,7 +69,7 @@ final class fh {
     }
 
     static {
-        field_b = new ed();
+        field_b = new LoginProtocolState();
         field_f = "<%0>Exit:<%1> This is your goal. Get your fleas here to complete the level.";
         field_e = new char[]{(char)8364, (char)0, (char)8218, (char)402, (char)8222, (char)8230, (char)8224, (char)8225, (char)710, (char)8240, (char)352, (char)8249, (char)338, (char)0, (char)381, (char)0, (char)0, (char)8216, (char)8217, (char)8220, (char)8221, (char)8226, (char)8211, (char)8212, (char)732, (char)8482, (char)353, (char)8250, (char)339, (char)0, (char)382, (char)376};
     }

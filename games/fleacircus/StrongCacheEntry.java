@@ -69,9 +69,9 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               BufferedSocket.readPackedScoreRow((byte) -107, var15);
               if (var6_intLifetime1 == 0) {
-                lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, wd.field_c, -103, SingleChildWidgetContainer.field_B);
+                lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, LoginPacketSupport.field_c, -103, SingleChildWidgetContainer.field_B);
               } else {
-                lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, wd.field_c, -113, SingleChildWidgetContainer.field_B);
+                lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, LoginPacketSupport.field_c, -113, SingleChildWidgetContainer.field_B);
               }
             }
             IndexedSpriteState.a(var5, (byte) 118);

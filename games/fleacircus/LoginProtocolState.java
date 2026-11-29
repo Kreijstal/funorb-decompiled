@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ed {
+final class LoginProtocolState {
     static boolean field_a;
     static boolean field_b;
     static int[] field_c;
@@ -75,7 +75,7 @@ final class ed {
             sd.field_c = kl.a(252, ub.field_b, "benefits", "menu_text");
             df.field_b = kl.a(252, ub.field_b, "benefits", "button_frame");
             MouseWheelInput.field_f = kl.a(252, ub.field_b, "benefits", "arrow");
-            ql.field_k = (BitmapFont) ((Object) ub.a("benefits", ub.field_b, "large_font", SecondaryNodeDeque.field_b, 32));
+            LevelProgressUpdate.field_k = (BitmapFont) ((Object) ub.a("benefits", ub.field_b, "large_font", SecondaryNodeDeque.field_b, 32));
             DropTargetWidgetContainer.field_H = (BitmapFont) ((Object) ub.a("benefits", ub.field_b, "small_font", SecondaryNodeDeque.field_b, 32));
             var27 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_d;
@@ -90,11 +90,11 @@ final class ed {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_w / 2;
             var12.bindAsRenderTarget();
-            ql.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(IterableNodeHashTable.field_b, new String[]{TextLineMetrics.field_e}, true), var6, 40, 16777215, -1);
+            LevelProgressUpdate.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(IterableNodeHashTable.field_b, new String[]{TextLineMetrics.field_e}, true), var6, 40, 16777215, -1);
             DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(ResizableModalDialog.field_Y, new String[]{TextLineMetrics.field_e}, true), var6, 60, 16777215, -1);
-            ql.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(NetworkGameClient.field_w, new String[]{GrowableIntArray.field_i}, true), var6, 110, 16777215, -1);
+            LevelProgressUpdate.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(NetworkGameClient.field_w, new String[]{GrowableIntArray.field_i}, true), var6, 110, 16777215, -1);
             DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(lj.field_i, new String[]{GrowableIntArray.field_i}, true), var6, 130, 16777215, -1);
-            ql.field_k.drawCentred(MidiPcmStream.field_N, var6, 180, 16777215, -1);
+            LevelProgressUpdate.field_k.drawCentred(MidiPcmStream.field_N, var6, 180, 16777215, -1);
             DropTargetWidgetContainer.field_H.drawCentred(pg.field_b, var6, 200, 16777215, -1);
             AlternateUsernameLoginCredentials.expandSpriteOutline(0, var12, var12.field_w, var12.field_t, 1, -68, 3, 0);
             wh.field_b.bindAsRenderTarget();
@@ -113,24 +113,24 @@ final class ed {
             ub.field_b = null;
             GzipDecompressor.field_e = (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2 + 390;
             mh.field_w = (GameScoreTracker.field_c.field_w - df.field_b.field_w) / 2 + 434;
-            ha.field_l = (-df.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
+            DelayedInboundPacket.field_l = (-df.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
             EmailLoginCredentials.field_o = 390 + (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2;
           }
           if (null == GameAppletShell.field_b) {
             return;
           }
           if (pb.field_g != null &&
-            null != ql.field_k) {
+            null != LevelProgressUpdate.field_k) {
             var28 = SoftwareRasterizer.field_a;
             var2Lifetime1 = SoftwareRasterizer.field_d;
             var3Lifetime1 = SoftwareRasterizer.field_k;
             SoftwareRasterizer.saveClip(ab.field_c);
             var14 = ModalDialog.substituteIndexedPlaceholders(StatefulWidgetPainter.field_q, new String[]{SoundCache.field_g[di.field_d]}, true);
-            var5 = ql.field_k.maxLineWidth(var14, WhirlpoolHasher.field_m);
-            var6Lifetime1 = ql.field_k.textHeight(var14, WhirlpoolHasher.field_m, ql.field_k.field_K + ql.field_k.field_H);
+            var5 = LevelProgressUpdate.field_k.maxLineWidth(var14, WhirlpoolHasher.field_m);
+            var6Lifetime1 = LevelProgressUpdate.field_k.textHeight(var14, WhirlpoolHasher.field_m, LevelProgressUpdate.field_k.field_K + LevelProgressUpdate.field_k.field_H);
             var7Lifetime1 = MidiPcmStream.field_V + (WhirlpoolHasher.field_m - var5) / 2;
             var5 += 6;
-            var8 = (-var6Lifetime1 + bh.field_l) / 2 + IterableNodeHashTable.field_i;
+            var8 = (-var6Lifetime1 + HighscoreSubmission.field_l) / 2 + IterableNodeHashTable.field_i;
             var7Lifetime1 -= 3;
             var6Lifetime1 += 6;
             if (0 > var7Lifetime1) {
@@ -173,7 +173,7 @@ final class ed {
             pb.field_g.normalizeCanvas();
             var9 = new RgbSprite(pb.field_g.field_x, pb.field_g.field_r);
             var9.bindAsRenderTarget();
-            ql.field_k.drawParagraph(var14, MidiPcmStream.field_V, IterableNodeHashTable.field_i, WhirlpoolHasher.field_m, bh.field_l, 16777215, -1, 1, 1, ql.field_k.field_H + ql.field_k.field_K);
+            LevelProgressUpdate.field_k.drawParagraph(var14, MidiPcmStream.field_V, IterableNodeHashTable.field_i, WhirlpoolHasher.field_m, HighscoreSubmission.field_l, 16777215, -1, 1, 1, LevelProgressUpdate.field_k.field_H + LevelProgressUpdate.field_k.field_K);
             AlternateUsernameLoginCredentials.expandSpriteOutline(0, var9, var9.field_x, var9.field_r, 1, -14, 3, 0);
             pb.field_g.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -222,8 +222,8 @@ final class ed {
             ArchiveRequest.field_s = null;
           }
           SoftwareRasterizer.saveClip(ab.field_c);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, fi.field_j, pb.field_i);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, fi.field_j, pb.field_i);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, LevelProgressRequest.field_j, pb.field_i);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, LevelProgressRequest.field_j, pb.field_i);
           if (null != FireworkEmitter.field_b) {
             FireworkEmitter.field_b.draw(0, 0);
           }
@@ -264,7 +264,7 @@ final class ed {
             }
             stackIn_52_0 = -40;
             stackIn_52_1 = GzipDecompressor.field_e;
-            stackIn_52_2 = ha.field_l;
+            stackIn_52_2 = DelayedInboundPacket.field_l;
             stackIn_53_3 = (LoginPanel.field_G.field_k == 0);
             BufferedRandomAccessFile.a(stackIn_52_0, stackIn_52_1, stackIn_52_2, stackIn_53_3);
           }
@@ -311,7 +311,7 @@ final class ed {
           if (param0 > -110) {
             return;
           }
-          ArchiveLoadProgress.field_h[ql.field_o].draw(269, 340);
+          ArchiveLoadProgress.field_h[LevelProgressUpdate.field_o].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -320,10 +320,10 @@ final class ed {
         }
     }
 
-    final static AwardListRequest a(int param0, int param1) {
+    final static AwardListRequest requestSavedAwards(int param0, int param1) {
         AwardListRequest var2 = new AwardListRequest();
         if (param0 != 16777215) {
-          ed.c(18);
+          LoginProtocolState.c(18);
         }
         EmailLoginCredentials.field_i.addLast(false, var2);
         ki.a(param1, 1);
@@ -332,7 +332,7 @@ final class ed {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 20760) {
-          ed.clearStaticReferences(124);
+          LoginProtocolState.clearStaticReferences(124);
         }
         field_c = null;
     }

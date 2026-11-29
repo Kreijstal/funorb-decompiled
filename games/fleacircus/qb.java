@@ -4,7 +4,7 @@
 final class qb {
     static int field_a;
 
-    final static void a(int param0, byte param1, ql param2) {
+    final static void writeLevelProgressUpdate(int param0, byte param1, LevelProgressUpdate param2) {
         BitPacketBuffer var5 = ud.field_b;
         var5.writeCipheredByte(8, param0);
         var5.position = var5.position + 1;
@@ -27,7 +27,7 @@ final class qb {
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeAsciiAccountIdentifier(CharSequence param0, byte param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;

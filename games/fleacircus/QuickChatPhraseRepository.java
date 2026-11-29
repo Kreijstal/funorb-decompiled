@@ -64,7 +64,7 @@ final class QuickChatPhraseRepository {
             tj.field_a >= 15 && (DiskArchiveRequest.c((byte) 55) ||
             !(MusicPatch.field_q > 0))) {
             ImageProducerRasterBuffer.field_m = ValidatedTextField.field_V;
-            oa.switchMenuScreen(7, false, -72);
+            PendingBinarySubmission.switchMenuScreen(7, false, -72);
             return;
           }
           var1_int = tj.field_a;
@@ -83,7 +83,7 @@ final class QuickChatPhraseRepository {
           AlternateUsernameLoginCredentials.resetFleaSpawnState(4);
           ProxyAuthenticationRequiredException.field_b = 6000;
           fb.field_e = new int[100];
-          oa.field_n = true;
+          PendingBinarySubmission.field_n = true;
           pg.field_f = -60;
           DiskArchiveRequest.field_y = -250;
           ProxySocketConnector.field_l = 0;

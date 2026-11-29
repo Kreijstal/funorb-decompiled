@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ql extends IntrusiveNode {
+final class LevelProgressUpdate extends IntrusiveNode {
     int field_r;
     static AccountRequestState field_l;
     int field_n;
@@ -53,7 +53,7 @@ final class ql extends IntrusiveNode {
         return null;
     }
 
-    ql(int param0, int param1, int param2, int param3, int param4, int param5) {
+    LevelProgressUpdate(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_r = param2;
         this.field_n = param3;
         this.field_i = param0;

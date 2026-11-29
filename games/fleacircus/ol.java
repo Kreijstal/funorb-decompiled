@@ -9,11 +9,11 @@ final class ol {
     static String[] field_b;
     static SpriteToggleButton field_f;
 
-    final static ad a(int param0) {
+    final static LoginHandshakeValue a(int param0) {
         if (param0 >= -98) {
-          return (ad) null;
+          return (LoginHandshakeValue) null;
         }
-        return new ad(ti.a((byte) -120), BoundedRandomAccessFile.a(true));
+        return new LoginHandshakeValue(ti.a((byte) -120), BoundedRandomAccessFile.a(true));
     }
 
     public static void clearStaticReferences(boolean param0) {

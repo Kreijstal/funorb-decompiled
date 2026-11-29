@@ -41,8 +41,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             ContentTransitionDialog.c(2, -119, 119);
           }
           GzipDecompressor.a(-125);
-          StandardContentDialog.field_kb = ql.field_l;
-          WeightedCacheEntry.field_v = ql.field_l;
+          StandardContentDialog.field_kb = LevelProgressUpdate.field_l;
+          WeightedCacheEntry.field_v = LevelProgressUpdate.field_l;
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "oh.FA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

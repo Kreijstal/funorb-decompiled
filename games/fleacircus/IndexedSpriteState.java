@@ -7,14 +7,14 @@ abstract class IndexedSpriteState {
     int field_g;
     int field_d;
     int field_e;
-    static bh field_b;
+    static HighscoreSubmission field_b;
     static FireworkEmitter field_i;
     int field_h;
     static int field_f;
     int field_c;
 
     final static void a(byte param0) {
-        if (!hi.isGameOverlayOpen((byte) -72)) {
+        if (!AchievementUnlockRequest.isGameOverlayOpen((byte) -72)) {
           return;
         }
         if (param0 == -28) {

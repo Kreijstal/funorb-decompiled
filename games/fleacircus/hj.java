@@ -5,7 +5,7 @@ final class hj {
     static int[] field_a;
     static int[] field_b;
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean excludesTextAndItsReverse(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_12_0 = false;
         RuntimeException stackIn_15_0 = null;

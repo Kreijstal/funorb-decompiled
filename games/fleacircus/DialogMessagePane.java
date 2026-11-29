@@ -185,7 +185,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
               var2Lifetime1++;
               var7 += 16;
             }
-            oa.field_m[var1_int] = var5;
+            PendingBinarySubmission.field_m[var1_int] = var5;
             uh.field_n[var1_int] = var6;
             lc.field_v[var1_int] = var7;
             AccountRegistrationPanel.field_G[var1_int] = var8;

@@ -18,9 +18,9 @@ final class tb {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        ha var4_ref_ha = null;
+        DelayedInboundPacket var4_ref_ha = null;
         int var4 = 0;
-        ha var5 = null;
+        DelayedInboundPacket var5 = null;
         int var7 = 0;
         CharSequence var8 = null;
         var7 = fleas.field_A ? 1 : 0;
@@ -31,7 +31,7 @@ final class tb {
           var2_long = lj.correctedCurrentTimeMillis((byte) -83);
           if (RichTextWidget.field_P != 0 &&
             0 > il.field_h) {
-            var4_ref_ha = (ha) (ImageProducerRasterBuffer.field_n.beginForward((byte) 47));
+            var4_ref_ha = (DelayedInboundPacket) (ImageProducerRasterBuffer.field_n.beginForward((byte) 47));
             if (var4_ref_ha != null &&
               var4_ref_ha.field_q < var2_long) {
               var4_ref_ha.unlink(-1);
@@ -79,7 +79,7 @@ final class tb {
                 var4 = 0;
               }
             }
-            var5 = new ha((long)var4 + var2_long, il.field_h, new byte[pd.field_l]);
+            var5 = new DelayedInboundPacket((long)var4 + var2_long, il.field_h, new byte[pd.field_l]);
             for (var6 = 0; pd.field_l > var6; var6++) {
               var5.field_r[var6] = AccountRequestState.field_a.payload[var6];
             }

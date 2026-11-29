@@ -14,7 +14,7 @@ final class ResourceArchive {
     static int field_a;
     private Object[] field_g;
     static String field_o;
-    static ed field_k;
+    static LoginProtocolState field_k;
     static boolean[] field_j;
     static String field_e;
     static PcmSample field_n;
@@ -860,7 +860,7 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param1 = param1.toLowerCase();
           if (param0 != 0) {
-            field_k = (ed) null;
+            field_k = (LoginProtocolState) null;
           }
           var6 = (CharSequence) ((Object) param2);
           var4_int = this.field_m.field_j.findIndex(tb.a(var6, false), (byte) 118);

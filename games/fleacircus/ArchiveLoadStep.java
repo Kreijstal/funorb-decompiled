@@ -285,7 +285,7 @@ final class ArchiveLoadStep {
         RuntimeException decompiledCaughtException = null;
         var4 = fleas.field_A ? 1 : 0;
         try {
-          if (!bh.a((byte) 109, param2, param1)) {
+          if (!HighscoreSubmission.isValidAccountNameShape((byte) 109, param2, param1)) {
             return false;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {

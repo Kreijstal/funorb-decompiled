@@ -29,7 +29,7 @@ final class hh {
         if (param0 != 1) {
           field_c = (Calendar) null;
           fm.a(0);
-          gm.e((byte) -82);
+          ContactEntry.e((byte) -82);
           StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
           if (VolumeSlider.b((byte) 127)) {
             ud.field_b.writeCipheredByte(8, 1);
@@ -41,7 +41,7 @@ final class hh {
           return;
         }
         fm.a(0);
-        gm.e((byte) -82);
+        ContactEntry.e((byte) -82);
         StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
         if (!VolumeSlider.b((byte) 127)) {
           BufferedRandomAccessFile.c(-28354);

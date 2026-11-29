@@ -9,21 +9,21 @@ final class pg {
     static int field_a;
     static int field_d;
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingBinarySubmissions(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        oa var4 = null;
+        PendingBinarySubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = fleas.field_A ? 1 : 0;
         try {
           if (param0 > -64) {
-            pg.a(-11, 18);
+            pg.resendPendingBinarySubmissions(-11, 18);
           }
-          var4 = (oa) (cf.field_d.beginForward((byte) 47));
+          var4 = (PendingBinarySubmission) (cf.field_d.beginForward((byte) 47));
           while (var4 != null) {
-            s.a(var4, param1, false);
-            var4 = (oa) (cf.field_d.nextForward((byte) -105));
+            s.writeBinarySubmission(var4, param1, false);
+            var4 = (PendingBinarySubmission) (cf.field_d.nextForward((byte) -105));
           }
           var2 = ByteStorage.field_a.beginForward((byte) 47);
           while (var2 != null) {

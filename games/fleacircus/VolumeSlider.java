@@ -79,7 +79,7 @@ final class VolumeSlider extends MenuControl {
               di.field_d = 2;
             }
           }
-          fi.field_j = param5;
+          LevelProgressRequest.field_j = param5;
           SecondaryNodeDequeIterator.field_e = param3;
           pb.field_i = param1;
           ArchiveLoadProgress.field_h = new RgbSprite[param4.length];

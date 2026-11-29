@@ -5,12 +5,12 @@ final class EmailFormatValidator extends TextFieldValidator {
     static RgbSprite[] field_n;
     static String field_o;
 
-    final wd getValidationStatus(int param0, String param1) {
+    final LoginPacketSupport getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_5_0 = 0;
-        wd stackIn_7_0 = null;
-        wd stackIn_9_0 = null;
+        LoginPacketSupport stackIn_7_0 = null;
+        LoginPacketSupport stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -84,7 +84,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           var3_int = -7 % ((param0 - 24) / 46);
-          stackIn_4_0 = ha.field_j;
+          stackIn_4_0 = DelayedInboundPacket.field_j;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

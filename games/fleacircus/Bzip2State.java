@@ -89,11 +89,11 @@ final class Bzip2State {
         if (param0 != -1917) {
           return (String) null;
         }
-        if (!oa.field_l.ensureIndexLoaded((byte) -100)) {
+        if (!PendingBinarySubmission.field_l.ensureIndexLoaded((byte) -100)) {
           return MusicPatchEnvelope.field_j;
         }
-        if (!oa.field_l.tryLoadGroupByName("commonui", param0 + 1793)) {
-          return AlternateUsernameLoginCredentials.field_q + " - " + oa.field_l.getGroupLoadPercentByName(param0 ^ 1851, "commonui") + "%";
+        if (!PendingBinarySubmission.field_l.tryLoadGroupByName("commonui", param0 + 1793)) {
+          return AlternateUsernameLoginCredentials.field_q + " - " + PendingBinarySubmission.field_l.getGroupLoadPercentByName(param0 ^ 1851, "commonui") + "%";
         }
         if (!LoginCredentials.field_d.ensureIndexLoaded((byte) -108)) {
           return IterableNodeHashTable.field_h;

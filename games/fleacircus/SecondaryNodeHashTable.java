@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qk {
+final class SecondaryNodeHashTable {
     private long field_e;
     static int[] field_b;
     private DualLinkNode field_d;
@@ -11,7 +11,7 @@ final class qk {
     static int[] field_f;
     private DualLinkNode[] field_c;
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode findFirstByKey(long param0, int param1) {
         DualLinkNode var4;
         DualLinkNode var5;
         int var6;
@@ -38,7 +38,7 @@ final class qk {
         return var5;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -91,7 +91,7 @@ final class qk {
         field_h = (String) null;
     }
 
-    qk(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$1 = null;
         DualLinkNode var3;
@@ -106,7 +106,7 @@ final class qk {
         }
     }
 
-    final void a(DualLinkNode param0, int param1, long param2) {
+    final void put(DualLinkNode param0, int param1, long param2) {
         DualLinkNode var5 = null;
         try {
           if (null != param0.field_m) {

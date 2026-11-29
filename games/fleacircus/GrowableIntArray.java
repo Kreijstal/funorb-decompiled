@@ -69,13 +69,13 @@ final class GrowableIntArray {
     }
 
     final static void a(boolean param0) {
-        if (bh.field_t == 10) {
+        if (HighscoreSubmission.field_t == 10) {
           MeshMaterial.showConnectionLostNotice(-17634);
-          bh.field_t = 11;
+          HighscoreSubmission.field_t = 11;
         } else {
           if (!StripedProgressWidget.a(-109)) {
             MeshMaterial.showConnectionLostNotice(-17634);
-            bh.field_t = 11;
+            HighscoreSubmission.field_t = 11;
           }
         }
         if (param0) {
@@ -233,7 +233,7 @@ final class GrowableIntArray {
               return stackIn_20_0;
             }
           }
-          stackIn_23_0 = oa.rejectNumericEmailDomainLabel(var3[var3.length - 1], -23);
+          stackIn_23_0 = PendingBinarySubmission.rejectNumericEmailDomainLabel(var3[var3.length - 1], -23);
           return stackIn_23_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

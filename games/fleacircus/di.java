@@ -5,7 +5,7 @@ final class di {
     static int[] field_a;
     static int field_c;
     static int field_d;
-    static qk field_b;
+    static SecondaryNodeHashTable field_b;
 
     final static void b(int param0) {
         int var1 = UsernameLoginCredentials.a((byte) 30);

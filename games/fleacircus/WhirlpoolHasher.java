@@ -40,7 +40,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static String a(boolean param0) {
+    final static String formatLevelBonusTimer(boolean param0) {
         int var1 = ProxyAuthenticationRequiredException.field_b;
         if (var1 < 0) {
           var1 = 0;

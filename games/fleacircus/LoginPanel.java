@@ -150,7 +150,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var2 = (RecentAwardUnlock) (pb.field_f.beginForward((byte) 47));
           if (var2 == null) {
           } else {
-            var4 = hi.field_q;
+            var4 = AchievementUnlockRequest.field_q;
             if (var4 < 80) {
               var3 = var4 / 2 - 32;
             } else {
@@ -303,7 +303,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_L = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_M) {
-              this.field_N = new InteractiveWidget(qk.field_h, (WidgetEventListener) (this));
+              this.field_N = new InteractiveWidget(SecondaryNodeHashTable.field_h, (WidgetEventListener) (this));
             }
           }
           this.field_H.field_p = (ComponentLayout) ((Object) new aa(10000536));
@@ -338,7 +338,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = se.field_e;
           var9 = ByteStorage.readRememberedLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -107));
           if (LabeledWidgetContainer.field_F != var9) {
-            if (wd.field_b == var9) {
+            if (LoginPacketSupport.field_b == var9) {
               var8 = l.field_a;
             }
           } else {

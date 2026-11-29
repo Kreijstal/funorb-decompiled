@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gm extends hl {
+final class ContactEntry extends hl {
     int field_mb;
     static int[][] field_kb;
     String field_jb;
@@ -33,7 +33,7 @@ final class gm extends hl {
         field_kb = (int[][]) null;
     }
 
-    gm() {
+    ContactEntry() {
         super(0L, (hl) null);
     }
 

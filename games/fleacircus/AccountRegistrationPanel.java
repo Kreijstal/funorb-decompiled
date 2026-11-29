@@ -118,7 +118,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(FieldValidatorProvider param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        wd var4 = null;
+        LoginPacketSupport var4 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -503,8 +503,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
                       } else {
                         stackIn_26_0 = var15 >> var7;
                       }
-                      var16 = -stackIn_26_0 + ed.field_c.length - 1;
-                      var17 = ed.field_c[var16];
+                      var16 = -stackIn_26_0 + LoginProtocolState.field_c.length - 1;
+                      var17 = LoginProtocolState.field_c[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -513,13 +513,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = ed.field_c[var16];
+                          var17 = LoginProtocolState.field_c[var16];
                           continue;
                         }
                         stackIn_37_0Lifetime1 = var17 + (var16 << 4);
                         var18 = stackIn_37_0Lifetime1;
                         DraggableWidgetContainer.field_J[var18] = var8;
-                        ed.field_c[var16] = 1 + var17;
+                        LoginProtocolState.field_c[var16] = 1 + var17;
                         if (param2.field_h > 0 &&
                           null != param2.field_J) {
                           dupTemp$0 = param2.field_J[var8];

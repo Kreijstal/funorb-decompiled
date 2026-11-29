@@ -23,7 +23,7 @@ final class PasswordValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var7_int = -71 / ((48 - param5) / 49);
-          if (ql.field_l != WeightedCacheEntry.field_v) {
+          if (LevelProgressUpdate.field_l != WeightedCacheEntry.field_v) {
             return false;
           }
           var8 = new AccountCreationResultPanel(nb.field_a, param4);
@@ -33,12 +33,12 @@ final class PasswordValidator extends TextFieldValidator {
             return true;
           }
           WeightedCacheEntry.field_v = MenuControl.field_f;
-          ed.field_b = param3;
+          LoginProtocolState.field_b = param3;
           ug.field_c = param1;
           WeightedLruCache.field_e = param0;
           UsernameLoginCredentials.field_j = param2;
           BoundedRandomAccessFile.field_b = null;
-          oa.field_o = param6;
+          PendingBinarySubmission.field_o = param6;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -119,7 +119,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_32_0 = UsernameLoginCredentials.field_m;
             return stackIn_32_0;
           }
-          if (hj.a(var6, var7, 0)) {
+          if (hj.excludesTextAndItsReverse(var6, var7, 0)) {
             stackIn_21_0 = WidgetStyleLayer.field_i;
             return stackIn_21_0;
           }
@@ -276,13 +276,13 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final wd getValidationStatus(int param0, String param1) {
+    final LoginPacketSupport getValidationStatus(int param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        wd stackIn_2_0 = null;
-        wd stackIn_7_0 = null;
-        wd stackIn_11_0 = null;
+        LoginPacketSupport stackIn_2_0 = null;
+        LoginPacketSupport stackIn_7_0 = null;
+        LoginPacketSupport stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

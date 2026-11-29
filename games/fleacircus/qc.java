@@ -19,11 +19,11 @@ final class qc {
         tb.field_c = true;
         AccountRequestState.a(true, (byte) 119);
         if (param0 == 500) {
-          bh.field_t = 0;
+          HighscoreSubmission.field_t = 0;
           return;
         }
         field_b = 26;
-        bh.field_t = 0;
+        HighscoreSubmission.field_t = 0;
     }
 
     qc(RgbSprite[] param0) {

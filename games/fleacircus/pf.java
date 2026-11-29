@@ -69,7 +69,7 @@ final class pf {
             return null;
           }
           if (var11.status == 2) {
-            hi.exitFullscreenFrame(param3, var7, (byte) 52);
+            AchievementUnlockRequest.exitFullscreenFrame(param3, var7, (byte) 52);
             stackIn_36_0 = null;
             return (java.awt.Frame) (stackIn_36_0);
           }

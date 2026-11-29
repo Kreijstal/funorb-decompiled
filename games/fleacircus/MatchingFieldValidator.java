@@ -59,12 +59,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final wd getValidationStatus(int param0, String param1) {
+    final LoginPacketSupport getValidationStatus(int param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        wd stackIn_8_0 = null;
-        wd stackIn_12_0 = null;
+        LoginPacketSupport stackIn_8_0 = null;
+        LoginPacketSupport stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

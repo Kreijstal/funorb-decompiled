@@ -137,10 +137,10 @@ final class MarkerSliderPainter implements ComponentLayout {
         String var4_ref_String = null;
         int var4 = 0;
         String var5 = null;
-        gm var5_ref = null;
-        gm var6 = null;
+        ContactEntry var5_ref = null;
+        ContactEntry var6 = null;
         String var6_ref = null;
-        gm var7 = null;
+        ContactEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -151,7 +151,7 @@ final class MarkerSliderPainter implements ComponentLayout {
           var2 = var1.readUnsignedByte(false);
           if (var2 == 0) {
             if (null == LoginCredentials.field_c) {
-              LoginCredentials.field_c = new qk(128);
+              LoginCredentials.field_c = new SecondaryNodeHashTable(128);
               NameSuggestionsPanel.field_I = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(false) != 1) ? 0 : 1;
@@ -160,21 +160,21 @@ final class MarkerSliderPainter implements ComponentLayout {
             if (var3_int != 0) {
               var1.readString(0);
             }
-            var5_ref = FullscreenFocusCanvas.a(var4_ref_String, (byte) -47);
+            var5_ref = FullscreenFocusCanvas.findIgnoredContactByName(var4_ref_String, (byte) -47);
             var6_ref = var1.readString(0);
             var7_ref = uk.a(-109, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (null == var5_ref) {
-              var5_ref = FullscreenFocusCanvas.a(var6_ref, (byte) 93);
+              var5_ref = FullscreenFocusCanvas.findIgnoredContactByName(var6_ref, (byte) 93);
               if (var5_ref != null) {
-                LoginCredentials.field_c.a(var5_ref, -1, (long)var7_ref.hashCode());
+                LoginCredentials.field_c.put(var5_ref, -1, (long)var7_ref.hashCode());
               }
             }
             if (var5_ref == null) {
-              var5_ref = new gm();
-              LoginCredentials.field_c.a(var5_ref, -1, (long)var7_ref.hashCode());
+              var5_ref = new ContactEntry();
+              LoginCredentials.field_c.put(var5_ref, -1, (long)var7_ref.hashCode());
               fieldTemp$1 = NameSuggestionsPanel.field_I;
               NameSuggestionsPanel.field_I = NameSuggestionsPanel.field_I + 1;
               var5_ref.field_mb = fieldTemp$1;
@@ -200,7 +200,7 @@ final class MarkerSliderPainter implements ComponentLayout {
               if (param0 > -94) {
                 field_f = (ResourceArchive) null;
               }
-              ud.a("F1: " + ak.a(true), (Throwable) null, 0);
+              ud.a("F1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
               BufferedRandomAccessFile.c(-28354);
               return;
             }
@@ -212,7 +212,7 @@ final class MarkerSliderPainter implements ComponentLayout {
             return;
           }
           if (null == di.field_b) {
-            di.field_b = new qk(128);
+            di.field_b = new SecondaryNodeHashTable(128);
             Bzip2State.field_A = 0;
           }
           var3Lifetime1 = var1.readString(0);
@@ -225,12 +225,12 @@ final class MarkerSliderPainter implements ComponentLayout {
           if (var6 == null) {
             var6 = AlternateUsernameLoginCredentials.findFriendByName((byte) -126, var5);
             if (null != var6) {
-              di.field_b.a(var6, -1, (long)uk.a(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              di.field_b.put(var6, -1, (long)uk.a(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (null == var6) {
-            var6 = new gm();
-            di.field_b.a(var6, -1, (long)uk.a(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            var6 = new ContactEntry();
+            di.field_b.put(var6, -1, (long)uk.a(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$0 = Bzip2State.field_A;
             Bzip2State.field_A = Bzip2State.field_A + 1;
             var6.field_mb = fieldTemp$0;
@@ -242,7 +242,7 @@ final class MarkerSliderPainter implements ComponentLayout {
           var6.field_lb = (String) (var3Lifetime1);
           var6.field_jb = var4_ref_StringLifetime1;
           var6.unlink(-1);
-          var7 = (gm) (AlphaWidgetContainer.field_E.beginForward((byte) 47));
+          var7 = (ContactEntry) (AlphaWidgetContainer.field_E.beginForward((byte) 47));
           scanLoop1: while (true) {
             if (var7 != null) {
               stackOut_45_0 = SocketConnector.a(var7, var6, true);
@@ -252,7 +252,7 @@ final class MarkerSliderPainter implements ComponentLayout {
                 break scanLoop1;
               }
               if (stackIn_46_0) {
-                var7 = (gm) (AlphaWidgetContainer.field_E.nextForward((byte) -105));
+                var7 = (ContactEntry) (AlphaWidgetContainer.field_E.nextForward((byte) -105));
                 continue;
               }
             }

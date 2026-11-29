@@ -8,7 +8,7 @@ final class cl {
     static int field_b;
     static int[] field_d;
 
-    final static void a(byte param0) {
+    final static void handleAwardServiceResponse(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -20,7 +20,7 @@ final class cl {
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        hi var12 = null;
+        AchievementUnlockRequest var12 = null;
         BitPacketBuffer var13 = null;
         AwardListRequest var14 = null;
         int[] var15 = null;
@@ -59,7 +59,7 @@ final class cl {
             return;
           }
           if (var2 == 1) {
-            var12 = (hi) (SecondaryNodeQueue.field_e.beginForward((byte) 47));
+            var12 = (AchievementUnlockRequest) (SecondaryNodeQueue.field_e.beginForward((byte) 47));
             if (var12 != null) {
               var12.unlink(-1);
               return;
@@ -68,7 +68,7 @@ final class cl {
             return;
           }
           if (var2 != 2) {
-            ud.a("A1: " + ak.a(true), (Throwable) null, 0);
+            ud.a("A1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
             BufferedRandomAccessFile.c(-28354);
             return;
           }
@@ -89,7 +89,7 @@ final class cl {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAwardServiceStaticReferences(int param0) {
         if (param0 == -2) {
           field_d = null;
           field_a = null;
@@ -97,7 +97,7 @@ final class cl {
           field_e = null;
           return;
         }
-        cl.a((byte) -43);
+        cl.handleAwardServiceResponse((byte) -43);
         field_d = null;
         field_a = null;
         field_c = null;

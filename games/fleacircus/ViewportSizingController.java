@@ -60,7 +60,7 @@ final class ViewportSizingController {
               if (var2 != ki.field_a) {
                 this.field_p.resizeViewport(var3, param0 - 1001, var2);
               } else {
-                if (gm.field_nb != var3) {
+                if (ContactEntry.field_nb != var3) {
                   this.field_p.resizeViewport(var3, param0 - 1001, var2);
                 }
               }
@@ -78,14 +78,14 @@ final class ViewportSizingController {
               if (var2 != ki.field_a) {
                 this.field_p.resizeViewport(var3, param0 - 1001, var2);
               } else {
-                if (gm.field_nb != var3) {
+                if (ContactEntry.field_nb != var3) {
                   this.field_p.resizeViewport(var3, param0 - 1001, var2);
                 }
               }
             } else {
               if (var2 <= var4) {
                 if (var2 != ki.field_a ||
-                  gm.field_nb != var3) {
+                  ContactEntry.field_nb != var3) {
                   this.field_p.resizeViewport(var3, param0 - 1001, var2);
                 }
               } else {
@@ -93,7 +93,7 @@ final class ViewportSizingController {
                 if (var2 != ki.field_a) {
                   this.field_p.resizeViewport(var3, param0 - 1001, var2);
                 } else {
-                  if (gm.field_nb != var3) {
+                  if (ContactEntry.field_nb != var3) {
                     this.field_p.resizeViewport(var3, param0 - 1001, var2);
                   }
                 }
@@ -125,7 +125,7 @@ final class ViewportSizingController {
         if (var2 != ki.field_a) {
           this.field_p.resizeViewport(var3, param0 - 1001, var2);
         } else {
-          if (gm.field_nb != var3) {
+          if (ContactEntry.field_nb != var3) {
             this.field_p.resizeViewport(var3, param0 - 1001, var2);
           }
         }
@@ -142,7 +142,7 @@ final class ViewportSizingController {
         FullscreenFocusCanvas var2 = null;
         FullscreenFocusCanvas var2Lifetime1;
         this.field_c = ki.field_a;
-        this.field_b = gm.field_nb;
+        this.field_b = ContactEntry.field_nb;
         this.field_p.resizeViewport(this.field_h, param0 + 6874, this.field_f);
         if (param0 != -7936) {
           this.field_n = -70;
@@ -195,26 +195,26 @@ final class ViewportSizingController {
           }
         }
         if (ki.field_a == this.field_x &&
-          this.field_i == gm.field_nb) {
+          this.field_i == ContactEntry.field_nb) {
           return;
         }
         this.field_p.resizeViewport(this.field_i, -1062, this.field_x);
     }
 
-    final static bh queueLeaderboardSubmission(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
-        bh var9 = null;
+    final static HighscoreSubmission queueLeaderboardSubmission(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
+        HighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         int var10 = 0;
-        bh stackIn_1_0 = null;
+        HighscoreSubmission stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var10 = -124 % ((param5 - 37) / 55);
-          var9 = new bh(param1, param3, param4, param2, param0, param8, param7);
+          var9 = new HighscoreSubmission(param1, param3, param4, param2, param0, param8, param7);
           MenuControl.field_j.addLast(false, var9);
-          s.a(-4471, param6, var9);
+          s.writeHighscoreSubmission(-4471, param6, var9);
           stackIn_1_0 = var9;
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

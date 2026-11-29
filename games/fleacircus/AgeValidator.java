@@ -9,13 +9,13 @@ final class AgeValidator extends TextFieldValidator {
     static String field_q;
     static String field_n;
 
-    final wd getValidationStatus(int param0, String param1) {
+    final LoginPacketSupport getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        wd stackIn_3_0 = null;
-        wd stackIn_10_0 = null;
+        LoginPacketSupport stackIn_3_0 = null;
+        LoginPacketSupport stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;

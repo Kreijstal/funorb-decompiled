@@ -9,7 +9,7 @@ final class HighscoreTableRequest extends IntrusiveNode {
     int field_k;
     int field_t;
     long[][] field_u;
-    static ed field_r;
+    static LoginProtocolState field_r;
     static String field_o;
     String[][] field_i;
     int field_q;
@@ -55,7 +55,7 @@ final class HighscoreTableRequest extends IntrusiveNode {
 
     static {
         field_o = "Logging in...";
-        field_r = new ed();
+        field_r = new LoginProtocolState();
         field_m = 640;
     }
 }

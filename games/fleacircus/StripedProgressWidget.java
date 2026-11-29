@@ -362,7 +362,7 @@ final class StripedProgressWidget extends UiComponent {
         if (param0 != 10) {
           StripedProgressWidget.k(67);
         }
-        stackIn_7_0 = (10 <= bh.field_t) && (!PcmResampler.field_f) && (!DiskArchiveRequest.j(32391));
+        stackIn_7_0 = (10 <= HighscoreSubmission.field_t) && (!PcmResampler.field_f) && (!DiskArchiveRequest.j(32391));
         return stackIn_7_0;
     }
 

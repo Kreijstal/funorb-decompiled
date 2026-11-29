@@ -28,7 +28,7 @@ final class CheckboxPainter implements ComponentLayout {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!ha.decodeSpriteSheetFromArchive(param0, -32180, param2, param3)) {
+          if (!DelayedInboundPacket.decodeSpriteSheetFromArchive(param0, -32180, param2, param3)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }

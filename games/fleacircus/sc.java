@@ -18,7 +18,7 @@ final class sc {
         int var1 = 88 / ((-23 - param0) / 44);
     }
 
-    final static void a(int param0, hi param1, int param2) {
+    final static void writeAchievementUnlockRequest(int param0, AchievementUnlockRequest param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -40,7 +40,7 @@ final class sc {
         }
     }
 
-    final static void a(int param0) {
+    final static void snapshotKeyboardInput(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -63,7 +63,7 @@ final class sc {
               ProxyAuthenticationRequiredException.field_f = sd.field_a;
             } else {
               while (ProxyAuthenticationRequiredException.field_f != sd.field_a) {
-                var2 = qk.field_b[sd.field_a];
+                var2 = SecondaryNodeHashTable.field_b[sd.field_a];
                 sd.field_a = 127 & 1 + sd.field_a;
                 if (0 <= var2) {
                   MidiPcmStream.field_H[var2] = true;

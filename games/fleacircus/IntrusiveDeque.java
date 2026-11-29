@@ -107,7 +107,7 @@ final class IntrusiveDeque {
           var10.beginBitAccess(8);
           FullscreenNoticeType.field_a = fleas.readPackedMeshMaterials(var10, -6383);
           NameSuggestionsPanel.field_F = new TriangleMesh[var3];
-          gm.field_kb = new int[var3][];
+          ContactEntry.field_kb = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             NameSuggestionsPanel.field_F[var4] = MarkerSlider.readPackedTriangleMesh(-124, var9);
           }
@@ -118,7 +118,7 @@ final class IntrusiveDeque {
             var6.scaleVertices(6, 1, 6, 6, 0);
             var6.ensureVertexBounds(-23443);
             var7 = new int[]{var6.field_m + var6.field_B >> 1, var6.field_e + var6.field_k >> 1, var6.field_A + var6.field_b >> 1};
-            gm.field_kb[var5] = var7;
+            ContactEntry.field_kb[var5] = var7;
             var6.translateVertices(-var7[1], -var7[0], -var7[2], (byte) -82);
           }
           return;

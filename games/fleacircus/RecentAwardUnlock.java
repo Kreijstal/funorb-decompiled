@@ -21,7 +21,7 @@ final class RecentAwardUnlock extends IntrusiveNode {
         }
         try {
           IntrusiveDeque.loadStartupLogoMeshesAndMaterials((byte) 125, param2);
-          ed.loadStartupFinalFrameSlices(param2, (byte) -111);
+          LoginProtocolState.loadStartupFinalFrameSlices(param2, (byte) -111);
           kl.b(param0 ^ -31208);
           aa.c((byte) -65);
           BeveledMenuButton.field_z = -SecondaryNodeDeque.field_c + 0;

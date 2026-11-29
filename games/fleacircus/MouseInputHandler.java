@@ -17,7 +17,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         field_b = null;
     }
 
-    final static void a(int param0, fi param1, byte param2) {
+    final static void writeLevelProgressRequest(int param0, LevelProgressRequest param1, byte param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = ud.field_b;
@@ -36,13 +36,13 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static void a(ql param0, int param1, int param2) {
+    final static void queueLevelProgressUpdate(LevelProgressUpdate param0, int param1, int param2) {
         sd.field_d.addLast(false, param0);
         if (param1 < 57) {
           return;
         }
         try {
-          qb.a(param2, (byte) 105, param0);
+          qb.writeLevelProgressUpdate(param2, (byte) 105, param0);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "rd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

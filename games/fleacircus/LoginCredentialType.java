@@ -13,7 +13,7 @@ final class LoginCredentialType {
         if (param0 != -2477) {
           field_d = (String) null;
         }
-        return ed.field_b;
+        return LoginProtocolState.field_b;
     }
 
     final static int computeCrc32(boolean param0, int param1, int param2, byte[] param3) {

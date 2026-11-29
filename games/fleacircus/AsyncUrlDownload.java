@@ -131,7 +131,7 @@ final class AsyncUrlDownload implements Runnable {
         RuntimeException var1_ref = null;
         var4 = fleas.field_A ? 1 : 0;
         try {
-          var6 = ed.field_c;
+          var6 = LoginProtocolState.field_c;
           var1 = var6;
           var2 = 0;
           var3 = var6.length;

@@ -90,7 +90,7 @@ class PacketBuffer extends IntrusiveNode {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!ha.decodeSpriteSheetFromArchive(param3, -32180, param4, param0)) {
+          if (!DelayedInboundPacket.decodeSpriteSheetFromArchive(param3, -32180, param4, param0)) {
             return null;
           }
           if (param1 != -2974) {

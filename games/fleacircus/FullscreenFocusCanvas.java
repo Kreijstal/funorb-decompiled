@@ -14,7 +14,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           if (param1 != 20401) {
             field_a = (RgbSprite) null;
           }
-          hi.exitFullscreenFrame(param0, this.fullscreenFrame, (byte) 52);
+          AchievementUnlockRequest.exitFullscreenFrame(param0, this.fullscreenFrame, (byte) 52);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "vb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -26,15 +26,15 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static gm a(String param0, byte param1) {
+    final static ContactEntry findIgnoredContactByName(String param0, byte param1) {
         String var2 = null;
         int var3 = 0;
-        gm var4 = null;
+        ContactEntry var4 = null;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
-        gm stackIn_14_0 = null;
+        ContactEntry stackIn_14_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -51,7 +51,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           if (var2 == null) {
             var2 = param0;
           }
-          var4 = (gm) (LoginCredentials.field_c.a((long)var2.hashCode(), 16571));
+          var4 = (ContactEntry) (LoginCredentials.field_c.findFirstByKey((long)var2.hashCode(), 16571));
           while (true) {
             if (var4 == null) {
               return null;
@@ -62,7 +62,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               var5 = var4.field_jb;
             }
             if (!var5.equals(var2)) {
-              var4 = (gm) (LoginCredentials.field_c.a(-113));
+              var4 = (ContactEntry) (LoginCredentials.field_c.findNextByKey(-113));
               continue;
             }
             break;
@@ -109,7 +109,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           if (param0 > -21) {
             field_a = (RgbSprite) null;
           }
-          if (ha.decodeSpriteSheetFromArchive(param1, -32180, param2, param3)) {
+          if (DelayedInboundPacket.decodeSpriteSheetFromArchive(param1, -32180, param2, param3)) {
             return UiComponent.h(114);
           }
           return null;

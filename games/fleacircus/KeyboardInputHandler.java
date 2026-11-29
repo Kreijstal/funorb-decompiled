@@ -109,7 +109,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   ContextualRuntimeException.field_c[var23Lifetime2] = var29Lifetime1;
                 }
                 if (param2) {
-                  qk.field_f[var23Lifetime2] = var27Lifetime1 >> ImageProducerRasterBuffer.field_l;
+                  SecondaryNodeHashTable.field_f[var23Lifetime2] = var27Lifetime1 >> ImageProducerRasterBuffer.field_l;
                   QuickChatPhraseRepository.field_c[var23Lifetime2] = var28Lifetime1 >> ImageProducerRasterBuffer.field_l;
                   BufferedRandomAccessFile.field_l[var23Lifetime2] = var29Lifetime1;
                 }
@@ -239,7 +239,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (0 <= ProxyAuthenticationRequiredException.field_f &&
               var2_int >= 0) {
-              qk.field_b[ProxyAuthenticationRequiredException.field_f] = ~var2_int;
+              SecondaryNodeHashTable.field_b[ProxyAuthenticationRequiredException.field_f] = ~var2_int;
               ProxyAuthenticationRequiredException.field_f = 127 & ProxyAuthenticationRequiredException.field_f + 1;
               if (ProxyAuthenticationRequiredException.field_f == sd.field_a) {
                 ProxyAuthenticationRequiredException.field_f = -1;
@@ -403,7 +403,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               vi.a(var16, false);
               var18 = 0;
               while (var18 < 3) {
-                LevelBackgroundSprites.field_a[var18] = LevelBackgroundSprites.field_a[var18] + gm.field_kb[var15][var18];
+                LevelBackgroundSprites.field_a[var18] = LevelBackgroundSprites.field_a[var18] + ContactEntry.field_kb[var15][var18];
                 var18++;
               }
               KeyboardInputHandler.projectMeshAndQueueFaces(LevelBackgroundSprites.field_a, var17, false, ResizableModalDialog.field_Z, false, true, 91);
@@ -473,7 +473,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (ProxyAuthenticationRequiredException.field_f >= 0 &&
               0 <= var2_int) {
-              qk.field_b[ProxyAuthenticationRequiredException.field_f] = var2_int;
+              SecondaryNodeHashTable.field_b[ProxyAuthenticationRequiredException.field_f] = var2_int;
               ProxyAuthenticationRequiredException.field_f = 127 & ProxyAuthenticationRequiredException.field_f + 1;
               if (ProxyAuthenticationRequiredException.field_f == sd.field_a) {
                 ProxyAuthenticationRequiredException.field_f = -1;

@@ -50,7 +50,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final wd evaluateValidationStatus(byte param0) {
+    final LoginPacketSupport evaluateValidationStatus(byte param0) {
         if (param0 == -8) {
           return this.getValidationStatus(160, this.field_m.field_i);
         }
@@ -114,7 +114,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract wd getValidationStatus(int param0, String param1);
+    abstract LoginPacketSupport getValidationStatus(int param0, String param1);
 
     public final boolean hasMissingInput(boolean param0) {
         if (!param0) {

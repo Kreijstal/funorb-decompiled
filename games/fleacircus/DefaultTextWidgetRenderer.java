@@ -32,7 +32,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
         RuntimeException var3_ref = null;
         var5 = fleas.field_A ? 1 : 0;
         try {
-          var3 = fi.a(param0, param1, (byte) 124);
+          var3 = LevelProgressRequest.getDisplayNameFormatError(param0, param1, (byte) 124);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

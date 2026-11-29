@@ -51,21 +51,21 @@ final class bg {
     }
 
     final static void drawStartupProgressFrame(byte param0, java.awt.Canvas param1) {
-        hi var3 = null;
+        AchievementUnlockRequest var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (11 == bh.field_t) {
+          if (11 == HighscoreSubmission.field_t) {
             MenuSelectionInput.clearStaticReferences(64);
           }
           se.a(DropTargetWidgetContainer.field_I, (byte) 121, EmailLoginCredentials.field_m, WhirlpoolHasher.field_l);
           be.drawRasterToCanvas(0, param1, (byte) -68, 0);
           if (param0 >= -12) {
-            var3 = (hi) null;
-            bg.queueAchievementUnlock((hi) null, 112, 66);
+            var3 = (AchievementUnlockRequest) null;
+            bg.queueAchievementUnlock((AchievementUnlockRequest) null, 112, 66);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -140,28 +140,28 @@ final class bg {
     }
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (WeightedCacheEntry.field_v == ql.field_l) {
+        if (WeightedCacheEntry.field_v == LevelProgressUpdate.field_l) {
           throw new IllegalStateException();
         }
         if (StandardContentDialog.field_ob == WeightedCacheEntry.field_v) {
-          WeightedCacheEntry.field_v = ql.field_l;
+          WeightedCacheEntry.field_v = LevelProgressUpdate.field_l;
           return BoundedRandomAccessFile.field_b;
         }
         if (param0 == 56) {
           return null;
         }
-        hi var2 = (hi) null;
-        bg.queueAchievementUnlock((hi) null, -4, -17);
+        AchievementUnlockRequest var2 = (AchievementUnlockRequest) null;
+        bg.queueAchievementUnlock((AchievementUnlockRequest) null, -4, -17);
         return null;
     }
 
-    final static void queueAchievementUnlock(hi param0, int param1, int param2) {
+    final static void queueAchievementUnlock(AchievementUnlockRequest param0, int param1, int param2) {
         SecondaryNodeQueue.field_e.addLast(false, param0);
         if (param2 > -37) {
           return;
         }
         try {
-          sc.a(param1, param0, 1);
+          sc.writeAchievementUnlockRequest(param1, param0, 1);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

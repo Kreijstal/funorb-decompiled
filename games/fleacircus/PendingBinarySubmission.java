@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oa extends IntrusiveNode {
+final class PendingBinarySubmission extends IntrusiveNode {
     static String field_o;
     byte[] field_k;
     int field_i;
@@ -19,7 +19,7 @@ final class oa extends IntrusiveNode {
         field_o = null;
     }
 
-    private oa() throws Throwable {
+    private PendingBinarySubmission() throws Throwable {
         throw new Error();
     }
 

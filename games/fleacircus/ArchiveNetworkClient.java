@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveNetworkClient {
-    static wd field_e;
+    static LoginPacketSupport field_e;
     SecondaryNodeQueue field_o;
     static String field_i;
     static int field_a;
@@ -63,7 +63,7 @@ abstract class ArchiveNetworkClient {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = -54 % ((36 - param0) / 55);
-          if (ha.decodeSpriteSheetFromArchive(param3, -32180, param2, param1)) {
+          if (DelayedInboundPacket.decodeSpriteSheetFromArchive(param3, -32180, param2, param1)) {
             stackIn_4_0 = FullscreenNoticeType.b(-128);
             return stackIn_4_0;
           }
@@ -208,7 +208,7 @@ abstract class ArchiveNetworkClient {
     }
 
     static {
-        field_e = new wd();
+        field_e = new LoginPacketSupport();
         field_i = "<%0>Trapdoor:<%1> if a flea stands on one of these, it opens and the flea falls through.";
         field_j = "Data server full or too many connections from your address. Please try again in a few minutes.";
     }

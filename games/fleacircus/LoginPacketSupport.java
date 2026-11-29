@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class wd {
+final class LoginPacketSupport {
     static wh field_b;
     static BeveledMenuButton field_a;
     static int field_c;
@@ -12,10 +12,10 @@ final class wd {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingAchievementUnlocks(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        hi var4 = null;
+        AchievementUnlockRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = fleas.field_A ? 1 : 0;
@@ -23,10 +23,10 @@ final class wd {
           if (param0 != -29250) {
             field_c = -7;
           }
-          var4 = (hi) (SecondaryNodeQueue.field_e.beginForward((byte) 47));
+          var4 = (AchievementUnlockRequest) (SecondaryNodeQueue.field_e.beginForward((byte) 47));
           while (var4 != null) {
-            sc.a(param1, var4, param0 + 29251);
-            var4 = (hi) (SecondaryNodeQueue.field_e.nextForward((byte) -105));
+            sc.writeAchievementUnlockRequest(param1, var4, param0 + 29251);
+            var4 = (AchievementUnlockRequest) (SecondaryNodeQueue.field_e.nextForward((byte) -105));
           }
           var2 = EmailLoginCredentials.field_i.beginForward((byte) 47);
           while (var2 != null) {
@@ -41,7 +41,7 @@ final class wd {
         }
     }
 
-    final static void a(boolean param0, int param1, LoginCredentials param2, int param3, boolean param4) {
+    final static void writeLoginHandshakePacket(boolean param0, int param1, LoginCredentials param2, int param3, boolean param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -115,9 +115,9 @@ final class wd {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearLoginPacketSupportReferences(boolean param0) {
         if (param0) {
-          wd.formatCookieExpiryDate((byte) -2, -36L);
+          LoginPacketSupport.formatCookieExpiryDate((byte) -2, -36L);
           field_a = null;
           field_b = null;
           return;

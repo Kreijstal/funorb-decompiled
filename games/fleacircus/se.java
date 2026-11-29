@@ -65,8 +65,8 @@ final class se {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        fi var4_ref_fi = null;
-        ql var5 = null;
+        LevelProgressRequest var4_ref_fi = null;
+        LevelProgressUpdate var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
@@ -82,7 +82,7 @@ final class se {
           var2 = var10.readUnsignedByte(false);
           var3 = var10.readUnsignedByte(false);
           if (var2 == 0) {
-            var4_ref_fi = (fi) (StripedProgressWidget.field_O.beginForward((byte) 47));
+            var4_ref_fi = (LevelProgressRequest) (StripedProgressWidget.field_O.beginForward((byte) 47));
             if (var4_ref_fi == null) {
               BufferedRandomAccessFile.c(-28354);
               return;
@@ -103,11 +103,11 @@ final class se {
           }
           if (var2 == 1) {
             var4 = var10.readSignedSmart(255);
-            var5 = (ql) (sd.field_d.beginForward((byte) 47));
+            var5 = (LevelProgressUpdate) (sd.field_d.beginForward((byte) 47));
             while (var5 != null) {
               if (var5.field_i != var3 ||
                 var5.field_m != var4) {
-                var5 = (ql) (sd.field_d.nextForward((byte) -105));
+                var5 = (LevelProgressUpdate) (sd.field_d.nextForward((byte) -105));
                 continue;
               }
               break;
@@ -119,7 +119,7 @@ final class se {
             var5.unlink(-1);
             return;
           }
-          ud.a("LR1: " + ak.a(true), (Throwable) null, 0);
+          ud.a("LR1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
           BufferedRandomAccessFile.c(-28354);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -151,7 +151,7 @@ final class se {
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, ki.field_a, gm.field_nb);
+              var9.fillRect(0, 0, ki.field_a, ContactEntry.field_nb);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
@@ -173,12 +173,12 @@ final class se {
               var10.setFont(FullscreenStatusDialog.field_bb);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (304 - 6 * param2.length()) / 2, 22);
-              var9.drawImage(ProgressMessageDialog.field_kb, -152 + ki.field_a / 2, -18 + gm.field_nb / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ProgressMessageDialog.field_kb, -152 + ki.field_a / 2, -18 + ContactEntry.field_nb / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
               var7 = ki.field_a / 2 - 152;
-              var8 = gm.field_nb / 2 - 18;
+              var8 = ContactEntry.field_nb / 2 - 18;
               var9.setColor(param1);
               var9.drawRect(var7, var8, 303, 33);
               var9.fillRect(2 + var7, var8 + 2, 3 * param0, 30);
@@ -192,7 +192,7 @@ final class se {
             if (null != vi.field_b) {
               var9.setFont(FullscreenStatusDialog.field_bb);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(vi.field_b, ki.field_a / 2 - 6 * vi.field_b.length() / 2, -26 + gm.field_nb / 2);
+              var9.drawString(vi.field_b, ki.field_a / 2 - 6 * vi.field_b.length() / 2, -26 + ContactEntry.field_nb / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

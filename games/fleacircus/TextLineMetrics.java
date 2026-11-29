@@ -4,19 +4,19 @@
 final class TextLineMetrics {
     int field_c;
     int field_a;
-    static ed field_g;
+    static LoginProtocolState field_g;
     static String field_f;
     int[] field_d;
     static String field_e;
     static GameMenuController[] field_b;
 
-    final static fi a(int param0, int param1, int param2, int param3) {
-        fi var4 = new fi();
+    final static LevelProgressRequest requestLevelProgress(int param0, int param1, int param2, int param3) {
+        LevelProgressRequest var4 = new LevelProgressRequest();
         var4.field_i = param0;
         var4.field_m = new int[param1];
         StripedProgressWidget.field_O.addLast(false, var4);
         int var5 = 109 / ((72 - param3) / 46);
-        MouseInputHandler.a(param2, var4, (byte) -99);
+        MouseInputHandler.writeLevelProgressRequest(param2, var4, (byte) -99);
         return var4;
     }
 
@@ -34,7 +34,7 @@ final class TextLineMetrics {
         return stackIn_6_0;
     }
 
-    final static void c(byte param0) {
+    final static void readPlayerDisplayNameUpdate(byte param0) {
         if (param0 != 15) {
           TextLineMetrics.clearStaticReferences((byte) -9);
         }
@@ -82,7 +82,7 @@ final class TextLineMetrics {
 
     static {
         field_f = "Open in popup window";
-        field_g = new ed();
+        field_g = new LoginProtocolState();
         field_b = new GameMenuController[11];
     }
 }

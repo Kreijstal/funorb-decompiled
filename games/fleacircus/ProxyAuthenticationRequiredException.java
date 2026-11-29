@@ -39,8 +39,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (df.field_b == null) {
           return -1;
         }
-        if (ha.field_l <= param2 &&
-          param2 < ha.field_l + df.field_b.field_w &&
+        if (DelayedInboundPacket.field_l <= param2 &&
+          param2 < DelayedInboundPacket.field_l + df.field_b.field_w &&
           GzipDecompressor.field_e <= param0 &&
           param0 < df.field_b.field_t + GzipDecompressor.field_e) {
           return 0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha extends IntrusiveNode {
+final class DelayedInboundPacket extends IntrusiveNode {
     static int field_l;
     byte[] field_r;
     static RgbSprite field_i;
@@ -34,7 +34,7 @@ final class ha extends IntrusiveNode {
         field_j = null;
     }
 
-    ha(long param0, int param1, byte[] param2) {
+    DelayedInboundPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_n = param1;
           this.field_r = param2;
@@ -56,7 +56,7 @@ final class ha extends IntrusiveNode {
         try {
           if (param1 != -32180) {
             var5 = (ResourceArchive) null;
-            ha.decodeSpriteSheetFromArchive((ResourceArchive) null, -106, -37, 82);
+            DelayedInboundPacket.decodeSpriteSheetFromArchive((ResourceArchive) null, -106, -37, 82);
           }
           var6 = param0.getFile(param2, (byte) 120, param3);
           var4 = var6;
@@ -89,7 +89,7 @@ final class ha extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -21916) {
-            ha.clearStaticReferences(false);
+            DelayedInboundPacket.clearStaticReferences(false);
           }
           var2 = new AccountServiceResult(false);
           var2.suggestions = args;

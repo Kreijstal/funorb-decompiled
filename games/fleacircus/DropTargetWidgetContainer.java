@@ -54,10 +54,10 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           var5_int = param4;
           while (true) {
-            if (ed.field_c.length <= var5_int) {
+            if (LoginProtocolState.field_c.length <= var5_int) {
               return;
             }
-            param0 = ed.field_c[var5_int];
+            param0 = LoginProtocolState.field_c[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param0;

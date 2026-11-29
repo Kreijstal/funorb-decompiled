@@ -44,7 +44,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               this.field_u = new int[var4_int];
               for (var5 = 0; var4_int > var5; var5++) {
                 var6 = param0.readUnsignedShort((byte) -75);
-                var7 = ql.a(param2 ^ -22467, var6);
+                var7 = LevelProgressUpdate.a(param2 ^ -22467, var6);
                 if (var7 != null) {
                   this.field_u[var5] = var6;
                   array$0 = new int[var7.field_c];

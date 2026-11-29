@@ -14,7 +14,7 @@ final class tg {
     static AudioOutput field_i;
     static DefaultTextWidgetRenderer field_e;
 
-    final static int a(ad param0, int param1, ad param2) {
+    final static int a(LoginHandshakeValue param0, int param1, LoginHandshakeValue param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_2_0 = 0;
@@ -31,7 +31,7 @@ final class tg {
             return stackIn_2_0;
           }
           var4 = (String) null;
-          stackIn_4_0 = ak.a(0, 15021, false, param2, 0, (String) null, param0);
+          stackIn_4_0 = ak.pollAccountServiceHandshake(0, 15021, false, param2, 0, (String) null, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

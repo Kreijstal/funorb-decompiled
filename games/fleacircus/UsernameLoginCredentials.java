@@ -3,7 +3,7 @@
  */
 class UsernameLoginCredentials extends LoginCredentials {
     private String field_k;
-    static ed field_h;
+    static LoginProtocolState field_h;
     private long field_i;
     static String field_m;
     static int field_l;
@@ -67,7 +67,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           dupTemp$0 = param0.b(0);
           ProgressMessageDialog.field_ob[dupTemp$0] = ProgressMessageDialog.field_ob[dupTemp$0] + 1;
           if (param1 >= -27) {
-            field_h = (ed) null;
+            field_h = (LoginProtocolState) null;
           }
           var2_intLifetime2 = 0;
           for (var3 = 0; qb.field_a > var3; var3++) {
@@ -152,6 +152,6 @@ class UsernameLoginCredentials extends LoginCredentials {
 
     static {
         field_m = "Password is valid";
-        field_h = new ed();
+        field_h = new LoginProtocolState();
     }
 }

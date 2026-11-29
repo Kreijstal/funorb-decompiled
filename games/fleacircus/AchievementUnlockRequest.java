@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hi extends IntrusiveNode {
+final class AchievementUnlockRequest extends IntrusiveNode {
     static PcmSample field_p;
     static int field_q;
     static String field_k;
@@ -23,7 +23,7 @@ final class hi extends IntrusiveNode {
     final static void clearSessionCookieAndReload(byte param0, java.applet.Applet param1) {
         try {
           if (param0 != -38) {
-            hi.clearStaticReferences((byte) -59);
+            AchievementUnlockRequest.clearStaticReferences((byte) -59);
           }
           WeightedCacheEntry.writeAppletSessionCookie(-105, "", param1);
           df.reloadAppletPage(param1, 10245);
@@ -91,7 +91,7 @@ final class hi extends IntrusiveNode {
         field_k = null;
     }
 
-    hi(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementUnlockRequest(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_i = param3;
         this.field_m = param1;
         this.field_n = param5;

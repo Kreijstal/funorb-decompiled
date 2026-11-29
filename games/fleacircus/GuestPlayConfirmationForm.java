@@ -120,7 +120,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ArchiveProvider.a(8, true)) {
               ug.field_a = AccountRequestState.field_a.readLong(-71);
               AccountRequestState.field_a.position = 0;
-              wd.a(param2, -120, cf.field_c, param4, param0);
+              LoginPacketSupport.writeLoginHandshakePacket(param2, -120, cf.field_c, param4, param0);
               ResourceArchive.field_k = ArchiveRequest.field_w;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -162,7 +162,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               if (!param2) {
                 stackIn_44_0 = ((var7 & 4) != 0);
-                ed.field_a = stackIn_44_0;
+                LoginProtocolState.field_a = stackIn_44_0;
                 stackIn_47_0 = ((var7 & 8) != 0);
                 DialControlPainter.field_i = stackIn_47_0;
                 if (!DialControlPainter.field_i) {
@@ -187,7 +187,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 LabeledWidgetContainer.field_F.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -111));
               } else {
                 if (cf.field_c.getCredentialType(true) == AccountServiceResult.field_i) {
-                  wd.field_b.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -116));
+                  LoginPacketSupport.field_b.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -116));
                 }
               }
               aa.field_q = false;
@@ -195,7 +195,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 ea.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -120), var11);
               }
               if (0 >= MusicPatch.field_q &&
-                !ed.field_a) {
+                !LoginProtocolState.field_a) {
                 try {
                   JavaScriptBridge.callWithoutArguments("unzap", BoundedRandomAccessFile.getApplet((byte) -65), -250);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -337,7 +337,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (ComponentLayout) null);
-        this.field_J = new InteractiveWidget(qk.field_h, (WidgetEventListener) null);
+        this.field_J = new InteractiveWidget(SecondaryNodeHashTable.field_h, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(DropTargetWidgetContainer.field_J, (WidgetEventListener) null);
         this.field_I = new InteractiveWidget(ArchiveLoadStep.field_g, (WidgetEventListener) null);
         ri var1 = new ri();
@@ -361,7 +361,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     }
 
     final static void a(int param0, int param1, int param2, RgbSprite param3, int param4, int param5, byte param6, int param7, int param8) {
-        bh.field_l = param2;
+        HighscoreSubmission.field_l = param2;
         IterableNodeHashTable.field_i = param8;
         MidiPcmStream.field_V = param1;
         if (param6 <= 119) {

@@ -26,7 +26,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var3_int = 21 % ((param0 - 24) / 46);
           if (this.getValidationStatus(160, param1) != LabeledWidgetContainer.field_K) {
-            stackIn_7_0 = ha.field_j;
+            stackIn_7_0 = DelayedInboundPacket.field_j;
             return stackIn_7_0;
           }
           stackIn_5_0 = QuickChatPhraseDefinition.field_r;
@@ -64,12 +64,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final wd getValidationStatus(int param0, String param1) {
+    final LoginPacketSupport getValidationStatus(int param0, String param1) {
         ve var3 = null;
         RuntimeException var3_ref = null;
-        wd stackIn_2_0 = null;
-        wd stackIn_7_0 = null;
-        wd stackIn_12_0 = null;
+        LoginPacketSupport stackIn_2_0 = null;
+        LoginPacketSupport stackIn_7_0 = null;
+        LoginPacketSupport stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

@@ -4,7 +4,7 @@
 final class MarkerSlider extends InteractiveWidget {
     static boolean field_L;
     private GrowableIntArray field_K;
-    static ed field_O;
+    static LoginProtocolState field_O;
     int field_M;
     static int field_N;
     int field_P;
@@ -280,7 +280,7 @@ final class MarkerSlider extends InteractiveWidget {
     public static void discardDeclaredStaticReferences(int param0) {
         field_O = null;
         if (param0 != -1) {
-          field_O = (ed) null;
+          field_O = (LoginProtocolState) null;
         }
     }
 
@@ -367,6 +367,6 @@ final class MarkerSlider extends InteractiveWidget {
 
     static {
         field_L = false;
-        field_O = new ed();
+        field_O = new LoginProtocolState();
     }
 }

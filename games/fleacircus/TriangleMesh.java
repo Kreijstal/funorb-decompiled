@@ -179,28 +179,28 @@ final class TriangleMesh {
             if (BufferedSocket.field_i < ByteStorage.field_g) {
               BufferedSocket.field_i = BufferedSocket.field_i + 1;
               if (BufferedSocket.field_i > ByteStorage.field_c && (null == WhirlpoolHasher.field_k ||
-                null == WhirlpoolHasher.field_k[ql.field_o])) {
+                null == WhirlpoolHasher.field_k[LevelProgressUpdate.field_o])) {
                 BufferedSocket.field_i = BufferedSocket.field_i - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (BufferedSocket.field_i >= ByteStorage.field_g &&
-                  null == WhirlpoolHasher.field_k[(1 + ql.field_o) % var2_int]) {
+                  null == WhirlpoolHasher.field_k[(1 + LevelProgressUpdate.field_o) % var2_int]) {
                   BufferedSocket.field_i = BufferedSocket.field_i - 1;
                 }
               }
             }
             if (BufferedSocket.field_i >= ByteStorage.field_g) {
-              GameMenuController.field_a = ql.field_o;
+              GameMenuController.field_a = LevelProgressUpdate.field_o;
               if (SecondaryNodeDequeIterator.field_i) {
-                ql.field_o = ql.field_o + 1;
-                if (var2_int <= ql.field_o) {
-                  ql.field_o = ql.field_o - var2_int;
+                LevelProgressUpdate.field_o = LevelProgressUpdate.field_o + 1;
+                if (var2_int <= LevelProgressUpdate.field_o) {
+                  LevelProgressUpdate.field_o = LevelProgressUpdate.field_o - var2_int;
                 }
               } else {
-                ql.field_o = ql.field_o - 1;
-                if (ql.field_o < 0) {
-                  ql.field_o = ql.field_o + var2_int;
+                LevelProgressUpdate.field_o = LevelProgressUpdate.field_o - 1;
+                if (LevelProgressUpdate.field_o < 0) {
+                  LevelProgressUpdate.field_o = LevelProgressUpdate.field_o + var2_int;
                 }
               }
               BufferedSocket.field_i = BufferedSocket.field_i - ByteStorage.field_g;

@@ -3,7 +3,7 @@
  */
 abstract class LoginCredentials {
     static String field_g;
-    static qk field_c;
+    static SecondaryNodeHashTable field_c;
     static fh field_a;
     static PcmSample field_e;
     static int field_f;

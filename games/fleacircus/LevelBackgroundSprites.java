@@ -48,7 +48,7 @@ final class LevelBackgroundSprites {
 
     final static boolean a(int param0) {
         int var1 = -65 % ((-26 - param0) / 59);
-        if (bh.field_t < 10) {
+        if (HighscoreSubmission.field_t < 10) {
           return false;
         }
         if (MarkerSliderPainter.field_k >= 13) {

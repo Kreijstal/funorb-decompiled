@@ -42,7 +42,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final static void a(boolean param0, boolean param1) {
         MarkerSliderPainter.field_g = 0;
-        ql.field_o = 0;
+        LevelProgressUpdate.field_o = 0;
         SecondaryNodeQueue.field_b = 0;
         BufferedSocket.field_i = ByteStorage.field_c;
         LoginPanel.field_G = new MenuSelectionInput(2);

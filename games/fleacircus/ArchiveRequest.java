@@ -3,7 +3,7 @@
  */
 abstract class ArchiveRequest extends DualLinkNode {
     boolean field_v;
-    static ed field_w;
+    static LoginProtocolState field_w;
     static RgbSprite field_s;
     boolean field_r;
     static String field_u;
@@ -37,7 +37,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           if (param1 != 2) {
             field_u = (String) null;
           }
-          if (!ha.decodeSpriteSheetFromArchive(param4, -32180, param2, param0)) {
+          if (!DelayedInboundPacket.decodeSpriteSheetFromArchive(param4, -32180, param2, param0)) {
             return null;
           }
           stackIn_6_0 = pd.a(param3.getFile(param2, (byte) 122, param0), true);
@@ -67,7 +67,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     }
 
     static {
-        field_w = new ed();
+        field_w = new LoginProtocolState();
         field_u = "<%0>Balloons & landing pad:<%1> will carry one flea upwards until it reaches the landing pad. On its way, it will not affect anything and will pass in front of any obstacles. One use only.";
         field_t = new fh(10, 2, 2, 0);
     }

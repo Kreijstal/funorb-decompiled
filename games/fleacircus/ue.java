@@ -3,7 +3,7 @@
  */
 final class ue {
     static String field_b;
-    static ed field_c;
+    static LoginProtocolState field_c;
     static int[] field_a;
     static int field_d;
 
@@ -103,7 +103,7 @@ final class ue {
 
     static {
         field_b = "More suggestions";
-        field_c = new ed();
+        field_c = new LoginProtocolState();
         field_d = 4;
         field_a = new int[4];
     }

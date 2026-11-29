@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad {
+final class LoginHandshakeValue {
     private String field_a;
     private boolean field_c;
     static RgbSprite[] field_b;
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] readNamedTextResource(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -15,7 +15,7 @@ final class ad {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 0) {
-            ad.clearStaticReferences((byte) -106);
+            LoginHandshakeValue.clearStaticReferences((byte) -106);
           }
           stackIn_3_0 = wh.field_e.getFileByName(0, param0, "");
           return stackIn_3_0;
@@ -33,7 +33,7 @@ final class ad {
         }
     }
 
-    ad(String param0) {
+    LoginHandshakeValue(String param0) {
         this(param0, false);
     }
 
@@ -44,7 +44,7 @@ final class ad {
         field_b = null;
     }
 
-    final boolean a(int param0) {
+    final boolean shouldIncludeInHandshake(int param0) {
         if (param0 < 8) {
           field_b = (RgbSprite[]) null;
           return this.field_c;
@@ -52,7 +52,7 @@ final class ad {
         return this.field_c;
     }
 
-    ad(String param0, boolean param1) {
+    LoginHandshakeValue(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_11_0 = null;
@@ -85,10 +85,10 @@ final class ad {
         }
     }
 
-    final String b(int param0) {
+    final String getText(int param0) {
         if (param0 >= -97) {
           String var3 = (String) null;
-          ad.a((String) null, 2);
+          LoginHandshakeValue.readNamedTextResource((String) null, 2);
           return this.field_a;
         }
         return this.field_a;

@@ -228,7 +228,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(RankingRequest param0, byte param1, int param2) {
+    final static void writeRankingRequest(RankingRequest param0, byte param1, int param2) {
         BitPacketBuffer var3 = ud.field_b;
         var3.writeCipheredByte(8, param2);
         if (param1 != 30) {

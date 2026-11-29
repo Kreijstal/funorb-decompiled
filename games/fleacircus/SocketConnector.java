@@ -6,7 +6,7 @@ import java.io.*;
 abstract class SocketConnector {
     int field_e;
     String field_a;
-    static wd field_b;
+    static LoginPacketSupport field_b;
     static ResourceArchive field_g;
     static String[] field_c;
     static String field_h;
@@ -28,7 +28,7 @@ abstract class SocketConnector {
         field_b = null;
     }
 
-    final static boolean a(gm param0, gm param1, boolean param2) {
+    final static boolean a(ContactEntry param0, ContactEntry param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -138,7 +138,7 @@ abstract class SocketConnector {
     }
 
     static {
-        field_b = new wd();
+        field_b = new LoginPacketSupport();
         field_c = new String[255];
         field_f = "<%0>Barriers and Blue Switches:<%1> these yellow walls get in the fleas' way, but if a flea presses a blue button, all the barriers and blue buttons disappear.";
         field_h = "Score: <%0>";

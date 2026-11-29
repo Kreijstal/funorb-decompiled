@@ -9,7 +9,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private int field_L;
     static int field_O;
     private int field_J;
-    static wd field_K;
+    static LoginPacketSupport field_K;
     static long field_P;
     private boolean field_E;
     static String[] field_N;
@@ -96,7 +96,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         tb.field_c = true;
         if (param0 > 38) {
           AccountRequestState.a(false, (byte) 96);
-          bh.field_t = 0;
+          HighscoreSubmission.field_t = 0;
           return;
         }
     }
@@ -110,7 +110,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           var4 = (RankingRequest) (ak.field_d.beginForward((byte) 47));
           while (var4 != null) {
-            PcmOutputWorker.a(var4, (byte) 30, param0);
+            PcmOutputWorker.writeRankingRequest(var4, (byte) 30, param0);
             var4 = (RankingRequest) (ak.field_d.nextForward((byte) -105));
           }
           if (param1 == 960240129) {
@@ -141,18 +141,18 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
 
     final static void i(int param0) {
         int var2 = 0;
-        ql var3 = null;
+        LevelProgressUpdate var3 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = fleas.field_A ? 1 : 0;
         try {
-          var3 = (ql) (TextHotspotBounds.field_r.beginForward((byte) 47));
+          var3 = (LevelProgressUpdate) (TextHotspotBounds.field_r.beginForward((byte) 47));
           if (param0 >= -36) {
             field_N = (String[]) null;
           }
           while (var3 != null) {
-            MouseInputHandler.a(var3, 115, 5);
-            var3 = (ql) (TextHotspotBounds.field_r.nextForward((byte) -105));
+            MouseInputHandler.queueLevelProgressUpdate(var3, 115, 5);
+            var3 = (LevelProgressUpdate) (TextHotspotBounds.field_r.nextForward((byte) -105));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -223,7 +223,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_I = new ak();
         field_O = 40;
         field_N = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};
-        field_K = new wd();
+        field_K = new LoginPacketSupport();
         field_F = new wh("email");
     }
 }

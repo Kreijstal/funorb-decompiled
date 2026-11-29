@@ -98,12 +98,12 @@ final class BitPacketBuffer extends PacketBuffer {
 
     final static void l(int param0) {
         if (param0 == 255) {
-          DiskCacheWorker.a(UsernameLoginCredentials.field_j, true, oa.field_o, (byte) 54);
+          DiskCacheWorker.a(UsernameLoginCredentials.field_j, true, PendingBinarySubmission.field_o, (byte) 54);
           ud.field_c = true;
           return;
         }
         field_l = (PcmSample) null;
-        DiskCacheWorker.a(UsernameLoginCredentials.field_j, true, oa.field_o, (byte) 54);
+        DiskCacheWorker.a(UsernameLoginCredentials.field_j, true, PendingBinarySubmission.field_o, (byte) 54);
         ud.field_c = true;
     }
 

@@ -56,7 +56,7 @@ final class FullscreenNoticeType {
         field_c = null;
         field_a = null;
         if (param0 >= -38) {
-          FullscreenNoticeType.d(-78);
+          FullscreenNoticeType.createAccountNameHandshakeValue(-78);
         }
         field_b = null;
     }
@@ -301,7 +301,7 @@ final class FullscreenNoticeType {
           QuickChatPhraseDefinition.field_t[2].draw(132, 367);
           MidiNoteMask.a(371, 0, 136, var2);
           stackIn_88_0 = MatchingFieldValidator.field_p;
-          stackIn_88_1 = ha.field_p.toLowerCase();
+          stackIn_88_1 = DelayedInboundPacket.field_p.toLowerCase();
           stackIn_88_2 = 7 + (SingleChildWidgetContainer.field_C.field_l + 5);
           stackIn_88_3 = var9Lifetime6;
           stackIn_88_4 = SingleChildWidgetContainer.field_C.containsPointer((byte) 114);
@@ -312,19 +312,19 @@ final class FullscreenNoticeType {
             stackIn_92_4 = 1;
           }
           ((BitmapFont) (Object) stackIn_88_0).drawString(stackIn_88_1, stackIn_88_2, stackIn_88_3, stackIn_92_4, -1);
-          stackIn_94_0 = wd.field_a.field_a;
+          stackIn_94_0 = LoginPacketSupport.field_a.field_a;
           if (mh.field_u != 2) {
             stackIn_95_1 = a.field_b;
           } else {
             stackIn_95_1 = DequeWidgetContainer.field_E;
           }
-          RegistrationAgreementPane.drawNineSliceFrame(stackIn_94_0, stackIn_95_1, 112, wd.field_a.field_l, wd.field_a.field_d, wd.field_a.field_n);
+          RegistrationAgreementPane.drawNineSliceFrame(stackIn_94_0, stackIn_95_1, 112, LoginPacketSupport.field_a.field_l, LoginPacketSupport.field_a.field_d, LoginPacketSupport.field_a.field_n);
           QuickChatPhraseDefinition.field_t[3].draw(352, 367);
           stackIn_97_0 = MatchingFieldValidator.field_p;
           stackIn_97_1 = RichTextLayout.field_h.toLowerCase();
-          stackIn_97_2 = 7 + (wd.field_a.field_l + 5);
+          stackIn_97_2 = 7 + (LoginPacketSupport.field_a.field_l + 5);
           stackIn_97_3 = var9Lifetime6;
-          stackIn_97_4 = wd.field_a.containsPointer((byte) 71);
+          stackIn_97_4 = LoginPacketSupport.field_a.containsPointer((byte) 71);
           stackIn_98_5 = (1 != ab.field_b);
           if (stackIn_97_4 & stackIn_98_5) {
             stackIn_101_4 = 1;
@@ -367,7 +367,7 @@ final class FullscreenNoticeType {
           var16.drawString(var13, 35, var17 + 425 + var16.field_H, var18, var19);
           var16.drawString(var14, 120, 425 + var16.field_H, var18, var19);
           var16.drawString(var15, ol.field_f.field_l, 425 + var16.field_H, var18, var19);
-          var20 = WhirlpoolHasher.a(false);
+          var20 = WhirlpoolHasher.formatLevelBonusTimer(false);
           var21 = ModalDialog.substituteIndexedPlaceholders(lf.field_b, new String[]{var20}, true);
           var16.drawString(ModalDialog.substituteIndexedPlaceholders(var21, new String[]{"C8BA91"}, true), 120, var16.field_H + 425 + var17, var18, var19);
           ol.field_f.field_l = 250;
@@ -409,7 +409,7 @@ final class FullscreenNoticeType {
                 var26 = var25 - 120;
                 var25 = var25 - 2 * var26;
               }
-              MatchingFieldValidator.field_p.drawWaveText(fi.field_l, 320, var25, 0, 0, PacketBuffer.field_j / 3);
+              MatchingFieldValidator.field_p.drawWaveText(LevelProgressRequest.field_l, 320, var25, 0, 0, PacketBuffer.field_j / 3);
               var26_ref_String = var14 + "   " + ModalDialog.substituteIndexedPlaceholders(fleas.field_I, new String[]{var20}, true);
               MatchingFieldValidator.field_p.drawCentred(ModalDialog.substituteIndexedPlaceholders(var26_ref_String, new String[]{"2"}, true), 320, var25 + MatchingFieldValidator.field_p.field_N, 0, 0);
               SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
@@ -550,7 +550,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static ad d(int param0) {
+    final static LoginHandshakeValue createAccountNameHandshakeValue(int param0) {
         if (param0 != 64) {
           FullscreenNoticeType.b(-31);
         }
@@ -559,7 +559,7 @@ final class FullscreenNoticeType {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new ad(vi.b((byte) -55), GrowableIntArray.a(param0 - 5999));
+        return new LoginHandshakeValue(vi.b((byte) -55), GrowableIntArray.a(param0 - 5999));
     }
 
     static {

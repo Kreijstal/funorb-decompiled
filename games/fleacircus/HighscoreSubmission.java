@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bh extends IntrusiveNode {
+final class HighscoreSubmission extends IntrusiveNode {
     static int field_l;
     int field_m;
     static String[] field_u;
@@ -17,7 +17,7 @@ final class bh extends IntrusiveNode {
     static int field_t;
     int[] field_p;
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(boolean param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -51,7 +51,7 @@ final class bh extends IntrusiveNode {
         }
     }
 
-    final static boolean a(byte param0, boolean param1, CharSequence param2) {
+    final static boolean isValidAccountNameShape(byte param0, boolean param1, CharSequence param2) {
         int var6 = 0;
         RuntimeException stackIn_41_0 = null;
         StringBuilder stackIn_41_1 = null;
@@ -127,7 +127,7 @@ final class bh extends IntrusiveNode {
         field_q = null;
     }
 
-    bh(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_j = param2;

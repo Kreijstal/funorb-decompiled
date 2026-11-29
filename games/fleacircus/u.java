@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class u {
-    static ed field_b;
+    static LoginProtocolState field_b;
     static int field_a;
     private static String field_z;
 
@@ -17,6 +17,6 @@ final class u {
 
     static {
         field_z = "u.A(";
-        field_b = new ed();
+        field_b = new LoginProtocolState();
     }
 }

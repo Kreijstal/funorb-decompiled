@@ -34,7 +34,7 @@ final class il {
             }
             return;
           }
-          var6 = WhirlpoolHasher.field_k[ql.field_o];
+          var6 = WhirlpoolHasher.field_k[LevelProgressUpdate.field_o];
           if (var6 == null) {
             if (DropTargetWidgetContainer.field_H != null) {
               DropTargetWidgetContainer.field_H.drawParagraph(MouseWheelInput.field_a, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);

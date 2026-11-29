@@ -142,7 +142,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        bh var6_ref_bh = null;
+        HighscoreSubmission var6_ref_bh = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -267,10 +267,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else if (var2 == 1) {
             var3 = var28.readUnsignedShort((byte) -53);
             var4_long = var28.readLong(-102);
-            var6_ref_bh = (bh) (MenuControl.field_j.beginForward((byte) 47));
+            var6_ref_bh = (HighscoreSubmission) (MenuControl.field_j.beginForward((byte) 47));
             while (var6_ref_bh != null) {
               if (~var3 != ~var6_ref_bh.field_s) {
-                var6_ref_bh = (bh) (MenuControl.field_j.nextForward((byte) -105));
+                var6_ref_bh = (HighscoreSubmission) (MenuControl.field_j.nextForward((byte) -105));
                 continue;
               }
               break;
@@ -282,7 +282,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var6_ref_bh.field_k = var4_long;
             var6_ref_bh.unlink(-1);
           } else {
-            ud.a("HS1: " + ak.a(true), (Throwable) null, 0);
+            ud.a("HS1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
             BufferedRandomAccessFile.c(-28354);
           }
           if (param0 != -24021) {

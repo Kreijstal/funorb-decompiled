@@ -6,7 +6,7 @@ final class s {
     static String[] field_c;
     static String field_a;
 
-    final static void a(oa param0, int param1, boolean param2) {
+    final static void writeBinarySubmission(PendingBinarySubmission param0, int param1, boolean param2) {
         int var4 = 0;
         BitPacketBuffer var5 = ud.field_b;
         var5.writeCipheredByte(8, param1);
@@ -41,7 +41,7 @@ final class s {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, bh param2) {
+    final static void writeHighscoreSubmission(int param0, int param1, HighscoreSubmission param2) {
         BitPacketBuffer var8 = null;
         BitPacketBuffer var9 = null;
         int var4 = 0;
@@ -54,8 +54,8 @@ final class s {
           var9.position = var9.position + 1;
           var4 = var9.position;
           if (param0 != -4471) {
-            bh var7 = (bh) null;
-            s.a(120, -80, (bh) null);
+            HighscoreSubmission var7 = (HighscoreSubmission) null;
+            s.writeHighscoreSubmission(120, -80, (HighscoreSubmission) null);
           }
           var9.writeByte(-11, 1);
           var9.writeShort((byte) 76, param2.field_s);

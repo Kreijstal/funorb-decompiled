@@ -125,7 +125,7 @@ class IntrusiveNode {
           if (~param1.length() == param2) {
             return true;
           }
-          if (hj.a(param0, param1, 0)) {
+          if (hj.excludesTextAndItsReverse(param0, param1, 0)) {
             return false;
           }
           if (DisplayMode.a((byte) 98, param0, param1)) {

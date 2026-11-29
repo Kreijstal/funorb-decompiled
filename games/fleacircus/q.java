@@ -47,7 +47,7 @@ final class q {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        oa var4_ref_oa = null;
+        PendingBinarySubmission var4_ref_oa = null;
         Object var5 = null;
         int var6 = 0;
         kf var9 = null;
@@ -82,15 +82,15 @@ final class q {
             return;
           }
           if (1 != var2) {
-            ud.a("A1: " + ak.a(true), (Throwable) null, 0);
+            ud.a("A1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
             BufferedRandomAccessFile.c(-28354);
             return;
           }
           var3 = var10.readInt((byte) 122);
-          var4_ref_oa = (oa) (cf.field_d.beginForward((byte) 47));
+          var4_ref_oa = (PendingBinarySubmission) (cf.field_d.beginForward((byte) 47));
           while (var4_ref_oa != null) {
             if (var3 != var4_ref_oa.field_i) {
-              var4_ref_oa = (oa) (cf.field_d.nextForward((byte) -105));
+              var4_ref_oa = (PendingBinarySubmission) (cf.field_d.nextForward((byte) -105));
               continue;
             }
             break;

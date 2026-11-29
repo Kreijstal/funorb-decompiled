@@ -3,7 +3,7 @@
  */
 final class uk {
     static String[] field_a;
-    static wd field_b;
+    static LoginPacketSupport field_b;
 
     final static String a(int param0, CharSequence param1) {
         int var7 = 0;
@@ -86,7 +86,7 @@ final class uk {
         }
         lj.field_e = true;
         AccountCreationResultPanel.field_sb = 15000L + lj.correctedCurrentTimeMillis((byte) -68);
-        return bh.field_t == 11 ? true : false;
+        return HighscoreSubmission.field_t == 11 ? true : false;
     }
 
     final static void a(String param0, long param1, int param2, java.applet.Applet param3, String param4) {
@@ -120,7 +120,7 @@ final class uk {
                 field_a = (String[]) null;
               }
               if (param1 >= 0L) {
-                var7Lifetime4 = var9 + "; Expires=" + wd.formatCookieExpiryDate((byte) -61, param1 * 1000L + lj.correctedCurrentTimeMillis((byte) -95)) + "; Max-Age=" + param1;
+                var7Lifetime4 = var9 + "; Expires=" + LoginPacketSupport.formatCookieExpiryDate((byte) -61, param1 * 1000L + lj.correctedCurrentTimeMillis((byte) -95)) + "; Max-Age=" + param1;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }
@@ -164,7 +164,7 @@ final class uk {
     public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 != -9435) {
-          field_b = (wd) null;
+          field_b = (LoginPacketSupport) null;
         }
         field_a = null;
     }
@@ -214,6 +214,6 @@ final class uk {
     }
 
     static {
-        field_b = new wd();
+        field_b = new LoginPacketSupport();
     }
 }
