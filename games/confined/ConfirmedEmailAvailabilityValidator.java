@@ -112,7 +112,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param1.equals(this.field_o)) {
             var3 = uc.a(-112, param1);
             if (!var3.c(17237)) {
-              stackIn_10_0 = qh.field_x;
+              stackIn_10_0 = StatefulWidgetStyle.field_x;
               return stackIn_10_0;
             }
             this.field_o = param1;

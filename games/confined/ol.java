@@ -47,7 +47,7 @@ final class ol {
           field_b = (String) null;
         }
         TextHotspotBounds.field_t[param3].draw(param0, param4);
-        pn.field_a.drawRightAligned(Integer.toString(param2), param0 + 39, 38 + param4, 16777215, -1);
+        WidgetAppearance.field_a.drawRightAligned(Integer.toString(param2), param0 + 39, 38 + param4, 16777215, -1);
     }
 
     final static void a(byte param0) {
@@ -56,7 +56,7 @@ final class ol {
           throw new IllegalStateException();
         }
         ByteStorage.field_g = true;
-        aa.a((byte) -113, true);
+        aa.openLoginDialog((byte) -113, true);
         IntrusiveNode.field_e = 0;
     }
 

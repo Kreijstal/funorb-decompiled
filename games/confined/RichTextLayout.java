@@ -658,7 +658,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime9 = ChargeCannonProjectile.readLocalizedGameTextBytes("keyname_energyweapon2", (byte) 38);
           if (var2Lifetime9 != null) {
-            kc.field_r = EmailValidationError.a(0, var2Lifetime9);
+            UiTheme.field_r = EmailValidationError.a(0, var2Lifetime9);
           }
           var2Lifetime10 = ChargeCannonProjectile.readLocalizedGameTextBytes("keyname_energyweapon3", (byte) 101);
           if (null != var2Lifetime10) {
@@ -897,7 +897,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime68 = ChargeCannonProjectile.readLocalizedGameTextBytes("collisionCourse", (byte) 74);
           if (null != var2Lifetime68) {
-            di.field_f = EmailValidationError.a(0, var2Lifetime68);
+            NineSliceAndAchievementSupport.field_f = EmailValidationError.a(0, var2Lifetime68);
           }
           var2Lifetime69 = ChargeCannonProjectile.readLocalizedGameTextBytes("intro1_GoodMorning", (byte) 52);
           if (null != var2Lifetime69) {
@@ -977,7 +977,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime88 = ChargeCannonProjectile.readLocalizedGameTextBytes("ending2_Congratulations", (byte) 39);
           if (var2Lifetime88 != null) {
-            qh.field_z = EmailValidationError.a(0, var2Lifetime88);
+            StatefulWidgetStyle.field_z = EmailValidationError.a(0, var2Lifetime88);
           }
           var2Lifetime89 = ChargeCannonProjectile.readLocalizedGameTextBytes("ending3_OwingToYourHeroism", (byte) 93);
           if (null != var2Lifetime89) {
@@ -1013,7 +1013,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime97 = ChargeCannonProjectile.readLocalizedGameTextBytes("basicEnergyWeapon", (byte) 71);
           if (null != var2Lifetime97) {
-            pn.field_b = EmailValidationError.a(0, var2Lifetime97);
+            WidgetAppearance.field_b = EmailValidationError.a(0, var2Lifetime97);
           }
           var2Lifetime98 = ChargeCannonProjectile.readLocalizedGameTextBytes("holdCtrlToFire", (byte) 82);
           if (null != var2Lifetime98) {
@@ -1117,7 +1117,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime123 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_Mine", (byte) 118);
           if (var2Lifetime123 != null) {
-            di.field_b = EmailValidationError.a(0, var2Lifetime123);
+            NineSliceAndAchievementSupport.field_b = EmailValidationError.a(0, var2Lifetime123);
           }
           var2Lifetime124 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_Lasers", (byte) 65);
           if (var2Lifetime124 != null) {
@@ -1141,7 +1141,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime129 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_PowerUpAttractor", (byte) 115);
           if (var2Lifetime129 != null) {
-            di.field_e = EmailValidationError.a(0, var2Lifetime129);
+            NineSliceAndAchievementSupport.field_e = EmailValidationError.a(0, var2Lifetime129);
           }
           var2Lifetime130 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_Invincibility", (byte) 45);
           if (null != var2Lifetime130) {

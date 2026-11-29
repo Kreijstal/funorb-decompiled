@@ -424,7 +424,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = pn.a(var4, (byte) -33, param1).getFile();
+              var3 = WidgetAppearance.applyAppletContextToUrl(var4, (byte) -33, param1).getFile();
               JavaScriptBridge.callWithArguments((byte) 53, "updatelinks", param1, new Object[]{"home", var3 + "home.ws"});
               JavaScriptBridge.callWithArguments((byte) 53, "updatelinks", param1, new Object[]{"gamelist", var3 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments((byte) 53, "updatelinks", param1, new Object[]{"serverlist", var3 + "toserverlist.ws"});

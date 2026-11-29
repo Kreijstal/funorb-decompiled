@@ -426,7 +426,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         return param0 & 255;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setPendingAccountAction(byte param0, int param1) {
         HighscoresRequest.field_n = param1;
         if (param0 > -109) {
           field_c = 89;
@@ -475,7 +475,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             TunnelMesh.pushAndIntersectRasterClip(param1.field_q + param0, param1.field_F + param1.field_q + param0, param1.field_z + param1.field_m + param2, param2 + param1.field_m, 14907);
-            KeyboardInput.field_d.a(var10, var11, var12, var10, (byte) -62, this.field_m);
+            KeyboardInput.field_d.drawUiLine(var10, var11, var12, var10, (byte) -62, this.field_m);
             StripedProgressWidget.b(false);
           }
           if (param3 > -19) {
@@ -582,7 +582,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 stackIn_20_0 = var18.getXForTextOffset(var9, -102);
               }
               var15 = stackIn_20_0;
-              KeyboardInput.field_d.a(this.getUnalignedTextOriginX(param0, param2 ^ 14525, var14, param1), var13.field_d + (param1.field_y + this.field_b) + param4 + param1.field_m, this.field_g >>> 24, 126, -var14 + var15, var13.field_a, this.field_g);
+              KeyboardInput.field_d.fillUiRectangleAlpha(this.getUnalignedTextOriginX(param0, param2 ^ 14525, var14, param1), var13.field_d + (param1.field_y + this.field_b) + param4 + param1.field_m, this.field_g >>> 24, 126, -var14 + var15, var13.field_a, this.field_g);
             }
             StripedProgressWidget.b(false);
             return;

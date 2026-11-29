@@ -138,7 +138,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             FrameTimer.field_g.drawAdditive(var5 - var15.field_t, -var15.field_x + var6, 256);
             return;
           }
-          if (qh.field_x != var8) {
+          if (StatefulWidgetStyle.field_x != var8) {
             if (var8 == fb.field_e) {
               var17 = gg.field_q[2];
               var17.drawAdditive(-(var17.field_u >> 1) + var5, -(var17.field_w >> 1) + var6, 256);
@@ -181,7 +181,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var6Lifetime1 = (this.field_z >> 1) + param0 + this.field_m;
         var8Lifetime1 = this.field_S.getValidationStatus(-3621);
         if (var8Lifetime1 != ab.field_b &&
-          qh.field_x != var8Lifetime1) {
+          StatefulWidgetStyle.field_x != var8Lifetime1) {
           if (var8Lifetime1 == fb.field_e) {
             var20 = gg.field_q[2];
             var20.drawAdditive(-(var20.field_u >> 1) + var5Lifetime1, -(var20.field_w >> 1) + var6Lifetime1, 256);

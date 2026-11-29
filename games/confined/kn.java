@@ -3,7 +3,7 @@
  */
 final class kn {
     private double[] field_h;
-    static ji field_d;
+    static NineSliceFrame field_d;
     static String field_a;
     private double[] field_f;
     private double[] field_e;

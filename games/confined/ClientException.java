@@ -70,10 +70,10 @@ final class ClientException extends RuntimeException {
           if (param1 != 0) {
             return;
           }
-          if (ji.field_e != null &&
-            param0 != ji.field_e &&
-            ji.field_e.field_e > 0) {
-            var2_int = var2_int != 0 & ji.field_e.advanceClosingAnimation(false) ? 1 : 0;
+          if (NineSliceFrame.field_e != null &&
+            param0 != NineSliceFrame.field_e &&
+            NineSliceFrame.field_e.field_e > 0) {
+            var2_int = var2_int != 0 & NineSliceFrame.field_e.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (null != EmailValidationError.field_b &&
             EmailValidationError.field_b != param0 &&
@@ -91,14 +91,14 @@ final class ClientException extends RuntimeException {
             }
           }
           if (null != KeyboardInput.field_a &&
-            !kc.field_o &&
+            !UiTheme.field_o &&
             KeyboardInput.field_a.field_e == 0) {
             KeyboardInput.field_a = null;
           }
-          if (null != ji.field_e &&
+          if (null != NineSliceFrame.field_e &&
             !bj.field_m &&
-            ji.field_e.field_e == 0) {
-            ji.field_e = null;
+            NineSliceFrame.field_e.field_e == 0) {
+            NineSliceFrame.field_e = null;
           }
           if (EmailValidationError.field_b != null &&
             !IntrusiveNodeHashTable.field_k &&

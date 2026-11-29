@@ -95,23 +95,23 @@ final class ShockwaveBlast extends ka {
               var7 = (PlatformTaskDispatcher) null;
               ShockwaveBlast.postAwtWakeupEvent((Object) null, 13, (PlatformTaskDispatcher) null);
             }
-            if (kc.field_k == null) {
+            if (UiTheme.field_k == null) {
               return;
             }
             stackIn_14_0 = hh.field_c;
             stackIn_14_1 = 0;
             stackIn_14_2 = null;
             stackIn_14_3 = null;
-            stackIn_14_4 = kc.field_k.getCodeBase();
+            stackIn_14_4 = UiTheme.field_k.getCodeBase();
             stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(uh.field_f).append("&u=");
-            if (kc.field_f == null) {
+            if (UiTheme.field_f == null) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
               stackIn_15_6 = "" + NetworkGameClient.field_p;
             } else {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
-              stackIn_15_6 = kc.field_f;
+              stackIn_15_6 = UiTheme.field_f;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_14_0).requestUrlStream(stackIn_14_1, new java.net.URL(stackIn_14_4, ((StringBuilder) (Object) stackIn_14_5).append(stackIn_15_6).append("&v1=").append(PlatformTaskDispatcher.field_b).append("&v2=").append(PlatformTaskDispatcher.field_s).append("&e=").append(var11).toString()));
             while (var4.status == 0) {

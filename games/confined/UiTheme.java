@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kc {
+final class UiTheme {
     static String field_n;
     private int field_a;
     WidgetRenderer field_u;
@@ -26,7 +26,7 @@ final class kc {
     int field_v;
     static java.applet.Applet field_k;
 
-    final static rm a(int param0, CipherPacketBuffer param1) {
+    final static rm decodePackedLogoMesh(int param0, CipherPacketBuffer param1) {
         int var7 = 0;
         rm stackIn_13_0 = null;
         rm stackIn_26_0 = null;
@@ -112,34 +112,34 @@ final class kc {
         }
     }
 
-    final void a(boolean param0, BitmapFont param1) {
+    final void buildDefaultWidgetStyles(boolean param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var17 = null;
-        qh var4 = null;
+        StatefulWidgetStyle var4 = null;
         RgbSprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        qh var6 = null;
-        qh var7 = null;
+        StatefulWidgetStyle var6 = null;
+        StatefulWidgetStyle var7 = null;
         li discarded$0 = null;
         rc discarded$1 = null;
-        qh var8 = null;
+        StatefulWidgetStyle var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
         RgbSprite dupTemp$2 = null;
-        qh var11 = null;
-        qh var12 = null;
+        StatefulWidgetStyle var11 = null;
+        StatefulWidgetStyle var12 = null;
         RgbSprite var13 = null;
-        qh var14 = null;
-        qh var19 = null;
+        StatefulWidgetStyle var14 = null;
+        StatefulWidgetStyle var19 = null;
         int var15 = Confined.field_J ? 1 : 0;
-        qh var14Lifetime1;
-        qh var14Lifetime2;
+        StatefulWidgetStyle var14Lifetime1;
+        StatefulWidgetStyle var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param1, 2, 2, 2236962, 1, 1, 1, param1.field_C + param1.field_D + 2);
           this.field_m = (WidgetRenderer) ((Object) var17);
           var17.field_i = 16777215;
-          var4 = new qh();
+          var4 = new StatefulWidgetStyle();
           var17.copyStyleTo(param0, var4);
           this.field_v = 3;
           this.field_a = 15658734;
@@ -152,9 +152,9 @@ final class kc {
           this.field_g = 15658734;
           this.field_c = -1;
           this.field_s = 3;
-          var4.b(0, -69).a(1918, 15658734).a(-1, en.a(!param0 ? true : false, 8947848, 7829367, 10066329));
-          var4.b(1, -57).a(-1, en.a(!param0 ? true : false, 11184810, 13421772, 10066329));
-          var4.b(3, -62).a(-1, en.a(true, 8947848, 10066329, 7829367)).b(1, -2147483648).d(1, -2);
+          var4.createStateAppearance(0, -69).setTextColor(1918, 15658734).setFrameSprites(-1, SolidFrameFactory.createSolidOnePixelFrame(!param0 ? true : false, 8947848, 7829367, 10066329));
+          var4.createStateAppearance(1, -57).setFrameSprites(-1, SolidFrameFactory.createSolidOnePixelFrame(!param0 ? true : false, 11184810, 13421772, 10066329));
+          var4.createStateAppearance(3, -62).setFrameSprites(-1, SolidFrameFactory.createSolidOnePixelFrame(true, 8947848, 10066329, 7829367)).setHorizontalContentOffset(1, -2147483648).setVerticalContentOffset(1, -2);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -162,22 +162,22 @@ final class kc {
             var16.field_z[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var18);
-          var4.b(4, -90).a(true, 0).a(-1, var5);
-          var4.b(5, -97).a(-1, LoginCredentials.createThinBorderNineSlice(0, 0, 65793, (byte) 2, 0)).a(true, 0).a(1918, -1);
+          var4.createStateAppearance(4, -90).setPaintLayersSeparately(true, 0).setFrameSprites(-1, var5);
+          var4.createStateAppearance(5, -97).setFrameSprites(-1, LoginCredentials.createThinBorderNineSlice(0, 0, 65793, (byte) 2, 0)).setPaintLayersSeparately(true, 0).setTextColor(1918, -1);
           this.field_h = (WidgetRenderer) ((Object) var4);
-          var6 = new qh(var4, true);
+          var6 = new StatefulWidgetStyle(var4, true);
           var6.field_p = 0;
-          var7 = new qh(var4, true);
+          var7 = new StatefulWidgetStyle(var4, true);
           var7.field_p = 0;
-          var7.a((byte) -86, ArchiveNetworkClient.createCenterOnlyNineSlice(8947848, (byte) 99));
-          var7.b(1, -93).a(-1, ArchiveNetworkClient.createCenterOnlyNineSlice(11184810, (byte) 86)).a(1918, 2236962);
+          var7.setSharedFrameSprites((byte) -86, ArchiveNetworkClient.createCenterOnlyNineSlice(8947848, (byte) 99));
+          var7.createStateAppearance(1, -93).setFrameSprites(-1, ArchiveNetworkClient.createCenterOnlyNineSlice(11184810, (byte) 86)).setTextColor(1918, 2236962);
           this.field_j = (WidgetRenderer) ((Object) new b(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new li(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new rc(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new qh();
+          var8 = new StatefulWidgetStyle();
           var17.copyStyleTo(false, var8);
-          var8.b(0, -69).a(-1, en.a(!param0 ? true : false, 15658734, 10066329, 7829367)).a(1918, 1118481).c(-1, 97);
-          var8.b(4, -106).a(true, 0).a(-1, var5);
+          var8.createStateAppearance(0, -69).setFrameSprites(-1, SolidFrameFactory.createSolidOnePixelFrame(!param0 ? true : false, 15658734, 10066329, 7829367)).setTextColor(1918, 1118481).setTextShadowColor(-1, 97);
+          var8.createStateAppearance(4, -106).setPaintLayersSeparately(true, 0).setFrameSprites(-1, var5);
           this.field_u = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
           var10 = new RgbSprite[9];
@@ -186,36 +186,36 @@ final class kc {
           dupTemp$2 = var9[4];
           dupTemp$2.field_z = new int[]{6710886, 7829367};
           var10[4].field_z = new int[]{6710886, 7829367};
-          var11 = new qh();
-          var12 = new qh();
-          var11.a((byte) -70, var9, 0);
-          var12.a((byte) 69, var10, 0);
+          var11 = new StatefulWidgetStyle();
+          var12 = new StatefulWidgetStyle();
+          var11.setStateFrameSprites((byte) -70, var9, 0);
+          var12.setStateFrameSprites((byte) 69, var10, 0);
           var13 = new RgbSprite(7, 4);
           var13.field_z = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new qh(var4, true);
-          var14.a(-92, var13.copy());
+          var14 = new StatefulWidgetStyle(var4, true);
+          var14.setSharedContentSprite(-92, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new qh(var4, true);
-          var14Lifetime1.a(94, var13.copy());
+          var14Lifetime1 = new StatefulWidgetStyle(var4, true);
+          var14Lifetime1.setSharedContentSprite(94, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new qh(var4, true);
-          var14Lifetime2.a(-75, var13.copy());
+          var14Lifetime2 = new StatefulWidgetStyle(var4, true);
+          var14Lifetime2.setSharedContentSprite(-75, var13.copy());
           var13.rotateClockwise();
-          var19 = new qh(var4, true);
-          var19.a(-69, var13);
+          var19 = new StatefulWidgetStyle(var4, true);
+          var19.setSharedContentSprite(-69, var13);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, int param1, ji param2, int param3) {
+    final static void configureNoticeFrameStyle(int param0, int param1, NineSliceFrame param2, int param3) {
         try {
           ll.field_a = param3;
           kn.field_d = param2;
           g.field_n = param1;
           if (param0 != 13421772) {
-            ji var5 = (ji) null;
-            kc.a(-114, -12, (ji) null, 16);
+            NineSliceFrame var5 = (NineSliceFrame) null;
+            UiTheme.configureNoticeFrameStyle(-114, -12, (NineSliceFrame) null, 16);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kc.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -234,19 +234,19 @@ final class kc {
         field_r = null;
     }
 
-    final static DefaultTextWidgetRenderer a(byte param0) {
+    final static DefaultTextWidgetRenderer getCachedListEntryStyle(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (qh.field_y != null) {
+        if (StatefulWidgetStyle.field_y != null) {
           var1 = 9 / ((11 - param0) / 59);
-          return qh.field_y;
+          return StatefulWidgetStyle.field_y;
         }
-        qh.field_y = new DefaultTextWidgetRenderer(fa.field_Q, 20, 0, 0, 0, 11579568, -1, 0, 0, fa.field_Q.field_C, -1, 2147483647, true);
+        StatefulWidgetStyle.field_y = new DefaultTextWidgetRenderer(fa.field_Q, 20, 0, 0, 0, 11579568, -1, 0, 0, fa.field_Q.field_C, -1, 2147483647, true);
         var1Lifetime1 = 9 / ((11 - param0) / 59);
-        return qh.field_y;
+        return StatefulWidgetStyle.field_y;
     }
 
-    private final void b(int param0, String param1, int param2, int param3) {
+    private final void drawWrappedTooltip(int param0, String param1, int param2, int param3) {
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -328,7 +328,7 @@ final class kc {
         }
     }
 
-    final void a(String param0, byte param1, int param2, int param3) {
+    final void drawTooltip(String param0, byte param1, int param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -339,10 +339,10 @@ final class kc {
             return;
           }
           if (!this.field_b) {
-            this.a(param3, param0, -6, param2);
+            this.drawSingleLineTooltip(param3, param0, -6, param2);
             return;
           }
-          this.b(param3, param0, param2, -9645);
+          this.drawWrappedTooltip(param3, param0, param2, -9645);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -358,14 +358,14 @@ final class kc {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillUiRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         SoftwareRasterizer.fillRectangleAlpha(param0, param1, param4, param5, param6, param2);
         if (param3 < 16) {
           this.field_w = (WidgetRenderer) null;
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4, int param5) {
+    final void drawUiLine(int param0, int param1, int param2, int param3, byte param4, int param5) {
         if (param4 < -42) {
           SoftwareRasterizer.drawLine(param3, param1, param0, param2, param5);
           return;
@@ -374,7 +374,7 @@ final class kc {
         SoftwareRasterizer.drawLine(param3, param1, param0, param2, param5);
     }
 
-    private final void a(int param0, String param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(int param0, String param1, int param2, int param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -398,11 +398,11 @@ final class kc {
         }
     }
 
-    public kc() {
+    public UiTheme() {
         this.field_b = true;
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3) {
+    final static void drawPowerUpIcon(boolean param0, int param1, int param2, int param3) {
         int var4 = (int)(uh.field_e[param2] * 48.0 + 0.5);
         int var5 = -var4 + 48 >> 1;
         if ((1 << param2 & 50087) != 0) {
@@ -422,7 +422,7 @@ final class kc {
         }
     }
 
-    final static void a(String param0, TunnelEntity param1, int param2, boolean param3) {
+    final static void queueEntityHudMessage(String param0, TunnelEntity param1, int param2, boolean param3) {
         BinaryBitmapFont stackIn_7_0 = null;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
@@ -460,7 +460,7 @@ final class kc {
           if (param3) {
             stackIn_7_0 = TunnelCamera.field_I;
           } else {
-            stackIn_7_0 = pn.field_a;
+            stackIn_7_0 = WidgetAppearance.field_a;
           }
           var25 = stackIn_7_0;
           var4 = var25;
@@ -476,7 +476,7 @@ final class kc {
           var13 = param1.field_D - var8.field_O;
           if (param2 < 115) {
             var24 = (TunnelEntity) null;
-            kc.a((String) null, (TunnelEntity) null, 53, false);
+            UiTheme.queueEntityHudMessage((String) null, (TunnelEntity) null, 53, false);
           }
           var15 = var8.field_R * var9 + var8.field_ab * var11 + var8.field_M * var13;
           var17 = var9 * var8.field_V + var11 * var8.field_U + var13 * var8.field_F;

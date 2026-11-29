@@ -66,7 +66,7 @@ final class DequeCursor {
         if (param0 < 104) {
           DequeCursor.isAllowedPlayerNameCharacter((byte) -90, '￘');
         }
-        aa.a((byte) -118, false);
+        aa.openLoginDialog((byte) -118, false);
         IntrusiveNode.field_e = 0;
     }
 

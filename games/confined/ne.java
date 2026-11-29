@@ -30,7 +30,7 @@ final class ne {
           while (var1_int < 10) {
             if (fb.field_d[var1_int] != null) {
               if ((ih.field_a & 1 << var1_int) == 0) {
-                stackIn_10_0 = pn.field_a;
+                stackIn_10_0 = WidgetAppearance.field_a;
               } else {
                 stackIn_10_0 = TunnelCamera.field_I;
               }

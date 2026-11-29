@@ -72,12 +72,12 @@ final class SecondaryNodeHashTable {
         }
     }
 
-    final static void configureMenuFrameStyles(ji param0, byte param1, ji param2, int param3, int param4, int param5) {
+    final static void configureMenuFrameStyles(NineSliceFrame param0, byte param1, NineSliceFrame param2, int param3, int param4, int param5) {
         try {
           SocketConnector.field_d = param3;
           if (param1 >= -63) {
-            ji var7 = (ji) null;
-            SecondaryNodeHashTable.configureMenuFrameStyles((ji) null, (byte) -101, (ji) null, 96, -46, -6);
+            NineSliceFrame var7 = (NineSliceFrame) null;
+            SecondaryNodeHashTable.configureMenuFrameStyles((NineSliceFrame) null, (byte) -101, (NineSliceFrame) null, 96, -46, -6);
           }
           db.field_v = param0;
           nj.field_T = param2;

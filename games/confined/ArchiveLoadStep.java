@@ -44,7 +44,7 @@ final class ArchiveLoadStep {
     }
 
     final static void a(int param0) {
-        DefaultTextWidgetRenderer.a((byte) -126, 17);
+        DefaultTextWidgetRenderer.setPendingAccountAction((byte) -126, 17);
         if (param0 != -20683) {
           field_d = (int[]) null;
         }

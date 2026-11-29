@@ -33,8 +33,8 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static java.applet.Applet getActiveApplet(boolean param0) {
-        if (null != kc.field_d) {
-          return kc.field_d;
+        if (null != UiTheme.field_d) {
+          return UiTheme.field_d;
         }
         if (param0) {
           field_i = (String) null;

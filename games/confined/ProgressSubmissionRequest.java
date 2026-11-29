@@ -37,7 +37,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
         ej.field_b = false;
         if (!CachedArchiveSource.a(true)) {
           if (StrongCacheEntry.field_B != 0) {
-            kc.field_o = true;
+            UiTheme.field_o = true;
           }
           if (InteractiveWidget.field_K) {
             InteractiveWidget.field_K = false;
@@ -56,7 +56,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
           } else {
             if (TunnelMesh.field_J == null) {
               if (StrongCacheEntry.field_B != 0) {
-                kc.field_o = true;
+                UiTheme.field_o = true;
               }
               if (InteractiveWidget.field_K) {
                 InteractiveWidget.field_K = false;

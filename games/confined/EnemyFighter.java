@@ -297,7 +297,7 @@ final class EnemyFighter extends EnemyShip {
             var8 = new double[12];
             this.field_Eb.writeRotationMatrix((byte) 110, var8);
             this.a(false, var8, 0, mc.field_b);
-            this.field_ib.field_o = ud.field_o;
+            this.field_ib.field_o = RasterStateSnapshot.field_o;
             this.field_ib.field_t = rn.field_c;
             this.field_ib.field_p = ProgressMessageDialog.field_sb;
             this.field_ib.field_m = -var8[6];
@@ -738,7 +738,7 @@ final class EnemyFighter extends EnemyShip {
                 SoftwareRasterizer.drawCircleOutline(-1 + var25, var26, var27, 16711680);
                 SoftwareRasterizer.drawCircleOutline(var25, var26, var27, 16711680);
               }
-              pn.field_a.drawCentred(di.field_f, var25, -8 + var26 - var27, 16711680, -1);
+              WidgetAppearance.field_a.drawCentred(NineSliceAndAchievementSupport.field_f, var25, -8 + var26 - var27, 16711680, -1);
             }
           }
           return;
@@ -835,7 +835,7 @@ final class EnemyFighter extends EnemyShip {
             if (this.field_A.field_o == 0 &&
               null == this.field_A.field_Q &&
               this.field_A.field_J.field_o <= 12) {
-              di.a(param0 - 57269, 242, 13);
+              NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 57269, 242, 13);
               return;
             }
           }
@@ -861,7 +861,7 @@ final class EnemyFighter extends EnemyShip {
             if (this.field_A.field_J.field_o > 12) {
               return;
             }
-            di.a(param0 - 57269, 242, 13);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 57269, 242, 13);
             return;
           }
           this.field_A.field_c = this.field_A.field_c - 1;
@@ -873,7 +873,7 @@ final class EnemyFighter extends EnemyShip {
             if (this.field_A.field_o == 0 &&
               null == this.field_A.field_Q &&
               this.field_A.field_J.field_o <= 12) {
-              di.a(param0 - 57269, 242, 13);
+              NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 57269, 242, 13);
               return;
             }
           }
@@ -916,7 +916,7 @@ final class EnemyFighter extends EnemyShip {
               if (this.field_A.field_o == 0 &&
                 null == this.field_A.field_Q &&
                 this.field_A.field_J.field_o <= 12) {
-                di.a(param0 - 57269, 242, 13);
+                NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 57269, 242, 13);
                 return;
               }
             }
@@ -963,7 +963,7 @@ final class EnemyFighter extends EnemyShip {
           if (this.field_A.field_o == 0 &&
             null == this.field_A.field_Q &&
             this.field_A.field_J.field_o <= 12) {
-            di.a(param0 - 57269, 242, 13);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 57269, 242, 13);
             return;
           }
         }

@@ -568,7 +568,7 @@ final class EntityShieldEffects {
                 ((RgbSprite) (Object) stackIn_21_0).drawScaledAdditive(stackIn_21_1, stackIn_21_2, stackIn_21_3, stackIn_21_4, stackIn_22_5);
               }
               if (var9 > 0) {
-                pn.field_l[(30 & this.field_m) >> 1].drawScaledAdditive(var22 - var24, -var24 + var23, var24 * 2, 2 * var24, var9);
+                WidgetAppearance.field_l[(30 & this.field_m) >> 1].drawScaledAdditive(var22 - var24, -var24 + var23, var24 * 2, 2 * var24, var9);
               }
               if (var8 <= 0) {
                 return;

@@ -107,19 +107,19 @@ final class PlayerShip extends MovingTunnelEntity {
               var4Lifetime1--;
             }
             if (var4Lifetime1 <= 8) {
-              di.a(-30867, 246, 9);
+              NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 246, 9);
             }
             if (!(var4Lifetime1 <= 8) ||
               var6 != 0) {
               if (12 < var4Lifetime1) {
                 if (var4Lifetime1 <= 16) {
-                  di.a(-30867, 248, 7);
+                  NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 248, 7);
                   if (var6 != 0) {
-                    di.a(-30867, 247, 8);
+                    NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 247, 8);
                   }
                 }
               } else {
-                di.a(-30867, 247, 8);
+                NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 247, 8);
               }
             }}
           stackIn_47_0 = var2_int;
@@ -190,7 +190,7 @@ final class PlayerShip extends MovingTunnelEntity {
           this.field_db.field_m = 0;
           this.field_V = new SpatialSoundSource((TunnelEntity) (this), BeamSoundSource.field_F);
           this.field_V.field_m = 0;
-          this.field_Cb = new SpatialSoundSource((TunnelEntity) (this), di.field_a);
+          this.field_Cb = new SpatialSoundSource((TunnelEntity) (this), NineSliceAndAchievementSupport.field_a);
           this.field_Cb.field_m = 12;
           this.field_Bb.field_d = 0;
           this.field_L = 0.0;
@@ -1126,7 +1126,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     break;
                   }
                   this.a(false, var3, var18 * 3, OverlayStateSupport.field_c);
-                  this.field_Ab[var18].configureStraightBeam(ud.field_o, var11, this.field_bb[2 + var18 * 3], var14, var16, ProgressMessageDialog.field_sb, rn.field_c, this.field_bb[var18 * 3], false, this.field_bb[1 + 3 * var18]);
+                  this.field_Ab[var18].configureStraightBeam(RasterStateSnapshot.field_o, var11, this.field_bb[2 + var18 * 3], var14, var16, ProgressMessageDialog.field_sb, rn.field_c, this.field_bb[var18 * 3], false, this.field_bb[1 + 3 * var18]);
                   this.field_Ab[var18].field_Q.field_m = this.field_Q * 96 >> 3;
                   this.field_A.field_b.addLast((IntrusiveNode) (this.field_Ab[var18]), (byte) -64);
                   var18++;
@@ -1141,7 +1141,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   if (stackIn_527_0 != null) {
                     var19.field_Z.b(param0 ^ 11792);
                     var19.a(false, var3, 0, ProxySocketConnector.field_g);
-                    var19.field_Q.configureStraightBeam(ud.field_o, var11, var19.field_T[2], var14, var12_double, ProgressMessageDialog.field_sb, rn.field_c, var19.field_T[0], false, var19.field_T[1]);
+                    var19.field_Q.configureStraightBeam(RasterStateSnapshot.field_o, var11, var19.field_T[2], var14, var12_double, ProgressMessageDialog.field_sb, rn.field_c, var19.field_T[0], false, var19.field_T[1]);
                     if (null != var19.field_Q.field_Q) {
                       var19.field_Q.field_Q.field_m = this.field_Q * 96 >> 3;
                     }
@@ -1399,7 +1399,7 @@ final class PlayerShip extends MovingTunnelEntity {
             var9 = -this.field_A.field_E + this.field_D;
             var11 = var7 * var7 + var5 * var5 + var9 * var9;
             if (var11 <= var3) {
-              di.a(-30867, 245, 10);
+              NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 245, 10);
             }
           }
           if (param0 != 26402) {

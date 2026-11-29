@@ -95,8 +95,8 @@ final class CipherPacketBuffer extends PacketBuffer {
           }
           if (decompiledFrameRemainder0) {
             if (!DampedProjectile.field_R) {
-              if (kc.field_t <= LightningArc.field_qb) {
-                stackIn_18_0 = (kc.field_t + LightningArc.field_nb > LightningArc.field_qb) ? 1 : 0;
+              if (UiTheme.field_t <= LightningArc.field_qb) {
+                stackIn_18_0 = (UiTheme.field_t + LightningArc.field_nb > LightningArc.field_qb) ? 1 : 0;
               } else {
                 stackIn_18_0 = 0;
               }
@@ -108,12 +108,12 @@ final class CipherPacketBuffer extends PacketBuffer {
               LightningArc.field_qb = 0;
             } else {
               if (DampedProjectile.field_R) {
-                LightningArc.field_qb = kc.field_t;
+                LightningArc.field_qb = UiTheme.field_t;
               } else {
                 if (var2_int == 0) {
                   LightningArc.field_qb = 0;
                 } else {
-                  LightningArc.field_qb = kc.field_t;
+                  LightningArc.field_qb = UiTheme.field_t;
                 }
               }
             }
@@ -129,7 +129,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           }
           DefaultTextWidgetRenderer.field_o = param1;
           if (!DampedProjectile.field_R &&
-            LightningArc.field_qb < kc.field_t &&
+            LightningArc.field_qb < UiTheme.field_t &&
             GameSession.field_D) {
             LightningArc.field_qb = 0;
             he.field_f = AcceleratingProjectile.field_Q;

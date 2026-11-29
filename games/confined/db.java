@@ -3,7 +3,7 @@
  */
 class db extends DefaultTextWidgetRenderer {
     static RgbSprite[] field_w;
-    static ji field_v;
+    static NineSliceFrame field_v;
     static String field_u;
     static int[] field_x;
 

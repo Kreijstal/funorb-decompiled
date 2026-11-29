@@ -5,16 +5,16 @@ final class nj extends InteractiveWidget {
     private GrowableIntArray field_P;
     int field_Q;
     int field_S;
-    static ji field_T;
+    static NineSliceFrame field_T;
     private int field_R;
 
     final static GameMenuDialog a(boolean param0, boolean param1, byte param2) {
         GameMenuDialog var7 = new GameMenuDialog(3);
         GameMenuDialog var8 = var7;
-        var8.addOption((byte) -128, new GameMenuOption(20, lh.field_a, pn.field_a));
-        var8.addOption((byte) -125, new GameMenuOption(14, !param1 ? fl.field_b : ConfirmedEmailAvailabilityValidator.field_i, pn.field_a));
-        var8.addOption((byte) -118, new GameMenuOption(21, RichTextWidget.field_U, pn.field_a));
-        var7.field_h[1].field_f = pn.field_a.stringWidth(var7.field_h[1].field_a) + 100;
+        var8.addOption((byte) -128, new GameMenuOption(20, lh.field_a, WidgetAppearance.field_a));
+        var8.addOption((byte) -125, new GameMenuOption(14, !param1 ? fl.field_b : ConfirmedEmailAvailabilityValidator.field_i, WidgetAppearance.field_a));
+        var8.addOption((byte) -118, new GameMenuOption(21, RichTextWidget.field_U, WidgetAppearance.field_a));
+        var7.field_h[1].field_f = WidgetAppearance.field_a.stringWidth(var7.field_h[1].field_a) + 100;
         GameMenuOption var4 = var7.field_h[0];
         var7.field_h[2].field_f = 150;
         var4.field_f = 150;
@@ -101,7 +101,7 @@ final class nj extends InteractiveWidget {
 
     final int h(byte param0) {
         if (param0 <= 97) {
-          field_T = (ji) null;
+          field_T = (NineSliceFrame) null;
         }
         return this.field_P.size((byte) 111);
     }

@@ -209,7 +209,7 @@ final class BufferedSocket implements Runnable {
         }
         if (param0 > 21) {
           if (var1.length() == 0) {
-            var1 = di.a(true);
+            var1 = NineSliceAndAchievementSupport.getLocalDisplayNameOrEmpty(true);
           }
           if (var1.length() == 0) {
             var1 = AchievementUnlockEvent.field_o;
@@ -218,7 +218,7 @@ final class BufferedSocket implements Runnable {
         }
         field_c = (si) null;
         if (var1.length() == 0) {
-          var1 = di.a(true);
+          var1 = NineSliceAndAchievementSupport.getLocalDisplayNameOrEmpty(true);
         }
         if (var1.length() == 0) {
           var1 = AchievementUnlockEvent.field_o;

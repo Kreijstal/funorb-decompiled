@@ -82,7 +82,7 @@ final class qd {
           if (param2) {
             return true;
           }
-          var3 = pn.reverseString(-1, param1);
+          var3 = WidgetAppearance.reverseString(-1, param1);
           stackIn_8_0 = (param0.indexOf(param1) != -1) || (-1 != param0.indexOf(var3));
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

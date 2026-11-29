@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qh extends DefaultTextWidgetRenderer {
-    private pn field_v;
+final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
+    private WidgetAppearance field_v;
     static DefaultTextWidgetRenderer field_y;
     static PrimaryNodeDeque field_w;
     static fi field_x;
-    private pn[] field_B;
+    private WidgetAppearance[] field_B;
     static String field_u;
     static String field_z;
 
@@ -17,13 +17,13 @@ final class qh extends DefaultTextWidgetRenderer {
         String stackIn_35_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        pn var7 = null;
-        pn var9 = null;
+        WidgetAppearance var7 = null;
+        WidgetAppearance var9 = null;
         InteractiveWidget var10 = null;
-        pn var11 = null;
-        pn var12 = null;
-        pn var13 = null;
-        pn var14 = null;
+        WidgetAppearance var11 = null;
+        WidgetAppearance var12 = null;
+        WidgetAppearance var13 = null;
+        WidgetAppearance var14 = null;
         try {
           if (!(param3 instanceof InteractiveWidget)) {
             stackIn_3_0 = null;
@@ -36,27 +36,27 @@ final class qh extends DefaultTextWidgetRenderer {
             param2 = param2 & var10.field_L;
           }
           var7 = this.field_B[0];
-          this.field_v.b(2585);
-          var7.a(param4, this.field_v, param1, 2147483647, param3, this);
+          this.field_v.resetAppearance(2585);
+          var7.applyAppearanceOverrides(param4, this.field_v, param1, 2147483647, param3, this);
           if (param0 >= -97) {
-            this.field_B = (pn[]) null;
+            this.field_B = (WidgetAppearance[]) null;
           }
           if (var10 != null) {
             if (var10.field_O) {
               var11 = this.field_B[1];
               if (var11 != null) {
-                var11.a(param4, this.field_v, param1, 2147483647, param3, this);
+                var11.applyAppearanceOverrides(param4, this.field_v, param1, 2147483647, param3, this);
               }
             }
             if (var10.field_w) {
               var12 = this.field_B[3];
               if (var10.field_o != 0 &&
                 var12 != null) {
-                var12.a(param4, this.field_v, param1, 2147483647, param3, this);
+                var12.applyAppearanceOverrides(param4, this.field_v, param1, 2147483647, param3, this);
               } else {
                 var9 = this.field_B[2];
                 if (var9 != null) {
-                  var9.a(param4, this.field_v, param1, 2147483647, param3, this);
+                  var9.applyAppearanceOverrides(param4, this.field_v, param1, 2147483647, param3, this);
                 }
               }
             }
@@ -64,16 +64,16 @@ final class qh extends DefaultTextWidgetRenderer {
           if (param3.isFocused((byte) -125)) {
             var13 = this.field_B[5];
             if (var13 != null) {
-              var13.a(param4, this.field_v, param1, 2147483647, param3, this);
+              var13.applyAppearanceOverrides(param4, this.field_v, param1, 2147483647, param3, this);
             }
           }
           if (!param2) {
             var14 = this.field_B[4];
             if (var14 != null) {
-              var14.a(param4, this.field_v, param1, 2147483647, param3, this);
+              var14.applyAppearanceOverrides(param4, this.field_v, param1, 2147483647, param3, this);
             }
           }
-          this.field_v.a(param1, param4, param3, (byte) 100, this);
+          this.field_v.drawWidgetAppearance(param1, param4, param3, (byte) 100, this);
           StripedProgressWidget.b(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -90,7 +90,7 @@ final class qh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static GameMenuDialog a(boolean param0, byte param1) {
+    final static GameMenuDialog createDisplayOptionsMenu(boolean param0, byte param1) {
         GameMenuOption var9 = null;
         GameMenuOption dupTemp$0 = null;
         GameMenuOption var5 = null;
@@ -108,11 +108,11 @@ final class qh extends DefaultTextWidgetRenderer {
         var10.field_k = 500;
         int var3 = 20 + var10.field_c + var10.field_b;
         if (!CachedArchiveSource.a(true)) {
-          var10.addOption((byte) -83, new GameMenuOption(18, IntArrayReadRequest.field_s, pn.field_a));
-          var10.addOption((byte) -84, new GameMenuOption(18, ProxyAuthenticationRequiredException.field_a, pn.field_a));
-          var8.addOption((byte) -103, new GameMenuOption(19, dn.field_e[0], pn.field_a));
-          var8.addOption((byte) -90, new GameMenuOption(19, dn.field_e[1], pn.field_a));
-          var8.addOption((byte) -123, new GameMenuOption(19, dn.field_e[2], pn.field_a));
+          var10.addOption((byte) -83, new GameMenuOption(18, IntArrayReadRequest.field_s, WidgetAppearance.field_a));
+          var10.addOption((byte) -84, new GameMenuOption(18, ProxyAuthenticationRequiredException.field_a, WidgetAppearance.field_a));
+          var8.addOption((byte) -103, new GameMenuOption(19, dn.field_e[0], WidgetAppearance.field_a));
+          var8.addOption((byte) -90, new GameMenuOption(19, dn.field_e[1], WidgetAppearance.field_a));
+          var8.addOption((byte) -123, new GameMenuOption(19, dn.field_e[2], WidgetAppearance.field_a));
           var8.field_h[1].field_f = 200;
           var9 = var8.field_h[0];
           GameMenuOption var4 = var9;
@@ -137,13 +137,13 @@ final class qh extends DefaultTextWidgetRenderer {
           dupTemp$2.field_b = var3;
           var8.field_h[2].field_b = var3;
         } else {
-          var11 = new GameMenuOption(16, ValidationStatusIcon.field_Q, pn.field_a);
+          var11 = new GameMenuOption(16, ValidationStatusIcon.field_Q, WidgetAppearance.field_a);
           var11.field_b = var3;
           var11.field_j = -(var11.field_f / 2) + 320;
           var10.addOption((byte) -53, var11);
         }
         var3 += 40;
-        GameMenuOption var12 = new GameMenuOption(14, fl.field_b, pn.field_a);
+        GameMenuOption var12 = new GameMenuOption(14, fl.field_b, WidgetAppearance.field_a);
         var12.field_b = var3;
         if (param1 < 102) {
           return (GameMenuDialog) null;
@@ -169,13 +169,13 @@ final class qh extends DefaultTextWidgetRenderer {
         field_y = null;
     }
 
-    final void a(int param0, RgbSprite param1) {
+    final void setSharedContentSprite(int param0, RgbSprite param1) {
         int var5 = 0;
-        pn[] var3 = null;
+        WidgetAppearance[] var3 = null;
         int var4 = 0;
-        pn var6 = null;
+        WidgetAppearance var6 = null;
         int var7 = 0;
-        pn[] var8 = null;
+        WidgetAppearance[] var8 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -207,13 +207,13 @@ final class qh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(byte param0, RgbSprite[] param1) {
+    final void setSharedFrameSprites(byte param0, RgbSprite[] param1) {
         int var5 = 0;
-        pn[] var3 = null;
+        WidgetAppearance[] var3 = null;
         int var4 = 0;
-        pn var6 = null;
+        WidgetAppearance var6 = null;
         int var7 = 0;
-        pn[] var8 = null;
+        WidgetAppearance[] var8 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -245,21 +245,21 @@ final class qh extends DefaultTextWidgetRenderer {
         }
     }
 
-    public qh() {
-        this.field_B = new pn[6];
-        this.field_v = new pn();
-        pn dupTemp$0 = new pn();
+    public StatefulWidgetStyle() {
+        this.field_B = new WidgetAppearance[6];
+        this.field_v = new WidgetAppearance();
+        WidgetAppearance dupTemp$0 = new WidgetAppearance();
         this.field_B[0] = dupTemp$0;
-        pn var1 = dupTemp$0;
-        var1.b(2585);
+        WidgetAppearance var1 = dupTemp$0;
+        var1.resetAppearance(2585);
     }
 
-    final static void c(int param0) {
+    final static void exitFullscreenCanvas(int param0) {
         if (dn.field_d == null) {
           return;
         }
         if (param0 != 4) {
-          qh.clearStaticReferences(89);
+          StatefulWidgetStyle.clearStaticReferences(89);
         }
         fa.detachCanvasInputListeners(dn.field_d, param0 + 65);
         dn.field_d.a(-94, ki.field_d);
@@ -270,27 +270,27 @@ final class qh extends DefaultTextWidgetRenderer {
         fb.field_b.requestFocus();
     }
 
-    private final void a(int param0, qh param1, boolean param2) {
+    private final void copyStateStylesTo(int param0, StatefulWidgetStyle param1, boolean param2) {
         int var4_int = 0;
-        pn dupTemp$0 = null;
-        pn stackIn_11_0 = null;
+        WidgetAppearance dupTemp$0 = null;
+        WidgetAppearance stackIn_11_0 = null;
         boolean stackIn_11_1 = false;
-        pn stackIn_12_2 = null;
+        WidgetAppearance stackIn_12_2 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        pn var5 = null;
-        pn var6 = null;
+        WidgetAppearance var5 = null;
+        WidgetAppearance var6 = null;
         int var7 = 0;
-        pn var6Lifetime1;
-        pn var6Lifetime2;
+        WidgetAppearance var6Lifetime1;
+        WidgetAppearance var6Lifetime2;
         var7 = Confined.field_J ? 1 : 0;
         try {
           super.copyStyleTo(false, param1);
           if (param0 != -29066) {
-            qh.clearStaticReferences(-13);
+            StatefulWidgetStyle.clearStaticReferences(-13);
           }
           if (param2) {
             for (var4_int = 0; 6 > var4_int; var4_int++) {
@@ -304,11 +304,11 @@ final class qh extends DefaultTextWidgetRenderer {
                 if (var6Lifetime2 != null) {
                   stackIn_12_2 = var6Lifetime2;
                 } else {
-                  dupTemp$0 = new pn();
+                  dupTemp$0 = new WidgetAppearance();
                   param1.field_B[var4_int] = dupTemp$0;
                   stackIn_12_2 = dupTemp$0;
                 }
-                ((pn) (Object) stackIn_11_0).a(stackIn_11_1, stackIn_12_2);
+                ((WidgetAppearance) (Object) stackIn_11_0).copyAppearanceTo(stackIn_11_1, stackIn_12_2);
               } else {
                 param1.field_B[var4_int] = null;
               }
@@ -331,31 +331,31 @@ final class qh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final pn b(int param0, int param1) {
+    final WidgetAppearance createStateAppearance(int param0, int param1) {
         if (param1 > -34) {
-          qh.a(true, (byte) 21);
+          StatefulWidgetStyle.createDisplayOptionsMenu(true, (byte) 21);
         }
-        pn dupTemp$0 = new pn();
+        WidgetAppearance dupTemp$0 = new WidgetAppearance();
         this.field_B[param0] = dupTemp$0;
         return dupTemp$0;
     }
 
-    qh(qh param0, boolean param1) {
+    StatefulWidgetStyle(StatefulWidgetStyle param0, boolean param1) {
         this();
         try {
-          param0.a(-29066, this, param1);
+          param0.copyStateStylesTo(-29066, this, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "qh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(byte param0, RgbSprite[] param1, int param2) {
+    final void setStateFrameSprites(byte param0, RgbSprite[] param1, int param2) {
         int var4_int = 0;
         int var4_intLifetime1;
         try {
           var4_int = param2;
           if (null == this.field_B[var4_int]) {
-            this.field_B[var4_int] = new pn();
+            this.field_B[var4_int] = new WidgetAppearance();
           }
           this.field_B[param2].field_g = param1;
           var4_intLifetime1 = -53 % ((2 - param0) / 55);

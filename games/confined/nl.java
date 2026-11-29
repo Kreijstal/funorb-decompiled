@@ -127,7 +127,7 @@ final class nl {
           dn.field_f = param2;
           CanvasHostSupport.field_a = param1;
           rn.field_e = param0;
-          ud.a(SoftwareRasterizer.field_g / 2, (byte) -12, SoftwareRasterizer.field_l / param3);
+          RasterStateSnapshot.setAccountDialogCenter(SoftwareRasterizer.field_g / 2, (byte) -12, SoftwareRasterizer.field_l / param3);
           ue.a(param0.field_D + param0.field_y, param2.field_y + param2.field_D, param2.field_y, param0.field_y, 243);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "nl.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

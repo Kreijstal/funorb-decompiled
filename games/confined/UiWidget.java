@@ -160,40 +160,40 @@ class UiWidget extends IntrusiveNode {
             ta.a(108, 166, ui.field_a, 124, HighscoresRequest.field_x);
             ta.a(96, 190, ui.field_a, 124, PlayerEnergyBolt.field_db);
             ta.a(99, 130, ui.field_a, 148, EntityShieldEffects.field_k);
-            ta.a(100, 154, ui.field_a, 148, kc.field_r);
+            ta.a(100, 154, ui.field_a, 148, UiTheme.field_r);
             ta.a(116, 178, ui.field_a, 148, r.field_b);
             ta.a(114, 202, ui.field_a, 148, AwtRasterBuffer.field_g);
             ta.a(115, 400, DraggableWidgetContainer.field_J, 172, si.field_a);
             MatchingFieldValidator.field_j.draw(448, 148);
-            var2_int = pn.field_a.stringWidth(HuffmanDecoder.field_e);
+            var2_int = WidgetAppearance.field_a.stringWidth(HuffmanDecoder.field_e);
             var3 = (-var2_int + 578) / 2;
-            pn.field_a.drawString(HuffmanDecoder.field_e, var3, 76, 16777215, -1);
+            WidgetAppearance.field_a.drawString(HuffmanDecoder.field_e, var3, 76, 16777215, -1);
             CachedArchiveSource.a(2652240, 70, (byte) 58, 94, -8 + var3, 70);
             CachedArchiveSource.a(2652240, 70, (byte) 126, 94, 94, 166);
             CachedArchiveSource.a(2652240, 70, (byte) 23, 484, var3 - (-var2_int - 8), 70);
             CachedArchiveSource.a(2652240, 70, (byte) 53, 484, 484, 142);
             CachedArchiveSource.a(7370619, 120, (byte) 52, 166, 166, 104);
             CachedArchiveSource.a(7370619, 104, (byte) 36, 180, 166, 104);
-            pn.field_a.drawString(Quaternion.field_a, 188, 110, 9805732, -1);
-            pn.field_a.drawString(FullscreenNoticeType.field_d, 220, 142, 9805732, -1);
-            pn.field_a.drawString(MatchingFieldValidator.field_h, 232, 166, 9805732, -1);
-            var4 = pn.field_a.stringWidth(pn.field_b);
+            WidgetAppearance.field_a.drawString(Quaternion.field_a, 188, 110, 9805732, -1);
+            WidgetAppearance.field_a.drawString(FullscreenNoticeType.field_d, 220, 142, 9805732, -1);
+            WidgetAppearance.field_a.drawString(MatchingFieldValidator.field_h, 232, 166, 9805732, -1);
+            var4 = WidgetAppearance.field_a.stringWidth(WidgetAppearance.field_b);
             var5 = (512 - var4) / 2;
-            pn.field_a.drawString(pn.field_b, var5, 220, 16777215, -1);
+            WidgetAppearance.field_a.drawString(WidgetAppearance.field_b, var5, 220, 16777215, -1);
             CachedArchiveSource.a(2652240, 206, (byte) 88, 94, 94, 288);
             CachedArchiveSource.a(2652240, 214, (byte) 19, -8 + var5, 94, 214);
             CachedArchiveSource.a(2652240, 214, (byte) 122, 418, var5 - (-var4 - 8), 214);
             CachedArchiveSource.a(2652240, 214, (byte) 107, 418, 418, 206);
-            pn.field_a.drawString(BufferedRandomAccessFile.field_i, 84, 306, 4243584, -1);
+            WidgetAppearance.field_a.drawString(BufferedRandomAccessFile.field_i, 84, 306, 4243584, -1);
             var6 = 234;
             CachedArchiveSource.a(2652240, 188, (byte) 54, 556, 526, 188);
             CachedArchiveSource.a(2652240, 188, (byte) 49, 556, 556, 260);
             CachedArchiveSource.a(2652240, 260, (byte) 81, 548, 556, 260);
-            pn.field_a.drawRightAligned(ValidationStatusIcon.field_T, 540, 12 + var6, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(ValidationStatusIcon.field_T, 540, 12 + var6, 4243584, -1);
             var6 += 20;
-            pn.field_a.drawRightAligned(ue.field_s, 540, 12 + var6, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(ue.field_s, 540, 12 + var6, 4243584, -1);
             var6 += 20;
-            pn.field_a.drawRightAligned(NanoFrameTimer.field_k, 540, var6 + 12, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(NanoFrameTimer.field_k, 540, var6 + 12, 4243584, -1);
             var6 += 20;
           }
           incrementValue$14 = param0;
@@ -206,33 +206,33 @@ class UiWidget extends IntrusiveNode {
             ta.a(120, 294, ui.field_a, 174, HighscoresRequest.field_x);
             ta.a(102, 318, ui.field_a, 174, PlayerEnergyBolt.field_db);
             ta.a(106, 258, ui.field_a, 198, EntityShieldEffects.field_k);
-            ta.a(98, 282, ui.field_a, 198, kc.field_r);
+            ta.a(98, 282, ui.field_a, 198, UiTheme.field_r);
             ta.a(117, 306, ui.field_a, 198, r.field_b);
             ta.a(100, 330, ui.field_a, 198, AwtRasterBuffer.field_g);
             ta.a(106, 528, DraggableWidgetContainer.field_J, 222, si.field_a);
             CachedArchiveSource.a(7370619, 170, (byte) 55, 294, 294, 154);
             CachedArchiveSource.a(7370619, 154, (byte) 49, 308, 294, 154);
-            pn.field_a.drawString(ol.field_b, 316, 160, 9805732, -1);
-            pn.field_a.drawString(FullscreenNoticeType.field_d, 348, 192, 9805732, -1);
-            pn.field_a.drawString(MatchingFieldValidator.field_h, 360, 216, 9805732, -1);
-            pn.field_a.drawParagraph(AnimatedStoryPanel.field_m, 92, 60, 472, 100, 4243584, -1, 0, 0, 20);
+            WidgetAppearance.field_a.drawString(ol.field_b, 316, 160, 9805732, -1);
+            WidgetAppearance.field_a.drawString(FullscreenNoticeType.field_d, 348, 192, 9805732, -1);
+            WidgetAppearance.field_a.drawString(MatchingFieldValidator.field_h, 360, 216, 9805732, -1);
+            WidgetAppearance.field_a.drawParagraph(AnimatedStoryPanel.field_m, 92, 60, 472, 100, 4243584, -1, 0, 0, 20);
             CachedArchiveSource.a(2652240, 70, (byte) 34, 76, 84, 70);
             CachedArchiveSource.a(2652240, 70, (byte) 81, 76, 76, 234);
             CachedArchiveSource.a(2652240, 234, (byte) 31, 84, 76, 234);
-            pn.field_a.drawString(AccountNameAndFrameSupport.field_a, 121, 126, 4243584, -1);
+            WidgetAppearance.field_a.drawString(AccountNameAndFrameSupport.field_a, 121, 126, 4243584, -1);
             CachedArchiveSource.a(2652240, 120, (byte) 31, 105, 113, 120);
             CachedArchiveSource.a(2652240, 120, (byte) 97, 105, 105, 158);
             CachedArchiveSource.a(2652240, 144, (byte) 99, 170, 105, 144);
             CachedArchiveSource.a(2652240, 144, (byte) 110, 135, 135, 158);
             CachedArchiveSource.a(2652240, 144, (byte) 115, 170, 170, 264);
             CachedArchiveSource.a(2652240, 256, (byte) 33, 222, 222, 264);
-            var2_intLifetime1 = pn.field_a.stringWidth(RockObstacle.field_U);
+            var2_intLifetime1 = WidgetAppearance.field_a.stringWidth(RockObstacle.field_U);
             var3Lifetime1 = (768 - var2_intLifetime1) / 2;
             CachedArchiveSource.a(2652240, 264, (byte) 14, var3Lifetime1 - 8, 170, 264);
-            pn.field_a.drawString(RockObstacle.field_U, var3Lifetime1, 270, 4243584, -1);
+            WidgetAppearance.field_a.drawString(RockObstacle.field_U, var3Lifetime1, 270, 4243584, -1);
             CachedArchiveSource.a(2652240, 264, (byte) 34, 546, var2_intLifetime1 + (var3Lifetime1 + 8), 264);
             CachedArchiveSource.a(2652240, 264, (byte) 37, 546, 546, 256);
-            pn.field_a.drawString(sg.field_u, 76, 308, 4243584, -1);
+            WidgetAppearance.field_a.drawString(sg.field_u, 76, 308, 4243584, -1);
           }
           incrementValue$15 = param0;
           param0--;
@@ -255,14 +255,14 @@ class UiWidget extends IntrusiveNode {
               } else {
                 CachedArchiveSource.a(1088164, 104, (byte) 89, 112, 112, 70);
                 CachedArchiveSource.a(1088164, 70, (byte) 50, 212, 112, 70);
-                pn.field_a.drawParagraph(LightningArc.field_ib, 220, 60, 340, 40, 4243584, -1, 0, 0, 20);
+                WidgetAppearance.field_a.drawParagraph(LightningArc.field_ib, 220, 60, 340, 40, 4243584, -1, 0, 0, 20);
                 CachedArchiveSource.a(10110754, 120, (byte) 110, 232, 176, 120);
-                pn.field_a.drawParagraph(StrongCacheEntry.field_z, 240, 110, 320, 40, 4243584, -1, 0, 0, 20);
+                WidgetAppearance.field_a.drawParagraph(StrongCacheEntry.field_z, 240, 110, 320, 40, 4243584, -1, 0, 0, 20);
                 CachedArchiveSource.a(11038741, 136, (byte) 107, 144, 144, 204);
                 CachedArchiveSource.a(11038741, 204, (byte) 52, 212, 144, 204);
                 CachedArchiveSource.a(11038741, 204, (byte) 87, 212, 212, 170);
                 CachedArchiveSource.a(11038741, 170, (byte) 104, 218, 212, 170);
-                pn.field_a.drawParagraph(rj.field_d, 226, 160, 334, 60, 4243584, -1, 0, 0, 20);
+                WidgetAppearance.field_a.drawParagraph(rj.field_d, 226, 160, 334, 60, 4243584, -1, 0, 0, 20);
                 SoftwareRasterizer.setClip(90, 0, 640, 254);
                 IntrusiveDeque.field_c.draw(-470, 224);
                 SoftwareRasterizer.setClip(110, 254, 640, 288);
@@ -271,37 +271,37 @@ class UiWidget extends IntrusiveNode {
                 IntrusiveDeque.field_c.draw(-470, 224);
                 SoftwareRasterizer.resetClip();
                 ol.a(122, 30613, 2, 9, 232);
-                pn.field_a.drawParagraph(ResizableModalDialog.field_Z, 178, 230, 252, 60, 4243584, -1, 0, 0, 20);
-                pn.field_a.drawRightAligned(b.field_j, 466, 296, 4243584, -1);
+                WidgetAppearance.field_a.drawParagraph(ResizableModalDialog.field_Z, 178, 230, 252, 60, 4243584, -1, 0, 0, 20);
+                WidgetAppearance.field_a.drawRightAligned(b.field_j, 466, 296, 4243584, -1);
               }
               break;
             }
-            kc.a(false, 265, 17, 470);
+            UiTheme.drawPowerUpIcon(false, 265, 17, 470);
           }
           incrementValue$16 = param0;
           param0--;
           if (incrementValue$16 == 0) {
-            kc.a(false, 64, 0, 76);
-            kc.a(false, 129, 1, 96);
-            kc.a(false, 194, 14, 76);
-            kc.a(false, 259, 10, 96);
-            pn.field_a.drawParagraph(ChargeCannonProjectile.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(a.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(ShockwaveBlast.field_H, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ic.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            UiTheme.drawPowerUpIcon(false, 64, 0, 76);
+            UiTheme.drawPowerUpIcon(false, 129, 1, 96);
+            UiTheme.drawPowerUpIcon(false, 194, 14, 76);
+            UiTheme.drawPowerUpIcon(false, 259, 10, 96);
+            WidgetAppearance.field_a.drawParagraph(ChargeCannonProjectile.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(a.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(ShockwaveBlast.field_H, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ic.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$17 = param0;
           param0--;
           if (incrementValue$17 == 0 &&
             !ll.a(0, 1)) {
-            kc.a(false, 64, 3, 96);
-            kc.a(false, 129, 11, 76);
-            kc.a(false, 194, 6, 96);
-            kc.a(false, 259, 13, 76);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(WeightedCacheEntry.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            UiTheme.drawPowerUpIcon(false, 64, 3, 96);
+            UiTheme.drawPowerUpIcon(false, 129, 11, 76);
+            UiTheme.drawPowerUpIcon(false, 194, 6, 96);
+            UiTheme.drawPowerUpIcon(false, 259, 13, 76);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(WeightedCacheEntry.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           if (param1 > -120) {
             return;
@@ -310,73 +310,73 @@ class UiWidget extends IntrusiveNode {
           param0--;
           if (0 == incrementValue$18 &&
             !ll.a(1, 1)) {
-            kc.a(false, 64, 12, 76);
-            kc.a(false, 129, 5, 96);
-            kc.a(false, 194, 17, 76);
+            UiTheme.drawPowerUpIcon(false, 64, 12, 76);
+            UiTheme.drawPowerUpIcon(false, 129, 5, 96);
+            UiTheme.drawPowerUpIcon(false, 194, 17, 76);
             QuickChatPhraseDefinition.drawRotatingModelPreview(259, 100, 128, 96, 0.2, ri.field_c);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, ClusterMissileShell.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{kc.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(EnemyFighter.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(di.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, ClusterMissileShell.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{UiTheme.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(EnemyFighter.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(NineSliceAndAchievementSupport.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$19 = param0;
           param0--;
           if (incrementValue$19 == 0 &&
             !ll.a(2, 1)) {
-            kc.a(false, 64, 2, 96);
-            kc.a(false, 129, 8, 76);
-            kc.a(false, 194, 16, 96);
+            UiTheme.drawPowerUpIcon(false, 64, 2, 96);
+            UiTheme.drawPowerUpIcon(false, 129, 8, 76);
+            UiTheme.drawPowerUpIcon(false, 194, 16, 96);
             QuickChatPhraseDefinition.drawRotatingModelPreview(259, 42, 128, 76, 0.2, DiskArchiveRequest.field_A);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(SocketArchiveNetworkClient.field_q, 132, 123, 412, 40, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(DisplayNameSelectionPanel.field_S, 152, 168, 412, 80, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(GameAppletShell.field_g, 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(SocketArchiveNetworkClient.field_q, 132, 123, 412, 40, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(DisplayNameSelectionPanel.field_S, 152, 168, 412, 80, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(GameAppletShell.field_g, 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$20 = param0;
           param0--;
           if (0 == incrementValue$20 &&
             !ll.a(3, 1)) {
-            kc.a(false, 64, 4, 76);
-            kc.a(false, 129, 9, 96);
-            kc.a(false, 194, 15, 76);
-            kc.a(false, 259, 7, 96);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, on.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(di.field_e, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(field_D, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(vj.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            UiTheme.drawPowerUpIcon(false, 64, 4, 76);
+            UiTheme.drawPowerUpIcon(false, 129, 9, 96);
+            UiTheme.drawPowerUpIcon(false, 194, 15, 76);
+            UiTheme.drawPowerUpIcon(false, 259, 7, 96);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, on.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(NineSliceAndAchievementSupport.field_e, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(field_D, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(vj.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$21 = param0;
           param0--;
           if (incrementValue$21 == 0 &&
             !ll.a(6, 1)) {
             var2_intLifetime3 = 64;
-            pn.field_a.drawParagraph(AccountRequestState.field_c, 76, 56, 130, 100, 9805732, -1, 2, 1, 18);
+            WidgetAppearance.field_a.drawParagraph(AccountRequestState.field_c, 76, 56, 130, 100, 9805732, -1, 2, 1, 18);
             CachedArchiveSource.a(7370619, 106, (byte) 53, 227, 214, 106);
             CachedArchiveSource.a(7370619, 65, (byte) 18, 227, 227, 147);
             CachedArchiveSource.a(7370619, 65, (byte) 35, 240, 227, 65);
             CachedArchiveSource.a(7370619, 147, (byte) 83, 240, 227, 147);
-            pn.field_a.drawRightAligned(CachedArchiveSource.field_F + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
-            pn.field_a.drawString("10000, 20000, 30000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(CachedArchiveSource.field_F + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
+            WidgetAppearance.field_a.drawString("10000, 20000, 30000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
-            pn.field_a.drawRightAligned(SecondaryNodeDeque.field_e + ": ", 400, 12 + var2_intLifetime3, 16777215, -1);
-            pn.field_a.drawString("20000, 40000, 60000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(SecondaryNodeDeque.field_e + ": ", 400, 12 + var2_intLifetime3, 16777215, -1);
+            WidgetAppearance.field_a.drawString("20000, 40000, 60000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
-            pn.field_a.drawRightAligned(RichTextWidget.field_Q + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
-            pn.field_a.drawString("25000, 45000, 65000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(RichTextWidget.field_Q + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
+            WidgetAppearance.field_a.drawString("25000, 45000, 65000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
-            pn.field_a.drawRightAligned(km.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
-            pn.field_a.drawString("35000, 75000, 115000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(km.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
+            WidgetAppearance.field_a.drawString("35000, 75000, 115000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
-            pn.field_a.drawRightAligned(ne.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
-            pn.field_a.drawString("55000, 95000, 135000, ...", 400, 12 + var2_intLifetime3, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(ne.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
+            WidgetAppearance.field_a.drawString("55000, 95000, 135000, ...", 400, 12 + var2_intLifetime3, 4243584, -1);
             var2_intLifetime3 += 18;
-            var2_intLifetime3 = var2_intLifetime3 + 18 * pn.field_a.drawParagraph(aj.field_b, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
-            var2_intLifetime3 = var2_intLifetime3 + 18 * pn.field_a.drawParagraph(af.field_bb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
-            var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(EmailFormatValidator.field_i, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
-            var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(SectorCacheStore.field_c, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
-            var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(MenuSelectionInput.field_d, 76, var2_intLifetime3 - 4, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
-            var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(LightningArc.field_rb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
-            pn.field_a.drawString(lk.field_c, 76, 12 + var2_intLifetime3, 4243584, -1);
+            var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(aj.field_b, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
+            var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(af.field_bb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
+            var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(EmailFormatValidator.field_i, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
+            var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(SectorCacheStore.field_c, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
+            var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(MenuSelectionInput.field_d, 76, var2_intLifetime3 - 4, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
+            var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(LightningArc.field_rb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
+            WidgetAppearance.field_a.drawString(lk.field_c, 76, 12 + var2_intLifetime3, 4243584, -1);
             var2_intLifetime3 += 18;
           }
           return;
@@ -405,7 +405,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = RememberedLoginMethod.getVisibleTooltipText((byte) -99);
         if (var5 != null) {
-          KeyboardInput.field_d.a(var5, (byte) 50, BeamSoundSource.field_I, he.field_f);
+          KeyboardInput.field_d.drawTooltip(var5, (byte) 50, BeamSoundSource.field_I, he.field_f);
         }
         if (param0 != -47) {
           this.field_F = -77;

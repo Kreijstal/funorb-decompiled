@@ -494,7 +494,7 @@ class EditableTextField extends InteractiveWidget {
     final static void a(int param0, String param1, int param2, int param3, int param4) {
         try {
           TextHotspotBounds.field_t[param2].draw(param0, param4);
-          pn.field_a.drawString(param1, 2 + param0, 14 + param4, 16777215, -1);
+          WidgetAppearance.field_a.drawString(param1, 2 + param0, 14 + param4, 16777215, -1);
           if (param3 != -4245) {
             EditableTextField.k(69);
           }

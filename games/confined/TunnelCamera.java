@@ -513,7 +513,7 @@ final class TunnelCamera extends TunnelEntity {
           }
           if (param1.field_d != 0 ||
             param1.field_i != 0) {
-            for (var2_int = 0; var2_int < en.field_a; var2_int++) {
+            for (var2_int = 0; var2_int < SolidFrameFactory.field_a; var2_int++) {
               var3 = kl.field_R[var2_int];
               if (var3.field_a == 2 &&
                 var3.field_d == param1.field_d &&

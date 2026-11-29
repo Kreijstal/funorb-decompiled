@@ -445,7 +445,7 @@ final class TunnelMesh {
         double var18 = Math.sqrt(Math.random());
         double var20 = var18 * Math.random();
         var18 = 1.0 - var18;
-        pn.field_h = this.field_B + var8Lifetime1 * var18 + var12 * var20;
+        WidgetAppearance.field_h = this.field_B + var8Lifetime1 * var18 + var12 * var20;
         fa.field_R = this.field_G + var10 * var18 + var20 * var14;
     }
 
@@ -458,7 +458,7 @@ final class TunnelMesh {
         }
         if (ModalDialog.field_Q == b.field_a) {
           ModalDialog.field_Q = ml.field_a;
-          return ji.field_d;
+          return NineSliceFrame.field_d;
         }
         return null;
     }

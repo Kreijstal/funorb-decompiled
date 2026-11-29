@@ -103,7 +103,7 @@ final class StripedProgressWidget extends UiWidget {
     }
 
     final static void b(boolean param0) {
-        ud var1 = (ud) (AccountRequestState.field_b.removeLast((byte) 98));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (AccountRequestState.field_b.removeLast((byte) 98));
         if (var1 == null) {
           throw new IllegalStateException();
         }

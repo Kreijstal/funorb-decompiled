@@ -46,14 +46,14 @@ final class uc extends DampedProjectile {
         if (param0 != 26402) {
           uc.clearDeclaredStaticReferences(103);
         } else {
-          this.a((byte) 112, ji.field_a, 1.5);
+          this.a((byte) 112, NineSliceFrame.field_a, 1.5);
           this.a(AccountNameAvailabilityValidator.field_k, false);
           for (var2 = 0; var2 < 5; var2++) {
             ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2]));
           }
           return;
         }
-        this.a((byte) 112, ji.field_a, 1.5);
+        this.a((byte) 112, NineSliceFrame.field_a, 1.5);
         this.a(AccountNameAvailabilityValidator.field_k, false);
         for (var2Lifetime1 = 0; var2Lifetime1 < 5; var2Lifetime1++) {
           ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2Lifetime1]));

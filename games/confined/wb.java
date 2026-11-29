@@ -434,7 +434,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("no", (byte) 87);
                 if (null != var2) {
-                  di.field_c = EmailValidationError.a(0, var2);
+                  NineSliceAndAchievementSupport.field_c = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("mu_invite_players", (byte) 80);
                 if (null != var2) {
@@ -1968,7 +1968,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("unpacking_music", (byte) 126);
                 if (null != var2) {
-                  qh.field_u = EmailValidationError.a(param0 ^ 6, var2);
+                  StatefulWidgetStyle.field_u = EmailValidationError.a(param0 ^ 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("unpacking_levels", (byte) 47);
                 if (var2 != null) {
@@ -2426,7 +2426,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("hs_end", (byte) 125);
                 if (var2 != null) {
-                  kc.field_q = EmailValidationError.a(0, var2);
+                  UiTheme.field_q = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("ingame_score", (byte) 26);
                 if (null != var2) {
@@ -2673,15 +2673,15 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("members_expansion_benefits,0", (byte) 64);
                 if (null != var2) {
-                  di.field_g[0] = EmailValidationError.a(param0 - 6, var2);
+                  NineSliceAndAchievementSupport.field_g[0] = EmailValidationError.a(param0 - 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("members_expansion_benefits,1", (byte) 108);
                 if (var2 != null) {
-                  di.field_g[1] = EmailValidationError.a(0, var2);
+                  NineSliceAndAchievementSupport.field_g[1] = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("members_expansion_benefits,2", (byte) 113);
                 if (var2 != null) {
-                  di.field_g[2] = EmailValidationError.a(0, var2);
+                  NineSliceAndAchievementSupport.field_g[2] = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("members_expansion_price_top", (byte) 34);
                 if (var2 != null) {

@@ -371,7 +371,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 md.handleProgressRecordResponse((byte) 105);
                 break;
               case 4:
-                ji.b((byte) 54);
+                NineSliceFrame.handleIntegerRequestResponse((byte) 54);
                 break;
               case 5:
                 DropTargetWidgetContainer.handleBytePayloadResponse(0);
@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         DelayedServerPacket.field_m = this.field_z;
         WhirlpoolHasher.a(30177, DelayedServerPacket.field_m);
-        DisplayMode.a(this.field_C, this.field_y, 5000, DelayedServerPacket.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
+        DisplayMode.initializeGameConnectionState(this.field_C, this.field_y, 5000, DelayedServerPacket.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
         ng.a(this.field_A, this.field_n, 24774, this.field_B, DelayedServerPacket.field_m, this.field_C, ki.field_d, this.field_y, param1);
         ProjectileRay.initializePunctuationKeyMappings(-66);
         jc.field_c = ValidationStatusIcon.createMouseWheelInput((byte) 110);
@@ -751,7 +751,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (1 == var4) {
-            var5_int = DropTargetWidgetContainer.pollAccountDetailsValidation(aa.a((byte) -115), md.c(97), (byte) -87);
+            var5_int = DropTargetWidgetContainer.pollAccountDetailsValidation(aa.getAccountNameRequestValue((byte) -115), md.c(97), (byte) -87);
             if (-1 != var5_int) {
               GameCanvas.a(PasswordValidator.field_k, true, TextLayout.field_g, var5_int);
               PasswordValidator.field_k = null;
@@ -765,7 +765,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (2 == var4) {
             var5_intLifetime1 = EnemyFighter.pollAccountCreation(mc.a(16), this.field_t, 28406, AccountNameAndFrameSupport.getAccountNameText(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
             if (var5_intLifetime1 != -1) {
-              ud.a(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
+              RasterStateSnapshot.publishAccountCreationResult(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
               PasswordValidator.field_k = null;
               TextLayout.field_g = null;
             }

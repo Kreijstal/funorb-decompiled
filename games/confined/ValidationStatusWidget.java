@@ -44,7 +44,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var13 = Confined.field_J ? 1 : 0;
         var6 = this.field_bb.getValidationStatus(-3621);
         if (ab.field_b != var6 &&
-          qh.field_x != var6) {
+          StatefulWidgetStyle.field_x != var6) {
           var5 = this.field_bb.getValidationMessage((byte) 75);
           if (var5 == null) {
             var5 = this.field_cb;
@@ -63,7 +63,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9 = this.field_q + param3;
           var10 = var28.getTextOriginY(param0, 2, (UiWidget) (this)) + (var28.getTextLayout((UiWidget) (this), (byte) -88).getLayoutHeight(23791) >> 1);
           if (ab.field_b != var6Lifetime1 &&
-            var6Lifetime1 != qh.field_x) {
+            var6Lifetime1 != StatefulWidgetStyle.field_x) {
             if (var6Lifetime1 == fb.field_e) {
               var24 = gg.field_q[2];
               var24.drawAdditive(var9, -(var24.field_w >> 1) + var10, 256);
@@ -125,7 +125,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_eb.drawAdditive(var9Lifetime1 - (var18.field_t >> 1), var10Lifetime1 - var18.field_x, 256);
           return;
         }
-        if (var6Lifetime2 != qh.field_x) {
+        if (var6Lifetime2 != StatefulWidgetStyle.field_x) {
           if (var6Lifetime2 == fb.field_e) {
             var20 = gg.field_q[2];
             var20.drawAdditive(var9Lifetime1, -(var20.field_w >> 1) + var10Lifetime1, 256);
@@ -194,7 +194,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, kc.a((byte) 93));
+        super(param1, UiTheme.getCachedListEntryStyle((byte) 93));
         try {
           this.field_cb = param1;
           this.field_bb = param0;

@@ -20,7 +20,7 @@ final class AccountAndLogoSupport {
         if (param0 >= -58) {
           return;
         }
-        DefaultTextWidgetRenderer.a((byte) -117, -1);
+        DefaultTextWidgetRenderer.setPendingAccountAction((byte) -117, -1);
         RichTextWidget.field_S = ml.field_a;
         ModalDialog.field_Q = ml.field_a;
     }

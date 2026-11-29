@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pn {
+final class WidgetAppearance {
     static PcmSample field_k;
     static RgbSprite[] field_l;
     private int field_j;
@@ -16,7 +16,7 @@ final class pn {
     static BinaryBitmapFont field_a;
     private int field_e;
 
-    final pn d(int param0, int param1) {
+    final WidgetAppearance setVerticalContentOffset(int param0, int param1) {
         if (param1 != -2) {
           this.field_c = 70;
         }
@@ -24,15 +24,15 @@ final class pn {
         return this;
     }
 
-    final pn c(int param0, int param1) {
+    final WidgetAppearance setTextShadowColor(int param0, int param1) {
         if (param1 <= 58) {
-          return (pn) null;
+          return (WidgetAppearance) null;
         }
         this.field_m = param0;
         return this;
     }
 
-    final pn a(int param0, RgbSprite[] param1) {
+    final WidgetAppearance setFrameSprites(int param0, RgbSprite[] param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -58,10 +58,10 @@ final class pn {
         }
     }
 
-    final pn a(int param0, int param1) {
+    final WidgetAppearance setTextColor(int param0, int param1) {
         if (param0 != 1918) {
-          qh var4 = (qh) null;
-          this.a(6, -47, (UiWidget) null, (byte) -120, (qh) null);
+          StatefulWidgetStyle var4 = (StatefulWidgetStyle) null;
+          this.drawWidgetAppearance(6, -47, (UiWidget) null, (byte) -120, (StatefulWidgetStyle) null);
         }
         this.field_f = param1;
         return this;
@@ -93,7 +93,7 @@ final class pn {
         try {
           if (param0 != -1) {
             var6 = (String) null;
-            pn.reverseString(31, (String) null);
+            WidgetAppearance.reverseString(31, (String) null);
           }
           var2_int = param1.length();
           var3 = new char[var2_int];
@@ -116,7 +116,7 @@ final class pn {
         }
     }
 
-    final void a(boolean param0, pn param1) {
+    final void copyAppearanceTo(boolean param0, WidgetAppearance param1) {
         try {
           param1.field_d = this.field_d;
           param1.field_f = this.field_f;
@@ -134,7 +134,7 @@ final class pn {
         }
     }
 
-    final void b(int param0) {
+    final void resetAppearance(int param0) {
         this.field_g = null;
         this.field_f = 0;
         this.field_m = -1;
@@ -147,7 +147,7 @@ final class pn {
         this.field_c = 0;
     }
 
-    final pn a(boolean param0, int param1) {
+    final WidgetAppearance setPaintLayersSeparately(boolean param0, int param1) {
         if (param1 != 0) {
           field_k = (PcmSample) null;
         }
@@ -155,7 +155,7 @@ final class pn {
         return this;
     }
 
-    final void a(int param0, int param1, UiWidget param2, byte param3, qh param4) {
+    final void drawWidgetAppearance(int param0, int param1, UiWidget param2, byte param3, StatefulWidgetStyle param4) {
         BitmapFont stackIn_21_0 = null;
         String stackIn_21_1 = null;
         int stackIn_22_2 = 0;
@@ -180,7 +180,7 @@ final class pn {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          di.a(param2.field_z, this.field_g, (byte) -116, param0 + param2.field_q, param2.field_F, param1 + param2.field_m);
+          NineSliceAndAchievementSupport.drawNineSliceFrame(param2.field_z, this.field_g, (byte) -116, param0 + param2.field_q, param2.field_F, param1 + param2.field_m);
           if (this.field_d != null) {
             var6_int = this.field_e + param2.field_q + param0;
             if (1 == param4.field_p) {
@@ -253,7 +253,7 @@ final class pn {
         }
     }
 
-    final void a(int param0, pn param1, int param2, int param3, UiWidget param4, qh param5) {
+    final void applyAppearanceOverrides(int param0, WidgetAppearance param1, int param2, int param3, UiWidget param4, StatefulWidgetStyle param5) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -265,8 +265,8 @@ final class pn {
         RuntimeException var7 = null;
         try {
           if (this.field_i) {
-            param1.a(param2, param0, param4, (byte) 52, param5);
-            param1.b(param3 ^ 2147481062);
+            param1.drawWidgetAppearance(param2, param0, param4, (byte) 52, param5);
+            param1.resetAppearance(param3 ^ 2147481062);
           }
           if (this.field_e != -2147483648) {
             param1.field_e = this.field_e;
@@ -316,7 +316,7 @@ final class pn {
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, byte param1, java.applet.Applet param2) {
+    final static java.net.URL applyAppletContextToUrl(java.net.URL param0, byte param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_9_0 = null;
@@ -366,7 +366,7 @@ final class pn {
         }
     }
 
-    final pn b(int param0, int param1) {
+    final WidgetAppearance setHorizontalContentOffset(int param0, int param1) {
         if (param1 != -2147483648) {
           this.field_f = -14;
         }
@@ -374,7 +374,7 @@ final class pn {
         return this;
     }
 
-    pn() {
+    WidgetAppearance() {
         this.field_m = -2;
         this.field_d = null;
         this.field_f = -2;

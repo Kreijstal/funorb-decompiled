@@ -7,7 +7,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     static int field_f;
     static e field_g;
     static GameMenuDialog field_a;
-    static kc field_d;
+    static UiTheme field_d;
     static RgbSprite field_c;
 
     final static boolean a(int param0, char param1) {

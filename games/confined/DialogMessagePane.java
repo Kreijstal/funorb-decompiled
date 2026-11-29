@@ -149,7 +149,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (var7 == -1) {
               this.field_S.closeDialog(10);
             } else {
-              DefaultTextWidgetRenderer.a((byte) -114, this.field_H[var6_int]);
+              DefaultTextWidgetRenderer.setPendingAccountAction((byte) -114, this.field_H[var6_int]);
             }
             break;
           }
@@ -183,7 +183,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
                 return;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
-              param1.getAppletContext().showDocument(pn.a(var2, (byte) -33, param1), "_top");
+              param1.getAppletContext().showDocument(WidgetAppearance.applyAppletContextToUrl(var2, (byte) -33, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

@@ -431,7 +431,7 @@ abstract class MouseWheelInput {
               var2.endBitAccess(116);
               break;
             }
-            Confined.field_K[var4] = kc.a(30035, var2);
+            Confined.field_K[var4] = UiTheme.decodePackedLogoMesh(30035, var2);
             var4++;
           } while (var7 == 0);
           var4 = 0;

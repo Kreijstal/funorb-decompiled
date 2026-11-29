@@ -29,7 +29,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
                 var4 = var4 + var2.substring(var3);
               }
               var5 = new java.net.URL(param1.getCodeBase(), var4);
-              param1.getAppletContext().showDocument(pn.a(var5, (byte) -33, param1), "_self");
+              param1.getAppletContext().showDocument(WidgetAppearance.applyAppletContextToUrl(var5, (byte) -33, param1), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

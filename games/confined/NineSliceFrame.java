@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji {
+final class NineSliceFrame {
     private RgbSprite[] field_c;
     static AccountServiceResult field_d;
     static String field_b;
     static GameMenuDialog field_e;
     static PcmSample field_a;
 
-    final void a(int param0, int param1, byte param2, int param3, int param4) {
-        di.a(param3, this.field_c, (byte) -38, param1, param4, param0);
+    final void drawFrame(int param0, int param1, byte param2, int param3, int param4) {
+        NineSliceAndAchievementSupport.drawNineSliceFrame(param3, this.field_c, (byte) -38, param1, param4, param0);
         if (param2 != 103) {
-          this.a(40, -110, (byte) -1, -54, 112);
+          this.drawFrame(40, -110, (byte) -1, -54, 112);
         }
     }
 
-    ji(RgbSprite[] param0) {
+    NineSliceFrame(RgbSprite[] param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -23,7 +23,7 @@ final class ji {
         }
     }
 
-    final static void b(byte param0) {
+    final static void handleIntegerRequestResponse(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

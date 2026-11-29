@@ -43,7 +43,7 @@ final class ri {
     }
 
     final static void b(int param0) {
-        qh.c(4);
+        StatefulWidgetStyle.exitFullscreenCanvas(4);
         if (fb.field_b != null) {
           fa.detachCanvasInputListeners(fb.field_b, -122);
         }

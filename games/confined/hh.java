@@ -109,7 +109,7 @@ final class hh {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             ProgressDialog.field_lb[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; en.field_a > var2_intLifetime1; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; SolidFrameFactory.field_a > var2_intLifetime1; var2_intLifetime1++) {
             if (~param0.field_a == ~kl.field_R[var2_intLifetime1].field_a) {
               dupTemp$3 = kl.field_R[var2_intLifetime1].a(-79);
               ProgressDialog.field_lb[dupTemp$3] = ProgressDialog.field_lb[dupTemp$3] + 1;
@@ -119,7 +119,7 @@ final class hh {
           ProgressDialog.field_lb[dupTemp$0] = ProgressDialog.field_lb[dupTemp$0] + 1;
           var3 = -16 / ((4 - param1) / 48);
           var2_intLifetime2 = 0;
-          for (var4 = 0; var4 < en.field_a; var4++) {
+          for (var4 = 0; var4 < SolidFrameFactory.field_a; var4++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_a == kl.field_R[var4].field_a) {
               var5 = kl.field_R[var4].a(-97);
@@ -134,9 +134,9 @@ final class hh {
               kl.field_R[incrementValue$2] = kl.field_R[var4];
             }
           }
-          en.field_a = var2_intLifetime2;
-          fieldTemp$1 = en.field_a;
-          en.field_a = en.field_a + 1;
+          SolidFrameFactory.field_a = var2_intLifetime2;
+          fieldTemp$1 = SolidFrameFactory.field_a;
+          SolidFrameFactory.field_a = SolidFrameFactory.field_a + 1;
           kl.field_R[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

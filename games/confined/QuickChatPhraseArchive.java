@@ -277,7 +277,7 @@ final class QuickChatPhraseArchive {
     }
 
     final static void initializeAccountDialogs(byte param0) {
-        KeyboardInput.field_d = DisplayMode.a(4314);
+        KeyboardInput.field_d = DisplayMode.getSharedUiTheme(4314);
         TunnelCamera.field_Z = new ModalDialogHost();
         if (param0 <= -29) {
           GrowableIntArray.showLoginDialog(-106, true, true);

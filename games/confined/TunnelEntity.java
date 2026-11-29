@@ -365,7 +365,7 @@ abstract class TunnelEntity extends DualLinkNode {
           if (param0) {
             field_x = (PcmSample) null;
           }
-          ud.field_o = param1[7] * param3[1 + param2] + (param1[4] * param3[param2] + this.field_t) + param1[10] * param3[param2 + 2];
+          RasterStateSnapshot.field_o = param1[7] * param3[1 + param2] + (param1[4] * param3[param2] + this.field_t) + param1[10] * param3[param2 + 2];
           ProgressMessageDialog.field_sb = param1[5] * param3[param2] + this.field_D + param1[8] * param3[param2 + 1] + param3[2 + param2] * param1[11];
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -438,7 +438,7 @@ abstract class TunnelEntity extends DualLinkNode {
             this.a(false, var50, var9, param4);
             var51 = param1.getPositionAndVelocity(3008);
             var18 = var51[0] - rn.field_c;
-            var20 = -ud.field_o + var51[1];
+            var20 = -RasterStateSnapshot.field_o + var51[1];
             var22 = -ProgressMessageDialog.field_sb + var51[2];
             var24 = Math.sqrt(var22 * var22 + (var20 * var20 + var18 * var18));
             if (!(var24 < 0.001)) {

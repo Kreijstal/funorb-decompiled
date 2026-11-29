@@ -125,7 +125,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.nameAvailable = var3.success;
               this.checkedName = param1;
             } else {
-              stackIn_11_0 = qh.field_x;
+              stackIn_11_0 = StatefulWidgetStyle.field_x;
               return stackIn_11_0;
             }
           }

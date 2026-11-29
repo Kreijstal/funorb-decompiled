@@ -33,7 +33,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           var4_int = param3.getGroupIdByName(-37, param2);
           var5 = param3.getFileIdByName(var4_int, param1, -127);
-          stackIn_4_0 = FullscreenNoticeType.a(var4_int, param3, var5, param0);
+          stackIn_4_0 = FullscreenNoticeType.loadFirstRgbSpriteById(var4_int, param3, var5, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -238,7 +238,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             li.a(EmailLoginCredentials.getActiveApplet(false), 109, "tochangedisplayname.ws");
             return;
           }
-          DefaultTextWidgetRenderer.a((byte) -119, 3);
+          DefaultTextWidgetRenderer.setPendingAccountAction((byte) -119, 3);
           this.closeDialog(10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

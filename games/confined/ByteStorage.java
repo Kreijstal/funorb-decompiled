@@ -51,10 +51,10 @@ abstract class ByteStorage {
             return true;
           }
           hd.field_d = param2;
-          ji.field_d = null;
+          NineSliceFrame.field_d = null;
           ModalDialog.field_Q = ValidatedTextField.field_fb;
           BossShip.field_Ob = param6;
-          kc.field_n = param4;
+          UiTheme.field_n = param4;
           EnemyFighter.field_Jb = param1;
           GameMenuDialog.field_o = param5;
           return true;

@@ -41,7 +41,7 @@ final class hd {
           while (0L != param0) {
             var7 = param0;
             param0 = param0 / 37L;
-            var9 = ud.field_q[(int)(var7 - param0 * 37L)];
+            var9 = RasterStateSnapshot.field_q[(int)(var7 - param0 * 37L)];
             if (var9 == 95) {
               var10 = -1 + var13.length();
               var9 = 160;
@@ -61,7 +61,7 @@ final class hd {
         while (0L != param0) {
           var7Lifetime1 = param0;
           param0 = param0 / 37L;
-          var9Lifetime1 = ud.field_q[(int)(var7Lifetime1 - param0 * 37L)];
+          var9Lifetime1 = RasterStateSnapshot.field_q[(int)(var7Lifetime1 - param0 * 37L)];
           if (var9Lifetime1 == 95) {
             var10Lifetime1 = -1 + var12.length();
             var9Lifetime1 = 160;

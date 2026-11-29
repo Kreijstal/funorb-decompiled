@@ -15,11 +15,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (param0 > -29) {
           field_ob = (AudioOutput) null;
         }
-        if (kc.field_o) {
+        if (UiTheme.field_o) {
           KeyboardInput.field_a = EmailFormatValidator.a(320, true, param1, StrongCacheEntry.field_B);
         } else {
           if (bj.field_m) {
-            ji.field_e = qh.a(param1, (byte) 108);
+            NineSliceFrame.field_e = StatefulWidgetStyle.createDisplayOptionsMenu(param1, (byte) 108);
           } else {
             Quaternion.field_e.resetPointerSelection(param1, (byte) -115);
             if (!ej.field_b) {
@@ -42,7 +42,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (!LightningArc.hasVisibleSystemDialog((byte) 6)) {
             if (null != dn.field_d &&
               dn.field_d.field_f) {
-              qh.c(4);
+              StatefulWidgetStyle.exitFullscreenCanvas(4);
               DelegatingCanvas.field_b.showDialog(new FullscreenStatusDialog(DelegatingCanvas.field_b, GrowableIntArray.field_f), param0 - 15102);
             }
             return;

@@ -66,7 +66,7 @@ final class tb {
             tb.a((fg) null, -108, (fg) null);
           }
           ArchiveRequest.field_s = param1;
-          DefaultTextWidgetRenderer.a((byte) -115, 12);
+          DefaultTextWidgetRenderer.setPendingAccountAction((byte) -115, 12);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "tb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

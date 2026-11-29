@@ -232,21 +232,21 @@ final class StageDirector {
         }
         if (this.field_o == 20 &&
           !this.field_i.field_t) {
-          di.a(param0 - 43498, 238, 17);
+          NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 43498, 238, 17);
         }
         if (this.field_o > 24) {
           this.field_i.field_K = new un(this.field_i);
           sg.f((byte) 122);
           if (!this.field_i.field_v) {
-            di.a(-30867, 237, 18);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 237, 18);
           }
           if (pa.field_c) {
-            di.a(param0 - 43498, 249, 6);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 43498, 249, 6);
           }
           if (this.field_i.field_B.field_ab < 4) {
             return;
           }
-          di.a(-30867, 239, 16);
+          NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 239, 16);
           return;
         }
         this.field_i.field_x.applyStageTunnelShape((byte) -123, this);
@@ -542,7 +542,7 @@ final class StageDirector {
         for (var18 = 0; var18 < var11; var18++) {
           var19_double = var14 + var16 * Math.random();
           var12.sampleTunnelInteriorPoint(var19_double, 0.4, 0, var13);
-          var21_ref_u = new RockObstacle(this.field_i, pn.field_h, fa.field_R, var19_double);
+          var21_ref_u = new RockObstacle(this.field_i, WidgetAppearance.field_h, fa.field_R, var19_double);
           this.field_i.field_g.addLast((IntrusiveNode) (var21_ref_u), (byte) 100);
           if (!this.field_c) {
             var22_double = Math.random() * (double)this.field_y;

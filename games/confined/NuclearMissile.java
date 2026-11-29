@@ -238,7 +238,7 @@ final class NuclearMissile extends AcceleratingProjectile {
               }
             }
           }
-          di.a(-30867, 240, 15);
+          NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 240, 15);
           return;
         }
         field_fb = (String) null;
@@ -266,10 +266,10 @@ final class NuclearMissile extends AcceleratingProjectile {
             if (var3Lifetime1 >= 4 &&
               var3Lifetime1 <= 20) {
               if (0 == (var3Lifetime1 & 3)) {
-                di.a(-30867, 240, 15);
+                NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 240, 15);
               } else {
                 if (var3Lifetime1 == 23) {
-                  di.a(-30867, 240, 15);
+                  NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 240, 15);
                 }
               }
               return;
@@ -290,7 +290,7 @@ final class NuclearMissile extends AcceleratingProjectile {
             return;
           }
         }
-        di.a(-30867, 240, 15);
+        NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 240, 15);
     }
 
     final void resolveMissileImpact(boolean param0, MovingTunnelEntity param1) {

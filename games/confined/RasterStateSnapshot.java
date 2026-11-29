@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ud extends IntrusiveNode {
+final class RasterStateSnapshot extends IntrusiveNode {
     static char[] field_q;
     int field_p;
     int field_r;
@@ -15,11 +15,11 @@ final class ud extends IntrusiveNode {
     public static void clearStaticReferences(int param0) {
         field_q = null;
         if (param0 != 98) {
-          ud.clearStaticReferences(-36);
+          RasterStateSnapshot.clearStaticReferences(-36);
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingIntegerRequests(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         om var4 = null;
@@ -49,7 +49,7 @@ final class ud extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, int param1, String param2, String[] param3) {
+    final static void publishAccountCreationResult(boolean param0, int param1, String param2, String[] param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         int stackIn_6_0 = 0;
@@ -68,19 +68,19 @@ final class ud extends IntrusiveNode {
           }
           if (param1 != 255) {
             if (param1 < 100) {
-              ji.field_d = ProgressMarkerRequest.createAccountErrorResult(4, param2, param1);
+              NineSliceFrame.field_d = ProgressMarkerRequest.createAccountErrorResult(4, param2, param1);
               return;
             }
             if (param1 > 105) {
-              ji.field_d = ProgressMarkerRequest.createAccountErrorResult(4, param2, param1);
+              NineSliceFrame.field_d = ProgressMarkerRequest.createAccountErrorResult(4, param2, param1);
               return;
             }
-            ji.field_d = p.createAccountSuggestionsResult(26663, param3);
+            NineSliceFrame.field_d = p.createAccountSuggestionsResult(26663, param3);
             return;
           }
           stackIn_6_0 = 125;
           stackIn_7_1 = !(13 <= BossShip.field_Ob);
-          ji.field_d = ProgressDialog.createAccountSuccessResultWithIntGuard(stackIn_6_0, stackIn_7_1);
+          NineSliceFrame.field_d = ProgressDialog.createAccountSuccessResultWithIntGuard(stackIn_6_0, stackIn_7_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -102,16 +102,16 @@ final class ud extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void setAccountDialogCenter(int param0, byte param1, int param2) {
         pe.field_q = param2;
         StandardContentDialog.field_vb = param0;
         if (param1 != -12) {
           String[] var4 = (String[]) null;
-          ud.a(false, -13, (String) null, (String[]) null);
+          RasterStateSnapshot.publishAccountCreationResult(false, -13, (String) null, (String[]) null);
         }
     }
 
-    final void a(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int[] param7) {
+    final void captureRasterState(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int[] param7) {
         try {
           int var9_int = 115 / ((29 - param2) / 45);
           this.field_r = param5;
@@ -126,7 +126,7 @@ final class ud extends IntrusiveNode {
         }
     }
 
-    ud() {
+    RasterStateSnapshot() {
     }
 
     static {

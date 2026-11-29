@@ -308,7 +308,7 @@ final class GameSession {
             var12 = var12 - 240 * var13 * var13 / 1600;
           }
           db.field_w[var10Lifetime1].drawDownscaledAreaBlended(var12 + 4, 340, 32, 32);
-          pn.field_a.drawString(he.field_b[var10Lifetime1], 32 + (4 + (var12 + 4)), 362, 16777215, -1);
+          WidgetAppearance.field_a.drawString(he.field_b[var10Lifetime1], 32 + (4 + (var12 + 4)), 362, 16777215, -1);
         }
     }
 
@@ -1272,7 +1272,7 @@ final class GameSession {
           this.field_J.configureCurrentStage(12631, false);
           if (this.field_o == 0 &&
             12 >= this.field_J.field_o) {
-            di.a(-30867, 242, 13);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 242, 13);
           }
         }
         if (this.field_x.field_a < 2) {
@@ -1362,11 +1362,11 @@ final class GameSession {
         }
         if (this.field_J.field_o >= 2 &&
           0 == this.field_j) {
-          di.a(-30867, 244, 11);
+          NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 244, 11);
         }
         if (this.field_J.field_o >= 3 &&
           this.field_c == 0) {
-          di.a(param0 ^ -30867, 243, 12);
+          NineSliceAndAchievementSupport.recordAchievementUnlock(param0 ^ -30867, 243, 12);
         }
         if (this.field_u.beginForward(102) != null) {
           this.field_G = this.field_G + 1;

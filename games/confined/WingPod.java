@@ -45,7 +45,7 @@ final class WingPod extends MovingTunnelEntity {
         if (this.field_N) {
           return;
         }
-        this.a(512, true, param1, (byte) 44, di.field_d, this.field_A.field_B.field_jb, param3, param4, param0, this.field_U);
+        this.a(512, true, param1, (byte) 44, NineSliceAndAchievementSupport.field_d, this.field_A.field_B.field_jb, param3, param4, param0, this.field_U);
         if (param2 >= -5) {
           return;
         }
@@ -243,7 +243,7 @@ final class WingPod extends MovingTunnelEntity {
         ka var2 = this.a((byte) -116, MouseWheelInput.field_a, 2.0);
         var2.field_M.field_w = this.field_C * 4.0;
         this.field_A.field_B.field_Nb[this.field_bb] = null;
-        kc.a(db.field_u, (TunnelEntity) (this), param0 - 26281, false);
+        UiTheme.queueEntityHudMessage(db.field_u, (TunnelEntity) (this), param0 - 26281, false);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

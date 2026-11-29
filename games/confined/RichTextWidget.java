@@ -247,7 +247,7 @@ class RichTextWidget extends InteractiveWidget {
         int stackIn_38_0 = 0;
         String stackIn_38_1 = null;
         boolean stackIn_39_2 = false;
-        ji stackIn_43_0 = null;
+        NineSliceFrame stackIn_43_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -258,7 +258,7 @@ class RichTextWidget extends InteractiveWidget {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        ji var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -335,7 +335,7 @@ class RichTextWidget extends InteractiveWidget {
               }
               var9 = stackIn_43_0;
               if (var9 != null) {
-                var9.a(var1_int, -GameEffectAndFrameSupport.field_g + var8Lifetime1, (byte) 103, (SocketConnector.field_d << 1) + af.field_Z, (GameEffectAndFrameSupport.field_g << 1) + var7Lifetime1);
+                var9.drawFrame(var1_int, -GameEffectAndFrameSupport.field_g + var8Lifetime1, (byte) 103, (SocketConnector.field_d << 1) + af.field_Z, (GameEffectAndFrameSupport.field_g << 1) + var7Lifetime1);
               }
               var1_int = var1_int + SocketConnector.field_d;
             }

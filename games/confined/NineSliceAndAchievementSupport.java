@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di {
+final class NineSliceAndAchievementSupport {
     static String[] field_g;
     static String field_e;
     static PcmSample field_a;
@@ -10,12 +10,12 @@ final class di {
     static MeshData field_d;
     static String field_f;
 
-    public static void a(int param0) {
+    public static void clearFrameAndAchievementStatics(int param0) {
         field_d = null;
         field_b = null;
         if (param0 != 0) {
           RgbSprite[] var2 = (RgbSprite[]) null;
-          di.a(100, (RgbSprite[]) null, (byte) 46, 121, -125, -36);
+          NineSliceAndAchievementSupport.drawNineSliceFrame(100, (RgbSprite[]) null, (byte) 46, 121, -125, -36);
         }
         field_g = null;
         field_c = null;
@@ -24,7 +24,7 @@ final class di {
         field_e = null;
     }
 
-    final static void a(int param0, RgbSprite[] param1, byte param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, RgbSprite[] param1, byte param2, int param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
@@ -92,7 +92,7 @@ final class di {
             var12 = var6_int + param3;
             if (param2 >= -23) {
               var23 = (RgbSprite[]) null;
-              di.a(-48, (RgbSprite[]) null, (byte) 113, -19, 53, -112);
+              NineSliceAndAchievementSupport.drawNineSliceFrame(-48, (RgbSprite[]) null, (byte) 113, -19, 53, -112);
             }
             var13 = var10 - var7;
             var14 = var8 + param5;
@@ -192,17 +192,17 @@ final class di {
         }
     }
 
-    final static String a(boolean param0) {
+    final static String getLocalDisplayNameOrEmpty(boolean param0) {
         if (null == ConfirmedEmailAvailabilityValidator.field_m) {
           return "";
         }
         if (!param0) {
-          di.a(88);
+          NineSliceAndAchievementSupport.clearFrameAndAchievementStatics(88);
         }
         return ConfirmedEmailAvailabilityValidator.field_m;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void recordAchievementUnlock(int param0, int param1, int param2) {
         if ((1 << param2 & NetworkGameClient.field_o) != 0) {
           return;
         }

@@ -167,7 +167,7 @@ final class AnimatedStoryPanel {
                                           }
                                         }
                                         if (decompiledFrameRemainder0) {
-                                          var18 = ij.splitOnCharacter(0, '#', qh.field_z);
+                                          var18 = ij.splitOnCharacter(0, '#', StatefulWidgetStyle.field_z);
                                           this.layoutPairedStoryTextColumns(50, var18[0], (String) null, 4, var18[1], 0, (String) null, 0, (String) null, false, (String) null, 0, 0, 320, 0);
                                           this.configureStoryIllustration(0, 500, (RgbSprite) null, 0, 0);
                                           decompiledFrameRemainder0 = (var5 != 0);

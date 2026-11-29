@@ -35,7 +35,7 @@ final class ViewportSizingController {
     final static String getActiveLoginName(int param0) {
         int var1 = -102 % ((-82 - param0) / 41);
         if (ModalDialog.field_Q == ValidatedTextField.field_fb) {
-          return kc.field_n;
+          return UiTheme.field_n;
         }
         return LightningArc.field_gb;
     }

@@ -5,10 +5,10 @@ final class FullscreenNoticeType {
     static int field_e;
     static int[] field_a;
     static long field_c;
-    static kc field_b;
+    static UiTheme field_b;
     static String field_d;
 
-    final static RgbSprite a(int param0, ResourceArchive param1, int param2, boolean param3) {
+    final static RgbSprite loadFirstRgbSpriteById(int param0, ResourceArchive param1, int param2, boolean param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         RgbSprite stackIn_6_0 = null;
@@ -22,7 +22,7 @@ final class FullscreenNoticeType {
             return (RgbSprite) (stackIn_2_0);
           }
           if (param3) {
-            field_b = (kc) null;
+            field_b = (UiTheme) null;
           }
           stackIn_6_0 = QuickChatPhraseArchive.buildFirstDecodedRgbSprite(255);
           return stackIn_6_0;
@@ -52,7 +52,7 @@ final class FullscreenNoticeType {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(pn.a(var2, (byte) -33, param0), "_top");
+              param0.getAppletContext().showDocument(WidgetAppearance.applyAppletContextToUrl(var2, (byte) -33, param0), "_top");
               if (param1) {
                 return;
               }

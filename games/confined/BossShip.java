@@ -405,22 +405,22 @@ final class BossShip extends EnemyShip {
           this.field_A.addScore((byte) 50, 5000);
           this.field_A.field_J.field_j = true;
           if (this.field_A.field_J.field_o == 3) {
-            di.a(param0 ^ -22261, 255, 0);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(param0 ^ -22261, 255, 0);
           }
           if (7 == this.field_A.field_J.field_o) {
-            di.a(-30867, 254, 1);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 254, 1);
           }
           if (this.field_A.field_J.field_o == 11) {
-            di.a(param0 - 42745, 253, 2);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 42745, 253, 2);
           }
           if (this.field_A.field_J.field_o == 15) {
-            di.a(-30867, 252, 3);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 252, 3);
           }
           if (this.field_A.field_J.field_o == 19) {
-            di.a(-30867, 251, 4);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 251, 4);
           }
           if (this.field_A.field_J.field_o == 24) {
-            di.a(param0 ^ -22261, 250, 5);
+            NineSliceAndAchievementSupport.recordAchievementUnlock(param0 ^ -22261, 250, 5);
           }
           return;
         }
@@ -558,7 +558,7 @@ final class BossShip extends EnemyShip {
                 this.field_S = true;
               } else {
                 if (!this.field_A.field_B.field_X) {
-                  di.a(-30867, 241, 14);
+                  NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 241, 14);
                 }
                 this.advanceBossCombatPhase(true, param1);
               }
@@ -578,10 +578,10 @@ final class BossShip extends EnemyShip {
             for (var12 = 0; vl.field_c[this.field_Zb].length > var12; var12 += 3) {
               this.a(false, var21, var12, vl.field_c[this.field_Zb]);
               this.field_ib.field_t = rn.field_c;
-              this.field_ib.field_o = ud.field_o;
+              this.field_ib.field_o = RasterStateSnapshot.field_o;
               this.field_ib.field_p = ProgressMessageDialog.field_sb;
               var13 = this.field_ic[var12 / 3];
-              var13.configureStraightBeam(ud.field_o, 16744512, this.field_bc[2 + var12], 0.5, 1.0, ProgressMessageDialog.field_sb, rn.field_c, this.field_bc[var12], false, this.field_bc[1 + var12]);
+              var13.configureStraightBeam(RasterStateSnapshot.field_o, 16744512, this.field_bc[2 + var12], 0.5, 1.0, ProgressMessageDialog.field_sb, rn.field_c, this.field_bc[var12], false, this.field_bc[1 + var12]);
               this.field_A.field_b.addLast((IntrusiveNode) (var13), (byte) 123);
             }
           }

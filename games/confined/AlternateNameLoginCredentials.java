@@ -47,23 +47,23 @@ final class AlternateNameLoginCredentials extends EncodedNameLoginCredentials {
     }
 
     final static void pushRasterState(int param0) {
-        ud var1 = null;
-        ud var1Lifetime1;
+        RasterStateSnapshot var1 = null;
+        RasterStateSnapshot var1Lifetime1;
         if (param0 == 128) {
-          var1 = (ud) (SoundCache.field_d.removeLast((byte) 87));
+          var1 = (RasterStateSnapshot) (SoundCache.field_d.removeLast((byte) 87));
           if (var1 == null) {
-            var1 = new ud();
+            var1 = new RasterStateSnapshot();
           }
-          var1.a(SoftwareRasterizer.field_c, SoftwareRasterizer.field_l, (byte) 90, SoftwareRasterizer.field_b, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h);
+          var1.captureRasterState(SoftwareRasterizer.field_c, SoftwareRasterizer.field_l, (byte) 90, SoftwareRasterizer.field_b, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h);
           AccountRequestState.field_b.addLast((IntrusiveNode) (var1), (byte) 114);
           return;
         }
         field_m = (String) null;
-        var1Lifetime1 = (ud) (SoundCache.field_d.removeLast((byte) 87));
+        var1Lifetime1 = (RasterStateSnapshot) (SoundCache.field_d.removeLast((byte) 87));
         if (var1Lifetime1 == null) {
-          var1Lifetime1 = new ud();
+          var1Lifetime1 = new RasterStateSnapshot();
         }
-        var1Lifetime1.a(SoftwareRasterizer.field_c, SoftwareRasterizer.field_l, (byte) 90, SoftwareRasterizer.field_b, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h);
+        var1Lifetime1.captureRasterState(SoftwareRasterizer.field_c, SoftwareRasterizer.field_l, (byte) 90, SoftwareRasterizer.field_b, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h);
         AccountRequestState.field_b.addLast((IntrusiveNode) (var1Lifetime1), (byte) 114);
     }
 

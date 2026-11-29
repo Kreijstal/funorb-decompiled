@@ -58,8 +58,8 @@ final class ih {
         if (param4 < 40) {
           field_c = (String) null;
         }
-        var9.addOption((byte) -117, new GameMenuOption(16, ValidationStatusIcon.field_Q, pn.field_a));
-        var9.addOption((byte) -87, new GameMenuOption(17, nh.field_a, pn.field_a));
+        var9.addOption((byte) -117, new GameMenuOption(16, ValidationStatusIcon.field_Q, WidgetAppearance.field_a));
+        var9.addOption((byte) -87, new GameMenuOption(17, nh.field_a, WidgetAppearance.field_a));
         var8.field_h[0].field_b = 150;
         var8.field_h[0].field_j = 320 - var8.field_h[0].field_f / 2;
         var8.field_h[1].field_b = 250;
@@ -70,19 +70,19 @@ final class ih {
         if (var7 > var6) {
           var6 = var7;
         }
-        var7Lifetime1 = pn.field_a.stringWidth(p.field_b);
+        var7Lifetime1 = WidgetAppearance.field_a.stringWidth(p.field_b);
         if (var7Lifetime1 > var6) {
           var6 = var7Lifetime1;
         }
-        var7Lifetime2 = pn.field_a.stringWidth(fb.a(param2, param3, 0, param0));
+        var7Lifetime2 = WidgetAppearance.field_a.stringWidth(fb.a(param2, param3, 0, param0));
         if (var6 < var7Lifetime2) {
           var6 = var7Lifetime2;
         }
-        var7Lifetime3 = pn.field_a.stringWidth(ConfirmedEmailAvailabilityValidator.a(param3, param0, 2, param2));
+        var7Lifetime3 = WidgetAppearance.field_a.stringWidth(ConfirmedEmailAvailabilityValidator.a(param3, param0, 2, param2));
         if (var7Lifetime3 > var6) {
           var6 = var7Lifetime3;
         }
-        var7Lifetime4 = pn.field_a.stringWidth(AcceleratingProjectile.a(param0, param3, -108, param2));
+        var7Lifetime4 = WidgetAppearance.field_a.stringWidth(AcceleratingProjectile.a(param0, param3, -108, param2));
         if (var6 < var7Lifetime4) {
           var6 = var7Lifetime4;
         }

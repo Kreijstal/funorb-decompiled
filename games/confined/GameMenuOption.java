@@ -15,7 +15,7 @@ final class GameMenuOption {
 
     final static void continueAsGuest(int param0) {
         AccountTextValue.showProgressNotice(0);
-        DefaultTextWidgetRenderer.a((byte) -117, 4);
+        DefaultTextWidgetRenderer.setPendingAccountAction((byte) -117, 4);
         if (param0 != 1849965346) {
           GameMenuOption.releaseLoadingBarResources(51);
         }

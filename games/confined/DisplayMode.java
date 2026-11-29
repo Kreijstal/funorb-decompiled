@@ -16,7 +16,7 @@ final class DisplayMode {
     static int field_f;
     static double[][] field_a;
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, boolean param5, PlatformTaskDispatcher param6, int param7, boolean param8, long param9, int param10, int param11, int param12, int param13) {
+    final static void initializeGameConnectionState(int param0, String param1, int param2, int param3, int param4, boolean param5, PlatformTaskDispatcher param6, int param7, boolean param8, long param9, int param10, int param11, int param12, int param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -78,10 +78,10 @@ final class DisplayMode {
         }
     }
 
-    final static kc a(int param0) {
+    final static UiTheme getSharedUiTheme(int param0) {
         if (FullscreenNoticeType.field_b == null) {
-          FullscreenNoticeType.field_b = new kc();
-          FullscreenNoticeType.field_b.a(false, HomingMissile.field_cb);
+          FullscreenNoticeType.field_b = new UiTheme();
+          FullscreenNoticeType.field_b.buildDefaultWidgetStyles(false, HomingMissile.field_cb);
           FullscreenNoticeType.field_b.field_e = 0;
           FullscreenNoticeType.field_b.field_c = 14;
           FullscreenNoticeType.field_b.field_l = 4;

@@ -58,10 +58,10 @@ final class RememberedLoginMethod {
         if (DampedProjectile.field_R) {
           return null;
         }
-        if (kc.field_t > LightningArc.field_qb) {
+        if (UiTheme.field_t > LightningArc.field_qb) {
           return null;
         }
-        if (!(LightningArc.field_qb >= kc.field_t + LightningArc.field_nb)) {
+        if (!(LightningArc.field_qb >= UiTheme.field_t + LightningArc.field_nb)) {
           return DefaultTextWidgetRenderer.field_o;
         }
         return null;

@@ -183,8 +183,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           if (null == ProgressSubmissionRequest.field_o) {
             if (ValidatedTextField.field_cb == null) {
-              if (kc.field_d != null) {
-                var2 = kc.field_d;
+              if (UiTheme.field_d != null) {
+                var2 = UiTheme.field_d;
                 if (var4 != 0) {
                   var2 = rj.field_e;
                   var2 = ValidatedTextField.field_cb;
@@ -272,9 +272,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
-          if (null != kc.field_d &&
-            this != kc.field_d) {
-            stackIn_10_0 = kc.field_d.getParameter(param0);
+          if (null != UiTheme.field_d &&
+            this != UiTheme.field_d) {
+            stackIn_10_0 = UiTheme.field_d.getParameter(param0);
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getParameter(param0);
@@ -374,9 +374,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (null != kc.field_d &&
-            kc.field_d != this) {
-            stackIn_10_0 = kc.field_d.getAppletContext();
+          if (null != UiTheme.field_d &&
+            UiTheme.field_d != this) {
+            stackIn_10_0 = UiTheme.field_d.getAppletContext();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getAppletContext();
@@ -393,9 +393,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         if (ValidatedTextField.field_cb != null) {
           return null;
         }
-        if (null != kc.field_d &&
-          kc.field_d != this) {
-          return kc.field_d.getCodeBase();
+        if (null != UiTheme.field_d &&
+          UiTheme.field_d != this) {
+          return UiTheme.field_d.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -506,8 +506,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               if (decompiledFrameRemainder3) {
                 var1 = rj.field_e;
-                if (kc.field_d != null) {
-                  var1 = kc.field_d;
+                if (UiTheme.field_d != null) {
+                  var1 = UiTheme.field_d;
                 }
                 var2_ref = PlatformTaskDispatcher.field_r;
                 if (null != var2_ref) {
@@ -580,9 +580,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }
-          if (null != kc.field_d &&
-            this != kc.field_d) {
-            stackIn_12_0 = kc.field_d.getDocumentBase();
+          if (null != UiTheme.field_d &&
+            this != UiTheme.field_d) {
+            stackIn_12_0 = UiTheme.field_d.getDocumentBase();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getDocumentBase();
@@ -601,7 +601,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          kc.field_d = param0;
+          UiTheme.field_d = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -731,7 +731,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 field_d = (String) null;
               }
               DefaultTextWidgetRenderer.field_c = 0;
-              kc.field_k = EmailLoginCredentials.getActiveApplet(false);
+              UiTheme.field_k = EmailLoginCredentials.getActiveApplet(false);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param6, param4, true);
               ki.field_d = dupTemp$0;
               hh.field_c = dupTemp$0;
@@ -888,8 +888,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
             Quaternion.field_b = true;
           }
-          if (null != kc.field_d) {
-            kc.field_d.destroy();
+          if (null != UiTheme.field_d) {
+            UiTheme.field_d.destroy();
           }
           try {
             this.disposeClient(param0 ^ -6098);

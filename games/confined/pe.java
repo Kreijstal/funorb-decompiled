@@ -89,7 +89,7 @@ final class pe extends IntrusiveNode {
               if (param0 > -47) {
                 pe.b(106);
               }
-              param1.getAppletContext().showDocument(pn.a(var2, (byte) -33, param1), "_top");
+              param1.getAppletContext().showDocument(WidgetAppearance.applyAppletContextToUrl(var2, (byte) -33, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -165,7 +165,7 @@ final class pe extends IntrusiveNode {
           var2_long = ri.correctedCurrentTimeMillis(-3);
           if (ArchiveProvider.field_b != 0 &&
             GuestPlayConfirmationForm.field_S < 0) {
-            var4_ref_hc = (DelayedServerPacket) (qh.field_w.beginForward(-121));
+            var4_ref_hc = (DelayedServerPacket) (StatefulWidgetStyle.field_w.beginForward(-121));
             if (var4_ref_hc != null &&
               var4_ref_hc.field_r < var2_long) {
               var4_ref_hc.unlink(true);
@@ -227,7 +227,7 @@ final class pe extends IntrusiveNode {
             for (var6 = 0; var6 < EncodedNameLoginCredentials.field_i; var6++) {
               var5.field_q[var6] = e.field_c.payload[var6];
             }
-            qh.field_w.addLast((IntrusiveNode) (var5), (byte) -93);
+            StatefulWidgetStyle.field_w.addLast((IntrusiveNode) (var5), (byte) -93);
             GuestPlayConfirmationForm.field_S = -1;
             stackIn_18_0 = GuestPlayConfirmationForm.field_S;
           }

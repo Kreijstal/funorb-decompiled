@@ -18,20 +18,20 @@ final class EmailFormatValidator extends TextFieldValidator {
         var7.field_l = param3;
         int var5 = 20 + (var7.field_c + var7.field_b);
         if (CachedArchiveSource.a(true)) {
-          var8 = new GameMenuOption(16, ValidationStatusIcon.field_Q, pn.field_a);
+          var8 = new GameMenuOption(16, ValidationStatusIcon.field_Q, WidgetAppearance.field_a);
           var8.field_j = 320 - var8.field_f / 2;
           var8.field_b = var5;
           var7.addOption((byte) -61, var8);
           var5 += 40;
         }
         if (bj.field_m) {
-          var9 = new GameMenuOption(11, rn.field_d, pn.field_a);
+          var9 = new GameMenuOption(11, rn.field_d, WidgetAppearance.field_a);
           var9.field_b = var5;
           var9.field_j = 320 - var9.field_f / 2;
           var5 += 40;
           var7.addOption((byte) -120, var9);
         }
-        GameMenuOption var10 = new GameMenuOption(14, fl.field_b, pn.field_a);
+        GameMenuOption var10 = new GameMenuOption(14, fl.field_b, WidgetAppearance.field_a);
         var10.field_j = -(var10.field_f / 2) + param0;
         var10.field_b = var5;
         var7.addOption((byte) -111, var10);

@@ -5,7 +5,7 @@ final class aa {
     static RgbSprite[] field_b;
     static String field_a;
 
-    final static void a(boolean param0) {
+    final static void queueStartupResourceArchives(boolean param0) {
         if (null != UiWidget.field_u) {
           RichTextLayout.loadLocalizedGameText(!param0 ? true : false, UiWidget.field_u);
           UiWidget.field_u = null;
@@ -35,7 +35,7 @@ final class aa {
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, PrimaryNodeDeque.field_b, uc.field_cb, ResizableModalDialog.field_bb);
     }
 
-    final static AccountTextValue a(byte param0) {
+    final static AccountTextValue getAccountNameRequestValue(byte param0) {
         int var1 = 106 % ((-44 - param0) / 58);
         return new AccountTextValue(AccountNameAndFrameSupport.getAccountNameText(1), fa.a((byte) -69));
     }
@@ -48,7 +48,7 @@ final class aa {
         field_b = null;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void openLoginDialog(byte param0, boolean param1) {
         if (param0 >= -98) {
           field_a = (String) null;
           GrowableIntArray.showLoginDialog(-78, param1, false);

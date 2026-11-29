@@ -16,13 +16,13 @@ final class OverlayStateSupport {
     }
 
     final static void resetOverlayState(boolean param0) {
-        kc.field_o = false;
+        UiTheme.field_o = false;
         KeyboardInput.field_a = null;
         bj.field_m = param0 ? true : false;
         Quaternion.field_e = null;
         EmailValidationError.field_b = null;
         IntrusiveNodeHashTable.field_k = false;
-        ji.field_e = null;
+        NineSliceFrame.field_e = null;
         ByteStorage.field_e = false;
         hh.field_d = null;
         ValidationStatusWidget.field_X = 0;

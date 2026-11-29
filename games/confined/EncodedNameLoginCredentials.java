@@ -248,7 +248,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static void configureAccountDialogTheme(BitmapFont param0, ji param1, int param2, int param3, int param4, int param5, int param6, int param7, ji param8, int param9, int param10, int param11, int param12, ji param13, int param14, int param15, int param16, BitmapFont param17, int param18, int param19, int param20) {
+    final static void configureAccountDialogTheme(BitmapFont param0, NineSliceFrame param1, int param2, int param3, int param4, int param5, int param6, int param7, NineSliceFrame param8, int param9, int param10, int param11, int param12, NineSliceFrame param13, int param14, int param15, int param16, BitmapFont param17, int param18, int param19, int param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -266,10 +266,10 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         try {
           nl.a(param0, param7, param17, 2);
           ue.a(param5, param11, param2, param9, 243);
-          ud.a(param15, (byte) -12, param18);
+          RasterStateSnapshot.setAccountDialogCenter(param15, (byte) -12, param18);
           var21_int = -30 % ((-19 - param12) / 55);
           SecondaryNodeHashTable.configureMenuFrameStyles(param13, (byte) -71, param8, param16, param10, param14);
-          kc.a(13421772, param3, param1, param20);
+          UiTheme.configureNoticeFrameStyle(13421772, param3, param1, param20);
           SingleChildWidgetContainer.a(param19, (byte) -18, param6, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -313,7 +313,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
     public static void clearEncodedNameLoginStatics(int param0) {
         if (param0 != -12875) {
           BitmapFont var2 = (BitmapFont) null;
-          EncodedNameLoginCredentials.configureAccountDialogTheme((BitmapFont) null, (ji) null, -92, 60, -114, 84, 108, 23, (ji) null, 15, -93, 33, 98, (ji) null, 19, 105, -6, (BitmapFont) null, -59, -38, -101);
+          EncodedNameLoginCredentials.configureAccountDialogTheme((BitmapFont) null, (NineSliceFrame) null, -92, 60, -114, 84, 108, 23, (NineSliceFrame) null, 15, -93, 33, 98, (NineSliceFrame) null, 19, 105, -6, (BitmapFont) null, -59, -38, -101);
         }
         field_g = null;
     }
