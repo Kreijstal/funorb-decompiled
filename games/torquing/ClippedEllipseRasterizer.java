@@ -64,8 +64,8 @@ final class ClippedEllipseRasterizer {
           var19 = var16 * (1 + var6_int);
           if (Bzip2State.field_q <= param4 &&
             param4 <= LevelCompletionUpdate.field_p) {
-            var22 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param2 + param1, 88);
-            var23 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - param2, 89);
+            var22 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param2 + param1, 88);
+            var23 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - param2, 89);
             IndexedSpriteLayer.fillShapeSpan(var23, (byte) -91, param0, ShapeRasterState.field_a[param4], var22);
           }
           var20 = (var7 - 1) * var15;
@@ -102,8 +102,8 @@ final class ClippedEllipseRasterizer {
             if (LevelCompletionUpdate.field_p < var22Lifetime1) {
               continue;
             }
-            var24 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var6_int + param1, 112);
-            var25 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -var6_int + param1, 94);
+            var24 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var6_int + param1, 112);
+            var25 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -var6_int + param1, 94);
             if (Bzip2State.field_q <= var22Lifetime1) {
               IndexedSpriteLayer.fillShapeSpan(var25, (byte) -91, param0, ShapeRasterState.field_a[var22Lifetime1], var24);
             }

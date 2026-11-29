@@ -289,8 +289,8 @@ final class WidgetVisualStyle {
           var6 = param4;
           var7 = -param4;
           var8 = -1;
-          var9 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 + param4, 119);
-          var10 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param4 + param1, 94);
+          var9 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 + param4, 119);
+          var10 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param4 + param1, 94);
           IndexedSpriteLayer.fillShapeSpan(var10, (byte) 74, param2, ShapeRasterState.field_a[param0], var9);
           while (var6 > var5_int) {
             var8 += 2;
@@ -302,8 +302,8 @@ final class WidgetVisualStyle {
               var12 = param0 + var6;
               if (var12 >= Bzip2State.field_q &&
                 var11 <= LevelCompletionUpdate.field_p) {
-                var13 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 + var5_int, param3 ^ 29);
-                var14 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - var5_int, 92);
+                var13 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 + var5_int, param3 ^ 29);
+                var14 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - var5_int, 92);
                 if (var12 <= LevelCompletionUpdate.field_p) {
                   IndexedSpriteLayer.fillShapeSpan(var14, (byte) -96, param2, ShapeRasterState.field_a[var12], var13);
                 }
@@ -321,8 +321,8 @@ final class WidgetVisualStyle {
             if (LevelCompletionUpdate.field_p < var11Lifetime1) {
               continue;
             }
-            var13Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var6 + param1, param3 ^ 59);
-            var14Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - var6, 100);
+            var13Lifetime1 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var6 + param1, param3 ^ 59);
+            var14Lifetime1 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - var6, 100);
             if (LevelCompletionUpdate.field_p >= var12Lifetime1) {
               IndexedSpriteLayer.fillShapeSpan(var14Lifetime1, (byte) -119, param2, ShapeRasterState.field_a[var12Lifetime1], var13Lifetime1);
             }

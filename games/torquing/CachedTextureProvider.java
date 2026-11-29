@@ -243,6 +243,6 @@ final class CachedTextureProvider extends ProceduralTextureArchive implements Te
     }
 
     static {
-        TextHotspotBounds.a(50, -128);
+        TextHotspotBounds.setBenefitsAnimationTiming(50, -128);
     }
 }

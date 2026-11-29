@@ -52,7 +52,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawShapeRectangleOutline(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var8;
         var8 = Torquing.field_u;
         if (RasterBuffer.field_e <= param6 &&
@@ -60,13 +60,13 @@ final class ProxyAuthenticationRequiredException extends IOException {
           Bzip2State.field_q <= param4 &&
           param1 <= LevelCompletionUpdate.field_p) {
           if (1 == param2) {
-            SecondaryNodeDequeIterator.a(param6, param0, param1, param3, true, param4);
+            SecondaryNodeDequeIterator.drawUnclippedThinRectangleOutline(param6, param0, param1, param3, true, param4);
           } else {
             InheritedWidgetStyle.drawUnclippedShapeRectangleOutline((byte) 72, param6, param2, param3, param4, param1, param0);
           }
         } else {
           if (param2 != 1) {
-            ThresholdTextureOperation.a(param0, param3, (byte) -115, param2, param4, param6, param1);
+            ThresholdTextureOperation.drawClippedThickRectangleOutline(param0, param3, (byte) -115, param2, param4, param6, param1);
           } else {
             ClientMusicState.drawClippedRectangleOutline(param4, (byte) -89, param3, param0, param6, param1);
           }
@@ -74,7 +74,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (param5 == -2910) {
           return;
         }
-        ProxyAuthenticationRequiredException.a(-31, 127, 39, -54, 93, 41, 35);
+        ProxyAuthenticationRequiredException.drawShapeRectangleOutline(-31, 127, 39, -54, 93, 41, 35);
     }
 
     static {

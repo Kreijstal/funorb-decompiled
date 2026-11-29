@@ -137,7 +137,7 @@ final class VertexMesh {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, byte param4) {
         int var7 = 0;
         int var8 = Torquing.field_u;
         int var6 = 85 % ((param4 + 41) / 63);

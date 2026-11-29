@@ -160,21 +160,21 @@ final class ProceduralTextureGraph extends DualLinkNode {
           ProceduralTextureGraph.clearStaticReferences(23);
         }
         if (param5 == param3) {
-          TiledSpriteTextureOperation.a(param1, param2, -123, param7, param6, param5, param0);
+          TiledSpriteTextureOperation.fillBorderedCircle(param1, param2, -123, param7, param6, param5, param0);
         } else {
           if (RasterBuffer.field_e > -param5 + param2) {
-            ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
+            ProceduralTextureArchive.fillClippedBorderedEllipse(param1, param0, param6, param7, param2, param5, 0, param3);
           } else {
             if (VoronoiTextureOperation.field_z < param2 + param5) {
-              ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
+              ProceduralTextureArchive.fillClippedBorderedEllipse(param1, param0, param6, param7, param2, param5, 0, param3);
             } else {
               if (Bzip2State.field_q > -param3 + param7) {
-                ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
+                ProceduralTextureArchive.fillClippedBorderedEllipse(param1, param0, param6, param7, param2, param5, 0, param3);
               } else {
                 if (param3 + param7 > LevelCompletionUpdate.field_p) {
-                  ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
+                  ProceduralTextureArchive.fillClippedBorderedEllipse(param1, param0, param6, param7, param2, param5, 0, param3);
                 } else {
-                  DelayedIncomingPacket.a(param6, param0, param2, param5, param7, param1, -128, param3);
+                  DelayedIncomingPacket.fillUnclippedBorderedEllipse(param6, param0, param2, param5, param7, param1, -128, param3);
                 }
               }
             }

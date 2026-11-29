@@ -610,7 +610,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
           if (var45.field_i != null &&
             var45.field_M > 1) {
             var61 = var45.field_i;
-            EmailLoginCredentials.a(var61, ClippedEllipseRasterizer.field_f, 0, (byte) -122, 0);
+            EmailLoginCredentials.groupFaceIndicesByPriority(var61, ClippedEllipseRasterizer.field_f, 0, (byte) -122, 0);
           } else {
             ActiveSampleStreamNode.compactMeshFaceBuckets(1559487076);
           }

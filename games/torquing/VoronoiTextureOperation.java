@@ -409,11 +409,11 @@ final class VoronoiTextureOperation extends TextureOperation {
         }
     }
 
-    private final void b(int param0) {
+    private final void buildFeaturePointOffsets(int param0) {
         int var3 = 0;
         int var4 = Torquing.field_u;
         if (param0 <= 12) {
-          this.b(-97);
+          this.buildFeaturePointOffsets(-97);
         }
         Random var5 = new Random((long)this.field_x);
         Random var2 = var5;
@@ -446,8 +446,8 @@ final class VoronoiTextureOperation extends TextureOperation {
     }
 
     final void postDecode(byte param0) {
-        this.field_u = FullscreenStatusDialog.b(10758, this.field_x);
-        this.b(117);
+        this.field_u = FullscreenStatusDialog.getNoisePermutation(10758, this.field_x);
+        this.buildFeaturePointOffsets(117);
         if (param0 <= 123) {
           field_z = 44;
         }

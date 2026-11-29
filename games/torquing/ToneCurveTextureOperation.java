@@ -19,7 +19,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
         field_z = null;
     }
 
-    private final int[] b(int param0, int param1) {
+    private final int[] getCurveControlPoint(int param0, int param1) {
         if (param0 < 0) {
           return this.field_u;
         }
@@ -123,10 +123,10 @@ final class ToneCurveTextureOperation extends TextureOperation {
             }
             var22 = this.field_s[var3 - 1];
             var34 = this.field_s[var3];
-            var7 = this.b(var3 - 2, 257)[1];
+            var7 = this.getCurveControlPoint(var3 - 2, 257)[1];
             var8 = var22[1];
             var9 = var34[1];
-            var10 = this.b(1 + var3, 257)[1];
+            var10 = this.getCurveControlPoint(1 + var3, 257)[1];
             var11 = (var4 - var22[0] << 12) / (var34[0] - var22[0]);
             var12 = var11 * var11 >> 12;
             var13 = var8 - var7 - var9 + var10;

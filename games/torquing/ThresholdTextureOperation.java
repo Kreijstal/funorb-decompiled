@@ -9,7 +9,7 @@ final class ThresholdTextureOperation extends TextureOperation {
     static Sprite field_t;
     private int field_x;
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5, int param6) {
+    final static void drawClippedThickRectangleOutline(int param0, int param1, byte param2, int param3, int param4, int param5, int param6) {
         RuntimeException decompiledCaughtException = null;
         int var7_int = 0;
         RuntimeException var7 = null;
@@ -27,20 +27,20 @@ final class ThresholdTextureOperation extends TextureOperation {
         int var15Lifetime2;
         var17 = Torquing.field_u;
         try {
-          var11 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param4, 113);
-          var12 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6, 69);
-          var13 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param5, 96);
-          var14 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1, 113);
-          var7_int = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3 + param4, 99);
-          var8 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, -param3 + param6, 71);
+          var11 = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param4, 113);
+          var12 = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6, 69);
+          var13 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param5, 96);
+          var14 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1, 113);
+          var7_int = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3 + param4, 99);
+          var8 = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, -param3 + param6, 71);
           for (var15 = var11; var7_int > var15; var15++) {
             IndexedSpriteLayer.fillShapeSpan(var13, (byte) -92, param0, ShapeRasterState.field_a[var15], var14);
           }
           for (var15Lifetime1 = var12; var8 < var15Lifetime1; var15Lifetime1--) {
             IndexedSpriteLayer.fillShapeSpan(var13, (byte) 90, param0, ShapeRasterState.field_a[var15Lifetime1], var14);
           }
-          var9 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param5 + param3, 75);
-          var10 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param3 + param1, 119);
+          var9 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param5 + param3, 75);
+          var10 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param3 + param1, 119);
           for (var15Lifetime2 = var7_int; var15Lifetime2 <= var8; var15Lifetime2++) {
             var21 = ShapeRasterState.field_a[var15Lifetime2];
             IndexedSpriteLayer.fillShapeSpan(var13, (byte) -118, param0, var21, var9);
@@ -96,7 +96,7 @@ final class ThresholdTextureOperation extends TextureOperation {
         field_w = null;
         field_t = null;
         if (param0 < 68) {
-          ThresholdTextureOperation.a(124, 87, (byte) 71, 65, 68, 33, -72);
+          ThresholdTextureOperation.drawClippedThickRectangleOutline(124, 87, (byte) 71, 65, 68, 33, -72);
         }
         field_u = null;
     }
@@ -130,7 +130,7 @@ final class ThresholdTextureOperation extends TextureOperation {
             this.field_s = param0.readUnsignedShort(7088);
           }
           if (param1 != 35) {
-            ThresholdTextureOperation.a(57, -27, (byte) 70, -55, -8, -83, -31);
+            ThresholdTextureOperation.drawClippedThickRectangleOutline(57, -27, (byte) 70, -55, -8, -83, -31);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

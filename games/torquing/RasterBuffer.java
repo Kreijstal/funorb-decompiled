@@ -17,7 +17,7 @@ abstract class RasterBuffer {
           field_f = null;
           return;
         }
-        RasterBuffer.a(-77, 104, 51, -92, -88, -93, -3, -81, -109, 127);
+        RasterBuffer.drawClippedCubicCurve(-77, 104, 51, -92, -88, -93, -3, -81, -109, 127);
         field_f = null;
     }
 
@@ -32,7 +32,7 @@ abstract class RasterBuffer {
 
     abstract void initialize(java.awt.Component param0, byte param1, int param2, int param3);
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawClippedCubicCurve(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int var24 = 0;
         int var10_int = 0;
         int var11 = 0;
@@ -70,7 +70,7 @@ abstract class RasterBuffer {
             param7 == param1 &&
             param6 == param8 &&
             param0 == param2) {
-            MatchingFieldValidator.a(param4, param3, param7, param8, param2, false);
+            MatchingFieldValidator.drawClippedShapeLine(param4, param3, param7, param8, param2, false);
             return;
           }
           var10_int = param4;
@@ -98,7 +98,7 @@ abstract class RasterBuffer {
             var32 = var24 * var23;
             var33 = (var29 + (var27 + var31) >> 12) + param4;
             var34 = param7 + (var32 + (var30 + var28) >> 12);
-            MatchingFieldValidator.a(var10_int, param3, var11, var33, var34, false);
+            MatchingFieldValidator.drawClippedShapeLine(var10_int, param3, var11, var33, var34, false);
             var10_int = var33;
             var11 = var34;
           }

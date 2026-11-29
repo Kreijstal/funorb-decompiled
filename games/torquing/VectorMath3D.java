@@ -189,9 +189,9 @@ final class VectorMath3D {
         if (param0 == null) {
           param0 = new int[12];
         }
-        param1 = HashNoiseTextureOperation.e(2048, param1, -25034);
-        param2 = HashNoiseTextureOperation.e(2048, param2, -25034);
-        param3 = HashNoiseTextureOperation.e(2048, param3, -25034);
+        param1 = HashNoiseTextureOperation.positiveModulo(2048, param1, -25034);
+        param2 = HashNoiseTextureOperation.positiveModulo(2048, param2, -25034);
+        param3 = HashNoiseTextureOperation.positiveModulo(2048, param3, -25034);
         int var4 = TriangleRasterizer.field_l[param1];
         int var5 = TriangleRasterizer.field_o[param1];
         int var6 = TriangleRasterizer.field_l[param2];

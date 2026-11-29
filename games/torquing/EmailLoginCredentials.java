@@ -12,7 +12,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           param0.writePrefixedString(this.field_c, (byte) -72);
           if (param1 != -71) {
             int[] var4 = (int[]) null;
-            EmailLoginCredentials.a((byte[]) null, (int[]) null, -81, (byte) 58, -51);
+            EmailLoginCredentials.groupFaceIndicesByPriority((byte[]) null, (int[]) null, -81, (byte) 58, -51);
           }
           param0.writeBase38String((byte) -107, this.field_b);
         } catch (RuntimeException runtimeException) {
@@ -20,7 +20,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static void a(byte[] param0, int[] param1, int param2, byte param3, int param4) {
+    final static void groupFaceIndicesByPriority(byte[] param0, int[] param1, int param2, byte param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -93,7 +93,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           int[] var3 = (int[]) null;
-          EmailLoginCredentials.a((byte[]) null, (int[]) null, -108, (byte) -100, 71);
+          EmailLoginCredentials.groupFaceIndicesByPriority((byte[]) null, (int[]) null, -108, (byte) -100, 71);
         }
         return ResizableModalDialog.field_J;
     }

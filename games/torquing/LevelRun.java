@@ -1299,7 +1299,7 @@ final class LevelRun {
             var24 = var30;
             var10_ref_short__ = var24;
             var11_int = (short)(65535 & var30[0] + 1024);
-            ArrayBlockSupport.a(var10_ref_short__, 0, var30.length, (short) var11_int);
+            ArrayBlockSupport.fillShortSpan(var10_ref_short__, 0, var30.length, (short) var11_int);
             this.field_M = this.field_M ^ var11_int << 3;
             this.field_o = this.field_o ^ var11_int << 3;
           }

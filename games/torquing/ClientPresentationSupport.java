@@ -267,20 +267,20 @@ final class ClientPresentationSupport {
         int var16Lifetime2;
         var19 = Torquing.field_u;
         try {
-          var12 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6, 103);
-          var13 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3, 81);
-          var14 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0, 73);
-          var15 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param2, 113);
-          var8_int = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6 + param7, 103);
-          var9 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3 - param7, 111);
+          var12 = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6, 103);
+          var13 = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3, 81);
+          var14 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0, 73);
+          var15 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param2, 113);
+          var8_int = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6 + param7, 103);
+          var9 = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3 - param7, 111);
           for (var16 = var12; var8_int > var16; var16++) {
             IndexedSpriteLayer.fillShapeSpan(var14, (byte) -111, param1, ShapeRasterState.field_a[var16], var15);
           }
           for (var16Lifetime1 = var13; var9 < var16Lifetime1; var16Lifetime1--) {
             IndexedSpriteLayer.fillShapeSpan(var14, (byte) -108, param1, ShapeRasterState.field_a[var16Lifetime1], var15);
           }
-          var10 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0 + param7, 126);
-          var11 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param7 + param2, 76);
+          var10 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0 + param7, 126);
+          var11 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param7 + param2, 76);
           var16Lifetime2 = -88 / ((39 - param5) / 39);
           for (var17 = var8_int; var17 <= var9; var17++) {
             var23 = ShapeRasterState.field_a[var17];

@@ -55,7 +55,7 @@ abstract class TextureOperation extends IntrusiveNode {
         return this.field_m[param1].getMonochromeRow((byte) 98, param2);
     }
 
-    final static void a(int param0) {
+    final static void advanceIntroTransition(int param0) {
         int var2 = Torquing.field_u;
         int fieldTemp$0 = SocketJs5Transport.field_r + 1;
         SocketJs5Transport.field_r = SocketJs5Transport.field_r + 1;

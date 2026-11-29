@@ -37,7 +37,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         var1 = new Sprite[TriangleShadowMask.field_g];
         var2 = 0;
         if (!param0) {
-          TextHotspotBounds.a(-48, -115);
+          TextHotspotBounds.setBenefitsAnimationTiming(-48, -115);
         }
         while (TriangleShadowMask.field_g > var2) {
           var3 = PasswordValidator.field_o[var2] * MenuScreenState.field_b[var2];
@@ -73,7 +73,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         this.field_q = param3;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setBenefitsAnimationTiming(int param0, int param1) {
         CachedTextureProvider.field_k = (param0 << 16) / 150;
         if (param1 > -123) {
           return;

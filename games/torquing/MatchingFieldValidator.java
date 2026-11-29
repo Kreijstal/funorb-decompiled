@@ -122,7 +122,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    final static void drawClippedShapeLine(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         int var6;
         int var7;
         int var8;

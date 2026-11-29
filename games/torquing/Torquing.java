@@ -815,7 +815,7 @@ public final class Torquing extends NetworkGameClient {
             for (var4_intLifetime2 = 9; var4_intLifetime2 <= 16; var4_intLifetime2++) {
               MouseWheelInput.field_c[var4_intLifetime2].field_l.field_m = var3Lifetime1;
             }
-            ArrayBlockSupport.a(var3Lifetime1, 0, var3Lifetime1.length, (short) 960);
+            ArrayBlockSupport.fillShortSpan(var3Lifetime1, 0, var3Lifetime1.length, (short) 960);
             MembershipPriceTable.field_a = null;
             LruNodeCache.resetFrameTimingHistory(6639);
             return false;
@@ -1560,7 +1560,7 @@ public final class Torquing extends NetworkGameClient {
               }
             }
           } else {
-            TextureOperation.a(75);
+            TextureOperation.advanceIntroTransition(75);
             if (IntroAnimationState.field_b) {
               SpriteBase.field_h = -1;
             }
@@ -1625,7 +1625,7 @@ public final class Torquing extends NetworkGameClient {
         try {
           FrameTimingSupport.setTargetFrameRate(50, (byte) 44);
           IndexedSpriteFactory.a(50, (byte) 80);
-          TextHotspotBounds.a(50, -128);
+          TextHotspotBounds.setBenefitsAnimationTiming(50, -128);
           BufferedSocket.c(-101);
           SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[0], 0);
           var2_int = GzipDecompressor.field_b;

@@ -41,7 +41,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             return stackIn_8_0;
           }
           if (param0) {
-            TiledSpriteTextureOperation.a(-40, -69, -28, 124, -109, 120, -40);
+            TiledSpriteTextureOperation.fillBorderedCircle(-40, -69, -28, 124, -109, 120, -40);
           }
           for (var3 = 0; var3 < var2_int; var3++) {
             var4 = param1.charAt(var3);
@@ -80,7 +80,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         return ClientClock.correctedCurrentTimeMillis(-1) - RichTextWidget.field_C;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void fillBorderedCircle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7;
         if (-param5 + param1 >= RasterBuffer.field_e &&
           VoronoiTextureOperation.field_z >= param1 + param5 &&
@@ -88,7 +88,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
           param3 + param5 <= LevelCompletionUpdate.field_p) {
           MenuScreen.fillCircleWithBorder(param0, param1, param5, param6, param3, 15783, param4);
         } else {
-          RandomAccessCacheFile.a(-15788, param1, param3, param6, param5, param0, param4);
+          RandomAccessCacheFile.fillClippedBorderedCircle(-15788, param1, param3, param6, param5, param0, param4);
         }
         var7 = 124 / ((param2 + 16) / 61);
     }
@@ -371,8 +371,8 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
           var40.field_l.findOrAddVertex(60, -60, 0);
           var40.field_l.findOrAddVertex(-60, 60, 0);
           var40.field_l.findOrAddVertex(60, 60, 0);
-          CheckboxRenderer.a(3, (short) 0, 0, false, true, 1, 0, (short) -1, 2, var40);
-          CheckboxRenderer.a(1, (short) 0, 3, false, true, 2, 3, (short) -1, 1, var40);
+          CheckboxRenderer.addSubdividedMeshTriangle(3, (short) 0, 0, false, true, 1, 0, (short) -1, 2, var40);
+          CheckboxRenderer.addSubdividedMeshTriangle(1, (short) 0, 3, false, true, 2, 3, (short) -1, 1, var40);
           var9 = TriangleRasterizer.field_l[1664];
           var10 = TriangleRasterizer.field_o[1664];
           TriangleRasterizer.field_g = 40;

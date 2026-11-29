@@ -995,12 +995,12 @@ final class Level {
                         }
                         if (var23 != var25 &&
                           var24 != var26) {
-                          ReflectionCheckRequest.a(var3, -27226, 2);
+                          ReflectionCheckRequest.ensureMeshFaceCapacity(var3, -27226, 2);
                           var29.addFace(var25, var23, var24, (byte) 1, (byte) -1, (short) 17493, (short) -1);
                           var29.addFace(var24, var26, var25, (byte) 1, (byte) -1, (short) 17493, (short) -1);
                         } else {
                           if (var25 != var23) {
-                            ReflectionCheckRequest.a(var3, -27226, 1);
+                            ReflectionCheckRequest.ensureMeshFaceCapacity(var3, -27226, 1);
                             var29.addFace(var25, var23, var24, (byte) 1, (byte) -1, (short) 17493, (short) -1);
                           } else {
                             if (var24 == var26) {
@@ -1008,7 +1008,7 @@ final class Level {
                               var23 = var25;
                               continue;
                             }
-                            ReflectionCheckRequest.a(var3, -27226, 1);
+                            ReflectionCheckRequest.ensureMeshFaceCapacity(var3, -27226, 1);
                             var29.addFace(var23, var24, var26, (byte) 1, (byte) -1, (short) 17493, (short) -1);
                           }
                         }
@@ -1149,14 +1149,14 @@ final class Level {
                 if (param1 &&
                   this.field_x[var9][1 + var6] - this.field_x[var9 + 1][1 + var6] == this.field_x[var9][var6] - this.field_x[1 + var9][var6] &&
                   -this.field_x[1 + var9][var6 + 1] + this.field_x[var9 + 1][var6] == -this.field_x[var9][var6 + 1] + this.field_x[var9][var6]) {
-                  DefaultTextWidgetRenderer.a(var7, 5265, var10, var11, var8, var4, (short) var14, (short) var13, var12);
+                  DefaultTextWidgetRenderer.addSubdividedMeshQuad(var7, 5265, var10, var11, var8, var4, (short) var14, (short) var13, var12);
                 } else {
                   if (0 != (var6 + var9) % 2) {
-                    CheckboxRenderer.a(var12, (short) var13, 2, param1, true, var8, var7, (short) var14, var10, var4);
-                    CheckboxRenderer.a(var12, (short) var13, 1, param1, true, var10, var11, (short) var14, var8, var4);
+                    CheckboxRenderer.addSubdividedMeshTriangle(var12, (short) var13, 2, param1, true, var8, var7, (short) var14, var10, var4);
+                    CheckboxRenderer.addSubdividedMeshTriangle(var12, (short) var13, 1, param1, true, var10, var11, (short) var14, var8, var4);
                   } else {
-                    CheckboxRenderer.a(var12, (short) var13, 0, param1, true, var11, var8, (short) var14, var7, var4);
-                    CheckboxRenderer.a(var12, (short) var13, 3, param1, true, var7, var10, (short) var14, var11, var4);
+                    CheckboxRenderer.addSubdividedMeshTriangle(var12, (short) var13, 0, param1, true, var11, var8, (short) var14, var7, var4);
+                    CheckboxRenderer.addSubdividedMeshTriangle(var12, (short) var13, 3, param1, true, var7, var10, (short) var14, var11, var4);
                   }
                 }
                 var8 = var11;

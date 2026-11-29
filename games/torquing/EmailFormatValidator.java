@@ -5,7 +5,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     static String field_m;
     static PcmStreamMixer field_l;
 
-    final static void a(int param0, int param1) {
+    final static void setLogoPieceTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;

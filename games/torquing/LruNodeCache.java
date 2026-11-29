@@ -102,7 +102,7 @@ final class LruNodeCache {
         int var0 = 0;
         field_a = new int[4096];
         for (var0 = 0; 4096 > var0; var0++) {
-          field_a[var0] = RichTextLayout.a(45, var0);
+          field_a[var0] = RichTextLayout.quinticNoiseFade(45, var0);
         }
         field_e = 250;
         field_c = true;

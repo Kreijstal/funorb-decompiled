@@ -30,7 +30,7 @@ final class ConstantMonochromeTextureOperation extends TextureOperation {
         return var4Lifetime1;
     }
 
-    final static int[] a(int param0, int[] param1, int param2) {
+    final static int[] copyIntPrefix(int param0, int[] param1, int param2) {
         int[] var3 = null;
         RuntimeException var3_ref = null;
         int[] var4 = null;

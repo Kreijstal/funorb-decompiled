@@ -85,7 +85,7 @@ abstract class FrameTimer {
         return this.advanceTicks(param1, true);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void fillClippedShapeRectangle(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var10 = 0;
         int var6_int = 0;
         int var7 = 0;
@@ -96,10 +96,10 @@ abstract class FrameTimer {
         RuntimeException var6 = null;
         var11 = Torquing.field_u;
         try {
-          var6_int = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param4, 91);
-          var7 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param5, 97);
-          var8 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0, 81);
-          var9 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param3, 81);
+          var6_int = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param4, 91);
+          var7 = ModalDialogHost.clampInt(LevelCompletionUpdate.field_p, Bzip2State.field_q, param5, 97);
+          var8 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0, 81);
+          var9 = ModalDialogHost.clampInt(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param3, 81);
           if (param2 > -45) {
             field_c = (String) null;
           }

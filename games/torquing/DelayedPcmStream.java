@@ -66,27 +66,27 @@ final class DelayedPcmStream extends PcmStream {
         return null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void fillShapeRectangle(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param1 != 16011) {
           return;
         }
         if (param2 < RasterBuffer.field_e) {
-          FrameTimer.a(param2, param5, -126, param0, param3, param4);
+          FrameTimer.fillClippedShapeRectangle(param2, param5, -126, param0, param3, param4);
           return;
         }
         if (VoronoiTextureOperation.field_z < param0) {
-          FrameTimer.a(param2, param5, -126, param0, param3, param4);
+          FrameTimer.fillClippedShapeRectangle(param2, param5, -126, param0, param3, param4);
           return;
         }
         if (param3 < Bzip2State.field_q) {
-          FrameTimer.a(param2, param5, -126, param0, param3, param4);
+          FrameTimer.fillClippedShapeRectangle(param2, param5, -126, param0, param3, param4);
           return;
         }
         if (LevelCompletionUpdate.field_p >= param4) {
-          DualLinkNode.a(0, param4, param3, param5, param2, param0);
+          DualLinkNode.fillUnclippedShapeRectangle(0, param4, param3, param5, param2, param0);
           return;
         }
-        FrameTimer.a(param2, param5, -126, param0, param3, param4);
+        FrameTimer.fillClippedShapeRectangle(param2, param5, -126, param0, param3, param4);
     }
 
     final int getSchedulingCost() {

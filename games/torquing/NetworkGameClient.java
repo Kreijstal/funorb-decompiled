@@ -562,7 +562,7 @@ abstract class NetworkGameClient extends GameApplet {
                 discarded$5 = this.processAccountUiActions(false, false, true);
               }
             } else {
-              ArchiveConnectionSupport.a((byte) -3);
+              ArchiveConnectionSupport.advanceStartupLogoFrame((byte) -3);
             }
           }
         }

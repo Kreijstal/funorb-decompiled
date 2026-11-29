@@ -71,7 +71,7 @@ final class WavePatternTextureOperation extends TextureOperation {
         return var12;
     }
 
-    final static void a(MeshGeometry param0, int param1, int param2) {
+    final static void ensureTextureTriangleCapacity(MeshGeometry param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         byte[] var4 = null;

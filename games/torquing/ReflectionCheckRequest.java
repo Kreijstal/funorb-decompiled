@@ -15,7 +15,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     int[] field_t;
     int field_j;
 
-    final static void a(Model param0, int param1, int param2) {
+    final static void ensureMeshFaceCapacity(Model param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int[] var26 = null;

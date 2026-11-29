@@ -74,7 +74,7 @@ final class CheckboxRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, short param1, int param2, boolean param3, boolean param4, int param5, int param6, short param7, int param8, Model param9) {
+    final static void addSubdividedMeshTriangle(int param0, short param1, int param2, boolean param3, boolean param4, int param5, int param6, short param7, int param8, Model param9) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -137,12 +137,12 @@ final class CheckboxRenderer implements WidgetRenderer {
               if (var23 != 0) {
                 MeshVertexCapacitySupport.ensureMeshVertexCapacity(var30, -19729, 1);
                 var24 = var30.findOrAddVertex((var13 + var11) / 2, (var16 + var14) / 2, (var17 + var19) / 2);
-                CheckboxRenderer.a(param0, param1, param2, param3, true, param6, var24, param7, param5, param9);
-                CheckboxRenderer.a(param0, param1, -param2 + 3, param3, true, param8, var24, param7, param6, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, param6, var24, param7, param5, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, -param2 + 3, param3, true, param8, var24, param7, param6, param9);
               } else {
                 var24 = -1;
                 if ((2 & param0) != 0) {
-                  WavePatternTextureOperation.a(var30, 1, 0);
+                  WavePatternTextureOperation.ensureTextureTriangleCapacity(var30, 1, 0);
                   var25 = 415;
                   var26_int = 3680;
                   var27 = param2;
@@ -162,7 +162,7 @@ final class CheckboxRenderer implements WidgetRenderer {
                     var24 = MeshTextureMappingSupport.findOrAddTextureTriangle(param6, param8, var25, var30, var25, var26_int, var26_int, param5, var25, 1, var25);
                   }
                 }
-                ReflectionCheckRequest.a(param9, -27226, 1);
+                ReflectionCheckRequest.ensureMeshFaceCapacity(param9, -27226, 1);
                 var25 = var30.addFace(param5, param6, param8, (byte)(param0 & 1), (byte)(var24 >> 24), param1, param7);
                 var26 = param9.field_q;
                 if (var26 != null) {
@@ -178,11 +178,11 @@ final class CheckboxRenderer implements WidgetRenderer {
               if (var23 != 0) {
                 MeshVertexCapacitySupport.ensureMeshVertexCapacity(var30, -19729, 1);
                 var25 = var30.findOrAddVertex((var13 + var11) / 2, (var16 + var14) / 2, (var17 + var19) / 2);
-                CheckboxRenderer.a(param0, param1, param2, param3, true, var25, var24, param7, param8, param9);
-                DefaultTextWidgetRenderer.a(param6, 5265, var24, var25, param5, param9, param7, param1, param0);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, var25, var24, param7, param8, param9);
+                DefaultTextWidgetRenderer.addSubdividedMeshQuad(param6, 5265, var24, var25, param5, param9, param7, param1, param0);
               } else {
-                CheckboxRenderer.a(param0, param1, param2, param3, true, param5, param6, param7, var24, param9);
-                CheckboxRenderer.a(param0, param1, -param2 + 3, param3, param4, param5, var24, param7, param8, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, param5, param6, param7, var24, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, -param2 + 3, param3, param4, param5, var24, param7, param8, param9);
               }
             }
           } else {
@@ -190,27 +190,27 @@ final class CheckboxRenderer implements WidgetRenderer {
             var24 = var30.findOrAddVertex((var12 + var11) / 2, (var15 + var14) / 2, (var17 + var18) / 2);
             if (var22 == 0) {
               if (var23 == 0) {
-                CheckboxRenderer.a(param0, param1, param2, param3, true, param5, var24, param7, param8, param9);
-                CheckboxRenderer.a(param0, param1, -param2 + 3, param3, true, var24, param6, param7, param8, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, param5, var24, param7, param8, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, -param2 + 3, param3, true, var24, param6, param7, param8, param9);
               } else {
                 MeshVertexCapacitySupport.ensureMeshVertexCapacity(var30, -19729, 1);
                 var25 = var30.findOrAddVertex((var11 + var13) / 2, (var14 + var16) / 2, (var17 + var19) / 2);
-                CheckboxRenderer.a(param0, param1, param2, param3, true, param5, var24, param7, var25, param9);
-                DefaultTextWidgetRenderer.a(var25, 5265, var24, param6, param8, param9, param7, param1, param0);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, param5, var24, param7, var25, param9);
+                DefaultTextWidgetRenderer.addSubdividedMeshQuad(var25, 5265, var24, param6, param8, param9, param7, param1, param0);
               }
             } else {
               MeshVertexCapacitySupport.ensureMeshVertexCapacity(var30, -19729, 1);
               var25 = var30.findOrAddVertex((var13 + var12) / 2, (var15 + var16) / 2, (var19 + var18) / 2);
               if (var23 == 0) {
-                CheckboxRenderer.a(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
-                DefaultTextWidgetRenderer.a(var24, 5265, var25, param8, param5, param9, param7, param1, param0);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
+                DefaultTextWidgetRenderer.addSubdividedMeshQuad(var24, 5265, var25, param8, param5, param9, param7, param1, param0);
               } else {
                 MeshVertexCapacitySupport.ensureMeshVertexCapacity(var30, -19729, 1);
                 var26_int = var30.findOrAddVertex((var13 + var11) / 2, (var16 + var14) / 2, (var17 + var19) / 2);
-                CheckboxRenderer.a(param0, param1, param2, param3, param4, param5, var24, param7, var26_int, param9);
-                CheckboxRenderer.a(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
-                CheckboxRenderer.a(param0, param1, param2, param3, true, var25, param8, param7, var26_int, param9);
-                CheckboxRenderer.a(param0, param1, 3 - param2, param3, param4, var25, var26_int, param7, var24, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, param4, param5, var24, param7, var26_int, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, param2, param3, true, var25, param8, param7, var26_int, param9);
+                CheckboxRenderer.addSubdividedMeshTriangle(param0, param1, 3 - param2, param3, param4, var25, var26_int, param7, var24, param9);
               }
             }
           }

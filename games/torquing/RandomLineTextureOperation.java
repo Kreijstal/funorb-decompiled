@@ -24,7 +24,7 @@ final class RandomLineTextureOperation extends TextureOperation {
         this.field_w = 2000;
     }
 
-    final static void a(BitmapFont param0, int param1, int param2, String param3, TextLineMetrics param4) {
+    final static void computeCaretPositions(BitmapFont param0, int param1, int param2, String param3, TextLineMetrics param4) {
         int var7 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -295,7 +295,7 @@ final class RandomLineTextureOperation extends TextureOperation {
     final void postDecode(byte param0) {
         if (param0 < 123) {
           TextLineMetrics var3 = (TextLineMetrics) null;
-          RandomLineTextureOperation.a((BitmapFont) null, -27, 36, (String) null, (TextLineMetrics) null);
+          RandomLineTextureOperation.computeCaretPositions((BitmapFont) null, -27, 36, (String) null, (TextLineMetrics) null);
         }
         FixedPointTrigSupport.initializeTextureTrigTables(14837);
     }

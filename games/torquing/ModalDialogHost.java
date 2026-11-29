@@ -67,7 +67,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_C = (UiWidget) ((Object) this.getTopOpenDialog(0));
     }
 
-    final static int a(int param0, int param1, int param2, int param3) {
+    final static int clampInt(int param0, int param1, int param2, int param3) {
         if (param3 < 68) {
           return -102;
         }
@@ -77,7 +77,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     public static void h(byte param0) {
         field_H = null;
         if (param0 < 81) {
-          ModalDialogHost.a(3, -20, 23, 107);
+          ModalDialogHost.clampInt(3, -20, 23, 107);
         }
     }
 

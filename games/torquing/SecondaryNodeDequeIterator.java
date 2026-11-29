@@ -9,7 +9,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     private DualLinkNode field_c;
     private DualLinkNode field_b;
 
-    final static void a(byte param0, int param1, int[] param2) {
+    final static void reduceIntegerVector(byte param0, int param1, int[] param2) {
         int var3_int = 0;
         try {
           var3_int = DialogMessagePane.greatestCommonDivisor(param2[param1], (byte) -18, param2[param1 + 1]);
@@ -17,7 +17,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           param2[param1] = param2[param1] / var3_int;
           param2[1 + param1] = param2[1 + param1] / var3_int;
           if (param0 != 49) {
-            SecondaryNodeDequeIterator.a(-112, 3, 4, -83, true, -82);
+            SecondaryNodeDequeIterator.drawUnclippedThinRectangleOutline(-112, 3, 4, -83, true, -82);
           }
           param2[2 + param1] = param2[2 + param1] / var3_int;
         } catch (RuntimeException runtimeException) {
@@ -55,7 +55,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     public static void a(boolean param0) {
         field_d = null;
         if (!param0) {
-          SecondaryNodeDequeIterator.a(-30, 57, -96, -102, false, -105);
+          SecondaryNodeDequeIterator.drawUnclippedThinRectangleOutline(-30, 57, -96, -102, false, -105);
         }
     }
 
@@ -102,7 +102,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return var1;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5) {
+    final static void drawUnclippedThinRectangleOutline(int param0, int param1, int param2, int param3, boolean param4, int param5) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int var6_int = 0;

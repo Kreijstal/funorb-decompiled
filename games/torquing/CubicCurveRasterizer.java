@@ -38,22 +38,22 @@ final class CubicCurveRasterizer {
             Bzip2State.field_q <= param4 &&
             LevelCompletionUpdate.field_p >= param4) {
             if (param6 < Bzip2State.field_q) {
-              RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+              RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
             } else {
               if (LevelCompletionUpdate.field_p < param6) {
-                RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
               } else {
                 if (param7 < Bzip2State.field_q) {
-                  RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                  RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                 } else {
                   if (param7 > LevelCompletionUpdate.field_p) {
-                    RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                    RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                   } else {
                     if (param3 < Bzip2State.field_q) {
-                      RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                      RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                     } else {
                       if (LevelCompletionUpdate.field_p < param3) {
-                        RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                        RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                       } else {
                         IsaacPacketBuffer.drawUnclippedCubicCurve(param7, param3, 26905, param2, param5, param4, param9, param8, param6, param0);
                       }
@@ -64,57 +64,57 @@ final class CubicCurveRasterizer {
             }
             return;
           }
-          RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+          RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
           return;
         }
         CubicCurveRasterizer.clearStaticReferences((byte) 30);
         if (RasterBuffer.field_e > param2) {
-          RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+          RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
         } else {
           if (param2 > VoronoiTextureOperation.field_z) {
-            RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+            RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
           } else {
             if (RasterBuffer.field_e > param5) {
-              RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+              RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
             } else {
               if (VoronoiTextureOperation.field_z < param5) {
-                RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
               } else {
                 if (param9 < RasterBuffer.field_e) {
-                  RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                  RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                 } else {
                   if (VoronoiTextureOperation.field_z < param9) {
-                    RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                    RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                   } else {
                     if (RasterBuffer.field_e > param0) {
-                      RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                      RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                     } else {
                       if (VoronoiTextureOperation.field_z < param0) {
-                        RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                        RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                       } else {
                         if (Bzip2State.field_q > param4) {
-                          RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                          RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                         } else {
                           if (LevelCompletionUpdate.field_p < param4) {
-                            RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                            RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                           } else {
                             if (param6 < Bzip2State.field_q) {
-                              RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                              RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                             } else {
                               if (LevelCompletionUpdate.field_p < param6) {
-                                RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                                RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                               } else {
                                 if (param7 < Bzip2State.field_q) {
-                                  RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                                  RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                                 } else {
                                   if (param7 > LevelCompletionUpdate.field_p) {
-                                    RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                                    RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                                   } else {
                                     if (param3 < Bzip2State.field_q) {
-                                      RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                                      RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                                     } else {
                                       if (LevelCompletionUpdate.field_p < param3) {
-                                        RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
+                                        RasterBuffer.drawClippedCubicCurve(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                                       } else {
                                         IsaacPacketBuffer.drawUnclippedCubicCurve(param7, param3, 26905, param2, param5, param4, param9, param8, param6, param0);
                                       }

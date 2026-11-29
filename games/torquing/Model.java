@@ -27,15 +27,15 @@ final class Model extends IntrusiveNode {
           var5 = model.field_l;
           if (var5.field_M.length > var5.field_f) {
             var3 = var5.field_f;
-            var5.field_M = ConstantMonochromeTextureOperation.a(32681, var5.field_M, var3);
-            var5.field_B = ConstantMonochromeTextureOperation.a(32681, var5.field_B, var3);
-            var5.field_E = ConstantMonochromeTextureOperation.a(32681, var5.field_E, var3);
+            var5.field_M = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.field_M, var3);
+            var5.field_B = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.field_B, var3);
+            var5.field_E = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.field_E, var3);
           }
           if (var5.faceCount < var5.faceVertexA.length) {
             var3Lifetime1 = var5.faceCount;
-            var5.faceVertexA = ConstantMonochromeTextureOperation.a(32681, var5.faceVertexA, var3Lifetime1);
-            var5.faceVertexB = ConstantMonochromeTextureOperation.a(32681, var5.faceVertexB, var3Lifetime1);
-            var5.faceVertexC = ConstantMonochromeTextureOperation.a(32681, var5.faceVertexC, var3Lifetime1);
+            var5.faceVertexA = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.faceVertexA, var3Lifetime1);
+            var5.faceVertexB = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.faceVertexB, var3Lifetime1);
+            var5.faceVertexC = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.faceVertexC, var3Lifetime1);
             var5.field_j = ProgressMessageDialog.a(-6058, var5.field_j, 0, var3Lifetime1);
             if (null != var5.field_D) {
               var5.field_D = LevelFileLoadState.copyBytePrefix(var3Lifetime1, (byte) 127, var5.field_D);

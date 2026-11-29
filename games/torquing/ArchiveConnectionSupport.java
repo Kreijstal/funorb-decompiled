@@ -4,7 +4,7 @@
 final class ArchiveConnectionSupport {
     static String field_a;
 
-    final static void a(byte param0) {
+    final static void advanceStartupLogoFrame(byte param0) {
         if (SingleChildWidgetContainer.field_z == -PolygonShadowCaster.field_A + 0) {
           SingleChildWidgetContainer.field_z = SingleChildWidgetContainer.field_z + 1;
           if (param0 == -3) {

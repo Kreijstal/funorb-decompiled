@@ -16,7 +16,7 @@ final class HashNoiseTextureOperation extends TextureOperation {
         return LongArrayPoolEntry.field_k;
     }
 
-    final static int e(int param0, int param1, int param2) {
+    final static int positiveModulo(int param0, int param1, int param2) {
         if (param2 != -25034) {
           field_w = 5;
         }

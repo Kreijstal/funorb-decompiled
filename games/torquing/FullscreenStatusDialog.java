@@ -108,7 +108,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static byte[] b(int param0, int param1) {
+    final static byte[] getNoisePermutation(int param0, int param1) {
         NoisePermutationEntry var2;
         byte[] var3;
         Random var4;
