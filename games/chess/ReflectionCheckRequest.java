@@ -31,17 +31,17 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         var1 = ContentTransitionDialog.field_cb;
         synchronized (var1) {
           wh.field_f = CheckboxWidgetRenderer.field_l;
-          qf.field_a = qf.field_a + 1;
+          LobbyChatMenuState.field_a = LobbyChatMenuState.field_a + 1;
           BufferedSocket.field_k = IntrusiveNode.field_b;
           if (!param0) {
             ReflectionCheckRequest.clearStaticReferences(true);
           }
           rf.field_b = cb.field_b;
-          AlphaWidgetContainer.field_O = rc.field_d;
-          rc.field_d = false;
+          AlphaWidgetContainer.field_O = ChatAndFontSupport.field_d;
+          ChatAndFontSupport.field_d = false;
           th.field_d = IterableNodeHashTable.field_g;
           TextHotspotBounds.field_m = TextLayout.field_b;
-          ag.field_f = LobbyScrollbar.field_Eb;
+          StartupProgressSupport.field_f = LobbyScrollbar.field_Eb;
           IterableNodeHashTable.field_g = 0;
         }
     }

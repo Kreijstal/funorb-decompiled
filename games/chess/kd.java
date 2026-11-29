@@ -55,7 +55,7 @@ final class kd extends LobbyWidget {
             this.field_Gb = 1;
             return this.field_Gb;
           }
-          if (85 == vg.field_a &&
+          if (85 == AccountRequestText.field_a &&
             this.field_Jb.length() > 0) {
             rb.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) -105);
           }
@@ -76,8 +76,8 @@ final class kd extends LobbyWidget {
               }
             }
           }
-          if (vg.field_a != 84) {
-            if (vg.field_a != 13) {
+          if (AccountRequestText.field_a != 84) {
+            if (AccountRequestText.field_a != 13) {
               continue;
             }
             return 1;
@@ -105,10 +105,10 @@ final class kd extends LobbyWidget {
         if (~this.field_Gb != param0) {
           return false;
         }
-        if (85 != vg.field_a) {
+        if (85 != AccountRequestText.field_a) {
           if (12 <= this.field_Jb.length()) {
-            if (84 != vg.field_a) {
-              if (13 != vg.field_a) {
+            if (84 != AccountRequestText.field_a) {
+              if (13 != AccountRequestText.field_a) {
                 return true;
               }
               this.field_Gb = 1;
@@ -120,7 +120,7 @@ final class kd extends LobbyWidget {
               this.field_db = this.field_Jb.toString();
               this.field_Gb = 2;
             }
-            if (13 == vg.field_a) {
+            if (13 == AccountRequestText.field_a) {
               this.field_Gb = 1;
             }
             return true;
@@ -135,7 +135,7 @@ final class kd extends LobbyWidget {
           }
           if (b.a((char) var2, (byte) 104)) {
             discarded$7 = this.field_Jb.append((char) var2);
-            if (84 == vg.field_a) {
+            if (84 == AccountRequestText.field_a) {
               if (0 >= this.field_Jb.length()) {
                 this.field_Gb = 1;
               } else {
@@ -143,13 +143,13 @@ final class kd extends LobbyWidget {
                 this.field_Gb = 2;
               }
             }
-            if (13 == vg.field_a) {
+            if (13 == AccountRequestText.field_a) {
               this.field_Gb = 1;
             }
             return true;
           }
           if (!QuickChatMenu.isAsciiDigit(param0 ^ 48, (char) var2)) {
-            if (84 == vg.field_a) {
+            if (84 == AccountRequestText.field_a) {
               if (0 >= this.field_Jb.length()) {
                 this.field_Gb = 1;
               } else {
@@ -157,14 +157,14 @@ final class kd extends LobbyWidget {
                 this.field_Gb = 2;
               }
             }
-            if (13 != vg.field_a) {
+            if (13 != AccountRequestText.field_a) {
               return true;
             }
             this.field_Gb = 1;
             return true;
           }
           discarded$6 = this.field_Jb.append((char) var2);
-          if (84 == vg.field_a) {
+          if (84 == AccountRequestText.field_a) {
             if (0 >= this.field_Jb.length()) {
               this.field_Gb = 1;
             } else {
@@ -172,7 +172,7 @@ final class kd extends LobbyWidget {
               this.field_Gb = 2;
             }
           }
-          if (13 == vg.field_a) {
+          if (13 == AccountRequestText.field_a) {
             this.field_Gb = 1;
           }
           return true;
@@ -181,7 +181,7 @@ final class kd extends LobbyWidget {
           rb.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) 116);
         }
         if (12 <= this.field_Jb.length()) {
-          if (84 == vg.field_a) {
+          if (84 == AccountRequestText.field_a) {
             if (0 >= this.field_Jb.length()) {
               this.field_Gb = 1;
             } else {
@@ -189,7 +189,7 @@ final class kd extends LobbyWidget {
               this.field_Gb = 2;
             }
           }
-          if (13 != vg.field_a) {
+          if (13 != AccountRequestText.field_a) {
             return true;
           }
           this.field_Gb = 1;
@@ -202,8 +202,8 @@ final class kd extends LobbyWidget {
         if (var2Lifetime1 != 95) {
           if (b.a((char) var2Lifetime1, (byte) 104)) {
             discarded$3 = this.field_Jb.append((char) var2Lifetime1);
-            if (84 != vg.field_a) {
-              if (13 == vg.field_a) {
+            if (84 != AccountRequestText.field_a) {
+              if (13 == AccountRequestText.field_a) {
                 this.field_Gb = 1;
               }
               return true;
@@ -214,14 +214,14 @@ final class kd extends LobbyWidget {
               this.field_db = this.field_Jb.toString();
               this.field_Gb = 2;
             }
-            if (13 != vg.field_a) {
+            if (13 != AccountRequestText.field_a) {
               return true;
             }
             this.field_Gb = 1;
             return true;
           }
           if (!QuickChatMenu.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
-            if (84 == vg.field_a) {
+            if (84 == AccountRequestText.field_a) {
               if (0 >= this.field_Jb.length()) {
                 this.field_Gb = 1;
               } else {
@@ -229,13 +229,13 @@ final class kd extends LobbyWidget {
                 this.field_Gb = 2;
               }
             }
-            if (13 == vg.field_a) {
+            if (13 == AccountRequestText.field_a) {
               this.field_Gb = 1;
             }
             return true;
           }
           discarded$4 = this.field_Jb.append((char) var2Lifetime1);
-          if (84 == vg.field_a) {
+          if (84 == AccountRequestText.field_a) {
             if (0 >= this.field_Jb.length()) {
               this.field_Gb = 1;
             } else {
@@ -243,7 +243,7 @@ final class kd extends LobbyWidget {
               this.field_Gb = 2;
             }
           }
-          if (13 == vg.field_a) {
+          if (13 == AccountRequestText.field_a) {
             this.field_Gb = 1;
           }
           return true;
@@ -253,7 +253,7 @@ final class kd extends LobbyWidget {
         }
         if (b.a((char) var2Lifetime1, (byte) 104)) {
           discarded$1 = this.field_Jb.append((char) var2Lifetime1);
-          if (84 == vg.field_a) {
+          if (84 == AccountRequestText.field_a) {
             if (0 >= this.field_Jb.length()) {
               this.field_Gb = 1;
             } else {
@@ -261,14 +261,14 @@ final class kd extends LobbyWidget {
               this.field_Gb = 2;
             }
           }
-          if (13 != vg.field_a) {
+          if (13 != AccountRequestText.field_a) {
             return true;
           }
           this.field_Gb = 1;
           return true;
         }
         if (!QuickChatMenu.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
-          if (84 == vg.field_a) {
+          if (84 == AccountRequestText.field_a) {
             if (0 >= this.field_Jb.length()) {
               this.field_Gb = 1;
             } else {
@@ -276,13 +276,13 @@ final class kd extends LobbyWidget {
               this.field_Gb = 2;
             }
           }
-          if (13 == vg.field_a) {
+          if (13 == AccountRequestText.field_a) {
             this.field_Gb = 1;
           }
           return true;
         }
         discarded$2 = this.field_Jb.append((char) var2Lifetime1);
-        if (84 == vg.field_a) {
+        if (84 == AccountRequestText.field_a) {
           if (0 >= this.field_Jb.length()) {
             this.field_Gb = 1;
           } else {
@@ -290,7 +290,7 @@ final class kd extends LobbyWidget {
             this.field_Gb = 2;
           }
         }
-        if (13 != vg.field_a) {
+        if (13 != AccountRequestText.field_a) {
           return true;
         }
         this.field_Gb = 1;

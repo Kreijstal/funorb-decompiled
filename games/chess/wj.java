@@ -119,7 +119,7 @@ final class wj implements WidgetRenderer {
               var10 = var10 + (-var8 + param4.field_C >> 1);
             }
           }
-          rc.drawClippedDottedRectangle(var8, false, -2 + var9, 4 + var7, 2 + var10);
+          ChatAndFontSupport.drawClippedDottedRectangle(var8, false, -2 + var9, 4 + var7, 2 + var10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -190,7 +190,7 @@ final class lg {
                     if (var38 == 0) {
                       if (var37 >= 0 &&
                         var37 < TriangleRasterizer.field_o) {
-                        pi.a(0, 0, var25, param0, 0, var38, var29, var36Lifetime2 + var37, var21, -127);
+                        LobbyMenuAndLeaderboardState.a(0, 0, var25, param0, 0, var38, var29, var36Lifetime2 + var37, var21, -127);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
@@ -200,9 +200,9 @@ final class lg {
                         var38 = -1 - var37 + TriangleRasterizer.field_o;
                       }
                       if (var37 >= 0) {
-                        pi.a(var41, var40, var25, param0, var39, var38, var29, var36Lifetime2 + var37, var21, 56);
+                        LobbyMenuAndLeaderboardState.a(var41, var40, var25, param0, var39, var38, var29, var36Lifetime2 + var37, var21, 56);
                       } else {
-                        pi.a(var41, var40, -(var37 * var40) + var25, param0, var39, var37 + var38, var29 - var41 * var37, var36Lifetime2, -(var37 * var39) + var21, 90);
+                        LobbyMenuAndLeaderboardState.a(var41, var40, -(var37 * var40) + var25, param0, var39, var37 + var38, var29 - var41 * var37, var36Lifetime2, -(var37 * var39) + var21, 90);
                       }
                     }
                   }
@@ -351,14 +351,14 @@ final class lg {
                     var37Lifetime1 = -1 + TriangleRasterizer.field_o - var36Lifetime1;
                   }
                   if (var36Lifetime1 < 0) {
-                    pi.a(var40Lifetime1, var39Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, param0, var38Lifetime1, var37Lifetime1 + var36Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var35Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, 4);
+                    LobbyMenuAndLeaderboardState.a(var40Lifetime1, var39Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, param0, var38Lifetime1, var37Lifetime1 + var36Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var35Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, 4);
                   } else {
-                    pi.a(var40Lifetime1, var39Lifetime1, var25, param0, var38Lifetime1, var37Lifetime1, var29, var36Lifetime1 + var35Lifetime1, var21, 84);
+                    LobbyMenuAndLeaderboardState.a(var40Lifetime1, var39Lifetime1, var25, param0, var38Lifetime1, var37Lifetime1, var29, var36Lifetime1 + var35Lifetime1, var21, 84);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < TriangleRasterizer.field_o) {
-                    pi.a(0, 0, var25, param0, 0, var37Lifetime1, var29, var36Lifetime1 + var35Lifetime1, var21, 8);
+                    LobbyMenuAndLeaderboardState.a(0, 0, var25, param0, 0, var37Lifetime1, var29, var36Lifetime1 + var35Lifetime1, var21, 8);
                   }
                 }
               }

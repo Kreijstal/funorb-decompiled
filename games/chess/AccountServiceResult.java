@@ -24,11 +24,11 @@ final class AccountServiceResult {
         LobbySessionSupport.field_f = param0 ? new LobbyTabLayout(ChessMenuAndNotationSupport.field_d, ao.field_b) : new LobbyTabLayout(sg.field_b, ChessScreenTransitionSupport.field_d);
         ModalDialogHost.field_T = new LobbyWidget(0L, (LobbyWidget) null);
         ModalDialogHost.field_T.addChildWidget((byte) 127, LobbySessionSupport.field_f.field_a);
-        ModalDialogHost.field_T.addChildWidget((byte) 123, sc.field_d);
+        ModalDialogHost.field_T.addChildWidget((byte) 123, LobbyAssetsAndRequests.field_d);
         RichTextLayout.field_i = new LobbyWidget(0L, ToggleCheckboxWidget.field_P);
         if (param1) {
           QuickChatMenuSupport.field_c = new LobbyWidget(0L, (LobbyWidget) null);
-          RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);
+          RichTextLayout.field_i.addChildWidget((byte) 123, LobbyChatMenuState.field_f);
           RichTextLayout.field_i.addChildWidget((byte) 126, QuickChatMenuSupport.field_c);
           QuickChatMenuSupport.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
           QuickChatMenuSupport.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
@@ -37,7 +37,7 @@ final class AccountServiceResult {
         }
         AccountServiceResult.initializeLobbyWidgetPanels(false, true);
         QuickChatMenuSupport.field_c = new LobbyWidget(0L, (LobbyWidget) null);
-        RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);
+        RichTextLayout.field_i.addChildWidget((byte) 123, LobbyChatMenuState.field_f);
         RichTextLayout.field_i.addChildWidget((byte) 126, QuickChatMenuSupport.field_c);
         QuickChatMenuSupport.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
         QuickChatMenuSupport.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);

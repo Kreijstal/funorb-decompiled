@@ -448,7 +448,7 @@ final class ChessMatchSession {
             if (0 <= this.field_B.field_l) {
               var19_ref_c = WeightedLruCache.field_k;
               var20_ref_String = this.field_B.field_i[this.field_B.field_l];
-              var30 = MatchingFieldValidator.substituteIndexedPlaceholders(rc.field_f, new String[]{var20_ref_String}, (byte) -43);
+              var30 = MatchingFieldValidator.substituteIndexedPlaceholders(ChatAndFontSupport.field_f, new String[]{var20_ref_String}, (byte) -43);
               var18 = var30;
               var18 = var30;
               SoftwareRasterizer.fillRoundedRectangleAlpha(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13, 128);
@@ -612,12 +612,12 @@ final class ChessMatchSession {
         this.field_o = this.field_o ^ 1 << this.field_f;
         this.field_x = this.field_x ^ 1 << this.field_f;
         this.field_D = this.field_D - 1;
-        if (vg.field_a == 1) {
+        if (AccountRequestText.field_a == 1) {
           stackIn_4_0 = !(ByteArrayPoolSupport.field_c);
           ByteArrayPoolSupport.field_c = stackIn_4_0;
         }
         this.field_E = this.field_E - this.field_r;
-        if (vg.field_a != 13) {
+        if (AccountRequestText.field_a != 13) {
           var2 = -123 / ((param0 + 68) / 38);
           return false;
         }
@@ -895,7 +895,7 @@ final class ChessMatchSession {
                     if ((1 << var8 & this.field_B.field_m) == 0) {
                       break regionExit1;
                     }
-                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(bo.field_a, new String[]{var9}, (byte) -68);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountSessionState.field_a, new String[]{var9}, (byte) -68);
                   }
                 }
               } else {
@@ -923,7 +923,7 @@ final class ChessMatchSession {
             ((BitmapFont) ((Object) var10)).drawStringAlpha(var9, var13 + var7, var14 + ((BitmapFont) ((Object) var10)).field_C, var17, var16, var18);
           }
         }
-        sf.b(param0);
+        AccountActionButtonRenderer.drawAchievementToast(param0);
         if (this.field_b) {
           this.drawMatchChatToggle(1, param1);
           if (!DefaultTextWidgetRenderer.field_h) {
@@ -1077,8 +1077,8 @@ final class ChessMatchSession {
           if (!AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 113) &&
             th.field_d == 1) {
             this.field_o = this.field_o ^ 5 << this.field_x;
-            this.field_E = this.field_E - ag.field_f;
-            this.field_j = this.field_j + ag.field_f;
+            this.field_E = this.field_E - StartupProgressSupport.field_f;
+            this.field_j = this.field_j + StartupProgressSupport.field_f;
             this.field_s = this.field_s + TextHotspotBounds.field_m;
             this.field_x = this.field_x ^ 5 << this.field_x;
             this.field_z = this.field_z + TextHotspotBounds.field_m;

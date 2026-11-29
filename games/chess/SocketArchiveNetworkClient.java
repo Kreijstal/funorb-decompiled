@@ -210,10 +210,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 > -98) {
           SocketArchiveNetworkClient.d((byte) 73);
         }
-        if (!pi.field_c.isNameCheckComplete((byte) 107)) {
+        if (!LobbyMenuAndLeaderboardState.field_c.isNameCheckComplete((byte) 107)) {
           return BufferedRandomAccessFile.field_e;
         }
-        return pi.field_a;
+        return LobbyMenuAndLeaderboardState.field_a;
     }
 
     private final void sendConnectionState(boolean param0, boolean param1) {

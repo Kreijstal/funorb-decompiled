@@ -163,7 +163,7 @@ final class mk {
               stackIn_13_1 = null;
               stackIn_13_2 = null;
               stackIn_13_3 = 0L;
-              if (bo.field_c) {
+              if (AccountSessionState.field_c) {
                 stackIn_14_1 = null;
                 stackIn_14_2 = null;
                 stackIn_14_4 = sk.field_v;
@@ -209,7 +209,7 @@ final class mk {
               stackIn_32_1 = null;
               stackIn_32_2 = null;
               stackIn_32_3 = 0L;
-              if (!bo.field_c) {
+              if (!AccountSessionState.field_c) {
                 stackIn_33_1 = null;
                 stackIn_33_2 = null;
                 stackIn_33_4 = sk.field_v;
@@ -366,12 +366,12 @@ final class mk {
               }
               var12.field_tc.field_db = Integer.toString(var12.field_Ub);
               var12.field_tc.setWidgetBounds(200, 48, -2147483648, SoundCache.field_g, var31);
-              stackIn_72_0 = (bo.field_c) ? 250 : 200;
+              stackIn_72_0 = (AccountSessionState.field_c) ? 250 : 200;
               var33_intLifetime1 = stackIn_72_0;
               var12.field_fc.setWidgetBounds(var33_intLifetime1, -var33_intLifetime1 + 365 - 2, -2147483648, SoundCache.field_g, var31);
               var34_int = QuickChatPhraseCache.field_e;
               if ((var14Lifetime1 & 1 << BufferedSocket.field_p) != 0) {
-                var50_ref = sh.field_b[var12.field_ic];
+                var50_ref = AccountAndArchiveBootstrapSupport.field_b[var12.field_ic];
                 var12.field_kc.field_jb = var50_ref;
                 var12.field_kc.setWidgetBounds(var34_int, var50_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (var50_ref.field_v + QuickChatPhraseCache.field_e);
@@ -523,7 +523,7 @@ final class mk {
               if (!var12.field_lc) {
                 stackIn_157_0 = BrowserLoginMethod.field_h;
               } else {
-                stackIn_157_0 = n.field_h;
+                stackIn_157_0 = LoginBootstrapSupport.field_h;
               }
               ReportPlayerPanel.field_Mb = stackIn_157_0;
             }

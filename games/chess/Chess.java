@@ -269,7 +269,7 @@ public final class Chess extends NetworkGameClient {
         if (PasswordValidator.h(30065)) {
           this.updateLoginFlow(-122);
           if (PasswordValidator.h(30065)) {
-            if (AccountCreationResultPanel.p(-77)) {
+            if (AccountCreationResultPanel.isAccountMenuAvailable(-77)) {
               discarded$2 = this.advanceChessAssetLoading(19763, false);
             }
             return;
@@ -282,7 +282,7 @@ public final class Chess extends NetworkGameClient {
                 if (!LoginCredentialType.a(true)) {
                   this.updateScreensAndMatchInput(false, 83);
                 } else {
-                  if (n.field_e == n.field_f) {
+                  if (LoginBootstrapSupport.field_e == LoginBootstrapSupport.field_f) {
                     var2 = LabeledWidgetContainer.b(true);
                     if (var2 == 1) {
                       Bzip2State.field_l = true;
@@ -309,7 +309,7 @@ public final class Chess extends NetworkGameClient {
                 this.updateScreensAndMatchInput(true, -114);
               }
             } else {
-              if (0 == n.field_e) {
+              if (0 == LoginBootstrapSupport.field_e) {
                 var2 = LoginPanel.c(true);
                 if (var2 == 2) {
                   b.a(true);
@@ -358,7 +358,7 @@ public final class Chess extends NetworkGameClient {
               var2Lifetime1 = this.attemptReconnect(0);
               if (var2Lifetime1 == 0 ||
                 var2Lifetime1 == 1) {
-                sc.a(-116, 2);
+                LobbyAssetsAndRequests.resendPendingLobbyRequests(-116, 2);
                 ka.a((byte) -76, 3);
                 ChessTextAndInterfaceSupport.resendPendingAchievementPackets(4, 97);
                 ChessBoardAndScoreSupport.resendPendingProgressRequests(5, 0);
@@ -413,7 +413,7 @@ public final class Chess extends NetworkGameClient {
           if (wg.field_B == 14) {
             ChessScreenTransitionSupport.applyPendingScreenTransition(-31645);
             QuickChatParameterType.initializeLobbyCollections(MouseInputHandler.field_a.length, 1024, AccountServiceResult.getLobbyContactListContent(false), ChessMatchStatsSubmission.roundUpPowerOfTwo(8, 1045), IntrusiveNode.b((byte) 19), ChessMatchStatsSubmission.roundUpPowerOfTwo(2000, 1045), true, 150, SecondaryNodeDeque.a(11520), WidgetAppearance.field_h);
-            il.a(ArchiveSourceManager.b(63910), sj.a((byte) -57), (byte) 15);
+            il.a(ArchiveSourceManager.b(63910), sj.getIgnoreRosterContent((byte) -57), (byte) 15);
             SocketConnector.field_f = true;
             AsyncUrlDownload.field_h = -2;
             DisplayNameSelectionPanel.field_O = 0;
@@ -718,7 +718,7 @@ public final class Chess extends NetworkGameClient {
             qm.configureLobbyMenuFrame(LogoMeshData.field_r, -105, LogoMeshData.field_r[0].field_t, LogoMeshData.field_r[0].field_w);
           }
         }
-        if (n.field_f != n.field_e) {
+        if (LoginBootstrapSupport.field_f != LoginBootstrapSupport.field_e) {
           var3_int = DropTargetWidgetContainer.field_S * 256 / 16;
           if (var3_int > 0) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, var3_int);
@@ -729,7 +729,7 @@ public final class Chess extends NetworkGameClient {
           var4 = (int)(var3.totalMemory() - var3.freeMemory()) >> 20;
           WeightedLruCache.field_j.drawString(ie.field_a + " fps; " + var4 + "MiB", 30, 70, 267386880, -1);
         }
-        sf.b(16777215);
+        AccountActionButtonRenderer.drawAchievementToast(16777215);
         MusicPatch.drawRasterToCanvas(0, (byte) 98, (java.awt.Canvas) (var6), 0);
     }
 
@@ -834,15 +834,15 @@ public final class Chess extends NetworkGameClient {
         RichTextWidget.field_N[0] = null;
         for (var3 = 1; var3 <= 6; var3++) {
           RichTextWidget.field_N[var3] = (SoftwareModelMesh) (IntrusiveNodeHashTable.field_k[var3].createModel(NameSuggestionsPanel.field_P[qm.field_g], ProgressMessageDialog.field_sb[qm.field_g], 5, -10, 5));
-          n.field_b[var3] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var3]}, 1);
-          dupTemp$0 = n.field_b[var3].field_j;
+          LoginBootstrapSupport.field_b[var3] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var3]}, 1);
+          dupTemp$0 = LoginBootstrapSupport.field_b[var3].field_j;
           var10 = dupTemp$0;
           var4_ref_short__Lifetime1 = dupTemp$0;
-          for (var5 = n.field_b[var3].field_j.length - 1; 0 <= var5; var5--) {
+          for (var5 = LoginBootstrapSupport.field_b[var3].field_j.length - 1; 0 <= var5; var5--) {
             var10[var5] = (short)0;
           }
-          n.field_b[var3].transformVertices(this.field_H);
-          jj.field_c[var3] = (SoftwareModelMesh) (n.field_b[var3].createModel(NameSuggestionsPanel.field_P[qm.field_g], ProgressMessageDialog.field_sb[qm.field_g], 5, -10, 5));
+          LoginBootstrapSupport.field_b[var3].transformVertices(this.field_H);
+          jj.field_c[var3] = (SoftwareModelMesh) (LoginBootstrapSupport.field_b[var3].createModel(NameSuggestionsPanel.field_P[qm.field_g], ProgressMessageDialog.field_sb[qm.field_g], 5, -10, 5));
           MusicPatchEnvelope.field_c[var3] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var3]}, 1);
           for (var5 = MusicPatchEnvelope.field_c[var3].field_h - 1; var5 >= 0; var5--) {
             MusicPatchEnvelope.field_c[var3].field_C[var5] = -MusicPatchEnvelope.field_c[var3].field_C[var5];
@@ -876,13 +876,13 @@ public final class Chess extends NetworkGameClient {
         var4 = ProgressMessageDialog.field_sb[qm.field_g];
         for (var5 = 1; var5 <= 6; var5++) {
           DualLinkDeque.field_f[var5] = (SoftwareModelMesh) (IntrusiveNodeHashTable.field_k[var5].createModel(var3, var4, 5, -10, 5));
-          n.field_b[var5] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var5]}, 1);
-          var6 = n.field_b[var5].field_j;
-          for (var7_int = n.field_b[var5].field_j.length - 1; var7_int >= 0; var7_int--) {
+          LoginBootstrapSupport.field_b[var5] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var5]}, 1);
+          var6 = LoginBootstrapSupport.field_b[var5].field_j;
+          for (var7_int = LoginBootstrapSupport.field_b[var5].field_j.length - 1; var7_int >= 0; var7_int--) {
             var6[var7_int] = (short)0;
           }
-          n.field_b[var5].transformVertices(this.field_H);
-          ig.field_f[var5] = (SoftwareModelMesh) (n.field_b[var5].createModel(var3, var4, 5, -10, 5));
+          LoginBootstrapSupport.field_b[var5].transformVertices(this.field_H);
+          ig.field_f[var5] = (SoftwareModelMesh) (LoginBootstrapSupport.field_b[var5].createModel(var3, var4, 5, -10, 5));
           MusicPatchEnvelope.field_c[var5] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var5]}, 1);
           var11 = -1 + MusicPatchEnvelope.field_c[var5].field_h;
           var7_intLifetime1 = var11;
@@ -898,8 +898,8 @@ public final class Chess extends NetworkGameClient {
         for (var5 = -1 + IntrusiveNodeHashTable.field_k.length; 0 <= var5; var5--) {
           IntrusiveNodeHashTable.field_k[var5] = null;
         }
-        for (var5 = n.field_b.length - 1; var5 >= 0; var5--) {
-          n.field_b[var5] = null;
+        for (var5 = LoginBootstrapSupport.field_b.length - 1; var5 >= 0; var5--) {
+          LoginBootstrapSupport.field_b[var5] = null;
         }
         jj.field_c[0] = null;
         ig.field_f[0] = null;
@@ -1004,7 +1004,7 @@ public final class Chess extends NetworkGameClient {
         QuickChatParameterAndSpriteSupport.field_g = BirthDateValidator.openGameResourceArchive(5, (byte) 127);
         wg.field_q = BirthDateValidator.openGameResourceArchive(6, (byte) 127);
         lg.field_b = BirthDateValidator.openGameResourceArchive(7, (byte) 127);
-        bo.field_d = BirthDateValidator.openGameResourceArchive(9, (byte) 127);
+        AccountSessionState.field_d = BirthDateValidator.openGameResourceArchive(9, (byte) 127);
         LobbyRosterAndInterfaceSupport.field_b = BirthDateValidator.openGameResourceArchive(13, (byte) 127);
     }
 
@@ -1013,10 +1013,10 @@ public final class Chess extends NetworkGameClient {
         int var3 = field_G;
         StatefulWidgetRenderer.setStartupLoadingStatus(-20, ChessBoardAndInterfaceAssets.field_e, 85.0f);
         this.renderFrame(true);
-        WeightedLruCache.field_j = LoginCredentials.a(param0 - 16231, ChessBoardAndInterfaceAssets.field_d, "font", bo.field_d, "");
+        WeightedLruCache.field_j = LoginCredentials.a(param0 - 16231, ChessBoardAndInterfaceAssets.field_d, "font", AccountSessionState.field_d, "");
         jj.field_b = LoginCredentials.a(param0 - 16231, hm.field_e, "", ByteStorage.field_b, "kartika13");
         jj.field_d = LoginCredentials.a(0, hm.field_e, "", ByteStorage.field_b, "roman12");
-        LoginCredentials.a(0, ChessBoardAndInterfaceAssets.field_d, "font_prose_bold", bo.field_d, "");
+        LoginCredentials.a(0, ChessBoardAndInterfaceAssets.field_d, "font_prose_bold", AccountSessionState.field_d, "");
         ArchiveIndex.field_n = ValidationStatusIcon.a("unachieved", 8221, "basic", hm.field_e);
         ArchiveIndex.field_n.normalizeCanvas();
         ao.field_e = ValidationStatusIcon.a("orbcoin", 8221, "basic", hm.field_e);
@@ -1068,8 +1068,8 @@ public final class Chess extends NetworkGameClient {
         var7 = new int[]{0, 0, 0, var6, 0, var5, 0, 65536, 0, -var5, 0, var6};
         MouseInputHandler.field_d[0][0] = new RgbSprite(0, 0);
         MouseInputHandler.field_d[1][0] = new RgbSprite(0, 0);
-        hb.field_b[0][0] = new RgbSprite(0, 0);
-        hb.field_b[1][0] = new RgbSprite(0, 0);
+        LoginMethodsAndMeshSupport.field_b[0][0] = new RgbSprite(0, 0);
+        LoginMethodsAndMeshSupport.field_b[1][0] = new RgbSprite(0, 0);
         TextLayout.field_d[0][0] = new RgbSprite(0, 0);
         TextLayout.field_d[1][0] = new RgbSprite(0, 0);
         QuickChatPhraseCache.field_d[0][0] = new RgbSprite(0, 0);
@@ -1111,10 +1111,10 @@ public final class Chess extends NetworkGameClient {
             for (var11 = 0; var11 < 2; var11++) {
               MouseInputHandler.field_d[var8_intLifetime2][var10Lifetime1].addOutline(var9);
             }
-            hb.field_b[var8_intLifetime2][var10Lifetime1] = new RgbSprite(45, 45);
-            hb.field_b[var8_intLifetime2][var10Lifetime1].bindAsRenderTarget();
+            LoginMethodsAndMeshSupport.field_b[var8_intLifetime2][var10Lifetime1] = new RgbSprite(45, 45);
+            LoginMethodsAndMeshSupport.field_b[var8_intLifetime2][var10Lifetime1].bindAsRenderTarget();
             MouseInputHandler.field_d[var8_intLifetime2][var10Lifetime1].drawTransformedSpriteAt(23, 1024, 23, 0, (byte) 94);
-            hb.field_b[var8_intLifetime2][var10Lifetime1].addOutline(var9);
+            LoginMethodsAndMeshSupport.field_b[var8_intLifetime2][var10Lifetime1].addOutline(var9);
             for (var11Lifetime2 = 0; var11Lifetime2 < 2; var11Lifetime2++) {
               TextLayout.field_d[var8_intLifetime2][var10Lifetime1].addOutline(var9);
             }
@@ -1322,9 +1322,9 @@ public final class Chess extends NetworkGameClient {
         String[] var9;
         int var3Lifetime1;
         var8 = field_G;
-        if (n.field_e != n.field_f) {
-          if (n.field_e != ka.field_h) {
-            if (n.field_e == DiskCacheWorker.field_d) {
+        if (LoginBootstrapSupport.field_e != LoginBootstrapSupport.field_f) {
+          if (LoginBootstrapSupport.field_e != ka.field_h) {
+            if (LoginBootstrapSupport.field_e == DiskCacheWorker.field_d) {
               if (PcmOutputWorker.a(-3)) {
                 IntrusiveDeque.field_f = NetworkArchiveRequest.field_z;
               } else {
@@ -1346,12 +1346,12 @@ public final class Chess extends NetworkGameClient {
               }
               var3 = IntrusiveDeque.field_f;
               ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, var3);
-              n.field_e = GzipInflater.field_d;
+              LoginBootstrapSupport.field_e = GzipInflater.field_d;
               MultiMarkerSliderWidget.field_T = 31;
             } else {
               DropTargetWidgetContainer.field_S = DropTargetWidgetContainer.field_S - 1;
               if (DropTargetWidgetContainer.field_S == 0) {
-                n.field_e = n.field_f;
+                LoginBootstrapSupport.field_e = LoginBootstrapSupport.field_f;
               }
             }
           } else {
@@ -1362,7 +1362,7 @@ public final class Chess extends NetworkGameClient {
               } else {
                 ConfirmedEmailAvailabilityValidator.h(12082);
               }
-              n.field_e = DiskCacheWorker.field_d;
+              LoginBootstrapSupport.field_e = DiskCacheWorker.field_d;
             }
           }
         } else {
@@ -1467,7 +1467,7 @@ public final class Chess extends NetworkGameClient {
         }
         if (-3 == AsyncUrlDownload.field_h) {
           cb.field_e = null;
-          var9 = new String[]{vg.field_b, ChessBoardAndInterfaceAssets.field_c};
+          var9 = new String[]{AccountRequestText.field_b, ChessBoardAndInterfaceAssets.field_c};
           MatchingFieldValidator.field_p = new ChessMatchSession(false, 0, var9, 0, 0, false);
           AsyncUrlDownload.field_h = -1;
           DequeWidgetContainer.field_D = true;
@@ -1599,7 +1599,7 @@ public final class Chess extends NetworkGameClient {
         AudioOutput.clearStaticReferences();
         MidiPcmStream.clearStaticReferences(-1);
         QuickChatAndLobbyAssets.clearStaticReferences((byte) 47);
-        pi.clearStaticReferences(-107);
+        LobbyMenuAndLeaderboardState.clearStaticReferences(-107);
         SettingsTextAndOverlayState.clearStaticReferences((byte) -113);
         ue.clearStaticReferences(6);
         LobbyCheckbox.clearStaticReferences(false);
@@ -1616,10 +1616,10 @@ public final class Chess extends NetworkGameClient {
         MusicPatchNode.a(27265);
         MidiFileReader.clearStaticReferences();
         MusicPatchPcmStream.c((byte) 124);
-        sh.c(-119);
+        AccountAndArchiveBootstrapSupport.c(-119);
         MenuSelectionInput.clearStaticReferences(false);
         NineSlicePanelSprites.a(-485);
-        bo.clearStaticReferences(-39);
+        AccountSessionState.clearStaticReferences(-39);
         tb.clearStaticReferences((byte) -99);
         FullscreenAndMenuSupport.clearStaticReferences((byte) 23);
         an.clearStaticReferences((byte) -109);
@@ -1639,21 +1639,21 @@ public final class Chess extends NetworkGameClient {
         GuestPlayConfirmationForm.clearDeclaredStaticReferences(82);
         LoginPanel.clearDeclaredStaticReferences(35);
         DisplayNameSelectionPanel.resetStaticState((byte) -93);
-        vg.b(125);
+        AccountRequestText.b(125);
         WidgetThemeAndTooltipStyle.clearStaticReferences((byte) 93);
-        n.clearStaticReferences(-123);
-        rc.a(1);
+        LoginBootstrapSupport.clearStaticReferences(-123);
+        ChatAndFontSupport.a(1);
         gh.a(-1);
         LobbyTextIconWidget.clearStaticReferences((byte) -105);
         LobbyTabLayout.clearStaticReferences(23111);
         ChessBoardAndInterfaceAssets.clearStaticReferences(120);
-        hb.a(false);
+        LoginMethodsAndMeshSupport.a(false);
         HuffmanCodec.clearStaticReferences((byte) -65);
         wg.resetStaticState(69);
         ChessReplayButton.resetStaticState(1570);
         ChessBoardRenderer.clearStaticReferences(2);
         BitPacketBuffer.clearStaticReferences(8);
-        sc.a(-26862);
+        LobbyAssetsAndRequests.a(-26862);
         IndexedSpriteState.clearStaticReferences((byte) -2);
         SpriteGeometry.clearStaticReferences((byte) 1);
         DualLinkNode.clearDeclaredStaticReferences((byte) -26);
@@ -1727,7 +1727,7 @@ public final class Chess extends NetworkGameClient {
         ChessBoardAndScoreSupport.clearStaticReferences(false);
         VorbisFloor.clearStaticReferences();
         ib.clearStaticReferences(-12374);
-        qf.a((byte) -46);
+        LobbyChatMenuState.a((byte) -46);
         th.a(0);
         rf.clearStaticReferences(9);
         QuickChatMenu.clearStaticReferences((byte) -54);
@@ -1792,12 +1792,12 @@ public final class Chess extends NetworkGameClient {
         ChessMatchStatsSubmission.clearStaticReferences(21296);
         ao.clearStaticReferences(1);
         LeaderboardQuery.clearStaticReferences((byte) 11);
-        hh.clearStaticReferences((byte) 109);
-        sf.clearStaticReferences(103);
+        PendingLobbyRequest.clearStaticReferences((byte) 109);
+        AccountActionButtonRenderer.clearStaticReferences(103);
         wj.clearStaticReferences(-3);
         wc.b(true);
         hk.clearStaticReferences((byte) -42);
-        vf.clearStaticReferences(false);
+        AccountCheckboxRenderer.clearStaticReferences(false);
         AlphaWidgetContainer.j(1839839976);
         ContactListRow.clearDeclaredStaticReferences(103);
         PendingAccountFlagQuery.resetStaticState(true);
@@ -1826,7 +1826,7 @@ public final class Chess extends NetworkGameClient {
         ConfirmedEmailAvailabilityValidator.clearStaticReferences(true);
         AgeValidator.clearStaticReferences((byte) 79);
         MatchingFieldValidator.h(0);
-        ag.clearStaticReferences(9604);
+        StartupProgressSupport.clearStaticReferences(9604);
         TextHotspotBounds.clearStaticReferences(-7101);
         mk.clearStaticReferences((byte) -95);
         DebouncedFieldValidator.clearStaticReferences(350);
@@ -1952,10 +1952,10 @@ public final class Chess extends NetworkGameClient {
                     wg.field_q.tryLoadAllGroups((byte) -40)) {
                     if (!lg.field_b.ensureIndexLoaded((byte) 122) ||
                       !lg.field_b.tryLoadAllGroups((byte) -40)) {
-                      StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(ContactListRow.field_Qb, "", hh.field_j, lg.field_b, (byte) 36), 56.0f);
+                      StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(ContactListRow.field_Qb, "", PendingLobbyRequest.field_j, lg.field_b, (byte) 36), 56.0f);
                     }
-                    if (bo.field_d.ensureIndexLoaded((byte) 127) &&
-                      bo.field_d.tryLoadAllGroups((byte) -40)) {
+                    if (AccountSessionState.field_d.ensureIndexLoaded((byte) 127) &&
+                      AccountSessionState.field_d.tryLoadAllGroups((byte) -40)) {
                       if (hm.field_e.ensureIndexLoaded((byte) 118) &&
                         hm.field_e.tryLoadGroupByName("basic", 100)) {
                         if (hm.field_e.ensureIndexLoaded((byte) 122) &&
@@ -2007,7 +2007,7 @@ public final class Chess extends NetworkGameClient {
                       StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(NetworkGameClient.field_o, "basic", ResizableModalDialog.field_V, hm.field_e, (byte) 120), 65.0f);
                       return false;
                     }
-                    StatefulWidgetRenderer.setStartupLoadingStatus(param0 - 19783, DropTargetWidgetContainer.a(HuffmanCodec.field_d, "", MultiMarkerSliderWidget.field_P, bo.field_d, (byte) 49), 63.0f);
+                    StatefulWidgetRenderer.setStartupLoadingStatus(param0 - 19783, DropTargetWidgetContainer.a(HuffmanCodec.field_d, "", MultiMarkerSliderWidget.field_P, AccountSessionState.field_d, (byte) 49), 63.0f);
                     return false;
                   }
                   StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(LobbyChatMessage.field_a, "", SocketConnector.field_g, wg.field_q, (byte) 31), 55.0f);
@@ -2016,16 +2016,16 @@ public final class Chess extends NetworkGameClient {
                 StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(NetworkGameClient.field_o, "", ResizableModalDialog.field_V, ChessBoardAndInterfaceAssets.field_d, (byte) 113), 35.0f);
                 return false;
               }
-              StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(ChatAndSpriteState.field_c, "", hh.field_k, QuickChatParameterAndSpriteSupport.field_g, (byte) 68), 30.0f);
+              StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(ChatAndSpriteState.field_c, "", PendingLobbyRequest.field_k, QuickChatParameterAndSpriteSupport.field_g, (byte) 68), 30.0f);
               return false;
             }
-            StatefulWidgetRenderer.setStartupLoadingStatus(-20, sc.formatArchiveGroupLoadingProgress(LobbyNoticeAndLoadingText.field_d, LeaderboardQuery.field_o, 0, sk.field_u, (byte) -47), 20.0f);
+            StatefulWidgetRenderer.setStartupLoadingStatus(-20, LobbyAssetsAndRequests.formatArchiveGroupLoadingProgress(LobbyNoticeAndLoadingText.field_d, LeaderboardQuery.field_o, 0, sk.field_u, (byte) -47), 20.0f);
             return false;
           }
-          StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(sc.field_g, "", AccountRegistrationPanel.field_X, GameConnectionStage.field_g, (byte) 90), 10.0f);
+          StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(LobbyAssetsAndRequests.field_g, "", AccountRegistrationPanel.field_X, GameConnectionStage.field_g, (byte) 90), 10.0f);
           return false;
         }
-        StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(sc.field_g, "", AccountRegistrationPanel.field_X, BufferedRandomAccessFile.field_m, (byte) 116), 5.0f);
+        StatefulWidgetRenderer.setStartupLoadingStatus(-20, DropTargetWidgetContainer.a(LobbyAssetsAndRequests.field_g, "", AccountRegistrationPanel.field_X, BufferedRandomAccessFile.field_m, (byte) 116), 5.0f);
         return false;
     }
 

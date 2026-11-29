@@ -152,7 +152,7 @@ final class GrowableIntArray {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             GzipInflater.field_f[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; qf.field_c > var2_intLifetime1; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; LobbyChatMenuState.field_c > var2_intLifetime1; var2_intLifetime1++) {
             if (param1.field_k == NodeHashTableIterator.field_i[var2_intLifetime1].field_k) {
               dupTemp$3 = NodeHashTableIterator.field_i[var2_intLifetime1].b(2);
               GzipInflater.field_f[dupTemp$3] = GzipInflater.field_f[dupTemp$3] + 1;
@@ -164,7 +164,7 @@ final class GrowableIntArray {
           if (param0 <= 3) {
             field_f = (LobbyWidget) null;
           }
-          for (var3 = 0; var3 < qf.field_c; var3++) {
+          for (var3 = 0; var3 < LobbyChatMenuState.field_c; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_k == NodeHashTableIterator.field_i[var3].field_k) {
               var4 = NodeHashTableIterator.field_i[var3].b(2);
@@ -179,9 +179,9 @@ final class GrowableIntArray {
               NodeHashTableIterator.field_i[incrementValue$2] = NodeHashTableIterator.field_i[var3];
             }
           }
-          qf.field_c = var2_intLifetime2;
-          fieldTemp$1 = qf.field_c;
-          qf.field_c = qf.field_c + 1;
+          LobbyChatMenuState.field_c = var2_intLifetime2;
+          fieldTemp$1 = LobbyChatMenuState.field_c;
+          LobbyChatMenuState.field_c = LobbyChatMenuState.field_c + 1;
           NodeHashTableIterator.field_i[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -271,26 +271,26 @@ final class GrowableIntArray {
           DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, -103, LobbyWidget.field_zb, -1, param1, (int[]) null, param1.getLobbyTableId((byte) -82), (String) null);
           if (param1.field_Vb && (param1.field_Mb == 2 ||
             !(2 > sk.field_t))) {
-            var9 = pi.field_d;
+            var9 = LobbyMenuAndLeaderboardState.field_d;
             var10 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyActionAndBoardResources.field_h, new String[]{param0}, (byte) -43);
             var9.field_b.addContextMenuItem((byte) -12, var10, 10);
           }
-          pi.field_d.addInvitationAndTableActions((byte) -97);
+          LobbyMenuAndLeaderboardState.field_d.addInvitationAndTableActions((byte) -97);
           if (param3) {
-            if (SecondaryNodeDeque.field_g == pi.field_d.field_d) {
-              var13 = pi.field_d;
+            if (SecondaryNodeDeque.field_g == LobbyMenuAndLeaderboardState.field_d.field_d) {
+              var13 = LobbyMenuAndLeaderboardState.field_d;
               var14 = MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatPhraseCache.field_c, new String[]{param0}, (byte) -54);
               var13.field_b.addContextMenuItem((byte) -12, var14, 16);
             } else {
-              var11 = pi.field_d;
+              var11 = LobbyMenuAndLeaderboardState.field_d;
               var12 = MatchingFieldValidator.substituteIndexedPlaceholders(DisplayMode.field_b, new String[]{param0}, (byte) -71);
               var11.field_b.addContextMenuItem((byte) -12, var12, 15);
             }
           }
           var5 = -10 / ((34 - param2) / 47);
-          var15 = pi.field_d;
+          var15 = LobbyMenuAndLeaderboardState.field_d;
           var6 = TextHotspotBounds.field_m;
-          var7 = ag.field_f;
+          var7 = StartupProgressSupport.field_f;
           var15.field_b.layoutContextMenu(true, var6, 0, var7, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

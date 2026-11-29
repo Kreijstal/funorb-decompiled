@@ -51,7 +51,7 @@ final class ChessReplayButton extends MatchPointerControl {
           if (param1 > -73) {
             field_p = 49;
           }
-          stackIn_3_0 = sc.field_c.getFileByName("", 30045, param0);
+          stackIn_3_0 = LobbyAssetsAndRequests.field_c.getFileByName("", 30045, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

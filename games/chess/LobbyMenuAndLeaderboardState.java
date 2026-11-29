@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pi {
+final class LobbyMenuAndLeaderboardState {
     static AccountNameCheck field_c;
     static String field_a;
     static LobbyContextMenuController field_d;
     static String field_b;
 
-    final static void a(int param0) {
+    final static void readLeaderboardResponse(int param0) {
         String[][] dupTemp$0 = null;
         int[][] dupTemp$1 = null;
         RuntimeException decompiledCaughtException = null;
@@ -53,10 +53,10 @@ final class pi {
           }
           var4 = var15.readUnsignedByte(-89);
           if (var4 != 0) {
-            ag.field_d[0] = LobbyWidget.field_J;
+            StartupProgressSupport.field_d[0] = LobbyWidget.field_J;
             var5 = var3.field_u;
             for (var6_int = 1; var6_int < var4; var6_int++) {
-              ag.field_d[var6_int] = var13.readString(0);
+              StartupProgressSupport.field_d[var6_int] = var13.readString(0);
             }
             MouseWheelInput.a(var5, var4, (byte) 127);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
@@ -83,12 +83,12 @@ final class pi {
             var10 = 0;
             while (var8 > var9) {
               var11 = ProgressMessageDialog.field_Ab[var9];
-              var6[0][var10] = ag.field_d[var11];
+              var6[0][var10] = StartupProgressSupport.field_d[var11];
               var7[0][var10 * 4] = QuickChatParameterType.field_d[var11];
               var7[0][1 + 4 * var10] = BufferedSocket.field_e[var11];
               var7[0][2 + 4 * var10] = FullscreenAndMenuSupport.field_j[var11];
               var7[0][3 + 4 * var10] = MatchingFieldValidator.field_n[var11];
-              if (MusicPatchNode.matchesLocalDisplayName((byte) 13, ag.field_d[var11]) &&
+              if (MusicPatchNode.matchesLocalDisplayName((byte) 13, StartupProgressSupport.field_d[var11]) &&
                 FullscreenAndMenuSupport.field_j[var11] + (BufferedSocket.field_e[var11] + MatchingFieldValidator.field_n[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -101,12 +101,12 @@ final class pi {
             var10Lifetime1 = var14;
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = ProgressMessageDialog.field_Ab[var9Lifetime1 + var5];
-              var6[1][var14] = ag.field_d[var11Lifetime1];
+              var6[1][var14] = StartupProgressSupport.field_d[var11Lifetime1];
               var7[1][4 * var14] = QuickChatParameterType.field_d[var11Lifetime1];
               var7[1][1 + 4 * var14] = BufferedSocket.field_e[var11Lifetime1];
               var7[1][2 + var14 * 4] = FullscreenAndMenuSupport.field_j[var11Lifetime1];
               var7[1][3 + var14 * 4] = MatchingFieldValidator.field_n[var11Lifetime1];
-              if (MusicPatchNode.matchesLocalDisplayName((byte) 13, ag.field_d[var11Lifetime1]) &&
+              if (MusicPatchNode.matchesLocalDisplayName((byte) 13, StartupProgressSupport.field_d[var11Lifetime1]) &&
                 0 == BufferedSocket.field_e[var11Lifetime1] - (-FullscreenAndMenuSupport.field_j[var11Lifetime1] - MatchingFieldValidator.field_n[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;

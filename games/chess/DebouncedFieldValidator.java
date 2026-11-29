@@ -68,7 +68,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != -7093) {
           return;
         }
-        AccountRegistrationPanel.a((byte) -23, param1);
+        AccountRegistrationPanel.drawLobbyBaseLayers((byte) -23, param1);
         ChessScreenTransitionSupport.drawLobbyOverlays(0, param1);
     }
 
@@ -107,18 +107,18 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (DelegatingCanvas.field_a == LobbyWidget.field_ub) {
           return MatchingFieldValidator.field_o;
         }
-        if (!pi.field_c.isNameCheckComplete((byte) 107)) {
-          return pi.field_c.getCheckedAccountName((byte) -98);
+        if (!LobbyMenuAndLeaderboardState.field_c.isNameCheckComplete((byte) 107)) {
+          return LobbyMenuAndLeaderboardState.field_c.getCheckedAccountName((byte) -98);
         }
         if (MidiPcmStream.field_A == LobbyWidget.field_ub) {
-          return pi.field_c.getCheckedAccountName((byte) -83);
+          return LobbyMenuAndLeaderboardState.field_c.getCheckedAccountName((byte) -83);
         }
-        return pi.field_a;
+        return LobbyMenuAndLeaderboardState.field_a;
     }
 
     public final mk getValidationStatus(int param0) {
         if (this.hasMissingInput(14496)) {
-          return qf.field_d;
+          return LobbyChatMenuState.field_d;
         }
         if (!(ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) >= (350L + this.field_a))) {
           return FullscreenAndMenuSupport.field_g;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rc {
+final class ChatAndFontSupport {
     static String field_f;
     static volatile boolean field_d;
     static BitmapFont field_a;
@@ -114,7 +114,7 @@ final class rc {
           if (!param1) {
             return;
           }
-          rc.drawClippedDottedRectangle(-44, false, -98, -67, 79);
+          ChatAndFontSupport.drawClippedDottedRectangle(-44, false, -98, -67, 79);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,7 +123,7 @@ final class rc {
         }
     }
 
-    final static CoverageBitmapFont a(String param0, int param1, String param2, ResourceArchive param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadAlphaBitmapFontByName(String param0, int param1, String param2, ResourceArchive param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -180,7 +180,7 @@ final class rc {
         }
     }
 
-    final static void b(int param0) {
+    final static void closeQuickChatMenu(int param0) {
         an.field_c = false;
         if (null != LobbyTextIconWidget.field_Fb) {
           LobbyTextIconWidget.field_Fb.closeQuickChatSubmenu(-116);
@@ -209,7 +209,7 @@ final class rc {
           field_a = null;
           return;
         }
-        rc.b(38);
+        ChatAndFontSupport.closeQuickChatMenu(38);
         field_f = null;
         field_b = null;
         field_e = null;

@@ -47,7 +47,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (param1 > -58) {
             field_Q = (byte[]) null;
           }
-          sj.a(0, param2, param0);
+          sj.writeHighscoreSubmissionPacket(0, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ba.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -102,7 +102,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           !BrowserLoginMethod.b((byte) 75)) {
           var3 = 0;
         }
-        if (vg.field_a == 84) {
+        if (AccountRequestText.field_a == 84) {
           if (var3 == 0) {
             if (ChatAndSpriteState.field_g == 0) {
               return true;
@@ -123,17 +123,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               } else {
                 var14 = (String) null;
                 var13 = (String) null;
-                BufferedRandomAccessFile.a((String) null, (String) null, 2, 0, ChessMatchState.field_b, false);
+                BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, ChessMatchState.field_b, false);
                 var16 = (String) null;
                 var15 = (String) null;
-                BufferedRandomAccessFile.a((String) null, (String) null, 2, 0, kd.field_Eb, false);
+                BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, kd.field_Eb, false);
               }
             }
           }
           GrowableIntArray.resetChatTextInput(0);
           return true;
         }
-        if (85 == vg.field_a) {
+        if (85 == AccountRequestText.field_a) {
           if (var3 != 0 &&
             sg.field_c.length() > 0) {
             rb.resizeBuilderWithPadding(' ', sg.field_c, sg.field_c.length() - 1, (byte) 104);
@@ -157,13 +157,13 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var19 = var17;
         if (2 == ChatAndSpriteState.field_g) {
           var33 = (CharSequence) ((Object) FullscreenNoticeType.field_c);
-          var21 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{MouseInputHandler.canonicalizeDisplayName(var33, (byte) -70)}, (byte) -80);
+          var21 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountCheckboxRenderer.field_d, new String[]{MouseInputHandler.canonicalizeDisplayName(var33, (byte) -70)}, (byte) -80);
           var9 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{var17}, (byte) -74);
-          var10 = sc.field_a.stringWidth(var21);
-          var11 = sc.field_a.stringWidth(var9);
+          var10 = LobbyAssetsAndRequests.field_a.stringWidth(var21);
+          var11 = LobbyAssetsAndRequests.field_a.stringWidth(var9);
           if (var10 <= var11) {
             var6Lifetime1 = var6Lifetime1 - var11;
-            if (var6Lifetime1 >= sc.field_a.stringWidth(sg.field_c.toString())) {
+            if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
               return true;
             }
             rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
@@ -177,8 +177,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               if (!QuickChatMenuSupport.field_b) {
                 if (null == LobbyScrollbar.field_Rb) {
                   var23 = var8 + var19 + ": ";
-                  var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var23);
-                  if (var6Lifetime1 < sc.field_a.stringWidth(sg.field_c.toString())) {
+                  var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var23);
+                  if (var6Lifetime1 < LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
                     rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
                   }
                   return true;
@@ -189,8 +189,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                   if (null == DraggableWidgetContainer.field_P) {
                     var24 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -125) + "] ";
                     var25 = var24 + var19 + ": ";
-                    var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var25);
-                    if (var6Lifetime1 < sc.field_a.stringWidth(sg.field_c.toString())) {
+                    var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var25);
+                    if (var6Lifetime1 < LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
                       rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
                     }
                     return true;
@@ -198,8 +198,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                   var8 = "[" + DraggableWidgetContainer.field_P + "] ";
                 }
                 var26 = var8 + var19 + ": ";
-                var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var26);
-                if (var6Lifetime1 >= sc.field_a.stringWidth(sg.field_c.toString())) {
+                var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var26);
+                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
                   return true;
                 }
                 rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
@@ -211,8 +211,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               if (!IntrusiveDequeIterator.field_d) {
                 var29 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -125) + "] ";
                 var30 = var29 + var19 + ": ";
-                var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var30);
-                if (var6Lifetime1 >= sc.field_a.stringWidth(sg.field_c.toString())) {
+                var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var30);
+                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
                   return true;
                 }
                 rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
@@ -221,8 +221,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               if (null == DraggableWidgetContainer.field_P) {
                 var27 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -125) + "] ";
                 var28 = var27 + var19 + ": ";
-                var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var28);
-                if (var6Lifetime1 >= sc.field_a.stringWidth(sg.field_c.toString())) {
+                var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var28);
+                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
                   return true;
                 }
                 rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
@@ -231,17 +231,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               var8 = "[" + DraggableWidgetContainer.field_P + "] ";
             }
             var31 = var8 + var19 + ": ";
-            var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var31);
-            if (var6Lifetime1 >= sc.field_a.stringWidth(sg.field_c.toString())) {
+            var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var31);
+            if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
               return true;
             }
             rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
             return true;
           }
           var22 = var8 + var19 + ": ";
-          var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var22);
+          var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var22);
         }
-        if (var6Lifetime1 >= sc.field_a.stringWidth(sg.field_c.toString())) {
+        if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
           return true;
         }
         rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
@@ -258,7 +258,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_K = param0;
           this.field_T = new InteractiveWidget(sg.field_e, (WidgetEventListener) null);
-          this.field_T.field_n = (WidgetRenderer) ((Object) new sf());
+          this.field_T.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
           var7 = MatchingFieldValidator.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_g, new String[]{this.getAgreementLinkOpeningTag(29917), this.getAgreementLinkClosingTag((byte) -11)}, (byte) -114);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
@@ -347,14 +347,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           if (0 != param0) {
             if (param0 == 1) {
-              hb.a("privacy.ws", (byte) -118);
+              LoginMethodsAndMeshSupport.selectLegalDocument("privacy.ws", (byte) -118);
             } else {
               if (param0 == 2) {
-                hb.a("conduct.ws", (byte) -118);
+                LoginMethodsAndMeshSupport.selectLegalDocument("conduct.ws", (byte) -118);
               }
             }
           } else {
-            hb.a("terms.ws", (byte) -118);
+            LoginMethodsAndMeshSupport.selectLegalDocument("terms.ws", (byte) -118);
           }
           if (param1 != -108) {
             RegistrationAgreementPane.b(55, 20, -68);

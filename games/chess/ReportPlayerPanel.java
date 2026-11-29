@@ -500,7 +500,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         if (param0 != 95) {
           this.field_Nb = (LobbyWidget) null;
         }
-        if (vg.field_a != 13) {
+        if (AccountRequestText.field_a != 13) {
           return true;
         }
         this.field_Gb = -1;
@@ -583,7 +583,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         try {
           ByteStorage.a(AccountRequestState.field_c, true);
           if (null != LobbyScrollbar.field_Rb) {
-            sc.field_d.field_tb = true;
+            LobbyAssetsAndRequests.field_d.field_tb = true;
             uj.field_j.field_pb = 0;
             var5 = uj.field_j;
             var5.field_M = 0;
@@ -594,7 +594,7 @@ final class ReportPlayerPanel extends LobbyWidget {
             var7 = tn.field_j;
             var7.field_M = 0;
             if (LobbyWidget.isLocalLobbyTableHost(-12)) {
-              sc.field_f.field_db = FullscreenStatusDialog.field_cb.toUpperCase();
+              LobbyAssetsAndRequests.field_f.field_db = FullscreenStatusDialog.field_cb.toUpperCase();
               var9 = (2 + BirthDateValidator.field_k.field_M) / 2;
               uj.field_j.setWidgetBounds(0, var9 - 2, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
               if (LobbyScrollbar.field_Rb.field_Xb < LobbyScrollbar.field_Rb.field_hc) {
@@ -935,14 +935,14 @@ final class ReportPlayerPanel extends LobbyWidget {
               }
               if (var19 != 0) {
                 var9_ref_String = LobbyScrollbar.field_Rb.field_Gb;
-                sc.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
+                LobbyAssetsAndRequests.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
                 tn.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
                 tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
                 var8 = tn.field_j;
               }
             } else {
               var9_ref_String = LobbyScrollbar.field_Rb.field_Gb;
-              sc.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
+              LobbyAssetsAndRequests.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
               tn.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
               tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
               var8 = tn.field_j;
@@ -969,7 +969,7 @@ final class ReportPlayerPanel extends LobbyWidget {
           LobbySessionSupport.field_f.field_a.processTabSelection((byte) 109);
           var5_int = -71 % ((-3 - param1) / 54);
           if (null != LobbyScrollbar.field_Rb) {
-            if (sc.field_d.field_L != 0) {
+            if (LobbyAssetsAndRequests.field_d.field_L != 0) {
               ConfirmedEmailAvailabilityValidator.a(param4, LobbyScrollbar.field_Rb.getLobbyTableId((byte) -80), 28113);
             }
             if (ChessScreenController.field_g.field_L != 0) {

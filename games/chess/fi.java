@@ -21,31 +21,31 @@ final class fi {
     final static void closeLobbyContextMenu(int param0) {
         if (param0 != -393711775) {
           field_b = (LobbyWidget) null;
-          if (pi.field_d != null) {
-            if (null != pi.field_d.field_k) {
-              pi.field_d.field_k.field_gb = false;
+          if (LobbyMenuAndLeaderboardState.field_d != null) {
+            if (null != LobbyMenuAndLeaderboardState.field_d.field_k) {
+              LobbyMenuAndLeaderboardState.field_d.field_k.field_gb = false;
             }
             ClientClockAndDisplaySupport.field_d = null;
-            pi.field_d = null;
+            LobbyMenuAndLeaderboardState.field_d = null;
             return;
           }
           ClientClockAndDisplaySupport.field_d = null;
-          pi.field_d = null;
+          LobbyMenuAndLeaderboardState.field_d = null;
           return;
         }
-        if (pi.field_d == null) {
+        if (LobbyMenuAndLeaderboardState.field_d == null) {
           ClientClockAndDisplaySupport.field_d = null;
-          pi.field_d = null;
+          LobbyMenuAndLeaderboardState.field_d = null;
           return;
         }
-        if (null != pi.field_d.field_k) {
-          pi.field_d.field_k.field_gb = false;
+        if (null != LobbyMenuAndLeaderboardState.field_d.field_k) {
+          LobbyMenuAndLeaderboardState.field_d.field_k.field_gb = false;
           ClientClockAndDisplaySupport.field_d = null;
-          pi.field_d = null;
+          LobbyMenuAndLeaderboardState.field_d = null;
           return;
         }
         ClientClockAndDisplaySupport.field_d = null;
-        pi.field_d = null;
+        LobbyMenuAndLeaderboardState.field_d = null;
     }
 
     final static boolean readBooleanByte(int param0, PacketBuffer param1) {

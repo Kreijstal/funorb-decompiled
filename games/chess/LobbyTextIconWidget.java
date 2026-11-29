@@ -128,8 +128,8 @@ final class LobbyTextIconWidget extends LobbyWidget {
     }
 
     final static boolean handleActiveLobbyInput(int param0, int param1, int param2, int param3) {
-        if (pi.field_d != null &&
-          pi.field_d.shouldDismissContextMenu(4)) {
+        if (LobbyMenuAndLeaderboardState.field_d != null &&
+          LobbyMenuAndLeaderboardState.field_d.shouldDismissContextMenu(4)) {
           fi.closeLobbyContextMenu(-393711775);
           return true;
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh extends IntrusiveNode {
+final class PendingLobbyRequest extends IntrusiveNode {
     static int field_o;
     int field_l;
     static String field_k;
@@ -42,7 +42,7 @@ final class hh extends IntrusiveNode {
         var5 = Chess.field_G;
         try {
           if (param0 != -15024) {
-            hh.isValidatingAccountName((byte) -52);
+            PendingLobbyRequest.isValidatingAccountName((byte) -52);
           }
           if (null == LobbyPlayerRow.field_Ib) {
             return null;
@@ -84,7 +84,7 @@ final class hh extends IntrusiveNode {
         }
     }
 
-    private hh() throws Throwable {
+    private PendingLobbyRequest() throws Throwable {
         throw new Error();
     }
 

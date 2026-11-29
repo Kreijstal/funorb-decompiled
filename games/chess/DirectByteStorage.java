@@ -41,17 +41,17 @@ final class DirectByteStorage extends ByteStorage {
           wk.field_g = wk.a(param0, 1, "display_name_changed", "basic");
           ValidationStatusWidget.field_bb = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, tn.field_l, AchievementNotification.field_m);
           fg.field_d = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, LobbyTabbedPanel.field_Lb, KeyboardInputHandler.field_b);
-          hb.field_a = new LobbyWidget(0L, (LobbyWidget) null);
+          LoginMethodsAndMeshSupport.field_a = new LobbyWidget(0L, (LobbyWidget) null);
           ChessMoveRecord.field_c = new LobbyWidget(0L, EditableTextField.field_P);
           ChessMoveRecord.field_c.field_fb = param1;
-          NineSlicePanelSprites.field_e = new LobbyWidget(0L, bo.field_e, LobbyWidgetNode.field_s);
+          NineSlicePanelSprites.field_e = new LobbyWidget(0L, AccountSessionState.field_e, LobbyWidgetNode.field_s);
           MusicPatch.field_t = new LobbyWidget(0L, DualLinkNode.field_j, hm.field_b);
           SecondaryNodeHashTable.field_h = new LobbyWidget(0L, sj.field_k);
-          hb.field_a.addChildWidget((byte) 123, ChessMoveRecord.field_c);
-          hb.field_a.addChildWidget((byte) 124, NineSlicePanelSprites.field_e);
-          hb.field_a.addChildWidget((byte) 123, MusicPatch.field_t);
-          hb.field_a.addChildWidget((byte) 125, ValidationStatusWidget.field_bb);
-          hb.field_a.addChildWidget((byte) 127, SecondaryNodeHashTable.field_h);
+          LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 123, ChessMoveRecord.field_c);
+          LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 124, NineSlicePanelSprites.field_e);
+          LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 123, MusicPatch.field_t);
+          LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 125, ValidationStatusWidget.field_bb);
+          LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 127, SecondaryNodeHashTable.field_h);
           ValidationStatusWidget.field_bb.field_Kb.field_Jb.inheritDefinedStyleProperties(EditableTextField.field_P, param1 + 2147483647);
           var2 = ValidationStatusWidget.field_bb.field_Kb.field_Jb;
           ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_cb = 1;
@@ -300,7 +300,7 @@ final class DirectByteStorage extends ByteStorage {
           if (param0 < 126) {
             DirectByteStorage.readRememberedLoginMethod((byte) 47, (java.applet.Applet) null);
           }
-          var3 = hb.a(2);
+          var3 = LoginMethodsAndMeshSupport.listBrowserLoginMethods(2);
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var4 >= var3.length))) {
@@ -351,7 +351,7 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException decompiledCaughtException = null;
         try {
           ClientClockAndDisplaySupport.field_d = param3;
-          pi.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
+          LobbyMenuAndLeaderboardState.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
           var10_int = -39 % ((param2 + 30) / 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -415,7 +415,7 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException decompiledCaughtException = null;
         try {
           ClientClockAndDisplaySupport.field_d = param3;
-          pi.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
+          LobbyMenuAndLeaderboardState.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
           var10_int = -39 % ((param2 + 30) / 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

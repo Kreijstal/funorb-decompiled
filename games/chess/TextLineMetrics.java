@@ -70,7 +70,7 @@ final class TextLineMetrics {
         fi.closeLobbyContextMenu(param0 - 393711775);
         PendingAccountFlagQuery.a(param0 ^ 16777215);
         GzipInflater.field_h = null;
-        rc.b(param0);
+        ChatAndFontSupport.closeQuickChatMenu(param0);
     }
 
     final int getRightX(boolean param0) {
@@ -119,10 +119,10 @@ final class TextLineMetrics {
           TextLineMetrics.a(71, 83, -95);
         }
         var6 = 0;
-        for (var7 = qf.field_c - 1; var7 >= 0; var7--) {
+        for (var7 = LobbyChatMenuState.field_c - 1; var7 >= 0; var7--) {
           var8_ref_ld = NodeHashTableIterator.field_i[var7];
           var9 = 0;
-          if (!qf.field_b &&
+          if (!LobbyChatMenuState.field_b &&
             fh.field_b > var5) {
             var10_int = lg.getChatVisibilityPreference(param3 ^ -43, var8_ref_ld.field_k);
             if (var10_int <= var8_ref_ld.b(2) && (var8_ref_ld.field_d ||
@@ -142,7 +142,7 @@ final class TextLineMetrics {
               var12 = wh.a(param3 ^ -9, var8_ref_ld);
               var8_ref_ld.field_f = new LobbyWidget(0L, ModalDialog.field_M, var11);
               var8_ref_ld.field_f.field_ib = var12;
-              var8_ref_ld.field_f.field_xb = sc.field_a;
+              var8_ref_ld.field_f.field_xb = LobbyAssetsAndRequests.field_a;
               var6 = var6 + param2;
               var8_ref_ld.field_f.field_P = -(8355711 & var12 >> 1) + var12 + ((ModalDialog.field_M.field_P & 16711423) >> 1);
               var8_ref_ld.field_f.field_O = var12 - ((16711423 & var12) >> 1) + ((16711422 & ModalDialog.field_M.field_O) >> 1);
@@ -152,7 +152,7 @@ final class TextLineMetrics {
           }
         }
         var7Lifetime1 = 0;
-        for (var8 = 0; var8 < qf.field_c; var8++) {
+        for (var8 = 0; var8 < LobbyChatMenuState.field_c; var8++) {
           var9_ref_ld = NodeHashTableIterator.field_i[var8];
           if (var9_ref_ld.field_f != null) {
             ChessAchievementSubmission.field_j.field_Kb.addChildWidget((byte) 124, var9_ref_ld.field_f);

@@ -219,8 +219,8 @@ final class QuickChatMenu extends LobbyWidget {
             this.field_Kb.setQuickChatAnimationStep(12, (byte) -73);
           } else {
             if (this.field_Gb[param2] == -1) {
-              BufferedRandomAccessFile.a(103);
-              rc.b(0);
+              BufferedRandomAccessFile.openQuickChatHelpOverlay(103);
+              ChatAndFontSupport.closeQuickChatMenu(0);
             } else {
               var5 = this.field_Gb[param2] | 32768;
               var6 = ChatAndSpriteState.field_g;
@@ -234,7 +234,7 @@ final class QuickChatMenu extends LobbyWidget {
               var8 = (String) null;
               IsaacCipher.a(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
               BufferedSocket.a(FullscreenNoticeType.field_c, ChatAndSpriteState.field_g, (byte) -54, var5, TextHotspotBounds.field_p);
-              rc.b(param0 ^ 24);
+              ChatAndFontSupport.closeQuickChatMenu(param0 ^ 24);
               DialogMessagePane.h((byte) -120);
             }
           }
@@ -377,7 +377,7 @@ final class QuickChatMenu extends LobbyWidget {
           var12 = "</col>";
           for (var13 = 0; this.field_Sb > var13; var13++) {
             if (0 < this.field_Lb[var13]) {
-              param6[var13] = var11 + sc.characterToString(this.field_Lb[var13], 123).toUpperCase() + ": " + var12 + param6[var13];
+              param6[var13] = var11 + LobbyAssetsAndRequests.characterToString(this.field_Lb[var13], 123).toUpperCase() + ": " + var12 + param6[var13];
             }
             var14 = null;
             if (null != this.field_Mb[var13] ||
@@ -455,7 +455,7 @@ final class QuickChatMenu extends LobbyWidget {
         int var7 = 0;
         int var8 = Chess.field_G;
         int var5 = -41 / ((11 - param0) / 60);
-        int var4 = vg.field_a == 85 ? 1 : 0;
+        int var4 = AccountRequestText.field_a == 85 ? 1 : 0;
         if (null != this.field_Kb) {
           if (var4 != 0 &&
             -1 == this.field_Kb.field_Jb) {
@@ -467,7 +467,7 @@ final class QuickChatMenu extends LobbyWidget {
         }
         if (this.field_Kb == null && LobbyTextIconWidget.field_Fb == this &&
           var4 != 0) {
-          rc.b(0);
+          ChatAndFontSupport.closeQuickChatMenu(0);
           return true;
         }
         int var6 = LobbyTabbedPanel.field_Ib;
@@ -596,7 +596,7 @@ final class QuickChatMenu extends LobbyWidget {
             for (var18 = 0; var18 < 3; var18++) {
               ArchiveProvider.field_b[var18] = ArchiveProvider.field_b[var18] + ByteArrayPoolSupport.field_a[var15][var18];
             }
-            hb.a(false, th.field_c, (byte) -98, ArchiveProvider.field_b, false, var17, true);
+            LoginMethodsAndMeshSupport.projectMeshAndBucketFaces(false, th.field_c, (byte) -98, ArchiveProvider.field_b, false, var17, true);
             AlphaWidgetContainer.a(var8Lifetime1, var17, var14, var9Lifetime1, 29521, var12Lifetime1, var13Lifetime1, var7Lifetime1);
           }
           return;

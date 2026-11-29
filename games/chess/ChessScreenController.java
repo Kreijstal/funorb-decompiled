@@ -281,7 +281,7 @@ final class ChessScreenController {
           b.field_a.drawWithOpacity(0, 0, var4 << 1);
         }
         if (MatchingFieldValidator.field_p != null) {
-          sf.b(16777215);
+          AccountActionButtonRenderer.drawAchievementToast(16777215);
         }
         return;
     }
@@ -310,7 +310,7 @@ final class ChessScreenController {
         int stackIn_19_0 = 0;
         boolean decompiledFrameRemainder0 = true;
         var4 = Chess.field_G;
-        if (vg.field_a != 13) {
+        if (AccountRequestText.field_a != 13) {
           if (IntrusiveDeque.field_f == 5) {
             this.handleVerticalMenuNavigation(-36);
             if (var4 != 0) {
@@ -827,7 +827,7 @@ final class ChessScreenController {
 
     private final void handleVerticalMenuNavigation(int param0) {
         if (!this.field_e.isPointerHeld(false) &&
-          vg.field_a == 98) {
+          AccountRequestText.field_a == 98) {
           do {
             this.field_e.field_h = this.field_e.field_h - 1;
             if (0 > this.field_e.field_h) {
@@ -837,7 +837,7 @@ final class ChessScreenController {
           this.field_e.field_e = false;
         }
         if (!this.field_e.isPointerHeld(false)) {
-          if (vg.field_a != 99) {
+          if (AccountRequestText.field_a != 99) {
           } else {
             do {
               this.field_e.field_h = this.field_e.field_h + 1;
@@ -1768,7 +1768,7 @@ final class ChessScreenController {
         this.field_e.initializeSelection(param2, this.findMenuItemAtPointer(BufferedSocket.field_k, (byte) -89, rf.field_b), param1, 0);
         if (param0 >= 92) {
           DualLinkDeque.field_a = -1;
-          qf.field_e = -1;
+          LobbyChatMenuState.field_e = -1;
           return;
         }
     }
@@ -1899,10 +1899,10 @@ final class ChessScreenController {
                   rf.field_b <= var11 + 32) {
                   DualLinkDeque.field_a = var13;
                   if (1 == this.field_d) {
-                    if (qf.field_e != DualLinkDeque.field_a) {
-                      qf.field_e = DualLinkDeque.field_a;
+                    if (LobbyChatMenuState.field_e != DualLinkDeque.field_a) {
+                      LobbyChatMenuState.field_e = DualLinkDeque.field_a;
                     } else {
-                      qf.field_e = -1;
+                      LobbyChatMenuState.field_e = -1;
                     }
                     this.field_d = 0;
                   }
@@ -1910,7 +1910,7 @@ final class ChessScreenController {
                 if ((1 << var13 & var9) == 0) {
                   decompiledFrameRemainder0 = !(param1);
                   if (decompiledFrameRemainder0) {
-                    if (var13 == qf.field_e) {
+                    if (var13 == LobbyChatMenuState.field_e) {
                       ArchiveIndex.field_n.drawQuarterSizeAveraged(6 + var10Lifetime1 + param2, var11);
                     } else if (var13 != DualLinkDeque.field_a) {
                       ArchiveIndex.field_n.drawQuarterSizeAveraged(param2 + 6 + var10Lifetime1, var11);
@@ -1925,7 +1925,7 @@ final class ChessScreenController {
                   if (DualLinkDeque.field_a == var13) {
                     SoftwareRasterizer.drawRectangleOutlineAlpha(var10Lifetime1 + 6, var11, 32, 32, 3100495, 64);
                   }
-                  if (var13 == qf.field_e) {
+                  if (var13 == LobbyChatMenuState.field_e) {
                     SoftwareRasterizer.drawRectangleOutline(var10Lifetime1 + 6, var11, 32, 32, 3100495);
                   }
                   SoftwareRasterizer.drawHorizontalLine(-10 + var10Lifetime1, 32 + (var11 + 5), var12 + 20, 1);
@@ -1937,10 +1937,10 @@ final class ChessScreenController {
             }
             break;
           }
-          if (stackIn_63_0 == ~qf.field_e) {
+          if (stackIn_63_0 == ~LobbyChatMenuState.field_e) {
             stackIn_66_0 = DualLinkDeque.field_a;
           } else {
-            stackIn_66_0 = qf.field_e;
+            stackIn_66_0 = LobbyChatMenuState.field_e;
           }
           boolean decompiledFrameCompleted0 = true;
           var13Lifetime1 = stackIn_66_0;

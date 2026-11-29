@@ -877,7 +877,7 @@ final class ChessBoardRenderer extends ChessBoardState {
                 }
                 var26.drawQuarterSizeAveraged(var11Lifetime1, var12Lifetime1);
               } else {
-                var25 = hb.field_b[var19][var18].copy();
+                var25 = LoginMethodsAndMeshSupport.field_b[var19][var18].copy();
                 var25.addOutline(16711680);
                 var25.draw(var11Lifetime1, var12Lifetime1);
               }

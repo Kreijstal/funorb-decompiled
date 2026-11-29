@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vf implements WidgetRenderer {
+final class AccountCheckboxRenderer implements WidgetRenderer {
     static GameConnectionStage field_a;
     static String[] field_b;
     static String field_c;
     static String field_d;
     static String field_e;
 
-    final static void a(boolean param0) {
+    final static void clearLobbyRosterState(boolean param0) {
         LobbyPlayerRow var3 = null;
         int var2 = Chess.field_G;
         ClientClockAndDisplaySupport.field_b = false;
@@ -70,7 +70,7 @@ final class vf implements WidgetRenderer {
           if (!param4.isFocused((byte) -67)) {
             return;
           }
-          rc.drawClippedDottedRectangle(param4.field_C - 4, false, var6_int + 2, param4.field_y - 4, 2 + var7);
+          ChatAndFontSupport.drawClippedDottedRectangle(param4.field_C - 4, false, var6_int + 2, param4.field_y - 4, 2 + var7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -100,7 +100,7 @@ final class vf implements WidgetRenderer {
         field_e = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void openLoginDialogWithBackButton(boolean param0, int param1) {
         FullscreenAndMenuSupport.a((byte) 123, param0, false);
         if (param1 > -121) {
           field_b = (String[]) null;

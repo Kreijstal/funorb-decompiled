@@ -100,7 +100,7 @@ abstract class ArchiveNetworkClient {
           ClientContextException.field_b = param12;
           ConfirmedEmailAvailabilityValidator.field_m = param8;
           mk.field_c = param1;
-          sh.field_b = ao.loadSpriteFramesByName(param5, "gameprivacy", param2 + 2993, "lobby");
+          AccountAndArchiveBootstrapSupport.field_b = ao.loadSpriteFramesByName(param5, "gameprivacy", param2 + 2993, "lobby");
           DualLinkDeque.field_c = ao.loadSpriteFramesByName(param5, "ratedgame", 2993, "lobby");
           EmailSyntaxResult.field_c = ao.loadSpriteFramesByName(param5, "opentome", 2993, "lobby");
           gi.field_c = ao.loadSpriteFramesByName(param5, "allowspectators", param2 + 2993, "lobby");
@@ -111,11 +111,11 @@ abstract class ArchiveNetworkClient {
           ModelResourceBase.field_a[2] = QuickChatMenuSupport.field_a;
           ModelResourceBase.field_a[0] = LobbyScrollbar.field_Jb;
           ArrayWidgetContainer.field_G = new LobbyWidget(0L, (LobbyWidget) null);
-          IndexedSpriteState.field_c = new LobbyWidget(0L, bo.field_e, LobbyWidgetNode.field_s);
+          IndexedSpriteState.field_c = new LobbyWidget(0L, AccountSessionState.field_e, LobbyWidgetNode.field_s);
           ChessBoardState.field_c = new LobbyWidget(0L, DualLinkNode.field_j, IntrusiveDeque.field_e);
           ib.field_c = new ScrollableLobbyPanel(0L, new LobbyWidget(0L, (LobbyWidget) null), FrameTimer.field_b, Bzip2State.field_o);
           ArrayWidgetContainer.field_G.addChildWidget((byte) 123, IndexedSpriteState.field_c);
-          if (bo.field_c) {
+          if (AccountSessionState.field_c) {
             ArrayWidgetContainer.field_G.addChildWidget((byte) 127, ChessBoardState.field_c);
           }
           ArrayWidgetContainer.field_G.addChildWidget((byte) 123, ib.field_c);
@@ -126,10 +126,10 @@ abstract class ArchiveNetworkClient {
           var24.field_fb = 1;
           SoundCache.field_h = new LobbyWidget(0L, EditableTextField.field_P);
           SoundCache.field_h.field_fb = 1;
-          LobbyTableRow.field_cc = new LobbyWidget(0L, sc.field_h, qf.field_h.toUpperCase());
+          LobbyTableRow.field_cc = new LobbyWidget(0L, LobbyAssetsAndRequests.field_h, LobbyChatMenuState.field_h.toUpperCase());
           LobbyCheckbox.field_Hb = new LobbyWidget((long)param2, DequeWidgetContainer.field_G, LogoMeshData.field_M.toUpperCase());
           oh.field_a = new LobbyWidget(0L, DefaultTextWidgetRenderer.field_d);
-          ue.field_d = new LobbyWidget(0L, bo.field_e, ByteArrayPoolSupport.field_b);
+          ue.field_d = new LobbyWidget(0L, AccountSessionState.field_e, ByteArrayPoolSupport.field_b);
           FullscreenAndMenuSupport.field_b = new LobbyWidget(0L, DialogMessagePane.field_M, ChessScreenTransitionSupport.field_a);
           LobbyRosterAndInterfaceSupport.field_g = new LobbyWidget(0L, DialogMessagePane.field_M, IntrusiveDequeIterator.field_h);
           NanoFrameTimer.field_l = new LobbyWidget(0L, DialogMessagePane.field_M, uj.field_l);
@@ -137,12 +137,12 @@ abstract class ArchiveNetworkClient {
           ChatAndSpriteState.field_i = new LobbyWidget(0L, DualLinkNode.field_j, RegistrationAgreementPane.field_R);
           LobbyWidget.field_zb = new ScrollableLobbyPanel(0L, new LobbyWidget(0L, (LobbyWidget) null), FrameTimer.field_b, Bzip2State.field_o);
           ImageProducerRasterBuffer.field_l = new LobbyWidget(0L, StatefulWidgetRenderer.field_x, ClientContextException.field_c.toUpperCase());
-          ImageProducerRasterBuffer.field_l.field_tb = bo.field_c;
+          ImageProducerRasterBuffer.field_l.field_tb = AccountSessionState.field_c;
           stackIn_6_0 = null;
           stackIn_6_1 = null;
           stackIn_6_2 = 0L;
           stackIn_6_3 = StatefulWidgetRenderer.field_x;
-          if (!bo.field_c) {
+          if (!AccountSessionState.field_c) {
             stackIn_7_0 = null;
             stackIn_7_1 = null;
             stackIn_7_4 = MusicPatchPcmStream.field_n;
@@ -158,13 +158,13 @@ abstract class ArchiveNetworkClient {
           oh.field_a.addChildWidget((byte) 126, ue.field_d);
           oh.field_a.addChildWidget((byte) 126, FullscreenAndMenuSupport.field_b);
           oh.field_a.addChildWidget((byte) 124, LobbyRosterAndInterfaceSupport.field_g);
-          if (bo.field_c) {
+          if (AccountSessionState.field_c) {
             oh.field_a.addChildWidget((byte) 126, NanoFrameTimer.field_l);
           }
           oh.field_a.addChildWidget((byte) 124, lg.field_c);
           oh.field_a.addChildWidget((byte) 125, ChatAndSpriteState.field_i);
           oh.field_a.addChildWidget((byte) 125, LobbyWidget.field_zb);
-          if (bo.field_c) {
+          if (AccountSessionState.field_c) {
             rb.field_c.addChildWidget((byte) 125, ImageProducerRasterBuffer.field_l);
           }
           rb.field_c.addChildWidget((byte) 124, wj.field_g);
@@ -183,17 +183,17 @@ abstract class ArchiveNetworkClient {
           ChessScreenTransitionSupport.field_d = new LobbyWidget(0L, (LobbyWidget) null);
           PasswordLoginCredentials.field_j = new LobbyWidget(0L, EditableTextField.field_P);
           PasswordLoginCredentials.field_j.field_fb = 1;
-          LobbyTableRow.field_vc = new LobbyWidget(0L, bo.field_e, LobbyWidgetNode.field_s);
+          LobbyTableRow.field_vc = new LobbyWidget(0L, AccountSessionState.field_e, LobbyWidgetNode.field_s);
           ScrollableLobbyPanel.field_Ib = new LobbyWidget(0L, DualLinkNode.field_j, IntrusiveDeque.field_e);
           RichTextWidget.field_S = new ScrollableLobbyPanel(0L, new LobbyWidget(0L, (LobbyWidget) null), FrameTimer.field_b, Bzip2State.field_o);
           ChessScreenTransitionSupport.field_d.addChildWidget((byte) 127, PasswordLoginCredentials.field_j);
           ChessScreenTransitionSupport.field_d.addChildWidget((byte) 124, LobbyTableRow.field_vc);
-          if (bo.field_c) {
+          if (AccountSessionState.field_c) {
             ChessScreenTransitionSupport.field_d.addChildWidget((byte) 123, ScrollableLobbyPanel.field_Ib);
           }
           ChessScreenTransitionSupport.field_d.addChildWidget((byte) 125, RichTextWidget.field_S);
-          sc.field_d = new LobbyWidget(0L, sc.field_h, IntrusiveNodeHashTable.field_f.toUpperCase());
-          sc.field_f = new LobbyWidget(0L, DequeWidgetContainer.field_G);
+          LobbyAssetsAndRequests.field_d = new LobbyWidget(0L, LobbyAssetsAndRequests.field_h, IntrusiveNodeHashTable.field_f.toUpperCase());
+          LobbyAssetsAndRequests.field_f = new LobbyWidget(0L, DequeWidgetContainer.field_G);
           ce.field_d = new LobbyWidget(0L, DefaultTextWidgetRenderer.field_d);
           DisplayNameSelectionPanel.field_M = new LobbyWidget(0L, wc.field_B, SocketArchiveNetworkClient.field_r.toUpperCase());
           RegistrationAgreementPane.field_P = new LobbyTextIconWidget[param6 + 4][];
@@ -201,7 +201,7 @@ abstract class ArchiveNetworkClient {
           hm.field_c[0] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, Bzip2State.field_w);
           RegistrationAgreementPane.field_P[0] = new LobbyTextIconWidget[6];
           for (var17_int = 0; 5 > var17_int; var17_int++) {
-            RegistrationAgreementPane.field_P[0][1 + var17_int] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, sh.field_b[var17_int], ModelResourceBase.field_a[var17_int]);
+            RegistrationAgreementPane.field_P[0][1 + var17_int] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, AccountAndArchiveBootstrapSupport.field_b[var17_int], ModelResourceBase.field_a[var17_int]);
           }
           if (2 <= SocketConnector.field_d.length) {
             hm.field_c[1] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, DisplayMode.field_h);
@@ -271,7 +271,7 @@ abstract class ArchiveNetworkClient {
           tn.field_j.field_cb = 1;
           var17.field_fb = 1;
           BirthDateValidator.field_k = new LobbyWidget(0L, (LobbyWidget) null);
-          BirthDateValidator.field_k.addChildWidget((byte) 126, sc.field_f);
+          BirthDateValidator.field_k.addChildWidget((byte) 126, LobbyAssetsAndRequests.field_f);
           BirthDateValidator.field_k.addChildWidget((byte) 126, ce.field_d);
           ce.field_d.addChildWidget((byte) 125, DisplayNameSelectionPanel.field_M);
           for (var18Lifetime2 = 0; var18Lifetime2 < param6 + 4; var18Lifetime2++) {
@@ -289,7 +289,7 @@ abstract class ArchiveNetworkClient {
           BirthDateValidator.field_k.addChildWidget((byte) 123, uj.field_j);
           BirthDateValidator.field_k.addChildWidget((byte) 123, ChessScreenController.field_g);
           BirthDateValidator.field_k.addChildWidget((byte) 126, tn.field_j);
-          qf.field_f = new LobbyWidget(0L, PendingProgressSubmission.field_s, AccountNameAvailabilityValidator.field_v.toUpperCase());
+          LobbyChatMenuState.field_f = new LobbyWidget(0L, PendingProgressSubmission.field_s, AccountNameAvailabilityValidator.field_v.toUpperCase());
           BufferedSocket.field_d = new LobbyWidget(0L, PacketBuffer.field_k, ChatAndSpriteState.field_f.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

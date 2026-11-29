@@ -48,11 +48,11 @@ final class cb {
               for (var2 = 0; var2 < 112; var2++) {
                 ScrollableLobbyPane.field_Jb[var2] = false;
               }
-              AccountAndLobbyOverlaySupport.field_e = sc.field_i;
+              AccountAndLobbyOverlaySupport.field_e = LobbyAssetsAndRequests.field_i;
             } else {
-              while (sc.field_i != AccountAndLobbyOverlaySupport.field_e) {
-                var2 = IntrusiveNodeHashTable.field_h[sc.field_i];
-                sc.field_i = 1 + sc.field_i & 127;
+              while (LobbyAssetsAndRequests.field_i != AccountAndLobbyOverlaySupport.field_e) {
+                var2 = IntrusiveNodeHashTable.field_h[LobbyAssetsAndRequests.field_i];
+                LobbyAssetsAndRequests.field_i = 1 + LobbyAssetsAndRequests.field_i & 127;
                 if (0 <= var2) {
                   ScrollableLobbyPane.field_Jb[var2] = true;
                   continue;

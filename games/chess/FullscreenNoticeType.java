@@ -46,10 +46,10 @@ final class FullscreenNoticeType {
         i.a(true, MatchingFieldValidator.field_o, -5136, NumericDateInputWidget.field_Q);
         if (param0 > -127) {
           field_d = (String) null;
-          ag.field_e = true;
+          StartupProgressSupport.field_e = true;
           return;
         }
-        ag.field_e = true;
+        StartupProgressSupport.field_e = true;
     }
 
     final static MusicPatch loadMusicPatch(int param0, int param1, ResourceArchive param2) {

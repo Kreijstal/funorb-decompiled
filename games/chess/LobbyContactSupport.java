@@ -219,14 +219,14 @@ final class LobbyContactSupport {
               var9 != 0) {
               var5 = var4_ref_String;
             }
-            var6 = hh.findIgnoredContactByName(param0 ^ -15069, var4_ref_String);
+            var6 = PendingLobbyRequest.findIgnoredContactByName(param0 ^ -15069, var4_ref_String);
             var7 = var1.readString(0);
             var8 = DualLinkDeque.normalizeDisplayName((CharSequence) ((Object) var4_ref_String), param0 ^ -115);
             if (var8 == null) {
               var8 = var4_ref_String;
             }
             if (var6 == null) {
-              var6 = hh.findIgnoredContactByName(-15024, var7);
+              var6 = PendingLobbyRequest.findIgnoredContactByName(-15024, var7);
               if (var6 != null) {
                 LobbyPlayerRow.field_Ib.put(true, var6, (long)var8.hashCode());
               }

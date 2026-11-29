@@ -284,9 +284,9 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     }
 
     final static int pollAccountCreation(boolean param0, String param1, int param2, boolean param3, String param4, int param5, String param6) {
-        vg var7 = null;
+        AccountRequestText var7 = null;
         RuntimeException var7_ref = null;
-        vg var8 = null;
+        AccountRequestText var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -300,8 +300,8 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           if (!param0) {
             field_x = (LobbyWidget) null;
           }
-          var7 = new vg(param1);
-          var8 = new vg(param4);
+          var7 = new AccountRequestText(param1);
+          var8 = new AccountRequestText(param4);
           stackIn_3_0 = CachedArchiveSource.pollAccountServiceRequest(param2, var7, param6, var8, param5, (byte) -70, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -418,9 +418,9 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     }
 
     final static void showLoginDialog(boolean param0, int param1, String param2, boolean param3) {
-        bo.a((byte) 123);
+        AccountSessionState.resetAccountDialogState((byte) 123);
         LobbyOverlayState.field_e.closeAllDialogs(0);
-        ResourceArchive.field_b = new LoginPanel(pi.field_a, (String) null, SecondaryNodeHashTable.field_g, param0, param3);
+        ResourceArchive.field_b = new LoginPanel(LobbyMenuAndLeaderboardState.field_a, (String) null, SecondaryNodeHashTable.field_g, param0, param3);
         if (param1 != 2) {
           return;
         }

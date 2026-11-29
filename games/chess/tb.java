@@ -101,7 +101,7 @@ final class tb {
           }
           return;
         }
-        SoundCache.field_h.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(hh.field_m, new String[]{Integer.toString(ModalDialogHost.field_W)}, (byte) -108);
+        SoundCache.field_h.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(PendingLobbyRequest.field_m, new String[]{Integer.toString(ModalDialogHost.field_W)}, (byte) -108);
         stackIn_46_0 = ByteArrayPoolSupport.field_d;
         stackIn_47_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (LobbyScrollbar.field_Rb == null) && (ib.field_d == null);
         ((LobbyWidget) (Object) stackIn_46_0).updateRootWidgetInput(stackIn_47_1, (byte) 88);

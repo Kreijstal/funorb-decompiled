@@ -669,7 +669,7 @@ final class MusicPatch extends IntrusiveNode {
           if (EncodedNameLoginCredentials.field_h == SpriteStateButton.field_y) {
             return false;
           }
-          vg.field_a = ag.field_a[EncodedNameLoginCredentials.field_h];
+          AccountRequestText.field_a = StartupProgressSupport.field_a[EncodedNameLoginCredentials.field_h];
           LobbyTabbedPanel.field_Ib = ArchiveSourceManager.field_a[EncodedNameLoginCredentials.field_h];
           if (param0 != 18954) {
             var3 = (java.awt.Canvas) null;
@@ -683,7 +683,7 @@ final class MusicPatch extends IntrusiveNode {
 
     final static void a(int param0) {
         if (an.field_c) {
-          rc.b(0);
+          ChatAndFontSupport.closeQuickChatMenu(0);
         }
         if (param0 > -70) {
           MusicPatch.a(89);

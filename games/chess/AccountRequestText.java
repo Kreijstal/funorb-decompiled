@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg {
+final class AccountRequestText {
     static int field_a;
     static int field_f;
     static String field_b;
@@ -9,26 +9,26 @@ final class vg {
     static PacketBuffer field_c;
     private boolean field_e;
 
-    final boolean a(int param0) {
+    final boolean shouldIncludeRequestText(int param0) {
         if (param0 != -10585) {
-          this.a((byte) -67);
+          this.getRequestText((byte) -67);
         }
         return this.field_e;
     }
 
-    vg(String param0) {
+    AccountRequestText(String param0) {
         this(param0, false);
     }
 
     public static void b(int param0) {
         if (param0 < 124) {
-          vg.a(true, -55, (byte) 15, true);
+          AccountRequestText.updateLobbyTabsAndTableActions(true, -55, (byte) 15, true);
         }
         field_b = null;
         field_c = null;
     }
 
-    final static void a(boolean param0, int param1, byte param2, boolean param3) {
+    final static void updateLobbyTabsAndTableActions(boolean param0, int param1, byte param2, boolean param3) {
         int stackIn_11_0 = 0;
         String stackIn_25_0 = null;
         LobbyWidget stackIn_36_0 = null;
@@ -75,7 +75,7 @@ final class vg {
             var6 = tn.field_j;
             tn.field_j.field_pb = 0;
             var6.field_M = 0;
-            sc.field_f.field_db = n.field_h.toUpperCase();
+            LobbyAssetsAndRequests.field_f.field_db = LoginBootstrapSupport.field_h.toUpperCase();
             var7 = (2 + BirthDateValidator.field_k.field_M) / 2;
             tn.field_j.setWidgetBounds(0, -2 + var7, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
             ChessScreenController.field_g.setWidgetBounds(var7, BirthDateValidator.field_k.field_M - var7, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
@@ -124,7 +124,7 @@ final class vg {
                 stackIn_40_1 = LobbyCheckbox.field_Jb;
               }
               stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{ChessScreenController.field_g.field_db}, (byte) -77);
-              sc.field_d.field_tb = true;
+              LobbyAssetsAndRequests.field_d.field_tb = true;
               tn.field_j.field_db = jl.field_b;
               MatchPointerControl.field_g = true;
               if (IndexedSpriteState.field_n != null) {
@@ -174,7 +174,7 @@ final class vg {
               }
             } else {
               ao.field_b.field_db = MusicPatchNode.field_G;
-              sc.field_d.field_tb = false;
+              LobbyAssetsAndRequests.field_d.field_tb = false;
               if (var8 == 0) {
                 stackIn_25_0 = RoundedTextButton.field_t;
               } else {
@@ -214,7 +214,7 @@ final class vg {
           ((LobbyWidget) (Object) stackIn_80_0).updateRootWidgetInput(stackIn_81_1, (byte) 88);
           LobbySessionSupport.field_f.field_a.processTabSelection((byte) 109);
           if (null != ib.field_d) {
-            if (sc.field_d.field_L != 0) {
+            if (LobbyAssetsAndRequests.field_d.field_L != 0) {
               SecondaryNodeDequeIterator.a(param1, (byte) -128);
             }
             if (ChessScreenController.field_g.field_L != 0) {
@@ -234,14 +234,14 @@ final class vg {
         }
     }
 
-    final String a(byte param0) {
+    final String getRequestText(byte param0) {
         if (param0 != -64) {
-          vg.a(false, -87, (byte) 27, false);
+          AccountRequestText.updateLobbyTabsAndTableActions(false, -87, (byte) 27, false);
         }
         return this.field_d;
     }
 
-    vg(String param0, boolean param1) {
+    AccountRequestText(String param0, boolean param1) {
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

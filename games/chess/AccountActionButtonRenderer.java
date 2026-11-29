@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sf extends DefaultTextWidgetRenderer {
+final class AccountActionButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_t;
     private int field_w;
     private int field_s;
@@ -17,7 +17,7 @@ final class sf extends DefaultTextWidgetRenderer {
         field_v = null;
     }
 
-    final static void a(int param0, String param1) {
+    final static void showNamedAccountProgressDialog(int param0, String param1) {
         try {
           StripedProgressWidget.a((byte) -122, param1);
           MusicPatchNode.showAccountProgressDialog(-1845, GuestPlayConfirmationForm.field_T, false);
@@ -29,7 +29,7 @@ final class sf extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void b(int param0) {
+    final static void drawAchievementToast(int param0) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -73,7 +73,7 @@ final class sf extends DefaultTextWidgetRenderer {
         int var8 = 0;
         try {
           if (param0 < 58) {
-            sf.clearStaticReferences(95);
+            AccountActionButtonRenderer.clearStaticReferences(95);
           }
           if (!param4.field_w) {
             stackIn_8_0 = (param4.isFocused((byte) -67)) ? 1 : 0;
@@ -113,11 +113,11 @@ final class sf extends DefaultTextWidgetRenderer {
         }
     }
 
-    public sf() {
+    public AccountActionButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
-    private sf(int param0, int param1, int param2) {
+    private AccountActionButtonRenderer(int param0, int param1, int param2) {
         this.field_x = ContentTransitionDialog.field_db;
         this.field_t = param1;
         this.field_e = GameConnectionStage.field_a;

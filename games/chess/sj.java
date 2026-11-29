@@ -46,7 +46,7 @@ final class sj implements WidgetRenderer {
         return true;
     }
 
-    final static void a(int param0, int param1, ChessMatchStatsSubmission param2) {
+    final static void writeHighscoreSubmissionPacket(int param0, int param1, ChessMatchStatsSubmission param2) {
         BitPacketBuffer var7 = null;
         BitPacketBuffer var8 = null;
         int var4 = 0;
@@ -77,10 +77,10 @@ final class sj implements WidgetRenderer {
         }
     }
 
-    final static LobbyWidget a(byte param0) {
+    final static LobbyWidget getIgnoreRosterContent(byte param0) {
         if (param0 != -57) {
           ChessMatchStatsSubmission var2 = (ChessMatchStatsSubmission) null;
-          sj.a(50, 74, (ChessMatchStatsSubmission) null);
+          sj.writeHighscoreSubmissionPacket(50, 74, (ChessMatchStatsSubmission) null);
         }
         return ReflectionCheckRequest.getLobbyIgnoreListContent((byte) 70);
     }
@@ -133,7 +133,7 @@ final class sj implements WidgetRenderer {
             SoftwareRasterizer.fillCircle(var8 + var12.getMarkerPosition(var10, (byte) 86) * var7 / var12.getSliderRange((byte) 118), var9, this.field_q, this.field_b);
           }
           if (param0 < 58) {
-            sj.a((byte) 20);
+            sj.getIgnoreRosterContent((byte) 20);
           }
           if (this.field_l != null) {
             this.field_l.drawCentred(var12.field_v, var8 + var7 / 2, this.field_l.field_q + (var9 + var12.field_M), this.field_s, this.field_g);
@@ -153,7 +153,7 @@ final class sj implements WidgetRenderer {
         }
     }
 
-    final static void a(String param0, byte param1) {
+    final static void drawLobbyTooltip(String param0, byte param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;

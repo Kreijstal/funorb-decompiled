@@ -289,7 +289,7 @@ class UiWidget extends IntrusiveNode {
                     }
                   }
                 } else {
-                  if (this.pointerPressed(th.field_d, TextHotspotBounds.field_m, ag.field_f, (byte) 88, this, param1, param2)) {
+                  if (this.pointerPressed(th.field_d, TextHotspotBounds.field_m, StartupProgressSupport.field_f, (byte) 88, this, param1, param2)) {
                     param3 = false;
                   }
                   if (((wh.field_f == 0)) &&
@@ -342,7 +342,7 @@ class UiWidget extends IntrusiveNode {
               }
               break regionExit1;
             }
-            if (!this.pointerPressed(th.field_d, TextHotspotBounds.field_m, ag.field_f, (byte) 88, this, param1, param2)) {
+            if (!this.pointerPressed(th.field_d, TextHotspotBounds.field_m, StartupProgressSupport.field_f, (byte) 88, this, param1, param2)) {
               if (var5 == 0) {
                 if (((wh.field_f == 0)) &&
                   ((DiskCacheWorker.field_h != 0))) {
@@ -416,7 +416,7 @@ class UiWidget extends IntrusiveNode {
           }
         }
         DiskCacheWorker.field_h = wh.field_f;
-        StandardContentDialog.a(this.getTooltipText(0), true);
+        StandardContentDialog.updateTooltipState(this.getTooltipText(0), true);
         return param3;
     }
 
@@ -596,7 +596,7 @@ class UiWidget extends IntrusiveNode {
         if (param1 != 1) {
           return TextLineMetrics.field_f[param1];
         }
-        if (sh.isLeapYear(14222, param0)) {
+        if (AccountAndArchiveBootstrapSupport.isLeapYear(14222, param0)) {
           return 29;
         }
         return TextLineMetrics.field_f[param1];

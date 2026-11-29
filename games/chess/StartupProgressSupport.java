@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ag {
+final class StartupProgressSupport {
     static QuickChatParameterType field_g;
     static String field_c;
     static boolean field_e;
@@ -13,17 +13,17 @@ final class ag {
     final static void a(byte param0) {
         if (param0 >= -116) {
           String var2 = (String) null;
-          ag.a(111, true, -0.42625245451927185f, (String) null);
+          StartupProgressSupport.drawStartupProgressFrame(111, true, -0.42625245451927185f, (String) null);
         }
     }
 
-    final static void a(int param0, boolean param1, float param2, String param3) {
+    final static void drawStartupProgressFrame(int param0, boolean param1, float param2, String param3) {
         try {
           if (param0 != 11819) {
-            ag.clearStaticReferences(-62);
+            StartupProgressSupport.clearStaticReferences(-62);
           }
           if (null == mk.field_e) {
-            mk.field_e = new ProgressDialog(LobbyOverlayState.field_e, qf.field_g);
+            mk.field_e = new ProgressDialog(LobbyOverlayState.field_e, LobbyChatMenuState.field_g);
             LobbyOverlayState.field_e.showDialog(mk.field_e, (byte) -105);
           }
           mk.field_e.setProgress(param3, param2, param1, param0 - 11945);

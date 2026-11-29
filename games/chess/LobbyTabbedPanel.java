@@ -206,7 +206,7 @@ final class LobbyTabbedPanel extends LobbyWidget {
           }
           if (0 != param1.field_e ||
             param1.field_q != 0) {
-            for (var2_int = 0; var2_int < qf.field_c; var2_int++) {
+            for (var2_int = 0; var2_int < LobbyChatMenuState.field_c; var2_int++) {
               var3 = NodeHashTableIterator.field_i[var2_int];
               if (var3.field_k == 2 &&
                 param1.field_e == var3.field_e &&

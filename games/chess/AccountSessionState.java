@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bo {
+final class AccountSessionState {
     static ResourceArchive field_d;
     static String field_a;
     static boolean field_c;
     static LobbyWidget field_b;
     static LobbyWidget field_e;
 
-    final static void a(byte param0) {
+    final static void resetAccountDialogState(byte param0) {
         SecondaryNodeHashTable.field_g = false;
         LobbyContextMenu.field_Nb = false;
         ChessBoardState.setAccountDialogAction(false, -1);

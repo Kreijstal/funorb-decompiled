@@ -6,7 +6,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static int field_rb;
     static int field_tb;
 
-    final static boolean j(byte param0) {
+    final static boolean isLobbyChatSelected(byte param0) {
         if (!SingleChildWidgetContainer.field_L) {
           return false;
         }
@@ -63,7 +63,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void a(String param0, boolean param1) {
+    final static void updateTooltipState(String param0, boolean param1) {
         int stackIn_19_0 = 0;
         RuntimeException stackIn_45_0 = null;
         StringBuilder stackIn_45_1 = null;
@@ -166,12 +166,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void d(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         ChessAchievementSubmission.field_k = param2;
         kj.field_c = param1;
         if (param0 != 33) {
           String var4 = (String) null;
-          StandardContentDialog.a((String) null, true);
+          StandardContentDialog.updateTooltipState((String) null, true);
         }
     }
 

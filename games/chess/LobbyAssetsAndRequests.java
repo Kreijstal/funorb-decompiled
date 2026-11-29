@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc {
+final class LobbyAssetsAndRequests {
     static LobbyWidget field_f;
     static LobbyWidget field_d;
     static int field_i;
@@ -64,7 +64,7 @@ final class sc {
 
     final static String characterToString(char param0, int param1) {
         if (param1 <= 117) {
-          sc.a(28);
+          LobbyAssetsAndRequests.a(28);
           return String.valueOf(param0);
         }
         return String.valueOf(param0);
@@ -81,7 +81,7 @@ final class sc {
           field_h = null;
           return;
         }
-        sc.characterToString('ﾸ', 103);
+        LobbyAssetsAndRequests.characterToString('ﾸ', 103);
         field_h = null;
     }
 
@@ -132,22 +132,22 @@ final class sc {
         DialogMessagePane.field_T = ArchiveLoadingProgress.field_e[param0];
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingLobbyRequests(int param0, int param1) {
         int var3 = 0;
         String var4 = null;
-        hh var5 = null;
+        PendingLobbyRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Chess.field_G;
         try {
           if (param0 >= -112) {
             var4 = (String) null;
-            sc.formatArchiveGroupLoadingProgress((String) null, (ResourceArchive) null, 101, (String) null, (byte) 55);
+            LobbyAssetsAndRequests.formatArchiveGroupLoadingProgress((String) null, (ResourceArchive) null, 101, (String) null, (byte) 55);
           }
-          var5 = (hh) (ModalDialog.field_R.beginBackward(-18110));
+          var5 = (PendingLobbyRequest) (ModalDialog.field_R.beginBackward(-18110));
           while (var5 != null) {
-            ue.a(param1, var5, (byte) 126);
-            var5 = (hh) (ModalDialog.field_R.nextBackward((byte) -128));
+            ue.writePendingLobbyRequest(param1, var5, (byte) 126);
+            var5 = (PendingLobbyRequest) (ModalDialog.field_R.nextBackward((byte) -128));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

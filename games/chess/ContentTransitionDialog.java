@@ -8,7 +8,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static LobbyWidget field_jb;
     private int field_qb;
     private UiWidget field_ib;
-    private ag field_lb;
+    private StartupProgressSupport field_lb;
     static String[] field_pb;
     private int field_nb;
     static RgbSprite[] field_db;

@@ -101,7 +101,7 @@ final class NineSlicePanelSprites {
               var2 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyPlayerRow.field_Fb, new String[]{FullscreenNoticeType.field_c}, (byte) -69);
             }
             if (an.field_c) {
-              BufferedRandomAccessFile.a((String) null, (String) null, 2, 0, (String) (var2), false);
+              BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, (String) (var2), false);
               MusicPatch.a(-98);
             }
           }
@@ -120,9 +120,9 @@ final class NineSlicePanelSprites {
             var6 = ChatAndSpriteState.field_g;
             var7 = 0;
             if (var6 == 2) {
-              var4 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{FullscreenNoticeType.field_c}, (byte) -97);
+              var4 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountCheckboxRenderer.field_d, new String[]{FullscreenNoticeType.field_c}, (byte) -97);
               var8 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{var3}, (byte) -110);
-              var7 = BoundedRandomAccessFile.field_f.field_M - (-uc.field_c.field_M + 485) - (-sc.field_a.stringWidth(var8) + sc.field_a.stringWidth(var4));
+              var7 = BoundedRandomAccessFile.field_f.field_M - (-uc.field_c.field_M + 485) - (-LobbyAssetsAndRequests.field_a.stringWidth(var8) + LobbyAssetsAndRequests.field_a.stringWidth(var4));
               if (var7 < 0) {
                 var7 = 0;
               }
@@ -154,7 +154,7 @@ final class NineSlicePanelSprites {
               }
               var8Lifetime1 = stackIn_65_0;
               var4 = var4 + var3 + var8Lifetime1;
-              if (!qf.field_b) {
+              if (!LobbyChatMenuState.field_b) {
                 if (NanoFrameTimer.field_o) {
                   var4 = "<col=999999>" + var4 + SecondaryNodeDeque.field_e + "</col>";
                   var5 = "";
@@ -167,11 +167,11 @@ final class NineSlicePanelSprites {
                 var4 = "<col=999999>" + var4 + FullscreenFocusCanvas.field_e + "</col>";
                 var5 = "";
               }
-              var9 = sc.field_a.stringWidth(var4);
+              var9 = LobbyAssetsAndRequests.field_a.stringWidth(var4);
               if (!wk.a((byte) 118)) {
                 if (BoundedRandomAccessFile.field_f.field_F &&
                   var9 > (-BoundedRandomAccessFile.field_f.field_U + BufferedSocket.field_k)) {
-                  if (qf.field_b) {
+                  if (LobbyChatMenuState.field_b) {
                     var1 = "Broken!";
                   } else {
                     var1 = SecondaryNodeDeque.field_e;
@@ -179,8 +179,8 @@ final class NineSlicePanelSprites {
                 }
                 if (BoundedRandomAccessFile.field_f.field_L != 0 &&
                   BoundedRandomAccessFile.field_f.field_qb < var9 &&
-                  !qf.field_b) {
-                  sh.a(false);
+                  !LobbyChatMenuState.field_b) {
+                  AccountAndArchiveBootstrapSupport.openDefaultQuickChatChannel(false);
                 }
               }
             }

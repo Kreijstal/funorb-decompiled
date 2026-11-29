@@ -148,13 +148,13 @@ final class ie {
         ContactListRow var3 = LobbyRosterAndInterfaceSupport.a(param0, param2, -128);
         LobbyContextMenuController var4_ref_dhLifetime1;
         if (var3 != null) {
-          pi.field_d.addPlayerTableActions(0, false);
-          var4_ref_dh = pi.field_d;
+          LobbyMenuAndLeaderboardState.field_d.addPlayerTableActions(0, false);
+          var4_ref_dh = LobbyMenuAndLeaderboardState.field_d;
           var5_ref_String = AchievementNotification.field_m;
           var4_ref_dh.field_b.addContextMenuItem((byte) -12, var5_ref_String, 5);
-          var4_ref_dhLifetime1 = pi.field_d;
+          var4_ref_dhLifetime1 = LobbyMenuAndLeaderboardState.field_d;
           var5 = TextHotspotBounds.field_m;
-          var6 = ag.field_f;
+          var6 = StartupProgressSupport.field_f;
           var4_ref_dhLifetime1.field_b.layoutContextMenu(true, var5, 0, var6, 0);
         }
         int var4 = 89 / ((param1 + 25) / 46);

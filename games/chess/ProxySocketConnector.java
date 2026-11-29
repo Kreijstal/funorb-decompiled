@@ -230,7 +230,7 @@ final class ProxySocketConnector extends SocketConnector {
             if (!param1.field_d) {
               if (0 == param1.field_e &&
                 param1.field_q == 0) {
-                var3 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{(String) (var2)}, (byte) -61);
+                var3 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountCheckboxRenderer.field_d, new String[]{(String) (var2)}, (byte) -61);
               } else {
                 var3 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{(String) (var2)}, (byte) -54);
               }

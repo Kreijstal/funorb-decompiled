@@ -96,7 +96,7 @@ final class ka implements WidgetRenderer {
             return;
           }
           while (var5 != null) {
-            sj.a(0, param1, var5);
+            sj.writeHighscoreSubmissionPacket(0, param1, var5);
             var5 = (ChessMatchStatsSubmission) (MultiMarkerSliderWidget.field_O.nextBackward((byte) -112));
           }
           var4 = (fd) (InteractiveWidget.field_L.beginBackward(-18110));

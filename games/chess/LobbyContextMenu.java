@@ -7,7 +7,7 @@ final class LobbyContextMenu extends LobbyWidget {
     static int field_Lb;
     private LobbyWidget field_Qb;
     private int field_Rb;
-    static ag field_Tb;
+    static StartupProgressSupport field_Tb;
     static long field_Jb;
     static boolean field_Nb;
     private int[] field_Kb;
@@ -35,7 +35,7 @@ final class LobbyContextMenu extends LobbyWidget {
         if (this.field_Pb != -2) {
           return false;
         }
-        if (13 != vg.field_a) {
+        if (13 != AccountRequestText.field_a) {
           return true;
         }
         this.field_Pb = -1;
@@ -84,16 +84,16 @@ final class LobbyContextMenu extends LobbyWidget {
           PasswordLoginCredentials.field_j.setWidgetBounds(0, ChessScreenTransitionSupport.field_d.field_M, -2147483648, SoundCache.field_g, 0);
           stackIn_6_0 = LobbyTableRow.field_vc;
           stackIn_6_1 = 0;
-          if (bo.field_c) {
-            stackIn_7_2 = sc.field_e + 44;
+          if (AccountSessionState.field_c) {
+            stackIn_7_2 = LobbyAssetsAndRequests.field_e + 44;
           } else {
             stackIn_7_2 = 0;
           }
           ((LobbyWidget) (Object) stackIn_6_0).setWidgetBounds(stackIn_6_1, -stackIn_7_2 + ChessScreenTransitionSupport.field_d.field_M, -2147483648, 18, SoundCache.field_g + 2);
-          ScrollableLobbyPanel.field_Ib.setWidgetBounds(-2 + (ChessScreenTransitionSupport.field_d.field_M - sc.field_e - 40), 42 + sc.field_e, -2147483648, 18, 2 + SoundCache.field_g);
-          RichTextWidget.field_S.setScrollablePanelBounds(2, -20 + (ChessScreenTransitionSupport.field_d.field_pb - SoundCache.field_g) - 2, 20 + (SoundCache.field_g + 2), -3, sc.field_e, 0, ChessScreenTransitionSupport.field_d.field_M);
-          sc.field_d.setWidgetBounds(0, ModalDialogHost.field_T.field_M, -2147483648, 40, ModalDialogHost.field_T.field_pb - 40);
-          sc.field_f.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 30, 0);
+          ScrollableLobbyPanel.field_Ib.setWidgetBounds(-2 + (ChessScreenTransitionSupport.field_d.field_M - LobbyAssetsAndRequests.field_e - 40), 42 + LobbyAssetsAndRequests.field_e, -2147483648, 18, 2 + SoundCache.field_g);
+          RichTextWidget.field_S.setScrollablePanelBounds(2, -20 + (ChessScreenTransitionSupport.field_d.field_pb - SoundCache.field_g) - 2, 20 + (SoundCache.field_g + 2), -3, LobbyAssetsAndRequests.field_e, 0, ChessScreenTransitionSupport.field_d.field_M);
+          LobbyAssetsAndRequests.field_d.setWidgetBounds(0, ModalDialogHost.field_T.field_M, -2147483648, 40, ModalDialogHost.field_T.field_pb - 40);
+          LobbyAssetsAndRequests.field_f.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 30, 0);
           ce.field_d.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, -2 + (-40 + BirthDateValidator.field_k.field_pb - 30), 30);
           var2_int = 3 + LobbySessionSupport.field_e;
           if (SocketConnector.field_d.length < 2) {
@@ -146,8 +146,8 @@ final class LobbyContextMenu extends LobbyWidget {
               } else {
                 if (param1) {
                   if (var6 >= 4) {
-                    if (sf.field_v != null) {
-                      stackIn_47_0 = (sf.field_v[var6 - 4]) ? 1 : 0;
+                    if (AccountActionButtonRenderer.field_v != null) {
+                      stackIn_47_0 = (AccountActionButtonRenderer.field_v[var6 - 4]) ? 1 : 0;
                     } else {
                       stackIn_47_0 = 0;
                     }
@@ -200,7 +200,7 @@ final class LobbyContextMenu extends LobbyWidget {
             field_Nb = true;
           }
           RichTextLayout.field_i.setWidgetBounds(SoftwareRasterizer.field_h - 360 >> 1, 360, -2147483648, -10 + (-120 + SoftwareRasterizer.field_c - 14), 10);
-          qf.field_f.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, 24, 0);
+          LobbyChatMenuState.field_f.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, 24, 0);
           QuickChatMenuSupport.field_c.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, -24 + RichTextLayout.field_i.field_pb, 24);
           QuickChatMenuSupport.field_c.field_Ab = wh.a(67, QuickChatMenuSupport.field_c.field_pb, 3, 11579568, 8421504, 1);
           ArrayWidgetContainer.field_G.setWidgetBounds(5, -10 + QuickChatMenuSupport.field_c.field_M, -2147483648, -2 + (-24 + (-10 + QuickChatMenuSupport.field_c.field_pb)), 5);
@@ -410,7 +410,7 @@ final class LobbyContextMenu extends LobbyWidget {
     }
 
     static {
-        field_Tb = new ag();
+        field_Tb = new StartupProgressSupport();
         field_Nb = false;
     }
 }

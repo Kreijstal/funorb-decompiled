@@ -171,7 +171,7 @@ final class ArchiveSourceManager {
           return;
         }
         FullscreenStatusDialog.field_bb = param1;
-        n.field_e = ka.field_h;
+        LoginBootstrapSupport.field_e = ka.field_h;
         NetworkArchiveRequest.field_z = param0;
     }
 

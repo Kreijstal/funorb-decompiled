@@ -15,7 +15,7 @@ final class QuickChatMenuSupport {
         if (!param0) {
           return;
         }
-        sh.a(-65);
+        AccountAndArchiveBootstrapSupport.finishDialogAnimations(-65);
     }
 
     final static QuickChatMenu buildQuickChatPhraseMenu(LobbyWidget param0, int[] param1, LobbyWidget param2, LobbyWidget param3, int param4) {

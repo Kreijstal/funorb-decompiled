@@ -109,13 +109,13 @@ final class MusicPatchNode extends IntrusiveNode {
     }
 
     final static void showAccountProgressDialog(int param0, String param1, boolean param2) {
-        ag.field_e = param2;
+        StartupProgressSupport.field_e = param2;
         if (param0 != -1845) {
           return;
         }
         try {
           LobbyContextMenu.field_Nb = true;
-          ArchiveProvider.field_d = new ProgressMessageDialog(LobbyOverlayState.field_e, GameConnectionStage.field_a, param1, SecondaryNodeHashTable.field_g, ag.field_e);
+          ArchiveProvider.field_d = new ProgressMessageDialog(LobbyOverlayState.field_e, GameConnectionStage.field_a, param1, SecondaryNodeHashTable.field_g, StartupProgressSupport.field_e);
           LobbyOverlayState.field_e.showDialog(ArchiveProvider.field_d, (byte) -27);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "qd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

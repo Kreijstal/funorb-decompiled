@@ -152,7 +152,7 @@ final class LobbyScrollbar extends LobbyWidget {
 
     final static boolean a(int param0, int param1, int param2) {
         int var3 = ib.field_d != null ? 1 : 0;
-        if (9 == vg.field_a &&
+        if (9 == AccountRequestText.field_a &&
           EncodedNameLoginCredentials.a(BufferedSocket.field_s, (byte) -43, WeightedLruCache.field_b, FullscreenFocusCanvas.field_f, LobbyRosterAndInterfaceSupport.field_i)) {
           if (BufferedSocket.field_s != 2 &&
             var3 != 0) {
@@ -160,25 +160,25 @@ final class LobbyScrollbar extends LobbyWidget {
           }
           return ReflectionCheckRequest.openQuickChatPhraseMenu(LobbyRosterAndInterfaceSupport.field_i, FullscreenFocusCanvas.field_f, BufferedSocket.field_s, WeightedLruCache.field_b, (byte) 105);
         }
-        if (vg.field_a == 10) {
+        if (AccountRequestText.field_a == 10) {
           if (var3 != 0) {
             return false;
           }
-          sh.a(false);
+          AccountAndArchiveBootstrapSupport.openDefaultQuickChatChannel(false);
           return true;
         }
-        if (vg.field_a == 11 &&
+        if (AccountRequestText.field_a == 11 &&
           PendingProgressSubmission.field_m) {
-          if (vg.field_f == 2 &&
+          if (AccountRequestText.field_f == 2 &&
             !SingleChildWidgetContainer.a(IndexedSpriteState.field_e, EmailFormatValidator.field_m, 29712)) {
             return false;
           }
-          if (vg.field_f != 2 &&
+          if (AccountRequestText.field_f != 2 &&
             var3 != 0) {
             return false;
           }
           if (SecondaryNodeHashTable.c(false)) {
-            IsaacCipher.a(param0 ^ -17303, vg.field_f, IndexedSpriteState.field_e, param1, DirectByteStorage.field_i, (String) null);
+            IsaacCipher.a(param0 ^ -17303, AccountRequestText.field_f, IndexedSpriteState.field_e, param1, DirectByteStorage.field_i, (String) null);
           }
           return true;
         }

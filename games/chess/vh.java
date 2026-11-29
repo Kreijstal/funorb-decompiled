@@ -14,11 +14,11 @@ final class vh {
     static int field_c;
 
     final static boolean a(int param0, int param1, int param2) {
-        if (vg.field_a == 13) {
+        if (AccountRequestText.field_a == 13) {
           MusicPatch.a(-87);
           return true;
         }
-        if (102 == vg.field_a) {
+        if (102 == AccountRequestText.field_a) {
           LobbyTextIconWidget.field_Fb.closeQuickChatSubmenu(-70);
           return true;
         }

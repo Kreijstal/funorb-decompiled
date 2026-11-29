@@ -16,7 +16,7 @@ final class hm {
             SocketConnector.field_b = new WidgetThemeAndTooltipStyle();
             SocketConnector.field_b.initializeWidgetThemeStyles(rb.field_b, 7829367);
             SocketConnector.field_b.field_n = 6;
-            SocketConnector.field_b.field_h = rc.field_a;
+            SocketConnector.field_b.field_h = ChatAndFontSupport.field_a;
             SocketConnector.field_b.field_l = 0;
             SocketConnector.field_b.field_v = 4;
             SocketConnector.field_b.field_s = 14;

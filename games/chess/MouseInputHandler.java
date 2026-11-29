@@ -20,10 +20,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (null != ContentTransitionDialog.field_cb) {
-            qf.field_a = 0;
+            LobbyChatMenuState.field_a = 0;
             IntrusiveNode.field_b = param0.getX();
             cb.field_b = param0.getY();
-            rc.field_d = true;
+            ChatAndFontSupport.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "rl.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -119,10 +119,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (ContentTransitionDialog.field_cb != null) {
-            qf.field_a = 0;
+            LobbyChatMenuState.field_a = 0;
             IntrusiveNode.field_b = -1;
             cb.field_b = -1;
-            rc.field_d = true;
+            ChatAndFontSupport.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "rl.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -138,7 +138,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != ContentTransitionDialog.field_cb) {
-            qf.field_a = 0;
+            LobbyChatMenuState.field_a = 0;
             TextLayout.field_b = param0.getX();
             LobbyScrollbar.field_Eb = param0.getY();
             ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
@@ -154,7 +154,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             if (0 == (8 & var2_int)) {
             }
-            rc.field_d = true;
+            ChatAndFontSupport.field_d = true;
             if ((16 & var2_int) == 0) {
             }
           }
@@ -186,9 +186,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (ContentTransitionDialog.field_cb != null) {
-            qf.field_a = 0;
+            LobbyChatMenuState.field_a = 0;
             CheckboxWidgetRenderer.field_l = 0;
-            rc.field_d = true;
+            ChatAndFontSupport.field_d = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
             }
@@ -222,10 +222,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (ContentTransitionDialog.field_cb != null) {
-            qf.field_a = 0;
+            LobbyChatMenuState.field_a = 0;
             IntrusiveNode.field_b = param0.getX();
             cb.field_b = param0.getY();
-            rc.field_d = true;
+            ChatAndFontSupport.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "rl.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
@@ -242,10 +242,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null == ContentTransitionDialog.field_cb) {
             return;
           }
-          qf.field_a = 0;
+          LobbyChatMenuState.field_a = 0;
           IntrusiveNode.field_b = param0.getX();
           cb.field_b = param0.getY();
-          rc.field_d = true;
+          ChatAndFontSupport.field_d = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

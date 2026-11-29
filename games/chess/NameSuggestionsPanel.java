@@ -139,7 +139,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               stackIn_23_0 = RegistrationAgreementPane.field_P[0][var6 + 1];
               stackIn_24_1 = (var4_int != 0);
               stackIn_23_0.field_tb = stackIn_24_1;
-              if (!bo.field_c &&
+              if (!AccountSessionState.field_c &&
                 var6 == 3) {
                 RegistrationAgreementPane.field_P[0][var6 + 1].field_tb = false;
               }

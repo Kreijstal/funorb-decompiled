@@ -156,7 +156,7 @@ final class IntrusiveDeque {
               } else {
                 param1 = DisplayNameSelectionPanel.field_R;
               }
-              ResourceArchive.field_b.setAccountAndClearPassword(pi.field_a, 20);
+              ResourceArchive.field_b.setAccountAndClearPassword(LobbyMenuAndLeaderboardState.field_a, 20);
             }
             if (param0 == 10) {
               var4 = 0;
@@ -166,7 +166,7 @@ final class IntrusiveDeque {
               if (bc.field_d) {
                 param1 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountServiceResult.field_b, new String[]{param1}, (byte) -92);
               }
-              if (ag.field_e) {
+              if (StartupProgressSupport.field_e) {
                 param1 = rd.field_a;
               }
               ArchiveProvider.field_d.showResult(param0, param1, (byte) 33);

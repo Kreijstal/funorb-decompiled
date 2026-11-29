@@ -90,11 +90,11 @@ final class LogoMeshData {
           if (param0) {
             field_m = (String[]) null;
           }
-          while (qf.field_c > var1_int) {
+          while (LobbyChatMenuState.field_c > var1_int) {
             NodeHashTableIterator.field_i[var1_int] = null;
             var1_int++;
           }
-          qf.field_c = 0;
+          LobbyChatMenuState.field_c = 0;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "em.G(" + param0 + ')');
         }
@@ -141,7 +141,7 @@ final class LogoMeshData {
         tn.field_j.field_fb = 1;
         tn.field_j.field_z = ic.field_c.field_z;
         if (AccountServiceResult.field_c > 0) {
-          vg.a(param2, param7, (byte) -84, param5);
+          AccountRequestText.updateLobbyTabsAndTableActions(param2, param7, (byte) -84, param5);
         }
         if (0 < AccountRequestState.field_c) {
           ReportPlayerPanel.a(param5, -91, param6, param2, param7);

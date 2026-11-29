@@ -82,16 +82,16 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static DefaultTextWidgetRenderer d(boolean param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextRenderer(boolean param0) {
         if (!param0) {
           if (ic.field_e == null) {
-            ic.field_e = new DefaultTextWidgetRenderer(rc.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, rc.field_a.field_C, -1, 2147483647, true);
+            ic.field_e = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, ChatAndFontSupport.field_a.field_C, -1, 2147483647, true);
           }
           return ic.field_e;
         }
-        PasswordValidator.d(false);
+        PasswordValidator.getDefaultTextRenderer(false);
         if (ic.field_e == null) {
-          ic.field_e = new DefaultTextWidgetRenderer(rc.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, rc.field_a.field_C, -1, 2147483647, true);
+          ic.field_e = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, ChatAndFontSupport.field_a.field_C, -1, 2147483647, true);
         }
         return ic.field_e;
     }
@@ -197,7 +197,7 @@ final class PasswordValidator extends TextFieldValidator {
         if (il.field_a < 20) {
           return true;
         }
-        if (!AccountCreationResultPanel.p(-101)) {
+        if (!AccountCreationResultPanel.isAccountMenuAvailable(-101)) {
           return true;
         }
         if (FrameTimer.field_d <= 0) {

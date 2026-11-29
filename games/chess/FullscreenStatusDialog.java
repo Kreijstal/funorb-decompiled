@@ -196,7 +196,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param0, param1);
-          var4.field_n = (WidgetRenderer) ((Object) new sf());
+          var4.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
           var5 = this.field_C - 6;
           this.field_C = this.field_C + 38;
           var4.setBounds(var5, 34, param2, -30 + this.field_y, 15);
@@ -269,7 +269,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 var6.field_y = this.field_y;
                 var6.field_r = 50;
                 var6.field_u = 0;
-                var6.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(rc.field_a, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+                var6.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
                 this.addChild(var6, 95);
                 this.field_gb = this.createCloseButton(sj.field_m, (WidgetEventListener) (this), 30);
                 return;
@@ -288,7 +288,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var7.field_y = this.field_y;
           var7.field_r = 50;
           var7.field_u = 0;
-          var7.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(rc.field_a, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var7.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var7, 95);
           this.field_gb = this.createCloseButton(sj.field_m, (WidgetEventListener) (this), 30);
           return;

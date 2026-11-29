@@ -161,7 +161,7 @@ final class AccountAndContactSupport {
           if (param1 != -19554) {
             field_c = (String[]) null;
           }
-          stackIn_5_0 = (hh.findIgnoredContactByName(-15024, param0) != null);
+          stackIn_5_0 = (PendingLobbyRequest.findIgnoredContactByName(-15024, param0) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -200,11 +200,11 @@ final class AccountAndContactSupport {
             stackIn_2_0 = (AccountNameCheck) null;
             return stackIn_2_0;
           }
-          if (pi.field_c.isNameCheckComplete((byte) 108) &&
-            !param1.equals(pi.field_c.getCheckedAccountName((byte) -91))) {
-            pi.field_c = la.createAccountNameCheck(true, param1);
+          if (LobbyMenuAndLeaderboardState.field_c.isNameCheckComplete((byte) 108) &&
+            !param1.equals(LobbyMenuAndLeaderboardState.field_c.getCheckedAccountName((byte) -91))) {
+            LobbyMenuAndLeaderboardState.field_c = la.createAccountNameCheck(true, param1);
           }
-          stackIn_7_0 = pi.field_c;
+          stackIn_7_0 = LobbyMenuAndLeaderboardState.field_c;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

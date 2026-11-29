@@ -163,12 +163,12 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
 
     final static void a(byte param0) {
         if (param0 < -52) {
-          qf.field_b = false;
+          LobbyChatMenuState.field_b = false;
           NanoFrameTimer.field_o = GameConnectionStage.field_h.readUnsignedByte(-122) == 0 ? true : false;
           return;
         }
         field_n = -122;
-        qf.field_b = false;
+        LobbyChatMenuState.field_b = false;
         NanoFrameTimer.field_o = GameConnectionStage.field_h.readUnsignedByte(-122) == 0 ? true : false;
     }
 

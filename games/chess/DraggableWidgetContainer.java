@@ -15,7 +15,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static String field_P;
     static String field_R;
 
-    final static void f(byte param0) {
+    final static void drawQuickChatMenuOverlay(byte param0) {
         if (param0 == 100) {
           if (an.field_c) {
             SoftwareRasterizer.darkenRectangleHalf(SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, -SoftwareRasterizer.field_i + SoftwareRasterizer.field_j, -SoftwareRasterizer.field_a + SoftwareRasterizer.field_b);
@@ -25,11 +25,11 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean j(int param0) {
+    final static boolean isAccountNameCheckPending(int param0) {
         if (param0 >= -21) {
           return true;
         }
-        return !pi.field_c.isNameCheckComplete((byte) 98) ? true : false;
+        return !LobbyMenuAndLeaderboardState.field_c.isNameCheckComplete((byte) 98) ? true : false;
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -141,7 +141,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           return 0;
         }
         if (param1 <= 23) {
-          DraggableWidgetContainer.j(15);
+          DraggableWidgetContainer.isAccountNameCheckPending(15);
         }
         if (param0 <= 0) {
           var2 = 2;
@@ -288,7 +288,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(true, "getcookies", param1));
               if (param0 != -2147483648) {
-                DraggableWidgetContainer.j(11);
+                DraggableWidgetContainer.isAccountNameCheckPending(11);
               }
               var4 = PasswordValidationSupport.splitOnCharacter((byte) -118, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {

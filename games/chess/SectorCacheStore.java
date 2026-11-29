@@ -210,7 +210,7 @@ final class SectorCacheStore {
               var5 = var4;
               AlphaWidgetContainer.field_T = param1 ? -2 : -1;
               wc.field_u = param1 ? -2 : -1;
-              hh.field_o = param1 ? -2 : -1;
+              PendingLobbyRequest.field_o = param1 ? -2 : -1;
               var5.position = 0;
               tb.field_f = LobbyRosterAndInterfaceSupport.field_h;
               LobbyContextMenuController.writeLobbyConnectionHandshake(fn.field_b, 11, CacheEntry.field_u, TextLayout.field_e, EditableTextField.field_U);

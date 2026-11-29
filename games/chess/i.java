@@ -53,7 +53,7 @@ final class i {
     final static void a(boolean param0, String param1, int param2, String param3) {
         try {
           ViewportSizingController.field_a = param3;
-          pi.field_a = param1;
+          LobbyMenuAndLeaderboardState.field_a = param1;
           MusicPatchNode.showAccountProgressDialog(-1845, GuestPlayConfirmationForm.field_T, param0);
           if (param2 != -5136) {
             String var5 = (String) null;

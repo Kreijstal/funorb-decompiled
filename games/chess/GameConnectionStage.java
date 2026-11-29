@@ -15,7 +15,7 @@ final class GameConnectionStage {
     static int field_e;
 
     final static void initializeChatHistory(int param0, int param1) {
-        qf.field_c = 0;
+        LobbyChatMenuState.field_c = 0;
         GzipInflater.field_f = new int[3];
         int var2 = -114 / ((param1 + 25) / 36);
         NodeHashTableIterator.field_i = new LobbyChatMessage[param0 * 15];

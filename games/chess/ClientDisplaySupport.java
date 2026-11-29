@@ -3,7 +3,7 @@
  */
 final class ClientDisplaySupport {
     static java.awt.Image field_a;
-    static ag field_b;
+    static StartupProgressSupport field_b;
 
     final static boolean a(boolean param0) {
         if (!param0) {
@@ -99,6 +99,6 @@ final class ClientDisplaySupport {
     }
 
     static {
-        field_b = new ag();
+        field_b = new StartupProgressSupport();
     }
 }

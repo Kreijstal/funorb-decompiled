@@ -120,7 +120,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                         }
                       }
                     } else {
-                      pi.a(125);
+                      LobbyMenuAndLeaderboardState.readLeaderboardResponse(125);
                     }
                   }
                 } else {
@@ -129,7 +129,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               }
             }
           } else {
-            LobbyContextMenuController.c((byte) 49);
+            LobbyContextMenuController.consumeLobbyRequestAcknowledgment((byte) 49);
           }
           return;
         }
@@ -168,7 +168,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.showErrorPage("reconnect", -58);
           }
           LobbyContextMenuController.enterAccountProgressStage(12);
-          IntrusiveDeque.handleGameLoginResult(var2, n.field_c, (byte) 85);
+          IntrusiveDeque.handleGameLoginResult(var2, LoginBootstrapSupport.field_c, (byte) 85);
           ValidatedTextField.field_ab = true;
           DequeWidgetContainer.field_E = 15000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(param0 + 2);
           return var2;
@@ -187,7 +187,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var1 = 0;
         int var2 = Chess.field_G;
         if (param0 == -29025) {
-          qf.field_g = null;
+          LobbyChatMenuState.field_g = null;
           LobbyContextMenu.field_Nb = false;
           if (SecondaryNodeHashTable.field_g) {
             ArchiveProvider.field_d.showConnectionFailure(24528);
@@ -196,11 +196,11 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (0 >= var1) {
             } else {
               if (var1 == 1) {
-                qf.field_g = ResizableModalDialog.field_T;
+                LobbyChatMenuState.field_g = ResizableModalDialog.field_T;
               } else {
-                qf.field_g = MatchingFieldValidator.substituteIndexedPlaceholders(rc.field_c, new String[]{Integer.toString(var1)}, (byte) -113);
+                LobbyChatMenuState.field_g = MatchingFieldValidator.substituteIndexedPlaceholders(ChatAndFontSupport.field_c, new String[]{Integer.toString(var1)}, (byte) -113);
               }
-              qf.field_g = tb.a((byte) 96, new CharSequence[]{(CharSequence) ((Object) qf.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_a)});
+              LobbyChatMenuState.field_g = tb.a((byte) 96, new CharSequence[]{(CharSequence) ((Object) LobbyChatMenuState.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_a)});
             }
             ArchiveProvider.field_d.closeDialog((byte) -123);
             BirthDateValidator.g(127);
@@ -219,7 +219,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var2Lifetime1;
         boolean decompiledFrameRemainder0 = true;
         var3 = Chess.field_G;
-        if (AccountCreationResultPanel.p(-60)) {
+        if (AccountCreationResultPanel.isAccountMenuAvailable(-60)) {
           stackIn_10_1 = 103;
           stackIn_11_2 = (null != StripedProgressWidget.field_R);
           discarded$1 = this.processAccountUiActions((byte) stackIn_10_1, stackIn_11_2, false);
@@ -518,9 +518,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (RichTextWidget.field_V != 0) {
             LobbySessionSupport.field_c = BirthDateValidator.openGameResourceArchive(LobbyContextMenuController.field_c, (byte) 127);
           }
-          ReflectionCheckRequest.field_m = sh.openCachedResourceArchive(1, BitPacketBuffer.field_q, true, 935, false);
-          Chess.field_B = sh.openCachedResourceArchive(1, ChessBoardAndScoreSupport.field_b, true, 935, false);
-          bi.field_a = sh.openCachedResourceArchive(1, MusicPatch.field_u, true, 935, false);
+          ReflectionCheckRequest.field_m = AccountAndArchiveBootstrapSupport.openCachedResourceArchive(1, BitPacketBuffer.field_q, true, 935, false);
+          Chess.field_B = AccountAndArchiveBootstrapSupport.openCachedResourceArchive(1, ChessBoardAndScoreSupport.field_b, true, 935, false);
+          bi.field_a = AccountAndArchiveBootstrapSupport.openCachedResourceArchive(1, MusicPatch.field_u, true, 935, false);
           hm.field_e = ReflectionCheckRequest.field_m;
           ByteStorage.field_b = Chess.field_B;
           il.field_a = 2;
@@ -546,10 +546,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           PcmOutputWorker.areCommonUiAssetsReady(ReflectionCheckRequest.field_m, 99, Chess.field_B, bi.field_a) &&
           GrowableIntArray.a(0, bi.field_a)) {
           NetworkGameClient.clearStartupFontAndImageReferences(-5);
-          ag.a((byte) -119);
+          StartupProgressSupport.a((byte) -119);
           vh.field_e = false;
           NumericDateInputWidget.field_T = LobbyRosterAndInterfaceSupport.field_c;
-          n.a(ReflectionCheckRequest.field_m, bi.field_a, LobbyTableRow.field_Kb, 0, Chess.field_B);
+          LoginBootstrapSupport.initializeLoginInterface(ReflectionCheckRequest.field_m, bi.field_a, LobbyTableRow.field_Kb, 0, Chess.field_B);
           if (ModelResourceBase.field_e ||
             LabeledWidgetContainer.field_O != null) {
             stackIn_101_0 = !(ModelResourceBase.field_e);
@@ -563,9 +563,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (LobbyAndAccountResources.field_f == null) {
             LobbyAndAccountResources.field_f = IsaacCipher.a(-27212);
-            qf.field_i = rb.a((byte) 46);
+            LobbyChatMenuState.field_i = rb.a((byte) 46);
           }
-          NanoFrameTimer.initializeStartupLogoResources((byte) -127, LobbyAndAccountResources.field_f, qf.field_i, bi.field_a);
+          NanoFrameTimer.initializeStartupLogoResources((byte) -127, LobbyAndAccountResources.field_f, LobbyChatMenuState.field_i, bi.field_a);
           bi.field_a = null;
           Chess.field_B = null;
           ReflectionCheckRequest.field_m = null;
@@ -634,7 +634,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         RichTextWidget.field_V = this.field_v;
-        sc.selectLocalizedLoadingMessages(RichTextWidget.field_V, false);
+        LobbyAssetsAndRequests.selectLocalizedLoadingMessages(RichTextWidget.field_V, false);
         ValidationStatusIcon.initializeNetworkState(this.field_u, MatchingFieldValidator.field_l, this.field_w, RichTextWidget.field_V, this.field_r, 5000, this.field_x, this.field_p, (byte) -121, 5000, param5, this.field_m, param4, this.field_q);
         DebouncedFieldValidator.initializeAppletClientComponents(350, this.field_w, RichTextWidget.field_V, param4, this.field_r, MatchingFieldValidator.field_l, this.field_q, this.field_x, this.field_m);
         DateInputWidget.initializePunctuationKeyMappings((byte) 69);
@@ -679,11 +679,11 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = AccountAndMenuSupport.pollAccountDetailsValidation(LeaderboardQuery.a(-12316), n.a((byte) 117), true);
+            var5_int = AccountAndMenuSupport.pollAccountDetailsValidation(LeaderboardQuery.a(-12316), LoginBootstrapSupport.getLoginNameRequestText((byte) 117), true);
             if (var5_int != -1) {
-              WeightedLruCache.a(31689, var5_int, n.field_c, EmailSyntaxResult.field_b);
+              WeightedLruCache.a(31689, var5_int, LoginBootstrapSupport.field_c, EmailSyntaxResult.field_b);
               EmailSyntaxResult.field_b = null;
-              n.field_c = null;
+              LoginBootstrapSupport.field_c = null;
             }
             var11 = mk.a(-28850);
             if (var11 != null) {
@@ -693,8 +693,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = StatefulWidgetRenderer.pollAccountCreation(true, SocketArchiveNetworkClient.d((byte) -126), this.field_y, od.a(-5), DebouncedFieldValidator.getActiveAccountIdentifier(-127), Chess.getRegistrationAge(0), ImageProducerRasterBuffer.getLoginPasswordText(1633075718));
             if (var5_intLifetime1 != -1) {
-              AccountAndLobbyOverlaySupport.completeAccountCreationRequest(EmailSyntaxResult.field_b, 255, var5_intLifetime1, n.field_c);
-              n.field_c = null;
+              AccountAndLobbyOverlaySupport.completeAccountCreationRequest(EmailSyntaxResult.field_b, 255, var5_intLifetime1, LoginBootstrapSupport.field_c);
+              LoginBootstrapSupport.field_c = null;
               EmailSyntaxResult.field_b = null;
             }
           }
@@ -710,8 +710,8 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5_intLifetime2 = DropTargetWidgetContainer.a(this.field_y, false, ImageProducerRasterBuffer.getLoginPasswordText(1633075718), SocketArchiveNetworkClient.d((byte) -119), (byte) 82, this.field_z);
               if (var5_intLifetime2 != -1) {
                 if (0 != var5_intLifetime2) {
-                  IntrusiveDeque.handleGameLoginResult(var5_intLifetime2, n.field_c, (byte) 81);
-                  n.field_c = null;
+                  IntrusiveDeque.handleGameLoginResult(var5_intLifetime2, LoginBootstrapSupport.field_c, (byte) 81);
+                  LoginBootstrapSupport.field_c = null;
                 } else {
                   gi.field_e = sj.field_i;
                   NetworkGameClient.finishLobbyLoginDialog(-29025);

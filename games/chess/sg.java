@@ -8,7 +8,7 @@ final class sg {
     static String field_b;
     static int field_d;
     static String field_e;
-    static ag field_f;
+    static StartupProgressSupport field_f;
 
     final static int countCharacterOccurrences(CharSequence param0, byte param1, char param2) {
         int var5 = 0;
@@ -93,6 +93,6 @@ final class sg {
         field_a = "<u=000001>General information</u>";
         field_e = "Continue";
         field_c = new StringBuilder(80);
-        field_f = new ag();
+        field_f = new StartupProgressSupport();
     }
 }

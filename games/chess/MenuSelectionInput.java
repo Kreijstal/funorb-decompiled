@@ -23,7 +23,7 @@ final class MenuSelectionInput {
         this.field_l = 0;
         this.field_j = 0;
         if (0 == this.field_c) {
-          this.field_j = vg.field_a;
+          this.field_j = AccountRequestText.field_a;
         }
     }
 
@@ -86,7 +86,7 @@ final class MenuSelectionInput {
 
     final void updatePointerSelectionFromBounds(int param0, int param1, int param2, int param3, int param4) {
         int var6 = this.findOptionAt(-1, param4, param2, param1, rf.field_b, BufferedSocket.field_k, param3);
-        int var7 = this.findOptionAt(param0 - 62, param4, param2, param1, ag.field_f, TextHotspotBounds.field_m, param3);
+        int var7 = this.findOptionAt(param0 - 62, param4, param2, param1, StartupProgressSupport.field_f, TextHotspotBounds.field_m, param3);
         if (param0 != 61) {
           this.initializeSelection(-57, 37, false, 100);
         }
@@ -132,10 +132,10 @@ final class MenuSelectionInput {
             return stackIn_2_0;
           }
           if (2 != LobbyChatMessage.field_g) {
-            stackIn_6_0 = vf.field_e;
+            stackIn_6_0 = AccountCheckboxRenderer.field_e;
             return stackIn_6_0;
           }
-          var7 = hh.findIgnoredContactByName(param3 - 15023, param0);
+          var7 = PendingLobbyRequest.findIgnoredContactByName(param3 - 15023, param0);
           if (var7 == null) {
             stackIn_10_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyTextIconWidget.field_Ib, new String[]{param0}, (byte) -90);
             return stackIn_10_0;
@@ -199,7 +199,7 @@ final class MenuSelectionInput {
         this.field_j = 0;
         this.field_a = 0;
         if (this.field_c == 0 &&
-          vg.field_a == 98) {
+          AccountRequestText.field_a == 98) {
           if (this.field_h <= 0) {
             this.field_h = this.field_f;
           }
@@ -207,10 +207,10 @@ final class MenuSelectionInput {
           this.field_h = this.field_h - 1;
         }
         if (this.field_c == 0) {
-          this.field_j = vg.field_a;
+          this.field_j = AccountRequestText.field_a;
         }
         if (this.field_c == 0 &&
-          99 == vg.field_a) {
+          99 == AccountRequestText.field_a) {
           this.field_h = this.field_h + 1;
           if (this.field_h >= this.field_f) {
             this.field_h = 0;
@@ -388,7 +388,7 @@ final class MenuSelectionInput {
             return stackIn_25_0;
           }
           if (param0 == 8) {
-            stackIn_28_0 = MatchingFieldValidator.substituteIndexedPlaceholders(n.field_a, new String[]{param2}, (byte) -47);
+            stackIn_28_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginBootstrapSupport.field_a, new String[]{param2}, (byte) -47);
             return stackIn_28_0;
           }
           if (11 == param0) {

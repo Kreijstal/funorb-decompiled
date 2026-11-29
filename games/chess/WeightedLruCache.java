@@ -178,11 +178,11 @@ final class WeightedLruCache {
           }
           if (param1 != 255) {
             if (100 > param1) {
-              MusicPatch.field_j = sc.createAccountErrorResult(param2, param1, (byte) 113);
+              MusicPatch.field_j = LobbyAssetsAndRequests.createAccountErrorResult(param2, param1, (byte) 113);
               return;
             }
             if (param1 > 105) {
-              MusicPatch.field_j = sc.createAccountErrorResult(param2, param1, (byte) 113);
+              MusicPatch.field_j = LobbyAssetsAndRequests.createAccountErrorResult(param2, param1, (byte) 113);
               return;
             }
             var7 = param3;

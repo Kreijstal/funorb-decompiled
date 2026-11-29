@@ -92,7 +92,7 @@ final class BufferedRandomAccessFile {
         return null;
     }
 
-    final static void a(int param0) {
+    final static void openQuickChatHelpOverlay(int param0) {
         ChessReplayButton.field_x = new QuickChatHelpOverlay(ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k);
         int var1 = -28 % ((param0 - 15) / 59);
     }
@@ -199,7 +199,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void a(String param0, String param1, int param2, int param3, String param4, boolean param5) {
+    final static void addLocalChatMessage(String param0, String param1, int param2, int param3, String param4, boolean param5) {
         LobbyChatMessage var6 = null;
         try {
           var6 = new LobbyChatMessage(param2, param0, param3, param1, param4);

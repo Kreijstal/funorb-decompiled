@@ -91,7 +91,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           throw new IllegalStateException();
         }
         vh.field_e = true;
-        vf.a(true, -125);
+        AccountCheckboxRenderer.openLoginDialogWithBackButton(true, -125);
         StripedProgressWidget.field_Q = 0;
     }
 

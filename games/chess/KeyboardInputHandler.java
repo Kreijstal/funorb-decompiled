@@ -17,7 +17,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               DisplayNameSelectionPanel.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
               var3 = 127 & ce.field_e + 1;
               if (EncodedNameLoginCredentials.field_h != var3) {
-                ag.field_a[ce.field_e] = -1;
+                StartupProgressSupport.field_a[ce.field_e] = -1;
                 ArchiveSourceManager.field_a[ce.field_e] = (char)var2_int;
                 ce.field_e = var3;
               }
@@ -50,7 +50,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               0 <= var2_int) {
               IntrusiveNodeHashTable.field_h[AccountAndLobbyOverlaySupport.field_e] = ~var2_int;
               AccountAndLobbyOverlaySupport.field_e = 1 + AccountAndLobbyOverlaySupport.field_e & 127;
-              if (sc.field_i == AccountAndLobbyOverlaySupport.field_e) {
+              if (LobbyAssetsAndRequests.field_i == AccountAndLobbyOverlaySupport.field_e) {
                 AccountAndLobbyOverlaySupport.field_e = -1;
               }
             }
@@ -100,14 +100,14 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var2_int >= 0) {
               IntrusiveNodeHashTable.field_h[AccountAndLobbyOverlaySupport.field_e] = var2_int;
               AccountAndLobbyOverlaySupport.field_e = AccountAndLobbyOverlaySupport.field_e + 1 & 127;
-              if (sc.field_i == AccountAndLobbyOverlaySupport.field_e) {
+              if (LobbyAssetsAndRequests.field_i == AccountAndLobbyOverlaySupport.field_e) {
                 AccountAndLobbyOverlaySupport.field_e = -1;
               }
             }
             if (var2_int >= 0) {
               var3 = 127 & 1 + ce.field_e;
               if (var3 != EncodedNameLoginCredentials.field_h) {
-                ag.field_a[ce.field_e] = var2_int;
+                StartupProgressSupport.field_a[ce.field_e] = var2_int;
                 ArchiveSourceManager.field_a[ce.field_e] = (char)0;
                 ce.field_e = var3;
               }
@@ -260,12 +260,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var5 = var6;
             if (var6.field_L != 0) {
               DirectByteStorage.createPlayerActionContextWithIntGuard(0L, var6.field_Fb, -97, fg.field_d.field_Kb, -1, var6, (int[]) null, -1, var6.field_Kb);
-              var16 = pi.field_d;
+              var16 = LobbyMenuAndLeaderboardState.field_d;
               var13_ref_String = field_b;
               var16.field_b.addContextMenuItem((byte) -12, var13_ref_String, 7);
-              var17 = pi.field_d;
+              var17 = LobbyMenuAndLeaderboardState.field_d;
               var13 = TextHotspotBounds.field_m;
-              var14 = ag.field_f;
+              var14 = StartupProgressSupport.field_f;
               var17.field_b.layoutContextMenu(true, var13, 0, var14, 0);
             }
             var6 = (ContactListRow) (var4.nextBackward((byte) -106));
@@ -277,7 +277,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (fg.field_d.field_Mb.field_L == 0) {
             return;
           }
-          me.field_a = new kd(fg.field_d.field_Mb.field_U, fg.field_d.field_Mb.field_wb, fg.field_d.field_Mb.field_M, fg.field_d.field_Mb.field_pb, sc.field_b, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+          me.field_a = new kd(fg.field_d.field_Mb.field_U, fg.field_d.field_Mb.field_wb, fg.field_d.field_Mb.field_M, fg.field_d.field_Mb.field_pb, LobbyAssetsAndRequests.field_b, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
           MatchPointerControl.field_b = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

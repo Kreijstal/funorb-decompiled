@@ -52,7 +52,7 @@ final class AccountAndLobbyOverlaySupport {
               lg.field_a = FullscreenFocusCanvas.createAccountSuggestionsResult(args, param1 ^ -183);
               return;
             }
-            lg.field_a = sc.createAccountErrorResult(param3, param2, (byte) 90);
+            lg.field_a = LobbyAssetsAndRequests.createAccountErrorResult(param3, param2, (byte) 90);
             return;
           }
           stackIn_4_0 = 18621;
@@ -83,7 +83,7 @@ final class AccountAndLobbyOverlaySupport {
         if (param0 < 77) {
           return true;
         }
-        if (null != pi.field_d) {
+        if (null != LobbyMenuAndLeaderboardState.field_d) {
           return true;
         }
         if (ContactListRow.k(-105)) {

@@ -319,7 +319,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime54 = vh.readLocalizedGameTextBytes((byte) 94, "MENU_TEXT_PAWN");
           if (null != var2Lifetime54) {
-            sh.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime54);
+            AccountAndArchiveBootstrapSupport.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime54);
           }
           var2Lifetime55 = vh.readLocalizedGameTextBytes((byte) 121, "MENU_TEXT_ROOK");
           if (var2Lifetime55 != null) {
@@ -374,7 +374,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime67 = vh.readLocalizedGameTextBytes((byte) 52, "PLAYER_TO_MOVE");
           if (var2Lifetime67 != null) {
-            rc.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime67);
+            ChatAndFontSupport.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime67);
           }
           var2Lifetime68 = vh.readLocalizedGameTextBytes((byte) 85, "SEL_PIECE_CANNOT_MOVE");
           if (var2Lifetime68 != null) {
@@ -438,7 +438,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime83 = vh.readLocalizedGameTextBytes((byte) 60, "PLAYERNAME_YOU");
           if (var2Lifetime83 != null) {
-            vg.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime83);
+            AccountRequestText.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime83);
           }
           var2Lifetime84 = vh.readLocalizedGameTextBytes((byte) 66, "PLAYERNAME_YOUR_FRIEND");
           if (null != var2Lifetime84) {
@@ -638,7 +638,7 @@ final class ChessTextAndInterfaceSupport {
           DebouncedFieldValidator.a((byte) -89);
           AccountNameAvailabilityValidator.field_m.updateRootWidgetInput(param2, (byte) 88);
           if (AccountRegistrationPanel.field_O != null) {
-            boolean decompiledSharedTail0 = !(!qf.field_b);
+            boolean decompiledSharedTail0 = !(!LobbyChatMenuState.field_b);
             if (!decompiledSharedTail0) {
               AccountRegistrationPanel.field_O = null;
               decompiledSharedTail0 = (var7 != 0);
@@ -658,7 +658,7 @@ final class ChessTextAndInterfaceSupport {
             if (var7 == 0) {
               if (stackIn_36_0 != null) {
                 if (var5.field_L != 0) {
-                  qf.a(var4_int, var5, (byte) 62);
+                  LobbyChatMenuState.openChatVisibilityContextMenu(var4_int, var5, (byte) 62);
                 }
                 var6 = lg.getChatVisibilityPreference(99, var4_int);
                 ig.field_i[var4_int].field_jb = StrongCacheEntry.field_z[var6];
@@ -677,7 +677,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var4 = TextLineMetrics.a(BirthDateValidator.field_g, param1, SoundCache.field_g, param0 ^ -6836);
           if (var4 != null) {
-            ce.a(var4, -90);
+            ce.openChatMessageContextMenu(var4, -90);
           }
           var5_ref = NineSlicePanelSprites.b((byte) 93);
           if (var5_ref != null) {

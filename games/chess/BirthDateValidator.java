@@ -45,7 +45,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
     final static void g(int param0) {
         LobbyOverlayState.field_e.closeAllDialogs(0);
         if (mk.field_e == null) {
-          mk.field_e = new ProgressDialog(LobbyOverlayState.field_e, qf.field_g);
+          mk.field_e = new ProgressDialog(LobbyOverlayState.field_e, LobbyChatMenuState.field_g);
           LobbyOverlayState.field_e.showDialog(mk.field_e, (byte) -65);
           if (param0 <= 119) {
             field_h = (String) null;

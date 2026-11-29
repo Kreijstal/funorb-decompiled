@@ -139,7 +139,7 @@ final class LobbyRosterAndInterfaceSupport {
           }
           boolean decompiledFrameRemainder1 = true;
           if (2 != LobbyChatMessage.field_g) {
-            hb.field_a.field_tb = false;
+            LoginMethodsAndMeshSupport.field_a.field_tb = false;
             ChessMoveRecord.field_c.field_db = ChessBoardAndScoreSupport.field_c;
             if (LobbyChatMessage.field_g == 1) {
               ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = ProgressDialog.field_db;
@@ -153,7 +153,7 @@ final class LobbyRosterAndInterfaceSupport {
             decompiledFrameRemainder1 = (var19 != 0);
           }
           if (decompiledFrameRemainder1) {
-            hb.field_a.field_tb = true;
+            LoginMethodsAndMeshSupport.field_a.field_tb = true;
             ChessMoveRecord.field_c.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(ModelResourceBase.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
             ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = null;
             var6 = null;
@@ -241,14 +241,14 @@ final class LobbyRosterAndInterfaceSupport {
                       var16 = var7.field_Fb;
                       DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, 68, ValidationStatusWidget.field_bb.field_Kb, -1, var7, (int[]) null, -1, var16);
                       if (var7.field_Lb != null &&
-                        !LobbyContactSupport.isActivePrivateChatRecipient(false, pi.field_d.field_i) &&
-                        !qf.field_b) {
+                        !LobbyContactSupport.isActivePrivateChatRecipient(false, LobbyMenuAndLeaderboardState.field_d.field_i) &&
+                        !LobbyChatMenuState.field_b) {
                         if (!NanoFrameTimer.field_o) {
-                          var17 = pi.field_d;
+                          var17 = LobbyMenuAndLeaderboardState.field_d;
                           var18 = MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var16}, (byte) -97);
                           var17.field_b.addContextMenuItem((byte) -12, var18, 8);
                         }
-                        var17Lifetime1 = pi.field_d;
+                        var17Lifetime1 = LobbyMenuAndLeaderboardState.field_d;
                         var18Lifetime1 = MatchingFieldValidator.substituteIndexedPlaceholders(CheckboxWidgetRenderer.field_b, new String[]{var16}, (byte) -107);
                         var17Lifetime1.field_b.addContextMenuItem((byte) -12, var18Lifetime1, 18);
                       }

@@ -344,7 +344,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               var12.field_Ob = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 127, var12.field_Ob);
               var12.field_Kb = new LobbyWidget(0L, sk.field_v);
-              if (bo.field_c) {
+              if (AccountSessionState.field_c) {
                 var12.addChildWidget((byte) 123, var12.field_Kb);
               }
               var12.field_Kb.field_fb = 2;
@@ -353,7 +353,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               var12.hideDescendantAppearances(0);
               var12.field_Gb = new LobbyWidget(0L, BrowserLoginMethod.field_b);
               var12.addChildWidget((byte) 125, var12.field_Gb);
-              var12.field_Ub = new LobbyWidget(0L, bo.field_b);
+              var12.field_Ub = new LobbyWidget(0L, AccountSessionState.field_b);
               var13 = 1;
               var12.addChildWidget((byte) 124, var12.field_Ub);
             }
@@ -439,7 +439,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 }
               } else {
                 if (!LobbyScrollbar.field_Rb.field_Vb) {
-                  var12.field_Ub.field_db = ag.field_c;
+                  var12.field_Ub.field_db = StartupProgressSupport.field_c;
                 }
               }
               var25_int = 0;
@@ -464,7 +464,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               stackIn_93_0 = var12.field_Ob;
               stackIn_93_1 = var25_int;
               stackIn_93_2 = var12.field_M;
-              if (!bo.field_c) {
+              if (!AccountSessionState.field_c) {
                 stackIn_94_3 = 0;
               } else {
                 stackIn_94_3 = 42;
@@ -508,7 +508,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               !var12.isOutsidePlayerList(param0 ^ 21486)) {
               if (var12.field_Gb.field_L == 0) {
                 if (0 == var12.field_Ub.field_L) {
-                  CachedArchiveSource.openLobbyPlayerContextMenu(var12, ag.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
+                  CachedArchiveSource.openLobbyPlayerContextMenu(var12, StartupProgressSupport.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
                 } else {
                   fd.a(param3, -109, var12.field_Yb);
                 }
@@ -692,7 +692,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName(0)) {
           return;
         }
-        sf.a(-122, this.field_L.field_v);
+        AccountActionButtonRenderer.showNamedAccountProgressDialog(-122, this.field_L.field_v);
     }
 
     final static boolean isSupportedCp1252KeyCharacter(char param0, int param1) {
@@ -732,14 +732,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_L = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(rc.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(ce.field_c, var1, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(QuickChatParameterType.field_a, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(ue.field_b, (WidgetEventListener) null);
         this.field_L.field_j = KeyboardInputHandler.field_a;
         this.field_L.setFieldValidator(-107, new AccountNameAvailabilityValidator(this.field_L));
         this.field_N.field_H = false;
-        this.field_N.field_n = (WidgetRenderer) ((Object) new sf());
+        this.field_N.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
         this.field_P.field_n = (WidgetRenderer) ((Object) new wj());
         this.field_L.field_n = (WidgetRenderer) ((Object) new wc(10000536));
         int var3 = 20;

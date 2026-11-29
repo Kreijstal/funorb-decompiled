@@ -22,7 +22,7 @@ final class ce {
         field_d = null;
     }
 
-    final static void a(LobbyChatMessage param0, int param1) {
+    final static void openChatMessageContextMenu(LobbyChatMessage param0, int param1) {
         long stackIn_2_0;
         String stackIn_2_1;
         int stackIn_2_2;
@@ -62,42 +62,42 @@ final class ce {
           }
           DirectByteStorage.createPlayerActionContextWithIntGuard(stackIn_2_0, stackIn_2_1, stackIn_2_2, (ScrollableLobbyPanel) (stackIn_2_3), stackIn_2_4, stackIn_2_5, (int[]) (stackIn_2_6), stackIn_3_7, param0.field_i);
           if (0 == param0.field_k &&
-            !StandardContentDialog.j((byte) 78) &&
+            !StandardContentDialog.isLobbyChatSelected((byte) 78) &&
             null == LobbyScrollbar.field_Rb &&
             null == ib.field_d) {
             if (!NanoFrameTimer.field_o) {
-              var5 = pi.field_d;
+              var5 = LobbyMenuAndLeaderboardState.field_d;
               var6 = HuffmanCodec.field_e;
               var5.field_b.addContextMenuItem((byte) -12, var6, 14);
             }
-            var7 = pi.field_d;
+            var7 = LobbyMenuAndLeaderboardState.field_d;
             var8 = BufferedSocket.field_n;
             var7.field_b.addContextMenuItem((byte) -12, var8, 20);
           }
           if (param0.field_k == 1 &&
-            !StandardContentDialog.j((byte) 78) &&
+            !StandardContentDialog.isLobbyChatSelected((byte) 78) &&
             LobbyScrollbar.field_Rb != null &&
             param0.field_c == LobbyScrollbar.field_Rb.getLobbyTableId((byte) -105)) {
             if (!NanoFrameTimer.field_o) {
-              var9 = pi.field_d;
+              var9 = LobbyMenuAndLeaderboardState.field_d;
               var10 = be.field_e;
               var9.field_b.addContextMenuItem((byte) -12, var10, 14);
             }
-            var11 = pi.field_d;
+            var11 = LobbyMenuAndLeaderboardState.field_d;
             var12 = uj.field_m;
             var11.field_b.addContextMenuItem((byte) -12, var12, 20);
           }
-          pi.field_d.addInvitationAndTableActions((byte) -121);
-          pi.field_d.addPlayerTableActions(0, false);
-          pi.field_d.addContactAndChatActions(17, param0.field_l, param0.field_k);
-          pi.field_d.addReportPlayerAction(-35);
-          pi.field_d.addChatVisibilityMenuItems(54, param0);
-          var13 = pi.field_d;
+          LobbyMenuAndLeaderboardState.field_d.addInvitationAndTableActions((byte) -121);
+          LobbyMenuAndLeaderboardState.field_d.addPlayerTableActions(0, false);
+          LobbyMenuAndLeaderboardState.field_d.addContactAndChatActions(17, param0.field_l, param0.field_k);
+          LobbyMenuAndLeaderboardState.field_d.addReportPlayerAction(-35);
+          LobbyMenuAndLeaderboardState.field_d.addChatVisibilityMenuItems(54, param0);
+          var13 = LobbyMenuAndLeaderboardState.field_d;
           if (param1 > -71) {
             ce.clearStaticReferences(false);
           }
           var3 = TextHotspotBounds.field_m;
-          var4 = ag.field_f;
+          var4 = StartupProgressSupport.field_f;
           var13.field_b.layoutContextMenu(true, var3, 0, var4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

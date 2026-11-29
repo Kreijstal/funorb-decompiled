@@ -8,7 +8,7 @@ final class ue {
     static int field_e;
     static LobbyWidget field_d;
 
-    final static void a(int param0, hh param1, byte param2) {
+    final static void writePendingLobbyRequest(int param0, PendingLobbyRequest param1, byte param2) {
         BitPacketBuffer var3 = null;
         RuntimeException var3_ref = null;
         RuntimeException stackIn_5_0 = null;

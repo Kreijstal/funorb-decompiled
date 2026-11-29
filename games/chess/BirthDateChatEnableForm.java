@@ -27,11 +27,11 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     final void drawWidget(int param0, int param1, int param2, int param3) {
         super.drawWidget(param0, param1, -115, param3);
         if (param2 <= -80) {
-          rc.field_a.drawString(gi.field_b, this.field_u + (param3 + 4), rc.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
+          ChatAndFontSupport.field_a.drawString(gi.field_b, this.field_u + (param3 + 4), ChatAndFontSupport.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
           return;
         }
         this.drawWidget(-61, -119, -11, -21);
-        rc.field_a.drawString(gi.field_b, this.field_u + (param3 + 4), rc.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
+        ChatAndFontSupport.field_a.drawString(gi.field_b, this.field_u + (param3 + 4), ChatAndFontSupport.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
     }
 
     final static void n(int param0) {
@@ -81,7 +81,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         this.field_J.setDateValidator(false, new BirthDateValidator());
         this.field_N = new InteractiveWidget(sg.field_e, (WidgetEventListener) (this));
         this.field_E = new UiWidget[]{(UiWidget) ((Object) this.field_J), (UiWidget) ((Object) this.field_N)};
-        this.field_N.field_n = (WidgetRenderer) ((Object) new sf());
+        this.field_N.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
         this.refreshLayout((byte) 113);
     }
 

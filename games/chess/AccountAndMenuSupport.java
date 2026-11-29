@@ -6,7 +6,7 @@ final class AccountAndMenuSupport {
     static byte[][] field_b;
     static HuffmanCodec field_c;
 
-    final static int pollAccountDetailsValidation(vg param0, vg param1, boolean param2) {
+    final static int pollAccountDetailsValidation(AccountRequestText param0, AccountRequestText param1, boolean param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -191,7 +191,7 @@ final class AccountAndMenuSupport {
           if (~StripedProgressWidget.field_Q == param0) {
             Bzip2State.b((byte) -72);
           }
-          ag.a(param0 + 11831, ViewportSizingController.field_n, ka.field_o, NumericDateInputWidget.field_T);
+          StartupProgressSupport.drawStartupProgressFrame(param0 + 11831, ViewportSizingController.field_n, ka.field_o, NumericDateInputWidget.field_T);
           MusicPatch.drawRasterToCanvas(0, (byte) 98, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cg.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

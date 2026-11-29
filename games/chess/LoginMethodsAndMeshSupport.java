@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb {
+final class LoginMethodsAndMeshSupport {
     static RgbSprite[][] field_b;
     static LobbyWidget field_a;
 
-    final static BrowserLoginMethod[] a(int param0) {
+    final static BrowserLoginMethod[] listBrowserLoginMethods(int param0) {
         RuntimeException var1 = null;
         BrowserLoginMethod[] stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
@@ -34,7 +34,7 @@ final class hb {
         }
     }
 
-    final static void a(boolean param0, int[] param1, byte param2, int[] param3, boolean param4, LogoMeshData param5, boolean param6) {
+    final static void projectMeshAndBucketFaces(boolean param0, int[] param1, byte param2, int[] param3, boolean param4, LogoMeshData param5, boolean param6) {
         int stackIn_63_0 = 0;
         int stackIn_63_1 = 0;
         RuntimeException stackIn_73_0 = null;
@@ -250,7 +250,7 @@ final class hb {
         }
     }
 
-    final static void a(String param0, byte param1) {
+    final static void selectLegalDocument(String param0, byte param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

@@ -3,14 +3,14 @@
  */
 import java.io.*;
 
-final class sh {
+final class AccountAndArchiveBootstrapSupport {
     static RgbSprite[] field_b;
     static String field_a;
     static String field_c;
     static String field_d;
 
     final static void openAccountProgressDialog(byte param0) {
-        bo.a((byte) 33);
+        AccountSessionState.resetAccountDialogState((byte) 33);
         if (param0 == -59) {
           SecondaryNodeHashTable.field_g = true;
           bc.field_d = true;
@@ -29,7 +29,7 @@ final class sh {
           return;
         }
         byte[] var2 = (byte[]) null;
-        sh.createBitmapFontFromDecodedGlyphs(113, (byte[]) null);
+        AccountAndArchiveBootstrapSupport.createBitmapFontFromDecodedGlyphs(113, (byte[]) null);
         field_a = null;
         field_c = null;
         field_b = null;
@@ -43,7 +43,7 @@ final class sh {
         return LobbyWidget.createCachedResourceArchive(param3 ^ -16417, param1, param0, param4, false, param2);
     }
 
-    final static void a(int param0) {
+    final static void finishDialogAnimations(int param0) {
         int var1 = 121 / ((param0 - 40) / 53);
         if (LobbyOverlayState.field_e != null) {
           LobbyOverlayState.field_e.snapAndPruneDialogs(10907);
@@ -67,7 +67,7 @@ final class sh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -1) {
-            sh.openCachedResourceArchive(-117, -92, false, -84, false);
+            AccountAndArchiveBootstrapSupport.openCachedResourceArchive(-117, -92, false, -84, false);
           }
           if (param1 == null) {
             stackIn_4_0 = null;
@@ -173,7 +173,7 @@ final class sh {
               }
             }
             if (param0 != 32288) {
-              sh.a(24);
+              AccountAndArchiveBootstrapSupport.finishDialogAnimations(24);
             }
             if (TextFieldValidator.field_k != 4) {
               stackIn_34_0 = -1;
@@ -197,7 +197,7 @@ final class sh {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void openDefaultQuickChatChannel(boolean param0) {
         ChatAndSpriteState.field_g = 0;
         if (param0) {
           return;

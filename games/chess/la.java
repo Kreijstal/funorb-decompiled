@@ -10,7 +10,7 @@ final class la {
         int var1 = -116 % ((param0 - 50) / 52);
         FullscreenStatusDialog.field_fb.pollArchiveSources(32130);
         if (!IntHashTable.field_c.pollNetwork(-31259)) {
-          return sh.pollArchiveNetworkConnection(32288);
+          return AccountAndArchiveBootstrapSupport.pollArchiveNetworkConnection(32288);
         }
         return 0;
     }

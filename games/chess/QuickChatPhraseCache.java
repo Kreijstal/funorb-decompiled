@@ -59,7 +59,7 @@ final class QuickChatPhraseCache {
         var8 = Chess.field_G;
         try {
           if (param0 == null) {
-            stackIn_3_0 = sh.field_d;
+            stackIn_3_0 = AccountAndArchiveBootstrapSupport.field_d;
             return stackIn_3_0;
           }
           var3_int = param0.length();
@@ -97,10 +97,10 @@ final class QuickChatPhraseCache {
               stackIn_20_0 = LobbyContactSupport.field_a;
               return stackIn_20_0;
             }
-            stackIn_15_0 = sh.field_d;
+            stackIn_15_0 = AccountAndArchiveBootstrapSupport.field_d;
             return stackIn_15_0;
           }
-          stackIn_8_0 = sh.field_d;
+          stackIn_8_0 = AccountAndArchiveBootstrapSupport.field_d;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

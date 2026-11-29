@@ -244,10 +244,10 @@ final class BufferedSocket implements Runnable {
         LobbyNoticeAndLoadingText.field_e = ao.loadSpriteFramesByName(param3, "frame_bottom", 2993, "commonui");
         ChatAndSpriteState.field_a = wk.a(param3, 1, "jagex_logo_grey", "commonui");
         ContentTransitionDialog.field_db = ao.loadSpriteFramesByName(param3, "button", 2993, "commonui");
-        AccountNameAvailabilityValidator.field_p = AccountRegistrationPanel.a(param3, "validation", "commonui", (byte) -117);
-        rc.field_a = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo12", param3, param1));
-        rb.field_b = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo14", param3, param1));
-        GameConnectionStage.field_a = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo14bold", param3, param1));
+        AccountNameAvailabilityValidator.field_p = AccountRegistrationPanel.loadSpriteFramesByName(param3, "validation", "commonui", (byte) -117);
+        ChatAndFontSupport.field_a = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo12", param3, param1));
+        rb.field_b = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo14", param3, param1));
+        GameConnectionStage.field_a = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo14bold", param3, param1));
         RgbSprite var17 = new RgbSprite(param2.getFileByName("button.gif", 30045, ""), (java.awt.Component) ((Object) DirectByteStorage.field_h));
         ValidationStatusIcon.a("dropdown", 8221, "commonui", param3);
         IndexedSprite[] var5 = qm.loadIndexedSpriteFramesByName(1, "commonui", "screen_options", param3);
@@ -318,7 +318,7 @@ final class BufferedSocket implements Runnable {
           }
           PendingProgressSubmission.field_m = true;
           DirectByteStorage.field_i = param3;
-          vg.field_f = param1;
+          AccountRequestText.field_f = param1;
           EmailFormatValidator.field_m = param4;
           IndexedSpriteState.field_e = param0;
         } catch (RuntimeException runtimeException) {

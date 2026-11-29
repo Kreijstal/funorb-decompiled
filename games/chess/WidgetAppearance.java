@@ -73,7 +73,7 @@ final class WidgetAppearance {
           }
           if (var5 != null) {
             String var6 = (String) null;
-            BufferedRandomAccessFile.a(var4, (String) null, 2, 0, (String) (var5), false);
+            BufferedRandomAccessFile.addLocalChatMessage(var4, (String) null, 2, 0, (String) (var5), false);
             MatchPointerControl.field_b = -1;
             me.field_a = null;
             if (param1 != 3) {

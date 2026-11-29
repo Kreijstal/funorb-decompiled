@@ -7,7 +7,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private boolean field_Jb;
     static String field_Gb;
 
-    final static boolean p(int param0) {
+    final static boolean isAccountMenuAvailable(int param0) {
         if (param0 > -36) {
           return true;
         }
@@ -159,7 +159,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult(true, sc.createAccountErrorResult(StatefulWidgetRenderer.field_z, 248, (byte) -92), -1);
+        this.showAccountCreationResult(true, LobbyAssetsAndRequests.createAccountErrorResult(StatefulWidgetRenderer.field_z, 248, (byte) -92), -1);
         if (param0 != -10896) {
           this.field_Jb = false;
         }

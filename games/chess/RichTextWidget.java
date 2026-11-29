@@ -264,7 +264,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var9.getTextOriginX((UiWidget) (this), param3, -1581179903);
           var8 = var9.getTextOriginY(0, param0, (UiWidget) (this));
           do {
-            rc.drawClippedDottedRectangle(var6.field_k + 2, false, -2 + (var7 + var6.field_o), 2 + var6.field_l, var6.field_s + var8 - 2);
+            ChatAndFontSupport.drawClippedDottedRectangle(var6.field_k + 2, false, -2 + (var7 + var6.field_o), 2 + var6.field_l, var6.field_s + var8 - 2);
             var6 = var6.field_q;
           } while (var6 != null);
         }

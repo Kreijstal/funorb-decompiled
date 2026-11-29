@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n {
+final class LoginBootstrapSupport {
     static PacketBuffer field_g;
     static String field_h;
     static String field_a;
@@ -11,7 +11,7 @@ final class n {
     static String field_c;
     static MeshData[] field_b;
 
-    final static vg a(byte param0) {
+    final static AccountRequestText getLoginNameRequestText(byte param0) {
         String var1 = null;
         String var1Lifetime1;
         if (param0 > 18) {
@@ -20,7 +20,7 @@ final class n {
             0 <= var1.indexOf('@')) {
             var1 = "";
           }
-          return new vg(SocketArchiveNetworkClient.d((byte) -124), hh.isValidatingAccountName((byte) -122));
+          return new AccountRequestText(SocketArchiveNetworkClient.d((byte) -124), PendingLobbyRequest.isValidatingAccountName((byte) -122));
         }
         field_d = (String[]) null;
         var1Lifetime1 = SocketArchiveNetworkClient.d((byte) -108);
@@ -28,10 +28,10 @@ final class n {
           0 <= var1Lifetime1.indexOf('@')) {
           var1Lifetime1 = "";
         }
-        return new vg(SocketArchiveNetworkClient.d((byte) -124), hh.isValidatingAccountName((byte) -122));
+        return new AccountRequestText(SocketArchiveNetworkClient.d((byte) -124), PendingLobbyRequest.isValidatingAccountName((byte) -122));
     }
 
-    final static void a(BitmapFont param0, int param1, boolean param2, RgbSprite[] param3, int param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, int param12, int param13, RgbSprite[] param14) {
+    final static void configureAccountOverlayDisplay(BitmapFont param0, int param1, boolean param2, RgbSprite[] param3, int param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, int param12, int param13, RgbSprite[] param14) {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
           tb.a(NineSlicePanelSprites.field_f, param9, -26472, param3, param0, param12, (RgbSprite[]) null, param8, LabeledWidgetContainer.field_V, param4, param13, param14, 480, 0, param5, kj.field_h, 0, param7, param6, param10, param1);
@@ -61,10 +61,10 @@ final class n {
         field_d = null;
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, boolean param2, int param3, ResourceArchive param4) {
+    final static void initializeLoginInterface(ResourceArchive param0, ResourceArchive param1, boolean param2, int param3, ResourceArchive param4) {
         try {
-          pi.field_c = la.createAccountNameCheck(true, "");
-          pi.field_c.completeNameCheck(false, -1730123902);
+          LobbyMenuAndLeaderboardState.field_c = la.createAccountNameCheck(true, "");
+          LobbyMenuAndLeaderboardState.field_c.completeNameCheck(false, -1730123902);
           BufferedSocket.a(param3 ^ 86, param4, param1, param0);
           ChessMatchStatsSubmission.initializeWidgetThemeAndDialogHost((byte) -128);
           MidiPcmStream.field_A = DropTargetWidgetContainer.field_T;

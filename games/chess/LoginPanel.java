@@ -67,7 +67,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        sf var6 = null;
+        AccountActionButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -112,7 +112,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_N.field_n = (WidgetRenderer) ((Object) new wc(10000536));
           this.field_U.field_n = (WidgetRenderer) ((Object) new hk(10000536));
-          var6 = new sf();
+          var6 = new AccountActionButtonRenderer();
           this.field_M.field_n = (WidgetRenderer) ((Object) var6);
           if (null != this.field_O) {
             this.field_O.field_n = (WidgetRenderer) ((Object) var6);
@@ -139,7 +139,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_V != null) {
             this.field_r = this.field_r + (5 + var7.textHeight(this.field_V, this.field_y - 40, var7.field_C));
           }
-          var8 = rc.field_e;
+          var8 = ChatAndFontSupport.field_e;
           var9 = DirectByteStorage.readRememberedLoginMethod((byte) 127, ArrayWidgetContainer.getActiveApplet(81));
           if (var9 != EncodedNameLoginCredentials.field_g) {
             if (NineSlicePanelSprites.field_g == var9) {
@@ -278,7 +278,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_K) {
                     StrongCacheEntry.h(-117);
                   } else {
-                    qf.showAccountCreationIntroduction(108);
+                    LobbyChatMenuState.showAccountCreationIntroduction(108);
                   }
                 }
               }
@@ -419,12 +419,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (AccountRegistrationPanel.field_R.isClickOrConfirmRequested((byte) 101)) {
               var1_int = 1;
             }
-            if (13 != vg.field_a) {
+            if (13 != AccountRequestText.field_a) {
               continue;
             }
             var2 = 1;
           }
-          AccountRegistrationPanel.field_R.updatePointerSelection(SoundCache.findMenuActionAt(TextHotspotBounds.field_m, 1, ag.field_f), 99, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, rf.field_b));
+          AccountRegistrationPanel.field_R.updatePointerSelection(SoundCache.findMenuActionAt(TextHotspotBounds.field_m, 1, StartupProgressSupport.field_f), 99, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, rf.field_b));
           if (AccountRegistrationPanel.field_R.isClickOrConfirmRequested((byte) 124)) {
             var1_int = 1;
           }

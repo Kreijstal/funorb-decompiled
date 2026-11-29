@@ -28,7 +28,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var6 = null;
         try {
           if (this.field_M == param0) {
-            qf.showAccountCreationIntroduction(104);
+            LobbyChatMenuState.showAccountCreationIntroduction(104);
           } else {
             if (this.field_V == param0) {
               discarded$1 = this.submitRegistration(-100);
@@ -73,14 +73,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param0 != 0) {
             if (1 == param0) {
-              hb.a("privacy.ws", (byte) -118);
+              LoginMethodsAndMeshSupport.selectLegalDocument("privacy.ws", (byte) -118);
             } else {
               if (param0 == 2) {
-                hb.a("conduct.ws", (byte) -118);
+                LoginMethodsAndMeshSupport.selectLegalDocument("conduct.ws", (byte) -118);
               }
             }
           } else {
-            hb.a("terms.ws", (byte) -118);
+            LoginMethodsAndMeshSupport.selectLegalDocument("terms.ws", (byte) -118);
           }
           if (param1 == -108) {
             return;
@@ -218,7 +218,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, String param1, String param2, byte param3) {
+    final static RgbSprite[] loadSpriteFramesByName(ResourceArchive param0, String param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -270,7 +270,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     public final void onNameSuggestionsRefreshRequested(int param0) {
         ((AccountNameAvailabilityValidator) (this.field_T.getFieldValidator(-108))).invalidateCheckedName(-121);
         if (param0 != 120) {
-          AccountRegistrationPanel.a((byte) 99, true);
+          AccountRegistrationPanel.drawLobbyBaseLayers((byte) 99, true);
         }
     }
 
@@ -282,7 +282,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         return "</col></u>";
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawLobbyBaseLayers(byte param0, boolean param1) {
         if (param0 != -23) {
           return;
         }
@@ -362,7 +362,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (FullscreenAndMenuSupport.field_g == var5) {
             return false;
           }
-          if (qf.field_d != var5) {
+          if (LobbyChatMenuState.field_d != var5) {
             return true;
           }
           return false;
@@ -457,7 +457,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var1 = 1;
         this.field_P = new ToggleCheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_V = new InteractiveWidget(LobbyWidgetNode.field_r, (WidgetEventListener) null);
-        this.field_M = new InteractiveWidget(vf.field_c, (WidgetEventListener) null);
+        this.field_M = new InteractiveWidget(AccountCheckboxRenderer.field_c, (WidgetEventListener) null);
         this.field_T.field_j = KeyboardInputHandler.field_a;
         this.field_Q.field_j = MusicPatchPcmStream.field_o;
         this.field_L.field_j = DefaultTextWidgetRenderer.field_q;
@@ -472,14 +472,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Z.setFieldValidator(-110, new MatchingFieldValidator(this.field_Z, this.field_U));
         this.field_W.setFieldValidator(-86, new AgeValidator(this.field_W));
         this.field_V.field_H = false;
-        this.field_V.field_n = (WidgetRenderer) ((Object) new sf());
+        this.field_V.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
         this.field_M.field_n = (WidgetRenderer) ((Object) new wj());
         this.field_T.field_n = (WidgetRenderer) ((Object) new wc(10000536));
         wc dupTemp$0 = new wc(10000536);
         this.field_L.field_n = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_Q.field_n = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_W.field_n = (WidgetRenderer) ((Object) new wc(10000536));
-        this.field_P.field_n = (WidgetRenderer) ((Object) new vf());
+        this.field_P.field_n = (WidgetRenderer) ((Object) new AccountCheckboxRenderer());
         hk dupTemp$1 = new hk(10000536);
         this.field_Z.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_U.field_n = (WidgetRenderer) ((Object) dupTemp$1);
@@ -491,7 +491,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(fn.field_e, 170, AccountNameAvailabilityValidator.field_q, this.field_Z, 170, var3) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(GameConnectionStage.field_c, 170, ng.field_d, this.field_T, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_W, 170, 115, ChessSceneryCatalog.field_a, var3);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_y - 90, 25, this.field_P, true, this.field_y - 120, 5, rc.field_a, 11579568, QuickChatParameterAndSpriteSupport.field_a);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_y - 90, 25, this.field_P, true, this.field_y - 120, 5, ChatAndFontSupport.field_a, 11579568, QuickChatParameterAndSpriteSupport.field_a);
         this.addChild(var4, 95);
         var3 = var3 + var4.field_C;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, rb.field_b.field_C, -1, 2147483647, true);

@@ -20,7 +20,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     final static void b(byte param0) {
         int var1 = -45 % ((param0 + 50) / 58);
         PendingProgressSubmission.field_q = new LobbyWidget(0L, (LobbyWidget) null);
-        if (bo.field_c) {
+        if (AccountSessionState.field_c) {
           PendingProgressSubmission.field_q.addChildWidget((byte) 127, SoundCache.field_h);
         }
         PendingProgressSubmission.field_q.addChildWidget((byte) 124, ArrayWidgetContainer.field_G);
@@ -175,8 +175,8 @@ final class EmailFormatValidator extends TextFieldValidator {
                 GameConnectionStage.field_h.data[var5_int] = var4_ref_tf.field_j[var5_int];
               }
               AlphaWidgetContainer.field_T = wc.field_u;
-              wc.field_u = hh.field_o;
-              hh.field_o = wg.field_B;
+              wc.field_u = PendingLobbyRequest.field_o;
+              PendingLobbyRequest.field_o = wg.field_B;
               wg.field_B = var4_ref_tf.field_n;
               return true;
             }
@@ -210,8 +210,8 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             if (fh.field_d == 0) {
               AlphaWidgetContainer.field_T = wc.field_u;
-              wc.field_u = hh.field_o;
-              hh.field_o = wg.field_B;
+              wc.field_u = PendingLobbyRequest.field_o;
+              PendingLobbyRequest.field_o = wg.field_B;
               wg.field_B = CachedArchiveSource.field_p;
               CachedArchiveSource.field_p = -1;
               return true;

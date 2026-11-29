@@ -40,11 +40,11 @@ final class LeaderboardQuery extends IntrusiveNode {
         }
     }
 
-    final static vg a(int param0) {
+    final static AccountRequestText a(int param0) {
         if (param0 != -12316) {
-          return (vg) null;
+          return (AccountRequestText) null;
         }
-        return new vg(DebouncedFieldValidator.getActiveAccountIdentifier(param0 ^ -12410), DraggableWidgetContainer.j(param0 + 12205));
+        return new AccountRequestText(DebouncedFieldValidator.getActiveAccountIdentifier(param0 ^ -12410), DraggableWidgetContainer.isAccountNameCheckPending(param0 + 12205));
     }
 
     LeaderboardQuery() {

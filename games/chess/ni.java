@@ -42,30 +42,30 @@ final class ni {
           for (var9 = 0; var9 < 4; var9++) {
             var8[var9] = ClientContextException.field_j.nextInt();
           }
-          if (n.field_g == null ||
-            !(var7_int <= n.field_g.data.length)) {
-            n.field_g = new PacketBuffer(var7_int);
+          if (LoginBootstrapSupport.field_g == null ||
+            !(var7_int <= LoginBootstrapSupport.field_g.data.length)) {
+            LoginBootstrapSupport.field_g = new PacketBuffer(var7_int);
           }
-          n.field_g.position = 0;
-          n.field_g.writeBytes(param6, (byte) -45, param0, param1);
-          n.field_g.padZerosTo((byte) -54, var7_int);
-          n.field_g.encryptXtea(var13, 12246);
-          if (vg.field_c == null ||
-            !(vg.field_c.data.length >= 100)) {
-            vg.field_c = new PacketBuffer(100);
+          LoginBootstrapSupport.field_g.position = 0;
+          LoginBootstrapSupport.field_g.writeBytes(param6, (byte) -45, param0, param1);
+          LoginBootstrapSupport.field_g.padZerosTo((byte) -54, var7_int);
+          LoginBootstrapSupport.field_g.encryptXtea(var13, 12246);
+          if (AccountRequestText.field_c == null ||
+            !(AccountRequestText.field_c.data.length >= 100)) {
+            AccountRequestText.field_c = new PacketBuffer(100);
           }
-          vg.field_c.position = 0;
-          vg.field_c.writeByte(10, (byte) 94);
+          AccountRequestText.field_c.position = 0;
+          AccountRequestText.field_c.writeByte(10, (byte) 94);
           var11 = 0;
           var9Lifetime1 = var11;
           while (4 > var11) {
-            vg.field_c.writeInt(var13[var11], (byte) -81);
+            AccountRequestText.field_c.writeInt(var13[var11], (byte) -81);
             var11++;
           }
-          vg.field_c.writeShort(param1, 94);
-          vg.field_c.applyRsa(param2, param5, (byte) 76);
-          param3.writeBytes(vg.field_c.data, (byte) -45, 0, vg.field_c.position);
-          param3.writeBytes(n.field_g.data, (byte) -45, 0, n.field_g.position);
+          AccountRequestText.field_c.writeShort(param1, 94);
+          AccountRequestText.field_c.applyRsa(param2, param5, (byte) 76);
+          param3.writeBytes(AccountRequestText.field_c.data, (byte) -45, 0, AccountRequestText.field_c.position);
+          param3.writeBytes(LoginBootstrapSupport.field_g.data, (byte) -45, 0, LoginBootstrapSupport.field_g.position);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

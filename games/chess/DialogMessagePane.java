@@ -74,7 +74,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param1);
-          var4.field_n = (WidgetRenderer) ((Object) new sf());
+          var4.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
           if (param0 != -114) {
             stackIn_2_0 = (InteractiveWidget) null;
             return stackIn_2_0;
@@ -119,7 +119,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         SoundCache.field_h.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, SoundCache.field_g, 0);
         if (param0 <= -124) {
           var1 = SoundCache.field_g + 2;
-          ArrayWidgetContainer.field_G.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, PendingProgressSubmission.field_q.field_pb - (bo.field_c ? var1 : 0), bo.field_c ? var1 : 0);
+          ArrayWidgetContainer.field_G.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, PendingProgressSubmission.field_q.field_pb - (AccountSessionState.field_c ? var1 : 0), AccountSessionState.field_c ? var1 : 0);
           QuickChatPhraseDefinition.layoutLobbyContactPane(2);
           LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
           LobbyCheckbox.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
@@ -128,13 +128,13 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           FullscreenAndMenuSupport.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
           LobbyRosterAndInterfaceSupport.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
           NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
-          var2 = !bo.field_c ? 200 : 250;
+          var2 = !AccountSessionState.field_c ? 200 : 250;
           lg.field_c.setWidgetBounds(5 + var2, -var2 + 363, -2147483648, 30, 5);
           ChatAndSpriteState.field_i.setWidgetBounds(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-          LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
+          LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, LobbyAssetsAndRequests.field_e, 5, -5 + (-5 + oh.field_a.field_M));
           var3 = (2 + rb.field_c.field_M) / 2;
           ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3, -2147483648, 40, rb.field_c.field_pb - 40);
-          if (!bo.field_c) {
+          if (!AccountSessionState.field_c) {
             var3 = 0;
           }
           wj.field_g.setWidgetBounds(var3, -var3 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
@@ -142,7 +142,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
         field_M = (LobbyWidget) null;
         var1Lifetime1 = SoundCache.field_g + 2;
-        ArrayWidgetContainer.field_G.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, PendingProgressSubmission.field_q.field_pb - (bo.field_c ? var1Lifetime1 : 0), bo.field_c ? var1Lifetime1 : 0);
+        ArrayWidgetContainer.field_G.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, PendingProgressSubmission.field_q.field_pb - (AccountSessionState.field_c ? var1Lifetime1 : 0), AccountSessionState.field_c ? var1Lifetime1 : 0);
         QuickChatPhraseDefinition.layoutLobbyContactPane(2);
         LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
         LobbyCheckbox.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
@@ -151,13 +151,13 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         FullscreenAndMenuSupport.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
         LobbyRosterAndInterfaceSupport.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
         NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
-        var2Lifetime1 = !bo.field_c ? 200 : 250;
+        var2Lifetime1 = !AccountSessionState.field_c ? 200 : 250;
         lg.field_c.setWidgetBounds(5 + var2Lifetime1, -var2Lifetime1 + 363, -2147483648, 30, 5);
         ChatAndSpriteState.field_i.setWidgetBounds(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-        LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
+        LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, LobbyAssetsAndRequests.field_e, 5, -5 + (-5 + oh.field_a.field_M));
         var3Lifetime1 = (2 + rb.field_c.field_M) / 2;
         ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3Lifetime1, -2147483648, 40, rb.field_c.field_pb - 40);
-        if (!bo.field_c) {
+        if (!AccountSessionState.field_c) {
           var3Lifetime1 = 0;
         }
         wj.field_g.setWidgetBounds(var3Lifetime1, -var3Lifetime1 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
@@ -213,7 +213,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           }
           DropTargetWidgetContainer.field_V.advanceDialogs((byte) 64);
           while (MusicPatch.d(18954)) {
-            DropTargetWidgetContainer.field_V.processKeyInput(LobbyTabbedPanel.field_Ib, -110, vg.field_a);
+            DropTargetWidgetContainer.field_V.processKeyInput(LobbyTabbedPanel.field_Ib, -110, AccountRequestText.field_a);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

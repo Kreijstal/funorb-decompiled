@@ -53,10 +53,10 @@ final class hk extends wc {
 
     final static RgbSprite[] a(int param0, int param1, int param2, int param3) {
         if (param1 == 1) {
-          return sc.a(param2, 121, param3, 1, param0);
+          return LobbyAssetsAndRequests.a(param2, 121, param3, 1, param0);
         }
         field_J = (String) null;
-        return sc.a(param2, 121, param3, 1, param0);
+        return LobbyAssetsAndRequests.a(param2, 121, param3, 1, param0);
     }
 
     private hk(BitmapFont param0, int param1) {

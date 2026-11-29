@@ -68,7 +68,7 @@ final class IntHashTable {
           DraggableWidgetContainer.field_S = true;
           FrameTimer.field_f = param2;
           if (FrameTimer.field_f == 0) {
-            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
             var4 = 3 + var3_int;
             cb.field_k = new int[var4];
             ka.field_g = new String[var4];
@@ -77,7 +77,7 @@ final class IntHashTable {
             }
             fi.field_c = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              ka.field_g[var5] = n.field_d[var5];
+              ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
             }
             ka.field_g[-3 + var4] = "";
             ka.field_g[-2 + var4] = EncodedNameLoginCredentials.field_m;
@@ -87,7 +87,7 @@ final class IntHashTable {
             cb.field_k[var4 - 1] = 1;
             fi.field_c[1] = 5;
           } else if (FrameTimer.field_f == 1) {
-            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
             var4 = var3_int + 2;
             cb.field_k = new int[var4];
             ka.field_g = new String[var4];
@@ -96,7 +96,7 @@ final class IntHashTable {
             }
             fi.field_c = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              ka.field_g[var5] = n.field_d[var5];
+              ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
             }
             ka.field_g[-2 + var4] = "";
             ka.field_g[var4 - 1] = sj.field_m;
@@ -105,9 +105,9 @@ final class IntHashTable {
           } else if (FrameTimer.field_f != 2) {
             if (3 == FrameTimer.field_f) {
               if (MatchingFieldValidator.field_l.privilegedTasksEnabled) {
-                var3_int = TextFieldValidator.a(DefaultTextWidgetRenderer.field_a, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+                var3_int = TextFieldValidator.a(DefaultTextWidgetRenderer.field_a, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
               } else {
-                var3_int = TextFieldValidator.a(Chess.field_D, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+                var3_int = TextFieldValidator.a(Chess.field_D, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
               }
               var4 = 2 + var3_int;
               cb.field_k = new int[var4];
@@ -117,14 +117,14 @@ final class IntHashTable {
               }
               fi.field_c = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ka.field_g[var5] = n.field_d[var5];
+                ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
               }
               ka.field_g[var4 - 2] = "";
               ka.field_g[-1 + var4] = sj.field_m;
               cb.field_k[-1 + var4] = 0;
               fi.field_c[0] = 5;
             } else if (FrameTimer.field_f == 4) {
-              var3_int = TextFieldValidator.a(NineSlicePanelSprites.field_c, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+              var3_int = TextFieldValidator.a(NineSlicePanelSprites.field_c, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
               var4 = var3_int + 2;
               cb.field_k = new int[var4];
               ka.field_g = new String[var4];
@@ -133,7 +133,7 @@ final class IntHashTable {
               }
               fi.field_c = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ka.field_g[var5] = n.field_d[var5];
+                ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
               }
               ka.field_g[var4 - 2] = "";
               ka.field_g[-1 + var4] = sj.field_m;
@@ -143,7 +143,7 @@ final class IntHashTable {
               if (FrameTimer.field_f != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = TextFieldValidator.a(AccountCreationResultPanel.field_Gb, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+              var3_int = TextFieldValidator.a(AccountCreationResultPanel.field_Gb, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
               var4 = 3 + var3_int;
               cb.field_k = new int[var4];
               ka.field_g = new String[var4];
@@ -152,7 +152,7 @@ final class IntHashTable {
               }
               fi.field_c = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ka.field_g[var5] = n.field_d[var5];
+                ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
               }
               ka.field_g[var4 - 3] = "";
               ka.field_g[-2 + var4] = AccountAndLobbyOverlaySupport.field_d;
@@ -163,10 +163,10 @@ final class IntHashTable {
               fi.field_c[1] = 5;
             }
           } else {
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(i.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(i.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(n.field_d[var5])) {
+              if (!"<%0>".equals(LoginBootstrapSupport.field_d[var5])) {
                 continue;
               }
               var4 = var5;
@@ -176,13 +176,13 @@ final class IntHashTable {
               throw new IllegalStateException();
             }
             NodeHashTableIterator.field_a = new String[var4];
-            ArrayBlockSupport.copyObjectRange(n.field_d, 0, NodeHashTableIterator.field_a, 0, var4);
+            ArrayBlockSupport.copyObjectRange(LoginBootstrapSupport.field_d, 0, NodeHashTableIterator.field_a, 0, var4);
             EmailFormatValidator.field_p = new String[-var4 + (var3_int - 1)];
-            ArrayBlockSupport.copyObjectRange(n.field_d, 1 + var4, EmailFormatValidator.field_p, 0, var3_int - var4 - 1);
+            ArrayBlockSupport.copyObjectRange(LoginBootstrapSupport.field_d, 1 + var4, EmailFormatValidator.field_p, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(n.field_d[var5])) {
+              if (!"<%0>".equals(LoginBootstrapSupport.field_d[var5])) {
                 continue;
               }
               var4 = var5;
@@ -192,9 +192,9 @@ final class IntHashTable {
               throw new IllegalStateException();
             }
             ArchiveSourceManager.field_l = new String[var4];
-            ArrayBlockSupport.copyObjectRange(n.field_d, 0, ArchiveSourceManager.field_l, 0, var4);
+            ArrayBlockSupport.copyObjectRange(LoginBootstrapSupport.field_d, 0, ArchiveSourceManager.field_l, 0, var4);
             LogoMeshData.field_m = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(n.field_d, 1 + var4, LogoMeshData.field_m, 0, -1 + (-var4 + var3_int));
+            ArrayBlockSupport.copyObjectRange(LoginBootstrapSupport.field_d, 1 + var4, LogoMeshData.field_m, 0, -1 + (-var4 + var3_int));
             if (ArchiveSourceManager.field_l.length > NodeHashTableIterator.field_a.length) {
               stackIn_66_0 = ArchiveSourceManager.field_l.length;
             } else {
@@ -221,7 +221,7 @@ final class IntHashTable {
             ka.field_g[2] = rd.field_b;
             ka.field_g[4] = LobbyInterfaceSupport.field_a;
             fi.field_c[1] = 2;
-            ka.field_g[3] = ag.field_b;
+            ka.field_g[3] = StartupProgressSupport.field_b;
             fi.field_c[0] = 5;
             ka.field_g[5] = "";
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {

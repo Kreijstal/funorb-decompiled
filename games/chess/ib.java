@@ -11,7 +11,7 @@ final class ib {
         if (!param0) {
           ib.clearStaticReferences(78);
         }
-        return qf.field_a;
+        return LobbyChatMenuState.field_a;
     }
 
     public static void clearStaticReferences(int param0) {

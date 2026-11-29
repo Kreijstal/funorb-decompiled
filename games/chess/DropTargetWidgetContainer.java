@@ -231,12 +231,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               if (!param1) {
                 stackIn_43_0 = ((8 & var8) != 0);
-                qf.field_b = stackIn_43_0;
+                LobbyChatMenuState.field_b = stackIn_43_0;
                 stackIn_46_0 = ((var8 & 4) != 0);
                 QuickChatCategoryDefinition.field_u = stackIn_46_0;
                 stackIn_49_0 = (0 != (var8 & 2));
                 NanoFrameTimer.field_o = stackIn_49_0;
-                if (qf.field_b) {
+                if (LobbyChatMenuState.field_b) {
                   NanoFrameTimer.field_o = true;
                 }
               }
@@ -307,7 +307,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               if (wg.field_B == 7) {
                 wg.field_B = 3;
               }
-              n.field_c = GameConnectionStage.field_h.readString(0);
+              LoginBootstrapSupport.field_c = GameConnectionStage.field_h.readString(0);
               DirectByteStorage.field_f = false;
               stackIn_93_0 = wg.field_B;
               return stackIn_93_0;
@@ -315,9 +315,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             if (ArchiveIndex.field_a == null) {
               if (DirectByteStorage.field_f) {
                 if (ValidationStatusWidget.i((byte) 17) > 30000L) {
-                  n.field_c = MultiMarkerSliderWidget.field_Q;
+                  LoginBootstrapSupport.field_c = MultiMarkerSliderWidget.field_Q;
                 } else {
-                  n.field_c = QuickChatParameterAndSpriteSupport.field_b;
+                  LoginBootstrapSupport.field_c = QuickChatParameterAndSpriteSupport.field_b;
                 }
                 DirectByteStorage.field_f = false;
                 stackIn_104_0 = 3;

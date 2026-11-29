@@ -114,13 +114,13 @@ final class LobbyContextMenuController {
                 return;
               }
               if (var9.field_ac) {
-                this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
+                this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(AccountAndArchiveBootstrapSupport.field_a, new String[]{var5}, (byte) -92), 1);
               } else {
                 if (!param1) {
-                  this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+                  this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyMenuAndLeaderboardState.field_b, new String[]{var5}, (byte) -102), 0);
                 } else {
                   if (!var9.field_Qb) {
-                    this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+                    this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyMenuAndLeaderboardState.field_b, new String[]{var5}, (byte) -102), 0);
                   } else {
                     this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
                     this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatHelpOverlay.field_Fb, new String[]{var5}, (byte) -81), 1);
@@ -166,13 +166,13 @@ final class LobbyContextMenuController {
           return;
         }
         if (var8.field_ac) {
-          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(AccountAndArchiveBootstrapSupport.field_a, new String[]{var5}, (byte) -92), 1);
         } else {
           if (!param1) {
-            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyMenuAndLeaderboardState.field_b, new String[]{var5}, (byte) -102), 0);
           } else {
             if (!var8.field_Qb) {
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyMenuAndLeaderboardState.field_b, new String[]{var5}, (byte) -102), 0);
             } else {
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatHelpOverlay.field_Fb, new String[]{var5}, (byte) -81), 1);
@@ -222,7 +222,7 @@ final class LobbyContextMenuController {
           return true;
         }
         if (param0 == 20) {
-          sh.a(false);
+          AccountAndArchiveBootstrapSupport.openDefaultQuickChatChannel(false);
           return true;
         }
         if (param0 != 19) {
@@ -262,8 +262,8 @@ final class LobbyContextMenuController {
         }
     }
 
-    final static void c(byte param0) {
-        hh var1 = (hh) (ModalDialog.field_R.beginBackward(-18110));
+    final static void consumeLobbyRequestAcknowledgment(byte param0) {
+        PendingLobbyRequest var1 = (PendingLobbyRequest) (ModalDialog.field_R.beginBackward(-18110));
         if (var1 == null) {
           ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
@@ -313,14 +313,14 @@ final class LobbyContextMenuController {
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyInterfaceSupport.field_c, new String[]{var8}, (byte) -62), 6);
               if (param1 != null &&
                 param2 != 2 &&
-                !qf.field_b) {
+                !LobbyChatMenuState.field_b) {
                 this.field_e = param1;
                 this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyWidget.field_x, new String[]{var8}, (byte) -93), 19);
               }
             }
             if (var5 != null) {
               if (!LobbyContactSupport.isActivePrivateChatRecipient(false, this.field_i) &&
-                !qf.field_b) {
+                !LobbyChatMenuState.field_b) {
                 if (!NanoFrameTimer.field_o) {
                   this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var8}, (byte) -57), 8);
                 }
@@ -627,14 +627,14 @@ final class LobbyContextMenuController {
             return true;
           }
           var5 = (String) null;
-          BufferedRandomAccessFile.a(this.field_i, (String) null, 2, 0, var6, false);
+          BufferedRandomAccessFile.addLocalChatMessage(this.field_i, (String) null, 2, 0, var6, false);
           return true;
         }
         if (5 == param1) {
           var9 = ArchiveRequest.removeFriendByName(param2, 21250, this.field_i);
           if (var9 != null) {
             var5Lifetime1 = (String) null;
-            BufferedRandomAccessFile.a(this.field_i, (String) null, 2, 0, var9, false);
+            BufferedRandomAccessFile.addLocalChatMessage(this.field_i, (String) null, 2, 0, var9, false);
           }
           return true;
         }
@@ -642,7 +642,7 @@ final class LobbyContextMenuController {
           var7 = FullscreenFocusCanvas.requestAddIgnore(param2, this.field_i, (byte) 64);
           if (var7 != null) {
             var5Lifetime2 = (String) null;
-            BufferedRandomAccessFile.a(this.field_i, (String) null, 2, 0, var7, false);
+            BufferedRandomAccessFile.addLocalChatMessage(this.field_i, (String) null, 2, 0, var7, false);
           }
           return true;
         }
@@ -652,7 +652,7 @@ final class LobbyContextMenuController {
         var8 = MenuSelectionInput.removeIgnoredPlayer(this.field_f, param2, this.field_i, -1);
         if (var8 != null) {
           var5Lifetime3 = (String) null;
-          BufferedRandomAccessFile.a(this.field_i, (String) null, 2, 0, var8, false);
+          BufferedRandomAccessFile.addLocalChatMessage(this.field_i, (String) null, 2, 0, var8, false);
         }
         return true;
     }
@@ -679,11 +679,11 @@ final class LobbyContextMenuController {
 
     final static void enterAccountProgressStage(int param0) {
         if (StripedProgressWidget.field_Q == 10) {
-          sh.openAccountProgressDialog((byte) -59);
+          AccountAndArchiveBootstrapSupport.openAccountProgressDialog((byte) -59);
           StripedProgressWidget.field_Q = 11;
         } else {
           if (!tb.a((byte) 87)) {
-            sh.openAccountProgressDialog((byte) -59);
+            AccountAndArchiveBootstrapSupport.openAccountProgressDialog((byte) -59);
             StripedProgressWidget.field_Q = 11;
           }
         }

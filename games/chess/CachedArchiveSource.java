@@ -74,7 +74,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           TextFieldValidator.field_i[4] = 16711935;
           TextFieldValidator.field_i[0] = 16764000;
           TextFieldValidator.field_i[1] = 6356832;
-          sc.field_a = param11;
+          LobbyAssetsAndRequests.field_a = param11;
           LabeledWidgetContainer.field_P[2] = 16736352;
           LabeledWidgetContainer.field_P[1] = 6356832;
           TextFieldValidator.field_i[4] = 16711935;
@@ -104,7 +104,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           IntrusiveDequeIterator.field_e = new LobbyWidget(0L, param2);
           DropTargetWidgetContainer.field_N.addChildWidget((byte) 126, IntrusiveDequeIterator.field_e);
           BoundedRandomAccessFile.field_f = new LobbyWidget(0L, param5);
-          BoundedRandomAccessFile.field_f.field_xb = sc.field_a;
+          BoundedRandomAccessFile.field_f.field_xb = LobbyAssetsAndRequests.field_a;
           IntrusiveDequeIterator.field_e.addChildWidget((byte) 125, BoundedRandomAccessFile.field_f);
           IntrusiveDequeIterator.field_e.hideDescendantAppearances(0);
           uc.field_c = new LobbyWidget(0L, (LobbyWidget) null);
@@ -164,7 +164,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             stackIn_31_0 = TextLayout.a(21549) ? 1 : 0;
           }
           if (stackIn_31_0 != 0 &&
-            !qf.field_b) {
+            !LobbyChatMenuState.field_b) {
             return;
           }
           AccountRegistrationPanel.field_O = new BirthDateChatEnableForm(0, 0, 0, 0);
@@ -237,7 +237,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static int pollAccountServiceRequest(int param0, vg param1, String param2, vg param3, int param4, byte param5, boolean param6) {
+    final static int pollAccountServiceRequest(int param0, AccountRequestText param1, String param2, AccountRequestText param3, int param4, byte param5, boolean param6) {
         int stackIn_3_0 = 0;
         int stackIn_9_0 = 0;
         PacketBuffer stackIn_28_0 = null;
@@ -275,8 +275,8 @@ final class CachedArchiveSource extends ArchiveProvider {
             stackIn_3_0 = 6;
             return stackIn_3_0;
           }
-          var7 = param1.a((byte) -64);
-          var8 = param3.a((byte) -64);
+          var7 = param1.getRequestText((byte) -64);
+          var8 = param3.getRequestText((byte) -64);
           if (ArchiveIndex.field_a == null) {
             var9 = SectorCacheStore.a((byte) 68, false) ? 1 : 0;
             if (var9 == 0) {
@@ -320,7 +320,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               ProxySocketConnector.field_h.writeInt(EncodedNameLoginCredentials.field_d.nextInt(), (byte) -81);
               stackIn_28_0 = ProxySocketConnector.field_h;
               stackIn_28_1 = true;
-              if (param1.a(-10585)) {
+              if (param1.shouldIncludeRequestText(-10585)) {
                 stackIn_29_2 = var7;
               } else {
                 stackIn_29_2 = "";
@@ -328,7 +328,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               ((PacketBuffer) (Object) stackIn_28_0).writePrefixedString(stackIn_28_1, stackIn_29_2);
               stackIn_32_0 = ProxySocketConnector.field_h;
               stackIn_32_1 = true;
-              if (!param3.a(-10585)) {
+              if (!param3.shouldIncludeRequestText(-10585)) {
                 stackIn_33_2 = "";
               } else {
                 stackIn_33_2 = var8;
@@ -350,8 +350,8 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (var9 < 100 ||
               var9 > 105) {
               if (var9 == 248) {
-                bo.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
-                n.field_c = rb.field_d;
+                AccountSessionState.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
+                LoginBootstrapSupport.field_c = rb.field_d;
                 ImageProducerRasterBuffer.closeLobbySocket(param5 + 65350);
                 DirectByteStorage.field_f = false;
                 stackIn_49_0 = var9;
@@ -366,7 +366,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                   uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
                   GameConnectionStage.field_h.position = 0;
                   EmailSyntaxResult.field_b = new String[-100 + var9];
-                  tb.field_f = vf.field_a;
+                  tb.field_f = AccountCheckboxRenderer.field_a;
                 }
               } else {
                 GameConnectionStage.readIncomingBytes(50, lg.a((byte) -122));
@@ -374,15 +374,15 @@ final class CachedArchiveSource extends ArchiveProvider {
                 GameConnectionStage.field_h.position = 0;
                 if (var13 != 0) {
                   EmailSyntaxResult.field_b = new String[-100 + var9];
-                  tb.field_f = vf.field_a;
+                  tb.field_f = AccountCheckboxRenderer.field_a;
                 }
               }
             } else {
               EmailSyntaxResult.field_b = new String[-100 + var9];
-              tb.field_f = vf.field_a;
+              tb.field_f = AccountCheckboxRenderer.field_a;
             }
           }
-          if (vf.field_a == tb.field_f) {
+          if (AccountCheckboxRenderer.field_a == tb.field_f) {
             var9 = 2;
             if (GameConnectionStage.readIncomingBytes(param5 + 103, var9)) {
               var10 = GameConnectionStage.field_h.readUnsignedShort(674914976);
@@ -408,7 +408,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             jl.a(false)) {
             boolean decompiledSharedTail0 = (wg.field_B == 255);
             if (!decompiledSharedTail0) {
-              n.field_c = GameConnectionStage.field_h.readString(0);
+              LoginBootstrapSupport.field_c = GameConnectionStage.field_h.readString(0);
               decompiledSharedTail0 = (var13 != 0);
             }
             if (decompiledSharedTail0) {
@@ -425,12 +425,12 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (null == ArchiveIndex.field_a) {
             if (DirectByteStorage.field_f) {
               if (ValidationStatusWidget.i((byte) -121) > 30000L) {
-                n.field_c = MultiMarkerSliderWidget.field_Q;
+                LoginBootstrapSupport.field_c = MultiMarkerSliderWidget.field_Q;
                 if (var13 != 0) {
-                  n.field_c = QuickChatParameterAndSpriteSupport.field_b;
+                  LoginBootstrapSupport.field_c = QuickChatParameterAndSpriteSupport.field_b;
                 }
               } else {
-                n.field_c = QuickChatParameterAndSpriteSupport.field_b;
+                LoginBootstrapSupport.field_c = QuickChatParameterAndSpriteSupport.field_b;
               }
               DirectByteStorage.field_f = false;
               stackIn_105_0 = 249;
@@ -1385,13 +1385,13 @@ final class CachedArchiveSource extends ArchiveProvider {
         RuntimeException var7_ref = null;
         try {
           DirectByteStorage.createPlayerActionContextWithIntGuard(param0.field_Yb, param0.field_Lb, -122, param5, -1, param0, (int[]) null, -1, param0.field_Rb);
-          pi.field_d.addPlayerTableActions(0, true);
-          pi.field_d.addContactAndChatActions(17, (int[]) null, 0);
-          pi.field_d.addReportPlayerAction(-32);
+          LobbyMenuAndLeaderboardState.field_d.addPlayerTableActions(0, true);
+          LobbyMenuAndLeaderboardState.field_d.addContactAndChatActions(17, (int[]) null, 0);
+          LobbyMenuAndLeaderboardState.field_d.addReportPlayerAction(-32);
           if (param6) {
             field_C = (String[]) null;
           }
-          var7 = pi.field_d;
+          var7 = LobbyMenuAndLeaderboardState.field_d;
           var8 = param4;
           var9 = param1;
           var10 = param2;

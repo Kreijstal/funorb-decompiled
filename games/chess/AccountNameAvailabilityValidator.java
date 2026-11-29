@@ -109,7 +109,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           throw new IllegalStateException();
         }
         vh.field_e = true;
-        vf.a(false, -128);
+        AccountCheckboxRenderer.openLoginDialogWithBackButton(false, -128);
         StripedProgressWidget.field_Q = 0;
     }
 

@@ -237,10 +237,10 @@ final class ChessScreenTransitionSupport {
           ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -114);
         }
         if (ReportPlayerPanel.field_Mb != null) {
-          sj.a(ReportPlayerPanel.field_Mb, (byte) 85);
+          sj.drawLobbyTooltip(ReportPlayerPanel.field_Mb, (byte) 85);
         }
-        if (null != pi.field_d) {
-          pi.field_d.drawContextMenuOverlay(-65, param1);
+        if (null != LobbyMenuAndLeaderboardState.field_d) {
+          LobbyMenuAndLeaderboardState.field_d.drawContextMenuOverlay(-65, param1);
         }
         ResizableModalDialog.drawLobbyNoticePanel(param1, param0 ^ 100);
         if (GzipInflater.field_h != null) {
@@ -275,7 +275,7 @@ final class ChessScreenTransitionSupport {
         }
         if (DropTargetWidgetContainer.field_P) {
           TextLineMetrics.a(param0 + 31645);
-          vf.a(true);
+          AccountCheckboxRenderer.clearLobbyRosterState(true);
           LobbyScrollbar.field_Lb = null;
           DropTargetWidgetContainer.field_P = false;
         }
