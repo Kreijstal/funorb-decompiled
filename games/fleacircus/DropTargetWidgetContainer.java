@@ -31,7 +31,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "qj.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "qj.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -91,7 +91,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -100,7 +100,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           this.field_A = param6;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "qj.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "qj.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

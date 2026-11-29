@@ -38,13 +38,13 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           AwtRasterBuffer.field_c.complete(false, 10518);
           RichTextLayout.a(param4, param1, param3 ^ 31756, param0);
           if (param3 != 28) {
-            ContentTransitionDialog.c(2, -119, 119);
+            ContentTransitionDialog.createSolidSquareSprite(2, -119, 119);
           }
           GzipDecompressor.a(-125);
           StandardContentDialog.field_kb = LevelProgressUpdate.field_l;
           WeightedCacheEntry.field_v = LevelProgressUpdate.field_l;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "oh.FA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "oh.FA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -114,7 +114,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_ab = param3;
           this.installContent(param1, 98);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "oh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "oh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -135,11 +135,11 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         try {
           this.field_ib = null;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "oh.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "oh.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static RgbSprite c(int param0, int param1, int param2) {
+    final static RgbSprite createSolidSquareSprite(int param0, int param1, int param2) {
         int var6 = fleas.field_A ? 1 : 0;
         RgbSprite var7 = new RgbSprite(param2, param2);
         RgbSprite var3 = var7;
@@ -152,10 +152,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         return var3;
     }
 
-    public static void f(byte param0) {
+    public static void clearAccountCreationText(byte param0) {
         field_jb = null;
         if (param0 >= -86) {
-          ContentTransitionDialog.c(73, 19, -11);
+          ContentTransitionDialog.createSolidSquareSprite(73, 19, -11);
         }
     }
 
@@ -191,42 +191,42 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void d(boolean param0) {
+    final static void showAccountCreationForm(boolean param0) {
         if (!param0) {
-          ol.field_d = new AccountRegistrationPanel();
-          AccountCreationStage.field_a.replaceContent(ol.field_d, 26034);
+          AppletCanvasState.field_d = new AccountRegistrationPanel();
+          AccountCreationStage.field_a.replaceContent(AppletCanvasState.field_d, 26034);
           return;
         }
         field_jb = (String) null;
-        ol.field_d = new AccountRegistrationPanel();
-        AccountCreationStage.field_a.replaceContent(ol.field_d, 26034);
+        AppletCanvasState.field_d = new AccountRegistrationPanel();
+        AccountCreationStage.field_a.replaceContent(AppletCanvasState.field_d, 26034);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawGouraudTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = fleas.field_A ? 1 : 0;
         if (param8 < param11) {
           if (param0 > param11) {
-            DualLinkNode.a(param6, param11, param4, param3, param2, param15, param14, param8, param9, param12, param13, SoftwareRasterizer.field_a, param1, param7, param0, 32679, param10);
+            DualLinkNode.rasterizeSortedGouraudTriangle(param6, param11, param4, param3, param2, param15, param14, param8, param9, param12, param13, SoftwareRasterizer.field_a, param1, param7, param0, 32679, param10);
           } else {
             if (param0 <= param8) {
-              DualLinkNode.a(param9, param8, param14, param15, param4, param12, param2, param0, param1, param3, param10, SoftwareRasterizer.field_a, param6, param13, param11, param5 + 32679, param7);
+              DualLinkNode.rasterizeSortedGouraudTriangle(param9, param8, param14, param15, param4, param12, param2, param0, param1, param3, param10, SoftwareRasterizer.field_a, param6, param13, param11, param5 + 32679, param7);
             } else {
-              DualLinkNode.a(param1, param0, param14, param3, param2, param12, param4, param8, param9, param15, param13, SoftwareRasterizer.field_a, param6, param10, param11, 32679, param7);
+              DualLinkNode.rasterizeSortedGouraudTriangle(param1, param0, param14, param3, param2, param12, param4, param8, param9, param15, param13, SoftwareRasterizer.field_a, param6, param10, param11, 32679, param7);
             }
           }
         } else {
           if (param8 < param0) {
-            DualLinkNode.a(param9, param8, param4, param12, param14, param15, param2, param11, param6, param3, param7, SoftwareRasterizer.field_a, param1, param13, param0, 32679, param10);
+            DualLinkNode.rasterizeSortedGouraudTriangle(param9, param8, param4, param12, param14, param15, param2, param11, param6, param3, param7, SoftwareRasterizer.field_a, param1, param13, param0, 32679, param10);
           } else {
             if (param0 <= param11) {
-              DualLinkNode.a(param6, param11, param2, param15, param4, param3, param14, param0, param1, param12, param10, SoftwareRasterizer.field_a, param9, param7, param8, 32679, param13);
+              DualLinkNode.rasterizeSortedGouraudTriangle(param6, param11, param2, param15, param4, param3, param14, param0, param1, param12, param10, SoftwareRasterizer.field_a, param9, param7, param8, 32679, param13);
             } else {
-              DualLinkNode.a(param1, param0, param2, param12, param14, param3, param4, param11, param6, param15, param7, SoftwareRasterizer.field_a, param9, param10, param8, param5 ^ 32679, param13);
+              DualLinkNode.rasterizeSortedGouraudTriangle(param1, param0, param2, param12, param14, param3, param4, param11, param6, param15, param7, SoftwareRasterizer.field_a, param9, param10, param8, param5 ^ 32679, param13);
             }
           }
         }
@@ -279,7 +279,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 

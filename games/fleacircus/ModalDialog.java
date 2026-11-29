@@ -44,7 +44,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.field_G = false;
           this.field_K = 0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -201,7 +201,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -256,7 +256,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(')').toString());
         }
     }
 

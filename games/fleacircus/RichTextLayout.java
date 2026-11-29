@@ -69,7 +69,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param6).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -98,7 +98,7 @@ final class RichTextLayout extends TextLayout {
           var7.field_d[param3.length()] = param0;
           GameAppletShell.a(param3, param4, var8, param2 + 30988, 0);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "j.G(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "j.G(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -128,17 +128,17 @@ final class RichTextLayout extends TextLayout {
         try {
           DelayedInboundPacket.field_i = TutorialHintText.loadFirstBitmapSpriteByName(252, param0, "commonui", "jagex_logo_grey");
           SoundCache.field_h = ArchiveLoadProgress.loadBitmapSpriteFramesByName("button", "commonui", param0, 61);
-          GameMenuController.field_h = bg.loadNamedBitmapSpriteFrames("validation", param0, (byte) 7, "commonui");
+          GameMenuController.field_h = AccountDialogSupport.loadNamedBitmapSpriteFrames("validation", param0, (byte) 7, "commonui");
           nb.field_c = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo12", (byte) 82));
           ug.field_e = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14", (byte) 82));
           AlternateUsernameLoginCredentials.field_o = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14bold", (byte) 82));
-          var17 = new RgbSprite(param3.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) ol.field_e));
+          var17 = new RgbSprite(param3.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) AppletCanvasState.field_e));
           SocketConnector.loadFirstIndexedSpriteByName("dropdown", param0, (byte) -42, "commonui");
           var5 = fb.loadIndexedSpriteFramesByName(param0, (byte) 45, "commonui", "screen_options");
           BufferedRandomAccessFile.field_c = new IndexedSprite[4];
-          lg.field_c = new IndexedSprite[4];
+          ClientMusicAndChatSupport.field_c = new IndexedSprite[4];
           hh.field_a = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{lg.field_c, BufferedRandomAccessFile.field_c, hh.field_a};
+          var6 = new IndexedSprite[][]{ClientMusicAndChatSupport.field_c, BufferedRandomAccessFile.field_c, hh.field_a};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -174,7 +174,7 @@ final class RichTextLayout extends TextLayout {
           AwardListRequest.restoreSavedRasterState(-125);
           SoundCache.field_h = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "j.H(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "j.H(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -228,7 +228,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -270,7 +270,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -410,7 +410,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_49_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_49_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -439,7 +439,7 @@ final class RichTextLayout extends TextLayout {
           var8.field_d[param0.length()] = param2.stringWidth(param0) + param1;
           GameAppletShell.a(param0, param2, var8, 30988, 0);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "j.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "j.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ol {
+final class AppletCanvasState {
     static AccountRegistrationPanel field_d;
     static String[] field_a;
     static java.awt.Canvas field_e;
@@ -40,7 +40,7 @@ final class ol {
         try {
           if (param1 <= 55) {
             var4 = (String) null;
-            ol.createProxySocketConnector((String) null, 81, 32);
+            AppletCanvasState.createProxySocketConnector((String) null, 81, 32);
           }
           var3 = new ProxySocketConnector();
           ((SocketConnector) ((Object) var3)).field_a = param0;
@@ -57,7 +57,7 @@ final class ol {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -94,7 +94,7 @@ final class ol {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2_ref), "ol.B(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2_ref), "ol.B(" + param0 + ',' + param1 + ')');
         }
     }
 

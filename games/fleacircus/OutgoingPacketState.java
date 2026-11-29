@@ -184,7 +184,7 @@ final class OutgoingPacketState {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -243,7 +243,7 @@ final class OutgoingPacketState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "ud.C(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "ud.C(" + param0 + ')');
         }
     }
 

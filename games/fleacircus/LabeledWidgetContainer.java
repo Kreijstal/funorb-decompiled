@@ -77,7 +77,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -121,7 +121,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "ml.AA(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "ml.AA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -158,7 +158,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "ml.EA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "ml.EA(" + param0 + ')');
         }
     }
 
@@ -173,7 +173,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         this.field_H.drawParagraph(this.field_M, this.field_J + var5 + var7, var6 + this.field_J, -this.field_J + this.field_L, -(2 * this.field_J) + this.field_j, this.field_G, -1, !this.field_E ? 2 : 0, 1, this.field_H.field_H);
     }
 
-    final static void a(int param0, int param1, RgbSprite[] param2, int param3, int param4, int param5) {
+    final static void drawTintedThreePieceFrame(int param0, int param1, RgbSprite[] param2, int param3, int param4, int param5) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -215,7 +215,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

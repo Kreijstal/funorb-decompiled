@@ -97,7 +97,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -121,7 +121,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_lb.field_H = true;
           this.addChild((UiComponent) (this.field_lb), (byte) -97);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -292,7 +292,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "bd.KB(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "bd.KB(" + param0 + ')');
         }
     }
 
@@ -333,7 +333,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -364,7 +364,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 

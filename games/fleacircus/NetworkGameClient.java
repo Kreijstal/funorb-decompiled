@@ -62,7 +62,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           this.readAppletParameters(480, param0, false, param2, 640);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "wb.TA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "wb.TA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -78,27 +78,27 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = fleas.field_A ? 1 : 0;
-        if (null != aa.field_r) {
+        if (null != OutlinedTextPainter.field_r) {
           if (ResourceArchive.field_p == null) {
             var6 = AsyncUrlDownload.a((byte) 60);
             var4 = var6.getSize();
-            aa.field_r.setRequestedSize(var4.width, 0, var4.height);
+            OutlinedTextPainter.field_r.setRequestedSize(var4.width, 0, var4.height);
           }
-          aa.field_r.updateViewport((byte) -37);
+          OutlinedTextPainter.field_r.updateViewport((byte) -37);
         }
         if (param1 <= 12) {
           this.field_n = (String) null;
         }
         sc.snapshotKeyboardInput(-1);
         QuickChatPhraseDefinition.snapshotPointerInput(28003);
-        if (!mc.b((byte) -112) &&
+        if (!mc.shouldShowStartupOrConnectionScreen((byte) -112) &&
           HighscoreSubmission.field_t != 11) {
           SectorCacheStore.a(-1);
         }
         if (StandardContentDialog.field_pb != null) {
           al.field_f = StandardContentDialog.field_pb.pollRotation(0);
         }
-        if (DiskArchiveRequest.j(32391)) {
+        if (DiskArchiveRequest.isGameSessionConnected(32391)) {
           var3 = DialogMessagePane.getTargetFrameRate((byte) 85) * 1200;
           if (this.field_v ||
             !(var3 >= BufferedSocket.getTicksSinceKeyboardInput(true)) &&
@@ -139,7 +139,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     if (PendingBinarySubmission.field_j == 5) {
                       BoundedRandomAccessFile.a(TextFieldValidator.field_j, 5, 91);
                     } else {
-                      BoundedRandomAccessFile.a(ri.field_r, 256, 102);
+                      BoundedRandomAccessFile.a(TintedButtonPainter.field_r, 256, 102);
                     }
                   } else {
                     BoundedRandomAccessFile.a(ArchiveNetworkClient.field_j, 256, 109);
@@ -198,7 +198,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           BoundedRandomAccessFile.field_d = RasterStateSnapshot.openConfiguredResourceArchive(1, 26, false, true, ki.field_d);
           PendingBinarySubmission.field_l = RasterStateSnapshot.openConfiguredResourceArchive(1, 26, false, true, DialogMessagePane.field_M);
           LoginCredentials.field_d = RasterStateSnapshot.openConfiguredResourceArchive(1, 26, false, true, IntrusiveNode.field_f);
-          pf.field_b = PendingBinarySubmission.field_l;
+          GameAppletSupport.field_b = PendingBinarySubmission.field_l;
           MarkerSliderPainter.field_k = 2;
           a.field_a = BoundedRandomAccessFile.field_d;
         }
@@ -283,9 +283,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           ContextualRuntimeException.field_h) {
-          IntrusiveNode.a((byte) -69, ol.field_e);
+          IntrusiveNode.a((byte) -69, AppletCanvasState.field_e);
           this.recreateGameCanvas(122);
-          QuickChatPhraseDefinition.attachCanvasInputListeners(0, ol.field_e);
+          QuickChatPhraseDefinition.attachCanvasInputListeners(0, AppletCanvasState.field_e);
         }
         if (StandardContentDialog.field_mb[8]) {
           ImageProducerRasterBuffer.queueReflectionCheckReplies((byte) -41);
@@ -358,7 +358,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ChatMessage var3;
         int var4;
         var4 = fleas.field_A ? 1 : 0;
-        var2 = be.field_a;
+        var2 = CanvasRasterSupport.field_a;
         if (param0 != -12) {
           this.enableDefaultPacketHandlers(false, -14);
         }
@@ -410,7 +410,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             }
                             stackIn_30_0 = (12 == var2);
                             var3 = ChatMessage.readIncomingChatMessage(stackIn_30_0, param0 ^ -113);
-                            lg.a(var3, param0 + 12);
+                            ClientMusicAndChatSupport.appendUniqueChatMessage(var3, param0 + 12);
                           } else {
                             TextLineMetrics.readPlayerDisplayNameUpdate((byte) 15);
                           }
@@ -473,7 +473,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = -1 + SoundEffectPlayback.field_l;
         byte[] var5 = new byte[var4];
         AccountRequestState.field_a.readCipheredBytes(111, var4, 0, var5);
-        me.openExternalUrl(BoundedRandomAccessFile.getApplet((byte) -116), param0 ^ 110, ab.decodeCp1252Bytes(0, var5), var3 != 0);
+        LinkTextPainter.openExternalUrl(BoundedRandomAccessFile.getApplet((byte) -116), param0 ^ 110, ab.decodeCp1252Bytes(0, var5), var3 != 0);
     }
 
     final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
@@ -560,7 +560,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -582,7 +582,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ResourceArchive.initializeArchiveNetworkServices(CachedArchiveSource.field_y, this.field_r, 8737, param2, this.field_u, this.field_n, this.field_p, this.field_l, ReflectionCheckRequest.field_q);
         BeveledMenuButton.initializePunctuationKeyMappings((byte) 32);
         StandardContentDialog.field_pb = ArchiveLoadProgress.createMouseWheelInput(-21814);
-        QuickChatPhraseDefinition.attachCanvasInputListeners(0, ol.field_e);
+        QuickChatPhraseDefinition.attachCanvasInputListeners(0, AppletCanvasState.field_e);
         DialogMessagePane.field_M = param5;
         HighscoreTableRequest.field_s = param1;
         df.field_a = param0;
@@ -673,7 +673,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = tg.a(ol.createSessionHandshakeValue(-125), param1 ^ 0, FullscreenNoticeType.createAccountNameHandshakeValue(64));
+            var5_int = tg.a(AppletCanvasState.createSessionHandshakeValue(-125), param1 ^ 0, FullscreenNoticeType.createAccountNameHandshakeValue(64));
             if (var5_int != -1) {
               NetworkArchiveRequest.a(QuickChatParameterType.field_a, var5_int, false, ArchiveLoadStep.field_e);
               ArchiveLoadStep.field_e = null;
@@ -749,7 +749,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             df.reloadAppletPage(BoundedRandomAccessFile.getApplet((byte) -88), 10245);
           }
           if (12 == var4) {
-            qg.openAppletRelativeUrl(DiskArchiveRequest.i(-114), BoundedRandomAccessFile.getApplet((byte) -56), 0);
+            qg.openAppletRelativeUrl(DiskArchiveRequest.getPendingLegalPagePath(-114), BoundedRandomAccessFile.getApplet((byte) -56), 0);
           }
           if (var4 == 13) {
             try {
@@ -812,15 +812,15 @@ abstract class NetworkGameClient extends GameAppletShell {
         field_t = (byte[][]) null;
         field_w = null;
         if (param0 != -1) {
-          NetworkGameClient.a(-80, -9, 33, (byte) 20, 49, 5, 89, -70);
+          NetworkGameClient.drawFlatShadedTriangle(-80, -9, 33, (byte) 20, 49, 5, 89, -70);
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
+    final static void drawFlatShadedTriangle(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = fleas.field_A ? 1 : 0;
         if (param3 != -39) {
-          NetworkGameClient.a(-108, 18, 34, (byte) -127, -110, -18, 7, 121);
+          NetworkGameClient.drawFlatShadedTriangle(-108, 18, 34, (byte) -127, -110, -18, 7, 121);
         }
         if (param5 >= param1) {
           if (param5 < param2) {

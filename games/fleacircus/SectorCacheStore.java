@@ -53,7 +53,7 @@ final class SectorCacheStore {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -235,7 +235,7 @@ final class SectorCacheStore {
             } else {
               stackIn_70_2 = "{...}";
             }
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -393,7 +393,7 @@ final class SectorCacheStore {
             field_c = true;
           }
           if (AccountNameAvailabilityValidator.c((byte) -5)) {
-            GzipDecompressor.field_a.processPointerInput(SocketConnector.field_d, param0 + 41, true, bk.field_b);
+            GzipDecompressor.field_a.processPointerInput(SocketConnector.field_d, param0 + 41, true, TutorialAndNoticeDrawing.field_b);
             GzipDecompressor.field_a.advanceDialogs(true);
             while (SecondaryNodeDeque.b(-113)) {
               GzipDecompressor.field_a.processKeyInput(GrowableIntArray.field_b, (byte) -105, FireworkParticle.field_a);
@@ -409,7 +409,7 @@ final class SectorCacheStore {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "ah.C(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "ah.C(" + param0 + ')');
         }
     }
 
@@ -423,7 +423,7 @@ final class SectorCacheStore {
           this.field_f = param1;
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ah.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ah.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

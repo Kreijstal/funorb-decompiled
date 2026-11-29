@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dh {
+final class ReconnectOverlaySupport {
     static long field_a;
     static String field_c;
     static int field_d;
     static int[] field_b;
 
-    final static void a(boolean param0, byte param1) {
+    final static void drawDimmedDialogOverlay(boolean param0, byte param1) {
         if (param1 < 65) {
-          dh.a(true, (byte) 62);
+          ReconnectOverlaySupport.drawDimmedDialogOverlay(true, (byte) 62);
           SoundEffectPlayback.drawDialogOverlay(param0, true, 0);
           return;
         }

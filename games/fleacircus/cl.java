@@ -85,7 +85,7 @@ final class cl {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "cl.A(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "cl.A(" + param0 + ')');
         }
     }
 

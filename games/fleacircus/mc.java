@@ -15,7 +15,7 @@ final class mc {
         field_c = null;
     }
 
-    final static void a(RgbSprite param0, String param1, int param2) {
+    final static void setMenuTitleArtwork(RgbSprite param0, String param1, int param2) {
         try {
           DualLinkNode.field_k = param1;
           if (param2 != 0) {
@@ -23,11 +23,11 @@ final class mc {
           }
           GameAppletShell.field_b = param0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "mc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "mc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean shouldShowStartupOrConnectionScreen(byte param0) {
         int var1 = -121 % ((-69 - param0) / 40);
         if (MarkerSliderPainter.field_k < 20) {
           return true;

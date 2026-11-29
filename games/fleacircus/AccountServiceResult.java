@@ -10,7 +10,7 @@ final class AccountServiceResult {
     static String field_a;
     static int field_h;
     int statusCode;
-    static qc field_d;
+    static NineSliceFrame field_d;
     static LoginCredentialType field_i;
     String[] suggestions;
 

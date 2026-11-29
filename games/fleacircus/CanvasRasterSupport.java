@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class be {
+final class CanvasRasterSupport {
     static RgbSprite field_c;
     static int field_a;
     static int field_b;
 
-    final static IndexedSprite[] a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -18,7 +18,7 @@ final class be {
             return null;
           }
           if (param2 != -1) {
-            be.clearStaticReferences(true);
+            CanvasRasterSupport.clearStaticReferences(true);
           }
           stackIn_6_0 = pg.buildDecodedIndexedSpriteFrames(0);
           return stackIn_6_0;
@@ -32,7 +32,7 @@ final class be {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -76,7 +76,7 @@ final class be {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

@@ -47,7 +47,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -56,7 +56,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         try {
           this.field_G = param0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ij.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ij.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -152,10 +152,10 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           if (FadingTooltip.field_x != null) {
             FadingTooltip.field_x.closeDialog(-22645);
           }
-          lg.field_b = new LoginPanel(param1, param2, false, true, true);
-          AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+          ClientMusicAndChatSupport.field_b = new LoginPanel(param1, param2, false, true, true);
+          AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ij.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ij.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -200,7 +200,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -223,7 +223,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        me var4 = null;
+        LinkTextPainter var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var5Lifetime1;
@@ -237,7 +237,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_K[var4_int] = al.formatCanonicalDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 111).replace(' ', ' ');
             }
-            var4 = new me(ug.field_e, 0, 1);
+            var4 = new LinkTextPainter(ug.field_e, 0, 1);
             this.field_M = new InteractiveWidget[var3_int + 1];
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_M[var5] = new InteractiveWidget(this.field_K[var5], (WidgetEventListener) (this));
@@ -265,7 +265,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 

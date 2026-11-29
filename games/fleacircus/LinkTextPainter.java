@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me implements ComponentLayout {
+final class LinkTextPainter implements ComponentLayout {
     static String field_e;
     private int field_d;
     static String field_b;
@@ -73,7 +73,7 @@ final class me implements ComponentLayout {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class me implements ComponentLayout {
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -160,7 +160,7 @@ final class me implements ComponentLayout {
         }
     }
 
-    public me() {
+    public LinkTextPainter() {
         this.field_j = ug.field_e;
         this.field_h = 1;
         this.field_d = 1;
@@ -180,13 +180,13 @@ final class me implements ComponentLayout {
         }
     }
 
-    me(BitmapFont param0, int param1, int param2) {
+    LinkTextPainter(BitmapFont param0, int param1, int param2) {
         try {
           this.field_h = param1;
           this.field_d = param2;
           this.field_j = param0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "me.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "me.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

@@ -46,7 +46,7 @@ final class RankingRequest extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -65,7 +65,7 @@ final class RankingRequest extends IntrusiveNode {
         if (param0 > -74) {
           RankingRequest.updateScoreVerificationCounters(15);
         }
-        dh.field_d = dh.field_d - WeightedLruCache.field_f;
+        ReconnectOverlaySupport.field_d = ReconnectOverlaySupport.field_d - WeightedLruCache.field_f;
         TerrainBackdropSprites.field_b = TerrainBackdropSprites.field_b + WeightedLruCache.field_f;
     }
 
@@ -93,7 +93,7 @@ final class RankingRequest extends IntrusiveNode {
         fleas.field_L = fleas.field_L | var4;
         LevelDefinition.field_b = LevelDefinition.field_b | var4;
         pb.field_f.addLast(false, new RecentAwardUnlock(param1));
-        a.field_e.addLast(false, new AchievementUnlockRequest(param1, param2, lj.field_h, TerrainBackdropSprites.field_b, dh.field_d, DefaultTextWidgetRenderer.field_b));
+        a.field_e.addLast(false, new AchievementUnlockRequest(param1, param2, lj.field_h, TerrainBackdropSprites.field_b, ReconnectOverlaySupport.field_d, DefaultTextWidgetRenderer.field_b));
     }
 
     final static void setTextLayoutMetrics(int param0, int param1, int param2, int param3, int param4) {

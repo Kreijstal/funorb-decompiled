@@ -64,7 +64,7 @@ final class StripedProgressWidget extends UiComponent {
         try {
           CachedArchiveSource.a((byte) -105, 12);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "lk.HA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "lk.HA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class StripedProgressWidget extends UiComponent {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -143,7 +143,7 @@ final class StripedProgressWidget extends UiComponent {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -180,8 +180,8 @@ final class StripedProgressWidget extends UiComponent {
           var1_int = 0;
           var2 = 0;
           while (SecondaryNodeDeque.b(-113)) {
-            bk.field_a.handleVerticalNavigation(0);
-            if (bk.field_a.isActivationRequested(-66)) {
+            TutorialAndNoticeDrawing.field_a.handleVerticalNavigation(0);
+            if (TutorialAndNoticeDrawing.field_a.isActivationRequested(-66)) {
               var1_int = 1;
             }
             if (FireworkParticle.field_a != 13) {
@@ -189,8 +189,8 @@ final class StripedProgressWidget extends UiComponent {
             }
             var2 = 1;
           }
-          bk.field_a.updatePointerSelection(105, bg.a(pb.field_d, ob.field_e, 96), bg.a(WeightedLruCache.field_f, LoginCredentials.field_b, 115));
-          if (bk.field_a.isActivationRequested(-46)) {
+          TutorialAndNoticeDrawing.field_a.updatePointerSelection(105, AccountDialogSupport.findNoticeOptionAt(pb.field_d, ob.field_e, 96), AccountDialogSupport.findNoticeOptionAt(WeightedLruCache.field_f, LoginCredentials.field_b, 115));
+          if (TutorialAndNoticeDrawing.field_a.isActivationRequested(-46)) {
             var1_int = 1;
           }
           if (param0 != 10999) {
@@ -199,16 +199,16 @@ final class StripedProgressWidget extends UiComponent {
           }
           var3 = 0;
           if (var1_int != 0 &&
-            bk.field_a.field_k >= 0) {
-            var3 = ProxyAuthenticationRequiredException.field_e[bk.field_a.field_k];
+            TutorialAndNoticeDrawing.field_a.field_k >= 0) {
+            var3 = ProxyAuthenticationRequiredException.field_e[TutorialAndNoticeDrawing.field_a.field_k];
             if (var3 == 2 ||
               var3 == 5) {
-              RadialSelectorWidget.i(124);
+              RadialSelectorWidget.dismissGameNoticeOverlay(124);
             }
           } else {
             if (var2 != 0 &&
               IntrusiveDeque.field_a != 2) {
-              RadialSelectorWidget.i(-109);
+              RadialSelectorWidget.dismissGameNoticeOverlay(-109);
             }
           }
           if (var3 == 0 &&
@@ -216,7 +216,7 @@ final class StripedProgressWidget extends UiComponent {
             var4 = -LoginBufferState.field_h + lj.correctedCurrentTimeMillis((byte) -38);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
-              pf.a(5, 1, true);
+              GameAppletSupport.showClientNotice(5, 1, true);
               var3 = 2;
             }
           }
@@ -225,7 +225,7 @@ final class StripedProgressWidget extends UiComponent {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "lk.EA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "lk.EA(" + param0 + ')');
         }
     }
 
@@ -318,7 +318,7 @@ final class StripedProgressWidget extends UiComponent {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -362,7 +362,7 @@ final class StripedProgressWidget extends UiComponent {
         if (param0 != 10) {
           StripedProgressWidget.pollNoticeMenuAction(67);
         }
-        stackIn_7_0 = (10 <= HighscoreSubmission.field_t) && (!PcmResampler.field_f) && (!DiskArchiveRequest.j(32391));
+        stackIn_7_0 = (10 <= HighscoreSubmission.field_t) && (!PcmResampler.field_f) && (!DiskArchiveRequest.isGameSessionConnected(32391));
         return stackIn_7_0;
     }
 

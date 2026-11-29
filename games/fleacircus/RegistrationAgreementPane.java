@@ -31,7 +31,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             this.field_F.closeDialog(-22645);
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "og.JA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "og.JA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -196,7 +196,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -231,7 +231,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -245,7 +245,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_F = param0;
           this.field_G = new InteractiveWidget(DialControlPainter.field_k, (WidgetEventListener) null);
-          this.field_G.field_p = (ComponentLayout) ((Object) new ri());
+          this.field_G.field_p = (ComponentLayout) ((Object) new TintedButtonPainter());
           var7 = ModalDialog.substituteIndexedPlaceholders(ContentTransitionDialog.field_jb, new String[]{this.getAgreementLinkOpeningTag(-115), this.getAgreementLinkClosingTag(0)}, true);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(ug.field_e, 0, 0, 0, 0, 16777215, -1, 3, 0, ug.field_e.field_H, -1, 2147483647, true);
@@ -265,7 +265,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.addChild((UiComponent) (this.field_G), (byte) -70);
           this.setBounds(0, 300, 0, var3 - (-55 - var5), 80);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "og.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "og.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -302,7 +302,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

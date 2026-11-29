@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bg {
+final class AccountDialogSupport {
     static String field_a;
     static String field_b;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findNoticeOptionAt(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -46,7 +46,7 @@ final class bg {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var3), "bg.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var3), "bg.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -62,10 +62,10 @@ final class bg {
             MenuSelectionInput.clearStaticReferences(64);
           }
           TerrainBackdropSprites.drawLoadingProgressDialog(DropTargetWidgetContainer.field_I, (byte) 121, EmailLoginCredentials.field_m, WhirlpoolHasher.field_l);
-          be.drawRasterToCanvas(0, param1, (byte) -68, 0);
+          CanvasRasterSupport.drawRasterToCanvas(0, param1, (byte) -68, 0);
           if (param0 >= -12) {
             var3 = (AchievementUnlockRequest) null;
-            bg.queueAchievementUnlock((AchievementUnlockRequest) null, 112, 66);
+            AccountDialogSupport.queueAchievementUnlock((AchievementUnlockRequest) null, 112, 66);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,7 +78,7 @@ final class bg {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -86,7 +86,7 @@ final class bg {
         field_b = null;
         field_a = null;
         if (param0 != -120) {
-          bg.pollAccountCreationResult((byte) 91);
+          AccountDialogSupport.pollAccountCreationResult((byte) 91);
         }
     }
 
@@ -135,7 +135,7 @@ final class bg {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -151,7 +151,7 @@ final class bg {
           return null;
         }
         AchievementUnlockRequest var2 = (AchievementUnlockRequest) null;
-        bg.queueAchievementUnlock((AchievementUnlockRequest) null, -4, -17);
+        AccountDialogSupport.queueAchievementUnlock((AchievementUnlockRequest) null, -4, -17);
         return null;
     }
 
@@ -163,7 +163,7 @@ final class bg {
         try {
           sc.writeAchievementUnlockRequest(param1, param0, 1);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

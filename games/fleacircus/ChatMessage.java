@@ -31,7 +31,7 @@ final class ChatMessage {
             return stackIn_2_0;
           }
           var2 = new SoundEffectPlayback(param1, param1);
-          bk.field_d.addLast(false, var2);
+          TutorialAndNoticeDrawing.field_d.addLast(false, var2);
           qg.field_f.addChildStream(param1);
           stackIn_4_0 = var2;
           return stackIn_4_0;
@@ -45,7 +45,7 @@ final class ChatMessage {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -97,7 +97,7 @@ final class ChatMessage {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2_ref), "sg.E(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2_ref), "sg.E(" + param0 + ',' + param1 + ')');
         }
     }
 

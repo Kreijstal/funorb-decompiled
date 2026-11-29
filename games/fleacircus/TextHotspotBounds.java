@@ -61,7 +61,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         return HighscoreTableRequest.field_n;
     }
 
-    final static void a(byte param0, int param1, boolean param2, MusicTrack param3) {
+    final static void changeMusicTrack(byte param0, int param1, boolean param2, MusicTrack param3) {
         Object var4 = null;
         RuntimeException var4_ref = null;
         Throwable var5 = null;
@@ -103,7 +103,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

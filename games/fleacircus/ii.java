@@ -163,7 +163,7 @@ final class ii {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -177,13 +177,13 @@ final class ii {
           var1 = nb.field_h;
           if (var1 > 0) {
             if (var1 == 1) {
-              ResourceArchive.field_e = ri.field_q;
+              ResourceArchive.field_e = TintedButtonPainter.field_q;
             } else {
               ResourceArchive.field_e = ModalDialog.substituteIndexedPlaceholders(AlternateUsernameLoginCredentials.field_r, new String[]{Integer.toString(var1)}, true);
             }
             ResourceArchive.field_e = DequeWidgetContainer.a(0, new CharSequence[]{(CharSequence) ((Object) ResourceArchive.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ProxySocketConnector.field_p)});
             FadingTooltip.field_x.closeDialog(-22645);
-            FullscreenStatusDialog.n(-128);
+            FullscreenStatusDialog.showLoadingProgressDialog(-128);
             if (param0 == -88) {
               return;
             }
@@ -191,7 +191,7 @@ final class ii {
             return;
           }
           FadingTooltip.field_x.closeDialog(-22645);
-          FullscreenStatusDialog.n(-128);
+          FullscreenStatusDialog.showLoadingProgressDialog(-128);
         } else {
           FadingTooltip.field_x.showConnectionFailure(true);
         }

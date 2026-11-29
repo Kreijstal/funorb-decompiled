@@ -33,7 +33,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           param0.removeFocusListener(ChatMessage.field_i);
           StripedProgressWidget.field_J = 0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ui.BA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ui.BA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -45,7 +45,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           super.replaceContent(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ui.IA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ui.IA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

@@ -90,7 +90,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -114,13 +114,13 @@ final class MusicPatch extends IntrusiveNode {
           try {
             AccountRequestState.field_a = new BitPacketBuffer(param12);
             OutgoingPacketState.field_b = new BitPacketBuffer(param9);
-            be.field_b = param8;
+            CanvasRasterSupport.field_b = param8;
             if (param0 != 22986) {
               field_q = -30;
             }
             IsaacRandom.field_j = param13;
             RichTextLayout.field_g = param1;
-            bk.field_e = param3;
+            TutorialAndNoticeDrawing.field_e = param3;
             DiskCacheWorker.field_f = param4;
             a.field_d = param6;
             ViewportSizingController.field_m = param7;
@@ -154,7 +154,7 @@ final class MusicPatch extends IntrusiveNode {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -667,7 +667,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_207_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_206_0), ((StringBuilder) (Object) stackIn_206_1).append(stackIn_207_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_206_0), ((StringBuilder) (Object) stackIn_206_1).append(stackIn_207_2).append(')').toString());
         }
     }
 

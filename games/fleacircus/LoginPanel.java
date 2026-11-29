@@ -76,7 +76,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_M = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ul.BA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ul.BA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -189,7 +189,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3.setText(false, (byte) -127, var4);
           this.field_J.clearText(32);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ul.HA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ul.HA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -219,7 +219,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 }
               }
             } else {
-              ContentTransitionDialog.d(false);
+              ContentTransitionDialog.showAccountCreationForm(false);
             }
           } else {
             this.submitLogin((byte) -32);
@@ -235,7 +235,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -263,7 +263,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ri var6 = null;
+        TintedButtonPainter var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -306,9 +306,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_N = new InteractiveWidget(SecondaryNodeHashTable.field_h, (WidgetEventListener) (this));
             }
           }
-          this.field_H.field_p = (ComponentLayout) ((Object) new aa(10000536));
+          this.field_H.field_p = (ComponentLayout) ((Object) new OutlinedTextPainter(10000536));
           this.field_J.field_p = (ComponentLayout) ((Object) new mh(10000536));
-          var6 = new ri();
+          var6 = new TintedButtonPainter();
           this.field_I.field_p = (ComponentLayout) ((Object) var6);
           if (this.field_L != null) {
             this.field_L.field_p = (ComponentLayout) ((Object) var6);
@@ -323,9 +323,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (!this.field_P) {
             if (this.field_K) {
               this.field_L.field_m = AgeValidator.field_n;
-              this.field_L.field_p = (ComponentLayout) ((Object) new me());
+              this.field_L.field_p = (ComponentLayout) ((Object) new LinkTextPainter());
             } else {
-              this.field_L.field_p = (ComponentLayout) ((Object) new me());
+              this.field_L.field_p = (ComponentLayout) ((Object) new LinkTextPainter());
             }
           } else {
             this.field_L.field_m = ModalDialog.field_F;
@@ -405,7 +405,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_63_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

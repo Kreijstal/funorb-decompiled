@@ -24,7 +24,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return 100;
     }
 
-    final static String i(int param0) {
+    final static String getPendingLegalPagePath(int param0) {
         if (param0 > -104) {
           return (String) null;
         }
@@ -40,16 +40,16 @@ final class DiskArchiveRequest extends ArchiveRequest {
         field_C = null;
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void resetMembershipScreen(boolean param0, boolean param1) {
         MarkerSliderPainter.field_g = 0;
         LevelProgressUpdate.field_o = 0;
         SecondaryNodeQueue.field_b = 0;
         BufferedSocket.field_i = ByteStorage.field_c;
         LoginPanel.field_G = new MenuSelectionInput(2);
-        LoginPanel.field_G.initializeSelection(ProxyAuthenticationRequiredException.a(LoginCredentials.field_b, param1, WeightedLruCache.field_f), -1, param0, -81);
+        LoginPanel.field_G.initializeSelection(ProxyAuthenticationRequiredException.findMembershipButtonAt(LoginCredentials.field_b, param1, WeightedLruCache.field_f), -1, param0, -81);
     }
 
-    final static int a(int param0, int param1) {
+    final static int measureSignedBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {
@@ -113,9 +113,9 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_x;
     }
 
-    final static boolean j(int param0) {
+    final static boolean isGameSessionConnected(int param0) {
         if (param0 != 32391) {
-          DiskArchiveRequest.a(1, 113);
+          DiskArchiveRequest.measureSignedBitLength(1, 113);
           if (null == ChatMessage.field_h) {
             return false;
           }
@@ -133,7 +133,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return false;
     }
 
-    final static boolean c(byte param0) {
+    final static boolean isOfflineMode(byte param0) {
         if (param0 < 31) {
           field_z = 27;
           return PcmResampler.field_f;

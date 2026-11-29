@@ -73,7 +73,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -89,20 +89,20 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           }
           for (var1_int = 0; var1_int < 40; var1_int++) {
             qg.field_a[var1_int] = SpriteToggleButton.field_s;
-            dh.field_b[var1_int] = ConfirmedEmailAvailabilityValidator.field_o;
+            ReconnectOverlaySupport.field_b[var1_int] = ConfirmedEmailAvailabilityValidator.field_o;
             ge.field_a[var1_int] = -4;
             cl.field_d[var1_int] = 0;
             WidgetTheme.field_o[var1_int] = 0;
             nb.field_b = 0;
             qg.field_c = 149;
             ViewportSizingController.field_t[var1_int] = 0;
-            IntrusiveNode.field_e[qg.field_a[var1_int] / 4][dh.field_b[var1_int] / 4] = 1;
+            IntrusiveNode.field_e[qg.field_a[var1_int] / 4][ReconnectOverlaySupport.field_b[var1_int] / 4] = 1;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "rg.F(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "rg.F(" + param0 + ')');
         }
     }
 
@@ -204,7 +204,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 

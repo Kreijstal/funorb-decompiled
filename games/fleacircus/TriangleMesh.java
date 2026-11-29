@@ -247,7 +247,7 @@ final class TriangleMesh {
             return stackIn_59_0;
           }
           if (param1) {
-            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.a(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.a(LoginCredentials.field_b, false, WeightedLruCache.field_f));
+            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.findMembershipButtonAt(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.findMembershipButtonAt(LoginCredentials.field_b, false, WeightedLruCache.field_f));
             if (LoginPanel.field_G.isActivationRequested(-78)) {
               if (LoginPanel.field_G.field_k == 0) {
                 stackIn_64_0 = 3;
@@ -284,7 +284,7 @@ final class TriangleMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "si.E(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "si.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -309,7 +309,7 @@ final class TriangleMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var3), "si.D(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var3), "si.D(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

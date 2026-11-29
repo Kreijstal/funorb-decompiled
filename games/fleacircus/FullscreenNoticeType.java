@@ -187,14 +187,14 @@ final class FullscreenNoticeType {
           var2 = var1_int * TerrainBackdropSprites.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
           var8 = LevelBackgroundSprites.field_c[fleas.field_E][var1_int];
           var8.draw(0, 0);
-          DualLinkNode.a(111);
+          DualLinkNode.drawBoardTutorialMarkers(111);
           for (var3 = 39; var3 >= 0; var3--) {
             for (var4 = 20; 0 <= var4; var4--) {
               var7 = IntHashTable.field_c[var3][var4];
               if (var7 != 2 &&
                 var7 != 7) {
                 if (var7 == 18) {
-                  lg.a(-4, var4, var2, var3);
+                  ClientMusicAndChatSupport.drawShadedTerrainBackdropTile(-4, var4, var2, var3);
                 }
               } else {
                 MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var3, var2, var4);
@@ -208,9 +208,9 @@ final class FullscreenNoticeType {
             if (1 != WidgetTheme.field_o[var9] &&
               cl.field_d[var9] == 0) {
               if (ModalDialog.field_H == 0) {
-                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + dh.field_b[var9]);
+                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + ReconnectOverlaySupport.field_b[var9]);
               } else {
-                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].drawFlippedVertical(qg.field_a[var9] - 2, dh.field_b[var9] - 2);
+                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].drawFlippedVertical(qg.field_a[var9] - 2, ReconnectOverlaySupport.field_b[var9] - 2);
               }
             }
           }
@@ -252,8 +252,8 @@ final class FullscreenNoticeType {
           }
           for (var9Lifetime3 = 0; var9Lifetime3 < nb.field_b; var9Lifetime3++) {
             if (1 == WidgetTheme.field_o[var9Lifetime3]) {
-              QuickChatPhraseDefinition.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, dh.field_b[var9Lifetime3] - 18);
-              VolumeSlider.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, dh.field_b[var9Lifetime3] - 2);
+              QuickChatPhraseDefinition.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, ReconnectOverlaySupport.field_b[var9Lifetime3] - 18);
+              VolumeSlider.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, ReconnectOverlaySupport.field_b[var9Lifetime3] - 2);
             }
           }
           if (ab.field_b == -1) {
@@ -366,15 +366,15 @@ final class FullscreenNoticeType {
           var16.drawString(var12, 35, var16.field_H + 425, var18, var19);
           var16.drawString(var13, 35, var17 + 425 + var16.field_H, var18, var19);
           var16.drawString(var14, 120, 425 + var16.field_H, var18, var19);
-          var16.drawString(var15, ol.field_f.field_l, 425 + var16.field_H, var18, var19);
+          var16.drawString(var15, AppletCanvasState.field_f.field_l, 425 + var16.field_H, var18, var19);
           var20 = WhirlpoolHasher.formatLevelBonusTimer(false);
-          var21 = ModalDialog.substituteIndexedPlaceholders(lf.field_b, new String[]{var20}, true);
+          var21 = ModalDialog.substituteIndexedPlaceholders(NoticeFrameSetup.field_b, new String[]{var20}, true);
           var16.drawString(ModalDialog.substituteIndexedPlaceholders(var21, new String[]{"C8BA91"}, true), 120, var16.field_H + 425 + var17, var18, var19);
-          ol.field_f.field_l = 250;
-          ol.field_f.field_x = AccountNameCheck.field_d;
-          ol.field_f.field_a = 425 + var17 - 4;
-          ol.field_f.field_z = -1;
-          ol.field_f.drawSpriteToggle((byte) -60);
+          AppletCanvasState.field_f.field_l = 250;
+          AppletCanvasState.field_f.field_x = AccountNameCheck.field_d;
+          AppletCanvasState.field_f.field_a = 425 + var17 - 4;
+          AppletCanvasState.field_f.field_z = -1;
+          AppletCanvasState.field_f.drawSpriteToggle((byte) -60);
           if (StripedProgressWidget.field_D.field_k) {
             stackIn_114_0 = StripedProgressWidget.field_D.containsPointer((byte) 87);
             stackIn_115_1 = (LoginCredentials.field_f != 0);
@@ -449,7 +449,7 @@ final class FullscreenNoticeType {
               ob.field_c[var22Lifetime2].drawTooltip(-105);
             }
           }
-          bk.b(7);
+          TutorialAndNoticeDrawing.drawTutorialGuidance(7);
           if (0 <= GzipDecompressor.field_d) {
             if (GzipDecompressor.field_d < 256) {
               stackIn_161_0 = 256;
@@ -489,7 +489,7 @@ final class FullscreenNoticeType {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "fc.B(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "fc.B(" + param0 + ')');
         }
     }
 
@@ -546,7 +546,7 @@ final class FullscreenNoticeType {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 

@@ -60,11 +60,11 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
-    final static void i(int param0) {
+    final static void dismissGameNoticeOverlay(int param0) {
         RichTextLayout.field_o = null;
         MarkerSlider.field_L = false;
         int var1 = 28 / ((79 - param0) / 39);

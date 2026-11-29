@@ -316,7 +316,7 @@ final class LoginProtocolState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ed.E(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ed.E(" + param0 + ')');
         }
     }
 
@@ -355,7 +355,7 @@ final class LoginProtocolState {
         int var3 = 0;
         int var4 = 0;
         try {
-          var2 = new RgbSprite(param0.getFileByName(0, "", "final_frame.jpg"), (java.awt.Component) ((Object) ol.field_e));
+          var2 = new RgbSprite(param0.getFileByName(0, "", "final_frame.jpg"), (java.awt.Component) ((Object) AppletCanvasState.field_e));
           var3 = var2.field_w;
           var4 = var2.field_t;
           IntrusiveDequeCursor.saveCurrentRasterState(-66);
@@ -371,7 +371,7 @@ final class LoginProtocolState {
           ge.field_f.field_v = MenuSelectionInput.field_e.field_t;
           AwardListRequest.restoreSavedRasterState(-100);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ed.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ed.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

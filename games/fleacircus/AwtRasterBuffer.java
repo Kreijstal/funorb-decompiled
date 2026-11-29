@@ -22,12 +22,12 @@ abstract class AwtRasterBuffer {
 
     final static void a(byte param0, boolean param1, MusicTrack param2) {
         try {
-          TextHotspotBounds.a((byte) 12, 256, param1, param2);
+          TextHotspotBounds.changeMusicTrack((byte) 12, 256, param1, param2);
           if (param0 != 5) {
             AwtRasterBuffer.clearStaticReferences((byte) 91);
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "uc.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "uc.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -47,7 +47,7 @@ abstract class AwtRasterBuffer {
           }
           ReflectionCheckRequest.initializeLevelSimulation((byte) 13);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "uc.F(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "uc.F(" + param0 + ')');
         }
     }
 

@@ -16,11 +16,11 @@ final class IntHashTable {
         }
         try {
           nb.field_a.closeAllDialogs(param3 ^ 22250);
-          lg.field_b = new LoginPanel(aa.field_s, (String) null, MouseWheelInput.field_d, param1, param0);
-          AccountCreationStage.field_a = new StandardContentDialog(nb.field_a, lg.field_b);
+          ClientMusicAndChatSupport.field_b = new LoginPanel(OutlinedTextPainter.field_s, (String) null, MouseWheelInput.field_d, param1, param0);
+          AccountCreationStage.field_a = new StandardContentDialog(nb.field_a, ClientMusicAndChatSupport.field_b);
           nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -35,7 +35,7 @@ final class IntHashTable {
           var2 = VorbisSample.loadByName(param1, "jagex logo2.packvorbis", "");
           var2.decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "fl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "fl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class IntHashTable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

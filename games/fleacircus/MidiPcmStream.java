@@ -106,7 +106,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -168,7 +168,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -418,7 +418,7 @@ final class MidiPcmStream extends PcmStream {
 
     final static void b(boolean param0) {
         ValidationStatusWidget.field_R = new String[]{fj.field_a, pb.field_h, IncomingPacketSupport.field_b, mh.field_v, NodeHashTableIterator.field_b, PcmOutputWorker.field_d, GameScoreTracker.field_a};
-        RecentAwardUnlock.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, DisplayMode.field_f, MidiNoteMask.field_j}, new String[]{IntrusiveNodeHashTable.field_f, ModalDialog.substituteIndexedPlaceholders(TriangleMesh.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(AwardListRequest.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), BeveledMenuButton.field_v, UiComponent.field_q, ea.field_c, cl.field_c, WhirlpoolHasher.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntHashTable.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(HuffmanDecoder.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(DiskCacheWorker.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ArchiveRequest.field_u, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(TutorialHintText.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(ArchiveNetworkClient.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(MenuSelectionInput.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(oe.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ProxyAuthenticationRequiredException.field_h, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(MeshMaterial.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(kf.field_j, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(lg.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(MouseWheelInput.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_f, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(StandardContentDialog.field_lb, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ContactEntry.field_ib, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(RichTextLayout.field_l, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(cj.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, RecentAwardUnlock.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
+        RecentAwardUnlock.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, DisplayMode.field_f, MidiNoteMask.field_j}, new String[]{IntrusiveNodeHashTable.field_f, ModalDialog.substituteIndexedPlaceholders(TriangleMesh.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(AwardListRequest.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), BeveledMenuButton.field_v, UiComponent.field_q, ea.field_c, cl.field_c, WhirlpoolHasher.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntHashTable.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(HuffmanDecoder.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(DiskCacheWorker.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ArchiveRequest.field_u, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(TutorialHintText.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(ArchiveNetworkClient.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(MenuSelectionInput.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(oe.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ProxyAuthenticationRequiredException.field_h, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(MeshMaterial.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(kf.field_j, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ClientMusicAndChatSupport.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(MouseWheelInput.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_f, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(StandardContentDialog.field_lb, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ContactEntry.field_ib, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(RichTextLayout.field_l, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(cj.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, RecentAwardUnlock.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
         String var21 = ModalDialog.substituteIndexedPlaceholders(ProxySocketConnector.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
         String var1 = var21;
         String var2 = ModalDialog.substituteIndexedPlaceholders(AccountCreationStage.field_g, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
@@ -445,7 +445,7 @@ final class MidiPcmStream extends PcmStream {
         DualLinkNode.field_i[21] = MarkerSliderPainter.field_e;
         DualLinkNode.field_i[6] = RankingRequest.field_l;
         DualLinkNode.field_i[5] = RankingRequest.field_l;
-        DualLinkNode.field_i[11] = bk.field_c;
+        DualLinkNode.field_i[11] = TutorialAndNoticeDrawing.field_c;
         DualLinkNode.field_i[13] = ByteStorage.field_e;
         DualLinkNode.field_i[2] = RasterStateSnapshot.field_t;
         DualLinkNode.field_i[12] = StrongCacheEntry.field_z;
@@ -598,7 +598,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
         }
     }
 
@@ -634,7 +634,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -727,7 +727,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -738,7 +738,7 @@ final class MidiPcmStream extends PcmStream {
           }
           this.startTrack((byte) 102, true, param0, param2);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ei.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ei.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -925,7 +925,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -1012,7 +1012,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -1297,7 +1297,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -1323,7 +1323,7 @@ final class MidiPcmStream extends PcmStream {
           this.field_U = this.field_G.field_g[this.field_u];
           this.field_E = this.field_G.tickTime(this.field_U);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ei.NA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ei.NA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

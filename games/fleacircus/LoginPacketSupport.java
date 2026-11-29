@@ -37,7 +37,7 @@ final class LoginPacketSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2_ref), "wd.D(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2_ref), "wd.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -79,7 +79,7 @@ final class LoginPacketSupport {
           if (ViewportSizingController.field_m) {
             var7 = var7 | 1;
           }
-          if (bk.field_e) {
+          if (TutorialAndNoticeDrawing.field_e) {
             var7 = var7 | 4;
           }
           if (param4) {
@@ -111,7 +111,7 @@ final class LoginPacketSupport {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

@@ -27,7 +27,7 @@ final class GrowableIntArray {
             return false;
           }
           if (DebouncedFieldValidator.field_e == null) {
-            DebouncedFieldValidator.field_e = DiskCacheWorker.field_f.requestDirectSocket(be.field_b, (byte) 32, a.field_d);
+            DebouncedFieldValidator.field_e = DiskCacheWorker.field_f.requestDirectSocket(CanvasRasterSupport.field_b, (byte) 32, a.field_d);
           }
           if (0 == DebouncedFieldValidator.field_e.status) {
             return false;
@@ -245,7 +245,7 @@ final class GrowableIntArray {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -29,7 +29,7 @@ final class SecondaryNodeDeque implements Iterable {
           param1.field_m.field_p = param1;
           param1.field_p.field_m = param1;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "wf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "wf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -47,7 +47,7 @@ final class SecondaryNodeDeque implements Iterable {
             return false;
           }
           FireworkParticle.field_a = hj.field_b[MatchingFieldValidator.field_o];
-          GrowableIntArray.field_b = pf.field_d[MatchingFieldValidator.field_o];
+          GrowableIntArray.field_b = GameAppletSupport.field_d[MatchingFieldValidator.field_o];
           MatchingFieldValidator.field_o = 1 + MatchingFieldValidator.field_o & 127;
           stackIn_8_0 = true;
         }
@@ -82,7 +82,7 @@ final class SecondaryNodeDeque implements Iterable {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = pf.a(param0 + 18316, param2, param5, param3, param1, param4);
+          var8 = GameAppletSupport.enterFullscreenFrame(param0 + 18316, param2, param5, param3, param1, param4);
           var6 = var8;
           if (var8 == null) {
             stackIn_2_0 = null;
@@ -106,7 +106,7 @@ final class SecondaryNodeDeque implements Iterable {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class SecondaryNodeDeque implements Iterable {
             field_e = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "wf.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "wf.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

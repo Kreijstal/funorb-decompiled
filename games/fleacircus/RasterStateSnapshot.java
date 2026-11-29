@@ -31,7 +31,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var5), "uh.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var5), "uh.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -63,7 +63,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             field_n = (int[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "uh.C(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "uh.C(" + param0 + ')');
         }
     }
 
@@ -1038,7 +1038,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime181 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_4_7");
           if (null != var2Lifetime181) {
-            lg.field_a = ab.decodeCp1252Bytes(0, var2Lifetime181);
+            ClientMusicAndChatSupport.field_a = ab.decodeCp1252Bytes(0, var2Lifetime181);
           }
           var2Lifetime182 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_5_1");
           if (var2Lifetime182 != null) {
@@ -1159,7 +1159,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime211 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "LABEL_BONUS_TIME");
           if (var2Lifetime211 != null) {
-            lf.field_b = ab.decodeCp1252Bytes(0, var2Lifetime211);
+            NoticeFrameSetup.field_b = ab.decodeCp1252Bytes(0, var2Lifetime211);
           }
           var2Lifetime212 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "LABEL_LEVELCOMPLETE");
           if (null != var2Lifetime212) {
@@ -1196,7 +1196,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           } else {
             stackIn_778_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_777_0), ((StringBuilder) (Object) stackIn_777_1).append(stackIn_778_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_777_0), ((StringBuilder) (Object) stackIn_777_1).append(stackIn_778_2).append(')').toString());
         }
         if (GameAppletShell.field_e) {
           fleas.field_A = (var4 == 0);

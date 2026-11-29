@@ -53,7 +53,7 @@ final class df {
                 }
               }
             }
-            aa.field_t = RecentAwardUnlock.field_r;
+            OutlinedTextPainter.field_t = RecentAwardUnlock.field_r;
             DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             if (param1 == null) {
               if (var2_int != 0) {
@@ -66,7 +66,7 @@ final class df {
           if (!FadingTooltip.field_w &&
             ContentTransitionDialog.field_db > EditableTextField.field_S &&
             MenuSelectionInput.field_c) {
-            aa.field_t = RecentAwardUnlock.field_r;
+            OutlinedTextPainter.field_t = RecentAwardUnlock.field_r;
             DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             EditableTextField.field_S = 0;
           }
@@ -89,7 +89,7 @@ final class df {
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
         }
     }
 
@@ -164,7 +164,7 @@ final class df {
             } else {
               stackIn_10_2 = "{...}";
             }
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

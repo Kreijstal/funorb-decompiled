@@ -61,7 +61,7 @@ final class QuickChatPhraseRepository {
         try {
           RichTextLayout.field_f = MenuControl.field_p.field_b;
           if (fleas.field_E == 0 &&
-            tj.field_a >= 15 && (DiskArchiveRequest.c((byte) 55) ||
+            tj.field_a >= 15 && (DiskArchiveRequest.isOfflineMode((byte) 55) ||
             !(MusicPatch.field_q > 0))) {
             ImageProducerRasterBuffer.field_m = ValidatedTextField.field_V;
             PendingBinarySubmission.switchMenuScreen(7, false, -72);
@@ -99,7 +99,7 @@ final class QuickChatPhraseRepository {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "ej.A(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "ej.A(" + param0 + ')');
         }
     }
 

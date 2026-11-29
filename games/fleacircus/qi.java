@@ -31,7 +31,7 @@ final class qi {
         int var9Lifetime1;
         var10 = fleas.field_A ? 1 : 0;
         try {
-          var7_int = pf.alignLengthToEightBytes(param6 ^ 104, param1);
+          var7_int = GameAppletSupport.alignLengthToEightBytes(param6 ^ 104, param1);
           if (null == vk.field_N) {
             vk.field_N = new java.security.SecureRandom();
           }
@@ -44,14 +44,14 @@ final class qi {
           for (var9 = 0; var9 < 4; var9++) {
             var8[var9] = vk.field_N.nextInt();
           }
-          if (null == ri.field_x ||
-            !(var7_int <= ri.field_x.payload.length)) {
-            ri.field_x = new PacketBuffer(var7_int);
+          if (null == TintedButtonPainter.field_x ||
+            !(var7_int <= TintedButtonPainter.field_x.payload.length)) {
+            TintedButtonPainter.field_x = new PacketBuffer(var7_int);
           }
-          ri.field_x.position = 0;
-          ri.field_x.writeBytes(param3, param1, param2, 0);
-          ri.field_x.padZerosTo(var7_int, 0);
-          ri.field_x.encryptXtea(0, var13);
+          TintedButtonPainter.field_x.position = 0;
+          TintedButtonPainter.field_x.writeBytes(param3, param1, param2, 0);
+          TintedButtonPainter.field_x.padZerosTo(var7_int, 0);
+          TintedButtonPainter.field_x.encryptXtea(0, var13);
           if (fleas.field_B == null ||
             !(100 <= fleas.field_B.payload.length)) {
             fleas.field_B = new PacketBuffer(100);
@@ -67,7 +67,7 @@ final class qi {
           fleas.field_B.writeShort((byte) -49, param1);
           fleas.field_B.applyRsa(param0, param5, 127);
           param4.writeBytes(fleas.field_B.payload, fleas.field_B.position, 0, 0);
-          param4.writeBytes(ri.field_x.payload, ri.field_x.position, 0, param6 + 60);
+          param4.writeBytes(TintedButtonPainter.field_x.payload, TintedButtonPainter.field_x.position, 0, param6 + 60);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,7 +97,7 @@ final class qi {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param6).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -180,7 +180,7 @@ final class qi {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
         }
     }
 

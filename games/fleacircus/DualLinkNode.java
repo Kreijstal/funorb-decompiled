@@ -11,7 +11,7 @@ class DualLinkNode extends IntrusiveNode {
     DualLinkNode field_p;
     DualLinkNode field_m;
 
-    final static void a(int param0) {
+    final static void drawBoardTutorialMarkers(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -68,7 +68,7 @@ class DualLinkNode extends IntrusiveNode {
               var1_int = 4;
               if (IntHashTable.field_c[var2][var1_int] != 0) {
                 var3Lifetime1 = 3;
-                ea.a(var4, (byte) -101, var1_int, var3Lifetime1, var3Lifetime1, var2);
+                ea.drawOffsetTileHighlight(var4, (byte) -101, var1_int, var3Lifetime1, var3Lifetime1, var2);
               }
             }
             if (tj.field_a == 3) {
@@ -82,7 +82,7 @@ class DualLinkNode extends IntrusiveNode {
               var2Lifetime1 = 18;
               var1_intLifetime1 = 13;
               QuickChatPhraseRepository.field_a[4].drawTooltip(75);
-              ea.a(var4, (byte) 77, var1_intLifetime1, 1, 1, var2Lifetime1);
+              ea.drawOffsetTileHighlight(var4, (byte) 77, var1_intLifetime1, 1, 1, var2Lifetime1);
               for (var2Lifetime1Lifetime1 = 19; var2Lifetime1Lifetime1 < 33; var2Lifetime1Lifetime1++) {
                 MenuSelectionInput.drawAnimatedTileMarker(var1_intLifetime1, -67, var2Lifetime1Lifetime1);
               }
@@ -91,7 +91,7 @@ class DualLinkNode extends IntrusiveNode {
               }
               var1_intLifetime1Lifetime1 = 4;
               var2Lifetime1Lifetime3 = 19;
-              ea.a(var4, (byte) -91, var1_intLifetime1Lifetime1, 1, 1, var2Lifetime1Lifetime3);
+              ea.drawOffsetTileHighlight(var4, (byte) -91, var1_intLifetime1Lifetime1, 1, 1, var2Lifetime1Lifetime3);
               for (var2Lifetime1Lifetime4 = 20; 39 > var2Lifetime1Lifetime4; var2Lifetime1Lifetime4++) {
                 MenuSelectionInput.drawAnimatedTileMarker(var1_intLifetime1Lifetime1, -67, var2Lifetime1Lifetime4);
               }
@@ -102,7 +102,7 @@ class DualLinkNode extends IntrusiveNode {
               var2Lifetime2 = 12;
               var1_intLifetime2 = 19;
               QuickChatPhraseRepository.field_a[5].drawTooltip(118);
-              ea.a(var4, (byte) -124, var1_intLifetime2, 1, 1, var2Lifetime2);
+              ea.drawOffsetTileHighlight(var4, (byte) -124, var1_intLifetime2, 1, 1, var2Lifetime2);
             }
             if (6 == tj.field_a) {
               QuickChatPhraseRepository.field_a[6].field_a = 150;
@@ -110,7 +110,7 @@ class DualLinkNode extends IntrusiveNode {
               QuickChatPhraseRepository.field_a[6].drawTooltip(-101);
               var1_intLifetime3 = 13;
               var2Lifetime3 = 11;
-              ea.a(var4, (byte) 112, var1_intLifetime3, 3, 1, var2Lifetime3);
+              ea.drawOffsetTileHighlight(var4, (byte) 112, var1_intLifetime3, 3, 1, var2Lifetime3);
             }
             if (7 == tj.field_a) {
               QuickChatPhraseRepository.field_a[7].field_a = 150;
@@ -118,7 +118,7 @@ class DualLinkNode extends IntrusiveNode {
               var1_intLifetime4 = 2;
               var2Lifetime4 = 7;
               QuickChatPhraseRepository.field_a[7].drawTooltip(-97);
-              ea.a(var4, (byte) 92, var1_intLifetime4, 18, 1, var2Lifetime4);
+              ea.drawOffsetTileHighlight(var4, (byte) 92, var1_intLifetime4, 18, 1, var2Lifetime4);
             }
             if (tj.field_a != 9) {
               return;
@@ -128,34 +128,34 @@ class DualLinkNode extends IntrusiveNode {
             var1_intLifetime5 = 4;
             var2Lifetime5 = 17;
             QuickChatPhraseRepository.field_a[9].drawTooltip(94);
-            ea.a(var4, (byte) -90, var1_intLifetime5, 2, 1, var2Lifetime5);
+            ea.drawOffsetTileHighlight(var4, (byte) -90, var1_intLifetime5, 2, 1, var2Lifetime5);
             var2Lifetime6 = 24;
             var1_intLifetime6 = 4;
-            ea.a(var4, (byte) 24, var1_intLifetime6, 2, 1, var2Lifetime6);
+            ea.drawOffsetTileHighlight(var4, (byte) 24, var1_intLifetime6, 2, 1, var2Lifetime6);
             var2Lifetime7 = 30;
             var1_intLifetime7 = 9;
-            ea.a(var4, (byte) 41, var1_intLifetime7, 2, 1, var2Lifetime7);
+            ea.drawOffsetTileHighlight(var4, (byte) 41, var1_intLifetime7, 2, 1, var2Lifetime7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "pa.M(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "pa.M(" + param0 + ')');
         }
     }
 
-    final static void a(boolean param0, RgbSprite param1) {
+    final static void setMembershipGameLogo(boolean param0, RgbSprite param1) {
         if (param0) {
           return;
         }
         try {
           ArchiveRequest.field_s = param1;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "pa.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "pa.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeSortedGouraudTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -485,7 +485,7 @@ class DualLinkNode extends IntrusiveNode {
           } else {
             stackIn_82_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_81_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_81_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 
@@ -510,13 +510,13 @@ class DualLinkNode extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void a(byte param0) {
+    final static void increaseMusicVolume(byte param0) {
         int var1 = 0;
         if (CrossfadingMidiPcmStream.field_D < 224) {
           var1 = CrossfadingMidiPcmStream.field_D % 32;
-          lg.a(-91, -var1 + (32 + CrossfadingMidiPcmStream.field_D));
+          ClientMusicAndChatSupport.setMusicVolume(-91, -var1 + (32 + CrossfadingMidiPcmStream.field_D));
         } else {
-          lg.a(-118, 256);
+          ClientMusicAndChatSupport.setMusicVolume(-118, 256);
         }
         if (param0 != 93) {
           field_l = (ResourceArchive) null;

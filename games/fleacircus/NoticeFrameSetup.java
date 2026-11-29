@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lf {
+final class NoticeFrameSetup {
     static String field_b;
     static String field_c;
     static String field_a;
 
-    final static boolean a(PlatformTaskDispatcher param0, int param1) {
+    final static boolean isPlatformFullscreenAvailable(PlatformTaskDispatcher param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -15,7 +15,7 @@ final class lf {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 31849) {
-            lf.clearStaticReferences((byte) 59);
+            NoticeFrameSetup.clearStaticReferences((byte) 59);
           }
           stackIn_3_0 = param0.isFullscreenAvailable(param1 ^ 31758);
           return stackIn_3_0;
@@ -29,7 +29,7 @@ final class lf {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -44,18 +44,18 @@ final class lf {
         field_a = null;
     }
 
-    final static void a(RgbSprite[] param0, int param1, int param2, byte param3) {
+    final static void configureNoticeFrame(RgbSprite[] param0, int param1, int param2, byte param3) {
         try {
-          AccountServiceResult.field_d = new qc(param0);
+          AccountServiceResult.field_d = new NineSliceFrame(param0);
           GameDataReplySupport.field_d = param1;
           InteractiveWidget.field_C = param2;
           if (param3 <= 64) {
             PlatformTaskDispatcher var5 = (PlatformTaskDispatcher) null;
-            lf.a((PlatformTaskDispatcher) null, 38);
+            NoticeFrameSetup.isPlatformFullscreenAvailable((PlatformTaskDispatcher) null, 38);
           }
           di.b(-20667);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "lf.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "lf.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

@@ -21,7 +21,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param2);
-          var4.field_p = (ComponentLayout) ((Object) new ri());
+          var4.field_p = (ComponentLayout) ((Object) new TintedButtonPainter());
           var5 = -6 + this.field_j;
           this.field_j = this.field_j + 38;
           if (param0 != -28732) {
@@ -49,7 +49,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -63,7 +63,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.field_G = false;
     }
 
-    final static void n(int param0) {
+    final static void showLoadingProgressDialog(int param0) {
         if (param0 >= -118) {
           return;
         }
@@ -89,7 +89,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param3 == 248) {
             return;
           }
-          FullscreenStatusDialog.n(48);
+          FullscreenStatusDialog.showLoadingProgressDialog(48);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -101,7 +101,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -159,7 +159,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -174,7 +174,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         field_bb = null;
     }
 
-    final static String a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static String getGuestProgressSignInPrompt(int param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param3) {
           var4 += 4;

@@ -24,7 +24,7 @@ final class SecondaryNodeQueue {
           param0.field_m.field_p = param0;
           param0.field_p.field_m = param0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bf.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bf.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -103,7 +103,7 @@ final class SecondaryNodeQueue {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -115,7 +115,7 @@ final class SecondaryNodeQueue {
     final static RgbSprite[] createSolidFrameCenter(int param0, int param1) {
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
-        var3[4] = ContentTransitionDialog.c(-81, param1, 64);
+        var3[4] = ContentTransitionDialog.createSolidSquareSprite(-81, param1, 64);
         if (param0 != 2885) {
           field_b = 93;
         }
@@ -213,7 +213,7 @@ final class SecondaryNodeQueue {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
         }
     }
 

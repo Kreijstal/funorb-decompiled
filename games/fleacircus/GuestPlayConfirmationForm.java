@@ -8,11 +8,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     static RgbSprite field_G;
     private InteractiveWidget field_F;
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void setNoticeCenter(int param0, int param1, byte param2) {
         DiskCacheWorker.field_b = param0;
         IntrusiveDeque.field_f = param1;
         if (param2 < 61) {
-          GuestPlayConfirmationForm.a(-16, 15, (byte) 71);
+          GuestPlayConfirmationForm.setNoticeCenter(-16, 15, (byte) 71);
         }
     }
 
@@ -26,11 +26,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         var7 = fleas.field_A ? 1 : 0;
         try {
           if (param3 != 248) {
-            GuestPlayConfirmationForm.a(-65, -100, (byte) -84);
+            GuestPlayConfirmationForm.setNoticeCenter(-65, -100, (byte) -84);
           }
           if (param4 != this.field_F) {
             if (param4 == this.field_J) {
-              ContentTransitionDialog.d(false);
+              ContentTransitionDialog.showAccountCreationForm(false);
             } else {
               if (this.field_I == param4) {
                 AccountCreationStage.a(65);
@@ -50,7 +50,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -111,7 +111,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 ResourceArchive.field_k = UsernameLoginCredentials.field_h;
               } else {
                 ResourceArchive.field_k = TextLineMetrics.field_g;
-                be.field_a = var6_int;
+                CanvasRasterSupport.field_a = var6_int;
                 SoundEffectPlayback.field_l = -1;
               }
               AccountRequestState.field_a.position = 0;
@@ -127,7 +127,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (ArchiveRequest.field_w == ResourceArchive.field_k &&
               ArchiveProvider.ensureIncomingBytes(1, true)) {
               var6_intLifetime1 = AccountRequestState.field_a.readUnsignedByte(false);
-              be.field_a = var6_intLifetime1;
+              CanvasRasterSupport.field_a = var6_intLifetime1;
               AccountRequestState.field_a.position = 0;
               MusicPatch.field_p = null;
               if (var6_intLifetime1 != 0 &&
@@ -139,7 +139,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 }
                 else {
                   BufferedRandomAccessFile.c(-28354);
-                  aa.field_q = false;
+                  OutlinedTextPainter.field_q = false;
                   stackIn_32_0 = var6_intLifetime1;
                   return stackIn_32_0;
                 }
@@ -168,7 +168,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 if (!DialControlPainter.field_i) {
                 }
               }
-              if (bk.field_e) {
+              if (TutorialAndNoticeDrawing.field_e) {
                 AccountRequestState.field_a.readUnsignedByte(false);
                 AccountRequestState.field_a.readUnsignedByte(false);
                 AccountRequestState.field_a.readInt((byte) 123);
@@ -190,7 +190,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                   LoginPacketSupport.field_b.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -116));
                 }
               }
-              aa.field_q = false;
+              OutlinedTextPainter.field_q = false;
               if (var11 != null) {
                 ea.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -120), var11);
               }
@@ -218,7 +218,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 ue.field_a[var8Lifetime1] = ue.field_a[var8Lifetime1] + 50;
               }
               AccountRequestState.field_a.initializeIsaacCipher(ue.field_a, (byte) 12);
-              stackIn_75_0 = be.field_a;
+              stackIn_75_0 = CanvasRasterSupport.field_a;
               return stackIn_75_0;
             }
             if (param5 >= -19) {
@@ -228,35 +228,35 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (TextLineMetrics.field_g == ResourceArchive.field_k &&
               ByteArrayPoolSupport.hasCompleteIncomingPacket(115)) {
               BufferedRandomAccessFile.c(-28354);
-              if (7 == be.field_a &&
-                !aa.field_q) {
-                aa.field_q = true;
+              if (7 == CanvasRasterSupport.field_a &&
+                !OutlinedTextPainter.field_q) {
+                OutlinedTextPainter.field_q = true;
                 stackIn_85_0 = -1;
                 return stackIn_85_0;
               }
-              if (be.field_a == 7) {
-                be.field_a = 3;
+              if (CanvasRasterSupport.field_a == 7) {
+                CanvasRasterSupport.field_a = 3;
               }
               QuickChatParameterType.field_a = AccountRequestState.field_a.readString(0);
-              aa.field_q = false;
-              stackIn_90_0 = be.field_a;
+              OutlinedTextPainter.field_q = false;
+              stackIn_90_0 = CanvasRasterSupport.field_a;
               return stackIn_90_0;
             }
             if (ChatMessage.field_h == null) {
-              if (aa.field_q) {
+              if (OutlinedTextPainter.field_q) {
                 if (ContextualRuntimeException.b(102) <= 30000L) {
                   QuickChatParameterType.field_a = jc.field_d;
                 } else {
                   QuickChatParameterType.field_a = FadingTooltip.field_B;
                 }
-                aa.field_q = false;
+                OutlinedTextPainter.field_q = false;
                 stackIn_98_0 = 3;
                 return stackIn_98_0;
               }
-              var6_intLifetime2 = be.field_b;
-              be.field_b = ab.field_d;
+              var6_intLifetime2 = CanvasRasterSupport.field_b;
+              CanvasRasterSupport.field_b = ab.field_d;
               ab.field_d = var6_intLifetime2;
-              aa.field_q = true;
+              OutlinedTextPainter.field_q = true;
             }
             stackIn_100_0 = -1;
             return stackIn_100_0;
@@ -276,7 +276,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             } else {
               stackIn_107_2 = "{...}";
             }
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_106_1).append(stackIn_107_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_106_1).append(stackIn_107_2).append(',').append(param4).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -285,11 +285,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    public static void a(int param0) {
+    public static void releaseLoginNoticeResources(int param0) {
         field_G = null;
         if (param0 > -95) {
           RgbSprite var2 = (RgbSprite) null;
-          GuestPlayConfirmationForm.a(127, -14, 40, (RgbSprite) null, 38, 110, (byte) -127, -57, -56);
+          GuestPlayConfirmationForm.configureGameNoticeLayout(127, -14, 40, (RgbSprite) null, 38, 110, (byte) -127, -57, -56);
         }
     }
 
@@ -331,7 +331,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -340,7 +340,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_J = new InteractiveWidget(SecondaryNodeHashTable.field_h, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(DropTargetWidgetContainer.field_J, (WidgetEventListener) null);
         this.field_I = new InteractiveWidget(ArchiveLoadStep.field_g, (WidgetEventListener) null);
-        ri var1 = new ri();
+        TintedButtonPainter var1 = new TintedButtonPainter();
         this.field_J.field_p = (ComponentLayout) ((Object) var1);
         this.field_F.field_p = (ComponentLayout) ((Object) var1);
         this.field_I.field_p = (ComponentLayout) ((Object) var1);
@@ -360,7 +360,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.addChild((UiComponent) (this.field_I), (byte) -53);
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite param3, int param4, int param5, byte param6, int param7, int param8) {
+    final static void configureGameNoticeLayout(int param0, int param1, int param2, RgbSprite param3, int param4, int param5, byte param6, int param7, int param8) {
         HighscoreSubmission.field_l = param2;
         IterableNodeHashTable.field_i = param8;
         MidiPcmStream.field_V = param1;
@@ -374,7 +374,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           WhirlpoolHasher.field_m = param4;
           pb.field_g = param3;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "rb.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "rb.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 

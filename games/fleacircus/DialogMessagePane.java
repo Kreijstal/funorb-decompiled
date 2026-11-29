@@ -49,7 +49,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param0);
-          var4.field_p = (ComponentLayout) ((Object) new ri());
+          var4.field_p = (ComponentLayout) ((Object) new TintedButtonPainter());
           if (!param1) {
             this.field_G = (BitmapFont) null;
           }
@@ -117,7 +117,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             var6 = var4 * 16;
             if (IntHashTable.field_c[var3][var4] != 14 &&
               IntHashTable.field_c[var3][var4] != 28) {
-              me.field_i[var1_int] = 1;
+              LinkTextPainter.field_i[var1_int] = 1;
             }
             var5 = var3 * 16;
             while (qg.allowsFanAirflow(IntHashTable.field_c[var2][var4], -48)) {
@@ -194,7 +194,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "bm.EA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "bm.EA(" + param0 + ')');
         }
     }
 
@@ -206,7 +206,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           this.field_F[var4_int] = this.addListenerButton((WidgetEventListener) (this), true, param0);
           this.field_I[var4_int] = param2;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bm.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bm.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -221,7 +221,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var4_int = null == this.field_H ? 0 : this.field_G.textHeight(this.field_H, 260, this.field_G.field_H);
           this.setBounds(0, 288, 0, var4_int + 22, 80);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

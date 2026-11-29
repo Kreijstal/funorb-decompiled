@@ -13,7 +13,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static ResourceArchive field_c;
     static ProgressDialog field_g;
 
-    final static void a(int param0) {
+    final static void configureGameMenuScreens(int param0) {
         AwardListRequest.field_p[4] = new int[]{5};
         MusicPatchNode.a(34, 185, new int[]{5}, 455, -119, 4, 383);
         TextLineMetrics.field_b[4] = new GameMenuController(4);
@@ -24,18 +24,18 @@ final class ProxyAuthenticationRequiredException extends IOException {
         AwardListRequest.field_p[6] = new int[]{22};
         MusicPatchNode.a(70, 165, new int[]{22}, 475, -125, 6, 295);
         if (param0 > -51) {
-          ProxyAuthenticationRequiredException.a(19);
+          ProxyAuthenticationRequiredException.configureGameMenuScreens(19);
         }
         TextLineMetrics.field_b[6] = new GameMenuController(6);
         ResourceArchive.field_c.field_d = ResourceArchive.field_c.field_D.field_N * 11;
         if (MusicPatch.field_q > 0 &&
-          lf.a(ReflectionCheckRequest.field_q, 31849)) {
+          NoticeFrameSetup.isPlatformFullscreenAvailable(ReflectionCheckRequest.field_q, 31849)) {
           MusicPatchNode.a(34, 155, new int[]{1, 19, 12, 13, 4, 3, 7}, 485, -123, 1, 135);
           TextLineMetrics.field_b[1] = new GameMenuController(1);
         }
     }
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int findMembershipButtonAt(int param0, boolean param1, int param2) {
         if (df.field_b == null) {
           return -1;
         }
@@ -71,7 +71,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         return b.field_e;
     }
 
-    final static void a(RgbSprite param0, byte param1) {
+    final static void padSpriteToFourPixelGrid(RgbSprite param0, byte param1) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -109,7 +109,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           param0.field_t = var3;
           param0.field_v = param0.field_v & -4;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "em.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "em.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

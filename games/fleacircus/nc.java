@@ -80,7 +80,7 @@ final class nc {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
         }
     }
 
@@ -88,13 +88,13 @@ final class nc {
         int var2 = 0;
         int var1 = -126 / ((-26 - param0) / 54);
         if (CrossfadingMidiPcmStream.field_D <= 32) {
-          lg.a(-103, 0);
+          ClientMusicAndChatSupport.setMusicVolume(-103, 0);
         } else {
           var2 = CrossfadingMidiPcmStream.field_D % 32;
           if (0 == var2) {
             var2 = 32;
           }
-          lg.a(-116, CrossfadingMidiPcmStream.field_D - var2);
+          ClientMusicAndChatSupport.setMusicVolume(-116, CrossfadingMidiPcmStream.field_D - var2);
         }
     }
 

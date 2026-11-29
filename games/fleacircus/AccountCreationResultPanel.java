@@ -95,7 +95,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -114,7 +114,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (this.field_wb) {
           return super.advanceDialogAnimation(100);
         }
-        AccountServiceResult var3 = bg.pollAccountCreationResult((byte) 56);
+        AccountServiceResult var3 = AccountDialogSupport.pollAccountCreationResult((byte) 56);
         if (var3 == null) {
           return super.advanceDialogAnimation(100);
         }
@@ -134,7 +134,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             field_xb = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ua.JA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ua.JA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -143,7 +143,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_ub = param1;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ua.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ua.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

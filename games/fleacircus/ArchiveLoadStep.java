@@ -63,7 +63,7 @@ final class ArchiveLoadStep {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -235,7 +235,7 @@ final class ArchiveLoadStep {
               var32 = var30 & 65280;
               var33 = var28 * var32 >>> 8 & 1157693184 | -117505793 & var31 * var28 >>> 8;
               var33 = var33 + 65793 * var29;
-              NetworkGameClient.a(var26, var25, var27, (byte) -39, (16711422 & var33) >> 1, var23, var22, var24);
+              NetworkGameClient.drawFlatShadedTriangle(var26, var25, var27, (byte) -39, (16711422 & var33) >> 1, var23, var22, var24);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -257,7 +257,7 @@ final class ArchiveLoadStep {
               var37 = var37 + 65793 * var31;
               var39 = (var35 * var30 & -16711845) >>> 8 | (16711734 & var36 * var30) >>> 8;
               var39 = var39 + 65793 * var33;
-              ContentTransitionDialog.a(var27, 255 & var39, var22, (65365 & var37) >> 8, var26, 0, 255 & var38, var38 >> 16, var23, var37 & 255, var39 >> 16, var25, (var38 & 65423) >> 8, var37 >> 16, var24, 255 & var39 >> 8);
+              ContentTransitionDialog.drawGouraudTriangle(var27, 255 & var39, var22, (65365 & var37) >> 8, var26, 0, 255 & var38, var38 >> 16, var23, var37 & 255, var39 >> 16, var25, (var38 & 65423) >> 8, var37 >> 16, var24, 255 & var39 >> 8);
             }
           }
           return;
@@ -271,7 +271,7 @@ final class ArchiveLoadStep {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
         }
     }
 
@@ -308,7 +308,7 @@ final class ArchiveLoadStep {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
         }
     }
 

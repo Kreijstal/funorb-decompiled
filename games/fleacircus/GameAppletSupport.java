@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf {
+final class GameAppletSupport {
     static ResourceArchive field_b;
     static char[] field_d;
     static RgbSprite field_a;
@@ -12,11 +12,11 @@ final class pf {
         field_a = null;
         field_b = null;
         if (param0 != 13480) {
-          pf.clearStaticReferences(40);
+          GameAppletSupport.clearStaticReferences(40);
         }
     }
 
-    final static java.awt.Frame a(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5) {
+    final static java.awt.Frame enterFullscreenFrame(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_7_0 = null;
         Object stackIn_36_0 = null;
@@ -89,7 +89,7 @@ final class pf {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -105,7 +105,7 @@ final class pf {
         return var3;
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void showClientNotice(int param0, int param1, boolean param2) {
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
         String[] stackIn_39_0 = null;
@@ -340,7 +340,7 @@ final class pf {
           if (param1 != 1) {
             field_a = (RgbSprite) null;
           }
-          bk.field_a.field_m = ProxyAuthenticationRequiredException.field_e.length;
+          TutorialAndNoticeDrawing.field_a.field_m = ProxyAuthenticationRequiredException.field_e.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < fb.field_d.length; var4Lifetime1++) {
             stackIn_90_0 = 3;
@@ -370,7 +370,7 @@ final class pf {
               }
             }
           }
-          ProxyAuthenticationRequiredException.field_d = bk.field_a.field_m * (GrowableIntArray.field_c + ge.field_h << 1);
+          ProxyAuthenticationRequiredException.field_d = TutorialAndNoticeDrawing.field_a.field_m * (GrowableIntArray.field_c + ge.field_h << 1);
           DialogMessagePane.field_K = DiskCacheWorker.field_b + (var3_intLifetime1 - (var3_intLifetime1 >> 1));
           MidiPcmStream.field_M = -(var3_intLifetime1 >> 1) + DiskCacheWorker.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < fb.field_d.length; var4Lifetime2++) {
@@ -404,15 +404,15 @@ final class pf {
             var4Lifetime3++;
           }
           if (IntrusiveDeque.field_a == 2) {
-            bk.field_a.initializeSelection(-1, -1, param2, -101);
+            TutorialAndNoticeDrawing.field_a.initializeSelection(-1, -1, param2, -101);
           } else {
-            bk.field_a.initializeSelection(bg.a(WeightedLruCache.field_f, LoginCredentials.field_b, 112), 0, param2, param1 - 85);
+            TutorialAndNoticeDrawing.field_a.initializeSelection(AccountDialogSupport.findNoticeOptionAt(WeightedLruCache.field_f, LoginCredentials.field_b, 112), 0, param2, param1 - 85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var3), "pf.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var3), "pf.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

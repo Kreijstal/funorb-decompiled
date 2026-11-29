@@ -6,7 +6,7 @@ final class vi {
     static int field_a;
     static String field_b;
 
-    final static void a(int param0, boolean param1) {
+    final static void updateStartupLogoMeshTransform(int param0, boolean param1) {
         int var2;
         int var3;
         int var4;
@@ -136,7 +136,7 @@ final class vi {
         LevelBackgroundSprites.field_a = SocketArchiveNetworkClient.a((byte) -74, var2 * var5Lifetime1, var4Lifetime1 * var2);
     }
 
-    final static String a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static String getGuestProgressSummary(int param0, boolean param1, boolean param2, boolean param3) {
         int var5 = 0;
         int var4 = 0;
         int var5Lifetime1;
@@ -147,34 +147,34 @@ final class vi {
           if (!param1) {
             var5 = 53 % ((param0 - 77) / 33);
             if (!param3) {
-              return ol.field_a[var4];
+              return AppletCanvasState.field_a[var4];
             }
             var4++;
-            return ol.field_a[var4];
+            return AppletCanvasState.field_a[var4];
           }
           var4 += 2;
           var5Lifetime3 = 53 % ((param0 - 77) / 33);
           if (param3) {
             var4++;
-            return ol.field_a[var4];
+            return AppletCanvasState.field_a[var4];
           }
-          return ol.field_a[var4];
+          return AppletCanvasState.field_a[var4];
         }
         if (param1) {
           var4 += 2;
           var5Lifetime1 = 53 % ((param0 - 77) / 33);
           if (!param3) {
-            return ol.field_a[var4];
+            return AppletCanvasState.field_a[var4];
           }
           var4++;
-          return ol.field_a[var4];
+          return AppletCanvasState.field_a[var4];
         }
         var5Lifetime2 = 53 % ((param0 - 77) / 33);
         if (!param3) {
-          return ol.field_a[var4];
+          return AppletCanvasState.field_a[var4];
         }
         var4++;
-        return ol.field_a[var4];
+        return AppletCanvasState.field_a[var4];
     }
 
     final static char decodeCp1252Byte(byte param0, int param1) {
@@ -209,7 +209,7 @@ final class vi {
           return IterableNodeHashTable.field_d;
         }
         if (param0 == -55) {
-          return aa.field_s;
+          return OutlinedTextPainter.field_s;
         }
         return (String) null;
     }

@@ -131,7 +131,7 @@ final class ek {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var5), "ek.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var5), "ek.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -144,33 +144,33 @@ final class ek {
         if (FadingTooltip.field_x != null) {
           FadingTooltip.field_x.closeDialog(param0 ^ 22641);
           var1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
-          lg.field_b = new LoginPanel(var1, (String) null, true, false, false);
+          ClientMusicAndChatSupport.field_b = new LoginPanel(var1, (String) null, true, false, false);
           nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
           if (param0 != -6) {
             ek.a((byte) 6);
-            AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+            AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
             AccountCreationStage.field_a.finishResize(param0 ^ 5);
             return;
           }
-          AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+          AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
           AccountCreationStage.field_a.finishResize(param0 ^ 5);
           return;
         }
         var1Lifetime1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
-        lg.field_b = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
+        ClientMusicAndChatSupport.field_b = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
         nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
         if (param0 == -6) {
-          AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+          AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
           AccountCreationStage.field_a.finishResize(param0 ^ 5);
           return;
         }
         ek.a((byte) 6);
-        AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+        AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
         AccountCreationStage.field_a.finishResize(param0 ^ 5);
     }
 
     final static void a(int param0, int param1) {
-        cl.field_a = ol.field_b[param1];
+        cl.field_a = AppletCanvasState.field_b[param1];
         if (param0 != 10) {
           return;
         }

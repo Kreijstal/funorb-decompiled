@@ -11,7 +11,7 @@ abstract class ByteStorage {
     static IntrusiveDeque field_a;
     static String field_d;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoFrame(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -64,7 +64,7 @@ abstract class ByteStorage {
         }
         if (param2 != -27794) {
           var9 = (java.awt.Component) null;
-          ByteStorage.a(-21, (MidiPcmStream) null, 14, -111, -71, (PlatformTaskDispatcher) null, (java.awt.Component) null, false);
+          ByteStorage.initializeClientAudioOutputs(-21, (MidiPcmStream) null, 14, -111, -71, (PlatformTaskDispatcher) null, (java.awt.Component) null, false);
         }
         var6Lifetime1 = BeveledMenuButton.field_z - 140;
         if (var6Lifetime1 > 0) {
@@ -99,7 +99,7 @@ abstract class ByteStorage {
           var2 = ConfirmedEmailAvailabilityValidator.getCookieValue(-5174, "jagex-last-login-method", param1);
           if (!param0) {
             var7 = (java.awt.Component) null;
-            ByteStorage.a(98, (MidiPcmStream) null, -46, 17, -94, (PlatformTaskDispatcher) null, (java.awt.Component) null, true);
+            ByteStorage.initializeClientAudioOutputs(98, (MidiPcmStream) null, -46, 17, -94, (PlatformTaskDispatcher) null, (java.awt.Component) null, true);
           }
           if (var2 == null) {
             stackIn_6_0 = SecondaryNodeQueue.field_a;
@@ -131,7 +131,7 @@ abstract class ByteStorage {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ abstract class ByteStorage {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1_ref), "hd.H(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1_ref), "hd.H(" + param0 + ')');
         }
     }
 
@@ -182,7 +182,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    final static void a(int param0, MidiPcmStream param1, int param2, int param3, int param4, PlatformTaskDispatcher param5, java.awt.Component param6, boolean param7) {
+    final static void initializeClientAudioOutputs(int param0, MidiPcmStream param1, int param2, int param3, int param4, PlatformTaskDispatcher param5, java.awt.Component param6, boolean param7) {
         AudioOutput.configureAudio(param4, param7, 10);
         ModalDialog.field_J = AudioOutput.createOutput(param5, param6, 0, param2);
         if (param3 < 2) {
@@ -197,7 +197,7 @@ abstract class ByteStorage {
           DebouncedFieldValidator.field_h.b(17, CrossfadingMidiPcmStream.field_D);
           ModalDialog.field_J.setRootStream(DebouncedFieldValidator.field_h);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "hd.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "hd.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
         }
     }
 

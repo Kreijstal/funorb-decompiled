@@ -69,9 +69,9 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               BufferedSocket.readPackedScoreRow((byte) -107, var15);
               if (var6_intLifetime1 == 0) {
-                lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, LoginPacketSupport.field_c, -103, SingleChildWidgetContainer.field_B);
+                ClientMusicAndChatSupport.appendRankingRow(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, LoginPacketSupport.field_c, -103, SingleChildWidgetContainer.field_B);
               } else {
-                lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, LoginPacketSupport.field_c, -113, SingleChildWidgetContainer.field_B);
+                ClientMusicAndChatSupport.appendRankingRow(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, LoginPacketSupport.field_c, -113, SingleChildWidgetContainer.field_B);
               }
             }
             IndexedSpriteState.a(var5, (byte) 118);
@@ -121,7 +121,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "pj.B(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "pj.B(" + param0 + ')');
         }
     }
 
@@ -130,7 +130,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         try {
           this.field_A = param0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "pj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "pj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var5), "pj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var5), "pj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -223,7 +223,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw pf.wrapClientException((Throwable) ((Object) var1), "pj.E(" + param0 + ')');
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "pj.E(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

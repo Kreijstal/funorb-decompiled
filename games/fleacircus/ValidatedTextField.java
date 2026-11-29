@@ -36,12 +36,12 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         ByteArrayPoolSupport.field_b = null;
         if (param0 <= -17) {
           DebouncedFieldValidator.field_f = -1;
-          aa.field_t = -1;
+          OutlinedTextPainter.field_t = -1;
           return;
         }
         field_Y = -0.41482136694826427;
         DebouncedFieldValidator.field_f = -1;
-        aa.field_t = -1;
+        OutlinedTextPainter.field_t = -1;
     }
 
     public final FieldValidator getFieldValidator(byte param0) {
@@ -93,7 +93,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             this.updatePointer(-113, 27, (UiComponent) null, (byte) 36);
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bc.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bc.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -122,7 +122,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           SecondaryNodeDeque.field_b = param0;
           ub.field_b = param2;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bc.CA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bc.CA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             field_V = -41;
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bc.EA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bc.EA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

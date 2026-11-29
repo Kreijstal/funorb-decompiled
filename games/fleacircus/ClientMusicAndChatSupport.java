@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lg {
+final class ClientMusicAndChatSupport {
     static volatile int field_d;
     static String field_a;
     static IndexedSprite[] field_c;
@@ -16,7 +16,7 @@ final class lg {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawShadedTerrainBackdropTile(int param0, int param1, int param2, int param3) {
         SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         int var4 = 16 * param3 - 4;
         int var5 = 16 * param1 - 4;
@@ -25,9 +25,9 @@ final class lg {
         SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param4 > -86) {
-          lg.a(80, -23, -25, 98, -100, -103);
+          ClientMusicAndChatSupport.appendRankingRow(80, -23, -25, 98, -100, -103);
         }
         BoundedRandomAccessFile.field_e[DiskArchiveRequest.field_D] = param1;
         mh.field_y[DiskArchiveRequest.field_D] = DiskArchiveRequest.field_D;
@@ -53,7 +53,7 @@ final class lg {
         }
     }
 
-    final static void a(ChatMessage param0, int param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, int param1) {
         int var2_int = 0;
         ChatMessage var3 = null;
         int var4 = 0;
@@ -92,11 +92,11 @@ final class lg {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         CrossfadingMidiPcmStream.field_D = param1;
         if (DebouncedFieldValidator.field_h != null) {
           DebouncedFieldValidator.field_h.b(-114, param1);
@@ -105,7 +105,7 @@ final class lg {
           hh.field_b.setVolume(param1, (byte) 63);
         }
         if (param0 >= -82) {
-          lg.clearStaticReferences(-113);
+          ClientMusicAndChatSupport.clearStaticReferences(-113);
         }
     }
 

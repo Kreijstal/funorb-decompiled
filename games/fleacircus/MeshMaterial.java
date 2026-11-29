@@ -13,7 +13,7 @@ final class MeshMaterial {
         MouseWheelInput.field_d = true;
         NetworkArchiveRequest.field_D = true;
         nb.field_a.closeAllDialogs(-106);
-        SecondaryNodeDeque.a(dh.field_c, false, false);
+        SecondaryNodeDeque.a(ReconnectOverlaySupport.field_c, false, false);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -69,7 +69,7 @@ final class MeshMaterial {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

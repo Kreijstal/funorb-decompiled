@@ -23,7 +23,7 @@ final class nb {
           if (param0) {
             nb.clearStaticReferences((byte) -101);
           }
-          if (!DiskArchiveRequest.c((byte) 65)) {
+          if (!DiskArchiveRequest.isOfflineMode((byte) 65)) {
             if (!IntrusiveDeque.field_b) {
               if (ReflectionCheckRequest.field_x == null) {
                 ReflectionCheckRequest.field_x = LoginProtocolState.requestSavedAwards(16777215, 4);
@@ -60,7 +60,7 @@ final class nb {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "nb.A(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "nb.A(" + param0 + ')');
         }
     }
 
@@ -169,7 +169,7 @@ final class nb {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(')').toString());
         }
     }
 

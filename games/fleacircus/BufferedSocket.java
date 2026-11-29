@@ -27,7 +27,7 @@ final class BufferedSocket implements Runnable {
         if (!param0) {
           return -33;
         }
-        return lg.field_d;
+        return ClientMusicAndChatSupport.field_d;
     }
 
     final void checkWriteError(int param0) throws IOException {
@@ -50,7 +50,7 @@ final class BufferedSocket implements Runnable {
         var2 = fleas.field_A ? 1 : 0;
         tj.field_a = tj.field_a + 1;
         if ((!(MusicPatch.field_q > 0) ||
-          DiskArchiveRequest.c((byte) 68)) && (fleas.field_E == 0 &&
+          DiskArchiveRequest.isOfflineMode((byte) 68)) && (fleas.field_E == 0 &&
           tj.field_a >= 15)) {
           PendingBinarySubmission.switchMenuScreen(9, true, 15);
           decompiledFrameRemainder0 = false;
@@ -84,7 +84,7 @@ final class BufferedSocket implements Runnable {
             } else {
               hj.field_a[fleas.field_E] = Math.max(tj.field_a, hj.field_a[fleas.field_E]);
               var3 = new LevelProgressUpdate(fleas.field_E, -1 + hj.field_a[fleas.field_E], 0, 0, 0, 0);
-              if (!DiskArchiveRequest.c((byte) 38)) {
+              if (!DiskArchiveRequest.isOfflineMode((byte) 38)) {
                 MouseInputHandler.queueLevelProgressUpdate(var3, 79, 5);
                 QuickChatPhraseRepository.startSelectedLevel((byte) -39);
               } else {
@@ -250,7 +250,7 @@ final class BufferedSocket implements Runnable {
         }
         stackIn_9_0 = ((IntrusiveDeque.field_b &&
           FireworkEmitter.field_a == null) ||
-          DiskArchiveRequest.c((byte) 33));
+          DiskArchiveRequest.isOfflineMode((byte) 33));
         return stackIn_9_0;
     }
 
@@ -295,7 +295,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -352,7 +352,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -401,7 +401,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -430,7 +430,7 @@ final class BufferedSocket implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "td.C(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "td.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -456,7 +456,7 @@ final class BufferedSocket implements Runnable {
           this.field_d = this.field_o.getOutputStream();
           this.field_r = param2;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "td.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "td.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

@@ -17,18 +17,18 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     final static RgbSprite[] buildSolidNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = ContentTransitionDialog.c(102, param3, param0);
+        RgbSprite dupTemp$0 = ContentTransitionDialog.createSolidSquareSprite(102, param3, param0);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[param2] = dupTemp$0;
-        RgbSprite dupTemp$1 = ContentTransitionDialog.c(107, param1, param0);
+        RgbSprite dupTemp$1 = ContentTransitionDialog.createSolidSquareSprite(107, param1, param0);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param4 != 0) {
-          var5[4] = ContentTransitionDialog.c(df.bitwiseXor(param2, 122), param4, 64);
+          var5[4] = ContentTransitionDialog.createSolidSquareSprite(df.bitwiseXor(param2, 122), param4, 64);
         }
         return var5;
     }
@@ -43,7 +43,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           String var5Lifetime3;
           String var5Lifetime4;
           try {
-            me.field_b = param1;
+            LinkTextPainter.field_b = param1;
             try {
               var3 = param2.getParameter("cookieprefix");
               var5 = var3;
@@ -61,7 +61,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             }
             SecondaryNodeQueue.updateBrowserNavigationLinks(32010, param2);
           } catch (RuntimeException runtimeException) {
-            throw pf.wrapClientException((Throwable) ((Object) runtimeException), "cb.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "cb.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -118,7 +118,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 

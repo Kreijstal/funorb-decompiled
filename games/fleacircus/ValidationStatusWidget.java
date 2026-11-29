@@ -24,7 +24,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_S = param0;
           this.setBounds(param2, param4, param3, param5, 80);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "v.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "v.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -36,7 +36,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_S = (FieldValidator) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "v.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "v.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -94,7 +94,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var13 = fleas.field_A ? 1 : 0;
         var6 = this.field_S.getValidationStatus(false);
         if (ea.field_b == var6) {
-          var17 = bg.field_b;
+          var17 = AccountDialogSupport.field_b;
           if (!var17.equals(this.field_i)) {
             this.field_i = var17;
             this.rebuildHotspotBounds(424);
@@ -184,7 +184,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var5 = this.field_V;
           }
         } else {
-          var5 = bg.field_b;
+          var5 = AccountDialogSupport.field_b;
         }
         if (var5.equals(this.field_i)) {
           super.drawWidget(param0, param1, true, param3);
@@ -318,7 +318,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

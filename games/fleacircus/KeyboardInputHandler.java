@@ -133,7 +133,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var26Lifetime1 = param1.field_O[var23Lifetime2];
                   MouseWheelInput.field_b[var23Lifetime2] = var9 + (var15 * var25Lifetime1 + var24Lifetime1 * var12 + var18 * var26Lifetime1 >> 16);
                   lj.field_d[var23Lifetime2] = (var26Lifetime1 * var19 + var16 * var25Lifetime1 + var13 * var24Lifetime1 >> 16) + var10;
-                  ol.field_c[var23Lifetime2] = var11 + (var20 * var26Lifetime1 + var24Lifetime1 * var14 + var17 * var25Lifetime1 >> 16);
+                  AppletCanvasState.field_c[var23Lifetime2] = var11 + (var20 * var26Lifetime1 + var24Lifetime1 * var14 + var17 * var25Lifetime1 >> 16);
                   var24Lifetime1 = param1.field_c[var23Lifetime2];
                   var25Lifetime1 = param1.field_I[var23Lifetime2];
                   var26Lifetime1 = param1.field_z[var23Lifetime2];
@@ -210,7 +210,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_82_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -226,7 +226,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != ResourceArchive.field_f) {
-            lg.field_d = 0;
+            ClientMusicAndChatSupport.field_d = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               var2_int < SectorCacheStore.field_g.length) {
@@ -258,7 +258,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -275,11 +275,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&
-              ol.isSupportedCp1252KeyCharacter((char) var2_int, -103)) {
+              AppletCanvasState.isSupportedCp1252KeyCharacter((char) var2_int, -103)) {
               var3 = 127 & 1 + AccountCreationStage.field_e;
               if (~var3 != ~MatchingFieldValidator.field_o) {
                 hj.field_b[AccountCreationStage.field_e] = -1;
-                pf.field_d[AccountCreationStage.field_e] = (char) var2_int;
+                GameAppletSupport.field_d[AccountCreationStage.field_e] = (char) var2_int;
                 AccountCreationStage.field_e = var3;
               }
             }
@@ -296,7 +296,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -341,7 +341,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             var4_ref_si = NameSuggestionsPanel.field_F[var3];
             var4_ref_si.ensureVertexBounds(-23443);
-            vi.a(var3, false);
+            vi.updateStartupLogoMeshTransform(var3, false);
             var5 = var4_ref_si.field_m + var4_ref_si.field_B >> 1;
             var6 = var4_ref_si.field_k + var4_ref_si.field_e >> 1;
             var7 = var4_ref_si.field_b + var4_ref_si.field_A >> 1;
@@ -400,7 +400,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               }
               var2[var16] = -2147483648;
               var17 = NameSuggestionsPanel.field_F[var16];
-              vi.a(var16, false);
+              vi.updateStartupLogoMeshTransform(var16, false);
               var18 = 0;
               while (var18 < 3) {
                 LevelBackgroundSprites.field_a[var18] = LevelBackgroundSprites.field_a[var18] + ContactEntry.field_kb[var15][var18];
@@ -417,7 +417,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "mj.A(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "mj.A(" + param0 + ')');
         }
     }
 
@@ -442,7 +442,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -457,7 +457,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var3Lifetime1;
         try {
           if (ResourceArchive.field_f != null) {
-            lg.field_d = 0;
+            ClientMusicAndChatSupport.field_d = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               SectorCacheStore.field_g.length > var2_int) {
@@ -483,7 +483,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var3 = 1 + AccountCreationStage.field_e & 127;
               if (~var3 != ~MatchingFieldValidator.field_o) {
                 hj.field_b[AccountCreationStage.field_e] = var2_int;
-                pf.field_d[AccountCreationStage.field_e] = '\0';
+                GameAppletSupport.field_d[AccountCreationStage.field_e] = '\0';
                 AccountCreationStage.field_e = var3;
               }
             }
@@ -506,7 +506,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri extends DefaultTextWidgetRenderer {
+final class TintedButtonPainter extends DefaultTextWidgetRenderer {
     static String field_q;
     static String field_u;
     static PacketBuffer field_x;
@@ -12,7 +12,7 @@ final class ri extends DefaultTextWidgetRenderer {
     private int field_y;
     static String field_r;
 
-    public ri() {
+    public TintedButtonPainter() {
         this(2188450, 2591221, 9543);
     }
 
@@ -51,7 +51,7 @@ final class ri extends DefaultTextWidgetRenderer {
             stackIn_16_0 = this.field_w;
           }
           var7 = stackIn_16_0;
-          LabeledWidgetContainer.a(param1 + param3.field_y, 1, this.field_t, param4 + param3.field_z + (-this.field_t[0].field_r + param3.field_j >> 1), param3.field_u, var7);
+          LabeledWidgetContainer.drawTintedThreePieceFrame(param1 + param3.field_y, 1, this.field_t, param4 + param3.field_z + (-this.field_t[0].field_r + param3.field_j >> 1), param3.field_u, var7);
           stackIn_19_0 = (param2) ? 16777215 : 7105644;
           var8 = stackIn_19_0;
           this.field_j.drawParagraph(param3.field_i, param3.field_y + param1, -2 + (param4 + param3.field_z), param3.field_u, param3.field_j, var8, -1, 1, 1, this.field_j.field_H);
@@ -66,7 +66,7 @@ final class ri extends DefaultTextWidgetRenderer {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class ri extends DefaultTextWidgetRenderer {
         field_x = null;
     }
 
-    private ri(int param0, int param1, int param2) {
+    private TintedButtonPainter(int param0, int param1, int param2) {
         this.field_w = param2;
         this.field_j = AlternateUsernameLoginCredentials.field_o;
         this.field_v = param1;
@@ -87,7 +87,7 @@ final class ri extends DefaultTextWidgetRenderer {
         this.field_y = param0;
     }
 
-    final static void a(RgbSprite[] param0, int param1, BitmapFont param2, int param3, int param4, boolean param5, int param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, RgbSprite[] param16, RgbSprite[] param17, int param18, int param19, int param20) {
+    final static void configureNoticeThemeFromSprites(RgbSprite[] param0, int param1, BitmapFont param2, int param3, int param4, boolean param5, int param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, RgbSprite[] param16, RgbSprite[] param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -103,9 +103,9 @@ final class ri extends DefaultTextWidgetRenderer {
         RuntimeException var21 = null;
         try {
           if (!param5) {
-            ri.clearDeclaredStaticReferences((byte) 79);
+            TintedButtonPainter.clearDeclaredStaticReferences((byte) 79);
           }
-          MarkerSlider.a(param10, param4, new qc(param17), new qc(param0), param6, param1, param9, param2, param8, new qc(param16), param13, param3, param12, param20, param7, param15, param19, param14, param11, param18, 255);
+          MarkerSlider.configureClientNoticeTheme(param10, param4, new NineSliceFrame(param17), new NineSliceFrame(param0), param6, param1, param9, param2, param8, new NineSliceFrame(param16), param13, param3, param12, param20, param7, param15, param19, param14, param11, param18, 255);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -141,7 +141,7 @@ final class ri extends DefaultTextWidgetRenderer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
         }
     }
 

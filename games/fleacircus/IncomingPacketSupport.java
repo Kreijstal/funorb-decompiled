@@ -42,8 +42,8 @@ final class IncomingPacketSupport {
               }
               IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
               EmailLoginCredentials.field_k = vi.field_a;
-              vi.field_a = be.field_a;
-              be.field_a = var4_ref_ha.field_n;
+              vi.field_a = CanvasRasterSupport.field_a;
+              CanvasRasterSupport.field_a = var4_ref_ha.field_n;
               return true;
             }
           }
@@ -67,8 +67,8 @@ final class IncomingPacketSupport {
             if (RichTextWidget.field_P == 0) {
               IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
               EmailLoginCredentials.field_k = vi.field_a;
-              vi.field_a = be.field_a;
-              be.field_a = il.field_h;
+              vi.field_a = CanvasRasterSupport.field_a;
+              CanvasRasterSupport.field_a = il.field_h;
               il.field_h = -1;
               return true;
             }
@@ -96,7 +96,7 @@ final class IncomingPacketSupport {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class IncomingPacketSupport {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 

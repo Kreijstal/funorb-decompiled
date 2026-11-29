@@ -66,7 +66,7 @@ final class AwardListRequest extends IntrusiveNode {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -101,14 +101,14 @@ final class AwardListRequest extends IntrusiveNode {
           if (!param0) {
             AwardListRequest.generateSineToneSample(17, 35, -72);
           }
-          var2 = (SoundEffectPlayback) (bk.field_d.beginForward((byte) 47));
+          var2 = (SoundEffectPlayback) (TutorialAndNoticeDrawing.field_d.beginForward((byte) 47));
           while (var2 != null) {
             if (!var2.field_n.isLinked((byte) -54)) {
               var2.unlink(-1);
             } else {
               var2.field_m.setVolume(ByteArrayPoolSupport.field_d * var2.field_j + 128 >> 8);
             }
-            var2 = (SoundEffectPlayback) (bk.field_d.nextForward((byte) -105));
+            var2 = (SoundEffectPlayback) (TutorialAndNoticeDrawing.field_d.nextForward((byte) -105));
           }
           if (jc.field_c == null) {
             return;
@@ -127,7 +127,7 @@ final class AwardListRequest extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2_ref), "ia.B(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2_ref), "ia.B(" + param0 + ',' + param1 + ')');
         }
     }
 

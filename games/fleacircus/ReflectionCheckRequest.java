@@ -73,7 +73,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
                 Bzip2State.registerAnimatedLevelTile(var3, 126, 28, var2, 14);
                 SpriteToggleButton.field_u[qi.field_f] = var2;
                 kk.field_a[qi.field_f] = var3;
-                me.field_i[qi.field_f] = 0;
+                LinkTextPainter.field_i[qi.field_f] = 0;
                 qi.field_f = qi.field_f + 1;
               }
               if (16 == var4 ||
@@ -147,7 +147,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "fg.B(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "fg.B(" + param0 + ')');
         }
     }
 

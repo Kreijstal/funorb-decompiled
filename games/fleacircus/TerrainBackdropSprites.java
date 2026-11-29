@@ -37,7 +37,7 @@ final class TerrainBackdropSprites {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -54,7 +54,7 @@ final class TerrainBackdropSprites {
           SoftwareRasterizer.clearRaster();
           RecentAwardUnlock.drawDialogLayers(0, true);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "se.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -125,7 +125,7 @@ final class TerrainBackdropSprites {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "se.E(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "se.E(" + param0 + ')');
         }
     }
 
@@ -145,7 +145,7 @@ final class TerrainBackdropSprites {
         java.awt.Graphics var10 = null;
         try {
           try {
-            var9 = ol.field_e.getGraphics();
+            var9 = AppletCanvasState.field_e.getGraphics();
             if (null == FullscreenStatusDialog.field_bb) {
               FullscreenStatusDialog.field_bb = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -161,7 +161,7 @@ final class TerrainBackdropSprites {
                 field_f = (String) null;
               }
               if (ProgressMessageDialog.field_kb == null) {
-                ProgressMessageDialog.field_kb = ol.field_e.createImage(304, 34);
+                ProgressMessageDialog.field_kb = AppletCanvasState.field_e.createImage(304, 34);
               }
               var10 = ProgressMessageDialog.field_kb.getGraphics();
               var10.setColor(param1);
@@ -197,7 +197,7 @@ final class TerrainBackdropSprites {
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            ol.field_e.repaint();
+            AppletCanvasState.field_e.repaint();
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
@@ -216,7 +216,7 @@ final class TerrainBackdropSprites {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

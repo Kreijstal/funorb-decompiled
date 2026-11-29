@@ -23,8 +23,8 @@ final class hh {
 
     final static void a(int param0) {
         IntrusiveNode.a(false);
-        if (null != ol.field_e) {
-          IntrusiveNode.a((byte) -6, ol.field_e);
+        if (null != AppletCanvasState.field_e) {
+          IntrusiveNode.a((byte) -6, AppletCanvasState.field_e);
         }
         if (param0 != 1) {
           field_c = (Calendar) null;

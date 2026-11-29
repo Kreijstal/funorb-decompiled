@@ -14,7 +14,7 @@ final class RetainedLoginText {
         }
         int var1 = 76 % ((param0 + 86) / 33);
         if (MenuControl.field_f != StandardContentDialog.field_kb) {
-          return aa.field_s;
+          return OutlinedTextPainter.field_s;
         }
         return AwtRasterBuffer.field_c.getCheckedName(-16955);
     }

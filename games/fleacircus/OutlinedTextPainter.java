@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class aa extends DefaultTextWidgetRenderer {
+class OutlinedTextPainter extends DefaultTextWidgetRenderer {
     static ViewportSizingController field_r;
     static String field_s;
     static boolean field_q;
@@ -17,19 +17,19 @@ class aa extends DefaultTextWidgetRenderer {
           }
           super.paintWidget(-59, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "aa.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "aa.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
-    aa(BitmapFont param0, int param1) {
+    OutlinedTextPainter(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_H, -1, 2147483647, false);
     }
 
-    aa(int param0) {
+    OutlinedTextPainter(int param0) {
         this(ug.field_e, param0);
     }
 
-    final static void c(byte param0) {
+    final static void renderStartupLogoGlow(byte param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;
@@ -53,7 +53,7 @@ class aa extends DefaultTextWidgetRenderer {
           var1.drawHalfSize(0, 0);
           AwardListRequest.restoreSavedRasterState(param0 - 41);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "aa.L(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "aa.L(" + param0 + ')');
         }
     }
 

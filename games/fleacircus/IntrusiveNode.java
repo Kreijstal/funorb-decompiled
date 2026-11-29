@@ -29,16 +29,16 @@ class IntrusiveNode {
         IntrusiveNode.a((byte) -97, ResourceArchive.field_p);
         ResourceArchive.field_p.exitFullscreen(ReflectionCheckRequest.field_q, 20401);
         ResourceArchive.field_p = null;
-        if (aa.field_r != null) {
-          aa.field_r.restoreWindowedSize(-115);
-          ol.field_e.requestFocus();
+        if (OutlinedTextPainter.field_r != null) {
+          OutlinedTextPainter.field_r.restoreWindowedSize(-115);
+          AppletCanvasState.field_e.requestFocus();
           if (param0) {
             field_e = (int[][]) null;
             return;
           }
           return;
         }
-        ol.field_e.requestFocus();
+        AppletCanvasState.field_e.requestFocus();
         if (!param0) {
           return;
         }
@@ -100,7 +100,7 @@ class IntrusiveNode {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -151,7 +151,7 @@ class IntrusiveNode {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param2).append(')').toString());
         }
     }
 

@@ -54,7 +54,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -111,7 +111,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "ca.NA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "ca.NA(" + param0 + ')');
         }
     }
 
@@ -152,7 +152,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -195,7 +195,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -212,7 +212,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "ca.AA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "ca.AA(" + param0 + ')');
         }
     }
 
@@ -247,7 +247,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -275,7 +275,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
           var2 = (RuntimeException) (Object) decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "ca.IA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "ca.IA(" + param0 + ')');
         }
     }
 
@@ -327,7 +327,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -350,7 +350,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "ca.FA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "ca.FA(" + param0 + ')');
         }
     }
 
@@ -392,7 +392,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -420,7 +420,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -565,14 +565,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_64_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_63_0), ((StringBuilder) (Object) stackIn_63_1).append(stackIn_64_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_63_0), ((StringBuilder) (Object) stackIn_63_1).append(stackIn_64_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
     public AccountRegistrationPanel() {
         super(0, 0, 496, 0, (ComponentLayout) null);
         int var1_int = 0;
-        aa dupTemp$0 = null;
+        OutlinedTextPainter dupTemp$0 = null;
         mh dupTemp$1 = null;
         String var2 = null;
         int var3 = 0;
@@ -605,13 +605,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_M.setFieldValidator(true, new MatchingFieldValidator(this.field_M, this.field_F));
           this.field_S.setFieldValidator(true, new AgeValidator(this.field_S));
           this.field_I.field_D = false;
-          this.field_I.field_p = (ComponentLayout) ((Object) new ri());
-          this.field_R.field_p = (ComponentLayout) ((Object) new me());
-          this.field_K.field_p = (ComponentLayout) ((Object) new aa(10000536));
-          dupTemp$0 = new aa(10000536);
+          this.field_I.field_p = (ComponentLayout) ((Object) new TintedButtonPainter());
+          this.field_R.field_p = (ComponentLayout) ((Object) new LinkTextPainter());
+          this.field_K.field_p = (ComponentLayout) ((Object) new OutlinedTextPainter(10000536));
+          dupTemp$0 = new OutlinedTextPainter(10000536);
           this.field_H.field_p = (ComponentLayout) ((Object) dupTemp$0);
           this.field_U.field_p = (ComponentLayout) ((Object) dupTemp$0);
-          this.field_S.field_p = (ComponentLayout) ((Object) new aa(10000536));
+          this.field_S.field_p = (ComponentLayout) ((Object) new OutlinedTextPainter(10000536));
           this.field_T.field_p = (ComponentLayout) ((Object) new jc());
           dupTemp$1 = new mh(10000536);
           this.field_M.field_p = (ComponentLayout) ((Object) dupTemp$1);
@@ -622,9 +622,9 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_H, 20, var3, b.field_c, "", (byte) -86, 170) + 5);
           var3 = var3 + this.addLabeledField(-93, 170, LoginCredentials.field_g, var3, this.field_F);
           var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(gd.field_c, ByteStorage.field_f, 170, var3, -19983, this.field_M) + 5);
-          var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(me.field_a, InteractiveWidget.field_J, 170, var3, -19983, this.field_K));
-          var3 = var3 + this.addLabeledFieldWithValidationIcon(-15, this.field_S, me.field_f, 170, var3);
-          var4 = new LabeledWidgetContainer(46, var3, this.field_u - 90, 25, this.field_T, true, -120 + this.field_u, 5, nb.field_c, 11579568, lf.field_a);
+          var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(LinkTextPainter.field_a, InteractiveWidget.field_J, 170, var3, -19983, this.field_K));
+          var3 = var3 + this.addLabeledFieldWithValidationIcon(-15, this.field_S, LinkTextPainter.field_f, 170, var3);
+          var4 = new LabeledWidgetContainer(46, var3, this.field_u - 90, 25, this.field_T, true, -120 + this.field_u, 5, nb.field_c, 11579568, NoticeFrameSetup.field_a);
           this.addChild((UiComponent) (var4), (byte) -101);
           var3 = var3 + var4.field_j;
           var5 = new DefaultTextWidgetRenderer(ug.field_e, 0, 0, 0, 0, 16777215, -1, 0, 0, ug.field_e.field_H, -1, 2147483647, true);
@@ -649,7 +649,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.addChild((UiComponent) (this.field_N), (byte) -77);
           this.setBounds(0, 496, 0, var6 + (var3 + 55), 80);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ca.<init>()");
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ca.<init>()");
         }
     }
 
@@ -676,7 +676,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -707,7 +707,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -724,7 +724,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "ca.BA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "ca.BA(" + param0 + ')');
         }
     }
 
@@ -761,7 +761,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -772,7 +772,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             field_L = (FireworkEmitter) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ca.HA(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ca.HA(" + param0 + ')');
         }
     }
 

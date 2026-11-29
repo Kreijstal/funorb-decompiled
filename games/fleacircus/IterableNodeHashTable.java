@@ -42,7 +42,7 @@ final class IterableNodeHashTable implements Iterable {
           param1.field_h.field_a = param1;
           param1.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "li.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "li.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -53,10 +53,10 @@ final class IterableNodeHashTable implements Iterable {
         int var2Lifetime2;
         var3 = fleas.field_A ? 1 : 0;
         if (MusicPatch.field_q > 0) {
-          if (aa.field_r == null) {
+          if (OutlinedTextPainter.field_r == null) {
             ResourceArchive.field_p = SecondaryNodeDeque.createFullscreenCanvas(0, 640, 0, ReflectionCheckRequest.field_q, 0, 480);
           } else {
-            ResourceArchive.field_p = aa.field_r.enterFullscreen(param1 - 7862);
+            ResourceArchive.field_p = OutlinedTextPainter.field_r.enterFullscreen(param1 - 7862);
             UiComponent.a((byte) 116, 2);
           }
           if (ResourceArchive.field_p == null) {
@@ -68,39 +68,39 @@ final class IterableNodeHashTable implements Iterable {
           if (param1 != -74) {
             return;
           }
-          if (null != aa.field_r) {
+          if (null != OutlinedTextPainter.field_r) {
             return;
           }
           if (sc.field_a) {
-            pf.a(var2, 1, param0);
+            GameAppletSupport.showClientNotice(var2, 1, param0);
           }
           return;
         }
-        if (!DiskArchiveRequest.c((byte) 71)) {
+        if (!DiskArchiveRequest.isOfflineMode((byte) 71)) {
           var2Lifetime1 = 1;
           if (param1 != -74) {
             return;
           }
-          if (null != aa.field_r) {
+          if (null != OutlinedTextPainter.field_r) {
             return;
           }
           if (!sc.field_a) {
             return;
           }
-          pf.a(var2Lifetime1, 1, param0);
+          GameAppletSupport.showClientNotice(var2Lifetime1, 1, param0);
           return;
         }
         var2Lifetime2 = 0;
         if (param1 != -74) {
           return;
         }
-        if (null != aa.field_r) {
+        if (null != OutlinedTextPainter.field_r) {
           return;
         }
         if (!sc.field_a) {
           return;
         }
-        pf.a(var2Lifetime2, 1, param0);
+        GameAppletSupport.showClientNotice(var2Lifetime2, 1, param0);
     }
 
     private IterableNodeHashTable() throws Throwable {

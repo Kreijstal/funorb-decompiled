@@ -11,7 +11,7 @@ final class MarkerSlider extends InteractiveWidget {
     private int field_R;
     static boolean field_Q;
 
-    final static void a(int param0, int param1, RgbSprite param2, int param3, int param4, int param5) {
+    final static void drawSpriteWithHorizontalAlphaGradient(int param0, int param1, RgbSprite param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
@@ -120,7 +120,7 @@ final class MarkerSlider extends InteractiveWidget {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -203,7 +203,7 @@ final class MarkerSlider extends InteractiveWidget {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -273,7 +273,7 @@ final class MarkerSlider extends InteractiveWidget {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -295,7 +295,7 @@ final class MarkerSlider extends InteractiveWidget {
         return this.field_K.size(0);
     }
 
-    final static void a(int param0, int param1, qc param2, qc param3, int param4, int param5, int param6, BitmapFont param7, BitmapFont param8, qc param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureClientNoticeTheme(int param0, int param1, NineSliceFrame param2, NineSliceFrame param3, int param4, int param5, int param6, BitmapFont param7, BitmapFont param8, NineSliceFrame param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -310,9 +310,9 @@ final class MarkerSlider extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          bk.a(-5237, param15, param7, param8);
+          TutorialAndNoticeDrawing.configureOverlayFontsAndLayout(-5237, param15, param7, param8);
           RankingRequest.setTextLayoutMetrics(0, param17, param0, param14, param16);
-          GuestPlayConfirmationForm.a(param6, param4, (byte) 83);
+          GuestPlayConfirmationForm.setNoticeCenter(param6, param4, (byte) 83);
           AsyncUrlDownload.a(param11, param2, param5, 443, param3, param19);
           if (param20 != 255) {
             field_Q = false;
@@ -354,7 +354,7 @@ final class MarkerSlider extends InteractiveWidget {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
         }
     }
 

@@ -27,7 +27,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
         int var3;
         int var3Lifetime1;
         if (param0 == 7 &&
-          !DiskArchiveRequest.c((byte) 57) &&
+          !DiskArchiveRequest.isOfflineMode((byte) 57) &&
           0 < MusicPatch.field_q) {
           param0 = 0;
         }
@@ -104,7 +104,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -18,11 +18,11 @@ abstract class IndexedSpriteState {
           return;
         }
         if (param0 == -28) {
-          pf.a(4, 1, false);
+          GameAppletSupport.showClientNotice(4, 1, false);
           return;
         }
         IndexedSpriteState.a((byte) 87);
-        pf.a(4, 1, false);
+        GameAppletSupport.showClientNotice(4, 1, false);
     }
 
     public static void a(int param0) {
@@ -66,7 +66,7 @@ abstract class IndexedSpriteState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var2), "cm.I(" + param0 + ',' + param1 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var2), "cm.I(" + param0 + ',' + param1 + ')');
         }
     }
 

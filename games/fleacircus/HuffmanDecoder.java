@@ -211,7 +211,7 @@ final class HuffmanDecoder {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param5).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -259,7 +259,7 @@ final class HuffmanDecoder {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -289,7 +289,7 @@ final class HuffmanDecoder {
             return (RgbSprite[]) (stackIn_2_0);
           }
           if (param3 < -95) {
-            stackIn_7_0 = me.buildDecodedRgbSprites(120);
+            stackIn_7_0 = LinkTextPainter.buildDecodedRgbSprites(120);
             return stackIn_7_0;
           }
           stackIn_5_0 = (RgbSprite[]) null;
@@ -304,7 +304,7 @@ final class HuffmanDecoder {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

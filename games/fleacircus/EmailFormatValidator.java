@@ -37,7 +37,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -52,7 +52,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_o = null;
     }
 
-    final static void a(int param0, int param1, qc param2, boolean param3) {
+    final static void a(int param0, int param1, NineSliceFrame param2, boolean param3) {
         try {
           AccountServiceResult.field_d = param2;
           InteractiveWidget.field_C = param0;
@@ -61,7 +61,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             EmailFormatValidator.clearStaticReferences((byte) 109);
           }
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ai.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ai.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -80,7 +80,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(160, param1) == LabeledWidgetContainer.field_K) {
-            stackIn_2_0 = bg.field_a;
+            stackIn_2_0 = AccountDialogSupport.field_a;
             return stackIn_2_0;
           }
           var3_int = -7 % ((param0 - 24) / 46);
@@ -96,7 +96,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -117,12 +117,12 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           if (DebouncedFieldValidator.field_g == 0) {
             DebouncedFieldValidator.field_g = 200;
-            var1 = (SoundEffectPlayback) (bk.field_d.beginForward((byte) 47));
+            var1 = (SoundEffectPlayback) (TutorialAndNoticeDrawing.field_d.beginForward((byte) 47));
             while (var1 != null) {
               if (!var1.field_n.isLinked((byte) -54)) {
                 var1.unlink(param0 + 20845);
               }
-              var1 = (SoundEffectPlayback) (bk.field_d.nextForward((byte) -105));
+              var1 = (SoundEffectPlayback) (TutorialAndNoticeDrawing.field_d.nextForward((byte) -105));
             }
             if (jc.field_c != null) {
               var1Lifetime1 = (SoundEffectPlayback) (jc.field_c.beginForward((byte) 47));
@@ -145,7 +145,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1_ref), "ai.B(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1_ref), "ai.B(" + param0 + ')');
         }
     }
 

@@ -43,7 +43,7 @@ final class al {
             } else {
               stackIn_8_2 = "{...}";
             }
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -62,10 +62,10 @@ final class al {
 
     final static boolean a(int param0) {
         int var1 = -35 % ((-12 - param0) / 60);
-        if (null == aa.field_r) {
+        if (null == OutlinedTextPainter.field_r) {
           return false;
         }
-        if (aa.field_r.canUseAdaptiveSize((byte) 17)) {
+        if (OutlinedTextPainter.field_r.canUseAdaptiveSize((byte) 17)) {
           return true;
         }
         return false;
@@ -118,7 +118,7 @@ final class al {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

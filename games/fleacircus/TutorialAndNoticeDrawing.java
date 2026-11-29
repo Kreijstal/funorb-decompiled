@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk {
+final class TutorialAndNoticeDrawing {
     static IntrusiveDeque field_d;
     static boolean field_e;
     static String field_c;
     static MenuSelectionInput field_a;
     static int field_b;
 
-    final static PalettedBitmapFont a(int param0, byte[] param1) {
+    final static PalettedBitmapFont buildDecodedBitmapFont(int param0, byte[] param1) {
         PalettedBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -41,11 +41,11 @@ final class bk {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
-    final static void b(int param0) {
+    final static void drawTutorialGuidance(int param0) {
         int var1;
         int var2;
         int var3;
@@ -164,7 +164,7 @@ final class bk {
               if (param0 == 7) {
                 return;
               }
-              bk.b(-74);
+              TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
               return;
             }
             QuickChatPhraseRepository.field_a[8].field_a = 115;
@@ -182,7 +182,7 @@ final class bk {
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime20Lifetime2, var1, (byte) 56, var4Lifetime20Lifetime2, 2);
             }
             if (param0 != 7) {
-              bk.b(-74);
+              TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
             }
             return;
           }
@@ -252,7 +252,7 @@ final class bk {
               if (param0 == 7) {
                 return;
               }
-              bk.b(-74);
+              TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
               return;
             }
             QuickChatPhraseRepository.field_a[8].field_a = 115;
@@ -270,7 +270,7 @@ final class bk {
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 56, var4Lifetime3, 2);
             }
             if (param0 != 7) {
-              bk.b(-74);
+              TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
             }
             return;
           }
@@ -329,14 +329,14 @@ final class bk {
             if (param0 == 7) {
               return;
             }
-            bk.b(-74);
+            TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
             return;
           }
           if (tj.field_a != 9) {
             if (param0 == 7) {
               return;
             }
-            bk.b(-74);
+            TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
             return;
           }
           var3Lifetime11 = 4;
@@ -352,10 +352,10 @@ final class bk {
         if (param0 == 7) {
           return;
         }
-        bk.b(-74);
+        TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, BitmapFont param3) {
+    final static void configureOverlayFontsAndLayout(int param0, int param1, BitmapFont param2, BitmapFont param3) {
         try {
           pb.field_e = param3;
           if (param0 != -5237) {
@@ -363,10 +363,10 @@ final class bk {
           }
           lj.field_a = param2;
           vh.field_l = param1;
-          GuestPlayConfirmationForm.a(SoftwareRasterizer.field_d / 2, SoftwareRasterizer.field_k / 2, (byte) 70);
+          GuestPlayConfirmationForm.setNoticeCenter(SoftwareRasterizer.field_d / 2, SoftwareRasterizer.field_k / 2, (byte) 70);
           RankingRequest.setTextLayoutMetrics(0, param2.field_K + param2.field_y, param2.field_y, param3.field_y + param3.field_K, param3.field_y);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bk.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bk.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

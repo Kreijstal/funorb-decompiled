@@ -47,7 +47,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           var4 = 47 % ((24 - param0) / 46);
           if (this.nameAvailable) {
-            stackIn_16_0 = lf.field_c;
+            stackIn_16_0 = NoticeFrameSetup.field_c;
             return stackIn_16_0;
           }
           stackIn_14_0 = MusicPatchEnvelope.field_o;
@@ -62,7 +62,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -100,7 +100,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -118,7 +118,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var2 = hj.field_a[fleas.field_E] >= var1_int ? 1 : 0;
             ResourceArchive.field_c.field_z[var1_int] = var2 == 0 ? LevelSelectionList.field_C : FrameTimer.field_c[fleas.field_E][var1_int];
             if (0 == fleas.field_E && var1_int >= 15 &&
-              (DiskArchiveRequest.c((byte) 107) || 0 >= MusicPatch.field_q)) {
+              (DiskArchiveRequest.isOfflineMode((byte) 107) || 0 >= MusicPatch.field_q)) {
               ResourceArchive.field_c.field_z[var1_int] = nb.field_e;
               var2 = 0;
             }
@@ -128,7 +128,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           ResourceArchive.field_c.field_S = 0;
           HighscoreTableRequest.renderSelectedLevelPreview(336);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "vf.K(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "vf.K(" + param0 + ')');
         }
     }
 
@@ -193,7 +193,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

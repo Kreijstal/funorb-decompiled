@@ -55,7 +55,7 @@ final class m {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -74,8 +74,8 @@ final class m {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (ol.field_d != null) {
-            ol.field_d.field_N.setNameSuggestions(param1, -69);
+          if (AppletCanvasState.field_d != null) {
+            AppletCanvasState.field_d.field_N.setNameSuggestions(param1, -69);
           }
           if (null != AwtRasterBuffer.field_e) {
             AwtRasterBuffer.field_e.field_H.setNameSuggestions(param1, -102);
@@ -94,7 +94,7 @@ final class m {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

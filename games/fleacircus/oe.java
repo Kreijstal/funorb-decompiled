@@ -47,7 +47,7 @@ final class oe {
                     MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var5, var3_int, var6);
                   } else {
                     if (var7 == 18) {
-                      lg.a(-4, var6, var3_int, var5);
+                      ClientMusicAndChatSupport.drawShadedTerrainBackdropTile(-4, var6, var3_int, var5);
                     }
                   }
                 }
@@ -90,7 +90,7 @@ final class oe {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var3), "oe.A(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var3), "oe.A(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

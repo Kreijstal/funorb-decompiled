@@ -68,7 +68,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -143,7 +143,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
         }
     }
 
@@ -153,7 +153,7 @@ final class PasswordValidator extends TextFieldValidator {
           this.field_o = param2;
           this.field_n = param1;
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -166,7 +166,7 @@ final class PasswordValidator extends TextFieldValidator {
         int stackIn_39_0 = 0;
         String stackIn_39_1 = null;
         boolean stackIn_40_2 = false;
-        qc stackIn_44_0 = null;
+        NineSliceFrame stackIn_44_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -178,7 +178,7 @@ final class PasswordValidator extends TextFieldValidator {
         String var7 = null;
         int var8 = 0;
         int var9 = 0;
-        qc var10 = null;
+        NineSliceFrame var10 = null;
         int var11 = 0;
         int var8Lifetime1;
         int var9Lifetime1;
@@ -199,7 +199,7 @@ final class PasswordValidator extends TextFieldValidator {
             if (0 > var5) {
               var6 = IndexedSpriteState.field_j;
             } else {
-              if (var5 != bk.field_a.field_k) {
+              if (var5 != TutorialAndNoticeDrawing.field_a.field_k) {
                 var6 = fb.field_c;
               } else {
                 var6 = AlternateUsernameLoginCredentials.field_n;
@@ -249,14 +249,14 @@ final class PasswordValidator extends TextFieldValidator {
             var9Lifetime1 = -(var8Lifetime1 >> 1) + DiskCacheWorker.field_b;
             if (var5 >= 0) {
               var1_int = var1_int + GrowableIntArray.field_c;
-              if (bk.field_a.field_k == var5) {
+              if (TutorialAndNoticeDrawing.field_a.field_k == var5) {
                 stackIn_44_0 = ub.field_a;
               } else {
                 stackIn_44_0 = qg.field_b;
               }
               var10 = stackIn_44_0;
               if (var10 != null) {
-                var10.a(-AccountRequestState.field_c + var9Lifetime1, 0, var8Lifetime1 + (AccountRequestState.field_c << 1), StatefulWidgetPainter.field_t + (ge.field_h << 1), var1_int);
+                var10.draw(-AccountRequestState.field_c + var9Lifetime1, 0, var8Lifetime1 + (AccountRequestState.field_c << 1), StatefulWidgetPainter.field_t + (ge.field_h << 1), var1_int);
               }
               var1_int = var1_int + ge.field_h;
             }
@@ -272,7 +272,7 @@ final class PasswordValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1), "gh.B(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1), "gh.B(" + param0 + ')');
         }
     }
 
@@ -316,7 +316,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -362,7 +362,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

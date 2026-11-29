@@ -36,7 +36,7 @@ final class sc {
           var5.appendCrc32(var4, param2 - 30533);
           var5.backpatchByteLength((byte) -81, var5.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "sc.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "sc.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -52,7 +52,7 @@ final class sc {
           var1 = ResourceArchive.field_f;
           synchronized (var1) {
             MatchingFieldValidator.field_o = ArchiveLoadStep.field_h;
-            lg.field_d = lg.field_d + 1;
+            ClientMusicAndChatSupport.field_d = ClientMusicAndChatSupport.field_d + 1;
             if (~ProxyAuthenticationRequiredException.field_f > param0) {
               var5 = 0;
               var2 = var5;
@@ -78,7 +78,7 @@ final class sc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw pf.wrapClientException((Throwable) ((Object) var1_ref), "sc.A(" + param0 + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) var1_ref), "sc.A(" + param0 + ')');
         }
     }
 

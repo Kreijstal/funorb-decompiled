@@ -43,7 +43,7 @@ final class ea {
             }
             SecondaryNodeQueue.updateBrowserNavigationLinks(32010, param1);
           } catch (RuntimeException runtimeException) {
-            throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ea.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ea.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -52,7 +52,7 @@ final class ea {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
+    final static void drawOffsetTileHighlight(int param0, byte param1, int param2, int param3, int param4, int param5) {
         int var6 = -85 % ((-40 - param1) / 46);
         param4 = param4 * 16;
         param5 = param5 * 16;
@@ -71,7 +71,7 @@ final class ea {
           param1.addKeyListener(ResourceArchive.field_f);
           param1.addFocusListener(ResourceArchive.field_f);
         } catch (RuntimeException runtimeException) {
-          throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ea.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ea.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -135,7 +135,7 @@ final class ea {
         try {
           var2_int = param1.length();
           if (param0 != -18428) {
-            ea.a(107, (byte) 40, -41, 107, -6, 86);
+            ea.drawOffsetTileHighlight(107, (byte) 40, -41, 107, -6, 86);
           }
           var3 = new byte[var2_int];
           for (var4 = 0; var4 < var2_int; var4++) {
@@ -247,7 +247,7 @@ final class ea {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
         }
     }
 

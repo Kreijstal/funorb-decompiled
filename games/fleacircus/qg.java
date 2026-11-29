@@ -4,7 +4,7 @@
 final class qg {
     static int[] field_a;
     static int field_c;
-    static qc field_b;
+    static NineSliceFrame field_b;
     static String[] field_d;
     static PcmStreamMixer field_f;
     static HuffmanDecoder field_e;
@@ -39,7 +39,7 @@ final class qg {
           try {
             var3 = new java.net.URL(param1.getCodeBase(), param0);
             var3 = MarkerSliderPainter.applySessionOverridesToUrl(param1, var3, -5441);
-            me.openExternalUrl(param1, param2 - 126, var3.toString(), true);
+            LinkTextPainter.openExternalUrl(param1, param2 - 126, var3.toString(), true);
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -106,7 +106,7 @@ final class qg {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pf.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw GameAppletSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
