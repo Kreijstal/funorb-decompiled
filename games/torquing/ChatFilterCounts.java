@@ -5,16 +5,16 @@ final class ChatFilterCounts {
     static int[] field_b;
     static String[] field_a;
 
-    final static int a(boolean param0) {
+    final static int getAccountCreationAge(boolean param0) {
         if (param0) {
           ChatFilterCounts.clearStaticReferences(true);
         }
         return ShapeLineRasterizer.field_d;
     }
 
-    final static void a(byte param0) {
+    final static void onReconnectFrame(byte param0) {
         if (param0 != 105) {
-          ChatFilterCounts.a((byte) -39);
+          ChatFilterCounts.onReconnectFrame((byte) -39);
         }
     }
 

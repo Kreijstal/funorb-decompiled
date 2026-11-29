@@ -118,7 +118,7 @@ final class IntHashTable {
               var6 = ScaledVectorShape.field_d.readNullableString(param2 - 8);
               var7 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               if (0 != (1 & var7)) {
-                DefaultTextWidgetRenderer.b(false);
+                DefaultTextWidgetRenderer.storeReceivedClientSeed(false);
               }
               if (!param3) {
                 stackIn_71_0 = (0 != (4 & var7));
@@ -234,7 +234,7 @@ final class IntHashTable {
                 decompiledFrameRemainder0 = (var9 != 0);
               }
               if (decompiledFrameRemainder0) {
-                if (TiledSpriteTextureOperation.h((byte) -76) > 30000L) {
+                if (TiledSpriteTextureOperation.getAccountRequestElapsedMillis((byte) -76) > 30000L) {
                   ColorToGrayscaleTextureOperation.field_u = IntrusiveNodeHashTable.field_h;
                   if (var9 != 0) {
                     ColorToGrayscaleTextureOperation.field_u = GrowableIntArray.field_e;

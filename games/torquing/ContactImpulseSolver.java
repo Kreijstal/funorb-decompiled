@@ -8,7 +8,7 @@ final class ContactImpulseSolver {
     static int field_d;
     static FramedPanelLayer field_b;
 
-    final static boolean a(int param0) {
+    final static boolean isMusicPlayerActive(int param0) {
         RuntimeException var1 = null;
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;

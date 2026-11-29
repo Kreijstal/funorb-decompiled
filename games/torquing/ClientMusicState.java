@@ -156,7 +156,7 @@ final class ClientMusicState {
           }
           if (var2 != 1) {
             if (2 != var2) {
-              ArchiveClientState.reportClientError("A1: " + ArchiveSource.a(-1), (Throwable) null, param0 - 37870);
+              ArchiveClientState.reportClientError("A1: " + ArchiveSource.formatInboundPacketDiagnostics(-1), (Throwable) null, param0 - 37870);
               TrackerModuleArchiveAccess.closeAccountSocket(true);
             } else {
               var15 = (AchievementStateRequest) (LevelProgressRequestState.field_q.beginBackward(param0 - 27912));

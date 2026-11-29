@@ -17,7 +17,7 @@ final class LogoIntroResources {
           field_a = null;
           return;
         }
-        LogoIntroResources.a(101, -52, -57);
+        LogoIntroResources.setMenuOverlayCenter(101, -52, -57);
         field_e = null;
         field_b = null;
         field_a = null;
@@ -40,7 +40,7 @@ final class LogoIntroResources {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setMenuOverlayCenter(int param0, int param1, int param2) {
         if (param0 >= -64) {
           field_e = (int[]) null;
           RankingRequestWriter.field_b = param2;

@@ -36,7 +36,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, Sprite[] param2, byte param3) {
+    final static void drawMenuOverlayWithFrame(int param0, int param1, Sprite[] param2, byte param3) {
         try {
           QuickChatPhrase.field_x = new NineSliceSprite(param2);
           if (param3 != -4) {

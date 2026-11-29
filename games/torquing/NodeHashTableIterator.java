@@ -22,7 +22,7 @@ final class NodeHashTableIterator implements Iterator {
         field_d = null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void updateTooltipState(String param0, int param1) {
         int stackIn_16_0 = 0;
         RuntimeException stackIn_40_0 = null;
         StringBuilder stackIn_40_1 = null;

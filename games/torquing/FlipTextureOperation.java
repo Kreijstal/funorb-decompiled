@@ -148,7 +148,7 @@ final class FlipTextureOperation extends TextureOperation {
         EmailValidationError.field_e = param3;
     }
 
-    final static void b(int param0) {
+    final static void closeGameInputAndSession(int param0) {
         if (param0 != 0) {
           return;
         }

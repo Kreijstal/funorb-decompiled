@@ -27,9 +27,9 @@ final class RasterState extends IntrusiveNode {
         RuntimeException var21 = null;
         NineSliceSprite var22 = null;
         try {
-          MatchingFieldValidator.a(param9, param7, param8, 70);
+          MatchingFieldValidator.configureMenuOverlayFonts(param9, param7, param8, 70);
           FlipTextureOperation.configureMenuOptionDimensions(param1, -89, param18, param19, param0);
-          LogoIntroResources.a(-101, param20, param15);
+          LogoIntroResources.setMenuOverlayCenter(-101, param20, param15);
           if (param11 < 100) {
             var22 = (NineSliceSprite) null;
             RasterState.configureInterfaceTheme(-119, 8, (NineSliceSprite) null, 71, -79, -3, -11, -80, (BitmapFont) null, (BitmapFont) null, -94, (byte) -56, (NineSliceSprite) null, (NineSliceSprite) null, 94, 13, 54, -116, 49, -64, 124);

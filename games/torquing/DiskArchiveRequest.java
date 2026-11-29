@@ -26,7 +26,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_A;
     }
 
-    final static void a(int param0, Sprite[] param1, Sprite[] param2, int param3) {
+    final static void configureSecondaryOverlayFrames(int param0, Sprite[] param1, Sprite[] param2, int param3) {
         Sprite[] var5 = null;
         try {
           StripePatternTextureOperation.field_v = param2;
@@ -44,7 +44,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     final int getProgressPercent(int param0) {
         if (param0 <= 91) {
           Sprite[] var3 = (Sprite[]) null;
-          DiskArchiveRequest.a(100, (Sprite[]) null, (Sprite[]) null, -50);
+          DiskArchiveRequest.configureSecondaryOverlayFrames(100, (Sprite[]) null, (Sprite[]) null, -50);
           if (this.field_r) {
             return 0;
           }

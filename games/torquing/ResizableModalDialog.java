@@ -46,7 +46,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         var4 = 35;
         var6 = 194;
         if (param2 >= -16) {
-          ResizableModalDialog.l(98);
+          ResizableModalDialog.hasOpenFullscreenNotice(98);
         }
         var7 = 0;
         var8 = param0;
@@ -135,7 +135,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.field_H = param0;
         this.field_M = this.height;
         if (param1 != -15) {
-          ResizableModalDialog.l(59);
+          ResizableModalDialog.hasOpenFullscreenNotice(59);
         }
         this.field_I = this.width;
         this.field_G = param3;
@@ -151,7 +151,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.snapDialogAnimation((byte) 122);
     }
 
-    final static boolean l(int param0) {
+    final static boolean hasOpenFullscreenNotice(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 169) {
           return false;

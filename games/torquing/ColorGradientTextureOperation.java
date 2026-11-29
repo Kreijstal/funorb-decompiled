@@ -423,12 +423,12 @@ final class ColorGradientTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(boolean param0, int param1, Sprite[] param2, int param3, BitmapFont param4, int param5, Sprite[] param6, int param7, int param8, int param9, int param10, int param11) {
+    final static void applyAccountOverlayTheme(boolean param0, int param1, Sprite[] param2, int param3, BitmapFont param4, int param5, Sprite[] param6, int param7, int param8, int param9, int param10, int param11) {
         try {
           if (param7 != 3) {
             field_s = (int[]) null;
           }
-          ProceduralTextureArchive.a(param3, param2, param6, param9, param1, param8, param10, param0, 112, param11, param5, param4, param1, param10, param4);
+          ProceduralTextureArchive.configureOverlayAndApplyDisplayMode(param3, param2, param6, param9, param1, param8, param10, param0, 112, param11, param5, param4, param1, param10, param4);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "hm.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ',' + param11 + ')');
         }

@@ -16,7 +16,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1) {
+    final static void appendCachedClientSeed(PacketBuffer param0, int param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -82,7 +82,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static void a(boolean param0, ChatMessage param1) {
+    final static void appendUniqueChatMessage(boolean param0, ChatMessage param1) {
         int var2_int = 0;
         ChatMessage var3 = null;
         int var4 = 0;

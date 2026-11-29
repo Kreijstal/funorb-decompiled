@@ -470,7 +470,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         this(param0, param1, param1, param2, param2, param3, param4, param5, param6, param7, -1, 2147483647, false);
     }
 
-    final static void b(boolean param0) {
+    final static void storeReceivedClientSeed(boolean param0) {
         try {
           Exception var1 = null;
           int decompiledRegionSelector0 = 0;

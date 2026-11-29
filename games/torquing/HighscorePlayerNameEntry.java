@@ -9,7 +9,7 @@ final class HighscorePlayerNameEntry {
     static String field_a;
     boolean field_e;
 
-    final static void a(int param0, int param1) {
+    final static void updateLevelHoverState(int param0, int param1) {
         int stackIn_175_0 = 0;
         int var2;
         int var3;

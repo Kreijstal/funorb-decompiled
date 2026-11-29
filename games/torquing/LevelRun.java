@@ -69,7 +69,7 @@ final class LevelRun {
         int var5_intLifetime1;
         var9 = Torquing.field_u;
         try {
-          ArchiveIndex.a(-109);
+          ArchiveIndex.markActiveKeysConsumed(-109);
           IntrusiveDequeCursor.field_d[1] = 80.0;
           this.field_x = 0;
           IntrusiveDequeCursor.field_d[0] = 0.0;
@@ -250,7 +250,7 @@ final class LevelRun {
           }
           MeshVertexNormal.field_d = MeshVertexNormal.field_d | this.field_z;
           if (MeshVertexNormal.field_d == 255) {
-            if (!FramedPanelLayer.a(-22426, 0)) {
+            if (!FramedPanelLayer.isGameFeatureEnabled(-22426, 0)) {
               this.awardAchievement(15, (byte) 30, 240);
             } else {
               this.awardAchievement(16, (byte) 11, 239);
@@ -583,9 +583,9 @@ final class LevelRun {
             if (null != var5 &&
               31 == var5.field_r) {
               var6 = var5.getObjectModel(-2).field_k;
-              LoginCredentialKind.a(var6.field_f, 4, param1);
-              LoginCredentialKind.a(var6.field_s, 4, param1);
-              LoginCredentialKind.a(var6.field_l, 4, param1);
+              LoginCredentialKind.recolorLevelObjectPalette(var6.field_f, 4, param1);
+              LoginCredentialKind.recolorLevelObjectPalette(var6.field_s, 4, param1);
+              LoginCredentialKind.recolorLevelObjectPalette(var6.field_l, 4, param1);
               return;
             }
             var4++;
@@ -1118,7 +1118,7 @@ final class LevelRun {
         var23 = null;
         var21 = Torquing.field_u;
         try {
-          if (!ContactImpulseSolver.a(110) &&
+          if (!ContactImpulseSolver.isMusicPlayerActive(110) &&
             !this.field_J) {
             NanoFrameTimer.replaceActiveMusicPlayer(ResourceArchive.field_k[this.field_q], false, 124);
           }

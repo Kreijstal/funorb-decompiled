@@ -8,7 +8,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     static int field_D;
     static int field_G;
 
-    final static void a(int param0, int param1, TooltipPanel[] param2, byte param3) {
+    final static void addVerticalSpaceToLastPanel(int param0, int param1, TooltipPanel[] param2, byte param3) {
         TooltipPanel var4 = null;
         try {
           if (param3 != -58) {
@@ -134,7 +134,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return null;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void addOffsetScrollingCircleCluster(byte param0, int param1) {
         int var2 = -73 % ((33 - param0) / 38);
         FrameTimingSupport.addScrollingCircleCluster(true, param1, false);
     }

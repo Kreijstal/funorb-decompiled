@@ -206,7 +206,7 @@ final class NormalMapTextureOperation extends TextureOperation {
             TrackerModuleArchiveAccess.closeAccountSocket(true);
             return;
           }
-          ArchiveClientState.reportClientError("LR1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
+          ArchiveClientState.reportClientError("LR1: " + ArchiveSource.formatInboundPacketDiagnostics(-1), (Throwable) null, -9958);
           TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

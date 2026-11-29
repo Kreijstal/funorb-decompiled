@@ -27,7 +27,7 @@ abstract class ScaledVectorShape {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            GameApplet.a(var1, -2933);
+            GameApplet.writeReadyReflectionCheckReplies(var1, -2933);
             OutgoingPacketState.field_d.backpatchByteLength((byte) 48, -var2 + var1.position);
           }
           return;

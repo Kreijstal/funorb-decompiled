@@ -66,7 +66,7 @@ final class LevelPhysicsIntegrator {
             VectorMath3D.addScaledVector(RangeRemapTextureOperation.field_z, param0, AccountNameNormalizer.field_b, var21);
             break;
           }
-          DraggableWidgetContainer.a((byte) -56, param2, param9, param7);
+          DraggableWidgetContainer.updateMotionLoopingSound((byte) -56, param2, param9, param7);
           IsaacPacketBuffer.clampAngularSpeed(3, var21);
           stackIn_12_0 = var16;
           return stackIn_12_0;

@@ -7,7 +7,7 @@ final class TextLineMetrics {
     int field_a;
     static int field_d;
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7, int param8) {
+    final static void configureMembershipPriceBadge(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7, int param8) {
         try {
           LevelObject.field_n = param8;
           WidgetContainer.field_x = param4;
@@ -28,7 +28,7 @@ final class TextLineMetrics {
     final int getRightX(byte param0) {
         int stackIn_7_0 = 0;
         if (param0 <= 28) {
-          TextLineMetrics.a((Sprite) null, -4, -74, -59, 77, 61, 43, true, -81);
+          TextLineMetrics.configureMembershipPriceBadge((Sprite) null, -4, -74, -59, 77, 61, 43, true, -81);
         }
         if (null != this.field_b &&
           this.field_b.length != 0) {

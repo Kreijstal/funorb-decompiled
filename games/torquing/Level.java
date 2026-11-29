@@ -595,7 +595,7 @@ final class Level {
           var15 = (var10 >> 3) + ((15 & var8) << 9) + (var9 << 3);
           var16 = (var11 >> 4) + (var10 << 2 & 28);
           var17 = var12 + (960 & var11 << 6);
-          this.field_q[var3Lifetime2] = ArchiveContainerSupport.a(var13, var16, var17, (byte) 83, var15, var14);
+          this.field_q[var3Lifetime2] = ArchiveContainerSupport.createLevelObject(var13, var16, var17, (byte) 83, var15, var14);
           if (var16 != 7 &&
             var16 != 0 &&
             var16 != 3 && (var16 < 25 ||

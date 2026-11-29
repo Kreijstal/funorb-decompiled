@@ -69,7 +69,7 @@ final class UrlRequest implements Runnable {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readAccountStatusNotice(byte param0) {
         if (param0 != 60) {
           return;
         }

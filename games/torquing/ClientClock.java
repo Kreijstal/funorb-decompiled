@@ -8,14 +8,14 @@ final class ClientClock {
         LocalizedTextFormatter.field_a = false;
         if (param0 > 28) {
           AccountFlowState.field_c = false;
-          TextureSampleOperation.b(128, -1);
+          TextureSampleOperation.setPendingAccountAction(128, -1);
           Model.field_o = MonochromeRowCache.field_h;
           RankingRequestQueue.field_a = MonochromeRowCache.field_h;
           return;
         }
         field_a = (String) null;
         AccountFlowState.field_c = false;
-        TextureSampleOperation.b(128, -1);
+        TextureSampleOperation.setPendingAccountAction(128, -1);
         Model.field_o = MonochromeRowCache.field_h;
         RankingRequestQueue.field_a = MonochromeRowCache.field_h;
     }

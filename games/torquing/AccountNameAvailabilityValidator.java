@@ -307,7 +307,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var6.unlink(0);
             return;
           }
-          ArchiveClientState.reportClientError("HS1: " + ArchiveSource.a(-1), (Throwable) null, param0 ^ 20837);
+          ArchiveClientState.reportClientError("HS1: " + ArchiveSource.formatInboundPacketDiagnostics(-1), (Throwable) null, param0 ^ 20837);
           TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

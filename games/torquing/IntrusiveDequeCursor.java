@@ -336,13 +336,13 @@ final class IntrusiveDequeCursor {
         return param1 & 255;
     }
 
-    final static void a(boolean param0, boolean param1, boolean param2) {
+    final static void drawAccountOverlay(boolean param0, boolean param1, boolean param2) {
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_d, 0, 192);
         } else {
           SoftwareRasterizer.clearRaster();
         }
-        DirectByteStorage.a(param1, -127);
+        DirectByteStorage.drawAccountDialogLayers(param1, -127);
         if (!param0) {
           field_d = (double[]) null;
         }

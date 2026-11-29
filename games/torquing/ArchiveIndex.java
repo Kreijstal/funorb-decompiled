@@ -90,7 +90,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(int param0) {
+    final static void markActiveKeysConsumed(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

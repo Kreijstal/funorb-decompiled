@@ -73,7 +73,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         }
     }
 
-    final static long h(byte param0) {
+    final static long getAccountRequestElapsedMillis(byte param0) {
         if (param0 != -76) {
           return -86L;
         }
@@ -198,14 +198,14 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void writeEmptyGameServiceRequest(int param0, int param1) {
         IsaacPacketBuffer var2 = OutgoingPacketState.field_d;
         var2.writeCipheredOpcode(87, param1);
         var2.writeByte(90, 1);
         var2.writeByte(90, param0);
     }
 
-    final static void d(int param0) {
+    final static void buildHelpPages(int param0) {
         int var23 = 0;
         int var26 = 0;
         TooltipPanel[] var1 = null;
@@ -277,7 +277,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
           var7 = SoftwareRasterizer.field_d;
           var29 = NineSliceSpriteSupport.appendTooltipEntry((byte) -101, var28, var4, ClientMusicState.field_a);
           var1 = var29;
-          ModalDialogHost.a(1, 0, var29, (byte) -58);
+          ModalDialogHost.addVerticalSpaceToLastPanel(1, 0, var29, (byte) -58);
           if (param0 != -1339942685) {
             field_B = (String) null;
           }
@@ -287,12 +287,12 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
           var31[0].addFlexibleVerticalSpace((byte) 101, 1);
           var32 = NineSliceSpriteSupport.appendTooltipEntry((byte) 125, var31, var4, IntrusiveNode.field_i);
           var1Lifetime1 = var32;
-          ModalDialogHost.a(1, 0, var32, (byte) -58);
+          ModalDialogHost.addVerticalSpaceToLastPanel(1, 0, var32, (byte) -58);
           var1Lifetime1[-1 + var32.length].justifyPanelContents(0);
           var1Lifetime1[var32.length - 1].finishPanelLayout(102);
           var33 = NineSliceSpriteSupport.appendTooltipEntry((byte) -122, var32, var4, DebouncedFieldValidator.field_c);
           var1Lifetime2 = var33;
-          ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var33, (byte) -58);
+          ModalDialogHost.addVerticalSpaceToLastPanel(0, MeshVertexNormal.field_c.field_x, var33, (byte) -58);
           FullscreenNoticeType.field_e = new Sprite[ViewportSizingController.field_n.length];
           TriangleRasterizer.field_g = 30;
           var34 = var2;
@@ -358,13 +358,13 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
               }
               var38 = NineSliceSpriteSupport.appendTooltipEntry((byte) 111, var1Lifetime2, var16_ref_t, ViewportSizingController.field_n[var10]);
               var1Lifetime2 = var38;
-              ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var38, (byte) -58);
+              ModalDialogHost.addVerticalSpaceToLastPanel(0, MeshVertexNormal.field_c.field_x, var38, (byte) -58);
             }
           }
           var1Lifetime2[-1 + var1Lifetime2.length].finishPanelLayout(param0 ^ -1339942758);
           var39 = NineSliceSpriteSupport.appendTooltipEntry((byte) -110, var1Lifetime2, var4, NameSuggestionsPanel.field_G);
           var1Lifetime3 = var39;
-          ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var39, (byte) -58);
+          ModalDialogHost.addVerticalSpaceToLastPanel(0, MeshVertexNormal.field_c.field_x, var39, (byte) -58);
           var40 = new Model(new MeshGeometry(8, 2, 2));
           var40.field_q = new MeshRenderCache(2);
           var40.field_l.findOrAddVertex(-60, -60, 0);
@@ -407,7 +407,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             var11.renderScene(new int[]{0, 0, -1024, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535});
             var41 = NineSliceSpriteSupport.appendTooltipEntry((byte) 120, var1Lifetime3, var15, ClientException.field_d[var3[var14Lifetime2]]);
             var1Lifetime3 = var41;
-            ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var41, (byte) -58);
+            ModalDialogHost.addVerticalSpaceToLastPanel(0, MeshVertexNormal.field_c.field_x, var41, (byte) -58);
           }
           var1Lifetime3[var1Lifetime3.length - 1].justifyPanelContents(0);
           TorquingTextResources.field_b = var1Lifetime3;

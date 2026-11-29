@@ -189,7 +189,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(int param0) {
+    final static void readGameServiceResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -241,7 +241,7 @@ final class PasswordValidator extends TextFieldValidator {
               }
               var4_ref_ni.unlink(0);
             } else {
-              ArchiveClientState.reportClientError("A1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
+              ArchiveClientState.reportClientError("A1: " + ArchiveSource.formatInboundPacketDiagnostics(-1), (Throwable) null, -9958);
               TrackerModuleArchiveAccess.closeAccountSocket(true);
             }
           }

@@ -112,7 +112,7 @@ final class WidgetTheme {
           }
           var5[4] = (Sprite) ((Object) var19);
           var4.createStyleForState(4, 4).setDrawBeforeApplying(-86, true).setFrameSprites(-2, var5);
-          var4.createStyleForState(5, 4).setFrameSprites(-2, MouseInputHandler.a(65793, 0, 0, 0, (byte) 82)).setDrawBeforeApplying(-121, true).setTextColor((byte) 126, -1);
+          var4.createStyleForState(5, 4).setFrameSprites(-2, MouseInputHandler.createOnePixelBorderNineSlice(65793, 0, 0, 0, (byte) 82)).setDrawBeforeApplying(-121, true).setTextColor((byte) 126, -1);
           this.field_k = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_f = 0;

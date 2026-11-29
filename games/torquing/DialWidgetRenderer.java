@@ -154,7 +154,7 @@ final class DialWidgetRenderer implements WidgetRenderer {
               return;
             }
             if (var2 != 4) {
-              ArchiveClientState.reportClientError("F1: " + ArchiveSource.a(-1), (Throwable) null, param0 - 10081);
+              ArchiveClientState.reportClientError("F1: " + ArchiveSource.formatInboundPacketDiagnostics(-1), (Throwable) null, param0 - 10081);
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
@@ -198,7 +198,7 @@ final class DialWidgetRenderer implements WidgetRenderer {
           var6_ref.unlink(param0 - 123);
           var7_ref = (ContactRosterEntry) (SpriteState.field_x.beginBackward(0));
           while (null != var7_ref) {
-            if (FrameTimer.a((byte) 75, var6_ref, var7_ref)) {
+            if (FrameTimer.sortsAfterContact((byte) 75, var6_ref, var7_ref)) {
               var7_ref = (ContactRosterEntry) (SpriteState.field_x.nextBackward(-24059));
               if (var8 == 0) {
                 continue;

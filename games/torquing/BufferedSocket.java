@@ -210,7 +210,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void c(int param0) {
+    final static void initializeIntroTransitionPositions(int param0) {
         if (IntroAnimationState.field_b) {
           return;
         }
@@ -254,7 +254,7 @@ final class BufferedSocket implements Runnable {
           }
           try {
             if (param1 != 0) {
-              BufferedSocket.c(-9);
+              BufferedSocket.initializeIntroTransitionPositions(-9);
             }
             var2_int = CrossedWaveMaskTextureOperation.field_E.availableBytes(-85);
             if (var2_int > 0) {
@@ -273,7 +273,7 @@ final class BufferedSocket implements Runnable {
             if (var2_int < 0) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
             } else {
-              if (TiledSpriteTextureOperation.h((byte) -76) <= 30000L) {
+              if (TiledSpriteTextureOperation.getAccountRequestElapsedMillis((byte) -76) <= 30000L) {
                 return false;
               }
               TrackerModuleArchiveAccess.closeAccountSocket(true);

@@ -15,12 +15,12 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
     private short[] field_x;
     static int field_w;
 
-    final static void a(int param0, String param1, Sprite param2) {
+    final static void configureMembershipBenefitsBackground(int param0, String param1, Sprite param2) {
         try {
           AccountNameNormalizer.field_a = param1;
           if (param0 >= -43) {
             Sprite var4 = (Sprite) null;
-            PerlinNoiseTextureOperation.a(87, (String) null, (Sprite) null);
+            PerlinNoiseTextureOperation.configureMembershipBenefitsBackground(87, (String) null, (Sprite) null);
           }
           DropTargetWidgetContainer.field_D = param2;
         } catch (RuntimeException runtimeException) {

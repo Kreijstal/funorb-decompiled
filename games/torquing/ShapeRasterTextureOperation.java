@@ -7,17 +7,17 @@ final class ShapeRasterTextureOperation extends TextureOperation {
     private ScaledVectorShape[] field_v;
     static String field_u;
 
-    final static void b(int param0) {
+    final static void showFullscreenFocusWarningIfMenuOpen(int param0) {
         if (!MenuBackdropState.isMenuOverlayVisible(160)) {
           return;
         }
         if (param0 != -23658) {
           field_u = (String) null;
         }
-        ColorCacheRow.a(4, false, (byte) -53);
+        ColorCacheRow.showMenuOverlayPage(4, false, (byte) -53);
     }
 
-    final static boolean h(byte param0) {
+    final static boolean isSessionStartupGateOpen(byte param0) {
         if (param0 < 51) {
           return true;
         }

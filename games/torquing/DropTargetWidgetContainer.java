@@ -78,7 +78,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(int param0) {
+    final static int getVisibleLevelHoverIndex(int param0) {
         if (param0 != 0) {
           return -110;
         }
@@ -131,7 +131,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           }
           var2 = GameServiceRequestQueue.field_a.beginBackward(0);
           while (var2 != null) {
-            TiledSpriteTextureOperation.b(0, param1);
+            TiledSpriteTextureOperation.writeEmptyGameServiceRequest(0, param1);
             var2 = GameServiceRequestQueue.field_a.nextBackward(-24059);
           }
           return;

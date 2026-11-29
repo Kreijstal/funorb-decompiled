@@ -236,7 +236,7 @@ class InheritedWidgetStyle extends LevelProgressRequestState {
 
     final static void drawMenuOverlayBackdrop(byte param0) {
         int var1 = MenuScreenState.getMenuContentWidth(-14225);
-        int var2 = HashNoiseTextureOperation.g((byte) 124);
+        int var2 = HashNoiseTextureOperation.getOverlayContentHeight((byte) 124);
         if (param0 < 14) {
           InheritedWidgetStyle.clearStaticReferences(-77);
         }

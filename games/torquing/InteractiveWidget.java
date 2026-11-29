@@ -167,7 +167,7 @@ class InteractiveWidget extends UiWidget {
           LoginCredentialKind.beginReconnectLogin(114);
           CachedTextureProvider.field_i = 11;
         } else {
-          if (!ShapeRasterTextureOperation.h((byte) 124)) {
+          if (!ShapeRasterTextureOperation.isSessionStartupGateOpen((byte) 124)) {
             LoginCredentialKind.beginReconnectLogin(114);
             CachedTextureProvider.field_i = 11;
           }

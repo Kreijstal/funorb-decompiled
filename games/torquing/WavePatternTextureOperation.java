@@ -152,7 +152,7 @@ final class WavePatternTextureOperation extends TextureOperation {
         this.field_v = 0;
     }
 
-    final static ResourceArchive a(boolean param0, int param1, byte param2, int param3, boolean param4) {
+    final static ResourceArchive openClientResourceArchive(boolean param0, int param1, byte param2, int param3, boolean param4) {
         if (param2 > -62) {
           return (ResourceArchive) null;
         }

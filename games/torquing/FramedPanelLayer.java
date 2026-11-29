@@ -28,7 +28,7 @@ final class FramedPanelLayer extends MenuLayer {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isGameFeatureEnabled(int param0, int param1) {
         if (param1 != -1) {
           if (param0 != -22426) {
             FramedPanelLayer.clearStaticReferences(-53);

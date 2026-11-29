@@ -13,11 +13,11 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static int field_J;
     private int field_D;
 
-    final static void a(int param0) {
+    final static void requestLoginPanelAction(int param0) {
         if (param0 != 2) {
           return;
         }
-        TextureSampleOperation.b(128, 17);
+        TextureSampleOperation.setPendingAccountAction(128, 17);
     }
 
     final void updatePointer(int param0, UiWidget param1, int param2, int param3) {
@@ -179,7 +179,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, boolean param1, double[] param2, double param3) {
+    final static void updateMotionLoopingSound(byte param0, boolean param1, double[] param2, double param3) {
         int var7 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;

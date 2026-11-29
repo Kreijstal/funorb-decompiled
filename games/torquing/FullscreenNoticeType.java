@@ -20,7 +20,7 @@ final class FullscreenNoticeType {
         field_c = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean refreshReconnectDeadlineAndCheckStage(int param0) {
         TorquingTextResources.field_c = true;
         DualLinkNode.field_k = 15000L + ClientClock.correctedCurrentTimeMillis(-1);
         if (param0 == 64) {

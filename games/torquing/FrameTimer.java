@@ -23,7 +23,7 @@ abstract class FrameTimer {
 
     abstract void resetTiming(int param0);
 
-    final static boolean a(byte param0, ContactRosterEntry param1, ContactRosterEntry param2) {
+    final static boolean sortsAfterContact(byte param0, ContactRosterEntry param1, ContactRosterEntry param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_18_0 = null;

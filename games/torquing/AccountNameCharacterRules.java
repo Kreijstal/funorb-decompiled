@@ -52,7 +52,7 @@ final class AccountNameCharacterRules {
           if (param0 < 0) {
             AccountNameCharacterRules.pollLoadingDialogInput((byte) 101);
           }
-          if (ResizableModalDialog.l(169)) {
+          if (ResizableModalDialog.hasOpenFullscreenNotice(169)) {
             InheritedWidgetStyle.field_G.processPointerInput(true, FrameTimer.field_e, FrameTimingSupport.field_a, false);
             InheritedWidgetStyle.field_G.advanceDialogs((byte) -107);
             while (NanoFrameTimer.pollKeyEvent((byte) -13)) {

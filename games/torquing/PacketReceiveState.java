@@ -5,8 +5,8 @@ abstract class PacketReceiveState {
     static int field_a;
     static int field_b;
 
-    final static void a(boolean param0, int param1) {
-        IntrusiveDequeCursor.a(true, true, param0);
+    final static void drawReconnectAccountOverlay(boolean param0, int param1) {
+        IntrusiveDequeCursor.drawAccountOverlay(true, true, param0);
         if (param1 != -25564) {
           field_b = -29;
         }

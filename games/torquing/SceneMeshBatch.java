@@ -430,7 +430,7 @@ final class SceneMeshBatch {
         int var19;
         int var17Lifetime1;
         int var17Lifetime2;
-        stackIn_3_0 = (!FramedPanelLayer.a(-22426, 0)) ? 16711935 : 16744448;
+        stackIn_3_0 = (!FramedPanelLayer.isGameFeatureEnabled(-22426, 0)) ? 16711935 : 16744448;
         var13 = stackIn_3_0;
         for (var14 = -param10; var14 < 0; var14++) {
           for (var15 = -param9; var15 < 0; var15++) {

@@ -146,7 +146,7 @@ final class RotationQuaternion {
             if (0 >= incrementValue$1) {
               return;
             }
-            ImageProducerRasterBuffer.b((byte) 88);
+            ImageProducerRasterBuffer.addDefaultScrollingCircleCluster((byte) 88);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

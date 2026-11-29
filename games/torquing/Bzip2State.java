@@ -69,7 +69,7 @@ final class Bzip2State {
         }
     }
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(boolean param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;

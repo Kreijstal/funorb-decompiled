@@ -171,7 +171,7 @@ final class AchievementStateRequest extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean canUseAdaptiveCanvasSize(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 > -90) {
           field_l = (IndexedSprite) null;

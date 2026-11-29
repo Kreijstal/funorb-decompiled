@@ -20,11 +20,11 @@ abstract class LevelEntity {
         if (param0 != 90) {
           field_b = (IntrusiveDeque) null;
           ValidatedTextField.showLoadingProgressDialog((byte) -34);
-          TextureSampleOperation.b(128, 4);
+          TextureSampleOperation.setPendingAccountAction(128, 4);
           return;
         }
         ValidatedTextField.showLoadingProgressDialog((byte) -34);
-        TextureSampleOperation.b(128, 4);
+        TextureSampleOperation.setPendingAccountAction(128, 4);
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {

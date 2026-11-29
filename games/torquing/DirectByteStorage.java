@@ -76,7 +76,7 @@ final class DirectByteStorage extends ByteStorage {
     DirectByteStorage() {
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawAccountDialogLayers(boolean param0, int param1) {
         DialogHostState.field_a.drawAllLayers(0, 0, (byte) 113);
         if (param1 <= -85) {
           return;

@@ -10,7 +10,7 @@ final class ColorCacheRow extends IntrusiveNode {
     static int field_j;
     static String field_l;
 
-    final static void a(int param0, boolean param1, byte param2) {
+    final static void showMenuOverlayPage(int param0, boolean param1, byte param2) {
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
         String[] stackIn_40_0 = null;
@@ -533,12 +533,12 @@ final class ColorCacheRow extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void queueContinueWithoutAccountAction(byte param0) {
         if (param0 > -101) {
           String var2 = (String) null;
           ColorCacheRow.validateEmailLocalPart((String) null, (byte) 100);
         }
-        TextureSampleOperation.b(128, 4);
+        TextureSampleOperation.setPendingAccountAction(128, 4);
     }
 
     final static String formatCookieExpiryDate(long param0, int param1) {

@@ -7,7 +7,7 @@ final class IndexedSpriteFactory {
 
     public static void clearPasswordHelpText(int param0) {
         if (param0 != 0) {
-          IndexedSpriteFactory.a(93, (byte) 89);
+          IndexedSpriteFactory.requireSupportedTickRate(93, (byte) 89);
           field_a = null;
           return;
         }
@@ -23,7 +23,7 @@ final class IndexedSpriteFactory {
         return (IndexedSprite) null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void requireSupportedTickRate(int param0, byte param1) {
         if (param1 < 9) {
           field_a = (String) null;
           if (param0 == 50) {

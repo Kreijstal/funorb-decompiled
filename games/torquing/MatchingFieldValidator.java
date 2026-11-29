@@ -107,7 +107,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(BitmapFont param0, int param1, BitmapFont param2, int param3) {
+    final static void configureMenuOverlayFonts(BitmapFont param0, int param1, BitmapFont param2, int param3) {
         try {
           if (param3 < 13) {
             MatchingFieldValidator.clearStaticReferences((byte) 48);
@@ -115,7 +115,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           ProgressDialog.field_Q = param2;
           ArchiveSourceManager.field_e = param0;
           ColorCacheRow.field_j = param1;
-          LogoIntroResources.a(-67, SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_d / 2);
+          LogoIntroResources.setMenuOverlayCenter(-67, SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_d / 2);
           FlipTextureOperation.configureMenuOptionDimensions(param2.field_s, -108, param0.field_s, param0.field_t + param0.field_s, param2.field_t + param2.field_s);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "um.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

@@ -41,7 +41,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowIconified(java.awt.event.WindowEvent param0) {
     }
 
-    final static void a(IsaacPacketBuffer param0, int param1) {
+    final static void writeReadyReflectionCheckReplies(IsaacPacketBuffer param0, int param1) {
         try {
           int stackIn_95_0 = 0;
           RuntimeException stackIn_100_0 = null;
@@ -406,7 +406,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowDeiconified(java.awt.event.WindowEvent param0) {
     }
 
-    final synchronized void a(boolean param0) {
+    final synchronized void rebuildGameCanvas(boolean param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -636,7 +636,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 RandomLineTextureOperation.recordMaximumHeapMegabytes(36);
-                this.a(false);
+                this.rebuildGameCanvas(false);
                 ClientRasterState.field_b = ArchiveIndex.createComponentRasterBuffer(0, MouseInputHandler.field_a, ProceduralTextureArchive.field_d, (java.awt.Component) ((Object) QuickChatParameterKind.field_d));
                 this.initializeGame(-593);
                 IsaacPacketBuffer.field_q = TrackerModule.createNanoFrameTimer(-24858);
@@ -1155,7 +1155,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           var4 = new char[param0];
           if (!param1) {
-            GameApplet.a((IsaacPacketBuffer) null, -7);
+            GameApplet.writeReadyReflectionCheckReplies((IsaacPacketBuffer) null, -7);
           }
           var5 = 0;
           var6 = 0;

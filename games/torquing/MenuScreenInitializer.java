@@ -85,7 +85,7 @@ final class MenuScreenInitializer {
         }
     }
 
-    final static int a(int param0) {
+    final static int getStartupLogoDelayMillis(int param0) {
         if (param0 != 24852) {
           Torquing var2 = (Torquing) null;
           MenuScreenInitializer.initializeMenuScreens((Torquing) null, -37);

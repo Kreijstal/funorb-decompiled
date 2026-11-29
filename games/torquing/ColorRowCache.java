@@ -99,7 +99,7 @@ final class ColorRowCache {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            Bzip2State.a(true, param2);
+            Bzip2State.updateBrowserNavigationLinks(true, param2);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

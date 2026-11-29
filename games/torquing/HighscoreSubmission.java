@@ -135,7 +135,7 @@ final class HighscoreSubmission extends IntrusiveNode {
         if (param0) {
           HighscoreSubmission.isAchievementUnlocked(false, -49);
         }
-        if (!FramedPanelLayer.a(-22426, ViewportSizingController.field_w[param1])) {
+        if (!FramedPanelLayer.isGameFeatureEnabled(-22426, ViewportSizingController.field_w[param1])) {
           return false;
         }
         return true;

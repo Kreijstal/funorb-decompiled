@@ -150,7 +150,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 var11_ref_String = "";
               }
               OutgoingPacketState.field_d.writeString((byte) 4, var11_ref_String);
-              CheckboxWidget.a(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              CheckboxWidget.writeEncryptedLoginPayload(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
               OutgoingPacketState.field_d.backpatchShortLength(-var10 + OutgoingPacketState.field_d.position, param2 + 400395746);
             } else {
               ContactImpulseSolver.field_c.position = 0;
@@ -173,7 +173,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               OutgoingPacketState.field_d.writeByte(90, 16);
               OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 1;
               var9 = OutgoingPacketState.field_d.position;
-              CheckboxWidget.a(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              CheckboxWidget.writeEncryptedLoginPayload(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
               OutgoingPacketState.field_d.backpatchByteLength((byte) 48, -var9 + OutgoingPacketState.field_d.position);
             }
             DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -118, -1);
@@ -245,7 +245,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           if (CrossedWaveMaskTextureOperation.field_E == null) {
             if (TrackerModule.field_J) {
-              if (TiledSpriteTextureOperation.h((byte) -76) > 30000L) {
+              if (TiledSpriteTextureOperation.getAccountRequestElapsedMillis((byte) -76) > 30000L) {
                 ColorToGrayscaleTextureOperation.field_u = IntrusiveNodeHashTable.field_h;
               } else {
                 ColorToGrayscaleTextureOperation.field_u = GrowableIntArray.field_e;

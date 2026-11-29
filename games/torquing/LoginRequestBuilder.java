@@ -25,7 +25,7 @@ final class LoginRequestBuilder {
           ContactImpulseSolver.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[1]);
           ContactImpulseSolver.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[2]);
           ContactImpulseSolver.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[3]);
-          ClientException.a(ContactImpulseSolver.field_c, 24);
+          ClientException.appendCachedClientSeed(ContactImpulseSolver.field_c, 24);
           ContactImpulseSolver.field_c.writeShort(param1, 103);
           param0.writeToLoginBuffer(ContactImpulseSolver.field_c, (byte) -71);
           OutgoingPacketState.field_d.position = 0;
@@ -37,7 +37,7 @@ final class LoginRequestBuilder {
           OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 2;
           var5_int = OutgoingPacketState.field_d.position;
           if (param3 <= 6) {
-            LoginRequestBuilder.a((byte) 2);
+            LoginRequestBuilder.setAccountFormAppletMarker((byte) 2);
           }
           OutgoingPacketState.field_d.writeInt((byte) 60, PerlinNoiseTextureOperation.field_w);
           OutgoingPacketState.field_d.writeLong(78, MouseInputHandler.field_f);
@@ -63,7 +63,7 @@ final class LoginRequestBuilder {
           if (null != NormalMapTextureOperation.field_u) {
             OutgoingPacketState.field_d.writePrefixedString(NormalMapTextureOperation.field_u, (byte) -72);
           }
-          CheckboxWidget.a(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+          CheckboxWidget.writeEncryptedLoginPayload(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
           OutgoingPacketState.field_d.backpatchShortLength(OutgoingPacketState.field_d.position - var5_int, 400369768);
           DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -95, -1);
           return;
@@ -81,10 +81,10 @@ final class LoginRequestBuilder {
         }
     }
 
-    final static void a(byte param0) {
+    final static void setAccountFormAppletMarker(byte param0) {
         ContactRosterEntry.setAppletStartupMarker(AppletContextSupport.getCurrentApplet(9), (byte) -50);
         if (param0 != 57) {
-          LoginRequestBuilder.a((byte) -1);
+          LoginRequestBuilder.setAccountFormAppletMarker((byte) -1);
         }
     }
 

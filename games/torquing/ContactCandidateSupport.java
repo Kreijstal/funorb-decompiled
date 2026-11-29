@@ -26,7 +26,7 @@ final class ContactCandidateSupport {
               JavaScriptBridge.evaluate("document.cookie=\"" + var5 + "\"", 27476, param2);
             } catch (Throwable throwable) {
             }
-            Bzip2State.a(param1, param2);
+            Bzip2State.updateBrowserNavigationLinks(param1, param2);
           } catch (RuntimeException runtimeException) {
             throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ol.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

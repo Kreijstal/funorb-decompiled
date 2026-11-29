@@ -63,7 +63,7 @@ abstract class FullscreenOverlayInput {
             var4 = ClientClock.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
-              ColorCacheRow.a(5, true, (byte) -115);
+              ColorCacheRow.showMenuOverlayPage(5, true, (byte) -115);
               var3 = 2;
             }
           }

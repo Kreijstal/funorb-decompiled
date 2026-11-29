@@ -93,7 +93,7 @@ final class VoronoiTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(double param0, double[] param1, int param2, double param3, boolean param4) {
+    final static void playTrackContactSounds(double param0, double[] param1, int param2, double param3, boolean param4) {
         boolean stackIn_16_0 = false;
         PcmSample[] stackIn_16_1 = null;
         int stackIn_17_2 = 0;

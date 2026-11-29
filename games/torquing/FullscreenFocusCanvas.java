@@ -12,7 +12,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4) {
+    final static void drawVolumeSliderTrack(int param0, byte param1, int param2, int param3, int param4) {
         SoftwareRasterizer.drawHorizontalLine(5 + param0, 7 + param3, 157, param4);
         SoftwareRasterizer.drawHorizontalLine(162 + param0, 8 + param3, 2, param4);
         SoftwareRasterizer.drawVerticalLine(param0 + 163, 9 + param3, 2, param4);
@@ -87,9 +87,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     FullscreenFocusCanvas() {
     }
 
-    final static void a(boolean param0) {
+    final static void onReconnectStarted(boolean param0) {
         if (param0) {
-          FullscreenFocusCanvas.a(false);
+          FullscreenFocusCanvas.onReconnectStarted(false);
         }
     }
 

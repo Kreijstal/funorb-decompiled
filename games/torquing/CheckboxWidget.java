@@ -41,7 +41,7 @@ final class CheckboxWidget extends InteractiveWidget {
           }
           if (param1 != 256) {
             var10 = (java.math.BigInteger) null;
-            CheckboxWidget.a((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -16);
+            CheckboxWidget.writeEncryptedLoginPayload((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -16);
           }
           var17 = new int[256];
           var12 = var17;
@@ -103,17 +103,17 @@ final class CheckboxWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0) {
+    final static void adjustHelpMenuRowHeight(byte param0) {
         if (param0 >= -81) {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
-          CheckboxWidget.a((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -34);
+          CheckboxWidget.writeEncryptedLoginPayload((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -34);
         }
         if (ImageProducerRasterBuffer.field_i == 3) {
           IntroAndMenuResources.field_c[4] = IntroAndMenuResources.field_c[4] - 5;
         }
     }
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, PacketBuffer param2, java.math.BigInteger param3, int param4) {
+    final static void writeEncryptedLoginPayload(PacketBuffer param0, java.math.BigInteger param1, PacketBuffer param2, java.math.BigInteger param3, int param4) {
         try {
           if (param4 != -4) {
             CheckboxWidget.clearDeclaredStaticReferences(-30);

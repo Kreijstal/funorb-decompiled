@@ -37,7 +37,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (MeshFaceNormal.field_b == param1) {
               this.height = this.height + 10;
               var3 = AlternateUsernameLoginCredentials.field_j;
-              if (AchievementStateRequest.a(-116)) {
+              if (AchievementStateRequest.canUseAdaptiveCanvasSize(-116)) {
                 this.height = this.height + 20;
                 var3 = ThresholdTextureOperation.field_v;
               }

@@ -113,7 +113,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           WidgetVisualStyle.field_b = MouseInputHandler.field_d;
-          NodeHashTableIterator.a(this.getTooltipText(0), -1);
+          NodeHashTableIterator.updateTooltipState(this.getTooltipText(0), -1);
           stackIn_46_0 = param0;
           return stackIn_46_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -261,7 +261,7 @@ class UiWidget extends IntrusiveNode {
                 if (1 == CombineTextureOperation.field_t[var16_int]) {
                   var15Lifetime1++;
                 }
-                VoronoiTextureOperation.a(SpriteBase.field_f[var16_int][4], param7, CombineTextureOperation.field_t[var16_int], var17, false);
+                VoronoiTextureOperation.playTrackContactSounds(SpriteBase.field_f[var16_int][4], param7, CombineTextureOperation.field_t[var16_int], var17, false);
               }
               var16_int++;
               continue;
@@ -680,7 +680,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static SocketConnector a(boolean param0, int param1, String param2) {
+    final static SocketConnector createProxySocketConnector(boolean param0, int param1, String param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_4_0 = null;
@@ -690,7 +690,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            UiWidget.a(true, -41, (String) null);
+            UiWidget.createProxySocketConnector(true, -41, (String) null);
           }
           var3 = new ProxySocketConnector();
           ((SocketConnector) ((Object) var3)).host = param2;

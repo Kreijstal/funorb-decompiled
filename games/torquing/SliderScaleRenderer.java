@@ -17,7 +17,7 @@ final class SliderScaleRenderer implements WidgetRenderer {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 < 104) {
-          SliderScaleRenderer.a(43);
+          SliderScaleRenderer.resetGameFeatureFlags(43);
           field_a = null;
           return;
         }
@@ -112,7 +112,7 @@ final class SliderScaleRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetGameFeatureFlags(int param0) {
         ShapeLineRasterizer.field_c = 0;
         if (param0 > -3) {
           field_j = 64;

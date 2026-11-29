@@ -105,7 +105,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   this.field_gb = true;
                   var4 = ClippedEllipseRasterizer.field_a;
                 } else {
-                  LoginRequestBuilder.a((byte) 57);
+                  LoginRequestBuilder.setAccountFormAppletMarker((byte) 57);
                   this.field_gb = true;
                   var4 = ClippedEllipseRasterizer.field_a;
                 }

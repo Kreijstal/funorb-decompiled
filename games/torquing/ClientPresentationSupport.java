@@ -226,7 +226,7 @@ final class ClientPresentationSupport {
         RuntimeException var2 = null;
         try {
           if (11 == CachedTextureProvider.field_i) {
-            ChatFilterCounts.a((byte) 105);
+            ChatFilterCounts.onReconnectFrame((byte) 105);
           }
           SocketJs5Transport.updateLoadingProgressDialog(DraggableWidgetContainer.field_E, (byte) -98, MenuScreen.field_g, OutlinedBitmapFontFactory.field_b);
           ChecksummedPayloadRequest.drawRasterToCanvas(param1, 0, 0, 122);

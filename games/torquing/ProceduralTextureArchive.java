@@ -204,7 +204,7 @@ class ProceduralTextureArchive implements ProceduralTextureSource {
         }
     }
 
-    final static void a(int param0, Sprite[] param1, Sprite[] param2, int param3, int param4, int param5, int param6, boolean param7, int param8, int param9, int param10, BitmapFont param11, int param12, int param13, BitmapFont param14) {
+    final static void configureOverlayAndApplyDisplayMode(int param0, Sprite[] param1, Sprite[] param2, int param3, int param4, int param5, int param6, boolean param7, int param8, int param9, int param10, BitmapFont param11, int param12, int param13, BitmapFont param14) {
         Sprite[] var16 = (Sprite[]) null;
         ColorToGrayscaleTextureOperation.configureInterfaceThemeFromSprites(param12, 0, param4, (Sprite[]) null, param13, param1, LevelFileLoadState.field_c, TriangleContactSupport.field_l, param14, param2, param3, param11, param0, 0, param9, param6, param10, 480, TooltipPanel.field_c, param5, 127);
         if (param8 <= 109) {
@@ -238,7 +238,7 @@ class ProceduralTextureArchive implements ProceduralTextureSource {
     public static void clearStaticReferences(byte param0) {
         if (param0 > -63) {
           BitmapFont var2 = (BitmapFont) null;
-          ProceduralTextureArchive.a(102, (Sprite[]) null, (Sprite[]) null, -29, -22, -52, 122, false, 50, -59, -118, (BitmapFont) null, -35, 64, (BitmapFont) null);
+          ProceduralTextureArchive.configureOverlayAndApplyDisplayMode(102, (Sprite[]) null, (Sprite[]) null, -29, -22, -52, 122, false, 50, -59, -118, (BitmapFont) null, -35, 64, (BitmapFont) null);
         }
         field_a = null;
     }

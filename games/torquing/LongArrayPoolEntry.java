@@ -67,7 +67,7 @@ final class LongArrayPoolEntry extends IntrusiveNode {
             ClientPresentationSupport.drawStartupProgressFrame((byte) -99, param0);
             return;
           }
-          IntrusiveDequeCursor.a(true, false, param1);
+          IntrusiveDequeCursor.drawAccountOverlay(true, false, param1);
           ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, param2 - 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -9,9 +9,9 @@ final class HashNoiseTextureOperation extends TextureOperation {
     static String[] field_s;
     static double[] field_t;
 
-    final static int g(byte param0) {
+    final static int getOverlayContentHeight(byte param0) {
         if (param0 <= 108) {
-          HashNoiseTextureOperation.g((byte) 51);
+          HashNoiseTextureOperation.getOverlayContentHeight((byte) 51);
         }
         return LongArrayPoolEntry.field_k;
     }

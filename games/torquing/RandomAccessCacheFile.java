@@ -28,7 +28,7 @@ final class RandomAccessCacheFile {
           this.field_a.write(param3, param2, param0);
           this.field_d = this.field_d + (long)param0;
           if (param1 != 2) {
-            RandomAccessCacheFile.a(-61, 120);
+            RandomAccessCacheFile.pumpAccountDialogInput(-61, 120);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -275,7 +275,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void pumpAccountDialogInput(int param0, int param1) {
         if (param0 != -16513) {
           RandomAccessCacheFile.fillClippedBorderedCircle(28, -38, 8, -108, 43, -40, 73);
         }

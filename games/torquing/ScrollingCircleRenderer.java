@@ -12,7 +12,7 @@ final class ScrollingCircleRenderer {
         int var3 = 0;
         int var4 = Torquing.field_u;
         try {
-          if (FramedPanelLayer.a(-22426, 0)) {
+          if (FramedPanelLayer.isGameFeatureEnabled(-22426, 0)) {
             param0 = 6;
           }
           var2 = (ScrollingCircleCluster) (StandardContentDialog.field_Y.beginBackward(0));

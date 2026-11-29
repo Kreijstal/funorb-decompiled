@@ -243,20 +243,20 @@ final class MenuScreen {
             stackIn_19_0 = MenuBackdropState.field_c;
           }
           var14 = stackIn_19_0;
-          FullscreenFocusCanvas.a(var13 + 3, (byte) -128, 14145495, 5 + param1, 14145495);
-          SpriteState.a(param1 + 5, 14145495, 126, var13 + 3 + var14, 14145495);
-          FullscreenFocusCanvas.a(var13 + 2, (byte) -126, 8947848, 4 + param1, 8947848);
-          SpriteState.a(param1 + 4, 8947848, 126, var14 + 2 + var13, 8947848);
-          FullscreenFocusCanvas.a(var13 + 1, (byte) -128, 6710886, 3 + param1, 6710886);
-          SpriteState.a(3 + param1, 6710886, param3 ^ 36, var13 + 1 + var14, 6710886);
+          FullscreenFocusCanvas.drawVolumeSliderTrack(var13 + 3, (byte) -128, 14145495, 5 + param1, 14145495);
+          SpriteState.drawVolumeSliderThumb(param1 + 5, 14145495, 126, var13 + 3 + var14, 14145495);
+          FullscreenFocusCanvas.drawVolumeSliderTrack(var13 + 2, (byte) -126, 8947848, 4 + param1, 8947848);
+          SpriteState.drawVolumeSliderThumb(param1 + 4, 8947848, 126, var14 + 2 + var13, 8947848);
+          FullscreenFocusCanvas.drawVolumeSliderTrack(var13 + 1, (byte) -128, 6710886, 3 + param1, 6710886);
+          SpriteState.drawVolumeSliderThumb(3 + param1, 6710886, param3 ^ 36, var13 + 1 + var14, 6710886);
           if (!param0) {
             stackIn_22_0 = FullscreenStatusDialog.field_Q.field_O[1][1];
           } else {
             stackIn_22_0 = FullscreenStatusDialog.field_Q.field_O[9][1];
           }
           var15 = stackIn_22_0;
-          FullscreenFocusCanvas.a(var13, (byte) -125, var15, param1 + 2, 0);
-          SpriteState.a(2 + param1, var15, 126, var13 + var14, 0);
+          FullscreenFocusCanvas.drawVolumeSliderTrack(var13, (byte) -125, var15, param1 + 2, 0);
+          SpriteState.drawVolumeSliderThumb(2 + param1, var15, 126, var13 + var14, 0);
           decompiledFrameRemainder2 = (var22 != 0);
         }
         if ((decompiledFrameRemainder2) &&
@@ -1168,7 +1168,7 @@ final class MenuScreen {
                 stackIn_81_0 = -1;
                 stackIn_81_1 = var3;
               }
-              HighscorePlayerNameEntry.a(stackIn_81_0, stackIn_81_1);
+              HighscorePlayerNameEntry.updateLevelHoverState(stackIn_81_0, stackIn_81_1);
             }
             return;
           }
@@ -2122,7 +2122,7 @@ final class MenuScreen {
                 }
                 if (null == TranslucentSpriteLayer.field_i) {
                   var7_intLifetime3 = param1 ? 1 : 0;
-                  ColorGradientTextureOperation.a(var7_intLifetime3 != 0, MatchingFieldValidator.field_m.field_x, (Sprite[]) null, 0, FullscreenStatusDialog.field_Q, 0, (Sprite[]) null, 3, 320, 0, 3 * MatchingFieldValidator.field_m.field_x / 2, 240);
+                  ColorGradientTextureOperation.applyAccountOverlayTheme(var7_intLifetime3 != 0, MatchingFieldValidator.field_m.field_x, (Sprite[]) null, 0, FullscreenStatusDialog.field_Q, 0, (Sprite[]) null, 3, 320, 0, 3 * MatchingFieldValidator.field_m.field_x / 2, 240);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -2488,7 +2488,7 @@ final class MenuScreen {
         } else {
           StripedProgressWidget.field_F = -1 + FixedPointTrigSupport.field_b.field_q;
         }
-        if (FramedPanelLayer.a(-22426, 0)) {
+        if (FramedPanelLayer.isGameFeatureEnabled(-22426, 0)) {
           StripedProgressWidget.field_F = 6;
         }
         QuickChatParameterKind.drawMenuGradientBackground(StripedProgressWidget.field_F, 1);
@@ -2691,7 +2691,7 @@ final class MenuScreen {
           stackIn_111_0 = ~this.field_h;
         }
         if (stackIn_111_0 == -10) {
-          var2Lifetime2 = DropTargetWidgetContainer.a(param0 ^ 93);
+          var2Lifetime2 = DropTargetWidgetContainer.getVisibleLevelHoverIndex(param0 ^ 93);
           if (~LevelWorldIndex.field_a.length == ~AchievementStateRequest.field_k) {
             stackIn_115_0 = 1 + LevelWorldIndex.field_a[AchievementStateRequest.field_k - 1];
           } else {

@@ -36,7 +36,7 @@ abstract class CacheEntry extends DualLinkNode {
             field_r = (ProgressDialog) null;
           }
           IntrusiveNodeHashTable.field_c = param0;
-          TextureSampleOperation.b(param1 + 97, 12);
+          TextureSampleOperation.setPendingAccountAction(param1 + 97, 12);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "d.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

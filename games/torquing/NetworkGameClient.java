@@ -35,7 +35,7 @@ abstract class NetworkGameClient extends GameApplet {
         FullscreenExitSupport.field_b = param4;
         MonochromeRowCache.field_g = param7;
         this.initializePacketLengths(11);
-        SliderScaleRenderer.a(-117);
+        SliderScaleRenderer.resetGameFeatureFlags(-117);
     }
 
     private final static void consumeKeyboardQueue(int param0) {
@@ -102,7 +102,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         NetworkGameClient.consumeKeyboardQueue(param0 ^ -104);
         ProxySocketConnector.snapshotPointerInput(24417);
-        if (!DisplayMode.a(param0 ^ -24) &&
+        if (!DisplayMode.shouldShowStartupLoadingView(param0 ^ -24) &&
           11 != CachedTextureProvider.field_i) {
           AccountNameCharacterRules.pollLoadingDialogInput((byte) 75);
         }
@@ -118,7 +118,7 @@ abstract class NetworkGameClient extends GameApplet {
             TrackerModuleArchiveAccess.closeAccountSocket(true);
             InteractiveWidget.enterReconnectLoginStage(-101);
             DialogHostState.showAccountDialogResult(2, QuickChatPhraseCache.field_b, 2);
-            FullscreenFocusCanvas.a(false);
+            FullscreenFocusCanvas.onReconnectStarted(false);
             RgbSpriteFrameLoader.field_a = true;
             DualLinkNode.field_k = ClientClock.correctedCurrentTimeMillis(-1) + 15000L;
           }
@@ -206,9 +206,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (ImageProducerRasterBuffer.field_i != 0) {
             UnderlinedTextRenderer.field_f = PlayerBall.openIndexedResourceArchive(-27646, HashNoiseTextureOperation.field_w);
           }
-          AppletHostSupport.field_a = WavePatternTextureOperation.a(true, 1, (byte) -125, MonochromeRowCache.field_g, false);
-          CrossGradientTextureOperation.field_v = WavePatternTextureOperation.a(true, 1, (byte) -84, FullscreenExitSupport.field_b, false);
-          DottedFocusRenderer.field_a = WavePatternTextureOperation.a(true, 1, (byte) -65, TextFieldValidator.field_k, false);
+          AppletHostSupport.field_a = WavePatternTextureOperation.openClientResourceArchive(true, 1, (byte) -125, MonochromeRowCache.field_g, false);
+          CrossGradientTextureOperation.field_v = WavePatternTextureOperation.openClientResourceArchive(true, 1, (byte) -84, FullscreenExitSupport.field_b, false);
+          DottedFocusRenderer.field_a = WavePatternTextureOperation.openClientResourceArchive(true, 1, (byte) -65, TextFieldValidator.field_k, false);
           UsernameLoginCredentials.field_b = CrossGradientTextureOperation.field_v;
           ArchiveLoadStage.field_d = AppletHostSupport.field_a;
           HashNoiseTextureOperation.field_x = 2;
@@ -250,7 +250,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           if (DottedFocusRenderer.field_d == null) {
             DottedFocusRenderer.field_d = RandomBlockTextureOperation.getStartupPcmMixer(true);
-            StandardContentDialog.field_Z = MenuScreenInitializer.a(24852);
+            StandardContentDialog.field_Z = MenuScreenInitializer.getStartupLogoDelayMillis(24852);
           }
           LogoIntroResources.initializeLogoIntro(StandardContentDialog.field_Z, false, DottedFocusRenderer.field_d, DottedFocusRenderer.field_a);
           CrossGradientTextureOperation.field_v = null;
@@ -296,7 +296,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (!param1 &&
           HashNoiseTextureOperation.field_v) {
           SpriteSheetDecoder.detachCanvasInputHandlers(-101, QuickChatParameterKind.field_d);
-          this.a(false);
+          this.rebuildGameCanvas(false);
           Bzip2State.detachCanvasInputListeners(QuickChatParameterKind.field_d, (byte) -118);
         }
         if (FullscreenNoticeType.field_d[8]) {
@@ -330,7 +330,7 @@ abstract class NetworkGameClient extends GameApplet {
         String var2 = ContactCandidateSupport.readPendingBrowserUrl(124);
         ContactCandidateSupport.writeAppletSessionCookie(var2, true, AppletContextSupport.getCurrentApplet(param0 - 81));
         if (param0 != 90) {
-          this.k(30);
+          this.openUrlFromInboundPacket(30);
         }
     }
 
@@ -383,21 +383,21 @@ abstract class NetworkGameClient extends GameApplet {
                                 return;
                               }
                               if (var2 == 17) {
-                                this.k(1);
+                                this.openUrlFromInboundPacket(1);
                                 return;
                               }
                               if (18 == var2) {
-                                UrlRequest.a((byte) 60);
+                                UrlRequest.readAccountStatusNotice((byte) 60);
                                 return;
                               }
-                              ArchiveClientState.reportClientError("MGS1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
+                              ArchiveClientState.reportClientError("MGS1: " + ArchiveSource.formatInboundPacketDiagnostics(-1), (Throwable) null, -9958);
                               TrackerModuleArchiveAccess.closeAccountSocket(true);
                               return;
                             }
                             stackIn_29_0 = -11936;
                             stackIn_30_1 = (var2 == 12);
                             var4 = MeshDataBase.readChatMessage(stackIn_29_0, stackIn_30_1);
-                            ClientException.a(false, var4);
+                            ClientException.appendUniqueChatMessage(false, var4);
                           }
                         }
                       } else {
@@ -407,7 +407,7 @@ abstract class NetworkGameClient extends GameApplet {
                       StrongCacheEntry.readRankingResponse((byte) 50);
                     }
                   } else {
-                    PasswordValidator.e(10078);
+                    PasswordValidator.readGameServiceResponse(10078);
                   }
                 }
               }
@@ -417,7 +417,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           return;
         }
-        ArchiveClientState.reportClientError("MGS2: " + ArchiveSource.a(-1), (Throwable) null, -9958);
+        ArchiveClientState.reportClientError("MGS2: " + ArchiveSource.formatInboundPacketDiagnostics(-1), (Throwable) null, -9958);
         TrackerModuleArchiveAccess.closeAccountSocket(true);
     }
 
@@ -473,7 +473,7 @@ abstract class NetworkGameClient extends GameApplet {
         return var3;
     }
 
-    private final void k(int param0) {
+    private final void openUrlFromInboundPacket(int param0) {
         int var2 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
         int var3 = (param0 & var2) != 0 ? 1 : 0;
         int var4 = -1 + PacketReceiveState.field_a;
@@ -557,7 +557,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (HashNoiseTextureOperation.field_x >= 10) {
             if (ColorToGrayscaleTextureOperation.hasStartupLogoFinished(-115)) {
               if (CachedTextureProvider.field_i != 0) {
-                RandomAccessCacheFile.a(-16513, AccountIdentifierState.field_g);
+                RandomAccessCacheFile.pumpAccountDialogInput(-16513, AccountIdentifierState.field_g);
               } else {
                 discarded$5 = this.processAccountUiActions(false, false, true);
               }
@@ -571,7 +571,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
     }
 
-    final void a(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4) {
+    final void configurePacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4) {
         this.enableDefaultPacketHandlers(param4, (byte) -116);
         if (param3) {
           this.enablePacketOne(0);
@@ -690,7 +690,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = TextureSampleOperation.pollNewAccountRegistration(ProceduralTextureGraph.getAccountCreationConsent(-19), -124, DialogMessagePane.getAccountPassword(17543), VertexMesh.getActiveAccountIdentifier((byte) -87), this.field_q, ChatFilterCounts.a(false), AccountRegistrationPanel.getLoginIdentifierText(20));
+            var5_intLifetime1 = TextureSampleOperation.pollNewAccountRegistration(ProceduralTextureGraph.getAccountCreationConsent(-19), -124, DialogMessagePane.getAccountPassword(17543), VertexMesh.getActiveAccountIdentifier((byte) -87), this.field_q, ChatFilterCounts.getAccountCreationAge(false), AccountRegistrationPanel.getLoginIdentifierText(20));
             if (var5_intLifetime1 != -1) {
               RgbSpriteFrameLoader.setAccountCreationResponse(-5006, ColorToGrayscaleTextureOperation.field_u, Model.field_n, var5_intLifetime1);
               ColorToGrayscaleTextureOperation.field_u = null;

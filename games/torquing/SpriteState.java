@@ -101,7 +101,7 @@ abstract class SpriteState extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawVolumeSliderThumb(int param0, int param1, int param2, int param3, int param4) {
         SoftwareRasterizer.drawHorizontalLine(2 + param3, param0 + 1, 4, param4);
         SoftwareRasterizer.drawVerticalLine(param3 + 6, 2 + param0, 4, param4);
         SoftwareRasterizer.drawVerticalLine(5 + param3, 6 + param0, 5, param4);

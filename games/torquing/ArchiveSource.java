@@ -8,7 +8,7 @@ abstract class ArchiveSource {
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
-    final static String a(int param0) {
+    final static String formatInboundPacketDiagnostics(int param0) {
         int var2 = 0;
         String var7 = null;
         int var3 = 0;
@@ -43,7 +43,7 @@ abstract class ArchiveSource {
 
     public static void clearArchiveSourceSharedText(byte param0) {
         if (param0 < 1) {
-          ArchiveSource.a(-64);
+          ArchiveSource.formatInboundPacketDiagnostics(-64);
         }
         field_a = null;
     }

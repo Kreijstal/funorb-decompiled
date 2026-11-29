@@ -77,7 +77,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, byte param4) {
+    final static Sprite[] createOnePixelBorderNineSlice(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 == 82) {
           return OutgoingPacketState.buildBorderedNineSliceSprites((byte) -63, 1, 1, 1, param3, 3, param1, param2, param0);
         }
@@ -96,7 +96,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           field_b = null;
           return;
         }
-        MouseInputHandler.a(91, -87, -114, -36, (byte) 126);
+        MouseInputHandler.createOnePixelBorderNineSlice(91, -87, -114, -36, (byte) 126);
         field_c = null;
         field_b = null;
     }

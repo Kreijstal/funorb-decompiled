@@ -77,7 +77,7 @@ final class TextureSampleOperation extends TextureOperation {
 
     final static void clearStartupFontAndImageReferences(int param0) {
         if (param0 != -8431868) {
-          TextureSampleOperation.b(-101, -66);
+          TextureSampleOperation.setPendingAccountAction(-101, -66);
         }
         VertexMesh.field_u = null;
         IntHashTable.field_d = null;
@@ -131,9 +131,9 @@ final class TextureSampleOperation extends TextureOperation {
         field_u = null;
     }
 
-    final static void b(int param0, int param1) {
+    final static void setPendingAccountAction(int param0, int param1) {
         if (param0 != 128) {
-          TextureSampleOperation.b(-33, 86);
+          TextureSampleOperation.setPendingAccountAction(-33, 86);
         }
         ColorRowCache.field_h = param1;
     }

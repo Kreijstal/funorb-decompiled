@@ -83,7 +83,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void b(byte param0) {
+    final static void addDefaultScrollingCircleCluster(byte param0) {
         FrameTimingSupport.addScrollingCircleCluster(false, 0, false);
         if (param0 != 88) {
           field_i = -89;
