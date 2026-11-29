@@ -361,7 +361,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_u.readFully(-1, this.field_o.position, var5, this.field_o.payload);
                 if (0 != this.field_f) {
                   for (var6 = 0; var6 < var5; var6++) {
-                    this.field_o.payload[var6 + this.field_o.position] = (byte)TorChallenge.a((int) this.field_o.payload[var6 + this.field_o.position], (int) this.field_f);
+                    this.field_o.payload[var6 + this.field_o.position] = (byte)TorChallenge.bitwiseXor((int) this.field_o.payload[var6 + this.field_o.position], (int) this.field_f);
                   }
                 }
                 this.field_o.position = this.field_o.position + var5;
@@ -435,7 +435,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_u.readFully(-1, this.field_p.field_A.position, var6, this.field_p.field_A.payload);
                 if (this.field_f != 0) {
                   for (var7 = 0; var6 > var7; var7++) {
-                    this.field_p.field_A.payload[var7 + this.field_p.field_A.position] = (byte)TorChallenge.a((int) this.field_p.field_A.payload[var7 + this.field_p.field_A.position], (int) this.field_f);
+                    this.field_p.field_A.payload[var7 + this.field_p.field_A.position] = (byte)TorChallenge.bitwiseXor((int) this.field_p.field_A.payload[var7 + this.field_p.field_A.position], (int) this.field_f);
                   }
                 }
                 this.field_p.field_C = this.field_p.field_C + var6;

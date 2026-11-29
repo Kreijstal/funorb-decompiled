@@ -167,7 +167,7 @@ final class kk extends t {
 
     final static eb b(int param0, int param1) {
         eb var2 = new eb();
-        ga.field_w.addLast(var2, param1 ^ 6153);
+        StatefulWidgetStyle.field_w.addLast(var2, param1 ^ 6153);
         if (param1 == -6262) {
           kk.a(param0, -122);
           return var2;

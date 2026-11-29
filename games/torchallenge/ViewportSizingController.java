@@ -209,7 +209,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_i > 0) {
-                ra.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
               }
               return;
             }
@@ -229,7 +229,7 @@ final class ViewportSizingController {
               }
             }
             if (this.field_i > 0) {
-              ra.field_g = (-sd.field_c + this.field_i) / 2;
+              TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
             }
             return;
           }
@@ -251,7 +251,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_i > 0) {
-                ra.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
               }
               return;
             }
@@ -269,7 +269,7 @@ final class ViewportSizingController {
                   }
                 }
                 if (this.field_i > 0) {
-                  ra.field_g = (-sd.field_c + this.field_i) / 2;
+                  TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
                 }
                 return;
               }
@@ -277,13 +277,13 @@ final class ViewportSizingController {
             if (var2 != sd.field_c) {
               this.field_t.resizeViewport(var3, -77, var2);
               if (this.field_i > 0) {
-                ra.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
               }
               return;
             }
             if (SocketArchiveNetworkClient.field_v == var3) {
               if (this.field_i > 0) {
-                ra.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
               }
               return;
             }
@@ -291,7 +291,7 @@ final class ViewportSizingController {
             if (this.field_i <= 0) {
               return;
             }
-            ra.field_g = (-sd.field_c + this.field_i) / 2;
+            TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
             return;
           }
           var2 = this.field_e;
@@ -307,7 +307,7 @@ final class ViewportSizingController {
               if (var2 != sd.field_c) {
                 this.field_t.resizeViewport(var3, -77, var2);
                 if (this.field_i > 0) {
-                  ra.field_g = (-sd.field_c + this.field_i) / 2;
+                  TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
                 }
                 return;
               }
@@ -330,7 +330,7 @@ final class ViewportSizingController {
         if (this.field_i <= 0) {
           return;
         }
-        ra.field_g = (-sd.field_c + this.field_i) / 2;
+        TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
     }
 
     private ViewportSizingController() throws Throwable {
@@ -362,10 +362,10 @@ final class ViewportSizingController {
             return;
           }
           if (this.field_i > sd.field_c) {
-            ra.field_g = (this.field_i - sd.field_c) / 2;
+            TowerSceneRenderer.field_g = (this.field_i - sd.field_c) / 2;
           } else {
             if (this.field_i > 0) {
-              ra.field_g = 0;
+              TowerSceneRenderer.field_g = 0;
             }
           }
         } else {
@@ -388,7 +388,7 @@ final class ViewportSizingController {
             return;
           }
           if (this.field_i > sd.field_c) {
-            ra.field_g = (this.field_i - sd.field_c) / 2;
+            TowerSceneRenderer.field_g = (this.field_i - sd.field_c) / 2;
             if (sd.field_c == this.field_f &&
               this.field_n == SocketArchiveNetworkClient.field_v) {
               return;
@@ -404,7 +404,7 @@ final class ViewportSizingController {
             this.field_t.resizeViewport(this.field_n, -77, this.field_f);
             return;
           }
-          ra.field_g = 0;
+          TowerSceneRenderer.field_g = 0;
         }
         if (sd.field_c != this.field_f) {
           this.field_t.resizeViewport(this.field_n, -77, this.field_f);

@@ -78,7 +78,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         if (param0 >= -77) {
           GuestPlayConfirmationForm.resetDeclaredStaticState(-21);
         }
-        stackIn_6_0 = (gj.field_c >= 10) && (NameSuggestionsPanel.field_K >= 13);
+        stackIn_6_0 = (WidgetStyleLayer.field_c >= 10) && (NameSuggestionsPanel.field_K >= 13);
         return stackIn_6_0;
     }
 
@@ -89,7 +89,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         cl.field_z = false;
         MidiNoteMask.field_m = false;
         NetworkArchiveRequest.field_B = 0;
-        ra.field_q = false;
+        TowerSceneRenderer.field_q = false;
         dk.field_a = 0;
         ah.field_i = false;
         InteractiveWidget.field_I = 0;

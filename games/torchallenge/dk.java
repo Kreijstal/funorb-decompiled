@@ -163,27 +163,27 @@ final class dk {
 
     final void a(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var18 = null;
-        ga var4 = null;
+        StatefulWidgetStyle var4 = null;
         Sprite[] var5 = null;
         ArgbSprite var17 = null;
         ArgbSprite var19 = null;
         int var7_int = 0;
-        ga var6 = null;
-        ga var7 = null;
+        StatefulWidgetStyle var6 = null;
+        StatefulWidgetStyle var7 = null;
         g discarded$0 = null;
         ph discarded$1 = null;
-        ga var8 = null;
+        StatefulWidgetStyle var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
         Sprite dupTemp$2 = null;
-        ga var11 = null;
-        ga var12 = null;
+        StatefulWidgetStyle var11 = null;
+        StatefulWidgetStyle var12 = null;
         Sprite var13 = null;
-        ga var14 = null;
-        ga var20 = null;
+        StatefulWidgetStyle var14 = null;
+        StatefulWidgetStyle var20 = null;
         int var15 = TorChallenge.field_F ? 1 : 0;
-        ga var14Lifetime1;
-        ga var14Lifetime2;
+        StatefulWidgetStyle var14Lifetime1;
+        StatefulWidgetStyle var14Lifetime2;
         try {
           if (param1 != -22373) {
             BitmapFont var16 = (BitmapFont) null;
@@ -192,7 +192,7 @@ final class dk {
           var18 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, 2 + param0.field_K + param0.field_x);
           this.field_q = (WidgetRenderer) ((Object) var18);
           var18.field_k = 16777215;
-          var4 = new ga();
+          var4 = new StatefulWidgetStyle();
           var18.copyStyleTo(param1 + 22255, var4);
           this.field_n = -1;
           this.field_r = 3;
@@ -218,16 +218,16 @@ final class dk {
           var4.a(4, -27140).a(true, -1).a((byte) -120, var5);
           var4.a(5, param1 ^ 15719).a((byte) -124, bf.a(65793, (byte) 50, 0, 0, 0)).a(true, param1 + 22372).b(-764, -1);
           this.field_f = (WidgetRenderer) ((Object) var4);
-          var6 = new ga(var4, true);
+          var6 = new StatefulWidgetStyle(var4, true);
           var6.field_e = 0;
-          var7 = new ga(var4, true);
+          var7 = new StatefulWidgetStyle(var4, true);
           var7.field_e = 0;
           var7.a((byte) 107, rj.a(39, 8947848));
           var7.a(1, -27140).a((byte) -76, rj.a(54, 11184810)).b(-764, 2236962);
           this.field_l = (WidgetRenderer) ((Object) new mc(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new g(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new ph(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new ga();
+          var8 = new StatefulWidgetStyle();
           var18.copyStyleTo(param1 + 22245, var8);
           var8.a(0, -27140).a((byte) -57, ResizableModalDialog.a(10066329, 82, 15658734, 7829367)).b(-764, 1118481).b(-1, (byte) -113);
           var8.a(4, -27140).a(true, -1).a((byte) -74, var5);
@@ -239,22 +239,22 @@ final class dk {
           dupTemp$2 = var9[4];
           dupTemp$2.pixels = new int[]{6710886, 7829367};
           var10[4].pixels = new int[]{6710886, 7829367};
-          var11 = new ga();
-          var12 = new ga();
+          var11 = new StatefulWidgetStyle();
+          var12 = new StatefulWidgetStyle();
           var11.a(var9, 0, 109);
           var12.a(var10, 0, 102);
           var13 = new Sprite(7, 4);
           var13.pixels = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new ga(var4, true);
+          var14 = new StatefulWidgetStyle(var4, true);
           var14.a((byte) -42, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new ga(var4, true);
+          var14Lifetime1 = new StatefulWidgetStyle(var4, true);
           var14Lifetime1.a((byte) -127, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new ga(var4, true);
+          var14Lifetime2 = new StatefulWidgetStyle(var4, true);
           var14Lifetime2.a((byte) -121, var13.copy());
           var13.rotateClockwise();
-          var20 = new ga(var4, true);
+          var20 = new StatefulWidgetStyle(var4, true);
           var20.a((byte) -123, var13);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "dk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

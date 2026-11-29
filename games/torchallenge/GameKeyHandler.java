@@ -124,7 +124,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var2_int >= 0) {
               PcmOutputWorker.field_g[RichTextWidget.field_Q] = var2_int;
               RichTextWidget.field_Q = 127 & RichTextWidget.field_Q + 1;
-              if (RichTextWidget.field_Q == qa.field_a) {
+              if (RichTextWidget.field_Q == AccountInputValue.field_a) {
                 RichTextWidget.field_Q = -1;
               }
             }
@@ -186,7 +186,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var2_int >= 0) {
               PcmOutputWorker.field_g[RichTextWidget.field_Q] = ~var2_int;
               RichTextWidget.field_Q = 1 + RichTextWidget.field_Q & 127;
-              if (qa.field_a == RichTextWidget.field_Q) {
+              if (AccountInputValue.field_a == RichTextWidget.field_Q) {
                 RichTextWidget.field_Q = -1;
               }
             }

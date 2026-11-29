@@ -143,7 +143,7 @@ final class de {
           if (TextFieldValidator.field_j >= var1_int) {
             return;
           }
-          var2 = ra.field_k[TextFieldValidator.field_j];
+          var2 = TowerSceneRenderer.field_k[TextFieldValidator.field_j];
           if (!var2[a.field_c]) {
             return;
           }

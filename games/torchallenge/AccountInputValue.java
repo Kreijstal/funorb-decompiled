@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class AccountInputValue {
     static int field_b;
     static int field_h;
     static boolean[] field_i;
@@ -37,7 +37,7 @@ final class qa {
           var3.field_a = param2.field_a;
           if (param1 != -1) {
             var4 = (LevelEntity) null;
-            qa.a(2, -104, 38, (LevelEntity) null, 16, -8, 43, -66, -92, -17);
+            AccountInputValue.a(2, -104, 38, (LevelEntity) null, 16, -8, 43, -66, -92, -17);
           }
           stackIn_3_0 = var3;
           return stackIn_3_0;
@@ -72,9 +72,9 @@ final class qa {
         try {
           if (param0 < 110) {
             var3 = (MusicTrack) null;
-            qa.a(-22, (MusicTrack) null);
+            AccountInputValue.a(-22, (MusicTrack) null);
           }
-          stackIn_3_0 = qa.joinTextRange(param1.length, 0, param1, 0);
+          stackIn_3_0 = AccountInputValue.joinTextRange(param1.length, 0, param1, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -95,7 +95,7 @@ final class qa {
           TextLayout.a(true, (byte) -79, param1);
           if (param0 <= 44) {
             CharSequence[] var3 = (CharSequence[]) null;
-            qa.a(-28, (CharSequence[]) null);
+            AccountInputValue.a(-28, (CharSequence[]) null);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "qa.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -131,7 +131,7 @@ final class qa {
         }
     }
 
-    qa(String param0) {
+    AccountInputValue(String param0) {
         this(param0, false);
     }
 
@@ -210,7 +210,7 @@ final class qa {
         field_g = null;
         if (param0 != -1) {
           LevelEntity var2 = (LevelEntity) null;
-          qa.a(36, -77, 17, (LevelEntity) null, -32, 109, -70, -100, 87, -49);
+          AccountInputValue.a(36, -77, 17, (LevelEntity) null, -32, 109, -70, -100, 87, -49);
         }
         field_i = null;
         field_d = null;
@@ -225,7 +225,7 @@ final class qa {
         return this.field_k;
     }
 
-    qa(String param0, boolean param1) {
+    AccountInputValue(String param0, boolean param1) {
         RuntimeException runtimeException = null;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_11_0 = null;

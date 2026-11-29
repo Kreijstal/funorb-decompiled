@@ -44,10 +44,10 @@ final class StripedProgressWidget extends UiComponent {
           if (param0 != -26445) {
             field_G = (BitmapFont) null;
           }
-          var2 = ga.field_w.first((byte) 111);
+          var2 = StatefulWidgetStyle.field_w.first((byte) 111);
           while (var2 != null) {
             kk.a(param1, -117);
-            var2 = ga.field_w.next(-270);
+            var2 = StatefulWidgetStyle.field_w.next(-270);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

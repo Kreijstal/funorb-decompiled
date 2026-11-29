@@ -410,14 +410,14 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static AccountServiceResult pollAccountCreationResult(boolean param0) {
-        if (mg.field_c == gj.field_a) {
+        if (mg.field_c == WidgetStyleLayer.field_a) {
           throw new IllegalStateException();
         }
         if (param0) {
           field_j = (String) null;
         }
-        if (hf.field_b == gj.field_a) {
-          gj.field_a = mg.field_c;
+        if (hf.field_b == WidgetStyleLayer.field_a) {
+          WidgetStyleLayer.field_a = mg.field_c;
           return GameScreen.field_h;
         }
         return null;

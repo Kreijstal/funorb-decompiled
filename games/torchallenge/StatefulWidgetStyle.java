@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ga extends DefaultTextWidgetRenderer {
-    private gj field_t;
+final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
+    private WidgetStyleLayer field_t;
     static IntrusiveDeque field_w;
     static String field_u;
-    private gj[] field_v;
+    private WidgetStyleLayer[] field_v;
     static boolean field_y;
     static int[][][] field_x;
     static int[][] field_s;
@@ -20,7 +20,7 @@ final class ga extends DefaultTextWidgetRenderer {
         try {
           var4_int = param1;
           if (this.field_v[var4_int] == null) {
-            this.field_v[var4_int] = new gj();
+            this.field_v[var4_int] = new WidgetStyleLayer();
           }
           this.field_v[param1].field_k = param0;
           if (param2 <= 43) {
@@ -41,22 +41,22 @@ final class ga extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(ga param0, boolean param1, int param2) {
+    private final void a(StatefulWidgetStyle param0, boolean param1, int param2) {
         int var5 = 0;
-        gj dupTemp$0 = null;
-        gj stackIn_8_0 = null;
-        gj stackIn_9_1 = null;
+        WidgetStyleLayer dupTemp$0 = null;
+        WidgetStyleLayer stackIn_8_0 = null;
+        WidgetStyleLayer stackIn_9_1 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
-        gj var6 = null;
-        gj var7 = null;
+        WidgetStyleLayer var6 = null;
+        WidgetStyleLayer var7 = null;
         int var8 = 0;
-        gj var7Lifetime1;
-        gj var7Lifetime2;
+        WidgetStyleLayer var7Lifetime1;
+        WidgetStyleLayer var7Lifetime2;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
           var4_int = 120 / ((-63 - param2) / 38);
@@ -72,11 +72,11 @@ final class ga extends DefaultTextWidgetRenderer {
                 if (var7Lifetime2 != null) {
                   stackIn_9_1 = var7Lifetime2;
                 } else {
-                  dupTemp$0 = new gj();
+                  dupTemp$0 = new WidgetStyleLayer();
                   param0.field_v[var5] = dupTemp$0;
                   stackIn_9_1 = dupTemp$0;
                 }
-                ((gj) (Object) stackIn_8_0).a(stackIn_9_1, (byte) 73);
+                ((WidgetStyleLayer) (Object) stackIn_8_0).a(stackIn_9_1, (byte) 73);
               } else {
                 param0.field_v[var5] = null;
               }
@@ -106,18 +106,18 @@ final class ga extends DefaultTextWidgetRenderer {
         String stackIn_33_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        gj var7 = null;
-        gj var9 = null;
-        ga var10 = null;
+        WidgetStyleLayer var7 = null;
+        WidgetStyleLayer var9 = null;
+        StatefulWidgetStyle var10 = null;
         InteractiveWidget var11 = null;
-        gj var12 = null;
-        gj var13 = null;
-        gj var14 = null;
-        gj var15 = null;
+        WidgetStyleLayer var12 = null;
+        WidgetStyleLayer var13 = null;
+        WidgetStyleLayer var14 = null;
+        WidgetStyleLayer var15 = null;
         try {
           if (param3 != 97) {
-            var10 = (ga) null;
-            this.a((ga) null, true, 35);
+            var10 = (StatefulWidgetStyle) null;
+            this.a((StatefulWidgetStyle) null, true, 35);
           }
           if (param0 instanceof InteractiveWidget) {
             stackIn_5_0 = (UiComponent) (param0);
@@ -182,13 +182,13 @@ final class ga extends DefaultTextWidgetRenderer {
     }
 
     final void a(byte param0, Sprite param1) {
-        gj[] var7 = null;
+        WidgetStyleLayer[] var7 = null;
         int var4 = 0;
-        gj var5_ref_gj = null;
+        WidgetStyleLayer var5_ref_gj = null;
         int var6 = TorChallenge.field_F ? 1 : 0;
         try {
           var7 = this.field_v;
-          gj[] var3 = var7;
+          WidgetStyleLayer[] var3 = var7;
           for (var4 = 0; var7.length > var4; var4++) {
             var5_ref_gj = var7[var4];
             if (var5_ref_gj != null) {
@@ -294,16 +294,16 @@ final class ga extends DefaultTextWidgetRenderer {
         }
     }
 
-    public ga() {
-        this.field_v = new gj[6];
-        this.field_t = new gj();
-        gj dupTemp$0 = new gj();
+    public StatefulWidgetStyle() {
+        this.field_v = new WidgetStyleLayer[6];
+        this.field_t = new WidgetStyleLayer();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_v[0] = dupTemp$0;
-        gj var1 = dupTemp$0;
+        WidgetStyleLayer var1 = dupTemp$0;
         var1.b(15011);
     }
 
-    ga(ga param0, boolean param1) {
+    StatefulWidgetStyle(StatefulWidgetStyle param0, boolean param1) {
         this();
         try {
           param0.a(this, param1, 31);
@@ -314,10 +314,10 @@ final class ga extends DefaultTextWidgetRenderer {
 
     final void a(byte param0, Sprite[] param1) {
         int var4 = 0;
-        gj[] var3 = null;
-        gj var5 = null;
+        WidgetStyleLayer[] var3 = null;
+        WidgetStyleLayer var5 = null;
         int var6 = 0;
-        gj[] var7 = null;
+        WidgetStyleLayer[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -368,11 +368,11 @@ final class ga extends DefaultTextWidgetRenderer {
         return oc.field_g[param1 & 2047];
     }
 
-    final gj a(int param0, int param1) {
+    final WidgetStyleLayer a(int param0, int param1) {
         if (param1 != -27140) {
-          this.field_v = (gj[]) null;
+          this.field_v = (WidgetStyleLayer[]) null;
         }
-        gj dupTemp$0 = new gj();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_v[param0] = dupTemp$0;
         return dupTemp$0;
     }

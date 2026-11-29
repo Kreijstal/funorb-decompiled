@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gj {
+final class WidgetStyleLayer {
     private int field_j;
     static Sprite field_b;
     private int field_g;
@@ -14,7 +14,7 @@ final class gj {
     private boolean field_d;
     private int field_i;
 
-    final gj a(byte param0, Sprite[] param1) {
+    final WidgetStyleLayer a(byte param0, Sprite[] param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -40,18 +40,18 @@ final class gj {
         }
     }
 
-    final gj a(boolean param0, int param1) {
+    final WidgetStyleLayer a(boolean param0, int param1) {
         if (param1 != -1) {
-          return (gj) null;
+          return (WidgetStyleLayer) null;
         }
         this.field_d = param0 ? true : false;
         return this;
     }
 
-    final gj a(int param0, byte param1) {
+    final WidgetStyleLayer a(int param0, byte param1) {
         this.field_f = param0;
         if (param1 != 118) {
-          return (gj) null;
+          return (WidgetStyleLayer) null;
         }
         return this;
     }
@@ -64,15 +64,15 @@ final class gj {
         field_b = null;
     }
 
-    final gj b(int param0, int param1) {
+    final WidgetStyleLayer b(int param0, int param1) {
         if (param0 != -764) {
-          return (gj) null;
+          return (WidgetStyleLayer) null;
         }
         this.field_i = param1;
         return this;
     }
 
-    final void a(gj param0, byte param1) {
+    final void a(WidgetStyleLayer param0, byte param1) {
         param0.field_e = this.field_e;
         if (param1 != 73) {
           return;
@@ -139,7 +139,7 @@ final class gj {
           gi.field_c = true;
           RandomAccessCacheFile.field_c = param1;
           if (param0 == ~RandomAccessCacheFile.field_c) {
-            var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
             var4 = 3 + var3_int;
             MusicPatchNode.field_s = new int[var4];
             MatchingFieldValidator.field_s = new String[var4];
@@ -158,7 +158,7 @@ final class gj {
             MusicPatchNode.field_s[-1 + var4] = 1;
             ProgressDialog.field_db[1] = 5;
           } else if (RandomAccessCacheFile.field_c == 1) {
-            var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
             var4 = 2 + var3_int;
             MatchingFieldValidator.field_s = new String[var4];
             MusicPatchNode.field_s = new int[var4];
@@ -176,9 +176,9 @@ final class gj {
           } else if (RandomAccessCacheFile.field_c != 2) {
             if (3 == RandomAccessCacheFile.field_c) {
               if (!ArchiveRequest.field_u.privilegedTasksEnabled) {
-                var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, GameClientBase.field_z);
+                var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, GameClientBase.field_z);
               } else {
-                var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, cj.field_a);
+                var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, cj.field_a);
               }
               var4 = var3_int + 2;
               MatchingFieldValidator.field_s = new String[var4];
@@ -195,7 +195,7 @@ final class gj {
               MusicPatchNode.field_s[-1 + var4] = 0;
               ProgressDialog.field_db[0] = 5;
             } else if (RandomAccessCacheFile.field_c == 4) {
-              var3_int = ga.a(~param0, pf.field_c, wf.field_e, aj.field_b, RadialSelectorWidget.field_T);
+              var3_int = StatefulWidgetStyle.a(~param0, pf.field_c, wf.field_e, aj.field_b, RadialSelectorWidget.field_T);
               var4 = 2 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -214,7 +214,7 @@ final class gj {
               if (RandomAccessCacheFile.field_c != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, ClientException.field_d);
+              var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, ClientException.field_d);
               var4 = 3 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -234,7 +234,7 @@ final class gj {
               ProgressDialog.field_db[1] = 5;
             }
           } else {
-            var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, qf.field_b));
+            var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, qf.field_b));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -250,7 +250,7 @@ final class gj {
             ArrayBlockSupport.copyObjectRange(wf.field_e, 0, ji.field_n, 0, var4);
             FrameTimer.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
-            var3_int = ga.a(~param0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
+            var3_int = StatefulWidgetStyle.a(~param0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -396,7 +396,7 @@ final class gj {
         }
     }
 
-    final void a(int param0, UiComponent param1, int param2, ga param3, byte param4) {
+    final void a(int param0, UiComponent param1, int param2, StatefulWidgetStyle param3, byte param4) {
         BitmapFont stackIn_20_0 = null;
         String stackIn_20_1 = null;
         int stackIn_21_2 = 0;
@@ -497,13 +497,13 @@ final class gj {
         return param2 + "/" + param0;
     }
 
-    final gj b(int param0, byte param1) {
+    final WidgetStyleLayer b(int param0, byte param1) {
         this.field_g = param0;
         int var3 = 89 % ((param1 - 48) / 54);
         return this;
     }
 
-    final void a(int param0, gj param1, ga param2, int param3, int param4, UiComponent param5) {
+    final void a(int param0, WidgetStyleLayer param1, StatefulWidgetStyle param2, int param3, int param4, UiComponent param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -566,9 +566,9 @@ final class gj {
         }
     }
 
-    final gj a(int param0, int param1) {
+    final WidgetStyleLayer a(int param0, int param1) {
         if (param1 != 0) {
-          return (gj) null;
+          return (WidgetStyleLayer) null;
         }
         this.field_h = param0;
         return this;
@@ -587,7 +587,7 @@ final class gj {
         this.field_f = 0;
     }
 
-    gj() {
+    WidgetStyleLayer() {
         this.field_j = -2147483648;
         this.field_f = -2147483648;
         this.field_g = -2;

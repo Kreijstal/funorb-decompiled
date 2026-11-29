@@ -30,7 +30,7 @@ final class eb extends IntrusiveNode {
         String stackIn_24_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (mg.field_c != gj.field_a) {
+          if (mg.field_c != WidgetStyleLayer.field_a) {
             return false;
           }
           if (param3 != 193) {
@@ -49,7 +49,7 @@ final class eb extends IntrusiveNode {
           PacketBuffer.field_j = param2;
           cj.field_d = param1;
           GameScreen.field_h = null;
-          gj.field_a = qc.field_i;
+          WidgetStyleLayer.field_a = qc.field_i;
           ArchiveNetworkClient.field_m = param0;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

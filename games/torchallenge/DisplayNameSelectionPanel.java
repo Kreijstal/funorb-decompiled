@@ -31,7 +31,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               ResizableModalDialog.e(240, 320, 101);
               nj.drawRasterToCanvas(0, 0, param0, 0);
             } else {
-              if (gj.field_c != 0) {
+              if (WidgetStyleLayer.field_c != 0) {
                 EmailFormatValidator.a(-20895, param0);
               } else {
                 FullscreenNoticeType.a(0, false, param2);
@@ -44,7 +44,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               je.field_f = false;
               var3_int = 1;
             }
-            o.drawStartupProgressBar(ra.a(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, sa.a(true));
+            o.drawStartupProgressBar(TowerSceneRenderer.a(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, sa.a(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -53,7 +53,7 @@ final class lh extends DualLinkNode {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (qc.field_i != gj.field_a) {
+          if (qc.field_i != WidgetStyleLayer.field_a) {
             stackIn_23_0 = -1;
             return stackIn_23_0;
           }

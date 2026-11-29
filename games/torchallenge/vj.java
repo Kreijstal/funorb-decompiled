@@ -38,7 +38,7 @@ final class vj {
         int var9Lifetime1;
         try {
           SocketArchiveNetworkClient.field_s = SpriteLoader.a(-128, "frame_top", "commonui", param3);
-          qa.field_e = SpriteLoader.a(-127, "frame_bottom", "commonui", param3);
+          AccountInputValue.field_e = SpriteLoader.a(-127, "frame_bottom", "commonui", param3);
           rj.field_a = qk.a("commonui", "jagex_logo_grey", param3, 0);
           ae.field_v = SpriteLoader.a(param2 ^ -23127, "button", "commonui", param3);
           ub.field_f = MidiNoteMask.a(param3, "commonui", 0, "validation");
@@ -67,7 +67,7 @@ final class vj {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = qa.a(var19[var11_int], TorChallenge.a(param2, -23082), var5[var9]);
+              var14[var11_int] = AccountInputValue.a(var19[var11_int], TorChallenge.bitwiseXor(param2, -23082), var5[var9]);
             }
           }
           var9Lifetime1 = var17.storedHeight;

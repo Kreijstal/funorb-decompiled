@@ -221,7 +221,7 @@ final class IsaacRandom {
           for (var2_intLifetime2 = 0; var2_intLifetime2 < ea.field_g.length; var2_intLifetime2++) {
             if (ea.field_g[var2_intLifetime2] != null &&
               0 != ea.field_g[var2_intLifetime2].type) {
-              ea.field_g[var2_intLifetime2] = ea.field_g[var2_intLifetime2].c((byte) 29, param1);
+              ea.field_g[var2_intLifetime2] = ea.field_g[var2_intLifetime2].tickLevelEntity((byte) 29, param1);
               if (ea.field_g[var2_intLifetime2] != null &&
                 vg.a(ea.field_g[var2_intLifetime2].type, -1)) {
                 ea.field_g[var2_intLifetime2].l(0);

@@ -26,7 +26,7 @@ final class sa {
           return DraggableWidgetContainer.field_K;
         }
         if (!IntrusiveDeque.field_a.tryLoadGroupByName(5, "commonui")) {
-          return ra.field_m + " - " + IntrusiveDeque.field_a.getGroupLoadPercentByName(112, "commonui") + "%";
+          return TowerSceneRenderer.field_m + " - " + IntrusiveDeque.field_a.getGroupLoadPercentByName(112, "commonui") + "%";
         }
         if (!MatchingFieldValidator.field_p.ensureIndexLoaded(-7957)) {
           return wf.field_a;

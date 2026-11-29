@@ -20,7 +20,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         hl.field_e = false;
         fk.a(true, -1);
         eh.field_p = mg.field_c;
-        gj.field_a = mg.field_c;
+        WidgetStyleLayer.field_a = mg.field_c;
         int var1 = -11 / ((83 - param0) / 37);
     }
 
@@ -249,7 +249,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     private final void submitLogin(int param0) {
         int var2;
-        if (TorChallenge.r(-1592) ||
+        if (TorChallenge.isGuestMode(-1592) ||
           !(0 >= this.field_T.field_v.length()) &&
           !(this.field_Q.field_v.length() <= 0)) {
           MidiPcmStream.a(this.field_T.field_v, this.field_Q.field_v, (byte) 44);

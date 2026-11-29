@@ -21,7 +21,7 @@ final class ah {
         if (param1 != -22081) {
           return;
         }
-        kd.field_m = new ra(var2, param0);
+        kd.field_m = new TowerSceneRenderer(var2, param0);
         ba.field_i = kd.field_m;
         if (IntHashTable.field_a == null) {
           lb.d((byte) -81);

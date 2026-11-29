@@ -548,7 +548,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         this.field_A.drawWidget(param0 + this.field_i, param1 + this.field_m, false, param3);
     }
 
-    final static int a(qa param0, qa param1, byte param2) {
+    final static int a(AccountInputValue param0, AccountInputValue param1, byte param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -563,7 +563,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             field_D = (Sprite[]) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = GameScreen.a(param0, 0, (String) null, false, 0, -1, param1);
+          stackIn_3_0 = GameScreen.pollAccountCreationRequest(param0, 0, (String) null, false, 0, -1, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

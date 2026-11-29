@@ -83,7 +83,7 @@ abstract class GameClientBase extends GameApplet {
         te.a(-11);
         cb.a(30210);
         if (!hc.c((byte) 99) &&
-          11 != gj.field_c) {
+          11 != WidgetStyleLayer.field_c) {
           SecondaryNodeDeque.a(false);
         }
         if (AccountServiceResult.field_l != null) {
@@ -110,7 +110,7 @@ abstract class GameClientBase extends GameApplet {
           ah.field_b = NanoFrameTimer.e(0);
           if (var3Lifetime1 != 0 &&
             ah.field_b == 0 &&
-            gj.field_c == 11 &&
+            WidgetStyleLayer.field_c == 11 &&
             !nb.a(-26375)) {
             mc.a(112);
           }
@@ -140,7 +140,7 @@ abstract class GameClientBase extends GameApplet {
               }
             }
           } else {
-            if (gj.field_c >= 10) {
+            if (WidgetStyleLayer.field_c >= 10) {
               ConfirmedEmailAvailabilityValidator.f(10);
               if (ah.field_b != 3) {
                 if (ah.field_b == 4) {
@@ -152,7 +152,7 @@ abstract class GameClientBase extends GameApplet {
                     if (ah.field_b != 5) {
                       te.a(-1, 256, bk.field_r);
                     } else {
-                      te.a(-1, 5, qa.field_d);
+                      te.a(-1, 5, AccountInputValue.field_d);
                     }
                   }
                 }
@@ -460,7 +460,7 @@ abstract class GameClientBase extends GameApplet {
         }
         if (0 == var2 ||
           var2 == 1) {
-          if (gj.field_c == 11 &&
+          if (WidgetStyleLayer.field_c == 11 &&
             0 == ah.field_b) {
             mc.a(122);
           }
@@ -512,8 +512,8 @@ abstract class GameClientBase extends GameApplet {
           if (var4 == 1) {
             var5_int = SingleChildWidgetContainer.a(ConfirmedEmailAvailabilityValidator.g(2), be.a(true), (byte) -47);
             if (-1 != var5_int) {
-              GrowableIntArray.a(var5_int, SecondaryNodeDequeIterator.field_c, false, ra.field_d);
-              ra.field_d = null;
+              GrowableIntArray.a(var5_int, SecondaryNodeDequeIterator.field_c, false, TowerSceneRenderer.field_d);
+              TowerSceneRenderer.field_d = null;
               SecondaryNodeDequeIterator.field_c = null;
             }
             var10 = DiskArchiveRequest.d((byte) -48);
@@ -522,11 +522,11 @@ abstract class GameClientBase extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = TorChallenge.a(EmailFormatValidator.f(-24044), GzipDecoder.b((byte) 83), -20031, this.field_s, ModalDialogHost.h(127), a.a((byte) 126), vd.c(0));
+            var5_intLifetime1 = TorChallenge.pollAccountCreationWithTextInputs(EmailFormatValidator.f(-24044), GzipDecoder.b((byte) 83), -20031, this.field_s, ModalDialogHost.h(127), a.a((byte) 126), vd.c(0));
             if (var5_intLifetime1 != -1) {
-              hl.a(0, var5_intLifetime1, ra.field_d, SecondaryNodeDequeIterator.field_c);
+              hl.a(0, var5_intLifetime1, TowerSceneRenderer.field_d, SecondaryNodeDequeIterator.field_c);
               SecondaryNodeDequeIterator.field_c = null;
-              ra.field_d = null;
+              TowerSceneRenderer.field_d = null;
             }
           }
           if (3 == var4) {
@@ -544,7 +544,7 @@ abstract class GameClientBase extends GameApplet {
                 } else {
                   je.field_a = IsaacRandom.field_j;
                   mc.a(111);
-                  gj.field_c = 10;
+                  WidgetStyleLayer.field_c = 10;
                   ResourceArchive.field_q = false;
                 }
               }
@@ -557,7 +557,7 @@ abstract class GameClientBase extends GameApplet {
               pl.a((byte) 119, gi.b(12476));
             } else {
               ResourceArchive.field_q = true;
-              gj.field_c = 10;
+              WidgetStyleLayer.field_c = 10;
             }
           }
           if (var4 == 5) {
@@ -565,7 +565,7 @@ abstract class GameClientBase extends GameApplet {
           }
           if (var4 == 6 &&
             fh.field_g) {
-            gj.field_c = 10;
+            WidgetStyleLayer.field_c = 10;
           }
           if (param1 != -42) {
             this.updateLoginFlow(123);
@@ -613,7 +613,7 @@ abstract class GameClientBase extends GameApplet {
             }
           }
           if (var4 == 15) {
-            gj.field_c = 10;
+            WidgetStyleLayer.field_c = 10;
           }
           if (var4 == 16) {
             return 1;
@@ -730,7 +730,7 @@ abstract class GameClientBase extends GameApplet {
             if (!eh.a(50)) {
               t.c(3870);
             } else {
-              if (0 == gj.field_c) {
+              if (0 == WidgetStyleLayer.field_c) {
                 discarded$2 = this.processAccountUiActions(false, (byte) -42, false);
               } else {
                 mc.a(bl.field_X, -65);

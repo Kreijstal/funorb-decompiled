@@ -51,7 +51,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static String f(int param0) {
-        if (qc.field_i == gj.field_a) {
+        if (qc.field_i == WidgetStyleLayer.field_a) {
           return GameKeyHandler.field_d;
         }
         if (!ji.field_k.b(param0 ^ param0)) {
@@ -184,7 +184,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static void a(int param0, java.awt.Canvas param1) {
-        if (11 == gj.field_c) {
+        if (11 == WidgetStyleLayer.field_c) {
           LevelDecoder.clearDeclaredStaticReferences(-122);
         }
         if (param0 != -20895) {

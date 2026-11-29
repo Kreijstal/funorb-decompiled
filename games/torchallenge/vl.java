@@ -16,13 +16,13 @@ final class vl {
         }
         fh.field_g = true;
         BufferedSocket.a(false, (byte) -80);
-        gj.field_c = 0;
+        WidgetStyleLayer.field_c = 0;
     }
 
     final static void b(byte param0) {
         LoginPanel.i(126);
         eb.field_m = true;
-        ga.field_y = true;
+        StatefulWidgetStyle.field_y = true;
         int var1 = 45 / ((-48 - param0) / 48);
         t.field_b.closeAllDialogs(8389905);
         gh.a((byte) -116, ub.field_g, false);

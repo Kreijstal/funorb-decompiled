@@ -189,9 +189,9 @@ final class wl {
         sf.a(16);
         ch.b(false);
         AccountServiceResult.field_k = AccountServiceResult.field_k + 1;
-        qa.field_h = qa.field_h + 1;
+        AccountInputValue.field_h = AccountInputValue.field_h + 1;
         if (!(dk.field_a <= 4) ||
-          qa.field_h % 200 == 0 &&
+          AccountInputValue.field_h % 200 == 0 &&
           !(dk.field_a <= 0) &&
           !GameKeyHandler.field_b) {
           fh.field_d = 200;
@@ -234,7 +234,7 @@ final class wl {
             return;
           }
         }
-        BufferedSocket.field_p.x(96);
+        BufferedSocket.field_p.resetEntityFrameFlags(96);
         while (DequeWidgetContainer.e((byte) 120)) {
           ac.field_d = ac.field_d ^ 1 << ArchiveIndex.field_o;
           pi.field_a = pi.field_a - ub.field_j;
@@ -398,7 +398,7 @@ final class wl {
         ij.field_z = false;
         rj.field_d = null;
         eb.field_n = false;
-        BufferedSocket.field_p.c((byte) 29, aa.field_g);
+        BufferedSocket.field_p.tickLevelEntity((byte) 29, aa.field_g);
         if (0 < BufferedSocket.field_p.field_db) {
           ub.field_i = false;
           RichTextWidget.field_R = 32 * BufferedSocket.field_p.x - (-(32 * BufferedSocket.field_p.field_B / 256) - 32);
@@ -644,7 +644,7 @@ final class wl {
           var6Lifetime1 = 32;
           var5Lifetime1 = -1 + (ea.field_e - 5 << 1);
         }
-        ba.field_i = new ra(var6Lifetime1, var5Lifetime1);
+        ba.field_i = new TowerSceneRenderer(var6Lifetime1, var5Lifetime1);
         if (IntHashTable.field_a == null) {
           lb.d((byte) -79);
         }

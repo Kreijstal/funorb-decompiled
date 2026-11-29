@@ -274,7 +274,7 @@ class EditableTextField extends InteractiveWidget {
         if (param0 > -51) {
           EditableTextField.createMouseWheelInput((byte) -1);
         }
-        gj.field_c = 0;
+        WidgetStyleLayer.field_c = 0;
     }
 
     final void setText(String param0, boolean param1, byte param2) {

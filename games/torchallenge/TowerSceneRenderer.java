@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ra {
+final class TowerSceneRenderer {
     int field_a;
     private int[][] field_s;
     private int[] field_f;
@@ -366,7 +366,7 @@ final class ra {
                             ModalDialog.a((byte) 114, var22, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                           } else {
                             var15 = ArchiveNetworkClient.field_a[var19][var21] & 1;
-                            TorChallenge.a(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
+                            TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
                           }
                         }
                         if (param4 == 3 &&
@@ -471,7 +471,7 @@ final class ra {
                             ModalDialog.a((byte) 114, var22Lifetime2, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                           } else {
                             var15 = ArchiveNetworkClient.field_a[var19][var21] & 1;
-                            TorChallenge.a(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
+                            TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
                           }
                         }
                         if (param4 == 3 &&
@@ -562,7 +562,7 @@ final class ra {
                         ModalDialog.a((byte) 114, var22Lifetime2, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                       } else {
                         var15 = ArchiveNetworkClient.field_a[var19][var21] & 1;
-                        TorChallenge.a(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
+                        TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
                       }
                     }
                     if (param4 == 3 &&
@@ -679,7 +679,7 @@ final class ra {
                           ModalDialog.a((byte) 114, var22Lifetime1, var21Lifetime1, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                         } else {
                           var15Lifetime1 = ArchiveNetworkClient.field_a[var19][var21Lifetime1] & 1;
-                          TorChallenge.a(var18, var12Lifetime1, var20Lifetime2, false, var12Lifetime1 + 64, var19, var21Lifetime1, var15Lifetime1);
+                          TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20Lifetime2, false, var12Lifetime1 + 64, var19, var21Lifetime1, var15Lifetime1);
                         }
                       }
                       if (param4 == 3 &&
@@ -1068,7 +1068,7 @@ final class ra {
 
     final static int c(int param0) {
         if (param0 != -2) {
-          ra.c(57);
+          TowerSceneRenderer.c(57);
           return 1;
         }
         return 1;
@@ -1080,7 +1080,7 @@ final class ra {
         }
     }
 
-    ra(int param0, int param1) {
+    TowerSceneRenderer(int param0, int param1) {
         int var3_int;
         double var3;
         int var4;

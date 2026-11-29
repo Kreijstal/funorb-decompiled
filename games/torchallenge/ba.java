@@ -11,7 +11,7 @@ final class ba {
     static int[] field_g;
     static int[][] field_f;
     static int[] field_h;
-    static ra field_i;
+    static TowerSceneRenderer field_i;
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         int var5;

@@ -115,10 +115,10 @@ final class DirectByteStorage extends ByteStorage {
           if (!gh.field_x) {
             for (var14 = 0; wl.field_l[ea.field_e] > var14; var14++) {
               var12 = pi.field_d[var4][ea.field_e];
-              if (ra.field_p[ea.field_e][var14] < 0) {
-                var12 = var12 >> -ra.field_p[ea.field_e][var14];
+              if (TowerSceneRenderer.field_p[ea.field_e][var14] < 0) {
+                var12 = var12 >> -TowerSceneRenderer.field_p[ea.field_e][var14];
               } else {
-                var12 = var12 << ra.field_p[ea.field_e][var14];
+                var12 = var12 << TowerSceneRenderer.field_p[ea.field_e][var14];
               }
               var12 = DiskArchiveRequest.field_A[ea.field_e][var14] & var12;
               var10 = (0 != lc.field_p[ea.field_e][var14]) ? var7 : var6;
@@ -228,7 +228,7 @@ final class DirectByteStorage extends ByteStorage {
         if (!param2) {
           DirectByteStorage.a(true, true, true);
         }
-        qa.field_f = param1;
+        AccountInputValue.field_f = param1;
         ai.field_d = param0;
         TextLayout.field_f = param3;
     }
@@ -249,7 +249,7 @@ final class DirectByteStorage extends ByteStorage {
         int var4Lifetime1;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2_int = ra.field_j[0];
+          var2_int = TowerSceneRenderer.field_j[0];
           if (param1 == var2_int) {
             stackIn_4_0 = 0;
             return stackIn_4_0;

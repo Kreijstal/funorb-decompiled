@@ -184,7 +184,7 @@ final class hl {
         RuntimeException var4 = null;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          gj.field_a = hf.field_b;
+          WidgetStyleLayer.field_a = hf.field_b;
           if (param0 != 0) {
             var6 = (IndexedSprite) null;
             hl.a((IndexedSprite) null, true, -103);

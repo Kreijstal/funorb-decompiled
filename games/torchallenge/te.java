@@ -28,7 +28,7 @@ final class te {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          ga.field_y = false;
+          StatefulWidgetStyle.field_y = false;
           hl.field_e = false;
           if (param0 != -1) {
             return;
@@ -52,7 +52,7 @@ final class te {
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (ga.field_y) {
+              if (StatefulWidgetStyle.field_y) {
                 param2 = ni.substituteIndexedPlaceholders(new String[]{param2}, 0, GameApplet.field_a);
               }
               if (ae.field_C) {
@@ -101,11 +101,11 @@ final class te {
               for (var2 = 0; var2 < 112; var2++) {
                 nj.field_c[var2] = false;
               }
-              RichTextWidget.field_Q = qa.field_a;
+              RichTextWidget.field_Q = AccountInputValue.field_a;
             } else {
-              while (qa.field_a != RichTextWidget.field_Q) {
-                var2 = PcmOutputWorker.field_g[qa.field_a];
-                qa.field_a = qa.field_a + 1 & 127;
+              while (AccountInputValue.field_a != RichTextWidget.field_Q) {
+                var2 = PcmOutputWorker.field_g[AccountInputValue.field_a];
+                AccountInputValue.field_a = AccountInputValue.field_a + 1 & 127;
                 if (0 <= var2) {
                   nj.field_c[var2] = true;
                   continue;

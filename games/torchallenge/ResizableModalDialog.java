@@ -127,7 +127,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
         rj.field_a.drawTransparent(-90 + (this.field_p + param2), 10 + param1);
         SecondaryNodeDeque.a(5 + param2, this.field_p - 10, param1 + 35, param0 ^ -30, SocketArchiveNetworkClient.field_s);
-        SecondaryNodeDeque.a(param2, this.field_p, -22 + param1 + this.field_l, param0 ^ -30, qa.field_e);
+        SecondaryNodeDeque.a(param2, this.field_p, -22 + param1 + this.field_l, param0 ^ -30, AccountInputValue.field_e);
         var4Lifetime2 = this.field_l - 79;
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;

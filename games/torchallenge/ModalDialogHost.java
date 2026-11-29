@@ -169,7 +169,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final static String h(int param0) {
-        if (qc.field_i == gj.field_a) {
+        if (qc.field_i == WidgetStyleLayer.field_a) {
           return ArchiveNetworkClient.field_m;
         }
         if (eh.field_p == qc.field_i) {

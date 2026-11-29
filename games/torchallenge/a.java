@@ -18,7 +18,7 @@ final class a {
     }
 
     final static String a(byte param0) {
-        if (gj.field_a == qc.field_i) {
+        if (WidgetStyleLayer.field_a == qc.field_i) {
           return PacketBuffer.field_j;
         }
         if (param0 < 124) {

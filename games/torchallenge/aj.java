@@ -246,13 +246,13 @@ final class aj {
           }
           if (!GameClientBase.p(-82)) {
             if (!NameSuggestionsPanel.field_N) {
-              if (null == qa.field_g) {
-                qa.field_g = be.a(4, 31315);
+              if (null == AccountInputValue.field_g) {
+                AccountInputValue.field_g = be.a(4, 31315);
               }
-              if (qa.field_g.field_i) {
-                eh.field_l = eh.field_l & ~qa.field_g.field_m;
-                jj.field_c = jj.field_c | qa.field_g.field_m;
-                qa.field_g = null;
+              if (AccountInputValue.field_g.field_i) {
+                eh.field_l = eh.field_l & ~AccountInputValue.field_g.field_m;
+                jj.field_c = jj.field_c | AccountInputValue.field_g.field_m;
+                AccountInputValue.field_g = null;
                 NameSuggestionsPanel.field_N = true;
               }
             }

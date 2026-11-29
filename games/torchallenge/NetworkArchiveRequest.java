@@ -69,7 +69,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var10 = id.field_b;
           var2 = var10.readUnsignedByte(-99);
           if (var2 == 0) {
-            var9 = (eb) (ga.field_w.first((byte) -71));
+            var9 = (eb) (StatefulWidgetStyle.field_w.first((byte) -71));
             if (var9 == null) {
               ob.b(-128);
               return;

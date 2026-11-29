@@ -159,7 +159,7 @@ abstract class ArchiveNetworkClient {
         String var3 = null;
         if (null == aa.field_h[param0][param2]) {
           var4 = new String[]{wj.field_d, Integer.toString(param2)};
-          var3 = qa.a(122, (CharSequence[]) ((Object) var4));
+          var3 = AccountInputValue.a(122, (CharSequence[]) ((Object) var4));
         } else {
           var3 = aa.field_h[param0][param2];
         }

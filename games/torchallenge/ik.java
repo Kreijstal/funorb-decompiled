@@ -22,7 +22,7 @@ final class ik {
               return;
             }
             if (lc.field_j) {
-              gj.a(param1 ^ 27054, var2, param0);
+              WidgetStyleLayer.a(param1 ^ 27054, var2, param0);
             }
             return;
           }
@@ -48,7 +48,7 @@ final class ik {
           return;
         }
         if (lc.field_j) {
-          gj.a(param1 ^ 27054, var2, param0);
+          WidgetStyleLayer.a(param1 ^ 27054, var2, param0);
         }
     }
 

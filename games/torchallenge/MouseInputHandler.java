@@ -166,13 +166,13 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               var2 = 0;
               var2 = 1 << var8 | var2;
               if ((var2 & k.field_b[var6]) > 0) {
-                k.field_b[var6] = TorChallenge.a(var2, k.field_b[var6]);
+                k.field_b[var6] = TorChallenge.bitwiseXor(var2, k.field_b[var6]);
               }
               for (var9 = 0; var3 > var9; var9++) {
                 var2Lifetime3 = 0;
                 var2Lifetime3 = 1 << var9 | var2Lifetime3;
                 if ((var2Lifetime3 & pi.field_d[var6][var8]) > 0) {
-                  pi.field_d[var6][var8] = TorChallenge.a(var2Lifetime3, pi.field_d[var6][var8]);
+                  pi.field_d[var6][var8] = TorChallenge.bitwiseXor(var2Lifetime3, pi.field_d[var6][var8]);
                 }
               }
             }
@@ -182,7 +182,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 var2Lifetime1 = 0;
                 var2Lifetime1 = var2Lifetime1 | 1 << var8Lifetime1;
                 if ((hk.field_c[var6] & var2Lifetime1) > 0) {
-                  hk.field_c[var6] = TorChallenge.a(var2Lifetime1, hk.field_c[var6]);
+                  hk.field_c[var6] = TorChallenge.bitwiseXor(var2Lifetime1, hk.field_c[var6]);
                 }
               }
             }
@@ -193,7 +193,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 var2Lifetime2 = 0;
                 var2Lifetime2 = 1 << var5 | var2Lifetime2;
                 if ((GzipDecoder.field_c[var6] & var2Lifetime2) > 0) {
-                  GzipDecoder.field_c[var6] = TorChallenge.a(GzipDecoder.field_c[var6], var2Lifetime2);
+                  GzipDecoder.field_c[var6] = TorChallenge.bitwiseXor(GzipDecoder.field_c[var6], var2Lifetime2);
                 }
               }
             }

@@ -56,7 +56,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ResourceArchive var6 = (ResourceArchive) null;
             ValidatedTextField.a((ResourceArchive) null, (byte) 35, false, (ResourceArchive) null, (ResourceArchive) null);
           }
-          gj.field_a = mg.field_c;
+          WidgetStyleLayer.field_a = mg.field_c;
           eh.field_p = mg.field_c;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "rf.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');

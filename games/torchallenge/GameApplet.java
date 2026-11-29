@@ -64,12 +64,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           LabeledWidgetContainer.field_P.setVisible(true);
           if (var2 == gi.field_b) {
             var3 = gi.field_b.getInsets();
-            LabeledWidgetContainer.field_P.setLocation(ra.field_g + var3.left, DefaultTextWidgetRenderer.field_d + var3.top);
+            LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g + var3.left, DefaultTextWidgetRenderer.field_d + var3.top);
             if (var4 != 0) {
-              LabeledWidgetContainer.field_P.setLocation(ra.field_g, DefaultTextWidgetRenderer.field_d);
+              LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d);
             }
           } else {
-            LabeledWidgetContainer.field_P.setLocation(ra.field_g, DefaultTextWidgetRenderer.field_d);
+            LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d);
           }
           LabeledWidgetContainer.field_P.addFocusListener((java.awt.event.FocusListener) (this));
           LabeledWidgetContainer.field_P.requestFocus();
@@ -293,12 +293,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             if (null != gi.field_b &&
               nk.field_d == null) {
               var6 = gi.field_b.getInsets();
-              LabeledWidgetContainer.field_P.setLocation(var6.left + ra.field_g, DefaultTextWidgetRenderer.field_d + var6.top);
+              LabeledWidgetContainer.field_P.setLocation(var6.left + TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d + var6.top);
               if (TorChallenge.field_F) {
-                LabeledWidgetContainer.field_P.setLocation(ra.field_g, DefaultTextWidgetRenderer.field_d);
+                LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d);
               }
             } else {
-              LabeledWidgetContainer.field_P.setLocation(ra.field_g, DefaultTextWidgetRenderer.field_d);
+              LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d);
             }
           }
           this.drawFrame(param0 ^ -26805);
@@ -538,7 +538,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.redirectToErrorPage((byte) -127, "alreadyloaded");
                 return;
               }
-              ra.field_g = 0;
+              TowerSceneRenderer.field_g = 0;
               ae.field_k = param5;
               SocketArchiveNetworkClient.field_v = param0;
               bk.field_i = param0;

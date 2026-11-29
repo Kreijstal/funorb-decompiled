@@ -10,7 +10,7 @@ final class ol {
     static String field_f;
     static boolean field_a;
     static String[] field_b;
-    static ra field_g;
+    static TowerSceneRenderer field_g;
 
     final static int b(int param0) {
         if (param0 > -115) {

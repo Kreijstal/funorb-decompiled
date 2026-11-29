@@ -32,7 +32,7 @@ final class be {
         }
         hk.field_e = 0;
         if (!(PcmOutputWorker.activeScreenId < 0)) {
-          GameApplet.screens[PcmOutputWorker.activeScreenId].a(3, param2);
+          GameApplet.screens[PcmOutputWorker.activeScreenId].updateMenuSelectionFromInput(3, param2);
         }
     }
 
@@ -158,16 +158,16 @@ final class be {
         field_a = null;
     }
 
-    final static qa a(boolean param0) {
+    final static AccountInputValue a(boolean param0) {
         if (!param0) {
-          return (qa) null;
+          return (AccountInputValue) null;
         }
         String var1 = ModalDialogHost.h(-118);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new qa(ModalDialogHost.h(16), ProxySocketConnector.d(125));
+        return new AccountInputValue(ModalDialogHost.h(16), ProxySocketConnector.d(125));
     }
 
     final static ql a(int param0, int param1) {

@@ -31,7 +31,7 @@ final class lc extends IntrusiveNode {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
           lc.a(20, (PacketBuffer) null, -87, (byte[]) null, -9, (java.math.BigInteger) null, (java.math.BigInteger) null);
         }
-        return gj.field_c == 11 ? true : false;
+        return WidgetStyleLayer.field_c == 11 ? true : false;
     }
 
     final static void a(int param0, PacketBuffer param1, int param2, byte[] param3, int param4, java.math.BigInteger param5, java.math.BigInteger param6) {

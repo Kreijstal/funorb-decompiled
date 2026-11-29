@@ -5,7 +5,7 @@ final class kd extends IntrusiveNode {
     int field_s;
     static int field_r;
     static int[] field_o;
-    static ra field_m;
+    static TowerSceneRenderer field_m;
     int field_n;
     static int[] field_k;
     int field_q;

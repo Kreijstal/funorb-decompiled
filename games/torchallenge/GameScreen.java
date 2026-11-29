@@ -14,7 +14,7 @@ final class GameScreen {
     static String field_d;
     private MenuSelectionInput field_k;
 
-    final void a(int param0, boolean param1) {
+    final void updateMenuSelectionFromInput(int param0, boolean param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         RuntimeException decompiledCaughtException = null;
@@ -38,7 +38,7 @@ final class GameScreen {
           if (this.screenId == 3) {
             var3_int = 2;
           }
-          this.field_k.initializeSelection((byte) -121, param1, var3_int, this.a(param0 ^ -29803, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u));
+          this.field_k.initializeSelection((byte) -121, param1, var3_int, this.findMenuOptionAtPointer(param0 ^ -29803, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u));
           this.field_b = -1;
           if (this.screenId == 7) {
             ArchiveRequest.a(param0 + 84, param1);
@@ -51,7 +51,7 @@ final class GameScreen {
         }
     }
 
-    final static int a(qa param0, int param1, String param2, boolean param3, int param4, int param5, qa param6) {
+    final static int pollAccountCreationRequest(AccountInputValue param0, int param1, String param2, boolean param3, int param4, int param5, AccountInputValue param6) {
         int stackIn_9_0 = 0;
         PacketBuffer stackIn_26_0 = null;
         int stackIn_26_1 = 0;
@@ -86,7 +86,7 @@ final class GameScreen {
         try {
           var7 = param6.a((byte) 97);
           if (param5 != -1) {
-            GameScreen.a((qa) null, -61, (String) null, false, -53, 47, (qa) null);
+            GameScreen.pollAccountCreationRequest((AccountInputValue) null, -61, (String) null, false, -53, 47, (AccountInputValue) null);
           }
           var8 = param0.a((byte) 46);
           if (null == qf.field_a) {
@@ -163,7 +163,7 @@ final class GameScreen {
             if (var9 >= 100 &&
               var9 <= 105) {
               aj.field_c = ResourceArchive.field_r;
-              ra.field_d = new String[var9 - 100];
+              TowerSceneRenderer.field_d = new String[var9 - 100];
             } else {
               if (var9 != 248) {
                 if (var9 != 99) {
@@ -173,7 +173,7 @@ final class GameScreen {
                   decompiledFrameRemainder0 = (var13 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  ProgressDialog.a((byte) 99, ra.c(-2));
+                  ProgressDialog.a((byte) 99, TowerSceneRenderer.c(-2));
                   NanoFrameTimer.field_k = new Boolean(jh.a((byte) 58, id.field_b));
                   id.field_b.position = 0;
                 }
@@ -182,7 +182,7 @@ final class GameScreen {
                 (var9 == 248 ||
                 var13 != 0)) {
                 cj.setAppletStartupMarker((byte) 117, gi.b(12476));
-                SecondaryNodeDequeIterator.field_c = ga.field_u;
+                SecondaryNodeDequeIterator.field_c = StatefulWidgetStyle.field_u;
                 ob.b(-103);
                 ck.field_b = false;
                 stackIn_56_0 = var9;
@@ -196,7 +196,7 @@ final class GameScreen {
               var10 = id.field_b.readUnsignedShort(false);
               id.field_b.position = 0;
               if (ProgressDialog.a((byte) 111, var10)) {
-                var11 = ra.field_d.length;
+                var11 = TowerSceneRenderer.field_d.length;
                 var12 = 0;
                 do {
                   if (var12 >= var11) {
@@ -204,7 +204,7 @@ final class GameScreen {
                     ck.field_b = false;
                     break;
                   }
-                  ra.field_d[var12] = id.field_b.readPrefixedString((byte) 110);
+                  TowerSceneRenderer.field_d[var12] = id.field_b.readPrefixedString((byte) 110);
                   var12++;
                 } while (var13 == 0);
                 stackIn_69_0 = 100 + var11;
@@ -277,7 +277,7 @@ final class GameScreen {
         }
     }
 
-    private final int a(int param0, int param1, byte param2, int param3) {
+    private final int findTimedPreviewEntry(int param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -478,7 +478,7 @@ final class GameScreen {
                         ViewportSizingController.field_o = false;
                         be.a(7, (byte) -118, false);
                         if (GameClientBase.p(-81)) {
-                          this.g((byte) -97);
+                          this.resetRunProgress((byte) -97);
                         }
                       }
                     }
@@ -521,7 +521,7 @@ final class GameScreen {
             }
           }
           var2_intLifetime2 = this.field_k.field_j;
-          this.field_k.updatePointerSelection((byte) 2, this.a(-29802, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u), this.a(param0 - 39306, AgeValidator.field_m, ik.field_a));
+          this.field_k.updatePointerSelection((byte) 2, this.findMenuOptionAtPointer(-29802, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u), this.findMenuOptionAtPointer(param0 - 39306, AgeValidator.field_m, ik.field_a));
           if (this.field_k.field_j >= 0 &&
             var2_intLifetime2 != this.field_k.field_j) {
             DelegatingCanvas.field_f = false;
@@ -534,7 +534,7 @@ final class GameScreen {
             }
           }
           if (param0 != 9504) {
-            GameScreen.k(108);
+            GameScreen.clearGameScreenStatics(108);
           }
           if (this.field_k.field_j != -1) {
             this.a(true, this.field_k.field_j, 3);
@@ -623,7 +623,7 @@ final class GameScreen {
         }
     }
 
-    public static void k(int param0) {
+    public static void clearGameScreenStatics(int param0) {
         if (param0 != 1) {
           return;
         }
@@ -1068,7 +1068,7 @@ final class GameScreen {
                         if (RandomAccessCacheFile.field_e == 750) {
                           DefaultTextWidgetRenderer.field_o = 15;
                           PcmOutputWorker.activeScreenId = 15;
-                          GameApplet.screens[PcmOutputWorker.activeScreenId].a(param0 + 22313, true);
+                          GameApplet.screens[PcmOutputWorker.activeScreenId].updateMenuSelectionFromInput(param0 + 22313, true);
                           return;
                         }
                         decompiledFrameRemainder2 = (!(RandomAccessCacheFile.field_e <= 800) ||
@@ -2050,7 +2050,7 @@ final class GameScreen {
         }
     }
 
-    private final void c(boolean param0) {
+    private final void initializeCharacterPreviews(boolean param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
@@ -2090,7 +2090,7 @@ final class GameScreen {
         }
     }
 
-    private final void e(byte param0) {
+    private final void updateTimedCharacterPreview(byte param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -2123,14 +2123,14 @@ final class GameScreen {
         }
     }
 
-    final static String f(byte param0) {
+    final static String getLoginAccountPrefill(byte param0) {
         String var1 = null;
         RuntimeException var1_ref = null;
         String stackIn_16_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 6) {
-            GameScreen.f((byte) 117);
+            GameScreen.getLoginAccountPrefill((byte) 117);
           }
           var1 = "";
           if (null != MidiPcmStream.field_O) {
@@ -2151,7 +2151,7 @@ final class GameScreen {
         }
     }
 
-    private final void j(int param0) {
+    private final void updateScheduledCharacterPreview(int param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -2162,9 +2162,9 @@ final class GameScreen {
         int var4Lifetime1;
         var6 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2_int = this.a((byte) 37);
-          var3 = this.b(0, (byte) 25);
-          var4 = this.a(0, var2_int, (byte) -27, var3);
+          var2_int = this.getTotalPreviewCycleTicks((byte) 37);
+          var3 = this.getPreviewColumnStartTick(0, (byte) 25);
+          var4 = this.findTimedPreviewEntry(0, var2_int, (byte) -27, var3);
           cj.field_j = -var4 + a.field_c;
           if (0 > cj.field_j) {
             cj.field_j = 3 + cj.field_j;
@@ -2296,7 +2296,7 @@ final class GameScreen {
                 return;
               }
               do {
-                if (this.c(this.field_k.field_j, (byte) -115)) {
+                if (this.isMenuOptionEnabled(this.field_k.field_j, (byte) -115)) {
                   return;
                 }
                 this.field_k.handleHorizontalNavigation(0);
@@ -2310,7 +2310,7 @@ final class GameScreen {
                 return;
               }
               do {
-                if (this.c(this.field_k.field_j, (byte) 25)) {
+                if (this.isMenuOptionEnabled(this.field_k.field_j, (byte) 25)) {
                   return;
                 }
                 this.field_k.handleVerticalNavigation(15275);
@@ -2323,7 +2323,7 @@ final class GameScreen {
               return;
             }
             do {
-              if (this.c(this.field_k.field_j, (byte) -9)) {
+              if (this.isMenuOptionEnabled(this.field_k.field_j, (byte) -9)) {
                 return;
               }
               this.field_k.handleVerticalNavigation(15275);
@@ -2722,7 +2722,7 @@ final class GameScreen {
                           if (decompiledFrameRemainder1) {
                             if (this.screenId == 0) {
                               DropTargetWidgetContainer.c(true);
-                              this.a(323, 151, -1, 348, 148, false, GzipDecoder.field_a);
+                              this.drawMenuFrameWithOptionalHighlight(323, 151, -1, 348, 148, false, GzipDecoder.field_a);
                               decompiledFrameRemainder1 = (var11 != 0);
                             }
                             if (decompiledFrameRemainder1) {
@@ -2755,7 +2755,7 @@ final class GameScreen {
                                 var2_int = var2_int - GzipDecoder.field_a[0].fullWidth;
                                 var5 = 2 * GzipDecoder.field_a[0].fullHeight + var5;
                                 var4_int = var4_int + GzipDecoder.field_a[0].fullWidth * 2;
-                                this.a(var5, var2_int, 192, var4_int, var3_int, false, GzipDecoder.field_a);
+                                this.drawMenuFrameWithOptionalHighlight(var5, var2_int, 192, var4_int, var3_int, false, GzipDecoder.field_a);
                                 decompiledFrameRemainder1 = (var11 != 0);
                               }
                             }
@@ -2806,7 +2806,7 @@ final class GameScreen {
                         var4_intLifetime1 = 640 - var6_int >> 1;
                       }
                       var7 = 259;
-                      this.a(var7, var4_intLifetime1, -1, var6_int, var5Lifetime1, false, GzipDecoder.field_a);
+                      this.drawMenuFrameWithOptionalHighlight(var7, var4_intLifetime1, -1, var6_int, var5Lifetime1, false, GzipDecoder.field_a);
                       var8 = 208;
                       var9 = 28;
                       var10 = 0;
@@ -2868,7 +2868,7 @@ final class GameScreen {
               8 != this.screenId) {
               var3_intLifetime1 = 0;
               while (this.field_k.field_b > var3_intLifetime1) {
-                stackOut_177_0 = this.c(var3_intLifetime1, (byte) -120);
+                stackOut_177_0 = this.isMenuOptionEnabled(var3_intLifetime1, (byte) -120);
                 stackIn_224_0 = stackOut_177_0 ? 1 : 0;
                 stackIn_178_0 = stackOut_177_0;
                 if (var11 != 0) {
@@ -2906,7 +2906,7 @@ final class GameScreen {
               var3_intLifetime1Lifetime1 = 0;
               while (true) {
                 if (var3_intLifetime1Lifetime1 < this.field_k.field_b) {
-                  stackOut_200_0 = this.c(var3_intLifetime1Lifetime1, (byte) -10);
+                  stackOut_200_0 = this.isMenuOptionEnabled(var3_intLifetime1Lifetime1, (byte) -10);
                   stackIn_222_0 = stackOut_200_0 ? 1 : 0;
                   stackIn_201_0 = stackOut_200_0;
                   if (var11 == 0) {
@@ -2967,7 +2967,7 @@ final class GameScreen {
         }
     }
 
-    private final int a(byte param0) {
+    private final int getTotalPreviewCycleTicks(byte param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -3021,7 +3021,7 @@ final class GameScreen {
         }
     }
 
-    private final int b(int param0, int param1) {
+    private final int getMenuOptionRightEdge(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -3035,7 +3035,7 @@ final class GameScreen {
         try {
           if (this.screenId == 2 &&
             !GameClientBase.p(-67)) {
-            stackIn_5_0 = this.a(param1 - 5933, param0) + 180;
+            stackIn_5_0 = this.getMenuOptionLeftEdge(param1 - 5933, param0) + 180;
             return stackIn_5_0;
           }
           if (param1 != 5826) {
@@ -3086,7 +3086,7 @@ final class GameScreen {
         }
     }
 
-    private final int c(int param0, int param1) {
+    private final int getScreenLayoutValue(int param0, int param1) {
         int stackIn_1_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
@@ -3377,7 +3377,7 @@ final class GameScreen {
           var4_int = TextHotspotBounds.field_p[this.screenId][param1];
           var5 = this.field_k.isActivationRequested((byte) 117) ? 1 : 0;
           if (param2 != 3) {
-            this.a(98, -95, 10, 73, -4, true, (Sprite[]) null);
+            this.drawMenuFrameWithOptionalHighlight(98, -95, 10, 73, -4, true, (Sprite[]) null);
           }
           var6 = 0;
           var7 = 220;
@@ -3533,7 +3533,7 @@ final class GameScreen {
                                             } else {
                                               if (this.field_k.isActivationRequested((byte) 90)) {
                                                 be.a(8, (byte) -125, param0);
-                                                GameApplet.screens[9].a(param2 + 0, param0);
+                                                GameApplet.screens[9].updateMenuSelectionFromInput(param2 + 0, param0);
                                                 stackIn_212_0 = (UiComponent.field_o > 0) ? 0 : 7;
                                                 ConfirmedEmailAvailabilityValidator.field_v = stackIn_212_0;
                                               }
@@ -3544,7 +3544,7 @@ final class GameScreen {
                                                 return;
                                               }
                                               be.a(8, (byte) -125, param0);
-                                              GameApplet.screens[9].a(3, param0);
+                                              GameApplet.screens[9].updateMenuSelectionFromInput(3, param0);
                                               stackIn_223_0 = (UiComponent.field_o <= 0) ? 7 : 0;
                                               ConfirmedEmailAvailabilityValidator.field_v = stackIn_223_0;
                                               ec.field_d = -1;
@@ -3657,7 +3657,7 @@ final class GameScreen {
                                                 return;
                                               }
                                               be.a(7, (byte) -118, param0);
-                                              this.g((byte) -87);
+                                              this.resetRunProgress((byte) -87);
                                               if (var12 == 0) {
                                                 return;
                                               }
@@ -3776,7 +3776,7 @@ final class GameScreen {
                                               }
                                               if (this.field_k.isPointerHeld((byte) -79)) {
                                                 var9 = 9 + (128 + UiComponent.field_s);
-                                                var10 = (this.a(23, param1) - (-this.b(param1, 5826) + var9) >> 1) + UiComponent.field_s + 8;
+                                                var10 = (this.getMenuOptionLeftEdge(23, param1) - (-this.getMenuOptionRightEdge(param1, 5826) + var9) >> 1) + UiComponent.field_s + 8;
                                                 var11 = var8 * (ConfirmedEmailAvailabilityValidator.field_u - var10 << 1) / 256;
                                                 if (var11 <= 0) {
                                                   vk.a(0, (byte) 96);
@@ -3837,7 +3837,7 @@ final class GameScreen {
                                               }
                                               if (this.field_k.isPointerHeld((byte) -105)) {
                                                 var9 = 137 + UiComponent.field_s;
-                                                var10Lifetime1 = (this.a(-113, param1) + this.b(param1, param2 + 5823) - var9 >> 1) + (UiComponent.field_s + 8);
+                                                var10Lifetime1 = (this.getMenuOptionLeftEdge(-113, param1) + this.getMenuOptionRightEdge(param1, param2 + 5823) - var9 >> 1) + (UiComponent.field_s + 8);
                                                 var11Lifetime1 = var7 * (ConfirmedEmailAvailabilityValidator.field_u - var10Lifetime1 << 1) / 256;
                                                 var6Lifetime1Lifetime1 = 1;
                                                 if (var11Lifetime1 > 0) {
@@ -4029,7 +4029,7 @@ final class GameScreen {
                                               if (!this.field_k.isActivationRequested((byte) 67)) {
                                                 return;
                                               }
-                                              if (!this.c(param1, (byte) -122)) {
+                                              if (!this.isMenuOptionEnabled(param1, (byte) -122)) {
                                                 return;
                                               }
                                               if (TextFieldValidator.field_j > 0) {
@@ -4041,7 +4041,7 @@ final class GameScreen {
                                                 if (TextFieldValidator.field_j == 5) {
                                                   RegistrationAgreementPane.a(3, true);
                                                 }
-                                                this.d(false);
+                                                this.resetCharacterPreviewAnimations(false);
                                               }
                                               if (0 != TextFieldValidator.field_j) {
                                                 return;
@@ -4056,7 +4056,7 @@ final class GameScreen {
                                               if (!this.field_k.isActivationRequested((byte) 86)) {
                                                 return;
                                               }
-                                              if (!this.c(param1, (byte) -127)) {
+                                              if (!this.isMenuOptionEnabled(param1, (byte) -127)) {
                                                 return;
                                               }
                                               if (TextFieldValidator.field_j < 9) {
@@ -4068,7 +4068,7 @@ final class GameScreen {
                                                 if (5 == TextFieldValidator.field_j) {
                                                   RegistrationAgreementPane.a(3, true);
                                                 }
-                                                this.d(false);
+                                                this.resetCharacterPreviewAnimations(false);
                                               }
                                               if (TextFieldValidator.field_j != 9) {
                                                 return;
@@ -4190,8 +4190,8 @@ final class GameScreen {
                                   cf.field_b = 10;
                                   ok.field_b = 0;
                                   wl.d(335);
-                                  GameApplet.screens[10].a(param2 + 0, param0);
-                                  GameApplet.screens[11].a(param2 ^ 0, param0);
+                                  GameApplet.screens[10].updateMenuSelectionFromInput(param2 + 0, param0);
+                                  GameApplet.screens[11].updateMenuSelectionFromInput(param2 ^ 0, param0);
                                   stackIn_589_0 = (UiComponent.field_o > 0) ? 0 : 7;
                                   ConfirmedEmailAvailabilityValidator.field_v = stackIn_589_0;
                                 }
@@ -4204,8 +4204,8 @@ final class GameScreen {
                                 ok.field_b = 0;
                                 cf.field_b = 10;
                                 wl.d(335);
-                                GameApplet.screens[10].a(3, param0);
-                                GameApplet.screens[11].a(param2 + 0, param0);
+                                GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
+                                GameApplet.screens[11].updateMenuSelectionFromInput(param2 + 0, param0);
                                 stackIn_600_0 = (UiComponent.field_o <= 0) ? 7 : 0;
                                 ConfirmedEmailAvailabilityValidator.field_v = stackIn_600_0;
                                 ec.field_d = -1;
@@ -4217,8 +4217,8 @@ final class GameScreen {
                                 cf.field_b = 10;
                                 ok.field_b = 1;
                                 wl.d(param2 + 332);
-                                GameApplet.screens[10].a(3, param0);
-                                GameApplet.screens[11].a(param2 + 0, param0);
+                                GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
+                                GameApplet.screens[11].updateMenuSelectionFromInput(param2 + 0, param0);
                                 stackIn_610_0 = (0 >= UiComponent.field_o) ? 7 : 0;
                                 ConfirmedEmailAvailabilityValidator.field_v = stackIn_610_0;
                               }
@@ -4231,8 +4231,8 @@ final class GameScreen {
                               cf.field_b = 10;
                               ok.field_b = 1;
                               wl.d(335);
-                              GameApplet.screens[10].a(3, param0);
-                              GameApplet.screens[11].a(3, param0);
+                              GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
+                              GameApplet.screens[11].updateMenuSelectionFromInput(3, param0);
                               stackIn_621_0 = (UiComponent.field_o > 0) ? 0 : 7;
                               ConfirmedEmailAvailabilityValidator.field_v = stackIn_621_0;
                               ec.field_d = -1;
@@ -4244,8 +4244,8 @@ final class GameScreen {
                               ok.field_b = 2;
                               cf.field_b = 10;
                               wl.d(335);
-                              GameApplet.screens[10].a(3, param0);
-                              GameApplet.screens[11].a(3, param0);
+                              GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
+                              GameApplet.screens[11].updateMenuSelectionFromInput(3, param0);
                               stackIn_631_0 = (0 >= UiComponent.field_o) ? 7 : 0;
                               ConfirmedEmailAvailabilityValidator.field_v = stackIn_631_0;
                             }
@@ -4258,8 +4258,8 @@ final class GameScreen {
                             ok.field_b = 2;
                             cf.field_b = 10;
                             wl.d(335);
-                            GameApplet.screens[10].a(3, param0);
-                            GameApplet.screens[11].a(3, param0);
+                            GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
+                            GameApplet.screens[11].updateMenuSelectionFromInput(3, param0);
                             ec.field_d = -1;
                             stackIn_642_0 = (UiComponent.field_o > 0) ? 0 : 7;
                             ConfirmedEmailAvailabilityValidator.field_v = stackIn_642_0;
@@ -4323,7 +4323,7 @@ final class GameScreen {
                   a.field_c = 0;
                   if (TextFieldValidator.field_j != 2) {
                     if (TextFieldValidator.field_j == 3) {
-                      this.j(param2 ^ 75);
+                      this.updateScheduledCharacterPreview(param2 ^ 75);
                       if (var12 == 0) {
                         return;
                       }
@@ -4331,7 +4331,7 @@ final class GameScreen {
                     if (4 != TextFieldValidator.field_j) {
                       return;
                     }
-                    this.e((byte) 70);
+                    this.updateTimedCharacterPreview((byte) 70);
                     if (var12 == 0) {
                       return;
                     }
@@ -4352,7 +4352,7 @@ final class GameScreen {
                   }
                 }
                 if (3 == TextFieldValidator.field_j) {
-                  this.j(125);
+                  this.updateScheduledCharacterPreview(125);
                   if (var12 == 0) {
                     return;
                   }
@@ -4360,7 +4360,7 @@ final class GameScreen {
                 if (TextFieldValidator.field_j != 4) {
                   return;
                 }
-                this.e((byte) 118);
+                this.updateTimedCharacterPreview((byte) 118);
                 if (var12 == 0) {
                   return;
                 }
@@ -4371,7 +4371,7 @@ final class GameScreen {
               a.field_c = 2;
               if (TextFieldValidator.field_j != 2) {
                 if (TextFieldValidator.field_j == 3) {
-                  this.j(83);
+                  this.updateScheduledCharacterPreview(83);
                   if (var12 == 0) {
                     return;
                   }
@@ -4379,7 +4379,7 @@ final class GameScreen {
                 if (4 != TextFieldValidator.field_j) {
                   return;
                 }
-                this.e((byte) 67);
+                this.updateTimedCharacterPreview((byte) 67);
                 if (var12 == 0) {
                   return;
                 }
@@ -4561,7 +4561,7 @@ final class GameScreen {
         }
     }
 
-    private final boolean c(int param0, byte param1) {
+    private final boolean isMenuOptionEnabled(int param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException decompiledCaughtException = null;
@@ -4614,7 +4614,7 @@ final class GameScreen {
           if (param5) {
             SoftwareRasterizer.saveClip(DebouncedFieldValidator.field_f);
           }
-          this.c(false);
+          this.initializeCharacterPreviews(false);
           var8_int = DisplayMode.a((byte) 109, ResourceArchive.field_n[param4].field_L) ? 1 : 0;
           stackIn_8_0 = (ResourceArchive.field_n[param4].field_L != 17) ? 0 : 1;
           var9 = stackIn_8_0;
@@ -5256,7 +5256,7 @@ final class GameScreen {
         }
     }
 
-    private final String a(int param0, int param1, byte param2, BinaryBitmapFont param3) {
+    private final String drawHighscoreListFrame(int param0, int param1, byte param2, BinaryBitmapFont param3) {
         String var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
@@ -5290,7 +5290,7 @@ final class GameScreen {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, boolean param5, Sprite[] param6) {
+    private final void drawMenuFrameWithOptionalHighlight(int param0, int param1, int param2, int param3, int param4, boolean param5, Sprite[] param6) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -5322,7 +5322,7 @@ final class GameScreen {
         }
     }
 
-    private final void d(boolean param0) {
+    private final void resetCharacterPreviewAnimations(boolean param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -5800,10 +5800,10 @@ final class GameScreen {
                 }
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted0)) {
-                  var11Lifetime3 = this.a((byte) 37);
-                  var12Lifetime1Lifetime2 = this.b(cj.field_j, (byte) 25);
-                  var13Lifetime1Lifetime2 = this.a(0, var11Lifetime3, (byte) -27, var12Lifetime1Lifetime2);
-                  var14Lifetime1Lifetime2 = this.a(1, var11Lifetime3, (byte) -27, var12Lifetime1Lifetime2);
+                  var11Lifetime3 = this.getTotalPreviewCycleTicks((byte) 37);
+                  var12Lifetime1Lifetime2 = this.getPreviewColumnStartTick(cj.field_j, (byte) 25);
+                  var13Lifetime1Lifetime2 = this.findTimedPreviewEntry(0, var11Lifetime3, (byte) -27, var12Lifetime1Lifetime2);
+                  var14Lifetime1Lifetime2 = this.findTimedPreviewEntry(1, var11Lifetime3, (byte) -27, var12Lifetime1Lifetime2);
                   var15_array = hl.field_c;
                   var19Lifetime1 = 0;
                   while (true) {
@@ -5881,7 +5881,7 @@ final class GameScreen {
             stackIn_169_0 = 588 - DebouncedFieldValidator.field_i[0].fullWidth;
           }
           var2_intLifetime2 = stackIn_169_0;
-          SecondaryNodeDequeIterator.field_e.drawRightAligned(gj.a(param0, (byte) -123, 1 + TextFieldValidator.field_j), var2_intLifetime2, var3, 0, -1);
+          SecondaryNodeDequeIterator.field_e.drawRightAligned(WidgetStyleLayer.a(param0, (byte) -123, 1 + TextFieldValidator.field_j), var2_intLifetime2, var3, 0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -5925,8 +5925,8 @@ final class GameScreen {
         int var20Lifetime1;
         var25 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5_int = this.a(param1, (byte) -109);
-          var6 = this.a(-111, param1);
+          var5_int = this.getMenuOptionTopEdge(param1, (byte) -109);
+          var6 = this.getMenuOptionLeftEdge(-111, param1);
           var7 = AccountServiceResult.field_j[0];
           var8 = AccountServiceResult.field_j[1];
           var9 = TextLayout.field_d;
@@ -6049,7 +6049,7 @@ final class GameScreen {
         }
     }
 
-    private final int b(int param0, byte param1) {
+    private final int getPreviewColumnStartTick(int param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -6168,29 +6168,29 @@ final class GameScreen {
               var7 = var5_ref_ae.field_l;
               var8 = tj.field_b;
               if (var6_ref_String____ == null) {
-                var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
+                var2 = this.drawHighscoreListFrame(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
                 decompiledFrameRemainder0 = (var17 != 0);
               }
               if (decompiledFrameRemainder0) {
                 boolean decompiledSharedTail0 = (!(var8 < 0) &&
                   !(var8 >= var6_ref_String____.length));
                 if (!decompiledSharedTail0) {
-                  var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
+                  var2 = this.drawHighscoreListFrame(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
                   decompiledSharedTail0 = (var17 != 0);
                 }
                 if ((decompiledSharedTail0) &&
                   (null == var6_ref_String____[var8])) {
-                  var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
+                  var2 = this.drawHighscoreListFrame(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
                 }
               }
               if (var7 == null) {
-                var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
+                var2 = this.drawHighscoreListFrame(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
                 decompiledFrameRemainder1 = (var17 != 0);
               }
               if (decompiledFrameRemainder1) {
                 if (0 > var8 ||
                   var7.length <= var8) {
-                  var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
+                  var2 = this.drawHighscoreListFrame(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
                   decompiledFrameRemainder1 = (var17 != 0);
                 }
                 if (decompiledFrameRemainder1) {
@@ -6240,11 +6240,11 @@ final class GameScreen {
                         SecondaryNodeDequeIterator.field_e.drawRightAligned(Integer.toString(ArchiveIndex.field_o), 477, var12Lifetime1, var14, -1);
                       }
                       if (var17 != 0) {
-                        var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
+                        var2 = this.drawHighscoreListFrame(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
                       }
                     }
                   } else {
-                    var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
+                    var2 = this.drawHighscoreListFrame(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
                   }
                 }
               }
@@ -6403,7 +6403,7 @@ final class GameScreen {
           if (param5 != 22158) {
             return;
           }
-          this.c(false);
+          this.initializeCharacterPreviews(false);
           var9_int = AccountServiceResult.field_k % param0;
           var10 = DisplayMode.a((byte) 107, param3) ? 1 : 0;
           stackIn_7_0 = (ResourceArchive.field_n[param7].field_L != 17) ? 0 : 1;
@@ -6595,7 +6595,7 @@ final class GameScreen {
         }
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getMenuOptionTopEdge(int param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_8_0 = 0;
@@ -6665,7 +6665,7 @@ final class GameScreen {
         }
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findMenuOptionAtPointer(int param0, int param1, int param2) {
         boolean stackIn_7_0 = false;
         int stackIn_23_0 = 0;
         int stackIn_26_0 = 0;
@@ -6690,16 +6690,16 @@ final class GameScreen {
           var4_int = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(TextHotspotBounds.field_p[this.screenId].length > var4_int)))) {
-            var5 = this.a(var4_int, (byte) -14);
-            stackOut_6_0 = this.c(var4_int, (byte) 90);
+            var5 = this.getMenuOptionTopEdge(var4_int, (byte) -14);
+            stackOut_6_0 = this.isMenuOptionEnabled(var4_int, (byte) 90);
             stackIn_26_0 = stackOut_6_0 ? 1 : 0;
             stackIn_7_0 = stackOut_6_0;
             if (var9 == 0) {
               if (stackIn_7_0 &&
-                param2 >= this.a(-89, var4_int) &&
-                param2 < this.b(var4_int, 5826) &&
+                param2 >= this.getMenuOptionLeftEdge(-89, var4_int) &&
+                param2 < this.getMenuOptionRightEdge(var4_int, 5826) &&
                 var5 <= param1 &&
-                param1 < (var5 + this.c(8, var4_int))) {
+                param1 < (var5 + this.getScreenLayoutValue(8, var4_int))) {
                 stackIn_23_0 = var4_int;
                 return stackIn_23_0;
               }
@@ -6745,7 +6745,7 @@ final class GameScreen {
         }
     }
 
-    private final int a(int param0, int param1) {
+    private final int getMenuOptionLeftEdge(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -6847,7 +6847,7 @@ final class GameScreen {
         }
     }
 
-    private final void g(byte param0) {
+    private final void resetRunProgress(byte param0) {
         int stackIn_21_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;

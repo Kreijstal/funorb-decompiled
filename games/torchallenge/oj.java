@@ -84,11 +84,11 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("login_gameupdated", false);
                 if (null != var2) {
-                  qa.field_d = re.a(18990, var2);
+                  AccountInputValue.field_d = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("create_unable", false);
                 if (var2 != null) {
-                  ga.field_u = re.a(param0 + 22788, var2);
+                  StatefulWidgetStyle.field_u = re.a(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.a("create_ineligible", false);
                 if (null != var2) {
@@ -1349,7 +1349,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("monthnames,0", false);
                 if (var2 != null) {
-                  aj.field_e[0] = re.a(TorChallenge.a(param0, -17660), var2);
+                  aj.field_e[0] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("monthnames,1", false);
                 if (var2 != null) {
@@ -1393,7 +1393,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("monthnames,11", false);
                 if (var2 != null) {
-                  aj.field_e[11] = re.a(TorChallenge.a(param0, -17660), var2);
+                  aj.field_e[11] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("create_welcome", false);
                 if (var2 != null) {
@@ -1565,7 +1565,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("create_optin_news_tooltip", false);
                 if (null != var2) {
-                  qa.field_c = re.a(18990, var2);
+                  AccountInputValue.field_c = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("create_u13_email_tooltip", false);
                 if (null != var2) {
@@ -1817,7 +1817,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("loading_graphics", false);
                 if (null != var2) {
-                  ra.field_m = re.a(18990, var2);
+                  TowerSceneRenderer.field_m = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("loading_models", false);
                 if (var2 != null) {
@@ -2495,7 +2495,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,2", false);
                 if (null != var2) {
-                  af.field_c[2] = re.a(TorChallenge.a(param0, -17660), var2);
+                  af.field_c[2] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,3", false);
                 if (null != var2) {
@@ -2515,7 +2515,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_keys,1", false);
                 if (null != var2) {
-                  ji.field_u[1] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ji.field_u[1] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_keys,2", false);
                 if (null != var2) {
@@ -2575,7 +2575,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("members_expansion_benefits,0", false);
                 if (var2 != null) {
-                  bi.field_b[0] = re.a(TorChallenge.a(param0, -17660), var2);
+                  bi.field_b[0] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("members_expansion_benefits,1", false);
                 if (var2 != null) {
@@ -2599,15 +2599,15 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("reconnect_lost_seq,1", false);
                 if (null != var2) {
-                  ph.field_a[1] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ph.field_a[1] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("reconnect_lost_seq,2", false);
                 if (null != var2) {
-                  ph.field_a[2] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ph.field_a[2] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("reconnect_lost_seq,3", false);
                 if (var2 != null) {
-                  ph.field_a[3] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ph.field_a[3] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("reconnect_lost", false);
                 if (var2 != null) {
@@ -2787,7 +2787,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("rating_mode_name,1", false);
                 if (var2 != null) {
-                  t.field_a[1] = re.a(TorChallenge.a(param0, -17660), var2);
+                  t.field_a[1] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("rating_mode_long_name,0", false);
                 if (null != var2) {
@@ -2903,11 +2903,11 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("mustlogin3,5", false);
                 if (var2 != null) {
-                  ArchiveIndex.field_z[5] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ArchiveIndex.field_z[5] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,6", false);
                 if (var2 != null) {
-                  ArchiveIndex.field_z[6] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ArchiveIndex.field_z[6] = re.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,7", false);
                 if (var2 != null) {
