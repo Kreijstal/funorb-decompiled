@@ -20,7 +20,7 @@ final class IntrusiveNodeHashTable implements Iterable {
         if (!param0) {
           return -80;
         }
-        return nh.field_b;
+        return InputAndContactSupport.field_b;
     }
 
     final IntrusiveNode get(int param0, long param1) {

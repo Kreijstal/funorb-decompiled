@@ -79,7 +79,7 @@ final class TunnelCamera extends TunnelEntity {
         return true;
     }
 
-    final static void writeQueuedRecordRequest(int param0, int param1, om param2) {
+    final static void writeQueuedRecordRequest(int param0, int param1, IntRecordWriteRequest param2) {
         CipherPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -272,7 +272,7 @@ final class TunnelCamera extends TunnelEntity {
         if (param0 != 10959) {
           this.field_M = -0.7009354851461643;
         }
-        if (!md.a(param0 ^ -10939)) {
+        if (!ServerResponseHandlers.a(param0 ^ -10939)) {
           this.field_O = this.field_D;
           this.field_L = this.field_t;
           this.field_T = this.field_E;
@@ -470,7 +470,7 @@ final class TunnelCamera extends TunnelEntity {
         if (param0 != 3230) {
           this.participatesInEntityCollisions((byte) 61);
         }
-        if (md.a(-111)) {
+        if (ServerResponseHandlers.a(-111)) {
           this.field_A.field_B.field_jb.writeRotationMatrix((byte) 107, var32);
           this.field_N = var32[11];
           this.field_V = var32[6];

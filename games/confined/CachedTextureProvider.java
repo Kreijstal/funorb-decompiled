@@ -26,15 +26,15 @@ final class CachedTextureProvider implements TextureProvider {
             return var5.field_t;
           }
           var5.unlink(true);
-          var5.a();
+          var5.releaseTexturePixels();
           this.field_c = this.field_c + 1;
         }
-        if (!var5.a(param0, this.field_g, this.field_a)) {
+        if (!var5.buildTexturePixels(param0, this.field_g, this.field_a)) {
           return null;
         }
         if (this.field_c == 0) {
           var8 = (Texture) (this.field_f.removeLast((byte) 101));
-          var8.a();
+          var8.releaseTexturePixels();
           this.field_f.addFirst(var5, -1);
           return var5.field_t;
         }

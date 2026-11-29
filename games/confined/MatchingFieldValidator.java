@@ -9,7 +9,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static String field_h;
     static PcmSample field_i;
 
-    final static void a(int param0, int param1, bj param2) {
+    final static void writeHighscoreSubmission(int param0, int param1, HighscoreSubmissionRequest param2) {
         CipherPacketBuffer var8 = null;
         CipherPacketBuffer var9 = null;
         int var4 = 0;
@@ -31,8 +31,8 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var9.writeInt(-83, param2.field_t);
           var9.writeByte(107, param2.field_s.length);
           if (param1 < 35) {
-            bj var7 = (bj) null;
-            MatchingFieldValidator.a(-61, -11, (bj) null);
+            HighscoreSubmissionRequest var7 = (HighscoreSubmissionRequest) null;
+            MatchingFieldValidator.writeHighscoreSubmission(-61, -11, (HighscoreSubmissionRequest) null);
           }
           for (var5 = 0; param2.field_s.length > var5; var5++) {
             var8.writeInt(-91, param2.field_s[var5]);
@@ -141,7 +141,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void c(byte param0) {
+    final static void applyQueuedKeyboardChanges(byte param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -187,7 +187,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_j = null;
         field_i = null;
         if (param0 < 15) {
-          MatchingFieldValidator.c((byte) 83);
+          MatchingFieldValidator.applyQueuedKeyboardChanges((byte) 83);
         }
         field_m = null;
         field_k = null;

@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class ProgressAndSpriteArchiveSupport {
     static boolean[] field_a;
 
-    final static void a(ProgressSubmissionRequest param0, int param1, int param2) {
+    final static void queueProgressSubmission(ProgressSubmissionRequest param0, int param1, int param2) {
         try {
           DiskArchiveRequest.field_y.addLast((IntrusiveNode) (param0), (byte) -77);
-          nh.a(param0, param2 - 8795, param1);
+          InputAndContactSupport.writeProgressSubmission(param0, param2 - 8795, param1);
           if (param2 != 8795) {
             String var4 = (String) null;
-            ua.a((String) null, -44, (ResourceArchive) null, (String) null);
+            ProgressAndSpriteArchiveSupport.loadNamedSpriteFrames((String) null, -44, (ResourceArchive) null, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ua.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static RgbSprite[] a(String param0, int param1, ResourceArchive param2, String param3) {
+    final static RgbSprite[] loadNamedSpriteFrames(String param0, int param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -36,7 +36,7 @@ final class ua {
             field_a = (boolean[]) null;
           }
           var5 = param2.getFileIdByName(var4_int, param3, -99);
-          stackIn_3_0 = DualLinkNode.a(-5744, var4_int, var5, param2);
+          stackIn_3_0 = DualLinkNode.loadRgbOrArgbSpriteFramesById(-5744, var4_int, var5, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ final class ua {
 
     public static void a(int param0) {
         if (param0 != 7526) {
-          ua.a(true);
+          ProgressAndSpriteArchiveSupport.a(true);
           field_a = null;
           return;
         }

@@ -40,7 +40,7 @@ final class nl {
             stackIn_11_0 = var5;
             return stackIn_11_0;
           }
-          stackIn_4_0 = pe.field_p;
+          stackIn_4_0 = BytePayloadReadRequest.field_p;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

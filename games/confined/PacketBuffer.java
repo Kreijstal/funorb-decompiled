@@ -113,14 +113,14 @@ class PacketBuffer extends IntrusiveNode {
             if (var3_int != 0) {
               var1.readString(true);
             }
-            var5_ref = nh.a(var4_ref_String, 0);
+            var5_ref = InputAndContactSupport.findPrimaryContactByName(var4_ref_String, 0);
             var6_ref = var1.readString(true);
             var7_ref = hh.a(0, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
-              var5_ref = nh.a(var6_ref, 0);
+              var5_ref = InputAndContactSupport.findPrimaryContactByName(var6_ref, 0);
               if (null != var5_ref) {
                 ij.field_t.put((long)var7_ref.hashCode(), var5_ref, 117);
               }
@@ -204,7 +204,7 @@ class PacketBuffer extends IntrusiveNode {
               if (var8 != 0) {
                 break scanLoop1;
               }
-              if (tb.a(stackIn_57_0, stackIn_57_1, stackIn_57_2)) {
+              if (PacketAndAccountNameSupport.a(stackIn_57_0, stackIn_57_1, stackIn_57_2)) {
                 var7 = (fg) (ExpandingPulseProjectile.field_fb.nextForward(param0 ^ -2169));
                 continue;
               }

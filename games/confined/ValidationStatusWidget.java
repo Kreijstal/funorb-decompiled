@@ -4,7 +4,7 @@
 final class ValidationStatusWidget extends RichTextWidget {
     private int field_Y;
     private RgbSprite field_eb;
-    static ej field_ab;
+    static AccountConnectionPhase field_ab;
     private String field_cb;
     private FieldValidator field_bb;
     static int field_X;
@@ -65,18 +65,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (ab.field_b != var6Lifetime1 &&
             var6Lifetime1 != StatefulWidgetStyle.field_x) {
             if (var6Lifetime1 == fb.field_e) {
-              var24 = gg.field_q[2];
+              var24 = BytePayloadWriteRequest.field_q[2];
               var24.drawAdditive(var9, -(var24.field_w >> 1) + var10, 256);
               return;
             }
             if (TextHotspotBounds.field_q != var6Lifetime1) {
               return;
             }
-            var25 = gg.field_q[1];
+            var25 = BytePayloadWriteRequest.field_q[1];
             var25.drawAdditive(var9, var10 - (var25.field_w >> 1), 256);
             return;
           }
-          var26 = gg.field_q[0];
+          var26 = BytePayloadWriteRequest.field_q[0];
           var11 = var26.field_t << 1;
           var12 = var26.field_x << 1;
           if (null == this.field_eb) {
@@ -108,7 +108,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9Lifetime1 = this.field_q + param3;
         var10Lifetime1 = var27.getTextOriginY(param0, 2, (UiWidget) (this)) + (var27.getTextLayout((UiWidget) (this), (byte) -88).getLayoutHeight(23791) >> 1);
         if (ab.field_b == var6Lifetime2) {
-          var18 = gg.field_q[0];
+          var18 = BytePayloadWriteRequest.field_q[0];
           var11Lifetime1 = var18.field_t << 1;
           var12Lifetime1 = var18.field_x << 1;
           if (null != this.field_eb &&
@@ -127,18 +127,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         if (var6Lifetime2 != StatefulWidgetStyle.field_x) {
           if (var6Lifetime2 == fb.field_e) {
-            var20 = gg.field_q[2];
+            var20 = BytePayloadWriteRequest.field_q[2];
             var20.drawAdditive(var9Lifetime1, -(var20.field_w >> 1) + var10Lifetime1, 256);
             return;
           }
           if (TextHotspotBounds.field_q != var6Lifetime2) {
             return;
           }
-          var21 = gg.field_q[1];
+          var21 = BytePayloadWriteRequest.field_q[1];
           var21.drawAdditive(var9Lifetime1, var10Lifetime1 - (var21.field_w >> 1), 256);
           return;
         }
-        var19 = gg.field_q[0];
+        var19 = BytePayloadWriteRequest.field_q[0];
         var16 = var19;
         var11Lifetime2 = var19.field_t << 1;
         var12Lifetime2 = var19.field_x << 1;
@@ -223,7 +223,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     static {
-        field_ab = new ej();
+        field_ab = new AccountConnectionPhase();
         field_X = 0;
         field_db = "You already have lasers";
     }

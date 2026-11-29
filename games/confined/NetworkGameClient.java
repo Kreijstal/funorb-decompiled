@@ -7,7 +7,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     private boolean field_x;
     private int field_A;
     private long field_s;
-    static ej field_q;
+    static AccountConnectionPhase field_q;
     static long field_p;
     private int field_t;
     static int field_w;
@@ -126,16 +126,16 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = Confined.field_J ? 1 : 0;
-        if (null != gg.field_m) {
+        if (null != BytePayloadWriteRequest.field_m) {
           if (null == dn.field_d) {
             var6 = CanvasHostSupport.getActiveCanvasHost((byte) -62);
             var4 = var6.getSize();
-            gg.field_m.setRequestedSize(var4.width, (byte) 73, var4.height);
+            BytePayloadWriteRequest.field_m.setRequestedSize(var4.width, (byte) 73, var4.height);
           }
-          gg.field_m.updateViewport((byte) -44);
+          BytePayloadWriteRequest.field_m.updateViewport((byte) -44);
         }
-        MatchingFieldValidator.c((byte) -84);
-        nh.b(false);
+        MatchingFieldValidator.applyQueuedKeyboardChanges((byte) -84);
+        InputAndContactSupport.snapshotMouseInput(false);
         if (param0 != 110) {
           return;
         }
@@ -228,7 +228,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (ch.field_c != -1 &&
             0 != ch.field_c) {
             ch.field_c = -1;
-            a.a((byte) -26);
+            StartupAssetAndAccountSupport.resetArchiveConnectionCounters((byte) -26);
           }
         }
         if (ch.field_c == 0 &&
@@ -256,7 +256,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (IntrusiveNodeHashTableIterator.field_f.tryLoadGroupByName("", 0)) {
                 wb.loadSharedInterfaceText(param0 ^ 104, IntrusiveNodeHashTableIterator.field_f);
                 IntrusiveNodeHashTableIterator.field_f = null;
-                SingleChildWidgetContainer.g(-4258);
+                SingleChildWidgetContainer.resetFrameTiming(-4258);
               }
             } else {
               IntrusiveNodeHashTableIterator.field_f = null;
@@ -294,7 +294,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           field_r = null;
           BossShip.field_Wb = null;
           ClientException.a((java.applet.Applet) (this), 3);
-          SingleChildWidgetContainer.g(-4258);
+          SingleChildWidgetContainer.resetFrameTiming(-4258);
           ArchiveIndex.field_c = 10;
         }
         if (ArchiveIndex.field_c == 10) {
@@ -365,10 +365,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           regionExit1: {
             switch (var2) {
               case 2:
-                md.handleHighscoreResponsePacket(-10964);
+                ServerResponseHandlers.handleHighscoreResponsePacket(-10964);
                 break;
               case 3:
-                md.handleProgressRecordResponse((byte) 105);
+                ServerResponseHandlers.handleProgressRecordResponse((byte) 105);
                 break;
               case 4:
                 NineSliceFrame.handleIntegerRequestResponse((byte) 54);
@@ -407,7 +407,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 TunnelCamera.addChatMessageIfNew(false, var3);
                 break;
               case 8:
-                b.a(ki.field_d, -85, e.field_c, EncodedNameLoginCredentials.field_i);
+                b.decodeAndQueueReflectionCheck(ki.field_d, -85, e.field_c, EncodedNameLoginCredentials.field_i);
                 break;
               case 6:
                 MatchStatisticsRequest.handleMatchStatisticsResponse(0);
@@ -751,7 +751,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (1 == var4) {
-            var5_int = DropTargetWidgetContainer.pollAccountDetailsValidation(aa.getAccountNameRequestValue((byte) -115), md.c(97), (byte) -87);
+            var5_int = DropTargetWidgetContainer.pollAccountDetailsValidation(aa.getAccountNameRequestValue((byte) -115), ServerResponseHandlers.getAccountIdentifierRequestValue(97), (byte) -87);
             if (-1 != var5_int) {
               GameCanvas.a(PasswordValidator.field_k, true, TextLayout.field_g, var5_int);
               PasswordValidator.field_k = null;
@@ -774,7 +774,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (ch.field_c != -1 &&
               ch.field_c != 0) {
               ch.field_c = -1;
-              a.a((byte) -26);
+              StartupAssetAndAccountSupport.resetArchiveConnectionCounters((byte) -26);
             }
             if (!param0) {
               var5_intLifetime2 = DynamicLight.a(false, this.field_v, ViewportSizingController.getActiveLoginName(-123), this.field_t, mc.a(16), (byte) -89);
@@ -798,7 +798,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               WhirlpoolHasher.field_j = true;
               IntrusiveNode.field_e = 10;
             } else {
-              pe.a(EmailLoginCredentials.getActiveApplet(false), (byte) 11);
+              BytePayloadReadRequest.clearSessionAndReloadApplet(EmailLoginCredentials.getActiveApplet(false), (byte) 11);
             }
           }
           if (param2 >= -76) {
@@ -815,10 +815,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             FullscreenNoticeType.openServerListPage(EmailLoginCredentials.getActiveApplet(false), true);
           }
           if (var4 == 8) {
-            pe.a(EmailLoginCredentials.getActiveApplet(false), (byte) 11);
+            BytePayloadReadRequest.clearSessionAndReloadApplet(EmailLoginCredentials.getActiveApplet(false), (byte) 11);
           }
           if (9 == var4) {
-            pe.openSupportPage(-59, EmailLoginCredentials.getActiveApplet(false));
+            BytePayloadReadRequest.openSupportPage(-59, EmailLoginCredentials.getActiveApplet(false));
           }
           if (var4 == 10) {
             CursorNodeHashTable.field_a.writeCipheredByte(true, 17);
@@ -835,7 +835,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 cg.field_e = new AsyncUrlDownload(ki.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
               if (cg.field_e.pollDownloadCompletion(1)) {
-                var12 = cg.field_e.a(-4);
+                var12 = cg.field_e.getDownloadedPacket(-4);
                 if (var12 == null) {
                   var9 = (String) null;
                   ArchiveProvider.a(13, (String) null);
@@ -877,7 +877,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = EncodedNameLoginCredentials.field_i - 1;
         byte[] var5 = new byte[var4];
         e.field_c.readCipheredBytes(var5, 0, var4, 0);
-        AsyncUrlDownload.a(var3 != 0, EmailValidationError.a(0, var5), EmailLoginCredentials.getActiveApplet(param0), (byte) 73);
+        AsyncUrlDownload.openExternalUrl(var3 != 0, EmailValidationError.a(0, var5), EmailLoginCredentials.getActiveApplet(param0), (byte) 73);
     }
 
     private final void enableDefaultPacketHandlers(boolean param0, boolean param1) {
@@ -895,6 +895,6 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     static {
         field_w = 0;
-        field_q = new ej();
+        field_q = new AccountConnectionPhase();
     }
 }

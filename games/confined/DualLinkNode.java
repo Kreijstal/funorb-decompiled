@@ -22,7 +22,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static RgbSprite[] loadRgbOrArgbSpriteFramesById(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -33,7 +33,7 @@ class DualLinkNode extends IntrusiveNode {
             field_p = (int[]) null;
           }
           if (mc.decodeSpriteSheetFromArchive(param2, param1, param3, (byte) 119)) {
-            return si.a((byte) -9);
+            return si.buildDecodedRgbOrArgbSpriteFrames((byte) -9);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -56,7 +56,7 @@ class DualLinkNode extends IntrusiveNode {
         dn.field_b.replaceContent((UiWidget) (ki.field_b), (byte) -72);
     }
 
-    final static IndexedSprite a(int[] param0, IndexedSprite param1, int param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int[] param0, IndexedSprite param1, int param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_1_0 = null;

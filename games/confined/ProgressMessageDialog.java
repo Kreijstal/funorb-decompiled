@@ -12,7 +12,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     private StripedProgressWidget field_wb;
     private BitmapFont field_xb;
 
-    final static RgbSprite a(boolean param0, String param1, String param2, ResourceArchive param3) {
+    final static RgbSprite loadNamedRgbSprite(boolean param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

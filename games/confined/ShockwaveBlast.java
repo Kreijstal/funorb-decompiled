@@ -38,7 +38,7 @@ final class ShockwaveBlast extends ExplosionEffect {
               lk.field_d = si.field_g;
               var5.position = 0;
               StageDirector.writeConnectionHandshakeHeader(ProxyAuthenticationRequiredException.field_b, CursorNodeHashTable.field_a, InteractiveWidget.field_M, (byte) 40, qa.field_c);
-              tb.a(-1, 116);
+              PacketAndAccountNameSupport.flushOutgoingPackets(-1, 116);
             } catch (IOException iOException) {
               lk.field_d = NetworkGameClient.field_q;
             }
@@ -86,7 +86,7 @@ final class ShockwaveBlast extends ExplosionEffect {
               }
               var3 = var3 + param0;
             }
-            ej.a(0, var3);
+            AccountConnectionPhase.printClientError(0, var3);
             var8 = RegistrationAgreementPane.a(":", "%3a", 22232, var3);
             var9 = RegistrationAgreementPane.a("@", "%40", 22232, var8);
             var10 = RegistrationAgreementPane.a("&", "%26", 22232, var9);

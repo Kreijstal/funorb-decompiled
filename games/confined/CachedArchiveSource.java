@@ -48,8 +48,8 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (null != ki.field_c) {
             ki.field_c.closeDialog(10);
           }
-          om.field_p = new LoginPanel(param1, param2, false, true, true);
-          dn.field_b.replaceContent((UiWidget) (om.field_p), (byte) -72);
+          IntRecordWriteRequest.field_p = new LoginPanel(param1, param2, false, true, true);
+          dn.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "tj.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -512,10 +512,10 @@ final class CachedArchiveSource extends ArchiveProvider {
         if (0 >= sg.field_x) {
           var2 = (!CachedArchiveSource.a(true)) ? 1 : 0;
         } else {
-          if (null == gg.field_m) {
+          if (null == BytePayloadWriteRequest.field_m) {
             dn.field_d = EnemyShip.createFullscreenCanvas(2401, ki.field_d, 640, 0, 0, 480);
           } else {
-            dn.field_d = gg.field_m.enterFullscreen(20742);
+            dn.field_d = BytePayloadWriteRequest.field_m.enterFullscreen(20742);
             QuickChatPhraseArchive.notifyBrowserOfResize(2, false);
           }
           if (dn.field_d == null) {
@@ -525,7 +525,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             var2 = 2;
           }
         }
-        if (null == gg.field_m &&
+        if (null == BytePayloadWriteRequest.field_m &&
           eh.field_gb) {
           NanoFrameTimer.a(var2, param0, (byte) -107);
         }

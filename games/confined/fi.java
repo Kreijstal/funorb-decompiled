@@ -9,9 +9,9 @@ final class fi {
 
     final static void initializeAccountInterface(ResourceArchive param0, int param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          fb.field_a = a.a("", -6728);
+          fb.field_a = StartupAssetAndAccountSupport.createEmailAvailabilityQuery("", -6728);
           fb.field_a.a(false, param1 + 64187);
-          IntrusiveNode.a(param0, param1 ^ 122, param4, param3);
+          IntrusiveNode.loadCommonInterfaceAssets(param0, param1 ^ 122, param4, param3);
           QuickChatPhraseArchive.initializeAccountDialogs((byte) -81);
           RichTextWidget.field_S = ml.field_a;
           ModalDialog.field_Q = ml.field_a;

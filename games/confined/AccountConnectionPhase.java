@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ej {
+final class AccountConnectionPhase {
     static String field_c;
     static boolean field_b;
     static double[] field_a;
     static String field_d;
 
-    final static CoverageBitmapFont a(String param0, ResourceArchive param1, ResourceArchive param2, String param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(String param0, ResourceArchive param1, ResourceArchive param2, String param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -28,7 +28,7 @@ final class ej {
           if (param4 != 0) {
             field_b = true;
           }
-          stackIn_3_0 = GameAppletShell.a(param2, 10, var6, param1, var5_int);
+          stackIn_3_0 = GameAppletShell.loadBitmapFontById(param2, 10, var6, param1, var5_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -62,7 +62,7 @@ final class ej {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearAccountConnectionPhaseStatics(boolean param0) {
         if (param0) {
           field_c = null;
           field_d = null;
@@ -70,16 +70,16 @@ final class ej {
           return;
         }
         String var2 = (String) null;
-        ej.a((String) null, (ResourceArchive) null, (ResourceArchive) null, (String) null, -110);
+        AccountConnectionPhase.loadBitmapFontByName((String) null, (ResourceArchive) null, (ResourceArchive) null, (String) null, -110);
         field_c = null;
         field_d = null;
         field_a = null;
     }
 
-    final boolean a(int param0) {
+    final boolean hasActiveConnection(int param0) {
         if (param0 > -125) {
           String var3 = (String) null;
-          ej.a((String) null, (ResourceArchive) null, (ResourceArchive) null, (String) null, 120);
+          AccountConnectionPhase.loadBitmapFontByName((String) null, (ResourceArchive) null, (ResourceArchive) null, (String) null, 120);
           if (ValidationStatusWidget.field_ab == this) {
             return true;
           }
@@ -104,7 +104,7 @@ final class ej {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, String param1) {
+    final static void printClientError(int param0, String param1) {
         if (param0 == 0) {
           System.out.println("Error: " + RegistrationAgreementPane.a("%0a", "\n", 22232, param1));
           return;

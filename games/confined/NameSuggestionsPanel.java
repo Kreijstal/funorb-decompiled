@@ -65,7 +65,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param1.length;
             this.field_H = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_H[var4_int] = SingleChildWidgetContainer.a(72, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
+              this.field_H[var4_int] = SingleChildWidgetContainer.formatCanonicalDisplayName(72, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
             }
             var4 = new hk(HomingMissile.field_cb, 0, 1);
             this.field_Q = new InteractiveWidget[var3_int + 1];
@@ -207,7 +207,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           param1.removeMouseListener(tf.field_a);
           param1.removeMouseMotionListener(tf.field_a);
           param1.removeFocusListener(tf.field_a);
-          pe.field_n = param0;
+          BytePayloadReadRequest.field_n = param0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ak.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

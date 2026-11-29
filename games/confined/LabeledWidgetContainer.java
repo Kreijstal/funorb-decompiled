@@ -13,7 +13,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private BitmapFont field_P;
     static long[] field_S;
     private int field_J;
-    static ej field_M;
+    static AccountConnectionPhase field_M;
 
     final String getTooltipText(byte param0) {
         int var2 = this.field_H.field_w ? 1 : 0;
@@ -41,7 +41,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void j(int param0) {
-        bj.a(true, UiTheme.field_n, 14451, EnemyFighter.field_Jb);
+        HighscoreSubmissionRequest.a(true, UiTheme.field_n, 14451, EnemyFighter.field_Jb);
         DiskCacheWorker.field_f = true;
         if (param0 < 23) {
           LabeledWidgetContainer.j(106);
@@ -132,6 +132,6 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static {
         field_S = new long[1000];
         field_N = new e(8, 0, 4, 1);
-        field_M = new ej();
+        field_M = new AccountConnectionPhase();
     }
 }

@@ -36,7 +36,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (null != tf.field_a) {
             ExplosionEffect.field_L = 0;
-            pe.field_n = 0;
+            BytePayloadReadRequest.field_n = 0;
             th.field_cb = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
@@ -119,10 +119,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ri.correctedCurrentTimeMillis(-3);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               ModalDialogHost.field_K = 1;
-              pe.field_n = 1;
+              BytePayloadReadRequest.field_n = 1;
             } else {
               ModalDialogHost.field_K = 2;
-              pe.field_n = 2;
+              BytePayloadReadRequest.field_n = 2;
             }
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {
@@ -158,7 +158,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != tf.field_a) {
-            pe.field_n = 0;
+            BytePayloadReadRequest.field_n = 0;
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "bh.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -206,20 +206,20 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         if (ki.field_c != null) {
           ki.field_c.closeDialog(10);
           var1 = BufferedSocket.d(85);
-          om.field_p = new LoginPanel(var1, (String) null, true, false, false);
+          IntRecordWriteRequest.field_p = new LoginPanel(var1, (String) null, true, false, false);
           if (param0 == 2) {
             TunnelCamera.field_Z.showDialog(dn.field_b, 0);
-            dn.field_b.replaceContent((UiWidget) (om.field_p), (byte) -72);
+            dn.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
             dn.field_b.finishResize(118);
             return;
           }
           return;
         }
         var1Lifetime1 = BufferedSocket.d(85);
-        om.field_p = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
+        IntRecordWriteRequest.field_p = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
         if (param0 == 2) {
           TunnelCamera.field_Z.showDialog(dn.field_b, 0);
-          dn.field_b.replaceContent((UiWidget) (om.field_p), (byte) -72);
+          dn.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
           dn.field_b.finishResize(118);
           return;
         }

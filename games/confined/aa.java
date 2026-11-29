@@ -9,7 +9,7 @@ final class aa {
         if (null != UiWidget.field_u) {
           RichTextLayout.loadLocalizedGameText(!param0 ? true : false, UiWidget.field_u);
           UiWidget.field_u = null;
-          SingleChildWidgetContainer.g(-4258);
+          SingleChildWidgetContainer.resetFrameTiming(-4258);
         }
         ExplosionEffect.field_N = MatchStatisticsRequest.openCachedArchiveById(1, -14245);
         GameCanvas.field_a = MatchStatisticsRequest.openCachedArchiveById(2, -14245);

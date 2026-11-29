@@ -283,7 +283,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static int a(int param0, HighscoresRequest param1, int param2, bj param3) {
+    final static int a(int param0, HighscoresRequest param1, int param2, HighscoreSubmissionRequest param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;

@@ -110,7 +110,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param1.equals(this.field_o)) {
-            var3 = uc.a(-112, param1);
+            var3 = uc.getOrRefreshEmailValidation(-112, param1);
             if (!var3.c(17237)) {
               stackIn_10_0 = StatefulWidgetStyle.field_x;
               return stackIn_10_0;
@@ -180,7 +180,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               JavaScriptBridge.evaluate(param1, true, "document.cookie=\"" + var5Lifetime6 + "\"");
             } catch (Throwable throwable) {
             }
-            SingleChildWidgetContainer.a(param2 + 73, param1);
+            SingleChildWidgetContainer.updateBrowserNavigationLinks(param2 + 73, param1);
           } catch (RuntimeException runtimeException) {
             throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "qc.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gg extends IntrusiveNode {
+final class BytePayloadWriteRequest extends IntrusiveNode {
     static ViewportSizingController field_m;
     int field_o;
     static String[] field_p;
@@ -18,7 +18,7 @@ final class gg extends IntrusiveNode {
         field_n = null;
     }
 
-    private gg() throws Throwable {
+    private BytePayloadWriteRequest() throws Throwable {
         throw new Error();
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om extends IntrusiveNode {
+final class IntRecordWriteRequest extends IntrusiveNode {
     int field_m;
     int field_v;
     int field_t;
@@ -50,7 +50,7 @@ final class om extends IntrusiveNode {
           ProgressMessageDialog.writeHighscoreQueryRequest(param2, var7, 21821);
           return var7;
         }
-        om.b(true);
+        IntRecordWriteRequest.markAppletStartup(true);
         var5_refLifetime1 = (HighscoresRequest) (RichTextWidget.field_T.beginForward(97));
         while (var5_refLifetime1 != null) {
           if (param0 == var5_refLifetime1.field_w) {
@@ -68,7 +68,7 @@ final class om extends IntrusiveNode {
         return var8;
     }
 
-    final static void b(boolean param0) {
+    final static void markAppletStartup(boolean param0) {
         if (!param0) {
           field_s = (ArchiveNetworkClient) null;
           gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
@@ -77,7 +77,7 @@ final class om extends IntrusiveNode {
         gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
     }
 
-    private om() throws Throwable {
+    private IntRecordWriteRequest() throws Throwable {
         throw new Error();
     }
 

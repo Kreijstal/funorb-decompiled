@@ -45,7 +45,7 @@ final class RichTextLayout extends TextLayout {
           var6.field_e[0] = param0 - (var7 >> 1);
           var6.field_e[param3.length()] = (var7 >> 1) + param0;
           var8 = -98 % ((param1 - 34) / 43);
-          pe.computeJustifiedCaretPositions(param4, var6, param3, 0, 3694);
+          BytePayloadReadRequest.computeJustifiedCaretPositions(param4, var6, param3, 0, 3694);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -98,7 +98,7 @@ final class RichTextLayout extends TextLayout {
           }
           var6.field_e[0] = param1;
           var6.field_e[param4.length()] = param1 + param3.stringWidth(param4);
-          pe.computeJustifiedCaretPositions(param3, var6, param4, 0, 3694);
+          BytePayloadReadRequest.computeJustifiedCaretPositions(param3, var6, param4, 0, 3694);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -292,7 +292,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_74_3 = 0;
               }
-              pe.computeJustifiedCaretPositions(stackIn_73_0, stackIn_73_1, stackIn_73_2, stackIn_74_3, 3694);
+              BytePayloadReadRequest.computeJustifiedCaretPositions(stackIn_73_0, stackIn_73_1, stackIn_73_2, stackIn_74_3, 3694);
             }
             var11 = var11 + param5;
             this.field_c[var12Lifetime1] = var14;
@@ -392,7 +392,7 @@ final class RichTextLayout extends TextLayout {
             this.field_q = true;
           }
           var6.field_e[param1.length()] = param3;
-          pe.computeJustifiedCaretPositions(param0, var6, param1, 0, 3694);
+          BytePayloadReadRequest.computeJustifiedCaretPositions(param0, var6, param1, 0, 3694);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1077,7 +1077,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime113 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_SpreadFire", (byte) 35);
           if (null != var2Lifetime113) {
-            a.field_a = EmailValidationError.a(0, var2Lifetime113);
+            StartupAssetAndAccountSupport.field_a = EmailValidationError.a(0, var2Lifetime113);
           }
           var2Lifetime114 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_ShieldPowerUp", (byte) 116);
           if (var2Lifetime114 != null) {
@@ -1341,7 +1341,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime179 = ChargeCannonProjectile.readLocalizedGameTextBytes("oneHomingMissile", (byte) 52);
           if (null != var2Lifetime179) {
-            md.field_b = EmailValidationError.a(0, var2Lifetime179);
+            ServerResponseHandlers.field_b = EmailValidationError.a(0, var2Lifetime179);
           }
           var2Lifetime180 = ChargeCannonProjectile.readLocalizedGameTextBytes("youAlreadyHave20HomingMissiles", (byte) 55);
           if (var2Lifetime180 != null) {

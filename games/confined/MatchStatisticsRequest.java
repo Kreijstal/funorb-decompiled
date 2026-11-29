@@ -117,7 +117,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         if (param1 != -14245) {
           field_p = (String) null;
         }
-        return ArchiveIndex.a(param0, false, (byte) -106, true, 1, false);
+        return ArchiveIndex.createCachedResourceArchive(param0, false, (byte) -106, true, 1, false);
     }
 
     final static boolean a(byte param0) {

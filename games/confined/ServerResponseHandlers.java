@@ -3,11 +3,11 @@
  */
 import java.io.*;
 
-final class md {
+final class ServerResponseHandlers {
     static String field_b;
     static int field_a;
 
-    final static void d(int param0) {
+    final static void resetOpeningStory(int param0) {
         if (param0 >= -86) {
           field_a = 92;
         }
@@ -34,7 +34,7 @@ final class md {
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        bj var6_ref_bj = null;
+        HighscoreSubmissionRequest var6_ref_bj = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -165,10 +165,10 @@ final class md {
           if (1 == var2) {
             var3Lifetime1 = var28.readUnsignedShort((byte) 25);
             var4_long = var28.readLong((byte) -68);
-            var6_ref_bj = (bj) (MatchingFieldValidator.field_k.beginForward(82));
+            var6_ref_bj = (HighscoreSubmissionRequest) (MatchingFieldValidator.field_k.beginForward(82));
             while (var6_ref_bj != null) {
               if (var6_ref_bj.field_p != var3Lifetime1) {
-                var6_ref_bj = (bj) (MatchingFieldValidator.field_k.nextForward(2123));
+                var6_ref_bj = (HighscoreSubmissionRequest) (MatchingFieldValidator.field_k.nextForward(2123));
                 continue;
               }
               break;
@@ -191,7 +191,7 @@ final class md {
         }
     }
 
-    final static void a(CipherPacketBuffer param0, byte param1) {
+    final static void writeReflectionCheckReplies(CipherPacketBuffer param0, byte param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -377,7 +377,7 @@ final class md {
               }
             }
             if (param1 <= 125) {
-              md.clearStaticReferences((byte) 97);
+              ServerResponseHandlers.clearStaticReferences((byte) 97);
             }
             param0.appendCrc32(26199, var4);
             var17.unlink(true);
@@ -406,9 +406,9 @@ final class md {
         field_b = null;
     }
 
-    final static AccountTextValue c(int param0) {
+    final static AccountTextValue getAccountIdentifierRequestValue(int param0) {
         if (param0 < 6) {
-          md.clearStaticReferences((byte) 101);
+          ServerResponseHandlers.clearStaticReferences((byte) 101);
         }
         String var1 = mc.a(16);
         if (var1 != null &&
@@ -502,7 +502,7 @@ final class md {
     final static boolean a(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 >= -73) {
-          md.d(-115);
+          ServerResponseHandlers.resetOpeningStory(-115);
         }
         stackIn_7_0 = (ConfirmedEmailAvailabilityValidator.field_n) && (!HighscoresRequest.field_v.field_B.field_z) && (HighscoresRequest.field_v.field_K == null);
         return stackIn_7_0;

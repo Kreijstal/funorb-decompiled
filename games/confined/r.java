@@ -17,13 +17,13 @@ final class r {
         }
     }
 
-    final static void a(bj param0, int param1, int param2) {
+    final static void a(HighscoreSubmissionRequest param0, int param1, int param2) {
         MatchingFieldValidator.field_k.addLast((IntrusiveNode) (param0), (byte) 67);
         if (param1 != -1) {
           return;
         }
         try {
-          MatchingFieldValidator.a(param2, 102, param0);
+          MatchingFieldValidator.writeHighscoreSubmission(param2, 102, param0);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "r.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

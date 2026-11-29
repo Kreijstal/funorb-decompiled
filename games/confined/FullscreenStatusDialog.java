@@ -18,12 +18,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (UiTheme.field_o) {
           KeyboardInput.field_a = EmailFormatValidator.a(320, true, param1, StrongCacheEntry.field_B);
         } else {
-          if (bj.field_m) {
+          if (HighscoreSubmissionRequest.field_m) {
             NineSliceFrame.field_e = StatefulWidgetStyle.createDisplayOptionsMenu(param1, (byte) 108);
           } else {
             Quaternion.field_e.resetPointerSelection(param1, (byte) -115);
-            if (!ej.field_b) {
-              ej.field_b = true;
+            if (!AccountConnectionPhase.field_b) {
+              AccountConnectionPhase.field_b = true;
               he.field_d.addListener(WingPod.field_R);
             }
           }
@@ -47,7 +47,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
             return;
           }
-          DelegatingCanvas.field_b.processPointerInput(true, true, pe.field_m, DraggableWidgetContainer.field_Q);
+          DelegatingCanvas.field_b.processPointerInput(true, true, BytePayloadReadRequest.field_m, DraggableWidgetContainer.field_Q);
           DelegatingCanvas.field_b.advanceDialogs((byte) 52);
           while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
             DelegatingCanvas.field_b.processKeyInput((byte) 101, ArchiveLoadingProgress.field_h, SpatialSoundSource.field_r);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bj extends IntrusiveNode {
+final class HighscoreSubmissionRequest extends IntrusiveNode {
     int field_o;
     int[] field_s;
     long field_v;
@@ -15,7 +15,7 @@ final class bj extends IntrusiveNode {
     static int field_q;
     static boolean field_m;
 
-    final static BinaryBitmapFont a(String param0, ResourceArchive param1, ResourceArchive param2, String param3, byte param4) {
+    final static BinaryBitmapFont loadSpriteFontByName(String param0, ResourceArchive param1, ResourceArchive param2, String param3, byte param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -119,7 +119,7 @@ final class bj extends IntrusiveNode {
         field_w = null;
     }
 
-    bj(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmissionRequest(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           fieldTemp$0 = CanvasHostSupport.field_c;

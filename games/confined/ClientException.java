@@ -96,7 +96,7 @@ final class ClientException extends RuntimeException {
             KeyboardInput.field_a = null;
           }
           if (null != NineSliceFrame.field_e &&
-            !bj.field_m &&
+            !HighscoreSubmissionRequest.field_m &&
             NineSliceFrame.field_e.field_e == 0) {
             NineSliceFrame.field_e = null;
           }

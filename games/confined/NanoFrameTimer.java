@@ -339,18 +339,18 @@ final class NanoFrameTimer extends FrameTimer {
           if (param2 >= -94) {
             return;
           }
-          nh.field_b = ij.field_q.field_k * (SocketConnector.field_d + kb.field_b << 1);
+          InputAndContactSupport.field_b = ij.field_q.field_k * (SocketConnector.field_d + kb.field_b << 1);
           StandardContentDialog.field_sb = -(var3_intLifetime1 >> 1) + StandardContentDialog.field_vb;
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_c.length; var4Lifetime2++) {
-            stackIn_113_0 = nh.field_b;
+            stackIn_113_0 = InputAndContactSupport.field_b;
             if (LabeledWidgetContainer.field_T[var4Lifetime2] < 0) {
               stackIn_114_1 = ChargeCannonProjectile.field_bb;
             } else {
               stackIn_114_1 = af.field_Z;
             }
-            nh.field_b = stackIn_113_0 + stackIn_114_1;
+            InputAndContactSupport.field_b = stackIn_113_0 + stackIn_114_1;
           }
-          uh.field_c = pe.field_q - (nh.field_b >> 1);
+          uh.field_c = BytePayloadReadRequest.field_q - (InputAndContactSupport.field_b >> 1);
           CachedArchiveSource.field_l = new int[ByteArrayPoolSupport.field_c.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = uh.field_c;

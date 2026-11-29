@@ -96,7 +96,7 @@ final class ProjectedSpriteSupport {
           if (null == kl.field_G) {
             return false;
           }
-          if (lk.field_d.a(-128)) {
+          if (lk.field_d.hasActiveConnection(-128)) {
             return true;
           }
           return false;
@@ -104,7 +104,7 @@ final class ProjectedSpriteSupport {
         if (null == kl.field_G) {
           return false;
         }
-        if (lk.field_d.a(-128)) {
+        if (lk.field_d.hasActiveConnection(-128)) {
           return true;
         }
         return false;

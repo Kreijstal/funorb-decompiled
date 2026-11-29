@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nh {
+final class InputAndContactSupport {
     static int field_b;
     static String field_a;
 
-    final static void b(boolean param0) {
+    final static void snapshotMouseInput(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = tf.field_a;
         synchronized (var1) {
           ExplosionEffect.field_L = ExplosionEffect.field_L + 1;
-          Confined.field_I = pe.field_n;
+          Confined.field_I = BytePayloadReadRequest.field_n;
           IndexedSpriteState.field_l = r.field_a;
           RadialSelectorWidget.field_R = EnemyFighter.field_Nb;
           GameSession.field_D = th.field_cb;
@@ -24,7 +24,7 @@ final class nh {
         }
     }
 
-    final static void a(ProgressSubmissionRequest param0, int param1, int param2) {
+    final static void writeProgressSubmission(ProgressSubmissionRequest param0, int param1, int param2) {
         RuntimeException var3 = null;
         int var4 = 0;
         ProgressSubmissionRequest var5 = null;
@@ -51,7 +51,7 @@ final class nh {
             return;
           }
           var5 = (ProgressSubmissionRequest) null;
-          nh.a((ProgressSubmissionRequest) null, 93, 84);
+          InputAndContactSupport.writeProgressSubmission((ProgressSubmissionRequest) null, 93, 84);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -67,17 +67,17 @@ final class nh {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearContactSupportStatics(boolean param0) {
         if (param0) {
           String var2 = (String) null;
-          nh.a((String) null, -4);
+          InputAndContactSupport.findPrimaryContactByName((String) null, -4);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final static fg a(String param0, int param1) {
+    final static fg findPrimaryContactByName(String param0, int param1) {
         String var2 = null;
         fg var3 = null;
         String var4 = null;

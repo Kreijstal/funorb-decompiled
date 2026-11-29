@@ -42,9 +42,9 @@ class UiWidget extends IntrusiveNode {
           field_s = (String[]) null;
         }
         int var3 = CursorNodeHashTable.sampleFixedPointSine(21872, param0);
-        int var4 = si.a(param0, -127);
+        int var4 = si.sampleFixedPointCosine(param0, -127);
         int var5 = CursorNodeHashTable.sampleFixedPointSine(21872, param2);
-        int var6 = si.a(param2, -128);
+        int var6 = si.sampleFixedPointCosine(param2, -128);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -286,7 +286,7 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 194, 14, 76);
             UiTheme.drawPowerUpIcon(false, 259, 10, 96);
             WidgetAppearance.field_a.drawParagraph(ChargeCannonProjectile.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            WidgetAppearance.field_a.drawParagraph(a.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(StartupAssetAndAccountSupport.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(ShockwaveBlast.field_H, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ic.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }

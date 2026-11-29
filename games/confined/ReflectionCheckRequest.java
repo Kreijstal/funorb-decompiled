@@ -7,7 +7,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     int[] field_u;
     int field_r;
     byte[][][] field_s;
-    static ej field_p;
+    static AccountConnectionPhase field_p;
     PlatformTask[] field_m;
     int[] field_o;
     int[] field_v;
@@ -78,6 +78,6 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     }
 
     static {
-        field_p = new ej();
+        field_p = new AccountConnectionPhase();
     }
 }

@@ -4,7 +4,7 @@
 final class lk {
     static String field_f;
     static String field_a;
-    static ej field_d;
+    static AccountConnectionPhase field_d;
     static String field_c;
     static int[] field_b;
     static PcmSample[] field_e;

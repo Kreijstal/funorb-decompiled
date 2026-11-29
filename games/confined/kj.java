@@ -30,10 +30,10 @@ final class kj {
         if (param0 != -14) {
           return true;
         }
-        if (gg.field_m == null) {
+        if (BytePayloadWriteRequest.field_m == null) {
           return false;
         }
-        if (gg.field_m.canUseAdaptiveSize(param0 - 99)) {
+        if (BytePayloadWriteRequest.field_m.canUseAdaptiveSize(param0 - 99)) {
           return true;
         }
         return false;

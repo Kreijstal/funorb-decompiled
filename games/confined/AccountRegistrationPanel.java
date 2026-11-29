@@ -67,7 +67,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_V.field_B);
         } catch (NumberFormatException numberFormatException) {
         }
-        return ByteStorage.a(30692, this.field_U.field_B, this.field_bb.field_O, this, this.field_H.field_B, this.field_R.field_B, var2);
+        return ByteStorage.beginAccountCreation(30692, this.field_U.field_B, this.field_bb.field_O, this, this.field_H.field_B, this.field_R.field_B, var2);
     }
 
     public final void onTextHotspotActivated(RichTextWidget param0, int param1, int param2, boolean param3) {
@@ -83,14 +83,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param1 != 0) {
             if (1 == param1) {
-              tb.a(-15912, "privacy.ws");
+              PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "privacy.ws");
             } else {
               if (param1 == 2) {
-                tb.a(-15912, "conduct.ws");
+                PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "conduct.ws");
               }
             }
           } else {
-            tb.a(-15912, "terms.ws");
+            PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "terms.ws");
           }
           if (!param3) {
             return;
@@ -279,8 +279,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(HomingMissile.field_cb, 0, 0, 0, 0, 16777215, -1, 0, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
         this.field_T = new RichTextWidget(var2, var5);
         this.field_T.field_C = "";
-        this.field_T.setHotspotTooltip(0, (byte) 9, om.field_o);
-        this.field_T.setHotspotTooltip(1, (byte) 9, om.field_o);
+        this.field_T.setHotspotTooltip(0, (byte) 9, IntRecordWriteRequest.field_o);
+        this.field_T.setHotspotTooltip(1, (byte) 9, IntRecordWriteRequest.field_o);
         this.field_T.field_t = (WidgetEventListener) (this);
         this.field_T.setTextBounds(var3, 46, this.field_F - 90, 8888);
         var3 = var3 + (this.field_T.field_z + 15);

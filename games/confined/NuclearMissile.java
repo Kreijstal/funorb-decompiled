@@ -334,7 +334,7 @@ final class NuclearMissile extends AcceleratingProjectile {
         if (!param2) {
           return (ResourceArchive) null;
         }
-        return ArchiveIndex.a(param0, false, (byte) -125, param4, param3, param1);
+        return ArchiveIndex.createCachedResourceArchive(param0, false, (byte) -125, param4, param3, param1);
     }
 
     static {

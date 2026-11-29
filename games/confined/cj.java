@@ -79,7 +79,7 @@ final class cj implements WidgetRenderer {
           var6_int = param3.field_q + param1;
           var7 = param4 + param3.field_m;
           ea.a(true, var7, var6_int, param3.field_z, param3.field_F);
-          var8 = gg.field_q[1];
+          var8 = BytePayloadWriteRequest.field_q[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_O) {
             var8.drawAdditive((-var8.field_t + param3.field_F >> 1) + (1 + var6_int), (param3.field_z - var8.field_x >> 1) + 1 + var7, 256);

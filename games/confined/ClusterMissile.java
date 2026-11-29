@@ -105,7 +105,7 @@ final class ClusterMissile extends AcceleratingProjectile {
         super(param0, param1, 0.4, 0.02, 64.0, un.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
-          kj.a(pe.field_o, 96, param1);
+          kj.a(BytePayloadReadRequest.field_o, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -173,7 +173,7 @@ final class ClusterMissile extends AcceleratingProjectile {
         super(param0, param1, 0.4, 0.02, 16.0, param2, param3, param4, param5, un.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
-          kj.a(pe.field_o, 96, param1);
+          kj.a(BytePayloadReadRequest.field_o, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }

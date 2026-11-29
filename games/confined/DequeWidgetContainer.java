@@ -4,7 +4,7 @@
 import java.util.*;
 
 class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
-    static ej field_J;
+    static AccountConnectionPhase field_J;
     PrimaryNodeDeque field_N;
     static RgbSprite field_K;
     static int[] field_I;
@@ -112,7 +112,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         var7 = Confined.field_J ? 1 : 0;
         try {
           if (param1 != 32) {
-            field_J = (ej) null;
+            field_J = (AccountConnectionPhase) null;
           }
           if (this.field_N.isEmpty(-1)) {
             return false;
@@ -240,7 +240,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3) {
-            field_J = (ej) null;
+            field_J = (AccountConnectionPhase) null;
           }
           if (this.beginDebugTreeEntry((byte) -13, param1, param2, param0)) {
             this.appendDebugProperties(param0, param2, (byte) -63, param1);
@@ -657,7 +657,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     static {
-        field_J = new ej();
+        field_J = new AccountConnectionPhase();
         field_I = new int[]{10, 16, 20, 25, 32, 40, 52};
     }
 }

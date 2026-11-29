@@ -28,7 +28,7 @@ final class IncomingChatMessage {
             return 1;
           }
           if (IntrusiveNode.field_d == 2 &&
-            bj.a(true, this.field_f)) {
+            HighscoreSubmissionRequest.a(true, this.field_f)) {
             return 1;
           }
           var2 = -28 % ((9 - param0) / 60);
@@ -44,7 +44,7 @@ final class IncomingChatMessage {
           var2Lifetime1 = -28 % ((9 - param0) / 60);
           return 0;
         }
-        if (bj.a(true, this.field_f)) {
+        if (HighscoreSubmissionRequest.a(true, this.field_f)) {
           return 1;
         }
         var2Lifetime2 = -28 % ((9 - param0) / 60);
@@ -152,7 +152,7 @@ final class IncomingChatMessage {
         } else {
           this.field_h = lk.field_b;
         }
-        this.field_f = ej.field_d;
+        this.field_f = AccountConnectionPhase.field_d;
         this.field_g = AccountAndLogoSupport.field_c;
         this.field_c = NanoFrameTimer.field_j;
         this.field_a = MatchStatisticsRequest.field_m;

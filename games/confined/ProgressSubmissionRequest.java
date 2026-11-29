@@ -34,14 +34,14 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
         boolean stackIn_25_3 = false;
         int var2;
         var2 = 96 % ((param1 + 16) / 47);
-        ej.field_b = false;
+        AccountConnectionPhase.field_b = false;
         if (!CachedArchiveSource.a(true)) {
           if (StrongCacheEntry.field_B != 0) {
             UiTheme.field_o = true;
           }
           if (InteractiveWidget.field_K) {
             InteractiveWidget.field_K = false;
-            bj.field_m = true;
+            HighscoreSubmissionRequest.field_m = true;
           }
           ByteStorage.field_e = false;
           FullscreenStatusDialog.a(-87, param0);
@@ -60,7 +60,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
               }
               if (InteractiveWidget.field_K) {
                 InteractiveWidget.field_K = false;
-                bj.field_m = true;
+                HighscoreSubmissionRequest.field_m = true;
               }
               ByteStorage.field_e = false;
               FullscreenStatusDialog.a(-87, param0);
@@ -100,18 +100,18 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
           fa.field_P = DisplayMode.field_f;
           if (param0 != 51) {
             if (50 != param0) {
-              om.field_s.field_e = 1;
+              IntRecordWriteRequest.field_s.field_e = 1;
               DisplayMode.field_f = var2;
-              om.field_s.field_a = om.field_s.field_a + 1;
-              if (2 > om.field_s.field_a) {
-                if (2 > om.field_s.field_a) {
-                  if (om.field_s.field_a < 4) {
+              IntRecordWriteRequest.field_s.field_a = IntRecordWriteRequest.field_s.field_a + 1;
+              if (2 > IntRecordWriteRequest.field_s.field_a) {
+                if (2 > IntRecordWriteRequest.field_s.field_a) {
+                  if (IntRecordWriteRequest.field_s.field_a < 4) {
                     return -1;
                   }
                   return 1;
                 }
                 if (param0 != 50) {
-                  if (om.field_s.field_a >= 4) {
+                  if (IntRecordWriteRequest.field_s.field_a >= 4) {
                     return 1;
                   }
                   return -1;
@@ -119,61 +119,61 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
                 return 5;
               }
               if (param0 != 51) {
-                if (2 <= om.field_s.field_a &&
+                if (2 <= IntRecordWriteRequest.field_s.field_a &&
                   param0 == 50) {
                   return 5;
                 }
-                if (om.field_s.field_a >= 4) {
+                if (IntRecordWriteRequest.field_s.field_a >= 4) {
                   return 1;
                 }
                 return -1;
               }
               return 2;
             }
-            om.field_s.field_e = 5;
+            IntRecordWriteRequest.field_s.field_e = 5;
             DisplayMode.field_f = var2;
-            om.field_s.field_a = om.field_s.field_a + 1;
-            if (2 > om.field_s.field_a) {
-              if (2 <= om.field_s.field_a &&
+            IntRecordWriteRequest.field_s.field_a = IntRecordWriteRequest.field_s.field_a + 1;
+            if (2 > IntRecordWriteRequest.field_s.field_a) {
+              if (2 <= IntRecordWriteRequest.field_s.field_a &&
                 param0 == 50) {
                 return 5;
               }
-              if (om.field_s.field_a >= 4) {
+              if (IntRecordWriteRequest.field_s.field_a >= 4) {
                 return 1;
               }
               return -1;
             }
             if (param0 != 51) {
-              if (2 <= om.field_s.field_a &&
+              if (2 <= IntRecordWriteRequest.field_s.field_a &&
                 param0 == 50) {
                 return 5;
               }
-              if (om.field_s.field_a >= 4) {
+              if (IntRecordWriteRequest.field_s.field_a >= 4) {
                 return 1;
               }
               return -1;
             }
             return 2;
           }
-          om.field_s.field_e = 2;
+          IntRecordWriteRequest.field_s.field_e = 2;
           DisplayMode.field_f = var2;
-          om.field_s.field_a = om.field_s.field_a + 1;
-          if (2 > om.field_s.field_a) {
-            if (2 <= om.field_s.field_a &&
+          IntRecordWriteRequest.field_s.field_a = IntRecordWriteRequest.field_s.field_a + 1;
+          if (2 > IntRecordWriteRequest.field_s.field_a) {
+            if (2 <= IntRecordWriteRequest.field_s.field_a &&
               param0 == 50) {
               return 5;
             }
-            if (om.field_s.field_a >= 4) {
+            if (IntRecordWriteRequest.field_s.field_a >= 4) {
               return 1;
             }
             return -1;
           }
           if (param0 != 51) {
-            if (2 <= om.field_s.field_a &&
+            if (2 <= IntRecordWriteRequest.field_s.field_a &&
               param0 == 50) {
               return 5;
             }
-            if (om.field_s.field_a >= 4) {
+            if (IntRecordWriteRequest.field_s.field_a >= 4) {
               return 1;
             }
             return -1;
@@ -187,50 +187,50 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
         fa.field_P = DisplayMode.field_f;
         if (param0 != 51) {
           if (50 != param0) {
-            om.field_s.field_e = 1;
+            IntRecordWriteRequest.field_s.field_e = 1;
             DisplayMode.field_f = var2Lifetime1;
-            om.field_s.field_a = om.field_s.field_a + 1;
-            if (2 <= om.field_s.field_a &&
+            IntRecordWriteRequest.field_s.field_a = IntRecordWriteRequest.field_s.field_a + 1;
+            if (2 <= IntRecordWriteRequest.field_s.field_a &&
               param0 == 51) {
               return 2;
             }
-            if (2 <= om.field_s.field_a &&
+            if (2 <= IntRecordWriteRequest.field_s.field_a &&
               param0 == 50) {
               return 5;
             }
-            if (om.field_s.field_a >= 4) {
+            if (IntRecordWriteRequest.field_s.field_a >= 4) {
               return 1;
             }
             return -1;
           }
-          om.field_s.field_e = 5;
+          IntRecordWriteRequest.field_s.field_e = 5;
           DisplayMode.field_f = var2Lifetime1;
-          om.field_s.field_a = om.field_s.field_a + 1;
-          if (2 <= om.field_s.field_a &&
+          IntRecordWriteRequest.field_s.field_a = IntRecordWriteRequest.field_s.field_a + 1;
+          if (2 <= IntRecordWriteRequest.field_s.field_a &&
             param0 == 51) {
             return 2;
           }
-          if (2 <= om.field_s.field_a &&
+          if (2 <= IntRecordWriteRequest.field_s.field_a &&
             param0 == 50) {
             return 5;
           }
-          if (om.field_s.field_a >= 4) {
+          if (IntRecordWriteRequest.field_s.field_a >= 4) {
             return 1;
           }
           return -1;
         }
-        om.field_s.field_e = 2;
+        IntRecordWriteRequest.field_s.field_e = 2;
         DisplayMode.field_f = var2Lifetime1;
-        om.field_s.field_a = om.field_s.field_a + 1;
-        if (2 <= om.field_s.field_a &&
+        IntRecordWriteRequest.field_s.field_a = IntRecordWriteRequest.field_s.field_a + 1;
+        if (2 <= IntRecordWriteRequest.field_s.field_a &&
           param0 == 51) {
           return 2;
         }
-        if (2 <= om.field_s.field_a &&
+        if (2 <= IntRecordWriteRequest.field_s.field_a &&
           param0 == 50) {
           return 5;
         }
-        if (om.field_s.field_a >= 4) {
+        if (IntRecordWriteRequest.field_s.field_a >= 4) {
           return 1;
         }
         return -1;

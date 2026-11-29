@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class StartupAssetAndAccountSupport {
     static String field_a;
 
-    final static void a(byte param0) {
-        om.field_s.field_a = 0;
-        om.field_s.field_e = 0;
+    final static void resetArchiveConnectionCounters(byte param0) {
+        IntRecordWriteRequest.field_s.field_a = 0;
+        IntRecordWriteRequest.field_s.field_e = 0;
         if (param0 != -26) {
-          a.a(-100);
+          StartupAssetAndAccountSupport.pollStartupProgressMarkers(-100);
         }
     }
 
-    final static vj a(String param0, int param1) {
+    final static vj createEmailAvailabilityQuery(String param0, int param1) {
         RuntimeException var2 = null;
         vj stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -21,7 +21,7 @@ final class a {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -6728) {
-            a.a((byte) 115);
+            StartupAssetAndAccountSupport.resetArchiveConnectionCounters((byte) 115);
           }
           stackIn_3_0 = new vj(param0);
           return stackIn_3_0;
@@ -39,7 +39,7 @@ final class a {
         }
     }
 
-    final static void a(int param0) {
+    final static void pollStartupProgressMarkers(int param0) {
         if (!DisplayMode.field_g) {
           if (TextFieldValidator.field_f == null) {
             TextFieldValidator.field_f = ij.queueProgressMarkerRequest(param0 ^ -108, 4);
@@ -57,10 +57,10 @@ final class a {
         if (param0 == 0) {
           return;
         }
-        a.a(false);
+        StartupAssetAndAccountSupport.clearStartupAssetStatics(false);
     }
 
-    final static IndexedSprite a(ResourceArchive param0, int param1, int param2, byte param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(ResourceArchive param0, int param1, int param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -87,10 +87,10 @@ final class a {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearStartupAssetStatics(boolean param0) {
         if (param0) {
           String var2 = (String) null;
-          a.a((String) null, -30);
+          StartupAssetAndAccountSupport.createEmailAvailabilityQuery((String) null, -30);
           field_a = null;
           return;
         }

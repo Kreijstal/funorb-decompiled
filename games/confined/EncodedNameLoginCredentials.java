@@ -137,7 +137,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, AchievementUnlockEvent.field_r);
               CursorNodeHashTable.field_a.backpatchShortLength(-var10 + CursorNodeHashTable.field_a.position, -109);
             }
-            tb.a(-1, 123);
+            PacketAndAccountNameSupport.flushOutgoingPackets(-1, 123);
             lk.field_d = ReflectionCheckRequest.field_p;
           }
           if (ReflectionCheckRequest.field_p == lk.field_d &&

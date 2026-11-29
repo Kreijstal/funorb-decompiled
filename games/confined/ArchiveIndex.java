@@ -29,11 +29,11 @@ final class ArchiveIndex {
     public static void a(byte param0) {
         field_b = null;
         if (param0 != -21) {
-          ArchiveIndex.a(86, false, (byte) 113, true, -103, true);
+          ArchiveIndex.createCachedResourceArchive(86, false, (byte) 113, true, -103, true);
         }
     }
 
-    final static ResourceArchive a(int param0, boolean param1, byte param2, boolean param3, int param4, boolean param5) {
+    final static ResourceArchive createCachedResourceArchive(int param0, boolean param1, byte param2, boolean param3, int param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;

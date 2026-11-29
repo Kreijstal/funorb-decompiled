@@ -87,7 +87,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         ll.field_b = param2;
         ExpandingPulseProjectile.field_gb = null;
         var12 = this.field_A.field_N;
-        om.field_q = param0;
+        IntRecordWriteRequest.field_q = param0;
         var12.startForwardAt((IntrusiveNode) (this), 0);
         var14 = (TunnelEntity) (var12.nextNode(0));
         var9 = var14;
@@ -175,7 +175,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             if (!(var9 < ProgressSubmissionRequest.field_t)) {
               return;
             }
-            var11 = var5 * PasswordValidator.field_m + om.field_q * var3_double + var7 * ll.field_b;
+            var11 = var5 * PasswordValidator.field_m + IntRecordWriteRequest.field_q * var3_double + var7 * ll.field_b;
             if (var11 >= 0.0 &&
               var9 * 0.9698463103929542 <= var11 * var11) {
               ExpandingPulseProjectile.field_gb = param0;

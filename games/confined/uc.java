@@ -9,7 +9,7 @@ final class uc extends DampedProjectile {
     static int[] field_ab;
     static String field_cb;
 
-    final static vj a(int param0, String param1) {
+    final static vj getOrRefreshEmailValidation(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         vj stackIn_4_0 = null;
@@ -20,7 +20,7 @@ final class uc extends DampedProjectile {
         try {
           if (fb.field_a.c(17237) &&
             !param1.equals(fb.field_a.a(55))) {
-            fb.field_a = a.a(param1, -6728);
+            fb.field_a = StartupAssetAndAccountSupport.createEmailAvailabilityQuery(param1, -6728);
           }
           var2_int = -64 % ((38 - param0) / 61);
           stackIn_4_0 = fb.field_a;

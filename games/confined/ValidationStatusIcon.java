@@ -121,7 +121,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var6 = (this.field_z >> 1) + param0 + this.field_m;
           var8 = this.field_S.getValidationStatus(-3621);
           if (var8 == ab.field_b) {
-            var15 = gg.field_q[0];
+            var15 = BytePayloadWriteRequest.field_q[0];
             var9 = var15.field_t << 1;
             var10 = var15.field_x << 1;
             if (FrameTimer.field_g != null &&
@@ -140,18 +140,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (StatefulWidgetStyle.field_x != var8) {
             if (var8 == fb.field_e) {
-              var17 = gg.field_q[2];
+              var17 = BytePayloadWriteRequest.field_q[2];
               var17.drawAdditive(-(var17.field_u >> 1) + var5, -(var17.field_w >> 1) + var6, 256);
               return;
             }
             if (var8 != TextHotspotBounds.field_q) {
               return;
             }
-            var18 = gg.field_q[1];
+            var18 = BytePayloadWriteRequest.field_q[1];
             var18.drawAdditive(var5 - (var18.field_u >> 1), var6 - (var18.field_w >> 1), 256);
             return;
           }
-          var16 = gg.field_q[0];
+          var16 = BytePayloadWriteRequest.field_q[0];
           var14 = var16;
           var9Lifetime2 = var16.field_t << 1;
           var10Lifetime2 = var16.field_x << 1;
@@ -183,18 +183,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (var8Lifetime1 != ab.field_b &&
           StatefulWidgetStyle.field_x != var8Lifetime1) {
           if (var8Lifetime1 == fb.field_e) {
-            var20 = gg.field_q[2];
+            var20 = BytePayloadWriteRequest.field_q[2];
             var20.drawAdditive(-(var20.field_u >> 1) + var5Lifetime1, -(var20.field_w >> 1) + var6Lifetime1, 256);
             return;
           }
           if (var8Lifetime1 != TextHotspotBounds.field_q) {
             return;
           }
-          var21 = gg.field_q[1];
+          var21 = BytePayloadWriteRequest.field_q[1];
           var21.drawAdditive(var5Lifetime1 - (var21.field_u >> 1), var6Lifetime1 - (var21.field_w >> 1), 256);
           return;
         }
-        var22 = gg.field_q[0];
+        var22 = BytePayloadWriteRequest.field_q[0];
         var9Lifetime1 = var22.field_t << 1;
         var10Lifetime1 = var22.field_x << 1;
         if (FrameTimer.field_g == null) {

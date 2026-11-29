@@ -106,7 +106,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     void layoutChild(int param0) {
         if (param0 > -49) {
           CharSequence var3 = (CharSequence) null;
-          SingleChildWidgetContainer.a(-97, (CharSequence) null);
+          SingleChildWidgetContainer.formatCanonicalDisplayName(-97, (CharSequence) null);
         }
         if (this.field_H != null) {
           this.field_H.refreshLayout(60);
@@ -339,7 +339,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void g(int param0) {
+    final static void resetFrameTiming(int param0) {
         int var1_int = 0;
         int var2 = Confined.field_J ? 1 : 0;
         int var1_intLifetime1;
@@ -347,7 +347,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           ProjectileRay.field_gb.resetTiming((byte) 31);
           if (param0 != -4258) {
             CharSequence var3 = (CharSequence) null;
-            SingleChildWidgetContainer.a(-36, (CharSequence) null);
+            SingleChildWidgetContainer.formatCanonicalDisplayName(-36, (CharSequence) null);
           }
           for (var1_int = 0; var1_int < 32; var1_int++) {
             CanvasHostSupport.field_d[var1_int] = 0L;
@@ -368,7 +368,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         field_I = null;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String formatCanonicalDisplayName(int param0, CharSequence param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_4_0 = null;
@@ -411,7 +411,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         super(param0, param1, param2, param3, param4, param5);
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(int param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;

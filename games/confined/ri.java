@@ -55,7 +55,7 @@ final class ri {
         }
         if (ProjectedSpriteSupport.isAccountConnectionReady(false)) {
           CursorNodeHashTable.field_a.writeCipheredByte(true, 1);
-          tb.a(0, 125);
+          PacketAndAccountNameSupport.flushOutgoingPackets(0, 125);
         }
         ProjectedBeam.closeAccountConnection(115);
     }

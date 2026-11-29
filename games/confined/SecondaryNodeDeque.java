@@ -5,7 +5,7 @@ final class SecondaryNodeDeque {
     static byte[][] field_d;
     private DualLinkNode field_b;
     private DualLinkNode field_a;
-    static ej field_f;
+    static AccountConnectionPhase field_f;
     static String field_e;
     static int field_c;
 
@@ -106,7 +106,7 @@ final class SecondaryNodeDeque {
           }
           return var2;
         }
-        field_f = (ej) null;
+        field_f = (AccountConnectionPhase) null;
         var2Lifetime1 = 0;
         var3Lifetime1 = this.field_b.field_o;
         while (this.field_b != var3Lifetime1) {
@@ -231,7 +231,7 @@ final class SecondaryNodeDeque {
 
     static {
         field_d = new byte[1000][];
-        field_f = new ej();
+        field_f = new AccountConnectionPhase();
         field_e = "Power shots";
         field_c = 2;
     }

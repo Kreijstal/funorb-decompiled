@@ -53,7 +53,7 @@ final class ViewportSizingController {
           }
           var4 = (ProgressSubmissionRequest) (DiskArchiveRequest.field_y.beginForward(-128));
           while (var4 != null) {
-            nh.a(var4, 0, param0);
+            InputAndContactSupport.writeProgressSubmission(var4, 0, param0);
             var4 = (ProgressSubmissionRequest) (DiskArchiveRequest.field_y.nextForward(2123));
           }
           var2 = DebouncedFieldValidator.field_d.beginForward(107);

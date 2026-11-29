@@ -274,7 +274,7 @@ final class b implements WidgetRenderer {
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, int param1, PacketBuffer param2, int param3) {
+    final static void decodeAndQueueReflectionCheck(PlatformTaskDispatcher param0, int param1, PacketBuffer param2, int param3) {
         try {
           int var5 = 0;
           int var11_int = 0;

@@ -269,13 +269,13 @@ final class GameMenuDialog {
         if (RememberedLoginMethod.field_d != 1) {
           if (null == this.field_f &&
             !CachedArchiveSource.a(true)) {
-            this.field_f = om.getOrRequestHighscores(0, 1, 3, 10, (byte) -30);
+            this.field_f = IntRecordWriteRequest.getOrRequestHighscores(0, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_f;
         } else {
           if (null == this.field_d &&
             !CachedArchiveSource.a(true)) {
-            this.field_d = om.getOrRequestHighscores(1, 1, 3, 10, (byte) -30);
+            this.field_d = IntRecordWriteRequest.getOrRequestHighscores(1, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_d;
         }
@@ -415,7 +415,7 @@ final class GameMenuDialog {
           }
           if (SpatialSoundSource.field_r == 13) {
             this.playActivationSound((byte) -126);
-            bj.field_m = false;
+            HighscoreSubmissionRequest.field_m = false;
             FullscreenStatusDialog.a(param0 ^ -3649, false);
             return;
           }
@@ -569,7 +569,7 @@ final class GameMenuDialog {
         if ((var3 == 14 ||
           !param1) &&
           this.field_p.isActivationRequested((byte) 55)) {
-          bj.field_m = false;
+          HighscoreSubmissionRequest.field_m = false;
           FullscreenStatusDialog.a(-46, param1);
           this.playActivationSound((byte) -120);
           return true;
@@ -808,7 +808,7 @@ final class GameMenuDialog {
           this.field_p.isActivationRequested((byte) 55)) {
           UiTheme.field_o = false;
           if (var3 == 14) {
-            bj.field_m = false;
+            HighscoreSubmissionRequest.field_m = false;
           }
           FullscreenStatusDialog.a(-103, param1);
           this.playActivationSound((byte) -122);
@@ -1160,7 +1160,7 @@ final class GameMenuDialog {
         }
         if (3 == var3 &&
           this.field_p.isActivationRequested((byte) 55)) {
-          md.d(-124);
+          ServerResponseHandlers.resetOpeningStory(-124);
           this.playActivationSound((byte) -128);
           return true;
         }
@@ -1373,7 +1373,7 @@ final class GameMenuDialog {
         }
         if (var3 == 11 &&
           this.field_p.isActivationRequested((byte) 55)) {
-          bj.field_m = true;
+          HighscoreSubmissionRequest.field_m = true;
           NineSliceFrame.field_e = StatefulWidgetStyle.createDisplayOptionsMenu(param1, (byte) 104);
           this.playActivationSound((byte) -127);
           return true;

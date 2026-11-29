@@ -800,11 +800,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (var4 != 0L &&
             var2_long <= var4) {
           }
-          fieldTemp$1 = md.field_a;
-          md.field_a = md.field_a + 1;
+          fieldTemp$1 = ServerResponseHandlers.field_a;
+          ServerResponseHandlers.field_a = ServerResponseHandlers.field_a + 1;
           if (fieldTemp$1 > 50) {
             AccountRequestState.field_f = true;
-            md.field_a = md.field_a - 50;
+            ServerResponseHandlers.field_a = ServerResponseHandlers.field_a - 50;
             fb.field_b.setSize(ChargeCannonProjectile.field_ab, AccountAndLogoSupport.field_b);
             fb.field_b.setVisible(true);
             boolean decompiledSharedTail0 = (ValidatedTextField.field_cb != null &&
@@ -830,7 +830,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, int param1, int param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontById(ResourceArchive param0, int param1, int param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         CoverageBitmapFont stackIn_7_0 = null;

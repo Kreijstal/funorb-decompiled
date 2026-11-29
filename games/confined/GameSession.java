@@ -289,7 +289,7 @@ final class GameSession {
           this.field_a.field_z) {
           this.field_a = null;
         }
-        if (md.a(-85)) {
+        if (ServerResponseHandlers.a(-85)) {
           var8Lifetime1 = (TunnelEntity) (this.field_g.beginBackward(false));
           while (var8Lifetime1 != null) {
             var8Lifetime1.drawOffscreenIndicator(this.field_m, false);
@@ -587,7 +587,7 @@ final class GameSession {
           return -79;
         }
         ProgressMessageDialog.field_vb.pollArchiveSources((byte) 28);
-        if (!om.field_s.pollNetwork((byte) 14)) {
+        if (!IntRecordWriteRequest.field_s.pollNetwork((byte) 14)) {
           return PowerUpPickup.h((byte) -116);
         }
         return 0;

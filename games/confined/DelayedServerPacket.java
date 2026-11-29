@@ -52,7 +52,7 @@ final class DelayedServerPacket extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -24682) {
-            stackIn_4_0 = tb.a(0, param1, false);
+            stackIn_4_0 = PacketAndAccountNameSupport.getDisplayNameValidationError(0, param1, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

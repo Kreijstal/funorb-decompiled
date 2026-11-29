@@ -1123,7 +1123,7 @@ abstract class TunnelEntity extends DualLinkNode {
           var4_int = param0.getGroupIdByName(param3 ^ -12, param1);
           var5 = param0.getFileIdByName(var4_int, param2, -91);
           if (param3 == 112) {
-            stackIn_4_0 = a.a(param0, var4_int, var5, (byte) -99);
+            stackIn_4_0 = StartupAssetAndAccountSupport.loadFirstIndexedSpriteById(param0, var4_int, var5, (byte) -99);
             return stackIn_4_0;
           }
           stackIn_2_0 = (IndexedSprite) null;

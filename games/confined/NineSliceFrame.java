@@ -32,7 +32,7 @@ final class NineSliceFrame {
         IntArrayReadRequest var4_ref_ca = null;
         int var4 = 0;
         int var5 = 0;
-        om var5_ref_om = null;
+        IntRecordWriteRequest var5_ref_om = null;
         int[] var6 = null;
         int var8 = 0;
         CipherPacketBuffer var10 = null;
@@ -65,11 +65,11 @@ final class NineSliceFrame {
           } else {
             if (var2 == 1) {
               var4 = var10.readSignedSmart(1647);
-              var5_ref_om = (om) (GameEffectAndFrameSupport.field_f.beginForward(-116));
+              var5_ref_om = (IntRecordWriteRequest) (GameEffectAndFrameSupport.field_f.beginForward(-116));
               while (var5_ref_om != null) {
                 if (~var3 != ~var5_ref_om.field_n ||
                   var4 != var5_ref_om.field_v) {
-                  var5_ref_om = (om) (GameEffectAndFrameSupport.field_f.nextForward(2123));
+                  var5_ref_om = (IntRecordWriteRequest) (GameEffectAndFrameSupport.field_f.nextForward(2123));
                   continue;
                 }
                 break;

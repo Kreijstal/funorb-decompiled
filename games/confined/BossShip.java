@@ -134,7 +134,7 @@ final class BossShip extends EnemyShip {
         MeshData var10 = null;
         var8 = Confined.field_J ? 1 : 0;
         try {
-          var9 = new MeshData(gg.field_n[this.field_Zb], false, true, true, true);
+          var9 = new MeshData(BytePayloadWriteRequest.field_n[this.field_Zb], false, true, true, true);
           var10 = var9;
           if ((1 << this.field_Zb & 7) != 0) {
             var10.applyAnimationFrame(li.field_m, MovingTunnelEntity.field_H[this.field_Zb][this.field_Qb]);

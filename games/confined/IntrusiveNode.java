@@ -30,7 +30,7 @@ class IntrusiveNode {
         StrongCacheEntry.field_B = 0;
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var5 = null;
         IndexedSprite[] var6 = null;
         IndexedSprite[][] var7 = null;
@@ -51,13 +51,13 @@ class IntrusiveNode {
         try {
           BossShip.field_nc = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "frame_top", 1, "commonui");
           fi.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "frame_bottom", 1, "commonui");
-          ValidationStatusWidget.field_Z = ProgressMessageDialog.a(false, "jagex_logo_grey", "commonui", param3);
+          ValidationStatusWidget.field_Z = ProgressMessageDialog.loadNamedRgbSprite(false, "jagex_logo_grey", "commonui", param3);
           LoginCredentials.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "button", 1, "commonui");
-          gg.field_q = ua.a("commonui", -563, param3, "validation");
-          fa.field_Q = (BitmapFont) ((Object) ej.a("arezzo12", param3, param2, "commonui", 0));
-          HomingMissile.field_cb = (BitmapFont) ((Object) ej.a("arezzo14", param3, param2, "commonui", 0));
+          BytePayloadWriteRequest.field_q = ProgressAndSpriteArchiveSupport.loadNamedSpriteFrames("commonui", -563, param3, "validation");
+          fa.field_Q = (BitmapFont) ((Object) AccountConnectionPhase.loadBitmapFontByName("arezzo12", param3, param2, "commonui", 0));
+          HomingMissile.field_cb = (BitmapFont) ((Object) AccountConnectionPhase.loadBitmapFontByName("arezzo14", param3, param2, "commonui", 0));
           int var4_int = -4 % ((68 - param1) / 50);
-          WhirlpoolHasher.field_k = (BitmapFont) ((Object) ej.a("arezzo14bold", param3, param2, "commonui", 0));
+          WhirlpoolHasher.field_k = (BitmapFont) ((Object) AccountConnectionPhase.loadBitmapFontByName("arezzo14bold", param3, param2, "commonui", 0));
           var5 = new RgbSprite(param0.getFileByName(110, "button.gif", ""), (java.awt.Component) ((Object) fb.field_b));
           TunnelEntity.loadNamedIndexedSprite(param3, "commonui", "dropdown", (byte) 112);
           var6 = StageDirector.loadIndexedSpriteGroup("commonui", (byte) 90, "screen_options", param3);
@@ -80,7 +80,7 @@ class IntrusiveNode {
             var15 = var7[var10];
             IndexedSprite[] var11 = var15;
             for (var12_int = 0; var15.length > var12_int; var12_int++) {
-              var15[var12_int] = DualLinkNode.a(var19[var12_int], var6[var10], 0);
+              var15[var12_int] = DualLinkNode.copyIndexedSpriteWithPalette(var19[var12_int], var6[var10], 0);
             }
           }
           var10Lifetime1 = var5.field_w;

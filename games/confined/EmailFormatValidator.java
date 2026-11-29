@@ -24,7 +24,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var7.addOption((byte) -61, var8);
           var5 += 40;
         }
-        if (bj.field_m) {
+        if (HighscoreSubmissionRequest.field_m) {
           var9 = new GameMenuOption(11, rn.field_d, WidgetAppearance.field_a);
           var9.field_b = var5;
           var9.field_j = 320 - var9.field_f / 2;

@@ -75,11 +75,11 @@ final class PowerUpPickup extends MovingTunnelEntity {
           if (param0 >= -51) {
             return -101;
           }
-          if (om.field_s.field_a >= 4) {
-            if (-1 == om.field_s.field_e) {
+          if (IntRecordWriteRequest.field_s.field_a >= 4) {
+            if (-1 == IntRecordWriteRequest.field_s.field_e) {
               return 3;
             }
-            if (om.field_s.field_e == -2) {
+            if (IntRecordWriteRequest.field_s.field_e == -2) {
               return 4;
             }
             return 1;
@@ -126,7 +126,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             if (ArchiveIndex.field_k != 4) {
               return -1;
             }
-            om.field_s.attachSocket(Confined.field_L, SpatialSoundSource.field_u, (byte) -65);
+            IntRecordWriteRequest.field_s.attachSocket(Confined.field_L, SpatialSoundSource.field_u, (byte) -65);
             SpatialSoundSource.field_u = null;
             ol.field_a = null;
             ArchiveIndex.field_k = 0;
@@ -422,7 +422,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                     if (var4 != 1) {
                                       stackIn_89_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, HomingProjectile.field_X, 1177);
                                     } else {
-                                      stackIn_89_0 = md.field_b;
+                                      stackIn_89_0 = ServerResponseHandlers.field_b;
                                     }
                                     UiTheme.queueEntityHudMessage(stackIn_89_0, (TunnelEntity) (this), 127, false);
                                   } else {

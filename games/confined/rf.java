@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class rf {
-    static ej field_c;
+    static AccountConnectionPhase field_c;
     static double[] field_a;
     static String field_b;
 
@@ -45,7 +45,7 @@ final class rf {
     }
 
     static {
-        field_c = new ej();
+        field_c = new AccountConnectionPhase();
         field_a = new double[]{0.5, 0.5, 0.4, 0.3};
         field_b = "<col=FFFFFF>Charge cannon:</col> hold <col=FFFFFF><%0></col> to charge, and you will fire a devastating bolt of energy as soon as your ready energy runs out. You can let go of <col=FFFFFF><%0></col> earlier if you need less power. Avoid the explosion!";
     }

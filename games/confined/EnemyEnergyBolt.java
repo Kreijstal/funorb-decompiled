@@ -74,8 +74,8 @@ final class EnemyEnergyBolt extends HomingProjectile {
           IOException var2 = null;
           var3 = Confined.field_J ? 1 : 0;
           try {
-            if (om.field_s != null) {
-              om.field_s.close(-121);
+            if (IntRecordWriteRequest.field_s != null) {
+              IntRecordWriteRequest.field_s.close(-121);
             }
             if (null != IncomingChatMessage.field_l) {
               IncomingChatMessage.field_l.shutdown((byte) -104);
@@ -220,9 +220,9 @@ final class EnemyEnergyBolt extends HomingProjectile {
         var4 = stackIn_9_0;
         CipherPacketBuffer.field_v = var8.readString(true);
         if (var4 != 0) {
-          ej.field_d = var8.readString(true);
+          AccountConnectionPhase.field_d = var8.readString(true);
         } else {
-          ej.field_d = CipherPacketBuffer.field_v;
+          AccountConnectionPhase.field_d = CipherPacketBuffer.field_v;
         }
         if (MatchStatisticsRequest.field_m == 1 ||
           4 == MatchStatisticsRequest.field_m) {
@@ -234,7 +234,7 @@ final class EnemyEnergyBolt extends HomingProjectile {
           try {
             var9 = BossShip.field_Ub.getPhrase(1, var5);
             NanoFrameTimer.field_j = var9.getPhraseDisplayText((byte) -114);
-            if (!ej.field_d.equals(ConfirmedEmailAvailabilityValidator.field_m)) {
+            if (!AccountConnectionPhase.field_d.equals(ConfirmedEmailAvailabilityValidator.field_m)) {
               stackIn_22_0 = var9.field_s;
             } else {
               stackIn_22_0 = null;
@@ -248,7 +248,7 @@ final class EnemyEnergyBolt extends HomingProjectile {
             lk.field_b = null;
           }
         } else {
-          NanoFrameTimer.field_j = tb.readHuffmanCompressedText(80, var8, param0 - 119);
+          NanoFrameTimer.field_j = PacketAndAccountNameSupport.readHuffmanCompressedText(80, var8, param0 - 119);
           lk.field_b = null;
         }
         return new IncomingChatMessage(param1);

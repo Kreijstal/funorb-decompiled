@@ -3,8 +3,8 @@
  */
 import java.io.*;
 
-final class tb {
-    static ej field_a;
+final class PacketAndAccountNameSupport {
+    static AccountConnectionPhase field_a;
 
     final static boolean a(fg param0, int param1, fg param2) {
         int var3_int = 0;
@@ -29,7 +29,7 @@ final class tb {
           }
           if (param1 != 200) {
             var5 = (fg) null;
-            tb.a((fg) null, -40, (fg) null);
+            PacketAndAccountNameSupport.a((fg) null, -40, (fg) null);
           }
           if (StageDirector.field_t == param2.field_kb) {
             var3_int += 200;
@@ -59,11 +59,11 @@ final class tb {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void queueAccountPageNavigation(int param0, String param1) {
         try {
           if (param0 != -15912) {
             fg var3 = (fg) null;
-            tb.a((fg) null, -108, (fg) null);
+            PacketAndAccountNameSupport.a((fg) null, -108, (fg) null);
           }
           ArchiveRequest.field_s = param1;
           DefaultTextWidgetRenderer.setPendingAccountAction((byte) -115, 12);
@@ -72,7 +72,7 @@ final class tb {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingPackets(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
@@ -105,7 +105,7 @@ final class tb {
               }
               if (param1 <= 103) {
                 var3 = (fg) null;
-                tb.a((fg) null, -29, (fg) null);
+                PacketAndAccountNameSupport.a((fg) null, -29, (fg) null);
               }
               return;
             }
@@ -135,7 +135,7 @@ final class tb {
           try {
             if (param2 >= -115) {
               var6 = (CharSequence) null;
-              tb.a(14, (CharSequence) null, true);
+              PacketAndAccountNameSupport.getDisplayNameValidationError(14, (CharSequence) null, true);
             }
             var3_int = param1.readUnsignedSmart((byte) -11);
             if (var3_int > param0) {
@@ -171,36 +171,36 @@ final class tb {
         int var1 = 25 % ((param0 + 7) / 51);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendColorGradientTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = Confined.field_J ? 1 : 0;
         if (param13 > -52) {
-          field_a = (ej) null;
+          field_a = (AccountConnectionPhase) null;
         }
         if (param1 >= param3) {
           if (param1 >= param10) {
             if (param10 > param3) {
-              ih.a(true, SoftwareRasterizer.field_h, param3, param6, param2, param9, param1, param5, param8, param15, param10, param7, param11, param4, param12, param0, param14);
+              ih.rasterizeHalfBlendedGradientTriangle(true, SoftwareRasterizer.field_h, param3, param6, param2, param9, param1, param5, param8, param15, param10, param7, param11, param4, param12, param0, param14);
             } else {
-              ih.a(true, SoftwareRasterizer.field_h, param10, param14, param9, param2, param1, param5, param12, param15, param3, param7, param11, param0, param8, param4, param6);
+              ih.rasterizeHalfBlendedGradientTriangle(true, SoftwareRasterizer.field_h, param10, param14, param9, param2, param1, param5, param12, param15, param3, param7, param11, param0, param8, param4, param6);
             }
           } else {
-            ih.a(true, SoftwareRasterizer.field_h, param3, param7, param5, param9, param10, param2, param8, param4, param1, param6, param12, param15, param11, param0, param14);
+            ih.rasterizeHalfBlendedGradientTriangle(true, SoftwareRasterizer.field_h, param3, param7, param5, param9, param10, param2, param8, param4, param1, param6, param12, param15, param11, param0, param14);
           }
         } else {
           if (param10 <= param3) {
             if (param1 >= param10) {
-              ih.a(true, SoftwareRasterizer.field_h, param10, param7, param5, param2, param3, param9, param12, param0, param1, param14, param8, param15, param11, param4, param6);
+              ih.rasterizeHalfBlendedGradientTriangle(true, SoftwareRasterizer.field_h, param10, param7, param5, param2, param3, param9, param12, param0, param1, param14, param8, param15, param11, param4, param6);
             } else {
-              ih.a(true, SoftwareRasterizer.field_h, param1, param6, param2, param5, param3, param9, param11, param0, param10, param14, param8, param4, param12, param15, param7);
+              ih.rasterizeHalfBlendedGradientTriangle(true, SoftwareRasterizer.field_h, param1, param6, param2, param5, param3, param9, param11, param0, param10, param14, param8, param4, param12, param15, param7);
             }
           } else {
-            ih.a(true, SoftwareRasterizer.field_h, param1, param14, param9, param5, param10, param2, param11, param4, param3, param6, param12, param0, param8, param15, param7);
+            ih.rasterizeHalfBlendedGradientTriangle(true, SoftwareRasterizer.field_h, param1, param14, param9, param5, param10, param2, param11, param4, param3, param6, param12, param0, param8, param15, param7);
           }
         }
     }
 
-    final static String a(int param0, CharSequence param1, boolean param2) {
+    final static String getDisplayNameValidationError(int param0, CharSequence param1, boolean param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -246,6 +246,6 @@ final class tb {
     }
 
     static {
-        field_a = new ej();
+        field_a = new AccountConnectionPhase();
     }
 }

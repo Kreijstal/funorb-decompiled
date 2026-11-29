@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe extends IntrusiveNode {
+final class BytePayloadReadRequest extends IntrusiveNode {
     static EmailValidationError field_p;
     static volatile int field_n;
     static PcmSample field_o;
@@ -87,7 +87,7 @@ final class pe extends IntrusiveNode {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
               if (param0 > -47) {
-                pe.b(106);
+                BytePayloadReadRequest.clearBytePayloadSupportStatics(106);
               }
               param1.getAppletContext().showDocument(WidgetAppearance.applyAppletContextToUrl(var2, (byte) -33, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -115,16 +115,16 @@ final class pe extends IntrusiveNode {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearBytePayloadSupportStatics(int param0) {
         if (param0 <= 24) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          pe.a((java.applet.Applet) null, (byte) -46);
+          BytePayloadReadRequest.clearSessionAndReloadApplet((java.applet.Applet) null, (byte) -46);
         }
         field_o = null;
         field_p = null;
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void clearSessionAndReloadApplet(java.applet.Applet param0, byte param1) {
         try {
           FullscreenNoticeType.writeAppletSessionCookie(param0, "", -81);
           AlphaWidgetContainer.reloadAppletPage((byte) 74, param0);
@@ -136,7 +136,7 @@ final class pe extends IntrusiveNode {
         }
     }
 
-    private pe() throws Throwable {
+    private BytePayloadReadRequest() throws Throwable {
         throw new Error();
     }
 

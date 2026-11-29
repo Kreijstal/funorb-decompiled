@@ -195,7 +195,7 @@ final class GrowableIntArray {
               var39 = var36 * var30 >>> 8 & -285147392 | (var30 * var35 & -16711732) >>> 8;
               var38 = var38 + 65793 * var32;
               var39 = var39 + var33 * 65793;
-              tb.a(var38 >> 16, var23, 255 & var39, var25, var39 >> 16, 255 & var37, var39 >> 8 & 255, 255 & var37 >> 8, var24, 255 & var38, var27, var22, var26, -77, var38 >> 8 & 255, var37 >> 16);
+              PacketAndAccountNameSupport.drawHalfBlendColorGradientTriangle(var38 >> 16, var23, 255 & var39, var25, var39 >> 16, 255 & var37, var39 >> 8 & 255, 255 & var37 >> 8, var24, 255 & var38, var27, var22, var26, -77, var38 >> 8 & 255, var37 >> 16);
             }
             var44++;
           }
@@ -228,7 +228,7 @@ final class GrowableIntArray {
         this.field_g = this.field_g - 1;
     }
 
-    final static void a(int param0) {
+    final static void readInstallationIdBytes(int param0) {
         try {
           if (null != KeyboardInput.field_b) {
             try {

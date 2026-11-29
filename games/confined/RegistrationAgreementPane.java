@@ -24,20 +24,20 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (0 != param1) {
             if (param1 != 1) {
               if (2 == param1) {
-                tb.a(-15912, "conduct.ws");
+                PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "conduct.ws");
                 if (var6 != 0) {
-                  tb.a(-15912, "privacy.ws");
-                  tb.a(-15912, "terms.ws");
+                  PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "privacy.ws");
+                  PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "terms.ws");
                 }
               }
             } else {
-              tb.a(-15912, "privacy.ws");
+              PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "privacy.ws");
               if (var6 != 0) {
-                tb.a(-15912, "terms.ws");
+                PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "terms.ws");
               }
             }
           } else {
-            tb.a(-15912, "terms.ws");
+            PacketAndAccountNameSupport.queueAccountPageNavigation(-15912, "terms.ws");
           }
           if (!param3) {
             return;
@@ -267,8 +267,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var4 = new DefaultTextWidgetRenderer(HomingMissile.field_cb, 0, 0, 0, 0, 16777215, -1, 3, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
           this.field_R = new RichTextWidget(var7, var4);
           this.field_R.field_C = "";
-          this.field_R.setHotspotTooltip(0, (byte) 9, om.field_o);
-          this.field_R.setHotspotTooltip(1, (byte) 9, om.field_o);
+          this.field_R.setHotspotTooltip(0, (byte) 9, IntRecordWriteRequest.field_o);
+          this.field_R.setHotspotTooltip(1, (byte) 9, IntRecordWriteRequest.field_o);
           this.field_R.field_t = (WidgetEventListener) (this);
           this.field_R.field_F = -40 + this.field_F;
           this.field_R.setTextBounds(var3, 26, this.field_F - 40, 8888);

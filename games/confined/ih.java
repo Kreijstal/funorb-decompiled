@@ -20,7 +20,7 @@ final class ih {
     final static boolean a(boolean param0, char param1) {
         boolean stackIn_10_0 = false;
         if (!param0) {
-          ih.a(true, (int[]) null, 125, -111, -72, 48, 84, 24, -101, 87, -75, 13, 94, 63, -39, -22, 35);
+          ih.rasterizeHalfBlendedGradientTriangle(true, (int[]) null, 125, -111, -72, 48, 84, 24, -101, 87, -75, 13, 94, 63, -39, -22, 35);
         }
         stackIn_10_0 = ((!(param1 < 65) &&
           !(param1 > 90)) ||
@@ -59,7 +59,7 @@ final class ih {
           field_c = (String) null;
         }
         var9.addOption((byte) -117, new GameMenuOption(16, ValidationStatusIcon.field_Q, WidgetAppearance.field_a));
-        var9.addOption((byte) -87, new GameMenuOption(17, nh.field_a, WidgetAppearance.field_a));
+        var9.addOption((byte) -87, new GameMenuOption(17, InputAndContactSupport.field_a, WidgetAppearance.field_a));
         var8.field_h[0].field_b = 150;
         var8.field_h[0].field_j = 320 - var8.field_h[0].field_f / 2;
         var8.field_h[1].field_b = 250;
@@ -93,7 +93,7 @@ final class ih {
         return var9;
     }
 
-    final static void a(boolean param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedGradientTriangle(boolean param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;

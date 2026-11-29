@@ -22,15 +22,15 @@ final class RasterStateSnapshot extends IntrusiveNode {
     final static void resendPendingIntegerRequests(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        om var4 = null;
+        IntRecordWriteRequest var4 = null;
         IntArrayReadRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
-          var4 = (om) (GameEffectAndFrameSupport.field_f.beginForward(88));
+          var4 = (IntRecordWriteRequest) (GameEffectAndFrameSupport.field_f.beginForward(88));
           while (var4 != null) {
             TunnelCamera.writeQueuedRecordRequest(7932, param0, var4);
-            var4 = (om) (GameEffectAndFrameSupport.field_f.nextForward(param1 + 2005));
+            var4 = (IntRecordWriteRequest) (GameEffectAndFrameSupport.field_f.nextForward(param1 + 2005));
           }
           var5 = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.beginForward(param1 ^ 96));
           while (var5 != null) {
@@ -103,7 +103,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
     }
 
     final static void setAccountDialogCenter(int param0, byte param1, int param2) {
-        pe.field_q = param2;
+        BytePayloadReadRequest.field_q = param2;
         StandardContentDialog.field_vb = param0;
         if (param1 != -12) {
           String[] var4 = (String[]) null;

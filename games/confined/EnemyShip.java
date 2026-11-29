@@ -673,15 +673,15 @@ abstract class EnemyShip extends MovingTunnelEntity {
         HighscoresRequest var2 = null;
         int var3 = 0;
         PlatformTaskDispatcher var4 = null;
-        bj var5 = null;
+        HighscoreSubmissionRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
-          var5 = (bj) (MatchingFieldValidator.field_k.beginForward(-124));
+          var5 = (HighscoreSubmissionRequest) (MatchingFieldValidator.field_k.beginForward(-124));
           while (var5 != null) {
-            MatchingFieldValidator.a(param1, 74, var5);
-            var5 = (bj) (MatchingFieldValidator.field_k.nextForward(2123));
+            MatchingFieldValidator.writeHighscoreSubmission(param1, 74, var5);
+            var5 = (HighscoreSubmissionRequest) (MatchingFieldValidator.field_k.nextForward(2123));
           }
           if (param0 != -1) {
             var4 = (PlatformTaskDispatcher) null;

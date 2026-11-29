@@ -821,7 +821,7 @@ final class EnemyFighter extends EnemyShip {
               ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
             }
             if (!this.field_Rb) {
-              this.field_A.addScore((byte) 50, si.a(107, this));
+              this.field_A.addScore((byte) 50, si.calculateEnemyFighterScoreValue(107, this));
             }
           }
           if (this.field_Mb <= 2) {
@@ -903,7 +903,7 @@ final class EnemyFighter extends EnemyShip {
               ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
             }
             if (!this.field_Rb) {
-              this.field_A.addScore((byte) 50, si.a(107, this));
+              this.field_A.addScore((byte) 50, si.calculateEnemyFighterScoreValue(107, this));
             }
             if (this.field_Mb <= 2) {
               this.field_A.field_c = this.field_A.field_c - 1;
@@ -950,7 +950,7 @@ final class EnemyFighter extends EnemyShip {
           ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
         }
         if (!this.field_Rb) {
-          this.field_A.addScore((byte) 50, si.a(107, this));
+          this.field_A.addScore((byte) 50, si.calculateEnemyFighterScoreValue(107, this));
         }
         if (this.field_Mb <= 2) {
           this.field_A.field_c = this.field_A.field_c - 1;

@@ -30,7 +30,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (!param1) {
-                  om.b(true);
+                  IntRecordWriteRequest.markAppletStartup(true);
                 }
                 var4 = ClientException.field_a;
                 this.field_Gb = true;

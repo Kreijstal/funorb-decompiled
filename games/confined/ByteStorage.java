@@ -24,7 +24,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    final static boolean a(int param0, String param1, boolean param2, AccountRegistrationPanel param3, String param4, String param5, int param6) {
+    final static boolean beginAccountCreation(int param0, String param1, boolean param2, AccountRegistrationPanel param3, String param4, String param5, int param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_14_0 = null;

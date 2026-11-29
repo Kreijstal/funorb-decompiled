@@ -2136,7 +2136,7 @@ final class PlayerShip extends MovingTunnelEntity {
             this.field_jb.writeRotationMatrix((byte) 114, var7Lifetime1);
             se.a(param3, false, var7Lifetime1, true, 0.015625 * (double)this.field_lb, param1, this);
           }
-          var7_int = md.a(-123) ? 1 : 0;
+          var7_int = ServerResponseHandlers.a(-123) ? 1 : 0;
           if (this.field_N &&
             var7_int == 0) {
             return;

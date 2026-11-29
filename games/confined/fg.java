@@ -50,9 +50,9 @@ final class fg extends eh {
             !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
             ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
           }
-          if (null == ua.field_a ||
-            !(param1 <= ua.field_a.length)) {
-            ua.field_a = new boolean[2 * param1];
+          if (null == ProgressAndSpriteArchiveSupport.field_a ||
+            !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+            ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
           }
         } else {
           if (param1 > AchievementUnlockEvent.field_n.length) {
@@ -76,9 +76,9 @@ final class fg extends eh {
                 !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                 ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
               }
-              if (null == ua.field_a ||
-                !(param1 <= ua.field_a.length)) {
-                ua.field_a = new boolean[2 * param1];
+              if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
               }
             } else {
               if (IncomingChatMessage.field_m.length >= param1) {
@@ -90,9 +90,9 @@ final class fg extends eh {
                   !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                   ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                 }
-                if (null == ua.field_a ||
-                  !(param1 <= ua.field_a.length)) {
-                  ua.field_a = new boolean[2 * param1];
+                if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                  !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                  ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                 }
               } else {
                 IncomingChatMessage.field_m = new int[2 * param1];
@@ -104,9 +104,9 @@ final class fg extends eh {
                   !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                   ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                 }
-                if (null == ua.field_a ||
-                  !(param1 <= ua.field_a.length)) {
-                  ua.field_a = new boolean[2 * param1];
+                if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                  !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                  ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                 }
               }
             }
@@ -128,9 +128,9 @@ final class fg extends eh {
                   !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                   ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                 }
-                if (null == ua.field_a ||
-                  !(param1 <= ua.field_a.length)) {
-                  ua.field_a = new boolean[2 * param1];
+                if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                  !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                  ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                 }
               } else {
                 if (IncomingChatMessage.field_m.length >= param1) {
@@ -142,9 +142,9 @@ final class fg extends eh {
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                     ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                   }
-                  if (null == ua.field_a ||
-                    !(param1 <= ua.field_a.length)) {
-                    ua.field_a = new boolean[2 * param1];
+                  if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                    !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                    ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                   }
                 } else {
                   IncomingChatMessage.field_m = new int[2 * param1];
@@ -156,9 +156,9 @@ final class fg extends eh {
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                     ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                   }
-                  if (null == ua.field_a ||
-                    !(param1 <= ua.field_a.length)) {
-                    ua.field_a = new boolean[2 * param1];
+                  if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                    !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                    ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                   }
                 }
               }
@@ -179,9 +179,9 @@ final class fg extends eh {
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                     ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                   }
-                  if (null == ua.field_a ||
-                    !(param1 <= ua.field_a.length)) {
-                    ua.field_a = new boolean[2 * param1];
+                  if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                    !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                    ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                   }
                 } else {
                   if (IncomingChatMessage.field_m.length >= param1) {
@@ -193,9 +193,9 @@ final class fg extends eh {
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                       ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                     }
-                    if (null == ua.field_a ||
-                      !(param1 <= ua.field_a.length)) {
-                      ua.field_a = new boolean[2 * param1];
+                    if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                      !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                      ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                     }
                   } else {
                     IncomingChatMessage.field_m = new int[2 * param1];
@@ -207,9 +207,9 @@ final class fg extends eh {
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                       ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                     }
-                    if (null == ua.field_a ||
-                      !(param1 <= ua.field_a.length)) {
-                      ua.field_a = new boolean[2 * param1];
+                    if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                      !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                      ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                     }
                   }
                 }
@@ -230,9 +230,9 @@ final class fg extends eh {
                     !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                     ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                   }
-                  if (null == ua.field_a ||
-                    !(param1 <= ua.field_a.length)) {
-                    ua.field_a = new boolean[2 * param1];
+                  if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                    !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                    ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                   }
                 } else {
                   if (IncomingChatMessage.field_m.length >= param1) {
@@ -244,9 +244,9 @@ final class fg extends eh {
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                       ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                     }
-                    if (null == ua.field_a ||
-                      !(param1 <= ua.field_a.length)) {
-                      ua.field_a = new boolean[2 * param1];
+                    if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                      !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                      ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                     }
                   } else {
                     IncomingChatMessage.field_m = new int[2 * param1];
@@ -258,9 +258,9 @@ final class fg extends eh {
                       !(param0 + param1 <= ContentTransitionDialog.field_rb.length)) {
                       ContentTransitionDialog.field_rb = new int[2 * (param1 + param0)];
                     }
-                    if (null == ua.field_a ||
-                      !(param1 <= ua.field_a.length)) {
-                      ua.field_a = new boolean[2 * param1];
+                    if (null == ProgressAndSpriteArchiveSupport.field_a ||
+                      !(param1 <= ProgressAndSpriteArchiveSupport.field_a.length)) {
+                      ProgressAndSpriteArchiveSupport.field_a = new boolean[2 * param1];
                     }
                   }
                 }

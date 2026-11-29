@@ -112,7 +112,7 @@ final class li implements WidgetRenderer {
             try {
               var3 = new java.net.URL(param0.getCodeBase(), param2);
               var3 = WidgetAppearance.applyAppletContextToUrl(var3, (byte) -33, param0);
-              AsyncUrlDownload.a(true, var3.toString(), param0, (byte) -116);
+              AsyncUrlDownload.openExternalUrl(true, var3.toString(), param0, (byte) -116);
               var4 = 116 / ((param1 - 61) / 43);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

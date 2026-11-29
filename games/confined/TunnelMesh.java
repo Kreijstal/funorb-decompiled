@@ -14,7 +14,7 @@ final class TunnelMesh {
     int field_D;
     private int field_C;
     private double field_h;
-    static bj field_J;
+    static HighscoreSubmissionRequest field_J;
     private double[] field_m;
     static int field_z;
     double[] field_x;
@@ -615,7 +615,7 @@ final class TunnelMesh {
           var6 = (DynamicLight) (param2.beginForward(-118));
           while (true) {
             if (var6 == null) {
-              var6_double = (double)ua.a(true);
+              var6_double = (double)ProgressAndSpriteArchiveSupport.a(true);
               for (var8 = 0; var8 < this.field_a; var8++) {
                 var9 = -param3.field_O + this.field_r[var8];
                 for (var11 = 0; this.field_f > var11; var11++) {
@@ -732,7 +732,7 @@ final class TunnelMesh {
         try {
           var3_int = param1.field_o;
           int var4 = 105 / ((-46 - param0) / 53);
-          this.setTunnelTransitionShape(DequeCursor.field_a[var3_int], 2, WingPod.field_V[var3_int], WeightedObjectCache.field_g[var3_int], ej.field_a[var3_int]);
+          this.setTunnelTransitionShape(DequeCursor.field_a[var3_int], 2, WingPod.field_V[var3_int], WeightedObjectCache.field_g[var3_int], AccountConnectionPhase.field_a[var3_int]);
           var5 = this.field_h;
           var7 = this.field_w[2] * Math.sin(this.field_d[2]);
           var9 = this.field_w[3] * Math.sin(this.field_d[3]);
@@ -865,7 +865,7 @@ final class TunnelMesh {
         double[] dupTemp$1 = null;
         int var10 = Confined.field_J ? 1 : 0;
         if (param3 != 14497) {
-          field_J = (bj) null;
+          field_J = (HighscoreSubmissionRequest) null;
         }
         for (var8 = 0; this.field_a > var8; var8++) {
           this.field_m[var8] = this.field_m[var8] - param1;

@@ -64,14 +64,14 @@ final class DynamicLight extends IntrusiveNode {
               CursorNodeHashTable.field_a.position = 0;
               CursorNodeHashTable.field_a.writeByte(93, 14);
               CursorNodeHashTable.field_a.writeByte(90, PacketBuffer.field_o.getLoginMethod((byte) -42).field_c);
-              tb.a(-1, 111);
+              PacketAndAccountNameSupport.flushOutgoingPackets(-1, 111);
               lk.field_d = ModalDialog.field_U;
             }
             if (lk.field_d == ModalDialog.field_U &&
               ProgressDialog.pollIncomingBytes(1, (byte) 118)) {
               var6_int = e.field_c.readUnsignedByte(32);
               if (var6_int == 0) {
-                lk.field_d = tb.field_a;
+                lk.field_d = PacketAndAccountNameSupport.field_a;
               } else {
                 lk.field_d = DequeWidgetContainer.field_J;
                 Confined.field_F = var6_int;
@@ -79,7 +79,7 @@ final class DynamicLight extends IntrusiveNode {
               }
               e.field_c.position = 0;
             }
-            if (lk.field_d == tb.field_a &&
+            if (lk.field_d == PacketAndAccountNameSupport.field_a &&
               ProgressDialog.pollIncomingBytes(8, (byte) -120)) {
               uh.field_b = e.field_c.readLong((byte) -68);
               e.field_c.position = 0;
@@ -121,7 +121,7 @@ final class DynamicLight extends IntrusiveNode {
               var6 = e.field_c.readNullableString((byte) 102);
               var7 = e.field_c.readUnsignedByte(32);
               if (0 != (var7 & 1)) {
-                GrowableIntArray.a(1607962024);
+                GrowableIntArray.readInstallationIdBytes(1607962024);
               }
               if (!param0) {
                 stackIn_45_0 = (0 != (var7 & 8));

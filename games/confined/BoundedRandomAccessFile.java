@@ -5,7 +5,7 @@ import java.io.*;
 
 final class BoundedRandomAccessFile {
     private RandomAccessFile field_e;
-    static ej field_a;
+    static AccountConnectionPhase field_a;
     private long field_d;
     private long field_c;
     static int field_b;
@@ -130,11 +130,11 @@ final class BoundedRandomAccessFile {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 1) {
-          field_a = (ej) null;
+          field_a = (AccountConnectionPhase) null;
         }
     }
 
     static {
-        field_a = new ej();
+        field_a = new AccountConnectionPhase();
     }
 }

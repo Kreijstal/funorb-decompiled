@@ -18,7 +18,7 @@ final class OverlayStateSupport {
     final static void resetOverlayState(boolean param0) {
         UiTheme.field_o = false;
         KeyboardInput.field_a = null;
-        bj.field_m = param0 ? true : false;
+        HighscoreSubmissionRequest.field_m = param0 ? true : false;
         Quaternion.field_e = null;
         EmailValidationError.field_b = null;
         IntrusiveNodeHashTable.field_k = false;

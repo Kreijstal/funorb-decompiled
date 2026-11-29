@@ -45,10 +45,10 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     final static void handleBytePayloadResponse(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
-        pe var3_ref_pe = null;
+        BytePayloadReadRequest var3_ref_pe = null;
         int var3 = 0;
         int var4_int = 0;
-        gg var4 = null;
+        BytePayloadWriteRequest var4 = null;
         Object var5 = null;
         int var6 = 0;
         CipherPacketBuffer var9 = null;
@@ -59,7 +59,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           var9 = e.field_c;
           var2 = var9.readUnsignedByte(32);
           if (param0 == var2) {
-            var3_ref_pe = (pe) (IntrusiveNodeHashTable.field_e.beginForward(param0 + 38));
+            var3_ref_pe = (BytePayloadReadRequest) (IntrusiveNodeHashTable.field_e.beginForward(param0 + 38));
             if (var3_ref_pe == null) {
               ProjectedBeam.closeAccountConnection(111);
               return;
@@ -85,10 +85,10 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           var3 = var9.readInt((byte) 36);
-          var4 = (gg) (GameCanvas.field_b.beginForward(-117));
+          var4 = (BytePayloadWriteRequest) (GameCanvas.field_b.beginForward(-117));
           while (var4 != null) {
             if (var4.field_o != var3) {
-              var4 = (gg) (GameCanvas.field_b.nextForward(2123));
+              var4 = (BytePayloadWriteRequest) (GameCanvas.field_b.nextForward(2123));
               continue;
             }
             break;

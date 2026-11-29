@@ -15,7 +15,7 @@ final class AsyncUrlDownload implements Runnable {
     static int field_c;
     private int field_e;
 
-    final PacketBuffer a(int param0) {
+    final PacketBuffer getDownloadedPacket(int param0) {
         if (~this.field_e != param0) {
           return null;
         }
@@ -163,7 +163,7 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final static void a(boolean param0, String param1, java.applet.Applet param2, byte param3) {
+    final static void openExternalUrl(boolean param0, String param1, java.applet.Applet param2, byte param3) {
         try {
           int var4_int = 0;
           java.net.MalformedURLException var4 = null;

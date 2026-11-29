@@ -4,7 +4,7 @@
 abstract class ModalDialog extends DequeWidgetContainer {
     private ModalDialogHost field_L;
     static String field_O;
-    static ej field_U;
+    static AccountConnectionPhase field_U;
     private int field_V;
     static int field_W;
     static String field_T;
@@ -239,7 +239,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         field_O = "Enter a password for this account. Try to pick a strong password that can't easily be guessed.";
         field_T = "Passwords can only contain letters and numbers";
         field_W = 0;
-        field_U = new ej();
+        field_U = new AccountConnectionPhase();
         field_S = "Owing to your splendid heroism,#the human race is set to become#the most powerful force in the galaxy.";
         field_P = false;
         field_X = "Next power-up attractor: Level <%0>";

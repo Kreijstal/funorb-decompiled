@@ -6,7 +6,7 @@ final class si {
     static String field_a;
     static String[] field_e;
     static int field_h;
-    static ej field_g;
+    static AccountConnectionPhase field_g;
     static String field_f;
     int field_c;
     static String field_d;
@@ -15,7 +15,7 @@ final class si {
         throw new IllegalStateException();
     }
 
-    final static RgbSprite[] a(byte param0) {
+    final static RgbSprite[] buildDecodedRgbOrArgbSpriteFrames(byte param0) {
         int var2 = 0;
         int var7 = 0;
         int var8 = 0;
@@ -64,7 +64,7 @@ final class si {
         return var1;
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointCosine(int param0, int param1) {
         param0 = param0 & 8191;
         if (param1 > -121) {
           return 80;
@@ -135,7 +135,7 @@ final class si {
         }
     }
 
-    final static int a(int param0, EnemyFighter param1) {
+    final static int calculateEnemyFighterScoreValue(int param0, EnemyFighter param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_19_0 = 0;
@@ -158,7 +158,7 @@ final class si {
             var2_int = var2_int * 2;
           }
           if (param0 <= 60) {
-            si.a((byte) 115);
+            si.buildDecodedRgbOrArgbSpriteFrames((byte) 115);
           }
           if (0 != param1.field_wb) {
             var2_int = var2_int * 2;
@@ -191,7 +191,7 @@ final class si {
         field_a = "Ctrl";
         field_e = new String[]{"bosses/sphere/", "bosses/cube/", "bosses/bird/", "bosses/humanoid/"};
         field_f = "Password is valid";
-        field_g = new ej();
+        field_g = new AccountConnectionPhase();
         field_d = "Email is valid";
     }
 }
