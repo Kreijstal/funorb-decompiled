@@ -70,15 +70,15 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static void a(wl param0, boolean param1, int param2) {
+    final static void a(TrackerMusicPlayer param0, boolean param1, int param2) {
         if (param0 == null ||
           param0 == vd.field_c) {
           return;
         }
         try {
-          param0.a(VertexMesh.field_m * 64 / 160);
+          param0.setMasterVolume(VertexMesh.field_m * 64 / 160);
           if (param1) {
-            param0.g();
+            param0.resetWhileDetached();
           }
           if (null != vd.field_c) {
             TriangleShadowMask.field_e.removeOwnedListener(vd.field_c);

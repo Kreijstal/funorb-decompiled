@@ -3,7 +3,7 @@
  */
 final class vd {
     static String field_d;
-    static wl field_c;
+    static TrackerMusicPlayer field_c;
     static ResourceArchive field_e;
     static int field_f;
     static String field_b;

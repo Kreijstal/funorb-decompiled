@@ -12,7 +12,7 @@ final class ResourceArchive {
     static AudioOutput field_c;
     static String field_b;
     private int field_l;
-    static wl[] field_k;
+    static TrackerMusicPlayer[] field_k;
     private boolean field_i;
 
     private final synchronized boolean validateFileId(boolean param0, int param1, int param2) {
@@ -695,7 +695,7 @@ final class ResourceArchive {
             return stackIn_2_0;
           }
           if (param0 <= 45) {
-            field_k = (wl[]) null;
+            field_k = (TrackerMusicPlayer[]) null;
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
@@ -1017,7 +1017,7 @@ final class ResourceArchive {
 
     static {
         field_b = "Loading extra data";
-        field_k = new wl[13];
+        field_k = new TrackerMusicPlayer[13];
         field_h = new int[]{0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767, 65535, 131071, 262143, 524287, 1048575, 2097151, 4194303, 8388607, 16777215, 33554431, 67108863, 134217727, 268435455, 536870911, 1073741823, 2147483647, -1};
     }
 }

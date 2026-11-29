@@ -348,7 +348,7 @@ final class LevelRun {
             }
             if (!(MarkerSliderWidget.field_E >= 2) ||
               !ResourceArchive.field_k[this.field_q].isLinked(17)) {
-              ResourceArchive.field_k[this.field_q].g();
+              ResourceArchive.field_k[this.field_q].resetWhileDetached();
             }
             this.initializeLevelRun(67);
           } else {
@@ -356,7 +356,7 @@ final class LevelRun {
             this.field_g = true;
             this.field_q = 9;
             this.field_d = ig.field_q;
-            ResourceArchive.field_k[9].a(true);
+            ResourceArchive.field_k[9].setLooping(true);
             this.initializeLevelRun(-83);
             this.field_r = 0;
           }
@@ -1611,7 +1611,7 @@ final class LevelRun {
           this.prepareRunScoreDisplay(param0 ^ 5);
           DebouncedFieldValidator.field_b = param1;
           this.field_A.transitionGameScreen(true, 5, 2, false);
-          ResourceArchive.field_k[param0].a(false);
+          ResourceArchive.field_k[param0].setLooping(false);
           SingleChildWidgetContainer.a(ResourceArchive.field_k[12], param0 ^ 12);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "bi.W(" + param0 + ',' + param1 + ')');

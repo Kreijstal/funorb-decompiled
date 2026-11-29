@@ -237,7 +237,7 @@ final class LevelObject extends LevelEntity {
           if (0 == var9) {
             param0.completeLevelRun(param1 ^ 111);
             DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[18]);
-            ResourceArchive.field_k[11].a(false);
+            ResourceArchive.field_k[11].setLooping(false);
             SingleChildWidgetContainer.a(ResourceArchive.field_k[11], 0);
           } else {
             if (var9 != 1) {
@@ -307,7 +307,7 @@ final class LevelObject extends LevelEntity {
                             param0.setPlayerModel((byte) -68, MouseWheelInput.field_c[this.field_r], 1092, 72);
                             param0.field_i = MouseWheelInput.field_c[this.field_r];
                             param0.field_z = param0.field_z | 1 << param0.field_d.id;
-                            ResourceArchive.field_k[10].g();
+                            ResourceArchive.field_k[10].resetWhileDetached();
                             SingleChildWidgetContainer.a(ResourceArchive.field_k[10], 0);
                             return;
                           }

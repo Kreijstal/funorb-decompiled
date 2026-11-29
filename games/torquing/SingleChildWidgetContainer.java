@@ -241,7 +241,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void a(wl param0, int param1) {
+    final static void a(TrackerMusicPlayer param0, int param1) {
         try {
           if (param1 != 0) {
             field_y = (IntrusiveDeque) null;
@@ -354,7 +354,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
 
     final boolean takeFocus(UiWidget param0, boolean param1) {
         RuntimeException var3 = null;
-        wl var4 = null;
+        TrackerMusicPlayer var4 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -362,8 +362,8 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            var4 = (wl) null;
-            SingleChildWidgetContainer.a((wl) null, -33);
+            var4 = (TrackerMusicPlayer) null;
+            SingleChildWidgetContainer.a((TrackerMusicPlayer) null, -33);
           }
           stackIn_6_0 = (this.field_C != null) && (this.field_C.takeFocus(param0, false));
           return stackIn_6_0;

@@ -353,7 +353,7 @@
       "to": "regionExit1",
       "evidence": "Resolved lexical target and declaration ordinal; transfers are unchanged.",
       "confidence": "structural",
-      "renamedSymbol": "B:wl.f()Z#0"
+      "renamedSymbol": "B:TrackerMusicPlayer.advancePlaybackTick()Z#0"
     },
     {
       "symbol": "B:wp.a(BI)[I#0",
@@ -2018,6 +2018,14 @@
       "evidence": "Exposes the validator attached to a form input to the status display and submission checks.",
       "confidence": "reviewed",
       "renamedSymbol": "C:FieldValidatorProvider"
+    },
+    {
+      "symbol": "C:wl",
+      "originalName": "wl",
+      "to": "TrackerMusicPlayer",
+      "evidence": "Interprets the level soundtrack patterns on mixer ticks and manages per-channel PCM sample playback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:TrackerMusicPlayer"
     },
     {
       "symbol": "C:wm",
@@ -14841,7 +14849,39 @@
       "to": "onRemovedFromMixer",
       "evidence": "Source-purpose review: Notification issued after the mixer unlinks the listener. The concrete override detaches existing playback streams.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:wl.onRemovedFromMixer()V"
+      "renamedSymbol": "M:TrackerMusicPlayer.onRemovedFromMixer()V"
+    },
+    {
+      "symbol": "M:wl.a(I)V",
+      "originalName": "a",
+      "to": "setMasterVolume",
+      "evidence": "Source-purpose review: Stores the scaled master volume used when starting or ramping the channel samples.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.setMasterVolume(I)V"
+    },
+    {
+      "symbol": "M:wl.a(II)V",
+      "originalName": "a",
+      "to": "setChannelPlaybackRate",
+      "evidence": "Source-purpose review: Updates the active stream step from the requested sample frequency and the output rate.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.setChannelPlaybackRate(II)V"
+    },
+    {
+      "symbol": "M:wl.a(III)V",
+      "originalName": "a",
+      "to": "rampChannelVolumeAndPan",
+      "evidence": "Source-purpose review: Clamps the channel volume and pan before ramping its active sample at the mixer tick rate.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.rampChannelVolumeAndPan(III)V"
+    },
+    {
+      "symbol": "M:wl.a(IIIIII)V",
+      "originalName": "a",
+      "to": "startChannelSample",
+      "evidence": "Source-purpose review: Fades the old sample, creates a stream for the new sample with its loop settings, and attaches it to the mixer when active.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.startChannelSample(IIIIII)V"
     },
     {
       "symbol": "M:wl.a(Luh;)I",
@@ -14849,7 +14889,15 @@
       "to": "onScheduledEvent",
       "evidence": "Run the scheduled mixer listener callback and return the original next frame delay or negative unschedule result. Preserve the retained virtual dispatch and caller monitor. Concrete tracker callbacks first call their original state updater,conditionally return minus one,and otherwise compute ((sampleRate<<9)+(sampleRate<<7))/(tempo*scale) with original int overflow and division behavior. Complete original-body SHA256 a2a67d302a9b45f0ccd63daaa356869499ae9f2013baf5307ffa4c6d1b488f98. Naming only. Entire original selected bodies and compiler-bound calls/fields were source-reviewed;support/owning PCM contracts and exact game-specific exceptional branches retained. Preserve all JVM widths/domains,original literals/operators,overflow,FP/casts,shared aliases,partial writes,allocation/call/exception order,visibility/modifiers,native and override bindings. No bodies,fields,parameters,locals or intentional native/class-name literals change. Existing meaningful aliases remain unchanged;no whole-game runtime equivalence claim.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:wl.onScheduledEvent(LPcmStreamMixer;)I"
+      "renamedSymbol": "M:TrackerMusicPlayer.onScheduledEvent(LPcmStreamMixer;)I"
+    },
+    {
+      "symbol": "M:wl.a(Z)V",
+      "originalName": "a",
+      "to": "setLooping",
+      "evidence": "Source-purpose review: Sets the flag that allows the mixer to continue scheduling after the song reaches its end.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.setLooping(Z)V"
     },
     {
       "symbol": "M:wl.b()V",
@@ -14857,7 +14905,23 @@
       "to": "onAddedToMixer",
       "evidence": "Source-purpose review: Notification issued after a mixer takes ownership and before scheduling the first callback. The concrete override attaches existing playback streams.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:wl.onAddedToMixer()V"
+      "renamedSymbol": "M:TrackerMusicPlayer.onAddedToMixer()V"
+    },
+    {
+      "symbol": "M:wl.b(I)V",
+      "originalName": "b",
+      "to": "fadeOutChannel",
+      "evidence": "Source-purpose review: Fades the current sample out and releases the channel reference.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.fadeOutChannel(I)V"
+    },
+    {
+      "symbol": "M:wl.c()V",
+      "originalName": "c",
+      "to": "resetPlaybackState",
+      "evidence": "Source-purpose review: Resets pattern and tick positions, reloads initial tempo and clears channel effect state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.resetPlaybackState()V"
     },
     {
       "symbol": "M:wl.d()V",
@@ -14865,7 +14929,31 @@
       "to": "clearStaticReferences",
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:wl.clearStaticReferences()V"
+      "renamedSymbol": "M:TrackerMusicPlayer.clearStaticReferences()V"
+    },
+    {
+      "symbol": "M:wl.e()V",
+      "originalName": "e",
+      "to": "allocateChannelState",
+      "evidence": "Source-purpose review: Allocates arrays according to the song channel count and initializes playback state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.allocateChannelState()V"
+    },
+    {
+      "symbol": "M:wl.f()Z",
+      "originalName": "f",
+      "to": "advancePlaybackTick",
+      "evidence": "Source-purpose review: Advances tracker ticks, rows and patterns, applies channel effects, and reports a wrap at the end of the song.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.advancePlaybackTick()Z"
+    },
+    {
+      "symbol": "M:wl.g()V",
+      "originalName": "g",
+      "to": "resetWhileDetached",
+      "evidence": "Source-purpose review: Checks that the player is detached from the mixer and resets its playback state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TrackerMusicPlayer.resetWhileDetached()V"
     },
     {
       "symbol": "M:wm.a(ILtk;)V",
@@ -15544,7 +15632,7 @@
     },
     {
       "symbol": "B:wl.f()Z#0",
-      "renamedSymbol": "B:wl.f()Z#0",
+      "renamedSymbol": "B:TrackerMusicPlayer.advancePlaybackTick()Z#0",
       "originalName": "L55",
       "renamedName": "regionExit1",
       "declaration": {
@@ -19889,9 +19977,9 @@
     },
     {
       "symbol": "C:wl",
-      "renamedSymbol": "C:wl",
+      "renamedSymbol": "C:TrackerMusicPlayer",
       "originalName": "wl",
-      "renamedName": "wl",
+      "renamedName": "TrackerMusicPlayer",
       "declaration": {
         "file": "wl.java",
         "start": 50,
@@ -32451,7 +32539,7 @@
     },
     {
       "symbol": "F:la.field_k:[Lwl;",
-      "renamedSymbol": "F:ResourceArchive.field_k:[Lwl;",
+      "renamedSymbol": "F:ResourceArchive.field_k:[LTrackerMusicPlayer;",
       "originalName": "field_k",
       "renamedName": "field_k",
       "declaration": {
@@ -46729,7 +46817,7 @@
     },
     {
       "symbol": "F:vd.field_c:Lwl;",
-      "renamedSymbol": "F:vd.field_c:Lwl;",
+      "renamedSymbol": "F:vd.field_c:LTrackerMusicPlayer;",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -48896,7 +48984,7 @@
     },
     {
       "symbol": "F:wl.field_A:[I",
-      "renamedSymbol": "F:wl.field_A:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_A:[I",
       "originalName": "field_A",
       "renamedName": "field_A",
       "declaration": {
@@ -48907,7 +48995,7 @@
     },
     {
       "symbol": "F:wl.field_B:[I",
-      "renamedSymbol": "F:wl.field_B:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_B:[I",
       "originalName": "field_B",
       "renamedName": "field_B",
       "declaration": {
@@ -48918,7 +49006,7 @@
     },
     {
       "symbol": "F:wl.field_C:I",
-      "renamedSymbol": "F:wl.field_C:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_C:I",
       "originalName": "field_C",
       "renamedName": "field_C",
       "declaration": {
@@ -48929,7 +49017,7 @@
     },
     {
       "symbol": "F:wl.field_D:[Z",
-      "renamedSymbol": "F:wl.field_D:[Z",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_D:[Z",
       "originalName": "field_D",
       "renamedName": "field_D",
       "declaration": {
@@ -48940,7 +49028,7 @@
     },
     {
       "symbol": "F:wl.field_E:[I",
-      "renamedSymbol": "F:wl.field_E:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_E:[I",
       "originalName": "field_E",
       "renamedName": "field_E",
       "declaration": {
@@ -48951,7 +49039,7 @@
     },
     {
       "symbol": "F:wl.field_F:Llh;",
-      "renamedSymbol": "F:wl.field_F:Llh;",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_F:Llh;",
       "originalName": "field_F",
       "renamedName": "field_F",
       "declaration": {
@@ -48962,7 +49050,7 @@
     },
     {
       "symbol": "F:wl.field_G:[I",
-      "renamedSymbol": "F:wl.field_G:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_G:[I",
       "originalName": "field_G",
       "renamedName": "field_G",
       "declaration": {
@@ -48973,7 +49061,7 @@
     },
     {
       "symbol": "F:wl.field_H:[I",
-      "renamedSymbol": "F:wl.field_H:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_H:[I",
       "originalName": "field_H",
       "renamedName": "field_H",
       "declaration": {
@@ -48984,7 +49072,7 @@
     },
     {
       "symbol": "F:wl.field_I:I",
-      "renamedSymbol": "F:wl.field_I:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_I:I",
       "originalName": "field_I",
       "renamedName": "field_I",
       "declaration": {
@@ -48995,7 +49083,7 @@
     },
     {
       "symbol": "F:wl.field_J:I",
-      "renamedSymbol": "F:wl.field_J:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_J:I",
       "originalName": "field_J",
       "renamedName": "field_J",
       "declaration": {
@@ -49006,7 +49094,7 @@
     },
     {
       "symbol": "F:wl.field_K:I",
-      "renamedSymbol": "F:wl.field_K:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_K:I",
       "originalName": "field_K",
       "renamedName": "field_K",
       "declaration": {
@@ -49017,7 +49105,7 @@
     },
     {
       "symbol": "F:wl.field_L:[I",
-      "renamedSymbol": "F:wl.field_L:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_L:[I",
       "originalName": "field_L",
       "renamedName": "field_L",
       "declaration": {
@@ -49028,7 +49116,7 @@
     },
     {
       "symbol": "F:wl.field_M:[I",
-      "renamedSymbol": "F:wl.field_M:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_M:[I",
       "originalName": "field_M",
       "renamedName": "field_M",
       "declaration": {
@@ -49039,7 +49127,7 @@
     },
     {
       "symbol": "F:wl.field_N:I",
-      "renamedSymbol": "F:wl.field_N:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_N:I",
       "originalName": "field_N",
       "renamedName": "field_N",
       "declaration": {
@@ -49050,7 +49138,7 @@
     },
     {
       "symbol": "F:wl.field_O:[I",
-      "renamedSymbol": "F:wl.field_O:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_O:[I",
       "originalName": "field_O",
       "renamedName": "field_O",
       "declaration": {
@@ -49061,7 +49149,7 @@
     },
     {
       "symbol": "F:wl.field_P:[I",
-      "renamedSymbol": "F:wl.field_P:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_P:[I",
       "originalName": "field_P",
       "renamedName": "field_P",
       "declaration": {
@@ -49072,7 +49160,7 @@
     },
     {
       "symbol": "F:wl.field_Q:[I",
-      "renamedSymbol": "F:wl.field_Q:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_Q:[I",
       "originalName": "field_Q",
       "renamedName": "field_Q",
       "declaration": {
@@ -49083,7 +49171,7 @@
     },
     {
       "symbol": "F:wl.field_R:I",
-      "renamedSymbol": "F:wl.field_R:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_R:I",
       "originalName": "field_R",
       "renamedName": "field_R",
       "declaration": {
@@ -49094,7 +49182,7 @@
     },
     {
       "symbol": "F:wl.field_S:I",
-      "renamedSymbol": "F:wl.field_S:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_S:I",
       "originalName": "field_S",
       "renamedName": "field_S",
       "declaration": {
@@ -49105,7 +49193,7 @@
     },
     {
       "symbol": "F:wl.field_T:[I",
-      "renamedSymbol": "F:wl.field_T:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_T:[I",
       "originalName": "field_T",
       "renamedName": "field_T",
       "declaration": {
@@ -49116,7 +49204,7 @@
     },
     {
       "symbol": "F:wl.field_U:[I",
-      "renamedSymbol": "F:wl.field_U:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_U:[I",
       "originalName": "field_U",
       "renamedName": "field_U",
       "declaration": {
@@ -49127,7 +49215,7 @@
     },
     {
       "symbol": "F:wl.field_V:[Lnj;",
-      "renamedSymbol": "F:wl.field_V:[LPcmSampleStream;",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_V:[LPcmSampleStream;",
       "originalName": "field_V",
       "renamedName": "field_V",
       "declaration": {
@@ -49138,7 +49226,7 @@
     },
     {
       "symbol": "F:wl.field_W:I",
-      "renamedSymbol": "F:wl.field_W:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_W:I",
       "originalName": "field_W",
       "renamedName": "field_W",
       "declaration": {
@@ -49149,7 +49237,7 @@
     },
     {
       "symbol": "F:wl.field_X:[I",
-      "renamedSymbol": "F:wl.field_X:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_X:[I",
       "originalName": "field_X",
       "renamedName": "field_X",
       "declaration": {
@@ -49160,7 +49248,7 @@
     },
     {
       "symbol": "F:wl.field_Y:[I",
-      "renamedSymbol": "F:wl.field_Y:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_Y:[I",
       "originalName": "field_Y",
       "renamedName": "field_Y",
       "declaration": {
@@ -49171,7 +49259,7 @@
     },
     {
       "symbol": "F:wl.field_Z:[I",
-      "renamedSymbol": "F:wl.field_Z:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_Z:[I",
       "originalName": "field_Z",
       "renamedName": "field_Z",
       "declaration": {
@@ -49182,7 +49270,7 @@
     },
     {
       "symbol": "F:wl.field_ab:[I",
-      "renamedSymbol": "F:wl.field_ab:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_ab:[I",
       "originalName": "field_ab",
       "renamedName": "field_ab",
       "declaration": {
@@ -49193,7 +49281,7 @@
     },
     {
       "symbol": "F:wl.field_bb:[I",
-      "renamedSymbol": "F:wl.field_bb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_bb:[I",
       "originalName": "field_bb",
       "renamedName": "field_bb",
       "declaration": {
@@ -49204,7 +49292,7 @@
     },
     {
       "symbol": "F:wl.field_cb:[I",
-      "renamedSymbol": "F:wl.field_cb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_cb:[I",
       "originalName": "field_cb",
       "renamedName": "field_cb",
       "declaration": {
@@ -49215,7 +49303,7 @@
     },
     {
       "symbol": "F:wl.field_db:I",
-      "renamedSymbol": "F:wl.field_db:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_db:I",
       "originalName": "field_db",
       "renamedName": "field_db",
       "declaration": {
@@ -49226,7 +49314,7 @@
     },
     {
       "symbol": "F:wl.field_eb:I",
-      "renamedSymbol": "F:wl.field_eb:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_eb:I",
       "originalName": "field_eb",
       "renamedName": "field_eb",
       "declaration": {
@@ -49237,7 +49325,7 @@
     },
     {
       "symbol": "F:wl.field_fb:[I",
-      "renamedSymbol": "F:wl.field_fb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_fb:[I",
       "originalName": "field_fb",
       "renamedName": "field_fb",
       "declaration": {
@@ -49248,7 +49336,7 @@
     },
     {
       "symbol": "F:wl.field_gb:[I",
-      "renamedSymbol": "F:wl.field_gb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_gb:[I",
       "originalName": "field_gb",
       "renamedName": "field_gb",
       "declaration": {
@@ -49259,7 +49347,7 @@
     },
     {
       "symbol": "F:wl.field_hb:I",
-      "renamedSymbol": "F:wl.field_hb:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_hb:I",
       "originalName": "field_hb",
       "renamedName": "field_hb",
       "declaration": {
@@ -49270,7 +49358,7 @@
     },
     {
       "symbol": "F:wl.field_ib:I",
-      "renamedSymbol": "F:wl.field_ib:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_ib:I",
       "originalName": "field_ib",
       "renamedName": "field_ib",
       "declaration": {
@@ -49281,7 +49369,7 @@
     },
     {
       "symbol": "F:wl.field_jb:Z",
-      "renamedSymbol": "F:wl.field_jb:Z",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_jb:Z",
       "originalName": "field_jb",
       "renamedName": "field_jb",
       "declaration": {
@@ -49292,7 +49380,7 @@
     },
     {
       "symbol": "F:wl.field_kb:[I",
-      "renamedSymbol": "F:wl.field_kb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_kb:[I",
       "originalName": "field_kb",
       "renamedName": "field_kb",
       "declaration": {
@@ -49303,7 +49391,7 @@
     },
     {
       "symbol": "F:wl.field_l:I",
-      "renamedSymbol": "F:wl.field_l:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_l:I",
       "originalName": "field_l",
       "renamedName": "field_l",
       "declaration": {
@@ -49314,7 +49402,7 @@
     },
     {
       "symbol": "F:wl.field_lb:[I",
-      "renamedSymbol": "F:wl.field_lb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_lb:[I",
       "originalName": "field_lb",
       "renamedName": "field_lb",
       "declaration": {
@@ -49325,7 +49413,7 @@
     },
     {
       "symbol": "F:wl.field_m:I",
-      "renamedSymbol": "F:wl.field_m:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_m:I",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -49336,7 +49424,7 @@
     },
     {
       "symbol": "F:wl.field_mb:[I",
-      "renamedSymbol": "F:wl.field_mb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_mb:[I",
       "originalName": "field_mb",
       "renamedName": "field_mb",
       "declaration": {
@@ -49347,7 +49435,7 @@
     },
     {
       "symbol": "F:wl.field_n:[I",
-      "renamedSymbol": "F:wl.field_n:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_n:[I",
       "originalName": "field_n",
       "renamedName": "field_n",
       "declaration": {
@@ -49358,7 +49446,7 @@
     },
     {
       "symbol": "F:wl.field_nb:[I",
-      "renamedSymbol": "F:wl.field_nb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_nb:[I",
       "originalName": "field_nb",
       "renamedName": "field_nb",
       "declaration": {
@@ -49369,7 +49457,7 @@
     },
     {
       "symbol": "F:wl.field_o:[I",
-      "renamedSymbol": "F:wl.field_o:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_o:[I",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -49380,7 +49468,7 @@
     },
     {
       "symbol": "F:wl.field_ob:[I",
-      "renamedSymbol": "F:wl.field_ob:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_ob:[I",
       "originalName": "field_ob",
       "renamedName": "field_ob",
       "declaration": {
@@ -49391,7 +49479,7 @@
     },
     {
       "symbol": "F:wl.field_p:[I",
-      "renamedSymbol": "F:wl.field_p:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_p:[I",
       "originalName": "field_p",
       "renamedName": "field_p",
       "declaration": {
@@ -49402,7 +49490,7 @@
     },
     {
       "symbol": "F:wl.field_pb:[I",
-      "renamedSymbol": "F:wl.field_pb:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_pb:[I",
       "originalName": "field_pb",
       "renamedName": "field_pb",
       "declaration": {
@@ -49413,7 +49501,7 @@
     },
     {
       "symbol": "F:wl.field_q:I",
-      "renamedSymbol": "F:wl.field_q:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_q:I",
       "originalName": "field_q",
       "renamedName": "field_q",
       "declaration": {
@@ -49424,7 +49512,7 @@
     },
     {
       "symbol": "F:wl.field_r:[I",
-      "renamedSymbol": "F:wl.field_r:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_r:[I",
       "originalName": "field_r",
       "renamedName": "field_r",
       "declaration": {
@@ -49435,7 +49523,7 @@
     },
     {
       "symbol": "F:wl.field_s:I",
-      "renamedSymbol": "F:wl.field_s:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_s:I",
       "originalName": "field_s",
       "renamedName": "field_s",
       "declaration": {
@@ -49446,7 +49534,7 @@
     },
     {
       "symbol": "F:wl.field_t:[I",
-      "renamedSymbol": "F:wl.field_t:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_t:[I",
       "originalName": "field_t",
       "renamedName": "field_t",
       "declaration": {
@@ -49457,7 +49545,7 @@
     },
     {
       "symbol": "F:wl.field_u:I",
-      "renamedSymbol": "F:wl.field_u:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_u:I",
       "originalName": "field_u",
       "renamedName": "field_u",
       "declaration": {
@@ -49468,7 +49556,7 @@
     },
     {
       "symbol": "F:wl.field_v:[I",
-      "renamedSymbol": "F:wl.field_v:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_v:[I",
       "originalName": "field_v",
       "renamedName": "field_v",
       "declaration": {
@@ -49479,7 +49567,7 @@
     },
     {
       "symbol": "F:wl.field_w:[I",
-      "renamedSymbol": "F:wl.field_w:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_w:[I",
       "originalName": "field_w",
       "renamedName": "field_w",
       "declaration": {
@@ -49490,7 +49578,7 @@
     },
     {
       "symbol": "F:wl.field_x:Llh;",
-      "renamedSymbol": "F:wl.field_x:Llh;",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_x:Llh;",
       "originalName": "field_x",
       "renamedName": "field_x",
       "declaration": {
@@ -49501,7 +49589,7 @@
     },
     {
       "symbol": "F:wl.field_y:[I",
-      "renamedSymbol": "F:wl.field_y:[I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_y:[I",
       "originalName": "field_y",
       "renamedName": "field_y",
       "declaration": {
@@ -49512,7 +49600,7 @@
     },
     {
       "symbol": "F:wl.field_z:I",
-      "renamedSymbol": "F:wl.field_z:I",
+      "renamedSymbol": "F:TrackerMusicPlayer.field_z:I",
       "originalName": "field_z",
       "renamedName": "field_z",
       "declaration": {
@@ -114852,7 +114940,7 @@
     },
     {
       "symbol": "L:jh.a(Lwl;I)V#0",
-      "renamedSymbol": "L:SingleChildWidgetContainer.a(Lwl;I)V#0",
+      "renamedSymbol": "L:SingleChildWidgetContainer.a(LTrackerMusicPlayer;I)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -148721,7 +148809,7 @@
     },
     {
       "symbol": "L:np.a(Lwl;ZI)V#0",
-      "renamedSymbol": "L:NanoFrameTimer.a(Lwl;ZI)V#0",
+      "renamedSymbol": "L:NanoFrameTimer.a(LTrackerMusicPlayer;ZI)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -220155,7 +220243,7 @@
     },
     {
       "symbol": "L:wl.<initializer>()V#0",
-      "renamedSymbol": "L:wl.<initializer>()V#0",
+      "renamedSymbol": "L:TrackerMusicPlayer.<initializer>()V#0",
       "originalName": "var0",
       "renamedName": "var0",
       "declaration": {
@@ -220166,7 +220254,7 @@
     },
     {
       "symbol": "L:wl.<initializer>()V#1",
-      "renamedSymbol": "L:wl.<initializer>()V#1",
+      "renamedSymbol": "L:TrackerMusicPlayer.<initializer>()V#1",
       "originalName": "var0Lifetime1",
       "renamedName": "var0Lifetime1",
       "declaration": {
@@ -220177,7 +220265,7 @@
     },
     {
       "symbol": "L:wl.a()V#0",
-      "renamedSymbol": "L:wl.onRemovedFromMixer()V#0",
+      "renamedSymbol": "L:TrackerMusicPlayer.onRemovedFromMixer()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -220188,7 +220276,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#0",
-      "renamedSymbol": "L:wl.a(IIIIII)V#0",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#0",
       "originalName": "stackIn_14_0",
       "renamedName": "stackIn_14_0",
       "declaration": {
@@ -220199,7 +220287,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#1",
-      "renamedSymbol": "L:wl.a(IIIIII)V#1",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#1",
       "originalName": "stackIn_14_1",
       "renamedName": "stackIn_14_1",
       "declaration": {
@@ -220210,7 +220298,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#2",
-      "renamedSymbol": "L:wl.a(IIIIII)V#2",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#2",
       "originalName": "stackIn_15_2",
       "renamedName": "stackIn_15_2",
       "declaration": {
@@ -220221,7 +220309,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#3",
-      "renamedSymbol": "L:wl.a(IIIIII)V#3",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#3",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -220232,7 +220320,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#4",
-      "renamedSymbol": "L:wl.a(IIIIII)V#4",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#4",
       "originalName": "stackIn_18_1",
       "renamedName": "stackIn_18_1",
       "declaration": {
@@ -220243,7 +220331,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#5",
-      "renamedSymbol": "L:wl.a(IIIIII)V#5",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#5",
       "originalName": "stackIn_20_0",
       "renamedName": "stackIn_20_0",
       "declaration": {
@@ -220254,7 +220342,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#6",
-      "renamedSymbol": "L:wl.a(IIIIII)V#6",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#6",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -220265,7 +220353,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#7",
-      "renamedSymbol": "L:wl.a(IIIIII)V#7",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -220276,7 +220364,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#8",
-      "renamedSymbol": "L:wl.a(IIIIII)V#8",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -220287,7 +220375,7 @@
     },
     {
       "symbol": "L:wl.a(IIIIII)V#9",
-      "renamedSymbol": "L:wl.a(IIIIII)V#9",
+      "renamedSymbol": "L:TrackerMusicPlayer.startChannelSample(IIIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -220298,7 +220386,7 @@
     },
     {
       "symbol": "L:wl.a(Luh;)I#0",
-      "renamedSymbol": "L:wl.onScheduledEvent(LPcmStreamMixer;)I#0",
+      "renamedSymbol": "L:TrackerMusicPlayer.onScheduledEvent(LPcmStreamMixer;)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -220309,7 +220397,7 @@
     },
     {
       "symbol": "L:wl.a(Luh;)I#1",
-      "renamedSymbol": "L:wl.onScheduledEvent(LPcmStreamMixer;)I#1",
+      "renamedSymbol": "L:TrackerMusicPlayer.onScheduledEvent(LPcmStreamMixer;)I#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -220320,7 +220408,7 @@
     },
     {
       "symbol": "L:wl.b()V#0",
-      "renamedSymbol": "L:wl.onAddedToMixer()V#0",
+      "renamedSymbol": "L:TrackerMusicPlayer.onAddedToMixer()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -220331,7 +220419,7 @@
     },
     {
       "symbol": "L:wl.c()V#0",
-      "renamedSymbol": "L:wl.c()V#0",
+      "renamedSymbol": "L:TrackerMusicPlayer.resetPlaybackState()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -220342,7 +220430,7 @@
     },
     {
       "symbol": "L:wl.c()V#1",
-      "renamedSymbol": "L:wl.c()V#1",
+      "renamedSymbol": "L:TrackerMusicPlayer.resetPlaybackState()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -220353,7 +220441,7 @@
     },
     {
       "symbol": "L:wl.c()V#2",
-      "renamedSymbol": "L:wl.c()V#2",
+      "renamedSymbol": "L:TrackerMusicPlayer.resetPlaybackState()V#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -220364,7 +220452,7 @@
     },
     {
       "symbol": "L:wl.f()Z#0",
-      "renamedSymbol": "L:wl.f()Z#0",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#0",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -220375,7 +220463,7 @@
     },
     {
       "symbol": "L:wl.f()Z#1",
-      "renamedSymbol": "L:wl.f()Z#1",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#1",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -220386,7 +220474,7 @@
     },
     {
       "symbol": "L:wl.f()Z#10",
-      "renamedSymbol": "L:wl.f()Z#10",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#10",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -220397,7 +220485,7 @@
     },
     {
       "symbol": "L:wl.f()Z#11",
-      "renamedSymbol": "L:wl.f()Z#11",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#11",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -220408,7 +220496,7 @@
     },
     {
       "symbol": "L:wl.f()Z#12",
-      "renamedSymbol": "L:wl.f()Z#12",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#12",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -220419,7 +220507,7 @@
     },
     {
       "symbol": "L:wl.f()Z#13",
-      "renamedSymbol": "L:wl.f()Z#13",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#13",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -220430,7 +220518,7 @@
     },
     {
       "symbol": "L:wl.f()Z#14",
-      "renamedSymbol": "L:wl.f()Z#14",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#14",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -220441,7 +220529,7 @@
     },
     {
       "symbol": "L:wl.f()Z#15",
-      "renamedSymbol": "L:wl.f()Z#15",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#15",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -220452,7 +220540,7 @@
     },
     {
       "symbol": "L:wl.f()Z#16",
-      "renamedSymbol": "L:wl.f()Z#16",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#16",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -220463,7 +220551,7 @@
     },
     {
       "symbol": "L:wl.f()Z#17",
-      "renamedSymbol": "L:wl.f()Z#17",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#17",
       "originalName": "var18",
       "renamedName": "var18",
       "declaration": {
@@ -220474,7 +220562,7 @@
     },
     {
       "symbol": "L:wl.f()Z#18",
-      "renamedSymbol": "L:wl.f()Z#18",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#18",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -220485,7 +220573,7 @@
     },
     {
       "symbol": "L:wl.f()Z#19",
-      "renamedSymbol": "L:wl.f()Z#19",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#19",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -220496,7 +220584,7 @@
     },
     {
       "symbol": "L:wl.f()Z#2",
-      "renamedSymbol": "L:wl.f()Z#2",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -220507,7 +220595,7 @@
     },
     {
       "symbol": "L:wl.f()Z#20",
-      "renamedSymbol": "L:wl.f()Z#20",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#20",
       "originalName": "var21",
       "renamedName": "var21",
       "declaration": {
@@ -220518,7 +220606,7 @@
     },
     {
       "symbol": "L:wl.f()Z#21",
-      "renamedSymbol": "L:wl.f()Z#21",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#21",
       "originalName": "var22",
       "renamedName": "var22",
       "declaration": {
@@ -220529,7 +220617,7 @@
     },
     {
       "symbol": "L:wl.f()Z#22",
-      "renamedSymbol": "L:wl.f()Z#22",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#22",
       "originalName": "var23",
       "renamedName": "var23",
       "declaration": {
@@ -220540,7 +220628,7 @@
     },
     {
       "symbol": "L:wl.f()Z#23",
-      "renamedSymbol": "L:wl.f()Z#23",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#23",
       "originalName": "var24",
       "renamedName": "var24",
       "declaration": {
@@ -220551,7 +220639,7 @@
     },
     {
       "symbol": "L:wl.f()Z#24",
-      "renamedSymbol": "L:wl.f()Z#24",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#24",
       "originalName": "var25",
       "renamedName": "var25",
       "declaration": {
@@ -220562,7 +220650,7 @@
     },
     {
       "symbol": "L:wl.f()Z#25",
-      "renamedSymbol": "L:wl.f()Z#25",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#25",
       "originalName": "var26",
       "renamedName": "var26",
       "declaration": {
@@ -220573,7 +220661,7 @@
     },
     {
       "symbol": "L:wl.f()Z#3",
-      "renamedSymbol": "L:wl.f()Z#3",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -220584,7 +220672,7 @@
     },
     {
       "symbol": "L:wl.f()Z#4",
-      "renamedSymbol": "L:wl.f()Z#4",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -220595,7 +220683,7 @@
     },
     {
       "symbol": "L:wl.f()Z#5",
-      "renamedSymbol": "L:wl.f()Z#5",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -220606,7 +220694,7 @@
     },
     {
       "symbol": "L:wl.f()Z#6",
-      "renamedSymbol": "L:wl.f()Z#6",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#6",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -220617,7 +220705,7 @@
     },
     {
       "symbol": "L:wl.f()Z#7",
-      "renamedSymbol": "L:wl.f()Z#7",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#7",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -220628,7 +220716,7 @@
     },
     {
       "symbol": "L:wl.f()Z#8",
-      "renamedSymbol": "L:wl.f()Z#8",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#8",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -220639,7 +220727,7 @@
     },
     {
       "symbol": "L:wl.f()Z#9",
-      "renamedSymbol": "L:wl.f()Z#9",
+      "renamedSymbol": "L:TrackerMusicPlayer.advancePlaybackTick()Z#9",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -233036,7 +233124,7 @@
     },
     {
       "symbol": "M:jh.a(Lwl;I)V",
-      "renamedSymbol": "M:SingleChildWidgetContainer.a(Lwl;I)V",
+      "renamedSymbol": "M:SingleChildWidgetContainer.a(LTrackerMusicPlayer;I)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -239218,7 +239306,7 @@
     },
     {
       "symbol": "M:np.a(Lwl;ZI)V",
-      "renamedSymbol": "M:NanoFrameTimer.a(Lwl;ZI)V",
+      "renamedSymbol": "M:NanoFrameTimer.a(LTrackerMusicPlayer;ZI)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -251021,9 +251109,9 @@
     },
     {
       "symbol": "M:wl.<init>(Llh;)V",
-      "renamedSymbol": "M:wl.<init>(Llh;)V",
+      "renamedSymbol": "M:TrackerMusicPlayer.<init>(Llh;)V",
       "originalName": "wl",
-      "renamedName": "wl",
+      "renamedName": "TrackerMusicPlayer",
       "declaration": {
         "file": "wl.java",
         "start": 39409,
@@ -251032,7 +251120,7 @@
     },
     {
       "symbol": "M:wl.a()V",
-      "renamedSymbol": "M:wl.onRemovedFromMixer()V",
+      "renamedSymbol": "M:TrackerMusicPlayer.onRemovedFromMixer()V",
       "originalName": "a",
       "renamedName": "onRemovedFromMixer",
       "declaration": {
@@ -251043,9 +251131,9 @@
     },
     {
       "symbol": "M:wl.a(I)V",
-      "renamedSymbol": "M:wl.a(I)V",
+      "renamedSymbol": "M:TrackerMusicPlayer.setMasterVolume(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setMasterVolume",
       "declaration": {
         "file": "wl.java",
         "start": 31708,
@@ -251054,9 +251142,9 @@
     },
     {
       "symbol": "M:wl.a(II)V",
-      "renamedSymbol": "M:wl.a(II)V",
+      "renamedSymbol": "M:TrackerMusicPlayer.setChannelPlaybackRate(II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setChannelPlaybackRate",
       "declaration": {
         "file": "wl.java",
         "start": 37089,
@@ -251065,9 +251153,9 @@
     },
     {
       "symbol": "M:wl.a(III)V",
-      "renamedSymbol": "M:wl.a(III)V",
+      "renamedSymbol": "M:TrackerMusicPlayer.rampChannelVolumeAndPan(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "rampChannelVolumeAndPan",
       "declaration": {
         "file": "wl.java",
         "start": 36074,
@@ -251076,9 +251164,9 @@
     },
     {
       "symbol": "M:wl.a(IIIIII)V",
-      "renamedSymbol": "M:wl.a(IIIIII)V",
+      "renamedSymbol": "M:TrackerMusicPlayer.startChannelSample(IIIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "startChannelSample",
       "declaration": {
         "file": "wl.java",
         "start": 37452,
@@ -251087,7 +251175,7 @@
     },
     {
       "symbol": "M:wl.a(Luh;)I",
-      "renamedSymbol": "M:wl.onScheduledEvent(LPcmStreamMixer;)I",
+      "renamedSymbol": "M:TrackerMusicPlayer.onScheduledEvent(LPcmStreamMixer;)I",
       "originalName": "a",
       "renamedName": "onScheduledEvent",
       "declaration": {
@@ -251098,9 +251186,9 @@
     },
     {
       "symbol": "M:wl.a(Z)V",
-      "renamedSymbol": "M:wl.a(Z)V",
+      "renamedSymbol": "M:TrackerMusicPlayer.setLooping(Z)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setLooping",
       "declaration": {
         "file": "wl.java",
         "start": 1627,
@@ -251109,7 +251197,7 @@
     },
     {
       "symbol": "M:wl.b()V",
-      "renamedSymbol": "M:wl.onAddedToMixer()V",
+      "renamedSymbol": "M:TrackerMusicPlayer.onAddedToMixer()V",
       "originalName": "b",
       "renamedName": "onAddedToMixer",
       "declaration": {
@@ -251120,9 +251208,9 @@
     },
     {
       "symbol": "M:wl.b(I)V",
-      "renamedSymbol": "M:wl.b(I)V",
+      "renamedSymbol": "M:TrackerMusicPlayer.fadeOutChannel(I)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "fadeOutChannel",
       "declaration": {
         "file": "wl.java",
         "start": 37262,
@@ -251131,9 +251219,9 @@
     },
     {
       "symbol": "M:wl.c()V",
-      "renamedSymbol": "M:wl.c()V",
+      "renamedSymbol": "M:TrackerMusicPlayer.resetPlaybackState()V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "resetPlaybackState",
       "declaration": {
         "file": "wl.java",
         "start": 33821,
@@ -251142,7 +251230,7 @@
     },
     {
       "symbol": "M:wl.d()V",
-      "renamedSymbol": "M:wl.clearStaticReferences()V",
+      "renamedSymbol": "M:TrackerMusicPlayer.clearStaticReferences()V",
       "originalName": "d",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -251153,9 +251241,9 @@
     },
     {
       "symbol": "M:wl.e()V",
-      "renamedSymbol": "M:wl.e()V",
+      "renamedSymbol": "M:TrackerMusicPlayer.allocateChannelState()V",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "allocateChannelState",
       "declaration": {
         "file": "wl.java",
         "start": 31917,
@@ -251164,9 +251252,9 @@
     },
     {
       "symbol": "M:wl.f()Z",
-      "renamedSymbol": "M:wl.f()Z",
+      "renamedSymbol": "M:TrackerMusicPlayer.advancePlaybackTick()Z",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "advancePlaybackTick",
       "declaration": {
         "file": "wl.java",
         "start": 1727,
@@ -251175,9 +251263,9 @@
     },
     {
       "symbol": "M:wl.g()V",
-      "renamedSymbol": "M:wl.g()V",
+      "renamedSymbol": "M:TrackerMusicPlayer.resetWhileDetached()V",
       "originalName": "g",
-      "renamedName": "g",
+      "renamedName": "resetWhileDetached",
       "declaration": {
         "file": "wl.java",
         "start": 31777,
@@ -278906,7 +278994,7 @@
     },
     {
       "symbol": "P:jh.a(Lwl;I)V#0",
-      "renamedSymbol": "P:SingleChildWidgetContainer.a(Lwl;I)V#0",
+      "renamedSymbol": "P:SingleChildWidgetContainer.a(LTrackerMusicPlayer;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -278917,7 +279005,7 @@
     },
     {
       "symbol": "P:jh.a(Lwl;I)V#1",
-      "renamedSymbol": "P:SingleChildWidgetContainer.a(Lwl;I)V#1",
+      "renamedSymbol": "P:SingleChildWidgetContainer.a(LTrackerMusicPlayer;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -294669,7 +294757,7 @@
     },
     {
       "symbol": "P:np.a(Lwl;ZI)V#0",
-      "renamedSymbol": "P:NanoFrameTimer.a(Lwl;ZI)V#0",
+      "renamedSymbol": "P:NanoFrameTimer.a(LTrackerMusicPlayer;ZI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -294680,7 +294768,7 @@
     },
     {
       "symbol": "P:np.a(Lwl;ZI)V#1",
-      "renamedSymbol": "P:NanoFrameTimer.a(Lwl;ZI)V#1",
+      "renamedSymbol": "P:NanoFrameTimer.a(LTrackerMusicPlayer;ZI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -294691,7 +294779,7 @@
     },
     {
       "symbol": "P:np.a(Lwl;ZI)V#2",
-      "renamedSymbol": "P:NanoFrameTimer.a(Lwl;ZI)V#2",
+      "renamedSymbol": "P:NanoFrameTimer.a(LTrackerMusicPlayer;ZI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -325084,7 +325172,7 @@
     },
     {
       "symbol": "P:wl.<init>(Llh;)V#0",
-      "renamedSymbol": "P:wl.<init>(Llh;)V#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.<init>(Llh;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325095,7 +325183,7 @@
     },
     {
       "symbol": "P:wl.a(I)V#0",
-      "renamedSymbol": "P:wl.a(I)V#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.setMasterVolume(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325106,7 +325194,7 @@
     },
     {
       "symbol": "P:wl.a(II)V#0",
-      "renamedSymbol": "P:wl.a(II)V#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.setChannelPlaybackRate(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325117,7 +325205,7 @@
     },
     {
       "symbol": "P:wl.a(II)V#1",
-      "renamedSymbol": "P:wl.a(II)V#1",
+      "renamedSymbol": "P:TrackerMusicPlayer.setChannelPlaybackRate(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -325128,7 +325216,7 @@
     },
     {
       "symbol": "P:wl.a(III)V#0",
-      "renamedSymbol": "P:wl.a(III)V#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.rampChannelVolumeAndPan(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325139,7 +325227,7 @@
     },
     {
       "symbol": "P:wl.a(III)V#1",
-      "renamedSymbol": "P:wl.a(III)V#1",
+      "renamedSymbol": "P:TrackerMusicPlayer.rampChannelVolumeAndPan(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -325150,7 +325238,7 @@
     },
     {
       "symbol": "P:wl.a(III)V#2",
-      "renamedSymbol": "P:wl.a(III)V#2",
+      "renamedSymbol": "P:TrackerMusicPlayer.rampChannelVolumeAndPan(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -325161,7 +325249,7 @@
     },
     {
       "symbol": "P:wl.a(IIIIII)V#0",
-      "renamedSymbol": "P:wl.a(IIIIII)V#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.startChannelSample(IIIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325172,7 +325260,7 @@
     },
     {
       "symbol": "P:wl.a(IIIIII)V#1",
-      "renamedSymbol": "P:wl.a(IIIIII)V#1",
+      "renamedSymbol": "P:TrackerMusicPlayer.startChannelSample(IIIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -325183,7 +325271,7 @@
     },
     {
       "symbol": "P:wl.a(IIIIII)V#2",
-      "renamedSymbol": "P:wl.a(IIIIII)V#2",
+      "renamedSymbol": "P:TrackerMusicPlayer.startChannelSample(IIIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -325194,7 +325282,7 @@
     },
     {
       "symbol": "P:wl.a(IIIIII)V#3",
-      "renamedSymbol": "P:wl.a(IIIIII)V#3",
+      "renamedSymbol": "P:TrackerMusicPlayer.startChannelSample(IIIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -325205,7 +325293,7 @@
     },
     {
       "symbol": "P:wl.a(IIIIII)V#4",
-      "renamedSymbol": "P:wl.a(IIIIII)V#4",
+      "renamedSymbol": "P:TrackerMusicPlayer.startChannelSample(IIIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -325216,7 +325304,7 @@
     },
     {
       "symbol": "P:wl.a(IIIIII)V#5",
-      "renamedSymbol": "P:wl.a(IIIIII)V#5",
+      "renamedSymbol": "P:TrackerMusicPlayer.startChannelSample(IIIIII)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -325227,7 +325315,7 @@
     },
     {
       "symbol": "P:wl.a(Luh;)I#0",
-      "renamedSymbol": "P:wl.onScheduledEvent(LPcmStreamMixer;)I#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.onScheduledEvent(LPcmStreamMixer;)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325238,7 +325326,7 @@
     },
     {
       "symbol": "P:wl.a(Z)V#0",
-      "renamedSymbol": "P:wl.a(Z)V#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.setLooping(Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325249,7 +325337,7 @@
     },
     {
       "symbol": "P:wl.b(I)V#0",
-      "renamedSymbol": "P:wl.b(I)V#0",
+      "renamedSymbol": "P:TrackerMusicPlayer.fadeOutChannel(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -325704,7 +325792,7 @@
       "original": "Torquing.java",
       "renamed": "Torquing.java",
       "inputSha256": "742b6d0e1c2e9f63f2a936a53bef0afab5a0766ce8f580bc98ea4a0992d727f5",
-      "outputSha256": "392bcd5153aeb7b81664ec3030903fbc0a70298670ebf757fcd9ae56594fe471",
+      "outputSha256": "d1f5303b75c02b4dfe772248a1e8b0cac922514cb4384cb598b8d3cc7994ca87",
       "edits": [
         {
           "start": 74,
@@ -326279,6 +326367,13 @@
           "symbol": "M:pi.d()V",
           "original": "d",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 4441,
+          "end": 4443,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 4444,
@@ -333225,6 +333320,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 41699,
+          "end": 41701,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 41707,
           "end": 41708,
           "symbol": "C:i",
@@ -333260,6 +333362,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 41825,
+          "end": 41827,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 41843,
           "end": 41845,
           "symbol": "C:id",
@@ -333279,6 +333388,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 41934,
+          "end": 41936,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 41952,
@@ -333302,6 +333418,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 42041,
+          "end": 42043,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 42059,
           "end": 42061,
           "symbol": "C:id",
@@ -333321,6 +333444,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 42146,
+          "end": 42148,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 42164,
@@ -333344,6 +333474,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 42260,
+          "end": 42262,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 42278,
           "end": 42280,
           "symbol": "C:id",
@@ -333363,6 +333500,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 42368,
+          "end": 42370,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 42386,
@@ -333386,6 +333530,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 42470,
+          "end": 42472,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 42488,
           "end": 42490,
           "symbol": "C:id",
@@ -333405,6 +333556,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 42581,
+          "end": 42583,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 42599,
@@ -333428,6 +333586,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 42689,
+          "end": 42691,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 42707,
           "end": 42709,
           "symbol": "C:id",
@@ -333447,6 +333612,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 42797,
+          "end": 42799,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 42815,
@@ -333470,11 +333642,25 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 42902,
+          "end": 42903,
+          "symbol": "M:wl.a(Z)V",
+          "original": "a",
+          "renamed": "setLooping"
+        },
+        {
           "start": 42924,
           "end": 42926,
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 42945,
+          "end": 42947,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 42963,
@@ -333496,6 +333682,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 43054,
+          "end": 43056,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 43072,
@@ -344745,7 +344938,7 @@
       "original": "bi.java",
       "renamed": "LevelRun.java",
       "inputSha256": "5ad67ef1615e20f6ae1c830233a955e73d626deb34ee74635f18d5f8abf683ea",
-      "outputSha256": "efa34366779447621f51906d1604729a21575822858a938aef9d023077dd6906",
+      "outputSha256": "2f152147fc8f3737a00a74c4c34f1e656215a19c26c0482e6058088ed6698eb9",
       "edits": [
         {
           "start": 50,
@@ -345385,6 +345578,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 11572,
+          "end": 11573,
+          "symbol": "M:wl.g()V",
+          "original": "g",
+          "renamed": "resetWhileDetached"
+        },
+        {
           "start": 11608,
           "end": 11609,
           "symbol": "M:bi.h(I)V",
@@ -345404,6 +345604,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 11794,
+          "end": 11795,
+          "symbol": "M:wl.a(Z)V",
+          "original": "a",
+          "renamed": "setLooping"
         },
         {
           "start": 11820,
@@ -348134,6 +348341,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 59464,
+          "end": 59465,
+          "symbol": "M:wl.a(Z)V",
+          "original": "a",
+          "renamed": "setLooping"
         },
         {
           "start": 59484,
@@ -355821,7 +356035,7 @@
       "original": "ea.java",
       "renamed": "ea.java",
       "inputSha256": "8f47db34f60c5def9b71fc942eb7705ebf27b54347e32e89cbba2f8b559fb625",
-      "outputSha256": "64c5ac66344109b02b24f0f8aeeb93ecfa26262a9c9abda033a1ec59a2050acd",
+      "outputSha256": "da3224a4e8b5c62d9687e77fa3544c6359a7ae3d3762b872dcbe27d3cf44a484",
       "edits": [
         {
           "start": 287,
@@ -355843,6 +356057,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "VertexMesh"
+        },
+        {
+          "start": 1565,
+          "end": 1566,
+          "symbol": "M:wl.a(I)V",
+          "original": "a",
+          "renamed": "setMasterVolume"
         },
         {
           "start": 2365,
@@ -395599,7 +395820,7 @@
       "original": "jh.java",
       "renamed": "SingleChildWidgetContainer.java",
       "inputSha256": "23eb03cccbbe052f0006ae48494c5834afb5b68b7d7db6a9d358b91c97ac3dcb",
-      "outputSha256": "33afecf2f4e64830883cdccf453d1a6b5bafcfe23ed09cf3243bac613f74f23d",
+      "outputSha256": "a2e2014beb5e4b52dee003a22041e11ba81a93edf50e62d735e0b40fb3e04f9a",
       "edits": [
         {
           "start": 74,
@@ -396085,6 +396306,13 @@
           "renamed": "wrapThrowable"
         },
         {
+          "start": 9144,
+          "end": 9146,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 9235,
           "end": 9237,
           "symbol": "C:ei",
@@ -396337,11 +396565,32 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 13577,
+          "end": 13579,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
+          "start": 13870,
+          "end": 13872,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 13892,
           "end": 13894,
           "symbol": "C:jh",
           "original": "jh",
           "renamed": "SingleChildWidgetContainer"
+        },
+        {
+          "start": 13898,
+          "end": 13900,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 13990,
@@ -406142,7 +406391,7 @@
       "original": "la.java",
       "renamed": "ResourceArchive.java",
       "inputSha256": "ee06659186759775b25d4042adbbd168b3136a1c3042b63e9d38142e2713404c",
-      "outputSha256": "3b97af8703a9a7d3747b82222044a6a3f8111ac0d80e832fd855418d85822a5b",
+      "outputSha256": "00d975e6a5c3cb8af29f31ce1ffd23d0e4c53be87d8f74840f0dd2ff6e6a9b63",
       "edits": [
         {
           "start": 50,
@@ -406178,6 +406427,13 @@
           "symbol": "C:pi",
           "original": "pi",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 324,
+          "end": 326,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         },
         {
           "start": 407,
@@ -406964,6 +407220,13 @@
           "renamed": "ensureIndexLoaded"
         },
         {
+          "start": 24089,
+          "end": 24091,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
           "start": 24247,
           "end": 24248,
           "symbol": "M:vb.a(II)I",
@@ -407369,6 +407632,13 @@
           "original": "dl",
           "renamed": "MouseWheelHandler",
           "kind": "class-name-literal"
+        },
+        {
+          "start": 36402,
+          "end": 36404,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
         }
       ]
     },
@@ -428920,7 +429190,7 @@
       "original": "np.java",
       "renamed": "NanoFrameTimer.java",
       "inputSha256": "ade9e75a444e4915180ce8871e0c5dd08937ec57c1b859ad8957ba35a4c80ca0",
-      "outputSha256": "a34ec7fffc426502c9810f2fff94dededba1f452b2685407016aafa16f89ba11",
+      "outputSha256": "5a2691d9a081efd3db3961edc1674fdae1bc5dc148b647529bf55f0739187831",
       "edits": [
         {
           "start": 50,
@@ -428958,11 +429228,32 @@
           "renamed": "advanceTicks"
         },
         {
+          "start": 2028,
+          "end": 2030,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
+          "start": 2192,
+          "end": 2193,
+          "symbol": "M:wl.a(I)V",
+          "original": "a",
+          "renamed": "setMasterVolume"
+        },
+        {
           "start": 2194,
           "end": 2196,
           "symbol": "C:of",
           "original": "of",
           "renamed": "VertexMesh"
+        },
+        {
+          "start": 2261,
+          "end": 2262,
+          "symbol": "M:wl.g()V",
+          "original": "g",
+          "renamed": "resetWhileDetached"
         },
         {
           "start": 2326,
@@ -465256,7 +465547,7 @@
       "original": "tl.java",
       "renamed": "LevelObject.java",
       "inputSha256": "5e0da35dae2a270f6842c7f3020cb0bc5fd09983d52f6daa86822d2125e87756",
-      "outputSha256": "caeaeb5f55e84962a5ea7a8ad0f473fba8528207515e13331b55c069dc50ee48",
+      "outputSha256": "434234ea8758372a923af0627e74c321bb1acf92a4168b5244289fbf39e3f6ca",
       "edits": [
         {
           "start": 50,
@@ -465812,6 +466103,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 7802,
+          "end": 7803,
+          "symbol": "M:wl.a(Z)V",
+          "original": "a",
+          "renamed": "setLooping"
+        },
+        {
           "start": 7824,
           "end": 7826,
           "symbol": "C:jh",
@@ -466055,6 +466353,13 @@
           "symbol": "C:la",
           "original": "la",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 11056,
+          "end": 11057,
+          "symbol": "M:wl.g()V",
+          "original": "g",
+          "renamed": "resetWhileDetached"
         },
         {
           "start": 11089,
@@ -475266,8 +475571,15 @@
       "original": "vd.java",
       "renamed": "vd.java",
       "inputSha256": "d4775094c96d6810698b0f3e2ecce156dd093ffcf196dbe96afe7ce84f68492c",
-      "outputSha256": "8da016ac6a41c68c21aa22fd67bf0b6f0a2a3a06edb802079c1b5ec3619fa930",
+      "outputSha256": "f6ef542a7c241554d3d7a0ec8c8025248b62711a8a9c812d0351a7e06c7043eb",
       "edits": [
+        {
+          "start": 93,
+          "end": 95,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
         {
           "start": 116,
           "end": 118,
@@ -484717,10 +485029,17 @@
     },
     {
       "original": "wl.java",
-      "renamed": "wl.java",
+      "renamed": "TrackerMusicPlayer.java",
       "inputSha256": "3964d8b70c5d56854c7b1f292fc31bf3c479467c9d155ce269ca53c0d2198c73",
-      "outputSha256": "596c555397d6a5c26c14df6368edc99021bc5f218c0654387a8759c81f23bc92",
+      "outputSha256": "8557ba6d6f510be28a3969c689ec3bd53ec18971ef2c45c125730bb0cb25f45d",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:wl",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
         {
           "start": 61,
           "end": 63,
@@ -484734,6 +485053,34 @@
           "symbol": "C:nj",
           "original": "nj",
           "renamed": "PcmSampleStream"
+        },
+        {
+          "start": 1627,
+          "end": 1628,
+          "symbol": "M:wl.a(Z)V",
+          "original": "a",
+          "renamed": "setLooping"
+        },
+        {
+          "start": 1727,
+          "end": 1728,
+          "symbol": "M:wl.f()Z",
+          "original": "f",
+          "renamed": "advancePlaybackTick"
+        },
+        {
+          "start": 4049,
+          "end": 4050,
+          "symbol": "M:wl.b(I)V",
+          "original": "b",
+          "renamed": "fadeOutChannel"
+        },
+        {
+          "start": 4143,
+          "end": 4144,
+          "symbol": "M:wl.e()V",
+          "original": "e",
+          "renamed": "allocateChannelState"
         },
         {
           "start": 5817,
@@ -484752,11 +485099,137 @@
           "kind": "label"
         },
         {
+          "start": 15002,
+          "end": 15003,
+          "symbol": "M:wl.a(IIIIII)V",
+          "original": "a",
+          "renamed": "startChannelSample"
+        },
+        {
+          "start": 15588,
+          "end": 15589,
+          "symbol": "M:wl.b(I)V",
+          "original": "b",
+          "renamed": "fadeOutChannel"
+        },
+        {
+          "start": 17613,
+          "end": 17614,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 21619,
+          "end": 21620,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 22324,
+          "end": 22325,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 23137,
+          "end": 23138,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 23884,
+          "end": 23885,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 25630,
+          "end": 25631,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 26131,
+          "end": 26132,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 26623,
+          "end": 26624,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 27673,
+          "end": 27674,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
+          "start": 31477,
+          "end": 31478,
+          "symbol": "M:wl.a(III)V",
+          "original": "a",
+          "renamed": "rampChannelVolumeAndPan"
+        },
+        {
+          "start": 31708,
+          "end": 31709,
+          "symbol": "M:wl.a(I)V",
+          "original": "a",
+          "renamed": "setMasterVolume"
+        },
+        {
+          "start": 31777,
+          "end": 31778,
+          "symbol": "M:wl.g()V",
+          "original": "g",
+          "renamed": "resetWhileDetached"
+        },
+        {
+          "start": 31882,
+          "end": 31883,
+          "symbol": "M:wl.c()V",
+          "original": "c",
+          "renamed": "resetPlaybackState"
+        },
+        {
+          "start": 31917,
+          "end": 31918,
+          "symbol": "M:wl.e()V",
+          "original": "e",
+          "renamed": "allocateChannelState"
+        },
+        {
           "start": 33747,
           "end": 33749,
           "symbol": "C:nj",
           "original": "nj",
           "renamed": "PcmSampleStream"
+        },
+        {
+          "start": 33786,
+          "end": 33787,
+          "symbol": "M:wl.c()V",
+          "original": "c",
+          "renamed": "resetPlaybackState"
+        },
+        {
+          "start": 33821,
+          "end": 33822,
+          "symbol": "M:wl.c()V",
+          "original": "c",
+          "renamed": "resetPlaybackState"
         },
         {
           "start": 35764,
@@ -484778,6 +485251,13 @@
           "symbol": "M:uh.b(Llf;)V",
           "original": "b",
           "renamed": "addChildStream"
+        },
+        {
+          "start": 36074,
+          "end": 36075,
+          "symbol": "M:wl.a(III)V",
+          "original": "a",
+          "renamed": "rampChannelVolumeAndPan"
         },
         {
           "start": 36501,
@@ -484808,6 +485288,13 @@
           "renamed": "PcmStreamMixer"
         },
         {
+          "start": 36636,
+          "end": 36637,
+          "symbol": "M:wl.f()Z",
+          "original": "f",
+          "renamed": "advancePlaybackTick"
+        },
+        {
           "start": 36721,
           "end": 36723,
           "symbol": "C:pi",
@@ -484829,6 +485316,13 @@
           "renamed": "removeChildStream"
         },
         {
+          "start": 37089,
+          "end": 37090,
+          "symbol": "M:wl.a(II)V",
+          "original": "a",
+          "renamed": "setChannelPlaybackRate"
+        },
+        {
           "start": 37192,
           "end": 37193,
           "symbol": "M:nj.b(I)V",
@@ -484843,6 +485337,13 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 37262,
+          "end": 37263,
+          "symbol": "M:wl.b(I)V",
+          "original": "b",
+          "renamed": "fadeOutChannel"
+        },
+        {
           "start": 37353,
           "end": 37354,
           "symbol": "M:nj.h(I)V",
@@ -484855,6 +485356,13 @@
           "symbol": "C:pi",
           "original": "pi",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 37452,
+          "end": 37453,
+          "symbol": "M:wl.a(IIIIII)V",
+          "original": "a",
+          "renamed": "startChannelSample"
         },
         {
           "start": 37536,
@@ -484883,6 +485391,13 @@
           "symbol": "C:nj",
           "original": "nj",
           "renamed": "PcmSampleStream"
+        },
+        {
+          "start": 37869,
+          "end": 37870,
+          "symbol": "M:wl.b(I)V",
+          "original": "b",
+          "renamed": "fadeOutChannel"
         },
         {
           "start": 38360,
@@ -484967,6 +485482,20 @@
           "symbol": "M:uh.b(Llf;)V",
           "original": "b",
           "renamed": "addChildStream"
+        },
+        {
+          "start": 39409,
+          "end": 39411,
+          "symbol": "M:wl.<init>(Llh;)V",
+          "original": "wl",
+          "renamed": "TrackerMusicPlayer"
+        },
+        {
+          "start": 39822,
+          "end": 39823,
+          "symbol": "M:wl.e()V",
+          "original": "e",
+          "renamed": "allocateChannelState"
         }
       ]
     },
@@ -485625,10 +486154,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torquing"
     },
-    "rulesSha256": "d6bb0d721047b6503d82d94dbf43f36e1bb2e3b2e34feb99e24a76b16e85c72f",
+    "rulesSha256": "3225e5f0258357c6b9552534cd7982a8e7c0e5ef0fc735cd8d6f260e0eecf683",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "d5b607927334e94f96a23b7311ef60890204fe2a23d66a0571322079a17eec67",
-    "outputTreeSha256": "571878df4e1870c97fe4ba721305b02b616d819c59b03aaea3397ad9ecc3fbe7",
+    "outputTreeSha256": "1ce16a8bc7297feb21ea8dba3284741aa5b88b39d5c8ea9da00c8664a4cd03bb",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
