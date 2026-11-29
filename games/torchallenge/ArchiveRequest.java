@@ -107,7 +107,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearClientInputReferences(boolean param0) {
         field_q = null;
         field_t = null;
         field_w = null;

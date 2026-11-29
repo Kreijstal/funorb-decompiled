@@ -10,7 +10,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     static Sprite[][] field_x;
     static int field_A;
 
-    public static void e(byte param0) {
+    public static void clearTowerSpriteReferences(byte param0) {
         if (param0 > -77) {
           StrongCacheEntry.matchesArenaLaneCode(86, -45, 70, -5);
         }

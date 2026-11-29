@@ -156,7 +156,7 @@ final class CheckboxRenderer implements WidgetRenderer {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearConnectionFailureResources(boolean param0) {
         field_o = null;
         field_g = (int[][][]) null;
         field_k = null;

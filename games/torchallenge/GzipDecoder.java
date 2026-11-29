@@ -321,7 +321,7 @@ final class GzipDecoder {
         this(-1, 1000000, 1000000);
     }
 
-    final static boolean b(byte param0) {
+    final static boolean getRegistrationFormOption(byte param0) {
         int var1 = 73 % ((16 - param0) / 48);
         return LevelSelectionAndSoundState.field_d;
     }

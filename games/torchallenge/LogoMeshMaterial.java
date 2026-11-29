@@ -18,7 +18,7 @@ final class LogoMeshMaterial {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearRegistrationLabelReferences(boolean param0) {
         if (param0) {
           field_c = null;
           field_a = null;

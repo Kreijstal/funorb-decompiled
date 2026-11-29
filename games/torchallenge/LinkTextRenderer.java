@@ -20,12 +20,12 @@ final class LinkTextRenderer implements WidgetRenderer {
         field_d = null;
     }
 
-    final static void a(boolean param0) {
+    final static void storeReceivedClientSeed(boolean param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
           if (!param0) {
-            LinkTextRenderer.a(false);
+            LinkTextRenderer.storeReceivedClientSeed(false);
           }
           if (GameConnectionState.field_d != null) {
             try {

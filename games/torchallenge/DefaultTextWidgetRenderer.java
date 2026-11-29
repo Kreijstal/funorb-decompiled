@@ -619,7 +619,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearTextFieldSharedReferences(byte param0) {
         field_f = null;
         field_h = (boolean[][][]) null;
         field_l = null;

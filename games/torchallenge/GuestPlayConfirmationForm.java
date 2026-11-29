@@ -49,7 +49,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               QuickChatFieldType.showAccountRegistrationPanel(-14956);
             } else {
               if (param0 == this.field_L) {
-                AchievementAndSavedProgressSupport.a((byte) -111);
+                AchievementAndSavedProgressSupport.showOfflineTransitionProgress((byte) -111);
               }
             }
           } else {

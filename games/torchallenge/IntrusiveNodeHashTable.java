@@ -9,7 +9,7 @@ final class IntrusiveNodeHashTable {
     private IntrusiveNode field_c;
     private int field_a;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findNoticeOptionAtPoint(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -23,7 +23,7 @@ final class IntrusiveNodeHashTable {
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param2 > -21) {
-            IntrusiveNodeHashTable.a(-128, -24, 80);
+            IntrusiveNodeHashTable.findNoticeOptionAtPoint(-128, -24, 80);
           }
           var3_int = 0;
           var4 = FrameTimer.field_e;
@@ -67,7 +67,7 @@ final class IntrusiveNodeHashTable {
               if (param0 == -27377) {
                 return null;
               }
-              IntrusiveNodeHashTable.a(-111, 26, -58);
+              IntrusiveNodeHashTable.findNoticeOptionAtPoint(-111, 26, -58);
               return null;
             }
             fieldTemp$1 = this.field_a;
@@ -88,7 +88,7 @@ final class IntrusiveNodeHashTable {
             if (param0 == -27377) {
               return null;
             }
-            IntrusiveNodeHashTable.a(-111, 26, -58);
+            IntrusiveNodeHashTable.findNoticeOptionAtPoint(-111, 26, -58);
             return null;
           }
           fieldTemp$0 = this.field_a;

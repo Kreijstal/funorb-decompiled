@@ -109,7 +109,7 @@ final class WeightedLruCache {
         }
     }
 
-    final static int a(int param0, boolean param1) {
+    final static int handleArchiveConnectionFailure(int param0, boolean param1) {
         int var2;
         int var3;
         var3 = TorChallenge.field_F ? 1 : 0;

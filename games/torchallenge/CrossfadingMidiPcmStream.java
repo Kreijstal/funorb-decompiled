@@ -21,7 +21,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private MusicTrack field_A;
     private int field_o;
 
-    final static void b(byte param0) {
+    final static void closeNoticeOverlay(byte param0) {
         PointerAndTowerProjectionSupport.field_c = null;
         AppletAndFullscreenState.field_c = false;
         if (param0 >= -102) {
@@ -182,7 +182,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearMusicAndLookupReferences(boolean param0) {
         field_z = (boolean[][][]) null;
         field_C = null;
         field_m = null;

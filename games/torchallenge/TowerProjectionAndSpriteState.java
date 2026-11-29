@@ -181,7 +181,7 @@ final class TowerProjectionAndSpriteState {
         return param0 | param1;
     }
 
-    public static void a(boolean param0) {
+    public static void clearPacketReaderSharedReferences(boolean param0) {
         field_d = (String[][]) null;
         field_a = (int[][]) null;
         if (!param0) {

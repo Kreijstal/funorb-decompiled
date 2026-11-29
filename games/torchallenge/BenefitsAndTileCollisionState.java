@@ -31,7 +31,7 @@ final class BenefitsAndTileCollisionState {
         field_g = null;
     }
 
-    final static int a(int param0, int param1, int param2, int param3) {
+    final static int findOverlappingCollisionSpan(int param0, int param1, int param2, int param3) {
         int stackIn_3_0 = 0;
         int stackIn_18_0 = 0;
         int stackIn_25_0 = 0;

@@ -1020,7 +1020,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearClientResourceReferences(byte param0) {
         field_p = null;
         field_m = null;
         if (param0 != 102) {
@@ -1077,7 +1077,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         RuntimeException var1 = null;
         try {
           if (WidgetStyleLayer.field_c == param0 ||
-            !LevelDecoder.a((byte) 91)) {
+            !LevelDecoder.isLoginReadinessCheckSatisfied((byte) 91)) {
             OfflineSessionAndSaveSupport.beginReconnectLogin((byte) 91);
             WidgetStyleLayer.field_c = 11;
           }

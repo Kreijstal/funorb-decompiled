@@ -60,7 +60,7 @@ abstract class TextLayout {
         }
     }
 
-    final static int b(byte param0, int param1) {
+    final static int getBossPhaseAtRow(byte param0, int param1) {
         int[] var2;
         int[] var3;
         if (param0 != 84) {
@@ -217,7 +217,7 @@ abstract class TextLayout {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMenuAndNameReferences(int param0) {
         field_b = null;
         field_d = (int[][]) null;
         field_e = null;
@@ -261,7 +261,7 @@ abstract class TextLayout {
         TextLineMetrics[] var7 = this.field_a;
         TextLineMetrics[] var3 = var7;
         if (param0 >= -103) {
-          TextLayout.a(-125);
+          TextLayout.clearMenuAndNameReferences(-125);
         }
         for (var4 = 0; var7.length > var4; var4++) {
           var5 = var7[var4];

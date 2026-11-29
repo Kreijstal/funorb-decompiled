@@ -882,7 +882,7 @@ final class GameScreen {
               if ((decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1)) {
                 NodeHashTableIterator.field_a = false;
-                ShortValueRequest.a(4, true);
+                ShortValueRequest.startSceneTransition(4, true);
                 DefaultTextWidgetRenderer.field_o = -1;
                 PcmOutputWorker.activeScreenId = -1;
                 LevelSelectionAndSoundState.field_b = true;
@@ -902,7 +902,7 @@ final class GameScreen {
                   }
                 } else {
                   NodeHashTableIterator.field_a = false;
-                  ShortValueRequest.a(-1, true);
+                  ShortValueRequest.startSceneTransition(-1, true);
                   RichTextWidget.field_O = true;
                   PcmOutputWorker.activeScreenId = -1;
                   DefaultTextWidgetRenderer.field_o = -1;
@@ -965,11 +965,11 @@ final class GameScreen {
                     decompiledFrameRemainder2 = (var5 != 0);
                   } else {
                     NodeHashTableIterator.field_a = false;
-                    ShortValueRequest.a(4, true);
+                    ShortValueRequest.startSceneTransition(4, true);
                     DefaultTextWidgetRenderer.field_o = -1;
                     LevelSelectionAndSoundState.field_b = true;
                     PcmOutputWorker.activeScreenId = -1;
-                    ImageProducerRasterBuffer.c(127);
+                    ImageProducerRasterBuffer.advanceTowerLevel(127);
                     return;
                   }
                 }
@@ -978,11 +978,11 @@ final class GameScreen {
                     (decompiledFrameRemainder2 = (!(RandomAccessCacheFile.field_e <= 350) ||
                     NodeHashTableIterator.field_a))) {
                     NodeHashTableIterator.field_a = false;
-                    ShortValueRequest.a(4, true);
+                    ShortValueRequest.startSceneTransition(4, true);
                     PcmOutputWorker.activeScreenId = -1;
                     DefaultTextWidgetRenderer.field_o = -1;
                     LevelSelectionAndSoundState.field_b = true;
-                    ImageProducerRasterBuffer.c(123);
+                    ImageProducerRasterBuffer.advanceTowerLevel(123);
                     return;
                   }
                   if (decompiledFrameRemainder2) {
@@ -993,7 +993,7 @@ final class GameScreen {
                       if (!PasswordValidator.field_p &&
                         var2_int != 0 &&
                         ReflectionCheckRequest.field_x) {
-                        ShortValueRequest.a(7, true);
+                        ShortValueRequest.startSceneTransition(7, true);
                         if (UiComponent.field_o > 0) {
                           ViewportSizingController.field_o = false;
                           if (var5 == 0) {
@@ -1010,18 +1010,18 @@ final class GameScreen {
                         if ((TowerEntityAndLevelState.field_e + 1) % 2 != 0 ||
                           !(TowerEntityAndLevelState.field_e < 6)) {
                           DualLinkNodeDeque.field_d = true;
-                          ShortValueRequest.a(1, true);
+                          ShortValueRequest.startSceneTransition(1, true);
                           if (var5 == 0) {
                             return;
                           }
                         }
                         DualLinkNodeDeque.field_d = true;
-                        ShortValueRequest.a(3, true);
+                        ShortValueRequest.startSceneTransition(3, true);
                         if (var5 == 0) {
                           return;
                         }
                       }
-                      ShortValueRequest.a(7, true);
+                      ShortValueRequest.startSceneTransition(7, true);
                       return;
                     }
                     if (decompiledFrameRemainder2) {
@@ -1035,7 +1035,7 @@ final class GameScreen {
                           }
                         } else {
                           NodeHashTableIterator.field_a = false;
-                          ShortValueRequest.a(-1, true);
+                          ShortValueRequest.startSceneTransition(-1, true);
                           if (UiComponent.field_o <= 0) {
                             ViewportSizingController.field_o = true;
                             if (var5 != 0) {
@@ -1075,8 +1075,8 @@ final class GameScreen {
                           NodeHashTableIterator.field_a);
                         if (decompiledFrameRemainder2) {
                           NodeHashTableIterator.field_a = false;
-                          ShortValueRequest.a(-1, true);
-                          ShortValueRequest.a(-1, true);
+                          ShortValueRequest.startSceneTransition(-1, true);
+                          ShortValueRequest.startSceneTransition(-1, true);
                           if (UiComponent.field_o > 0) {
                             ViewportSizingController.field_o = false;
                             if (var5 != 0) {
@@ -1124,7 +1124,7 @@ final class GameScreen {
             }
             else {
               NodeHashTableIterator.field_a = false;
-              ShortValueRequest.a(2, true);
+              ShortValueRequest.startSceneTransition(2, true);
               PreviewAndSpriteDecodeState.clearCharacterPreviewSprites(0);
               return;
             }
@@ -1258,7 +1258,7 @@ final class GameScreen {
             var2_int = 1;
           }
           if (var2_int != 1) {
-            ShortValueRequest.a(-1, true);
+            ShortValueRequest.startSceneTransition(-1, true);
           }
           SoftwareRasterizer.setClip(0, 0, 640, 480);
           MenuAndAccountSupport.selectGameMenu(var2_int, (byte) -119, param0);
@@ -1834,7 +1834,7 @@ final class GameScreen {
           var3_int = RadialSelectorRenderer.isGameFeatureEnabled(104, 0) ? 1 : 0;
           var4 = BufferedSocket.field_n.length;
           if (var3_int == 0) {
-            var4 = var4 - AgeValidator.g(25);
+            var4 = var4 - AgeValidator.getHiddenAchievementCount(25);
           }
           var5 = DebouncedFieldValidator.field_i[0].fullWidth;
           var6 = 32;
@@ -1868,9 +1868,9 @@ final class GameScreen {
               if (stackIn_84_0 == 0) {
                 decompiledFrameRemainder0 = !(param0);
                 if ((decompiledFrameRemainder0) &&
-                  (decompiledFrameRemainder0 = (!(ConnectionAndVolumeSupport.a(var20, (byte) 119)) ||
+                  (decompiledFrameRemainder0 = (!(ConnectionAndVolumeSupport.isFeatureGatedAchievement(var20, (byte) 119)) ||
                   var3_int != 0))) {
-                  if (ResizableModalDialog.a(var20, 5)) {
+                  if (ResizableModalDialog.isAchievementAvailableWithoutMembership(var20, 5)) {
                     WeightedLruCache.field_b.drawQuarterSize(var15, var16);
                   } else if (0 < UiComponent.field_o) {
                     WeightedLruCache.field_b.drawQuarterSize(var15, var16);
@@ -1972,7 +1972,7 @@ final class GameScreen {
           var16 = var21;
           var21 += 18;
           if (var23 == 0) {
-            if (!ResizableModalDialog.a(var19, 5)) {
+            if (!ResizableModalDialog.isAchievementAvailableWithoutMembership(var19, 5)) {
               if (UiComponent.field_o > 0) {
                 WeightedLruCache.field_b.drawTransparent(var15, var16);
                 if (var28 != 0) {
@@ -2721,7 +2721,7 @@ final class GameScreen {
                           }
                           if (decompiledFrameRemainder1) {
                             if (this.screenId == 0) {
-                              DropTargetWidgetContainer.c(true);
+                              DropTargetWidgetContainer.drawCharacterPreviewPair(true);
                               this.drawMenuFrameWithOptionalHighlight(323, 151, -1, 348, 148, false, GzipDecoder.field_a);
                               decompiledFrameRemainder1 = (var11 != 0);
                             }
@@ -2794,7 +2794,7 @@ final class GameScreen {
                       stackIn_109_1 = false;
                       stackIn_110_2 = (0 != ArchiveIndex.field_o);
                       stackIn_114_3 = (SavedGameUpdate.field_l != 0);
-                      var3_intLifetime4 = ((BitmapFont) (Object) stackIn_109_0).stringWidth(ArchiveNetworkClient.a(stackIn_109_1, stackIn_110_2, stackIn_114_3, false));
+                      var3_intLifetime4 = ((BitmapFont) (Object) stackIn_109_0).stringWidth(ArchiveNetworkClient.getDiscardResultsPromptEnding(stackIn_109_1, stackIn_110_2, stackIn_114_3, false));
                       if (var3_intLifetime4 > var2_intLifetime2) {
                         var2_intLifetime2 = var3_intLifetime4;
                       }
@@ -2826,7 +2826,7 @@ final class GameScreen {
                       stackIn_137_1 = false;
                       stackIn_138_2 = (ArchiveIndex.field_o != 0);
                       stackIn_142_3 = (0 != SavedGameUpdate.field_l);
-                      ((BitmapFont) (Object) stackIn_137_0).drawCentred(ArchiveNetworkClient.a(stackIn_137_1, stackIn_138_2, stackIn_142_3, false), 320, 108 + var9 * 2 + (var8 + 18), var10, -1);
+                      ((BitmapFont) (Object) stackIn_137_0).drawCentred(ArchiveNetworkClient.getDiscardResultsPromptEnding(stackIn_137_1, stackIn_138_2, stackIn_142_3, false), 320, 108 + var9 * 2 + (var8 + 18), var10, -1);
                       decompiledFrameRemainder1 = (var11 != 0);
                     }
                   }
@@ -3920,7 +3920,7 @@ final class GameScreen {
                                                   null != HighscoreSubmission.field_m) {
                                                   HighscoreSubmission.field_m.queueRunScoreSubmission((byte) 107);
                                                 }
-                                                DirectByteStorage.a(true, true, true);
+                                                DirectByteStorage.saveCurrentTowerProgress(true, true, true);
                                                 ContactAndAchievementSupport.evaluateRunAchievements((byte) -82);
                                                 if (UiComponent.field_o > 0) {
                                                   ViewportSizingController.field_o = false;
@@ -4092,7 +4092,7 @@ final class GameScreen {
                                             }
                                             if (this.field_k.isActivationRequested((byte) 99)) {
                                               DraggableWidgetContainer.field_J = 0;
-                                              ShortValueRequest.a(0, true);
+                                              ShortValueRequest.startSceneTransition(0, true);
                                             }
                                             if (TourAndOverlayState.field_d != 84) {
                                               return;
@@ -4101,14 +4101,14 @@ final class GameScreen {
                                               return;
                                             }
                                             DraggableWidgetContainer.field_J = 0;
-                                            ShortValueRequest.a(0, true);
+                                            ShortValueRequest.startSceneTransition(0, true);
                                             if (var12 == 0) {
                                               return;
                                             }
                                           }
                                           if (this.field_k.isActivationRequested((byte) 50)) {
                                             DraggableWidgetContainer.field_J = 1;
-                                            ShortValueRequest.a(0, true);
+                                            ShortValueRequest.startSceneTransition(0, true);
                                           }
                                           if (TourAndOverlayState.field_d != 84) {
                                             return;
@@ -4117,14 +4117,14 @@ final class GameScreen {
                                             return;
                                           }
                                           DraggableWidgetContainer.field_J = 1;
-                                          ShortValueRequest.a(0, true);
+                                          ShortValueRequest.startSceneTransition(0, true);
                                           if (var12 == 0) {
                                             return;
                                           }
                                         }
                                         if (this.field_k.isActivationRequested((byte) 110)) {
                                           DraggableWidgetContainer.field_J = 2;
-                                          ShortValueRequest.a(0, true);
+                                          ShortValueRequest.startSceneTransition(0, true);
                                         }
                                         if (TourAndOverlayState.field_d != 84) {
                                           return;
@@ -4133,14 +4133,14 @@ final class GameScreen {
                                           return;
                                         }
                                         DraggableWidgetContainer.field_J = 2;
-                                        ShortValueRequest.a(0, true);
+                                        ShortValueRequest.startSceneTransition(0, true);
                                         if (var12 == 0) {
                                           return;
                                         }
                                       }
                                       if (this.field_k.isActivationRequested((byte) 79)) {
                                         DraggableWidgetContainer.field_J = 3;
-                                        ShortValueRequest.a(0, true);
+                                        ShortValueRequest.startSceneTransition(0, true);
                                       }
                                       if (84 != TourAndOverlayState.field_d) {
                                         return;
@@ -4149,14 +4149,14 @@ final class GameScreen {
                                         return;
                                       }
                                       DraggableWidgetContainer.field_J = 3;
-                                      ShortValueRequest.a(0, true);
+                                      ShortValueRequest.startSceneTransition(0, true);
                                       if (var12 == 0) {
                                         return;
                                       }
                                     }
                                     if (this.field_k.isActivationRequested((byte) 43)) {
                                       DraggableWidgetContainer.field_J = 4;
-                                      ShortValueRequest.a(0, true);
+                                      ShortValueRequest.startSceneTransition(0, true);
                                     }
                                     if (TourAndOverlayState.field_d != 84) {
                                       return;
@@ -4165,14 +4165,14 @@ final class GameScreen {
                                       return;
                                     }
                                     DraggableWidgetContainer.field_J = 4;
-                                    ShortValueRequest.a(0, true);
+                                    ShortValueRequest.startSceneTransition(0, true);
                                     if (var12 == 0) {
                                       return;
                                     }
                                   }
                                   if (this.field_k.isActivationRequested((byte) 38)) {
                                     DraggableWidgetContainer.field_J = 5;
-                                    ShortValueRequest.a(0, true);
+                                    ShortValueRequest.startSceneTransition(0, true);
                                   }
                                   if (TourAndOverlayState.field_d != 84) {
                                     return;
@@ -4181,7 +4181,7 @@ final class GameScreen {
                                     return;
                                   }
                                   DraggableWidgetContainer.field_J = 5;
-                                  ShortValueRequest.a(0, true);
+                                  ShortValueRequest.startSceneTransition(0, true);
                                   if (var12 == 0) {
                                     return;
                                   }
@@ -4615,7 +4615,7 @@ final class GameScreen {
             SoftwareRasterizer.saveClip(DebouncedFieldValidator.field_f);
           }
           this.initializeCharacterPreviews(false);
-          var8_int = DisplayMode.a((byte) 109, ResourceArchive.field_n[param4].field_L) ? 1 : 0;
+          var8_int = DisplayMode.isActionAnimationState((byte) 109, ResourceArchive.field_n[param4].field_L) ? 1 : 0;
           stackIn_8_0 = (ResourceArchive.field_n[param4].field_L != 17) ? 0 : 1;
           var9 = stackIn_8_0;
           var10 = 0;
@@ -5661,7 +5661,7 @@ final class GameScreen {
                       var13Lifetime1Lifetime1 = -(2 * DebouncedFieldValidator.field_i[0].fullWidth) + 557;
                       SoftwareRasterizer.saveClip(BenefitsAndVictoryAssets.field_g);
                       SoftwareRasterizer.intersectClip(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, 240 + var11Lifetime2Lifetime1, 64 + var12Lifetime1Lifetime1);
-                      ByteStorage.a(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, (byte) 107, false, 0);
+                      ByteStorage.drawTowerHud(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, (byte) 107, false, 0);
                       var11Lifetime2Lifetime1 += 16;
                       SoftwareRasterizer.restoreClip(BenefitsAndVictoryAssets.field_g);
                       var12Lifetime1Lifetime1 = -SecondaryNodeDequeIterator.field_e.field_K + (TowerWallArtwork.field_f[3] + (var3 + 8 + var8));
@@ -5670,7 +5670,7 @@ final class GameScreen {
                       var12Lifetime1Lifetime1 = var3;
                       SoftwareRasterizer.intersectClip(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, var11Lifetime2Lifetime1 + 240, var12Lifetime1Lifetime1 + 64);
                       var11Lifetime2Lifetime1 = var11Lifetime2Lifetime1 - 400;
-                      ByteStorage.a(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, (byte) 93, false, 0);
+                      ByteStorage.drawTowerHud(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, (byte) 93, false, 0);
                       SoftwareRasterizer.restoreClip(BenefitsAndVictoryAssets.field_g);
                       var12Lifetime1Lifetime1 = 16 + (var3 + TowerWallArtwork.field_f[3] + var8 - SecondaryNodeDequeIterator.field_e.field_K);
                       var11Lifetime2Lifetime1 = -50 - FullscreenStatusDialog.field_db[2] + (var13Lifetime1Lifetime1 + var2_intLifetime1);
@@ -5680,7 +5680,7 @@ final class GameScreen {
                       var11Lifetime2Lifetime1 = var2_intLifetime1;
                       SoftwareRasterizer.intersectClip(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, var11Lifetime2Lifetime1 + 360, GameSocketAndScoreSupport.field_b[3] + (var12Lifetime1Lifetime1 + 16));
                       var12Lifetime1Lifetime1 = 16 + GameSocketAndScoreSupport.field_b[3] + (-480 + var12Lifetime1Lifetime1);
-                      ByteStorage.a(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, (byte) 80, false, 0);
+                      ByteStorage.drawTowerHud(var11Lifetime2Lifetime1, var12Lifetime1Lifetime1, (byte) 80, false, 0);
                       var11Lifetime2Lifetime1 = var2_intLifetime1 + 16;
                       SoftwareRasterizer.restoreClip(BenefitsAndVictoryAssets.field_g);
                       var12Lifetime1Lifetime1 = SecondaryNodeDequeIterator.field_e.field_x + (-(var8 * 3) + (-16 - DebouncedFieldValidator.field_i[0].fullHeight)) + (391 - GameSocketAndScoreSupport.field_b[3]);
@@ -6405,7 +6405,7 @@ final class GameScreen {
           }
           this.initializeCharacterPreviews(false);
           var9_int = AccountServiceResult.field_k % param0;
-          var10 = DisplayMode.a((byte) 107, param3) ? 1 : 0;
+          var10 = DisplayMode.isActionAnimationState((byte) 107, param3) ? 1 : 0;
           stackIn_7_0 = (ResourceArchive.field_n[param7].field_L != 17) ? 0 : 1;
           var11 = stackIn_7_0;
           var12 = NanoFrameTimer.field_l ? 1 : 0;
@@ -6893,7 +6893,7 @@ final class GameScreen {
               var2_intLifetime1++;
               continue scanLoop1;
             }
-            ProxyAuthenticationRequiredException.a((byte) 71);
+            ProxyAuthenticationRequiredException.resetTowerRunState((byte) 71);
             MusicPatchEnvelope.field_d = 1;
             ArchiveIndex.field_o = 0;
             stackIn_21_0 = param0;

@@ -11,7 +11,7 @@ final class LevelDecoder {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isLoginReadinessCheckSatisfied(byte param0) {
         int var1 = -57 / ((param0 - 35) / 35);
         return true;
     }
@@ -75,7 +75,7 @@ final class LevelDecoder {
         return new byte[param0];
     }
 
-    final static void a(boolean param0, byte[] param1, int param2, boolean param3) {
+    final static void decodeLevelEntities(boolean param0, byte[] param1, int param2, boolean param3) {
         int incrementValue$1 = 0;
         int incrementValue$11 = 0;
         int[][] array$5 = null;

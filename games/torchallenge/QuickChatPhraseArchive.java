@@ -242,7 +242,7 @@ final class QuickChatPhraseArchive {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearSceneAndMusicReferences(boolean param0) {
         try {
           if (param0) {
             field_c = 84;

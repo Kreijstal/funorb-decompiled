@@ -86,7 +86,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static void a(int param0) {
+    final static void onGameSocketIdleTimeout(int param0) {
         try {
           if (param0 != -13) {
             GameApplet.blendHalfRgbScanline(-72, (byte) 117, (int[]) null, -82, -38, 20, -70, -121, 2, -97);
@@ -879,7 +879,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearAppletShellReferences(byte param0) {
         field_n = null;
         field_f = null;
         field_a = null;

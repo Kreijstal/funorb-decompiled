@@ -15,7 +15,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         HighscoreQuery.field_C = true;
     }
 
-    final static void a(byte param0) {
+    final static void resetTowerRunState(byte param0) {
         int var1_int = 0;
         int var2 = TorChallenge.field_F ? 1 : 0;
         try {
@@ -41,7 +41,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void queueQuitToWebsiteAction(boolean param0) {
         TextFieldFrameRenderer.setPendingAccountDialogAction(param0, 17);
     }
 

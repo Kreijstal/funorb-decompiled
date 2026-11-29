@@ -35,7 +35,7 @@ final class ConnectionAndVolumeSupport {
         return stackIn_7_0;
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean isFeatureGatedAchievement(int param0, byte param1) {
         if (param0 == 16) {
           return true;
         }
@@ -178,7 +178,7 @@ final class ConnectionAndVolumeSupport {
 
     final static void setMusicVolume(int param0, int param1) {
         if (param1 != -1) {
-          ConnectionAndVolumeSupport.a(127, (byte) -24);
+          ConnectionAndVolumeSupport.isFeatureGatedAchievement(127, (byte) -24);
         }
         FrameTimingAndBossAssets.field_h = param0;
         if (null != SectorCacheStore.field_a) {

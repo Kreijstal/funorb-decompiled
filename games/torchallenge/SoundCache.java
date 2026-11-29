@@ -37,7 +37,7 @@ final class SoundCache {
         field_b = (int[][][]) null;
         field_a = null;
         if (param0 != -26193) {
-          SoundCache.a((byte) 11, 88);
+          SoundCache.requireDefaultTimingValue((byte) 11, 88);
           field_c = null;
           return;
         }
@@ -328,7 +328,7 @@ final class SoundCache {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void requireDefaultTimingValue(byte param0, int param1) {
         if (50 != param1) {
           throw new IllegalArgumentException();
         }

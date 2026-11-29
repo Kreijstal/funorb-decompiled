@@ -8,7 +8,7 @@ final class AchievementAndSoundSupport {
     static int field_b;
     static int field_d;
 
-    public static void a(byte param0) {
+    public static void clearSharedMenuAndAudioReferences(byte param0) {
         if (param0 != 113) {
           AchievementAndSoundSupport.playCharacterSoundCue(false, 103, -66);
           field_c = null;

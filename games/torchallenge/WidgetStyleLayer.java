@@ -386,7 +386,7 @@ final class WidgetStyleLayer {
           if (2 == RandomAccessCacheFile.field_c) {
             DebouncedFieldValidator.field_c.initializeSelection((byte) -86, param2, -1, -1);
           } else {
-            DebouncedFieldValidator.field_c.initializeSelection((byte) 13, param2, 0, IntrusiveNodeHashTable.a(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
+            DebouncedFieldValidator.field_c.initializeSelection((byte) 13, param2, 0, IntrusiveNodeHashTable.findNoticeOptionAtPoint(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -77,7 +77,7 @@ final class NodeHashTableIterator implements Iterator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 69) {
-            NodeHashTableIterator.b(109);
+            NodeHashTableIterator.clearSharedClientAssets(109);
           }
           if (PcmOutputWorker.field_i == -1) {
             if (!ProgressDialog.fillIncomingPacketBuffer((byte) 81, 1)) {
@@ -102,7 +102,7 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearSharedClientAssets(int param0) {
         if (param0 != -1) {
           return;
         }

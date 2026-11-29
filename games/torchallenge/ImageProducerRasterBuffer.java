@@ -225,7 +225,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void c(int param0) {
+    final static void advanceTowerLevel(int param0) {
         try {
           int stackIn_8_0 = 0;
           Throwable decompiledCaughtException = null;
@@ -252,7 +252,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             RosterEntryAndVolumeSupport.field_i = null;
             AmbientSoundController.field_b = false;
             var3 = 124 % ((param0 - 72) / 47);
-            ProxyAuthenticationRequiredException.a((byte) 71);
+            ProxyAuthenticationRequiredException.resetTowerRunState((byte) 71);
             if (!ReflectionCheckRequest.field_x) {
               if ((!ReflectionCheckRequest.field_x) &&
                 ((1 + TowerEntityAndLevelState.field_e) % 2 == 0)) {
@@ -262,7 +262,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                   TowerEntityAndLevelState.field_e = (-6 + TowerEntityAndLevelState.field_e + 1 << 1) - 1;
                   if (var1_int != 0 &&
                     TowerEntityAndLevelState.field_e >= 1) {
-                    PcmOutputWorker.a(var1_int != 0, (byte) -17);
+                    PcmOutputWorker.openFallbackGameScreen(var1_int != 0, (byte) -17);
                   }
                 }
               }
@@ -271,7 +271,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               TowerEntityAndLevelState.field_e = (-6 + TowerEntityAndLevelState.field_e + 1 << 1) - 1;
               if (var1_int != 0 &&
                 TowerEntityAndLevelState.field_e >= 1) {
-                PcmOutputWorker.a(var1_int != 0, (byte) -17);
+                PcmOutputWorker.openFallbackGameScreen(var1_int != 0, (byte) -17);
               }
             }
             boolean decompiledSharedTail0 = !(!ReflectionCheckRequest.field_x);
@@ -304,7 +304,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             if (null == WeightedLruCache.field_c[TowerEntityAndLevelState.field_e]) {
               try {
                 var4 = var2.length;
-                AccountNameAvailabilityValidator.a(var2, (byte) 108, var4, new File(TowerAndMenuAssets.levelNames[TowerEntityAndLevelState.field_e]));
+                AccountNameAvailabilityValidator.readFilePrefixIntoBuffer(var2, (byte) 108, var4, new File(TowerAndMenuAssets.levelNames[TowerEntityAndLevelState.field_e]));
               } catch (java.lang.Exception decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var4_ref_Exception = (Exception) (Object) decompiledCaughtException;
@@ -315,11 +315,11 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             boolean decompiledFrameRemainder0 = true;
             if (null != WeightedLruCache.field_c[TowerEntityAndLevelState.field_e]) {
               if (ReflectionCheckRequest.field_x) {
-                LevelDecoder.a(true, var2, 24233, true);
+                LevelDecoder.decodeLevelEntities(true, var2, 24233, true);
                 decompiledFrameRemainder0 = (var6 != 0);
               }
               if (decompiledFrameRemainder0) {
-                LevelDecoder.a(false, var2, 24233, true);
+                LevelDecoder.decodeLevelEntities(false, var2, 24233, true);
                 decompiledFrameRemainder0 = (var6 != 0);
               }
             }
@@ -374,7 +374,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    public static void d(int param0) {
+    public static void clearCanvasAndLevelResources(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -386,7 +386,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           field_p = null;
           field_t = null;
           if (param0 != 15752) {
-            ImageProducerRasterBuffer.c(-123);
+            ImageProducerRasterBuffer.advanceTowerLevel(-123);
           }
           field_m = null;
           return;

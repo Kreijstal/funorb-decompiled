@@ -57,7 +57,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           var2 = new AccountServiceResult(false);
           if (param1 != -1) {
-            DropTargetWidgetContainer.c(false);
+            DropTargetWidgetContainer.drawCharacterPreviewPair(false);
           }
           var2.suggestions = args;
           stackIn_3_0 = var2;
@@ -100,7 +100,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void drawCharacterPreviewPair(boolean param0) {
         int stackIn_14_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

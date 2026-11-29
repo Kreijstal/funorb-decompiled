@@ -18,7 +18,7 @@ final class MarkedSliderRenderer implements WidgetRenderer {
     static Sprite[] field_m;
     static String field_f;
 
-    final static boolean a(byte param0) {
+    final static boolean isGameCanvasFocusedOrFullscreen(byte param0) {
         if (param0 != -40) {
           return false;
         }

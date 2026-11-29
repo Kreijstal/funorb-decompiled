@@ -224,7 +224,7 @@ final class StripedProgressWidget extends UiComponent {
         }
     }
 
-    final static void h(int param0) {
+    final static void queueOfflinePlayOrReloadAction(int param0) {
         if (param0 != 1) {
           field_C = (QuickChatFieldType) null;
         }

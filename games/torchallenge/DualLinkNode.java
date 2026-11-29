@@ -48,7 +48,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearSharedMenuSupportArrays(byte param0) {
         if (param0 != 68) {
           DualLinkNode.drawBenefitsScreenshotPreview(46);
         }
@@ -95,7 +95,7 @@ class DualLinkNode extends IntrusiveNode {
         this.secondaryPrevious = null;
         this.secondaryNext = null;
         if (param0 != 12695) {
-          DualLinkNode.b((byte) -41);
+          DualLinkNode.clearSharedMenuSupportArrays((byte) -41);
         }
     }
 

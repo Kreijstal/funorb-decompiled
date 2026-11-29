@@ -374,12 +374,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               if (this.field_R == param0) {
                 if (this.field_P) {
-                  ProxyAuthenticationRequiredException.a(!param4);
+                  ProxyAuthenticationRequiredException.queueQuitToWebsiteAction(!param4);
                 } else {
                   if (this.field_K) {
                     IterableNodeHashTable.showGuestPlayConfirmation(-2068);
                   } else {
-                    StripedProgressWidget.h(1);
+                    StripedProgressWidget.queueOfflinePlayOrReloadAction(1);
                   }
                 }
               }

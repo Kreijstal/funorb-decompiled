@@ -315,7 +315,7 @@ final class CheckboxWidget extends InteractiveWidget {
         var1 = -73 % ((param0 + 52) / 54);
         if (NameSuggestionsPanel.field_K >= 20 &&
           GuestPlayConfirmationForm.isMainUiReady((byte) -108) && (!(0 < DraggableWidgetContainer.field_H) ||
-          LevelDecoder.a((byte) -119))) {
+          LevelDecoder.isLoginReadinessCheckSatisfied((byte) -119))) {
           stackIn_7_0 = false;
           decompiledFrameRemainder0 = false;
         }

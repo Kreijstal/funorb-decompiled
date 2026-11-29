@@ -134,7 +134,7 @@ final class MusicPatchPcmStream extends PcmStream {
         try {
           var9 = new PacketBuffer(param1);
           if (param0 != -1048576) {
-            MusicPatchPcmStream.c(38);
+            MusicPatchPcmStream.clearSpriteAndAudioReferences(38);
           }
           var3 = var9.readUnsignedByte(-107);
           var4 = var9.readInt(29);
@@ -359,7 +359,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearSpriteAndAudioReferences(int param0) {
         if (param0 != 16) {
           MusicPatchPcmStream.getKeyboardIdleTicks(93);
         }

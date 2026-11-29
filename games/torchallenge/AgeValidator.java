@@ -8,7 +8,7 @@ final class AgeValidator extends TextFieldValidator {
     static String field_q;
     static int[][] field_p;
 
-    final static int g(int param0) {
+    final static int getHiddenAchievementCount(int param0) {
         if (param0 < 11) {
           CharSequence var2 = (CharSequence) null;
           AgeValidator.canParseIntInRadix(56, (CharSequence) null, 112, false);
@@ -163,7 +163,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (param0 != 24) {
-            AgeValidator.g(119);
+            AgeValidator.getHiddenAchievementCount(119);
           }
           var5 = (CharSequence) ((Object) param1);
           var3_int = RegistrationAgreementPane.parseSignedDecimalInt(var5, (byte) -125);

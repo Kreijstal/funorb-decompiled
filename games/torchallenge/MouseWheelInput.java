@@ -5,7 +5,7 @@ abstract class MouseWheelInput {
     static String field_b;
     static int field_a;
 
-    final static int a(boolean param0) {
+    final static int pollNoticeOverlayActions(boolean param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -29,7 +29,7 @@ abstract class MouseWheelInput {
             }
             var2 = 1;
           }
-          DebouncedFieldValidator.field_c.updatePointerSelection((byte) 124, IntrusiveNodeHashTable.a(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), IntrusiveNodeHashTable.a(AgeValidator.field_m, GameOverlayController.field_a, -39));
+          DebouncedFieldValidator.field_c.updatePointerSelection((byte) 124, IntrusiveNodeHashTable.findNoticeOptionAtPoint(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), IntrusiveNodeHashTable.findNoticeOptionAtPoint(AgeValidator.field_m, GameOverlayController.field_a, -39));
           if (DebouncedFieldValidator.field_c.isActivationRequested((byte) 92)) {
             var1_int = 1;
           }
@@ -39,12 +39,12 @@ abstract class MouseWheelInput {
             var3 = ProgressDialog.field_db[DebouncedFieldValidator.field_c.field_j];
             if (var3 == 2 ||
               var3 == 5) {
-              CrossfadingMidiPcmStream.b((byte) -103);
+              CrossfadingMidiPcmStream.closeNoticeOverlay((byte) -103);
             }
           } else {
             if (var2 != 0 &&
               RandomAccessCacheFile.field_c != 2) {
-              CrossfadingMidiPcmStream.b((byte) -105);
+              CrossfadingMidiPcmStream.closeNoticeOverlay((byte) -105);
             }
           }
           if (var3 == 0 &&
@@ -125,7 +125,7 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(byte param0);
 
-    public static void a(int param0) {
+    public static void clearNoticeTextReference(int param0) {
         field_b = null;
         if (param0 > -102) {
           MouseWheelInput.reverseLowBits(-26, (byte) 90, -68);

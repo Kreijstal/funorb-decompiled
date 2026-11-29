@@ -9,7 +9,7 @@ final class EmailValidationError {
         throw new IllegalStateException();
     }
 
-    public static void a(int param0) {
+    public static void clearDataServerStatusText(int param0) {
         field_b = null;
         if (param0 > -36) {
           EmailValidationError.drawHalfBlendedRgbTriangle(-25, 18, -17, -128, 92, 64, -103, -44, 123, 104, -108, 74, -55, -102, 34, 61);

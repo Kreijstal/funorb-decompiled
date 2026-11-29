@@ -13,7 +13,7 @@ final class DisplayMode {
     static boolean[][] field_j;
     static int field_a;
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean isActionAnimationState(byte param0, int param1) {
         if (param0 < 91) {
           return false;
         }
@@ -48,7 +48,7 @@ final class DisplayMode {
           param2 = RichTextWidget.replaceCharacter(param2, '_', "", (byte) 126);
           var3 = WeightedLruCache.reverseString(param2, 0);
           if (param1 <= 74) {
-            DisplayMode.a((byte) -72, 59);
+            DisplayMode.isActionAnimationState((byte) -72, 59);
           }
           stackIn_7_0 = (-1 != param0.indexOf(param2)) || (param0.indexOf(var3) != -1);
           return stackIn_7_0;
@@ -72,7 +72,7 @@ final class DisplayMode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetGameFeatureFlags(byte param0) {
         int var1 = 18 % ((param0 - 73) / 49);
         WeightedCacheEntry.field_s = 0;
     }

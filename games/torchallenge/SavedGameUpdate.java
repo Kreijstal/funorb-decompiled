@@ -85,7 +85,7 @@ final class SavedGameUpdate extends IntrusiveNode {
         return IndexedSpriteState.field_c > 250 ? true : false;
     }
 
-    public static void c(byte param0) {
+    public static void clearSharedLevelReference(byte param0) {
         field_p = null;
         if (param0 != 121) {
           LevelEntity var2 = (LevelEntity) null;
@@ -111,7 +111,7 @@ final class SavedGameUpdate extends IntrusiveNode {
     }
 
     static {
-        ShortValueRequest.a(28, 50);
+        ShortValueRequest.setScaledUiTiming(28, 50);
         field_n = 0;
     }
 }

@@ -33,7 +33,7 @@ final class TextLineMetrics {
     final int getRightX(byte param0) {
         int stackIn_7_0 = 0;
         if (param0 <= 87) {
-          TextLineMetrics.a(true);
+          TextLineMetrics.recordTowerClearScoreBonus(true);
         }
         if (this.field_g != null &&
           0 != this.field_g.length) {
@@ -44,7 +44,7 @@ final class TextLineMetrics {
         return stackIn_7_0;
     }
 
-    final static void a(boolean param0) {
+    final static void recordTowerClearScoreBonus(boolean param0) {
         int var1 = 0;
         int var2 = CommonInterfaceAssets.field_c;
         int var3 = param0 ? 1 : 0;

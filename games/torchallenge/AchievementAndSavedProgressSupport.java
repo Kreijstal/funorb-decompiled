@@ -167,7 +167,7 @@ final class AchievementAndSavedProgressSupport implements WidgetRenderer {
         field_f = (int[][]) null;
     }
 
-    final static void a(byte param0) {
+    final static void showOfflineTransitionProgress(byte param0) {
         SpriteAndPanelRenderSupport.showProgressDialog((byte) 15);
         if (param0 >= -105) {
           return;

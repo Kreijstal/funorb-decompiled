@@ -309,19 +309,19 @@ final class LevelEntity {
           var3 = -1;
           var4 = -1;
           if (var2_int == 0) {
-            var3 = DirectByteStorage.a((byte) -75, BufferedSocket.field_p.y);
+            var3 = DirectByteStorage.findCollisionBandForRow((byte) -75, BufferedSocket.field_p.y);
           }
           if (var3 >= 0) {
-            var4 = BenefitsAndTileCollisionState.a(var3, 48, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+            var4 = BenefitsAndTileCollisionState.findOverlappingCollisionSpan(var3, 48, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
           }
           stackIn_35_0 = (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 - this.field_w + this.field_z)) ? 0 : 1;
           var5 = stackIn_35_0;
           var6 = -1;
           if (var5 == 0) {
-            var6 = DirectByteStorage.a((byte) -58, this.y);
+            var6 = DirectByteStorage.findCollisionBandForRow((byte) -58, this.y);
           }
           if (var6 >= 0) {
-            BenefitsAndTileCollisionState.a(var6, 87, this.field_e, this.field_I);
+            BenefitsAndTileCollisionState.findOverlappingCollisionSpan(var6, 87, this.field_e, this.field_I);
           }
           var7 = 8 / ((param0 + 53) / 60);
           if (var5 == 0 &&
@@ -1842,7 +1842,7 @@ final class LevelEntity {
           }
           this.field_jb = false;
           this.field_mb = true;
-          if (!DisplayMode.a((byte) 121, this.field_L) && (!this.field_c ||
+          if (!DisplayMode.isActionAnimationState((byte) 121, this.field_L) && (!this.field_c ||
             this.field_a <= 0 ||
             this.field_Q <= 0) && (!this.field_N ||
             this.field_a >= 0 ||
@@ -3135,7 +3135,7 @@ final class LevelEntity {
           }
           if (decompiledFrameRemainder1) {
             if (AccountNameAvailabilityValidator.field_r != 2) {
-              if (!DisplayMode.a((byte) 104, this.field_L) && (this.field_L != 0 ||
+              if (!DisplayMode.isActionAnimationState((byte) 104, this.field_L) && (this.field_L != 0 ||
                 AccountNameAvailabilityValidator.field_r != 17)) {
                 ContentTransitionDialog.field_jb = (-this.field_p + AccountServiceResult.field_k) / PcmOutputWorker.field_k[AccountNameAvailabilityValidator.field_r][var3_int];
                 if (ContentTransitionDialog.field_jb >= -1 + NetworkArchiveRequest.field_x[AccountNameAvailabilityValidator.field_r][var3_int] &&
@@ -4091,7 +4091,7 @@ final class LevelEntity {
             if (this.field_L == 0) {
               this.field_ib = false;
               EnemyIndexAndChatSupport.field_d = 2;
-              EnemyIndexAndChatSupport.field_d = TextLayout.b((byte) 84, this.y);
+              EnemyIndexAndChatSupport.field_d = TextLayout.getBossPhaseAtRow((byte) 84, this.y);
               if (EnemyIndexAndChatSupport.field_d < 0) {
                 EnemyIndexAndChatSupport.field_d = 0;
               }
@@ -4101,7 +4101,7 @@ final class LevelEntity {
           if (EnemyIndexAndChatSupport.field_d == 2) {
             this.configureBossMovementCollision(true);
             this.field_mb = false;
-            EnemyIndexAndChatSupport.field_d = TextLayout.b((byte) 84, this.y);
+            EnemyIndexAndChatSupport.field_d = TextLayout.getBossPhaseAtRow((byte) 84, this.y);
             if (EnemyIndexAndChatSupport.field_d < 0) {
               EnemyIndexAndChatSupport.field_d = 0;
             }
@@ -4117,7 +4117,7 @@ final class LevelEntity {
               this.field_h = -this.field_M;
               this.field_Q = 0;
             }
-            var11Lifetime1 = TextLayout.b((byte) 84, BufferedSocket.field_p.y);
+            var11Lifetime1 = TextLayout.getBossPhaseAtRow((byte) 84, BufferedSocket.field_p.y);
             if (this.hasBossReachedDamageThreshold((byte) 112) ||
               var11Lifetime1 < 0 ||
               var11Lifetime1 == 2) {
@@ -4141,7 +4141,7 @@ final class LevelEntity {
               TowerSoundAndEffectState.field_b = false;
               this.field_ib = false;
               EnemyIndexAndChatSupport.field_d = 4;
-              EnemyIndexAndChatSupport.field_d = TextLayout.b((byte) 84, this.y);
+              EnemyIndexAndChatSupport.field_d = TextLayout.getBossPhaseAtRow((byte) 84, this.y);
               if (0 > EnemyIndexAndChatSupport.field_d) {
                 EnemyIndexAndChatSupport.field_d = 0;
               }
@@ -4179,7 +4179,7 @@ final class LevelEntity {
               if (this.field_L == 0) {
                 var11Lifetime2 = this.findOverlappingHorizontalBand(-26698);
                 if (var11Lifetime2 < 0) {
-                  EnemyIndexAndChatSupport.field_d = TextLayout.b((byte) 84, this.y);
+                  EnemyIndexAndChatSupport.field_d = TextLayout.getBossPhaseAtRow((byte) 84, this.y);
                   if (EnemyIndexAndChatSupport.field_d < 0) {
                     EnemyIndexAndChatSupport.field_d = 0;
                   }
@@ -4213,7 +4213,7 @@ final class LevelEntity {
             WhirlpoolHasher.field_e = 0;
             return;
           }
-          EnemyIndexAndChatSupport.field_d = TextLayout.b((byte) 84, this.y);
+          EnemyIndexAndChatSupport.field_d = TextLayout.getBossPhaseAtRow((byte) 84, this.y);
           if (EnemyIndexAndChatSupport.field_d < 0) {
             EnemyIndexAndChatSupport.field_d = 0;
           }
@@ -4238,7 +4238,7 @@ final class LevelEntity {
                 }
                 return;
               }
-              EnemyIndexAndChatSupport.field_d = TextLayout.b((byte) 84, this.y);
+              EnemyIndexAndChatSupport.field_d = TextLayout.getBossPhaseAtRow((byte) 84, this.y);
               if (0 > EnemyIndexAndChatSupport.field_d) {
                 EnemyIndexAndChatSupport.field_d = 0;
               }
@@ -6386,7 +6386,7 @@ final class LevelEntity {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (DisplayMode.a((byte) 101, this.field_L) ||
+              if (DisplayMode.isActionAnimationState((byte) 101, this.field_L) ||
                 0 == this.field_L &&
                 AsyncUrlDownload.field_j == 12) {
                 ArchiveSourceManager.field_g = this.field_kb;
@@ -7967,7 +7967,7 @@ final class LevelEntity {
                 break;
               }
               if (stackIn_14_0 == stackIn_14_1) {
-                SectorCacheStore.a(this, 75);
+                SectorCacheStore.propagateHorizontalKnockback(this, 75);
               }
               var2_int++;
             }
@@ -9728,7 +9728,7 @@ final class LevelEntity {
             param0.field_Y = true;
           }
           if (param0.field_db <= 0) {
-            EmailLoginCredentials.a(param0, 0);
+            EmailLoginCredentials.recordDefeatedRunner(param0, 0);
             if (4 > TooltipAndWidgetTheme.field_a) {
               ResourceArchive.field_b = ResourceArchive.field_b + 25;
               TooltipAndWidgetTheme.field_a = TooltipAndWidgetTheme.field_a + 1;
@@ -9840,7 +9840,7 @@ final class LevelEntity {
           this.field_K = ReceivedChatMessage.field_f[CommonInterfaceAssets.field_c];
           this.field_M = SavedGameLoadRequest.field_s[CommonInterfaceAssets.field_c];
           MenuFontResources.field_f = NetworkArchiveRequest.field_E[CommonInterfaceAssets.field_c];
-          AsyncUrlDownload.a(MenuFontResources.field_f, this.field_M, 73);
+          AsyncUrlDownload.computeBrakeDistance(MenuFontResources.field_f, this.field_M, 73);
           this.field_C = UiComponent.field_n[CommonInterfaceAssets.field_c];
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

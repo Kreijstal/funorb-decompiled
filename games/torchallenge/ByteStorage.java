@@ -76,16 +76,16 @@ abstract class ByteStorage {
         return BenefitsAndVictoryAssets.field_f;
     }
 
-    public static void a(int param0) {
+    public static void clearHudAndSelectionReferences(int param0) {
         field_c = null;
         field_b = null;
         field_a = (boolean[][][]) null;
         if (param0 != 8727) {
-          ByteStorage.a(85, -111, (byte) -85, true, -34);
+          ByteStorage.drawTowerHud(85, -111, (byte) -85, true, -34);
         }
     }
 
-    final static void a(int param0, int param1, byte param2, boolean param3, int param4) {
+    final static void drawTowerHud(int param0, int param1, byte param2, boolean param3, int param4) {
         int stackIn_17_0 = 0;
         int[][] stackIn_82_0;
         int stackIn_82_1;

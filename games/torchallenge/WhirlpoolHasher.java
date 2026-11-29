@@ -88,7 +88,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearLogoAndClientReferences(int param0) {
         field_q = null;
         field_i = null;
         field_c = null;
@@ -328,7 +328,7 @@ final class WhirlpoolHasher {
               return;
             }
             if (param2 >= -48) {
-              WhirlpoolHasher.c(-88);
+              WhirlpoolHasher.clearLogoAndClientReferences(-88);
             }
             stackIn_16_0 = SoundCache.field_a;
             stackIn_16_1 = null;

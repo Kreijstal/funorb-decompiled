@@ -323,7 +323,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static int a(LevelEntity param0, int param1) {
+    final static int propagateHorizontalKnockback(LevelEntity param0, int param1) {
         int var12 = 0;
         int var13 = 0;
         int stackIn_3_0 = 0;

@@ -179,7 +179,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void d(byte param0) {
+    final static void interpolateStoryCameraPosition(byte param0) {
         int var10 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

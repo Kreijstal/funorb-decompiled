@@ -37,7 +37,7 @@ final class TowerProjectionSetup {
         }
         if (null != WeightedLruCache.field_c[param0] &&
           !ClientTimingAndPlayback.field_a) {
-          LevelDecoder.a(false, WeightedLruCache.field_c[param0], param1 ^ -2282, false);
+          LevelDecoder.decodeLevelEntities(false, WeightedLruCache.field_c[param0], param1 ^ -2282, false);
         }
         SavedRasterState.field_m.rebuildTowerColumnProjection((byte) 63);
         SavedRasterState.field_m.buildCroppedTowerSpriteCache(param1 + 22083, param0);

@@ -519,7 +519,7 @@ final class ShortValueRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setScaledUiTiming(int param0, int param1) {
         SavedGameUpdate.field_o = (param1 << 16) / 150;
         int var2 = -7 % ((param0 + 81) / 33);
         SavedGameUpdate.field_m = 400 * param1 / 150;
@@ -535,7 +535,7 @@ final class ShortValueRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void startSceneTransition(int param0, boolean param1) {
         NodeHashTableIterator.field_a = false;
         FieldValidationStatus.field_g = param0;
         if (FieldValidationStatus.field_g == 0) {

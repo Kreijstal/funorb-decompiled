@@ -6,9 +6,9 @@ final class LoadingStatusAndSavePackets {
     static String field_b;
     static int field_a;
 
-    final static void a(int param0) {
+    final static void runClientStartupHook(int param0) {
         if (param0 != 0) {
-          LoadingStatusAndSavePackets.a(41);
+          LoadingStatusAndSavePackets.runClientStartupHook(41);
         }
     }
 
@@ -49,7 +49,7 @@ final class LoadingStatusAndSavePackets {
     public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 <= 92) {
-          LoadingStatusAndSavePackets.a(40);
+          LoadingStatusAndSavePackets.runClientStartupHook(40);
         }
     }
 

@@ -30,7 +30,7 @@ final class TowerEntityRenderState {
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void settleGameDialogs(int param0) {
         if (param0 <= 123) {
           TowerEntityRenderState.clearStaticReferences(99);
           IntrusiveDequeCursor.settleCurrentDialogs(-124);

@@ -8,7 +8,7 @@ final class ClientClockAndInterfaceSupport {
     static boolean[][] field_c;
     static String field_a;
 
-    final static void a(IndexedSprite param0, boolean param1, int param2) {
+    final static void tintGrayscalePaletteEntries(IndexedSprite param0, boolean param1, int param2) {
         int var11 = 0;
         int var3_int = 0;
         int var4 = 0;
@@ -187,7 +187,7 @@ final class ClientClockAndInterfaceSupport {
           WidgetStyleLayer.field_a = AchievementAndSavedProgressSupport.field_b;
           if (param0 != 0) {
             var6 = (IndexedSprite) null;
-            ClientClockAndInterfaceSupport.a((IndexedSprite) null, true, -103);
+            ClientClockAndInterfaceSupport.tintGrayscalePaletteEntries((IndexedSprite) null, true, -103);
           }
           if (255 == param1) {
             stackIn_10_0 = -114;

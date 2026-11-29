@@ -1074,9 +1074,9 @@ final class TowerSceneRenderer {
         return 1;
     }
 
-    final void d(int param0) {
+    final void runBeforeWorldFrameHook(int param0) {
         if (param0 != -1) {
-          this.d(-113);
+          this.runBeforeWorldFrameHook(-113);
         }
     }
 

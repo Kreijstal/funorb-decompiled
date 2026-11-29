@@ -586,7 +586,7 @@ class UiComponent extends IntrusiveNode {
           }
           break;
         }
-        var5 = IntHashTable.b(param0 + 1);
+        var5 = IntHashTable.getVisibleNoticeTooltip(param0 + 1);
         if (var5 == null) {
           return;
         }

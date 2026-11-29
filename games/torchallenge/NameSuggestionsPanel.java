@@ -141,7 +141,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearSharedTextReferences(boolean param0) {
         if (!param0) {
           String var2 = (String) null;
           NameSuggestionsPanel.containsNonAsciiAlphanumeric((byte) -66, (String) null);

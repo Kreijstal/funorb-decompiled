@@ -69,9 +69,9 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void openFallbackGameScreen(boolean param0, byte param1) {
         if (!param0) {
-          ShortValueRequest.a(7, true);
+          ShortValueRequest.startSceneTransition(7, true);
         }
         int var2 = 68 / ((52 - param1) / 62);
     }

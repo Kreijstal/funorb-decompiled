@@ -82,7 +82,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearSharedSpriteAndLoginReferences(int param0) {
         field_Y = null;
         field_cb = (Sprite[][]) null;
         if (param0 == 112) {

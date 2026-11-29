@@ -142,7 +142,7 @@ final class IntHashTable {
         }
     }
 
-    final static String b(int param0) {
+    final static String getVisibleNoticeTooltip(int param0) {
         if (param0 != 1) {
           field_a = (int[]) null;
         }

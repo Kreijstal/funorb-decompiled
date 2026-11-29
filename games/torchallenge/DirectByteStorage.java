@@ -18,7 +18,7 @@ final class DirectByteStorage extends ByteStorage {
         return var3;
     }
 
-    final static void a(boolean param0, boolean param1, boolean param2) {
+    final static void saveCurrentTowerProgress(boolean param0, boolean param1, boolean param2) {
         int var14 = 0;
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
@@ -42,12 +42,12 @@ final class DirectByteStorage extends ByteStorage {
           if (!ReflectionCheckRequest.field_x &&
             !param0) {
             QuickChatFieldType.field_b[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(QuickChatFieldType.field_b[CommonInterfaceAssets.field_c], 1 << TowerEntityAndLevelState.field_e);
-            TextLineMetrics.a(false);
+            TextLineMetrics.recordTowerClearScoreBonus(false);
           }
           if (ReflectionCheckRequest.field_x &&
             !param0) {
             AmbientSoundController.field_c[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(AmbientSoundController.field_c[CommonInterfaceAssets.field_c], 1 << -6 + TowerEntityAndLevelState.field_e);
-            TextLineMetrics.a(false);
+            TextLineMetrics.recordTowerClearScoreBonus(false);
           }
           var3_int = 28;
           if (null == AchievementAndSavedProgressSupport.field_d ||
@@ -59,7 +59,7 @@ final class DirectByteStorage extends ByteStorage {
           var5 = 8 * var4;
           var6 = 0;
           if (!param1) {
-            DirectByteStorage.a((byte) -108, 92);
+            DirectByteStorage.findCollisionBandForRow((byte) -108, 92);
           }
           var7 = 0;
           for (var10 = 0; 4 > var10; var10++) {
@@ -226,14 +226,14 @@ final class DirectByteStorage extends ByteStorage {
 
     final static void configureNoticeTextColors(int param0, int param1, boolean param2, int param3) {
         if (!param2) {
-          DirectByteStorage.a(true, true, true);
+          DirectByteStorage.saveCurrentTowerProgress(true, true, true);
         }
         AccountInputValue.field_f = param1;
         HuffmanAndNoticeSupport.field_d = param0;
         TextLayout.field_f = param3;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int findCollisionBandForRow(byte param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -258,7 +258,7 @@ final class DirectByteStorage extends ByteStorage {
           var4 = -1;
           var4Lifetime1 = 0;
           if (param0 >= -31) {
-            DirectByteStorage.a((byte) 8, -19);
+            DirectByteStorage.findCollisionBandForRow((byte) 8, -19);
           }
           while (var4Lifetime1 <= 2) {
             var7 = var3[var4Lifetime1][0][3];

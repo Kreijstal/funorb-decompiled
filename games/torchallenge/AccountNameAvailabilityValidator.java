@@ -139,7 +139,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(byte[] param0, byte param1, int param2, File param3) throws IOException {
+    final static void readFilePrefixIntoBuffer(byte[] param0, byte param1, int param2, File param3) throws IOException {
         EOFException eOFException = null;
         DataInputStream var4 = null;
         RuntimeException var4_ref = null;

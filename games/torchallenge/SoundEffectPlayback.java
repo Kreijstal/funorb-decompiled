@@ -15,7 +15,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
 
     final static int nextGameRandomInt(byte param0, int param1) {
         if (param0 != 57) {
-          SoundEffectPlayback.b((byte) -85);
+          SoundEffectPlayback.clearSpriteAndSoundReferences((byte) -85);
         }
         return ArchiveSourceManager.nextBoundedRandomInt((byte) -126, param1, EmailAndAppletSupport.field_d);
     }
@@ -45,7 +45,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         try {
           CommonInterfaceAssets.field_d = new Sprite[3];
           if (param0 > -20) {
-            SoundEffectPlayback.b((byte) 64);
+            SoundEffectPlayback.clearSpriteAndSoundReferences((byte) 64);
           }
           var2_int = 0;
           var3 = 0;
@@ -179,7 +179,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         return var10;
     }
 
-    public static void b(byte param0) {
+    public static void clearSpriteAndSoundReferences(byte param0) {
         field_p = (int[][]) null;
         if (param0 != -83) {
           SoundEffectPlayback.buildBeveledNineSliceSprites(-61, 114, -62, 9, 74, -72, 46, -127, -48);

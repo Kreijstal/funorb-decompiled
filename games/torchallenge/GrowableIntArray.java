@@ -46,7 +46,7 @@ final class GrowableIntArray {
         throw new ArrayIndexOutOfBoundsException(param0);
     }
 
-    final static void a(byte param0) {
+    final static void drawNoticeOptions(byte param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         String stackIn_24_0 = null;
@@ -177,7 +177,7 @@ final class GrowableIntArray {
         this.field_b[param0] = param2;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean configureMenuForClientMode(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int[] var1 = null;
         RuntimeException var1_ref = null;
@@ -241,7 +241,7 @@ final class GrowableIntArray {
     final void append(int param0, byte param1) {
         this.set(this.field_f + 1, (byte) 99, param0);
         if (param1 < 39) {
-          GrowableIntArray.a(-27);
+          GrowableIntArray.clearMenuLayoutReferences(-27);
         }
     }
 
@@ -279,12 +279,12 @@ final class GrowableIntArray {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMenuLayoutReferences(int param0) {
         field_c = (int[][]) null;
         field_i = null;
         field_g = null;
         if (param0 != 128) {
-          GrowableIntArray.a((byte) -35);
+          GrowableIntArray.drawNoticeOptions((byte) -35);
         }
         field_j = null;
     }
@@ -295,7 +295,7 @@ final class GrowableIntArray {
 
     final int get(int param0, int param1) {
         if (param1 != 7) {
-          GrowableIntArray.a(-97);
+          GrowableIntArray.clearMenuLayoutReferences(-97);
         }
         if (param0 > this.field_f) {
           throw new ArrayIndexOutOfBoundsException(param0);

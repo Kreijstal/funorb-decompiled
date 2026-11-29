@@ -118,7 +118,7 @@ final class ViewportSizingController {
             RegistrationAgreementPane.prepareMenuBackground(param1, true);
             DualLinkNodeDeque.field_d = false;
           }
-          ByteStorage.a(0, 0, (byte) 40, param4, param1);
+          ByteStorage.drawTowerHud(0, 0, (byte) 40, param4, param1);
         }
         if (0 <= param0 &&
           param0 < 256) {

@@ -112,7 +112,7 @@ final class AccountServiceResult {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStoryAndLevelResources(int param0) {
         field_h = (Sprite[][]) null;
         field_i = (int[][]) null;
         field_f = null;

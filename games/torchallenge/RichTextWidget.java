@@ -114,7 +114,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (FullscreenStatusDialog.field_jb == 1) {
               if (ContentTransitionDialog.field_cb.status == 2) {
-                stackIn_14_0 = WeightedLruCache.a(-1, true);
+                stackIn_14_0 = WeightedLruCache.handleArchiveConnectionFailure(-1, true);
                 return stackIn_14_0;
               }
               if (ContentTransitionDialog.field_cb.status == 1) {
@@ -139,13 +139,13 @@ class RichTextWidget extends InteractiveWidget {
               if (MarkerSliderWidget.field_V.availableBytes(0) > 0) {
                 var1_int = MarkerSliderWidget.field_V.readByteOrEof(0);
                 if (var1_int != 0) {
-                  stackIn_31_0 = WeightedLruCache.a(var1_int, true);
+                  stackIn_31_0 = WeightedLruCache.handleArchiveConnectionFailure(var1_int, true);
                   return stackIn_31_0;
                 }
                 FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
               } else {
                 if (EmailFormatValidator.field_m < ClientTimingAndPlayback.correctedCurrentTimeMillis(256)) {
-                  stackIn_28_0 = WeightedLruCache.a(-2, true);
+                  stackIn_28_0 = WeightedLruCache.handleArchiveConnectionFailure(-2, true);
                   return stackIn_28_0;
                 }
               }
@@ -162,7 +162,7 @@ class RichTextWidget extends InteractiveWidget {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return WeightedLruCache.a(-3, true);
+            return WeightedLruCache.handleArchiveConnectionFailure(-3, true);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -110,7 +110,7 @@ final class SpriteAndPanelRenderSupport {
         return param0 & param1;
     }
 
-    final static void b(byte param0) {
+    final static void clearLoginResponseFlagFromPacket(byte param0) {
         if (param0 != -44) {
           field_h = (int[]) null;
         }

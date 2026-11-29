@@ -243,7 +243,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 103) {
-            SocketArchiveNetworkClient.f(97);
+            SocketArchiveNetworkClient.getNoticeContentHeight(97);
           }
           stackIn_5_0 = (param0.readBits(1, -53) == 1);
           return stackIn_5_0;
@@ -477,7 +477,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static int f(int param0) {
+    final static int getNoticeContentHeight(int param0) {
         if (param0 != 0) {
           return -81;
         }

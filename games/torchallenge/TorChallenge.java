@@ -114,7 +114,7 @@ public final class TorChallenge extends GameClientBase {
               RasterStateAndInterfaceResources.field_f[2][1] = SpriteAndPanelRenderSupport.field_d[1];
               ValidationStatusWidget.field_Y = ContactEntry.loadRgbSpriteByName("", "menu_slider", SingleChildWidgetContainer.field_C, 0);
               ProgressMessageDialog.field_xb = DiskCacheWorker.loadNamedIndexedSprite(SingleChildWidgetContainer.field_C, "", (byte) -127, "intro4_bg");
-              ClientClockAndInterfaceSupport.a(ProgressMessageDialog.field_xb, false, MatchingFieldValidator.field_m[3][0]);
+              ClientClockAndInterfaceSupport.tintGrayscalePaletteEntries(ProgressMessageDialog.field_xb, false, MatchingFieldValidator.field_m[3][0]);
               break;
             }
             var4_ref_ka = var2[var3_int];
@@ -180,22 +180,22 @@ public final class TorChallenge extends GameClientBase {
             EmailAndAppletSupport.field_f = new Sprite[4];
             EmailAndAppletSupport.field_f[0] = null;
             FullscreenFocusCanvas.field_e = DiskCacheWorker.loadNamedIndexedSprite(SingleChildWidgetContainer.field_C, "", (byte) -115, "level_start_boss_bg");
-            ClientClockAndInterfaceSupport.a(FullscreenFocusCanvas.field_e, false, 15245826);
+            ClientClockAndInterfaceSupport.tintGrayscalePaletteEntries(FullscreenFocusCanvas.field_e, false, 15245826);
             EmailAndAppletSupport.field_f[1] = ContactEntry.loadRgbSpriteByName("", "level_start_boss_1", SingleChildWidgetContainer.field_C, param0 - 1);
             EmailAndAppletSupport.field_f[2] = ContactEntry.loadRgbSpriteByName("", "level_start_boss_2", SingleChildWidgetContainer.field_C, 0);
             EmailAndAppletSupport.field_f[3] = ContactEntry.loadRgbSpriteByName("", "level_start_boss_3", SingleChildWidgetContainer.field_C, 0);
             Bzip2State.field_w = new Sprite[4];
             Bzip2State.field_w[0] = null;
             WeightedCacheEntry.field_t = DiskCacheWorker.loadNamedIndexedSprite(SingleChildWidgetContainer.field_C, "", (byte) -128, "game_over_scene_bg");
-            ClientClockAndInterfaceSupport.a(WeightedCacheEntry.field_t, false, 6831816);
+            ClientClockAndInterfaceSupport.tintGrayscalePaletteEntries(WeightedCacheEntry.field_t, false, 6831816);
             Bzip2State.field_w[1] = ContactEntry.loadRgbSpriteByName("", "game_over_scene_henhui", SingleChildWidgetContainer.field_C, 0);
             Bzip2State.field_w[2] = ContactEntry.loadRgbSpriteByName("", "game_over_scene_ziren", SingleChildWidgetContainer.field_C, param0 - 1);
             Bzip2State.field_w[3] = ContactEntry.loadRgbSpriteByName("", "game_over_scene_damen", SingleChildWidgetContainer.field_C, 0);
             BenefitsAndVictoryAssets.field_a = new Sprite[5];
             BenefitsAndVictoryAssets.field_a[0] = null;
             HealthIconAndSpriteBuffers.field_b = InterfaceAndGamePacketState.field_c.copy();
-            ClientClockAndInterfaceSupport.a(InterfaceAndGamePacketState.field_c, false, 15245826);
-            ClientClockAndInterfaceSupport.a(HealthIconAndSpriteBuffers.field_b, false, 6831816);
+            ClientClockAndInterfaceSupport.tintGrayscalePaletteEntries(InterfaceAndGamePacketState.field_c, false, 15245826);
+            ClientClockAndInterfaceSupport.tintGrayscalePaletteEntries(HealthIconAndSpriteBuffers.field_b, false, 6831816);
             BenefitsAndVictoryAssets.field_a[1] = ContactEntry.loadRgbSpriteByName("", "game_win_1_henhui", SingleChildWidgetContainer.field_C, 0);
             BenefitsAndVictoryAssets.field_a[2] = ContactEntry.loadRgbSpriteByName("", "game_win_1_ziren", SingleChildWidgetContainer.field_C, 0);
             BenefitsAndVictoryAssets.field_a[3] = ContactEntry.loadRgbSpriteByName("", "game_win_1_damen", SingleChildWidgetContainer.field_C, 0);
@@ -607,7 +607,7 @@ public final class TorChallenge extends GameClientBase {
         try {
           var2 = MusicPatchEnvelope.getActiveCanvas(102);
           if (CheckboxWidget.shouldDrawStartupScreen((byte) 57)) {
-            DisplayNameSelectionPanel.drawStartupScreen(var2, param0 - 7783, MarkedSliderRenderer.a((byte) -40));
+            DisplayNameSelectionPanel.drawStartupScreen(var2, param0 - 7783, MarkedSliderRenderer.isGameCanvasFocusedOrFullscreen((byte) -40));
             return;
           }
           if (!SavedGameLoadRequest.field_o) {
@@ -752,7 +752,7 @@ public final class TorChallenge extends GameClientBase {
               return;
             }
           }
-          DisplayMode.a((byte) 124);
+          DisplayMode.resetGameFeatureFlags((byte) 124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1008,7 +1008,7 @@ public final class TorChallenge extends GameClientBase {
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  var3 = MouseWheelInput.a(false);
+                  var3 = MouseWheelInput.pollNoticeOverlayActions(false);
                   switch (var3) {
                     default:
                       break;
@@ -1036,7 +1036,7 @@ public final class TorChallenge extends GameClientBase {
             if (decompiledFrameRemainder0) {
               AccountAndRankingSupport.pollSavedGameAndAchievementReplies(3);
               if (SavedProgressAndConnectionStatus.isSavedProgressReady((byte) 57)) {
-                TowerEntityRenderState.a(125);
+                TowerEntityRenderState.settleGameDialogs(125);
                 LevelDecoder.initializeGameMenuPages(2);
                 if (UiComponent.field_o <= 0) {
                   ViewportSizingController.field_o = true;
@@ -1198,7 +1198,7 @@ public final class TorChallenge extends GameClientBase {
                             if (!param0) {
                               return false;
                             }
-                            TowerEntityRenderState.a(124);
+                            TowerEntityRenderState.settleGameDialogs(124);
                             this.drawFrame(7808);
                             BenefitsAndTileCollisionState.field_d = new SoundCache(DelegatingCanvas.field_d, SpriteLoader.field_f);
                             TowerAndMenuAssets.field_a[0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Btn_Chime").toPcmSample();
@@ -1474,7 +1474,7 @@ public final class TorChallenge extends GameClientBase {
             return false;
           }
           if (param0) {
-            GrowableIntArray.b((byte) -98);
+            GrowableIntArray.configureMenuForClientMode((byte) -98);
             var3_int = 0;
             while (true) {
               if (16 > var3_int) {
@@ -1488,8 +1488,8 @@ public final class TorChallenge extends GameClientBase {
                 DefaultTextWidgetRenderer.field_o = 12;
                 GameApplet.screens[12].updateMenuSelectionFromInput(3, true);
                 DiskArchiveRequest.setTargetFrameRate(50, true);
-                SoundCache.a((byte) 102, 50);
-                ShortValueRequest.a(-126, 50);
+                SoundCache.requireDefaultTimingValue((byte) 102, 50);
+                ShortValueRequest.setScaledUiTiming(-126, 50);
               }
               if (GameClientBase.isOfflineMode(-83)) {
                 break;
@@ -1555,7 +1555,7 @@ public final class TorChallenge extends GameClientBase {
                 SavedGameLoadRequest.field_l = EmailLoginCredentials.requestSavedGameLoad(6, param0 - 6262);
                 if (null != HighscoreSubmission.field_m) {
                   SocketConnector.field_a = true;
-                  DirectByteStorage.a(true, true, false);
+                  DirectByteStorage.saveCurrentTowerProgress(true, true, false);
                 }
                 if (HighscoreSubmission.field_m != null) {
                   HighscoreSubmission.field_m.queueRunScoreSubmission((byte) -66);
@@ -1851,11 +1851,11 @@ public final class TorChallenge extends GameClientBase {
           EnemyIndexAndChatSupport.resetStaticState((byte) -100);
           GameClientBase.clearArchiveAndStatusResources(127);
           ClientException.clearStaticReferences(640);
-          GameApplet.a((byte) -57);
-          AsyncUrlDownload.a(25910);
+          GameApplet.clearAppletShellReferences((byte) -57);
+          AsyncUrlDownload.clearChatPreviewAndMenuReferences(25910);
           GameKeyHandler.clearStaticReferences((byte) -36);
           MouseInputHandler.clearStaticReferences((byte) -79);
-          MouseWheelInput.a(-117);
+          MouseWheelInput.clearNoticeTextReference(-117);
           if (param0 < 103) {
             TorChallenge.pollAccountCreationWithTextInputs((String) null, true, -106, 32, (String) null, (String) null, -51);
           }
@@ -1896,9 +1896,9 @@ public final class TorChallenge extends GameClientBase {
           MidiPcmStream.clearMidiSharedResources(128);
           MusicPatchNode.clearStaticReferences(false);
           MidiFileReader.clearStaticReferences();
-          MusicPatchPcmStream.c(16);
+          MusicPatchPcmStream.clearSpriteAndAudioReferences(16);
           AudioOutput.clearStaticReferences();
-          CrossfadingMidiPcmStream.b(false);
+          CrossfadingMidiPcmStream.clearMusicAndLookupReferences(false);
           LoginAndHighscoreState.clearStaticReferences((byte) 106);
           MenuSelectionInput.clearStaticReferences((byte) -82);
           ContactAndAchievementSupport.clearContactAndAchievementReferences(true);
@@ -1911,7 +1911,7 @@ public final class TorChallenge extends GameClientBase {
           GzipDecoder.clearStaticReferences((byte) 102);
           ArchiveProvider.clearStaticReferences(-102);
           BenefitsAndLoginState.clearStaticReferences(true);
-          AchievementAndSoundSupport.a((byte) 113);
+          AchievementAndSoundSupport.clearSharedMenuAndAudioReferences((byte) 113);
           CommonInterfaceAssets.clearStaticReferences((byte) 95);
           ModalDialogHost.clearDeclaredStaticReferences((byte) 69);
           AccountCreationResultPanel.resetDeclaredStaticReferences(255);
@@ -1937,10 +1937,10 @@ public final class TorChallenge extends GameClientBase {
           TowerEntityRenderState.clearStaticReferences(0);
           IndexedSpriteState.clearStaticReferences(-108);
           SpriteState.clearStaticReferences(false);
-          DualLinkNode.b((byte) 68);
+          DualLinkNode.clearSharedMenuSupportArrays((byte) 68);
           PolygonScanlineState.clearStaticReferences();
           OfflineSessionAndSaveSupport.clearStaticReferences(0);
-          SavedProgressAndConnectionStatus.a(-14282);
+          SavedProgressAndConnectionStatus.clearSavedProgressAndStatusReferences(-14282);
           TowerProjectionSetup.clearStaticReferences(44);
           LoginCredentialKind.clearStaticReferences(98);
           LoginCredentials.clearDeclaredStaticReferences(68);
@@ -1948,7 +1948,7 @@ public final class TorChallenge extends GameClientBase {
           AccountAndRankingSupport.clearStaticReferences(0);
           TowerAndBossState.resetStaticState((byte) -88);
           IntHashTable.clearStaticReferences(1);
-          ByteStorage.a(8727);
+          ByteStorage.clearHudAndSelectionReferences(8727);
           RankingAndTowerRenderState.clearStaticReferences((byte) -48);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(-113);
@@ -1962,14 +1962,14 @@ public final class TorChallenge extends GameClientBase {
           CachedArchiveSource.clearStaticReferences(false);
           RandomAccessCacheFile.clearStaticReferences(0);
           HuffmanAndNoticeSupport.resetStaticState(2048);
-          ArchiveRequest.b(true);
+          ArchiveRequest.clearClientInputReferences(true);
           TowerPassageAndCombatState.clearStaticReferences(-9386);
           FullscreenStatusDialog.releaseDeclaredStaticReferences(-25725);
           KeyboardAndLoginSupport.clearKeyboardAndLoginResources((byte) -50);
-          DefaultTextWidgetRenderer.a((byte) 46);
+          DefaultTextWidgetRenderer.clearTextFieldSharedReferences((byte) 46);
           TriangleRasterViewport.clearStaticReferences();
           ConnectionAndVolumeSupport.clearStaticReferences(-128);
-          LogoMeshMaterial.a(true);
+          LogoMeshMaterial.clearRegistrationLabelReferences(true);
           TriangleMesh.clearStaticReferences(606002657);
           GameProgressAndPlayerNameSupport.clearStaticReferences((byte) -119);
           AssetAndAccountSupport.clearStaticReferences((byte) -55);
@@ -1983,11 +1983,11 @@ public final class TorChallenge extends GameClientBase {
           ReflectionCheckRequest.clearStaticReferences(-16742);
           LevelDecoder.clearStaticReferences(3);
           GameSocketAndScoreSupport.clearStaticReferences(887316838);
-          CheckboxRenderer.a(false);
+          CheckboxRenderer.clearConnectionFailureResources(false);
           StatefulWidgetStyle.resetStaticState((byte) -79);
           RadialSelectorRenderer.clearStaticReferences(28215);
           MarkedSliderRenderer.clearStaticReferences(2);
-          TextLayout.a(-27840);
+          TextLayout.clearMenuAndNameReferences(-27840);
           UiComponent.clearStaticReferences(107);
           InteractiveWidget.clearStaticReferences(true);
           SingleChildWidgetContainer.clearDeclaredStaticReferences(1);
@@ -1999,7 +1999,7 @@ public final class TorChallenge extends GameClientBase {
           WhirlpoolAndBrowserSupport.clearStaticReferences(-4);
           QuickChatPhrase.clearStaticReferences(116);
           LevelSelectionAndSoundState.resetStaticState(0);
-          QuickChatPhraseArchive.a(false);
+          QuickChatPhraseArchive.clearSceneAndMusicReferences(false);
           WeightedLruCache.clearStaticReferences(-98);
           ClientClockAndInterfaceSupport.clearStaticReferences(-106);
           HuffmanDecoder.clearStaticReferences(32);
@@ -2008,23 +2008,23 @@ public final class TorChallenge extends GameClientBase {
           SocketConnector.clearStaticReferences(-26425);
           ProxyAuthenticationRequiredException.clearStaticReferences(-38);
           NanoFrameTimer.clearStaticReferences((byte) 126);
-          ImageProducerRasterBuffer.d(15752);
+          ImageProducerRasterBuffer.clearCanvasAndLevelResources(15752);
           DisplayMode.clearStaticReferences(75);
           MidiNoteMask.clearStaticReferences(2);
           TextLayoutAndKeySprites.clearStaticReferences(102);
           AchievementPopupEntry.resetStaticState(-31397);
-          WhirlpoolHasher.c(0);
+          WhirlpoolHasher.clearLogoAndClientReferences(0);
           MusicPatch.clearStaticReferences(1012);
-          MusicPatchEnvelope.a(true);
+          MusicPatchEnvelope.clearBenefitsAndRegistrationReferences(true);
           LabeledWidgetContainer.releaseDeclaredStaticReferences(0);
           ValidatedTextField.resetStaticState((byte) 96);
           EditableTextField.clearDeclaredStaticReferences(65);
           ContentTransitionDialog.releaseDeclaredStaticReferences(5);
           StripedProgressWidget.clearDeclaredStaticReferences((byte) 123);
-          NameSuggestionsPanel.c(true);
+          NameSuggestionsPanel.clearSharedTextReferences(true);
           RichTextWidget.clearDeclaredStaticReferences(-1);
           ValidationStatusIcon.clearDeclaredStaticReferences((byte) 87);
-          ValidationStatusWidget.g(112);
+          ValidationStatusWidget.clearSharedSpriteAndLoginReferences(112);
           CheckboxWidget.clearDeclaredStaticReferences(-110);
           NoticeAndArchiveSupport.clearStaticReferences((byte) -116);
           RegistrationAgreementPane.clearDeclaredStaticReferences((byte) -36);
@@ -2034,28 +2034,28 @@ public final class TorChallenge extends GameClientBase {
           MenuAndAccountSupport.clearStaticReferences(3366);
           DirectByteStorage.resetStaticState(10166);
           RichTextLayout.clearStaticReferences(-3);
-          GrowableIntArray.a(128);
+          GrowableIntArray.clearMenuLayoutReferences(128);
           DraggableWidgetContainer.clearDeclaredStaticReferences((byte) 50);
           QuickChatFieldType.clearStaticReferences(true);
           IterableNodeHashTable.clearStaticReferences(0);
           SecondaryNodeDeque.resetStaticState((byte) -103);
           WeightedCacheEntry.clearCacheEntryStatics(18972);
-          StrongCacheEntry.e((byte) -114);
+          StrongCacheEntry.clearTowerSpriteReferences((byte) -114);
           ProxySocketConnector.clearDeclaredStaticReferences(67);
           MenuFontResources.clearStaticReferences((byte) 75);
-          NodeHashTableIterator.b(-1);
+          NodeHashTableIterator.clearSharedClientAssets(-1);
           SecondaryNodeDequeIterator.clearStaticReferences(640);
           HighscoreQuery.resetStaticState(true);
           HighscoreSubmission.clearStaticReferences(65535);
           RosterEntryAndVolumeSupport.clearStaticReferences(68);
-          SoundEffectPlayback.b((byte) -83);
+          SoundEffectPlayback.clearSpriteAndSoundReferences((byte) -83);
           ShortValueRequest.resetStaticState(true);
           ButtonSpriteRenderer.clearStaticReferences((byte) 110);
           LinkTextRenderer.clearStaticReferences(-13978);
           TextFieldFrameRenderer.resetStaticState((byte) -88);
           PasswordFieldRenderer.clearStaticReferences(42);
           AchievementAndSavedProgressSupport.clearStaticReferences(19199);
-          AlphaWidgetContainer.h(-1);
+          AlphaWidgetContainer.clearEntityAndRankingReferences(-1);
           ContactEntry.clearStaticReferences(false);
           RankingQuery.clearDeclaredStaticReferences((byte) 126);
           ArchiveLoadRequirement.clearStaticReferences(true);
@@ -2064,9 +2064,9 @@ public final class TorChallenge extends GameClientBase {
           LevelProgressRequest.clearStaticReferences(127);
           LevelResultSubmission.clearDeclaredStaticReferences((byte) -128);
           SavedGameLoadRequest.clearStaticReferences(237);
-          SavedGameUpdate.c((byte) 121);
+          SavedGameUpdate.clearSharedLevelReference((byte) 121);
           AccountRequestState.clearStaticReferences((byte) -116);
-          AccountServiceResult.b(-124);
+          AccountServiceResult.clearStoryAndLevelResources(-124);
           EmailAvailabilityResult.clearStaticReferences(-44);
           GameConnectionState.clearStaticReferences(-113);
           DelayedGamePacket.clearDeclaredStaticReferences((byte) -75);
@@ -2082,14 +2082,14 @@ public final class TorChallenge extends GameClientBase {
           AccountNameAvailabilityValidator.clearStaticReferences(-14298);
           PasswordValidator.resetStaticState(1);
           EmailFormatValidator.clearStaticReferences(8);
-          ConfirmedEmailAvailabilityValidator.d((byte) 102);
+          ConfirmedEmailAvailabilityValidator.clearClientResourceReferences((byte) 102);
           AgeValidator.clearStaticReferences(68);
           MatchingFieldValidator.clearDeclaredStaticReferences((byte) -113);
-          TowerProjectionAndSpriteState.a(true);
+          TowerProjectionAndSpriteState.clearPacketReaderSharedReferences(true);
           TextHotspotBounds.clearDeclaredStaticReferences((byte) 79);
           FieldValidationStatus.clearValidationAndUiResources(10);
           DebouncedFieldValidator.clearStaticReferences((byte) -125);
-          EmailValidationError.a(-57);
+          EmailValidationError.clearDataServerStatusText(-57);
           this.field_w = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

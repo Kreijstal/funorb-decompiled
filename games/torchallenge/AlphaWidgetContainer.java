@@ -6,7 +6,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_H;
     static Sprite[] field_F;
 
-    public static void h(int param0) {
+    public static void clearEntityAndRankingReferences(int param0) {
         if (param0 != -1) {
           AlphaWidgetContainer.drawVisibleEntitiesInTile(-17, -69, -84, 52, -66, 71);
         }
@@ -82,7 +82,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var10 = SocketConnector.field_l[param3][param0][1][0];
           var11 = SocketConnector.field_l[param3][param0][1][1];
           if (param1 != 5446) {
-            AlphaWidgetContainer.h(-76);
+            AlphaWidgetContainer.clearEntityAndRankingReferences(-76);
           }
           var12 = var11 - var10;
           if (0 >= var12) {
@@ -208,7 +208,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var30 = 1;
           if (var5_int >= 3) {
             if (ClientTimingAndPlayback.field_a) {
-              FullscreenNoticeType.a(var27, var30, var10, var7Lifetime1, var19 != 0, var18 != 0, var17 != 0, var26, var29, var28, true, var11);
+              FullscreenNoticeType.drawProjectedPassageArtwork(var27, var30, var10, var7Lifetime1, var19 != 0, var18 != 0, var17 != 0, var26, var29, var28, true, var11);
               return;
             }
             var29 = -(AccountServiceResult.field_k >> 8 << 8) + AccountServiceResult.field_k;
@@ -228,7 +228,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               var29 = 255;
             }
           }
-          FullscreenNoticeType.a(var27, var30, var10, var7Lifetime1, var19 != 0, var18 != 0, var17 != 0, var26, var29, var28, true, var11);
+          FullscreenNoticeType.drawProjectedPassageArtwork(var27, var30, var10, var7Lifetime1, var19 != 0, var18 != 0, var17 != 0, var26, var29, var28, true, var11);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -260,7 +260,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var13 = TorChallenge.field_F ? 1 : 0;
         var6 = null;
         if (param4 <= 90) {
-          AlphaWidgetContainer.h(-111);
+          AlphaWidgetContainer.clearEntityAndRankingReferences(-111);
         }
         var7 = null;
         var8 = 0;

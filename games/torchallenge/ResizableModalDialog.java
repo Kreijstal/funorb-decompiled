@@ -143,7 +143,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isAchievementAvailableWithoutMembership(int param0, int param1) {
         if (param0 == 0) {
           return true;
         }

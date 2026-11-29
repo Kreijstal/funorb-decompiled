@@ -22,7 +22,7 @@ final class FullscreenNoticeType {
         return DialogMessagePane.field_L;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, boolean param5, boolean param6, int param7, int param8, int param9, boolean param10, int param11) {
+    final static void drawProjectedPassageArtwork(int param0, int param1, int param2, int param3, boolean param4, boolean param5, boolean param6, int param7, int param8, int param9, boolean param10, int param11) {
         int var12;
         int var13;
         int var14;

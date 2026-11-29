@@ -218,7 +218,7 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int computeBrakeDistance(int param0, int param1, int param2) {
         int var3 = -60 % ((-25 - param2) / 38);
         int var4 = 0;
         var4 = (-((param0 + 1) * param0) + param1 * (1 + param1)) / (2 * param0);
@@ -243,7 +243,7 @@ final class AsyncUrlDownload implements Runnable {
         return null;
     }
 
-    public static void a(int param0) {
+    public static void clearChatPreviewAndMenuReferences(int param0) {
         field_l = null;
         field_m = null;
         if (param0 == 25910) {

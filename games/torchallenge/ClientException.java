@@ -68,7 +68,7 @@ final class ClientException extends RuntimeException {
             var5 = 0;
           }
           if (5 > ValidatedTextField.field_ib) {
-            PasswordValidator.d((byte) -128);
+            PasswordValidator.interpolateStoryCameraPosition((byte) -128);
           } else {
             var1_int = 4;
           }

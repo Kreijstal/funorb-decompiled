@@ -25,7 +25,7 @@ final class MusicPatchEnvelope {
         return null != AppletAndFullscreenState.field_d ? (java.awt.Canvas) ((Object) AppletAndFullscreenState.field_d) : LabeledWidgetContainer.field_P;
     }
 
-    public static void a(boolean param0) {
+    public static void clearBenefitsAndRegistrationReferences(boolean param0) {
         field_n = null;
         field_e = null;
         field_m = null;

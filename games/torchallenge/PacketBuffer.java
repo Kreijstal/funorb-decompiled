@@ -277,7 +277,7 @@ class PacketBuffer extends IntrusiveNode {
               var11 = ClientTimingAndPacketState.field_b.readOptionalString(-29648475);
               var7 = ClientTimingAndPacketState.field_b.readUnsignedByte(-107);
               if ((1 & var7) != 0) {
-                LinkTextRenderer.a(!param5);
+                LinkTextRenderer.storeReceivedClientSeed(!param5);
               }
               if (!param1) {
                 stackIn_49_0 = ((var7 & 8) != 0);
