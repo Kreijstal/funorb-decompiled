@@ -106,7 +106,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             for (var18 = 0; var18 < 3; var18++) {
               PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + pa.field_b[var15][var18];
             }
-            tm.a(var17, -363953584, EncodedNameLoginCredentials.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
+            MineHintPopup.a(var17, -363953584, EncodedNameLoginCredentials.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
             sl.a(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);
             var15++;
           }

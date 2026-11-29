@@ -58,18 +58,18 @@ abstract class ModalDialog extends DequeWidgetContainer {
         mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
     }
 
-    final static void a(int param0, int param1) {
+    final static void startTrackedMineBeep(int param0, int param1) {
         dk.field_e = dk.field_e + 1;
         if (25 == dk.field_e) {
           dk.field_e = 0;
         }
         gl.field_u[dk.field_e] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[17], 100, EmailLoginCredentials.field_f);
-        TextLineMetrics.a(1963987425, gl.field_u[dk.field_e]);
+        TextLineMetrics.registerSoundEffectStream(1963987425, gl.field_u[dk.field_e]);
         IterableNodeHashTable.field_c[dk.field_e] = param0;
         if (param1 == 136989569) {
           return;
         }
-        ModalDialog.a(25, 120);
+        ModalDialog.startTrackedMineBeep(25, 120);
     }
 
     final void setCenteredSize(int param0, int param1, byte param2) {
@@ -94,7 +94,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return var2;
     }
 
-    final static void a(byte param0) {
+    final static void drawAchievementPopup(byte param0) {
         int var3 = 0;
         int var2 = 0;
         int var4 = 0;
@@ -114,7 +114,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             nj.field_c[var6.field_s].drawQuarterSize(590, var2);
             ce.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2 + ce.field_d.field_I, 1, -1);
             if (param0 >= -79) {
-              ModalDialog.a(37, 30);
+              ModalDialog.startTrackedMineBeep(37, 30);
               return;
             }
             return;
@@ -126,7 +126,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             nj.field_c[var6.field_s].drawQuarterSize(590, var2Lifetime1);
             ce.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2Lifetime1 + ce.field_d.field_I, 1, -1);
             if (param0 >= -79) {
-              ModalDialog.a(37, 30);
+              ModalDialog.startTrackedMineBeep(37, 30);
               return;
             }
             return;
@@ -140,7 +140,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 < -79) {
           return;
         }
-        ModalDialog.a(37, 30);
+        ModalDialog.startTrackedMineBeep(37, 30);
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {

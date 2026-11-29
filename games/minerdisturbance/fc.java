@@ -99,7 +99,7 @@ final class fc extends DualLinkNode {
         if (AwtRasterBuffer.field_e == AccountRequestState.field_h) {
           return ProxySocketConnector.field_m;
         }
-        if (!PcmResampler.field_f.a(0)) {
+        if (!PcmResampler.field_f.isComplete(0)) {
           return ProxySocketConnector.field_m;
         }
         return ViewportSizingController.field_a;

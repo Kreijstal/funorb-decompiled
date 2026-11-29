@@ -53,12 +53,12 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (ProxySocketConnector.field_l == AwtRasterBuffer.field_e) {
           return km.field_b;
         }
-        if (!PcmResampler.field_f.a(0)) {
-          return PcmResampler.field_f.a(false);
+        if (!PcmResampler.field_f.isComplete(0)) {
+          return PcmResampler.field_f.getRequestedEmail(false);
         }
         int var1 = 104 % ((param0 - 25) / 54);
         if (AwtRasterBuffer.field_e == AccountRequestState.field_h) {
-          return PcmResampler.field_f.a(false);
+          return PcmResampler.field_f.getRequestedEmail(false);
         }
         return ViewportSizingController.field_a;
     }
@@ -413,21 +413,21 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (param1 != 98) {
           return;
         }
-        hk.field_e = hk.field_e + 1;
+        WeightedLruCache.field_e = WeightedLruCache.field_e + 1;
         if (DropTargetWidgetContainer.field_K == param0) {
           DropTargetWidgetContainer.field_K = param0;
           if (!fh.field_d &&
-            CipherPacketBuffer.field_w > hk.field_e &&
+            CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e = 0;
             im.field_c = nk.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
           if (fh.field_d) {
-            if (hk.field_e != DropTargetWidgetContainer.field_M) {
+            if (WeightedLruCache.field_e != DropTargetWidgetContainer.field_M) {
               return;
             }
-            hk.field_e = 0;
+            WeightedLruCache.field_e = 0;
             fh.field_d = false;
           }
           return;
@@ -435,13 +435,13 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (fh.field_d) {
           var2 = 0;
           if (-1 == param0) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e = 0;
           } else {
             if (!fh.field_d &&
               var2 == 0) {
-              hk.field_e = 0;
+              WeightedLruCache.field_e = 0;
             } else {
-              hk.field_e = CipherPacketBuffer.field_w;
+              WeightedLruCache.field_e = CipherPacketBuffer.field_w;
             }
           }
           im.field_c = nk.field_w;
@@ -455,29 +455,29 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           DropTargetWidgetContainer.field_K = param0;
           if (!fh.field_d &&
-            CipherPacketBuffer.field_w > hk.field_e &&
+            CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e = 0;
             im.field_c = nk.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
           if (fh.field_d &&
-            hk.field_e == DropTargetWidgetContainer.field_M) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e == DropTargetWidgetContainer.field_M) {
+            WeightedLruCache.field_e = 0;
             fh.field_d = false;
           }
           return;
         }
-        if (hk.field_e < CipherPacketBuffer.field_w) {
+        if (WeightedLruCache.field_e < CipherPacketBuffer.field_w) {
           var2Lifetime1 = 0;
           if (-1 == param0) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e = 0;
           } else {
             if (!fh.field_d &&
               var2Lifetime1 == 0) {
-              hk.field_e = 0;
+              WeightedLruCache.field_e = 0;
             } else {
-              hk.field_e = CipherPacketBuffer.field_w;
+              WeightedLruCache.field_e = CipherPacketBuffer.field_w;
             }
           }
           im.field_c = nk.field_w;
@@ -491,27 +491,27 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           DropTargetWidgetContainer.field_K = param0;
           if (!fh.field_d &&
-            CipherPacketBuffer.field_w > hk.field_e &&
+            CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e = 0;
             im.field_c = nk.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
           if (fh.field_d &&
-            hk.field_e == DropTargetWidgetContainer.field_M) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e == DropTargetWidgetContainer.field_M) {
+            WeightedLruCache.field_e = 0;
             fh.field_d = false;
           }
           return;
         }
-        stackIn_110_0 = (CipherPacketBuffer.field_w + ValidationStatusIcon.field_K <= hk.field_e) ? 0 : 1;
+        stackIn_110_0 = (CipherPacketBuffer.field_w + ValidationStatusIcon.field_K <= WeightedLruCache.field_e) ? 0 : 1;
         var2Lifetime2 = stackIn_110_0;
         if (-1 == param0) {
-          hk.field_e = 0;
+          WeightedLruCache.field_e = 0;
         } else {
           if (!fh.field_d &&
             var2Lifetime2 == 0) {
-            hk.field_e = 0;
+            WeightedLruCache.field_e = 0;
             im.field_c = nk.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
             if (param0 != -1) {
@@ -520,20 +520,20 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             }
             DropTargetWidgetContainer.field_K = param0;
             if (!fh.field_d &&
-              CipherPacketBuffer.field_w > hk.field_e &&
+              CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
               EmailFormatValidator.field_i) {
-              hk.field_e = 0;
+              WeightedLruCache.field_e = 0;
               im.field_c = nk.field_w;
               GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
             }
             if (fh.field_d &&
-              hk.field_e == DropTargetWidgetContainer.field_M) {
-              hk.field_e = 0;
+              WeightedLruCache.field_e == DropTargetWidgetContainer.field_M) {
+              WeightedLruCache.field_e = 0;
               fh.field_d = false;
             }
             return;
           }
-          hk.field_e = CipherPacketBuffer.field_w;
+          WeightedLruCache.field_e = CipherPacketBuffer.field_w;
         }
         im.field_c = nk.field_w;
         GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
@@ -546,19 +546,19 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
         DropTargetWidgetContainer.field_K = param0;
         if (!fh.field_d &&
-          CipherPacketBuffer.field_w > hk.field_e &&
+          CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
           EmailFormatValidator.field_i) {
-          hk.field_e = 0;
+          WeightedLruCache.field_e = 0;
           im.field_c = nk.field_w;
           GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
         }
         if (!fh.field_d) {
           return;
         }
-        if (hk.field_e != DropTargetWidgetContainer.field_M) {
+        if (WeightedLruCache.field_e != DropTargetWidgetContainer.field_M) {
           return;
         }
-        hk.field_e = 0;
+        WeightedLruCache.field_e = 0;
         fh.field_d = false;
         return;
     }

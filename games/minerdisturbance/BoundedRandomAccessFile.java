@@ -84,7 +84,7 @@ final class BoundedRandomAccessFile {
           if (var3 == null) {
             var3 = param1;
           }
-          var4 = (pe) (MineEditorShortcut.field_o.a(-7895, (long)var3.hashCode()));
+          var4 = (pe) (MineEditorShortcut.field_o.findFirstByKey(-7895, (long)var3.hashCode()));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_ob);
             var5 = LoginPanel.a(-95, var8);
@@ -95,7 +95,7 @@ final class BoundedRandomAccessFile {
               stackIn_15_0 = var4;
               return stackIn_15_0;
             }
-            var4 = (pe) (MineEditorShortcut.field_o.c(1));
+            var4 = (pe) (MineEditorShortcut.field_o.findNextByKey(1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

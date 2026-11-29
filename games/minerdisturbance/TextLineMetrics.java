@@ -12,7 +12,7 @@ final class TextLineMetrics {
     static int field_f;
     static int field_a;
 
-    final static sa a(int param0, RawPcmStream param1) {
+    final static sa registerSoundEffectStream(int param0, RawPcmStream param1) {
         sa var2 = null;
         RuntimeException var2_ref = null;
         sa stackIn_3_0 = null;
@@ -43,23 +43,23 @@ final class TextLineMetrics {
         }
     }
 
-    final static void a(byte param0) {
-        tm dupTemp$2 = null;
-        tm dupTemp$3 = null;
-        tm var1 = null;
+    final static void clearMineHintPopups(byte param0) {
+        MineHintPopup dupTemp$2 = null;
+        MineHintPopup dupTemp$3 = null;
+        MineHintPopup var1 = null;
         int var2 = 0;
-        tm var3 = null;
-        tm var4 = null;
+        MineHintPopup var3 = null;
+        MineHintPopup var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        tm var1Lifetime1;
+        MineHintPopup var1Lifetime1;
         var2 = MinerDisturbance.field_ab;
         try {
           if (param0 > -84) {
             field_f = 8;
           }
           while (true) {
-            dupTemp$2 = (tm) (DebouncedFieldValidator.field_b.removeFirst(63854));
+            dupTemp$2 = (MineHintPopup) (DebouncedFieldValidator.field_b.removeFirst(63854));
             var3 = dupTemp$2;
             var1 = var3;
             if (null != dupTemp$2) {
@@ -69,7 +69,7 @@ final class TextLineMetrics {
             break;
           }
           while (true) {
-            dupTemp$3 = (tm) (LoginCredentialKind.field_c.removeFirst(63854));
+            dupTemp$3 = (MineHintPopup) (LoginCredentialKind.field_c.removeFirst(63854));
             var4 = dupTemp$3;
             var1Lifetime1 = var4;
             if (null == dupTemp$3) {
@@ -93,7 +93,7 @@ final class TextLineMetrics {
     final int getRightX(int param0) {
         int stackIn_6_0 = 0;
         if (param0 != -23719) {
-          TextLineMetrics.a((byte) -12);
+          TextLineMetrics.clearMineHintPopups((byte) -12);
         }
         if (this.field_d != null &&
           this.field_d.length != 0) {

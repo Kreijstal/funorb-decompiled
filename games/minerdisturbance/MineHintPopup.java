@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tm extends IntrusiveNode {
+final class MineHintPopup extends IntrusiveNode {
     private int field_F;
     private int field_y;
     private int field_n;
@@ -26,7 +26,7 @@ final class tm extends IntrusiveNode {
     private boolean field_B;
     private float field_x;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         try {
           field_u = (byte[][]) null;
           if (param0 >= -60) {
@@ -37,7 +37,7 @@ final class tm extends IntrusiveNode {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean hasFinishedEntering(int param0) {
         RuntimeException var2 = null;
         boolean stackIn_7_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -54,7 +54,7 @@ final class tm extends IntrusiveNode {
         }
     }
 
-    final void a(boolean param0) {
+    final void captureCameraOffsets(boolean param0) {
         try {
           this.field_p = ClientException.field_d;
           this.field_E = ToggleEndGameScreenAction.field_c;
@@ -305,7 +305,7 @@ final class tm extends IntrusiveNode {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean shouldRemovePopup(int param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -336,7 +336,7 @@ final class tm extends IntrusiveNode {
         }
     }
 
-    final void a(boolean param0, byte param1) {
+    final void advancePopupAnimation(boolean param0, byte param1) {
         RuntimeException decompiledCaughtException = null;
         float var3_float = 0.0f;
         RuntimeException var3 = null;
@@ -349,7 +349,7 @@ final class tm extends IntrusiveNode {
           this.field_x = this.field_x + 0.019999999552965164f;
           this.field_G = this.field_G + this.field_F;
           if (param1 < 21) {
-            tm.a((pb) null, 112, (int[]) null, (int[]) null, true, false, true);
+            MineHintPopup.a((pb) null, 112, (int[]) null, (int[]) null, true, false, true);
           }
           this.field_q = this.field_q - 1;
           if (1.0f < this.field_x) {
@@ -375,7 +375,7 @@ final class tm extends IntrusiveNode {
         }
     }
 
-    final void b(byte param0) {
+    final void drawPopup(byte param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int stackIn_29_0 = 0;
@@ -666,7 +666,7 @@ final class tm extends IntrusiveNode {
         }
     }
 
-    tm(int param0, int param1, int param2, boolean param3) {
+    MineHintPopup(int param0, int param1, int param2, boolean param3) {
         int stackIn_37_0 = 0;
         int stackIn_37_1 = 0;
         RuntimeException decompiledCaughtException = null;

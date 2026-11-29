@@ -881,7 +881,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var9Lifetime1;
         var10 = MinerDisturbance.field_ab;
         try {
-          var7_int = th.a((byte) 24, param3);
+          var7_int = MineHintHistory.roundUpToMultipleOfEight((byte) 24, param3);
           if (null == ae.field_d) {
             ae.field_d = new java.security.SecureRandom();
           }

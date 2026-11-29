@@ -102,7 +102,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(11, EncodedNameLoginCredentials.field_i, -56);
                 var5.addActionButton(17, o.field_b, -117);
               } else {
-                var5.addActionButton(-1, hk.field_d, param1 ^ -107);
+                var5.addActionButton(-1, WeightedLruCache.field_d, param1 ^ -107);
               }
             } else {
               var5.addListenerButton(StrongCacheValueEntry.field_A, 82, (WidgetEventListener) (this));

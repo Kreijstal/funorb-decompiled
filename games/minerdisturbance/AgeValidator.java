@@ -75,8 +75,8 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var1_int = 17 / ((param0 - 60) / 57);
           for (var2 = 0; var2 < 35; var2++) {
-            if (th.field_b[var2][cm.field_o] &&
-              !d.a(var2, cm.field_o, (byte) 68)) {
+            if (MineHintHistory.field_b[var2][cm.field_o] &&
+              !d.hasSeenMineHint(var2, cm.field_o, (byte) 68)) {
               return false;
             }
           }

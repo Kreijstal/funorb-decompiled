@@ -62,7 +62,7 @@ final class nd {
           if (param0 != 1) {
             field_a = (String) null;
           }
-          var3 = (pe) (ae.field_a.a(-7895, (long)var2.hashCode()));
+          var3 = (pe) (ae.field_a.findFirstByKey(-7895, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = LoginPanel.a(-95, var7);
@@ -70,7 +70,7 @@ final class nd {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (pe) (ae.field_a.c(1));
+            var3 = (pe) (ae.field_a.findNextByKey(1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

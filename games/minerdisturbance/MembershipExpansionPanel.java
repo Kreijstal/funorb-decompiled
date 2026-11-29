@@ -418,7 +418,7 @@ final class MembershipExpansionPanel {
     }
 
     final static void a(byte param0) {
-        PlaceMythEditorTool.field_c = new th();
+        PlaceMythEditorTool.field_c = new MineHintHistory();
         if (param0 < 22) {
           MembershipExpansionPanel.a((byte) 62);
         }

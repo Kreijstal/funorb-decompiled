@@ -10,7 +10,7 @@ final class MineHintAndSpriteState {
     final static void queueMineHintIfEligible(boolean param0, int param1, int param2, int param3) {
         int var5;
         var5 = MinerDisturbance.field_ab;
-        if (!th.field_b[param1][cm.field_o]) {
+        if (!MineHintHistory.field_b[param1][cm.field_o]) {
           return;
         }
         if (!param0) {
@@ -19,7 +19,7 @@ final class MineHintAndSpriteState {
         if (!ValidatedTextField.field_X[param1] &&
           ValidatedTextField.field_V &&
           sc.field_b &&
-          !d.a(param1, cm.field_o, (byte) 68)) {
+          !d.hasSeenMineHint(param1, cm.field_o, (byte) 68)) {
           boolean decompiledFrameRemainder0 = true;
           if (0 <= param3 &&
             param2 >= 0 &&
@@ -40,14 +40,14 @@ final class MineHintAndSpriteState {
             if (DebouncedFieldValidator.field_b.isEmpty((byte) 119) &&
               CacheValueEntry.g(0) &&
               ja.field_u > 150) {
-              DebouncedFieldValidator.field_b.addLast((byte) -93, new tm(param1, param3, param2, false));
+              DebouncedFieldValidator.field_b.addLast((byte) -93, new MineHintPopup(param1, param3, param2, false));
               ra.a(param1, (byte) -59);
               ja.field_u = 0;
             } else {
               ValidatedTextField.field_X[param1] = false;
             }
           } else {
-            LoginCredentialKind.field_c.addLast((byte) -93, new tm(param1, param3, param2, true));
+            LoginCredentialKind.field_c.addLast((byte) -93, new MineHintPopup(param1, param3, param2, true));
             ra.a(param1, (byte) -59);
           }
         }

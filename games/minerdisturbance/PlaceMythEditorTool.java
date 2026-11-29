@@ -8,13 +8,13 @@ final class PlaceMythEditorTool implements MineEditorAction {
     static int field_b;
     static String field_d;
     static Sprite[] field_e;
-    static th field_c;
+    static MineHintHistory field_c;
 
     public static void clearStaticReferences(int param0) {
         field_e = null;
         field_c = null;
         if (param0 != 2) {
-          field_c = (th) null;
+          field_c = (MineHintHistory) null;
         }
         field_d = null;
     }
@@ -229,7 +229,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
 
     public final void activateEditorAction(boolean param0) {
         PlaceGoldOreEditorTool.field_a = 4;
-        om.field_g = 9;
+        SecondaryNodeHashTable.field_g = 9;
         if (param0) {
           ResourceArchive var3 = (ResourceArchive) null;
           PlaceMythEditorTool.a(106, 69, (ResourceArchive) null, 17, (ResourceArchive) null);

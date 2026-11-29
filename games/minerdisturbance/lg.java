@@ -1685,7 +1685,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipGreaseProofSuit");
                 if (var2 != null) {
-                  th.field_a = FullscreenStatusDialog.a(var2, -120);
+                  MineHintHistory.field_a = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipIceBomb");
                 if (var2 != null) {
@@ -1697,7 +1697,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipCrampons");
                 if (null != var2) {
-                  om.field_d = FullscreenStatusDialog.a(var2, 33);
+                  SecondaryNodeHashTable.field_d = FullscreenStatusDialog.a(var2, 33);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipJetpack");
                 if (var2 != null) {

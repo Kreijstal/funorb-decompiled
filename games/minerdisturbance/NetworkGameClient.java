@@ -285,9 +285,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (hj.field_o == null) {
             hj.field_o = IntHashTable.a(param1 - 17950);
-            tm.field_I = ModalDialogHost.f((byte) -67);
+            MineHintPopup.field_I = ModalDialogHost.f((byte) -67);
           }
-          fi.a((byte) 104, StrongCacheValueEntry.field_C, hj.field_o, tm.field_I);
+          fi.a((byte) 104, StrongCacheValueEntry.field_C, hj.field_o, MineHintPopup.field_I);
           pb.field_r = null;
           hj.field_i = null;
           StrongCacheValueEntry.field_C = null;
@@ -590,7 +590,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
             var10 = CenterCameraOnMinerAction.a(103);
             if (var10 != null) {
-              SingleChildWidgetContainer.a((byte) 17, var10.booleanValue());
+              SingleChildWidgetContainer.completePendingEmailAvailabilityQuery((byte) 17, var10.booleanValue());
             }
           }
           if (var4 == 2) {

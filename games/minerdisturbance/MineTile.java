@@ -379,7 +379,7 @@ final class MineTile {
         int var2 = (int)(Math.random() * 19.0) + param0 + 2;
         field_I[var1][var2].field_a = false;
         field_I[var1][var2].field_b = false;
-        SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 95)] = new MineEntity(var1, var2, 10);
+        SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 95)] = new MineEntity(var1, var2, 10);
     }
 
     private final static void spreadTileIllumination(int param0, int param1, MineTile param2) {
@@ -881,7 +881,7 @@ final class MineTile {
         MineTile.drawWormLayers(param0, param1, true);
         nd.field_d.a((byte) -19);
         MineTile.drawTileLighting(param0, param1);
-        MineTile.a(param0, param1, var3);
+        MineTile.drawMinerLightingAndForeground(param0, param1, var3);
     }
 
     private final static boolean hasRecentFluidAtTileOffset(int param0, int param1, int param2, int param3) {
@@ -896,7 +896,7 @@ final class MineTile {
           param2.field_r = param2.field_r - 1;
           if (param2.field_r == 999) {
             ne.playMineSound(20, -101);
-            SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 96)] = new MineEntity(param0, param1, 8);
+            SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 96)] = new MineEntity(param0, param1, 8);
             lj.field_r = lj.field_r + 10;
             ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 10;
           }
@@ -1662,7 +1662,7 @@ final class MineTile {
         return field_O.getLavaLevelAtSubtile((byte) -114, (param1 << 2) + param3, (param0 << 2) + param2);
     }
 
-    private final static void a(int param0, int param1, Sprite param2) {
+    private final static void drawMinerLightingAndForeground(int param0, int param1, Sprite param2) {
         int stackIn_3_0 = 0;
         int stackIn_9_0 = 0;
         int var3;
@@ -2054,7 +2054,7 @@ final class MineTile {
             } else {
               field_u = field_N[cm.field_o];
               if (BufferedRandomAccessFile.field_h < 2000) {
-                fn.a(31, 224, 3);
+                fn.unlockMineAchievement(31, 224, 3);
               }
             }
           }
@@ -2066,9 +2066,9 @@ final class MineTile {
         if (ProgressMessageDialog.field_sb > 0 &&
           field_u == field_N[cm.field_o] &&
           ValidatedTextField.field_V) {
-          fn.a(10, 245, 3);
+          fn.unlockMineAchievement(10, 245, 3);
           if (a.field_c == 0) {
-            fn.a(30, 225, 3);
+            fn.unlockMineAchievement(30, 225, 3);
           }
         }
         var1 = field_t;
@@ -2080,7 +2080,7 @@ final class MineTile {
           d.field_b &&
           ValidatedTextField.field_V) {
           if (field_u > 1) {
-            MineTile.c(var1);
+            MineTile.spawnCreaturesForDepthBand(var1);
             MineTile.a(var1);
           }
           if (field_u > 10) {
@@ -2216,7 +2216,7 @@ final class MineTile {
         }
     }
 
-    private final static void f(int param0, int param1) {
+    private final static void spreadFreeziumChill(int param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         for (var2 = param0; var2 <= param1; var2++) {
@@ -2875,7 +2875,7 @@ final class MineTile {
             for (var6Lifetime1 = field_f; var6Lifetime1 < field_f + var4Lifetime1; var6Lifetime1++) {
               if (var5Lifetime1 == NanoFrameTimer.field_k &&
                 var6Lifetime1 == hf.field_t) {
-                fn.a(22, 233, 3);
+                fn.unlockMineAchievement(22, 233, 3);
               }
             }
           }
@@ -2890,7 +2890,7 @@ final class MineTile {
                   field_I[var3_intLifetime2][var2Lifetime2].field_S = false;
                 }
                 if (field_I[var3_intLifetime2][var2Lifetime2].field_U >= 0) {
-                  SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 63)] = new MineEntity(var3_intLifetime2, var2Lifetime2, field_I[var3_intLifetime2][var2Lifetime2].field_U);
+                  SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 63)] = new MineEntity(var3_intLifetime2, var2Lifetime2, field_I[var3_intLifetime2][var2Lifetime2].field_U);
                   field_I[var3_intLifetime2][var2Lifetime2].field_U = -1;
                 }
               }
@@ -3043,7 +3043,7 @@ final class MineTile {
           }
         }
         MineTile.relocateTrappedWaterToOpenTiles(var0Lifetime1, var1Lifetime1);
-        MineTile.f(var0Lifetime1, var1Lifetime1);
+        MineTile.spreadFreeziumChill(var0Lifetime1, var1Lifetime1);
         for (var2Lifetime3 = var0Lifetime1; var2Lifetime3 <= var1Lifetime1; var2Lifetime3++) {
           if (var2Lifetime3 < hf.field_t + 16) {
             for (var3_intLifetime3 = 1; var3_intLifetime3 <= 30; var3_intLifetime3++) {
@@ -3118,7 +3118,7 @@ final class MineTile {
         }
     }
 
-    private final static void c(int param0) {
+    private final static void spawnCreaturesForDepthBand(int param0) {
         int var1;
         int var2;
         MineDepthProfile var3;
@@ -3144,12 +3144,12 @@ final class MineTile {
           var4 = 19;
           field_O.fillTileWithWater(var1, 4, var2);
         }
-        SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 64)] = new MineEntity(var1, var2, var4);
-        SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 62)] = new MineEntity(var1, var2, (int)(12.0 + Math.random() * 3.0));
+        SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 64)] = new MineEntity(var1, var2, var4);
+        SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 62)] = new MineEntity(var1, var2, (int)(12.0 + Math.random() * 3.0));
         if (var3.field_g) {
           var1Lifetime1 = (int)(Math.random() * 27.0) + 2;
           var2Lifetime1 = (int)(Math.random() * 19.0) + param0 + 2;
-          var5 = jf.findFreeMineEntitySlot((byte) 107);
+          var5 = EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 107);
           if (SocketArchiveNetworkClient.field_p[var5] == null) {
             SocketArchiveNetworkClient.field_p[var5] = new MineEntity(var1Lifetime1, var2Lifetime1, 21);
           }

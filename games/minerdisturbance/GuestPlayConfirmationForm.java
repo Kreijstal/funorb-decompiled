@@ -62,7 +62,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_I = new InteractiveWidget(u.field_a, (WidgetEventListener) null);
-        this.field_L = new InteractiveWidget(hk.field_c, (WidgetEventListener) null);
+        this.field_L = new InteractiveWidget(WeightedLruCache.field_c, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(hj.field_a, (WidgetEventListener) null);
         wi var1 = new wi();
         this.field_I.field_A = (WidgetRenderer) ((Object) var1);
@@ -290,8 +290,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             MouseWheelInput.field_g = new String[var4];
             ArrayBlockSupport.copyObjectRange(WidgetStyleProperties.field_J, 0, MouseWheelInput.field_g, 0, var4);
-            om.field_f = new String[-1 + (-var4 + var3_int)];
-            ArrayBlockSupport.copyObjectRange(WidgetStyleProperties.field_J, 1 + var4, om.field_f, 0, var3_int - var4 - 1);
+            SecondaryNodeHashTable.field_f = new String[-1 + (-var4 + var3_int)];
+            ArrayBlockSupport.copyObjectRange(WidgetStyleProperties.field_J, 1 + var4, SecondaryNodeHashTable.field_f, 0, var3_int - var4 - 1);
             var4 = -1;
             var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, oa.substituteIndexedPlaceholders((byte) -127, ff.field_e, new String[]{"<br><%0><br>"}));
             for (var5 = 0; var3_int > var5; var5++) {
@@ -314,8 +314,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               stackIn_23_0 = ce.field_c.length;
             }
             var5 = stackIn_23_0;
-            if (om.field_f.length >= AccountRegistrationPanel.field_N.length) {
-              stackIn_26_0 = om.field_f.length;
+            if (SecondaryNodeHashTable.field_f.length >= AccountRegistrationPanel.field_N.length) {
+              stackIn_26_0 = SecondaryNodeHashTable.field_f.length;
             } else {
               stackIn_26_0 = AccountRegistrationPanel.field_N.length;
             }
@@ -383,7 +383,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = om.field_f;
+            var4_ref_String__Lifetime1 = SecondaryNodeHashTable.field_f;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var13 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = PlaceBouldersEditorTool.a(var13, false, -15388);
@@ -515,7 +515,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i = new String[35][][];
         GameAppletShell.field_g[7] = ck.field_c[0];
         GameAppletShell.field_g[9] = ck.field_c[2];
-        GameAppletShell.field_g[11] = jf.field_e;
+        GameAppletShell.field_g[11] = EmailAvailabilityQuery.field_e;
         GameAppletShell.field_g[12] = AlternateEncodedNameLoginCredentials.field_p + ":";
         PasswordValidator.field_i[11] = AwtRasterBuffer.field_h;
         PasswordValidator.field_i[10] = pb.field_R;

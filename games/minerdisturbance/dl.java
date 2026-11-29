@@ -151,14 +151,14 @@ final class dl {
             PlaceIceEditorTool.field_a.field_e >= 0) {
             var3 = ResizableModalDialog.field_P[PlaceIceEditorTool.field_a.field_e];
             if (var3 == 2) {
-              om.a(-22126);
+              SecondaryNodeHashTable.a(-22126);
             } else if (var3 == 5) {
-              om.a(-22126);
+              SecondaryNodeHashTable.a(-22126);
             }
           } else {
             if (var2 != 0 &&
               2 != ti.field_M) {
-              om.a(-22126);
+              SecondaryNodeHashTable.a(-22126);
             }
           }
           if (var3 == 0 &&

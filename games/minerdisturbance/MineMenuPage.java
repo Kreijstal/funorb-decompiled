@@ -149,18 +149,18 @@ final class MineMenuPage {
                                       if (var5 == 16) {
                                         if (this.field_o.isActivationRequested((byte) 112)) {
                                           ge.field_c = true;
-                                          jf.field_b = this.field_n;
+                                          EmailAvailabilityQuery.field_b = this.field_n;
                                           if (8 == this.field_n) {
-                                            tm.field_v = 3;
+                                            MineHintPopup.field_v = 3;
                                           } else {
                                             if (this.field_n == 6 &&
                                               ig.a(-20144)) {
-                                              tm.field_v = 5;
+                                              MineHintPopup.field_v = 5;
                                             } else {
                                               if (9 == this.field_n) {
-                                                tm.field_v = 9;
+                                                MineHintPopup.field_v = 9;
                                               } else {
-                                                tm.field_v = 2;
+                                                MineHintPopup.field_v = 2;
                                               }
                                             }
                                           }
@@ -281,7 +281,7 @@ final class MineMenuPage {
                                                   }
                                                   if (decompiledFrameRemainder0) {
                                                     if (nd.a(ah.field_f, param0 ^ 469) ||
-                                                      ne.a((byte) 10, 27)) {
+                                                      ne.isMineAchievementUnlocked((byte) 10, 27)) {
                                                       cm.field_n = cm.field_n + 1;
                                                     }
                                                     if (!d.field_c) {
@@ -414,7 +414,7 @@ final class MineMenuPage {
               if (this.field_o.isActivationRequested((byte) 16)) {
                 d.field_c = true;
                 if (sc.field_b) {
-                  TextLineMetrics.a((byte) -125);
+                  TextLineMetrics.clearMineHintPopups((byte) -125);
                 }
                 stackIn_87_0 = !(sc.field_b);
                 sc.field_b = stackIn_87_0;

@@ -321,8 +321,8 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void a(byte param0, boolean param1) {
-        PcmResampler.field_f.a(false, param1);
+    final static void completePendingEmailAvailabilityQuery(byte param0, boolean param1) {
+        PcmResampler.field_f.setAvailabilityResult(false, param1);
         int var2 = -20 / ((param0 + 33) / 35);
     }
 

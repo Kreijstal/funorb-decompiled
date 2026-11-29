@@ -100,7 +100,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_12_0 = 0;
-        om stackIn_47_0 = null;
+        SecondaryNodeHashTable stackIn_47_0 = null;
         long stackIn_47_1 = 0L;
         boolean stackIn_48_2 = false;
         pe stackIn_63_0 = null;
@@ -129,7 +129,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           var2 = var1.readUnsignedByte((byte) -54);
           if (var2 == 0) {
             if (MineEditorShortcut.field_o == null) {
-              MineEditorShortcut.field_o = new om(128);
+              MineEditorShortcut.field_o = new SecondaryNodeHashTable(128);
               wd.field_c = 0;
             }
             stackIn_12_0 = (var1.readUnsignedByte((byte) -54) != 1) ? 0 : 1;
@@ -147,16 +147,16 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             if (var5_ref == null) {
               var5_ref = BoundedRandomAccessFile.a((byte) 126, var6_ref);
               if (null != var5_ref) {
-                MineEditorShortcut.field_o.a((long)var7_ref.hashCode(), true, var5_ref);
+                MineEditorShortcut.field_o.put((long)var7_ref.hashCode(), true, var5_ref);
               }
             }
             if (null == var5_ref) {
               var5_ref = new pe();
-              MineEditorShortcut.field_o.a((long)var7_ref.hashCode(), true, var5_ref);
+              MineEditorShortcut.field_o.put((long)var7_ref.hashCode(), true, var5_ref);
               fieldTemp$1 = wd.field_c;
               wd.field_c = wd.field_c + 1;
               var5_ref.field_tb = fieldTemp$1;
-              om.field_c.addLast((byte) -93, var5_ref);
+              SecondaryNodeHashTable.field_c.addLast((byte) -93, var5_ref);
             }
             var5_ref.field_ob = var4_ref_String;
             return;
@@ -190,7 +190,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             return;
           }
           if (ae.field_a == null) {
-            ae.field_a = new om(128);
+            ae.field_a = new SecondaryNodeHashTable(128);
             FullscreenNoticeType.field_c = 0;
           }
           var3Lifetime1 = var1.readString(false);
@@ -203,7 +203,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (var6 == null) {
             var6 = nd.a(1, var5);
             if (null != var6) {
-              ae.field_a.a((long)LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
+              ae.field_a.put((long)LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
             }
           }
           if (var6 == null) {
@@ -211,7 +211,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             stackIn_47_0 = ae.field_a;
             stackIn_47_1 = (long)LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode();
             stackIn_48_2 = !(param0);
-            ((om) (Object) stackIn_47_0).a(stackIn_47_1, stackIn_48_2, var6);
+            ((SecondaryNodeHashTable) (Object) stackIn_47_0).put(stackIn_47_1, stackIn_48_2, var6);
             fieldTemp$0 = FullscreenNoticeType.field_c;
             FullscreenNoticeType.field_c = FullscreenNoticeType.field_c + 1;
             var6.field_tb = fieldTemp$0;

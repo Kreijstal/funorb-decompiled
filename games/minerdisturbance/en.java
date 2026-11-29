@@ -5,19 +5,19 @@ final class en {
     static String[] field_a;
     static int[] field_b;
 
-    final static byte[] a(byte param0) {
+    final static byte[] encodeMineHintHistory(byte param0) {
         CipherPacketBuffer var1 = null;
         CipherPacketBuffer var1Lifetime1;
         if (param0 == -92) {
           var1 = new CipherPacketBuffer(10);
           var1.writeByte(2, 25564);
-          GrowableIntArray.field_j.b(param0 + 27529, var1);
+          GrowableIntArray.field_j.writeHintFlags(param0 + 27529, var1);
           return var1.payload;
         }
         field_a = (String[]) null;
         var1Lifetime1 = new CipherPacketBuffer(10);
         var1Lifetime1.writeByte(2, 25564);
-        GrowableIntArray.field_j.b(param0 + 27529, var1Lifetime1);
+        GrowableIntArray.field_j.writeHintFlags(param0 + 27529, var1Lifetime1);
         return var1Lifetime1.payload;
     }
 
@@ -59,7 +59,7 @@ final class en {
         field_a = null;
         field_b = null;
         if (param0 != 10) {
-          en.a((byte) -13);
+          en.encodeMineHintHistory((byte) -13);
         }
     }
 

@@ -11,15 +11,15 @@ final class jn extends IntrusiveNode {
     static String[][] field_t;
 
     final static void a(int param0) {
-        PlaceMythEditorTool.field_c = new th();
+        PlaceMythEditorTool.field_c = new MineHintHistory();
         if (null == GrowableIntArray.field_j) {
           return;
         }
-        GrowableIntArray.field_j = new th();
+        GrowableIntArray.field_j = new MineHintHistory();
         if (param0 != 0) {
           field_p = (String) null;
         }
-        ck.a(-30833);
+        ck.saveMineHintHistory(-30833);
     }
 
     final static void a(byte param0) {

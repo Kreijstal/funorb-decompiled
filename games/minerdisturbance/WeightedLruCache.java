@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk {
+final class WeightedLruCache {
     private int field_f;
     static LoginCredentialKind field_i;
     private int field_b;
@@ -35,60 +35,60 @@ final class hk {
         field_i = null;
     }
 
-    final static int[] b(int param0) {
+    final static int[] createAchievementBitTable(int param0) {
         if (param0 != 0) {
           return (int[]) null;
         }
         return new int[8];
     }
 
-    final static boolean a(int param0) {
+    final static boolean acknowledgeActiveMineHint(int param0) {
         Object var1;
         int var2;
-        tm var3;
-        tm var4;
-        tm var5;
+        MineHintPopup var3;
+        MineHintPopup var4;
+        MineHintPopup var5;
         if (param0 != 27) {
           return true;
         }
         var1 = null;
         var2 = 0;
         if (!LoginCredentialKind.field_c.isEmpty((byte) 123)) {
-          var3 = (tm) (LoginCredentialKind.field_c.beginForward(81));
-          if (var3.a(param0 ^ 19)) {
+          var3 = (MineHintPopup) (LoginCredentialKind.field_c.beginForward(81));
+          if (var3.hasFinishedEntering(param0 ^ 19)) {
             LoginCredentialKind.field_c.removeFirst(63854);
-            MusicPatch.a(-8, cm.field_o, var3.field_s);
+            MusicPatch.recordMineHintAcknowledgement(-8, cm.field_o, var3.field_s);
             var2 = 1;
           }
-          var5 = (tm) (LoginCredentialKind.field_c.beginForward(param0 + 92));
+          var5 = (MineHintPopup) (LoginCredentialKind.field_c.beginForward(param0 + 92));
           if (var5 != null &&
             var2 != 0) {
-            var5.a(false);
+            var5.captureCameraOffsets(false);
           }
           if (!DialogMessagePane.a((byte) 95)) {
-            return ak.a(-92);
+            return ak.hasPendingRequiredMineHint(-92);
           }
-          fn.a(27, 228, 3);
-          return ak.a(-92);
+          fn.unlockMineAchievement(27, 228, 3);
+          return ak.hasPendingRequiredMineHint(-92);
         }
         if (!DebouncedFieldValidator.field_b.isEmpty((byte) 123)) {
-          var4 = (tm) (DebouncedFieldValidator.field_b.beginForward(120));
-          if (var4.a(param0 - 19)) {
+          var4 = (MineHintPopup) (DebouncedFieldValidator.field_b.beginForward(120));
+          if (var4.hasFinishedEntering(param0 - 19)) {
             DebouncedFieldValidator.field_b.removeFirst(63854);
             var2 = 1;
-            MusicPatch.a(109, cm.field_o, var4.field_s);
+            MusicPatch.recordMineHintAcknowledgement(109, cm.field_o, var4.field_s);
           }
-          var1 = (tm) (DebouncedFieldValidator.field_b.beginForward(96));
+          var1 = (MineHintPopup) (DebouncedFieldValidator.field_b.beginForward(96));
         }
         if (var1 != null &&
           var2 != 0) {
-          ((tm) (var1)).a(false);
+          ((MineHintPopup) (var1)).captureCameraOffsets(false);
         }
         if (!DialogMessagePane.a((byte) 95)) {
-          return ak.a(-92);
+          return ak.hasPendingRequiredMineHint(-92);
         }
-        fn.a(27, 228, 3);
-        return ak.a(-92);
+        fn.unlockMineAchievement(27, 228, 3);
+        return ak.hasPendingRequiredMineHint(-92);
     }
 
     final static void a(byte param0) {
@@ -181,7 +181,7 @@ final class hk {
           this.evictCacheEntry(param0 + 4846, var5);
           return;
         }
-        hk.b(34);
+        WeightedLruCache.createAchievementBitTable(34);
         var5Lifetime1 = (CacheValueEntry) (this.field_g.get(param0 + 4856, param1));
         this.evictCacheEntry(param0 + 4846, var5Lifetime1);
     }
@@ -195,7 +195,7 @@ final class hk {
         de.field_a.replaceContent((byte) -116, (UiWidget) (new GuestPlayConfirmationForm()));
     }
 
-    private hk() throws Throwable {
+    private WeightedLruCache() throws Throwable {
         throw new Error();
     }
 

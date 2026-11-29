@@ -7,7 +7,7 @@ final class MineEditorShortcut extends IntrusiveNode {
     static int field_s;
     MineEditorAction field_u;
     static int field_t;
-    static om field_o;
+    static SecondaryNodeHashTable field_o;
     static String field_r;
     int field_q;
     static String field_p;

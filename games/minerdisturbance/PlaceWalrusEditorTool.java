@@ -28,7 +28,7 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
         if (param0) {
           return;
         }
-        om.field_g = 19;
+        SecondaryNodeHashTable.field_g = 19;
         PlaceGoldOreEditorTool.field_a = 4;
     }
 

@@ -8,37 +8,37 @@ final class d {
     static boolean field_c;
     static String field_a;
 
-    final static boolean a(int param0, int param1, byte param2) {
+    final static boolean hasSeenMineHint(int param0, int param1, byte param2) {
         if (param2 != 68) {
-          d.a(9, -76, (byte) 7);
+          d.hasSeenMineHint(9, -76, (byte) 7);
           if (null == GrowableIntArray.field_j) {
             if (null != GrowableIntArray.field_j) {
               return false;
             }
-            if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
+            if (PlaceMythEditorTool.field_c.hasSeenHint(param0, param1, (byte) -120)) {
               return true;
             }
             return false;
           }
-          if (GrowableIntArray.field_j.a(param0, param1, (byte) -66)) {
+          if (GrowableIntArray.field_j.hasSeenHint(param0, param1, (byte) -66)) {
             return true;
           }
           if (null != GrowableIntArray.field_j) {
             return false;
           }
-          if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
+          if (PlaceMythEditorTool.field_c.hasSeenHint(param0, param1, (byte) -120)) {
             return true;
           }
           return false;
         }
         if (null != GrowableIntArray.field_j) {
-          if (GrowableIntArray.field_j.a(param0, param1, (byte) -66)) {
+          if (GrowableIntArray.field_j.hasSeenHint(param0, param1, (byte) -66)) {
             return true;
           }
           if (null != GrowableIntArray.field_j) {
             return false;
           }
-          if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
+          if (PlaceMythEditorTool.field_c.hasSeenHint(param0, param1, (byte) -120)) {
             return true;
           }
           return false;
@@ -46,7 +46,7 @@ final class d {
         if (null != GrowableIntArray.field_j) {
           return false;
         }
-        if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
+        if (PlaceMythEditorTool.field_c.hasSeenHint(param0, param1, (byte) -120)) {
           return true;
         }
         return false;
@@ -90,7 +90,7 @@ final class d {
         field_a = null;
         field_d = null;
         if (param0 != 109) {
-          d.a(-41, -22, (byte) -35);
+          d.hasSeenMineHint(-41, -22, (byte) -35);
         }
     }
 

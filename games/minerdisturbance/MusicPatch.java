@@ -119,17 +119,17 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void recordMineHintAcknowledgement(int param0, int param1, int param2) {
         int var3;
         var3 = 88 / ((param0 - 55) / 51);
         if (!kj.a(false) &&
           null != GrowableIntArray.field_j) {
-          if (!GrowableIntArray.field_j.a(param2, param1, (byte) 113)) {
-            GrowableIntArray.field_j.a(param2, param1, -117);
-            ck.a(-30833);
+          if (!GrowableIntArray.field_j.hasSeenHint(param2, param1, (byte) 113)) {
+            GrowableIntArray.field_j.markHintSeen(param2, param1, -117);
+            ck.saveMineHintHistory(-30833);
           }
         } else {
-          PlaceMythEditorTool.field_c.a(param2, param1, -123);
+          PlaceMythEditorTool.field_c.markHintSeen(param2, param1, -123);
         }
     }
 

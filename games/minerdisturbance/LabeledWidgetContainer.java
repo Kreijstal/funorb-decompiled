@@ -61,15 +61,15 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             var4 = 0;
             scanLoop1: while (true) {
               if (var4 < 2) {
-                if (th.field_b[var2][var4]) {
-                  if (d.a(var2, var4, (byte) 68)) {
+                if (MineHintHistory.field_b[var2][var4]) {
+                  if (d.hasSeenMineHint(var2, var4, (byte) 68)) {
                     var3 = 1;
                     break scanLoop1;
                   }
                   if (CrossfadingMidiPcmStream.field_s[var2]) {
                     for (var5 = 0; var5 < 2; var5++) {
                       if (~var5 != ~var4 &&
-                        d.a(var2, var5, (byte) 68)) {
+                        d.hasSeenMineHint(var2, var5, (byte) 68)) {
                         var3 = 1;
                         break;
                       }

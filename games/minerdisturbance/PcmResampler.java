@@ -3,7 +3,7 @@
  */
 final class PcmResampler {
     static String field_c;
-    static jf field_f;
+    static EmailAvailabilityQuery field_f;
     static boolean field_e;
     static Sprite[] field_g;
     private int field_h;

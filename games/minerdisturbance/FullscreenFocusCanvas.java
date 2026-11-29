@@ -29,10 +29,10 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static jf a(String param0, byte param1) {
+    final static EmailAvailabilityQuery a(String param0, byte param1) {
         RuntimeException var2 = null;
         String var3 = null;
-        jf stackIn_6_0 = null;
+        EmailAvailabilityQuery stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -42,9 +42,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             var3 = (String) null;
             FullscreenFocusCanvas.a((String) null, (byte) 111);
           }
-          if (PcmResampler.field_f.a(0) &&
-            !param0.equals(PcmResampler.field_f.a(false))) {
-            PcmResampler.field_f = DualLinkNode.a(-10218, param0);
+          if (PcmResampler.field_f.isComplete(0) &&
+            !param0.equals(PcmResampler.field_f.getRequestedEmail(false))) {
+            PcmResampler.field_f = DualLinkNode.createEmailAvailabilityQuery(-10218, param0);
           }
           stackIn_6_0 = PcmResampler.field_f;
           return stackIn_6_0;

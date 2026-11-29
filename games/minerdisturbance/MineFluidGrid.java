@@ -270,7 +270,7 @@ final class MineFluidGrid {
                         lj.field_r = lj.field_r + 25;
                         if ((var8 & 3) == 1 &&
                           (3 & var6) == 1) {
-                          var17 = jf.findFreeMineEntitySlot((byte) 100);
+                          var17 = EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 100);
                           SocketArchiveNetworkClient.field_p[var17] = new MineEntity(var14Lifetime1 / 4, var15 / 4, 16);
                           SocketArchiveNetworkClient.field_p[var17].field_g = 0;
                           SocketArchiveNetworkClient.field_p[var17].field_b = 250;
@@ -1254,7 +1254,7 @@ final class MineFluidGrid {
                       if (!MouseWheelInput.field_b &&
                         this.field_m[var13]) {
                         this.clearGasAndTrailInTile(var12 >> 2, -4, var9Lifetime1 >> 2);
-                        SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 56)] = new MineEntity(var12 >> 2, var9Lifetime1 >> 2, 16);
+                        SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 56)] = new MineEntity(var12 >> 2, var9Lifetime1 >> 2, 16);
                       }
                       stackIn_88_0 = ((15 & (this.field_n >> 2) + var13) != 0) ? 0 : 1;
                       var17Lifetime1 = stackIn_88_0;
@@ -1277,7 +1277,7 @@ final class MineFluidGrid {
                         if (var18 != 0) {
                           IntrusiveNode.field_a = IntrusiveNode.field_a + 1;
                           if (2800 <= IntrusiveNode.field_a) {
-                            fn.a(26, 229, 3);
+                            fn.unlockMineAchievement(26, 229, 3);
                           }
                         }
                       }

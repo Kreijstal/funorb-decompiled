@@ -20,7 +20,7 @@ final class ne extends InteractiveWidget {
         field_L = null;
         field_M = null;
         if (param0 != 2) {
-          ne.a((byte) 76, -30);
+          ne.isMineAchievementUnlocked((byte) 76, -30);
         }
     }
 
@@ -263,14 +263,14 @@ final class ne extends InteractiveWidget {
         throw new Error();
     }
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean isMineAchievementUnlocked(byte param0, int param1) {
         if (sj.field_d == null) {
           return false;
         }
         if (param0 != 10) {
           return false;
         }
-        return DiskCacheWorker.a(param1, sj.field_d, -827843803);
+        return DiskCacheWorker.isBitSet(param1, sj.field_d, -827843803);
     }
 
     final int a(int param0, boolean param1) {

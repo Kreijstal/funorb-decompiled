@@ -517,8 +517,8 @@ final class ArchiveIndex {
             ArchiveIndex.a(25, -9, -119, -32, (byte) 41, (Sprite[]) null);
           }
           for (var1_int = 0; var1_int < 35; var1_int++) {
-            if (th.field_b[var1_int][cm.field_o] &&
-              d.a(var1_int, cm.field_o, (byte) 68)) {
+            if (MineHintHistory.field_b[var1_int][cm.field_o] &&
+              d.hasSeenMineHint(var1_int, cm.field_o, (byte) 68)) {
               return false;
             }
           }

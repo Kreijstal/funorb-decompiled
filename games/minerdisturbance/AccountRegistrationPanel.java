@@ -134,7 +134,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             field_N = (String[]) null;
           }
           if (this.field_R == param2) {
-            hk.c(-118);
+            WeightedLruCache.c(-118);
           } else {
             if (this.field_K == param2) {
               discarded$1 = this.submitRegistration(-1);
@@ -368,7 +368,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var1 = 1;
         this.field_V = new ti("", (WidgetEventListener) null, var1 != 0);
         this.field_K = new InteractiveWidget(MusicPatchNode.field_r, (WidgetEventListener) null);
-        this.field_R = new InteractiveWidget(hk.field_c, (WidgetEventListener) null);
+        this.field_R = new InteractiveWidget(WeightedLruCache.field_c, (WidgetEventListener) null);
         this.field_I.field_n = ImageProducerRasterBuffer.field_l;
         this.field_P.field_n = DialogMessagePane.field_I;
         this.field_M.field_n = lg.field_b;
@@ -520,16 +520,16 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
                 }
                 var6 = stackIn_25_0;
               }
-              if (field_N.length <= om.field_f.length) {
-                stackIn_29_0 = om.field_f.length;
+              if (field_N.length <= SecondaryNodeHashTable.field_f.length) {
+                stackIn_29_0 = SecondaryNodeHashTable.field_f.length;
               } else {
                 stackIn_29_0 = field_N.length;
               }
               var8 = stackIn_29_0;
               if (var3 >= var7 + 7 &&
                 var3 < 7 - (-var7 - var8)) {
-                if (var3 - (7 + var7) < om.field_f.length) {
-                  stackIn_35_0 = om.field_f[-var7 + (-7 + var3)];
+                if (var3 - (7 + var7) < SecondaryNodeHashTable.field_f.length) {
+                  stackIn_35_0 = SecondaryNodeHashTable.field_f[-var7 + (-7 + var3)];
                 } else {
                   stackIn_35_0 = "";
                 }

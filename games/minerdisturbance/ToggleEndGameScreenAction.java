@@ -1100,7 +1100,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(69, "goback");
                 if (null != var2) {
-                  hk.field_c = FullscreenStatusDialog.a(var2, 125);
+                  WeightedLruCache.field_c = FullscreenStatusDialog.a(var2, 125);
                 }
                 var2 = PasswordValidator.a(108, "otheroptions");
                 if (null != var2) {
@@ -1160,7 +1160,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-119, "back");
                 if (null != var2) {
-                  hk.field_d = FullscreenStatusDialog.a(var2, 73);
+                  WeightedLruCache.field_d = FullscreenStatusDialog.a(var2, 73);
                 }
                 var2 = PasswordValidator.a(116, "exitfullscreenmode");
                 if (null != var2) {
@@ -2073,7 +2073,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-119, "prev");
                 if (var2 != null) {
-                  jf.field_e = FullscreenStatusDialog.a(var2, -9);
+                  EmailAvailabilityQuery.field_e = FullscreenStatusDialog.a(var2, -9);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9284, "next");
                 if (null != var2) {

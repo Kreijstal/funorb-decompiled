@@ -31,9 +31,9 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static jf a(int param0, String param1) {
+    final static EmailAvailabilityQuery createEmailAvailabilityQuery(int param0, String param1) {
         RuntimeException var2 = null;
-        jf stackIn_3_0 = null;
+        EmailAvailabilityQuery stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -42,7 +42,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param0 != -10218) {
             DualLinkNode.e(-101);
           }
-          stackIn_3_0 = new jf(param1);
+          stackIn_3_0 = new EmailAvailabilityQuery(param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -79,7 +79,7 @@ class DualLinkNode extends IntrusiveNode {
         try {
           if (param0 <= 72) {
             var3 = (String) null;
-            DualLinkNode.a(-123, (String) null);
+            DualLinkNode.createEmailAvailabilityQuery(-123, (String) null);
           }
           for (var1_int = 0; var1_int < 25; var1_int++) {
             if (dn.field_t[var1_int] != null) {

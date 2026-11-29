@@ -86,7 +86,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
-        jf var3 = null;
+        EmailAvailabilityQuery var3 = null;
         RuntimeException var3_ref = null;
         MineHintAndSpriteState stackIn_3_0 = null;
         MineHintAndSpriteState stackIn_6_0 = null;
@@ -107,12 +107,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_l)) {
             var3 = FullscreenFocusCanvas.a(param0, (byte) -128);
-            if (!var3.a(0)) {
+            if (!var3.isComplete(0)) {
               stackIn_11_0 = RichTextLayout.field_o;
               return stackIn_11_0;
             }
             this.field_l = param0;
-            this.field_m = var3.b(-118);
+            this.field_m = var3.isEmailAvailable(-118);
           }
           if (this.field_m) {
             stackIn_16_0 = sc.field_a;
@@ -153,7 +153,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 return;
               }
               wi.field_v = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
-              TextLineMetrics.a(1963987425, wi.field_v);
+              TextLineMetrics.registerSoundEffectStream(1963987425, wi.field_v);
             } else {
               if (param1 != 42) {
                 if (46 == param1) {
@@ -172,7 +172,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   }
                   if (decompiledFrameCompleted1) {
                     PlaceSilverOreEditorTool.field_b[var4_int] = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
-                    TextLineMetrics.a(param3 + 1963987421, PlaceSilverOreEditorTool.field_b[var4_int]);
+                    TextLineMetrics.registerSoundEffectStream(param3 + 1963987421, PlaceSilverOreEditorTool.field_b[var4_int]);
                     decompiledFrameRemainder0 = false;
                   }
                 }
@@ -195,7 +195,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                     }
                     if (decompiledFrameCompleted0) {
                       si.field_b[var6] = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
-                      TextLineMetrics.a(1963987425, si.field_b[var6]);
+                      TextLineMetrics.registerSoundEffectStream(1963987425, si.field_b[var6]);
                       decompiledFrameRemainder0 = false;
                     }
                   }
@@ -210,7 +210,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   return;
                 }
                 df.field_a = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
-                TextLineMetrics.a(1963987425, df.field_a);
+                TextLineMetrics.registerSoundEffectStream(1963987425, df.field_a);
               }
             }
           } else {
@@ -219,7 +219,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               return;
             }
             qg.field_b = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
-            TextLineMetrics.a(param3 + 1963987421, qg.field_b);
+            TextLineMetrics.registerSoundEffectStream(param3 + 1963987421, qg.field_b);
           }
           if (param3 == 4) {
             return;

@@ -15,7 +15,7 @@ final class ak {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasPendingRequiredMineHint(int param0) {
         int var1 = -65 % ((-17 - param0) / 45);
         return !LoginCredentialKind.field_c.isEmpty((byte) 105) ? true : false;
     }

@@ -11,7 +11,7 @@ final class ge {
     static int field_f;
     static String field_d;
 
-    final static void a(int param0, byte param1, boolean param2) {
+    final static void stopTrackedMineSound(int param0, byte param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;

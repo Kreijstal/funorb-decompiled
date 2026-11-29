@@ -239,7 +239,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               in.field_b = LoginPanel.a(-95, var12);
               a.field_d = kj.field_a.readUnsignedByte((byte) -54);
               GuestPlayConfirmationForm.field_Q = pb.field_c;
-              if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == hk.field_i) {
+              if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == WeightedLruCache.field_i) {
                 ak.field_b.rememberLoginMethod(RichTextLayout.getActiveApplet(-122), 447616545);
               } else {
                 if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == kl.field_a) {

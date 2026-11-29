@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om {
+final class SecondaryNodeHashTable {
     private int field_e;
     static IntrusiveDeque field_c;
     private DualLinkNode field_b;
@@ -11,7 +11,7 @@ final class om {
     static int field_g;
     private long field_h;
 
-    final void a(long param0, boolean param1, DualLinkNode param2) {
+    final void put(long param0, boolean param1, DualLinkNode param2) {
         DualLinkNode var5 = null;
         try {
           if (null != param2.field_q) {
@@ -21,7 +21,7 @@ final class om {
           param2.field_t = var5;
           if (!param1) {
             DualLinkNode var6 = (DualLinkNode) null;
-            this.a(23L, true, (DualLinkNode) null);
+            this.put(23L, true, (DualLinkNode) null);
           }
           param2.field_q = var5.field_q;
           param2.field_q.field_t = param2;
@@ -46,7 +46,7 @@ final class om {
         field_f = null;
     }
 
-    final DualLinkNode a(int param0, long param1) {
+    final DualLinkNode findFirstByKey(int param0, long param1) {
         DualLinkNode var4;
         DualLinkNode var5;
         int var6;
@@ -73,34 +73,34 @@ final class om {
         return var5;
     }
 
-    final static void a(byte param0) {
-        tm var2 = null;
-        tm var2Lifetime1;
-        tm var2Lifetime2;
-        tm var2Lifetime3;
+    final static void drawActiveMineHints(byte param0) {
+        MineHintPopup var2 = null;
+        MineHintPopup var2Lifetime1;
+        MineHintPopup var2Lifetime2;
+        MineHintPopup var2Lifetime3;
         if (param0 <= -89) {
-          var2 = (tm) (DebouncedFieldValidator.field_b.beginForward(94));
+          var2 = (MineHintPopup) (DebouncedFieldValidator.field_b.beginForward(94));
           if (var2 != null) {
-            var2.b((byte) 94);
+            var2.drawPopup((byte) 94);
           }
-          var2Lifetime3 = (tm) (LoginCredentialKind.field_c.beginForward(117));
+          var2Lifetime3 = (MineHintPopup) (LoginCredentialKind.field_c.beginForward(117));
           if (var2Lifetime3 != null) {
-            var2Lifetime3.b((byte) 94);
+            var2Lifetime3.drawPopup((byte) 94);
           }
           return;
         }
         field_d = (String) null;
-        var2Lifetime1 = (tm) (DebouncedFieldValidator.field_b.beginForward(94));
+        var2Lifetime1 = (MineHintPopup) (DebouncedFieldValidator.field_b.beginForward(94));
         if (var2Lifetime1 != null) {
-          var2Lifetime1.b((byte) 94);
+          var2Lifetime1.drawPopup((byte) 94);
         }
-        var2Lifetime2 = (tm) (LoginCredentialKind.field_c.beginForward(117));
+        var2Lifetime2 = (MineHintPopup) (LoginCredentialKind.field_c.beginForward(117));
         if (var2Lifetime2 != null) {
-          var2Lifetime2.b((byte) 94);
+          var2Lifetime2.drawPopup((byte) 94);
         }
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -135,7 +135,7 @@ final class om {
         field_d = (String) null;
     }
 
-    om(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$1 = null;
         DualLinkNode var3;

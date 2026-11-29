@@ -35,7 +35,7 @@ final class gm {
             break;
           }
           pa.field_a[var1_int] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[BufferedSocket.a((byte) -73, 5) + 25], 100, EmailLoginCredentials.field_f);
-          TextLineMetrics.a(1963987425, pa.field_a[var1_int]);
+          TextLineMetrics.registerSoundEffectStream(1963987425, pa.field_a[var1_int]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

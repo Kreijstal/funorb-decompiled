@@ -42,20 +42,20 @@ class IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void updateMineHintPopups(boolean param0, int param1) {
         int var3 = MinerDisturbance.field_ab;
         if (param1 != 2) {
           return;
         }
-        tm var4 = (tm) (LoginCredentialKind.field_c.beginForward(106));
+        MineHintPopup var4 = (MineHintPopup) (LoginCredentialKind.field_c.beginForward(106));
         if (var4 != null) {
-          var4.a(param0, (byte) 41);
+          var4.advancePopupAnimation(param0, (byte) 41);
           return;
         }
-        var4 = (tm) (DebouncedFieldValidator.field_b.beginForward(127));
+        var4 = (MineHintPopup) (DebouncedFieldValidator.field_b.beginForward(127));
         if (var4 != null) {
-          var4.a(param0, (byte) 37);
-          if (var4.e(3)) {
+          var4.advancePopupAnimation(param0, (byte) 37);
+          if (var4.shouldRemovePopup(3)) {
             DebouncedFieldValidator.field_b.removeFirst(63854);
             return;
           }

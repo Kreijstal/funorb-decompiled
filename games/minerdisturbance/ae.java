@@ -3,7 +3,7 @@
  */
 final class ae {
     static java.security.SecureRandom field_d;
-    static om field_a;
+    static SecondaryNodeHashTable field_a;
     static String field_b;
     static int field_c;
 

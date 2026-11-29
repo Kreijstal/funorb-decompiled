@@ -159,7 +159,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = hk.field_d;
+              stackIn_19_3 = WeightedLruCache.field_d;
             }
             this.field_Q = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_K) {
@@ -430,7 +430,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_O) {
                     DiskCacheWorker.a(-6145);
                   } else {
-                    hk.c(-121);
+                    WeightedLruCache.c(-121);
                   }
                 }
               }

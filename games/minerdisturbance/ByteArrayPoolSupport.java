@@ -77,8 +77,8 @@ final class ByteArrayPoolSupport {
           if (qg.field_f > 0) {
             fieldTemp$8 = qg.field_f - 1;
             qg.field_f = qg.field_f - 1;
-            var2_ref_byte__ = tm.field_u[fieldTemp$8];
-            tm.field_u[qg.field_f] = null;
+            var2_ref_byte__ = MineHintPopup.field_u[fieldTemp$8];
+            MineHintPopup.field_u[qg.field_f] = null;
             return var2_ref_byte__;
           }
           var2Lifetime3 = -83 % ((-16 - param0) / 34);
@@ -145,8 +145,8 @@ final class ByteArrayPoolSupport {
         if (qg.field_f > 0) {
           fieldTemp$13 = qg.field_f - 1;
           qg.field_f = qg.field_f - 1;
-          var2_ref_byte__Lifetime2 = tm.field_u[fieldTemp$13];
-          tm.field_u[qg.field_f] = null;
+          var2_ref_byte__Lifetime2 = MineHintPopup.field_u[fieldTemp$13];
+          MineHintPopup.field_u[qg.field_f] = null;
           return var2_ref_byte__Lifetime2;
         }
         var2Lifetime2 = -83 % ((-16 - param0) / 34);

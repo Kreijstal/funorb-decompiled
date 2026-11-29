@@ -30,7 +30,7 @@ final class ki extends IntrusiveNode {
           var13 = kj.field_a;
           var2 = var13.readUnsignedByte((byte) -54);
           if (0 == var2) {
-            var10 = hk.b(0);
+            var10 = WeightedLruCache.createAchievementBitTable(0);
             var3 = var10;
             var9 = var10;
             var4 = var9;
@@ -68,7 +68,7 @@ final class ki extends IntrusiveNode {
             si.a(-79);
             return;
           }
-          var14.field_p = hk.b(param0 + 15003);
+          var14.field_p = WeightedLruCache.createAchievementBitTable(param0 + 15003);
           var14.field_o = true;
           var14.unlink(34);
           return;

@@ -260,7 +260,7 @@ final class fn extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void unlockMineAchievement(int param0, int param1, int param2) {
         int stackIn_12_0 = 0;
         int var3_int;
         int[] var3;
@@ -275,10 +275,10 @@ final class fn extends IntrusiveNode {
           return;
         }
         if (null == sj.field_d) {
-          sj.field_d = hk.b(param2 ^ 3);
-          MidiPcmStream.field_x = hk.b(0);
+          sj.field_d = WeightedLruCache.createAchievementBitTable(param2 ^ 3);
+          MidiPcmStream.field_x = WeightedLruCache.createAchievementBitTable(0);
         }
-        if (DiskCacheWorker.a(param0, sj.field_d, -827843803)) {
+        if (DiskCacheWorker.isBitSet(param0, sj.field_d, -827843803)) {
           return;
         }
         var3_int = param0;
@@ -314,18 +314,18 @@ final class fn extends IntrusiveNode {
     final static boolean isMinerInOilTile(boolean param0) {
         if (!param0) {
           byte[] var2 = (byte[]) null;
-          fn.a((byte[]) null, false);
+          fn.decodeMineHintHistory((byte[]) null, false);
         }
         return MineTile.field_O.hasOilInTile(hf.field_t, 2, NanoFrameTimer.field_k);
     }
 
-    final static void b(int param0, int param1) {
+    final static void startTrackedMineHiss(int param0, int param1) {
         sj.field_f = sj.field_f + 1;
         if (25 == sj.field_f) {
           sj.field_f = 0;
         }
         dn.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, EmailLoginCredentials.field_f);
-        TextLineMetrics.a(1963987425, dn.field_t[sj.field_f]);
+        TextLineMetrics.registerSoundEffectStream(1963987425, dn.field_t[sj.field_f]);
         MineFluidGrid.field_l[sj.field_f] = param0;
     }
 
@@ -335,9 +335,9 @@ final class fn extends IntrusiveNode {
         int var1 = 124 % ((param0 + 18) / 45);
     }
 
-    final static void a(byte[] param0, boolean param1) {
+    final static void decodeMineHintHistory(byte[] param0, boolean param1) {
         if (param0 == null) {
-          GrowableIntArray.field_j = new th();
+          GrowableIntArray.field_j = new MineHintHistory();
           return;
         }
         if (!param1) {
@@ -345,11 +345,11 @@ final class fn extends IntrusiveNode {
         }
         CipherPacketBuffer var2 = new CipherPacketBuffer(param0);
         if (var2.readUnsignedByte((byte) -54) != 2) {
-          GrowableIntArray.field_j = new th();
+          GrowableIntArray.field_j = new MineHintHistory();
           return;
         }
         try {
-          GrowableIntArray.field_j = new th(var2);
+          GrowableIntArray.field_j = new MineHintHistory(var2);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "fn.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

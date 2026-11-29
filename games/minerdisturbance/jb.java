@@ -64,7 +64,7 @@ final class jb extends IntrusiveNode {
           }
           var8 = 0;
           for (var9 = 33; var9 >= 0; var9--) {
-            stackIn_12_0 = (!DiskCacheWorker.a(var9, var30, -827843803)) ? 0 : 1;
+            stackIn_12_0 = (!DiskCacheWorker.isBitSet(var9, var30, -827843803)) ? 0 : 1;
             var10 = stackIn_12_0;
             if (var10 != 0 ||
               !param0 &&
@@ -95,7 +95,7 @@ final class jb extends IntrusiveNode {
           var17 = 0;
           for (var18 = 0; CipherPacketBuffer.field_A.length > var18; var18++) {
             boolean decompiledFrameRemainder0 = true;
-            if (DiskCacheWorker.a(var18, var33, -827843803)) {
+            if (DiskCacheWorker.isBitSet(var18, var33, -827843803)) {
               nj.field_c[var18].drawQuarterSize(var12, var13);
             } else {
               decompiledFrameRemainder0 = !(param0);
@@ -162,7 +162,7 @@ final class jb extends IntrusiveNode {
             ce.field_d.drawCentred(CipherPacketBuffer.field_A[var15], param3 + 320, var18Lifetime1, 0, -1);
             var20 = ce.field_d.field_G + 3;
             var21 = 30 + (278 - var11);
-            var22 = DiskCacheWorker.a(var15, var33, -827843803) ? 1 : 0;
+            var22 = DiskCacheWorker.isBitSet(var15, var33, -827843803) ? 1 : 0;
             if (var22 == 0) {
               ha.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;
@@ -351,7 +351,7 @@ final class jb extends IntrusiveNode {
           }
           var8 = 0;
           for (var9 = 33; var9 >= 0; var9--) {
-            stackIn_12_0 = (!DiskCacheWorker.a(var9, var30, -827843803)) ? 0 : 1;
+            stackIn_12_0 = (!DiskCacheWorker.isBitSet(var9, var30, -827843803)) ? 0 : 1;
             var10 = stackIn_12_0;
             if (var10 != 0 ||
               !param0 &&
@@ -382,7 +382,7 @@ final class jb extends IntrusiveNode {
           var17 = 0;
           for (var18 = 0; CipherPacketBuffer.field_A.length > var18; var18++) {
             boolean decompiledFrameRemainder0 = true;
-            if (DiskCacheWorker.a(var18, var33, -827843803)) {
+            if (DiskCacheWorker.isBitSet(var18, var33, -827843803)) {
               nj.field_c[var18].drawQuarterSize(var12, var13);
             } else {
               decompiledFrameRemainder0 = !(param0);
@@ -449,7 +449,7 @@ final class jb extends IntrusiveNode {
             ce.field_d.drawCentred(CipherPacketBuffer.field_A[var15], param3 + 320, var18Lifetime1, 0, -1);
             var20 = ce.field_d.field_G + 3;
             var21 = 30 + (278 - var11);
-            var22 = DiskCacheWorker.a(var15, var33, -827843803) ? 1 : 0;
+            var22 = DiskCacheWorker.isBitSet(var15, var33, -827843803) ? 1 : 0;
             if (var22 == 0) {
               ha.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;

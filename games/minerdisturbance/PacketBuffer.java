@@ -406,10 +406,10 @@ class PacketBuffer extends IntrusiveNode {
         }
         if (!si.field_a &&
           null != dm.field_f && dm.field_f.field_q) {
-          fn.a(dm.field_f.field_t, true);
+          fn.decodeMineHintHistory(dm.field_f.field_t, true);
           si.field_a = true;
-          GrowableIntArray.field_j.a(35, PlaceMythEditorTool.field_c);
-          ck.a(param0 - 30839);
+          GrowableIntArray.field_j.mergeSeenHintFlags(35, PlaceMythEditorTool.field_c);
+          ck.saveMineHintHistory(param0 - 30839);
         }
     }
 

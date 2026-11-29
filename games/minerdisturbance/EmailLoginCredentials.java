@@ -15,7 +15,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         if (param0 != 0) {
           field_j = (String) null;
         }
-        return hk.field_i;
+        return WeightedLruCache.field_i;
     }
 
     final static void f(int param0) {

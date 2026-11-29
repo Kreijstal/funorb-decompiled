@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th {
+final class MineHintHistory {
     private boolean[][] field_c;
     static boolean[][] field_b;
     static String field_a;
 
-    final void a(int param0, int param1, int param2) {
+    final void markHintSeen(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = MinerDisturbance.field_ab;
         if (param2 > -112) {
@@ -20,16 +20,16 @@ final class th {
         }
     }
 
-    th() {
-        this.a((byte) -93);
+    MineHintHistory() {
+        this.resetHintFlags((byte) -93);
     }
 
-    final boolean a(int param0, int param1, byte param2) {
+    final boolean hasSeenHint(int param0, int param1, byte param2) {
         int var4 = 70 % ((param2 - 63) / 34);
         return this.field_c[param0][param1];
     }
 
-    final static int a(byte param0, int param1) {
+    final static int roundUpToMultipleOfEight(byte param0, int param1) {
         if (param0 != 24) {
           field_a = (String) null;
         }
@@ -41,7 +41,7 @@ final class th {
         return var3;
     }
 
-    private final void a(int param0, CipherPacketBuffer param1) {
+    private final void readHintFlags(int param0, CipherPacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = MinerDisturbance.field_ab;
@@ -53,7 +53,7 @@ final class th {
             }
           }
           if (param0 != 33) {
-            this.a((byte) 67);
+            this.resetHintFlags((byte) 67);
           }
           param1.endBitAccess(param0 + 72);
         } catch (RuntimeException runtimeException) {
@@ -61,16 +61,16 @@ final class th {
         }
     }
 
-    th(CipherPacketBuffer param0) {
+    MineHintHistory(CipherPacketBuffer param0) {
         try {
-          this.a((byte) 126);
-          this.a(33, param0);
+          this.resetHintFlags((byte) 126);
+          this.readHintFlags(33, param0);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "th.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void b(int param0, CipherPacketBuffer param1) {
+    final void writeHintFlags(int param0, CipherPacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -97,7 +97,7 @@ final class th {
           }
           param1.finishBitWrite(98);
           if (param0 != 27437) {
-            this.a(-96, 39, -5);
+            this.markHintSeen(-96, 39, -5);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -114,12 +114,12 @@ final class th {
         }
     }
 
-    private final void a(byte param0) {
+    private final void resetHintFlags(byte param0) {
         this.field_c = new boolean[35][2];
         int var2 = 70 % ((-35 - param0) / 33);
     }
 
-    final void a(int param0, th param1) {
+    final void mergeSeenHintFlags(int param0, MineHintHistory param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -155,10 +155,10 @@ final class th {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != -15649) {
-          th.a((byte) -110, -86);
+          MineHintHistory.roundUpToMultipleOfEight((byte) -110, -86);
         }
         field_b = (boolean[][]) null;
     }

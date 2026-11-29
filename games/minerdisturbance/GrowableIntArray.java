@@ -3,7 +3,7 @@
  */
 final class GrowableIntArray {
     static ae field_l;
-    static th field_j;
+    static MineHintHistory field_j;
     static Sprite field_i;
     private int field_a;
     private boolean field_k;

@@ -60,7 +60,7 @@ final class ck {
         return var2;
     }
 
-    final static void a(int param0) {
+    final static void saveMineHintHistory(int param0) {
         byte[] var2 = null;
         byte[] var1 = null;
         byte[] var2Lifetime1;
@@ -72,13 +72,13 @@ final class ck {
           return;
         }
         if (param0 == -30833) {
-          var2 = en.a((byte) -92);
+          var2 = en.encodeMineHintHistory((byte) -92);
           var1 = var2;
           ClearRockEditorTool.a(0, var2, 6);
           return;
         }
         field_e = (String) null;
-        var2Lifetime1 = en.a((byte) -92);
+        var2Lifetime1 = en.encodeMineHintHistory((byte) -92);
         var1Lifetime1 = var2Lifetime1;
         ClearRockEditorTool.a(0, var2Lifetime1, 6);
     }

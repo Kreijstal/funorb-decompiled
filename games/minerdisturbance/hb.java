@@ -6,7 +6,7 @@ final class hb {
     private ResourceArchive field_d;
     static ResourceArchive field_e;
     private ResourceArchive field_a;
-    private hk field_c;
+    private WeightedLruCache field_c;
 
     final fc a(int param0, int param1) {
         byte[] var4 = null;

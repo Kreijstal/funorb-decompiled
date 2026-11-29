@@ -18,7 +18,7 @@ final class DiskCacheWorker implements Runnable {
           return;
         }
         int[] var2 = (int[]) null;
-        DiskCacheWorker.a(-93, (int[]) null, 25);
+        DiskCacheWorker.isBitSet(-93, (int[]) null, 25);
         AlphaWidgetContainer.a(4, param0 ^ -6148);
     }
 
@@ -45,7 +45,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(int param0, int[] param1, int param2) {
+    final static boolean isBitSet(int param0, int[] param1, int param2) {
         RuntimeException var3 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;

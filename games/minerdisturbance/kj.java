@@ -8,16 +8,16 @@ final class kj {
     static DefaultTextWidgetRenderer field_c;
 
     final static void a(int param0) {
-        tm dupTemp$0 = null;
-        tm var4 = null;
-        tm dupTemp$1 = null;
-        tm var5 = null;
+        MineHintPopup dupTemp$0 = null;
+        MineHintPopup var4 = null;
+        MineHintPopup dupTemp$1 = null;
+        MineHintPopup var5 = null;
         int var2 = 0;
-        tm var1 = null;
+        MineHintPopup var1 = null;
         int var3 = MinerDisturbance.field_ab;
-        tm var1Lifetime1;
+        MineHintPopup var1Lifetime1;
         while (true) {
-          dupTemp$0 = (tm) (DebouncedFieldValidator.field_b.removeFirst(63854));
+          dupTemp$0 = (MineHintPopup) (DebouncedFieldValidator.field_b.removeFirst(63854));
           var4 = dupTemp$0;
           var1 = var4;
           if (null == dupTemp$0) {
@@ -26,7 +26,7 @@ final class kj {
           ValidatedTextField.field_X[var4.field_s] = false;
         }
         while (true) {
-          dupTemp$1 = (tm) (LoginCredentialKind.field_c.removeFirst(63854));
+          dupTemp$1 = (MineHintPopup) (LoginCredentialKind.field_c.removeFirst(63854));
           var5 = dupTemp$1;
           var1Lifetime1 = var5;
           if (null == dupTemp$1) {

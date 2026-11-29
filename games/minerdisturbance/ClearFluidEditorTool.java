@@ -9,7 +9,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
 
     final static boolean isLoginCheckPending(byte param0) {
         int var1 = -108 / ((-67 - param0) / 51);
-        return !PcmResampler.field_f.a(0) ? true : false;
+        return !PcmResampler.field_f.isComplete(0) ? true : false;
     }
 
     public final void activateEditorAction(boolean param0) {

@@ -9,7 +9,7 @@ final class PlaceBonesEditorTool implements MineEditorAction {
     static int field_c;
 
     public final void activateEditorAction(boolean param0) {
-        om.field_g = 12;
+        SecondaryNodeHashTable.field_g = 12;
         if (param0) {
           this.activateEditorAction(true);
           PlaceGoldOreEditorTool.field_a = 4;

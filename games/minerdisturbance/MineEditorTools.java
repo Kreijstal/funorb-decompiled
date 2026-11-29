@@ -160,7 +160,7 @@ final class MineEditorTools {
                       PlaceSilverOreEditorTool.field_e[var4][var5].field_E = false;
                       PlaceSilverOreEditorTool.field_e[var4][var5].field_v = false;
                       PlaceSilverOreEditorTool.field_e[var4][var5].field_b = false;
-                      SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4, var5, om.field_g);
+                      SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4, var5, SecondaryNodeHashTable.field_g);
                       return;
                     }
                     MineTile.field_O.fillTileWithOil(var5, var4, -5);
@@ -173,7 +173,7 @@ final class MineEditorTools {
               PlaceSilverOreEditorTool.field_e[var4][var5].field_E = false;
               PlaceSilverOreEditorTool.field_e[var4][var5].field_v = false;
               PlaceSilverOreEditorTool.field_e[var4][var5].field_b = false;
-              SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4, var5, om.field_g);
+              SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4, var5, SecondaryNodeHashTable.field_g);
             }
             return;
           }
@@ -252,7 +252,7 @@ final class MineEditorTools {
                   PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_E = false;
                   PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_v = false;
                   PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_b = false;
-                  SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4Lifetime1, var5Lifetime1, om.field_g);
+                  SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4Lifetime1, var5Lifetime1, SecondaryNodeHashTable.field_g);
                   return;
                 }
                 MineTile.field_O.fillTileWithOil(var5Lifetime1, var4Lifetime1, -5);
@@ -265,7 +265,7 @@ final class MineEditorTools {
           PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_E = false;
           PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_v = false;
           PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_b = false;
-          SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4Lifetime1, var5Lifetime1, om.field_g);
+          SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4Lifetime1, var5Lifetime1, SecondaryNodeHashTable.field_g);
         }
     }
 
