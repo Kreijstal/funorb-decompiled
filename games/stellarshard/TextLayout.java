@@ -239,7 +239,7 @@ abstract class TextLayout {
     final static void a(byte param0, int param1) {
         int var3 = 0;
         nf var4 = null;
-        hk var5 = null;
+        PendingRankingTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
@@ -252,10 +252,10 @@ abstract class TextLayout {
           if (param0 >= -104) {
             TextLayout.a((byte) -101, false);
           }
-          var5 = (hk) (DefaultTextWidgetRenderer.field_g.beginForward(-91));
+          var5 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.beginForward(-91));
           while (var5 != null) {
             RichTextLayout.a(param1, var5, 77);
-            var5 = (hk) (DefaultTextWidgetRenderer.field_g.nextForward((byte) -121));
+            var5 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.nextForward((byte) -121));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

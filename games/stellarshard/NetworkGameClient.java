@@ -121,7 +121,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = GameEntity.a(StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5), LabeledWidgetContainer.e(false), param2, NetworkGameClient.j(5), this.field_v, wh.a((byte) 88), AccountCreationResultPanel.i((byte) 113));
+            var5_intLifetime1 = GameEntity.pollAccountCreation(StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5), LabeledWidgetContainer.e(false), param2, NetworkGameClient.j(5), this.field_v, wh.a((byte) 88), AccountCreationResultPanel.i((byte) 113));
             if (var5_intLifetime1 != -1) {
               pk.a(NodeHashTableIterator.field_a, fc.field_b, var5_intLifetime1, (byte) 125);
               NodeHashTableIterator.field_a = null;
@@ -203,7 +203,7 @@ abstract class NetworkGameClient extends GameApplet {
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
-              GameEntity.a(-123, "S1", (Throwable) ((Object) var5));
+              GameEntity.reportClientError(-123, "S1", (Throwable) ((Object) var5));
               var10 = (String) null;
               il.a(7110, (String) null);
               q.field_d = null;
@@ -660,7 +660,7 @@ abstract class NetworkGameClient extends GameApplet {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
             var10 = (String) null;
-            GameEntity.a(-105, (String) null, (Throwable) ((Object) var6_ref));
+            GameEntity.reportClientError(-105, (String) null, (Throwable) ((Object) var6_ref));
             this.showErrorPage(1, "crash");
           }
           return;
@@ -726,7 +726,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 GzipDecompressor.a((byte) 51);
                                 return;
                               }
-                              GameEntity.a(-6, "MGS1: " + bh.b((byte) -98), (Throwable) null);
+                              GameEntity.reportClientError(-6, "MGS1: " + bh.b((byte) -98), (Throwable) null);
                               IntrusiveDeque.c(-2290);
                               return;
                             }
@@ -752,7 +752,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           return;
         }
-        GameEntity.a(86, "MGS2: " + bh.b((byte) -118), (Throwable) null);
+        GameEntity.reportClientError(86, "MGS2: " + bh.b((byte) -118), (Throwable) null);
         IntrusiveDeque.c(-2290);
     }
 

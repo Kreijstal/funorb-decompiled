@@ -4,7 +4,7 @@
 final class gh {
     static int field_b;
     static String field_a;
-    static hk field_d;
+    static PendingRankingTableRequest field_d;
     static int field_c;
 
     final static int a(boolean param0) {

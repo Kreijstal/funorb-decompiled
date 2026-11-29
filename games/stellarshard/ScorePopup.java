@@ -97,7 +97,7 @@ final class ScorePopup {
           this.velocityX = this.velocityX - 0.1;
         }
         this.velocityX = this.velocityX * 0.99999;
-        hk.field_p = hk.field_p - 1;
+        PendingRankingTableRequest.field_p = PendingRankingTableRequest.field_p - 1;
         lg.field_f = lg.field_f + 1;
         if (!DualLinkDequeIterator.field_i) {
           return null;

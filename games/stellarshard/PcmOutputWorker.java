@@ -50,7 +50,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          GameEntity.a(68, (String) null, (Throwable) ((Object) exception));
+          GameEntity.reportClientError(68, (String) null, (Throwable) ((Object) exception));
         } finally {
           this.field_c = false;
         }

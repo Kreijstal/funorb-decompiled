@@ -39,9 +39,9 @@ final class cl {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {
-            decompiledFrameRemainder0 = !(param0.equals(hk.field_m));
+            decompiledFrameRemainder0 = !(param0.equals(PendingRankingTableRequest.field_m));
           } else {
-            decompiledFrameRemainder0 = (null == hk.field_m);
+            decompiledFrameRemainder0 = (null == PendingRankingTableRequest.field_m);
           }
           if (decompiledFrameRemainder0) {
             if (!wk.field_c) {
@@ -84,7 +84,7 @@ final class cl {
             ArchiveRequest.field_v = 0;
             h.field_c = ClientException.field_c;
           }
-          hk.field_m = param0;
+          PendingRankingTableRequest.field_m = param0;
           if (wk.field_c &&
             ArchiveRequest.field_v == td.field_b) {
             ArchiveRequest.field_v = 0;

@@ -59,11 +59,11 @@ abstract class ObjectCacheEntry extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         try {
-          var4_int = param3.c((byte) 48);
+          var4_int = param3.getCollisionHalfExtent((byte) 48);
           if (param1 != 0) {
             ObjectCacheEntry.clearDeclaredStaticReferences((byte) -22);
           }
-          var5 = param0.c((byte) 39);
+          var5 = param0.getCollisionHalfExtent((byte) 39);
           if (param0.x + (double)var5 > param3.x - (double)var4_int &&
             param3.x + (double)var4_int > param0.x - (double)var5 &&
             param3.y - (double)var4_int < (double)var5 + param0.y &&

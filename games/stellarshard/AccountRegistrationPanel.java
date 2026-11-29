@@ -408,7 +408,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_J = new InteractiveWidget(ProxySocketConnector.field_h, (WidgetEventListener) null);
         this.field_N.field_x = fc.field_d;
         this.field_H.field_x = fk.field_r;
-        this.field_K.field_x = ib.field_m;
+        this.field_K.field_x = MenuRowController.field_m;
         this.field_G.field_x = ClientException.field_d;
         this.field_B.field_x = bi.field_t;
         this.field_C.field_x = si.field_B;
@@ -431,7 +431,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         il dupTemp$1 = new il(10000536);
         this.field_B.field_u = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.field_u = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = h.substituteIndexedPlaceholders(hk.field_v, 0, new String[]{this.getLinkOpenMarkup(120), this.getLinkCloseMarkup((byte) 100)});
+        String var2 = h.substituteIndexedPlaceholders(PendingRankingTableRequest.field_v, 0, new String[]{this.getLinkOpenMarkup(120), this.getLinkCloseMarkup((byte) 100)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(-31909, t.field_b, this.field_H, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, ca.field_a, this.field_K, 170, 20, -2) + 5);

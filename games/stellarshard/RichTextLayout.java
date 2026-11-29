@@ -316,7 +316,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void a(int param0, hk param1, int param2) {
+    final static void a(int param0, PendingRankingTableRequest param1, int param2) {
         CipheredBitPacketBuffer var3 = null;
         try {
           var3 = StandardContentDialog.field_fb;
@@ -382,9 +382,9 @@ final class RichTextLayout extends TextLayout {
                 var10 = var10 ^ 285L;
             }
             var12 = var10 ^ var2;
-            field_l[0][var0] = ib.bitwiseOr(ib.bitwiseOr(ib.bitwiseOr(var8 << 16, ib.bitwiseOr(ib.bitwiseOr(var2 << 32, ib.bitwiseOr(ib.bitwiseOr(var2 << 56, var2 << 48), var6 << 40)), var10 << 24)), var4 << 8), var12);
+            field_l[0][var0] = MenuRowController.bitwiseOr(MenuRowController.bitwiseOr(MenuRowController.bitwiseOr(var8 << 16, MenuRowController.bitwiseOr(MenuRowController.bitwiseOr(var2 << 32, MenuRowController.bitwiseOr(MenuRowController.bitwiseOr(var2 << 56, var2 << 48), var6 << 40)), var10 << 24)), var4 << 8), var12);
             for (var14 = 1; var14 < 8; var14++) {
-                field_l[var14][var0] = ib.bitwiseOr(field_l[var14 - 1][var0] >>> 8, field_l[-1 + var14][var0] << 56);
+                field_l[var14][var0] = MenuRowController.bitwiseOr(field_l[var14 - 1][var0] >>> 8, field_l[-1 + var14][var0] << 56);
             }
             var0++;
         }

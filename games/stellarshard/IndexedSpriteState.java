@@ -187,9 +187,9 @@ abstract class IndexedSpriteState {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var5 = 0;
-        vl var6 = null;
+        ProjectileAndImpactEffect var6 = null;
         ScorePopup var7 = null;
-        vl var8 = null;
+        ProjectileAndImpactEffect var8 = null;
         var5 = stellarshard.field_B;
         try {
           var2_int = param0.field_c;
@@ -227,7 +227,7 @@ abstract class IndexedSpriteState {
             }
             InteractiveWidget.field_D = 255;
             for (var4 = 0; var4 < 256; var4++) {
-              var6 = new vl(0, DisplayMode.entities[0]);
+              var6 = new ProjectileAndImpactEffect(0, DisplayMode.entities[0]);
               var8 = var6;
               var8.field_j = var8.field_j - 8.0 * Math.sin(2.0 * ((double)(var4 + DisplayMode.entities[0].heading) * 3.141592653589793) / 256.0);
               var8.field_a = var8.field_a - Math.cos(2.0 * ((double)(var4 + DisplayMode.entities[0].heading) * 3.141592653589793) / 256.0) * 8.0;

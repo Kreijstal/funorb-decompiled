@@ -20,7 +20,7 @@ final class e {
             return null;
           }
           if (BufferedRandomAccessFile.field_g + NameSuggestionsPanel.field_D > ArchiveRequest.field_v) {
-            return hk.field_m;
+            return PendingRankingTableRequest.field_m;
           }
           return null;
         }
@@ -31,7 +31,7 @@ final class e {
           return null;
         }
         if (BufferedRandomAccessFile.field_g + NameSuggestionsPanel.field_D > ArchiveRequest.field_v) {
-          return hk.field_m;
+          return PendingRankingTableRequest.field_m;
         }
         return null;
     }

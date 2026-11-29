@@ -156,8 +156,8 @@ final class DualLinkDeque implements Iterable {
             DualLinkDeque.computeCrc32Prefix(7, (byte[]) null, -15);
           }
           od.field_v = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          ib.field_k = new DiskCacheWorker(param4);
-          mc.field_c = new ArchiveSourceManager(od.field_v, ib.field_k);
+          MenuRowController.field_k = new DiskCacheWorker(param4);
+          mc.field_c = new ArchiveSourceManager(od.field_v, MenuRowController.field_k);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "bg.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }

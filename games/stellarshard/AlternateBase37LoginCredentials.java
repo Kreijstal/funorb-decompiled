@@ -87,7 +87,7 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = (Exception) (Object) decompiledCaughtException;
-          GameEntity.a(-105, "CC1", (Throwable) ((Object) var7));
+          GameEntity.reportClientError(-105, "CC1", (Throwable) ((Object) var7));
           NanoFrameTimer.field_k = null;
           IntrusiveDequeCursor.field_b = null;
           return new nj(param0);

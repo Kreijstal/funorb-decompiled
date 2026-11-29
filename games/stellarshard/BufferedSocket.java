@@ -227,7 +227,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            GameEntity.a(119, (String) null, (Throwable) ((Object) var1_ref));
+            GameEntity.reportClientError(119, (String) null, (Throwable) ((Object) var1_ref));
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -283,8 +283,8 @@ final class BufferedSocket implements Runnable {
             return false;
           }
           var2_long = ih.correctedCurrentTimeMillis((byte) -98);
-          if (hk.field_n != 0 &&
-            hk.field_k < 0) {
+          if (PendingRankingTableRequest.field_n != 0 &&
+            PendingRankingTableRequest.field_k < 0) {
             var4_ref_fa = (fa) (TextLineMetrics.field_e.beginForward(-103));
             if (var4_ref_fa != null &&
               var2_long > var4_ref_fa.field_m) {
@@ -305,39 +305,39 @@ final class BufferedSocket implements Runnable {
             field_m = 126;
           }
           while (true) {
-            if (hk.field_k < 0) {
+            if (PendingRankingTableRequest.field_k < 0) {
               EditableTextField.field_N.position = 0;
-              if (!GameEntity.b(64, 1)) {
+              if (!GameEntity.readPendingGameSocketBytes(64, 1)) {
                 return false;
               }
-              hk.field_k = EditableTextField.field_N.readCipheredByte((byte) -9);
+              PendingRankingTableRequest.field_k = EditableTextField.field_N.readCipheredByte((byte) -9);
               EditableTextField.field_N.position = 0;
-              ue.field_b = param1[hk.field_k];
+              ue.field_b = param1[PendingRankingTableRequest.field_k];
             }
             if (!ValidationStatusWidget.e((byte) 118)) {
               return false;
             }
-            if (hk.field_n == 0) {
+            if (PendingRankingTableRequest.field_n == 0) {
               StrongObjectCacheEntry.field_E = t.field_e;
               t.field_e = InteractiveWidget.field_y;
               InteractiveWidget.field_y = TextHotspotBounds.field_t;
-              TextHotspotBounds.field_t = hk.field_k;
-              hk.field_k = -1;
+              TextHotspotBounds.field_t = PendingRankingTableRequest.field_k;
+              PendingRankingTableRequest.field_k = -1;
               return true;
             }
-            var4 = hk.field_n;
+            var4 = PendingRankingTableRequest.field_n;
             if (ed.field_c != 0.0) {
               var4 = (int)((double)var4 + ValidatedTextField.field_P.nextGaussian() * ed.field_c);
               if (var4 < 0) {
                 var4 = 0;
               }
             }
-            var5 = new fa(var2_long + (long)var4, hk.field_k, new byte[ue.field_b]);
+            var5 = new fa(var2_long + (long)var4, PendingRankingTableRequest.field_k, new byte[ue.field_b]);
             for (var6 = 0; ue.field_b > var6; var6++) {
               var5.field_l[var6] = EditableTextField.field_N.payload[var6];
             }
             TextLineMetrics.field_e.addLast(-41, var5);
-            hk.field_k = -1;
+            PendingRankingTableRequest.field_k = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

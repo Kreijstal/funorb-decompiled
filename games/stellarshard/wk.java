@@ -6,7 +6,7 @@ final class wk {
     static boolean field_c;
     static ResourceArchive field_a;
     private ResourceArchive field_d;
-    static vl[] field_b;
+    static ProjectileAndImpactEffect[] field_b;
     private ResourceArchive field_f;
     private WeightedObjectCache field_e;
 
@@ -92,7 +92,7 @@ final class wk {
 
     static {
         field_c = false;
-        field_b = new vl[3000];
+        field_b = new ProjectileAndImpactEffect[3000];
         field_g = "Please wait for high scores";
     }
 }

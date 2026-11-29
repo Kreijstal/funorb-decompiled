@@ -219,11 +219,11 @@ final class AsyncUrlDownload implements Runnable {
           } else {
             if (var2 == 1) {
               var4_int = var10.readSignedSmart(-64);
-              var5_ref_fk = (fk) (ib.field_c.beginForward(-93));
+              var5_ref_fk = (fk) (MenuRowController.field_c.beginForward(-93));
               while (var5_ref_fk != null) {
                 if (var3 != var5_ref_fk.field_l ||
                   var5_ref_fk.field_p != var4_int) {
-                  var5_ref_fk = (fk) (ib.field_c.nextForward((byte) 72));
+                  var5_ref_fk = (fk) (MenuRowController.field_c.nextForward((byte) 72));
                   continue;
                 }
                 break;
@@ -236,7 +236,7 @@ final class AsyncUrlDownload implements Runnable {
               decompiledFrameRemainder0 = false;
             }
             else {
-              GameEntity.a(-115, "LR1: " + bh.b((byte) -96), (Throwable) null);
+              GameEntity.reportClientError(-115, "LR1: " + bh.b((byte) -96), (Throwable) null);
               IntrusiveDeque.c(-2290);
             }
           }

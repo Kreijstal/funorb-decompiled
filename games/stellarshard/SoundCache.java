@@ -138,7 +138,7 @@ final class SoundCache {
             GzipDecompressor.field_d = ByteStorage.field_d;
           }
           if (GzipDecompressor.field_d == ByteStorage.field_d &&
-            GameEntity.b(64, 1)) {
+            GameEntity.readPendingGameSocketBytes(64, 1)) {
             var9Lifetime1 = EditableTextField.field_N.readUnsignedByte(4);
             EditableTextField.field_N.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -155,7 +155,7 @@ final class SoundCache {
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
-                GameEntity.b(64, IntrusiveDequeCursor.b(1));
+                GameEntity.readPendingGameSocketBytes(64, IntrusiveDequeCursor.b(1));
                 nb.field_M = new Boolean(h.a(EditableTextField.field_N, 31184));
                 EditableTextField.field_N.position = 0;
               } else {
@@ -167,10 +167,10 @@ final class SoundCache {
           }
           if (GzipDecompressor.field_d == stellarshard.field_E) {
             var9Lifetime2 = 2;
-            if (GameEntity.b(64, var9Lifetime2)) {
+            if (GameEntity.readPendingGameSocketBytes(64, var9Lifetime2)) {
               var10Lifetime1 = EditableTextField.field_N.readUnsignedShort((byte) 74);
               EditableTextField.field_N.position = 0;
-              if (GameEntity.b(64, var10Lifetime1)) {
+              if (GameEntity.readPendingGameSocketBytes(64, var10Lifetime1)) {
                 var11 = fc.field_b.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   fc.field_b[var12] = EditableTextField.field_N.readPrefixedString((byte) 94);

@@ -22,7 +22,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final static boolean e(byte param0) {
         if (ue.field_b == -1) {
-          if (!GameEntity.b(64, 1)) {
+          if (!GameEntity.readPendingGameSocketBytes(64, 1)) {
             return false;
           }
           ue.field_b = EditableTextField.field_N.readUnsignedByte(4);
@@ -31,24 +31,24 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (param0 <= 111) {
           ValidationStatusWidget.e((byte) -125);
           if (ue.field_b != -2) {
-            return GameEntity.b(64, ue.field_b);
+            return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
           }
-          if (!GameEntity.b(64, 2)) {
+          if (!GameEntity.readPendingGameSocketBytes(64, 2)) {
             return false;
           }
           ue.field_b = EditableTextField.field_N.readUnsignedShort((byte) 37);
           EditableTextField.field_N.position = 0;
-          return GameEntity.b(64, ue.field_b);
+          return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
         }
         if (ue.field_b != -2) {
-          return GameEntity.b(64, ue.field_b);
+          return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
         }
-        if (!GameEntity.b(64, 2)) {
+        if (!GameEntity.readPendingGameSocketBytes(64, 2)) {
           return false;
         }
         ue.field_b = EditableTextField.field_N.readUnsignedShort((byte) 37);
         EditableTextField.field_N.position = 0;
-        return GameEntity.b(64, ue.field_b);
+        return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
     }
 
     final void updatePointer(int param0, boolean param1, int param2, UiWidget param3) {

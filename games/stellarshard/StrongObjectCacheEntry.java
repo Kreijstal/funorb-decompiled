@@ -57,7 +57,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
         wk.field_c = false;
         h.field_c = -1;
         am.field_f = -1;
-        hk.field_m = null;
+        PendingRankingTableRequest.field_m = null;
         ArchiveRequest.field_v = 0;
     }
 

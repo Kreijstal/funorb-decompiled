@@ -1987,7 +1987,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(116, "create_agreeterms");
                 if (null != var2) {
-                  hk.field_v = GuestPlayConfirmationForm.a(0, var2);
+                  PendingRankingTableRequest.field_v = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(94, "create_u13terms");
                 if (var2 != null) {
@@ -2067,7 +2067,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(param1 + 92, "create_email_confirm_tooltip");
                 if (var2 != null) {
-                  ib.field_m = GuestPlayConfirmationForm.a(0, var2);
+                  MenuRowController.field_m = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 ^ 89, "create_age_tooltip");
                 if (null != var2) {
@@ -2415,7 +2415,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(104, "sound_colon");
                 if (null != var2) {
-                  vl.field_h = GuestPlayConfirmationForm.a(0, var2);
+                  ProjectileAndImpactEffect.field_h = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(113, "music_colon");
                 if (var2 != null) {
@@ -3177,7 +3177,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(98, "fs_accept_afteraccept");
                 if (var2 != null) {
-                  vl.field_i = GuestPlayConfirmationForm.a(0, var2);
+                  ProjectileAndImpactEffect.field_i = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(85, "fs_button_cancel");
                 if (var2 != null) {
@@ -3345,7 +3345,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(113, "serviceunavailable");
                 if (null != var2) {
-                  ib.field_d = GuestPlayConfirmationForm.a(0, var2);
+                  MenuRowController.field_d = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 ^ 105, "createtouse");
                 if (var2 != null) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk extends IntrusiveNode {
+final class PendingRankingTableRequest extends IntrusiveNode {
     boolean field_s;
     long[][] field_w;
     String[][] field_u;
@@ -56,7 +56,7 @@ final class hk extends IntrusiveNode {
         field_l = null;
     }
 
-    hk() {
+    PendingRankingTableRequest() {
     }
 
     static {

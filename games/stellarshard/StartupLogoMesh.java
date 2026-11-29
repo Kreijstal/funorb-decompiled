@@ -472,7 +472,7 @@ final class StartupLogoMesh {
               return;
             }
             if (var2 != 4) {
-              GameEntity.a(106, "F1: " + bh.b((byte) -108), (Throwable) null);
+              GameEntity.reportClientError(106, "F1: " + bh.b((byte) -108), (Throwable) null);
               IntrusiveDeque.c(-2290);
               return;
             }

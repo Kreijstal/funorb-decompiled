@@ -60,17 +60,17 @@ final class AccountNameValidationResult {
         return this.field_a;
     }
 
-    final static hk getOrRequestRankingTable(int param0, int param1, int param2, int param3, int param4) {
+    final static PendingRankingTableRequest getOrRequestRankingTable(int param0, int param1, int param2, int param3, int param4) {
         int var6 = stellarshard.field_B;
-        hk var5 = (hk) (DefaultTextWidgetRenderer.field_g.beginForward(param3 - 133));
+        PendingRankingTableRequest var5 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.beginForward(param3 - 133));
         while (var5 != null) {
           if (~var5.field_t == ~param4) {
             return var5;
           }
-          var5 = (hk) (DefaultTextWidgetRenderer.field_g.nextForward((byte) 102));
+          var5 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.nextForward((byte) 102));
         }
         if (param3 == 17) {
-          var5 = new hk();
+          var5 = new PendingRankingTableRequest();
           var5.field_r = param2;
           var5.field_q = param1;
           var5.field_t = param4;
@@ -78,7 +78,7 @@ final class AccountNameValidationResult {
           RichTextLayout.a(param0, var5, 31);
           return var5;
         }
-        return (hk) null;
+        return (PendingRankingTableRequest) null;
     }
 
     final boolean hasValidationResponse(boolean param0) {

@@ -62,7 +62,7 @@ final class nf extends IntrusiveNode {
             return;
           }
           if (var2 != 1) {
-            GameEntity.a(-111, "A1: " + bh.b((byte) -127), (Throwable) null);
+            GameEntity.reportClientError(-111, "A1: " + bh.b((byte) -127), (Throwable) null);
             IntrusiveDeque.c(-2290);
             return;
           }

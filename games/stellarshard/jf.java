@@ -53,7 +53,7 @@ final class jf extends IntrusiveNode {
           }
           if (var2 != 1) {
             if (var2 != 2) {
-              GameEntity.a(115, "A1: " + bh.b((byte) -121), (Throwable) null);
+              GameEntity.reportClientError(115, "A1: " + bh.b((byte) -121), (Throwable) null);
               IntrusiveDeque.c(-2290);
             } else {
               var15 = (he) (ValidatedTextField.field_W.beginForward(-98));

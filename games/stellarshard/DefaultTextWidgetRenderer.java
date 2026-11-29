@@ -472,8 +472,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             if (od.field_v != null) {
               od.field_v.close((byte) 112);
             }
-            if (ib.field_k != null) {
-              ib.field_k.shutdown((byte) -103);
+            if (MenuRowController.field_k != null) {
+              MenuRowController.field_k.shutdown((byte) -103);
             }
             if (!param0) {
               DefaultTextWidgetRenderer.a(true);

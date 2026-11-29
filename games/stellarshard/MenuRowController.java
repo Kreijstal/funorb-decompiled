@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ib {
+abstract class MenuRowController {
     static String field_d;
     int field_a;
     int field_j;
@@ -17,7 +17,7 @@ abstract class ib {
     static String field_m;
     static volatile int field_g;
 
-    void a(int param0, int param1, byte param2, int param3, int param4, boolean param5) {
+    void handleMenuPointerAction(int param0, int param1, byte param2, int param3, int param4, boolean param5) {
         int var8;
         var8 = stellarshard.field_B;
         if (param2 != 8) {
@@ -25,9 +25,9 @@ abstract class ib {
         }
         if (!param5) {
           if (param0 == 1) {
-            this.a(424, param3);
+            this.activateMenuRow(424, param3);
           } else {
-            this.b(param3, -1);
+            this.handleSecondaryMenuAction(param3, -1);
           }
           rl.field_b = IntrusiveDeque.field_b;
           return;
@@ -37,19 +37,19 @@ abstract class ib {
           return;
         }
         if (param0 != 1) {
-          this.b(param3, -1);
+          this.handleSecondaryMenuAction(param3, -1);
         } else {
-          this.a(424, param3);
+          this.activateMenuRow(424, param3);
         }
         rl.field_b = h.field_b;
     }
 
-    void a(byte param0) {
+    void drawMenu(byte param0) {
         int var4 = stellarshard.field_B;
         int var2 = 0;
         int var3 = this.field_b;
         while (this.field_j > var2) {
-          this.a(this.field_l == var2 ? true : false, -9, var2, var3);
+          this.drawMenuRow(this.field_l == var2 ? true : false, -9, var2, var3);
           var3 = var3 + this.field_a;
           var2++;
         }
@@ -58,7 +58,7 @@ abstract class ib {
         }
     }
 
-    int a(byte param0, int param1, int param2) {
+    int findMenuRowAt(byte param0, int param1, int param2) {
         int var4 = 0;
         int var4Lifetime1;
         if (param2 < this.field_e) {
@@ -85,11 +85,11 @@ abstract class ib {
         return -1;
     }
 
-    abstract void a(int param0, int param1);
+    abstract void activateMenuRow(int param0, int param1);
 
-    abstract void b(int param0, int param1);
+    abstract void handleSecondaryMenuAction(int param0, int param1);
 
-    abstract void a(boolean param0, int param1, int param2, int param3);
+    abstract void drawMenuRow(boolean param0, int param1, int param2, int param3);
 
     public static void clearStaticReferences(int param0) {
         field_c = null;
@@ -102,31 +102,31 @@ abstract class ib {
         field_d = null;
     }
 
-    final void a(boolean param0) {
+    final void updateMenuPointerSelection(boolean param0) {
         int var2;
         int var3;
         var3 = stellarshard.field_B;
         if (gh.field_c != 0) {
-          var2 = this.a((byte) 59, oc.field_e, FullscreenNoticeType.field_b);
+          var2 = this.findMenuRowAt((byte) 59, oc.field_e, FullscreenNoticeType.field_b);
           this.field_l = var2;
           if (var2 == -1) {
             this.field_f = false;
           } else {
             this.field_f = true;
-            this.a(gh.field_c, FullscreenNoticeType.field_b, (byte) 8, var2, oc.field_e - this.field_b - var2 * this.field_a, false);
+            this.handleMenuPointerAction(gh.field_c, FullscreenNoticeType.field_b, (byte) 8, var2, oc.field_e - this.field_b - var2 * this.field_a, false);
           }
         } else {
           if (0 == ArchiveNetworkClient.field_n) {
             this.field_f = false;
             if (qc.field_a) {
-              var2 = this.a((byte) 59, KeyHandler.field_a, ni.field_e);
+              var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, ni.field_e);
               if (var2 != -1) {
                 this.field_l = var2;
                 this.field_n = false;
                 if (param0) {
                   return;
                 }
-                this.a(false);
+                this.updateMenuPointerSelection(false);
                 return;
               }
               if (!this.field_n) {
@@ -135,7 +135,7 @@ abstract class ib {
                 if (param0) {
                   return;
                 }
-                this.a(false);
+                this.updateMenuPointerSelection(false);
                 return;
               }
             }
@@ -143,7 +143,7 @@ abstract class ib {
             if (!this.field_f) {
               this.field_f = false;
               if (qc.field_a) {
-                var2 = this.a((byte) 59, KeyHandler.field_a, ni.field_e);
+                var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, ni.field_e);
                 if (var2 != -1) {
                   this.field_l = var2;
                   this.field_n = false;
@@ -157,7 +157,7 @@ abstract class ib {
             } else {
               var2 = this.field_l;
               if (var2 != -1) {
-                this.a(ArchiveNetworkClient.field_n, ni.field_e, (byte) 8, var2, -(var2 * this.field_a) + (KeyHandler.field_a - this.field_b), true);
+                this.handleMenuPointerAction(ArchiveNetworkClient.field_n, ni.field_e, (byte) 8, var2, -(var2 * this.field_a) + (KeyHandler.field_a - this.field_b), true);
               }
             }
           }
@@ -165,14 +165,14 @@ abstract class ib {
         if (param0) {
           return;
         }
-        this.a(false);
+        this.updateMenuPointerSelection(false);
     }
 
     static long bitwiseOr(long param0, long param1) {
         return param0 | param1;
     }
 
-    ib(int param0, int param1, int param2, int param3, int param4) {
+    MenuRowController(int param0, int param1, int param2, int param3, int param4) {
         this.field_n = true;
         this.field_l = 0;
         this.field_a = param4;

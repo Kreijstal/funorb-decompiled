@@ -920,9 +920,9 @@ class UiWidget extends IntrusiveNode {
                 !(fj.field_b.length >= param1 + param2)) {
                 fj.field_b = new int[2 * (param1 + param2)];
               }
-              if (null == vl.field_s ||
-                !(param1 <= vl.field_s.length)) {
-                vl.field_s = new boolean[param1 * 2];
+              if (null == ProjectileAndImpactEffect.field_s ||
+                !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+                ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
               }
             } else {
               if (param1 <= wb.field_e.length) {
@@ -938,9 +938,9 @@ class UiWidget extends IntrusiveNode {
                   !(fj.field_b.length >= param1 + param2)) {
                   fj.field_b = new int[2 * (param1 + param2)];
                 }
-                if (null == vl.field_s ||
-                  !(param1 <= vl.field_s.length)) {
-                  vl.field_s = new boolean[param1 * 2];
+                if (null == ProjectileAndImpactEffect.field_s ||
+                  !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+                  ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                 }
               } else {
                 wb.field_e = new int[param1 * 2];
@@ -956,9 +956,9 @@ class UiWidget extends IntrusiveNode {
                   !(fj.field_b.length >= param1 + param2)) {
                   fj.field_b = new int[2 * (param1 + param2)];
                 }
-                if (null == vl.field_s ||
-                  !(param1 <= vl.field_s.length)) {
-                  vl.field_s = new boolean[param1 * 2];
+                if (null == ProjectileAndImpactEffect.field_s ||
+                  !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+                  ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                 }
               }
             }
@@ -984,9 +984,9 @@ class UiWidget extends IntrusiveNode {
                 !(fj.field_b.length >= param1 + param2)) {
                 fj.field_b = new int[2 * (param1 + param2)];
               }
-              if (null == vl.field_s ||
-                !(param1 <= vl.field_s.length)) {
-                vl.field_s = new boolean[param1 * 2];
+              if (null == ProjectileAndImpactEffect.field_s ||
+                !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+                ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
               }
             } else {
               GuestPlayConfirmationForm.field_B = new int[2 * param1];
@@ -1008,9 +1008,9 @@ class UiWidget extends IntrusiveNode {
                   !(fj.field_b.length >= param1 + param2)) {
                   fj.field_b = new int[2 * (param1 + param2)];
                 }
-                if (null == vl.field_s ||
-                  !(param1 <= vl.field_s.length)) {
-                  vl.field_s = new boolean[param1 * 2];
+                if (null == ProjectileAndImpactEffect.field_s ||
+                  !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+                  ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                 }
               } else {
                 if (param1 <= wb.field_e.length) {
@@ -1026,9 +1026,9 @@ class UiWidget extends IntrusiveNode {
                     !(fj.field_b.length >= param1 + param2)) {
                     fj.field_b = new int[2 * (param1 + param2)];
                   }
-                  if (null == vl.field_s ||
-                    !(param1 <= vl.field_s.length)) {
-                    vl.field_s = new boolean[param1 * 2];
+                  if (null == ProjectileAndImpactEffect.field_s ||
+                    !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+                    ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                   }
                 } else {
                   wb.field_e = new int[param1 * 2];
@@ -1044,9 +1044,9 @@ class UiWidget extends IntrusiveNode {
                     !(fj.field_b.length >= param1 + param2)) {
                     fj.field_b = new int[2 * (param1 + param2)];
                   }
-                  if (null == vl.field_s ||
-                    !(param1 <= vl.field_s.length)) {
-                    vl.field_s = new boolean[param1 * 2];
+                  if (null == ProjectileAndImpactEffect.field_s ||
+                    !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+                    ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                   }
                 }
               }
@@ -1087,9 +1087,9 @@ class UiWidget extends IntrusiveNode {
           !(fj.field_b.length >= param1 + param2)) {
           fj.field_b = new int[2 * (param1 + param2)];
         }
-        if (null == vl.field_s ||
-          !(param1 <= vl.field_s.length)) {
-          vl.field_s = new boolean[param1 * 2];
+        if (null == ProjectileAndImpactEffect.field_s ||
+          !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
+          ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
         }
         ta.field_q = 2147483647;
         ce.field_b = -2147483648;

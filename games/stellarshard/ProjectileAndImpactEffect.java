@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vl {
+final class ProjectileAndImpactEffect {
     int field_f;
     static String field_h;
     private int field_b;
@@ -22,7 +22,7 @@ final class vl {
     double field_c;
     int field_p;
 
-    private final void b(byte param0) {
+    private final void resolveProjectileCollisions(byte param0) {
         int var2 = 0;
         GameEntity var3;
         double var4;
@@ -38,7 +38,7 @@ final class vl {
         double var24;
         double var26;
         double var28;
-        vl var30;
+        ProjectileAndImpactEffect var30;
         double var31;
         double var33;
         int var35;
@@ -47,11 +47,11 @@ final class vl {
         double var28Lifetime1;
         var36 = stellarshard.field_B;
         if (param0 >= -125) {
-          this.a(88, 65, true);
+          this.offsetForCameraScroll(88, 65, true);
         }
         for (var2 = 0; var2 < 1000; var2++) {
           if (DisplayMode.entities[var2] != null &&
-            this.a(-48, DisplayMode.entities[var2], false) && (DisplayMode.entities[var2].kind != -1 ||
+            this.intersectsEntitySprite(-48, DisplayMode.entities[var2], false) && (DisplayMode.entities[var2].kind != -1 ||
             StripedProgressWidget.field_H != 2)) {
             var3 = DisplayMode.entities[var2];
             if (var3 != this.field_g &&
@@ -80,7 +80,7 @@ final class vl {
                   if (var12 == 0.0) {
                     var12 = 0.00001;
                   }
-                  var30 = new vl(this);
+                  var30 = new ProjectileAndImpactEffect(this);
                   var30.field_b = 0;
                   var30.field_f = 6;
                   wk.field_b[eg.a(-101)] = var30;
@@ -129,7 +129,7 @@ final class vl {
         }
     }
 
-    final void a(int param0, Sprite param1) {
+    final void drawProjectileEffect(int param0, Sprite param1) {
         boolean discarded$0 = false;
         RuntimeException stackIn_66_0 = null;
         StringBuilder stackIn_66_1 = null;
@@ -269,7 +269,7 @@ final class vl {
           }
           if (param0 >= -35) {
             var10 = (GameEntity) null;
-            discarded$0 = this.a(68, (GameEntity) null, true);
+            discarded$0 = this.intersectsEntitySprite(68, (GameEntity) null, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -286,16 +286,16 @@ final class vl {
         }
     }
 
-    final vl a(byte param0) {
+    final ProjectileAndImpactEffect tickProjectileEffect(byte param0) {
         int var2;
         double var3_double;
-        vl var3;
+        ProjectileAndImpactEffect var3;
         int var4;
         double var5;
         int var7;
         var7 = stellarshard.field_B;
         if (param0 >= -84) {
-          return (vl) null;
+          return (ProjectileAndImpactEffect) null;
         }
         var2 = this.field_l;
         if (var2 == 1001) {
@@ -309,7 +309,7 @@ final class vl {
             this.field_j = var3_double * Math.sin(var5);
             this.field_a = Math.cos(var5) * var3_double;
           }
-          this.a(true);
+          this.integrateProjectileMovement(true);
           if (this.field_d != -1) {
             this.field_e = this.field_e + 1;
             if (128 > this.field_e) {
@@ -327,7 +327,7 @@ final class vl {
           }
           if (this.field_f == 0) {
             this.field_b = this.field_b + 1;
-            this.b((byte) -127);
+            this.resolveProjectileCollisions((byte) -127);
             if (0 >= this.field_p) {
               this.field_j = this.field_j * 0.1;
               this.field_a = this.field_a * 0.1;
@@ -340,7 +340,7 @@ final class vl {
             }
             if (this.field_l > 0 &&
               11 != this.field_n) {
-              var3 = new vl(this);
+              var3 = new ProjectileAndImpactEffect(this);
               if (5 == this.field_l) {
                 var3.field_p = 5 - var2;
               }
@@ -372,7 +372,7 @@ final class vl {
           }
           if (3 == this.field_f) {
             this.field_b = this.field_b + 1;
-            this.b((byte) -126);
+            this.resolveProjectileCollisions((byte) -126);
             if (this.field_p <= 0) {
               this.field_q = 16711680;
               this.field_p = 1;
@@ -382,7 +382,7 @@ final class vl {
             }
           }
           if (this.field_f == 4) {
-            this.b((byte) -128);
+            this.resolveProjectileCollisions((byte) -128);
             this.field_b = this.field_b + 8;
             if (this.field_b > 255) {
               return null;
@@ -418,7 +418,7 @@ final class vl {
         return null;
     }
 
-    final void a(int param0, int param1, boolean param2) {
+    final void offsetForCameraScroll(int param0, int param1, boolean param2) {
         this.field_k = this.field_k - (double)param0;
         if (!param2) {
           field_o = (int[][]) null;
@@ -435,15 +435,15 @@ final class vl {
         field_h = null;
     }
 
-    private final void a(boolean param0) {
+    private final void integrateProjectileMovement(boolean param0) {
         this.field_c = this.field_c + this.field_j;
         if (!param0) {
-          vl.clearStaticReferences(-40);
+          ProjectileAndImpactEffect.clearStaticReferences(-40);
         }
         this.field_k = this.field_k + this.field_a;
     }
 
-    private final boolean a(int param0, GameEntity param1, boolean param2) {
+    private final boolean intersectsEntitySprite(int param0, GameEntity param1, boolean param2) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -482,7 +482,7 @@ final class vl {
         }
     }
 
-    private vl(vl param0) {
+    private ProjectileAndImpactEffect(ProjectileAndImpactEffect param0) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -524,7 +524,7 @@ final class vl {
         }
     }
 
-    vl(int param0, GameEntity param1) {
+    ProjectileAndImpactEffect(int param0, GameEntity param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

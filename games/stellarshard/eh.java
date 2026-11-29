@@ -78,7 +78,7 @@ final class eh {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        hk var4 = null;
+        PendingRankingTableRequest var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
@@ -111,10 +111,10 @@ final class eh {
           var2 = var28.readUnsignedByte(4);
           if (param0 == ~var2) {
             var3 = var28.readUnsignedShort((byte) 26);
-            var4 = (hk) (DefaultTextWidgetRenderer.field_g.beginForward(-114));
+            var4 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.beginForward(-114));
             while (var4 != null) {
               if (var4.field_t != var3) {
-                var4 = (hk) (DefaultTextWidgetRenderer.field_g.nextForward((byte) 80));
+                var4 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.nextForward((byte) 80));
                 continue;
               }
               break;
@@ -174,7 +174,7 @@ final class eh {
                     var12++;
                   }
                   if (var21 != null &&
-                    hk.a(param0 + 101, var21)) {
+                    PendingRankingTableRequest.a(param0 + 101, var21)) {
                     var8[1][var13] = ArchiveProvider.field_b;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -226,7 +226,7 @@ final class eh {
             var6_ref_nf.unlink(20);
             return;
           }
-          GameEntity.a(-121, "HS1: " + bh.b((byte) -106), (Throwable) null);
+          GameEntity.reportClientError(-121, "HS1: " + bh.b((byte) -106), (Throwable) null);
           IntrusiveDeque.c(param0 ^ 2289);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -20,7 +20,7 @@ final class GameEntity {
     int field_g;
     double x;
 
-    final static int a(String param0, boolean param1, boolean param2, String param3, int param4, String param5, int param6) {
+    final static int pollAccountCreation(String param0, boolean param1, boolean param2, String param3, int param4, String param5, int param6) {
         am var7 = null;
         RuntimeException var7_ref = null;
         am var8 = null;
@@ -38,7 +38,7 @@ final class GameEntity {
           var7 = new am(param0);
           if (!param2) {
             var9 = (Throwable) null;
-            GameEntity.a(-90, (String) null, (Throwable) null);
+            GameEntity.reportClientError(-90, (String) null, (Throwable) null);
           }
           var8 = new am(param3);
           stackIn_3_0 = SoundCache.a(param4, param1, var7, param5, param6, var8, false);
@@ -169,27 +169,27 @@ final class GameEntity {
         }
     }
 
-    final GameEntity a(int param0) {
+    final GameEntity tickEntity(int param0) {
         Object stackIn_195_0 = null;
         GameEntity stackIn_195_1 = null;
         double var2_double;
         int var2;
         int var3_int;
-        vl var3;
+        ProjectileAndImpactEffect var3;
         double var4;
         int var4_int;
         int var6;
         double var6_double;
         double var7;
         double var8;
-        vl var9;
+        ProjectileAndImpactEffect var9;
         int var10;
         GameEntity var11;
-        vl var12;
-        vl var13;
-        vl var14;
-        vl var15;
-        vl var16;
+        ProjectileAndImpactEffect var12;
+        ProjectileAndImpactEffect var13;
+        ProjectileAndImpactEffect var14;
+        ProjectileAndImpactEffect var15;
+        ProjectileAndImpactEffect var16;
         double var2_doubleLifetime1;
         double var2_doubleLifetime2;
         double var2_doubleLifetime3;
@@ -225,7 +225,7 @@ final class GameEntity {
         double var2_doubleLifetime6Lifetime1;
         double var4Lifetime7Lifetime1;
         var10 = stellarshard.field_B;
-        this.b((byte) 124);
+        this.integrateMovementAndWrap((byte) 124);
         if (this.kind == 11) {
           this.velocityY = this.velocityY * 0.99;
           this.velocityX = this.velocityX * 0.99;
@@ -310,7 +310,7 @@ final class GameEntity {
             var4Lifetime7Lifetime1 = DisplayMode.entities[0].y - this.y;
             var2_doubleLifetime6Lifetime1 = DisplayMode.entities[0].x - this.x;
             var7 = Math.sqrt(var4Lifetime7Lifetime1 * var4Lifetime7Lifetime1 + var2_doubleLifetime6Lifetime1 * var2_doubleLifetime6Lifetime1);
-            var9 = new vl(3, this);
+            var9 = new ProjectileAndImpactEffect(3, this);
             var9.field_a = var4Lifetime7Lifetime1 * 4.0 / var7;
             var9.field_j = var2_doubleLifetime6Lifetime1 * 4.0 / var7;
             var9.field_c = this.x + 8.0 * var9.field_j;
@@ -422,7 +422,7 @@ final class GameEntity {
           }
           this.field_i = this.field_i + 1;
           if (200.0 * Math.random() * 60.0 < (double)this.field_i) {
-            var13 = new vl(1, this);
+            var13 = new ProjectileAndImpactEffect(1, this);
             var13.field_q = 16711680;
             var13.field_c = this.x + 64.0 * Math.random() - 32.0;
             var13.field_k = this.y + Math.random() * 64.0 - 32.0;
@@ -443,7 +443,7 @@ final class GameEntity {
               ll.field_c.playSample(sb.field_e[28], 100, 2 * pk.field_h);
             }
             for (var3_intLifetime1 = 0; var3_intLifetime1 < 256; var3_intLifetime1++) {
-              var14 = new vl(3, this);
+              var14 = new ProjectileAndImpactEffect(3, this);
               var14.field_j = var14.field_j - Math.sin(2.0 * (3.141592653589793 * (double)var3_intLifetime1) / 256.0) * 4.0;
               var14.field_a = var14.field_a - Math.cos(2.0 * (3.141592653589793 * (double)var3_intLifetime1) / 256.0) * 4.0;
               var14.field_c = 2.0 * var14.field_j + this.x;
@@ -539,7 +539,7 @@ final class GameEntity {
                 if (MouseWheelInput.field_e) {
                   ll.field_c.playSample(sb.field_e[8], 100, pk.field_h * var6Lifetime5 / 78);
                 }
-                var15 = new vl(3, this);
+                var15 = new ProjectileAndImpactEffect(3, this);
                 var15.field_j = 4.0 * Math.cos(2.0 * (3.141592653589793 * (double)this.heading) / 256.0);
                 var15.field_a = 4.0 * -Math.sin((double)this.heading * 3.141592653589793 * 2.0 / 256.0);
                 var15.field_k = this.y + var15.field_a * 4.0 - 4.0 * var15.field_j;
@@ -564,7 +564,7 @@ final class GameEntity {
               if (MouseWheelInput.field_e) {
                 ll.field_c.playSample(sb.field_e[8], 100, var6Lifetime5Lifetime1 * pk.field_h / 78);
               }
-              var16 = new vl(3, this);
+              var16 = new ProjectileAndImpactEffect(3, this);
               var16.field_j = 4.0 * Math.cos((double)(this.heading + 128) * 3.141592653589793 * 2.0 / 256.0);
               var16.field_a = 4.0 * -Math.sin(3.141592653589793 * (double)(this.heading + 128) * 2.0 / 256.0);
               var16.field_k = -(var16.field_j * 4.0) + (var16.field_a * 4.0 + this.y);
@@ -606,7 +606,7 @@ final class GameEntity {
           }
           if (decompiledFrameRemainder0) {
             if (this.kind != -1) {
-              this.c(8);
+              this.handleEntityDestruction(8);
               return null;
             }
             this.velocityY = this.velocityY - Math.cos(3.141592653589793 * (double)this.heading * 2.0 / 256.0) * 0.1;
@@ -617,7 +617,7 @@ final class GameEntity {
               og.field_a = 7;
             }
             for (var2Lifetime1 = 0; var2Lifetime1 > this.field_g; var2Lifetime1 -= 10) {
-              var3 = new vl(1, this);
+              var3 = new ProjectileAndImpactEffect(1, this);
               var3.field_a = 0.0;
               var3.field_q = 16711680;
               var3.field_j = 0.0;
@@ -629,7 +629,7 @@ final class GameEntity {
             this.field_g = this.field_g - 1;
             if (this.field_g < -200 &&
               IndexedSpriteState.field_j == 0) {
-              this.c(-107);
+              this.handleEntityDestruction(-107);
               return null;
             }
           }
@@ -638,12 +638,12 @@ final class GameEntity {
           this.kind != 11 ||
           2 != StripedProgressWidget.field_H &&
           StripedProgressWidget.field_H != 4) {
-          this.d(-22);
+          this.resolveEntityCollisions(-22);
         }
         return this;
     }
 
-    final static void a(int param0, String param1, Throwable param2) {
+    final static void reportClientError(int param0, String param1, Throwable param2) {
         try {
           PlatformTaskDispatcher stackIn_13_0;
           int stackIn_13_1;
@@ -829,7 +829,7 @@ final class GameEntity {
         }
     }
 
-    final void e(int param0) {
+    final void drawEntity(int param0) {
         int stackIn_66_0 = 0;
         int stackIn_69_0 = 0;
         BinaryBitmapFont stackIn_176_0;
@@ -1252,7 +1252,7 @@ final class GameEntity {
         } else {
           if (aj.field_c == null) {
             aj.field_c = new MeshData[7];
-            vl.field_r = new bj[7];
+            ProjectileAndImpactEffect.field_r = new bj[7];
             for (var4 = 0; var4 < 7; var4++) {
               aj.field_c[var4] = new MeshData(rh.field_b, false, false, false, false);
               aj.field_c[var4].transformVertices(new int[]{0, 0, 0, -65536, 0, 0, 0, -65536, 0, 0, 0, 65536});
@@ -1263,7 +1263,7 @@ final class GameEntity {
               var7 = 50;
               var8 = 50;
               var9 = -50;
-              vl.field_r[var4] = aj.field_c[var4].createModel(32, 346, var7, var8, var9);
+              ProjectileAndImpactEffect.field_r[var4] = aj.field_c[var4].createModel(32, 346, var7, var8, var9);
               aj.field_c[var4] = null;
             }
           }
@@ -1290,7 +1290,7 @@ final class GameEntity {
           if (this.field_j > 50) {
             var8 = 6;
           }
-          var9_ref_bj = vl.field_r[var8];
+          var9_ref_bj = ProjectileAndImpactEffect.field_r[var8];
           this.currentSprite(640).bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 96, 96, 0);
           TriangleRasterizer.useRasterClip();
@@ -1409,7 +1409,7 @@ final class GameEntity {
         }
     }
 
-    final void a(boolean param0) {
+    final void drawMinimapMarker(boolean param0) {
         int var2;
         int var3;
         int var4;
@@ -1502,7 +1502,7 @@ final class GameEntity {
         return stackIn_6_0;
     }
 
-    private final void d(int param0) {
+    private final void resolveEntityCollisions(int param0) {
         int var2 = 0;
         GameEntity var3;
         double var4;
@@ -1548,8 +1548,8 @@ final class GameEntity {
                 if (var20 > var18) {
                   if (!this.a((byte) -113) &&
                     !DisplayMode.entities[var2].a((byte) -41)) {
-                    this.a(100, this.kind);
-                    this.a(100, DisplayMode.entities[var2].kind);
+                    this.playCollisionSound(100, this.kind);
+                    this.playCollisionSound(100, DisplayMode.entities[var2].kind);
                     var22 = (double)var3.mass * var20 + (double)this.mass * var18;
                     var24 = var18 + -var20;
                     var26 = 0.0;
@@ -1624,7 +1624,7 @@ final class GameEntity {
           }
         }
         if (param0 > -18) {
-          this.c((byte) 74);
+          this.getCollisionHalfExtent((byte) 74);
         }
     }
 
@@ -1646,10 +1646,10 @@ final class GameEntity {
         if (this.kind == -1) {
           return this.field_f[this.heading / 4];
         }
-        if (this.c((byte) 84) == 32) {
+        if (this.getCollisionHalfExtent((byte) 84) == 32) {
           return this.field_f[this.heading / 8];
         }
-        if (this.c((byte) 65) == 48) {
+        if (this.getCollisionHalfExtent((byte) 65) == 48) {
           return this.field_f[this.heading / 2];
         }
         if (param0 != 640) {
@@ -1658,7 +1658,7 @@ final class GameEntity {
         return this.field_f[0];
     }
 
-    private final void b(byte param0) {
+    private final void integrateMovementAndWrap(byte param0) {
         int stackIn_5_0 = 0;
         int stackIn_5_1 = 0;
         int stackIn_13_0 = 0;
@@ -1739,7 +1739,7 @@ final class GameEntity {
         return;
     }
 
-    private final void c(int param0) {
+    private final void handleEntityDestruction(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
@@ -1753,7 +1753,7 @@ final class GameEntity {
         int var4;
         int var5;
         int var6;
-        vl var7_ref_vl;
+        ProjectileAndImpactEffect var7_ref_vl;
         ScorePopup var7_ref_sd;
         int var7_int;
         double var7;
@@ -1764,7 +1764,7 @@ final class GameEntity {
         GameEntity var10;
         GameEntity var12;
         int var13;
-        vl var14;
+        ProjectileAndImpactEffect var14;
         ScorePopup var15;
         var13 = stellarshard.field_B;
         var2 = 0;
@@ -1939,7 +1939,7 @@ final class GameEntity {
           var3 = 4;
         }
         if (!this.a((byte) -91)) {
-          var14 = new vl(2, this);
+          var14 = new ProjectileAndImpactEffect(2, this);
           var7_ref_vl = var14;
           var7_ref_vl.field_j = 0.0;
           var7_ref_vl.field_k = this.y;
@@ -2041,7 +2041,7 @@ final class GameEntity {
         }
     }
 
-    private final void a(int param0, int param1) {
+    private final void playCollisionSound(int param0, int param1) {
         double var3;
         double var5;
         int var7;
@@ -2081,7 +2081,7 @@ final class GameEntity {
         }
     }
 
-    final int c(byte param0) {
+    final int getCollisionHalfExtent(byte param0) {
         if (param0 <= 34) {
           this.field_j = 36;
         }
@@ -2092,7 +2092,7 @@ final class GameEntity {
         return 32;
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void offsetForCameraScroll(byte param0, int param1, int param2) {
         this.y = this.y - (double)param2;
         this.x = this.x - (double)param1;
         if (param0 > -102) {
@@ -2134,7 +2134,7 @@ final class GameEntity {
         }
     }
 
-    final static boolean b(int param0, int param1) {
+    final static boolean readPendingGameSocketBytes(int param0, int param1) {
         try {
           int var2_int = 0;
           String var3 = null;

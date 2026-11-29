@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LevelScreen extends ib {
+final class LevelScreen extends MenuRowController {
     int field_u;
     int field_t;
     int field_s;
@@ -10,7 +10,7 @@ final class LevelScreen extends ib {
     int field_p;
     private int field_q;
 
-    final void b(int param0) {
+    final void handleMenuKeyboardInput(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -127,7 +127,7 @@ final class LevelScreen extends ib {
               return;
             }
           }
-          this.c(this.field_l, -3);
+          this.handleSelectedMenuRowShortcut(this.field_l, -3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -136,7 +136,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    final int a(byte param0, int param1, int param2) {
+    final int findMenuRowAt(byte param0, int param1, int param2) {
         boolean discarded$1 = false;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -149,7 +149,7 @@ final class LevelScreen extends ib {
             param2 < this.field_i &&
             this.field_b <= param1) {
             if (param0 != 59) {
-              discarded$1 = this.a(-41, -5, true, 42, true, (String) null, -77);
+              discarded$1 = this.drawInteractiveMenuLabel(-41, -5, true, 42, true, (String) null, -77);
             }
             var4_int = (param1 - this.field_b) / this.field_a;
             if (this.field_j <= var4_int) {
@@ -182,7 +182,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    final void a(int param0, int param1, byte param2, int param3, int param4, boolean param5) {
+    final void handleMenuPointerAction(int param0, int param1, byte param2, int param3, int param4, boolean param5) {
         boolean stackIn_41_1 = false;
         boolean stackIn_89_1 = false;
         boolean stackIn_108_0 = false;
@@ -205,7 +205,7 @@ final class LevelScreen extends ib {
                 !(DropTargetWidgetContainer.field_A > 1)) {
                 if (param3 != 3) {
                   if (4 != param3) {
-                    super.a(param0, param1, (byte) 8, param3, param4, param5);
+                    super.handleMenuPointerAction(param0, param1, (byte) 8, param3, param4, param5);
                     if (var8 == 0) {
                       return;
                     }
@@ -261,7 +261,7 @@ final class LevelScreen extends ib {
                   this.field_o = true;
                 }
                 if (!this.field_o) {
-                  if ((!(param1 < (320 - l.field_f.stringWidth(vl.field_h)))) &&
+                  if ((!(param1 < (320 - l.field_f.stringWidth(ProjectileAndImpactEffect.field_h)))) &&
                     (!(param1 >= 320)) &&
                     (!param5)) {
                     stackIn_108_0 = !(MouseWheelInput.field_e);
@@ -318,7 +318,7 @@ final class LevelScreen extends ib {
                 return;
               }
             }
-            super.a(param0, param1, (byte) 8, param3, param4, param5);
+            super.handleMenuPointerAction(param0, param1, (byte) 8, param3, param4, param5);
             if (var8 == 0) {
               return;
             }
@@ -344,7 +344,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    final void b(int param0, int param1) {
+    final void handleSecondaryMenuAction(int param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -400,7 +400,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void activateMenuRow(int param0, int param1) {
         int stackIn_27_1 = 0;
         boolean stackIn_150_0 = false;
         boolean stackIn_220_0 = false;
@@ -416,7 +416,7 @@ final class LevelScreen extends ib {
             ll.field_c.playSample(sb.field_e[51 + (int)(Math.random() * 10.0)], (int)(Math.random() * 100.0) + 50, pk.field_h * 2);
           }
           if (param0 != 424) {
-            this.a(true, 82);
+            this.increaseMenuSetting(true, 82);
           }
           if (ProxyAuthenticationRequiredException.field_c != 8) {
             if (ProxyAuthenticationRequiredException.field_c == 3 && (ArchiveNetworkClient.field_n == 0 ||
@@ -835,7 +835,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void drawMenuRow(boolean param0, int param1, int param2, int param3) {
         int stackIn_120_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -990,7 +990,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void increaseMenuSetting(boolean param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -1045,14 +1045,14 @@ final class LevelScreen extends ib {
         }
     }
 
-    private final void c(int param0, int param1) {
+    private final void handleSelectedMenuRowShortcut(int param0, int param1) {
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         var4 = stellarshard.field_B;
         try {
           if (param1 != -3) {
-            this.c(-34, 99);
+            this.handleSelectedMenuRowShortcut(-34, 99);
           }
           if (SectorCacheStore.field_f != 96 ||
             param0 != 8 &&
@@ -1063,7 +1063,7 @@ final class LevelScreen extends ib {
               if (si.field_X >= 3) {
                 si.field_X = si.field_X - 3;
               }
-              this.a(true, param0);
+              this.increaseMenuSetting(true, param0);
               if (var4 == 0) {
                 return;
               }
@@ -1072,7 +1072,7 @@ final class LevelScreen extends ib {
               83 != SectorCacheStore.field_f) {
               return;
             }
-            this.a(param1 ^ -427, param0);
+            this.activateMenuRow(param1 ^ -427, param0);
             if (var4 == 0) {
               return;
             }
@@ -1081,7 +1081,7 @@ final class LevelScreen extends ib {
           if (si.field_X < 0) {
             si.field_X = si.field_X + 3;
           }
-          this.b(param0, -1);
+          this.handleSecondaryMenuAction(param0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1090,7 +1090,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    private final boolean a(int param0, int param1, boolean param2, int param3, boolean param4, String param5, int param6) {
+    private final boolean drawInteractiveMenuLabel(int param0, int param1, boolean param2, int param3, boolean param4, String param5, int param6) {
         RuntimeException stackIn_45_0 = null;
         StringBuilder stackIn_45_1 = null;
         String stackIn_46_2 = null;
@@ -1144,7 +1144,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    final static jj a(int param0, SoundCache param1, String param2, ResourceArchive param3, String param4) {
+    final static jj loadTrackerModuleByName(int param0, SoundCache param1, String param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -1162,7 +1162,7 @@ final class LevelScreen extends ib {
         try {
           var5_int = param3.getGroupIdByName(param4, (byte) -118);
           if (param0 != 576) {
-            LevelScreen.a(-91, (SoundCache) null, (String) null, (ResourceArchive) null, (String) null);
+            LevelScreen.loadTrackerModuleByName(-91, (SoundCache) null, (String) null, (ResourceArchive) null, (String) null);
           }
           var6 = param3.getFileIdByName(var5_int, param2, (byte) -11);
           stackIn_4_0 = ca.a(var5_int, 24325, var6, param3, param1);
@@ -1199,7 +1199,7 @@ final class LevelScreen extends ib {
         }
     }
 
-    final void a(byte param0) {
+    final void drawMenu(byte param0) {
         int incrementValue$0 = 0;
         BinaryBitmapFont stackIn_104_0 = null;
         boolean stackIn_105_1 = false;
@@ -1429,7 +1429,7 @@ final class LevelScreen extends ib {
             stackIn_116_1 = 320;
             stackIn_116_2 = -4;
             stackIn_117_3 = (StrongObjectCacheEntry.field_F == 0);
-            if (this.a(stackIn_116_1, stackIn_116_2, stackIn_117_3, var4 * 3 + var3, AsyncUrlDownload.field_e, ContentTransitionDialog.field_T, 5883647) &&
+            if (this.drawInteractiveMenuLabel(stackIn_116_1, stackIn_116_2, stackIn_117_3, var4 * 3 + var3, AsyncUrlDownload.field_e, ContentTransitionDialog.field_T, 5883647) &&
               StartupLogoMesh.field_L <= 0) {
               am.a(5, 4, -122);
             }
@@ -1442,7 +1442,7 @@ final class LevelScreen extends ib {
             stackIn_138_1 = 320;
             stackIn_138_2 = param0 ^ -87;
             stackIn_139_3 = (StrongObjectCacheEntry.field_F == 1);
-            if (this.a(stackIn_138_1, stackIn_138_2, stackIn_139_3, 30 + var4 / 2 + (var3 + 4 * var4), AsyncUrlDownload.field_e, sg.field_b, 5883647)) {
+            if (this.drawInteractiveMenuLabel(stackIn_138_1, stackIn_138_2, stackIn_139_3, 30 + var4 / 2 + (var3 + 4 * var4), AsyncUrlDownload.field_e, sg.field_b, 5883647)) {
               oc.field_d = false;
               ProxyAuthenticationRequiredException.field_a = 0;
               ue.field_a = 0;
@@ -1471,7 +1471,7 @@ final class LevelScreen extends ib {
             }
           }
           if (ProxyAuthenticationRequiredException.field_c == 1) {
-            hk.field_l[1].draw(0, 0);
+            PendingRankingTableRequest.field_l[1].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(12, 96, 616, 336, 0, 192);
             ed.a(-6313, 3, 89, RadialSelectorWidget.field_P, 634, 343);
             DebouncedFieldValidator.a(li.field_b, 9, -1, false, 320, 5883647, 439);
@@ -1557,7 +1557,7 @@ final class LevelScreen extends ib {
           boolean decompiledFrameCompleted0 = true;
           if (ProxyAuthenticationRequiredException.field_c == 2) {
             boolean decompiledFrameRemainder1 = true;
-            hk.field_l[0].draw(0, 0);
+            PendingRankingTableRequest.field_l[0].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(128, 105, 384, 295, 0, 192);
             ed.a(-6313, 119, 98, RadialSelectorWidget.field_P, 402, 302);
             DebouncedFieldValidator.a(li.field_b, 9, -1, false, 320, 5883647, 439);
@@ -1588,11 +1588,11 @@ final class LevelScreen extends ib {
               }
               if (decompiledFrameRemainder0) {
                 if (gh.field_d.field_u == null) {
-                  qj.field_a.drawCentred(ib.field_d, 320, 159, 0, -1);
-                  qj.field_a.drawCentred(ib.field_d, 320, 161, 0, -1);
-                  qj.field_a.drawCentred(ib.field_d, 319, 160, 0, -1);
-                  qj.field_a.drawCentred(ib.field_d, 321, 160, 0, -1);
-                  qj.field_a.drawCentred(ib.field_d, 320, 160, 16777215, -1);
+                  qj.field_a.drawCentred(MenuRowController.field_d, 320, 159, 0, -1);
+                  qj.field_a.drawCentred(MenuRowController.field_d, 320, 161, 0, -1);
+                  qj.field_a.drawCentred(MenuRowController.field_d, 319, 160, 0, -1);
+                  qj.field_a.drawCentred(MenuRowController.field_d, 321, 160, 0, -1);
+                  qj.field_a.drawCentred(MenuRowController.field_d, 320, 160, 16777215, -1);
                   decompiledFrameRemainder0 = (var14 != 0);
                 }
                 if (decompiledFrameRemainder0) {
@@ -1628,7 +1628,7 @@ final class LevelScreen extends ib {
                       if (10 > var10 &&
                         var6Lifetime1 == 0 &&
                         var8_ref_nf != null &&
-                        hk.a(89, var3_ref_String__[var10]) &&
+                        PendingRankingTableRequest.a(89, var3_ref_String__[var10]) &&
                         var4_ref_long__[var10] == var8_ref_nf.field_k &&
                         ~var5_ref_int__[var10] == ~ue.field_a) {
                         var6Lifetime1 = 1;
@@ -1730,12 +1730,12 @@ final class LevelScreen extends ib {
               SoftwareRasterizer.drawRoundedRectangleOutline(126, -98 + (330 + 5 * qj.field_a.field_N / 2) - 7, 388, 132, 4, 2387345);
             }
             if (oc.field_d) {
-              hk.field_l[3].draw(0, 0);
+              PendingRankingTableRequest.field_l[3].draw(0, 0);
               if (var14 != 0) {
-                hk.field_l[2].draw(0, 0);
+                PendingRankingTableRequest.field_l[2].draw(0, 0);
               }
             } else {
-              hk.field_l[2].draw(0, 0);
+              PendingRankingTableRequest.field_l[2].draw(0, 0);
             }
             DebouncedFieldValidator.a(li.field_b, 9, -1, false, 320, 5883647, 439);
             if (oc.field_d) {
@@ -1861,7 +1861,7 @@ final class LevelScreen extends ib {
             }
             SoftwareRasterizer.fillRectangleAlpha(stackIn_407_0, stackIn_407_1, 424, 328, 16777215, StartupLogoMesh.field_L);
           }
-          super.a(param0);
+          super.drawMenu(param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

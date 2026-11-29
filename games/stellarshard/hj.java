@@ -73,10 +73,10 @@ final class hj {
           return;
         }
         if (DualLinkNode.a(-1)) {
-          ue.field_c.addLast(-47, new kl(param1, param0, hk.field_p, lg.field_f, ArchiveIndex.field_d, ed.field_b));
+          ue.field_c.addLast(-47, new kl(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, ed.field_b));
           return;
         }
-        IntHashTable.a(ArchiveIndex.field_d, ed.field_b, (byte) 15, hk.field_p, lg.field_f, param1, param0, 4);
+        IntHashTable.a(ArchiveIndex.field_d, ed.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);
     }
 
     public static void clearStaticReferences(int param0) {

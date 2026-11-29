@@ -245,7 +245,7 @@ final class GzipDecompressor {
           param0.removeMouseListener(sf.field_c);
           param0.removeMouseMotionListener(sf.field_c);
           param0.removeFocusListener(sf.field_c);
-          ib.field_g = 0;
+          MenuRowController.field_g = 0;
           if (param1 < 89) {
             field_c = true;
           }

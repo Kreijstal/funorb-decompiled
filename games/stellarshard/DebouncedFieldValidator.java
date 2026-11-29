@@ -107,10 +107,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
         try {
-          var4 = (fk) (ib.field_c.beginForward(-88));
+          var4 = (fk) (MenuRowController.field_c.beginForward(-88));
           while (var4 != null) {
             th.a(param0, var4, 1);
-            var4 = (fk) (ib.field_c.nextForward((byte) 106));
+            var4 = (fk) (MenuRowController.field_c.nextForward((byte) 106));
           }
           if (param1 < 30) {
             return;

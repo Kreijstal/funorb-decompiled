@@ -354,7 +354,7 @@ final class qc {
             pk.field_j[0] = 5;
             pk.field_j[1] = 2;
             RegistrationAgreementPane.field_J[3] = 1;
-            stellarshard.field_L[2] = vl.field_i;
+            stellarshard.field_L[2] = ProjectileAndImpactEffect.field_i;
             stellarshard.field_L[5] = "";
             stellarshard.field_L[4] = tk.field_a;
             stellarshard.field_L[3] = ArchiveProvider.field_c;
@@ -425,7 +425,7 @@ final class qc {
             fl.field_a = stackIn_110_0 + stackIn_111_1;
           }
           RichTextWidget.field_F = -(fl.field_a >> 1) + eh.field_g;
-          vl.field_o = new int[stellarshard.field_L.length][];
+          ProjectileAndImpactEffect.field_o = new int[stellarshard.field_L.length][];
           var4Lifetime3 = param2;
           var5Lifetime3 = RichTextWidget.field_F;
           while (var4Lifetime3 < stellarshard.field_L.length) {
@@ -434,11 +434,11 @@ final class qc {
               var7Lifetime2 = GameEntity.measureSelectedFontTextWidthWithIntGuard(-21, stellarshard.field_L[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + Base37LoginCredentials.field_f;
               var8Lifetime1 = DualLinkDequeIterator.field_b - (var7Lifetime2 >> 1);
-              vl.field_o[var4Lifetime3] = new int[4];
-              vl.field_o[var4Lifetime3][0] = var8Lifetime1 - le.field_k;
-              vl.field_o[var4Lifetime3][1] = var5Lifetime3;
-              vl.field_o[var4Lifetime3][2] = var7Lifetime2 + (le.field_k << 1);
-              vl.field_o[var4Lifetime3][3] = IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1);
+              ProjectileAndImpactEffect.field_o[var4Lifetime3] = new int[4];
+              ProjectileAndImpactEffect.field_o[var4Lifetime3][0] = var8Lifetime1 - le.field_k;
+              ProjectileAndImpactEffect.field_o[var4Lifetime3][1] = var5Lifetime3;
+              ProjectileAndImpactEffect.field_o[var4Lifetime3][2] = var7Lifetime2 + (le.field_k << 1);
+              ProjectileAndImpactEffect.field_o[var4Lifetime3][3] = IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1);
               var5Lifetime3 = var5Lifetime3 + (Base37LoginCredentials.field_f + ((Base37LoginCredentials.field_h << 1) + IsaacRandom.field_a));
             } else {
               var5Lifetime3 = var5Lifetime3 + l.field_e;

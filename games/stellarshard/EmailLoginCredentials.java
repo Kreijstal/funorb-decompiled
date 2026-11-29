@@ -39,7 +39,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           return;
         }
         try {
-          ib.field_c.addLast(-45, param0);
+          MenuRowController.field_c.addLast(-45, param0);
           th.a(param2, param0, 1);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "hf.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

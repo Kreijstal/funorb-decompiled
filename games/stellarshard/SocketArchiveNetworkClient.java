@@ -113,7 +113,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             var6_int = 119 / ((param4 + 28) / 43);
             if (GzipDecompressor.field_d == de.field_a &&
-              GameEntity.b(64, 1)) {
+              GameEntity.readPendingGameSocketBytes(64, 1)) {
               var7 = EditableTextField.field_N.readUnsignedByte(4);
               EditableTextField.field_N.position = 0;
               if (var7 == 0) {
@@ -125,7 +125,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             if (GzipDecompressor.field_d == vg.field_p &&
-              GameEntity.b(64, 8)) {
+              GameEntity.readPendingGameSocketBytes(64, 8)) {
               ob.field_a = EditableTextField.field_N.readLong(0);
               EditableTextField.field_N.position = 0;
               ValidationStatusWidget.a(54, param2, le.field_n, param1, param5);
@@ -133,7 +133,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             boolean decompiledFrameRemainder0 = true;
             if (GzipDecompressor.field_d == lb.field_o &&
-              GameEntity.b(64, 1)) {
+              GameEntity.readPendingGameSocketBytes(64, 1)) {
               var7Lifetime1 = EditableTextField.field_N.readUnsignedByte(4);
               TextHotspotBounds.field_t = var7Lifetime1;
               pk.field_b = null;

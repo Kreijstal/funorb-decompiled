@@ -58,10 +58,10 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             ih.correctedCurrentTimeMillis((byte) -98);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               tg.field_b = 1;
-              ib.field_g = 1;
+              MenuRowController.field_g = 1;
             } else {
               tg.field_b = 2;
-              ib.field_g = 2;
+              MenuRowController.field_g = 2;
             }
             var2_int = param0.getModifiers();
             if (0 == (var2_int & 16)) {
@@ -117,7 +117,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
         try {
           if (null != sf.field_c) {
             GameApplet.field_e = 0;
-            ib.field_g = 0;
+            MenuRowController.field_g = 0;
             DelegatingCanvas.field_a = true;
             var2_int = param0.getModifiers();
             if ((8 & var2_int) != 0) {
@@ -169,7 +169,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           if (null == sf.field_c) {
             return;
           }
-          ib.field_g = 0;
+          MenuRowController.field_g = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
