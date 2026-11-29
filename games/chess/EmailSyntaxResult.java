@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class sa {
+final class EmailSyntaxResult {
     static RgbSprite[] field_c;
     static String field_d;
     static String field_f;
@@ -115,7 +115,7 @@ final class sa {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != 24) {
-              sa.createMouseWheelInput(-8);
+              EmailSyntaxResult.createMouseWheelInput(-8);
             }
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
             return stackIn_3_0;

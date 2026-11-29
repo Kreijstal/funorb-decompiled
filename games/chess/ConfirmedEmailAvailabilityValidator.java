@@ -37,7 +37,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if ((MatchingFieldValidator.field_p.field_B.field_c & 1 << MatchingFieldValidator.field_p.field_a) != 0) {
-            ModalDialogHost.field_R[36] = jh.field_d;
+            ModalDialogHost.field_R[36] = LobbyOverlayState.field_d;
             return;
           }
           if (MatchingFieldValidator.field_p.field_B.field_c != 0) {
@@ -69,7 +69,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           return;
         }
         if ((MatchingFieldValidator.field_p.field_B.field_c & 1 << MatchingFieldValidator.field_p.field_a) != 0) {
-          ModalDialogHost.field_R[36] = jh.field_d;
+          ModalDialogHost.field_R[36] = LobbyOverlayState.field_d;
           return;
         }
         if (MatchingFieldValidator.field_p.field_B.field_c != 0) {
@@ -137,7 +137,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final mk getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        mh var4 = null;
+        AccountNameCheck var4 = null;
         mk stackIn_3_0 = null;
         mk stackIn_8_0 = null;
         mk stackIn_13_0 = null;
@@ -152,7 +152,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_l)) {
-            var4 = va.a(26447, param1);
+            var4 = va.getOrRequestAccountNameCheck(26447, param1);
             if (!var4.b((byte) 123)) {
               stackIn_8_0 = MouseWheelInput.field_d;
               return stackIn_8_0;

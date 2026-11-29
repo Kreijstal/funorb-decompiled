@@ -44,7 +44,7 @@ final class LobbyChatMessage {
           if (param2 != 0) {
             LobbyChatMessage.clearStaticReferences(-20);
           }
-          nj.field_w.replaceContent(ResourceArchive.field_b, 69);
+          StatefulWidgetRenderer.field_w.replaceContent(ResourceArchive.field_b, 69);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ld.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -64,9 +64,9 @@ final class LobbyChatMessage {
         this.field_b = ArrayWidgetContainer.field_H;
         this.field_e = va.field_a;
         this.field_o = an.field_a;
-        this.field_m = sa.field_e;
+        this.field_m = EmailSyntaxResult.field_e;
         this.field_c = EditableTextField.field_M;
-        this.field_k = tk.field_b;
+        this.field_k = GameConnectionStage.field_b;
         this.field_n = HuffmanCodec.field_g;
         this.field_q = ud.field_a;
         if (!param0) {

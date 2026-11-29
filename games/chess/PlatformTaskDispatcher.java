@@ -430,7 +430,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = IterableNodeHashTable.a(0, var8.intArgument, (String) (var8.objectArgument)).openSocket((byte) -101);
+                      var8.result = IterableNodeHashTable.createProxySocketConnector(0, var8.intArgument, (String) (var8.objectArgument)).openSocket((byte) -101);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref3 = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

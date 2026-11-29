@@ -64,7 +64,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 break;
               }
               var7_ref_String = param0.substring(var6_int + 2, var5);
-              if (!lg.a((byte) 72, (CharSequence) ((Object) var7_ref_String))) {
+              if (!lg.isDecimalInteger((byte) 72, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -100,7 +100,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               break;
             }
             var9 = param0.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!lg.a((byte) 74, (CharSequence) ((Object) var9))) {
+            if (!lg.isDecimalInteger((byte) 74, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {

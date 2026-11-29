@@ -439,7 +439,7 @@ final class ChessMatchSession {
             if (this.field_B.field_l != 0) {
               var18 = FullscreenNoticeType.field_f;
             } else {
-              var18 = mh.field_e;
+              var18 = AccountNameCheck.field_e;
             }
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13, 128);
             SoftwareRasterizer.drawRoundedRectangleOutline(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13);

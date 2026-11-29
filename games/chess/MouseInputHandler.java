@@ -13,7 +13,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         field_c = null;
         if (param0 != 1) {
           CharSequence var2 = (CharSequence) null;
-          MouseInputHandler.a((CharSequence) null, (byte) -95);
+          MouseInputHandler.canonicalizeDisplayName((CharSequence) null, (byte) -95);
         }
     }
 
@@ -30,7 +30,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String canonicalizeDisplayName(CharSequence param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_2_0 = null;

@@ -230,7 +230,7 @@ final class mk {
               var12.field_Sb = new LobbyWidget(0L, EditableTextField.field_P);
               var12.addChildWidget((byte) 123, var12.field_Sb);
               var12.h(0);
-              var12.field_Rb = new LobbyWidget(0L, jd.field_b);
+              var12.field_Rb = new LobbyWidget(0L, BrowserLoginMethod.field_b);
               var13 = 1;
               var12.addChildWidget((byte) 124, var12.field_Rb);
             }
@@ -383,7 +383,7 @@ final class mk {
                   stackIn_81_0 = 1;
                 }
                 var36 = stackIn_81_0;
-                stackIn_83_0 = sa.field_c;
+                stackIn_83_0 = EmailSyntaxResult.field_c;
                 if (var36 == 0) {
                   stackIn_84_1 = 0;
                 } else {
@@ -521,7 +521,7 @@ final class mk {
             }
             if (var12.field_Wb.field_F) {
               if (!var12.field_lc) {
-                stackIn_157_0 = jd.field_h;
+                stackIn_157_0 = BrowserLoginMethod.field_h;
               } else {
                 stackIn_157_0 = n.field_h;
               }

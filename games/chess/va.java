@@ -150,7 +150,7 @@ final class va {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean isIgnoredPlayerName(String param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -187,22 +187,22 @@ final class va {
         field_e = null;
     }
 
-    final static mh a(int param0, String param1) {
+    final static AccountNameCheck getOrRequestAccountNameCheck(int param0, String param1) {
         RuntimeException var2 = null;
-        mh stackIn_2_0 = null;
-        mh stackIn_7_0 = null;
+        AccountNameCheck stackIn_2_0 = null;
+        AccountNameCheck stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 26447) {
-            stackIn_2_0 = (mh) null;
+            stackIn_2_0 = (AccountNameCheck) null;
             return stackIn_2_0;
           }
           if (pi.field_c.b((byte) 108) &&
             !param1.equals(pi.field_c.a((byte) -91))) {
-            pi.field_c = la.a(true, param1);
+            pi.field_c = la.createAccountNameCheck(true, param1);
           }
           stackIn_7_0 = pi.field_c;
           return stackIn_7_0;

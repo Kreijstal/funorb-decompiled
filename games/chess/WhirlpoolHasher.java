@@ -196,19 +196,19 @@ final class WhirlpoolHasher {
     }
 
     final static void configureMatchScreenMenus(byte param0) {
-        sa.setChessScreenMenuLayout(new int[]{6}, 342, 27, 410, 6, 297, 27690);
+        EmailSyntaxResult.setChessScreenMenuLayout(new int[]{6}, 342, 27, 410, 6, 297, 27690);
         if (param0 != 102) {
           WhirlpoolHasher.configureMatchScreenMenus((byte) 124);
         }
         ClientContextException.field_e[6] = new ChessScreenController(6);
-        sa.setChessScreenMenuLayout(new int[]{12, 6}, 440, 27, 410, 4, 200, 27690);
+        EmailSyntaxResult.setChessScreenMenuLayout(new int[]{12, 6}, 440, 27, 410, 4, 200, 27690);
         ClientContextException.field_e[4] = new ChessScreenController(4);
         if (!PcmOutputWorker.a(-3)) {
-          sa.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 8}, 455, 27, 190, 1, 185, 27690);
+          EmailSyntaxResult.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 8}, 455, 27, 190, 1, 185, 27690);
           ClientContextException.field_e[1] = new ChessScreenController(1);
-          sa.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 9, 10, 11}, 455, 27, 190, 2, 185, 27690);
+          EmailSyntaxResult.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 9, 10, 11}, 455, 27, 190, 2, 185, 27690);
           ClientContextException.field_e[2] = new ChessScreenController(2);
-          sa.setChessScreenMenuLayout(new int[]{37, 14, 15, 5, 26, 4, 11}, 455, 27, 190, 11, 185, 27690);
+          EmailSyntaxResult.setChessScreenMenuLayout(new int[]{37, 14, 15, 5, 26, 4, 11}, 455, 27, 190, 11, 185, 27690);
           ClientContextException.field_e[11] = new ChessScreenController(11);
         }
     }

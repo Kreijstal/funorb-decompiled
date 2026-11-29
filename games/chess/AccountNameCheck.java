@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh {
-    static sa field_a;
+final class AccountNameCheck {
+    static EmailSyntaxResult field_a;
     static AudioOutput field_d;
     private String field_b;
     private boolean field_h;
@@ -20,7 +20,7 @@ final class mh {
           DraggableWidgetContainer.field_S = false;
           return;
         }
-        mh.b(22);
+        AccountNameCheck.b(22);
         EmailFormatValidator.field_p = null;
         LogoMeshData.field_m = null;
         NodeHashTableIterator.field_a = null;
@@ -56,7 +56,7 @@ final class mh {
           field_f = null;
           return;
         }
-        mh.clearStaticReferences(-32);
+        AccountNameCheck.clearStaticReferences(-32);
         field_g = null;
         field_f = null;
     }
@@ -67,14 +67,14 @@ final class mh {
           this.field_c = true;
           return;
         }
-        mh.b(-93);
+        AccountNameCheck.b(-93);
         this.field_h = param0 ? true : false;
         this.field_c = true;
     }
 
     final boolean b(byte param0) {
         if (param0 < 94) {
-          mh.clearStaticReferences(35);
+          AccountNameCheck.clearStaticReferences(35);
           return this.field_c;
         }
         return this.field_c;
@@ -93,7 +93,7 @@ final class mh {
         return this.field_b;
     }
 
-    mh(String param0) {
+    AccountNameCheck(String param0) {
         this.field_h = false;
         this.field_c = false;
         try {
@@ -106,6 +106,6 @@ final class mh {
     static {
         field_e = "White's move";
         field_g = "%L";
-        field_a = new sa();
+        field_a = new EmailSyntaxResult();
     }
 }

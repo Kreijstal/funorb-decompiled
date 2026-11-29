@@ -151,7 +151,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               if (LobbyWidget.f(-48)) {
                 pc.field_Mb = th.field_f;
               } else {
-                pc.field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(jd.field_e, new String[]{pd.field_Rb.field_Gb}, (byte) -54);
+                pc.field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(BrowserLoginMethod.field_e, new String[]{pd.field_Rb.field_Gb}, (byte) -54);
               }
             }
           }
@@ -644,7 +644,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param0.length;
             this.field_O = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_O[var4_int] = MouseInputHandler.a((CharSequence) ((Object) param0[var4_int]), (byte) -70).replace(' ', ' ');
+              this.field_O[var4_int] = MouseInputHandler.canonicalizeDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) -70).replace(' ', ' ');
             }
             if (param1 != -1) {
               field_P = (int[]) null;

@@ -32,11 +32,11 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_i = null;
         if (!param0) {
           String var2 = (String) null;
-          TextFieldValidator.a((String) null, 25, (java.applet.Applet) null, -25L, (String) null);
+          TextFieldValidator.writeBrowserCookie((String) null, 25, (java.applet.Applet) null, -25L, (String) null);
         }
     }
 
-    final static void a(String param0, int param1, java.applet.Applet param2, long param3, String param4) {
+    final static void writeBrowserCookie(String param0, int param1, java.applet.Applet param2, long param3, String param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;

@@ -4,7 +4,7 @@
 final class AchievementNotification extends IntrusiveNode {
     int field_k;
     static String field_l;
-    static sa field_j;
+    static EmailSyntaxResult field_j;
     static IntrusiveDeque field_n;
     static String field_m;
 
@@ -14,7 +14,7 @@ final class AchievementNotification extends IntrusiveNode {
         }
         try {
           SpriteGeometry.field_q.stop(-3435);
-          mh.field_d.flushAndMarkDrainCheck();
+          AccountNameCheck.field_d.flushAndMarkDrainCheck();
           LoginPanel.field_R = param0;
           if (LoginPanel.field_R != null) {
             SpriteGeometry.field_q.playTrack(false, LoginPanel.field_R, 59);
@@ -45,7 +45,7 @@ final class AchievementNotification extends IntrusiveNode {
 
     static {
         field_l = "Hide chat";
-        field_j = new sa();
+        field_j = new EmailSyntaxResult();
         field_n = new IntrusiveDeque();
         field_m = "Remove friend";
     }

@@ -9,7 +9,7 @@ final class lg {
     static KeyboardInputHandler field_d;
     static ResourceArchive field_b;
 
-    final static int a(int param0, int param1) {
+    final static int getChatVisibilityPreference(int param0, int param1) {
         int var2 = 0;
         if (0 == param1) {
           var2 = sg.field_d;
@@ -24,7 +24,7 @@ final class lg {
         return var2;
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean isDecimalInteger(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

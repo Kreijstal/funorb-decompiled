@@ -16,7 +16,7 @@ final class la {
     }
 
     final static void b(int param0) {
-        mh.field_d.serviceOutput();
+        AccountNameCheck.field_d.serviceOutput();
         if (param0 != -49) {
           field_b = (String[][]) null;
           SingleChildWidgetContainer.field_F.serviceOutput();
@@ -25,9 +25,9 @@ final class la {
         SingleChildWidgetContainer.field_F.serviceOutput();
     }
 
-    final static mh a(boolean param0, String param1) {
+    final static AccountNameCheck createAccountNameCheck(boolean param0, String param1) {
         RuntimeException var2 = null;
-        mh stackIn_3_0 = null;
+        AccountNameCheck stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -36,7 +36,7 @@ final class la {
           if (!param0) {
             la.a(119, (byte) 66, 35);
           }
-          stackIn_3_0 = new mh(param1);
+          stackIn_3_0 = new AccountNameCheck(param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -518,7 +518,7 @@ final class ChessScreenController {
           return;
         }
         if (12 == var7) {
-          var8 = CachedArchiveSource.field_C[tk.field_e];
+          var8 = CachedArchiveSource.field_C[GameConnectionStage.field_e];
           var9_ref_String = var8;
           var9_ref_StringLifetime2 = var8;
         }
@@ -679,7 +679,7 @@ final class ChessScreenController {
         WeightedLruCache.field_j.drawString(var4, 15 - param0, WeightedLruCache.field_j.field_q + 155, 4096, -1);
         jj.field_d.drawParagraph(var3, 15 - param0, 165, 250, 640, 4096, -1, 0, 0, -1 + jj.field_d.field_q);
         if (var5 != -1) {
-          var6 = jd.field_c[var5];
+          var6 = BrowserLoginMethod.field_c[var5];
           var7 = 285 - param0;
           var8 = 148;
           var6.drawOpaque(var7, var8);
@@ -1523,19 +1523,19 @@ final class ChessScreenController {
                   (decompiledFrameRemainder14) &&
                   (decompiledFrameRemainder1)) {
                   if (this.field_e.isPreviousOptionRequested(0)) {
-                    tk.field_e = tk.field_e - 1;
-                    if (tk.field_e < 0) {
-                      tk.field_e = -1 + CacheEntry.field_r.length;
+                    GameConnectionStage.field_e = GameConnectionStage.field_e - 1;
+                    if (GameConnectionStage.field_e < 0) {
+                      GameConnectionStage.field_e = -1 + CacheEntry.field_r.length;
                     }
                   }
                   if (!this.field_e.isNextOptionRequested(84)) {
                     break regionExit1;
                   }
-                  tk.field_e = tk.field_e + 1;
-                  if (CacheEntry.field_r.length != tk.field_e) {
+                  GameConnectionStage.field_e = GameConnectionStage.field_e + 1;
+                  if (CacheEntry.field_r.length != GameConnectionStage.field_e) {
                     break regionExit1;
                   }
-                  tk.field_e = 0;
+                  GameConnectionStage.field_e = 0;
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1575,7 +1575,7 @@ final class ChessScreenController {
                   if (StripedProgressWidget.field_R != null) {
                     b.a(true);
                   }
-                  LobbyContextMenuController.openQuitPage(ArrayWidgetContainer.i(81), true);
+                  LobbyContextMenuController.openQuitPage(ArrayWidgetContainer.getActiveApplet(81), true);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -2125,7 +2125,7 @@ final class ChessScreenController {
             }
             boolean decompiledFrameRemainder0 = true;
             boolean decompiledFrameCompleted0 = true;
-            var10_int = tk.field_e;
+            var10_int = GameConnectionStage.field_e;
             if (!ce.field_b.field_l) {
               var11_ref_String = m.field_c;
               decompiledFrameRemainder0 = (var29 != 0);
@@ -2142,10 +2142,10 @@ final class ChessScreenController {
                 var14 = 140 + var31.field_C;
                 var15 = 1;
                 var31.drawString(ao.field_j, var8, var14, var15, -1);
-                var31.drawRightAligned(tk.field_f, -220 + var9Lifetime1, var14, var15, -1);
+                var31.drawRightAligned(GameConnectionStage.field_f, -220 + var9Lifetime1, var14, var15, -1);
                 var31.drawRightAligned(ChessBoardRenderer.field_y, var9Lifetime1 - 150, var14, var15, -1);
                 var31.drawCentred(ModalDialogHost.field_O, -115 + var9Lifetime1, var14, var15, -1);
-                var31.drawCentred(mh.field_g, var9Lifetime1 - 65, var14, var15, -1);
+                var31.drawCentred(AccountNameCheck.field_g, var9Lifetime1 - 65, var14, var15, -1);
                 var31.drawCentred(IntrusiveNodeHashTable.field_a, var9Lifetime1 - 15, var14, var15, -1);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-35 + var8, 1 + var14, 50 + var9Lifetime1 - var8, 1, 128);
                 SoftwareRasterizer.drawHorizontalLineAlpha(var8 - 35, var14 + 1 + 2, -var8 + var9Lifetime1 + 50, 1, 128);
@@ -2165,7 +2165,7 @@ final class ChessScreenController {
                     var22_int = var13[4 * var17];
                     var23_int = var19 - (-var20 - var21);
                     var32 = var12_ref_String__[var17];
-                    if (MusicPatchNode.a((byte) 13, var32)) {
+                    if (MusicPatchNode.matchesLocalDisplayName((byte) 13, var32)) {
                       var16 = 1;
                       var18 = 13732679;
                     }
@@ -2359,7 +2359,7 @@ final class ChessScreenController {
             }
           }
           if (decompiledFrameRemainder2) {
-            var2_ref = jh.field_b;
+            var2_ref = LobbyOverlayState.field_b;
           }
           boolean decompiledSharedTail0 = !(16 <= nc.field_T);
           if (!decompiledSharedTail0) {

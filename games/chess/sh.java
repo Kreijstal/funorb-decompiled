@@ -14,8 +14,8 @@ final class sh {
         if (param0 == -59) {
           SecondaryNodeHashTable.field_g = true;
           bc.field_d = true;
-          jh.field_e.closeAllDialogs(param0 ^ -59);
-          MusicPatchNode.a(-1845, AgeValidator.field_n, false);
+          LobbyOverlayState.field_e.closeAllDialogs(param0 ^ -59);
+          MusicPatchNode.showAccountProgressDialog(-1845, AgeValidator.field_n, false);
           return;
         }
     }
@@ -45,8 +45,8 @@ final class sh {
 
     final static void a(int param0) {
         int var1 = 121 / ((param0 - 40) / 53);
-        if (jh.field_e != null) {
-          jh.field_e.snapAndPruneDialogs(10907);
+        if (LobbyOverlayState.field_e != null) {
+          LobbyOverlayState.field_e.snapAndPruneDialogs(10907);
         }
         if (null == mk.field_e) {
           MenuSelectionInput.resetTooltipState(-103);
@@ -74,7 +74,7 @@ final class sh {
             return (BinaryBitmapFont) (stackIn_4_0);
           }
           var2 = new BinaryBitmapFont(param1, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, vk.field_d);
-          ProgressDialog.k(4210752);
+          ProgressDialog.clearDecodedSpriteWorkspace(4210752);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

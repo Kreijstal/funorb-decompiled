@@ -14,7 +14,7 @@ final class MusicPatchNode extends IntrusiveNode {
     static ChessBoardRenderer field_w;
     int field_F;
     int field_k;
-    static tk field_m;
+    static GameConnectionStage field_m;
     int field_D;
     int field_J;
     static int field_r;
@@ -51,11 +51,11 @@ final class MusicPatchNode extends IntrusiveNode {
           return (int)(1000000000L / DropTargetWidgetContainer.field_U);
         }
         String var2 = (String) null;
-        MusicPatchNode.a((byte) 82, (String) null);
+        MusicPatchNode.matchesLocalDisplayName((byte) 82, (String) null);
         return (int)(1000000000L / DropTargetWidgetContainer.field_U);
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean matchesLocalDisplayName(byte param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_4_0 = false;
@@ -108,15 +108,15 @@ final class MusicPatchNode extends IntrusiveNode {
         field_w = null;
     }
 
-    final static void a(int param0, String param1, boolean param2) {
+    final static void showAccountProgressDialog(int param0, String param1, boolean param2) {
         ag.field_e = param2;
         if (param0 != -1845) {
           return;
         }
         try {
           LobbyContextMenu.field_Nb = true;
-          ArchiveProvider.field_d = new ProgressMessageDialog(jh.field_e, tk.field_a, param1, SecondaryNodeHashTable.field_g, ag.field_e);
-          jh.field_e.showDialog(ArchiveProvider.field_d, (byte) -27);
+          ArchiveProvider.field_d = new ProgressMessageDialog(LobbyOverlayState.field_e, GameConnectionStage.field_a, param1, SecondaryNodeHashTable.field_g, ag.field_e);
+          LobbyOverlayState.field_e.showDialog(ArchiveProvider.field_d, (byte) -27);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "qd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -130,6 +130,6 @@ final class MusicPatchNode extends IntrusiveNode {
         field_I = "Play the game without logging in just yet";
         field_l = "You must play 1 more rated game before playing with the current options.";
         field_G = "Please wait while we search.<br>Games usually start within a minute, provided the server is busy enough.<br><br>The longer you are forced to wait, the earlier in the list of players you are likely to appear.<br><br>If the game doesn't start, click 'Cancel' and then try choosing 'Don't mind' for more options or switching to a busier lobby.";
-        field_m = new tk();
+        field_m = new GameConnectionStage();
     }
 }

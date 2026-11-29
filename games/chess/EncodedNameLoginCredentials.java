@@ -9,7 +9,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
     static IndexedSprite field_l;
     static Random field_d;
     static boolean field_k;
-    static jd field_g;
+    static BrowserLoginMethod field_g;
     static String field_m;
     static AwtRasterBuffer field_j;
     static int field_h;
@@ -108,7 +108,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               od.field_W = false;
               var3_int = 1;
             }
-            wc.drawStartupProgressBar(bb.field_e, var3_int != 0, jd.b(false), AlphaWidgetContainer.i(120), false);
+            wc.drawStartupProgressBar(LobbyInterfaceSupport.field_e, var3_int != 0, BrowserLoginMethod.getStartupLoadingStatusText(false), AlphaWidgetContainer.i(120), false);
             return;
           }
           if (!mk.b((byte) 109)) {
@@ -207,6 +207,6 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         field_d = new Random();
         field_h = 0;
         field_m = "Members";
-        field_g = new jd("email");
+        field_g = new BrowserLoginMethod("email");
     }
 }

@@ -120,7 +120,7 @@ final class pd extends LobbyWidget {
         RuntimeException var2 = null;
         var3 = Chess.field_G;
         try {
-          dc.a(nj.field_t, param0, true, (byte) -123, ContentTransitionDialog.field_gb, AccountRequestState.field_b, 0);
+          dc.a(StatefulWidgetRenderer.field_t, param0, true, (byte) -123, ContentTransitionDialog.field_gb, AccountRequestState.field_b, 0);
           for (var2_int = 0; var2_int < AccountRequestState.field_b; var2_int++) {
             ProgressMessageDialog.field_Ab[var2_int + param0] = var2_int;
           }

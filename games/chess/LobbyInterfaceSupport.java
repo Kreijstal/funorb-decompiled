@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class LobbyInterfaceSupport {
     static int field_b;
     static java.awt.Color field_e;
     static String field_c;
@@ -202,23 +202,23 @@ final class bb {
           IndexedSpriteState.field_b.field_Ab = wh.a(66, 206, 3, 1856141, 1127256, -1);
           DefaultTextWidgetRenderer.field_d = new LobbyWidget(0L, (LobbyWidget) null);
           DefaultTextWidgetRenderer.field_d.field_Ab = wh.a(105, 290, 3, 11579568, 6052956, -1);
-          nj.field_x = new LobbyWidget(0L, var15);
-          nj.field_x.field_G = 1;
-          nj.field_x.field_bb = 1;
-          nj.field_x.field_R = 1;
-          nj.field_x.field_y = 1;
-          nj.field_x.field_fb = 1;
-          PacketBuffer.field_k = new LobbyWidget(0L, nj.field_x);
+          StatefulWidgetRenderer.field_x = new LobbyWidget(0L, var15);
+          StatefulWidgetRenderer.field_x.field_G = 1;
+          StatefulWidgetRenderer.field_x.field_bb = 1;
+          StatefulWidgetRenderer.field_x.field_R = 1;
+          StatefulWidgetRenderer.field_x.field_y = 1;
+          StatefulWidgetRenderer.field_x.field_fb = 1;
+          PacketBuffer.field_k = new LobbyWidget(0L, StatefulWidgetRenderer.field_x);
           pa.field_m = new LobbyWidget(0L, sj.field_k);
           pa.field_m.field_y = 1;
           pa.field_m.field_G = 1;
           pa.field_m.field_bb = 1;
           pa.field_m.field_R = 1;
           pa.field_m.field_fb = 1;
-          jd.field_b = new LobbyWidget(0L, pa.field_m);
+          BrowserLoginMethod.field_b = new LobbyWidget(0L, pa.field_m);
           bo.field_b = new LobbyWidget(0L, pa.field_m);
-          sc.field_h = new LobbyWidget(0L, nj.field_x);
-          tk.field_d = new LobbyWidget(0L, pa.field_m);
+          sc.field_h = new LobbyWidget(0L, StatefulWidgetRenderer.field_x);
+          GameConnectionStage.field_d = new LobbyWidget(0L, pa.field_m);
           fi.field_b = new LobbyWidget(0L, pa.field_m);
           BufferedRandomAccessFile.field_f = new LobbyWidget(0L, pa.field_m);
           pa.field_m.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "smallbutton", 2993, "lobby"), -9568);
@@ -230,13 +230,13 @@ final class bb {
           PacketBuffer.field_k.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "mediumbutton", 2993, "lobby"), param3 - 9463);
           PacketBuffer.field_k.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseover", 2993, "lobby"), -9568);
           PacketBuffer.field_k.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
-          nj.field_x.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton", 2993, "lobby"), -9568);
-          nj.field_x.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
-          nj.field_x.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
-          nj.field_x.field_D = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_disabled", param3 ^ -3034, "lobby"), -9568);
-          jd.field_b.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton", 2993, "lobby"), param3 - 9463);
-          jd.field_b.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
-          jd.field_b.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
+          StatefulWidgetRenderer.field_x.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton", 2993, "lobby"), -9568);
+          StatefulWidgetRenderer.field_x.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
+          StatefulWidgetRenderer.field_x.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
+          StatefulWidgetRenderer.field_x.field_D = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_disabled", param3 ^ -3034, "lobby"), -9568);
+          BrowserLoginMethod.field_b.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton", 2993, "lobby"), param3 - 9463);
+          BrowserLoginMethod.field_b.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
+          BrowserLoginMethod.field_b.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
           bo.field_b.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "redbutton", param3 ^ -3034, "lobby"), -9568);
           bo.field_b.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "redbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
           bo.field_b.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "redbutton_mouseheld", 2993, "lobby"), param3 ^ 9527);
@@ -250,11 +250,11 @@ final class bb {
           BufferedRandomAccessFile.field_f.field_ab = dupTemp$1;
           BufferedRandomAccessFile.field_f.field_Z = dupTemp$1;
           BufferedRandomAccessFile.field_f.field_D = rh.a(ao.loadSpriteFramesByName(param0, "gameoptionbutton_disabled", param3 + 3098, "lobby"), -9568);
-          tk.field_d.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton", param3 + 3098, "lobby"), param3 - 9463);
-          tk.field_d.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
+          GameConnectionStage.field_d.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton", param3 + 3098, "lobby"), param3 - 9463);
+          GameConnectionStage.field_d.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
           dupTemp$2 = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton_active", 2993, "lobby"), -9568);
-          tk.field_d.field_ab = dupTemp$2;
-          tk.field_d.field_Z = dupTemp$2;
+          GameConnectionStage.field_d.field_ab = dupTemp$2;
+          GameConnectionStage.field_d.field_Z = dupTemp$2;
           fi.field_b.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "chatfilterbutton", 2993, "lobby"), -9568);
           fi.field_b.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "chatfilterbutton_mouseover", 2993, "lobby"), -9568);
           dupTemp$3 = rh.a(ao.loadSpriteFramesByName(param0, "chatfilterbutton_active", 2993, "lobby"), -9568);
@@ -346,10 +346,10 @@ final class bb {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearLobbyInterfaceReferences(int param0) {
         field_c = null;
         if (param0 != -16987) {
-          bb.recordMaximumHeapMegabytes(-95);
+          LobbyInterfaceSupport.recordMaximumHeapMegabytes(-95);
         }
         field_e = null;
         field_d = null;
@@ -445,7 +445,7 @@ final class bb {
         }
         if (param1 <= 1) {
           int[] var6 = (int[]) null;
-          bb.loadLobbyInterfaceSprites((ResourceArchive) null, (IndexedSprite[]) null, (ResourceArchive) null, (byte) -56, (int[]) null);
+          LobbyInterfaceSupport.loadLobbyInterfaceSprites((ResourceArchive) null, (IndexedSprite[]) null, (ResourceArchive) null, (byte) -56, (int[]) null);
         }
         int var5 = tl.field_Fb.l(49) + tl.field_Fb.field_U;
         if (var5 > 640) {

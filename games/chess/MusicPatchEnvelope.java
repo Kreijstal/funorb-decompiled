@@ -6,7 +6,7 @@ final class MusicPatchEnvelope {
     int field_g;
     static String field_h;
     int field_f;
-    static tk field_j;
+    static GameConnectionStage field_j;
     byte[] field_k;
     int field_e;
     byte[] field_a;
@@ -27,7 +27,7 @@ final class MusicPatchEnvelope {
         if (param0 != -15326) {
           MusicPatchEnvelope.a(-33);
         }
-        ProgressDialog.k(4210752);
+        ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var1;
     }
 
@@ -45,7 +45,7 @@ final class MusicPatchEnvelope {
         field_h = "<%0> has lost connection.";
         field_m = "Only show lobby chat from my friends";
         field_n = -1;
-        field_j = new tk();
+        field_j = new GameConnectionStage();
         field_c = new MeshData[7];
     }
 }

@@ -63,14 +63,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 if (!param0) {
                   LobbyTableRow.f((byte) -74);
                 }
-                var4 = nj.field_z;
+                var4 = StatefulWidgetRenderer.field_z;
                 this.field_Jb = true;
               }
             }
           } else {
             var4 = FullscreenStatusDialog.field_db;
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), tk.field_a, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), GameConnectionStage.field_a, var4);
           if (!param1.success) {
             if (!this.field_Jb) {
               if (5 != param1.statusCode) {
@@ -113,7 +113,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, tk.field_a, ka.field_e, false, false);
+        super(param0, GameConnectionStage.field_a, ka.field_e, false, false);
         try {
           this.field_Ib = param1;
         } catch (RuntimeException runtimeException) {
@@ -159,7 +159,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult(true, sc.createAccountErrorResult(nj.field_z, 248, (byte) -92), -1);
+        this.showAccountCreationResult(true, sc.createAccountErrorResult(StatefulWidgetRenderer.field_z, 248, (byte) -92), -1);
         if (param0 != -10896) {
           this.field_Jb = false;
         }

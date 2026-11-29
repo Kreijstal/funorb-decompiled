@@ -511,7 +511,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               if (var14 == 0) {
                 var13 = bd.field_b;
               } else {
-                var13 = mh.field_f;
+                var13 = AccountNameCheck.field_f;
               }
             }
             var13.projectAndDrawWithTransforms(param0, var12);
@@ -539,7 +539,7 @@ final class ChessBoardRenderer extends ChessBoardState {
     }
 
     final static void drawChessOverlayLayers(byte param0, boolean param1) {
-        jh.field_e.drawAllLayers(true, 0, 0);
+        LobbyOverlayState.field_e.drawAllLayers(true, 0, 0);
         if (param0 != -31) {
           field_O = (String) null;
         }
@@ -1169,9 +1169,9 @@ final class ChessBoardRenderer extends ChessBoardState {
         try {
           CachedArchiveSource.crossProduct3(param1, 0, param2, 0, 0, -2, param0);
           CachedArchiveSource.crossProduct3(param2, 0, param0, 0, 0, -2, param1);
-          ValidationStatusIcon.a(param0, 0, param3 + 16841);
-          ValidationStatusIcon.a(param1, 0, 16801);
-          ValidationStatusIcon.a(param2, 0, 16801);
+          ValidationStatusIcon.normalizeVector3(param0, 0, param3 + 16841);
+          ValidationStatusIcon.normalizeVector3(param1, 0, 16801);
+          ValidationStatusIcon.normalizeVector3(param2, 0, 16801);
           if (param3 != -40) {
             this.field_K = (ChessBoardRenderer) null;
           }

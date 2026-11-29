@@ -35,7 +35,7 @@ final class tf extends IntrusiveNode {
           while (param1 != 0L) {
             var7 = param1;
             param1 = param1 / 37L;
-            var9 = sa.field_a[(int)(var7 - param1 * 37L)];
+            var9 = EmailSyntaxResult.field_a[(int)(var7 - param1 * 37L)];
             if (95 == var9) {
               var10 = -1 + var6.length();
               var6.setCharAt(var10, Character.toUpperCase(var6.charAt(var10)));

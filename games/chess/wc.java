@@ -185,7 +185,7 @@ class wc extends DefaultTextWidgetRenderer {
         var26 = Chess.field_G;
         try {
           boolean decompiledFrameRemainder0 = true;
-          var27 = tk.field_h;
+          var27 = GameConnectionStage.field_h;
           var2 = var27.readUnsignedByte(param0 ^ 127);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort(674914976);
@@ -246,7 +246,7 @@ class wc extends DefaultTextWidgetRenderer {
                     }
                   }
                   if (var21 != null &&
-                    MusicPatchNode.a((byte) 13, var21)) {
+                    MusicPatchNode.matchesLocalDisplayName((byte) 13, var21)) {
                     var8[1][var13] = LobbyWidget.field_J;
                     var9[1][var13] = null;
                     var34[1][var13] = var22;

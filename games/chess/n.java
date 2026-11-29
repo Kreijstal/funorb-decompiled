@@ -63,7 +63,7 @@ final class n {
 
     final static void a(ResourceArchive param0, ResourceArchive param1, boolean param2, int param3, ResourceArchive param4) {
         try {
-          pi.field_c = la.a(true, "");
+          pi.field_c = la.createAccountNameCheck(true, "");
           pi.field_c.a(false, -1730123902);
           BufferedSocket.a(param3 ^ 86, param4, param1, param0);
           ChessMatchStatsSubmission.c((byte) -128);

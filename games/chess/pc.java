@@ -167,7 +167,7 @@ final class pc extends LobbyWidget {
                     stackIn_8_0 = this;
                     stackIn_8_1 = null;
                     stackIn_8_2 = null;
-                    stackIn_8_5 = jd.field_a;
+                    stackIn_8_5 = BrowserLoginMethod.field_a;
                     break regionExit1;
                   }
                 }
@@ -608,7 +608,7 @@ final class pc extends LobbyWidget {
                 uj.field_j.field_db = ChessMoveRecord.field_b.toUpperCase();
                 uj.field_j.field_tb = false;
               }
-              uj.field_j.field_Ab = nj.field_x.field_Ab;
+              uj.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Ab;
               if (cb.field_f > 0) {
                 boolean decompiledSharedTail2 = (1 != cb.field_f);
                 if (!decompiledSharedTail2) {
@@ -620,8 +620,8 @@ final class pc extends LobbyWidget {
                 }
                 uj.field_j.field_db = uj.field_j.field_db + "<br>" + var10_ref_String;
                 if ((16 & DelegatingCanvas.field_c) == 0 &&
-                  !jh.field_a) {
-                  uj.field_j.field_Ab = nj.field_x.field_Q;
+                  !LobbyOverlayState.field_a) {
+                  uj.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Q;
                 }
               }
               ChessScreenController.field_g.a(var9, BirthDateValidator.field_k.field_M - var9, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
@@ -958,13 +958,13 @@ final class pc extends LobbyWidget {
             PasswordLoginCredentials.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(pd.field_Rb.field_Xb), Integer.toString(pd.field_Rb.field_hc)}, (byte) -44);
           }
           stackIn_184_0 = ModalDialogHost.field_T;
-          stackIn_185_1 = (param0) && (!param3) && (!jh.field_a);
+          stackIn_185_1 = (param0) && (!param3) && (!LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_184_0).a(stackIn_185_1, (byte) 88);
           stackIn_189_0 = BirthDateValidator.field_k;
-          stackIn_190_1 = (param0) && (!param3) && (!jh.field_a);
+          stackIn_190_1 = (param0) && (!param3) && (!LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_189_0).a(stackIn_190_1, (byte) 88);
           stackIn_194_0 = RichTextLayout.field_i;
-          stackIn_195_1 = (param0) && (!param3) && (jh.field_a);
+          stackIn_195_1 = (param0) && (!param3) && (LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_194_0).a(stackIn_195_1, (byte) 88);
           qa.field_f.field_a.f((byte) 109);
           var5_int = -71 % ((-3 - param1) / 54);
@@ -976,10 +976,10 @@ final class pc extends LobbyWidget {
               SocketArchiveNetworkClient.field_w = true;
             }
             if (uj.field_j.field_L != 0) {
-              jh.field_a = true;
+              LobbyOverlayState.field_a = true;
             }
             if (BufferedSocket.field_d.field_L != 0) {
-              jh.field_a = false;
+              LobbyOverlayState.field_a = false;
             }
             NameSuggestionsPanel.a(pd.field_Rb, false, param4, true);
           }

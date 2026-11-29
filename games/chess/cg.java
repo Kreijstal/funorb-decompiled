@@ -140,7 +140,7 @@ final class cg {
             PasswordLoginCredentials.field_l[-1 + var8] = 0;
             ModalDialog.field_L[0] = 2;
           }
-          nj.field_u.field_f = ModalDialog.field_L.length;
+          StatefulWidgetRenderer.field_u.field_f = ModalDialog.field_L.length;
           var7Lifetime1 = 0;
           for (var8Lifetime1 = 0; bd.field_e.length > var8Lifetime1; var8Lifetime1++) {
             stackIn_25_0 = bd.field_e[var8Lifetime1];
@@ -154,7 +154,7 @@ final class cg {
               var7Lifetime1 = var9Lifetime1;
             }
           }
-          bd.field_d = nj.field_u.field_f * (UiWidget.field_z + fh.field_e << 1);
+          bd.field_d = StatefulWidgetRenderer.field_u.field_f * (UiWidget.field_z + fh.field_e << 1);
           vh.field_g = -(var7Lifetime1 >> 1) + MenuSelectionInput.field_k;
           tf.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + MenuSelectionInput.field_k;
           if (param0 != -25) {
@@ -170,7 +170,7 @@ final class cg {
             bd.field_d = stackIn_38_0 + stackIn_39_1;
           }
           id.field_c = pd.field_Fb - (bd.field_d >> 1);
-          nj.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b), param4, 0);
+          StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b), param4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

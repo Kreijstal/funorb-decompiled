@@ -49,7 +49,7 @@ final class LobbyTableRow extends LobbyWidget {
 
     final static hg[] l(int param0) {
         if (param0 == 2) {
-          return new hg[]{ej.field_c, ig.field_d, RichTextLayout.field_g, ka.field_j, an.field_b, ByteArrayPoolSupport.field_g, wg.field_r, me.field_b, SocketArchiveNetworkClient.field_v, UiWidget.field_m, ag.field_g, nj.field_v, ArchiveProvider.field_a, LoginCredentials.field_c};
+          return new hg[]{ej.field_c, ig.field_d, RichTextLayout.field_g, ka.field_j, an.field_b, ByteArrayPoolSupport.field_g, wg.field_r, me.field_b, SocketArchiveNetworkClient.field_v, UiWidget.field_m, ag.field_g, StatefulWidgetRenderer.field_v, ArchiveProvider.field_a, LoginCredentials.field_c};
         }
         return (hg[]) null;
     }
@@ -186,10 +186,10 @@ final class LobbyTableRow extends LobbyWidget {
     final static void f(byte param0) {
         if (param0 != -74) {
           LobbyTableRow.clearDeclaredStaticReferences(-24);
-          bo.setAppletStartupMarker(ArrayWidgetContainer.i(81), (byte) -12);
+          bo.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
           return;
         }
-        bo.setAppletStartupMarker(ArrayWidgetContainer.i(81), (byte) -12);
+        bo.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
     }
 
     final boolean m(int param0) {

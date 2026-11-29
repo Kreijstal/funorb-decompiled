@@ -268,7 +268,7 @@ final class uj extends IntrusiveNode {
           if (param0 != -243) {
             return;
           }
-          var9 = tk.field_h;
+          var9 = GameConnectionStage.field_h;
           var2 = var9.readUnsignedByte(-128);
           var3 = var9.readUnsignedByte(-128);
           if (var2 == 0) {

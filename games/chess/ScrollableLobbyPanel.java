@@ -219,7 +219,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         int[] var16 = null;
         var8 = Chess.field_G;
         try {
-          var12 = tk.field_h;
+          var12 = GameConnectionStage.field_h;
           var2 = var12.readUnsignedByte(-86);
           if (!param0) {
             return;

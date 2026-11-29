@@ -12,7 +12,7 @@ final class sc {
     static int field_e;
     static BitmapFont field_a;
 
-    final static String a(String param0, ResourceArchive param1, int param2, String param3, byte param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, ResourceArchive param1, int param2, String param3, byte param4) {
         RuntimeException var5 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
@@ -142,7 +142,7 @@ final class sc {
         try {
           if (param0 >= -112) {
             var4 = (String) null;
-            sc.a((String) null, (ResourceArchive) null, 101, (String) null, (byte) 55);
+            sc.formatArchiveGroupLoadingProgress((String) null, (ResourceArchive) null, 101, (String) null, (byte) 55);
           }
           var5 = (hh) (ModalDialog.field_R.beginBackward(-18110));
           while (var5 != null) {

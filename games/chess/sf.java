@@ -20,7 +20,7 @@ final class sf extends DefaultTextWidgetRenderer {
     final static void a(int param0, String param1) {
         try {
           StripedProgressWidget.a((byte) -122, param1);
-          MusicPatchNode.a(-1845, GuestPlayConfirmationForm.field_T, false);
+          MusicPatchNode.showAccountProgressDialog(-1845, GuestPlayConfirmationForm.field_T, false);
           if (param0 >= -120) {
             field_u = (long[]) null;
           }
@@ -120,7 +120,7 @@ final class sf extends DefaultTextWidgetRenderer {
     private sf(int param0, int param1, int param2) {
         this.field_x = ContentTransitionDialog.field_db;
         this.field_t = param1;
-        this.field_e = tk.field_a;
+        this.field_e = GameConnectionStage.field_a;
         this.field_w = param2;
         this.field_s = param0;
     }

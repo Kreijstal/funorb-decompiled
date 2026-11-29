@@ -170,9 +170,9 @@ final class EmailFormatValidator extends TextFieldValidator {
               var4_ref_tf.field_m < var2_long) {
               var4_ref_tf.unlink(-2193);
               StandardContentDialog.field_sb = var4_ref_tf.field_j.length;
-              tk.field_h.position = 0;
+              GameConnectionStage.field_h.position = 0;
               for (var5_int = 0; var5_int < StandardContentDialog.field_sb; var5_int++) {
-                tk.field_h.data[var5_int] = var4_ref_tf.field_j[var5_int];
+                GameConnectionStage.field_h.data[var5_int] = var4_ref_tf.field_j[var5_int];
               }
               AlphaWidgetContainer.field_T = wc.field_u;
               wc.field_u = hh.field_o;
@@ -197,12 +197,12 @@ final class EmailFormatValidator extends TextFieldValidator {
         try {
           while (true) {
             if (stackIn_20_0 < 0) {
-              tk.field_h.position = 0;
-              if (!tk.a(param0 - 222, 1)) {
+              GameConnectionStage.field_h.position = 0;
+              if (!GameConnectionStage.readIncomingBytes(param0 - 222, 1)) {
                 return false;
               }
-              CachedArchiveSource.field_p = tk.field_h.readCipheredByte(param0 ^ -31);
-              tk.field_h.position = 0;
+              CachedArchiveSource.field_p = GameConnectionStage.field_h.readCipheredByte(param0 ^ -31);
+              GameConnectionStage.field_h.position = 0;
               StandardContentDialog.field_sb = param1[CachedArchiveSource.field_p];
             }
             if (!jl.a(false)) {
@@ -225,7 +225,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             var5 = new tf((long)var4 + var2_long, CachedArchiveSource.field_p, new byte[StandardContentDialog.field_sb]);
             for (var6 = 0; var6 < StandardContentDialog.field_sb; var6++) {
-              var5.field_j[var6] = tk.field_h.data[var6];
+              var5.field_j[var6] = GameConnectionStage.field_h.data[var6];
             }
             SingleChildWidgetContainer.field_I.addFirst((IntrusiveNode) (var5), (byte) -122);
             CachedArchiveSource.field_p = -1;

@@ -124,17 +124,17 @@ final class ProxySocketConnector extends SocketConnector {
         throw ProxySocketConnector.<RuntimeException>throwUnchecked((Throwable) var7);
     }
 
-    final static sa validateEmailAddress(String param0, int param1) {
+    final static EmailSyntaxResult validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        sa var5 = null;
+        EmailSyntaxResult var5 = null;
         LobbyChatMessage var6 = null;
-        sa stackIn_4_0 = null;
-        sa stackIn_8_0 = null;
-        sa stackIn_13_0 = null;
-        sa stackIn_15_0 = null;
+        EmailSyntaxResult stackIn_4_0 = null;
+        EmailSyntaxResult stackIn_8_0 = null;
+        EmailSyntaxResult stackIn_13_0 = null;
+        EmailSyntaxResult stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -161,7 +161,7 @@ final class ProxySocketConnector extends SocketConnector {
             stackIn_13_0 = var5;
             return stackIn_13_0;
           }
-          stackIn_4_0 = mh.field_a;
+          stackIn_4_0 = AccountNameCheck.field_a;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -232,7 +232,7 @@ final class ProxySocketConnector extends SocketConnector {
                 param1.field_q == 0) {
                 var3 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{(String) (var2)}, (byte) -61);
               } else {
-                var3 = MatchingFieldValidator.substituteIndexedPlaceholders(sa.field_d, new String[]{(String) (var2)}, (byte) -54);
+                var3 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{(String) (var2)}, (byte) -54);
               }
             }
           }

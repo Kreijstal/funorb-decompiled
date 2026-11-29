@@ -328,7 +328,7 @@ final class ViewportSizingController {
         byte[] var13 = null;
         var6 = Chess.field_G;
         try {
-          var9 = tk.field_h;
+          var9 = GameConnectionStage.field_h;
           if (param0 != 84) {
             ViewportSizingController.readServiceResponse((byte) -2);
           }

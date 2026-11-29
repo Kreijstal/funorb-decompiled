@@ -29,7 +29,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             return (CoverageBitmapFont) (stackIn_4_0);
           }
           var2 = new CoverageBitmapFont(param0, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, AccountNameAvailabilityValidator.field_r, vk.field_d);
-          ProgressDialog.k(param1 + 4210625);
+          ProgressDialog.clearDecodedSpriteWorkspace(param1 + 4210625);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -106,7 +106,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           if (param0 < 8) {
             field_d = (LobbyWidget[]) null;
           }
-          if (gl.a(0, param2)) {
+          if (gl.hasInvalidPasswordLength(0, param2)) {
             return false;
           }
           if (0 == param1.length()) {

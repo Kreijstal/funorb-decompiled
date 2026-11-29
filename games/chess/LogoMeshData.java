@@ -146,7 +146,7 @@ final class LogoMeshData {
         if (0 < AccountRequestState.field_c) {
           pc.a(param5, -91, param6, param2, param7);
         }
-        if (jh.field_a &&
+        if (LobbyOverlayState.field_a &&
           pd.field_Rb.field_hc <= pd.field_Rb.field_Xb) {
           ArrayWidgetContainer.field_G.field_tb = false;
           ib.field_c.field_Jb.field_db = ChessMoveRecord.field_b;

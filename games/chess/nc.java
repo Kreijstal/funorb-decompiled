@@ -140,7 +140,7 @@ final class nc extends InteractiveWidget {
         LobbyPlayerRow var1Lifetime1;
         var2 = Chess.field_G;
         try {
-          var1 = (LobbyPlayerRow) (bb.field_d.beginBackward(-18110));
+          var1 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.beginBackward(-18110));
           while (var1 != null) {
             if (var1.field_Sb > 0) {
               var1.field_Sb = var1.field_Sb - 1;
@@ -151,7 +151,7 @@ final class nc extends InteractiveWidget {
                 }
               }
             }
-            var1 = (LobbyPlayerRow) (bb.field_d.nextBackward((byte) -94));
+            var1 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.nextBackward((byte) -94));
           }
           var1_ref = (LobbyTableRow) (BitPacketBuffer.field_t.beginBackward(-18110));
           while (var1_ref != null) {

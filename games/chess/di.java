@@ -123,7 +123,7 @@ final class di extends LobbyWidget {
             if (var4 == -2) {
               var6 = Integer.toString(var2);
             }
-            var7Lifetime1 = SingleChildWidgetContainer.a(!(0 > var4), false, var6);
+            var7Lifetime1 = SingleChildWidgetContainer.measureSelectedFontTextWidth(!(0 > var4), false, var6);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + SocketArchiveNetworkClient.field_C;
             if (0 <= var4) {
               if (var4 != AccountRegistrationPanel.field_R.field_h) {
@@ -228,7 +228,7 @@ final class di extends LobbyWidget {
                 null != pd.field_Rb) {
                 var6 = 1;
               }
-              if (lg.a(105, var6) == 2) {
+              if (lg.getChatVisibilityPreference(105, var6) == 2) {
                 ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param3);
               }
               var8 = (String) null;

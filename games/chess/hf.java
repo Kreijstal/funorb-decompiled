@@ -129,7 +129,7 @@ final class hf {
             stackIn_7_0 = tf.field_k;
             return stackIn_7_0;
           }
-          if (MusicPatchNode.a((byte) 13, param2)) {
+          if (MusicPatchNode.matchesLocalDisplayName((byte) 13, param2)) {
             stackIn_11_0 = AccountRequestState.field_a;
             return stackIn_11_0;
           }
@@ -146,7 +146,7 @@ final class hf {
             stackIn_22_0 = WhirlpoolHasher.field_c;
             return stackIn_22_0;
           }
-          if (va.a(param2, -19554)) {
+          if (va.isIgnoredPlayerName(param2, -19554)) {
             stackIn_26_0 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountNameAvailabilityValidator.field_n, new String[]{param2}, (byte) -42);
             return stackIn_26_0;
           }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class pi {
-    static mh field_c;
+    static AccountNameCheck field_c;
     static String field_a;
     static LobbyContextMenuController field_d;
     static String field_b;
@@ -33,7 +33,7 @@ final class pi {
         int var11Lifetime1;
         var12 = Chess.field_G;
         try {
-          var13 = tk.field_h;
+          var13 = GameConnectionStage.field_h;
           var15 = var13;
           var2 = var15.readUnsignedByte(-125);
           if (param0 < 102) {
@@ -60,7 +60,7 @@ final class pi {
             }
             MouseWheelInput.a(var5, var4, (byte) 127);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              nj.readPackedScoreRow((byte) 20, var15);
+              StatefulWidgetRenderer.readPackedScoreRow((byte) 20, var15);
               if (var6_intLifetime1 != 0) {
                 AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, sl.field_e);
               } else {
@@ -88,7 +88,7 @@ final class pi {
               var7[0][1 + 4 * var10] = BufferedSocket.field_e[var11];
               var7[0][2 + 4 * var10] = in.field_j[var11];
               var7[0][3 + 4 * var10] = MatchingFieldValidator.field_n[var11];
-              if (MusicPatchNode.a((byte) 13, ag.field_d[var11]) &&
+              if (MusicPatchNode.matchesLocalDisplayName((byte) 13, ag.field_d[var11]) &&
                 in.field_j[var11] + (BufferedSocket.field_e[var11] + MatchingFieldValidator.field_n[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -106,7 +106,7 @@ final class pi {
               var7[1][1 + 4 * var14] = BufferedSocket.field_e[var11Lifetime1];
               var7[1][2 + var14 * 4] = in.field_j[var11Lifetime1];
               var7[1][3 + var14 * 4] = MatchingFieldValidator.field_n[var11Lifetime1];
-              if (MusicPatchNode.a((byte) 13, ag.field_d[var11Lifetime1]) &&
+              if (MusicPatchNode.matchesLocalDisplayName((byte) 13, ag.field_d[var11Lifetime1]) &&
                 0 == BufferedSocket.field_e[var11Lifetime1] - (-in.field_j[var11Lifetime1] - MatchingFieldValidator.field_n[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;

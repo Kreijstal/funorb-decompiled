@@ -49,7 +49,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           if (param1 ||
             null == pd.field_Rb) {
-            jh.field_a = false;
+            LobbyOverlayState.field_a = false;
           }
           if (param1) {
             if (an.field_e > 0) {
@@ -100,7 +100,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 return;
               }
             } else {
-              jh.field_a = false;
+              LobbyOverlayState.field_a = false;
               if (AccountServiceResult.field_c > 0) {
                 AccountServiceResult.field_c = AccountServiceResult.field_c - 1;
                 return;

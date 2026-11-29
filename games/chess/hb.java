@@ -5,15 +5,15 @@ final class hb {
     static RgbSprite[][] field_b;
     static LobbyWidget field_a;
 
-    final static jd[] a(int param0) {
+    final static BrowserLoginMethod[] a(int param0) {
         RuntimeException var1 = null;
-        jd[] stackIn_4_0 = null;
+        BrowserLoginMethod[] stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 2) {
             field_a = (LobbyWidget) null;
           }
-          stackIn_4_0 = new jd[]{EncodedNameLoginCredentials.field_g, NineSlicePanelSprites.field_g, dn.field_f};
+          stackIn_4_0 = new BrowserLoginMethod[]{EncodedNameLoginCredentials.field_g, NineSlicePanelSprites.field_g, dn.field_f};
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -133,7 +133,7 @@ final class hb {
               if (stackIn_63_0 <= stackIn_63_1) {
                 qm.field_c[var23] = var27 / var29 + var21;
                 DiskArchiveRequest.field_w[var23] = var28 / var29 + var22;
-                jd.field_i[var23] = var29;
+                BrowserLoginMethod.field_i[var23] = var29;
                 if (var29 < var7_int) {
                   var7_int = var29;
                 }
@@ -141,7 +141,7 @@ final class hb {
                   var8 = var29;
                 }
               } else {
-                jd.field_i[var23] = -2147483648;
+                BrowserLoginMethod.field_i[var23] = -2147483648;
               }
               if (param0) {
                 ContactListRow.field_Gb[var23] = var27 >> pd.field_Tb;

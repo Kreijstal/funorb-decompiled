@@ -3,7 +3,7 @@
  */
 final class NineSlicePanelSprites {
     static LobbyWidget field_e;
-    static jd field_g;
+    static BrowserLoginMethod field_g;
     private RgbSprite[] field_a;
     static String field_b;
     static String field_c;
@@ -91,7 +91,7 @@ final class NineSlicePanelSprites {
             var2 = BufferedRandomAccessFile.field_l;
           }
           if (vk.field_g == 2 &&
-            !jd.b((byte) 75)) {
+            !BrowserLoginMethod.b((byte) 75)) {
             boolean decompiledSharedTail0 = !(RichTextLayout.a(PasswordLoginCredentials.field_f, 75));
             if (!decompiledSharedTail0) {
               var2 = MatchingFieldValidator.substituteIndexedPlaceholders(StrongCacheEntry.field_x, new String[]{FullscreenNoticeType.field_c}, (byte) -57);
@@ -121,7 +121,7 @@ final class NineSlicePanelSprites {
             var7 = 0;
             if (var6 == 2) {
               var4 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{FullscreenNoticeType.field_c}, (byte) -97);
-              var8 = MatchingFieldValidator.substituteIndexedPlaceholders(sa.field_d, new String[]{var3}, (byte) -110);
+              var8 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{var3}, (byte) -110);
               var7 = BoundedRandomAccessFile.field_f.field_M - (-uc.field_c.field_M + 485) - (-sc.field_a.stringWidth(var8) + sc.field_a.stringWidth(var4));
               if (var7 < 0) {
                 var7 = 0;
@@ -273,7 +273,7 @@ final class NineSlicePanelSprites {
             stackIn_33_1 = var4;
             if (var10 == 0) {
               if (stackIn_33_0 <= stackIn_33_1) {
-                if (~nj.field_u.field_h == ~var4) {
+                if (~StatefulWidgetRenderer.field_u.field_h == ~var4) {
                   var5 = CacheEntry.field_w;
                 } else {
                   var5 = ni.field_d;
@@ -288,7 +288,7 @@ final class NineSlicePanelSprites {
               var7 = in.a(stackIn_16_0, stackIn_16_1, stackIn_17_2);
               var8 = MenuSelectionInput.field_k - (var7 >> 1);
               if (var4 >= 0) {
-                if (~nj.field_u.field_h == ~var4) {
+                if (~StatefulWidgetRenderer.field_u.field_h == ~var4) {
                   stackIn_24_0 = ig.field_b;
                 } else {
                   stackIn_24_0 = uc.field_g;
@@ -329,7 +329,7 @@ final class NineSlicePanelSprites {
 
     static {
         field_b = "Breaking real-world laws";
-        field_g = new jd("usename");
+        field_g = new BrowserLoginMethod("usename");
         field_c = "Unfortunately there was a focus problem while setting fullscreen mode. You could try disabling any multiple monitor drivers or window enhancements, if you have any enabled.";
         field_d = "Unfortunately there was a focus problem while setting fullscreen mode. You could try disabling any multiple monitor drivers or window enhancements, if you have any enabled, or try a different resolution.";
     }

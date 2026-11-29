@@ -60,7 +60,7 @@ final class MenuSelectionInput {
         if (this.field_c != 0 &&
           0 != wh.field_f) {
           if (this.field_d <= 0) {
-            this.field_d = jh.field_f;
+            this.field_d = LobbyOverlayState.field_f;
             this.field_l = this.field_c;
           }
           this.field_d = this.field_d - 1;

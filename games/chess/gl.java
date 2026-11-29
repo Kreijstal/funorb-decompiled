@@ -62,7 +62,7 @@ final class gl {
         field_a = null;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasInvalidPasswordLength(int param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;

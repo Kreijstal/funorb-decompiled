@@ -56,7 +56,7 @@ final class ChessMatchState {
           }
           var1[var2] = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var5);
         }
-        ProgressDialog.k(4210752);
+        ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var1;
     }
 

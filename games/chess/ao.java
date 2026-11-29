@@ -88,7 +88,7 @@ final class ao {
         if (param0 != -25220) {
           field_i = (String) null;
           uc.a((byte) -72);
-          jd.a((byte) -91);
+          BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
           if (m.a(param0 ^ 25329)) {
             EditableTextField.field_U.writeCipheredByte(1, param0 ^ 25285);
             vh.a(0, (byte) -58);
@@ -99,7 +99,7 @@ final class ao {
           return;
         }
         uc.a((byte) -72);
-        jd.a((byte) -91);
+        BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
         if (!m.a(param0 ^ 25329)) {
           ImageProducerRasterBuffer.d(65280);
           return;

@@ -21,7 +21,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(double[] param0, int param1, int param2) {
+    final static void normalizeVector3(double[] param0, int param1, int param2) {
         double var3_double = param0[param1];
         if (param2 != 16801) {
           ValidationStatusIcon.clearStaticReferences((byte) 65);
@@ -259,7 +259,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            tk.field_h = new BitPacketBuffer(param5);
+            GameConnectionStage.field_h = new BitPacketBuffer(param5);
             EditableTextField.field_U = new BitPacketBuffer(param9);
             IntHashTable.field_a = param4;
             if (param8 > -91) {
@@ -358,7 +358,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param0 != 32359) {
           return false;
         }
-        return MenuSelectionInput.hasTutorialStatsButtonMarker(ArrayWidgetContainer.i(81), (byte) 95);
+        return MenuSelectionInput.hasTutorialStatsButtonMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) 95);
     }
 
     public static void clearStaticReferences(byte param0) {

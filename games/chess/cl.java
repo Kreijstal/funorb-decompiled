@@ -11,7 +11,7 @@ final class cl {
     static String field_a;
     static String field_h;
 
-    final static void a(int param0, boolean param1) {
+    final static void completeAccountNameCheck(int param0, boolean param1) {
         if (param0 == -1) {
           pi.field_c.a(param1, -1730123902);
           return;

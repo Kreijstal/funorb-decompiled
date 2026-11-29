@@ -80,16 +80,16 @@ final class ie {
         }
     }
 
-    final static sa validateEmailDomainLabel(String param0, byte param1) {
+    final static EmailSyntaxResult validateEmailDomainLabel(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        sa stackIn_3_0 = null;
-        sa stackIn_7_0 = null;
-        sa stackIn_10_0 = null;
-        sa stackIn_20_0 = null;
-        sa stackIn_23_0 = null;
+        EmailSyntaxResult stackIn_3_0 = null;
+        EmailSyntaxResult stackIn_7_0 = null;
+        EmailSyntaxResult stackIn_10_0 = null;
+        EmailSyntaxResult stackIn_20_0 = null;
+        EmailSyntaxResult stackIn_23_0 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -98,7 +98,7 @@ final class ie {
         var5 = Chess.field_G;
         try {
           if (param1 != -55) {
-            stackIn_3_0 = (sa) null;
+            stackIn_3_0 = (EmailSyntaxResult) null;
             return stackIn_3_0;
           }
           var2_int = param0.length();

@@ -145,7 +145,7 @@ final class NanoFrameTimer extends FrameTimer {
         var27 = null;
         var11 = Chess.field_G;
         try {
-          var1 = tk.field_h;
+          var1 = GameConnectionStage.field_h;
           if (param0 != 17) {
             NanoFrameTimer.handleLobbyRosterPacket(1);
           }
@@ -181,7 +181,7 @@ final class NanoFrameTimer extends FrameTimer {
               var8_ref_r.field_Jb = var10 >> 1;
               var8_ref_r.field_Vb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-99);
               var8_ref_r.field_Wb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 - 112);
-              ta.a(var8_ref_r, param0 ^ -66);
+              ta.insertLobbyPlayerInOrder(var8_ref_r, param0 ^ -66);
               return;
             }
             if (var2 == 6) {
@@ -204,11 +204,11 @@ final class NanoFrameTimer extends FrameTimer {
               return;
             }
             if (var2 == 7) {
-              var15 = (LobbyPlayerRow) (bb.field_d.beginBackward(-18110));
+              var15 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.beginBackward(-18110));
               while (var15 != null) {
                 var15.unlink(-2193);
                 var15.unlinkSecondary(-1);
-                var15 = (LobbyPlayerRow) (bb.field_d.nextBackward((byte) -122));
+                var15 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.nextBackward((byte) -122));
               }
               cb.field_f = 0;
               return;
@@ -356,7 +356,7 @@ final class NanoFrameTimer extends FrameTimer {
                   var26.field_Mb = var5Lifetime1Lifetime1;
                   var26.field_Sb = ig.field_g;
                 }
-                ta.a(var26, -122);
+                ta.insertLobbyPlayerInOrder(var26, -122);
                 return;
               }
               var3_longLifetime2Lifetime1 = ((PacketBuffer) ((Object) var1)).readLong((byte) -74);
@@ -370,7 +370,7 @@ final class NanoFrameTimer extends FrameTimer {
                 } else {
                   var22.field_ac = true;
                 }
-                ta.a(var22, param0 ^ -116);
+                ta.insertLobbyPlayerInOrder(var22, param0 ^ -116);
               }
               return;
             }
@@ -402,7 +402,7 @@ final class NanoFrameTimer extends FrameTimer {
                 var3_ref_rLifetime1.field_Qb = false;
                 cb.field_f = cb.field_f - 1;
               }
-              ta.a(var3_ref_rLifetime1, -98);
+              ta.insertLobbyPlayerInOrder(var3_ref_rLifetime1, -98);
             }
             var3_ref_rLifetime1 = (LobbyPlayerRow) (d.field_Mb.next(0));
           }

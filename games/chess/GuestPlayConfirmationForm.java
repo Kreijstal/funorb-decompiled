@@ -9,7 +9,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     private InteractiveWidget field_U;
     private InteractiveWidget field_M;
     private InteractiveWidget field_R;
-    static tk field_P;
+    static GameConnectionStage field_P;
     static MouseWheelInput field_L;
     static String field_S;
     static String field_T;
@@ -90,7 +90,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_R = new InteractiveWidget(fd.field_o, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(vf.field_c, (WidgetEventListener) null);
-        this.field_U = new InteractiveWidget(jd.field_g, (WidgetEventListener) null);
+        this.field_U = new InteractiveWidget(BrowserLoginMethod.field_g, (WidgetEventListener) null);
         sf var1 = new sf();
         this.field_R.field_n = (WidgetRenderer) ((Object) var1);
         this.field_M.field_n = (WidgetRenderer) ((Object) var1);
@@ -154,7 +154,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_O = "Service unavailable";
         field_N = "Advertising websites";
         field_K = "Off";
-        field_P = new tk();
+        field_P = new GameConnectionStage();
         field_S = "<%0> has joined your game.";
         field_T = "Logging in...";
     }

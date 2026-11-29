@@ -21,13 +21,13 @@ final class d extends LobbyWidget {
     final static void a(MidiPcmStream param0, int param1, MidiPcmStream param2, PlatformTaskDispatcher param3, java.awt.Component param4, boolean param5, byte param6) {
         try {
           AudioOutput.configureAudio(param1, param5, 10);
-          mh.field_d = AudioOutput.createOutput(param3, param4, 0, 22050);
+          AccountNameCheck.field_d = AudioOutput.createOutput(param3, param4, 0, 22050);
           SingleChildWidgetContainer.field_F = AudioOutput.createOutput(param3, param4, 1, 2048);
           SavedRasterState.field_s = new PcmStreamMixer();
           SingleChildWidgetContainer.field_F.setRootStream(SavedRasterState.field_s);
           SpriteGeometry.field_q = param2;
           SpriteGeometry.field_q.setMasterVolume(64 * bc.field_b / 80, (byte) -100);
-          mh.field_d.setRootStream(SpriteGeometry.field_q);
+          AccountNameCheck.field_d.setRootStream(SpriteGeometry.field_q);
           if (param6 > -21) {
             field_Mb = (SecondaryNodeHashTable) null;
           }

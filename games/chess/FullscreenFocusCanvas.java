@@ -51,7 +51,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             stackIn_3_0 = IntrusiveDequeIterator.field_a;
             return stackIn_3_0;
           }
-          if (MusicPatchNode.a((byte) 13, param1)) {
+          if (MusicPatchNode.matchesLocalDisplayName((byte) 13, param1)) {
             stackIn_6_0 = AccountRequestState.field_a;
             return stackIn_6_0;
           }
@@ -59,7 +59,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             stackIn_9_0 = MidiNoteMask.field_j;
             return stackIn_9_0;
           }
-          if (va.a(param1, -19554)) {
+          if (va.isIgnoredPlayerName(param1, -19554)) {
             stackIn_13_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyContextMenuController.field_g, new String[]{param1}, (byte) -94);
             return stackIn_13_0;
           }
@@ -149,7 +149,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         if (lk.field_a != null) {
           return (java.awt.Container) ((Object) lk.field_a);
         }
-        return (java.awt.Container) ((Object) ArrayWidgetContainer.i(81));
+        return (java.awt.Container) ((Object) ArrayWidgetContainer.getActiveApplet(81));
     }
 
     final static String a(int param0, String param1, int param2) {

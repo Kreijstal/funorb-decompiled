@@ -24,7 +24,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         NetworkGameClient.field_A[AccountRequestState.field_b] = param3;
         ProgressMessageDialog.field_Ab[AccountRequestState.field_b] = AccountRequestState.field_b;
         hg.field_d[AccountRequestState.field_b] = param5;
-        if (!(nj.field_t <= param5)) {
+        if (!(StatefulWidgetRenderer.field_t <= param5)) {
           ArrayWidgetContainer.field_F = param5;
         }
         if (param5 > ContentTransitionDialog.field_gb) {
@@ -207,7 +207,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               var32 = var30 & 65280;
               var33 = (var32 * var28 & 16711796) >>> 8 | (var31 * var28 & -16711780) >>> 8;
               var33 = var33 + 65793 * var29;
-              bb.a(var22, var26, 8355711 & var33 >> 1, var25, var24, var23, 1, var27);
+              LobbyInterfaceSupport.a(var22, var26, 8355711 & var33 >> 1, var25, var24, var23, 1, var27);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -288,7 +288,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           la.field_c.a(false, param1);
         }
         if ((0 < AccountServiceResult.field_c || AccountRequestState.field_c > 0) &&
-          jh.field_a) {
+          LobbyOverlayState.field_a) {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_h, AccountNameAvailabilityValidator.field_m.field_wb);
           RichTextLayout.field_i.a(false, param1);
         }

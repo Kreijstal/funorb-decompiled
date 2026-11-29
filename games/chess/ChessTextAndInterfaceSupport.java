@@ -366,7 +366,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime65 = vh.readLocalizedGameTextBytes((byte) 42, "WHITE_TO_MOVE");
           if (var2Lifetime65 != null) {
-            mh.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime65);
+            AccountNameCheck.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime65);
           }
           var2Lifetime66 = vh.readLocalizedGameTextBytes((byte) 99, "BLACK_TO_MOVE");
           if (var2Lifetime66 != null) {
@@ -390,7 +390,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime71 = vh.readLocalizedGameTextBytes((byte) 73, "RATING");
           if (var2Lifetime71 != null) {
-            tk.field_f = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime71);
+            GameConnectionStage.field_f = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime71);
           }
           var2Lifetime72 = vh.readLocalizedGameTextBytes((byte) 126, "PLAYED");
           if (var2Lifetime72 != null) {
@@ -402,7 +402,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime74 = vh.readLocalizedGameTextBytes((byte) 75, "RATING_PER_LOST");
           if (var2Lifetime74 != null) {
-            mh.field_g = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime74);
+            AccountNameCheck.field_g = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime74);
           }
           var2Lifetime75 = vh.readLocalizedGameTextBytes((byte) 48, "RATING_PER_DRAWN");
           if (var2Lifetime75 != null) {
@@ -660,7 +660,7 @@ final class ChessTextAndInterfaceSupport {
                 if (var5.field_L != 0) {
                   qf.a(var4_int, var5, (byte) 62);
                 }
-                var6 = lg.a(99, var4_int);
+                var6 = lg.getChatVisibilityPreference(99, var4_int);
                 ig.field_i[var4_int].field_jb = StrongCacheEntry.field_z[var6];
                 UiWidget.field_l[var4_int].field_db = BitPacketBuffer.field_x[var6];
               }

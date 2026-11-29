@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj extends DefaultTextWidgetRenderer {
+final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     static hg field_v;
     private WidgetAppearance field_s;
     static int field_t;
@@ -76,24 +76,24 @@ final class nj extends DefaultTextWidgetRenderer {
             param3 = param3 & var10.field_H;
           }
           var7 = this.field_y[0];
-          this.field_s.a((byte) 102);
-          var7.a(param4, this.field_s, param2, -22160, this, param1);
+          this.field_s.resetAppearanceDefaults((byte) 102);
+          var7.applyAppearanceOverrides(param4, this.field_s, param2, -22160, this, param1);
           if (var10 != null) {
             if (var10.field_I) {
               var11 = this.field_y[1];
               if (var11 != null) {
-                var11.a(param4, this.field_s, param2, -22160, this, param1);
+                var11.applyAppearanceOverrides(param4, this.field_s, param2, -22160, this, param1);
               }
             }
             if (var10.field_w) {
               var12 = this.field_y[3];
               if (var10.field_q != 0 &&
                 var12 != null) {
-                var12.a(param4, this.field_s, param2, -22160, this, param1);
+                var12.applyAppearanceOverrides(param4, this.field_s, param2, -22160, this, param1);
               } else {
                 var9 = this.field_y[2];
                 if (var9 != null) {
-                  var9.a(param4, this.field_s, param2, -22160, this, param1);
+                  var9.applyAppearanceOverrides(param4, this.field_s, param2, -22160, this, param1);
                 }
               }
             }
@@ -101,7 +101,7 @@ final class nj extends DefaultTextWidgetRenderer {
           if (param4.isFocused((byte) -67)) {
             var13 = this.field_y[5];
             if (var13 != null) {
-              var13.a(param4, this.field_s, param2, -22160, this, param1);
+              var13.applyAppearanceOverrides(param4, this.field_s, param2, -22160, this, param1);
             }
           }
           if (param0 < 58) {
@@ -110,10 +110,10 @@ final class nj extends DefaultTextWidgetRenderer {
           if (!param3) {
             var14 = this.field_y[4];
             if (var14 != null) {
-              var14.a(param4, this.field_s, param2, -22160, this, param1);
+              var14.applyAppearanceOverrides(param4, this.field_s, param2, -22160, this, param1);
             }
           }
-          this.field_s.a(param1, this, -79, param4, param2);
+          this.field_s.drawWidgetAppearance(param1, this, -79, param4, param2);
           fd.restoreRasterTargetFromStack(28773);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -133,7 +133,7 @@ final class nj extends DefaultTextWidgetRenderer {
     final static int b(int param0) {
         if (param0 != 3) {
           String var2 = (String) null;
-          nj.a((byte) 53, (String) null);
+          StatefulWidgetRenderer.a((byte) 53, (String) null);
           return bd.field_d;
         }
         return bd.field_d;
@@ -165,13 +165,13 @@ final class nj extends DefaultTextWidgetRenderer {
         }
     }
 
-    public nj() {
+    public StatefulWidgetRenderer() {
         this.field_y = new WidgetAppearance[6];
         this.field_s = new WidgetAppearance();
         WidgetAppearance dupTemp$0 = new WidgetAppearance();
         this.field_y[0] = dupTemp$0;
         WidgetAppearance var1 = dupTemp$0;
-        var1.a((byte) 102);
+        var1.resetAppearanceDefaults((byte) 102);
     }
 
     final static void a(int param0, String param1, float param2) {
@@ -197,10 +197,10 @@ final class nj extends DefaultTextWidgetRenderer {
         }
     }
 
-    nj(nj param0, boolean param1) {
+    StatefulWidgetRenderer(StatefulWidgetRenderer param0, boolean param1) {
         this();
         try {
-          param0.a(param1, (byte) 110, this);
+          param0.copyRendererStylesTo(param1, (byte) 110, this);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "nj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -270,7 +270,7 @@ final class nj extends DefaultTextWidgetRenderer {
           var2_int = EncodedNameLoginCredentials.field_j.field_e;
           var3 = EncodedNameLoginCredentials.field_j.field_i;
           if (param0 != -101) {
-            nj.clearStaticReferences(-5);
+            StatefulWidgetRenderer.clearStaticReferences(-5);
           }
           var4 = AgeValidator.field_o.field_xb.textHeight(param1, 272, AgeValidator.field_o.field_K);
           var5 = -(var4 / 2) + 7 + (var3 / 2 - 110);
@@ -283,7 +283,7 @@ final class nj extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static int a(boolean param0, String param1, int param2, boolean param3, String param4, int param5, String param6) {
+    final static int pollAccountCreation(boolean param0, String param1, int param2, boolean param3, String param4, int param5, String param6) {
         vg var7 = null;
         RuntimeException var7_ref = null;
         vg var8 = null;
@@ -345,7 +345,7 @@ final class nj extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(boolean param0, byte param1, nj param2) {
+    private final void copyRendererStylesTo(boolean param0, byte param1, StatefulWidgetRenderer param2) {
         int var4_int = 0;
         WidgetAppearance dupTemp$0 = null;
         WidgetAppearance stackIn_10_0 = null;
@@ -419,14 +419,14 @@ final class nj extends DefaultTextWidgetRenderer {
 
     final static void a(boolean param0, int param1, String param2, boolean param3) {
         bo.a((byte) 123);
-        jh.field_e.closeAllDialogs(0);
+        LobbyOverlayState.field_e.closeAllDialogs(0);
         ResourceArchive.field_b = new LoginPanel(pi.field_a, (String) null, SecondaryNodeHashTable.field_g, param0, param3);
         if (param1 != 2) {
           return;
         }
         try {
-          field_w = new StandardContentDialog(jh.field_e, ResourceArchive.field_b);
-          jh.field_e.showDialog(field_w, (byte) -75);
+          field_w = new StandardContentDialog(LobbyOverlayState.field_e, ResourceArchive.field_b);
+          LobbyOverlayState.field_e.showDialog(field_w, (byte) -75);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "nj.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

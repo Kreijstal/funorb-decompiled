@@ -199,7 +199,7 @@ final class am {
         ContactListRow var6Lifetime1;
         var9 = Chess.field_G;
         try {
-          var1 = tk.field_h;
+          var1 = GameConnectionStage.field_h;
           var2 = var1.readUnsignedByte(param0 ^ -22);
           if (param0 != 115) {
             field_a = (String) null;
@@ -266,7 +266,7 @@ final class am {
             var3 = var1.readString(0);
             ByteStorage.field_a = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-82);
-            mh.a(2, var4);
+            AccountNameCheck.a(2, var4);
             return;
           }
           if (DateInputWidget.field_M == null) {

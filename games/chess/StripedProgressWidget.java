@@ -3,7 +3,7 @@
  */
 final class StripedProgressWidget extends UiWidget {
     static SoftwareModelMesh field_H;
-    static tk field_J;
+    static GameConnectionStage field_J;
     static int field_S;
     static PcmStreamMixer field_M;
     boolean field_W;
@@ -310,6 +310,6 @@ final class StripedProgressWidget extends UiWidget {
 
     static {
         field_D = "Please enter your age in years";
-        field_J = new tk();
+        field_J = new GameConnectionStage();
     }
 }

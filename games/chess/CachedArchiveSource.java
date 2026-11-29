@@ -305,7 +305,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               EditableTextField.field_U.writeByte(18, (byte) 96);
               EditableTextField.field_U.position = EditableTextField.field_U.position + 2;
               var10 = EditableTextField.field_U.position;
-              var11_ref_String = m.readSavedAppletSettings(ArrayWidgetContainer.i(81), (byte) 87);
+              var11_ref_String = m.readSavedAppletSettings(ArrayWidgetContainer.getActiveApplet(81), (byte) 87);
               if (null == var11_ref_String) {
                 var11_ref_String = "";
               }
@@ -344,13 +344,13 @@ final class CachedArchiveSource extends ArchiveProvider {
             tb.field_f = SecondaryNodeHashTable.field_f;
           }
           if (tb.field_f == SecondaryNodeHashTable.field_f &&
-            tk.a(82, 1)) {
-            var9 = tk.field_h.readUnsignedByte(-115);
-            tk.field_h.position = 0;
+            GameConnectionStage.readIncomingBytes(82, 1)) {
+            var9 = GameConnectionStage.field_h.readUnsignedByte(-115);
+            GameConnectionStage.field_h.position = 0;
             if (var9 < 100 ||
               var9 > 105) {
               if (var9 == 248) {
-                bo.setAppletStartupMarker(ArrayWidgetContainer.i(81), (byte) -12);
+                bo.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
                 n.field_c = rb.field_d;
                 ImageProducerRasterBuffer.d(param5 + 65350);
                 DirectByteStorage.field_f = false;
@@ -362,33 +362,33 @@ final class CachedArchiveSource extends ArchiveProvider {
                 tb.field_f = GuestPlayConfirmationForm.field_P;
                 wg.field_B = var9;
                 if (var13 != 0) {
-                  tk.a(50, lg.a((byte) -122));
-                  uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, tk.field_h));
-                  tk.field_h.position = 0;
-                  sa.field_b = new String[-100 + var9];
+                  GameConnectionStage.readIncomingBytes(50, lg.a((byte) -122));
+                  uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
+                  GameConnectionStage.field_h.position = 0;
+                  EmailSyntaxResult.field_b = new String[-100 + var9];
                   tb.field_f = vf.field_a;
                 }
               } else {
-                tk.a(50, lg.a((byte) -122));
-                uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, tk.field_h));
-                tk.field_h.position = 0;
+                GameConnectionStage.readIncomingBytes(50, lg.a((byte) -122));
+                uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
+                GameConnectionStage.field_h.position = 0;
                 if (var13 != 0) {
-                  sa.field_b = new String[-100 + var9];
+                  EmailSyntaxResult.field_b = new String[-100 + var9];
                   tb.field_f = vf.field_a;
                 }
               }
             } else {
-              sa.field_b = new String[-100 + var9];
+              EmailSyntaxResult.field_b = new String[-100 + var9];
               tb.field_f = vf.field_a;
             }
           }
           if (vf.field_a == tb.field_f) {
             var9 = 2;
-            if (tk.a(param5 + 103, var9)) {
-              var10 = tk.field_h.readUnsignedShort(674914976);
-              tk.field_h.position = 0;
-              if (tk.a(-122, var10)) {
-                var11 = sa.field_b.length;
+            if (GameConnectionStage.readIncomingBytes(param5 + 103, var9)) {
+              var10 = GameConnectionStage.field_h.readUnsignedShort(674914976);
+              GameConnectionStage.field_h.position = 0;
+              if (GameConnectionStage.readIncomingBytes(-122, var10)) {
+                var11 = EmailSyntaxResult.field_b.length;
                 var12 = 0;
                 do {
                   if (var12 >= var11) {
@@ -396,7 +396,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                     DirectByteStorage.field_f = false;
                     break;
                   }
-                  sa.field_b[var12] = tk.field_h.readPrefixedString(false);
+                  EmailSyntaxResult.field_b[var12] = GameConnectionStage.field_h.readPrefixedString(false);
                   var12++;
                 } while (var13 == 0);
                 stackIn_76_0 = var11 + 100;
@@ -408,13 +408,13 @@ final class CachedArchiveSource extends ArchiveProvider {
             jl.a(false)) {
             boolean decompiledSharedTail0 = (wg.field_B == 255);
             if (!decompiledSharedTail0) {
-              n.field_c = tk.field_h.readString(0);
+              n.field_c = GameConnectionStage.field_h.readString(0);
               decompiledSharedTail0 = (var13 != 0);
             }
             if (decompiledSharedTail0) {
-              var9_ref_String = tk.field_h.readNullableString(true);
+              var9_ref_String = GameConnectionStage.field_h.readNullableString(true);
               if (null != var9_ref_String) {
-                ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.i(81), -1, var9_ref_String);
+                ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.getActiveApplet(81), -1, var9_ref_String);
               }
             }
             ImageProducerRasterBuffer.d(65280);

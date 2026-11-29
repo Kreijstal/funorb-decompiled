@@ -45,9 +45,9 @@ final class bk extends IntrusiveNode {
           if (DropTargetWidgetContainer.field_T != DelegatingCanvas.field_a) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(jh.field_e, param3);
+          var8 = new AccountCreationResultPanel(LobbyOverlayState.field_e, param3);
           var7 = var8;
-          jh.field_e.showDialog(var8, (byte) -93);
+          LobbyOverlayState.field_e.showDialog(var8, (byte) -93);
           if (ValidationStatusIcon.a(32359)) {
             var8.showAccountCreationConnectionFailure(-10896);
           } else {
@@ -55,7 +55,7 @@ final class bk extends IntrusiveNode {
             NumericDateInputWidget.field_Q = param6;
             DelegatingCanvas.field_a = LobbyWidget.field_ub;
             SecondaryNodeDeque.field_f = param5;
-            jd.field_d = param2;
+            BrowserLoginMethod.field_d = param2;
             MatchingFieldValidator.field_o = param4;
             wc.field_E = param1;
           }

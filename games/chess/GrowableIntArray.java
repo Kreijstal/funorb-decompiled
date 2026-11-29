@@ -11,7 +11,7 @@ final class GrowableIntArray {
     static String field_h;
     private int field_a;
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, byte param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         CharSequence var3 = null;
@@ -66,7 +66,7 @@ final class GrowableIntArray {
           var4_int = param2.readBits(20, param1);
           if (param3 <= 40) {
             var9 = (java.applet.Applet) null;
-            GrowableIntArray.a((java.applet.Applet) null, (byte) 24);
+            GrowableIntArray.checkAppletUsernameParameter((java.applet.Applet) null, (byte) 24);
           }
           if (var4_int == 0) {
             stackIn_5_0 = null;
@@ -231,7 +231,7 @@ final class GrowableIntArray {
     final int get(int param0, int param1) {
         if (param1 != 1) {
           java.applet.Applet var4 = (java.applet.Applet) null;
-          GrowableIntArray.a((java.applet.Applet) null, (byte) 91);
+          GrowableIntArray.checkAppletUsernameParameter((java.applet.Applet) null, (byte) 91);
         }
         if (this.field_e < param0) {
           throw new ArrayIndexOutOfBoundsException(param0);

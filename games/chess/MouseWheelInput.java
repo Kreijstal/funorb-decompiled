@@ -235,7 +235,7 @@ abstract class MouseWheelInput {
         AccountRequestState.field_b = 0;
         ContentTransitionDialog.field_gb = -2147483648;
         ArrayWidgetContainer.field_F = 2147483647;
-        nj.field_t = 2147483647;
+        StatefulWidgetRenderer.field_t = 2147483647;
         eb.field_y = -2147483648;
     }
 

@@ -71,7 +71,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        jd var9 = null;
+        BrowserLoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -99,7 +99,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = jd.field_g;
+              stackIn_19_3 = BrowserLoginMethod.field_g;
             }
             this.field_O = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_Y) {
@@ -140,7 +140,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_r = this.field_r + (5 + var7.textHeight(this.field_V, this.field_y - 40, var7.field_C));
           }
           var8 = rc.field_e;
-          var9 = DirectByteStorage.readRememberedLoginMethod((byte) 127, ArrayWidgetContainer.i(81));
+          var9 = DirectByteStorage.readRememberedLoginMethod((byte) 127, ArrayWidgetContainer.getActiveApplet(81));
           if (var9 != EncodedNameLoginCredentials.field_g) {
             if (NineSlicePanelSprites.field_g == var9) {
               var8 = ChessMoveRecord.field_a;
@@ -252,7 +252,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     private final void submitLogin(byte param0) {
         int var2;
-        if (dc.a(124) ||
+        if (dc.isAccountCreationPromptActive(124) ||
           !(this.field_N.field_v.length() <= 0) &&
           !(this.field_U.field_v.length() <= 0)) {
           cb.a(82, this.field_U.field_v, this.field_N.field_v);
@@ -434,12 +434,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var3 = fi.field_c[AccountRegistrationPanel.field_R.field_h];
             if (var3 == 2 ||
               var3 == 5) {
-              mh.b(13);
+              AccountNameCheck.b(13);
             }
           } else {
             if (var2 != 0 &&
               FrameTimer.field_f != 2) {
-              mh.b(13);
+              AccountNameCheck.b(13);
             }
           }
           if (0 == var3 &&

@@ -108,7 +108,7 @@ final class LobbyPlayerRow extends LobbyWidget {
         try {
           IntrusiveNode.field_f = param2;
           ChessScreenTransitionSupport.field_c = param3;
-          bb.field_b = param0;
+          LobbyInterfaceSupport.field_b = param0;
           if (param1 > -46) {
             field_Ib = (SecondaryNodeHashTable) null;
           }

@@ -219,7 +219,7 @@ final class IntHashTable {
             cb.field_k[1] = 0;
             cb.field_k[3] = 1;
             ka.field_g[2] = rd.field_b;
-            ka.field_g[4] = bb.field_a;
+            ka.field_g[4] = LobbyInterfaceSupport.field_a;
             fi.field_c[1] = 2;
             ka.field_g[3] = ag.field_b;
             fi.field_c[0] = 5;
@@ -257,7 +257,7 @@ final class IntHashTable {
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; ka.field_g.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_93_0 = !(cb.field_k[var4Lifetime1] < 0);
-            var5Lifetime1 = SingleChildWidgetContainer.a(stackIn_93_0, false, ka.field_g[var4Lifetime1]);
+            var5Lifetime1 = SingleChildWidgetContainer.measureSelectedFontTextWidth(stackIn_93_0, false, ka.field_g[var4Lifetime1]);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -267,7 +267,7 @@ final class IntHashTable {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = SingleChildWidgetContainer.a(false, false, var11);
+              var7Lifetime1 = SingleChildWidgetContainer.measureSelectedFontTextWidth(false, false, var11);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -275,7 +275,7 @@ final class IntHashTable {
             var4_ref_String__Lifetime1 = EmailFormatValidator.field_p;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = SingleChildWidgetContainer.a(false, param0, var12);
+              var7Lifetime1Lifetime1 = SingleChildWidgetContainer.measureSelectedFontTextWidth(false, param0, var12);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -300,7 +300,7 @@ final class IntHashTable {
           while (var4Lifetime3 < ka.field_g.length) {
             var6Lifetime1 = cb.field_k[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = SingleChildWidgetContainer.a(true, param0, ka.field_g[var4Lifetime3]);
+              var7Lifetime2 = SingleChildWidgetContainer.measureSelectedFontTextWidth(true, param0, ka.field_g[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + MouseWheelInput.field_b;
               var8Lifetime1 = SocketArchiveNetworkClient.field_C - (var7Lifetime2 >> 1);
               cb.field_h[var4Lifetime3] = new int[4];

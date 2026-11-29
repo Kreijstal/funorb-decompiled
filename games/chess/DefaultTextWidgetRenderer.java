@@ -355,11 +355,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           }
           stackIn_36_0 = ModalDialogHost.field_T;
           stackIn_36_1 = false;
-          stackIn_37_2 = (param1) && (!jh.field_a);
+          stackIn_37_2 = (param1) && (!LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_36_0).a(stackIn_36_1, stackIn_37_2);
           stackIn_40_0 = BirthDateValidator.field_k;
           stackIn_40_1 = false;
-          stackIn_41_2 = (param1) && (!jh.field_a);
+          stackIn_41_2 = (param1) && (!LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_40_0).a(stackIn_40_1, stackIn_41_2);
         } else {
           if (AccountRequestState.field_c > 0) {
@@ -368,11 +368,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             stackIn_23_0 = ModalDialogHost.field_T;
             stackIn_23_1 = false;
-            stackIn_24_2 = (param1) && (!jh.field_a);
+            stackIn_24_2 = (param1) && (!LobbyOverlayState.field_a);
             ((LobbyWidget) (Object) stackIn_23_0).a(stackIn_23_1, stackIn_24_2);
             stackIn_27_0 = BirthDateValidator.field_k;
             stackIn_27_1 = false;
-            stackIn_28_2 = (param1) && (!jh.field_a);
+            stackIn_28_2 = (param1) && (!LobbyOverlayState.field_a);
             ((LobbyWidget) (Object) stackIn_27_0).a(stackIn_27_1, stackIn_28_2);
           }
         }
@@ -541,7 +541,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           var3[var4_int] = AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd((int) var2[var4_int], 255)];
         }
         RgbSprite var4 = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[0], FullscreenFocusCanvas.field_c[param0], ArchiveNetworkClient.field_b[0], b.field_c[0], var3);
-        ProgressDialog.k(4210752);
+        ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var4;
     }
 

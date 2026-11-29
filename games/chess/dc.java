@@ -24,10 +24,10 @@ final class dc extends IntrusiveNode {
 
     final static void c(byte param0) {
         if (param0 < 124) {
-          dc.a(-70);
+          dc.isAccountCreationPromptActive(-70);
         }
         DraggableWidgetContainer.field_O = new AccountRegistrationPanel();
-        nj.field_w.replaceContent(DraggableWidgetContainer.field_O, 79);
+        StatefulWidgetRenderer.field_w.replaceContent(DraggableWidgetContainer.field_O, 79);
     }
 
     final static void a(int param0, int param1, boolean param2, byte param3, int param4, int param5, int param6) {
@@ -108,7 +108,7 @@ final class dc extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAccountCreationPromptActive(int param0) {
         int var1 = -31 % ((71 - param0) / 53);
         return SecondaryNodeHashTable.field_g;
     }

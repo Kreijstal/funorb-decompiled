@@ -124,9 +124,9 @@ final class TextLineMetrics {
           var9 = 0;
           if (!qf.field_b &&
             fh.field_b > var5) {
-            var10_int = lg.a(param3 ^ -43, var8_ref_ld.field_k);
+            var10_int = lg.getChatVisibilityPreference(param3 ^ -43, var8_ref_ld.field_k);
             if (var10_int <= var8_ref_ld.b(2) && (var8_ref_ld.field_d ||
-              !va.a(var8_ref_ld.field_i, -19554))) {
+              !va.isIgnoredPlayerName(var8_ref_ld.field_i, -19554))) {
               var9 = 1;
             }
           }

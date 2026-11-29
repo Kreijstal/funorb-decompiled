@@ -20,7 +20,7 @@ final class tg {
     WidgetRenderer field_a;
     WidgetRenderer field_o;
     int field_s;
-    static tk field_d;
+    static GameConnectionStage field_d;
     static RgbSprite[] field_r;
     static String field_i;
     static String field_b;
@@ -40,32 +40,32 @@ final class tg {
 
     final void a(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var17 = null;
-        nj var4 = null;
+        StatefulWidgetRenderer var4 = null;
         RgbSprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        nj var6 = null;
-        nj var7 = null;
+        StatefulWidgetRenderer var6 = null;
+        StatefulWidgetRenderer var7 = null;
         ka discarded$0 = null;
         sj discarded$1 = null;
-        nj var8 = null;
+        StatefulWidgetRenderer var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
         RgbSprite dupTemp$2 = null;
-        nj var11 = null;
-        nj var12 = null;
+        StatefulWidgetRenderer var11 = null;
+        StatefulWidgetRenderer var12 = null;
         RgbSprite var13 = null;
-        nj var14 = null;
-        nj var19 = null;
+        StatefulWidgetRenderer var14 = null;
+        StatefulWidgetRenderer var19 = null;
         int var15 = Chess.field_G;
-        nj var14Lifetime1;
-        nj var14Lifetime2;
+        StatefulWidgetRenderer var14Lifetime1;
+        StatefulWidgetRenderer var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, 2 + (param0.field_C + param0.field_t));
           this.field_f = (WidgetRenderer) ((Object) var17);
           var17.field_g = 16777215;
-          var4 = new nj();
+          var4 = new StatefulWidgetRenderer();
           var17.copyStyleTo(var4, param1 ^ -7828332);
           var4.field_p = 11711154;
           this.field_j = 15658734;
@@ -78,9 +78,9 @@ final class tg {
           this.field_l = 3;
           var4.field_i = 15658734;
           this.field_n = 3;
-          var4.a(117, 0).a(15658734, false).setFrameSprites((byte) 125, hk.a(8947848, 1, 7829367, 10066329));
+          var4.a(117, 0).setTextColor(15658734, false).setFrameSprites((byte) 125, hk.a(8947848, 1, 7829367, 10066329));
           var4.a(param1 - 7829289, 1).setFrameSprites((byte) 108, hk.a(11184810, param1 ^ 7829366, 13421772, 10066329));
-          var4.a(113, 3).setFrameSprites((byte) 126, hk.a(8947848, 1, 10066329, param1)).setHorizontalContentOffset(1, param1 ^ 7806832).a((byte) -128, 1);
+          var4.a(113, 3).setFrameSprites((byte) 126, hk.a(8947848, 1, 10066329, param1)).setHorizontalContentOffset(1, param1 ^ 7806832).setVerticalContentOffset((byte) -128, 1);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -88,22 +88,22 @@ final class tg {
             var16.field_x[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var18);
-          var4.a(param1 - 7829249, 4).a((byte) -84, true).setFrameSprites((byte) 108, var5);
-          var4.a(87, 5).setFrameSprites((byte) 115, be.a(65793, false, 0, 0, 0)).a((byte) -107, true).a(-1, false);
+          var4.a(param1 - 7829249, 4).setBaseAppearancePassEnabled((byte) -84, true).setFrameSprites((byte) 108, var5);
+          var4.a(87, 5).setFrameSprites((byte) 115, be.a(65793, false, 0, 0, 0)).setBaseAppearancePassEnabled((byte) -107, true).setTextColor(-1, false);
           this.field_a = (WidgetRenderer) ((Object) var4);
-          var6 = new nj(var4, true);
+          var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_l = 0;
-          var7 = new nj(var4, true);
+          var7 = new StatefulWidgetRenderer(var4, true);
           var7.field_l = 0;
           var7.setFrameSpritesForAllStates((byte) -6, MidiNoteMask.a(-31056, 8947848));
-          var7.a(81, 1).setFrameSprites((byte) 86, MidiNoteMask.a(-31056, 11184810)).a(2236962, false);
+          var7.a(81, 1).setFrameSprites((byte) 86, MidiNoteMask.a(-31056, 11184810)).setTextColor(2236962, false);
           this.field_k = (WidgetRenderer) ((Object) new nd(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ka(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new sj(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new nj();
+          var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(var8, -1053);
-          var8.a(110, 0).setFrameSprites((byte) 84, hk.a(15658734, param1 ^ 7829366, 10066329, 7829367)).a(1118481, false).a(-1, (byte) -82);
-          var8.a(67, 4).a((byte) -112, true).setFrameSprites((byte) 101, var5);
+          var8.a(110, 0).setFrameSprites((byte) 84, hk.a(15658734, param1 ^ 7829366, 10066329, 7829367)).setTextColor(1118481, false).setTextShadowColor(-1, (byte) -82);
+          var8.a(67, 4).setBaseAppearancePassEnabled((byte) -112, true).setFrameSprites((byte) 101, var5);
           this.field_o = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
           var9[4] = new RgbSprite(2, 1);
@@ -112,22 +112,22 @@ final class tg {
           dupTemp$2 = var9[4];
           dupTemp$2.field_x = new int[]{6710886, 7829367};
           var10[4].field_x = new int[]{6710886, 7829367};
-          var11 = new nj();
-          var12 = new nj();
+          var11 = new StatefulWidgetRenderer();
+          var12 = new StatefulWidgetRenderer();
           var11.a((byte) -32, 0, var9);
           var12.a((byte) -32, 0, var10);
           var13 = new RgbSprite(7, 4);
           var13.field_x = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new nj(var4, true);
+          var14 = new StatefulWidgetRenderer(var4, true);
           var14.setIconForAllStates(var13.copy(), -4755);
           var13.rotateClockwise();
-          var14Lifetime1 = new nj(var4, true);
+          var14Lifetime1 = new StatefulWidgetRenderer(var4, true);
           var14Lifetime1.setIconForAllStates(var13.copy(), -4755);
           var13.rotateClockwise();
-          var14Lifetime2 = new nj(var4, true);
+          var14Lifetime2 = new StatefulWidgetRenderer(var4, true);
           var14Lifetime2.setIconForAllStates(var13.copy(), -4755);
           var13.rotateClockwise();
-          var19 = new nj(var4, true);
+          var19 = new StatefulWidgetRenderer(var4, true);
           var19.setIconForAllStates(var13, -4755);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "tg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -290,7 +290,7 @@ final class tg {
     static {
         field_u = new RgbSprite(270, 70);
         field_e = new IntrusiveDeque();
-        field_d = new tk();
+        field_d = new GameConnectionStage();
         field_i = "You have resigned.";
         field_b = "(<%0> players want to join)";
     }

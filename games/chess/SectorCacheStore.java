@@ -206,7 +206,7 @@ final class SectorCacheStore {
             try {
               ArchiveIndex.field_a = new BufferedSocket((java.net.Socket) (tl.field_Gb.result), TextHotspotBounds.field_n);
               EditableTextField.field_U.position = 0;
-              var4 = tk.field_h;
+              var4 = GameConnectionStage.field_h;
               var5 = var4;
               AlphaWidgetContainer.field_T = param1 ? -2 : -1;
               wc.field_u = param1 ? -2 : -1;

@@ -8,7 +8,7 @@ final class ca {
     static RgbSprite field_a;
     static int field_j;
     static ResourceArchive field_b;
-    static tk field_h;
+    static GameConnectionStage field_h;
     static String field_e;
     static String field_f;
     static String field_c;
@@ -306,7 +306,7 @@ final class ca {
           if (param4 != 113) {
             field_e = (String) null;
           }
-          rh.a(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, qb.field_b, param11, ni.field_d, (byte) -123, param5, bb.field_b);
+          rh.a(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, qb.field_b, param11, ni.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
           cg.a((byte) -25, param8, param0, param14, param12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -345,7 +345,7 @@ final class ca {
         field_e = "Next";
         field_c = "Loading...";
         field_f = "Try changing the following settings:  ";
-        field_h = new tk();
+        field_h = new GameConnectionStage();
         field_d = "Achieved";
     }
 }

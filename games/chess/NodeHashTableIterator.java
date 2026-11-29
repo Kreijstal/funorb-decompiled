@@ -11,7 +11,7 @@ final class NodeHashTableIterator implements Iterator {
     static String[] field_a;
     private int nextBucketIndex;
     static String field_b;
-    static tk field_e;
+    static GameConnectionStage field_e;
     private IterableNodeHashTable table;
     static LobbyChatMessage[] field_i;
 
@@ -124,6 +124,6 @@ final class NodeHashTableIterator implements Iterator {
         field_b = "Unable to delete friend - system busy";
         field_g = new short[]{(short)16288, (short)6792};
         field_f = "3D MODE";
-        field_e = new tk();
+        field_e = new GameConnectionStage();
     }
 }

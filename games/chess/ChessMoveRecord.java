@@ -42,20 +42,20 @@ final class ChessMoveRecord {
         field_g = null;
     }
 
-    final static sa validateEmailDomain(String param0, byte param1) {
+    final static EmailSyntaxResult validateEmailDomain(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        sa var7 = null;
+        EmailSyntaxResult var7 = null;
         int var8 = 0;
-        sa stackIn_6_0 = null;
-        sa stackIn_10_0 = null;
-        sa stackIn_13_0 = null;
-        sa stackIn_18_0 = null;
-        sa stackIn_21_0 = null;
+        EmailSyntaxResult stackIn_6_0 = null;
+        EmailSyntaxResult stackIn_10_0 = null;
+        EmailSyntaxResult stackIn_13_0 = null;
+        EmailSyntaxResult stackIn_18_0 = null;
+        EmailSyntaxResult stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -115,7 +115,7 @@ final class ChessMoveRecord {
           ArchiveProvider.field_d.closeDialog((byte) -112);
         }
         BufferedSocket.field_u = new DisplayNameSelectionPanel();
-        nj.field_w.replaceContent(BufferedSocket.field_u, 78);
+        StatefulWidgetRenderer.field_w.replaceContent(BufferedSocket.field_u, 78);
         if (param0 <= 120) {
           field_a = (String) null;
         }

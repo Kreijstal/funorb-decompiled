@@ -202,7 +202,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
 
     final static String d(byte param0) {
         if (LobbyWidget.field_ub == DelegatingCanvas.field_a) {
-          return jd.field_d;
+          return BrowserLoginMethod.field_d;
         }
         if (LobbyWidget.field_ub == MidiPcmStream.field_A) {
           return BufferedRandomAccessFile.field_e;

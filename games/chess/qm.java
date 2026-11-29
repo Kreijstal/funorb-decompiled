@@ -19,7 +19,7 @@ final class qm {
             qm.a((RgbSprite[]) null, 95, 62, -2);
           }
           ChessScreenTransitionSupport.field_c = new NineSlicePanelSprites(param0);
-          bb.field_b = param2;
+          LobbyInterfaceSupport.field_b = param2;
           IntrusiveNode.field_f = param3;
           fi.a((byte) 6);
         } catch (RuntimeException runtimeException) {
@@ -145,14 +145,14 @@ final class qm {
         }
     }
 
-    final static sa validateEmailLocalPart(byte param0, String param1) {
-        sa stackIn_3_0 = null;
-        sa stackIn_7_0 = null;
-        sa stackIn_13_0 = null;
+    final static EmailSyntaxResult validateEmailLocalPart(byte param0, String param1) {
+        EmailSyntaxResult stackIn_3_0 = null;
+        EmailSyntaxResult stackIn_7_0 = null;
+        EmailSyntaxResult stackIn_13_0 = null;
         int stackIn_22_0 = 0;
-        sa stackIn_26_0 = null;
-        sa stackIn_40_0 = null;
-        sa stackIn_45_0 = null;
+        EmailSyntaxResult stackIn_26_0 = null;
+        EmailSyntaxResult stackIn_40_0 = null;
+        EmailSyntaxResult stackIn_45_0 = null;
         RuntimeException stackIn_51_0 = null;
         StringBuilder stackIn_51_1 = null;
         String stackIn_52_2 = null;

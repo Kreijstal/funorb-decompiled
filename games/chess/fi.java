@@ -9,8 +9,8 @@ final class fi {
 
     final static void a(byte param0) {
         int var1 = MusicPatchNode.a(false);
-        int var2 = nj.b(3);
-        ChessScreenTransitionSupport.field_c.drawNineSlicePanelFrame(vh.field_g - IntrusiveNode.field_f, (IntrusiveNode.field_f << 1) + var1, var2 + (bb.field_b << 1), true, -bb.field_b + id.field_c);
+        int var2 = StatefulWidgetRenderer.b(3);
+        ChessScreenTransitionSupport.field_c.drawNineSlicePanelFrame(vh.field_g - IntrusiveNode.field_f, (IntrusiveNode.field_f << 1) + var1, var2 + (LobbyInterfaceSupport.field_b << 1), true, -LobbyInterfaceSupport.field_b + id.field_c);
         NineSlicePanelSprites.a((byte) -115);
         if (param0 == 6) {
           return;

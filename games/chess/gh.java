@@ -3,7 +3,7 @@
  */
 final class gh {
     static RgbSprite[] field_b;
-    static tk field_c;
+    static GameConnectionStage field_c;
     static int[] field_a;
     static String field_e;
     static String field_d;
@@ -20,10 +20,10 @@ final class gh {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void clearAppletSessionAndReload(java.applet.Applet param0, int param1) {
         try {
           qa.writeAppletSessionCookie((byte) 122, "", param0);
-          jd.reloadAppletPage((byte) -117, param0);
+          BrowserLoginMethod.reloadAppletPage((byte) -117, param0);
           if (param1 != -161) {
             field_a = (int[]) null;
           }
@@ -94,7 +94,7 @@ final class gh {
     }
 
     static {
-        field_c = new tk();
+        field_c = new GameConnectionStage();
         field_e = "Some players haven't unlocked the currently selected game options.<br>Please see the player list on the left for details.";
         field_d = "Mouse over an icon for details";
     }

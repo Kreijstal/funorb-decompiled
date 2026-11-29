@@ -41,7 +41,7 @@ final class bo {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          TextFieldValidator.a(var3, 11440, param0, var4, var2);
+          TextFieldValidator.writeBrowserCookie(var3, 11440, param0, var4, var2);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "bo.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

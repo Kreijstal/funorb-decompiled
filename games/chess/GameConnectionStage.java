@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class tk {
+final class GameConnectionStage {
     static MeshData field_i;
     static String field_c;
     static BitPacketBuffer field_h;
@@ -14,7 +14,7 @@ final class tk {
     static ResourceArchive field_g;
     static int field_e;
 
-    final static void b(int param0, int param1) {
+    final static void initializeChatHistory(int param0, int param1) {
         qf.field_c = 0;
         GzipInflater.field_f = new int[3];
         int var2 = -114 / ((param1 + 25) / 36);
@@ -22,7 +22,7 @@ final class tk {
         fh.field_b = param0;
     }
 
-    final boolean a(byte param0) {
+    final boolean canCommunicate(byte param0) {
         if (param0 > -63) {
           return false;
         }
@@ -40,8 +40,8 @@ final class tk {
 
     final static void a(int param0) {
         if (param0 == -2919) {
-          if (null != mh.field_d) {
-            mh.field_d.dispose();
+          if (null != AccountNameCheck.field_d) {
+            AccountNameCheck.field_d.dispose();
           }
           if (null != SingleChildWidgetContainer.field_F) {
             SingleChildWidgetContainer.field_F.dispose();
@@ -49,8 +49,8 @@ final class tk {
           return;
         }
         field_e = 41;
-        if (null != mh.field_d) {
-          mh.field_d.dispose();
+        if (null != AccountNameCheck.field_d) {
+          AccountNameCheck.field_d.dispose();
         }
         if (null != SingleChildWidgetContainer.field_F) {
           SingleChildWidgetContainer.field_F.dispose();
@@ -68,7 +68,7 @@ final class tk {
           field_d = null;
           return;
         }
-        tk.a(-49);
+        GameConnectionStage.a(-49);
         field_h = null;
         field_f = null;
         field_c = null;
@@ -78,7 +78,7 @@ final class tk {
         field_d = null;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean readIncomingBytes(int param0, int param1) {
         try {
           if (!(param1 > field_h.position)) {
             return true;

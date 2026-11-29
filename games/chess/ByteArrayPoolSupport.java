@@ -150,7 +150,7 @@ final class ByteArrayPoolSupport {
         return new byte[param1];
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void setSharedMenuLineMetrics(int param0, int param1, int param2, int param3, byte param4) {
         th.field_a = param3;
         LoginCredentialType.field_a = param2;
         MusicPatchNode.field_r = param1;

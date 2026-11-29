@@ -99,7 +99,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var3 = 0;
         }
         if (2 == vk.field_g &&
-          !jd.b((byte) 75)) {
+          !BrowserLoginMethod.b((byte) 75)) {
           var3 = 0;
         }
         if (vg.field_a == 84) {
@@ -116,7 +116,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                   pd.field_Rb != null) {
                   var6 = 1;
                 }
-                if (lg.a(-74, var6) == 2) {
+                if (lg.getChatVisibilityPreference(-74, var6) == 2) {
                   ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param1);
                 }
                 IsaacCipher.a(9822, vk.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
@@ -157,8 +157,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var19 = var17;
         if (2 == vk.field_g) {
           var33 = (CharSequence) ((Object) FullscreenNoticeType.field_c);
-          var21 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{MouseInputHandler.a(var33, (byte) -70)}, (byte) -80);
-          var9 = MatchingFieldValidator.substituteIndexedPlaceholders(sa.field_d, new String[]{var17}, (byte) -74);
+          var21 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{MouseInputHandler.canonicalizeDisplayName(var33, (byte) -70)}, (byte) -80);
+          var9 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{var17}, (byte) -74);
           var10 = sc.field_a.stringWidth(var21);
           var11 = sc.field_a.stringWidth(var9);
           if (var10 <= var11) {

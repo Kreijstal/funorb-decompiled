@@ -10,20 +10,20 @@ final class jl {
           return true;
         }
         if (StandardContentDialog.field_sb == -1) {
-          if (!tk.a(-121, 1)) {
+          if (!GameConnectionStage.readIncomingBytes(-121, 1)) {
             return false;
           }
-          StandardContentDialog.field_sb = tk.field_h.readUnsignedByte(-117);
-          tk.field_h.position = 0;
+          StandardContentDialog.field_sb = GameConnectionStage.field_h.readUnsignedByte(-117);
+          GameConnectionStage.field_h.position = 0;
         }
         if (-2 == StandardContentDialog.field_sb) {
-          if (!tk.a(60, 2)) {
+          if (!GameConnectionStage.readIncomingBytes(60, 2)) {
             return false;
           }
-          StandardContentDialog.field_sb = tk.field_h.readUnsignedShort(674914976);
-          tk.field_h.position = 0;
+          StandardContentDialog.field_sb = GameConnectionStage.field_h.readUnsignedShort(674914976);
+          GameConnectionStage.field_h.position = 0;
         }
-        return tk.a(-121, StandardContentDialog.field_sb);
+        return GameConnectionStage.readIncomingBytes(-121, StandardContentDialog.field_sb);
     }
 
     final static long encodeBase37AccountName(CharSequence param0, boolean param1) {

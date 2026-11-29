@@ -196,11 +196,11 @@ final class DirectByteStorage extends ByteStorage {
               }
               if (!stackIn_14_0 ||
                 !(-(var16 * var15) + var14 * var17 >= 0)) {
-                var12Lifetime1 = jd.field_i[var9];
+                var12Lifetime1 = BrowserLoginMethod.field_i[var9];
                 if (-2147483648 != var12Lifetime1) {
-                  var13Lifetime1 = jd.field_i[var10];
+                  var13Lifetime1 = BrowserLoginMethod.field_i[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = jd.field_i[var11];
+                    var14 = BrowserLoginMethod.field_i[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + (var12Lifetime1 + var13Lifetime1 + var14);
                       if (0 <= var7) {
@@ -276,16 +276,16 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static jd readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
+    final static BrowserLoginMethod readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        jd[] var3 = null;
+        BrowserLoginMethod[] var3 = null;
         int var4 = 0;
-        jd var5 = null;
+        BrowserLoginMethod var5 = null;
         int var6 = 0;
-        jd stackIn_3_0 = null;
-        jd stackIn_14_0 = null;
-        jd stackIn_17_0 = null;
+        BrowserLoginMethod stackIn_3_0 = null;
+        BrowserLoginMethod stackIn_14_0 = null;
+        BrowserLoginMethod stackIn_17_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -307,7 +307,7 @@ final class DirectByteStorage extends ByteStorage {
             var5 = var3[var4];
             stackIn_17_0 = var5;
             if (var6 == 0) {
-              if (((jd) (Object) stackIn_17_0).a((byte) 111, var2)) {
+              if (((BrowserLoginMethod) (Object) stackIn_17_0).matchesLoginMethod((byte) 111, var2)) {
                 stackIn_14_0 = var5;
                 return stackIn_14_0;
               }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class tb {
-    static tk field_f;
+    static GameConnectionStage field_f;
     static RgbSprite field_c;
     static RgbSprite field_a;
     static String field_e;
@@ -18,7 +18,7 @@ final class tb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 62) {
-            field_f = (tk) null;
+            field_f = (GameConnectionStage) null;
           }
           stackIn_3_0 = CachedArchiveSource.joinTextRange(param1, -2, 0, param1.length);
           return stackIn_3_0;

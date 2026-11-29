@@ -23,14 +23,14 @@ final class ib {
         field_c = null;
     }
 
-    final static sa a(String param0, boolean param1) {
+    final static EmailSyntaxResult a(String param0, boolean param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        sa stackIn_3_0 = null;
-        sa stackIn_13_0 = null;
+        EmailSyntaxResult stackIn_3_0 = null;
+        EmailSyntaxResult stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -39,7 +39,7 @@ final class ib {
         try {
           var2_int = param0.length();
           if (param1) {
-            stackIn_3_0 = (sa) null;
+            stackIn_3_0 = (EmailSyntaxResult) null;
             return stackIn_3_0;
           }
           for (var3 = 0; var3 < var2_int; var3++) {

@@ -15,7 +15,7 @@ final class m {
           var2 = (java.applet.Applet) null;
           m.readSavedAppletSettings((java.applet.Applet) null, (byte) 61);
         }
-        stackIn_6_0 = (null != ArchiveIndex.field_a) && (tb.field_f.a((byte) -121));
+        stackIn_6_0 = (null != ArchiveIndex.field_a) && (tb.field_f.canCommunicate((byte) -121));
         return stackIn_6_0;
     }
 

@@ -81,7 +81,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_e = null;
     }
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, PlatformTaskDispatcher param5, int param6, int param7, int param8) {
+    final static void initializeAppletClientComponents(int param0, String param1, int param2, int param3, int param4, PlatformTaskDispatcher param5, int param6, int param7, int param8) {
         try {
           MenuSelectionInput.field_g = param4;
           GrowableIntArray.field_h = param1;
@@ -102,7 +102,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    final static String f(int param0) {
+    final static String getActiveAccountIdentifier(int param0) {
         int var1 = -127 / ((param0 + 31) / 56);
         if (DelegatingCanvas.field_a == LobbyWidget.field_ub) {
           return MatchingFieldValidator.field_o;

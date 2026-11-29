@@ -5,7 +5,7 @@ final class ok extends LobbyWidget {
     static ChessReplayButton[] field_Ib;
     LobbyWidget field_Fb;
     LobbyWidget field_Hb;
-    static sa field_Ob;
+    static EmailSyntaxResult field_Ob;
     LobbyWidget field_Mb;
     static boolean[] field_Jb;
     static boolean[] field_Lb;
@@ -42,7 +42,7 @@ final class ok extends LobbyWidget {
           field_Gb = null;
           return;
         }
-        field_Ob = (sa) null;
+        field_Ob = (EmailSyntaxResult) null;
         field_Ob = null;
         field_Gb = null;
     }
@@ -78,7 +78,7 @@ final class ok extends LobbyWidget {
 
     static {
         field_Ib = new ChessReplayButton[5];
-        field_Ob = new sa();
+        field_Ob = new EmailSyntaxResult();
         field_Eb = "Invite";
         field_Gb = "Open in popup window";
         field_Nb = "Stalemate";

@@ -201,16 +201,16 @@ final class vg {
             }
           }
           stackIn_68_0 = ModalDialogHost.field_T;
-          stackIn_69_1 = (param3) && (!param0) && (!jh.field_a);
+          stackIn_69_1 = (param3) && (!param0) && (!LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_68_0).a(stackIn_69_1, (byte) 88);
           stackIn_73_0 = BirthDateValidator.field_k;
-          stackIn_74_1 = (param3) && (!param0) && (!jh.field_a);
+          stackIn_74_1 = (param3) && (!param0) && (!LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_73_0).a(stackIn_74_1, (byte) 88);
           if (param2 >= -28) {
             field_a = -76;
           }
           stackIn_80_0 = RichTextLayout.field_i;
-          stackIn_81_1 = (param3) && (!param0) && (jh.field_a);
+          stackIn_81_1 = (param3) && (!param0) && (LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_80_0).a(stackIn_81_1, (byte) 88);
           qa.field_f.field_a.f((byte) 109);
           if (null != ib.field_d) {

@@ -173,9 +173,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               tb.field_f = StripedProgressWidget.field_J;
             }
             if (StripedProgressWidget.field_J == tb.field_f &&
-              tk.a(5, 1)) {
-              var7 = tk.field_h.readUnsignedByte(-89);
-              tk.field_h.position = 0;
+              GameConnectionStage.readIncomingBytes(5, 1)) {
+              var7 = GameConnectionStage.field_h.readUnsignedByte(-89);
+              GameConnectionStage.field_h.position = 0;
               if (0 == var7) {
                 tb.field_f = tg.field_d;
               } else {
@@ -185,18 +185,18 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
             }
             if (tb.field_f == tg.field_d &&
-              tk.a(120, 8)) {
-              sj.field_h = tk.field_h.readLong((byte) 116);
-              tk.field_h.position = 0;
+              GameConnectionStage.readIncomingBytes(120, 8)) {
+              sj.field_h = GameConnectionStage.field_h.readLong((byte) 116);
+              GameConnectionStage.field_h.position = 0;
               GzipInflater.a(param5, -27359, param1, param0, ModalDialog.field_K);
               tb.field_f = MusicPatchEnvelope.field_j;
             }
             boolean decompiledFrameRemainder0 = true;
             if (tb.field_f == MusicPatchEnvelope.field_j &&
-              tk.a(81, 1)) {
-              var7Lifetime1 = tk.field_h.readUnsignedByte(-106);
+              GameConnectionStage.readIncomingBytes(81, 1)) {
+              var7Lifetime1 = GameConnectionStage.field_h.readUnsignedByte(-106);
               wg.field_B = var7Lifetime1;
-              tk.field_h.position = 0;
+              GameConnectionStage.field_h.position = 0;
               AlphaWidgetContainer.field_N = null;
               if (var7Lifetime1 != 0 &&
                 var7Lifetime1 != 1) {
@@ -219,13 +219,13 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             if (tb.field_f == gi.field_d &&
               jl.a(false)) {
-              sj.field_i = tk.field_h.readLong((byte) 123);
+              sj.field_i = GameConnectionStage.field_h.readLong((byte) 123);
               gi.field_g = param2;
-              sk.field_t = tk.field_h.readUnsignedByte(-79);
-              StandardContentDialog.field_rb = tk.field_h.readUnsignedByte(-113);
-              cl.field_d = tk.field_h.readUnsignedShort(674914976);
-              var7_ref_String = tk.field_h.readNullableString(true);
-              var8 = tk.field_h.readUnsignedByte(-91);
+              sk.field_t = GameConnectionStage.field_h.readUnsignedByte(-79);
+              StandardContentDialog.field_rb = GameConnectionStage.field_h.readUnsignedByte(-113);
+              cl.field_d = GameConnectionStage.field_h.readUnsignedShort(674914976);
+              var7_ref_String = GameConnectionStage.field_h.readNullableString(true);
+              var8 = GameConnectionStage.field_h.readUnsignedByte(-91);
               if ((1 & var8) != 0) {
                 ArrayWidgetContainer.f((byte) -74);
               }
@@ -243,42 +243,42 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               stackIn_55_0 = ((16 & var8) != 0);
               ej.field_f = stackIn_55_0;
               if (DiskCacheWorker.field_a) {
-                tk.field_h.readUnsignedByte(-87);
-                tk.field_h.readUnsignedByte(-86);
-                tk.field_h.readInt((byte) -106);
-                ImageProducerRasterBuffer.field_n = tk.field_h.readUnsignedShort(674914976);
+                GameConnectionStage.field_h.readUnsignedByte(-87);
+                GameConnectionStage.field_h.readUnsignedByte(-86);
+                GameConnectionStage.field_h.readInt((byte) -106);
+                ImageProducerRasterBuffer.field_n = GameConnectionStage.field_h.readUnsignedShort(674914976);
                 ValidationStatusIcon.field_P = new byte[ImageProducerRasterBuffer.field_n];
                 for (var9 = 0; ImageProducerRasterBuffer.field_n > var9; var9++) {
-                  ValidationStatusIcon.field_P[var9] = tk.field_h.readByte(0);
+                  ValidationStatusIcon.field_P[var9] = GameConnectionStage.field_h.readByte(0);
                 }
               }
-              LobbyWidget.field_J = tk.field_h.readString(0);
+              LobbyWidget.field_J = GameConnectionStage.field_h.readString(0);
               var12 = (CharSequence) ((Object) LobbyWidget.field_J);
               NetworkArchiveRequest.field_A = DualLinkDeque.a(var12, -2);
-              FrameTimer.field_d = tk.field_h.readUnsignedByte(-114);
+              FrameTimer.field_d = GameConnectionStage.field_h.readUnsignedByte(-114);
               tb.field_f = NodeHashTableIterator.field_e;
               if (ModalDialog.field_K.getCredentialType((byte) 31) == PasswordLoginCredentials.field_i) {
-                EncodedNameLoginCredentials.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
+                EncodedNameLoginCredentials.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.getActiveApplet(81));
               } else {
                 if (ModalDialog.field_K.getCredentialType((byte) 68) == SingleChildWidgetContainer.field_H) {
-                  NineSlicePanelSprites.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
+                  NineSlicePanelSprites.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.getActiveApplet(81));
                 }
               }
               DirectByteStorage.field_f = false;
               if (var7_ref_String != null) {
-                ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.i(81), -1, var7_ref_String);
+                ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.getActiveApplet(81), -1, var7_ref_String);
               }
               if (cl.field_d <= 0 &&
                 !j.field_u) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(true, "unzap", ArrayWidgetContainer.i(81));
+                  JavaScriptBridge.callWithoutArguments(true, "unzap", ArrayWidgetContainer.getActiveApplet(81));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.i(81), true, new Object[]{tf.decodeBase37DisplayName(37, sj.field_i)}, "zap");
+                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.getActiveApplet(81), true, new Object[]{tf.decodeBase37DisplayName(37, sj.field_i)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -291,7 +291,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               for (var9Lifetime1 = 0; var9Lifetime1 < 4; var9Lifetime1++) {
                 AccountRegistrationPanel.field_S[var9Lifetime1] = AccountRegistrationPanel.field_S[var9Lifetime1] + 50;
               }
-              tk.field_h.setCipherSeed(AccountRegistrationPanel.field_S, (byte) -92);
+              GameConnectionStage.field_h.setCipherSeed(AccountRegistrationPanel.field_S, (byte) -92);
               stackIn_82_0 = wg.field_B;
               return stackIn_82_0;
             }
@@ -307,7 +307,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               if (wg.field_B == 7) {
                 wg.field_B = 3;
               }
-              n.field_c = tk.field_h.readString(0);
+              n.field_c = GameConnectionStage.field_h.readString(0);
               DirectByteStorage.field_f = false;
               stackIn_93_0 = wg.field_B;
               return stackIn_93_0;

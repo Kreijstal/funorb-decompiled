@@ -11,7 +11,7 @@ final class SecondaryNodeHashTable {
     private DualLinkNode[] buckets;
     private int nextBucketIndex;
     static boolean field_g;
-    static tk field_f;
+    static GameConnectionStage field_f;
     static String field_a;
     private long lookupKey;
     static String field_l;
@@ -241,7 +241,7 @@ final class SecondaryNodeHashTable {
     static {
         field_e = "Chat view has been scrolled up. Scroll down to chat.";
         field_k = new java.math.BigInteger("6757747274818513864204534133465045479284128469717186816691454417744823753827902036844748836683348383638677747113757906301249837209713747402067689777172847");
-        field_f = new tk();
+        field_f = new GameConnectionStage();
         field_a = "Players: <%0>/<%1>";
         field_l = "You can join this game";
     }

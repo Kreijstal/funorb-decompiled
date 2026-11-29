@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wh {
-    static sa field_b;
+    static EmailSyntaxResult field_b;
     static String[][] field_g;
     static String field_e;
     static IndexedSprite field_c;
@@ -109,7 +109,7 @@ final class wh {
           field_c = null;
           return;
         }
-        field_b = (sa) null;
+        field_b = (EmailSyntaxResult) null;
         field_a = null;
         field_b = null;
         field_g = (String[][]) null;
@@ -123,6 +123,6 @@ final class wh {
         field_g = new String[][]{new String[]{"60", "50", "40", "30", "20", "10", "5"}};
         field_d = "Unable to connect to the data server. Please check any firewall you are using.";
         field_f = 0;
-        field_b = new sa();
+        field_b = new EmailSyntaxResult();
     }
 }

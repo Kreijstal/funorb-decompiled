@@ -154,7 +154,7 @@ final class ta extends MatchPointerControl {
         return this.field_m.isOpaqueAtScreenPosition(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
     }
 
-    final static void a(LobbyPlayerRow param0, int param1) {
+    final static void insertLobbyPlayerInOrder(LobbyPlayerRow param0, int param1) {
         LobbyPlayerRow var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -168,16 +168,16 @@ final class ta extends MatchPointerControl {
           if (param1 >= -73) {
             ta.resetArchiveConnectionFailureCounters(29);
           }
-          var2 = (LobbyPlayerRow) (bb.field_d.beginBackward(-18110));
+          var2 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.beginBackward(-18110));
           while (var2 != null) {
             if (var2.comesBeforeLobbyPlayer(param0, -343)) {
-              var2 = (LobbyPlayerRow) (bb.field_d.nextBackward((byte) -121));
+              var2 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.nextBackward((byte) -121));
               continue;
             }
             break;
           }
           if (var2 == null) {
-            bb.field_d.addFirst((IntrusiveNode) (param0), (byte) -43);
+            LobbyInterfaceSupport.field_d.addFirst((IntrusiveNode) (param0), (byte) -43);
             return;
           }
           he.a(param0, var2, true);

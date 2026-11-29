@@ -43,7 +43,7 @@ final class IntrusiveDeque {
         if (null != i.field_c) {
           var3 = i.field_c;
           String var1 = var3;
-          nj.a((byte) -101, MatchingFieldValidator.substituteIndexedPlaceholders(vh.field_a, new String[]{var3}, (byte) -121));
+          StatefulWidgetRenderer.a((byte) -101, MatchingFieldValidator.substituteIndexedPlaceholders(vh.field_a, new String[]{var3}, (byte) -121));
           i.field_c = null;
         }
         if (param0 != -26285) {

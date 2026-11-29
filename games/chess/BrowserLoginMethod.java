@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class jd {
+final class BrowserLoginMethod {
     static String field_d;
     static String field_a;
     private String field_f;
@@ -16,7 +16,7 @@ final class jd {
 
     final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
-          TextFieldValidator.a(this.field_f, 11440, param1, 31536000L, "jagex-last-login-method");
+          TextFieldValidator.writeBrowserCookie(this.field_f, 11440, param1, 31536000L, "jagex-last-login-method");
           if (param0 != 25799) {
             field_e = (String) null;
           }
@@ -45,7 +45,7 @@ final class jd {
         field_i = null;
     }
 
-    final static void a(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;
@@ -102,7 +102,7 @@ final class jd {
         throw new IllegalStateException();
     }
 
-    final static String b(boolean param0) {
+    final static String getStartupLoadingStatusText(boolean param0) {
         if (il.field_a < 2) {
           return SocketArchiveNetworkClient.field_z;
         }
@@ -187,7 +187,7 @@ final class jd {
         }
     }
 
-    final boolean a(byte param0, String param1) {
+    final boolean matchesLoginMethod(byte param0, String param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -214,7 +214,7 @@ final class jd {
         }
     }
 
-    jd(String param0) {
+    BrowserLoginMethod(String param0) {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {

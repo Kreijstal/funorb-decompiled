@@ -102,7 +102,7 @@ final class in {
 
     final static void a(byte param0, boolean param1, boolean param2) {
         String var4 = (String) null;
-        nj.a(param1, 2, (String) null, param2);
+        StatefulWidgetRenderer.a(param1, 2, (String) null, param2);
         if (param0 < 78) {
           field_j = (int[]) null;
         }

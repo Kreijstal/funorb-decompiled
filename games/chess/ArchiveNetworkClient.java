@@ -102,11 +102,11 @@ abstract class ArchiveNetworkClient {
           mk.field_c = param1;
           sh.field_b = ao.loadSpriteFramesByName(param5, "gameprivacy", param2 + 2993, "lobby");
           DualLinkDeque.field_c = ao.loadSpriteFramesByName(param5, "ratedgame", 2993, "lobby");
-          sa.field_c = ao.loadSpriteFramesByName(param5, "opentome", 2993, "lobby");
+          EmailSyntaxResult.field_c = ao.loadSpriteFramesByName(param5, "opentome", 2993, "lobby");
           gi.field_c = ao.loadSpriteFramesByName(param5, "allowspectators", param2 + 2993, "lobby");
           gf.field_a = new String[5];
           gf.field_a[4] = be.field_g;
-          gf.field_a[1] = jh.field_c;
+          gf.field_a[1] = LobbyOverlayState.field_c;
           gf.field_a[3] = uc.field_f;
           gf.field_a[2] = dn.field_a;
           gf.field_a[0] = pd.field_Jb;
@@ -136,12 +136,12 @@ abstract class ArchiveNetworkClient {
           lg.field_c = new LobbyWidget(0L, DialogMessagePane.field_M, vh.field_d);
           vk.field_i = new LobbyWidget(0L, DualLinkNode.field_j, RegistrationAgreementPane.field_R);
           LobbyWidget.field_zb = new ScrollableLobbyPanel(0L, new LobbyWidget(0L, (LobbyWidget) null), FrameTimer.field_b, Bzip2State.field_o);
-          ImageProducerRasterBuffer.field_l = new LobbyWidget(0L, nj.field_x, ClientContextException.field_c.toUpperCase());
+          ImageProducerRasterBuffer.field_l = new LobbyWidget(0L, StatefulWidgetRenderer.field_x, ClientContextException.field_c.toUpperCase());
           ImageProducerRasterBuffer.field_l.field_tb = bo.field_c;
           stackIn_6_0 = null;
           stackIn_6_1 = null;
           stackIn_6_2 = 0L;
-          stackIn_6_3 = nj.field_x;
+          stackIn_6_3 = StatefulWidgetRenderer.field_x;
           if (!bo.field_c) {
             stackIn_7_0 = null;
             stackIn_7_1 = null;
@@ -263,8 +263,8 @@ abstract class ArchiveNetworkClient {
               }
             }
           }
-          uj.field_j = new LobbyWidget(0L, nj.field_x);
-          ChessScreenController.field_g = new LobbyWidget(0L, nj.field_x);
+          uj.field_j = new LobbyWidget(0L, StatefulWidgetRenderer.field_x);
+          ChessScreenController.field_g = new LobbyWidget(0L, StatefulWidgetRenderer.field_x);
           tn.field_j = new LobbyWidget(0L, ic.field_c);
           tn.field_j.inheritDefinedStyleProperties(EditableTextField.field_P, -2147483648);
           var17 = tn.field_j;

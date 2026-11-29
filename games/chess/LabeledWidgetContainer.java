@@ -37,14 +37,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           var1_int = 0;
           while (MusicPatch.d(18954)) {
-            nj.field_u.handleVerticalNavigation((byte) 123);
-            if (!nj.field_u.isClickOrConfirmRequested((byte) 66)) {
+            StatefulWidgetRenderer.field_u.handleVerticalNavigation((byte) 123);
+            if (!StatefulWidgetRenderer.field_u.isClickOrConfirmRequested((byte) 66)) {
               continue;
             }
             var1_int = 1;
           }
-          nj.field_u.updatePointerSelection(EditableTextField.a((byte) 107, TextHotspotBounds.field_m, ag.field_f), 99, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b));
-          if (nj.field_u.isClickOrConfirmRequested((byte) 55)) {
+          StatefulWidgetRenderer.field_u.updatePointerSelection(EditableTextField.a((byte) 107, TextHotspotBounds.field_m, ag.field_f), 99, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b));
+          if (StatefulWidgetRenderer.field_u.isClickOrConfirmRequested((byte) 55)) {
             var1_int = 1;
           }
           if (!param0) {
@@ -53,8 +53,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           var2 = 0;
           if (var1_int != 0 &&
-            nj.field_u.field_h >= 0) {
-            var2 = ModalDialog.field_L[nj.field_u.field_h];
+            StatefulWidgetRenderer.field_u.field_h >= 0) {
+            var2 = ModalDialog.field_L[StatefulWidgetRenderer.field_u.field_h];
             if (var2 == 2) {
               ResourceArchive.dismissMessageDialog(5);
             }

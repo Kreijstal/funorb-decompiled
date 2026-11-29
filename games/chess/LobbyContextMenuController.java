@@ -268,7 +268,7 @@ final class LobbyContextMenuController {
           ImageProducerRasterBuffer.d(65280);
           return;
         }
-        BitPacketBuffer var2 = tk.field_h;
+        BitPacketBuffer var2 = GameConnectionStage.field_h;
         var2.readInt((byte) -96);
         var2.readInt((byte) -92);
         var2.readInt((byte) -99);
@@ -306,11 +306,11 @@ final class LobbyContextMenuController {
             var8 = this.getTargetDisplayName(param0 + 106);
             var4 = var8;
             var5 = ProxySocketConnector.findFriendByName(param0 - 18, this.field_i);
-            var6 = va.a(this.field_i, -19554) ? 1 : 0;
+            var6 = va.isIgnoredPlayerName(this.field_i, -19554) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(jl.field_a, new String[]{var8}, (byte) -71), 4);
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bb.field_c, new String[]{var8}, (byte) -62), 6);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyInterfaceSupport.field_c, new String[]{var8}, (byte) -62), 6);
               if (param1 != null &&
                 param2 != 2 &&
                 !qf.field_b) {

@@ -351,7 +351,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               var12.field_Xb = new LobbyWidget(0L, EditableTextField.field_P);
               var12.addChildWidget((byte) 123, var12.field_Xb);
               var12.h(0);
-              var12.field_Gb = new LobbyWidget(0L, jd.field_b);
+              var12.field_Gb = new LobbyWidget(0L, BrowserLoginMethod.field_b);
               var12.addChildWidget((byte) 125, var12.field_Gb);
               var12.field_Ub = new LobbyWidget(0L, bo.field_b);
               var13 = 1;
@@ -748,7 +748,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         int var5 = 200;
         var3 += 50;
         this.addChild(var2, 95);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_L, (byte) -98, var3, ng.field_d, tk.field_c) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_L, (byte) -98, var3, ng.field_d, GameConnectionStage.field_c) + 5);
         this.field_N.setBounds(var3, 34, 40, var5, 496 - var5 >> 1);
         this.field_P.setBounds(15 + var3, 34, 40, 60, 3 + var4);
         this.field_P.field_p = (WidgetEventListener) (this);

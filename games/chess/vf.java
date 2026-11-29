@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class vf implements WidgetRenderer {
-    static tk field_a;
+    static GameConnectionStage field_a;
     static String[] field_b;
     static String field_c;
     static String field_d;
@@ -18,9 +18,9 @@ final class vf implements WidgetRenderer {
           return;
         }
         try {
-          if (null != bb.field_d) {
-            bb.field_d.clear(-31023);
-            bb.field_d = null;
+          if (null != LobbyInterfaceSupport.field_d) {
+            LobbyInterfaceSupport.field_d.clear(-31023);
+            LobbyInterfaceSupport.field_d = null;
           }
           d.field_Mb = null;
           if (null != BitPacketBuffer.field_t) {
@@ -109,7 +109,7 @@ final class vf implements WidgetRenderer {
 
     static {
         field_b = new String[]{null, "To store your progress, you<nbsp>must", "To store your score, you<nbsp>must", "To store your score and progress, you<nbsp>must", "To store your achievements, you<nbsp>must", "To store your achievements and progress, you<nbsp>must", "To store your achievements and score, you<nbsp>must", "To store your achievements, score and progress, you<nbsp>must"};
-        field_a = new tk();
+        field_a = new GameConnectionStage();
         field_c = "Go Back";
         field_d = "To <%0>: ";
         field_e = "Unable to delete name - system busy";

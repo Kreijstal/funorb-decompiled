@@ -7,7 +7,7 @@ final class dn {
     static IndexedSprite[] field_g;
     static int[] field_h;
     static String field_a;
-    static jd field_f;
+    static BrowserLoginMethod field_f;
     static LobbyWidget field_c;
     static int[] field_e;
 
@@ -108,7 +108,7 @@ final class dn {
     final static void a(int param0, byte param1) {
         try {
           try {
-            JavaScriptBridge.callWithArguments(ArrayWidgetContainer.i(81), true, new Object[]{new Integer(param0)}, "resizing");
+            JavaScriptBridge.callWithArguments(ArrayWidgetContainer.getActiveApplet(81), true, new Object[]{new Integer(param0)}, "resizing");
           } catch (Throwable throwable) {
           }
           int var2 = -73 % ((-52 - param1) / 35);
@@ -143,7 +143,7 @@ final class dn {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 <= 118) {
-            field_f = (jd) null;
+            field_f = (BrowserLoginMethod) null;
           }
           if (!EmailFormatValidator.a(param1, param0, param3, (byte) 83)) {
             return null;
@@ -187,7 +187,7 @@ final class dn {
         field_d = "<%0> is offering a rematch.";
         field_h = new int[]{14, 28};
         field_a = "Friends";
-        field_f = new jd("");
+        field_f = new BrowserLoginMethod("");
         field_e = new int[256];
         for (var1 = 0; var1 < 256; var1++) {
           var0 = var1;

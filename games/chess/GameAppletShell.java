@@ -219,7 +219,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.field_g = true;
             System.out.println("error_game_" + param0);
             try {
-              JavaScriptBridge.callWithoutArguments(true, "loggedout", ArrayWidgetContainer.i(81));
+              JavaScriptBridge.callWithoutArguments(true, "loggedout", ArrayWidgetContainer.getActiveApplet(81));
               if (param1 != -58) {
                 GameAppletShell.a((byte) -79);
               }
@@ -316,14 +316,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         int var7 = 0;
         var7 = Chess.field_G;
         try {
-          var2 = tk.field_h;
+          var2 = GameConnectionStage.field_h;
           var3 = var2.readUnsignedByte(-118);
           stackIn_5_0 = ((128 & var3) != 0);
           ue.field_c = stackIn_5_0;
-          tk.field_b = var3 & 127;
+          GameConnectionStage.field_b = var3 & 127;
           TextLineMetrics.field_a = var2.readUnsignedByte(-118);
-          sa.field_e = var2.readLong((byte) 115);
-          if (tk.field_b == 2) {
+          EmailSyntaxResult.field_e = var2.readLong((byte) 115);
+          if (GameConnectionStage.field_b == 2) {
             va.field_a = var2.readUnsignedShort(674914976);
             ud.field_a = var2.readUnsignedMedium(1389913160);
             if (var7 != 0) {
@@ -344,8 +344,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             var7 != 0) {
             oh.field_e = var2.readString(0);
           }
-          if (1 != tk.field_b &&
-            tk.field_b != 4) {
+          if (1 != GameConnectionStage.field_b &&
+            GameConnectionStage.field_b != 4) {
             EditableTextField.field_M = 0;
             ArrayWidgetContainer.field_H = null;
             if (var7 != 0) {
@@ -450,7 +450,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (lg.a((byte) 88, (CharSequence) ((Object) var4)) &&
+                      if (lg.isDecimalInteger((byte) 88, (CharSequence) ((Object) var4)) &&
                         !(fn.parseDecimalInteger((CharSequence) ((Object) var4), 0) >= 10)) {
                         this.showErrorPage("wrongjava", -58);
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -507,7 +507,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                bb.recordMaximumHeapMegabytes(75);
+                LobbyInterfaceSupport.recordMaximumHeapMegabytes(75);
                 this.recreateAppletCanvas((byte) 125);
                 EncodedNameLoginCredentials.field_j = DualLinkDeque.createComponentRasterBuffer((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, LogoMeshData.field_O, DisplayMode.field_c);
                 this.initializeGame(2);
@@ -735,7 +735,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               cg.field_a = param3;
               LogoMeshData.field_O = param0;
               hk.field_H = param0;
-              RegistrationAgreementPane.field_L = ArrayWidgetContainer.i(81);
+              RegistrationAgreementPane.field_L = ArrayWidgetContainer.getActiveApplet(81);
               dupTemp$0 = new PlatformTaskDispatcher(param4, param2, param6, true);
               MatchingFieldValidator.field_l = dupTemp$0;
               ResourceArchive.field_g = dupTemp$0;

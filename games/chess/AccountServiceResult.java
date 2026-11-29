@@ -46,7 +46,7 @@ final class AccountServiceResult {
 
     final static void a(byte param0) {
         CharSequence var3 = null;
-        LobbyWidget.field_J = tk.field_h.readString(param0 ^ 49);
+        LobbyWidget.field_J = GameConnectionStage.field_h.readString(param0 ^ 49);
         if (param0 == 49) {
           var3 = (CharSequence) ((Object) LobbyWidget.field_J);
           NetworkArchiveRequest.field_A = DualLinkDeque.a(var3, -2);

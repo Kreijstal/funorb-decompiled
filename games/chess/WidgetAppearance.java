@@ -424,7 +424,7 @@ final class WidgetAppearance {
         }
     }
 
-    final WidgetAppearance a(byte param0, boolean param1) {
+    final WidgetAppearance setBaseAppearancePassEnabled(byte param0, boolean param1) {
         if (param0 >= -36) {
           return (WidgetAppearance) null;
         }
@@ -440,7 +440,7 @@ final class WidgetAppearance {
         return this;
     }
 
-    final void a(UiWidget param0, WidgetAppearance param1, int param2, int param3, nj param4, int param5) {
+    final void applyAppearanceOverrides(UiWidget param0, WidgetAppearance param1, int param2, int param3, StatefulWidgetRenderer param4, int param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -452,8 +452,8 @@ final class WidgetAppearance {
         RuntimeException var7 = null;
         try {
           if (this.field_i) {
-            param1.a(param5, param4, param3 + 22057, param0, param2);
-            param1.a((byte) 102);
+            param1.drawWidgetAppearance(param5, param4, param3 + 22057, param0, param2);
+            param1.resetAppearanceDefaults((byte) 102);
           }
           if (this.field_e != null) {
             param1.field_e = this.field_e;
@@ -506,7 +506,7 @@ final class WidgetAppearance {
         }
     }
 
-    final WidgetAppearance a(byte param0, int param1) {
+    final WidgetAppearance setVerticalContentOffset(byte param0, int param1) {
         if (param0 == -128) {
           this.field_c = param1;
           return this;
@@ -535,7 +535,7 @@ final class WidgetAppearance {
         }
     }
 
-    final WidgetAppearance a(int param0, byte param1) {
+    final WidgetAppearance setTextShadowColor(int param0, byte param1) {
         this.field_b = param0;
         if (param1 >= -31) {
           this.field_f = -126;
@@ -605,7 +605,7 @@ final class WidgetAppearance {
         }
     }
 
-    final void a(byte param0) {
+    final void resetAppearanceDefaults(byte param0) {
         this.field_d = 256;
         this.field_g = 0;
         this.field_k = null;
@@ -616,13 +616,13 @@ final class WidgetAppearance {
           this.field_e = null;
           return;
         }
-        this.a(69, false);
+        this.setTextColor(69, false);
         this.field_c = 0;
         this.field_b = -1;
         this.field_e = null;
     }
 
-    final WidgetAppearance a(int param0, boolean param1) {
+    final WidgetAppearance setTextColor(int param0, boolean param1) {
         this.field_f = param0;
         if (param1) {
           this.field_g = 24;
@@ -631,7 +631,7 @@ final class WidgetAppearance {
         return this;
     }
 
-    final void a(int param0, nj param1, int param2, UiWidget param3, int param4) {
+    final void drawWidgetAppearance(int param0, StatefulWidgetRenderer param1, int param2, UiWidget param3, int param4) {
         BitmapFont stackIn_21_0;
         String stackIn_21_1;
         int stackIn_21_2;

@@ -585,11 +585,11 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
           if (DiskArchiveRequest.field_z != null) {
             try {
               DiskArchiveRequest.field_z.seek(0L, 0);
-              DiskArchiveRequest.field_z.write(tk.field_h.position, 24, -1, tk.field_h.data);
+              DiskArchiveRequest.field_z.write(GameConnectionStage.field_h.position, 24, -1, GameConnectionStage.field_h.data);
             } catch (Exception exception) {
             }
           }
-          tk.field_h.position = tk.field_h.position + 24;
+          GameConnectionStage.field_h.position = GameConnectionStage.field_h.position + 24;
           if (param0 != -74) {
             field_H = (String) null;
           }
@@ -695,7 +695,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         }
     }
 
-    final static java.applet.Applet i(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (param0 != 81) {
           return (java.applet.Applet) null;
         }
