@@ -343,7 +343,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               GameKeyHandler.a((byte) 121);
               return;
             }
-            hb.reportClientError((Throwable) null, 0, "A1: " + SoundCache.formatInboundPacketDebug(84));
+            WeightedObjectCache.reportClientError((Throwable) null, 0, "A1: " + SoundCache.formatInboundPacketDebug(84));
             GameKeyHandler.a((byte) 123);
           }
           return;

@@ -285,11 +285,11 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               for (var2 = 0; var2 < 112; var2++) {
                 MatchingFieldValidator.keyDown[var2] = false;
               }
-              GameScreen.keyQueueWrite = hb.keyQueueRead;
+              GameScreen.keyQueueWrite = WeightedObjectCache.keyQueueRead;
             } else {
-              while (hb.keyQueueRead != GameScreen.keyQueueWrite) {
-                var2 = md.keyQueue[hb.keyQueueRead];
-                hb.keyQueueRead = hb.keyQueueRead + 1 & 127;
+              while (WeightedObjectCache.keyQueueRead != GameScreen.keyQueueWrite) {
+                var2 = md.keyQueue[WeightedObjectCache.keyQueueRead];
+                WeightedObjectCache.keyQueueRead = WeightedObjectCache.keyQueueRead + 1 & 127;
                 if (var2 < 0) {
                   MatchingFieldValidator.keyDown[~var2] = false;
                   continue;

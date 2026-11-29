@@ -49,7 +49,7 @@ final class MidiPlayer extends PcmStream {
         return 0;
     }
 
-    final synchronized void a(int param0, byte param1, int param2) {
+    final synchronized void setChannelGain(int param0, byte param1, int param2) {
         int var4 = 0;
         int var5;
         var5 = TrackController.field_F ? 1 : 0;
@@ -65,7 +65,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    final synchronized void b(boolean param0) {
+    final synchronized void releasePatchSampleReferences(boolean param0) {
         int var3 = TrackController.field_F ? 1 : 0;
         MidiInstrumentPatch var4 = (MidiInstrumentPatch) (this.field_r.first(-48));
         while (var4 != null) {
@@ -89,12 +89,12 @@ final class MidiPlayer extends PcmStream {
         var2 = this.field_D;
         var3 = this.field_p;
         if (param0 != -17313) {
-          this.b(false);
+          this.releasePatchSampleReferences(false);
         }
         var4 = this.field_H;
         if (this.field_o != null &&
           var3 == this.field_u) {
-          this.a(this.field_o, param0 + 17313, this.field_B, this.field_z);
+          this.initializeMidiPlayback(this.field_o, param0 + 17313, this.field_B, this.field_z);
           this.advanceMidiEvents(-17313);
           return;
         }
@@ -129,7 +129,7 @@ final class MidiPlayer extends PcmStream {
             this.field_P.saveTrackPosition(var2);
             if (this.field_P.isDone()) {
               if (this.field_o != null) {
-                this.a(this.field_o, 14526, this.field_z);
+                this.startMidiPlayback(this.field_o, 14526, this.field_z);
                 this.advanceMidiEvents(-17313);
                 return;
               }
@@ -157,14 +157,14 @@ final class MidiPlayer extends PcmStream {
         return this.field_P.hasMidiData();
     }
 
-    final synchronized void a(int param0, int param1) {
+    final synchronized void setMidiTimeScale(int param0, int param1) {
         this.field_m = param1;
         if (param0 != 0) {
           this.field_E = (int[]) null;
         }
     }
 
-    private final synchronized void a(MidiFile param0, int param1, boolean param2, boolean param3) {
+    private final synchronized void initializeMidiPlayback(MidiFile param0, int param1, boolean param2, boolean param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = TrackController.field_F ? 1 : 0;
@@ -250,7 +250,7 @@ final class MidiPlayer extends PcmStream {
           }
         }
         if (param1 != 0) {
-          MidiPlayer.a((byte) 68);
+          MidiPlayer.buildDecodedRgbSpriteFrames((byte) 68);
         }
     }
 
@@ -315,7 +315,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    private final void b(int param0, int param1, int param2) {
+    private final void setChannelRetriggerRate(int param0, int param1, int param2) {
         this.field_U[param0] = param1;
         this.field_M[param0] = (int)(0.5 + 2097152.0 * Math.pow(2.0, (double)param1 * 0.00054931640625));
         if (param2 != -131394585) {
@@ -453,9 +453,9 @@ final class MidiPlayer extends PcmStream {
         this.field_G.skip(param0);
     }
 
-    final synchronized void a(MidiFile param0, int param1, boolean param2) {
+    final synchronized void startMidiPlayback(MidiFile param0, int param1, boolean param2) {
         try {
-          this.a(param0, 0, true, param2);
+          this.initializeMidiPlayback(param0, 0, true, param2);
           if (param1 != 14526) {
             this.nextChildStream();
           }
@@ -645,10 +645,10 @@ final class MidiPlayer extends PcmStream {
           }
         }
         if (var5Lifetime4 == 17) {
-          this.b(var4Lifetime4, (var6Lifetime3 << 7) + (-16257 & this.field_U[var4Lifetime4]), -131394585);
+          this.setChannelRetriggerRate(var4Lifetime4, (var6Lifetime3 << 7) + (-16257 & this.field_U[var4Lifetime4]), -131394585);
         }
         if (var5Lifetime4 == 49) {
-          this.b(var4Lifetime4, var6Lifetime3 + (-128 & this.field_U[var4Lifetime4]), -131394585);
+          this.setChannelRetriggerRate(var4Lifetime4, var6Lifetime3 + (-128 & this.field_U[var4Lifetime4]), -131394585);
         }
     }
 
@@ -710,7 +710,7 @@ final class MidiPlayer extends PcmStream {
           var8.field_l = PcmSampleStream.createForSampleStep(var7, this.computeNoteSampleStep(var8, (byte) 117), 0, this.computeNotePan(var8, (byte) 105));
           stackIn_16_1 = false;
           stackIn_17_2 = !(var6.field_q[param2] >= 0);
-          this.a(stackIn_16_1, stackIn_17_2, var8);
+          this.applyNoteSampleOffset(stackIn_16_1, stackIn_17_2, var8);
         } else {
           var8.field_l = PcmSampleStream.createForSampleStep(var7, this.computeNoteSampleStep(var8, (byte) 119), this.computeNoteVolume(var8, 3), this.computeNotePan(var8, (byte) 105));
         }
@@ -824,7 +824,7 @@ final class MidiPlayer extends PcmStream {
           if (var8 == 0) {
             param4.field_l.rampVolumeAndPan(param4.field_w, this.computeNoteVolume(param4, param3 ^ 2), this.computeNotePan(param4, (byte) 105));
             if (param3 != 1) {
-              this.a(100, (byte) 77, 77);
+              this.setChannelGain(100, (byte) 77, 77);
             }
             return false;
           }
@@ -866,7 +866,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    final synchronized void a(boolean param0, int param1, int param2) {
+    final synchronized void setChannelInitialProgram(boolean param0, int param1, int param2) {
         if (param0) {
           this.setMasterVolume(22, 10);
         }
@@ -924,14 +924,14 @@ final class MidiPlayer extends PcmStream {
         if (param1 < 121) {
           return;
         }
-        this.b(param0, 8192, -131394585);
+        this.setChannelRetriggerRate(param0, 8192, -131394585);
     }
 
     final synchronized PcmStream nextChildStream() {
         return null;
     }
 
-    final void a(boolean param0, boolean param1, MidiVoice param2) {
+    final void applyNoteSampleOffset(boolean param0, boolean param1, MidiVoice param2) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -973,7 +973,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    final static Sprite[] a(byte param0) {
+    final static Sprite[] buildDecodedRgbSpriteFrames(byte param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -983,7 +983,7 @@ final class MidiPlayer extends PcmStream {
         Sprite[] var1 = new Sprite[StatefulWidgetTheme.field_o];
         if (param0 >= -40) {
           String var8 = (String) null;
-          MidiPlayer.a((String) null, false, 38);
+          MidiPlayer.showAccountLoginDialog((String) null, false, 38);
         }
         for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
           var3 = AccountNameValidationResult.field_f[var2] * PendingAchievementSubmission.field_p[var2];
@@ -1022,7 +1022,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    final static void a(String param0, boolean param1, int param2) {
+    final static void showAccountLoginDialog(String param0, boolean param1, int param2) {
         try {
           RotarySelectorRenderer.field_k = true;
           ArchiveIndex.field_h = param1 ? true : false;
@@ -1185,7 +1185,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    final synchronized boolean a(Archive param0, byte param1, int param2, SoundCache param3, MidiFile param4) {
+    final synchronized boolean prepareScoreInstruments(Archive param0, byte param1, int param2, SoundCache param3, MidiFile param4) {
         int stackIn_20_0 = 0;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -1308,7 +1308,7 @@ final class MidiPlayer extends PcmStream {
         this.field_P = new MidiFileReader();
         this.field_G = new MusicPatchPcmStream(this);
         this.field_r = new NodeHashTable(128);
-        this.a(256, (byte) -119, -1);
+        this.setChannelGain(256, (byte) -119, -1);
         this.resetPlaybackChannels((byte) 70, true);
     }
 

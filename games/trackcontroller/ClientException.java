@@ -67,10 +67,10 @@ final class ClientException extends RuntimeException {
             var6 = LabeledWidgetContainer.field_I[var3];
             if (TextFieldValidator.field_h == 2 &&
               1 == var2) {
-              if (jf.field_i.length <= RichTextWidget.field_O.length) {
+              if (PendingBytePairRequest.field_i.length <= RichTextWidget.field_O.length) {
                 stackIn_19_0 = RichTextWidget.field_O.length;
               } else {
-                stackIn_19_0 = jf.field_i.length;
+                stackIn_19_0 = PendingBytePairRequest.field_i.length;
               }
               var7 = stackIn_19_0;
               if (DisplayNameSelectionPanel.field_J.length >= IntrusiveDequeCursor.field_c.length) {

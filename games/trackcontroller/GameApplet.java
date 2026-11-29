@@ -350,7 +350,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 if (kb.field_b > var2.width) {
                   return;
                 }
-                if (var2.height < mf.field_g) {
+                if (var2.height < GameScreenMenuLayout.field_g) {
                   return;
                 }
               }
@@ -607,7 +607,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              hb.reportClientError((Throwable) (var1), 0, (String) null);
+              WeightedObjectCache.reportClientError((Throwable) (var1), 0, (String) null);
               this.showErrorPage("crash", (byte) 100);
             }
             this.shutdownApplet(-122, true);
@@ -786,7 +786,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               ActiveLevel.field_P = 0;
               DualLinkNode.field_i = 0;
               wf.field_b = param5;
-              mf.field_g = param5;
+              GameScreenMenuLayout.field_g = param5;
               qf.field_b = CachedArchiveSource.b((byte) 77);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param3, param1, true);
               rg.field_c = dupTemp$0;
@@ -804,7 +804,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              hb.reportClientError(var8_ref, 0, (String) null);
+              WeightedObjectCache.reportClientError(var8_ref, 0, (String) null);
               this.showErrorPage("crash", (byte) 100);
             }
             return;

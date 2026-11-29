@@ -70,7 +70,7 @@ final class gk {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        jf var3 = null;
+        PendingBytePairRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -93,10 +93,10 @@ final class gk {
           var13 = HyperlinkRenderer.field_a;
           var15 = var13;
           var2 = var15.readUnsignedByte(16383);
-          var3 = (jf) (PendingByteArrayWrite.field_m.first(param0 + 128));
+          var3 = (PendingBytePairRequest) (PendingByteArrayWrite.field_m.first(param0 + 128));
           while (var3 != null) {
             if (~var3.field_m != ~var2) {
-              var3 = (jf) (PendingByteArrayWrite.field_m.next(10));
+              var3 = (PendingBytePairRequest) (PendingByteArrayWrite.field_m.next(10));
               continue;
             }
             break;
@@ -117,7 +117,7 @@ final class gk {
             }
             AsyncRequest.a(var4, -14032, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              mf.readPackedScoreRow(14, var15);
+              GameScreenMenuLayout.readPackedScoreRow(14, var15);
               if (var6_intLifetime1 == 0) {
                 ArchiveLoadingStage.appendRankingWorkspaceRow(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, LoginCredentialKind.field_a, -733);
               } else {

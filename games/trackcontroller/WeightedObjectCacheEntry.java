@@ -8,7 +8,7 @@ abstract class WeightedObjectCacheEntry extends DualLinkNode {
 
     final static void clearSessionMenuState(int param0) {
         DisplayNameSelectionPanel.field_J = null;
-        jf.field_i = null;
+        PendingBytePairRequest.field_i = null;
         IntrusiveDequeCursor.field_c = null;
         MidiInstrumentPatch.field_i = false;
         RichTextWidget.field_O = null;

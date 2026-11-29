@@ -77,7 +77,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 stackIn_7_0 = this.field_p;
                 stackIn_7_1 = false;
                 stackIn_8_2 = !(param0.field_B.field_q[param0.field_i] >= 0);
-                ((MidiPlayer) (Object) stackIn_7_0).a(stackIn_7_1, stackIn_8_2, param0);
+                ((MidiPlayer) (Object) stackIn_7_0).applyNoteSampleOffset(stackIn_7_1, stackIn_8_2, param0);
               } else {
                 param0.field_l = PcmSampleStream.createForSampleStep(param0.field_n, param0.field_l.getSampleStepMagnitude(), param0.field_l.getTargetVolume(), param0.field_l.getPan());
               }
@@ -188,7 +188,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 stackIn_13_0 = this.field_p;
                 stackIn_13_1 = false;
                 stackIn_14_2 = !(0 <= param4.field_B.field_q[param4.field_i]);
-                ((MidiPlayer) (Object) stackIn_13_0).a(stackIn_13_1, stackIn_14_2, param4);
+                ((MidiPlayer) (Object) stackIn_13_0).applyNoteSampleOffset(stackIn_13_1, stackIn_14_2, param4);
                 param4.field_l.rampVolume(var9, var11.getTargetVolume());
               } else {
                 param4.field_l = PcmSampleStream.createForSampleStep(param4.field_n, var11.getSampleStepMagnitude(), var11.getTargetVolume(), var11.getPan());

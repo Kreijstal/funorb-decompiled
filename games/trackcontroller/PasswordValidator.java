@@ -29,7 +29,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_2_0 = ef.field_b;
             return stackIn_2_0;
           }
-          if (!ActiveLevel.a((byte) 56, var4, var3)) {
+          if (!ActiveLevel.passesPasswordRestrictions((byte) 56, var4, var3)) {
             stackIn_5_0 = ef.field_b;
             return stackIn_5_0;
           }

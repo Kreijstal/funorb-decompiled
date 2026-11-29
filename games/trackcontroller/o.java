@@ -14,7 +14,7 @@ final class o {
         IntrusiveDeque.field_c[5] = q.field_j;
         IntrusiveDeque.field_c[11] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[18] = IntHashTable.field_d;
-        IntrusiveDeque.field_c[1] = jd.field_h;
+        IntrusiveDeque.field_c[1] = SliderWidgetRenderer.field_h;
         IntrusiveDeque.field_c[20] = WidgetThemeAndTooltipStyle.field_i;
         IntrusiveDeque.field_c[12] = null;
         IntrusiveDeque.field_c[8] = ButtonWidget.field_H;
@@ -31,7 +31,7 @@ final class o {
           IntrusiveDeque.field_c[3] = c.field_b;
           IntrusiveDeque.field_c[27] = ProxyAuthenticationRequiredException.field_a;
           IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
-          IntrusiveDeque.field_c[0] = jd.field_h;
+          IntrusiveDeque.field_c[0] = SliderWidgetRenderer.field_h;
           IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
           IntrusiveDeque.field_c[23] = mj.field_f;
           IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;
@@ -50,7 +50,7 @@ final class o {
         IntrusiveDeque.field_c[3] = c.field_b;
         IntrusiveDeque.field_c[27] = ProxyAuthenticationRequiredException.field_a;
         IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
-        IntrusiveDeque.field_c[0] = jd.field_h;
+        IntrusiveDeque.field_c[0] = SliderWidgetRenderer.field_h;
         IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
         IntrusiveDeque.field_c[23] = mj.field_f;
         IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;

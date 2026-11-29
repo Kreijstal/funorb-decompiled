@@ -5,7 +5,7 @@ import java.util.*;
 
 final class QuickChatPhraseCache {
     private Archive field_g;
-    private hb field_d;
+    private WeightedObjectCache field_d;
     static java.awt.Canvas field_f;
     private Archive field_b;
     static Calendar field_e;
@@ -50,7 +50,7 @@ final class QuickChatPhraseCache {
         QuickChatPhraseDefinition var3;
         byte[] var4;
         QuickChatPhraseDefinition var5;
-        var3 = (QuickChatPhraseDefinition) (this.field_d.a((long)param1, (byte) 102));
+        var3 = (QuickChatPhraseDefinition) (this.field_d.get((long)param1, (byte) 102));
         if (var3 != null) {
           return var3;
         }
@@ -69,7 +69,7 @@ final class QuickChatPhraseCache {
         if (param1 >= 32768) {
           var5.markLinkedPhrasesAsExtended(32768);
         }
-        this.field_d.a(-60, var5, (long)param1);
+        this.field_d.put(-60, var5, (long)param1);
         return var5;
     }
 

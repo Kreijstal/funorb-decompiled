@@ -133,7 +133,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_K = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(fk.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, gk.field_c.field_G, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(qd.field_a, var1, (WidgetEventListener) null);
-        this.field_F = new ButtonWidget(hb.field_a, (WidgetEventListener) null);
+        this.field_F = new ButtonWidget(WeightedObjectCache.field_a, (WidgetEventListener) null);
         this.field_H = new ButtonWidget(ta.field_a, (WidgetEventListener) null);
         this.field_K.field_n = ak.field_c;
         this.field_K.setFieldValidator(1, new AccountNameAvailabilityValidator(this.field_K));

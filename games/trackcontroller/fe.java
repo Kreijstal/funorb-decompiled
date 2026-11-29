@@ -117,7 +117,7 @@ final class fe extends ButtonWidget {
           var11 = var9;
           var3 = var11.readUnsignedByte(param0 - 13961);
           var11.beginBitAccess((byte) 31);
-          lg.field_d = hb.a(12, var11);
+          lg.field_d = WeightedObjectCache.decodeLogoMaterialTable(12, var11);
           if (param0 != 30344) {
             var8 = (MidiFile) null;
             fe.a(true, (MidiFile) null, -7);

@@ -524,7 +524,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
               var31 = var15[1 + var29Lifetime3Lifetime1];
               var32 = (var30 - var27Lifetime6Lifetime1) * var28_int + (-var27Lifetime6Lifetime1 + var30) / 2;
               for (var33 = var27Lifetime6Lifetime1; var33 < var30; var33++) {
-                var34 = mf.a(-var27Lifetime6Lifetime1 + var30, 14, var32);
+                var34 = GameScreenMenuLayout.floorDivide(-var27Lifetime6Lifetime1 + var30, 14, var32);
                 var32 = var32 + (-var28_int + var31);
                 this.field_j[var33] = (byte)(this.field_j[var33] * var34 + 32 >> 6);
               }
@@ -567,7 +567,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
               var37 = var27Lifetime7;
               var33Lifetime1 = var37;
               while (var30Lifetime1Lifetime1 > var37) {
-                var34Lifetime1 = mf.a(-var27Lifetime7 + var30Lifetime1Lifetime1, 14, var32Lifetime1);
+                var34Lifetime1 = GameScreenMenuLayout.floorDivide(-var27Lifetime7 + var30Lifetime1Lifetime1, 14, var32Lifetime1);
                 var35 = var34Lifetime1 + (255 & this.field_r[var37]);
                 if (var35 < 0) {
                   var35 = 0;

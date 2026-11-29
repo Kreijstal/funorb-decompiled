@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf extends IntrusiveNode {
+final class PendingBytePairRequest extends IntrusiveNode {
     int field_m;
     static String[] field_i;
     int field_k;
@@ -21,7 +21,7 @@ final class jf extends IntrusiveNode {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 640) {
-          jf.clearStaticReferences(-73);
+          PendingBytePairRequest.clearStaticReferences(-73);
           field_l = null;
           field_i = null;
           return;
@@ -30,7 +30,7 @@ final class jf extends IntrusiveNode {
         field_i = null;
     }
 
-    private jf() throws Throwable {
+    private PendingBytePairRequest() throws Throwable {
         throw new Error();
     }
 

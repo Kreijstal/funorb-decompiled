@@ -27,14 +27,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var6 = TrackController.field_F ? 1 : 0;
         try {
           if (param1 == 0) {
-            IntrusiveDequeCursor.a("terms.ws", false);
+            IntrusiveDequeCursor.openAccountInformationPage("terms.ws", false);
           } else {
             if (1 != param1) {
               if (param1 == 2) {
-                IntrusiveDequeCursor.a("conduct.ws", false);
+                IntrusiveDequeCursor.openAccountInformationPage("conduct.ws", false);
               }
             } else {
-              IntrusiveDequeCursor.a("privacy.ws", false);
+              IntrusiveDequeCursor.openAccountInformationPage("privacy.ws", false);
             }
           }
           if (param3 != 1) {

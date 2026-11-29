@@ -41,7 +41,7 @@ abstract class LevelGrid {
               var8 < 38) {
               ii.tileSprites[var8].drawTransparent(var6, var4);
               if ((this.tileFlags[var5][var7] & 64) != 0) {
-                IntrusiveDequeCursor.a(var6, var8, (byte) 91, var4);
+                IntrusiveDequeCursor.drawTrackTile(var6, var8, (byte) 91, var4);
               }
             } else {
               if (var8 == 38) {

@@ -161,7 +161,7 @@ final class MidiVoice extends IntrusiveNode {
             var4 = param0.substring(var2_int + 1);
             var5 = tf.validateEmailLocalPart(0, var3);
             if (var5 == null) {
-              stackIn_14_0 = jd.validateEmailDomain(var4, 255);
+              stackIn_14_0 = SliderWidgetRenderer.validateEmailDomain(var4, 255);
               return stackIn_14_0;
             }
             stackIn_12_0 = var5;

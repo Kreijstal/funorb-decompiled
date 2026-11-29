@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mf {
+final class GameScreenMenuLayout {
     static int[][] field_f;
     static int[] field_e;
     static boolean[] field_i;
@@ -12,16 +12,16 @@ final class mf {
     static int field_c;
     static int field_g;
 
-    final static void c(byte param0) {
+    final static void refreshProgressDialogs(byte param0) {
         if (param0 <= 111) {
-          mf.a(45, (byte) -128);
+          GameScreenMenuLayout.openGameResourceArchive(45, (byte) -128);
           p.a((byte) 25);
           return;
         }
         p.a((byte) 25);
     }
 
-    final static void a(int param0, boolean param1, int param2, PlatformTaskDispatcher param3, java.awt.Component param4, MidiPlayer param5) {
+    final static void initializeMidiAudioOutput(int param0, boolean param1, int param2, PlatformTaskDispatcher param3, java.awt.Component param4, MidiPlayer param5) {
         if (param0 != 15) {
           return;
         }
@@ -32,7 +32,7 @@ final class mf {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleProgressResponsePacket(byte param0) {
         int var8 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -75,7 +75,7 @@ final class mf {
             return;
           }
           if (var2 != 1) {
-            hb.reportClientError((Throwable) null, 0, "LR1: " + SoundCache.formatInboundPacketDebug(96));
+            WeightedObjectCache.reportClientError((Throwable) null, 0, "LR1: " + SoundCache.formatInboundPacketDebug(96));
             GameKeyHandler.a((byte) 126);
             return;
           }
@@ -120,7 +120,7 @@ final class mf {
         field_f = (int[][]) null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivide(int param0, int param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param1 == 14) {
@@ -147,7 +147,7 @@ final class mf {
           fe.field_Q = 2064384 & var2_intLifetime1 << 15;
           fe.field_Q = fe.field_Q + (param1.readUnsignedByte(16383) << 7);
           if (param0 != 14) {
-            mf.resetStaticState((byte) 127);
+            GameScreenMenuLayout.resetStaticState((byte) 127);
           }
           var2_intLifetime2 = param1.readUnsignedByte(param0 ^ 16369);
           LoginCredentialKind.field_a = var2_intLifetime2 << 16 & 65536;
@@ -158,7 +158,7 @@ final class mf {
         }
     }
 
-    final static Archive a(int param0, byte param1) {
+    final static Archive openGameResourceArchive(int param0, byte param1) {
         int var2 = 19 / ((param1 - 24) / 42);
         return ByteStorage.a(true, param0, false, false, 1, 9);
     }

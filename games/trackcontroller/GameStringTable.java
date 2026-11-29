@@ -184,7 +184,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime20 = DualLinkNode.readNamedGameTextBytes("time_bonus_colon", param0 - 526);
           if (var2Lifetime20 != null) {
-            hb.field_c = ta.decodeCp1252Bytes(32200, var2Lifetime20);
+            WeightedObjectCache.field_c = ta.decodeCp1252Bytes(32200, var2Lifetime20);
           }
           var2Lifetime21 = DualLinkNode.readNamedGameTextBytes("level", -523);
           if (null != var2Lifetime21) {

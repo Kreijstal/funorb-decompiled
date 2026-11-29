@@ -376,12 +376,12 @@ final class ij implements WidgetRenderer {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            jf.field_i = new String[var4];
-            ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, 0, jf.field_i, 0, var4);
+            PendingBytePairRequest.field_i = new String[var4];
+            ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, 0, PendingBytePairRequest.field_i, 0, var4);
             IntrusiveDequeCursor.field_c = new String[-var4 + var3_int - 1];
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, 1 + var4, IntrusiveDequeCursor.field_c, 0, -1 + (var3_int - var4));
-            if (jf.field_i.length > RichTextWidget.field_O.length) {
-              stackIn_22_0 = jf.field_i.length;
+            if (PendingBytePairRequest.field_i.length > RichTextWidget.field_O.length) {
+              stackIn_22_0 = PendingBytePairRequest.field_i.length;
             } else {
               stackIn_22_0 = RichTextWidget.field_O.length;
             }
@@ -412,8 +412,8 @@ final class ij implements WidgetRenderer {
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_32_0 = LabeledWidgetContainer.field_I;
               stackIn_32_1 = var8Lifetime2 + 6;
-              if (jf.field_i.length + (var8Lifetime2 - var5) >= 0) {
-                stackIn_33_2 = jf.field_i[var8Lifetime2 + jf.field_i.length - var5];
+              if (PendingBytePairRequest.field_i.length + (var8Lifetime2 - var5) >= 0) {
+                stackIn_33_2 = PendingBytePairRequest.field_i[var8Lifetime2 + PendingBytePairRequest.field_i.length - var5];
               } else {
                 stackIn_33_2 = "";
               }
@@ -500,7 +500,7 @@ final class ij implements WidgetRenderer {
           if (TextFieldValidator.field_h == 2) {
             GzipDecompressor.field_f.resetSelectionMode(-1, -1, param2, 113);
           } else {
-            GzipDecompressor.field_f.resetSelectionMode(0, GameScreen.b(fg.mouseY, 0, kf.mouseX), param2, 106);
+            GzipDecompressor.field_f.resetSelectionMode(0, GameScreen.findDialogOptionAt(fg.mouseY, 0, kf.mouseX), param2, 106);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

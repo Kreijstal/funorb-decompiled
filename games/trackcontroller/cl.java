@@ -16,10 +16,10 @@ final class cl {
           AsyncUrlDownload.field_d = new Sprite(var3, var4 * 3 / 4);
           AsyncUrlDownload.field_d.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          jd.field_g = new Sprite(var3, var4 - AsyncUrlDownload.field_d.field_q);
-          jd.field_g.bindAsRenderTarget();
+          SliderWidgetRenderer.field_g = new Sprite(var3, var4 - AsyncUrlDownload.field_d.field_q);
+          SliderWidgetRenderer.field_g.bindAsRenderTarget();
           var2.drawOpaque(0, -AsyncUrlDownload.field_d.field_q);
-          jd.field_g.field_o = AsyncUrlDownload.field_d.field_q;
+          SliderWidgetRenderer.field_g.field_o = AsyncUrlDownload.field_d.field_q;
           if (param1 >= -64) {
             field_a = -73;
           }
@@ -195,7 +195,7 @@ final class cl {
     final static void a(int param0, int param1) {
         int var3 = 0;
         Sprite[] var4 = null;
-        jf var5 = null;
+        PendingBytePairRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = TrackController.field_F ? 1 : 0;
@@ -204,10 +204,10 @@ final class cl {
             var4 = (Sprite[]) null;
             cl.a((Sprite[]) null, -82, 53, -34, 34, -30);
           }
-          var5 = (jf) (PendingByteArrayWrite.field_m.first(param0 - 5));
+          var5 = (PendingBytePairRequest) (PendingByteArrayWrite.field_m.first(param0 - 5));
           while (var5 != null) {
             WidgetThemeAndTooltipStyle.writeBytePairRequestPacket(var5, param0 - 3, param1);
-            var5 = (jf) (PendingByteArrayWrite.field_m.next(10));
+            var5 = (PendingBytePairRequest) (PendingByteArrayWrite.field_m.next(10));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -60,7 +60,7 @@ final class SpriteBackedWidgetStyle {
           }
           var6 = param4.resolveDisplayText((byte) 56, param2);
           if (param3 != -16711924) {
-            this.a(74, true);
+            this.setTextColor(74, true);
           }
           if (var6 != null &&
             param4.field_k != null &&
@@ -334,7 +334,7 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final SpriteBackedWidgetStyle a(byte param0, int param1) {
+    final SpriteBackedWidgetStyle setVerticalOffset(byte param0, int param1) {
         this.field_l = param1;
         if (param0 < 68) {
           SpriteBackedWidgetStyle.clearStaticReferences(-25);
@@ -370,7 +370,7 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final SpriteBackedWidgetStyle b(int param0, int param1) {
+    final SpriteBackedWidgetStyle setTextShadow(int param0, int param1) {
         this.field_d = param0;
         int var3 = -68 % ((28 - param1) / 38);
         return this;
@@ -389,7 +389,7 @@ final class SpriteBackedWidgetStyle {
             SpriteBackedWidgetStyle.persistSessionSeedBytes(-93);
           }
           WhirlpoolDigest.a((byte) -26, param0);
-          MidiPlayer.a(ProgressDialog.field_Z, false, -16257);
+          MidiPlayer.showAccountLoginDialog(ProgressDialog.field_Z, false, -16257);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "qi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -455,7 +455,7 @@ final class SpriteBackedWidgetStyle {
         this.field_i = null;
     }
 
-    final SpriteBackedWidgetStyle a(int param0, boolean param1) {
+    final SpriteBackedWidgetStyle setTextColor(int param0, boolean param1) {
         this.field_e = param0;
         if (param1) {
           return (SpriteBackedWidgetStyle) null;
@@ -534,7 +534,7 @@ final class SpriteBackedWidgetStyle {
         return SpriteState.a(param4, 1, 1, param3, param1, param0, 1, 3, -119);
     }
 
-    final SpriteBackedWidgetStyle a(int param0, int param1) {
+    final SpriteBackedWidgetStyle setHorizontalOffset(int param0, int param1) {
         this.field_h = param1;
         if (param0 != 255) {
           this.field_a = 9;

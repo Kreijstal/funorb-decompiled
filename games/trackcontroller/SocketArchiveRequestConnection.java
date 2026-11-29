@@ -168,9 +168,9 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 HyperlinkRenderer.field_a.readUnsignedByte(16383);
                 HyperlinkRenderer.field_a.readUnsignedByte(16383);
                 HyperlinkRenderer.field_a.readInt((byte) 113);
-                jd.field_d = HyperlinkRenderer.field_a.readUnsignedShort((byte) -118);
-                qa.field_a = new byte[jd.field_d];
-                for (var8 = 0; jd.field_d > var8; var8++) {
+                SliderWidgetRenderer.field_d = HyperlinkRenderer.field_a.readUnsignedShort((byte) -118);
+                qa.field_a = new byte[SliderWidgetRenderer.field_d];
+                for (var8 = 0; SliderWidgetRenderer.field_d > var8; var8++) {
                   qa.field_a[var8] = HyperlinkRenderer.field_a.readByte(-127);
                 }
               }

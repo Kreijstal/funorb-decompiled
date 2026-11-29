@@ -10,11 +10,11 @@ final class AccountServiceResult {
     int statusCode;
 
     final static void a(int param0) {
-        jf.resetAccountLoginState(640);
+        PendingBytePairRequest.resetAccountLoginState(640);
         SavedRasterState.field_o = true;
         TrackAnimationParticle.field_i = true;
         AlphaWidgetContainer.field_E.closeAllDialogs(24910);
-        MidiPlayer.a(oj.field_c, false, -16257);
+        MidiPlayer.showAccountLoginDialog(oj.field_c, false, -16257);
         if (param0 != -27958) {
           AccountServiceResult.b((byte) -82);
         }
@@ -29,7 +29,7 @@ final class AccountServiceResult {
 
     final static void b(byte param0) {
         int var1 = 82 % ((param0 - 2) / 59);
-        hb.field_i = null;
+        WeightedObjectCache.field_i = null;
         SpriteBackedButtonRenderer.field_s = null;
     }
 

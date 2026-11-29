@@ -103,7 +103,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Butto
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (param1 == jf.field_l) {
+          if (param1 == PendingBytePairRequest.field_l) {
             var3 = WhirlpoolDigest.field_c;
           } else {
             if (param1 != DelegatingCanvas.field_b) {

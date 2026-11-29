@@ -117,7 +117,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               return;
             }
             if (var2 != 4) {
-              hb.reportClientError((Throwable) null, 0, "F1: " + SoundCache.formatInboundPacketDebug(77));
+              WeightedObjectCache.reportClientError((Throwable) null, 0, "F1: " + SoundCache.formatInboundPacketDebug(77));
               GameKeyHandler.a((byte) 118);
               return;
             }

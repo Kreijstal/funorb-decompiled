@@ -43,7 +43,7 @@ final class uj {
           var5 = 108 % ((-60 - param2) / 39);
           var4_int = param1.getGroupIdByName(true, param3);
           var6 = param1.getFileIdByName(param0, var4_int, -1);
-          stackIn_1_0 = jd.loadRgbOrArgbSpriteFrames(4764, var6, var4_int, param1);
+          stackIn_1_0 = SliderWidgetRenderer.loadRgbOrArgbSpriteFrames(4764, var6, var4_int, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -59,8 +59,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_F.field_n = ak.field_c;
         this.field_M.field_n = AccountCreationResultPanel.field_nb;
         this.field_I.field_n = GrowableIntArray.field_c;
-        this.field_J.field_n = jd.field_f;
-        this.field_E.field_n = hb.field_d;
+        this.field_J.field_n = SliderWidgetRenderer.field_f;
+        this.field_E.field_n = WeightedObjectCache.field_d;
         this.field_L.field_n = PendingRankingTableRequest.field_p;
         this.field_O.field_n = pl.field_d;
         this.field_F.setFieldValidator(1, new AccountNameAvailabilityValidator(this.field_F));
@@ -425,14 +425,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             this.field_O = (ed) null;
           }
           if (param1 == 0) {
-            IntrusiveDequeCursor.a("terms.ws", false);
+            IntrusiveDequeCursor.openAccountInformationPage("terms.ws", false);
           } else {
             if (param1 != 1) {
               if (2 == param1) {
-                IntrusiveDequeCursor.a("conduct.ws", false);
+                IntrusiveDequeCursor.openAccountInformationPage("conduct.ws", false);
               }
             } else {
-              IntrusiveDequeCursor.a("privacy.ws", false);
+              IntrusiveDequeCursor.openAccountInformationPage("privacy.ws", false);
             }
           }
           return;

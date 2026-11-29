@@ -59,7 +59,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                 if (var6 < 20) {
                   var8 = 256 * var6 / 20;
                 }
-                jd.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
+                SliderWidgetRenderer.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
               }
             } else {
               if (var6 >= 50) {
@@ -69,7 +69,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                   if (var6 < 20) {
                     var8 = 256 * var6 / 20;
                   }
-                  jd.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
+                  SliderWidgetRenderer.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
                 }
               } else {
                 if (var6 < 20) {
@@ -81,7 +81,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                     if (var6 < 20) {
                       var8 = 256 * var6 / 20;
                     }
-                    jd.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
+                    SliderWidgetRenderer.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
                   }
                 } else {
                   if (30 > var6) {
@@ -92,7 +92,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                       if (var6 < 20) {
                         var8 = 256 * var6 / 20;
                       }
-                      jd.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
+                      SliderWidgetRenderer.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
                     }
                   } else {
                     var8 = (-(256 * var6) + 12800) / 20;
@@ -103,7 +103,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                       if (var6 < 20) {
                         var8 = 256 * var6 / 20;
                       }
-                      jd.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
+                      SliderWidgetRenderer.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8 * var5 >> 8);
                     }
                   }
                 }
@@ -135,7 +135,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
           if (var6Lifetime2 < 20) {
             var8Lifetime2 = 256 * var6Lifetime2 / 20;
           }
-          jd.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8Lifetime2 * var5 >> 8);
+          SliderWidgetRenderer.field_g.drawTransparentWithOpacity(15 + var3, var4 + 10, var8Lifetime2 * var5 >> 8);
         }
         return;
     }

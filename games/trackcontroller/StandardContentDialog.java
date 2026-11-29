@@ -69,7 +69,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          hb.reportClientError((Throwable) ((Object) var6), param1 ^ 21552, "CC1");
+          WeightedObjectCache.reportClientError((Throwable) ((Object) var6), param1 ^ 21552, "CC1");
           PcmSoundEffectVolumeEntry.field_l = null;
           NetworkArchiveRequest.field_A = null;
           return new q(param0);

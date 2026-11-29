@@ -23,8 +23,8 @@ final class CrossfadingMidiPcmStream extends PcmStream {
 
     private final void a(int param0, int param1, MidiPlayer param2, int param3) {
         try {
-          param2.a(param0, (byte) -116, param1);
-          param2.a(0, param3);
+          param2.setChannelGain(param0, (byte) -116, param1);
+          param2.setMidiTimeScale(0, param3);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "qe.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -300,7 +300,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               }
               this.field_x = param4;
               if (param4 != null) {
-                this.field_w.a(param4, 14526, false);
+                this.field_w.startMidiPlayback(param4, 14526, false);
                 this.a(param5, -1, this.field_w, param3);
               }
             } else {
@@ -309,7 +309,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               }
               this.field_y = param4;
               if (param4 != null) {
-                this.field_r.a(param4, 14526, false);
+                this.field_r.startMidiPlayback(param4, 14526, false);
                 this.a(param5, -1, this.field_r, param3);
               }
             }
@@ -350,7 +350,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               stackIn_54_1 = (MidiFile) (param4);
               stackIn_54_2 = 14526;
               stackIn_55_3 = !(param0);
-              ((MidiPlayer) (Object) stackIn_54_0).a(stackIn_54_1, stackIn_54_2, stackIn_55_3);
+              ((MidiPlayer) (Object) stackIn_54_0).startMidiPlayback(stackIn_54_1, stackIn_54_2, stackIn_55_3);
               this.a(param5, -1, this.field_r, param3);
             }
             this.field_v = -param1;
@@ -364,7 +364,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               stackIn_45_1 = (MidiFile) (param4);
               stackIn_45_2 = 14526;
               stackIn_46_3 = !(param0);
-              ((MidiPlayer) (Object) stackIn_45_0).a(stackIn_45_1, stackIn_45_2, stackIn_46_3);
+              ((MidiPlayer) (Object) stackIn_45_0).startMidiPlayback(stackIn_45_1, stackIn_45_2, stackIn_46_3);
               this.a(param5, -1, this.field_w, param3);
             }
             this.field_v = param1;

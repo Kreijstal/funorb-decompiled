@@ -60,11 +60,11 @@ final class ByteArrayPoolSupport {
         byte[] var3Lifetime5;
         byte[] var3Lifetime1Lifetime1;
         if (param0 == 100) {
-          if (mf.field_c > 0) {
-            fieldTemp$22 = mf.field_c - 1;
-            mf.field_c = mf.field_c - 1;
+          if (GameScreenMenuLayout.field_c > 0) {
+            fieldTemp$22 = GameScreenMenuLayout.field_c - 1;
+            GameScreenMenuLayout.field_c = GameScreenMenuLayout.field_c - 1;
             var2 = f.field_b[fieldTemp$22];
-            f.field_b[mf.field_c] = null;
+            f.field_b[GameScreenMenuLayout.field_c] = null;
             return var2;
           }
           if (param0 != 5000) {

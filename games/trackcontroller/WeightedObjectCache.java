@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hb {
+final class WeightedObjectCache {
     static String field_a;
     static java.awt.Image field_i;
     static int keyQueueRead;
@@ -93,7 +93,7 @@ final class hb {
         }
     }
 
-    final static MeshMaterial[] a(int param0, BitPacketBuffer param1) {
+    final static MeshMaterial[] decodeLogoMaterialTable(int param0, BitPacketBuffer param1) {
         int var5 = 0;
         MeshMaterial[] stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
@@ -147,7 +147,7 @@ final class hb {
         }
     }
 
-    final Object a(long param0, byte param1) {
+    final Object get(long param0, byte param1) {
         StrongObjectCacheEntry var7 = null;
         WeightedObjectCacheEntry var8 = (WeightedObjectCacheEntry) (this.field_e.get(param0, 20));
         int var5 = 79 / ((param1 + 50) / 50);
@@ -175,7 +175,7 @@ final class hb {
         return null;
     }
 
-    private final void a(byte param0, WeightedObjectCacheEntry param1) {
+    private final void removeEntry(byte param0, WeightedObjectCacheEntry param1) {
         RuntimeException var3 = null;
         String var4 = null;
         RuntimeException stackIn_7_0 = null;
@@ -185,7 +185,7 @@ final class hb {
         try {
           if (param0 >= -92) {
             var4 = (String) null;
-            hb.reportClientError((Throwable) null, 126, (String) null);
+            WeightedObjectCache.reportClientError((Throwable) null, 126, (String) null);
           }
           if (param1 == null) {
             return;
@@ -208,28 +208,28 @@ final class hb {
         }
     }
 
-    private final void a(long param0, int param1) {
+    private final void remove(long param0, int param1) {
         WeightedObjectCacheEntry var4 = (WeightedObjectCacheEntry) (this.field_e.get(param0, 20));
         if (param1 < -68) {
-          this.a((byte) -108, var4);
+          this.removeEntry((byte) -108, var4);
           return;
         }
         field_c = (String) null;
-        this.a((byte) -108, var4);
+        this.removeEntry((byte) -108, var4);
     }
 
-    private final void a(int param0, int param1, long param2, Object param3) {
+    private final void putWeighted(int param0, int param1, long param2, Object param3) {
         WeightedObjectCacheEntry var8 = null;
         StrongObjectCacheEntry var6 = null;
         int var7 = TrackController.field_F ? 1 : 0;
         if (this.field_b < param0) {
           throw new IllegalStateException();
         }
-        this.a(param2, -89);
+        this.remove(param2, -89);
         this.field_g = this.field_g - param0;
         while (this.field_g < 0) {
           var8 = (WeightedObjectCacheEntry) (this.field_h.removeFirst(65));
-          this.a((byte) -103, var8);
+          this.removeEntry((byte) -103, var8);
         }
         if (param1 >= -53) {
           return;
@@ -244,7 +244,7 @@ final class hb {
         }
     }
 
-    private hb() throws Throwable {
+    private WeightedObjectCache() throws Throwable {
         throw new Error();
     }
 
@@ -260,11 +260,11 @@ final class hb {
         field_a = null;
     }
 
-    final void a(int param0, Object param1, long param2) {
+    final void put(int param0, Object param1, long param2) {
         try {
-          this.a(1, -84, param2, param1);
+          this.putWeighted(1, -84, param2, param1);
           if (param0 >= -26) {
-            this.a(-15L, (byte) -124);
+            this.get(-15L, (byte) -124);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "hb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

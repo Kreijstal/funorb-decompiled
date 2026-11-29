@@ -67,7 +67,7 @@ abstract class GameShell extends GameApplet {
                                 AccountCreationResultPanel.f((byte) -83);
                                 return;
                               }
-                              hb.reportClientError((Throwable) null, 0, "MGS1: " + SoundCache.formatInboundPacketDebug(100));
+                              WeightedObjectCache.reportClientError((Throwable) null, 0, "MGS1: " + SoundCache.formatInboundPacketDebug(100));
                               GameKeyHandler.a((byte) 119);
                               return;
                             }
@@ -82,7 +82,7 @@ abstract class GameShell extends GameApplet {
                     }
                   }
                 } else {
-                  mf.a((byte) -53);
+                  GameScreenMenuLayout.handleProgressResponsePacket((byte) -53);
                 }
               } else {
                 kc.handleAchievementResponsePacket(-107);
@@ -91,7 +91,7 @@ abstract class GameShell extends GameApplet {
           }
           return;
         }
-        hb.reportClientError((Throwable) null, 0, "MGS2: " + SoundCache.formatInboundPacketDebug(90));
+        WeightedObjectCache.reportClientError((Throwable) null, 0, "MGS2: " + SoundCache.formatInboundPacketDebug(90));
         GameKeyHandler.a((byte) 123);
     }
 
@@ -311,7 +311,7 @@ abstract class GameShell extends GameApplet {
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
-            hb.reportClientError((Throwable) ((Object) var6_ref), param3 ^ 16813, (String) null);
+            WeightedObjectCache.reportClientError((Throwable) ((Object) var6_ref), param3 ^ 16813, (String) null);
             this.showErrorPage("crash", (byte) 100);
           }
           return;
@@ -397,7 +397,7 @@ abstract class GameShell extends GameApplet {
                   TextHotspotBounds.field_t = null;
                 } else {
                   TextHotspotBounds.field_p = ClientException.field_e;
-                  ActiveLevel.e(-45);
+                  ActiveLevel.finishAccountRequest(-45);
                   LoginPanel.field_N = 10;
                   RegistrationAgreementPane.field_D = false;
                 }
@@ -458,7 +458,7 @@ abstract class GameShell extends GameApplet {
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
-              hb.reportClientError((Throwable) ((Object) var5), 0, "S1");
+              WeightedObjectCache.reportClientError((Throwable) ((Object) var5), 0, "S1");
               var10 = (String) null;
               LoginCredentials.onCountryListResponse((String) null, (byte) 42);
               he.field_c = null;
@@ -518,7 +518,7 @@ abstract class GameShell extends GameApplet {
         if (gj.field_c != 0) {
           return var2;
         }
-        ActiveLevel.e(-128);
+        ActiveLevel.finishAccountRequest(-128);
         return var2;
     }
 
@@ -570,7 +570,7 @@ abstract class GameShell extends GameApplet {
         if (RotarySelectorRenderer.isGameSessionConnected(3100)) {
           var4 = BufferedCacheFile.getConfiguredTickRate(-14496) * 1200;
           if (this.field_s ||
-            !(GameScreen.a((byte) -29) <= var4) &&
+            !(GameScreen.getDialogBottom((byte) -29) <= var4) &&
             !(uk.a(0) <= var4)) {
             this.field_s = false;
             GameKeyHandler.a((byte) 112);
@@ -590,7 +590,7 @@ abstract class GameShell extends GameApplet {
             gj.field_c == 0 &&
             LoginPanel.field_N == 11 &&
             !IntrusiveNode.c(76)) {
-            ActiveLevel.e(-96);
+            ActiveLevel.finishAccountRequest(-96);
           }
           if (gj.field_c != -1 &&
             gj.field_c != 0) {
@@ -662,7 +662,7 @@ abstract class GameShell extends GameApplet {
         }
         if (AlphaWidgetContainer.field_I == 1) {
           if (ModalDialog.field_F != 0) {
-            HuffmanTextDecoder.field_b = mf.a(tf.field_a, (byte) -70);
+            HuffmanTextDecoder.field_b = GameScreenMenuLayout.openGameResourceArchive(tf.field_a, (byte) -70);
           }
           PendingByteArrayWrite.field_i = WeightedObjectCacheEntry.createConfiguredArchive(MeshMaterial.field_c, 98, false, 1, true);
           MidiVoice.field_x = WeightedObjectCacheEntry.createConfiguredArchive(rf.field_b, 98, false, 1, true);
@@ -720,7 +720,7 @@ abstract class GameShell extends GameApplet {
         }
         if (10 == AlphaWidgetContainer.field_I) {
           if (ModalDialog.field_F != 0) {
-            ed.field_I = mf.a(SecondaryNodeDeque.field_b, (byte) -74);
+            ed.field_I = GameScreenMenuLayout.openGameResourceArchive(SecondaryNodeDeque.field_b, (byte) -74);
           }
           AlphaWidgetContainer.field_I = 11;
         }

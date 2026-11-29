@@ -36,10 +36,10 @@ final class fb {
               param2 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (hb.field_i == null) {
-                hb.field_i = QuickChatPhraseCache.field_f.createImage(304, 34);
+              if (WeightedObjectCache.field_i == null) {
+                WeightedObjectCache.field_i = QuickChatPhraseCache.field_f.createImage(304, 34);
               }
-              var10 = hb.field_i.getGraphics();
+              var10 = WeightedObjectCache.field_i.getGraphics();
               var10.setColor(param2);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param1, 30);
@@ -49,7 +49,7 @@ final class fb {
               var10.setFont(SpriteBackedButtonRenderer.field_s);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param3, (304 - param3.length() * 6) / 2, 22);
-              var9.drawImage(hb.field_i, AccountCreationResultPanel.field_pb / 2 - 152, wf.field_b / 2 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(WeightedObjectCache.field_i, AccountCreationResultPanel.field_pb / 2 - 152, wf.field_b / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;

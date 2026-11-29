@@ -7,7 +7,7 @@ final class IntrusiveDequeCursor {
     private IntrusiveDeque field_b;
     static String[] field_c;
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode last(int param0) {
         IntrusiveNode var2 = this.field_b.field_d.previous;
         if (param0 <= 43) {
           this.field_b = (IntrusiveDeque) null;
@@ -20,7 +20,7 @@ final class IntrusiveDequeCursor {
         return var2;
     }
 
-    final IntrusiveNode a(boolean param0, IntrusiveNode param1) {
+    final IntrusiveNode startBackwardAt(boolean param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_5_0 = null;
@@ -138,7 +138,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final IntrusiveNode a(byte param0, IntrusiveNode param1) {
+    final IntrusiveNode startForwardAt(byte param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
@@ -323,7 +323,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final IntrusiveNode e(int param0) {
+    final IntrusiveNode next(int param0) {
         IntrusiveNode var2 = this.field_d;
         if (var2 == this.field_b.field_d) {
           this.field_d = null;
@@ -344,11 +344,11 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3) {
+    final static void drawTrackTile(int param0, int param1, byte param2, int param3) {
         param1 = -65 & param1;
         int var4 = ud.a((byte) 54, param1);
         if (param2 != 91) {
-          IntrusiveDequeCursor.a(-77, '\037');
+          IntrusiveDequeCursor.isAllowedAccountNameCharacter(-77, '\037');
         }
         ClientException.a(e.a(param1, -1932340400, var4), true, -257, param0, 0, var4, param3, param1);
     }
@@ -395,12 +395,12 @@ final class IntrusiveDequeCursor {
         var6.setCharAt(0, Character.toUpperCase(var6.charAt(0)));
         if (param1 <= 28) {
           var12 = (String) null;
-          IntrusiveDequeCursor.a((String) null, true);
+          IntrusiveDequeCursor.openAccountInformationPage((String) null, true);
         }
         return var6.toString();
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode previous(int param0) {
         IntrusiveNode var2 = this.field_d;
         if (this.field_b.field_d == var2) {
           this.field_d = null;
@@ -408,12 +408,12 @@ final class IntrusiveDequeCursor {
         }
         this.field_d = var2.previous;
         if (param0 > -8) {
-          this.e(-30);
+          this.next(-30);
         }
         return var2;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedAccountNameCharacter(int param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -432,7 +432,7 @@ final class IntrusiveDequeCursor {
         return true;
     }
 
-    final static void a(String param0, boolean param1) {
+    final static void openAccountInformationPage(String param0, boolean param1) {
         try {
           ab.field_b = param0;
           ProxySocketConnector.b(12, (byte) -42);
@@ -444,7 +444,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final IntrusiveNode d(int param0) {
+    final IntrusiveNode first(int param0) {
         IntrusiveNode var2 = this.field_b.field_d.next;
         int var3 = 61 / ((38 - param0) / 34);
         if (this.field_b.field_d == var2) {

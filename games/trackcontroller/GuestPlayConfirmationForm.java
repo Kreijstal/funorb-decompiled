@@ -1681,7 +1681,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_password_tooltip");
                 if (null != var2) {
-                  jd.field_f = ta.decodeCp1252Bytes(32200, var2);
+                  SliderWidgetRenderer.field_f = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_password_hint");
                 if (null != var2) {
@@ -1689,7 +1689,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  hb.field_d = ta.decodeCp1252Bytes(32200, var2);
+                  WeightedObjectCache.field_d = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_email_tooltip");
                 if (var2 != null) {
@@ -2133,7 +2133,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "startgame");
                 if (var2 != null) {
-                  jd.field_h = ta.decodeCp1252Bytes(32200, var2);
+                  SliderWidgetRenderer.field_h = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "newgame");
                 if (var2 != null) {
@@ -2177,7 +2177,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "ok");
                 if (null != var2) {
-                  hb.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  WeightedObjectCache.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "on");
                 if (var2 != null) {

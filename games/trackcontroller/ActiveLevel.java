@@ -56,7 +56,7 @@ final class ActiveLevel extends LevelGrid {
         ka.field_d.addLast((byte) -123, new PendingAchievementSubmission(param1, param0, this.field_R, this.field_bb, this.field_cb, this.field_E));
     }
 
-    private final void a(IntrusiveDeque param0, int param1, IntrusiveDeque param2, MovingBlock param3) {
+    private final void advanceMovingBlock(IntrusiveDeque param0, int param1, IntrusiveDeque param2, MovingBlock param3) {
         int stackIn_9_0 = 0;
         int stackIn_12_1 = 0;
         RuntimeException stackIn_19_0 = null;
@@ -73,7 +73,7 @@ final class ActiveLevel extends LevelGrid {
         try {
           if (!param3.advance(param1 - 3045)) {
             param3.unlink(-68);
-            this.tileFlags[param3.row][param3.column] = RandomAccessCacheFile.bitwiseAnd(this.tileFlags[param3.row][param3.column], ~this.b(16384, param3.columnStep, param3.rowStep));
+            this.tileFlags[param3.row][param3.column] = RandomAccessCacheFile.bitwiseAnd(this.tileFlags[param3.row][param3.column], ~this.getOutgoingMovementFlag(16384, param3.columnStep, param3.rowStep));
             param3.completeStep(param1 ^ 3098);
             this.tileFlags[param3.row][param3.column] = param3.tileValue;
             if (param3.tileValue == 38) {
@@ -127,7 +127,7 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getLayoutTrackValue(byte param0, int param1) {
         int stackIn_7_0 = 0;
         if (param0 <= 105) {
           this.field_L = (String) null;
@@ -141,7 +141,7 @@ final class ActiveLevel extends LevelGrid {
         return stackIn_7_0;
     }
 
-    private final int a(int[][] param0, int param1, int param2, int param3) {
+    private final int getLayoutTrackValueAt(int[][] param0, int param1, int param2, int param3) {
         RuntimeException var5 = null;
         int stackIn_6_0 = 0;
         int stackIn_10_0 = 0;
@@ -159,7 +159,7 @@ final class ActiveLevel extends LevelGrid {
             if (param2 != 21278) {
               field_B = (int[]) null;
             }
-            stackIn_10_0 = this.a((byte) 110, param0[param3][param1]);
+            stackIn_10_0 = this.getLayoutTrackValue((byte) 110, param0[param3][param1]);
             return stackIn_10_0;
           }
           stackIn_6_0 = 0;
@@ -234,7 +234,7 @@ final class ActiveLevel extends LevelGrid {
           }
           this.field_t = -this.field_Y;
           if (this.level.levelIndex == gj.levels.length) {
-            this.g(63);
+            this.showScoreSubmissionDialog(63);
           }
           if (Math.abs(this.score) > this.field_T) {
             AccountRegistrationPanel.b(-1, 10, 23636);
@@ -310,10 +310,10 @@ final class ActiveLevel extends LevelGrid {
         return;
     }
 
-    private final int b(int param0, byte param1, int param2) {
+    private final int getIncomingMovementFlag(int param0, byte param1, int param2) {
         int var4;
         if (param1 >= -29) {
-          ActiveLevel.e(-34);
+          ActiveLevel.finishAccountRequest(-34);
         }
         var4 = param0 + param2 * 2;
         if (var4 == -1) {
@@ -362,7 +362,7 @@ final class ActiveLevel extends LevelGrid {
         this.loadLevel(GrowableIntArray.field_b, 42);
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void tickLevelCompletion(int param0, boolean param1) {
         int discarded$0 = 0;
         int var3;
         int var4;
@@ -381,7 +381,7 @@ final class ActiveLevel extends LevelGrid {
           }
         }
         if (param0 != 150) {
-          discarded$0 = this.b(-96, 54, 106);
+          discarded$0 = this.getOutgoingMovementFlag(-96, 54, 106);
         }
         if (this.field_q > 0) {
           var4 = 20;
@@ -438,7 +438,7 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    private final void f(int param0) {
+    private final void drawLevelCompletionAchievements(int param0) {
         int var2;
         int var3;
         int var4;
@@ -557,18 +557,18 @@ final class ActiveLevel extends LevelGrid {
           ((MovingBlock) (this.movingBlocks.first(2))).tileValue != 38) {
           return false;
         }
-        if (this.b(this.tileFlags, (byte) -66) != this.field_w) {
+        if (this.hashTrackLayout(this.tileFlags, (byte) -66) != this.field_w) {
           return false;
         }
-        var2 = this.a(this.targetLayout, 0);
-        var3 = this.a(this.targetLayout, (byte) -76);
-        var4 = -var2 + this.a(this.tileFlags, 0);
-        var5 = -var3 + this.a(this.tileFlags, (byte) -69);
+        var2 = this.findFirstTrackRow(this.targetLayout, 0);
+        var3 = this.findFirstTrackColumn(this.targetLayout, (byte) -76);
+        var4 = -var2 + this.findFirstTrackRow(this.tileFlags, 0);
+        var5 = -var3 + this.findFirstTrackColumn(this.tileFlags, (byte) -69);
         var6 = this.targetLayout.length;
         var7 = this.targetLayout[0].length;
         for (var8 = var2; var6 > var8; var8++) {
           for (var9 = var3; var7 > var9; var9++) {
-            if (~this.targetLayout[var8][var9] != ~this.a(this.tileFlags, var5 + var9, 21278, var4 + var8)) {
+            if (~this.targetLayout[var8][var9] != ~this.getLayoutTrackValueAt(this.tileFlags, var5 + var9, 21278, var4 + var8)) {
               return false;
             }
           }
@@ -580,7 +580,7 @@ final class ActiveLevel extends LevelGrid {
         scanLoop1: while (true) {
           if (var11 >= 0) {
             for (var12 = 0; var10 > var12; var12++) {
-              if (this.a((byte) 121, this.tileFlags[var11][var12]) != 0) {
+              if (this.getLayoutTrackValue((byte) 121, this.tileFlags[var11][var12]) != 0) {
                 break scanLoop1;
               }
             }
@@ -601,7 +601,7 @@ final class ActiveLevel extends LevelGrid {
         return true;
     }
 
-    final void c(int param0, int param1) {
+    final void exitActiveLevel(int param0, int param1) {
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
         ModalDialog.a(10, 0);
@@ -610,7 +610,7 @@ final class ActiveLevel extends LevelGrid {
           this.setPhase(27, 2);
         }
         if (!ProgressMessageDialog.s(24)) {
-          this.g(18);
+          this.showScoreSubmissionDialog(18);
           if (IntHashTable.field_e != 0) {
             EmailLoginCredentials.field_g = 16;
           } else {
@@ -703,10 +703,10 @@ final class ActiveLevel extends LevelGrid {
         var16 = TrackController.field_F ? 1 : 0;
         super.tick(param0, 107);
         if (param0) {
-          this.c((byte) -4);
+          this.updateBoardHoverTarget((byte) -4);
         }
         if (param1 < 72) {
-          discarded$0 = this.a(true, -46, 126);
+          discarded$0 = this.canMovePlayer(true, -46, 126);
         }
         if (param0 &&
           GameScreen.mouseMoved) {
@@ -748,7 +748,7 @@ final class ActiveLevel extends LevelGrid {
           return;
         }
         if (2 == this.phase) {
-          this.a(150, param0);
+          this.tickLevelCompletion(150, param0);
           return;
         }
         var3Lifetime1 = -3 + this.field_E;
@@ -762,7 +762,7 @@ final class ActiveLevel extends LevelGrid {
         var5 = new IntrusiveDeque();
         var18 = (MovingBlock) (this.movingBlocks.first(2));
         while (var18 != null) {
-          this.a(var5, 3098, var4, var18);
+          this.advanceMovingBlock(var5, 3098, var4, var18);
           var18 = (MovingBlock) (this.movingBlocks.next(10));
         }
         if (this.field_b != 0) {
@@ -921,17 +921,17 @@ final class ActiveLevel extends LevelGrid {
               }
             }
           }
-          if (this.a(false, var8, var7_intLifetime1)) {
+          if (this.canMovePlayer(false, var8, var7_intLifetime1)) {
             var10Lifetime4 = this.playerRow + var7_intLifetime1;
             var11 = var8 + this.playerColumn;
             var12 = this.tileFlags[var10Lifetime4][var11] & 32640;
             if (this.tileFlags[var10Lifetime4][var11] != 0 &&
               var12 == 0) {
               si.playIndexedSoundEffectWithIntGuard(-68, 6);
-              if (this.a(this.tileFlags, var11, 21278, var10Lifetime4 - 1) == 0 &&
-                0 == this.a(this.tileFlags, var11, 21278, var10Lifetime4 + 1) &&
-                this.a(this.tileFlags, var11 - 1, 21278, var10Lifetime4) == 0 &&
-                this.a(this.tileFlags, var11 + 1, 21278, var10Lifetime4) == 0) {
+              if (this.getLayoutTrackValueAt(this.tileFlags, var11, 21278, var10Lifetime4 - 1) == 0 &&
+                0 == this.getLayoutTrackValueAt(this.tileFlags, var11, 21278, var10Lifetime4 + 1) &&
+                this.getLayoutTrackValueAt(this.tileFlags, var11 - 1, 21278, var10Lifetime4) == 0 &&
+                this.getLayoutTrackValueAt(this.tileFlags, var11 + 1, 21278, var10Lifetime4) == 0) {
                 stackIn_172_0 = 0;
               } else {
                 stackIn_172_0 = 1;
@@ -970,7 +970,7 @@ final class ActiveLevel extends LevelGrid {
                   break;
                 }
               }
-              this.a(var8, var10Lifetime4, 1, var7_intLifetime1, var11, (byte) 103);
+              this.startMovingBlock(var8, var10Lifetime4, 1, var7_intLifetime1, var11, (byte) 103);
               if (this.field_G != -1) {
                 this.field_r = var8 + this.field_x;
                 this.field_U = var7_intLifetime1 + this.field_G;
@@ -996,7 +996,7 @@ final class ActiveLevel extends LevelGrid {
               stackIn_205_0 = this;
               stackIn_205_3 = 2;
             }
-            this.a(stackIn_204_1, stackIn_204_2, stackIn_205_3, var7_intLifetime1, this.playerColumn, (byte) -121);
+            this.startMovingBlock(stackIn_204_1, stackIn_204_2, stackIn_205_3, var7_intLifetime1, this.playerColumn, (byte) -121);
             this.field_z = true;
             stackIn_206_0Lifetime1 = -68;
             stackIn_206_1Lifetime1 = 8;
@@ -1010,10 +1010,10 @@ final class ActiveLevel extends LevelGrid {
         }
         var7 = (MovingBlock) (var4.first(2));
         while (var7 != null) {
-          stackIn_235_0 = this.a(var7.columnStep, var7.rowStep, 99, var7.columnStep + var7.column, var7.rowStep + var7.row);
+          stackIn_235_0 = this.canMoveBlockIntoCell(var7.columnStep, var7.rowStep, 99, var7.columnStep + var7.column, var7.rowStep + var7.row);
           if (stackIn_235_0) {
             this.movingBlocks.addLast((byte) -125, var7);
-            this.a((byte) -91, var7);
+            this.markMovingBlockCells((byte) -91, var7);
             si.playIndexedSoundEffectWithIntGuard(-68, 9);
           } else {
             var5.addLast((byte) -113, var7);
@@ -1030,9 +1030,9 @@ final class ActiveLevel extends LevelGrid {
             var11Lifetime1 = (byte)var7_ref.field_l;
             var12Lifetime1 = var8Lifetime1 + var10Lifetime1;
             var13Lifetime1 = var9Lifetime1 + var11Lifetime1;
-            if (this.a(var11Lifetime1, var10Lifetime1, 86, var13Lifetime1, var12Lifetime1) && (this.tileFlags[var8Lifetime1][var9Lifetime1] != 38 ||
+            if (this.canMoveBlockIntoCell(var11Lifetime1, var10Lifetime1, 86, var13Lifetime1, var12Lifetime1) && (this.tileFlags[var8Lifetime1][var9Lifetime1] != 38 ||
               var6Lifetime1 == 0)) {
-              this.a(var11Lifetime1, var8Lifetime1, 1, var10Lifetime1, var9Lifetime1, (byte) -90);
+              this.startMovingBlock(var11Lifetime1, var8Lifetime1, 1, var10Lifetime1, var9Lifetime1, (byte) -90);
             }
           }
           var7_ref = (PackedTrackCellDirection) (this.field_M.next(10));
@@ -1040,10 +1040,10 @@ final class ActiveLevel extends LevelGrid {
         var7Lifetime1 = (MovingBlock) (var5.first(2));
         scanLoop1: while (true) {
           if (var7Lifetime1 != null) {
-            if (0 == (32640 & this.tileFlags[var7Lifetime1.row][var7Lifetime1.column]) && (this.a(this.tileFlags, var7Lifetime1.column, 21278, var7Lifetime1.row - 1) != 0 ||
-              this.a(this.tileFlags, var7Lifetime1.column, 21278, 1 + var7Lifetime1.row) != 0 ||
-              0 != this.a(this.tileFlags, var7Lifetime1.column - 1, 21278, var7Lifetime1.row) ||
-              this.a(this.tileFlags, 1 + var7Lifetime1.column, 21278, var7Lifetime1.row) != 0)) {
+            if (0 == (32640 & this.tileFlags[var7Lifetime1.row][var7Lifetime1.column]) && (this.getLayoutTrackValueAt(this.tileFlags, var7Lifetime1.column, 21278, var7Lifetime1.row - 1) != 0 ||
+              this.getLayoutTrackValueAt(this.tileFlags, var7Lifetime1.column, 21278, 1 + var7Lifetime1.row) != 0 ||
+              0 != this.getLayoutTrackValueAt(this.tileFlags, var7Lifetime1.column - 1, 21278, var7Lifetime1.row) ||
+              this.getLayoutTrackValueAt(this.tileFlags, 1 + var7Lifetime1.column, 21278, var7Lifetime1.row) != 0)) {
               AccountRegistrationPanel.b(0, 7, 23636);
               break scanLoop1;
             }
@@ -1059,7 +1059,7 @@ final class ActiveLevel extends LevelGrid {
         return;
     }
 
-    private final void b(boolean param0, int param1) {
+    private final void drawTutorialHints(boolean param0, int param1) {
         Object var3;
         int var4;
         MovingBlock var5;
@@ -1165,7 +1165,7 @@ final class ActiveLevel extends LevelGrid {
         return;
     }
 
-    private final boolean a(int param0, int param1, int param2, int param3, int param4) {
+    private final boolean canMoveBlockIntoCell(int param0, int param1, int param2, int param3, int param4) {
         boolean stackIn_16_0 = false;
         if (param4 >= 0 &&
           param4 < 16 &&
@@ -1179,13 +1179,13 @@ final class ActiveLevel extends LevelGrid {
           if (param2 < 79) {
             return true;
           }
-          stackIn_16_0 = (0 == this.tileFlags[param4][param3]) || ((this.tileFlags[param4][param3] & 32640) == this.b(16384, param0, param1));
+          stackIn_16_0 = (0 == this.tileFlags[param4][param3]) || ((this.tileFlags[param4][param3] & 32640) == this.getOutgoingMovementFlag(16384, param0, param1));
           return stackIn_16_0;
         }
         return false;
     }
 
-    final boolean c(int param0) {
+    final boolean isLevelComplete(int param0) {
         if (param0 > -120) {
           return true;
         }
@@ -1201,7 +1201,7 @@ final class ActiveLevel extends LevelGrid {
         super.loadLevel(param0, 107);
         this.playerRow = param0.a(-8299);
         this.playerColumn = param0.c((byte) 107);
-        this.field_w = this.b(this.targetLayout, (byte) -66);
+        this.field_w = this.hashTrackLayout(this.targetLayout, (byte) -66);
         this.tickCount = 0;
         this.setPhase(247, 1);
         this.field_x = -1;
@@ -1216,7 +1216,7 @@ final class ActiveLevel extends LevelGrid {
           this.field_q = param0.field_v << 1;
           this.field_G = -1;
           this.movingBlocks = new IntrusiveDeque();
-          this.field_M = this.i(123);
+          this.field_M = this.collectConveyorDirections(123);
           this.field_u = null;
           this.field_t = -1000;
           ModalDialogHost.n(-27145);
@@ -1229,7 +1229,7 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    private final int a(int[][] param0, byte param1) {
+    private final int findFirstTrackColumn(int[][] param0, byte param1) {
         int var5 = 0;
         int var6 = 0;
         int var3_int = 0;
@@ -1248,7 +1248,7 @@ final class ActiveLevel extends LevelGrid {
           var4 = param0[0].length;
           for (var5 = 0; var4 > var5; var5++) {
             for (var6 = 0; var3_int > var6; var6++) {
-              if (this.a((byte) 115, param0[var6][var5]) != 0) {
+              if (this.getLayoutTrackValue((byte) 115, param0[var6][var5]) != 0) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
@@ -1273,13 +1273,13 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    final void a(boolean param0) {
+    final void drawLevelScorePanel(boolean param0) {
         cl.a(NameSuggestionsPanel.field_L, 457, 124, 10, 176, 4);
         DisplayNameSelectionPanel.font.drawString(AccountServiceResult.field_d, 471, 40, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(Integer.toString(this.field_T), 622, 40, 5, -1);
         DisplayNameSelectionPanel.font.drawString(ba.field_e, 471, 66, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(Integer.toString(this.field_q >> 1), 622, 66, 5, -1);
-        DisplayNameSelectionPanel.font.drawString(hb.field_c, 471, 92, 5, -1);
+        DisplayNameSelectionPanel.font.drawString(WeightedObjectCache.field_c, 471, 92, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(Integer.toString(this.field_X >> 1), 622, 92, 5, -1);
         if (param0) {
           return;
@@ -1288,7 +1288,7 @@ final class ActiveLevel extends LevelGrid {
         DisplayNameSelectionPanel.font.drawRightAligned(this.level.name, 622, 118, 5, -1);
     }
 
-    private final IntrusiveDeque i(int param0) {
+    private final IntrusiveDeque collectConveyorDirections(int param0) {
         int discarded$1 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -1299,7 +1299,7 @@ final class ActiveLevel extends LevelGrid {
         int var8;
         var8 = TrackController.field_F ? 1 : 0;
         if (param0 < 102) {
-          discarded$1 = this.a((int[][]) null, -88, -65, 122);
+          discarded$1 = this.getLayoutTrackValueAt((int[][]) null, -88, -65, 122);
         }
         var2 = new IntrusiveDeque();
         for (var3 = 0; var3 < 16; var3++) {
@@ -1331,7 +1331,7 @@ final class ActiveLevel extends LevelGrid {
         return var2;
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean passesPasswordRestrictions(byte param0, String param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
@@ -1385,7 +1385,7 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    final void h(int param0) {
+    final void drawActiveLevel(int param0) {
         boolean stackIn_7_1 = false;
         int stackIn_44_0 = 0;
         int stackIn_46_1 = 0;
@@ -1403,7 +1403,7 @@ final class ActiveLevel extends LevelGrid {
         cl.a(MidiVoice.field_m, 6, 436, 38, 436, 4);
         UiWidget.field_z[0].drawTransparent(41, 1);
         if (null == this.field_u) {
-          this.b(true, param0 - 53447);
+          this.drawTutorialHints(true, param0 - 53447);
           stackIn_7_1 = !(this.field_z);
           super.drawGrid(stackIn_7_1, 0, true);
           IndexedSpriteState.field_d.drawTransparent(0, 0);
@@ -1448,7 +1448,7 @@ final class ActiveLevel extends LevelGrid {
           }
         } else {
           this.field_u.a(true);
-          this.f(-111);
+          this.drawLevelCompletionAchievements(-111);
           var2_int = Math.min(255, -this.field_v + this.tickCount << 2);
           this.a(467, (byte) -121, (this.tickCount - this.field_v << 2) + 229);
           var3 = 255 - var2_int;
@@ -1458,7 +1458,7 @@ final class ActiveLevel extends LevelGrid {
             WhirlpoolDigest.field_o.drawTransparentWithOpacity(0, 0, var3);
           }
         }
-        this.a(false);
+        this.drawLevelScorePanel(false);
         if (param0 != 24661) {
           ActiveLevel.resetStaticState(11);
         }
@@ -1480,7 +1480,7 @@ final class ActiveLevel extends LevelGrid {
           } else {
             ii.tileSprites[-65 & var2.tileValue].drawTransparent(var3Lifetime1, var4);
             if ((var2.tileValue & 64) != 0) {
-              IntrusiveDequeCursor.a(var3Lifetime1, var2.tileValue, (byte) 91, var4);
+              IntrusiveDequeCursor.drawTrackTile(var3Lifetime1, var2.tileValue, (byte) 91, var4);
             }
           }
           var2 = (MovingBlock) (this.movingBlocks.next(10));
@@ -1512,13 +1512,13 @@ final class ActiveLevel extends LevelGrid {
           DisplayNameSelectionPanel.font.drawCentred(this.field_L, this.field_t + 78, DisplayNameSelectionPanel.font.field_G + this.field_C, 5, -1);
           DisplayNameSelectionPanel.font.drawCentred(var2_ref, 78 + this.field_t, this.field_C + (26 + (DisplayNameSelectionPanel.font.field_G - 2)), var3Lifetime2, -1);
         }
-        this.b(false, -28786);
+        this.drawTutorialHints(false, -28786);
         if (ak.field_b != -1) {
           ModalDialogHost.a(-21173, LeaderboardPlayerName.field_c[ak.field_b]);
         }
     }
 
-    final void b(int param0) {
+    final void restartOrAdvanceLevel(int param0) {
         int discarded$0 = 0;
         int var3 = TrackController.field_F ? 1 : 0;
         if (1 == this.phase) {
@@ -1532,7 +1532,7 @@ final class ActiveLevel extends LevelGrid {
             this.field_R = this.field_R + this.field_E;
             this.field_cb = this.field_cb - 1;
             if (this.level.levelIndex >= gj.levels.length) {
-              this.c(0, 114);
+              this.exitActiveLevel(0, 114);
               EmailLoginCredentials.field_g = 14;
             } else {
               this.loadLevel(gj.levels[this.level.levelIndex], param0 ^ 120);
@@ -1540,11 +1540,11 @@ final class ActiveLevel extends LevelGrid {
           }
         }
         if (param0 != 0) {
-          discarded$0 = this.a((byte) 32, 84);
+          discarded$0 = this.getLayoutTrackValue((byte) 32, 84);
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, byte param5) {
+    private final void startMovingBlock(int param0, int param1, int param2, int param3, int param4, byte param5) {
         int var7 = 32 % ((-43 - param5) / 41);
         if (this.tileFlags[param1][param4] == 38) {
           this.playerRow = -2;
@@ -1552,10 +1552,10 @@ final class ActiveLevel extends LevelGrid {
         }
         MovingBlock var8 = new MovingBlock(this.tileFlags[param1][param4], param1, param4, param3, param0, param2);
         this.movingBlocks.addLast((byte) -122, var8);
-        this.a((byte) -32, var8);
+        this.markMovingBlockCells((byte) -32, var8);
     }
 
-    private final int a(int[][] param0, int param1) {
+    private final int findFirstTrackRow(int[][] param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -1582,7 +1582,7 @@ final class ActiveLevel extends LevelGrid {
                 var5++;
                 continue scanLoop1;
               }
-              if (this.a((byte) 119, param0[var5][var6]) == 0) {
+              if (this.getLayoutTrackValue((byte) 119, param0[var5][var6]) == 0) {
                 var6++;
                 continue;
               }
@@ -1606,7 +1606,7 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    private final long b(int[][] param0, byte param1) {
+    private final long hashTrackLayout(int[][] param0, byte param1) {
         long stackIn_23_0 = 0L;
         long stackIn_25_0 = 0L;
         RuntimeException stackIn_28_0 = null;
@@ -1633,8 +1633,8 @@ final class ActiveLevel extends LevelGrid {
           var6 = param0[0].length;
           for (var7 = -1; var7 < var5; var7++) {
             for (var8 = 0; var6 > var8; var8++) {
-              var9 = this.a(param0, var8, 21278, var7);
-              var10 = this.a(param0, var8, 21278, var7 + 1);
+              var9 = this.getLayoutTrackValueAt(param0, var8, 21278, var7);
+              var10 = this.getLayoutTrackValueAt(param0, var8, 21278, var7 + 1);
               if (var9 != 0 ||
                 var10 != 0) {
                 var3_long = -(long)var10 + 37L * var3_long + (long)var9;
@@ -1643,8 +1643,8 @@ final class ActiveLevel extends LevelGrid {
           }
           for (var7Lifetime1 = -1; var7Lifetime1 < var6; var7Lifetime1++) {
             for (var8Lifetime1 = 0; var5 > var8Lifetime1; var8Lifetime1++) {
-              var9Lifetime1 = this.a(param0, var7Lifetime1, 21278, var8Lifetime1);
-              var10Lifetime1 = this.a(param0, 1 + var7Lifetime1, 21278, var8Lifetime1);
+              var9Lifetime1 = this.getLayoutTrackValueAt(param0, var7Lifetime1, 21278, var8Lifetime1);
+              var10Lifetime1 = this.getLayoutTrackValueAt(param0, 1 + var7Lifetime1, 21278, var8Lifetime1);
               if (var9Lifetime1 != 0 ||
                 var10Lifetime1 != 0) {
                 var3_long = var3_long * 37L + (long)var9Lifetime1 - (long)var10Lifetime1;
@@ -1671,7 +1671,7 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    private final boolean a(boolean param0, int param1, int param2) {
+    private final boolean canMovePlayer(boolean param0, int param1, int param2) {
         int discarded$1 = 0;
         int var4;
         int var5;
@@ -1690,19 +1690,19 @@ final class ActiveLevel extends LevelGrid {
           var4 >= 0 &&
           16 > var4) {
           if (param0) {
-            discarded$1 = this.a((int[][]) null, -72);
+            discarded$1 = this.findFirstTrackRow((int[][]) null, -72);
           }
           if (this.floorKind[var4][var5] == 2) {
             return false;
           }
           var6 = 32640 & this.tileFlags[var4][var5];
           if (var6 != 0 &&
-            this.b(16384, param1, param2) != var6) {
+            this.getOutgoingMovementFlag(16384, param1, param2) != var6) {
             return false;
           }
           if (this.tileFlags[var4][var5] != 0 &&
             var6 == 0 &&
-            !this.a(param1, param2, 103, param1 + var5, param2 + var4)) {
+            !this.canMoveBlockIntoCell(param1, param2, 103, param1 + var5, param2 + var4)) {
             AccountRegistrationPanel.b(0, 12, 23636);
             return false;
           }
@@ -1711,21 +1711,21 @@ final class ActiveLevel extends LevelGrid {
         return false;
     }
 
-    private final void a(byte param0, MovingBlock param1) {
+    private final void markMovingBlockCells(byte param0, MovingBlock param1) {
         try {
-          this.tileFlags[param1.row][param1.column] = RandomAccessCacheFile.bitwiseAnd(SingleChildWidgetContainer.bitwiseOr(this.tileFlags[param1.row][param1.column], this.b(16384, param1.columnStep, param1.rowStep)), 32640);
+          this.tileFlags[param1.row][param1.column] = RandomAccessCacheFile.bitwiseAnd(SingleChildWidgetContainer.bitwiseOr(this.tileFlags[param1.row][param1.column], this.getOutgoingMovementFlag(16384, param1.columnStep, param1.rowStep)), 32640);
           if (param0 > 0) {
             this.field_r = -66;
           }
-          this.tileFlags[param1.rowStep + param1.row][param1.columnStep + param1.column] = RandomAccessCacheFile.bitwiseAnd(32640, SingleChildWidgetContainer.bitwiseOr(this.tileFlags[param1.row + param1.rowStep][param1.column + param1.columnStep], this.b(param1.rowStep, (byte) -86, param1.columnStep)));
+          this.tileFlags[param1.rowStep + param1.row][param1.columnStep + param1.column] = RandomAccessCacheFile.bitwiseAnd(32640, SingleChildWidgetContainer.bitwiseOr(this.tileFlags[param1.row + param1.rowStep][param1.column + param1.columnStep], this.getIncomingMovementFlag(param1.rowStep, (byte) -86, param1.columnStep)));
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ri.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void g(int param0) {
+    final void showScoreSubmissionDialog(int param0) {
         if (param0 <= 11) {
-          this.c(100, 98);
+          this.exitActiveLevel(100, 98);
         }
         if (this.score <= 0) {
           return;
@@ -1738,7 +1738,7 @@ final class ActiveLevel extends LevelGrid {
         }
     }
 
-    private final int b(int param0, int param1, int param2) {
+    private final int getOutgoingMovementFlag(int param0, int param1, int param2) {
         int var4;
         if (param0 != 16384) {
           return 10;
@@ -1759,7 +1759,7 @@ final class ActiveLevel extends LevelGrid {
         throw new IllegalStateException();
     }
 
-    private final void c(byte param0) {
+    private final void updateBoardHoverTarget(byte param0) {
         int var6 = 0;
         int var2;
         int var3;
@@ -1873,7 +1873,7 @@ final class ActiveLevel extends LevelGrid {
         ProxySocketConnector.a(ak.field_b, (byte) 20);
     }
 
-    final static void e(int param0) {
+    final static void finishAccountRequest(int param0) {
         int var1;
         int var2;
         var2 = TrackController.field_F ? 1 : 0;

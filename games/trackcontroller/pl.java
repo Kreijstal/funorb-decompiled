@@ -29,7 +29,7 @@ final class pl {
               field_c = (int[]) null;
               return true;
             }
-            if (IntrusiveDequeCursor.a(-16490, param1.charAt(var3_int))) {
+            if (IntrusiveDequeCursor.isAllowedAccountNameCharacter(-16490, param1.charAt(var3_int))) {
               var3_int++;
               continue;
             }
@@ -218,7 +218,7 @@ final class pl {
             var6_ref_aj.field_j = var4_long;
             var6_ref_aj.unlink(-62);
           } else {
-            hb.reportClientError((Throwable) null, param0 + 3570, "HS1: " + SoundCache.formatInboundPacketDebug(116));
+            WeightedObjectCache.reportClientError((Throwable) null, param0 + 3570, "HS1: " + SoundCache.formatInboundPacketDebug(116));
             GameKeyHandler.a((byte) 118);
           }
           if (param0 != -3570) {

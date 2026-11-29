@@ -302,7 +302,7 @@ final class WidgetThemeAndTooltipStyle {
         StatefulWidgetTheme var6 = null;
         StatefulWidgetTheme var7 = null;
         RotarySelectorRenderer discarded$0 = null;
-        jd discarded$1 = null;
+        SliderWidgetRenderer discarded$1 = null;
         StatefulWidgetTheme var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -332,9 +332,9 @@ final class WidgetThemeAndTooltipStyle {
           var4.field_c = 15658734;
           this.field_t = 5592405;
           this.field_u = -1;
-          var4.createStateStyle((byte) 118, 0).a(15658734, false).setFrameSprites(param0 ^ 13421731, CrossfadingMidiPcmStream.a(8947848, 7829367, 10066329, param0 - 13421771));
+          var4.createStateStyle((byte) 118, 0).setTextColor(15658734, false).setFrameSprites(param0 ^ 13421731, CrossfadingMidiPcmStream.a(8947848, 7829367, 10066329, param0 - 13421771));
           var4.createStateStyle((byte) 118, 1).setFrameSprites(param0 - 13421653, CrossfadingMidiPcmStream.a(11184810, 13421772, 10066329, param0 ^ 13421773));
-          var4.createStateStyle((byte) 118, 3).setFrameSprites(125, CrossfadingMidiPcmStream.a(8947848, 10066329, 7829367, 1)).a(255, 1).a((byte) 85, 1);
+          var4.createStateStyle((byte) 118, 3).setFrameSprites(125, CrossfadingMidiPcmStream.a(8947848, 10066329, 7829367, 1)).setHorizontalOffset(255, 1).setVerticalOffset((byte) 85, 1);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -343,20 +343,20 @@ final class WidgetThemeAndTooltipStyle {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createStateStyle((byte) 118, 4).setFlushBeforeApply(true, 19749).setFrameSprites(param0 ^ 13421758, var5);
-          var4.createStateStyle((byte) 118, 5).setFrameSprites(113, SpriteBackedWidgetStyle.a(65793, 0, (byte) 116, 0, 0)).setFlushBeforeApply(true, 19749).a(-1, false);
+          var4.createStateStyle((byte) 118, 5).setFrameSprites(113, SpriteBackedWidgetStyle.a(65793, 0, (byte) 116, 0, 0)).setFlushBeforeApply(true, 19749).setTextColor(-1, false);
           this.field_h = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetTheme(var4, true);
           var6.field_f = 0;
           var7 = new StatefulWidgetTheme(var4, true);
           var7.field_f = 0;
           var7.setSharedFrameSprites(-75, GameApplet.createCenterOnlyFrameSprites((byte) 125, 8947848));
-          var7.createStateStyle((byte) 118, 1).setFrameSprites(124, GameApplet.createCenterOnlyFrameSprites((byte) 121, 11184810)).a(2236962, false);
+          var7.createStateStyle((byte) 118, 1).setFrameSprites(124, GameApplet.createCenterOnlyFrameSprites((byte) 121, 11184810)).setTextColor(2236962, false);
           this.field_j = (WidgetRenderer) ((Object) new ij(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RotarySelectorRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new jd(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new SliderWidgetRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetTheme();
           var17.copyStyleTo(param0 - 13441169, var8);
-          var8.createStateStyle((byte) 118, 0).setFrameSprites(112, CrossfadingMidiPcmStream.a(15658734, 10066329, 7829367, 1)).a(1118481, false).b(-1, 113);
+          var8.createStateStyle((byte) 118, 0).setFrameSprites(112, CrossfadingMidiPcmStream.a(15658734, 10066329, 7829367, 1)).setTextColor(1118481, false).setTextShadow(-1, 113);
           var8.createStateStyle((byte) 118, 4).setFlushBeforeApply(true, 19749).setFrameSprites(110, var5);
           this.field_e = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
@@ -399,7 +399,7 @@ final class WidgetThemeAndTooltipStyle {
         field_i = null;
     }
 
-    final static void writeBytePairRequestPacket(jf param0, int param1, int param2) {
+    final static void writeBytePairRequestPacket(PendingBytePairRequest param0, int param1, int param2) {
         BitPacketBuffer var3 = LevelView.field_C;
         var3.writeCipheredByte(param2, 7);
         var3.writeByte(param0.field_m, (byte) -89);

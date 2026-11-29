@@ -37,7 +37,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             var2_int >= 0) {
             md.keyQueue[GameScreen.keyQueueWrite] = var2_int;
             GameScreen.keyQueueWrite = GameScreen.keyQueueWrite + 1 & 127;
-            if (hb.keyQueueRead == GameScreen.keyQueueWrite) {
+            if (WeightedObjectCache.keyQueueRead == GameScreen.keyQueueWrite) {
               GameScreen.keyQueueWrite = -1;
             }
           }
@@ -92,7 +92,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               0 <= var2_int) {
               md.keyQueue[GameScreen.keyQueueWrite] = ~var2_int;
               GameScreen.keyQueueWrite = 1 + GameScreen.keyQueueWrite & 127;
-              if (GameScreen.keyQueueWrite == hb.keyQueueRead) {
+              if (GameScreen.keyQueueWrite == WeightedObjectCache.keyQueueRead) {
                 GameScreen.keyQueueWrite = -1;
               }
             }
