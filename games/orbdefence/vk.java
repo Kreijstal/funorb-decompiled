@@ -11,7 +11,7 @@ final class vk extends DefaultTextWidgetRenderer {
     private int field_z;
 
     final static void a(int param0, boolean param1) {
-        kb.field_m = 0;
+        Turret.field_m = 0;
         SpriteGeometry.field_n = 0;
         LabeledWidgetContainer.field_A = og.field_b;
         GzipDecompressor.field_c = param0;

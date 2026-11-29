@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nk {
+final class DefenceGameView {
     private int field_u;
     static MouseInputListener field_q;
     private int[] field_d;
@@ -16,7 +16,7 @@ final class nk {
     private boolean field_j;
     private int field_e;
     private int field_t;
-    private lb field_s;
+    private DefencePlayerState field_s;
     private int field_a;
     int field_b;
     private int field_f;
@@ -27,7 +27,7 @@ final class nk {
     private boolean field_k;
     private int field_l;
 
-    final void a(int param0, boolean param1) {
+    final void drawDefenceGame(int param0, boolean param1) {
         String[] array$0 = null;
         int stackIn_109_1 = 0;
         int stackIn_130_0 = 0;
@@ -52,15 +52,15 @@ final class nk {
         int stackIn_473_0 = 0;
         int stackIn_473_1 = 0;
         int var3_int = 0;
-        kb var3 = null;
+        Turret var3 = null;
         int var4 = 0;
-        pd var4_ref_pd = null;
+        EnemyOrb var4_ref_pd = null;
         String[] var4_ref_String__ = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        kb var8_ref_kb = null;
+        Turret var8_ref_kb = null;
         int var9 = 0;
         String var9_ref_String = null;
         int var10 = 0;
@@ -83,7 +83,7 @@ final class nk {
         Object var22 = null;
         Object var23 = null;
         Object var24 = null;
-        kb var25 = null;
+        Turret var25 = null;
         RgbSprite var26 = null;
         int[] var27 = null;
         String var28 = null;
@@ -92,22 +92,22 @@ final class nk {
         String[][] var31 = null;
         String var32 = null;
         int[] var33 = null;
-        pd var34 = null;
-        pd var35 = null;
-        me var36 = null;
+        EnemyOrb var34 = null;
+        EnemyOrb var35 = null;
+        WorldParticle var36 = null;
         oj var37 = null;
         var21 = null;
         var22 = null;
         var23 = null;
         var24 = null;
         var20 = OrbDefence.field_D ? 1 : 0;
-        wf.field_c.field_f.a(this.field_h, -32, this.field_t, false);
-        wf.field_c.field_f.a(this.field_h, 121, this.field_t, true);
-        var34 = (pd) (this.field_v.beginForward((byte) 115));
+        ActiveDefenceRunState.field_c.field_f.drawVisibleTileLayer(this.field_h, -32, this.field_t, false);
+        ActiveDefenceRunState.field_c.field_f.drawVisibleTileLayer(this.field_h, 121, this.field_t, true);
+        var34 = (EnemyOrb) (this.field_v.beginForward((byte) 115));
         scanLoop1: while (true) {
           if (var34 != null) {
-            var34.a(this.field_t, (byte) 100, this.field_h);
-            var34 = (pd) (this.field_v.nextForward(param0 ^ 855));
+            var34.drawEnemyOrb(this.field_t, (byte) 100, this.field_h);
+            var34 = (EnemyOrb) (this.field_v.nextForward(param0 ^ 855));
             if (var20 == 0) {
               continue;
             }
@@ -129,27 +129,27 @@ final class nk {
         }
         var3_int = -this.field_t + DualLinkDequeIterator.field_e * SectorCacheStore.field_a + (320 - DualLinkDequeIterator.field_e / 2);
         var4 = uh.field_b * DualLinkDequeIterator.field_e + 240 - DualLinkDequeIterator.field_e / 2 - this.field_h;
-        var5 = SectorCacheStore.field_a + wf.field_c.field_f.field_c * uh.field_b;
+        var5 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * uh.field_b;
         var6 = 16724787;
         var7 = oj.a((byte) 47, this.field_f);
         if (var5 >= 0 &&
-          wf.field_c.field_f.field_i > var5) {
-          if (this.a(var7, param0 + 22725, var5) && (6 != this.field_f ||
+          ActiveDefenceRunState.field_c.field_f.field_i > var5) {
+          if (this.canPlaceTurretAtTile(var7, param0 + 22725, var5) && (6 != this.field_f ||
             this.a(var5, var7, (byte) -40) != 0)) {
             var6 = 65399;
             if ((var20 != 0) &&
-              (wf.field_c.field_f.field_o[var5] == 7)) {
+              (ActiveDefenceRunState.field_c.field_f.field_o[var5] == 7)) {
               var6 = 16777011;
             }
           } else {
-            if (wf.field_c.field_f.field_o[var5] == 7) {
+            if (ActiveDefenceRunState.field_c.field_f.field_o[var5] == 7) {
               var6 = 16777011;
             }
           }
         }
         var8 = 0;
         if (var6 == 65399) {
-          if (wf.field_c.field_e[0].b(true) >= ui.field_a[this.field_f][0]) {
+          if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) >= ui.field_a[this.field_f][0]) {
             if (this.field_f == 0) {
               var8 = 10;
             }
@@ -176,13 +176,13 @@ final class nk {
           }
         }
         if (var6 == 16777011) {
-          var25 = wf.field_c.a(var5, param0 ^ 123);
+          var25 = ActiveDefenceRunState.field_c.findTurretAtTile(var5, param0 ^ 123);
           if (var25 != null &&
             6 != var25.field_C) {
             var4 = -(DualLinkDequeIterator.field_e / 2) + DualLinkDequeIterator.field_e * var25.field_h + (240 - this.field_h);
             var3_int = -(DualLinkDequeIterator.field_e / 2) + DualLinkDequeIterator.field_e * var25.field_g + 320 - this.field_t;
             var8 = var25.field_l;
-            var5 = wf.field_c.field_f.field_c * var25.field_h + var25.field_g;
+            var5 = ActiveDefenceRunState.field_c.field_f.field_c * var25.field_h + var25.field_g;
             var7 = oj.a((byte) 47, var25.field_C);
           }
         }
@@ -223,7 +223,7 @@ final class nk {
         if (16777011 != var6) {
           var26.draw(var3_int - 32, -32 + var4);
           if (this.field_f == 6 &&
-            this.a(var7, 22727, var5)) {
+            this.canPlaceTurretAtTile(var7, 22727, var5)) {
             var10 = this.a(var5, var7, (byte) -64);
             var11 = 255 & var10;
             if (0 < var11) {
@@ -284,14 +284,14 @@ final class nk {
             SoftwareRasterizer.addRadialGlow(var3_int << 4, var4 << 4, var10 * var8 << 4, 32, var33);
           }
         }
-        var3 = (kb) (wf.field_c.field_o.beginForward((byte) 116));
+        var3 = (Turret) (ActiveDefenceRunState.field_c.field_o.beginForward((byte) 116));
         do {
           if (var3 == null) {
-            var3 = (kb) (wf.field_c.field_o.beginForward((byte) 122));
+            var3 = (Turret) (ActiveDefenceRunState.field_c.field_o.beginForward((byte) 122));
             break;
           }
-          var3.a(this.field_t, this.field_h, param0 - 10);
-          var3 = (kb) (wf.field_c.field_o.nextForward(param0 + 851));
+          var3.drawTurret(this.field_t, this.field_h, param0 - 10);
+          var3 = (Turret) (ActiveDefenceRunState.field_c.field_o.nextForward(param0 + 851));
         } while (var20 == 0);
         scanLoop2: while (true) {
           boolean decompiledFrameCompleted0 = true;
@@ -302,15 +302,15 @@ final class nk {
             if (var20 != 0) {
               while (true) {
                 if (stackIn_473_0 == stackIn_473_1) {
-                  var4 = var3.f(100);
+                  var4 = var3.getPendingShotCount(100);
                   if (var4 > 0) {
                     var5 = DualLinkDequeIterator.field_e / 2 - this.field_t + var3.field_g * DualLinkDequeIterator.field_e + 320;
                     var6 = -24 + DualLinkDequeIterator.field_e * var3.field_h + (-this.field_h + 240);
                     RegistrationAgreementPane.field_I.drawCentred(Integer.toString(var4), var5, var6, 16777215, 0);
-                    var3.a(this.field_t, (byte) -108, this.field_h);
+                    var3.drawPendingShots(this.field_t, (byte) -108, this.field_h);
                   }
                 }
-                var3 = (kb) (wf.field_c.field_o.nextForward(853));
+                var3 = (Turret) (ActiveDefenceRunState.field_c.field_o.nextForward(853));
                 decompiledFrameCompleted1 = false;
                 break;
               }
@@ -321,24 +321,24 @@ final class nk {
                 var5 = 240 + DualLinkDequeIterator.field_e * var3.field_h - this.field_h;
                 hf.field_g[1 + 7 * var3.field_C].drawRotated(var4, var5 - 5, 0, 1300);
               }
-              var3 = (kb) (wf.field_c.field_o.nextForward(853));
+              var3 = (Turret) (ActiveDefenceRunState.field_c.field_o.nextForward(853));
               if (var20 == 0) {
                 continue;
               }
             }
           }
           if (decompiledFrameCompleted1) {
-            var35 = (pd) (wf.field_c.field_r.beginForward((byte) 127));
+            var35 = (EnemyOrb) (ActiveDefenceRunState.field_c.field_r.beginForward((byte) 127));
             while (var35 != null) {
-              var35.a(this.field_t, (byte) 86, this.field_h);
-              var35 = (pd) (wf.field_c.field_r.nextForward(853));
+              var35.drawEnemyOrb(this.field_t, (byte) 86, this.field_h);
+              var35 = (EnemyOrb) (ActiveDefenceRunState.field_c.field_r.nextForward(853));
               if (var20 != 0) {
                 decompiledFrameCompleted0 = false;
                 break;
               }
             }
             if (decompiledFrameCompleted0) {
-              var3 = (kb) (wf.field_c.field_o.beginForward((byte) 114));
+              var3 = (Turret) (ActiveDefenceRunState.field_c.field_o.beginForward((byte) 114));
               while (var3 != null) {
                 stackIn_130_0 = ~var3.field_C;
                 if (var20 != 0) {
@@ -346,24 +346,24 @@ final class nk {
                 }
                 stackIn_109_1 = -6;
                 if (stackIn_130_0 == stackIn_109_1) {
-                  var4 = var3.f(100);
+                  var4 = var3.getPendingShotCount(100);
                   if (var4 > 0) {
                     var5 = DualLinkDequeIterator.field_e / 2 - this.field_t + var3.field_g * DualLinkDequeIterator.field_e + 320;
                     var6 = -24 + DualLinkDequeIterator.field_e * var3.field_h + (-this.field_h + 240);
                     RegistrationAgreementPane.field_I.drawCentred(Integer.toString(var4), var5, var6, 16777215, 0);
-                    var3.a(this.field_t, (byte) -108, this.field_h);
+                    var3.drawPendingShots(this.field_t, (byte) -108, this.field_h);
                   }
                 }
-                var3 = (kb) (wf.field_c.field_o.nextForward(853));
+                var3 = (Turret) (ActiveDefenceRunState.field_c.field_o.nextForward(853));
               }
             }
           }
           if (decompiledFrameCompleted0) {
-            var36 = (me) (wf.field_c.field_h.beginForward((byte) 114));
+            var36 = (WorldParticle) (ActiveDefenceRunState.field_c.field_h.beginForward((byte) 114));
             while (true) {
               if (var36 != null) {
-                var36.a(this.field_t, this.field_h, (byte) 102);
-                var36 = (me) (wf.field_c.field_h.nextForward(853));
+                var36.drawParticle(this.field_t, this.field_h, (byte) 102);
+                var36 = (WorldParticle) (ActiveDefenceRunState.field_c.field_h.nextForward(853));
                 if (var20 == 0) {
                   continue;
                 }
@@ -395,7 +395,7 @@ final class nk {
           break;
         }
         var3_int = stackIn_130_0;
-        var4_ref_pd = (pd) (wf.field_c.field_r.beginForward((byte) -18));
+        var4_ref_pd = (EnemyOrb) (ActiveDefenceRunState.field_c.field_r.beginForward((byte) -18));
         boolean decompiledNaturalLoopExit2 = false;
         while (!(decompiledNaturalLoopExit2 = (var4_ref_pd == null))) {
           stackIn_138_0 = -1;
@@ -404,7 +404,7 @@ final class nk {
             if (stackIn_138_0 > stackIn_138_1) {
               var3_int = var3_int + var4_ref_pd.field_o;
             }
-            var4_ref_pd = (pd) (wf.field_c.field_r.nextForward(param0 + 851));
+            var4_ref_pd = (EnemyOrb) (ActiveDefenceRunState.field_c.field_r.nextForward(param0 + 851));
             continue;
           }
           break;
@@ -439,11 +439,11 @@ final class nk {
         stackIn_140_0[12] = od.field_a;
         var4_ref_String__ = stackIn_140_0;
         SoftwareRasterizer.setClip(177, 0, 462, 480);
-        var5 = -79 + 79 * wf.field_c.field_x;
-        stackIn_144_0 = (wf.field_c.field_x <= 0) ? 0 : 1;
+        var5 = -79 + 79 * ActiveDefenceRunState.field_c.field_x;
+        stackIn_144_0 = (ActiveDefenceRunState.field_c.field_x <= 0) ? 0 : 1;
         var6 = stackIn_144_0;
-        if (0 < wf.field_c.field_y) {
-          var5 = var5 - wf.field_c.field_y * 79 / 50;
+        if (0 < ActiveDefenceRunState.field_c.field_y) {
+          var5 = var5 - ActiveDefenceRunState.field_c.field_y * 79 / 50;
           var6 = 0;
         }
         if (var3_int == 0) {
@@ -461,7 +461,7 @@ final class nk {
           SoftwareRasterizer.fillRoundedRectangleAlpha(var8 - 7, -7 + var9, 14 + var10, var11 + 14, 8, 16776960, 64);
           SoftwareRasterizer.fillRoundedRectangleAlpha(var8 - 6, -6 + var9, 12 + var10, 12 + var11, 8, 16776960, 64);
           SoftwareRasterizer.fillRoundedRectangleAlpha(-5 + var8, var9 - 5, var10 + 10, 10 + var11, 8, 16776960, 64);
-          if (wf.field_c.field_x % 11 != 0) {
+          if (ActiveDefenceRunState.field_c.field_x % 11 != 0) {
             SoftwareRasterizer.fillRectangleVerticalGradient(var8, var9, var10, var11, 8947848, 65280);
             if (var20 != 0) {
               SoftwareRasterizer.fillRectangleVerticalGradient(var8, var9, var10, var11, 8947848, 16711680);
@@ -508,10 +508,10 @@ final class nk {
         }
         if (decompiledNaturalLoopExit1) {
           SoftwareRasterizer.resetClip();
-          RegistrationAgreementPane.field_I.drawCentred(Integer.toString(wf.field_c.field_x), 111, 29, 0, 0);
-          RegistrationAgreementPane.field_I.drawCentred(Integer.toString(wf.field_c.field_x), 110, 30, 0, 0);
-          RegistrationAgreementPane.field_I.drawCentred(Integer.toString(wf.field_c.field_x), 111, 30, 16777215, -1);
-          stackIn_162_0 = -wf.field_c.field_i + wf.field_c.field_g;
+          RegistrationAgreementPane.field_I.drawCentred(Integer.toString(ActiveDefenceRunState.field_c.field_x), 111, 29, 0, 0);
+          RegistrationAgreementPane.field_I.drawCentred(Integer.toString(ActiveDefenceRunState.field_c.field_x), 110, 30, 0, 0);
+          RegistrationAgreementPane.field_I.drawCentred(Integer.toString(ActiveDefenceRunState.field_c.field_x), 111, 30, 16777215, -1);
+          stackIn_162_0 = -ActiveDefenceRunState.field_c.field_i + ActiveDefenceRunState.field_c.field_g;
           stackIn_162_1 = 50;
         }
         var4 = stackIn_162_0 / stackIn_162_1;
@@ -519,29 +519,29 @@ final class nk {
           var4 = 0;
         }
         RegistrationAgreementPane.field_I.drawRightAligned(Integer.toString(var4), 200, 24, 16777215, -1);
-        boolean decompiledSharedTail3 = !(0 < wf.field_c.field_e[0].field_f);
+        boolean decompiledSharedTail3 = !(0 < ActiveDefenceRunState.field_c.field_e[0].field_f);
         if (!decompiledSharedTail3) {
-          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
           var4 = 32;
           var5 = 526;
           if (ArchiveRequest.field_m == 1) {
             var5 = 465;
             var4 = 48;
           }
-          jd.field_c.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_f)}, rl.field_d), var5, var4, 16777215, -1);
+          jd.field_c.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_f)}, rl.field_d), var5, var4, 16777215, -1);
           decompiledSharedTail3 = (var20 != 0);
         }
         if (decompiledSharedTail3) {
-          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
         }
-        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", nd.field_f, RegistrationAgreementPane.field_L}, new String[]{am.field_g, am.field_g + " I", am.field_g + " II", am.field_g + " III", p.field_e, kd.field_b}, new String[]{oj.field_o, oj.field_o + " I", oj.field_o + " II", oj.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{kg.field_l, kg.field_l + " I", kg.field_l + " II", kg.field_l + " III", de.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
+        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", nd.field_f, RegistrationAgreementPane.field_L}, new String[]{am.field_g, am.field_g + " I", am.field_g + " II", am.field_g + " III", p.field_e, DefenceTileMap.field_b}, new String[]{oj.field_o, oj.field_o + " I", oj.field_o + " II", oj.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{kg.field_l, kg.field_l + " I", kg.field_l + " II", kg.field_l + " III", de.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
         var5 = this.field_f;
         var6 = 0;
-        var7 = uh.field_b * wf.field_c.field_f.field_c + SectorCacheStore.field_a;
+        var7 = uh.field_b * ActiveDefenceRunState.field_c.field_f.field_c + SectorCacheStore.field_a;
         if (var7 >= 0 &&
-          var7 < wf.field_c.field_f.field_i &&
-          wf.field_c.field_f.field_o[var7] == 7) {
-          var8_ref_kb = wf.field_c.a(var7, 126);
+          var7 < ActiveDefenceRunState.field_c.field_f.field_i &&
+          ActiveDefenceRunState.field_c.field_f.field_o[var7] == 7) {
+          var8_ref_kb = ActiveDefenceRunState.field_c.findTurretAtTile(var7, 126);
           if (var8_ref_kb != null) {
             var6 = var8_ref_kb.field_F + 1;
             var5 = var8_ref_kb.field_C;
@@ -605,9 +605,9 @@ final class nk {
               if (var8 == 5) {
                 var29 = hf.field_g[7 * var8 + 6];
                 var13_ref_hj = var29;
-                var13_ref_hj.drawRotatedAboutNearest(var29.field_s << 3, var29.field_t << 3, 16 + var11 << 4, 10 + var12 << 4, wf.field_c.field_i * 1000, 2048);
+                var13_ref_hj.drawRotatedAboutNearest(var29.field_s << 3, var29.field_t << 3, 16 + var11 << 4, 10 + var12 << 4, ActiveDefenceRunState.field_c.field_i * 1000, 2048);
               } else {
-                hf.field_g[7 * var8 + 6].drawRotatedAboutNearest(512, 128, var11 + 16 << 4, var12 + 6 << 4, (int)(Math.sin(0.1 * (double)wf.field_c.field_i + (double)var8) * 10000.0), 2048);
+                hf.field_g[7 * var8 + 6].drawRotatedAboutNearest(512, 128, var11 + 16 << 4, var12 + 6 << 4, (int)(Math.sin(0.1 * (double)ActiveDefenceRunState.field_c.field_i + (double)var8) * 10000.0), 2048);
               }
               if (var8 == 5) {
                 var12 -= 2;
@@ -632,11 +632,11 @@ final class nk {
               var12 += 10;
               hf.field_g[var8 * 7 + 0].drawHalfSize(var11, var12);
               if (var8 != 5) {
-                hf.field_g[var8 * 7 + 2].drawRotatedAboutNearest(512, 256, 16 + var11 << 4, 6 + var12 << 4, (int)(Math.sin(0.1 * (double)wf.field_c.field_i + (double)var8) * 10000.0), 2048);
+                hf.field_g[var8 * 7 + 2].drawRotatedAboutNearest(512, 256, 16 + var11 << 4, 6 + var12 << 4, (int)(Math.sin(0.1 * (double)ActiveDefenceRunState.field_c.field_i + (double)var8) * 10000.0), 2048);
               } else {
                 var30 = hf.field_g[2 + 7 * var8];
                 var13_ref_hj = var30;
-                var13_ref_hj.drawRotatedAboutNearest(var30.field_s << 3, var30.field_t << 3, var11 + 16 << 4, var12 + 10 << 4, wf.field_c.field_i * 1000, 2048);
+                var13_ref_hj.drawRotatedAboutNearest(var30.field_s << 3, var30.field_t << 3, var11 + 16 << 4, var12 + 10 << 4, ActiveDefenceRunState.field_c.field_i * 1000, 2048);
               }
               if (var8 == 2) {
                 var12 -= 4;
@@ -932,7 +932,7 @@ final class nk {
         }
         if (var6 <= ViewportSizingController.field_j[var5]) {
           var14_int = 16777215;
-          if (wf.field_c.field_e[0].b(true) < ui.field_a[var5][var6]) {
+          if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) < ui.field_a[var5][var6]) {
             var14_int = 16711680;
           }
           jd.field_c.drawRightAligned(Integer.toString(ui.field_a[var5][var6]), 625, 460, var14_int, 0);
@@ -941,11 +941,11 @@ final class nk {
         if (var6 >= 5) {
         }
         boolean decompiledFrameRemainder1 = true;
-        if (wf.field_c.field_x > 0) {
+        if (ActiveDefenceRunState.field_c.field_x > 0) {
           var14_int = -1;
-          if (1 <= wf.field_c.field_x &&
-            wf.field_c.field_x < 100) {
-            var14_int = DefaultTextWidgetRenderer.field_f[this.field_b][wf.field_c.field_x - 1];
+          if (1 <= ActiveDefenceRunState.field_c.field_x &&
+            ActiveDefenceRunState.field_c.field_x < 100) {
+            var14_int = DefaultTextWidgetRenderer.field_f[this.field_b][ActiveDefenceRunState.field_c.field_x - 1];
           }
           SoftwareRasterizer.setClip(8, 363, 172, 473);
           if (0 <= this.field_a &&
@@ -1009,16 +1009,16 @@ final class nk {
           RegistrationAgreementPane.field_I.drawParagraph(var15_ref_String, 14, 362, 158, 105, 0, 0, 1, 2, 18);
           RegistrationAgreementPane.field_I.drawParagraph(var15_ref_String, 13, 363, 158, 105, 0, 0, 1, 2, 18);
           RegistrationAgreementPane.field_I.drawParagraph(var15_ref_String, 14, 363, 158, 105, 16777215, -1, 1, 2, 18);
-          var16 = (wf.field_c.field_g - wf.field_c.field_i) / 50;
+          var16 = (ActiveDefenceRunState.field_c.field_g - ActiveDefenceRunState.field_c.field_i) / 50;
           if (var16 < 0) {
             var16 = 0;
           }
           var15_ref_String = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 ^ -415993725, new String[]{Integer.toString(var16)}, AgeValidator.field_p);
-          if (TextFieldValidator.field_m == -150 && (wf.field_c.field_x % 11 != 0 &&
-            0 < wf.field_c.field_x ||
-            wf.field_c.field_x == 0 ||
-            wf.field_c.field_r.isEmpty(param0 ^ -3086) &&
-            !(wf.field_c.field_e[0].field_f <= 0))) {
+          if (TextFieldValidator.field_m == -150 && (ActiveDefenceRunState.field_c.field_x % 11 != 0 &&
+            0 < ActiveDefenceRunState.field_c.field_x ||
+            ActiveDefenceRunState.field_c.field_x == 0 ||
+            ActiveDefenceRunState.field_c.field_r.isEmpty(param0 ^ -3086) &&
+            !(ActiveDefenceRunState.field_c.field_e[0].field_f <= 0))) {
             var15_ref_String = p.field_b;
             RegistrationAgreementPane.field_I.drawParagraph(var15_ref_String, 14, Math.abs(TextFieldValidator.field_m) / 4 + 327, 158, 105, 0, 0, 1, 0, 16);
             RegistrationAgreementPane.field_I.drawParagraph(var15_ref_String, 13, 328 + Math.abs(TextFieldValidator.field_m) / 4, 158, 105, 0, 0, 1, 0, 16);
@@ -1034,40 +1034,40 @@ final class nk {
           RegistrationAgreementPane.field_I.drawParagraph(var32, 14, 332, 158, 105, 0, 0, 1, 2, 18);
           RegistrationAgreementPane.field_I.drawParagraph(var32, 13, 333, 158, 105, 0, 0, 1, 2, 18);
           RegistrationAgreementPane.field_I.drawParagraph(var32, 14, 333, 158, 105, 16777215, -1, 1, 2, 18);
-          var15 = (wf.field_c.field_g - wf.field_c.field_i) / 50;
+          var15 = (ActiveDefenceRunState.field_c.field_g - ActiveDefenceRunState.field_c.field_i) / 50;
           if (0 > var15) {
             var15 = 0;
           }
           var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 - 415993729, new String[]{Integer.toString(var15)}, AgeValidator.field_p);
         }
-        var37 = (oj) (wf.field_c.field_b.beginForward((byte) 126));
+        var37 = (oj) (ActiveDefenceRunState.field_c.field_b.beginForward((byte) 126));
         while (var37 != null) {
           var37.a((byte) 54, this.field_t, this.field_h);
-          var37 = (oj) (wf.field_c.field_b.nextForward(param0 ^ 855));
+          var37 = (oj) (ActiveDefenceRunState.field_c.field_b.nextForward(param0 ^ 855));
           if (var20 == 0) {
             continue;
           }
           break;
         }
         var14 = "";
-        if (wf.field_c.field_e[0].b(true) < 1000) {
-          var14 = Integer.toString(wf.field_c.field_e[0].b(true));
+        if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) < 1000) {
+          var14 = Integer.toString(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true));
           if (var20 != 0) {
-            if (wf.field_c.field_e[0].b(true) >= 9999) {
+            if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) >= 9999) {
               var14 = ci.field_m;
-              var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
+              var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) / 1000), Integer.toString(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
             } else {
-              var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
+              var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) / 1000), Integer.toString(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
             }
           }
         } else {
-          boolean decompiledSharedTail2 = !(wf.field_c.field_e[0].b(true) >= 9999);
+          boolean decompiledSharedTail2 = !(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) >= 9999);
           if (!decompiledSharedTail2) {
             var14 = ci.field_m;
             decompiledSharedTail2 = (var20 != 0);
           }
           if (decompiledSharedTail2) {
-            var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
+            var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) / 1000), Integer.toString(ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
           }
         }
         RegistrationAgreementPane.field_I.drawCentred(var14, 362, 30, 0, 0);
@@ -1118,9 +1118,9 @@ final class nk {
         }
         if (this.field_o > 0) {
           boolean decompiledFrameRemainder0 = true;
-          boolean decompiledSharedTail0 = !(wf.field_c.field_f.field_k > 0);
+          boolean decompiledSharedTail0 = !(ActiveDefenceRunState.field_c.field_f.field_k > 0);
           if (!decompiledSharedTail0) {
-            if (wf.field_c.field_x >= 90) {
+            if (ActiveDefenceRunState.field_c.field_x >= 90) {
               if (this.field_o >= 50) {
                 stackIn_434_0 = 255;
               } else {
@@ -1198,7 +1198,7 @@ final class nk {
         return;
     }
 
-    private final boolean a(int param0, int param1, int param2) {
+    private final boolean canPlaceTurretAtTile(int param0, int param1, int param2) {
         int stackIn_2_0 = 0;
         int stackIn_2_1 = 0;
         int stackIn_17_0 = 0;
@@ -1222,13 +1222,13 @@ final class nk {
             if (decompiledFrameRemainder0) {
               var6 = stackIn_17_0;
               while (param0 > var6) {
-                var4 = wf.field_c.field_f.field_c * var6 + var5 + param2;
+                var4 = ActiveDefenceRunState.field_c.field_f.field_c * var6 + var5 + param2;
                 stackIn_2_0 = -1;
                 stackIn_2_1 = ~var4;
                 if (stackIn_2_0 >= stackIn_2_1 &&
-                  var4 < wf.field_c.field_f.field_i) {
-                  if (wf.field_c.field_f.field_o[var4] != 1 &&
-                    wf.field_c.field_f.field_o[var4] != 9) {
+                  var4 < ActiveDefenceRunState.field_c.field_f.field_i) {
+                  if (ActiveDefenceRunState.field_c.field_f.field_o[var4] != 1 &&
+                    ActiveDefenceRunState.field_c.field_f.field_o[var4] != 9) {
                     return false;
                   }
                   var6++;
@@ -1257,15 +1257,15 @@ final class nk {
               }
               var6Lifetime1 = stackIn_34_0;
               while ((1 + param0) > var6Lifetime1) {
-                var4Lifetime1 = wf.field_c.field_f.field_c * var6Lifetime1 + param2 + var5;
+                var4Lifetime1 = ActiveDefenceRunState.field_c.field_f.field_c * var6Lifetime1 + param2 + var5;
                 stackIn_20_0 = var4Lifetime1;
                 if (stackIn_20_0 < 0) {
                   return false;
                 }
-                if (wf.field_c.field_f.field_i <= var4Lifetime1) {
+                if (ActiveDefenceRunState.field_c.field_f.field_i <= var4Lifetime1) {
                   return false;
                 }
-                if (wf.field_c.field_f.field_o[var4Lifetime1] == 7) {
+                if (ActiveDefenceRunState.field_c.field_f.field_o[var4Lifetime1] == 7) {
                   return false;
                 }
                 var6Lifetime1++;
@@ -1356,7 +1356,7 @@ final class nk {
           regionExit1: {
             if (stackIn_2_0 < ~var12) {
               stackIn_49_0 = -1;
-              stackIn_49_1 = ~(var12 % wf.field_c.field_f.field_c);
+              stackIn_49_1 = ~(var12 % ActiveDefenceRunState.field_c.field_f.field_c);
               decompiledFrameRemainder1 = (var16 == 0);
               if (decompiledFrameRemainder1) {
                 if (stackIn_49_0 == stackIn_49_1) {
@@ -1370,15 +1370,15 @@ final class nk {
                       stackIn_24_0 = -1;
                       var15 = stackIn_24_0;
                       while (1 + param1 > var15) {
-                        var13 = var14 + (var12 + wf.field_c.field_f.field_c * var15);
+                        var13 = var14 + (var12 + ActiveDefenceRunState.field_c.field_f.field_c * var15);
                         stackIn_9_0 = 0;
                         stackIn_9_1 = var13;
                         if (stackIn_9_0 > stackIn_9_1 ||
-                          !(var13 < wf.field_c.field_f.field_i)) {
+                          !(var13 < ActiveDefenceRunState.field_c.field_f.field_i)) {
                           var5 = 0;
                           break regionExit1;
                         }
-                        if (wf.field_c.field_f.field_o[var13] == 7) {
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13] == 7) {
                           var5 = 0;
                           break regionExit1;
                         }
@@ -1398,15 +1398,15 @@ final class nk {
                       stackIn_2_0 = 0;
                       var15Lifetime2 = stackIn_2_0;
                       while (var15Lifetime2 < param1) {
-                        var13Lifetime2 = var14Lifetime2 + var12 + wf.field_c.field_f.field_c * var15Lifetime2;
+                        var13Lifetime2 = var14Lifetime2 + var12 + ActiveDefenceRunState.field_c.field_f.field_c * var15Lifetime2;
                         stackIn_26_0 = 0;
                         stackIn_26_1 = var13Lifetime2;
                         if (stackIn_26_0 > stackIn_26_1 ||
-                          !(wf.field_c.field_f.field_i > var13Lifetime2)) {
+                          !(ActiveDefenceRunState.field_c.field_f.field_i > var13Lifetime2)) {
                           var5 = 0;
                           break regionExit1;
                         }
-                        if (wf.field_c.field_f.field_o[var13Lifetime2] != 0) {
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime2] != 0) {
                           var10 = 0;
                         } else {
                           if (var9 != 0 &&
@@ -1417,10 +1417,10 @@ final class nk {
                           var9 = 1;
                           var10 = 1;
                         }
-                        if (wf.field_c.field_f.field_o[var13Lifetime2] == 1) {
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime2] == 1) {
                           break regionExit1;
                         }
-                        if (wf.field_c.field_f.field_o[var13Lifetime2] == 9) {
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime2] == 9) {
                           break regionExit1;
                         }
                         var15Lifetime2++;
@@ -1457,7 +1457,7 @@ final class nk {
             regionExit4: {
               if (stackIn_57_0 > -16 + param0) {
                 stackIn_103_0 = -1;
-                stackIn_103_1 = ~(var12 % wf.field_c.field_f.field_c);
+                stackIn_103_1 = ~(var12 % ActiveDefenceRunState.field_c.field_f.field_c);
                 decompiledFrameRemainder0 = (var16 == 0);
                 if (decompiledFrameRemainder0) {
                   if (stackIn_103_0 == stackIn_103_1) {
@@ -1471,15 +1471,15 @@ final class nk {
                         stackIn_78_0 = -1;
                         var15Lifetime1 = stackIn_78_0;
                         while ((1 + param1) > var15Lifetime1) {
-                          var13Lifetime1 = var12 + var14Lifetime1 + var15Lifetime1 * wf.field_c.field_f.field_c;
+                          var13Lifetime1 = var12 + var14Lifetime1 + var15Lifetime1 * ActiveDefenceRunState.field_c.field_f.field_c;
                           stackIn_63_0 = -1;
                           stackIn_63_1 = ~var13Lifetime1;
                           if (stackIn_63_0 < stackIn_63_1 ||
-                            !(var13Lifetime1 < wf.field_c.field_f.field_i)) {
+                            !(var13Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i)) {
                             var6 = 0;
                             break regionExit4;
                           }
-                          if (wf.field_c.field_f.field_o[var13Lifetime1] == 7) {
+                          if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1] == 7) {
                             var6 = 0;
                             break regionExit4;
                           }
@@ -1499,15 +1499,15 @@ final class nk {
                         stackIn_57_0 = 0;
                         var15Lifetime1 = stackIn_57_0;
                         while (var15Lifetime1 < param1) {
-                          var13Lifetime1 = wf.field_c.field_f.field_c * var15Lifetime1 + (var14Lifetime1 + var12);
+                          var13Lifetime1 = ActiveDefenceRunState.field_c.field_f.field_c * var15Lifetime1 + (var14Lifetime1 + var12);
                           stackIn_80_0 = ~var13Lifetime1;
                           stackIn_80_1 = -1;
                           if (stackIn_80_0 > stackIn_80_1 ||
-                            !(var13Lifetime1 < wf.field_c.field_f.field_i)) {
+                            !(var13Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i)) {
                             var6 = 0;
                             break regionExit4;
                           }
-                          if (wf.field_c.field_f.field_o[var13Lifetime1] != 0) {
+                          if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1] != 0) {
                             var10 = 0;
                           } else {
                             if (var9 != 0 &&
@@ -1518,10 +1518,10 @@ final class nk {
                             var10 = 1;
                             var9 = 1;
                           }
-                          if (wf.field_c.field_f.field_o[var13Lifetime1] == 1) {
+                          if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1] == 1) {
                             break regionExit4;
                           }
-                          if (wf.field_c.field_f.field_o[var13Lifetime1] == 9) {
+                          if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1] == 9) {
                             break regionExit4;
                           }
                           var15Lifetime1++;
@@ -1554,10 +1554,10 @@ final class nk {
             if (param2 >= -13) {
               this.field_l = -57;
             }
-            var12 = param0 + wf.field_c.field_f.field_c;
+            var12 = param0 + ActiveDefenceRunState.field_c.field_f.field_c;
             scanLoop7: while (true) {
               regionExit8: {
-                if (var12 < (param0 + 16 * wf.field_c.field_f.field_c)) {
+                if (var12 < (param0 + 16 * ActiveDefenceRunState.field_c.field_f.field_c)) {
                   stackIn_159_0 = -1;
                   if (var16 != 0) {
                     break scanLoop7;
@@ -1569,14 +1569,14 @@ final class nk {
                       stackIn_131_0 = -1;
                       var15Lifetime1Lifetime1 = stackIn_131_0;
                       while (var15Lifetime1Lifetime1 < 1 + param1) {
-                        var13Lifetime1Lifetime1 = wf.field_c.field_f.field_c * var15Lifetime1Lifetime1 + (var14Lifetime1Lifetime1 + var12);
+                        var13Lifetime1Lifetime1 = ActiveDefenceRunState.field_c.field_f.field_c * var15Lifetime1Lifetime1 + (var14Lifetime1Lifetime1 + var12);
                         stackIn_116_0 = var13Lifetime1Lifetime1;
                         if (stackIn_116_0 < 0 ||
-                          !(var13Lifetime1Lifetime1 < wf.field_c.field_f.field_i)) {
+                          !(var13Lifetime1Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i)) {
                           var7 = 0;
                           break regionExit8;
                         }
-                        if (7 == wf.field_c.field_f.field_o[var13Lifetime1Lifetime1]) {
+                        if (7 == ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime1]) {
                           var7 = 0;
                           break regionExit8;
                         }
@@ -1596,15 +1596,15 @@ final class nk {
                       stackIn_157_0 = 0;
                       var15Lifetime1Lifetime1 = stackIn_157_0;
                       while (var15Lifetime1Lifetime1 < param1) {
-                        var13Lifetime1Lifetime1 = wf.field_c.field_f.field_c * var15Lifetime1Lifetime1 + var12 + var14Lifetime1Lifetime1;
+                        var13Lifetime1Lifetime1 = ActiveDefenceRunState.field_c.field_f.field_c * var15Lifetime1Lifetime1 + var12 + var14Lifetime1Lifetime1;
                         stackIn_133_0 = ~var13Lifetime1Lifetime1;
                         stackIn_133_1 = -1;
                         if (stackIn_133_0 > stackIn_133_1 ||
-                          !(var13Lifetime1Lifetime1 < wf.field_c.field_f.field_i)) {
+                          !(var13Lifetime1Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i)) {
                           var7 = 0;
                           break regionExit8;
                         }
-                        if (wf.field_c.field_f.field_o[var13Lifetime1Lifetime1] == 0) {
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime1] == 0) {
                           if (var9 != 0 &&
                             var10 == 0) {
                             var7 = 0;
@@ -1615,10 +1615,10 @@ final class nk {
                         } else {
                           var10 = 0;
                         }
-                        if (wf.field_c.field_f.field_o[var13Lifetime1Lifetime1] == 1) {
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime1] == 1) {
                           break regionExit8;
                         }
-                        if (9 == wf.field_c.field_f.field_o[var13Lifetime1Lifetime1] &&
+                        if (9 == ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime1] &&
                           var16 == 0) {
                           break regionExit8;
                         }
@@ -1630,7 +1630,7 @@ final class nk {
                     break;
                   }
                   var7++;
-                  stackIn_157_0Lifetime1 = var12 + wf.field_c.field_f.field_c;
+                  stackIn_157_0Lifetime1 = var12 + ActiveDefenceRunState.field_c.field_f.field_c;
                   var12 = stackIn_157_0Lifetime1;
                   continue scanLoop7;
                 }
@@ -1647,10 +1647,10 @@ final class nk {
             }
             var9 = 0;
             var10 = 0;
-            var12 = param0 - wf.field_c.field_f.field_c;
+            var12 = param0 - ActiveDefenceRunState.field_c.field_f.field_c;
             scanLoop11: while (true) {
               regionExit12: {
-                if ((param0 - 16 * wf.field_c.field_f.field_c) < var12) {
+                if ((param0 - 16 * ActiveDefenceRunState.field_c.field_f.field_c) < var12) {
                   stackIn_215_0 = -1;
                   if (var16 != 0) {
                     break scanLoop11;
@@ -1663,15 +1663,15 @@ final class nk {
                       stackIn_187_0 = -1;
                       var15Lifetime1Lifetime2 = stackIn_187_0;
                       while (var15Lifetime1Lifetime2 < (1 + param1)) {
-                        var13Lifetime1Lifetime2 = var14Lifetime1Lifetime2 + (var12 + var15Lifetime1Lifetime2 * wf.field_c.field_f.field_c);
+                        var13Lifetime1Lifetime2 = var14Lifetime1Lifetime2 + (var12 + var15Lifetime1Lifetime2 * ActiveDefenceRunState.field_c.field_f.field_c);
                         stackIn_171_0 = -1;
                         stackIn_171_1 = ~var13Lifetime1Lifetime2;
                         if (stackIn_171_0 < stackIn_171_1 ||
-                          !(var13Lifetime1Lifetime2 < wf.field_c.field_f.field_i)) {
+                          !(var13Lifetime1Lifetime2 < ActiveDefenceRunState.field_c.field_f.field_i)) {
                           var8 = 0;
                           break regionExit12;
                         }
-                        if (wf.field_c.field_f.field_o[var13Lifetime1Lifetime2] == 7) {
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime2] == 7) {
                           var8 = 0;
                           break regionExit12;
                         }
@@ -1690,14 +1690,14 @@ final class nk {
                       stackIn_213_0 = 0;
                       var15Lifetime1Lifetime2 = stackIn_213_0;
                       while (var15Lifetime1Lifetime2 < param1) {
-                        var13Lifetime1Lifetime2 = wf.field_c.field_f.field_c * var15Lifetime1Lifetime2 + (var12 + var14Lifetime1Lifetime2);
+                        var13Lifetime1Lifetime2 = ActiveDefenceRunState.field_c.field_f.field_c * var15Lifetime1Lifetime2 + (var12 + var14Lifetime1Lifetime2);
                         stackIn_189_0 = var13Lifetime1Lifetime2;
                         if (stackIn_189_0 < 0 ||
-                          !(wf.field_c.field_f.field_i > var13Lifetime1Lifetime2)) {
+                          !(ActiveDefenceRunState.field_c.field_f.field_i > var13Lifetime1Lifetime2)) {
                           var8 = 0;
                           break regionExit12;
                         }
-                        if (0 != wf.field_c.field_f.field_o[var13Lifetime1Lifetime2]) {
+                        if (0 != ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime2]) {
                           var10 = 0;
                         } else {
                           if (var9 != 0 &&
@@ -1708,10 +1708,10 @@ final class nk {
                           var9 = 1;
                           var10 = 1;
                         }
-                        if (1 == wf.field_c.field_f.field_o[var13Lifetime1Lifetime2]) {
+                        if (1 == ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime2]) {
                           break regionExit12;
                         }
-                        if (wf.field_c.field_f.field_o[var13Lifetime1Lifetime2] == 9 &&
+                        if (ActiveDefenceRunState.field_c.field_f.field_o[var13Lifetime1Lifetime2] == 9 &&
                           var16 == 0) {
                           break regionExit12;
                         }
@@ -1723,7 +1723,7 @@ final class nk {
                     break;
                   }
                   var8++;
-                  stackIn_213_0Lifetime1 = var12 - wf.field_c.field_f.field_c;
+                  stackIn_213_0Lifetime1 = var12 - ActiveDefenceRunState.field_c.field_f.field_c;
                   var12 = stackIn_213_0Lifetime1;
                   continue scanLoop11;
                 }
@@ -1744,7 +1744,7 @@ final class nk {
         }
     }
 
-    final void b(int param0, boolean param1) {
+    final void tickDefenceGameView(int param0, boolean param1) {
         int stackIn_37_0 = 0;
         int stackIn_37_1 = 0;
         boolean stackIn_48_0 = false;
@@ -1758,8 +1758,8 @@ final class nk {
         int stackIn_436_0 = 0;
         int stackIn_450_0 = 0;
         int stackIn_461_0 = 0;
-        kb stackIn_498_0 = null;
-        f stackIn_531_0 = null;
+        Turret stackIn_498_0 = null;
+        DefenceRun stackIn_531_0 = null;
         int stackIn_532_0 = 0;
         int stackIn_532_1 = 0;
         int stackIn_546_0 = 0;
@@ -1767,20 +1767,20 @@ final class nk {
         int stackIn_553_0 = 0;
         boolean stackOut_275_0;
         int var3 = 0;
-        pd var3_ref_pd = null;
+        EnemyOrb var3_ref_pd = null;
         int var4 = 0;
-        pd var4_ref_pd = null;
+        EnemyOrb var4_ref_pd = null;
         int var5 = 0;
-        pd var6_ref_pd = null;
+        EnemyOrb var6_ref_pd = null;
         int var6 = 0;
         int var7_int = 0;
-        lb var7 = null;
+        DefencePlayerState var7 = null;
         int var8 = 0;
-        kb var9_ref_kb = null;
+        Turret var9_ref_kb = null;
         int var9 = 0;
         int var10_int = 0;
         int[] var10 = null;
-        kb var11_ref_kb = null;
+        Turret var11_ref_kb = null;
         int var11 = 0;
         int var12 = 0;
         IntrusiveDeque var12_ref_im = null;
@@ -1789,29 +1789,29 @@ final class nk {
         int var14_int = 0;
         Object var14 = null;
         int var15_int = 0;
-        kb var15 = null;
+        Turret var15 = null;
         Object var15_ref = null;
         int var16 = 0;
-        kb var16_ref_kb = null;
+        Turret var16_ref_kb = null;
         int var17_int = 0;
-        kb var17 = null;
+        Turret var17 = null;
         int var18 = 0;
         int var19 = 0;
-        lb[] var21 = null;
-        pd var22 = null;
-        kb var23 = null;
+        DefencePlayerState[] var21 = null;
+        EnemyOrb var22 = null;
+        Turret var23 = null;
         Object var24 = null;
-        kb var24_ref = null;
+        Turret var24_ref = null;
         Object var25 = null;
-        kb var25_ref = null;
-        kb var26 = null;
+        Turret var25_ref = null;
+        Turret var26 = null;
         Object var27 = null;
-        kb var27_ref = null;
+        Turret var27_ref = null;
         IntrusiveDeque var28 = null;
         Object var29 = null;
-        kb var29_ref = null;
+        Turret var29_ref = null;
         Object var14Lifetime1;
-        kb var15Lifetime1;
+        Turret var15Lifetime1;
         Object var14Lifetime2;
         int stackIn_532_0Lifetime1;
         int stackIn_532_1Lifetime1;
@@ -1861,26 +1861,26 @@ final class nk {
         boolean decompiledFrameCompleted6 = true;
         if (0 >= this.field_n) {
           this.field_n = 10;
-          if (!(wf.field_c.field_x >= 99) && (0 != wf.field_c.field_x % 11 ||
-            wf.field_c.field_r.isEmpty(-3088))) {
-            var3 = wf.field_c.field_f.field_s[wf.field_c.field_x % wf.field_c.field_f.field_s.length];
-            var4 = var3 % wf.field_c.field_f.field_c;
-            var5 = var3 / wf.field_c.field_f.field_c;
-            var22 = new pd(var4, var5, wf.field_c, 12, 1);
+          if (!(ActiveDefenceRunState.field_c.field_x >= 99) && (0 != ActiveDefenceRunState.field_c.field_x % 11 ||
+            ActiveDefenceRunState.field_c.field_r.isEmpty(-3088))) {
+            var3 = ActiveDefenceRunState.field_c.field_f.field_s[ActiveDefenceRunState.field_c.field_x % ActiveDefenceRunState.field_c.field_f.field_s.length];
+            var4 = var3 % ActiveDefenceRunState.field_c.field_f.field_c;
+            var5 = var3 / ActiveDefenceRunState.field_c.field_f.field_c;
+            var22 = new EnemyOrb(var4, var5, ActiveDefenceRunState.field_c, 12, 1);
             var22 = var22;
             var22.field_o = 1;
             this.field_v.addLast(-118, var22);
-            if (DefaultTextWidgetRenderer.field_f[this.field_b][wf.field_c.field_x] == 1) {
+            if (DefaultTextWidgetRenderer.field_f[this.field_b][ActiveDefenceRunState.field_c.field_x] == 1) {
               var7_int = 1;
-              if (wf.field_c.field_x % 11 == 10) {
+              if (ActiveDefenceRunState.field_c.field_x % 11 == 10) {
                 var7_int = 3;
               }
               var8 = 1;
               while (var8 <= var7_int) {
-                var3Lifetime3 = wf.field_c.field_f.field_s[(var8 + wf.field_c.field_x) % wf.field_c.field_f.field_s.length];
-                var5Lifetime2 = var3Lifetime3 / wf.field_c.field_f.field_c;
-                var4Lifetime4 = var3Lifetime3 % wf.field_c.field_f.field_c;
-                var6_ref_pd = new pd(var4Lifetime4, var5Lifetime2, wf.field_c, 12, 1);
+                var3Lifetime3 = ActiveDefenceRunState.field_c.field_f.field_s[(var8 + ActiveDefenceRunState.field_c.field_x) % ActiveDefenceRunState.field_c.field_f.field_s.length];
+                var5Lifetime2 = var3Lifetime3 / ActiveDefenceRunState.field_c.field_f.field_c;
+                var4Lifetime4 = var3Lifetime3 % ActiveDefenceRunState.field_c.field_f.field_c;
+                var6_ref_pd = new EnemyOrb(var4Lifetime4, var5Lifetime2, ActiveDefenceRunState.field_c, 12, 1);
                 var6_ref_pd.field_o = 1;
                 this.field_v.addLast(-81, var6_ref_pd);
                 var8++;
@@ -1898,21 +1898,21 @@ final class nk {
         } else {
           this.field_n = this.field_n - 1;
         }
-        var3_ref_pd = (pd) (this.field_v.beginForward((byte) -39));
+        var3_ref_pd = (EnemyOrb) (this.field_v.beginForward((byte) -39));
         scanLoop1: while (true) {
           if (var3_ref_pd != null) {
-            var3_ref_pd.c(1);
+            var3_ref_pd.tickEnemyOrb(1);
             stackIn_37_0 = 6;
-            stackIn_37_1 = wf.field_c.field_f.field_o[var3_ref_pd.field_t];
+            stackIn_37_1 = ActiveDefenceRunState.field_c.field_f.field_o[var3_ref_pd.field_t];
             if (var19 == 0) {
               if (stackIn_37_0 == stackIn_37_1) {
                 var3_ref_pd.field_o = 0;
               }
-              var3_ref_pd = (pd) (this.field_v.nextForward(param0 - 27950));
+              var3_ref_pd = (EnemyOrb) (this.field_v.nextForward(param0 - 27950));
               continue;
             }
           } else {
-            var3_ref_pd = (pd) (this.field_v.beginBackward((byte) -122));
+            var3_ref_pd = (EnemyOrb) (this.field_v.beginBackward((byte) -122));
             while (var3_ref_pd != null) {
               stackIn_37_0 = ~var3_ref_pd.field_o;
               stackIn_37_1 = -1;
@@ -1922,7 +1922,7 @@ final class nk {
               if (stackIn_37_0 >= stackIn_37_1) {
                 var3_ref_pd.unlink(57);
               }
-              var3_ref_pd = (pd) (this.field_v.nextBackward(10708));
+              var3_ref_pd = (EnemyOrb) (this.field_v.nextBackward(10708));
             }
             stackIn_37_0 = ~this.field_b;
             stackIn_37_1 = -1;
@@ -1943,21 +1943,21 @@ final class nk {
         boolean decompiledFrameRemainder3 = true;
         if (this.field_u > 0) {
           this.field_u = this.field_u - 1;
-          wf.field_c.field_i = 0;
+          ActiveDefenceRunState.field_c.field_i = 0;
           if (this.field_b <= 3) {
             if (this.field_u <= 100) {
               this.field_t = -3 + (63 * this.field_t + 320) / 64;
               decompiledFrameRemainder3 = (var19 != 0);
             }
             if (decompiledFrameRemainder3) {
-              this.field_t = (-320 + 63 * this.field_t + DualLinkDequeIterator.field_e * (wf.field_c.field_f.field_c - 1)) / 64 + 3;
+              this.field_t = (-320 + 63 * this.field_t + DualLinkDequeIterator.field_e * (ActiveDefenceRunState.field_c.field_f.field_c - 1)) / 64 + 3;
               decompiledFrameRemainder3 = (var19 != 0);
             }
           }
           if (decompiledFrameRemainder3) {
             if (this.field_u <= 300) {
               if (this.field_u > 200) {
-                this.field_h = (-120 + this.field_h * 63 + DualLinkDequeIterator.field_e * (-1 + wf.field_c.field_f.field_t)) / 64 + 3;
+                this.field_h = (-120 + this.field_h * 63 + DualLinkDequeIterator.field_e * (-1 + ActiveDefenceRunState.field_c.field_f.field_t)) / 64 + 3;
                 decompiledFrameRemainder3 = (var19 != 0);
               }
               if (decompiledFrameRemainder3) {
@@ -1965,52 +1965,52 @@ final class nk {
                   this.field_t = (320 + 63 * this.field_t) / 64 - 3;
                   if (var19 != 0) {
                     this.field_h = -3 + (120 + this.field_h * 63) / 64;
-                    this.field_t = (-320 + DualLinkDequeIterator.field_e * (-1 + wf.field_c.field_f.field_c) + this.field_t * 63) / 64 + 3;
+                    this.field_t = (-320 + DualLinkDequeIterator.field_e * (-1 + ActiveDefenceRunState.field_c.field_f.field_c) + this.field_t * 63) / 64 + 3;
                   }
                 } else {
                   this.field_h = -3 + (120 + this.field_h * 63) / 64;
                   if (var19 != 0) {
-                    this.field_t = (-320 + DualLinkDequeIterator.field_e * (-1 + wf.field_c.field_f.field_c) + this.field_t * 63) / 64 + 3;
+                    this.field_t = (-320 + DualLinkDequeIterator.field_e * (-1 + ActiveDefenceRunState.field_c.field_f.field_c) + this.field_t * 63) / 64 + 3;
                   }
                 }
               }
             } else {
-              this.field_t = (-320 + DualLinkDequeIterator.field_e * (-1 + wf.field_c.field_f.field_c) + this.field_t * 63) / 64 + 3;
+              this.field_t = (-320 + DualLinkDequeIterator.field_e * (-1 + ActiveDefenceRunState.field_c.field_f.field_c) + this.field_t * 63) / 64 + 3;
             }
           }
         }
-        if (wf.field_c.field_f.field_k == 0) {
-          wf.field_c.field_k = true;
+        if (ActiveDefenceRunState.field_c.field_f.field_k == 0) {
+          ActiveDefenceRunState.field_c.field_k = true;
         }
         if (l.field_c > 0) {
           l.field_c = l.field_c - 1;
         }
-        if (wf.field_c.field_k) {
+        if (ActiveDefenceRunState.field_c.field_k) {
           if (this.field_o == 0) {
             TextFieldValidator.a(ee.field_b[14], 2, false, 1, false, 2);
-            if (wf.field_c.field_f.field_k > 0 &&
-              wf.field_c.field_x > 44) {
-              wf.field_c.field_x = wf.field_c.field_f.field_k / 25 + 99;
+            if (ActiveDefenceRunState.field_c.field_f.field_k > 0 &&
+              ActiveDefenceRunState.field_c.field_x > 44) {
+              ActiveDefenceRunState.field_c.field_x = ActiveDefenceRunState.field_c.field_f.field_k / 25 + 99;
               if (this.field_b == 0) {
-                f.a(6, 249, (byte) -25);
+                DefenceRun.unlockAchievement(6, 249, (byte) -25);
               }
               if (0 == this.field_b &&
-                wf.field_c.field_f.field_k >= 125) {
-                f.a(7, 248, (byte) -25);
+                ActiveDefenceRunState.field_c.field_f.field_k >= 125) {
+                DefenceRun.unlockAchievement(7, 248, (byte) -25);
               }
               if (3 == this.field_b) {
-                f.a(8, 247, (byte) -25);
+                DefenceRun.unlockAchievement(8, 247, (byte) -25);
               }
-              if (wf.field_c.field_s == 0 &&
+              if (ActiveDefenceRunState.field_c.field_s == 0 &&
                 this.field_b == 0) {
-                f.a(16, 239, (byte) -25);
+                DefenceRun.unlockAchievement(16, 239, (byte) -25);
               }
             }
           }
           this.field_o = this.field_o + 1;
           if (this.field_o == 400 &&
-            0 < wf.field_c.field_f.field_k &&
-            44 >= wf.field_c.field_x &&
+            0 < ActiveDefenceRunState.field_c.field_f.field_k &&
+            44 >= ActiveDefenceRunState.field_c.field_x &&
             CheckboxWidget.field_G == 0 &&
             !IterableNodeHashTable.field_a[13]) {
             this.field_o = 399;
@@ -2021,7 +2021,7 @@ final class nk {
           if (n.b((byte) 93)) {
             rh.a((byte) -91, 6, true);
             if (var19 != 0) {
-              il.field_f.c(-1);
+              il.field_f.queueRunHighscore(-1);
               SingleChildWidgetContainer.field_x = null;
               if (TextLayout.field_f != 0) {
                 rh.a((byte) 113, 5, true);
@@ -2031,7 +2031,7 @@ final class nk {
               }
             }
           } else {
-            il.field_f.c(-1);
+            il.field_f.queueRunHighscore(-1);
             SingleChildWidgetContainer.field_x = null;
             if (TextLayout.field_f != 0) {
               rh.a((byte) 113, 5, true);
@@ -2058,7 +2058,7 @@ final class nk {
         }
         if (0 == this.field_b) {
           if (0 == GuestPlayConfirmationForm.field_C &&
-            wf.field_c.field_i == 0 &&
+            ActiveDefenceRunState.field_c.field_i == 0 &&
             this.field_c == 0 &&
             !this.field_k &&
             this.field_m == -1) {
@@ -2067,9 +2067,9 @@ final class nk {
           }
           boolean decompiledFrameRemainder2 = true;
           if ((GuestPlayConfirmationForm.field_C == 0 &&
-            wf.field_c.field_o.size((byte) 52) < 10 &&
-            wf.field_c.field_e[0].b(true) > 30 &&
-            wf.field_c.field_b.isEmpty(-3088)) &&
+            ActiveDefenceRunState.field_c.field_o.size((byte) 52) < 10 &&
+            ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) > 30 &&
+            ActiveDefenceRunState.field_c.field_b.isEmpty(-3088)) &&
             (decompiledFrameRemainder2 = (this.field_m == -1))) {
             this.field_m = 1;
             this.field_c = 0;
@@ -2078,9 +2078,9 @@ final class nk {
           if ((decompiledFrameRemainder2) &&
             (GuestPlayConfirmationForm.field_C == 0)) {
             if (this.field_m != 2) {
-              if ((wf.field_c.field_o.size((byte) 52) > 3 &&
-                wf.field_c.field_e[0].b(true) <= 30 ||
-                !(wf.field_c.field_o.size((byte) 52) < 10)) && (wf.field_c.field_b.isEmpty(-3088))) {
+              if ((ActiveDefenceRunState.field_c.field_o.size((byte) 52) > 3 &&
+                ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) <= 30 ||
+                !(ActiveDefenceRunState.field_c.field_o.size((byte) 52) < 10)) && (ActiveDefenceRunState.field_c.field_b.isEmpty(-3088))) {
                 if (this.field_m == -1 ||
                   this.field_m == 1) {
                   this.field_m = 2;
@@ -2108,7 +2108,7 @@ final class nk {
           if (GuestPlayConfirmationForm.field_C == 1) {
             this.field_c = 0;
             this.field_m = 3;
-            if (wf.field_c.field_x > 1) {
+            if (ActiveDefenceRunState.field_c.field_x > 1) {
               GuestPlayConfirmationForm.field_C = 2;
               this.field_m = -1;
             }
@@ -2118,7 +2118,7 @@ final class nk {
               gi.field_e == 1) {
               this.field_m = -1;
             }
-            if (wf.field_c.field_x == 2) {
+            if (ActiveDefenceRunState.field_c.field_x == 2) {
               GuestPlayConfirmationForm.field_C = 3;
               this.field_m = 15;
               this.field_c = 0;
@@ -2129,7 +2129,7 @@ final class nk {
               gi.field_e == 1) {
               this.field_m = -1;
             }
-            if (wf.field_c.field_x == 5) {
+            if (ActiveDefenceRunState.field_c.field_x == 5) {
               this.field_m = 5;
               GuestPlayConfirmationForm.field_C = 4;
               this.field_c = 0;
@@ -2140,23 +2140,23 @@ final class nk {
               1 == gi.field_e) {
               this.field_m = -1;
             }
-            if (wf.field_c.field_x == 10 &&
-              fd.field_b < 500 + wf.field_c.field_i ||
-              !(wf.field_c.field_x < 11)) {
+            if (ActiveDefenceRunState.field_c.field_x == 10 &&
+              fd.field_b < 500 + ActiveDefenceRunState.field_c.field_i ||
+              !(ActiveDefenceRunState.field_c.field_x < 11)) {
               this.field_m = 4;
               this.field_c = 0;
               GuestPlayConfirmationForm.field_C = 5;
             }
           }
           if (this.field_m == -1 &&
-            !(wf.field_c.field_f.field_k >= 125) &&
+            !(ActiveDefenceRunState.field_c.field_f.field_k >= 125) &&
             !this.field_g) {
             this.field_g = true;
             this.field_c = 0;
             this.field_m = 6;
             if (var19 != 0 && (this.field_b > 3 &&
               GuestPlayConfirmationForm.field_C == 0 &&
-              0 == wf.field_c.field_i &&
+              0 == ActiveDefenceRunState.field_c.field_i &&
               0 == this.field_c &&
               !this.field_k &&
               this.field_m == -1)) {
@@ -2167,7 +2167,7 @@ final class nk {
         } else {
           if (this.field_b > 3 &&
             GuestPlayConfirmationForm.field_C == 0 &&
-            0 == wf.field_c.field_i &&
+            0 == ActiveDefenceRunState.field_c.field_i &&
             0 == this.field_c &&
             !this.field_k &&
             this.field_m == -1) {
@@ -2175,16 +2175,16 @@ final class nk {
             this.field_c = 0;
           }
         }
-        if (this.field_m == -1 && (wf.field_c.field_r.isEmpty(-3088) ||
-          0 != wf.field_c.field_x % 11) && wf.field_c.field_f.field_k > 0) {
+        if (this.field_m == -1 && (ActiveDefenceRunState.field_c.field_r.isEmpty(-3088) ||
+          0 != ActiveDefenceRunState.field_c.field_x % 11) && ActiveDefenceRunState.field_c.field_f.field_k > 0) {
           boolean decompiledFrameRemainder1 = true;
-          if (!(wf.field_c.field_x >= 11) ||
+          if (!(ActiveDefenceRunState.field_c.field_x >= 11) ||
             !(ViewportSizingController.field_j[2] < 2)) {
             if (this.field_b >= 4 ||
-              !(wf.field_c.field_x >= 22) ||
+              !(ActiveDefenceRunState.field_c.field_x >= 22) ||
               !(2 > ViewportSizingController.field_j[3])) {
               if (this.field_b < 4 &&
-                wf.field_c.field_x >= 33 &&
+                ActiveDefenceRunState.field_c.field_x >= 33 &&
                 2 > ViewportSizingController.field_j[4]) {
                 ViewportSizingController.field_j[4] = 2;
                 this.field_m = 9;
@@ -2192,23 +2192,23 @@ final class nk {
               }
               if (decompiledFrameRemainder1) {
                 if (4 <= this.field_b &&
-                  wf.field_c.field_x >= 22 &&
+                  ActiveDefenceRunState.field_c.field_x >= 22 &&
                   ViewportSizingController.field_j[5] < 2) {
                   ViewportSizingController.field_j[5] = 2;
                   this.field_m = 16;
                   decompiledFrameRemainder1 = (var19 != 0);
                 }
                 if (decompiledFrameRemainder1) {
-                  if (wf.field_c.field_x >= 44 &&
+                  if (ActiveDefenceRunState.field_c.field_x >= 44 &&
                     ViewportSizingController.field_j[0] < 4) {
                     this.field_m = 10;
                     ViewportSizingController.field_j[0] = 4;
                     decompiledFrameRemainder1 = (var19 != 0);
                   }
                   if (decompiledFrameRemainder1) {
-                    if (!(wf.field_c.field_x >= 55) ||
+                    if (!(ActiveDefenceRunState.field_c.field_x >= 55) ||
                       !(ViewportSizingController.field_j[1] < 4)) {
-                      if (wf.field_c.field_x >= 66 &&
+                      if (ActiveDefenceRunState.field_c.field_x >= 66 &&
                         ViewportSizingController.field_j[2] < 4) {
                         this.field_m = 12;
                         ViewportSizingController.field_j[2] = 4;
@@ -2216,10 +2216,10 @@ final class nk {
                       }
                       if (decompiledFrameRemainder1) {
                         if (this.field_b >= 4 ||
-                          !(77 <= wf.field_c.field_x) ||
+                          !(77 <= ActiveDefenceRunState.field_c.field_x) ||
                           !(ViewportSizingController.field_j[3] < 4)) {
                           if (this.field_b < 4 &&
-                            wf.field_c.field_x >= 88 &&
+                            ActiveDefenceRunState.field_c.field_x >= 88 &&
                             ViewportSizingController.field_j[4] < 4) {
                             ViewportSizingController.field_j[4] = 4;
                             this.field_m = 14;
@@ -2227,7 +2227,7 @@ final class nk {
                           }
                           if ((decompiledFrameRemainder1) &&
                             (decompiledFrameRemainder1 = !(4 > this.field_b)) &&
-                            (decompiledFrameRemainder1 = !(wf.field_c.field_x < 77)) &&
+                            (decompiledFrameRemainder1 = !(ActiveDefenceRunState.field_c.field_x < 77)) &&
                             (decompiledFrameRemainder1 = !(ViewportSizingController.field_j[5] >= 4))) {
                             this.field_m = 17;
                             ViewportSizingController.field_j[5] = 4;
@@ -2297,20 +2297,20 @@ final class nk {
             } else {
               ViewportSizingController.field_j[-1 + ViewportSizingController.field_j.length] = 0;
               DirectByteStorage.field_d = true;
-              this.field_s.a((byte) -6, 1000);
+              this.field_s.adjustAvailableResources((byte) -6, 1000);
             }
             break;
           }
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[1], (byte) -11);
         }
-        if (!this.field_s.b(-59)) {
+        if (!this.field_s.hasConsistentResources(-59)) {
           DirectByteStorage.field_d = true;
         }
         var3Lifetime2 = 0;
         if (param0 != 28803) {
           this.field_v = (IntrusiveDeque) null;
         }
-        var4_ref_pd = (pd) (wf.field_c.field_r.beginForward((byte) -85));
+        var4_ref_pd = (EnemyOrb) (ActiveDefenceRunState.field_c.field_r.beginForward((byte) -85));
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (var4_ref_pd == null))) {
           stackOut_275_0 = IterableNodeHashTable.field_a[55];
@@ -2325,7 +2325,7 @@ final class nk {
             if (var4_ref_pd.field_o > 0) {
               var3Lifetime2 = var3Lifetime2 + var4_ref_pd.field_o;
             }
-            var4_ref_pd = (pd) (wf.field_c.field_r.nextForward(param0 ^ 29654));
+            var4_ref_pd = (EnemyOrb) (ActiveDefenceRunState.field_c.field_r.nextForward(param0 ^ 29654));
             continue;
           }
           break;
@@ -2341,7 +2341,7 @@ final class nk {
             AccountNameAvailabilityValidator.field_r = AccountNameAvailabilityValidator.field_r + this.field_x;
             SocketArchiveNetworkClient.field_r = SocketArchiveNetworkClient.field_r + this.field_x;
             stackIn_291_0 = -1;
-            stackIn_291_1 = ~(wf.field_c.field_x % 11);
+            stackIn_291_1 = ~(ActiveDefenceRunState.field_c.field_x % 11);
             break;
           }
           this.field_d[var4Lifetime1] = this.field_d[var4Lifetime1 + 1];
@@ -2359,20 +2359,20 @@ final class nk {
         boolean decompiledFrameRemainder4 = true;
         if (stackIn_291_0 == stackIn_291_1 &&
           var3Lifetime2 == 0 &&
-          0 < wf.field_c.field_x) {
-          this.b(-106);
+          0 < ActiveDefenceRunState.field_c.field_x) {
+          this.playWaveMusic(-106);
           decompiledFrameRemainder4 = (var19 != 0);
         }
         if (decompiledFrameRemainder4) {
           if (0 == var3Lifetime2) {
-            var4Lifetime2 = this.b((byte) -127);
+            var4Lifetime2 = this.getWaveMusicGroup((byte) -127);
             if (var4Lifetime2 != bl.field_p) {
               TextFieldValidator.a(ee.field_b[var4Lifetime2], 2, false, 1, true, 2);
             }
             bl.field_p = var4Lifetime2;
             if (var19 != 0) {
-              var4Lifetime2 = 1 + this.b((byte) 98);
-              if (wf.field_c.field_x % 11 == 0) {
+              var4Lifetime2 = 1 + this.getWaveMusicGroup((byte) 98);
+              if (ActiveDefenceRunState.field_c.field_x % 11 == 0) {
                 var4Lifetime2++;
               }
               if (~var4Lifetime2 != ~bl.field_p) {
@@ -2381,8 +2381,8 @@ final class nk {
               bl.field_p = var4Lifetime2;
             }
           } else {
-            var4Lifetime2 = 1 + this.b((byte) 98);
-            if (wf.field_c.field_x % 11 == 0) {
+            var4Lifetime2 = 1 + this.getWaveMusicGroup((byte) 98);
+            if (ActiveDefenceRunState.field_c.field_x % 11 == 0) {
               var4Lifetime2++;
             }
             if (~var4Lifetime2 != ~bl.field_p) {
@@ -2396,7 +2396,7 @@ final class nk {
         SocketArchiveNetworkClient.field_r = SocketArchiveNetworkClient.field_r - DiskCacheWorker.field_d;
         if (param1) {
           while (nf.e(32722)) {
-            this.a(true);
+            this.handleGameplayKey(true);
             if (var19 != 0) {
               return;
             }
@@ -2407,19 +2407,19 @@ final class nk {
             }
             if (IterableNodeHashTable.field_a[96]) {
               this.field_t = this.field_t - 16;
-              this.a(94);
+              this.cancelCameraPanAndSnap(94);
             }
             if (IterableNodeHashTable.field_a[97]) {
               this.field_t = this.field_t + 16;
-              this.a(125);
+              this.cancelCameraPanAndSnap(125);
             }
             if (IterableNodeHashTable.field_a[98]) {
               this.field_h = this.field_h - 16;
-              this.a(74);
+              this.cancelCameraPanAndSnap(74);
             }
             if (IterableNodeHashTable.field_a[99]) {
               this.field_h = this.field_h + 16;
-              this.a(83);
+              this.cancelCameraPanAndSnap(83);
             }
             if ((lg.field_a & 4) != 0) {
               var4Lifetime3 = (-ua.field_a + this.field_e) / 4;
@@ -2433,7 +2433,7 @@ final class nk {
                 this.field_h = this.field_h + var7_intLifetime1;
                 this.field_t = this.field_t + var6;
               }
-              this.a(param0 - 28713);
+              this.cancelCameraPanAndSnap(param0 - 28713);
               if (var19 != 0) {
                 this.field_p = DiskCacheWorker.field_d;
                 this.field_e = ua.field_a;
@@ -2449,11 +2449,11 @@ final class nk {
             if (this.field_t < 320) {
               this.field_t = 320;
             }
-            if ((-128 + (-1 + wf.field_c.field_f.field_t) * DualLinkDequeIterator.field_e) < this.field_h) {
-              this.field_h = -128 + (wf.field_c.field_f.field_t - 1) * DualLinkDequeIterator.field_e;
+            if ((-128 + (-1 + ActiveDefenceRunState.field_c.field_f.field_t) * DualLinkDequeIterator.field_e) < this.field_h) {
+              this.field_h = -128 + (ActiveDefenceRunState.field_c.field_f.field_t - 1) * DualLinkDequeIterator.field_e;
             }
-            if ((DualLinkDequeIterator.field_e * (wf.field_c.field_f.field_c - 1) - 320) < this.field_t) {
-              this.field_t = DualLinkDequeIterator.field_e * (wf.field_c.field_f.field_c - 1) - 320;
+            if ((DualLinkDequeIterator.field_e * (ActiveDefenceRunState.field_c.field_f.field_c - 1) - 320) < this.field_t) {
+              this.field_t = DualLinkDequeIterator.field_e * (ActiveDefenceRunState.field_c.field_f.field_c - 1) - 320;
             }
             boolean decompiledFrameCompleted0 = true;
             if (null != this.field_s) {
@@ -2462,20 +2462,20 @@ final class nk {
               if (gi.field_e == 2 &&
                 !this.field_j &&
                 null != this.field_s) {
-                var4Lifetime3Lifetime1 = SectorCacheStore.field_a + uh.field_b * wf.field_c.field_f.field_c;
+                var4Lifetime3Lifetime1 = SectorCacheStore.field_a + uh.field_b * ActiveDefenceRunState.field_c.field_f.field_c;
                 if (var4Lifetime3Lifetime1 >= 0 &&
-                  var4Lifetime3Lifetime1 < wf.field_c.field_f.field_i &&
-                  wf.field_c.field_f.field_o[var4Lifetime3Lifetime1] == 7) {
+                  var4Lifetime3Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i &&
+                  ActiveDefenceRunState.field_c.field_f.field_o[var4Lifetime3Lifetime1] == 7) {
                   l.field_c = -1;
-                  var23 = wf.field_c.a(var4Lifetime3Lifetime1, param0 - 28908);
+                  var23 = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, param0 - 28908);
                   SectorCacheStore.field_a = var23.field_g;
                   uh.field_b = var23.field_h;
                   if (var23 != null) {
                   }
                   if (var23.field_p == this.field_s) {
                     MouseInputListener.a(IntrusiveNodeHashTable.field_a[3], (byte) -11);
-                    var23.d(param0 ^ 28810);
-                    wf.field_c.a(-1);
+                    var23.clearTurretFootprint(param0 ^ 28810);
+                    ActiveDefenceRunState.field_c.reconcileTurretsWithMap(-1);
                   }
                 }
               }
@@ -2483,25 +2483,25 @@ final class nk {
                 !this.field_j &&
                 DiskCacheWorker.field_d < 360 &&
                 DiskCacheWorker.field_d > 60) {
-                this.a(85);
+                this.cancelCameraPanAndSnap(85);
                 if (null != this.field_s) {
                   boolean decompiledFrameCompleted1 = true;
                   regionExit2: {
                     regionExit3: {
                       boolean decompiledFrameRemainder0 = true;
-                      var4Lifetime3Lifetime1 = SectorCacheStore.field_a + wf.field_c.field_f.field_c * uh.field_b;
-                      var5Lifetime1Lifetime1 = this.field_s.b(true);
+                      var4Lifetime3Lifetime1 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * uh.field_b;
+                      var5Lifetime1Lifetime1 = this.field_s.getAvailableResources(true);
                       var6Lifetime1 = ui.field_a[this.field_f][0];
                       var7_intLifetime1Lifetime1 = oj.a((byte) 47, this.field_f);
                       var8Lifetime1 = 0;
                       if (var4Lifetime3Lifetime1 >= 0 &&
-                        var4Lifetime3Lifetime1 < wf.field_c.field_f.field_i &&
+                        var4Lifetime3Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i &&
                         ViewportSizingController.field_j[this.field_f] >= 0) {
-                        if ((!this.a(var7_intLifetime1Lifetime1, param0 - 6076, var4Lifetime3Lifetime1) ||
+                        if ((!this.canPlaceTurretAtTile(var7_intLifetime1Lifetime1, param0 - 6076, var4Lifetime3Lifetime1) ||
                           this.field_f == 6 &&
                           this.a(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, (byte) -126) == 0) &&
                           (decompiledFrameRemainder0 = (gi.field_e == 1)) &&
-                          (decompiledFrameRemainder0 = !(!this.b(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, 1)))) {
+                          (decompiledFrameRemainder0 = !(!this.canFitTurretBorder(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, 1)))) {
                           wl.field_a = ua.field_a;
                           if (this.field_f != 6) {
                             ArchiveIndex.field_j = FrameTimer.field_a;
@@ -2540,13 +2540,13 @@ final class nk {
                             (!(var5Lifetime1Lifetime1 < var6Lifetime1) ||
                             var19 != 0)) {
                             l.field_c = -1;
-                            var9_ref_kb = wf.field_c.a(var4Lifetime3Lifetime1, -116);
+                            var9_ref_kb = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, -116);
                             var5Lifetime1Lifetime1 = var5Lifetime1Lifetime1 - var6Lifetime1;
                             if (var9_ref_kb != null) {
                               System.out.println("Oops");
                             }
                             boolean decompiledFrameCompleted2 = true;
-                            var11_ref_kb = new kb(SectorCacheStore.field_a, uh.field_b, this.field_f, 0, this.field_s, wf.field_c);
+                            var11_ref_kb = new Turret(SectorCacheStore.field_a, uh.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                             if (this.field_f == 6) {
                               boolean decompiledFrameCompleted5 = true;
                               var12 = this.a(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, (byte) -74);
@@ -2561,17 +2561,17 @@ final class nk {
                                   }
                                   var15_int = stackIn_409_0;
                                   while (var7_intLifetime1Lifetime1 > var15_int) {
-                                    var10_int = wf.field_c.field_f.field_c * var15_int + var4Lifetime3Lifetime1 + var13_int + var14_int;
-                                    wf.field_c.field_f.field_o[var10_int] = 7;
-                                    wf.field_c.field_f.field_j[var10_int] = 29;
+                                    var10_int = ActiveDefenceRunState.field_c.field_f.field_c * var15_int + var4Lifetime3Lifetime1 + var13_int + var14_int;
+                                    ActiveDefenceRunState.field_c.field_f.field_o[var10_int] = 7;
+                                    ActiveDefenceRunState.field_c.field_f.field_j[var10_int] = 29;
                                     var15_int++;
                                   }
                                   var14_int++;
                                 }
                                 if (decompiledFrameCompleted5) {
-                                  var14 = new kb(var13_int + SectorCacheStore.field_a, uh.field_b, this.field_f, 0, this.field_s, wf.field_c);
-                                  ((kb) (var14)).field_s = var11_ref_kb;
-                                  wf.field_c.field_o.addLast(-96, (IntrusiveNode) (var14));
+                                  var14 = new Turret(var13_int + SectorCacheStore.field_a, uh.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
+                                  ((Turret) (var14)).field_s = var11_ref_kb;
+                                  ActiveDefenceRunState.field_c.field_o.addLast(-96, (IntrusiveNode) (var14));
                                 }
                               }
                               if (decompiledFrameCompleted5) {
@@ -2589,17 +2589,17 @@ final class nk {
                                   }
                                   var16 = stackIn_422_0;
                                   while (var16 < var7_intLifetime1Lifetime1) {
-                                    var10_intLifetime2 = -var14_int + (var15_int + var4Lifetime3Lifetime1 + var16 * wf.field_c.field_f.field_c);
-                                    wf.field_c.field_f.field_o[var10_intLifetime2] = 7;
-                                    wf.field_c.field_f.field_j[var10_intLifetime2] = 29;
+                                    var10_intLifetime2 = -var14_int + (var15_int + var4Lifetime3Lifetime1 + var16 * ActiveDefenceRunState.field_c.field_f.field_c);
+                                    ActiveDefenceRunState.field_c.field_f.field_o[var10_intLifetime2] = 7;
+                                    ActiveDefenceRunState.field_c.field_f.field_j[var10_intLifetime2] = 29;
                                     var16++;
                                   }
                                   var15_int++;
                                 }
                                 if (decompiledFrameCompleted4) {
-                                  var15 = new kb(SectorCacheStore.field_a - var14_int, uh.field_b, this.field_f, 0, this.field_s, wf.field_c);
+                                  var15 = new Turret(SectorCacheStore.field_a - var14_int, uh.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                                   var15.field_s = var11_ref_kb;
-                                  wf.field_c.field_o.addLast(param0 - 28887, var15);
+                                  ActiveDefenceRunState.field_c.field_o.addLast(param0 - 28887, var15);
                                 }
                               }
                               if (decompiledFrameCompleted4) {
@@ -2617,17 +2617,17 @@ final class nk {
                                   }
                                   var17_int = stackIn_436_0;
                                   while (var7_intLifetime1Lifetime1 > var17_int) {
-                                    var10_intLifetime3 = wf.field_c.field_f.field_c * (var17_int + var15_int) + var16 + var4Lifetime3Lifetime1;
-                                    wf.field_c.field_f.field_o[var10_intLifetime3] = 7;
-                                    wf.field_c.field_f.field_j[var10_intLifetime3] = 29;
+                                    var10_intLifetime3 = ActiveDefenceRunState.field_c.field_f.field_c * (var17_int + var15_int) + var16 + var4Lifetime3Lifetime1;
+                                    ActiveDefenceRunState.field_c.field_f.field_o[var10_intLifetime3] = 7;
+                                    ActiveDefenceRunState.field_c.field_f.field_j[var10_intLifetime3] = 29;
                                     var17_int++;
                                   }
                                   var16++;
                                 }
                                 if (decompiledFrameCompleted3) {
-                                  var16_ref_kb = new kb(SectorCacheStore.field_a, uh.field_b + var15_int, this.field_f, 0, this.field_s, wf.field_c);
+                                  var16_ref_kb = new Turret(SectorCacheStore.field_a, uh.field_b + var15_int, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                                   var16_ref_kb.field_s = var11_ref_kb;
-                                  wf.field_c.field_o.addLast(-128, var16_ref_kb);
+                                  ActiveDefenceRunState.field_c.field_o.addLast(-128, var16_ref_kb);
                                 }
                               }
                               if (decompiledFrameCompleted3) {
@@ -2644,17 +2644,17 @@ final class nk {
                                   }
                                   var18 = stackIn_450_0;
                                   while (var18 < var7_intLifetime1Lifetime1) {
-                                    var10_intLifetime4 = var17_intLifetime1 + var4Lifetime3Lifetime1 + (var18 - var16) * wf.field_c.field_f.field_c;
-                                    wf.field_c.field_f.field_o[var10_intLifetime4] = 7;
-                                    wf.field_c.field_f.field_j[var10_intLifetime4] = 29;
+                                    var10_intLifetime4 = var17_intLifetime1 + var4Lifetime3Lifetime1 + (var18 - var16) * ActiveDefenceRunState.field_c.field_f.field_c;
+                                    ActiveDefenceRunState.field_c.field_f.field_o[var10_intLifetime4] = 7;
+                                    ActiveDefenceRunState.field_c.field_f.field_j[var10_intLifetime4] = 29;
                                     var18++;
                                   }
                                   var17_intLifetime1++;
                                 }
                                 if (decompiledFrameCompleted2) {
-                                  var17 = new kb(SectorCacheStore.field_a, uh.field_b - var16, this.field_f, 0, this.field_s, wf.field_c);
+                                  var17 = new Turret(SectorCacheStore.field_a, uh.field_b - var16, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                                   var17.field_s = var11_ref_kb;
-                                  wf.field_c.field_o.addLast(param0 ^ -28908, var17);
+                                  ActiveDefenceRunState.field_c.field_o.addLast(param0 ^ -28908, var17);
                                 }
                               }
                             }
@@ -2670,9 +2670,9 @@ final class nk {
                                 }
                                 var13_intLifetime1 = stackIn_461_0;
                                 while (var7_intLifetime1Lifetime1 > var13_intLifetime1) {
-                                  var10_intLifetime1 = var13_intLifetime1 * wf.field_c.field_f.field_c + var12Lifetime2 + var4Lifetime3Lifetime1;
-                                  wf.field_c.field_f.field_o[var10_intLifetime1] = 7;
-                                  wf.field_c.field_f.field_j[var10_intLifetime1] = 29;
+                                  var10_intLifetime1 = var13_intLifetime1 * ActiveDefenceRunState.field_c.field_f.field_c + var12Lifetime2 + var4Lifetime3Lifetime1;
+                                  ActiveDefenceRunState.field_c.field_f.field_o[var10_intLifetime1] = 7;
+                                  ActiveDefenceRunState.field_c.field_f.field_j[var10_intLifetime1] = 29;
                                   var13_intLifetime1++;
                                 }
                                 var12Lifetime2++;
@@ -2682,7 +2682,7 @@ final class nk {
                               break;
                             }
                             if (stackIn_461_0 == this.field_f) {
-                              wf.field_c.field_s = wf.field_c.field_s + 1;
+                              ActiveDefenceRunState.field_c.field_s = ActiveDefenceRunState.field_c.field_s + 1;
                             }
                             if (this.field_f != 6) {
                               MouseInputListener.a(IntrusiveNodeHashTable.field_a[1], (byte) -11);
@@ -2692,11 +2692,11 @@ final class nk {
                             } else {
                               FullscreenFocusCanvas.a(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
                             }
-                            wf.field_c.field_o.addLast(-117, var11_ref_kb);
+                            ActiveDefenceRunState.field_c.field_o.addLast(-117, var11_ref_kb);
                             var12_ref_im = new IntrusiveDeque();
                             while (true) {
-                              if (!wf.field_c.field_o.isEmpty(-3088)) {
-                                var24_ref = (kb) (wf.field_c.field_o.beginForward((byte) -74));
+                              if (!ActiveDefenceRunState.field_c.field_o.isEmpty(-3088)) {
+                                var24_ref = (Turret) (ActiveDefenceRunState.field_c.field_o.beginForward((byte) -74));
                                 var24_ref.unlink(param0 ^ 28858);
                                 var12_ref_im.addLast(-98, var24_ref);
                                 if (var19 == 0) {
@@ -2704,19 +2704,19 @@ final class nk {
                                 }
                               } else {
                                 while (!var12_ref_im.isEmpty(-3088)) {
-                                  var25_ref = (kb) (var12_ref_im.beginForward((byte) -78));
+                                  var25_ref = (Turret) (var12_ref_im.beginForward((byte) -78));
                                   var13 = var25_ref;
-                                  stackIn_498_0 = (kb) (wf.field_c.field_o.beginForward((byte) -29));
+                                  stackIn_498_0 = (Turret) (ActiveDefenceRunState.field_c.field_o.beginForward((byte) -29));
                                   if (var19 != 0) {
                                     break regionExit3;
                                   }
                                   var14Lifetime2 = stackIn_498_0;
                                   while (var14Lifetime2 != null) {
-                                    stackIn_532_0 = ((kb) (var14Lifetime2)).field_h;
+                                    stackIn_532_0 = ((Turret) (var14Lifetime2)).field_h;
                                     stackIn_532_1 = var25_ref.field_h;
-                                    if (stackIn_532_0 <= stackIn_532_1 && (!(var25_ref.field_g < ((kb) (var14Lifetime2)).field_g) ||
-                                      ~((kb) (var14Lifetime2)).field_h != ~var25_ref.field_h)) {
-                                      var14Lifetime2 = (kb) (wf.field_c.field_o.nextForward(853));
+                                    if (stackIn_532_0 <= stackIn_532_1 && (!(var25_ref.field_g < ((Turret) (var14Lifetime2)).field_g) ||
+                                      ~((Turret) (var14Lifetime2)).field_h != ~var25_ref.field_h)) {
+                                      var14Lifetime2 = (Turret) (ActiveDefenceRunState.field_c.field_o.nextForward(853));
                                       continue;
                                     }
                                     vk.insertAdjacentNodeWithIntGuard(var25_ref, -65, (IntrusiveNode) (var14Lifetime2));
@@ -2725,7 +2725,7 @@ final class nk {
                                     break;
                                   }
                                   if (var13 != null) {
-                                    wf.field_c.field_o.addLast(param0 - 28907, (IntrusiveNode) (var13));
+                                    ActiveDefenceRunState.field_c.field_o.addLast(param0 - 28907, (IntrusiveNode) (var13));
                                   }
                                 }
                               }
@@ -2741,7 +2741,7 @@ final class nk {
                       if (var4Lifetime3Lifetime1 < 0) {
                         break regionExit2;
                       }
-                      if (wf.field_c.field_f.field_i <= var4Lifetime3Lifetime1) {
+                      if (ActiveDefenceRunState.field_c.field_f.field_i <= var4Lifetime3Lifetime1) {
                         break regionExit2;
                       }
                       if (gi.field_e != 1) {
@@ -2755,11 +2755,11 @@ final class nk {
                       if (var5Lifetime1Lifetime1 <= 0) {
                         break regionExit2;
                       }
-                      if (wf.field_c.field_f.field_o[var4Lifetime3Lifetime1] != 7) {
+                      if (ActiveDefenceRunState.field_c.field_f.field_o[var4Lifetime3Lifetime1] != 7) {
                         break regionExit2;
                       }
                       l.field_c = -1;
-                      var26 = wf.field_c.a(var4Lifetime3Lifetime1, -120);
+                      var26 = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, -120);
                       var9_ref_kb = var26;
                       uh.field_b = var26.field_h;
                       stackIn_498_0 = var26;
@@ -2774,11 +2774,11 @@ final class nk {
                         var5Lifetime1Lifetime1 >= var10[var12Lifetime1]) {
                         var5Lifetime1Lifetime1 = var5Lifetime1Lifetime1 - var10[var12Lifetime1];
                         MouseInputListener.a(IntrusiveNodeHashTable.field_a[3], (byte) -11);
-                        wf.field_c.field_o.addLast(-125, new kb(SectorCacheStore.field_a, uh.field_b, var9_ref_kb.field_C, var12Lifetime1, this.field_s, wf.field_c));
+                        ActiveDefenceRunState.field_c.field_o.addLast(-125, new Turret(SectorCacheStore.field_a, uh.field_b, var9_ref_kb.field_C, var12Lifetime1, this.field_s, ActiveDefenceRunState.field_c));
                         var9_ref_kb.field_C = -1;
                         var28 = new IntrusiveDeque();
-                        while (!wf.field_c.field_o.isEmpty(-3088)) {
-                          var27_ref = (kb) (wf.field_c.field_o.beginForward((byte) -85));
+                        while (!ActiveDefenceRunState.field_c.field_o.isEmpty(-3088)) {
+                          var27_ref = (Turret) (ActiveDefenceRunState.field_c.field_o.beginForward((byte) -85));
                           var27_ref.unlink(57);
                           var28.addLast(param0 - 28917, var27_ref);
                           if (var19 != 0) {
@@ -2788,20 +2788,20 @@ final class nk {
                         }
                         if (decompiledFrameCompleted1) {
                           while (!var28.isEmpty(-3088)) {
-                            var29_ref = (kb) (var28.beginForward((byte) 119));
+                            var29_ref = (Turret) (var28.beginForward((byte) 119));
                             var14Lifetime1 = var29_ref;
-                            stackIn_531_0 = wf.field_c;
+                            stackIn_531_0 = ActiveDefenceRunState.field_c;
                             if (var19 != 0) {
                               decompiledFrameCompleted0 = false;
                               break;
                             }
-                            var15Lifetime1 = (kb) (((IntrusiveDeque) (Object) stackIn_531_0.field_o).beginForward((byte) 124));
+                            var15Lifetime1 = (Turret) (((IntrusiveDeque) (Object) stackIn_531_0.field_o).beginForward((byte) 124));
                             while (var15Lifetime1 != null) {
                               stackIn_532_0Lifetime2 = var15Lifetime1.field_h;
                               stackIn_532_1Lifetime2 = var29_ref.field_h;
                               if (stackIn_532_0Lifetime2 <= stackIn_532_1Lifetime2 && (!(var29_ref.field_g < var15Lifetime1.field_g) ||
                                 ~var29_ref.field_h != ~var15Lifetime1.field_h)) {
-                                var15Lifetime1 = (kb) (wf.field_c.field_o.nextForward(853));
+                                var15Lifetime1 = (Turret) (ActiveDefenceRunState.field_c.field_o.nextForward(853));
                                 continue;
                               }
                               vk.insertAdjacentNodeWithIntGuard(var29_ref, -65, var15Lifetime1);
@@ -2810,7 +2810,7 @@ final class nk {
                               break;
                             }
                             if (var14Lifetime1 != null) {
-                              wf.field_c.field_o.addLast(-83, (IntrusiveNode) (var14Lifetime1));
+                              ActiveDefenceRunState.field_c.field_o.addLast(-83, (IntrusiveNode) (var14Lifetime1));
                             }
                           }
                         }
@@ -2819,10 +2819,10 @@ final class nk {
                   }
                   if ((decompiledFrameCompleted1) &&
                     (decompiledFrameCompleted0)) {
-                    this.field_s.c(false);
+                    this.field_s.resetAvailableResources(false);
                   }
                   if (decompiledFrameCompleted0) {
-                    this.field_s.a((byte) -6, var5Lifetime1Lifetime1);
+                    this.field_s.adjustAvailableResources((byte) -6, var5Lifetime1Lifetime1);
                   }
                 }
               }
@@ -2837,16 +2837,16 @@ final class nk {
                   return;
                 }
               }
-              wf.field_c.b((byte) 98);
-              stackIn_531_0 = wf.field_c;
+              ActiveDefenceRunState.field_c.tickDefenceSimulation((byte) 98);
+              stackIn_531_0 = ActiveDefenceRunState.field_c;
             }
-            ((f) (Object) stackIn_531_0).d((byte) 104);
+            ((DefenceRun) (Object) stackIn_531_0).tickDefenceVisualEffects((byte) 104);
             df.field_g = df.field_g + 1;
             stackIn_532_0Lifetime1 = ~df.field_g;
             stackIn_532_1Lifetime1 = -1001;
             if (stackIn_532_0Lifetime1 < stackIn_532_1Lifetime1) {
               var4Lifetime3Lifetime2 = df.field_g / 1000;
-              var21 = wf.field_c.field_e;
+              var21 = ActiveDefenceRunState.field_c.field_e;
               var6Lifetime2 = 0;
               scanLoop5: while (true) {
                 if (var6Lifetime2 < var21.length) {
@@ -2857,13 +2857,13 @@ final class nk {
                     break scanLoop5;
                   }
                   var9 = stackIn_553_0;
-                  while (wf.field_c.field_f.field_o.length > var9) {
-                    stackIn_546_0 = wf.field_c.field_f.field_o[var9];
+                  while (ActiveDefenceRunState.field_c.field_f.field_o.length > var9) {
+                    stackIn_546_0 = ActiveDefenceRunState.field_c.field_f.field_o[var9];
                     stackIn_546_1 = 6;
                     if (stackIn_546_0 == stackIn_546_1) {
-                      wf.field_c.field_b.addLast(-123, new oj(var9 % wf.field_c.field_f.field_c, var9 / wf.field_c.field_f.field_c, var7, var9 / wf.field_c.field_f.field_c + var9 % wf.field_c.field_f.field_c, var4Lifetime3Lifetime2));
-                      if ((var9 % wf.field_c.field_f.field_c) > var8Lifetime1Lifetime1) {
-                        var8Lifetime1Lifetime1 = var9 % wf.field_c.field_f.field_c;
+                      ActiveDefenceRunState.field_c.field_b.addLast(-123, new oj(var9 % ActiveDefenceRunState.field_c.field_f.field_c, var9 / ActiveDefenceRunState.field_c.field_f.field_c, var7, var9 / ActiveDefenceRunState.field_c.field_f.field_c + var9 % ActiveDefenceRunState.field_c.field_f.field_c, var4Lifetime3Lifetime2));
+                      if ((var9 % ActiveDefenceRunState.field_c.field_f.field_c) > var8Lifetime1Lifetime1) {
+                        var8Lifetime1Lifetime1 = var9 % ActiveDefenceRunState.field_c.field_f.field_c;
                       }
                     }
                     var9++;
@@ -2872,9 +2872,9 @@ final class nk {
                   stackIn_546_1Lifetime1 = ~var8Lifetime1Lifetime1;
                   if (stackIn_546_0Lifetime1 > stackIn_546_1Lifetime1 &&
                     var8Lifetime1Lifetime1 < 64 &&
-                    33 < wf.field_c.field_x &&
-                    wf.field_c.field_a) {
-                    f.a(17, 238, (byte) -25);
+                    33 < ActiveDefenceRunState.field_c.field_x &&
+                    ActiveDefenceRunState.field_c.field_a) {
+                    DefenceRun.unlockAchievement(17, 238, (byte) -25);
                   }
                   var6Lifetime2++;
                   continue;
@@ -2891,8 +2891,8 @@ final class nk {
         return;
     }
 
-    private final void a(boolean param0) {
-        lb dupTemp$0 = null;
+    private final void handleGameplayKey(boolean param0) {
+        DefencePlayerState dupTemp$0 = null;
         int stackIn_5_0 = 0;
         int var2;
         int var3;
@@ -2909,14 +2909,14 @@ final class nk {
           return;
         }
         if (RegistrationAgreementPane.field_K == 83) {
-          if (wf.field_c.field_g > (10 + wf.field_c.field_i) && (wf.field_c.field_x % 11 != 0 &&
-            0 < wf.field_c.field_x ||
-            0 == wf.field_c.field_x ||
-            wf.field_c.field_r.isEmpty(-3088) &&
-            !(wf.field_c.field_e[0].field_f <= 0))) {
-            dupTemp$0 = wf.field_c.field_e[0];
-            dupTemp$0.field_f = dupTemp$0.field_f + (-wf.field_c.field_i + wf.field_c.field_g);
-            wf.field_c.field_g = 10 + wf.field_c.field_i;
+          if (ActiveDefenceRunState.field_c.field_g > (10 + ActiveDefenceRunState.field_c.field_i) && (ActiveDefenceRunState.field_c.field_x % 11 != 0 &&
+            0 < ActiveDefenceRunState.field_c.field_x ||
+            0 == ActiveDefenceRunState.field_c.field_x ||
+            ActiveDefenceRunState.field_c.field_r.isEmpty(-3088) &&
+            !(ActiveDefenceRunState.field_c.field_e[0].field_f <= 0))) {
+            dupTemp$0 = ActiveDefenceRunState.field_c.field_e[0];
+            dupTemp$0.field_f = dupTemp$0.field_f + (-ActiveDefenceRunState.field_c.field_i + ActiveDefenceRunState.field_c.field_g);
+            ActiveDefenceRunState.field_c.field_g = 10 + ActiveDefenceRunState.field_c.field_i;
           }
           if (1 == GuestPlayConfirmationForm.field_C) {
             GuestPlayConfirmationForm.field_C = 2;
@@ -2970,7 +2970,7 @@ final class nk {
         }
     }
 
-    private final boolean b(int param0, int param1, int param2) {
+    private final boolean canFitTurretBorder(int param0, int param1, int param2) {
         int discarded$1 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -2994,12 +2994,12 @@ final class nk {
             }
             var6 = stackIn_19_0;
             while ((1 + param1) > var6) {
-              var4 = wf.field_c.field_f.field_c * var6 + (var5 + param0);
+              var4 = ActiveDefenceRunState.field_c.field_f.field_c * var6 + (var5 + param0);
               stackIn_4_0 = ~var4;
               stackIn_4_1 = -1;
               if (stackIn_4_0 <= stackIn_4_1 &&
-                wf.field_c.field_f.field_i > var4) {
-                if (wf.field_c.field_f.field_o[var4] == 7) {
+                ActiveDefenceRunState.field_c.field_f.field_i > var4) {
+                if (ActiveDefenceRunState.field_c.field_f.field_o[var4] == 7) {
                   return false;
                 }
                 var6++;
@@ -3016,27 +3016,27 @@ final class nk {
         return true;
     }
 
-    final void c(int param0) {
+    final void queueRunHighscore(int param0) {
         if (DropTargetWidgetContainer.field_A == null &&
-          wf.field_c.field_e[0].field_d > 0 &&
+          ActiveDefenceRunState.field_c.field_e[0].field_d > 0 &&
           !DirectByteStorage.field_d) {
           if (0 == this.field_b) {
-            DropTargetWidgetContainer.field_A = new vg(0, 65535, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{wf.field_c.field_x + wf.field_c.field_e[0].field_d * 105});
+            DropTargetWidgetContainer.field_A = new vg(0, 65535, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_x + ActiveDefenceRunState.field_c.field_e[0].field_d * 105});
           }
           if (1 == this.field_b) {
-            DropTargetWidgetContainer.field_A = new vg(1, 65534, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{105 * wf.field_c.field_e[0].field_d + wf.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new vg(1, 65534, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{105 * ActiveDefenceRunState.field_c.field_e[0].field_d + ActiveDefenceRunState.field_c.field_x});
           }
           if (this.field_b == 2) {
-            DropTargetWidgetContainer.field_A = new vg(2, 65533, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{wf.field_c.field_e[0].field_d * 105 + wf.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new vg(2, 65533, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
           }
           if (this.field_b == 3) {
-            DropTargetWidgetContainer.field_A = new vg(3, 65532, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{wf.field_c.field_x + wf.field_c.field_e[0].field_d * 105});
+            DropTargetWidgetContainer.field_A = new vg(3, 65532, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_x + ActiveDefenceRunState.field_c.field_e[0].field_d * 105});
           }
           if (this.field_b == 4) {
-            DropTargetWidgetContainer.field_A = new vg(4, 65531, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{wf.field_c.field_e[0].field_d * 105 + wf.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new vg(4, 65531, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
           }
           if (5 == this.field_b) {
-            DropTargetWidgetContainer.field_A = new vg(5, 65530, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{wf.field_c.field_e[0].field_d * 105 + wf.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new vg(5, 65530, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
           }
           if (!n.b((byte) 31)) {
             DiskCacheWorker.a(3, 10, DropTargetWidgetContainer.field_A);
@@ -3062,19 +3062,19 @@ final class nk {
         }
     }
 
-    private final void b(int param0) {
+    private final void playWaveMusic(int param0) {
         int discarded$1 = 0;
         int var2;
-        var2 = this.b((byte) 111);
+        var2 = this.getWaveMusicGroup((byte) 111);
         TextFieldValidator.a(ee.field_b[var2], 2, false, 1, true, 2);
         if (param0 > -80) {
-          discarded$1 = this.b((byte) -48);
+          discarded$1 = this.getWaveMusicGroup((byte) -48);
         }
         bl.field_p = var2;
-        if (0 != wf.field_c.field_x &&
-          wf.field_c.field_g < wf.field_c.field_i + 50 &&
-          !wf.field_c.field_r.isEmpty(-3088)) {
-          wf.field_c.field_g = 50 + wf.field_c.field_i;
+        if (0 != ActiveDefenceRunState.field_c.field_x &&
+          ActiveDefenceRunState.field_c.field_g < ActiveDefenceRunState.field_c.field_i + 50 &&
+          !ActiveDefenceRunState.field_c.field_r.isEmpty(-3088)) {
+          ActiveDefenceRunState.field_c.field_g = 50 + ActiveDefenceRunState.field_c.field_i;
         }
     }
 
@@ -3087,7 +3087,7 @@ final class nk {
         field_r = null;
     }
 
-    final static int a(byte param0) {
+    final static int pollAccountDialogInput(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -3142,7 +3142,7 @@ final class nk {
         }
     }
 
-    private final void a(int param0) {
+    private final void cancelCameraPanAndSnap(int param0) {
         if (param0 < 69) {
           return;
         }
@@ -3153,19 +3153,19 @@ final class nk {
         }
     }
 
-    private final int b(byte param0) {
+    private final int getWaveMusicGroup(byte param0) {
         int var5 = 0;
         int var3 = 86 % ((-68 - param0) / 57);
         int var2 = 0;
-        if (33 <= wf.field_c.field_x) {
+        if (33 <= ActiveDefenceRunState.field_c.field_x) {
           var2 = 3;
         }
-        if (66 <= wf.field_c.field_x) {
+        if (66 <= ActiveDefenceRunState.field_c.field_x) {
           var2 = 6;
         }
-        int var4 = wf.field_c.field_x / 11 * 11 + 11;
-        if (!(var4 > DefaultTextWidgetRenderer.field_f[wf.field_c.field_m].length)) {
-          var5 = DefaultTextWidgetRenderer.field_f[wf.field_c.field_m][var4 - 1];
+        int var4 = ActiveDefenceRunState.field_c.field_x / 11 * 11 + 11;
+        if (!(var4 > DefaultTextWidgetRenderer.field_f[ActiveDefenceRunState.field_c.field_m].length)) {
+          var5 = DefaultTextWidgetRenderer.field_f[ActiveDefenceRunState.field_c.field_m][var4 - 1];
           if (var5 == 9 ||
             var5 == 10) {
             var2 = 9;
@@ -3174,7 +3174,7 @@ final class nk {
         return var2;
     }
 
-    nk(int param0) {
+    DefenceGameView(int param0) {
         this.field_h = 192;
         this.field_d = new int[1500];
         this.field_t = 320;
@@ -3204,11 +3204,11 @@ final class nk {
         nh.field_b = 0;
         this.field_c = 0;
         df.field_g = 1000;
-        wf.field_c = new f(param0);
-        this.field_s = this.field_l < 0 ? null : wf.field_c.field_e[this.field_l];
-        wf.field_c.a((byte) -4, 0, 0);
+        ActiveDefenceRunState.field_c = new DefenceRun(param0);
+        this.field_s = this.field_l < 0 ? null : ActiveDefenceRunState.field_c.field_e[this.field_l];
+        ActiveDefenceRunState.field_c.a((byte) -4, 0, 0);
         GuestPlayConfirmationForm.field_C = 0;
-        this.b(-97);
+        this.playWaveMusic(-97);
     }
 
     static {

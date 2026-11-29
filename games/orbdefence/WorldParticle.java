@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me extends IntrusiveNode {
+final class WorldParticle extends IntrusiveNode {
     static RgbSprite field_f;
     private double field_l;
     static ResourceArchive field_g;
@@ -13,7 +13,7 @@ final class me extends IntrusiveNode {
     static RgbSprite field_n;
     int field_m;
 
-    final void a(byte param0) {
+    final void tickParticle(byte param0) {
         int var2;
         int var3;
         var3 = OrbDefence.field_D ? 1 : 0;
@@ -84,7 +84,7 @@ final class me extends IntrusiveNode {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasUniformCharacters(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -124,7 +124,7 @@ final class me extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawParticle(int param0, int param1, byte param2) {
         int var4;
         int var5;
         int var6;
@@ -259,7 +259,7 @@ final class me extends IntrusiveNode {
         field_n = null;
     }
 
-    me(double param0, double param1, int param2) {
+    WorldParticle(double param0, double param1, int param2) {
         this.field_k = 0.0;
         this.field_o = param0;
         this.field_m = param2;
@@ -267,7 +267,7 @@ final class me extends IntrusiveNode {
         this.field_h = param1;
     }
 
-    me(double param0, double param1, double param2, double param3, int param4) {
+    WorldParticle(double param0, double param1, double param2, double param3, int param4) {
         this.field_l = param2;
         this.field_k = param3;
         this.field_h = param1;

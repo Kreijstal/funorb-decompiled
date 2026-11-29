@@ -82,7 +82,7 @@ final class MidiNoteMask extends IntrusiveNode {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          me.field_g = param0;
+          WorldParticle.field_g = param0;
           if (param1 != -29608) {
             return;
           }

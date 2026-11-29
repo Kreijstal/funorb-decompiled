@@ -7,7 +7,7 @@ final class jm {
     static RgbSprite field_b;
 
     final static void b(int param0) {
-        int var1 = me.b((byte) -18);
+        int var1 = WorldParticle.b((byte) -18);
         int var2 = dc.c(0);
         if (param0 == -1178583839) {
           ui.field_b.a(-123, -df.field_d + ha.field_o, var2 + (CachedArchiveSource.field_z << 1), sd.field_h - CachedArchiveSource.field_z, (df.field_d << 1) + var1);

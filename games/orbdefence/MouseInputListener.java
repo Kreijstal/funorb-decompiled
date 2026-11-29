@@ -12,7 +12,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != nk.field_q) {
+          if (null != DefenceGameView.field_q) {
             DisplayMode.field_f = 0;
           }
           return;
@@ -132,7 +132,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != nk.field_q) {
+          if (null != DefenceGameView.field_q) {
             nl.field_d = 0;
             bl.field_g = -1;
             ic.field_g = -1;
@@ -221,7 +221,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (nk.field_q != null) {
+          if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
             bl.field_g = param0.getX();
             ic.field_g = param0.getY();
@@ -250,7 +250,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != nk.field_q) {
+          if (null != DefenceGameView.field_q) {
             nl.field_d = 0;
             vg.field_p = param0.getX();
             id.field_b = param0.getY();
@@ -300,7 +300,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (nk.field_q != null) {
+          if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
             DisplayMode.field_f = 0;
             GameAppletShell.field_m = true;
@@ -340,7 +340,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (nk.field_q != null) {
+          if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
             bl.field_g = param0.getX();
             ic.field_g = param0.getY();
@@ -363,7 +363,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
-          if (nk.field_q != null) {
+          if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
             bl.field_g = param0.getX();
             ic.field_g = param0.getY();

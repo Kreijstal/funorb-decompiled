@@ -85,28 +85,28 @@ final class wd {
             if (LabeledWidgetContainer.field_A < og.field_o) {
               LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A + 1;
               if (LabeledWidgetContainer.field_A > og.field_b && (null == TextLayout.field_b ||
-                TextLayout.field_b[kb.field_m] == null)) {
+                TextLayout.field_b[Turret.field_m] == null)) {
                 LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (og.field_o <= LabeledWidgetContainer.field_A &&
-                  null == TextLayout.field_b[(1 + kb.field_m) % var2_int]) {
+                  null == TextLayout.field_b[(1 + Turret.field_m) % var2_int]) {
                   LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - 1;
                 }
               }
             }
             if (LabeledWidgetContainer.field_A >= og.field_o) {
-              MidiPcmStream.field_u = kb.field_m;
+              MidiPcmStream.field_u = Turret.field_m;
               if (!bh.field_b) {
-                kb.field_m = kb.field_m - 1;
-                if (kb.field_m < 0) {
-                  kb.field_m = kb.field_m + var2_int;
+                Turret.field_m = Turret.field_m - 1;
+                if (Turret.field_m < 0) {
+                  Turret.field_m = Turret.field_m + var2_int;
                 }
               } else {
-                kb.field_m = kb.field_m + 1;
-                if (kb.field_m >= var2_int) {
-                  kb.field_m = kb.field_m - var2_int;
+                Turret.field_m = Turret.field_m + 1;
+                if (Turret.field_m >= var2_int) {
+                  Turret.field_m = Turret.field_m - var2_int;
                 }
               }
               LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - og.field_o;

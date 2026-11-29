@@ -232,14 +232,14 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             0 <= ab.field_j.field_h) {
             var3 = FullscreenStatusDialog.field_O[ab.field_j.field_h];
             if (2 == var3) {
-              me.c(true);
+              WorldParticle.c(true);
             } else if (var3 == 5) {
-              me.c(true);
+              WorldParticle.c(true);
             }
           } else {
             if (var2 != 0 &&
               kg.field_m != 2) {
-              me.c(true);
+              WorldParticle.c(true);
             }
           }
           if (var3 == 0 &&

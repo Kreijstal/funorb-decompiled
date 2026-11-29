@@ -151,16 +151,16 @@ final class IntrusiveDequeCursor {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
-        if (null == nk.field_q) {
+        if (null == DefenceGameView.field_q) {
           if (param0 < -39) {
             return;
           }
           field_b = (String) null;
           return;
         }
-        var1 = nk.field_q;
+        var1 = DefenceGameView.field_q;
         synchronized (var1) {
-          nk.field_q = null;
+          DefenceGameView.field_q = null;
         }
         if (param0 >= -39) {
           field_b = (String) null;

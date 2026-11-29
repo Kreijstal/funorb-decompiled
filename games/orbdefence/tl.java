@@ -40,7 +40,7 @@ final class tl {
 
     final static int a(int param0, int param1, boolean param2, byte param3) {
         int var4 = 14 % ((1 - param3) / 43);
-        return nk.a((byte) -97);
+        return DefenceGameView.pollAccountDialogInput((byte) -97);
     }
 
     final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
@@ -130,7 +130,7 @@ final class tl {
                 field_a = 43;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(f.a(param1, var2, param0 ^ -3), "_top");
+              param1.getAppletContext().showDocument(DefenceRun.applyAppletSessionSettingsToUrl(param1, var2, param0 ^ -3), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

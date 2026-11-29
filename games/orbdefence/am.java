@@ -31,31 +31,31 @@ final class am {
         if (param0 != -4062) {
           am.a(-120);
           if (null == NetworkArchiveRequest.field_w) {
-            if (null == wf.field_b) {
+            if (null == ActiveDefenceRunState.field_b) {
               return;
             }
-            wf.field_b.dispose();
+            ActiveDefenceRunState.field_b.dispose();
             return;
           }
           NetworkArchiveRequest.field_w.dispose();
-          if (null != wf.field_b) {
-            wf.field_b.dispose();
+          if (null != ActiveDefenceRunState.field_b) {
+            ActiveDefenceRunState.field_b.dispose();
             return;
           }
           return;
         }
         if (null != NetworkArchiveRequest.field_w) {
           NetworkArchiveRequest.field_w.dispose();
-          if (null == wf.field_b) {
+          if (null == ActiveDefenceRunState.field_b) {
             return;
           }
-          wf.field_b.dispose();
+          ActiveDefenceRunState.field_b.dispose();
           return;
         }
-        if (null == wf.field_b) {
+        if (null == ActiveDefenceRunState.field_b) {
           return;
         }
-        wf.field_b.dispose();
+        ActiveDefenceRunState.field_b.dispose();
     }
 
     final static String b(int param0) {

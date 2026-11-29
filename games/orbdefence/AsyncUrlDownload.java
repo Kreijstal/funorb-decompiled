@@ -56,7 +56,7 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     final static void c(byte param0) {
-        lb.a(true);
+        DefencePlayerState.exitFullscreen(true);
         if (null != GameAppletShell.field_f) {
           ContentTransitionDialog.a(GameAppletShell.field_f, 106);
         }

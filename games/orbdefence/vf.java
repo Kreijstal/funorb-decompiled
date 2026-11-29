@@ -19,7 +19,7 @@ final class vf {
         if (param3 >= -44) {
           vf.clearStaticReferences(45);
         }
-        return kd.a(1, param2, 119, param0, param1);
+        return DefenceTileMap.buildSolidNineSliceFrame(1, param2, 119, param0, param1);
     }
 
     final static void postAwtWakeupEvent(Object param0, int param1, PlatformTaskDispatcher param2) {

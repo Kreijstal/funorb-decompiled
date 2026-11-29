@@ -20,7 +20,7 @@ public final class OrbDefence extends NetworkGameClient {
         MidiPcmStream.c(false);
         if (null != PacketBuffer.field_k &&
           PacketBuffer.field_k.field_e) {
-          lb.a(true);
+          DefencePlayerState.exitFullscreen(true);
           ee.a(4);
         }
         stackIn_5_1 = 123;
@@ -40,10 +40,10 @@ public final class OrbDefence extends NetworkGameClient {
             return;
           }
         }
-        if (!f.field_j) {
+        if (!DefenceRun.field_j) {
           EditableTextField.a(false, CheckboxWidget.field_K);
           if (this.loadGameAssets(true, (byte) 97)) {
-            f.field_j = true;
+            DefenceRun.field_j = true;
           }
         } else {
           if (!ad.a((byte) -72)) {
@@ -68,7 +68,7 @@ public final class OrbDefence extends NetworkGameClient {
                 if (var2 == 1 ||
                   var2 == 2) {
                   if (null != PacketBuffer.field_k) {
-                    lb.a(true);
+                    DefencePlayerState.exitFullscreen(true);
                   }
                   if (2 == var2) {
                     GameMenuPage.openQuitPage(-106, AsyncUrlDownload.b((byte) -120));
@@ -83,7 +83,7 @@ public final class OrbDefence extends NetworkGameClient {
               } else {
                 var2 = TextFieldValidator.i(0);
                 if (var2 == 2) {
-                  lb.a(true);
+                  DefencePlayerState.exitFullscreen(true);
                 } else {
                   if (var2 != 3) {
                     if (var2 == 4) {
@@ -107,7 +107,7 @@ public final class OrbDefence extends NetworkGameClient {
             if (var3_ref_ha == null) {
               break;
             }
-            f.a(4, var3_ref_ha, (byte) -4);
+            DefenceRun.queueAchievementSubmission(4, var3_ref_ha, (byte) -4);
           }
         }
         while (AsyncUrlDownload.a(tg.field_b, -16)) {
@@ -163,8 +163,8 @@ public final class OrbDefence extends NetworkGameClient {
           SoundCache.resetFrameTiming(113);
         }
         bh.field_d = qk.a(4, -32585);
-        pd.field_r = qk.a(5, -32585);
-        kd.field_q = qk.a(6, -32585);
+        EnemyOrb.field_r = qk.a(5, -32585);
+        DefenceTileMap.field_q = qk.a(6, -32585);
         AccountCreationResultPanel.field_hb = qk.a(7, -32585);
         int var2 = 13 / ((-73 - param0) / 49);
         ContentTransitionDialog.field_N = qk.a(8, -32585);
@@ -363,7 +363,7 @@ public final class OrbDefence extends NetworkGameClient {
           field_E = (String) null;
         }
         if (PacketBuffer.field_k != null) {
-          lb.a(true);
+          DefencePlayerState.exitFullscreen(true);
         }
         AsyncUrlDownload.c((byte) 63);
     }
@@ -372,7 +372,7 @@ public final class OrbDefence extends NetworkGameClient {
         OrbDefence.clearStaticReferences((byte) -119);
         kg.resetStaticState(96);
         IntrusiveDeque.clearStaticReferences(9);
-        wf.clearStaticReferences(71);
+        ActiveDefenceRunState.clearStaticReferences(71);
         jm.clearStaticReferences(-1178583839);
         KeyboardListener.resetStaticState(118);
         rl.clearStaticReferences((byte) -126);
@@ -408,7 +408,7 @@ public final class OrbDefence extends NetworkGameClient {
         ViewportSizingController.clearStaticReferences((byte) 65);
         SoundCache.clearStaticReferences(13461);
         GameMenuPage.clearStaticReferences(-92);
-        nk.clearStaticReferences((byte) 15);
+        DefenceGameView.clearStaticReferences((byte) 15);
         ql.clearStaticReferences((byte) 50);
         ArchiveNetworkClient.clearStaticReferences(1);
         DiskCacheWorker.b(-122);
@@ -454,11 +454,11 @@ public final class OrbDefence extends NetworkGameClient {
         DualLinkNode.clearDeclaredStaticReferences((byte) -128);
         IndexedSpriteState.clearStaticReferences((byte) 125);
         fe.clearStaticReferences((byte) 126);
-        f.a((byte) -69);
+        DefenceRun.clearRunResources((byte) -69);
         IntrusiveDequeCursor.clearDeclaredStaticReferences(125);
-        pd.clearStaticReferences((byte) -19);
-        lb.clearStaticReferences((byte) -98);
-        kd.clearStaticReferences((byte) 119);
+        EnemyOrb.clearStaticReferences((byte) -19);
+        DefencePlayerState.clearStaticReferences((byte) -98);
+        DefenceTileMap.clearStaticReferences((byte) 119);
         SpriteGeometry.clearDeclaredStaticReferences(-31028);
         th.clearStaticReferences(true);
         oj.clearDeclaredStaticReferences(384);
@@ -536,7 +536,7 @@ public final class OrbDefence extends NetworkGameClient {
         cg.clearStaticReferences(0);
         uh.resetStaticState(-5);
         sl.c((byte) 126);
-        me.clearDeclaredStaticReferences(5);
+        WorldParticle.clearDeclaredStaticReferences(5);
         WhirlpoolHasher.a((byte) 116);
         MusicPatchEnvelope.a(-127);
         LabeledWidgetContainer.releaseDeclaredStaticReferences(-115);
@@ -633,7 +633,7 @@ public final class OrbDefence extends NetworkGameClient {
           nd.a((byte) -54, var7, IntrusiveDequeCursor.isFullscreenOrFixedDisplay(false));
           return;
         }
-        if (!f.field_j) {
+        if (!DefenceRun.field_j) {
           PasswordValidator.a(0, var7);
           return;
         }
@@ -648,22 +648,22 @@ public final class OrbDefence extends NetworkGameClient {
             if (ValidationStatusWidget.field_S != -1) {
               if (ValidationStatusWidget.field_S == 1 &&
                 il.field_f != null) {
-                il.field_f.a(2, false);
+                il.field_f.drawDefenceGame(2, false);
               }
               nc.field_cb[ValidationStatusWidget.field_S].drawMenuPage((byte) -119);
             } else {
-              il.field_f.a(2, false);
+              il.field_f.drawDefenceGame(2, false);
             }
             ub.a(10 - RichTextWidget.field_O, 0, ub.field_a);
           } else {
             if (kf.field_c != -1) {
               if (kf.field_c == 1 &&
                 null != il.field_f) {
-                il.field_f.a(2, false);
+                il.field_f.drawDefenceGame(2, false);
               }
               nc.field_cb[kf.field_c].drawMenuPage((byte) -120);
             } else {
-              il.field_f.a(2, false);
+              il.field_f.drawDefenceGame(2, false);
             }
             ub.a(RichTextWidget.field_O, 0, ub.field_a);
           }
@@ -671,16 +671,16 @@ public final class OrbDefence extends NetworkGameClient {
           if (-1 != kf.field_c) {
             if (kf.field_c == 1 &&
               il.field_f != null) {
-              il.field_f.a(2, false);
+              il.field_f.drawDefenceGame(2, false);
             }
             nc.field_cb[kf.field_c].drawMenuPage((byte) 6);
           } else {
-            il.field_f.a(2, true);
+            il.field_f.drawDefenceGame(2, true);
           }
         }
         if (rl.a((byte) 124)) {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l);
-          BoundedRandomAccessFile.a(4 + f.field_w[0].field_o, f.field_w[0].field_k + 4, false, f.field_w);
+          BoundedRandomAccessFile.a(4 + DefenceRun.field_w[0].field_o, DefenceRun.field_w[0].field_k + 4, false, DefenceRun.field_w);
         }
         if (lc.field_r != 0) {
           var3_int = 256 * RichTextWidget.field_O / 10;
@@ -763,7 +763,7 @@ public final class OrbDefence extends NetworkGameClient {
         int var6Lifetime2;
         var9 = field_D ? 1 : 0;
         bl.a(param1 ^ 20);
-        if (null != kd.field_q) {
+        if (null != DefenceTileMap.field_q) {
           if (j.field_b.ensureIndexLoaded(-1) &&
             j.field_b.tryLoadGroupByName((byte) 102, "basic")) {
             if (!j.field_b.tryLoadGroupByName((byte) 99, "arialbold14")) {
@@ -778,8 +778,8 @@ public final class OrbDefence extends NetworkGameClient {
               }
               if (GameAppletShell.field_d.ensureIndexLoaded(param1 - 98) &&
                 GameAppletShell.field_d.tryLoadGroupByName((byte) -84, "arial13")) {
-                if (kd.field_q.ensureIndexLoaded(-1) &&
-                  kd.field_q.tryLoadAllGroups(7715)) {
+                if (DefenceTileMap.field_q.ensureIndexLoaded(-1) &&
+                  DefenceTileMap.field_q.tryLoadAllGroups(7715)) {
                   if (AccountCreationResultPanel.field_hb.ensureIndexLoaded(-1) &&
                     AccountCreationResultPanel.field_hb.tryLoadAllGroups(7715)) {
                     if (ContentTransitionDialog.field_N.ensureIndexLoaded(-1) &&
@@ -788,64 +788,64 @@ public final class OrbDefence extends NetworkGameClient {
                         lg.field_c.tryLoadAllGroups(param1 + 7618)) {
                         if (bh.field_d.ensureIndexLoaded(-1) &&
                           bh.field_d.tryLoadAllGroups(7715)) {
-                          if (pd.field_r.ensureIndexLoaded(param1 ^ -98) &&
-                            pd.field_r.tryLoadAllGroups(param1 + 7618)) {
-                            j.a(65.0f, me.field_i, (byte) 122);
+                          if (EnemyOrb.field_r.ensureIndexLoaded(param1 ^ -98) &&
+                            EnemyOrb.field_r.tryLoadAllGroups(param1 + 7618)) {
+                            j.a(65.0f, WorldParticle.field_i, (byte) 122);
                             this.renderClientFrame((byte) -80);
                             if (!param0) {
                               return false;
                             }
                             IntrusiveNodeHashTable.field_a = new PcmSample[60];
                             bg.a(param1 - 2027485875);
-                            cj.field_b = new SoundCache(kd.field_q, AccountCreationResultPanel.field_hb);
-                            IntrusiveNodeHashTable.field_a[0] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_select_menu_item").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[30] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_mouseover_options").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[1] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_place_turret_2").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[2] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_select_turret").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[3] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_upgrade_turret").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[5] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_fast_blast_1").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[10] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_chain_shot_1").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[15] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_big_shot_1").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[20] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_ice_shot_1").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[25] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_beam_blast_1").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[6] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_fast_blast_2").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[11] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_chain_shot_2").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[16] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_big_shot_2").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[21] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_ice_shot_2").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[26] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_beam_blast_2").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[7] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_fast_blast_3").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[12] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_chain_shot_3").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[17] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_big_shot_3").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[22] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_ice_shot_3").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[27] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_beam_blast_3").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[8] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_fast_blast_4").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[13] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_chain_shot_4").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[18] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_big_shot_4").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[23] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_ice_shot_4").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[28] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_beam_blast_4").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[9] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_fast_blast_5").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[14] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_chain_shot_5").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[19] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_big_shot_5").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[24] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_ice_shot_5").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[29] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_beam_blast_5").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[44] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "orb_defence_start_game").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[45] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "orb_defence_end_game").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[46] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "orb_defence_display_wave_message").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[47] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "orb_defence_remove_wave_message").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[49] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_norb_death_1").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[50] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_norb_death_2").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[51] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_norb_death_3").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[52] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_norb_death_4").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[53] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_norb_death_5").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[54] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "Orb_defence_norb_boss_death").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[55] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "orb_defence_destroy_orb").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[56] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "orb_defence_barrier_initialise").toPcmSample();
-                            IntrusiveNodeHashTable.field_a[59] = SynthesizedSoundEffect.loadByName(kd.field_q, "", "orb_defence_barrier_explode").toPcmSample();
-                            kd.field_q = null;
+                            cj.field_b = new SoundCache(DefenceTileMap.field_q, AccountCreationResultPanel.field_hb);
+                            IntrusiveNodeHashTable.field_a[0] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_select_menu_item").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[30] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_mouseover_options").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[1] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_place_turret_2").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[2] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_select_turret").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[3] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_upgrade_turret").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[5] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_fast_blast_1").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[10] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_chain_shot_1").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[15] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_big_shot_1").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[20] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_ice_shot_1").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[25] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_beam_blast_1").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[6] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_fast_blast_2").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[11] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_chain_shot_2").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[16] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_big_shot_2").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[21] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_ice_shot_2").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[26] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_beam_blast_2").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[7] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_fast_blast_3").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[12] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_chain_shot_3").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[17] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_big_shot_3").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[22] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_ice_shot_3").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[27] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_beam_blast_3").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[8] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_fast_blast_4").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[13] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_chain_shot_4").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[18] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_big_shot_4").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[23] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_ice_shot_4").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[28] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_beam_blast_4").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[9] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_fast_blast_5").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[14] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_chain_shot_5").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[19] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_big_shot_5").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[24] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_ice_shot_5").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[29] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_beam_blast_5").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[44] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "orb_defence_start_game").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[45] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "orb_defence_end_game").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[46] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "orb_defence_display_wave_message").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[47] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "orb_defence_remove_wave_message").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[49] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_norb_death_1").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[50] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_norb_death_2").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[51] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_norb_death_3").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[52] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_norb_death_4").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[53] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_norb_death_5").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[54] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "Orb_defence_norb_boss_death").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[55] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "orb_defence_destroy_orb").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[56] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "orb_defence_barrier_initialise").toPcmSample();
+                            IntrusiveNodeHashTable.field_a[59] = SynthesizedSoundEffect.loadByName(DefenceTileMap.field_q, "", "orb_defence_barrier_explode").toPcmSample();
+                            DefenceTileMap.field_q = null;
                             SoundCache.resetFrameTiming(39);
                             return false;
                           }
-                          j.a(55.0f, TextLineMetrics.a(TextFieldValidator.field_e, pd.field_r, param1 ^ -14383, ProxyAuthenticationRequiredException.field_a, ""), (byte) 105);
+                          j.a(55.0f, TextLineMetrics.a(TextFieldValidator.field_e, EnemyOrb.field_r, param1 ^ -14383, ProxyAuthenticationRequiredException.field_a, ""), (byte) 105);
                           return false;
                         }
                         j.a(45.0f, TextLineMetrics.a(SingleChildWidgetContainer.field_z, bh.field_d, param1 - 14513, AlphaWidgetContainer.field_B, ""), (byte) 120);
@@ -860,7 +860,7 @@ public final class OrbDefence extends NetworkGameClient {
                   j.a(20.0f, TextLineMetrics.a(hb.field_b, AccountCreationResultPanel.field_hb, -14416, vg.field_u, ""), (byte) 111);
                   return false;
                 }
-                j.a(10.0f, TextLineMetrics.a(hb.field_b, kd.field_q, -14416, vg.field_u, ""), (byte) 114);
+                j.a(10.0f, TextLineMetrics.a(hb.field_b, DefenceTileMap.field_q, -14416, vg.field_u, ""), (byte) 114);
                 return false;
               }
               j.a(5.0f, TextLineMetrics.a(TextFieldValidator.field_e, GameAppletShell.field_d, -14416, ProxyAuthenticationRequiredException.field_a, "arial13"), (byte) 122);
@@ -873,7 +873,7 @@ public final class OrbDefence extends NetworkGameClient {
           return false;
         }
         if (null != AccountCreationResultPanel.field_hb) {
-          j.a(70.0f, me.field_i, (byte) 120);
+          j.a(70.0f, WorldParticle.field_i, (byte) 120);
           this.renderClientFrame((byte) -82);
           IntrusiveNodeHashTable.field_a[31] = VorbisSample.loadByName(AccountCreationResultPanel.field_hb, "", "orb_defence_normo_boss_arrive").decodeAllToPcm();
           IntrusiveNodeHashTable.field_a[32] = VorbisSample.loadByName(AccountCreationResultPanel.field_hb, "", "orb_defence_swarmo_boss_arrive").decodeAllToPcm();
@@ -932,10 +932,10 @@ public final class OrbDefence extends NetworkGameClient {
           j.a(90.0f, IterableNodeHashTable.field_c, (byte) 119);
           this.renderClientFrame((byte) -113);
           DelegatingCanvas.field_d = fk.a(j.field_b, "unachieved", 45, "basic");
-          me.field_n = fk.a(j.field_b, "locked", -90, "basic");
+          WorldParticle.field_n = fk.a(j.field_b, "locked", -90, "basic");
           jm.field_b = fk.a(j.field_b, "orbcoin", 105, "basic");
           sl.a(2408, DelegatingCanvas.field_d);
-          sl.a(param1 ^ 2313, me.field_n);
+          sl.a(param1 ^ 2313, WorldParticle.field_n);
           sl.a(param1 ^ 2313, jm.field_b);
           RegistrationAgreementPane.field_I = ConfirmedEmailAvailabilityValidator.a("", "arialbold14", param1 - 202, GameAppletShell.field_d, j.field_b);
           jd.field_c = ConfirmedEmailAvailabilityValidator.a("", "arial13", 90, GameAppletShell.field_d, j.field_b);
@@ -962,7 +962,7 @@ public final class OrbDefence extends NetworkGameClient {
           return true;
         }
         fk.a(bh.field_d, "background", -117, "");
-        TextHotspotBounds.field_t = sf.a("", pd.field_r, -1, "aafont", bh.field_d);
+        TextHotspotBounds.field_t = sf.a("", EnemyOrb.field_r, -1, "aafont", bh.field_d);
         var14 = TextHotspotBounds.field_t.field_J[0];
         var11 = var14;
         var10 = var11;
@@ -1016,7 +1016,7 @@ public final class OrbDefence extends NetworkGameClient {
         KeyboardListener.field_d[0] = fk.a(bh.field_d, "in_game_topbutton_blue", 83, "");
         KeyboardListener.field_d[1] = fk.a(bh.field_d, "in_game_topbutton_green", -60, "");
         KeyboardListener.field_d[2] = fk.a(bh.field_d, "in_game_topbutton_grey", 71, "");
-        f.field_w = p.a(13863, "", bh.field_d, "frame");
+        DefenceRun.field_w = p.a(13863, "", bh.field_d, "frame");
         ProxyAuthenticationRequiredException.field_d = p.a(13863, "", bh.field_d, "button_frame");
         qc.field_f = p.a(13863, "", bh.field_d, "button_raised");
         p.a(param1 ^ 13894, "", bh.field_d, "button_depressed");
@@ -1065,7 +1065,7 @@ public final class OrbDefence extends NetworkGameClient {
         var13 = fk.a(bh.field_d, "mb_pricing_bg", 60, "");
         SingleChildWidgetContainer.a(var13, 80, (byte) 45, 10, 10, 10, 140, 1500, 10);
         bh.field_d = null;
-        pd.field_r = null;
+        EnemyOrb.field_r = null;
         SoundCache.resetFrameTiming(70);
         return false;
     }
@@ -1080,7 +1080,7 @@ public final class OrbDefence extends NetworkGameClient {
         var3 = field_D ? 1 : 0;
         if (AccountRequestState.field_d >= 2 &&
           IterableNodeHashTable.field_a[41]) {
-          lb.field_g = 16777215;
+          DefencePlayerState.field_g = 16777215;
           DirectByteStorage.field_d = true;
         }
         if (!df.field_f) {
@@ -1110,7 +1110,7 @@ public final class OrbDefence extends NetworkGameClient {
               if (!n.b((byte) 102)) {
                 oh.field_c = lg.a(4, param0);
                 if (null != il.field_f) {
-                  il.field_f.c(-1);
+                  il.field_f.queueRunHighscore(-1);
                 }
                 kf.field_c = Bzip2State.field_B;
                 if (kf.field_c == -2) {
@@ -1140,7 +1140,7 @@ public final class OrbDefence extends NetworkGameClient {
             if (kf.field_c != -1) {
               nc.field_cb[kf.field_c].updateMenuPage(param0);
             } else {
-              il.field_f.b(28803, true);
+              il.field_f.tickDefenceGameView(28803, true);
             }
           } else {
             RichTextWidget.field_O = RichTextWidget.field_O + 1;

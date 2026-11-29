@@ -248,7 +248,7 @@ final class MenuSelectionInput {
             if (CheckboxWidget.field_G != 0) {
               if (this.field_b == 0) {
                 if (!this.field_g &&
-                  !kd.field_d) {
+                  !DefenceTileMap.field_d) {
                   return;
                 }
                 if (param2 < 0) {
@@ -285,7 +285,7 @@ final class MenuSelectionInput {
           return;
         }
         if (!this.field_g &&
-          !kd.field_d) {
+          !DefenceTileMap.field_d) {
           return;
         }
         if (param2 < 0) {

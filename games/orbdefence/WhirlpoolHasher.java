@@ -208,7 +208,7 @@ final class WhirlpoolHasher {
             var4 = var1.readString(2);
             DiskArchiveRequest.field_r = ((String) (var4)).intern();
             var5 = var1.readUnsignedByte((byte) 90);
-            lb.a(true, var5);
+            DefencePlayerState.applyPackedChatModeSettings(true, var5);
             return;
           }
           if (null == ArchiveNetworkClient.field_c) {
@@ -488,7 +488,7 @@ final class WhirlpoolHasher {
               }
               if (param4 ||
                 var9 != 0) {
-                InteractiveWidget.field_A = f.a(false, p.field_c, (String) null, 17470, param5);
+                InteractiveWidget.field_A = DefenceRun.createLoginCredentials(false, p.field_c, (String) null, 17470, param5);
               }
               uk.field_b.position = 0;
               uk.field_b.writeByte(14, -111);
@@ -599,7 +599,7 @@ final class WhirlpoolHasher {
               }
               FullscreenFocusCanvas.field_a = false;
               if (null != var6) {
-                kb.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var6);
+                Turret.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var6);
               }
               regionExit1: {
                 if (0 >= tc.field_b &&

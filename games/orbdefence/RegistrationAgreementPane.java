@@ -89,7 +89,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_B = param0;
           this.field_G = new InteractiveWidget(ModalDialogHost.field_C, (WidgetEventListener) null);
           this.field_G.field_j = (WidgetRenderer) ((Object) new vk());
-          var7 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{this.getAgreementLinkOpeningTag(67), this.getAgreementLinkClosingTag(-804)}, lb.field_a);
+          var7 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{this.getAgreementLinkOpeningTag(67), this.getAgreementLinkClosingTag(-804)}, DefencePlayerState.field_a);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(lm.field_f, 0, 0, 0, 0, 16777215, -1, 3, 0, lm.field_f.field_H, -1, 2147483647, true);
           this.field_A = new RichTextWidget(var7, var4);

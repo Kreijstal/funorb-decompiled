@@ -1498,7 +1498,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "create_u13terms");
                 if (var2 != null) {
-                  lb.field_a = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  DefencePlayerState.field_a = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "login_username_email");
                 if (var2 != null) {
@@ -1886,7 +1886,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "unpacking_soundeffects");
                 if (null != var2) {
-                  me.field_i = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
+                  WorldParticle.field_i = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "unpacking_music");
                 if (var2 != null) {
@@ -2288,7 +2288,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mouseoveranicon");
                 if (var2 != null) {
-                  kd.field_f = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  DefenceTileMap.field_f = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "notyetachieved");
                 if (var2 != null) {

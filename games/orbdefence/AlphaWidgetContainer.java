@@ -38,7 +38,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           while (param1 != 0L) {
             var7 = param1;
             param1 = param1 / 37L;
-            var9 = nk.field_r[(int)(-(param1 * 37L) + var7)];
+            var9 = DefenceGameView.field_r[(int)(-(param1 * 37L) + var7)];
             if (var9 == 95) {
               var10 = var14.length() - 1;
               var14.setCharAt(var10, Character.toUpperCase(var14.charAt(var10)));
@@ -61,7 +61,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         while (param1 != 0L) {
           var7Lifetime1 = param1;
           param1 = param1 / 37L;
-          var9Lifetime1 = nk.field_r[(int)(-(param1 * 37L) + var7Lifetime1)];
+          var9Lifetime1 = DefenceGameView.field_r[(int)(-(param1 * 37L) + var7Lifetime1)];
           if (var9Lifetime1 == 95) {
             var10Lifetime1 = var13.length() - 1;
             var13.setCharAt(var10Lifetime1, Character.toUpperCase(var13.charAt(var10Lifetime1)));
@@ -134,7 +134,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           try {
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param0);
-              var3 = f.a(param2, var3, -95);
+              var3 = DefenceRun.applyAppletSessionSettingsToUrl(param2, var3, -95);
               var4 = 106 / ((param1 + 46) / 47);
               ke.a(var3.toString(), true, (byte) -100, param2);
               return;

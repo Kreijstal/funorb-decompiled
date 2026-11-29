@@ -50,7 +50,7 @@ final class bm {
               if (param0 != 12979) {
                 return;
               }
-              param1.getAppletContext().showDocument(f.a(param1, var5, -21), "_self");
+              param1.getAppletContext().showDocument(DefenceRun.applyAppletSessionSettingsToUrl(param1, var5, -21), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

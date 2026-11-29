@@ -74,7 +74,7 @@ final class ei {
             var5 = (ResourceArchive) null;
             ei.a((byte) 4, -62, 74, (ResourceArchive) null);
           }
-          var7 = TextLayout.field_b[kb.field_m];
+          var7 = TextLayout.field_b[Turret.field_m];
           if (var7 != null) {
             var7.draw(245, 199);
           } else {

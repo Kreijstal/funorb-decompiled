@@ -76,9 +76,9 @@ final class BufferedSocket implements Runnable {
           return;
         }
         try {
-          param1.removeMouseListener(nk.field_q);
-          param1.removeMouseMotionListener(nk.field_q);
-          param1.removeFocusListener(nk.field_q);
+          param1.removeMouseListener(DefenceGameView.field_q);
+          param1.removeMouseMotionListener(DefenceGameView.field_q);
+          param1.removeFocusListener(DefenceGameView.field_q);
           DisplayMode.field_f = 0;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "cb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

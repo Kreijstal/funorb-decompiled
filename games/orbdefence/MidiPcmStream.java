@@ -970,7 +970,7 @@ final class MidiPcmStream extends PcmStream {
         var2 = OrbDefence.field_D ? 1 : 0;
         try {
           NetworkArchiveRequest.field_w.serviceOutput();
-          wf.field_b.serviceOutput();
+          ActiveDefenceRunState.field_b.serviceOutput();
           kg.field_f = kg.field_f - 1;
           if (kg.field_f == 0) {
             kg.field_f = 200;

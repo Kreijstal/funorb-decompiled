@@ -33,7 +33,7 @@ final class cf {
           if (!MenuSelectionInput.hasOpenModalDialog(-107)) {
             if (PacketBuffer.field_k != null &&
               PacketBuffer.field_k.field_e) {
-              lb.a(true);
+              DefencePlayerState.exitFullscreen(true);
               ConfirmedEmailAvailabilityValidator.field_n.showDialog((byte) 74, (UiWidget) (new FullscreenStatusDialog(ConfirmedEmailAvailabilityValidator.field_n, hh.field_d)));
             }
             return;

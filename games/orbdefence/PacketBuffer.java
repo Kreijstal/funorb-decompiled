@@ -242,7 +242,7 @@ class PacketBuffer extends IntrusiveNode {
     final static void d(byte param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = nk.field_q;
+        var1 = DefenceGameView.field_q;
         synchronized (var1) {
           CheckboxWidget.field_G = DisplayMode.field_f;
           nl.field_d = nl.field_d + 1;
@@ -251,7 +251,7 @@ class PacketBuffer extends IntrusiveNode {
             PacketBuffer.a(-118, (byte) -31);
           }
           DiskCacheWorker.field_d = ic.field_g;
-          kd.field_d = GameAppletShell.field_m;
+          DefenceTileMap.field_d = GameAppletShell.field_m;
           GameAppletShell.field_m = false;
           gi.field_e = SectorCacheStore.field_c;
           AccountCreationResultPanel.field_fb = vg.field_p;

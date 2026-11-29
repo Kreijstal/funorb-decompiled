@@ -72,9 +72,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
 
     final static void attachMouseListeners(byte param0, java.awt.Component param1) {
         try {
-          param1.addMouseListener(nk.field_q);
-          param1.addMouseMotionListener(nk.field_q);
-          param1.addFocusListener(nk.field_q);
+          param1.addMouseListener(DefenceGameView.field_q);
+          param1.addMouseMotionListener(DefenceGameView.field_q);
+          param1.addFocusListener(DefenceGameView.field_q);
           if (param0 != -56) {
             field_Q = 118;
           }

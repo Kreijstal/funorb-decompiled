@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd extends IntrusiveNode {
+final class EnemyOrb extends IntrusiveNode {
     int field_z;
     private int field_A;
     int field_B;
@@ -24,19 +24,19 @@ final class pd extends IntrusiveNode {
     private int field_q;
     int field_t;
     int field_u;
-    private f field_s;
-    kb field_p;
+    private DefenceRun field_s;
+    Turret field_p;
     boolean field_n;
 
     public static void clearStaticReferences(byte param0) {
         field_r = null;
         field_w = null;
         if (param0 != -19) {
-          pd.clearStaticReferences((byte) -62);
+          EnemyOrb.clearStaticReferences((byte) -62);
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawEnemyOrb(int param0, byte param1, int param2) {
         int var24 = 0;
         int var25 = 0;
         int stackIn_17_0 = 0;
@@ -202,12 +202,12 @@ final class pd extends IntrusiveNode {
           SoftwareRasterizer.addLineWithIntensity(var15Lifetime1, var16Lifetime1, var17Lifetime1, var18Lifetime1, 16777215, 200);
         }
         if (param1 <= 73) {
-          this.a(68, (byte) 10, -119);
+          this.drawEnemyOrb(68, (byte) 10, -119);
         }
         return;
     }
 
-    private final void d(int param0) {
+    private final void advanceOrbAnimation(int param0) {
         int fieldTemp$0 = this.field_q - 1;
         this.field_q = this.field_q - 1;
         if (fieldTemp$0 < 0) {
@@ -232,7 +232,7 @@ final class pd extends IntrusiveNode {
         }
     }
 
-    final void c(int param0) {
+    final void tickEnemyOrb(int param0) {
         int stackIn_58_0 = 0;
         boolean stackIn_66_0 = false;
         int stackIn_101_0 = 0;
@@ -261,14 +261,14 @@ final class pd extends IntrusiveNode {
         }
         if (this.field_y == 6 &&
           null != this.field_p) {
-          this.field_s.field_h.addLast(param0 ^ -113, new me((double)this.field_p.field_g, (double)this.field_p.field_h, 0.04 * (-0.5 + Math.random()), 0.04 * (-0.5 + Math.random()), 1));
+          this.field_s.field_h.addLast(param0 ^ -113, new WorldParticle((double)this.field_p.field_g, (double)this.field_p.field_h, 0.04 * (-0.5 + Math.random()), 0.04 * (-0.5 + Math.random()), 1));
           this.field_B = this.field_B + 1;
           if (this.field_n) {
             this.field_B = this.field_B + 1;
           }
           if (this.field_B > 200) {
             this.field_B = 0;
-            this.field_p.d(9);
+            this.field_p.clearTurretFootprint(9);
             this.field_p = null;
           } else {
             if (!this.field_p.isLinked(true)) {
@@ -276,7 +276,7 @@ final class pd extends IntrusiveNode {
             }
           }
         }
-        this.d(param0 + param0);
+        this.advanceOrbAnimation(param0 + param0);
         var2 = this.field_g;
         if (this.field_h > 0) {
           this.field_o = this.field_o - (1 + this.field_h / 10);
@@ -461,7 +461,7 @@ final class pd extends IntrusiveNode {
         return;
     }
 
-    pd(int param0, int param1, f param2, int param3, int param4) {
+    EnemyOrb(int param0, int param1, DefenceRun param2, int param3, int param4) {
         try {
           this.field_z = param1;
           this.field_y = param3;

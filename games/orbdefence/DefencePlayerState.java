@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb {
+final class DefencePlayerState {
     static String field_a;
     private int field_h;
     static int field_g;
@@ -13,7 +13,7 @@ final class lb {
     private int field_b;
     int field_c;
 
-    final static void a(boolean param0) {
+    final static void exitFullscreen(boolean param0) {
         if (PacketBuffer.field_k == null) {
           return;
         }
@@ -29,7 +29,7 @@ final class lb {
         GameAppletShell.field_f.requestFocus();
     }
 
-    final void a(byte param0, int param1) {
+    final void adjustAvailableResources(byte param0, int param1) {
         if (param0 != -6) {
           field_g = -15;
         }
@@ -44,7 +44,7 @@ final class lb {
         field_a = null;
     }
 
-    final static void c(int param0) {
+    final static void handleAchievementServiceReply(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -113,7 +113,7 @@ final class lb {
             }
           }
           if (param0 <= 108) {
-            lb.a(false);
+            DefencePlayerState.exitFullscreen(false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -123,27 +123,27 @@ final class lb {
         }
     }
 
-    final int b(boolean param0) {
+    final int getAvailableResources(boolean param0) {
         if (!param0) {
           this.field_h = 100;
         }
         return this.field_e;
     }
 
-    final void a(int param0) {
+    final void decayPlayerDisplayTimer(int param0) {
         if (this.field_h > param0) {
           this.field_h = this.field_h - 1;
         }
     }
 
-    final boolean b(int param0) {
+    final boolean hasConsistentResources(int param0) {
         if (param0 >= -18) {
           field_a = (String) null;
         }
         return this.field_e == (16777215 ^ this.field_b) ? true : false;
     }
 
-    final void c(boolean param0) {
+    final void resetAvailableResources(boolean param0) {
         if (param0) {
           return;
         }
@@ -151,7 +151,7 @@ final class lb {
         this.field_b = 16777215;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void applyPackedChatModeSettings(boolean param0, int param1) {
         if (!param0) {
           field_a = (String) null;
         }
@@ -160,12 +160,12 @@ final class lb {
         if (hg.field_Z > 2) {
           hg.field_Z = 2;
         }
-        wf.field_a = 3 & param1;
+        ActiveDefenceRunState.field_a = 3 & param1;
         if (RichTextLayout.field_p > 2) {
           RichTextLayout.field_p = 2;
         }
-        if (wf.field_a > 2) {
-          wf.field_a = 2;
+        if (ActiveDefenceRunState.field_a > 2) {
+          ActiveDefenceRunState.field_a = 2;
         }
     }
 
@@ -173,11 +173,11 @@ final class lb {
         int var2 = -58 / ((20 - param0) / 55);
     }
 
-    lb(f param0, int param1) {
+    DefencePlayerState(DefenceRun param0, int param1) {
         try {
           this.field_d = 0;
           this.field_i = param1;
-          this.c(false);
+          this.resetAvailableResources(false);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -729,7 +729,7 @@ final class AccountRequestState {
           }
           var2Lifetime102 = ViewportSizingController.loadGameTextBytes(1, "cs5");
           if (var2Lifetime102 != null) {
-            kd.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime102, -12465);
+            DefenceTileMap.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime102, -12465);
           }
           var2Lifetime103 = ViewportSizingController.loadGameTextBytes(1, "cs4");
           if (var2Lifetime103 != null) {

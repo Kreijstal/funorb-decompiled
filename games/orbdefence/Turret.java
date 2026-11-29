@@ -3,9 +3,9 @@
  */
 import java.io.*;
 
-final class kb extends IntrusiveNode {
+final class Turret extends IntrusiveNode {
     private int field_A;
-    private pd field_E;
+    private EnemyOrb field_E;
     int field_C;
     private int field_t;
     private int[] field_i;
@@ -20,19 +20,19 @@ final class kb extends IntrusiveNode {
     private int field_n;
     private int field_x;
     private boolean field_z;
-    kb field_s;
+    Turret field_s;
     private int field_D;
-    lb field_p;
+    DefencePlayerState field_p;
     private int field_q;
     private int field_v;
     private int field_o;
     private int field_k;
-    private f field_f;
+    private DefenceRun field_f;
     int field_w;
     int field_h;
     private int field_y;
 
-    final void b(int param0, int param1, int param2) {
+    final void rebuildTurretGeometry(int param0, int param1, int param2) {
         int stackIn_36_0 = 0;
         int stackIn_52_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -103,10 +103,10 @@ final class kb extends IntrusiveNode {
                       stackIn_36_0 = -var4_int;
                       var8 = stackIn_36_0;
                       while (var8 < var4_int) {
-                        this.field_D = this.a(-7, var5, var4_int, this.field_D, -var4_int + this.field_g, var8 + this.field_h);
-                        this.field_D = this.a(-7, var5, var4_int, this.field_D, var8 + this.field_g, var4_int + this.field_h);
-                        this.field_D = this.a(-7, var5, var4_int, this.field_D, var4_int + this.field_g, this.field_h - var8);
-                        this.field_D = this.a(-7, var5, var4_int, this.field_D, this.field_g - var8, this.field_h - var4_int);
+                        this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, -var4_int + this.field_g, var8 + this.field_h);
+                        this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, var8 + this.field_g, var4_int + this.field_h);
+                        this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, var4_int + this.field_g, this.field_h - var8);
+                        this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, this.field_g - var8, this.field_h - var4_int);
                         var8++;
                       }
                       this.field_h = this.field_h + 1;
@@ -135,10 +135,10 @@ final class kb extends IntrusiveNode {
               var6_intLifetime2 = -var4_int;
               while (true) {
                 if (var4_int > var6_intLifetime2) {
-                  this.field_D = this.a(param0 ^ -7, var5, var4_int, this.field_D, -var4_int + this.field_g, var6_intLifetime2 + this.field_h);
-                  this.field_D = this.a(param0 ^ -7, var5, var4_int, this.field_D, var6_intLifetime2 + this.field_g, this.field_h + var4_int);
-                  this.field_D = this.a(-7, var5, var4_int, this.field_D, var4_int + this.field_g, -var6_intLifetime2 + this.field_h);
-                  this.field_D = this.a(-7, var5, var4_int, this.field_D, -var6_intLifetime2 + this.field_g, -var4_int + this.field_h);
+                  this.field_D = this.collectTargetTilesAlongRay(param0 ^ -7, var5, var4_int, this.field_D, -var4_int + this.field_g, var6_intLifetime2 + this.field_h);
+                  this.field_D = this.collectTargetTilesAlongRay(param0 ^ -7, var5, var4_int, this.field_D, var6_intLifetime2 + this.field_g, this.field_h + var4_int);
+                  this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, var4_int + this.field_g, -var6_intLifetime2 + this.field_h);
+                  this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, -var6_intLifetime2 + this.field_g, -var4_int + this.field_h);
                   var6_intLifetime2++;
                   if (var9 == 0) {
                     continue;
@@ -157,13 +157,13 @@ final class kb extends IntrusiveNode {
             (decompiledFrameCompleted0)) {
             var6_intLifetime1 = -var4_int;
             while (var6_intLifetime1 < var4_int) {
-              this.field_D = this.a(param0 ^ -7, var5, var4_int, this.field_D, -var4_int + this.field_g, this.field_h + var6_intLifetime1);
-              this.field_D = this.a(-7, var5, var4_int, this.field_D, this.field_g + var6_intLifetime1, var4_int + this.field_h);
-              this.field_D = this.a(-7, var5, var4_int, this.field_D, this.field_g + var4_int, this.field_h - var6_intLifetime1);
+              this.field_D = this.collectTargetTilesAlongRay(param0 ^ -7, var5, var4_int, this.field_D, -var4_int + this.field_g, this.field_h + var6_intLifetime1);
+              this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, this.field_g + var6_intLifetime1, var4_int + this.field_h);
+              this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, this.field_g + var4_int, this.field_h - var6_intLifetime1);
               if (var9 != 0) {
                 break;
               }
-              this.field_D = this.a(-7, var5, var4_int, this.field_D, this.field_g - var6_intLifetime1, -var4_int + this.field_h);
+              this.field_D = this.collectTargetTilesAlongRay(-7, var5, var4_int, this.field_D, this.field_g - var6_intLifetime1, -var4_int + this.field_h);
               var6_intLifetime1++;
             }
           }
@@ -200,7 +200,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final int f(int param0) {
+    final int getPendingShotCount(int param0) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
@@ -229,7 +229,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    private final boolean a(int param0, float param1, int param2, int param3, float param4) {
+    private final boolean enqueueTurretShot(int param0, float param1, int param2, int param3, float param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
@@ -254,7 +254,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final static void a(PacketBuffer param0, boolean param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, boolean param1) {
         try {
           Exception exception = null;
           RuntimeException runtimeException = null;
@@ -406,7 +406,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, pd param1, int param2) {
+    private final void applyDamageToEnemy(int param0, EnemyOrb param1, int param2) {
         int dupTemp$0 = 0;
         int stackIn_89_0 = 0;
         RuntimeException stackIn_114_0 = null;
@@ -419,7 +419,7 @@ final class kb extends IntrusiveNode {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        kb var9 = null;
+        Turret var9 = null;
         int var10 = 0;
         int stackIn_89_0Lifetime1;
         int var6Lifetime1;
@@ -427,7 +427,7 @@ final class kb extends IntrusiveNode {
         var10 = OrbDefence.field_D ? 1 : 0;
         try {
           if (-param1.field_h + param1.field_o <= 0) {
-            this.field_f.field_h.addLast(-74, new me((double)param1.field_u, (double)param1.field_z, 1));
+            this.field_f.field_h.addLast(-74, new WorldParticle((double)param1.field_u, (double)param1.field_z, 1));
             return;
           }
           if (null != this.field_p) {
@@ -459,25 +459,25 @@ final class kb extends IntrusiveNode {
               if (this.field_C == 0) {
                 this.field_f.field_t = this.field_f.field_t + 1;
                 if (this.field_f.field_t == 99) {
-                  f.a(9, 246, (byte) -25);
+                  DefenceRun.unlockAchievement(9, 246, (byte) -25);
                 }
               }
               if (this.field_C == 1) {
                 this.field_f.field_l = this.field_f.field_l + 1;
                 if (this.field_f.field_l == 99) {
-                  f.a(10, 245, (byte) -25);
+                  DefenceRun.unlockAchievement(10, 245, (byte) -25);
                 }
               }
               if (this.field_C == 2) {
                 this.field_f.field_u = this.field_f.field_u + 1;
                 if (this.field_f.field_u == 99) {
-                  f.a(11, 244, (byte) -25);
+                  DefenceRun.unlockAchievement(11, 244, (byte) -25);
                 }
               }
               if (this.field_C == 4) {
                 this.field_f.field_p = this.field_f.field_p + 1;
                 if (this.field_f.field_p == 99) {
-                  f.a(12, 243, (byte) -25);
+                  DefenceRun.unlockAchievement(12, 243, (byte) -25);
                 }
               }
             }
@@ -500,7 +500,7 @@ final class kb extends IntrusiveNode {
               }
             }
             if (decompiledFrameCompleted1) {
-              this.field_f.field_h.addLast(-99, new me((double)param1.field_u, (double)param1.field_z, 1));
+              this.field_f.field_h.addLast(-99, new WorldParticle((double)param1.field_u, (double)param1.field_z, 1));
             }
             boolean decompiledFrameCompleted0 = true;
             if (!(this.field_f.field_x <= 11) ||
@@ -546,11 +546,11 @@ final class kb extends IntrusiveNode {
                   this.field_f.field_f.field_c > var6Lifetime1Lifetime1 &&
                   0 <= var7 &&
                   this.field_f.field_f.field_t > var7) {
-                  this.field_f.field_h.addLast(-107, new me((double)param1.field_u, (double)param1.field_z, 0.05 * (double)(var6Lifetime1Lifetime1 - param1.field_u), 0.05 * (double)(-param1.field_z + var7), 1));
+                  this.field_f.field_h.addLast(-107, new WorldParticle((double)param1.field_u, (double)param1.field_z, 0.05 * (double)(var6Lifetime1Lifetime1 - param1.field_u), 0.05 * (double)(-param1.field_z + var7), 1));
                   var8 = this.field_f.field_f.field_c * var7 + var6Lifetime1Lifetime1;
                   if (this.field_f.field_f.field_o[var8] == 7) {
-                    var9 = this.field_f.a(var8, -66);
-                    var9.d(9);
+                    var9 = this.field_f.findTurretAtTile(var8, -66);
+                    var9.clearTurretFootprint(9);
                   }
                 }
                 var7++;
@@ -573,7 +573,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawPendingShots(int param0, byte param1, int param2) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -588,7 +588,7 @@ final class kb extends IntrusiveNode {
         var12 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param1 > -36) {
-            this.d(-12);
+            this.clearTurretFootprint(-12);
           }
           var4_int = -param0 + 320;
           var5 = -param2 + 240;
@@ -617,7 +617,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    private final void b(byte param0) {
+    private final void advancePendingShots(byte param0) {
         int stackIn_13_0 = 0;
         int stackIn_13_1 = 0;
         int stackIn_58_0 = 0;
@@ -626,7 +626,7 @@ final class kb extends IntrusiveNode {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        pd var4 = null;
+        EnemyOrb var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -664,7 +664,7 @@ final class kb extends IntrusiveNode {
               if (~this.field_r[var3].field_c != ~var2_int) {
                 return;
               }
-              var4 = (pd) (this.field_f.field_r.beginForward((byte) 117));
+              var4 = (EnemyOrb) (this.field_f.field_r.beginForward((byte) 117));
               boolean decompiledNaturalLoopExit0 = false;
               while (!(decompiledNaturalLoopExit0 = (null == var4))) {
                 stackIn_58_0 = -1;
@@ -676,7 +676,7 @@ final class kb extends IntrusiveNode {
                     var6 = this.field_r[var3].field_g - var4.field_z;
                     if (Math.abs(var5) < 4 &&
                       Math.abs(var6) < 4 &&
-                      this.a(var4.field_u, (float)this.field_r[var3].field_b, 71, var4.field_z, (float)this.field_r[var3].field_g)) {
+                      this.enqueueTurretShot(var4.field_u, (float)this.field_r[var3].field_b, 71, var4.field_z, (float)this.field_r[var3].field_g)) {
                       var4.field_f = 60;
                       if (var4.field_y != 7) {
                         var7 = 5;
@@ -691,13 +691,13 @@ final class kb extends IntrusiveNode {
                             var7 = 80;
                           }
                         }
-                        this.a(var7, var4, 44);
+                        this.applyDamageToEnemy(var7, var4, 44);
                       } else {
                         var4.field_f = 120;
                       }
                     }
                   }
-                  var4 = (pd) (this.field_f.field_r.nextForward(param0 ^ 857));
+                  var4 = (EnemyOrb) (this.field_f.field_r.nextForward(param0 ^ 857));
                   continue;
                 }
                 break;
@@ -717,7 +717,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final void e(int param0) {
+    final void updateTurretAnimation(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -774,7 +774,7 @@ final class kb extends IntrusiveNode {
                   var3 = 1;
                 }
                 if (this.field_t < 5 + var3) {
-                  this.field_f.field_h.addLast(-114, new me((double)this.field_x + (-5.0 + (double)this.field_t) * (double)(this.field_g - this.field_x) / (double)var3, (double)(-this.field_A + this.field_h) * ((double)this.field_t - 5.0) / (double)var3 + (double)this.field_A, 6));
+                  this.field_f.field_h.addLast(-114, new WorldParticle((double)this.field_x + (-5.0 + (double)this.field_t) * (double)(this.field_g - this.field_x) / (double)var3, (double)(-this.field_A + this.field_h) * ((double)this.field_t - 5.0) / (double)var3 + (double)this.field_A, 6));
                 }
               }
             }
@@ -789,14 +789,14 @@ final class kb extends IntrusiveNode {
                 var3Lifetime1 = 1;
               }
               if (-45 + (this.field_n + var3Lifetime1) > this.field_t) {
-                this.field_f.field_h.addLast(-90, new me((double)this.field_x + (double)(-this.field_x + this.field_g) * ((double)this.field_t - ((double)this.field_n - 45.0)) / (double)var3Lifetime1, (double)this.field_A + (double)(-this.field_A + this.field_h) * (45.0 - (double)this.field_n + (double)this.field_t) / (double)var3Lifetime1, 8));
+                this.field_f.field_h.addLast(-90, new WorldParticle((double)this.field_x + (double)(-this.field_x + this.field_g) * ((double)this.field_t - ((double)this.field_n - 45.0)) / (double)var3Lifetime1, (double)this.field_A + (double)(-this.field_A + this.field_h) * (45.0 - (double)this.field_n + (double)this.field_t) / (double)var3Lifetime1, 8));
               }
             }
             if (2 == this.field_C) {
               if (this.field_t == 50) {
                 var3_double = 0.0;
                 while (6.283185307179586 > var3_double) {
-                  this.field_f.field_h.addLast(-82, new me((double)this.field_x + Math.random() - 0.5, (double)this.field_A + Math.random() - 0.5, 0.05 * Math.sin(var3_double), Math.cos(var3_double) * 0.05, 1));
+                  this.field_f.field_h.addLast(-82, new WorldParticle((double)this.field_x + Math.random() - 0.5, (double)this.field_A + Math.random() - 0.5, 0.05 * Math.sin(var3_double), Math.cos(var3_double) * 0.05, 1));
                   var3_double = var3_double + 0.8;
                   if (var7 != 0) {
                     return;
@@ -816,7 +816,7 @@ final class kb extends IntrusiveNode {
                   var4 = var3Lifetime2 / 2;
                   var5 = this.field_t - (var4 + 50);
                   var6 = (int)(0.5 * Math.sqrt((double)(-(var5 * var5) + var4 * var4)));
-                  this.field_f.field_h.addLast(-119, new me((double)this.field_x + (double)(-this.field_x + this.field_g) * ((double)this.field_t - 50.0) / (double)var3Lifetime2, (double)(-var6) + ((double)(-this.field_A + this.field_h) * ((double)this.field_t - 50.0) / (double)var3Lifetime2 + (double)this.field_A), 4));
+                  this.field_f.field_h.addLast(-119, new WorldParticle((double)this.field_x + (double)(-this.field_x + this.field_g) * ((double)this.field_t - 50.0) / (double)var3Lifetime2, (double)(-var6) + ((double)(-this.field_A + this.field_h) * ((double)this.field_t - 50.0) / (double)var3Lifetime2 + (double)this.field_A), 4));
                 }
               }
             }
@@ -829,7 +829,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTurret(int param0, int param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -874,7 +874,7 @@ final class kb extends IntrusiveNode {
             return;
           }
           if (param2 != -8) {
-            this.b((byte) -4);
+            this.advancePendingShots((byte) -4);
           }
           boolean decompiledFrameRemainder1 = true;
           var4_int = 320 - param0 + this.field_g * DualLinkDequeIterator.field_e;
@@ -1148,7 +1148,7 @@ final class kb extends IntrusiveNode {
               SoftwareRasterizer.drawCircleOutline(var4_int, var5, var7Lifetime2, 0);
             }
             if (this.field_F < 4 &&
-              ui.field_a[this.field_C][this.field_F + 1] <= this.field_f.field_e[0].b(true) &&
+              ui.field_a[this.field_C][this.field_F + 1] <= this.field_f.field_e[0].getAvailableResources(true) &&
               this.field_F < ViewportSizingController.field_j[this.field_C]) {
               var7Lifetime2Lifetime1 = 64 + (int)(Math.sin((double)ji.correctedCurrentTimeMillis(param2 ^ 91) * 0.01 + (double)this.field_g + (double)this.field_h) * 48.0);
               var6Lifetime2Lifetime6 = 16777215;
@@ -1182,12 +1182,12 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final void a(byte param0) {
+    final void tickTurretCombat(byte param0) {
         boolean discarded$0 = false;
         int stackIn_21_0 = 0;
         boolean stackIn_36_0 = false;
         int stackIn_42_0 = 0;
-        kb stackIn_62_0 = null;
+        Turret stackIn_62_0 = null;
         int stackIn_119_0 = 0;
         int stackIn_119_1 = 0;
         int stackIn_154_0 = 0;
@@ -1203,28 +1203,28 @@ final class kb extends IntrusiveNode {
         int stackIn_374_1 = 0;
         RuntimeException decompiledCaughtException = null;
         boolean stackOut_35_0;
-        kb stackOut_61_0;
+        Turret stackOut_61_0;
         int var2_int = 0;
         Object var2 = null;
         int var3 = 0;
-        pd var3_ref_pd = null;
+        EnemyOrb var3_ref_pd = null;
         int var4 = 0;
-        pd var4_ref_pd = null;
+        EnemyOrb var4_ref_pd = null;
         int var5 = 0;
-        pd var5_ref_pd = null;
+        EnemyOrb var5_ref_pd = null;
         int var6 = 0;
         IntrusiveDequeCursor var6_ref_km = null;
         int var7 = 0;
-        kb var8_ref_kb = null;
+        Turret var8_ref_kb = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        pd var3_ref_pdLifetime1;
-        pd var5_ref_pdLifetime1;
+        EnemyOrb var3_ref_pdLifetime1;
+        EnemyOrb var5_ref_pdLifetime1;
         var10 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != 89) {
-            this.a(59, (byte) -37, 78);
+            this.drawPendingShots(59, (byte) -37, 78);
           }
           boolean decompiledSharedTail1 = (null != this.field_p);
           if (!decompiledSharedTail1) {
@@ -1299,9 +1299,9 @@ final class kb extends IntrusiveNode {
                 var6 = this.field_w;
                 do {
                   if (var4 == var6) {
-                    this.field_f.a(3, this.field_g, (byte) -38, this.field_h);
+                    this.field_f.spawnParticleBurst(3, this.field_g, (byte) -38, this.field_h);
                     FullscreenFocusCanvas.a(113, IntrusiveNodeHashTable.field_a[59], (int)(96.0 * this.field_u));
-                    this.d(9);
+                    this.clearTurretFootprint(9);
                     this.field_C = -1;
                     break;
                   }
@@ -1310,7 +1310,7 @@ final class kb extends IntrusiveNode {
                 } while (var10 == 0);
                 var6_ref_km = new IntrusiveDequeCursor(this.field_f.field_o);
                 var7 = 0;
-                var8_ref_kb = (kb) (var6_ref_km.beginBackward(27935));
+                var8_ref_kb = (Turret) (var6_ref_km.beginBackward(27935));
                 while (var8_ref_kb != null) {
                   stackOut_61_0 = var8_ref_kb;
                   stackIn_236_0 = stackOut_61_0;
@@ -1322,7 +1322,7 @@ final class kb extends IntrusiveNode {
                     var8_ref_kb.field_s == this.field_s) {
                     var7 = 1;
                   } else {
-                    var8_ref_kb = (kb) (var6_ref_km.nextBackward(true));
+                    var8_ref_kb = (Turret) (var6_ref_km.nextBackward(true));
                     continue;
                   }
                   break;
@@ -1330,8 +1330,8 @@ final class kb extends IntrusiveNode {
                 if (var7 != 0) {
                   break;
                 }
-                this.field_f.a(3, this.field_s.field_g, (byte) -38, this.field_s.field_h);
-                this.field_s.d(9);
+                this.field_f.spawnParticleBurst(3, this.field_s.field_g, (byte) -38, this.field_s.field_h);
+                this.field_s.clearTurretFootprint(9);
                 this.field_s.field_C = -1;
                 break;
               }
@@ -1351,15 +1351,15 @@ final class kb extends IntrusiveNode {
                   this.field_E.field_y != 4) {
                   var2_int = var2_int - this.field_F;
                 }
-                this.a(var2_int, this.field_E, 79);
+                this.applyDamageToEnemy(var2_int, this.field_E, 79);
               }
               boolean decompiledFrameCompleted6 = true;
               if (3 == this.field_C &&
                 this.field_t == this.field_n - 45) {
-                this.field_f.field_h.addLast(-109, new me((double)this.field_x, (double)this.field_A, 9));
+                this.field_f.field_h.addLast(-109, new WorldParticle((double)this.field_x, (double)this.field_A, 9));
                 var2_int = 2 + this.field_F;
                 var3 = this.field_F * 2 + 2;
-                var4_ref_pd = (pd) (this.field_f.field_r.beginForward((byte) -15));
+                var4_ref_pd = (EnemyOrb) (this.field_f.field_r.beginForward((byte) -15));
                 while (var4_ref_pd != null) {
                   var5 = -var4_ref_pd.field_u + this.field_x;
                   var6 = this.field_A - var4_ref_pd.field_z;
@@ -1372,12 +1372,12 @@ final class kb extends IntrusiveNode {
                   if (stackIn_119_0 > stackIn_119_1 &&
                     var2_int >= Math.abs(var5) &&
                     Math.abs(var6) <= var2_int) {
-                    this.a(var3, var4_ref_pd, 45);
+                    this.applyDamageToEnemy(var3, var4_ref_pd, 45);
                     if (50 * (this.field_F + 1) > var4_ref_pd.field_i) {
                       var4_ref_pd.field_i = 50 * (this.field_F + 1);
                     }
                   }
-                  var4_ref_pd = (pd) (this.field_f.field_r.nextForward(853));
+                  var4_ref_pd = (EnemyOrb) (this.field_f.field_r.nextForward(853));
                 }
               }
               if (decompiledFrameCompleted6) {
@@ -1391,7 +1391,7 @@ final class kb extends IntrusiveNode {
                   var2_int = 2;
                   var3 = 1;
                   var4 = 0;
-                  var5_ref_pd = (pd) (this.field_f.field_r.beginForward((byte) -82));
+                  var5_ref_pd = (EnemyOrb) (this.field_f.field_r.beginForward((byte) -82));
                   while (var5_ref_pd != null) {
                     var6 = this.field_A - var5_ref_pd.field_z;
                     var7 = -var5_ref_pd.field_u + this.field_x;
@@ -1412,14 +1412,14 @@ final class kb extends IntrusiveNode {
                         stackIn_154_0 = ~this.field_i[var9];
                         stackIn_154_1 = ~var8;
                         if (stackIn_154_0 == stackIn_154_1) {
-                          this.a(var3, var5_ref_pd, param0 ^ 127);
-                          this.field_f.field_h.addLast(-69, new me((double)this.field_x, (double)this.field_A, 0.1 * ((double)var5_ref_pd.field_u + Math.random() - 0.5 - (double)this.field_x), ((double)var5_ref_pd.field_z + Math.random() - 0.5 - (double)this.field_A) * 0.1, 7));
+                          this.applyDamageToEnemy(var3, var5_ref_pd, param0 ^ 127);
+                          this.field_f.field_h.addLast(-69, new WorldParticle((double)this.field_x, (double)this.field_A, 0.1 * ((double)var5_ref_pd.field_u + Math.random() - 0.5 - (double)this.field_x), ((double)var5_ref_pd.field_z + Math.random() - 0.5 - (double)this.field_A) * 0.1, 7));
                           var4++;
                         }
                         var9++;
                       }
                     }
-                    var5_ref_pd = (pd) (this.field_f.field_r.nextForward(853));
+                    var5_ref_pd = (EnemyOrb) (this.field_f.field_r.nextForward(853));
                   }
                 }
                 if (decompiledFrameCompleted5) {
@@ -1430,7 +1430,7 @@ final class kb extends IntrusiveNode {
                   var2_int = 4;
                   var3 = 1;
                   var4 = 0;
-                  var5_ref_pdLifetime1 = (pd) (this.field_f.field_r.beginForward((byte) -12));
+                  var5_ref_pdLifetime1 = (EnemyOrb) (this.field_f.field_r.beginForward((byte) -12));
                   while (null != var5_ref_pdLifetime1) {
                     var6 = -var5_ref_pdLifetime1.field_z + this.field_A;
                     var7 = -var5_ref_pdLifetime1.field_u + this.field_x;
@@ -1451,14 +1451,14 @@ final class kb extends IntrusiveNode {
                         stackIn_185_0 = var8;
                         stackIn_185_1 = this.field_i[var9];
                         if (stackIn_185_0 == stackIn_185_1) {
-                          this.a(var3, var5_ref_pdLifetime1, 73);
-                          this.field_f.field_h.addLast(param0 - 163, new me((double)this.field_x, (double)this.field_A, ((double)var5_ref_pdLifetime1.field_u + Math.random() - 0.5 - (double)this.field_x) * 0.1, 0.1 * ((double)var5_ref_pdLifetime1.field_z + Math.random() - 0.5 - (double)this.field_A), 7));
+                          this.applyDamageToEnemy(var3, var5_ref_pdLifetime1, 73);
+                          this.field_f.field_h.addLast(param0 - 163, new WorldParticle((double)this.field_x, (double)this.field_A, ((double)var5_ref_pdLifetime1.field_u + Math.random() - 0.5 - (double)this.field_x) * 0.1, 0.1 * ((double)var5_ref_pdLifetime1.field_z + Math.random() - 0.5 - (double)this.field_A), 7));
                           var4++;
                         }
                         var9++;
                       }
                     }
-                    var5_ref_pdLifetime1 = (pd) (this.field_f.field_r.nextForward(853));
+                    var5_ref_pdLifetime1 = (EnemyOrb) (this.field_f.field_r.nextForward(853));
                   }
                 }
               }
@@ -1487,7 +1487,7 @@ final class kb extends IntrusiveNode {
                   var3 = 90;
                   var2_int = 4;
                 }
-                var4_ref_pd = (pd) (this.field_f.field_r.beginForward((byte) 119));
+                var4_ref_pd = (EnemyOrb) (this.field_f.field_r.beginForward((byte) 119));
                 while (var4_ref_pd != null) {
                   var5 = -var4_ref_pd.field_z + this.field_A;
                   var6 = -var4_ref_pd.field_u + this.field_x;
@@ -1508,12 +1508,12 @@ final class kb extends IntrusiveNode {
                       stackIn_232_0 = ~var7;
                       stackIn_232_1 = ~this.field_i[var8];
                       if (stackIn_232_0 == stackIn_232_1) {
-                        this.a(var3, var4_ref_pd, param0 - 29);
+                        this.applyDamageToEnemy(var3, var4_ref_pd, param0 - 29);
                       }
                       var8++;
                     }
                   }
-                  var4_ref_pd = (pd) (this.field_f.field_r.nextForward(853));
+                  var4_ref_pd = (EnemyOrb) (this.field_f.field_r.nextForward(853));
                 }
               }
             }
@@ -1522,7 +1522,7 @@ final class kb extends IntrusiveNode {
               stackIn_232_1 = -6;
             }
             if (stackIn_232_0 == stackIn_232_1) {
-              this.b((byte) 12);
+              this.advancePendingShots((byte) 12);
             }
             stackIn_236_0 = this;
           }
@@ -1544,7 +1544,7 @@ final class kb extends IntrusiveNode {
             var2 = null;
             if (4 != this.field_C) {
               var3 = 10000;
-              var4_ref_pd = (pd) (this.field_f.field_r.beginForward((byte) 124));
+              var4_ref_pd = (EnemyOrb) (this.field_f.field_r.beginForward((byte) 124));
               while (var4_ref_pd != null) {
                 var5 = this.field_h - var4_ref_pd.field_z;
                 var6 = this.field_g - var4_ref_pd.field_u;
@@ -1580,7 +1580,7 @@ final class kb extends IntrusiveNode {
                     var8++;
                   }
                 }
-                var4_ref_pd = (pd) (this.field_f.field_r.nextForward(param0 ^ 780));
+                var4_ref_pd = (EnemyOrb) (this.field_f.field_r.nextForward(param0 ^ 780));
               }
             } else {
               var3_ref_pd = this.field_E;
@@ -1611,7 +1611,7 @@ final class kb extends IntrusiveNode {
               }
               if ((decompiledFrameCompleted1) &&
                 (null == var2)) {
-                var3_ref_pdLifetime1 = (pd) (this.field_f.field_r.beginForward((byte) 127));
+                var3_ref_pdLifetime1 = (EnemyOrb) (this.field_f.field_r.beginForward((byte) 127));
                 while (var3_ref_pdLifetime1 != null) {
                   var5 = this.field_h - var3_ref_pdLifetime1.field_z;
                   var6 = -var3_ref_pdLifetime1.field_u + this.field_g;
@@ -1640,7 +1640,7 @@ final class kb extends IntrusiveNode {
                       var8++;
                     }
                   }
-                  var3_ref_pdLifetime1 = (pd) (this.field_f.field_r.nextForward(853));
+                  var3_ref_pdLifetime1 = (EnemyOrb) (this.field_f.field_r.nextForward(853));
                 }
               }
             }
@@ -1669,7 +1669,7 @@ final class kb extends IntrusiveNode {
               FullscreenFocusCanvas.a(46, IntrusiveNodeHashTable.field_a[var4], (int)(this.field_u * 96.0));
               this.field_v = this.field_v - 1;
               this.field_z = true;
-              this.field_q = (int)(Math.atan2((double)(this.field_g - ((pd) (var2)).field_u), (double)(-((pd) (var2)).field_z + this.field_h)) * 65536.0 / 6.283185307179586);
+              this.field_q = (int)(Math.atan2((double)(this.field_g - ((EnemyOrb) (var2)).field_u), (double)(-((EnemyOrb) (var2)).field_z + this.field_h)) * 65536.0 / 6.283185307179586);
               var5 = this.field_C;
               if ((var5 != 0) &&
                 (decompiledFrameRemainder1 = (var5 != 1)) &&
@@ -1697,12 +1697,12 @@ final class kb extends IntrusiveNode {
                 if (3 == this.field_F) {
                   this.field_t = 40;
                 }
-                this.field_A = ((pd) (var2)).field_z;
+                this.field_A = ((EnemyOrb) (var2)).field_z;
                 if (4 == this.field_F) {
                   this.field_t = 25;
                 }
-                this.field_E = (pd) (var2);
-                this.field_x = ((pd) (var2)).field_u;
+                this.field_E = (EnemyOrb) (var2);
+                this.field_x = ((EnemyOrb) (var2)).field_u;
                 decompiledFrameRemainder6 = (var10 != 0);
               }
               if ((decompiledFrameRemainder6) &&
@@ -1721,14 +1721,14 @@ final class kb extends IntrusiveNode {
                 if (3 == this.field_F) {
                   this.field_t = 40;
                 }
-                this.field_x = ((pd) (var2)).field_u;
+                this.field_x = ((EnemyOrb) (var2)).field_u;
                 if (this.field_F == 4) {
                   this.field_t = 20;
                 }
-                this.field_E = (pd) (var2);
-                this.field_A = ((pd) (var2)).field_z;
-                this.a(var3, (pd) (var2), param0 ^ 71);
-                this.field_f.field_h.addLast(-122, new me((double)this.field_x, (double)this.field_A, 7));
+                this.field_E = (EnemyOrb) (var2);
+                this.field_A = ((EnemyOrb) (var2)).field_z;
+                this.applyDamageToEnemy(var3, (EnemyOrb) (var2), param0 ^ 71);
+                this.field_f.field_h.addLast(-122, new WorldParticle((double)this.field_x, (double)this.field_A, 7));
                 decompiledFrameRemainder6 = (var10 != 0);
               }
               if ((decompiledFrameRemainder6) &&
@@ -1736,8 +1736,8 @@ final class kb extends IntrusiveNode {
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3)) {
                 this.field_t = 100;
-                this.field_A = ((pd) (var2)).field_z;
-                this.field_x = ((pd) (var2)).field_u;
+                this.field_A = ((EnemyOrb) (var2)).field_z;
+                this.field_x = ((EnemyOrb) (var2)).field_u;
                 decompiledFrameRemainder6 = (var10 != 0);
               }
               if ((decompiledFrameRemainder6) &&
@@ -1745,15 +1745,15 @@ final class kb extends IntrusiveNode {
                 (decompiledFrameRemainder4)) {
                 var3 = 20;
                 this.field_t = 5 - this.field_F;
-                this.field_x = ((pd) (var2)).field_u;
-                this.field_A = ((pd) (var2)).field_z;
+                this.field_x = ((EnemyOrb) (var2)).field_u;
+                this.field_A = ((EnemyOrb) (var2)).field_z;
                 if (this.field_E == var2) {
-                  this.a(var3, (pd) (var2), -117);
+                  this.applyDamageToEnemy(var3, (EnemyOrb) (var2), -117);
                   decompiledFrameRemainder6 = (var10 != 0);
                 }
                 if (decompiledFrameRemainder6) {
                   this.field_t = 100;
-                  this.field_E = (pd) (var2);
+                  this.field_E = (EnemyOrb) (var2);
                   decompiledFrameRemainder6 = (var10 != 0);
                 }
               }
@@ -1772,15 +1772,15 @@ final class kb extends IntrusiveNode {
                 if (this.field_F == 4) {
                   this.field_t = 60;
                 }
-                this.field_x = ((pd) (var2)).field_u;
-                this.field_A = ((pd) (var2)).field_z;
+                this.field_x = ((EnemyOrb) (var2)).field_u;
+                this.field_A = ((EnemyOrb) (var2)).field_z;
                 decompiledFrameRemainder6 = (var10 != 0);
               }
               if (decompiledFrameRemainder6) {
                 boolean decompiledFrameRemainder0 = true;
                 this.field_t = 500;
-                this.field_A = ((pd) (var2)).field_z;
-                this.field_x = ((pd) (var2)).field_u;
+                this.field_A = ((EnemyOrb) (var2)).field_z;
+                this.field_x = ((EnemyOrb) (var2)).field_u;
                 var3 = 5;
                 if (this.field_F != 1) {
                   if (this.field_F == 2) {
@@ -1807,15 +1807,15 @@ final class kb extends IntrusiveNode {
                   var3 = 10;
                 }
                 this.field_y = 0;
-                discarded$0 = this.a(this.field_x, (float)this.field_g + 0.5f, 38, this.field_A, (float)(-2 + this.field_h));
-                boolean decompiledSharedTail0 = (((pd) (var2)).field_y != 7);
+                discarded$0 = this.enqueueTurretShot(this.field_x, (float)this.field_g + 0.5f, 38, this.field_A, (float)(-2 + this.field_h));
+                boolean decompiledSharedTail0 = (((EnemyOrb) (var2)).field_y != 7);
                 if (!decompiledSharedTail0) {
-                  ((pd) (var2)).field_f = 120;
+                  ((EnemyOrb) (var2)).field_f = 120;
                   decompiledSharedTail0 = (var10 != 0);
                 }
                 if (decompiledSharedTail0) {
-                  ((pd) (var2)).field_f = 60;
-                  this.a(var3, (pd) (var2), param0 + 27);
+                  ((EnemyOrb) (var2)).field_f = 60;
+                  this.applyDamageToEnemy(var3, (EnemyOrb) (var2), param0 + 27);
                 }
               }
               this.field_n = this.field_t;
@@ -1833,7 +1833,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    private final int a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    private final int collectTargetTilesAlongRay(int param0, int param1, int param2, int param3, int param4, int param5) {
         int stackIn_3_0 = 0;
         boolean stackIn_14_0 = false;
         int stackIn_28_0 = 0;
@@ -1873,7 +1873,7 @@ final class kb extends IntrusiveNode {
           scanLoop1: while (!(decompiledNaturalLoopExit0 = (param2 < var12))) {
             var10 = this.field_h + var12 * var8 / param2;
             var9 = var7_int * var12 / param2 + this.field_g;
-            stackOut_13_0 = this.field_f.field_f.a(var9, true, var10);
+            stackOut_13_0 = this.field_f.field_f.isTileRayBlocking(var9, true, var10);
             stackIn_52_0 = stackOut_13_0 ? 1 : 0;
             stackIn_14_0 = stackOut_13_0;
             if (var16 == 0) {
@@ -1924,7 +1924,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final void c(int param0) {
+    final void clearLinkedTurretPath(int param0) {
         int var5 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -1972,7 +1972,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final void d(int param0) {
+    final void clearTurretFootprint(int param0) {
         int var5 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -2010,7 +2010,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    kb(int param0, int param1, int param2, int param3, lb param4, f param5) {
+    Turret(int param0, int param1, int param2, int param3, DefencePlayerState param4, DefenceRun param5) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -2027,7 +2027,7 @@ final class kb extends IntrusiveNode {
           this.field_t = 0;
           this.field_f = param5;
           this.field_F = param3;
-          this.b(0, param1, param0);
+          this.rebuildTurretGeometry(0, param1, param0);
           if (this.field_D > 0) {
             this.field_q = (int)(Math.atan2((double)(this.field_g - this.field_i[0] % this.field_f.field_f.field_c), (double)(-(this.field_i[0] / this.field_f.field_f.field_c) + this.field_h)) * 65536.0 / 6.283185307179586);
           }

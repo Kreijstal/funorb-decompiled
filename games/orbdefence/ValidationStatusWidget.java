@@ -14,7 +14,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static int field_S;
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, kd.a(false));
+        super(param1, DefenceTileMap.getDefaultTextWidgetRenderer(false));
         try {
           this.field_R = param1;
           this.field_T = param0;
@@ -249,7 +249,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (ProxySocketConnector.a(-20767, param1)) {
             return false;
           }
-          if (me.a(param1, (byte) -44)) {
+          if (WorldParticle.hasUniformCharacters(param1, (byte) -44)) {
             return false;
           }
           if (DropTargetWidgetContainer.a(param1, (byte) 51)) {

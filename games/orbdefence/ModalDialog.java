@@ -69,17 +69,17 @@ abstract class ModalDialog extends DequeWidgetContainer {
           super.drawWidget(param0, param1, param2 + 0, param3);
           return;
         }
-        if (me.field_f == null ||
-          !(this.field_m <= me.field_f.field_o) ||
-          !(me.field_f.field_k >= this.field_r)) {
-          me.field_f = new RgbSprite(this.field_m, this.field_r);
+        if (WorldParticle.field_f == null ||
+          !(this.field_m <= WorldParticle.field_f.field_o) ||
+          !(WorldParticle.field_f.field_k >= this.field_r)) {
+          WorldParticle.field_f = new RgbSprite(this.field_m, this.field_r);
         }
-        de.a(param2 ^ -1048454, me.field_f);
+        de.a(param2 ^ -1048454, WorldParticle.field_f);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, -9111);
         super.drawWidget(-param0 - this.field_n, param1, param2, -this.field_s - param3);
         ValidatedTextField.g((byte) -105);
-        me.field_f.drawWithOpacity(param3 + this.field_s, param0 + this.field_n, this.field_D);
+        WorldParticle.field_f.drawWithOpacity(param3 + this.field_s, param0 + this.field_n, this.field_D);
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {

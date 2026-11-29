@@ -298,7 +298,7 @@ final class ViewportSizingController {
               }
               if (var9Lifetime1 != 99) {
                 GameAppletShell.field_c = -1;
-                ProgressMessageDialog.field_bb = nk.field_w;
+                ProgressMessageDialog.field_bb = DefenceGameView.field_w;
                 ab.field_l = var9Lifetime1;
               } else {
                 AccountRequestState.a(true, ue.b((byte) 123));
@@ -324,12 +324,12 @@ final class ViewportSizingController {
               }
             }
           }
-          if (ProgressMessageDialog.field_bb == nk.field_w &&
+          if (ProgressMessageDialog.field_bb == DefenceGameView.field_w &&
             ce.a(-68)) {
             if (ab.field_l == 255) {
               var9_ref_String = NetworkArchiveRequest.field_t.readNullableString(-1);
               if (var9_ref_String != null) {
-                kb.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var9_ref_String);
+                Turret.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var9_ref_String);
               }
             } else {
               ValidationStatusWidget.field_Y = NetworkArchiveRequest.field_t.readString(2);

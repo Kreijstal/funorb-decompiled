@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kd {
+final class DefenceTileMap {
     int field_t;
     boolean[] field_m;
     int field_k;
@@ -25,7 +25,7 @@ final class kd {
     int field_i;
     int[] field_v;
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] buildSolidNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
         RgbSprite dupTemp$0 = IntHashTable.a(param0, (byte) -50, param4);
@@ -42,12 +42,12 @@ final class kd {
           var6[4] = IntHashTable.a(64, (byte) -54, param1);
         }
         if (param2 < 20) {
-          kd.clearStaticReferences((byte) 65);
+          DefenceTileMap.clearStaticReferences((byte) 65);
         }
         return var5;
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void drawVisibleTileLayer(int param0, int param1, int param2, boolean param3) {
         int var5;
         int var6;
         int var7;
@@ -221,7 +221,7 @@ final class kd {
         }
     }
 
-    final void a(byte param0) {
+    final void recomputeTilePathCosts(byte param0) {
         int var2;
         int var3_int;
         j var3;
@@ -271,24 +271,24 @@ final class kd {
               continue;
             }
             if (var4 > this.field_c &&
-              this.field_u[var4 - this.field_c] > var3.field_d + this.a(var4 - this.field_c, (byte) 69)) {
-              this.field_p.a(new j(var4 - this.field_c, var3.field_d + this.a(-this.field_c + var4, (byte) 86), this.field_u), (byte) -83);
+              this.field_u[var4 - this.field_c] > var3.field_d + this.getTileTraversalCost(var4 - this.field_c, (byte) 69)) {
+              this.field_p.a(new j(var4 - this.field_c, var3.field_d + this.getTileTraversalCost(-this.field_c + var4, (byte) 86), this.field_u), (byte) -83);
             }
             if (var4 < -this.field_c + (this.field_i - 1) &&
-              this.field_u[this.field_c + var4] > var3.field_d + this.a(var4 + this.field_c, (byte) 57)) {
-              this.field_p.a(new j(var4 + this.field_c, var3.field_d + this.a(var4 + this.field_c, (byte) 66), this.field_u), (byte) -83);
+              this.field_u[this.field_c + var4] > var3.field_d + this.getTileTraversalCost(var4 + this.field_c, (byte) 57)) {
+              this.field_p.a(new j(var4 + this.field_c, var3.field_d + this.getTileTraversalCost(var4 + this.field_c, (byte) 66), this.field_u), (byte) -83);
             }
             if (1 < var4 &&
-              this.field_u[var4 - 1] > var3.field_d + this.a(-1 + var4, (byte) 48)) {
-              this.field_p.a(new j(var4 - 1, var3.field_d + this.a(-1 + var4, (byte) 48), this.field_u), (byte) -83);
+              this.field_u[var4 - 1] > var3.field_d + this.getTileTraversalCost(-1 + var4, (byte) 48)) {
+              this.field_p.a(new j(var4 - 1, var3.field_d + this.getTileTraversalCost(-1 + var4, (byte) 48), this.field_u), (byte) -83);
             }
             if (-2 + this.field_i <= var4) {
               continue;
             }
-            if (this.field_u[1 + var4] <= var3.field_d + this.a(var4 + 1, (byte) 72)) {
+            if (this.field_u[1 + var4] <= var3.field_d + this.getTileTraversalCost(var4 + 1, (byte) 72)) {
               continue;
             }
-            this.field_p.a(new j(var4 + 1, var3.field_d + this.a(var4 + 1, (byte) 72), this.field_u), (byte) -83);
+            this.field_p.a(new j(var4 + 1, var3.field_d + this.getTileTraversalCost(var4 + 1, (byte) 72), this.field_u), (byte) -83);
             continue;
           }
           break;
@@ -302,7 +302,7 @@ final class kd {
         return;
     }
 
-    final boolean a(int param0, boolean param1, int param2) {
+    final boolean isTileRayBlocking(int param0, boolean param1, int param2) {
         int var4;
         if (!param1) {
           return true;
@@ -318,7 +318,7 @@ final class kd {
         return true;
     }
 
-    final void a(byte param0, int param1) {
+    final void addPathOriginTile(byte param0, int param1) {
         int var5 = 0;
         int var6 = OrbDefence.field_D ? 1 : 0;
         int var4 = 27 % ((param0 + 24) / 63);
@@ -331,9 +331,9 @@ final class kd {
         this.field_s[var3.length] = param1;
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getTileTraversalCost(int param0, byte param1) {
         if (param1 <= 38) {
-          kd.a(false);
+          DefenceTileMap.getDefaultTextWidgetRenderer(false);
         }
         return m.field_d[this.field_o[param0]] + (!this.field_e[param0] ? 0 : 25000) + (this.field_v[param0] + this.field_g[param0]) * this.field_n;
     }
@@ -345,7 +345,7 @@ final class kd {
         field_b = null;
     }
 
-    final static DefaultTextWidgetRenderer a(boolean param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(boolean param0) {
         if (param0) {
           return (DefaultTextWidgetRenderer) null;
         }
@@ -355,7 +355,7 @@ final class kd {
         return ProgressDialog.field_O;
     }
 
-    kd(RgbSprite param0) {
+    DefenceTileMap(RgbSprite param0) {
         int var4 = 0;
         int var5 = 0;
         RuntimeException stackIn_108_0 = null;
@@ -402,7 +402,7 @@ final class kd {
             }
             if (param0.field_v[var3] == 16777215) {
               this.field_o[var3] = 10;
-              this.a((byte) 90, var3);
+              this.addPathOriginTile((byte) 90, var3);
             }
             if (param0.field_v[var3] == 16776960) {
               this.field_o[var3] = 6;
@@ -526,9 +526,9 @@ final class kd {
               }
             }
           }
-          this.a((byte) 100);
+          this.recomputeTilePathCosts((byte) 100);
           while (!this.field_r.b(0)) {
-            this.a((byte) 100);
+            this.recomputeTilePathCosts((byte) 100);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

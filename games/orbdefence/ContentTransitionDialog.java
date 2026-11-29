@@ -44,7 +44,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param0) {
             return;
           }
-          if (this.field_R == pd.field_w) {
+          if (this.field_R == EnemyOrb.field_w) {
             this.resizeDialog(this.field_P, this.field_V.field_m + 12, 12 + this.field_S + this.field_V.field_r, (byte) 114);
             this.field_U = 0;
             return;
@@ -184,7 +184,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           ContentTransitionDialog.discardDeclaredStaticReferences(-91);
           return super.advanceDialogAnimation(false);
         }
-        this.field_R = pd.field_w;
+        this.field_R = EnemyOrb.field_w;
         this.resizeDialog(this.field_P, 12 + this.field_V.field_m, this.field_V.field_r + (12 + this.field_S), (byte) 114);
         this.field_U = 0;
         this.field_Q.field_A = 0;

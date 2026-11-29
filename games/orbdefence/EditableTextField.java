@@ -17,7 +17,7 @@ class EditableTextField extends InteractiveWidget {
     private int field_L;
 
     final static void a(boolean param0, int param1) {
-        nk.a((byte) -126);
+        DefenceGameView.pollAccountDialogInput((byte) -126);
         if (param0) {
           EditableTextField.a(false, -63);
         }

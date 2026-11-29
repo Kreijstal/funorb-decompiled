@@ -182,7 +182,7 @@ final class NanoFrameTimer extends FrameTimer {
                 NanoFrameTimer.a(16, 'L', (String) null);
               }
               var5 = param1.getCodeBase();
-              var3 = f.a(param1, var5, -123).getFile();
+              var3 = DefenceRun.applyAppletSessionSettingsToUrl(param1, var5, -123).getFile();
               JavaScriptBridge.callWithArguments(true, "updatelinks", new Object[]{"home", var3 + "home.ws"}, param1);
               JavaScriptBridge.callWithArguments(true, "updatelinks", new Object[]{"gamelist", var3 + "togamelist.ws"}, param1);
               JavaScriptBridge.callWithArguments(true, "updatelinks", new Object[]{"serverlist", var3 + "toserverlist.ws"}, param1);

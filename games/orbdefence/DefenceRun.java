@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f {
+final class DefenceRun {
     private int field_c;
     IntrusiveDeque field_h;
     int field_t;
-    kd field_f;
+    DefenceTileMap field_f;
     int field_m;
     int field_g;
     boolean field_k;
@@ -20,7 +20,7 @@ final class f {
     private int field_q;
     static RgbSprite[] field_w;
     int field_p;
-    lb[] field_e;
+    DefencePlayerState[] field_e;
     IntrusiveDeque field_b;
     int field_i;
     private boolean field_n;
@@ -28,7 +28,7 @@ final class f {
     private int field_v;
     static boolean field_j;
 
-    final void a(int param0, int param1, byte param2, int param3) {
+    final void spawnParticleBurst(int param0, int param1, byte param2, int param3) {
         int stackIn_6_0 = 0;
         int stackIn_6_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -57,7 +57,7 @@ final class f {
                   var5_int < this.field_f.field_c &&
                   var6 >= 0 &&
                   var6 < this.field_f.field_t) {
-                  this.field_h.addLast(-81, new me((double)param1, (double)param3, (double)(-param1 + var5_int) * 0.05, (double)(var6 - param3) * 0.05, 1));
+                  this.field_h.addLast(-81, new WorldParticle((double)param1, (double)param3, (double)(-param1 + var5_int) * 0.05, (double)(var6 - param3) * 0.05, 1));
                 }
                 var6++;
               }
@@ -74,24 +74,24 @@ final class f {
         }
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void markRunFinished(boolean param0, int param1) {
         try {
           this.field_k = true;
           if (param0) {
-            f.a(-16, (ha) null, (byte) 46);
+            DefenceRun.queueAchievementSubmission(-16, (ha) null, (byte) 46);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "f.O(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static int c(byte param0) {
+    final static int getTicksSinceKeyboardInput(byte param0) {
         RuntimeException var1 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 8) {
-            f.a((java.applet.Applet) null, (java.net.URL) null, 96);
+            DefenceRun.applyAppletSessionSettingsToUrl((java.applet.Applet) null, (java.net.URL) null, 96);
           }
           stackIn_4_0 = ji.field_c;
           return stackIn_4_0;
@@ -102,10 +102,10 @@ final class f {
         }
     }
 
-    final void b(byte param0) {
-        lb dupTemp$0 = null;
-        lb dupTemp$1 = null;
-        lb dupTemp$2 = null;
+    final void tickDefenceSimulation(byte param0) {
+        DefencePlayerState dupTemp$0 = null;
+        DefencePlayerState dupTemp$1 = null;
+        DefencePlayerState dupTemp$2 = null;
         int stackIn_354_0 = 0;
         int stackIn_354_1 = 0;
         IntrusiveNode stackIn_399_0 = null;
@@ -116,34 +116,34 @@ final class f {
         int stackIn_476_1 = 0;
         int stackIn_491_0 = 0;
         int stackIn_491_1 = 0;
-        pd stackIn_497_0 = null;
+        EnemyOrb stackIn_497_0 = null;
         int stackIn_507_0 = 0;
         int stackIn_507_1 = 0;
         Object stackIn_527_0 = null;
         RuntimeException decompiledCaughtException = null;
-        pd stackOut_496_0;
+        EnemyOrb stackOut_496_0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         IntrusiveNode var3_ref_ca = null;
         oj var3_ref_oj = null;
         int var4 = 0;
-        pd var4_ref_pd = null;
+        EnemyOrb var4_ref_pd = null;
         int var5_int = 0;
-        pd var5 = null;
-        kb var5_ref = null;
+        EnemyOrb var5 = null;
+        Turret var5_ref = null;
         oj var5_ref2 = null;
         int var6 = 0;
         int var7_int = 0;
-        pd var7 = null;
+        EnemyOrb var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        pd var11 = null;
+        EnemyOrb var11 = null;
         int var12 = 0;
-        pd var4_ref_pdLifetime1;
-        pd var5Lifetime1;
-        pd var7Lifetime1;
+        EnemyOrb var4_ref_pdLifetime1;
+        EnemyOrb var5Lifetime1;
+        EnemyOrb var7Lifetime1;
         int stackIn_457_0Lifetime1;
         int var2_intLifetime1;
         int var3Lifetime1;
@@ -165,7 +165,7 @@ final class f {
             return;
           }
           if (this.field_f.field_k == 0) {
-            this.a(false, -1);
+            this.markRunFinished(false, -1);
           }
           this.field_i = this.field_i + 1;
           if (this.field_x % 11 == 0 &&
@@ -186,35 +186,35 @@ final class f {
               this.field_m == 0) {
               this.field_d = this.field_d + 1;
               if (1 == this.field_d) {
-                f.a(13, 242, (byte) -25);
+                DefenceRun.unlockAchievement(13, 242, (byte) -25);
               }
               if (this.field_d == 3) {
-                f.a(14, 241, (byte) -25);
+                DefenceRun.unlockAchievement(14, 241, (byte) -25);
               }
               if (this.field_d == 9) {
-                f.a(15, 240, (byte) -25);
+                DefenceRun.unlockAchievement(15, 240, (byte) -25);
               }
             }
             nh.field_b = nh.field_b + this.field_e[0].field_f;
             dupTemp$0 = this.field_e[0];
             dupTemp$0.field_d = dupTemp$0.field_d + this.field_e[0].field_f;
             this.field_e[0].field_f = 0;
-            this.a(false, 0);
+            this.markRunFinished(false, 0);
             return;
           }
           if ((this.field_m == 1 ||
             2 == this.field_m) &&
             this.field_e[0].field_d >= 1000000) {
-            f.a(3, 252, (byte) -25);
+            DefenceRun.unlockAchievement(3, 252, (byte) -25);
           }
           if ((this.field_m == 4 ||
             this.field_m == 5) &&
             this.field_e[0].field_d >= 1000000) {
-            f.a(21, 234, (byte) -25);
+            DefenceRun.unlockAchievement(21, 234, (byte) -25);
           }
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledFrameCompleted1 = true;
-          this.field_f.a((byte) 100);
+          this.field_f.recomputeTilePathCosts((byte) 100);
           if (!this.field_f.field_r.b(0)) {
             var2_int = 0;
             while (!(this.field_f.field_r.field_e <= var2_int)) {
@@ -303,16 +303,16 @@ final class f {
                 this.field_m == 0) {
                 this.field_d = this.field_d + 1;
                 if (this.field_d == 1) {
-                  f.a(13, 242, (byte) -25);
+                  DefenceRun.unlockAchievement(13, 242, (byte) -25);
                 }
                 if (3 == this.field_d) {
-                  f.a(14, 241, (byte) -25);
+                  DefenceRun.unlockAchievement(14, 241, (byte) -25);
                 }
               }
               if (ok.a(0, false) &&
                 this.field_e[0].field_f > 0 &&
                 DefaultTextWidgetRenderer.field_f[this.field_m][-1 + this.field_x] == 7) {
-                f.a(23, 232, (byte) -25);
+                DefenceRun.unlockAchievement(23, 232, (byte) -25);
               }
               df.field_g = df.field_g + this.field_e[0].field_f * 2;
               nh.field_b = nh.field_b + this.field_e[0].field_f;
@@ -339,30 +339,30 @@ final class f {
             }
             if (this.field_x == 33 &&
               this.field_m == 0) {
-              f.a(1, 254, (byte) -25);
+              DefenceRun.unlockAchievement(1, 254, (byte) -25);
             }
             if (66 == this.field_x &&
               this.field_m == 0) {
-              f.a(2, 253, (byte) -25);
+              DefenceRun.unlockAchievement(2, 253, (byte) -25);
             }
             if (66 == this.field_x && (1 == this.field_m ||
               this.field_m == 2)) {
-              f.a(22, 233, (byte) -25);
+              DefenceRun.unlockAchievement(22, 233, (byte) -25);
             }
             if (this.field_x == 66 &&
               75 <= this.field_f.field_k &&
               this.field_m == 0) {
-              f.a(4, 251, (byte) -25);
+              DefenceRun.unlockAchievement(4, 251, (byte) -25);
             }
             if (this.field_x == 66 &&
               this.field_f.field_k >= 125 &&
               0 == this.field_m) {
-              f.a(5, 250, (byte) -25);
+              DefenceRun.unlockAchievement(5, 250, (byte) -25);
             }
             if (66 == this.field_x &&
               this.field_n &&
               this.field_m == 0) {
-              f.a(0, 255, (byte) -25);
+              DefenceRun.unlockAchievement(0, 255, (byte) -25);
             }
             this.field_x = this.field_x + 1;
             this.field_y = 50;
@@ -411,7 +411,7 @@ final class f {
                     this.field_v = this.field_v / 4;
                   }
                   var10 = var8 / this.field_f.field_c;
-                  var11 = new pd(var9, var10, this, var3Lifetime2, this.field_v);
+                  var11 = new EnemyOrb(var9, var10, this, var3Lifetime2, this.field_v);
                   this.field_r.addLast(param0 ^ -22, var11);
                   var11.field_m = 9 * var7_int;
                   var11.field_n = var4 != 0;
@@ -529,8 +529,8 @@ final class f {
                   stackIn_399_0 = this.field_r.sentinel;
                   stackIn_399_1 = var3_ref_ca.field_e;
                   if (stackIn_399_0 != stackIn_399_1) {
-                    var4_ref_pd = (pd) (var3_ref_ca.field_e);
-                    var5 = (pd) (var3_ref_ca);
+                    var4_ref_pd = (EnemyOrb) (var3_ref_ca.field_e);
+                    var5 = (EnemyOrb) (var3_ref_ca);
                     if ((!(var5.field_z <= var4_ref_pd.field_z) ||
                       !(var5.field_u <= var4_ref_pd.field_u) &&
                       var4_ref_pd.field_z == var5.field_z) &&
@@ -566,15 +566,15 @@ final class f {
             var3_ref_oj = (oj) (this.field_b.nextForward(853));
           } while (var12 == 0);
           var3Lifetime1 = 0;
-          var4_ref_pdLifetime1 = (pd) (this.field_r.beginForward((byte) 114));
+          var4_ref_pdLifetime1 = (EnemyOrb) (this.field_r.beginForward((byte) 114));
           scanLoop3: while (true) {
             if (var4_ref_pdLifetime1 != null) {
-              var4_ref_pdLifetime1.c(1);
+              var4_ref_pdLifetime1.tickEnemyOrb(1);
               stackIn_476_0 = ~var4_ref_pdLifetime1.field_m;
               stackIn_476_1 = 11999;
               if (var12 == 0) {
                 if (stackIn_476_0 > stackIn_476_1) {
-                  f.a(20, 235, (byte) -25);
+                  DefenceRun.unlockAchievement(20, 235, (byte) -25);
                 }
                 if (this.field_f.field_o[var4_ref_pdLifetime1.field_t] == 6) {
                   if (!RegistrationAgreementPane.field_F ||
@@ -584,7 +584,7 @@ final class f {
                     var7_intLifetime1 = (var5_intLifetime1 - var6Lifetime1) / 8;
                     var7_intLifetime1 -= 6;
                     var6Lifetime1 -= 3;
-                    this.field_f.a((byte) -117, this.field_f.field_c * (-var7_intLifetime1 + 2) + 2 + (-var6Lifetime1 + var4_ref_pdLifetime1.field_t));
+                    this.field_f.addPathOriginTile((byte) -117, this.field_f.field_c * (-var7_intLifetime1 + 2) + 2 + (-var6Lifetime1 + var4_ref_pdLifetime1.field_t));
                     var8Lifetime1 = 0;
                     while (var8Lifetime1 < 5) {
                       stackIn_457_0 = 0;
@@ -593,7 +593,7 @@ final class f {
                         var10Lifetime1 = (var9Lifetime1 - var7_intLifetime1) * this.field_f.field_c + (var4_ref_pdLifetime1.field_t + var8Lifetime1) - var6Lifetime1;
                         this.field_f.field_o[var10Lifetime1] = 10;
                         this.field_f.field_j[var10Lifetime1] = this.field_f.field_j[var10Lifetime1] + 40;
-                        this.field_h.addLast(-83, new me((double)(var10Lifetime1 % this.field_f.field_c), (double)(var10Lifetime1 / this.field_f.field_c), 1));
+                        this.field_h.addLast(-83, new WorldParticle((double)(var10Lifetime1 % this.field_f.field_c), (double)(var10Lifetime1 / this.field_f.field_c), 1));
                         var9Lifetime1++;
                       }
                       var8Lifetime1++;
@@ -612,12 +612,12 @@ final class f {
                   ProxySocketConnector.field_f = 240;
                   var3Lifetime1 = 1;
                 }
-                var4_ref_pdLifetime1 = (pd) (this.field_r.nextForward(853));
+                var4_ref_pdLifetime1 = (EnemyOrb) (this.field_r.nextForward(853));
                 continue;
               }
             } else {
               if (var3Lifetime1 != 0) {
-                var4_ref_pdLifetime1 = (pd) (this.field_r.beginForward((byte) 115));
+                var4_ref_pdLifetime1 = (EnemyOrb) (this.field_r.beginForward((byte) 115));
                 while (null != var4_ref_pdLifetime1) {
                   stackIn_476_0 = ~var4_ref_pdLifetime1.field_m;
                   stackIn_476_1 = -1;
@@ -627,7 +627,7 @@ final class f {
                   if (stackIn_476_0 > stackIn_476_1) {
                     var4_ref_pdLifetime1.field_m = 0;
                   }
-                  var4_ref_pdLifetime1 = (pd) (this.field_r.nextForward(853));
+                  var4_ref_pdLifetime1 = (EnemyOrb) (this.field_r.nextForward(853));
                 }
               }
               stackIn_476_0 = gd.field_c;
@@ -636,38 +636,38 @@ final class f {
             break;
           }
           if (stackIn_476_0 >= stackIn_476_1) {
-            f.a(19, 236, (byte) -25);
+            DefenceRun.unlockAchievement(19, 236, (byte) -25);
           }
-          this.field_e[0].a(param0 ^ 98);
+          this.field_e[0].decayPlayerDisplayTimer(param0 ^ 98);
           if (param0 != 98) {
             this.field_c = 91;
           }
           var4Lifetime1 = 0;
-          var5_ref = (kb) (this.field_o.beginForward((byte) -96));
+          var5_ref = (Turret) (this.field_o.beginForward((byte) -96));
           while (true) {
             if (var5_ref == null) {
               stackIn_491_0 = var4Lifetime1;
               stackIn_491_1 = 250;
               break;
             }
-            var5_ref.a((byte) 89);
+            var5_ref.tickTurretCombat((byte) 89);
             stackIn_491_0 = var5_ref.field_C;
             stackIn_491_1 = 5;
             if (var12 == 0) {
               if (stackIn_491_0 == stackIn_491_1) {
-                var6Lifetime2 = var5_ref.f(param0 ^ 52);
+                var6Lifetime2 = var5_ref.getPendingShotCount(param0 ^ 52);
                 var4Lifetime1 = var4Lifetime1 + var6Lifetime2;
               }
-              var5_ref = (kb) (this.field_o.nextForward(param0 + 755));
+              var5_ref = (Turret) (this.field_o.nextForward(param0 + 755));
               continue;
             }
             break;
           }
           if (stackIn_491_0 >= stackIn_491_1) {
-            f.a(18, 237, (byte) -25);
+            DefenceRun.unlockAchievement(18, 237, (byte) -25);
           }
-          this.a(-1);
-          var5Lifetime1 = (pd) (this.field_r.beginBackward((byte) -122));
+          this.reconcileTurretsWithMap(-1);
+          var5Lifetime1 = (EnemyOrb) (this.field_r.beginBackward((byte) -122));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (null == var5Lifetime1))) {
             stackOut_496_0 = var5Lifetime1;
@@ -687,7 +687,7 @@ final class f {
                     this.field_f.field_m[var5Lifetime1.field_t] = true;
                     var6Lifetime3 = 0;
                     while (var6Lifetime3 < 4) {
-                      var7 = new pd(var5Lifetime1.field_u, var5Lifetime1.field_z, this, 11, 10);
+                      var7 = new EnemyOrb(var5Lifetime1.field_u, var5Lifetime1.field_z, this, 11, 10);
                       var7.field_l = var5Lifetime1.field_l / 4;
                       var7.field_o = var7.field_l;
                       this.field_r.addLast(param0 - 212, var7);
@@ -700,7 +700,7 @@ final class f {
                   this.field_f.field_m[var5Lifetime1.field_t] = true;
                   var6Lifetime3Lifetime1 = 0;
                   while (var6Lifetime3Lifetime1 < 4) {
-                    var7Lifetime1 = new pd(var5Lifetime1.field_u, var5Lifetime1.field_z, this, 1, 10);
+                    var7Lifetime1 = new EnemyOrb(var5Lifetime1.field_u, var5Lifetime1.field_z, this, 1, 10);
                     var7Lifetime1.field_l = var5Lifetime1.field_l / 4;
                     stackIn_507_0 = -1;
                     stackIn_507_1 = ~var7Lifetime1.field_l;
@@ -714,7 +714,7 @@ final class f {
                   break;
                 }
               }
-              var5Lifetime1 = (pd) (this.field_r.nextBackward(param0 + 10610));
+              var5Lifetime1 = (EnemyOrb) (this.field_r.nextBackward(param0 + 10610));
               continue;
             }
             break;
@@ -750,23 +750,23 @@ final class f {
         }
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void unlockAchievement(int param0, int param1, byte param2) {
         int var3_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
           var3_int = 1 << param0;
-          if ((lb.field_g & var3_int) != 0) {
+          if ((DefencePlayerState.field_g & var3_int) != 0) {
             return;
           }
           TextLayout.field_f = TextLayout.field_f | var3_int;
           if (param2 != -25) {
             return;
           }
-          lb.field_g = lb.field_g | var3_int;
+          DefencePlayerState.field_g = DefencePlayerState.field_g | var3_int;
           oj.field_r.addLast(-74, new kg(param0));
           if (!DirectByteStorage.field_d) {
-            MouseWheelInput.field_b.addLast(-105, new ha(param0, param1, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b - wf.field_c.field_e[0].field_d));
+            MouseWheelInput.field_b.addLast(-105, new ha(param0, param1, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b - ActiveDefenceRunState.field_c.field_e[0].field_d));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -776,7 +776,7 @@ final class f {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearRunResources(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -792,22 +792,22 @@ final class f {
         }
     }
 
-    final void a(int param0) {
-        kb stackIn_15_0 = null;
-        kb stackIn_15_1 = null;
+    final void reconcileTurretsWithMap(int param0) {
+        Turret stackIn_15_0 = null;
+        Turret stackIn_15_1 = null;
         int stackIn_53_0 = 0;
         int stackIn_53_1 = 0;
         int stackIn_65_0 = 0;
         int stackIn_66_0 = 0;
         int stackIn_66_1 = 0;
         RuntimeException decompiledCaughtException = null;
-        kb var2 = null;
+        Turret var2 = null;
         RuntimeException var2_ref = null;
         IntrusiveDequeCursor var3_ref_km = null;
         int var3 = 0;
-        kb var4_ref_kb = null;
+        Turret var4_ref_kb = null;
         int var4 = 0;
-        kb var5 = null;
+        Turret var5 = null;
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -819,7 +819,7 @@ final class f {
         int stackIn_65_0Lifetime1Lifetime1;
         var7 = OrbDefence.field_D ? 1 : 0;
         try {
-          var2 = (kb) (this.field_o.beginForward((byte) 127));
+          var2 = (Turret) (this.field_o.beginForward((byte) 127));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var2 == null))) {
             stackIn_66_0 = ~this.field_f.field_o[var2.field_h * this.field_f.field_c + var2.field_g];
@@ -833,23 +833,23 @@ final class f {
                   if (var2.field_F <= 0) {
                     if (null == var2.field_s) {
                       var3_ref_km = new IntrusiveDequeCursor(this.field_o);
-                      var4_ref_kb = (kb) (var3_ref_km.beginBackward(27935));
+                      var4_ref_kb = (Turret) (var3_ref_km.beginBackward(27935));
                       while (var4_ref_kb != null) {
                         stackIn_15_0 = var2;
                         stackIn_15_1 = var4_ref_kb;
                         if (stackIn_15_0 != stackIn_15_1 &&
                           var2 == var4_ref_kb.field_s) {
-                          var4_ref_kb.d(param0 ^ -10);
+                          var4_ref_kb.clearTurretFootprint(param0 ^ -10);
                           var4_ref_kb.field_C = -1;
                         }
-                        var4_ref_kb = (kb) (var3_ref_km.nextBackward(true));
+                        var4_ref_kb = (Turret) (var3_ref_km.nextBackward(true));
                       }
                       decompiledFrameRemainder0 = false;
                     }
                     else {
                       var3_ref_kmLifetime1 = new IntrusiveDequeCursor(this.field_o);
                       var4 = 0;
-                      var5 = (kb) (var3_ref_kmLifetime1.beginBackward(27935));
+                      var5 = (Turret) (var3_ref_kmLifetime1.beginBackward(27935));
                       while (var5 != null) {
                         stackIn_15_0 = var5;
                         stackIn_15_1 = var2;
@@ -858,7 +858,7 @@ final class f {
                           var4 = 1;
                           break;
                         }
-                        var5 = (kb) (var3_ref_kmLifetime1.nextBackward(true));
+                        var5 = (Turret) (var3_ref_kmLifetime1.nextBackward(true));
                       }
                     }
                   } else {
@@ -879,7 +879,7 @@ final class f {
                         }
                         var4++;
                       }
-                      var2.b(0, var2.field_h, var2.field_g);
+                      var2.rebuildTurretGeometry(0, var2.field_h, var2.field_g);
                       decompiledFrameCompleted0 = false;
                       break;
                     }
@@ -887,11 +887,11 @@ final class f {
                   if ((decompiledFrameRemainder0) &&
                     (decompiledFrameCompleted0) &&
                     (var4 == 0)) {
-                    var2.field_s.d(param0 ^ -10);
+                    var2.field_s.clearTurretFootprint(param0 ^ -10);
                     var2.field_s.field_C = -1;
                   }
                   if (decompiledFrameCompleted0) {
-                    var2.c(1);
+                    var2.clearLinkedTurretPath(1);
                     var2.field_C = -1;
                     var2.unlink(57);
                     var3Lifetime1 = -1 + var2.field_g;
@@ -916,7 +916,7 @@ final class f {
                   }
                 }
               }
-              var2 = (kb) (this.field_o.nextForward(853));
+              var2 = (Turret) (this.field_o.nextForward(853));
               continue;
             }
             break;
@@ -927,7 +927,7 @@ final class f {
             stackIn_66_1 = -1;
           }
           if (stackIn_66_0 != stackIn_66_1) {
-            this.field_e = (lb[]) null;
+            this.field_e = (DefencePlayerState[]) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -937,7 +937,7 @@ final class f {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadFinalFrameArtwork(ResourceArchive param0, int param1) {
         RuntimeException runtimeException = null;
         RgbSprite var2 = null;
         int var3 = 0;
@@ -977,7 +977,7 @@ final class f {
         }
     }
 
-    final static wd a(BitPacketBuffer param0, int param1) {
+    final static wd readPackedAppletSettings(BitPacketBuffer param0, int param1) {
         int stackIn_25_0 = 0;
         int stackIn_25_1 = 0;
         wd stackIn_32_0 = null;
@@ -1075,14 +1075,14 @@ final class f {
         }
     }
 
-    final void d(byte param0) {
+    final void tickDefenceVisualEffects(byte param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
-        kb var2 = null;
-        me var2_ref = null;
-        me var3 = null;
+        Turret var2 = null;
+        WorldParticle var2_ref = null;
+        WorldParticle var3 = null;
         int var4 = 0;
-        me stackIn_16_0 = null;
+        WorldParticle stackIn_16_0 = null;
         RuntimeException decompiledCaughtException = null;
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
@@ -1095,10 +1095,10 @@ final class f {
                 continue;
               }
             } else {
-              var2 = (kb) (this.field_o.beginForward((byte) 127));
+              var2 = (Turret) (this.field_o.beginForward((byte) 127));
               while (null != var2) {
-                var2.e(123);
-                var2 = (kb) (this.field_o.nextForward(853));
+                var2.updateTurretAnimation(123);
+                var2 = (Turret) (this.field_o.nextForward(853));
                 if (var4 == 0) {
                   continue;
                 }
@@ -1108,11 +1108,11 @@ final class f {
             }
             break;
           }
-          var3 = (me) (this.field_h.beginForward((byte) 126));
+          var3 = (WorldParticle) (this.field_h.beginForward((byte) 126));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var3 == null))) {
-            var3.a((byte) 32);
-            stackIn_16_0 = (me) (this.field_h.nextForward(853));
+            var3.tickParticle((byte) 32);
+            stackIn_16_0 = (WorldParticle) (this.field_h.nextForward(853));
             if (var4 == 0) {
               var3 = stackIn_16_0;
               continue;
@@ -1120,7 +1120,7 @@ final class f {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            stackIn_16_0 = (me) (this.field_h.beginForward((byte) -96));
+            stackIn_16_0 = (WorldParticle) (this.field_h.beginForward((byte) -96));
           }
           var2_ref = stackIn_16_0;
           while (var2_ref != null) {
@@ -1130,7 +1130,7 @@ final class f {
             if (var2_ref.field_m == -1) {
               var2_ref.unlink(57);
             }
-            var2_ref = (me) (this.field_h.nextForward(853));
+            var2_ref = (WorldParticle) (this.field_h.nextForward(853));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1140,8 +1140,8 @@ final class f {
         }
     }
 
-    final kb a(int param0, int param1) {
-        kb var3 = null;
+    final Turret findTurretAtTile(int param0, int param1) {
+        Turret var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
         int var5 = 0;
@@ -1151,14 +1151,14 @@ final class f {
         int stackIn_4_0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_8_1 = 0;
-        kb stackIn_16_0 = null;
+        Turret stackIn_16_0 = null;
         Object stackIn_21_0 = null;
         RuntimeException decompiledCaughtException = null;
         int stackIn_8_0Lifetime1;
         int stackIn_8_1Lifetime1;
         var8 = OrbDefence.field_D ? 1 : 0;
         try {
-          var3 = (kb) (this.field_o.beginForward((byte) 119));
+          var3 = (Turret) (this.field_o.beginForward((byte) 119));
           var4 = -127 % ((-2 - param1) / 44);
           while (true) {
             if (null != var3) {
@@ -1192,7 +1192,7 @@ final class f {
                 }
                 break;
               }
-              var3 = (kb) (this.field_o.nextForward(853));
+              var3 = (Turret) (this.field_o.nextForward(853));
               if (var8 == 0) {
                 continue;
               }
@@ -1200,7 +1200,7 @@ final class f {
             break;
           }
           stackIn_21_0 = null;
-          return (kb) (stackIn_21_0);
+          return (Turret) (stackIn_21_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
@@ -1208,7 +1208,7 @@ final class f {
         }
     }
 
-    final static sh a(boolean param0, long param1, String param2, int param3, String param4) {
+    final static sh createLoginCredentials(boolean param0, long param1, String param2, int param3, String param4) {
         RuntimeException var6 = null;
         sh stackIn_2_0 = null;
         hh stackIn_8_0 = null;
@@ -1256,7 +1256,7 @@ final class f {
         }
     }
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, int param2) {
+    final static java.net.URL applyAppletSessionSettingsToUrl(java.applet.Applet param0, java.net.URL param1, int param2) {
         Object var3 = null;
         Object var4 = null;
         int var5 = 0;
@@ -1301,7 +1301,7 @@ final class f {
         }
     }
 
-    final static void a(int param0, ha param1, byte param2) {
+    final static void queueAchievementSubmission(int param0, ha param1, byte param2) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         RuntimeException stackIn_5_0 = null;
@@ -1327,15 +1327,15 @@ final class f {
         }
     }
 
-    f(int param0) {
-        lb dupTemp$0 = null;
-        lb dupTemp$1 = null;
-        lb dupTemp$2 = null;
-        lb dupTemp$3 = null;
-        lb dupTemp$4 = null;
-        lb dupTemp$5 = null;
-        lb dupTemp$6 = null;
-        lb dupTemp$7 = null;
+    DefenceRun(int param0) {
+        DefencePlayerState dupTemp$0 = null;
+        DefencePlayerState dupTemp$1 = null;
+        DefencePlayerState dupTemp$2 = null;
+        DefencePlayerState dupTemp$3 = null;
+        DefencePlayerState dupTemp$4 = null;
+        DefencePlayerState dupTemp$5 = null;
+        DefencePlayerState dupTemp$6 = null;
+        DefencePlayerState dupTemp$7 = null;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -1353,16 +1353,16 @@ final class f {
         this.field_v = 4;
         try {
           this.field_m = param0;
-          this.field_f = new kd(am.field_d[param0]);
+          this.field_f = new DefenceTileMap(am.field_d[param0]);
           this.field_r = new IntrusiveDeque();
           this.field_o = new IntrusiveDeque();
           this.field_h = new IntrusiveDeque();
           this.field_b = new IntrusiveDeque();
           this.field_q = 1;
-          this.field_e = new lb[this.field_q];
+          this.field_e = new DefencePlayerState[this.field_q];
           var2_int = 0;
           while (this.field_q > var2_int) {
-            this.field_e[var2_int] = new lb(this, var2_int);
+            this.field_e[var2_int] = new DefencePlayerState(this, var2_int);
             this.field_e[var2_int].field_j = this.field_f.field_c / 2;
             this.field_e[var2_int].field_c = this.field_f.field_t / 2;
             if (var3 != 0) {
@@ -1399,7 +1399,7 @@ final class f {
           this.field_i = 0;
           this.field_c = 100;
           this.field_f.field_n = 0;
-          this.field_f.a((byte) 100);
+          this.field_f.recomputeTilePathCosts((byte) 100);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

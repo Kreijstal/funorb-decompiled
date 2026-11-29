@@ -100,7 +100,7 @@ abstract class RasterBuffer {
           tc.field_a = new wd[var3];
           ne.field_a = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
-            tc.field_a[var4] = f.a(var8, 16);
+            tc.field_a[var4] = DefenceRun.readPackedAppletSettings(var8, 16);
           }
           var10.endBitAccess(param1 ^ -236);
           var9 = 0;

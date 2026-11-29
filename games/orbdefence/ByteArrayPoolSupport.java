@@ -93,11 +93,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param0];
           }
-          if (pd.field_C > 0) {
-            fieldTemp$13 = pd.field_C - 1;
-            pd.field_C = pd.field_C - 1;
+          if (EnemyOrb.field_C > 0) {
+            fieldTemp$13 = EnemyOrb.field_C - 1;
+            EnemyOrb.field_C = EnemyOrb.field_C - 1;
             var3_ref_byte__Lifetime4 = MouseWheelInput.field_a[fieldTemp$13];
-            MouseWheelInput.field_a[pd.field_C] = null;
+            MouseWheelInput.field_a[EnemyOrb.field_C] = null;
             return var3_ref_byte__Lifetime4;
           }
           if (param0 != 30000) {
@@ -180,11 +180,11 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param0];
         }
-        if (pd.field_C > 0) {
-          fieldTemp$7 = pd.field_C - 1;
-          pd.field_C = pd.field_C - 1;
+        if (EnemyOrb.field_C > 0) {
+          fieldTemp$7 = EnemyOrb.field_C - 1;
+          EnemyOrb.field_C = EnemyOrb.field_C - 1;
           var3_ref_byte__Lifetime2 = MouseWheelInput.field_a[fieldTemp$7];
-          MouseWheelInput.field_a[pd.field_C] = null;
+          MouseWheelInput.field_a[EnemyOrb.field_C] = null;
           return var3_ref_byte__Lifetime2;
         }
         if (param0 != 30000) {

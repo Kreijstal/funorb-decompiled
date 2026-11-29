@@ -39,7 +39,7 @@ final class hf extends IntrusiveNode {
           DualLinkDequeIterator.field_h = ok.a((byte) 84) * param2 / param3;
           fb.a(-2, param1);
           RasterBuffer.a(param1, -237);
-          f.a(param1, -17763);
+          DefenceRun.loadFinalFrameArtwork(param1, -17763);
           OrbDefence.initializeLogoRasterization(false);
           DequeWidgetContainer.j(0);
           ji.field_b = -DualLinkDequeIterator.field_h + 0;

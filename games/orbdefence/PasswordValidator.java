@@ -54,7 +54,7 @@ final class PasswordValidator extends TextFieldValidator {
           oh.field_c = lg.a(4, false);
         }
         if (oh.field_c.field_g) {
-          lb.field_g = lb.field_g | oh.field_c.field_i;
+          DefencePlayerState.field_g = DefencePlayerState.field_g | oh.field_c.field_i;
           TextLayout.field_f = TextLayout.field_f & ~oh.field_c.field_i;
           StandardContentDialog.field_cb = true;
           oh.field_c = null;
@@ -223,7 +223,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_11_0 = DialogMessagePane.field_H;
             return stackIn_11_0;
           }
-          if (me.a(var5, (byte) -27)) {
+          if (WorldParticle.hasUniformCharacters(var5, (byte) -27)) {
             stackIn_15_0 = DefaultTextWidgetRenderer.field_n;
             return stackIn_15_0;
           }

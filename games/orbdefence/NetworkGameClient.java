@@ -272,7 +272,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               uk.a((byte) 68);
             } else {
               if (var2 == 3) {
-                lb.c(122);
+                DefencePlayerState.handleAchievementServiceReply(122);
               } else {
                 if (var2 != 4) {
                   if (var2 != 5) {
@@ -466,7 +466,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (p.a(23236)) {
           var3 = 1200 * ok.a((byte) 84);
           if (this.field_r ||
-            !(var3 >= f.c((byte) 8)) &&
+            !(var3 >= DefenceRun.getTicksSinceKeyboardInput((byte) 8)) &&
             !(var3 >= pb.a(-16733))) {
             this.field_r = false;
             th.a(111);

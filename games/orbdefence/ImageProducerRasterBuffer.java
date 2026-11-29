@@ -21,7 +21,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           var4 = (mj) (nd.field_b.beginForward((byte) -77));
           while (var4 != null) {
-            nk.a(param1, var4, 14);
+            DefenceGameView.a(param1, var4, 14);
             var4 = (mj) (nd.field_b.nextForward(853));
           }
           return;

@@ -179,7 +179,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
           } else {
             var6 = param1;
           }
-          stackIn_6_0 = f.a(param2, var4_long, (String) (var6), 17470, param3);
+          stackIn_6_0 = DefenceRun.createLoginCredentials(param2, var4_long, (String) (var6), 17470, param3);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

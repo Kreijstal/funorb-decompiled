@@ -7,7 +7,7 @@ final class oj extends IntrusiveNode {
     private int field_h;
     static String field_o;
     private int field_f;
-    private lb field_s;
+    private DefencePlayerState field_s;
     private int field_m;
     private boolean field_p;
     int field_g;
@@ -26,7 +26,7 @@ final class oj extends IntrusiveNode {
             this.field_g = this.field_g + 1;
             if (this.field_g == 100 &&
               !this.field_p) {
-              this.field_s.a((byte) -6, this.field_i);
+              this.field_s.adjustAvailableResources((byte) -6, this.field_i);
             }
             return;
           }
@@ -49,7 +49,7 @@ final class oj extends IntrusiveNode {
                 if (this.field_p) {
                   return;
                 }
-                this.field_s.a((byte) -6, this.field_i);
+                this.field_s.adjustAvailableResources((byte) -6, this.field_i);
               }
               return;
             }
@@ -61,7 +61,7 @@ final class oj extends IntrusiveNode {
                 return;
               }
               if (!this.field_p) {
-                this.field_s.a((byte) -6, this.field_i);
+                this.field_s.adjustAvailableResources((byte) -6, this.field_i);
               }
               return;
             }
@@ -83,7 +83,7 @@ final class oj extends IntrusiveNode {
         if (this.field_p) {
           return;
         }
-        this.field_s.a((byte) -6, this.field_i);
+        this.field_s.adjustAvailableResources((byte) -6, this.field_i);
     }
 
     final static int a(byte param0, int param1) {
@@ -234,7 +234,7 @@ final class oj extends IntrusiveNode {
         }
     }
 
-    oj(int param0, int param1, lb param2, int param3) {
+    oj(int param0, int param1, DefencePlayerState param2, int param3) {
         try {
           this.field_k = param1 * DualLinkDequeIterator.field_e << 4;
           this.field_f = DualLinkDequeIterator.field_e * param0 << 4;
@@ -261,7 +261,7 @@ final class oj extends IntrusiveNode {
         field_r = null;
     }
 
-    oj(int param0, int param1, lb param2, int param3, int param4) {
+    oj(int param0, int param1, DefencePlayerState param2, int param3, int param4) {
         try {
           this.field_k = param1 * DualLinkDequeIterator.field_e << 4;
           this.field_f = param0 * DualLinkDequeIterator.field_e << 4;

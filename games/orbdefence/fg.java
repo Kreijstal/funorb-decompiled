@@ -77,10 +77,10 @@ class fg extends DefaultTextWidgetRenderer {
         try {
           AudioOutput.configureAudio(param2, param7, 10);
           NetworkArchiveRequest.field_w = AudioOutput.createOutput(param4, param3, 0, param0);
-          wf.field_b = AudioOutput.createOutput(param4, param3, 1, param1);
+          ActiveDefenceRunState.field_b = AudioOutput.createOutput(param4, param3, 1, param1);
           vb.field_f = new PcmStreamMixer();
           LabeledWidgetContainer.field_H = param1 * 1000 / param2;
-          wf.field_b.setRootStream(vb.field_f);
+          ActiveDefenceRunState.field_b.setRootStream(vb.field_f);
           MenuSelectionInput.field_c = param6;
           MenuSelectionInput.field_c.b(ImageProducerRasterBuffer.field_g, 106);
           if (!param5) {
@@ -165,7 +165,7 @@ class fg extends DefaultTextWidgetRenderer {
           }
           if (!bm.field_e &&
             MouseInputListener.field_b > sd.field_g &&
-            kd.field_d) {
+            DefenceTileMap.field_d) {
             sd.field_g = 0;
             sl.field_ab = lm.field_a;
             uk.field_c = kf.field_e;

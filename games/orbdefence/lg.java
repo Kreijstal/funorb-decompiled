@@ -25,7 +25,7 @@ final class lg {
           pg.field_c.writeInt(og.field_n[1], -1);
           pg.field_c.writeInt(og.field_n[2], -1);
           pg.field_c.writeInt(og.field_n[3], -1);
-          kb.a(pg.field_c, false);
+          Turret.writeClientRandomSeed(pg.field_c, false);
           pg.field_c.writeShort((byte) -60, param1);
           param2.a(pg.field_c, 27557);
           uk.field_b.position = 0;

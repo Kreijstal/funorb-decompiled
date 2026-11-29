@@ -308,7 +308,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(f.a(param0, var2, param1 + 6345), "_top");
+              param0.getAppletContext().showDocument(DefenceRun.applyAppletSessionSettingsToUrl(param0, var2, param1 + 6345), "_top");
               if (param1 != -6407) {
                 field_l = 20L;
               }

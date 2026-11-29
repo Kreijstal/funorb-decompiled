@@ -59,21 +59,21 @@ final class fm {
         int var9_intLifetime3;
         var10 = OrbDefence.field_D ? 1 : 0;
         try {
-          if (null != me.field_g &&
-            me.field_g.ensureIndexLoaded(-1) &&
-            me.field_g.tryLoadGroupByName((byte) 70, "benefits") &&
+          if (null != WorldParticle.field_g &&
+            WorldParticle.field_g.ensureIndexLoaded(-1) &&
+            WorldParticle.field_g.tryLoadGroupByName((byte) 70, "benefits") &&
             null != sf.field_q &&
             sf.field_q.ensureIndexLoaded(param0 - 242) &&
             sf.field_q.tryLoadGroupByName((byte) -100, "benefits")) {
-            vg.field_i = fk.a(me.field_g, "headline", -114, "benefits");
-            nl.field_e = fk.a(me.field_g, "blurbpane", -63, "benefits");
-            rl.field_a = fk.a(me.field_g, "button", -53, "benefits");
-            rh.field_b = fk.a(me.field_g, "signup_text", param0 - 143, "benefits");
-            ArchiveIndex.field_e = fk.a(me.field_g, "menu_text", -109, "benefits");
-            bl.field_n = fk.a(me.field_g, "button_frame", -76, "benefits");
-            field_b = fk.a(me.field_g, "arrow", param0 - 201, "benefits");
-            MidiPcmStream.field_m = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("large_font", "benefits", -121, sf.field_q, me.field_g));
-            MusicPatchEnvelope.field_a = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("small_font", "benefits", -114, sf.field_q, me.field_g));
+            vg.field_i = fk.a(WorldParticle.field_g, "headline", -114, "benefits");
+            nl.field_e = fk.a(WorldParticle.field_g, "blurbpane", -63, "benefits");
+            rl.field_a = fk.a(WorldParticle.field_g, "button", -53, "benefits");
+            rh.field_b = fk.a(WorldParticle.field_g, "signup_text", param0 - 143, "benefits");
+            ArchiveIndex.field_e = fk.a(WorldParticle.field_g, "menu_text", -109, "benefits");
+            bl.field_n = fk.a(WorldParticle.field_g, "button_frame", -76, "benefits");
+            field_b = fk.a(WorldParticle.field_g, "arrow", param0 - 201, "benefits");
+            MidiPcmStream.field_m = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("large_font", "benefits", -121, sf.field_q, WorldParticle.field_g));
+            MusicPatchEnvelope.field_a = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("small_font", "benefits", -114, sf.field_q, WorldParticle.field_g));
             var28 = SoftwareRasterizer.field_b;
             var2 = SoftwareRasterizer.field_f;
             var3 = SoftwareRasterizer.field_l;
@@ -110,7 +110,7 @@ final class fm {
             gb.field_d = (-bl.field_n.field_o + rl.field_a.field_o) / 2 + 231;
             ua.field_c = (rl.field_a.field_k - bl.field_n.field_k) / 2 + 390;
             ce.field_a = (rl.field_a.field_o - bl.field_n.field_o) / 2 + 434;
-            me.field_g = null;
+            WorldParticle.field_g = null;
             MatchingFieldValidator.field_q = 390 + (-bl.field_n.field_k + rl.field_a.field_k) / 2;
           }
           if (null == hc.field_l) {
@@ -295,7 +295,7 @@ final class fm {
                   if (ua.field_a > 586) {
                     if (ua.field_a >= field_b.field_o + 586) {
                       ei.a(-463);
-                      il.field_e[kb.field_m].draw(269, 340);
+                      il.field_e[Turret.field_m].draw(269, 340);
                       return;
                     }
                     oh.field_a.drawAdditive(585, var1_int - 1, var2Lifetime5);
@@ -308,7 +308,7 @@ final class fm {
             }
           }
           ei.a(-463);
-          il.field_e[kb.field_m].draw(269, 340);
+          il.field_e[Turret.field_m].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

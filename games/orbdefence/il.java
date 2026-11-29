@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class il {
-    static nk field_f;
+    static DefenceGameView field_f;
     private DualLinkNode field_b;
     static String field_d;
     static boolean field_a;
