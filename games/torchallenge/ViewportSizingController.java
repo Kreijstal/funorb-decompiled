@@ -107,16 +107,16 @@ final class ViewportSizingController {
           var6 = stackIn_9_0;
           ub.field_i = false;
         }
-        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
         NodeHashTableIterator.field_j = null;
-        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-        BufferedSocket.field_p.projectEntityBoundsToScreen(aa.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
-        BufferedSocket.field_p.drawLevelEntity((byte) 79, RichTextWidget.field_R, aa.field_g);
+        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        BufferedSocket.field_p.projectEntityBoundsToScreen(DualLinkNodeHashTable.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
+        BufferedSocket.field_p.drawLevelEntity((byte) 79, RichTextWidget.field_R, DualLinkNodeHashTable.field_g);
         if (param1 != -1) {
-          if (ii.field_d) {
+          if (DualLinkNodeDeque.field_d) {
             RegistrationAgreementPane.a(param1, true);
-            ii.field_d = false;
+            DualLinkNodeDeque.field_d = false;
           }
           ByteStorage.a(0, 0, (byte) 40, param4, param1);
         }

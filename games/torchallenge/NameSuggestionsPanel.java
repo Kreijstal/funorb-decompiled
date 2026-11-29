@@ -37,7 +37,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_L[var5] = new InteractiveWidget(this.field_M[var5], (WidgetEventListener) (this));
               this.field_L[var5].field_q = (WidgetRenderer) ((Object) var4);
-              this.field_L[var5].field_r = aa.field_c;
+              this.field_L[var5].field_r = DualLinkNodeHashTable.field_c;
               this.field_L[var5].setBounds((byte) 116, 0, 15, 80, 20 + var5 * 16);
               this.addChild(param0 ^ -6620, this.field_L[var5]);
             }

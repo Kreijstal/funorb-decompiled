@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ii {
+final class DualLinkNodeDeque {
     static String[] field_g;
     static boolean field_e;
     private DualLinkNode field_l;
@@ -15,7 +15,7 @@ final class ii {
     static int[][] field_j;
     static int[][] field_f;
 
-    final int a(boolean param0) {
+    final int size(boolean param0) {
         int var2 = 0;
         DualLinkNode var3 = null;
         int var4 = TorChallenge.field_F ? 1 : 0;
@@ -31,10 +31,10 @@ final class ii {
         return -18;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode first(int param0) {
         DualLinkNode var2 = this.field_l.secondaryNext;
         if (param0 != 25777) {
-          this.a(false);
+          this.size(false);
           if (var2 == this.field_l) {
             this.field_b = null;
             return null;
@@ -50,7 +50,7 @@ final class ii {
         return var2;
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == 16711680) {
           field_h = null;
           field_j = (int[][]) null;
@@ -59,7 +59,7 @@ final class ii {
           field_k = null;
           return;
         }
-        ii.a(-113, -60, 120, -92, 0, 96);
+        DualLinkNodeDeque.recolorGreenDominantPixels(-113, -60, 120, -92, 0, 96);
         field_h = null;
         field_j = (int[][]) null;
         field_g = null;
@@ -67,7 +67,7 @@ final class ii {
         field_k = null;
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode pollFirst(int param0) {
         DualLinkNode var2 = this.field_l.secondaryNext;
         if (var2 == this.field_l) {
           return null;
@@ -81,7 +81,7 @@ final class ii {
         return var2;
     }
 
-    final DualLinkNode d(int param0) {
+    final DualLinkNode next(int param0) {
         DualLinkNode var2 = this.field_b;
         if (this.field_l == var2) {
           this.field_b = null;
@@ -91,11 +91,11 @@ final class ii {
         if (param0 >= 12) {
           return var2;
         }
-        this.a(false);
+        this.size(false);
         return var2;
     }
 
-    final void a(DualLinkNode param0, int param1) {
+    final void addLast(DualLinkNode param0, int param1) {
         RuntimeException var3 = null;
         DualLinkNode var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -114,7 +114,7 @@ final class ii {
             return;
           }
           var4 = (DualLinkNode) null;
-          this.a((DualLinkNode) null, 42);
+          this.addLast((DualLinkNode) null, 42);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -130,7 +130,7 @@ final class ii {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void recolorGreenDominantPixels(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -191,7 +191,7 @@ final class ii {
         }
     }
 
-    public ii() {
+    public DualLinkNodeDeque() {
         this.field_l = new DualLinkNode();
         this.field_l.secondaryNext = this.field_l;
         this.field_l.secondaryPrevious = this.field_l;

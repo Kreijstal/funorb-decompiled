@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od {
-    final static void b(Sprite param0, int param1, int param2, int param3, int param4) {
+final class SpriteRasterEffects {
+    final static void drawAdditiveWithVerticalIntensityGradient(Sprite param0, int param1, int param2, int param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int var5;
@@ -79,11 +79,11 @@ final class od {
         return;
     }
 
-    final static void a(Sprite param0, int param1) {
-        od.a(SoftwareRasterizer.pixels, param0.pixels, 0, 0, 0, 0, 0, param0.storedWidth, param0.storedHeight, SoftwareRasterizer.width - param0.storedWidth, 0, param1);
+    final static void drawOpaqueWithBrightness(Sprite param0, int param1) {
+        SpriteRasterEffects.blitOpaqueWithBrightness(SoftwareRasterizer.pixels, param0.pixels, 0, 0, 0, 0, 0, param0.storedWidth, param0.storedHeight, SoftwareRasterizer.width - param0.storedWidth, 0, param1);
     }
 
-    private final static void a(int param0, int param1, int param2, int[] param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void blitAdditiveWithShiftedIntensity(int param0, int param1, int param2, int[] param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$12 = 0;
         for (param8 = -param10; param8 < 0; param8++) {
           for (param6 = -param9; param6 < 0; param6++) {
@@ -107,7 +107,7 @@ final class od {
         }
     }
 
-    final static void c(Sprite param0, int param1, int param2, int param3, int param4) {
+    final static void drawHorizontallyDownsampledSprite(Sprite param0, int param1, int param2, int param3, int param4) {
         int var12 = 0;
         int var17 = 0;
         int var5;
@@ -208,7 +208,7 @@ final class od {
         return;
     }
 
-    private final static void b(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
+    private final static void blitHalfSizeAreaAverage(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
         int var12 = 0;
         int var13 = 0;
         int incrementValue$2 = 0;
@@ -273,7 +273,7 @@ final class od {
         }
     }
 
-    final static void a(Sprite param0, int param1, int param2) {
+    final static void drawHalfSizeAreaAveraged(Sprite param0, int param1, int param2) {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
@@ -334,10 +334,10 @@ final class od {
         var11 = var6 - var5;
         var12 = var8 - var7;
         var13 = var11 - (var11 >> 1 << 1);
-        od.b(SoftwareRasterizer.pixels, param0.pixels, 0, var9, var10, 0, 0, 0, var11, var12, param0.storedWidth, var13);
+        SpriteRasterEffects.blitHalfSizeAreaAverage(SoftwareRasterizer.pixels, param0.pixels, 0, var9, var10, 0, 0, 0, var11, var12, param0.storedWidth, var13);
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
+    private final static void blitOpaqueWithBrightness(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
         int var12 = 0;
         int var13 = 0;
         int incrementValue$1 = 0;
@@ -355,7 +355,7 @@ final class od {
         }
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12) {
+    private final static void blitOpaqueWithColumnBrightness(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12) {
         int var13 = 0;
         int var14 = 0;
         int incrementValue$1 = 0;
@@ -374,7 +374,7 @@ final class od {
         }
     }
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4) {
+    final static void makeSpriteRectangleOpaque(Sprite param0, int param1, int param2, int param3, int param4) {
         param1 = param1 - param0.offsetX;
         param2 = param2 - param0.offsetY;
         int var5 = param2 * param0.storedWidth + param1;
@@ -393,10 +393,10 @@ final class od {
         }
         param4 = var7 - param2;
         int var8 = param0.storedWidth - param3;
-        od.a(param0.pixels, var5, var8, param3, param4);
+        SpriteRasterEffects.replaceTransparentPixelsInRectangle(param0.pixels, var5, var8, param3, param4);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, Sprite param5) {
+    final static void drawAdditiveWithShiftIntensity(int param0, int param1, int param2, int param3, int param4, Sprite param5) {
         int var6;
         int var7;
         int var8;
@@ -443,18 +443,18 @@ final class od {
           var8 > 0) {
           if (param2 != 0) {
             if (param3 != 256) {
-              od.a(0, 0, 0, SoftwareRasterizer.pixels, param5.pixels, var7, 0, var6, 0, var9, var8, var10, var11, param2, param3, param4);
+              SpriteRasterEffects.blitAdditiveWithCombinedShifts(0, 0, 0, SoftwareRasterizer.pixels, param5.pixels, var7, 0, var6, 0, var9, var8, var10, var11, param2, param3, param4);
             } else {
-              od.a(0, 0, 0, SoftwareRasterizer.pixels, param5.pixels, var7, 0, var6, 0, var9, var8, var10, var11);
+              SpriteRasterEffects.blitAdditive(0, 0, 0, SoftwareRasterizer.pixels, param5.pixels, var7, 0, var6, 0, var9, var8, var10, var11);
             }
           } else {
-            od.a(0, 0, 0, SoftwareRasterizer.pixels, param5.pixels, var7, 0, var6, 0, var9, var8, var10, var11, param3);
+            SpriteRasterEffects.blitAdditiveWithShiftedIntensity(0, 0, 0, SoftwareRasterizer.pixels, param5.pixels, var7, 0, var6, 0, var9, var8, var10, var11, param3);
           }
           return;
         }
     }
 
-    private final static void a(int[] param0, int param1, int param2, int param3, int param4) {
+    private final static void replaceTransparentPixelsInRectangle(int[] param0, int param1, int param2, int param3, int param4) {
         int var5 = 0;
         int var6 = 0;
         for (var5 = -param4; var5 < 0; var5++) {
@@ -468,7 +468,7 @@ final class od {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, Sprite param6, Sprite param7, int[] param8) {
+    final static void buildDoorwayShadingSprite(int param0, int param1, int param2, int param3, int param4, int param5, Sprite param6, Sprite param7, int[] param8) {
         int var24 = 0;
         int var25 = 0;
         int var9;
@@ -619,7 +619,7 @@ final class od {
         SectorCacheStore.field_f.bindAsTarget(115);
     }
 
-    private final static void a(int param0, int param1, int param2, int[] param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12) {
+    private final static void blitAdditive(int param0, int param1, int param2, int[] param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12) {
         int incrementValue$12 = 0;
         for (param8 = -param10; param8 < 0; param8++) {
           for (param6 = -param9; param6 < 0; param6++) {
@@ -641,7 +641,7 @@ final class od {
         }
     }
 
-    private final static void a(int param0, int param1, int param2, int[] param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    private final static void blitAdditiveWithCombinedShifts(int param0, int param1, int param2, int[] param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int incrementValue$1 = 0;
         int incrementValue$3 = 0;
         if (param13 <= 0) {
@@ -691,7 +691,7 @@ final class od {
         }
     }
 
-    final static void a(Sprite param0, int[] param1) {
-        od.a(SoftwareRasterizer.pixels, param0.pixels, 0, 0, 0, 0, 0, 0, param0.fullWidth, param0.fullHeight, SoftwareRasterizer.width - param0.fullWidth, 0, param1);
+    final static void drawOpaqueWithColumnBrightness(Sprite param0, int[] param1) {
+        SpriteRasterEffects.blitOpaqueWithColumnBrightness(SoftwareRasterizer.pixels, param0.pixels, 0, 0, 0, 0, 0, 0, param0.fullWidth, param0.fullHeight, SoftwareRasterizer.width - param0.fullWidth, 0, param1);
     }
 }

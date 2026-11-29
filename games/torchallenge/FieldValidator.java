@@ -8,5 +8,5 @@ interface FieldValidator {
 
     public abstract boolean hasMissingInput(int param0);
 
-    public abstract rj getValidationStatus(int param0);
+    public abstract FieldValidationStatus getValidationStatus(int param0);
 }

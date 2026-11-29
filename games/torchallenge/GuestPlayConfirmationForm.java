@@ -96,7 +96,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         ni.field_b = false;
         lc.field_r = false;
         me.field_g = 0;
-        ii.field_k = null;
+        DualLinkNodeDeque.field_k = null;
         AsyncUrlDownload.field_j = 0;
         ResourceArchive.field_b = 0;
         ec.field_b = -1;
@@ -119,7 +119,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         NanoFrameTimer.field_l = false;
         AccountNameAvailabilityValidator.field_r = 0;
         qk.field_lb = 0;
-        rj.field_d = null;
+        FieldValidationStatus.field_d = null;
         PacketBuffer.field_k = false;
         hf.field_c = 0;
         SocketConnector.field_f = false;
@@ -128,13 +128,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         wj.field_a = 0;
         SavedGameLoadRequest.field_n = false;
         DropTargetWidgetContainer.field_F = 0;
-        ii.field_e = false;
+        DualLinkNodeDeque.field_e = false;
         ArchiveProvider.field_a = false;
         ql.field_j = false;
         WhirlpoolHasher.field_e = 0;
         bk.field_w = false;
         hb.field_f = 0;
-        ti.field_d = 0;
+        LogoMeshMaterial.field_d = 0;
         vd.field_b = true;
         kf.field_d = 0;
         ea.field_h = null;

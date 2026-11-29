@@ -19,7 +19,7 @@ final class AccountRequestState {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite[] param8, int param9, int param10, int param11, int param12, int param13) {
+    final static void buildPanelFrameSprite(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite[] param8, int param9, int param10, int param11, int param12, int param13) {
         int var14_int = 0;
         int var15 = 0;
         int var16 = 0;
@@ -43,7 +43,7 @@ final class AccountRequestState {
           SoftwareRasterizer.clearRaster();
           SoftwareRasterizer.fillRoundedRectangle(param3 + var16, param2 + var17, param9, param10, param11, 16777215);
           SpriteDecodeAndPreviewSupport.field_a.bindAsRenderTarget();
-          od.b(MatchingFieldValidator.field_n, 0, 0, 0, param13);
+          SpriteRasterEffects.drawAdditiveWithVerticalIntensityGradient(MatchingFieldValidator.field_n, 0, 0, 0, param13);
           SectorCacheStore.field_f.bindAsTarget(-97);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ne.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + param12 + ',' + param13 + ')');

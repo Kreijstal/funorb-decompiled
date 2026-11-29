@@ -96,14 +96,14 @@ final class ob {
         try {
           TextHotspotBounds.field_j = param1.readUnsignedShort(false) << 5;
           var2_int = param1.readUnsignedByte(-109);
-          ti.field_e = 1835008 & var2_int << 18;
+          LogoMeshMaterial.field_e = 1835008 & var2_int << 18;
           if (param0 >= -30) {
             ob.a(127, -50, -88);
           }
           TextHotspotBounds.field_j = TextHotspotBounds.field_j + (var2_int >> 3);
-          ti.field_e = ti.field_e + (param1.readUnsignedShort(false) << 2);
+          LogoMeshMaterial.field_e = LogoMeshMaterial.field_e + (param1.readUnsignedShort(false) << 2);
           var2_intLifetime1 = param1.readUnsignedByte(-86);
-          ti.field_e = ti.field_e + (var2_intLifetime1 >> 6);
+          LogoMeshMaterial.field_e = LogoMeshMaterial.field_e + (var2_intLifetime1 >> 6);
           RadialSelectorWidget.field_U = var2_intLifetime1 << 15 & 2064384;
           RadialSelectorWidget.field_U = RadialSelectorWidget.field_U + (param1.readUnsignedByte(-126) << 7);
           var2_intLifetime2 = param1.readUnsignedByte(-123);

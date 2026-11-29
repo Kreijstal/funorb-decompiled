@@ -401,7 +401,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        rj var4 = null;
+        FieldValidationStatus var4 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -503,7 +503,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(false, this.field_K, var3, AlternateNumericLoginCredentials.field_k, 170, ua.field_b));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(false, this.field_Q, var3, pa.field_t, 170, te.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_S, MusicPatchEnvelope.field_m, 170, 124);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_W, true, this.field_p - 120, 5, GameApplet.field_f, 11579568, ti.field_a);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_W, true, this.field_p - 120, 5, GameApplet.field_f, 11579568, LogoMeshMaterial.field_a);
         this.addChild(0, var4);
         var3 = var3 + var4.field_l;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(RasterBuffer.field_g, 0, 0, 0, 0, 16777215, -1, 0, 0, RasterBuffer.field_g.field_x, -1, 2147483647, true);
@@ -539,7 +539,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var1_intLifetime1;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          oc.c();
+          TriangleRasterViewport.syncViewportToRasterClip();
           IterableNodeHashTable.field_g = 11;
           ch.field_b = new int[260];
           if (param0 != -50) {

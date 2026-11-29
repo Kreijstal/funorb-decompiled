@@ -51,7 +51,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           DraggableWidgetContainer.field_N.bindAsRenderTarget();
         }
         if (3 != param0) {
-          if (ii.field_h == null) {
+          if (DualLinkNodeDeque.field_h == null) {
             ue.b((byte) 102);
           }
           SecondaryNodeDequeIterator.a(52);

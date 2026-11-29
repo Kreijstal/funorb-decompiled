@@ -40,7 +40,7 @@ final class SpriteDecodeAndPreviewSupport {
           var1 = new Sprite[vl.field_b];
           for (var2 = 0; vl.field_b > var2; var2++) {
             var3 = TextLayout.field_e[var2] * MusicPatchPcmStream.field_r[var2];
-            var26 = h.field_a[var2];
+            var26 = NineSliceFrame.field_a[var2];
             if (!vd.field_c[var2]) {
               var9 = new int[var3];
               var27 = var9;
@@ -64,7 +64,7 @@ final class SpriteDecodeAndPreviewSupport {
           var1 = new Sprite[vl.field_b];
           for (var2 = 0; vl.field_b > var2; var2++) {
             var3 = TextLayout.field_e[var2] * MusicPatchPcmStream.field_r[var2];
-            var29 = h.field_a[var2];
+            var29 = NineSliceFrame.field_a[var2];
             if (!vd.field_c[var2]) {
               var9 = new int[var3];
               var30 = var9;

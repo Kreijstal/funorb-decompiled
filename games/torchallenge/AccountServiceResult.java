@@ -17,7 +17,7 @@ final class AccountServiceResult {
     static int field_k;
     static Sprite[][] field_h;
 
-    final static void a(int param0, h param1, byte param2, int param3) {
+    final static void a(int param0, NineSliceFrame param1, byte param2, int param3) {
         try {
           mg.field_d = param0;
           AccountNameAvailabilityValidator.field_m = param3;
@@ -60,7 +60,7 @@ final class AccountServiceResult {
           }
           ea.field_g[var2_intLifetime1] = param1;
           param1.field_y = var2_intLifetime1;
-          kf.a(param1, var2_intLifetime1, 8);
+          kf.indexEnemyAtTile(param1, var2_intLifetime1, 8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -168,7 +168,7 @@ final class AccountServiceResult {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        vg var4_ref_vg = null;
+        TriangleMesh var4_ref_vg = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -182,14 +182,14 @@ final class AccountServiceResult {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        vg var17 = null;
+        TriangleMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        vg var17Lifetime1;
-        vg var17Lifetime2;
+        TriangleMesh var17Lifetime1;
+        TriangleMesh var17Lifetime2;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -210,7 +210,7 @@ final class AccountServiceResult {
             var4_ref_vg = qc.field_a[var3];
             var17 = var4_ref_vg;
             var17Lifetime2 = var4_ref_vg;
-            var4_ref_vg.b(-105);
+            var4_ref_vg.computeBoundsIfNeeded(-105);
             ue.a(var3, false);
             var5 = var4_ref_vg.field_p + var4_ref_vg.field_e >> 1;
             var6 = var4_ref_vg.field_K + var4_ref_vg.field_N >> 1;
@@ -263,8 +263,8 @@ final class AccountServiceResult {
             for (var18 = 0; var18 < 3; var18++) {
               PacketBuffer.field_n[var18] = PacketBuffer.field_n[var18] + ok.field_d[var15][var18];
             }
-            rj.projectMeshAndBucketFaces((byte) -77, false, PacketBuffer.field_n, var17Lifetime1, true, false, sf.field_b);
-            ul.a(var7Lifetime1, var8Lifetime1, var13Lifetime1, var14, var12Lifetime1, var17Lifetime1, var9Lifetime1, -16711780);
+            FieldValidationStatus.projectMeshAndBucketFaces((byte) -77, false, PacketBuffer.field_n, var17Lifetime1, true, false, sf.field_b);
+            ul.drawLitMeshFaces(var7Lifetime1, var8Lifetime1, var13Lifetime1, var14, var12Lifetime1, var17Lifetime1, var9Lifetime1, -16711780);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -10,7 +10,7 @@ final class tc extends IntrusiveNode {
     boolean field_i;
     static boolean field_k;
 
-    final static void a(h param0, h param1, byte param2, int param3, int param4, int param5) {
+    final static void a(NineSliceFrame param0, NineSliceFrame param1, byte param2, int param3, int param4, int param5) {
         try {
           EmailLoginCredentials.field_e = param1;
           if (param2 != 27) {

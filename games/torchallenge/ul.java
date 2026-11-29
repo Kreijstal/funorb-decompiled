@@ -9,14 +9,14 @@ final class ul extends IntrusiveNode {
     static int field_m;
     int field_i;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, vg param5, int param6, int param7) {
+    final static void drawLitMeshFaces(int param0, int param1, int param2, int param3, int param4, TriangleMesh param5, int param6, int param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
         int stackIn_24_0 = 0;
         int stackIn_27_0 = 0;
         int stackIn_30_0 = 0;
-        ti stackIn_38_0 = null;
+        LogoMeshMaterial stackIn_38_0 = null;
         int stackIn_44_0 = 0;
         int stackIn_48_0 = 0;
         RuntimeException stackIn_55_0 = null;
@@ -33,7 +33,7 @@ final class ul extends IntrusiveNode {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        ti var21 = null;
+        LogoMeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -55,7 +55,7 @@ final class ul extends IntrusiveNode {
         int var40 = 0;
         int[] var41 = null;
         int var44 = 0;
-        vg var45 = null;
+        TriangleMesh var45 = null;
         int[] var50 = null;
         int[] var55 = null;
         byte[] var61 = null;
@@ -74,9 +74,9 @@ final class ul extends IntrusiveNode {
           if (null != var45.field_z &&
             1 < var45.field_s) {
             var61 = var45.field_z;
-            mh.a(0, var61, GrowableIntArray.field_i, 0, false);
+            mh.groupBucketedFacesByPriority(0, var61, GrowableIntArray.field_i, 0, false);
           } else {
-            NetworkArchiveRequest.j(2);
+            NetworkArchiveRequest.compactFaceDepthBuckets(2);
           }
           var55 = new int[param5.field_c];
           var50 = var55;
@@ -168,7 +168,7 @@ final class ul extends IntrusiveNode {
               var32 = 65280 & var30;
               var33 = (-16711691 & var28 * var31) >>> 8 | (var28 * var32 & 16711883) >>> 8;
               var33 = var33 + 65793 * var29;
-              aa.a(var24, var22, var26, 8355711 & var33 >> 1, var27, 0, var23, var25);
+              DualLinkNodeHashTable.drawHalfBlendedFlatTriangle(var24, var22, var26, 8355711 & var33 >> 1, var27, 0, var23, var25);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -190,7 +190,7 @@ final class ul extends IntrusiveNode {
               var39 = -1375666432 & var30 * var36 >>> 8 | (var30 * var35 & -16711780) >>> 8;
               var37 = var37 + var31 * 65793;
               var39 = var39 + var33 * 65793;
-              vi.a(var38 >> 16, var37 >> 16, var26, var24, (var39 & 65303) >> 8, var38 & 255, var23, var25, var39 >> 16, 255 & var37 >> 8, var37 & 255, var27, 255 & var39, param7 ^ -16711780, var22, (65338 & var38) >> 8);
+              vi.drawHalfBlendedRgbTriangle(var38 >> 16, var37 >> 16, var26, var24, (var39 & 65303) >> 8, var38 & 255, var23, var25, var39 >> 16, 255 & var37 >> 8, var37 & 255, var27, 255 & var39, param7 ^ -16711780, var22, (65338 & var38) >> 8);
             }
             var44++;
           }
@@ -271,8 +271,8 @@ final class ul extends IntrusiveNode {
           sf.field_a = param2;
           IterableNodeHashTable.field_c = param0;
           if (param1 != -1656370552) {
-            vg var4 = (vg) null;
-            ul.a(-64, -22, 5, -39, 95, (vg) null, -87, -81);
+            TriangleMesh var4 = (TriangleMesh) null;
+            ul.drawLitMeshFaces(-64, -22, 5, -39, 95, (TriangleMesh) null, -87, -81);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ul.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

@@ -165,7 +165,7 @@ final class ba {
           GameApplet.field_e = new int[vl.field_b];
           vd.field_c = new boolean[vl.field_b];
           MatchingFieldValidator.field_t = new byte[vl.field_b][];
-          h.field_a = new byte[vl.field_b][];
+          NineSliceFrame.field_a = new byte[vl.field_b][];
           TextLayout.field_e = new int[vl.field_b];
           MusicPatchPcmStream.field_r = new int[vl.field_b];
           ImageProducerRasterBuffer.field_t = new int[vl.field_b];
@@ -201,7 +201,7 @@ final class ba {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            h.field_a[var4Lifetime5] = var20;
+            NineSliceFrame.field_a[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;

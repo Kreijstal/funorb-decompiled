@@ -10,7 +10,7 @@ final class ok {
     static int[][] field_d;
 
     final static void a(int param0, int param1, byte param2) {
-        ii.field_c = param1;
+        DualLinkNodeDeque.field_c = param1;
         if (param2 >= -124) {
           field_c = (int[][]) null;
           AccountRegistrationPanel.field_ab = param0;

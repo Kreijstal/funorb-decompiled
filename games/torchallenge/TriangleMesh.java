@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg {
+final class TriangleMesh {
     short[] field_w;
     int[] field_A;
     int[] field_y;
@@ -43,7 +43,7 @@ final class vg {
     short[] field_k;
     short[] field_I;
 
-    final void a(byte param0, int param1, int param2, int param3) {
+    final void translateVertices(byte param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = TorChallenge.field_F ? 1 : 0;
         int var5Lifetime1;
@@ -53,7 +53,7 @@ final class vg {
             this.field_t[var5] = (short)(this.field_t[var5] + param3);
             this.field_q[var5] = (short)(this.field_q[var5] + param2);
           }
-          this.a(1);
+          this.invalidateBounds(1);
           return;
         }
         this.field_s = (byte) 40;
@@ -62,10 +62,10 @@ final class vg {
           this.field_t[var5Lifetime1] = (short)(this.field_t[var5Lifetime1] + param3);
           this.field_q[var5Lifetime1] = (short)(this.field_q[var5Lifetime1] + param2);
         }
-        this.a(1);
+        this.invalidateBounds(1);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = TorChallenge.field_F ? 1 : 0;
         for (var6 = 0; this.field_d > var6; var6++) {
@@ -73,7 +73,7 @@ final class vg {
           this.field_t[var6] = (short)(param1 * this.field_t[var6] / param4);
           this.field_q[var6] = (short)(param3 * this.field_q[var6] / param4);
         }
-        this.a(param2);
+        this.invalidateBounds(param2);
     }
 
     final static void a(int param0, int param1, Sprite param2, int param3, int param4, int param5, int param6, int param7, int param8) {
@@ -107,14 +107,14 @@ final class vg {
         }
     }
 
-    private final void a(int param0) {
+    private final void invalidateBounds(int param0) {
         this.field_v = false;
         if (param0 != 1) {
           this.field_o = (int[]) null;
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isTileIndexedEnemyType(int param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -137,7 +137,7 @@ final class vg {
         }
     }
 
-    final void b(int param0) {
+    final void computeBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -202,7 +202,7 @@ final class vg {
         field_b = (String[][]) null;
     }
 
-    vg() {
+    TriangleMesh() {
         this.field_s = (byte) 0;
         this.field_v = false;
     }

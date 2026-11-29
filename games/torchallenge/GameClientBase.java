@@ -184,7 +184,7 @@ abstract class GameClientBase extends GameApplet {
         }
         if (1 == NameSuggestionsPanel.field_K) {
           if (kf.field_b != 0) {
-            rj.field_f = ProgressDialog.b(rj.field_c, -1);
+            FieldValidationStatus.field_f = ProgressDialog.b(FieldValidationStatus.field_c, -1);
           }
           IntrusiveDeque.field_a = ProxySocketConnector.a(false, 1, 88, a.field_a, true);
           MatchingFieldValidator.field_p = ProxySocketConnector.a(false, 1, -116, RegistrationAgreementPane.field_P, true);
@@ -194,19 +194,19 @@ abstract class GameClientBase extends GameApplet {
           NameSuggestionsPanel.field_K = 2;
         }
         if (NameSuggestionsPanel.field_K == 2) {
-          if (rj.field_f != null &&
-            rj.field_f.ensureIndexLoaded(-7957)) {
-            if (rj.field_f.hasGroupName((byte) -39, "")) {
-              if (rj.field_f.tryLoadGroupByName(5, "")) {
-                oj.loadSharedInterfaceText(-3798, rj.field_f);
-                rj.field_f = null;
+          if (FieldValidationStatus.field_f != null &&
+            FieldValidationStatus.field_f.ensureIndexLoaded(-7957)) {
+            if (FieldValidationStatus.field_f.hasGroupName((byte) -39, "")) {
+              if (FieldValidationStatus.field_f.tryLoadGroupByName(5, "")) {
+                oj.loadSharedInterfaceText(-3798, FieldValidationStatus.field_f);
+                FieldValidationStatus.field_f = null;
                 id.resetFrameTiming(104);
               }
             } else {
-              rj.field_f = null;
+              FieldValidationStatus.field_f = null;
             }
           }
-          if (rj.field_f == null) {
+          if (FieldValidationStatus.field_f == null) {
             NameSuggestionsPanel.field_K = 3;
           }
         }
@@ -419,14 +419,14 @@ abstract class GameClientBase extends GameApplet {
         this.setBackground(java.awt.Color.black);
         kf.field_b = this.field_v;
         rd.a(kf.field_b, (byte) 121);
-        rj.initializeGameConnectionState(this.field_u, 5000, this.field_B, this.field_C, param4, 5000, this.field_D, this.field_x, this.field_w, kf.field_b, this.field_q, param0, param7, ArchiveRequest.field_u);
+        FieldValidationStatus.initializeGameConnectionState(this.field_u, 5000, this.field_B, this.field_C, param4, 5000, this.field_D, this.field_x, this.field_w, kf.field_b, this.field_q, param0, param7, ArchiveRequest.field_u);
         GzipDecoder.a(7, this.field_w, this.field_D, this.field_u, this.field_C, kf.field_b, this.field_x, param7, ArchiveRequest.field_u);
         EmailLoginCredentials.initializePunctuationKeyMappings(-79);
         AccountServiceResult.field_l = EditableTextField.createMouseWheelInput((byte) 96);
         SpriteLoader.attachCanvasInputListeners(LabeledWidgetContainer.field_P, param0);
         EmailLoginCredentials.field_j = param3;
         gh.field_w = param1;
-        rj.field_c = param5;
+        FieldValidationStatus.field_c = param5;
         a.field_a = param6;
         RegistrationAgreementPane.field_P = param2;
         this.initializePacketLengths(256);
@@ -596,10 +596,10 @@ abstract class GameClientBase extends GameApplet {
               if (tc.field_o.pollDownloadCompletion(true)) {
                 var11 = tc.field_o.getDownloadedResponse(120);
                 if (var11 == null) {
-                  ti.a((String) null, param1 - 84);
+                  LogoMeshMaterial.a((String) null, param1 - 84);
                 } else {
                   var7 = ArchiveLoadProgress.decodeCp1252String(var11.position, 0, var11.payload, (byte) 8);
-                  ti.a(var7, -122);
+                  LogoMeshMaterial.a(var7, -122);
                 }
                 tc.field_o = null;
               }
@@ -608,7 +608,7 @@ abstract class GameClientBase extends GameApplet {
               var5 = (Exception) (Object) decompiledCaughtException;
               WhirlpoolHasher.a("S1", (Throwable) ((Object) var5), (byte) -63);
               var9 = (String) null;
-              ti.a((String) null, -94);
+              LogoMeshMaterial.a((String) null, -94);
               tc.field_o = null;
             }
           }

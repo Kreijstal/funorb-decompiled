@@ -7,7 +7,7 @@ final class gb {
     static ArchiveNetworkClient field_d;
     static int[] field_c;
     static double field_a;
-    static h field_f;
+    static NineSliceFrame field_f;
 
     final static void a(int param0, int param1, BitmapFont param2, int param3, Sprite[] param4, Sprite[] param5, boolean param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13, int param14) {
         try {
@@ -37,7 +37,7 @@ final class gb {
           if (param0 != -28993) {
             gb.clearStaticReferences(16);
           }
-          var2 = new CoverageBitmapFont(param1, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, WhirlpoolHasher.field_m, h.field_a);
+          var2 = new CoverageBitmapFont(param1, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, WhirlpoolHasher.field_m, NineSliceFrame.field_a);
           p.a(0);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -114,7 +114,7 @@ final class gb {
 
     public static void clearStaticReferences(int param0) {
         if (param0 <= 40) {
-          field_f = (h) null;
+          field_f = (NineSliceFrame) null;
         }
         field_f = null;
         field_e = null;

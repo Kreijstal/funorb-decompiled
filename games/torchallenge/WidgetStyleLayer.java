@@ -289,7 +289,7 @@ final class WidgetStyleLayer {
             ProgressDialog.field_db = new int[2];
             MatchingFieldValidator.field_s[1] = ua.field_a;
             MatchingFieldValidator.field_s[2] = MusicPatch.field_i;
-            MatchingFieldValidator.field_s[3] = ti.field_c;
+            MatchingFieldValidator.field_s[3] = LogoMeshMaterial.field_c;
             ProgressDialog.field_db[0] = 5;
             MatchingFieldValidator.field_s[4] = ValidationStatusIcon.field_T;
             ProgressDialog.field_db[1] = 2;
@@ -362,7 +362,7 @@ final class WidgetStyleLayer {
             }
             fh.field_c = stackIn_112_0 + stackIn_113_1;
           }
-          FrameTimer.field_e = -(fh.field_c >> 1) + ii.field_c;
+          FrameTimer.field_e = -(fh.field_c >> 1) + DualLinkNodeDeque.field_c;
           ArchiveLoadProgress.field_h = new int[MatchingFieldValidator.field_s.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = FrameTimer.field_e;

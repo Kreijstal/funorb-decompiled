@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SpriteLoader {
-    static rj field_c;
+    static FieldValidationStatus field_c;
     static Sprite field_e;
     static ResourceArchive field_f;
     static k field_a;
@@ -158,7 +158,7 @@ final class SpriteLoader {
     }
 
     static {
-        field_c = new rj();
+        field_c = new FieldValidationStatus();
         field_e = new Sprite(160, 160);
         field_a = new k(12, 0, 1, 0);
         field_d = new k(11, 0, 1, 2);

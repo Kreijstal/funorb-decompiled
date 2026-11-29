@@ -141,9 +141,9 @@ final class oh {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_b[0][var0] = rj.bitwiseOrLong(rj.bitwiseOrLong(var4 << 8, rj.bitwiseOrLong(rj.bitwiseOrLong(rj.bitwiseOrLong(rj.bitwiseOrLong(rj.bitwiseOrLong(var2 << 56, var2 << 48), var6 << 40), var2 << 32), var10 << 24), var8 << 16)), var12);
+            field_b[0][var0] = FieldValidationStatus.bitwiseOrLong(FieldValidationStatus.bitwiseOrLong(var4 << 8, FieldValidationStatus.bitwiseOrLong(FieldValidationStatus.bitwiseOrLong(FieldValidationStatus.bitwiseOrLong(FieldValidationStatus.bitwiseOrLong(FieldValidationStatus.bitwiseOrLong(var2 << 56, var2 << 48), var6 << 40), var2 << 32), var10 << 24), var8 << 16)), var12);
             for (var14 = 1; var14 < 8; var14++) {
-                field_b[var14][var0] = rj.bitwiseOrLong(field_b[-1 + var14][var0] << 56, field_b[var14 - 1][var0] >>> 8);
+                field_b[var14][var0] = FieldValidationStatus.bitwiseOrLong(field_b[-1 + var14][var0] << 56, field_b[var14 - 1][var0] >>> 8);
             }
             var0++;
         }

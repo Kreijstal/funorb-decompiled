@@ -78,7 +78,7 @@ public final class TorChallenge extends GameClientBase {
           ValidationStatusWidget.field_cb[0] = GzipDecoder.field_a;
           ValidationStatusWidget.field_cb[1] = SpriteLoader.loadSpriteFramesByName(-127, "char_select_frame_selected", "", SingleChildWidgetContainer.field_C);
           ba.field_b = ResizableModalDialog.a("button_frame", 53, "", SingleChildWidgetContainer.field_C);
-          aa.field_k = SpriteLoader.loadSpriteFramesByName(-127, "nav_frame", "", SingleChildWidgetContainer.field_C);
+          DualLinkNodeHashTable.field_k = SpriteLoader.loadSpriteFramesByName(-127, "nav_frame", "", SingleChildWidgetContainer.field_C);
           ph.field_m = SpriteLoader.loadSpriteFramesByName(param0 - 129, "text_frame", "", SingleChildWidgetContainer.field_C);
           MenuFontResources.field_c = SpriteLoader.loadSpriteFramesByName(-127, "seal_list", "", SingleChildWidgetContainer.field_C);
           DisplayNameSelectionPanel.field_M = SpriteLoader.loadSpriteFramesByName(-127, "go_button", "", SingleChildWidgetContainer.field_C);
@@ -502,7 +502,7 @@ public final class TorChallenge extends GameClientBase {
                     var7 = new Sprite(var8, var8);
                     WeightedLruCache.field_g = new Sprite(DequeWidgetContainer.field_C[0].fullWidth, DequeWidgetContainer.field_C[0].fullHeight);
                     cj.field_c = new Sprite(DequeWidgetContainer.field_C[0].fullWidth, DequeWidgetContainer.field_C[0].fullHeight);
-                    od.a(33, 30, 68, 90, 34, 45, WeightedLruCache.field_g, var7, var6);
+                    SpriteRasterEffects.buildDoorwayShadingSprite(33, 30, 68, 90, 34, 45, WeightedLruCache.field_g, var7, var6);
                     var6 = null;
                     var7_ref = null;
                     WeightedLruCache.field_g.trimTransparentBorders();
@@ -746,7 +746,7 @@ public final class TorChallenge extends GameClientBase {
           }
           var3 = 0;
           while (var3 < 3) {
-            ii.field_f[var3] = new int[1];
+            DualLinkNodeDeque.field_f[var3] = new int[1];
             var3++;
             if (var4 != 0) {
               return;
@@ -1634,7 +1634,7 @@ public final class TorChallenge extends GameClientBase {
             if (!cj.field_e) {
               return;
             }
-            h.a(6, 4);
+            NineSliceFrame.playUiSoundEffect(6, 4);
             cj.field_e = false;
             if (var3 == 0) {
               return;
@@ -1763,11 +1763,11 @@ public final class TorChallenge extends GameClientBase {
                     stackIn_12_0 = 0;
                     var7 = stackIn_12_0;
                     while (var7 < 3) {
-                      array$0 = new Sprite[h.field_b[var6][var5][var7]];
+                      array$0 = new Sprite[NineSliceFrame.field_b[var6][var5][var7]];
                       ah.field_d[var5][var6][var7] = array$0;
                       stackIn_16_0 = 0;
                       var8 = stackIn_16_0;
-                      while (h.field_b[var6][var5][var7] > var8) {
+                      while (NineSliceFrame.field_b[var6][var5][var7] > var8) {
                         ah.field_d[var5][var6][var7][var8] = StrongCacheEntry.field_x[var5][var8 + var7 * var4[var5] + var6 * var3[var5]];
                         var8++;
                       }
@@ -1794,11 +1794,11 @@ public final class TorChallenge extends GameClientBase {
                 }
                 var6Lifetime1 = 0;
                 while (var6Lifetime1 < 3) {
-                  array$1 = new Sprite[h.field_b[0][var5][var6Lifetime1]];
+                  array$1 = new Sprite[NineSliceFrame.field_b[0][var5][var6Lifetime1]];
                   ah.field_d[var5][0][var6Lifetime1] = array$1;
                   stackIn_34_0 = 0;
                   var7Lifetime1 = stackIn_34_0;
-                  while (var7Lifetime1 < h.field_b[0][var5][var6Lifetime1]) {
+                  while (var7Lifetime1 < NineSliceFrame.field_b[0][var5][var6Lifetime1]) {
                     ah.field_d[var5][0][var6Lifetime1][var7Lifetime1] = ah.field_d[var5][1][var6Lifetime1][var7Lifetime1];
                     var7Lifetime1++;
                   }
@@ -1902,7 +1902,7 @@ public final class TorChallenge extends GameClientBase {
           a.clearStaticReferences((byte) 106);
           MenuSelectionInput.clearStaticReferences((byte) -82);
           rc.b(true);
-          h.clearStaticReferences(38);
+          NineSliceFrame.clearStaticReferences(38);
           ec.clearStaticReferences(-1);
           ck.clearStaticReferences(255);
           LevelEntity.clearLevelEntityStatics(true);
@@ -1955,7 +1955,7 @@ public final class TorChallenge extends GameClientBase {
           IsaacRandom.resetStaticState(91);
           PcmOutputWorker.clearStaticReferences(6);
           SocketArchiveNetworkClient.clearStaticReferences(-25984);
-          ii.b(16711680);
+          DualLinkNodeDeque.clearStaticReferences(16711680);
           NetworkArchiveRequest.clearStaticReferences(117);
           SectorCacheStore.clearStaticReferences((byte) -64);
           DiskArchiveRequest.clearDeclaredStaticReferences((byte) 99);
@@ -1967,17 +1967,17 @@ public final class TorChallenge extends GameClientBase {
           FullscreenStatusDialog.releaseDeclaredStaticReferences(-25725);
           te.a((byte) -50);
           DefaultTextWidgetRenderer.a((byte) 46);
-          oc.clearStaticReferences();
+          TriangleRasterViewport.clearStaticReferences();
           nb.clearStaticReferences(-128);
-          ti.a(true);
-          vg.clearStaticReferences(606002657);
+          LogoMeshMaterial.a(true);
+          TriangleMesh.clearStaticReferences(606002657);
           pi.b((byte) -119);
           mh.clearStaticReferences((byte) -55);
           oj.a(106);
           ch.clearStaticReferences(false);
           TowerWallArtwork.clearTowerWallArtworkStatics(-7604);
           kg.clearStaticReferences(-8796);
-          aa.a(2432);
+          DualLinkNodeHashTable.clearStaticReferences(2432);
           DelegatingCanvas.clearStaticReferences(false);
           vc.clearStaticReferences(false);
           gh.clearStaticReferences(-16742);
@@ -2087,7 +2087,7 @@ public final class TorChallenge extends GameClientBase {
           MatchingFieldValidator.clearDeclaredStaticReferences((byte) -113);
           p.a(true);
           TextHotspotBounds.clearDeclaredStaticReferences((byte) 79);
-          rj.a(10);
+          FieldValidationStatus.clearValidationAndUiResources(10);
           DebouncedFieldValidator.clearStaticReferences((byte) -125);
           vi.a(-57);
           this.field_w = null;

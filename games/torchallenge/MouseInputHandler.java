@@ -125,7 +125,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         while (param1 != 0L) {
           var8 = param1;
           param1 = param1 / 37L;
-          var10 = rj.field_h[(int)(-(37L * param1) + var8)];
+          var10 = FieldValidationStatus.field_h[(int)(-(37L * param1) + var8)];
           if (95 == var10) {
             var11 = -1 + var7.length();
             var7.setCharAt(var11, Character.toUpperCase(var7.charAt(var11)));
@@ -161,7 +161,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           var3 = 5;
           var7 = -111 / ((24 - param0) / 59);
           for (var6 = 0; var6 < 3; var6++) {
-            var1_int = ii.field_f[var6][0];
+            var1_int = DualLinkNodeDeque.field_f[var6][0];
             for (var8 = 1 + var1_int; var8 < 6; var8++) {
               var2 = 0;
               var2 = 1 << var8 | var2;
@@ -235,7 +235,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (te.field_b != null) {
             DialogMessagePane.field_L = 0;
-            aa.pressX = param0.getX();
+            DualLinkNodeHashTable.pressX = param0.getX();
             FullscreenNoticeType.pressY = param0.getY();
             ol.correctedCurrentTimeMillis(256);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {

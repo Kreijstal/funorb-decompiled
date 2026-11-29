@@ -30,7 +30,7 @@ final class rd extends IntrusiveNode {
         }
     }
 
-    final static void a(int[][] param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawRadialGlowParticles(int[][] param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7, int param8, int param9) {
         int var10_int = 0;
         int var11 = 0;
         RuntimeException stackIn_11_0 = null;

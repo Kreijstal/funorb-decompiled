@@ -89,7 +89,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     final static void a(int param0) {
         try {
           if (param0 != -13) {
-            GameApplet.a(-72, (byte) 117, (int[]) null, -82, -38, 20, -70, -121, 2, -97);
+            GameApplet.blendHalfRgbScanline(-72, (byte) 117, (int[]) null, -82, -38, 20, -70, -121, 2, -97);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ug.U(" + param0 + ')');
@@ -750,7 +750,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static void a(int param0, byte param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void blendHalfRgbScanline(int param0, byte param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;

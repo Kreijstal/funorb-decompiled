@@ -6,7 +6,7 @@ import java.io.*;
 abstract class SocketConnector {
     static int[][][][] field_l;
     int port;
-    static aa field_e;
+    static DualLinkNodeHashTable field_e;
     static int field_k;
     static String field_j;
     static boolean field_f;
@@ -87,7 +87,7 @@ abstract class SocketConnector {
           if (param0 == null) {
             return null;
           }
-          var2 = new BinaryBitmapFont(param0, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, h.field_a);
+          var2 = new BinaryBitmapFont(param0, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, NineSliceFrame.field_a);
           p.a(0);
           if (param1 <= 107) {
             var3 = (byte[]) null;

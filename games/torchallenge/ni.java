@@ -123,7 +123,7 @@ final class ni {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedFlatTriangle(int param0, byte param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8) {
         RuntimeException stackIn_75_0 = null;
         StringBuilder stackIn_75_1 = null;
         String stackIn_76_2 = null;
@@ -150,15 +150,15 @@ final class ni {
         var20 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param2 >= 0 &&
-            oc.field_e > param0) {
+            TriangleRasterViewport.field_e > param0) {
             if (param7 < 0 &&
               param4 < 0 &&
               param8 < 0) {
               return;
             }
-            if (param7 >= oc.field_d &&
-              param4 >= oc.field_d &&
-              oc.field_d <= param8) {
+            if (param7 >= TriangleRasterViewport.field_d &&
+              param4 >= TriangleRasterViewport.field_d &&
+              TriangleRasterViewport.field_d <= param8) {
               return;
             }
             var12 = 90 / ((0 - param1) / 55);
@@ -221,29 +221,29 @@ final class ni {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var17Lifetime2 = oc.field_b[param0];
+                var17Lifetime2 = TriangleRasterViewport.field_b[param0];
                 while (param0 < param5) {
                   var18 = var9_int >> 16;
-                  if (oc.field_d > var18) {
+                  if (TriangleRasterViewport.field_d > var18) {
                     var19 = -(var9_int >> 16) + (var10 >> 16);
                     if (var19 != 0) {
-                      if (oc.field_d <= var19 + var18) {
-                        var19 = oc.field_d + (-var18 - 1);
+                      if (TriangleRasterViewport.field_d <= var19 + var18) {
+                        var19 = TriangleRasterViewport.field_d + (-var18 - 1);
                       }
                       if (var18 < 0) {
-                        ConfirmedEmailAvailabilityValidator.a(param3, param6, (byte) -39, var17Lifetime2, var18 + var19);
+                        ConfirmedEmailAvailabilityValidator.blendHalfFlatScanline(param3, param6, (byte) -39, var17Lifetime2, var18 + var19);
                       } else {
-                        ConfirmedEmailAvailabilityValidator.a(param3, param6, (byte) -39, var18 + var17Lifetime2, var19);
+                        ConfirmedEmailAvailabilityValidator.blendHalfFlatScanline(param3, param6, (byte) -39, var18 + var17Lifetime2, var19);
                       }
                     } else {
                       if (0 <= var18 &&
-                        var18 < oc.field_d) {
-                        ConfirmedEmailAvailabilityValidator.a(param3, param6, (byte) -39, var17Lifetime2 + var18, var19);
+                        var18 < TriangleRasterViewport.field_d) {
+                        ConfirmedEmailAvailabilityValidator.blendHalfFlatScanline(param3, param6, (byte) -39, var17Lifetime2 + var18, var19);
                       }
                     }
                   }
                   param0++;
-                  if (oc.field_e <= param0) {
+                  if (TriangleRasterViewport.field_e <= param0) {
                     return;
                   }
                   var9_int = var9_int + var11;
@@ -272,29 +272,29 @@ final class ni {
               var10 = var10 + var13 * param0;
               param0 = 0;
             }
-            var16Lifetime1 = oc.field_b[param0];
+            var16Lifetime1 = TriangleRasterViewport.field_b[param0];
             while (param2 > param0) {
               var17Lifetime1 = var9_int >> 16;
-              if (oc.field_d > var17Lifetime1) {
+              if (TriangleRasterViewport.field_d > var17Lifetime1) {
                 var18Lifetime1 = -(var9_int >> 16) + (var10 >> 16);
                 if (0 == var18Lifetime1) {
                   if (0 <= var17Lifetime1 &&
-                    oc.field_d > var17Lifetime1) {
-                    ConfirmedEmailAvailabilityValidator.a(param3, param6, (byte) -39, var16Lifetime1 + var17Lifetime1, var18Lifetime1);
+                    TriangleRasterViewport.field_d > var17Lifetime1) {
+                    ConfirmedEmailAvailabilityValidator.blendHalfFlatScanline(param3, param6, (byte) -39, var16Lifetime1 + var17Lifetime1, var18Lifetime1);
                   }
                 } else {
-                  if (oc.field_d <= var18Lifetime1 + var17Lifetime1) {
-                    var18Lifetime1 = -var17Lifetime1 + (oc.field_d - 1);
+                  if (TriangleRasterViewport.field_d <= var18Lifetime1 + var17Lifetime1) {
+                    var18Lifetime1 = -var17Lifetime1 + (TriangleRasterViewport.field_d - 1);
                   }
                   if (var17Lifetime1 >= 0) {
-                    ConfirmedEmailAvailabilityValidator.a(param3, param6, (byte) -39, var16Lifetime1 + var17Lifetime1, var18Lifetime1);
+                    ConfirmedEmailAvailabilityValidator.blendHalfFlatScanline(param3, param6, (byte) -39, var16Lifetime1 + var17Lifetime1, var18Lifetime1);
                   } else {
-                    ConfirmedEmailAvailabilityValidator.a(param3, param6, (byte) -39, var16Lifetime1, var18Lifetime1 + var17Lifetime1);
+                    ConfirmedEmailAvailabilityValidator.blendHalfFlatScanline(param3, param6, (byte) -39, var16Lifetime1, var18Lifetime1 + var17Lifetime1);
                   }
                 }
               }
               param0++;
-              if (oc.field_e <= param0) {
+              if (TriangleRasterViewport.field_e <= param0) {
                 return;
               }
               var10 = var10 + var13;

@@ -365,7 +365,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         if (param0 < 3) {
           field_x = (int[][][]) null;
         }
-        return oc.field_g[param1 & 2047];
+        return TriangleRasterViewport.field_g[param1 & 2047];
     }
 
     final WidgetStyleLayer createAppearanceForState(int param0, int param1) {
@@ -389,6 +389,6 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         if (param0 < 3) {
           field_x = (int[][][]) null;
         }
-        return oc.field_g[param1 & 2047];
+        return TriangleRasterViewport.field_g[param1 & 2047];
     }
 }

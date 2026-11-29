@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc {
+final class TriangleRasterViewport {
     static int field_d;
     private static int[] field_f;
     static int[] field_b;
@@ -12,20 +12,20 @@ final class oc {
     static int[] field_g;
     private static int[] field_a;
 
-    private final static void b() {
+    private final static void updateViewportCenter() {
         field_i = field_d / 2;
         field_c = field_e / 2;
     }
 
-    final static void c() {
-        oc.a(SoftwareRasterizer.field_a, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, SoftwareRasterizer.field_l);
+    final static void syncViewportToRasterClip() {
+        TriangleRasterViewport.setViewportBounds(SoftwareRasterizer.field_a, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, SoftwareRasterizer.field_l);
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_d = param2 - param0;
         field_e = param3 - param1;
-        oc.b();
+        TriangleRasterViewport.updateViewportCenter();
         if (field_b.length < field_e) {
           field_b = new int[FullscreenNoticeType.roundUpPowerOfTwo(true, field_e)];
         }

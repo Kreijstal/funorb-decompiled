@@ -49,7 +49,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             SoftwareRasterizer.saveClip(ae.field_y);
             if (var7_int > 0) {
               SoftwareRasterizer.intersectClip(0, 0, var7_int, var8);
-              od.a(cg.field_b[var10][param0][var7_int - 1], param2);
+              SpriteRasterEffects.drawOpaqueWithColumnBrightness(cg.field_b[var10][param0][var7_int - 1], param2);
               SoftwareRasterizer.restoreClip(ae.field_y);
               SectorCacheStore.field_f.bindAsTarget(-106);
             }
@@ -73,7 +73,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             }
             if (var7_intLifetime1 > 0) {
               SoftwareRasterizer.intersectClip(0, 0, var7_intLifetime1, var8);
-              od.a(fh.field_a[param0][var7_intLifetime1 - 1], var9);
+              SpriteRasterEffects.drawOpaqueWithBrightness(fh.field_a[param0][var7_intLifetime1 - 1], var9);
               SoftwareRasterizer.restoreClip(ae.field_y);
               SectorCacheStore.field_f.bindAsTarget(-106);
             }
@@ -123,7 +123,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         if (param0 >= -121) {
           field_r = 30;
         }
-        IndexedSprite var1 = new IndexedSprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], h.field_a[0], WhirlpoolHasher.field_m);
+        IndexedSprite var1 = new IndexedSprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], NineSliceFrame.field_a[0], WhirlpoolHasher.field_m);
         p.a(0);
         return var1;
     }

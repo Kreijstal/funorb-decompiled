@@ -62,7 +62,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var7 = var4 - (var1_int + (var6 << 1) - var6);
           var8 = var5 - var3 >> 1;
           var9 = var8 - (var8 << 1) + var5 - var3;
-          rj.a(2, var2, var3, ba.field_b, var1_int);
+          FieldValidationStatus.drawConfiguredPanelFrame(2, var2, var3, ba.field_b, var1_int);
           ji.field_p = new Sprite[9];
           var12 = SpriteDecodeAndPreviewSupport.field_a;
           for (var15 = 0; var15 < 9; var15++) {
@@ -217,7 +217,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final static void a(boolean param0, Sprite[] param1, int param2, int param3) {
         try {
-          gb.field_f = new h(param1);
+          gb.field_f = new NineSliceFrame(param1);
           if (!param0) {
             ModalDialogHost.a(-13, (int[][]) null, 101, (int[][][]) null, -87, 90);
           }
@@ -273,7 +273,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               if (var6_int > 0) {
                 SoftwareRasterizer.intersectClip(0, 0, var6_int, var7);
                 var8 = param1[var10][param2];
-                od.a(IntrusiveDequeCursor.field_e[var9][var6_int - 1], var8);
+                SpriteRasterEffects.drawOpaqueWithBrightness(IntrusiveDequeCursor.field_e[var9][var6_int - 1], var8);
                 SoftwareRasterizer.restoreClip(ae.field_y);
                 SectorCacheStore.field_f.bindAsTarget(-38);
               }
@@ -355,7 +355,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param1 != 8586514) {
           ModalDialogHost.a(false, 58, false, false);
         }
-        return ii.field_g[var4];
+        return DualLinkNodeDeque.field_g[var4];
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {

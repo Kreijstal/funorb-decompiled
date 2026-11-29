@@ -11,14 +11,14 @@ final class PasswordValidator extends TextFieldValidator {
     private EditableTextField field_n;
     static ResourceArchive field_q;
 
-    final rj getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        rj stackIn_3_0 = null;
-        rj stackIn_6_0 = null;
-        rj stackIn_9_0 = null;
-        rj stackIn_13_0 = null;
+        FieldValidationStatus stackIn_3_0 = null;
+        FieldValidationStatus stackIn_6_0 = null;
+        FieldValidationStatus stackIn_9_0 = null;
+        FieldValidationStatus stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -35,7 +35,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (param0 != 24) {
-            stackIn_9_0 = (rj) null;
+            stackIn_9_0 = (FieldValidationStatus) null;
             return stackIn_9_0;
           }
           if (!this.containsEmailComponent(param0 - 25, param1)) {
@@ -82,7 +82,7 @@ final class PasswordValidator extends TextFieldValidator {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          UiComponent.a(param10, param19, new h(param18), param2, param3, param0, 0, param1, param13, param11, param12, param17, param14, param5, param20, param6, param9, new h(param4), param8, new h(param7), param15);
+          UiComponent.a(param10, param19, new NineSliceFrame(param18), param2, param3, param0, 0, param1, param13, param11, param12, param17, param14, param5, param20, param6, param9, new NineSliceFrame(param4), param8, new NineSliceFrame(param7), param15);
           var21_int = -19 / ((-15 - param16) / 38);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

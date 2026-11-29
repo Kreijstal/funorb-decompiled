@@ -121,7 +121,7 @@ final class sf {
         try {
           var2 = 99 / ((72 - param0) / 41);
           var1_int = -1;
-          var3 = rj.field_g;
+          var3 = FieldValidationStatus.field_g;
           var4 = cj.field_b ? 1 : 0;
           if (MusicPatchPcmStream.field_q > 0) {
             MusicPatchPcmStream.field_q = MusicPatchPcmStream.field_q - 1;

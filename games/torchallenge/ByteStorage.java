@@ -209,11 +209,11 @@ abstract class ByteStorage {
             SoftwareRasterizer.saveClip(ArchiveRequest.field_w);
             SoftwareRasterizer.intersectClip(0, 0, 320, 240);
           }
-          od.a(param0, param1, 1, 7, 6, ResourceArchive.field_o[0]);
+          SpriteRasterEffects.drawAdditiveWithShiftIntensity(param0, param1, 1, 7, 6, ResourceArchive.field_o[0]);
           if (var8 != 0) {
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
-          od.a(param0, param1 + (479 - ResourceArchive.field_o[1].fullHeight), 1, 7, 6, ResourceArchive.field_o[1]);
+          SpriteRasterEffects.drawAdditiveWithShiftIntensity(param0, param1 + (479 - ResourceArchive.field_o[1].fullHeight), 1, 7, 6, ResourceArchive.field_o[1]);
           DraggableWidgetContainer.field_N.drawTransparent(param0, param1);
           if (param2 < 32) {
             return;
@@ -293,8 +293,8 @@ abstract class ByteStorage {
               var21Lifetime3 = BufferedSocket.field_p.field_d;
               var20Lifetime2Lifetime1 = BufferedSocket.field_p.field_db;
               var22Lifetime3 = jj.a(255);
-              if (ii.field_i > 0) {
-                var23 = 255 * ii.field_i / 50;
+              if (DualLinkNodeDeque.field_i > 0) {
+                var23 = 255 * DualLinkNodeDeque.field_i / 50;
               }
             } else {
               var21Lifetime3 = 5;
@@ -320,7 +320,7 @@ abstract class ByteStorage {
                 stackIn_82_2 = mb.field_d[0].fullHeight;
                 stackIn_82_3 = 4;
                 stackIn_83_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                rd.a(stackIn_82_0, stackIn_82_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, 4, -1012815519, mb.field_d[0].fullWidth, param0 + var10Lifetime1, 2);
+                rd.drawRadialGlowParticles(stackIn_82_0, stackIn_82_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, 4, -1012815519, mb.field_d[0].fullWidth, param0 + var10Lifetime1, 2);
                 var10Lifetime1 = var10Lifetime1 + (1 + var12Lifetime1);
                 continue;
               }
@@ -356,7 +356,7 @@ abstract class ByteStorage {
                 stackIn_101_2 = ec.field_a[1].fullHeight >> 1;
                 stackIn_101_3 = 4;
                 stackIn_102_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                rd.a(stackIn_101_0, stackIn_101_1, stackIn_101_2, stackIn_101_3, stackIn_102_4, 4, -1012815519, ec.field_a[1].fullWidth >> 1, var10Lifetime2 + (ec.field_a[1].fullWidth >> 2), 2);
+                rd.drawRadialGlowParticles(stackIn_101_0, stackIn_101_1, stackIn_101_2, stackIn_101_3, stackIn_102_4, 4, -1012815519, ec.field_a[1].fullWidth >> 1, var10Lifetime2 + (ec.field_a[1].fullWidth >> 2), 2);
               }
               var10Lifetime2 = var10Lifetime2 + (ec.field_a[1].storedWidth + 1);
             }
@@ -395,7 +395,7 @@ abstract class ByteStorage {
               stackIn_118_2 = mb.field_d[1].fullHeight;
               stackIn_118_3 = 4;
               stackIn_119_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
-              rd.a(stackIn_118_0, stackIn_118_1, stackIn_118_2, stackIn_118_3, stackIn_119_4, 4, -1012815519, mb.field_d[1].fullWidth, var22Lifetime1, 2);
+              rd.drawRadialGlowParticles(stackIn_118_0, stackIn_118_1, stackIn_118_2, stackIn_118_3, stackIn_119_4, 4, -1012815519, mb.field_d[1].fullWidth, var22Lifetime1, 2);
               var22Lifetime1 = var22Lifetime1 + (1 + var21Lifetime1);
             }
             var25Lifetime1 = var26;

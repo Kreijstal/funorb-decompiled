@@ -188,13 +188,13 @@ final class LevelDecoder {
                 var10 == 11) {
                 LoginPanel.field_N = LoginPanel.field_N + 1;
               }
-              if (vg.a(var10, param2 - 24234) && (6 != var10 ||
+              if (TriangleMesh.isTileIndexedEnemyType(var10, param2 - 24234) && (6 != var10 ||
                 var13 != 0 &&
                 var13 != 2)) {
                 ByteStorage.field_f = ByteStorage.field_f + 1;
               }
               ea.field_g[var5Lifetime2Lifetime1].field_y = var5Lifetime2Lifetime1;
-              kf.a(ea.field_g[var5Lifetime2Lifetime1], var5Lifetime2Lifetime1, 8);
+              kf.indexEnemyAtTile(ea.field_g[var5Lifetime2Lifetime1], var5Lifetime2Lifetime1, 8);
               if (var10 == 0) {
                 BufferedSocket.field_p = ea.field_g[var5Lifetime2Lifetime1];
               }

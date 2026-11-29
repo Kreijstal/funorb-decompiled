@@ -209,9 +209,9 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static vg decodeLogoMesh(pa param0, byte param1) {
+    final static TriangleMesh decodeLogoMesh(pa param0, byte param1) {
         int var7 = 0;
-        vg stackIn_24_0 = null;
+        TriangleMesh stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -220,7 +220,7 @@ final class RandomAccessCacheFile {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        vg var5 = null;
+        TriangleMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = TorChallenge.field_F ? 1 : 0;
@@ -234,7 +234,7 @@ final class RandomAccessCacheFile {
           }
           var3 = SocketArchiveNetworkClient.a(param0, (byte) 117) ? 1 : 0;
           var4 = SocketArchiveNetworkClient.a(param0, (byte) 116) ? 1 : 0;
-          var5 = new vg();
+          var5 = new TriangleMesh();
           var5.field_d = (short)param0.e(16, param1 + 144);
           var5.field_g = DebouncedFieldValidator.a(param0, -119, var5.field_g, 16);
           var5.field_t = DebouncedFieldValidator.a(param0, -103, var5.field_t, 16);

@@ -31,7 +31,7 @@ final class AccountAndRankingSupport {
             return stackIn_3_0;
           }
           var4 = 0;
-          if (!vg.a(param1.type, -1)) {
+          if (!TriangleMesh.isTileIndexedEnemyType(param1.type, -1)) {
             return -1;
           }
           if (null != ContentTransitionDialog.field_kb &&
@@ -162,9 +162,9 @@ final class AccountAndRankingSupport {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               ob.readPackedScoreRow(-33, var15);
               if (var6_intLifetime1 == 0) {
-                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, 27715, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, ti.field_e);
+                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, 27715, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
               } else {
-                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, param0 ^ 31088, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, ti.field_e);
+                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, param0 ^ 31088, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
               }
             }
             hl.a((byte) -44, var5);
@@ -301,7 +301,7 @@ final class AccountAndRankingSupport {
           if (vh.field_d != null) {
             for (var1_int = 0; var1_int < 3; var1_int++) {
               if (vh.field_d[var1_int].field_i) {
-                ii.field_f[var1_int] = vh.field_d[var1_int].field_n;
+                DualLinkNodeDeque.field_f[var1_int] = vh.field_d[var1_int].field_n;
                 vh.field_d[var1_int] = null;
               }
             }

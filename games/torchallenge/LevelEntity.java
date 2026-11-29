@@ -204,7 +204,7 @@ final class LevelEntity {
           PacketBuffer.field_k = false;
           ah.field_i = false;
           this.field_D = 0;
-          if (param0 != ti.field_d) {
+          if (param0 != LogoMeshMaterial.field_d) {
             this.field_kb = 0;
           }
           this.clearEnemyHitMarkers(96);
@@ -451,9 +451,9 @@ final class LevelEntity {
                 return;
               }
             }
-            if (ii.field_e) {
+            if (DualLinkNodeDeque.field_e) {
               this.field_Q = (5 * this.field_K >> 2) * this.field_a;
-              ii.field_e = false;
+              DualLinkNodeDeque.field_e = false;
               IsaacRandom.field_c = 200;
               MidiNoteMask.field_m = true;
               this.resetBossAttackFrame((byte) -121);
@@ -1068,7 +1068,7 @@ final class LevelEntity {
               this.field_g = var2_int;
               if (7 == this.field_g) {
                 var3 = 0;
-                while (!(h.field_b[7][AccountRegistrationPanel.field_T[3]][0] <= var3)) {
+                while (!(NineSliceFrame.field_b[7][AccountRegistrationPanel.field_T[3]][0] <= var3)) {
                   SecondaryNodeDeque.field_j[var3][0] = -1;
                   var3++;
                   if (var4 != 0) {
@@ -1082,10 +1082,10 @@ final class LevelEntity {
               this.field_P = (AccountServiceResult.field_k - this.field_p) / ik.field_d[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
             }
             if (RegistrationAgreementPane.field_O[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant]) {
-              this.field_P = this.field_P % h.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
+              this.field_P = this.field_P % NineSliceFrame.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
             }
-            if (this.field_P >= h.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant]) {
-              this.field_P = -1 + h.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
+            if (this.field_P >= NineSliceFrame.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant]) {
+              this.field_P = -1 + NineSliceFrame.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
             }
             boolean decompiledFrameRemainder0 = true;
             if (2 != this.field_g ||
@@ -1123,9 +1123,9 @@ final class LevelEntity {
             } else {
               this.field_P = 1;
             }
-            if (this.field_P >= h.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] &&
-              h.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] > 0) {
-              this.field_P = h.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] - 1;
+            if (this.field_P >= NineSliceFrame.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] &&
+              NineSliceFrame.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] > 0) {
+              this.field_P = NineSliceFrame.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] - 1;
             }
             return;
           }
@@ -1350,7 +1350,7 @@ final class LevelEntity {
                     wh.a(vj.field_c, 1, -113);
                   } else {
                     if (28 != this.type) {
-                      if (!(!vg.a(this.type, -1))) {
+                      if (!(!TriangleMesh.isTileIndexedEnemyType(this.type, -1))) {
                         AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 4, BufferedSocket.field_p.x, 25, this.variant);
                       }
                       decompiledFrameRemainder0 = false;
@@ -1797,7 +1797,7 @@ final class LevelEntity {
               AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -101, this, this.field_y);
               this.y = this.field_f;
               this.x = this.field_r;
-              kf.a(this, this.field_y, param1 ^ 8);
+              kf.indexEnemyAtTile(this, this.field_y, param1 ^ 8);
               this.field_l = 0;
               this.field_db = this.field_d;
               this.field_h = 0;
@@ -2068,7 +2068,7 @@ final class LevelEntity {
           if (0 == this.type) {
             this.updatePlayerFacingAndComboTimer(-91);
           }
-          if (vg.a(this.type, -1)) {
+          if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
             this.loadEntityMovementFlags((byte) -121, this.type);
             this.updateEnemyMovementIntent(359, this.type);
           }
@@ -2114,7 +2114,7 @@ final class LevelEntity {
                 !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z + 1) &&
                 22 != this.type) {
                 this.field_L = 2;
-                if (!(!vg.a(this.type, param0 ^ -30))) {
+                if (!(!TriangleMesh.isTileIndexedEnemyType(this.type, param0 ^ -30))) {
                   AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 5, BufferedSocket.field_p.x, 25, this.variant);
                 }
               } else {
@@ -2187,7 +2187,7 @@ final class LevelEntity {
                     return (LevelEntity) (stackIn_277_0);
                   }
                 }
-                kf.a(this, this.field_y, param0 - 21);
+                kf.indexEnemyAtTile(this, this.field_y, param0 - 21);
                 if (this.field_O) {
                   this.markEntityDefeatedAndStop(false);
                 } else {
@@ -2203,7 +2203,7 @@ final class LevelEntity {
                       this.field_L = 1;
                       if (this.type != 0) {
                         if (this.type != 28) {
-                          if (vg.a(this.type, -1)) {
+                          if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
                             AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 ^ -30, 3, BufferedSocket.field_p.x, 25, this.variant);
                           }
                         } else {
@@ -2275,7 +2275,7 @@ final class LevelEntity {
               } else {
                 this.field_O = this.updateEnemyHorizontalMotion(false);
               }
-              kf.a(this, this.field_y, param0 - 21);
+              kf.indexEnemyAtTile(this, this.field_y, param0 - 21);
               if (this.field_O) {
                 this.markEntityDefeatedAndStop(false);
                 decompiledFrameRemainder10 = (var5 != 0);
@@ -2288,7 +2288,7 @@ final class LevelEntity {
                   !ol.field_g.intersectsSolidTowerSurface(param0 ^ 31, this.field_e, (-this.field_w + 160) / 2, this.field_I, this.field_z)) {
                   this.field_kb = 0;
                   this.field_L = 10;
-                  ti.field_d = 10;
+                  LogoMeshMaterial.field_d = 10;
                   this.field_D = 0;
                   DropTargetWidgetContainer.field_F = 0;
                   decompiledFrameRemainder10 = (var5 != 0);
@@ -2320,7 +2320,7 @@ final class LevelEntity {
               this.applyGravityAndResolveVerticalCollision(true, false);
               if (0 < this.field_h) {
                 this.field_L = 2;
-                if (vg.a(this.type, -1)) {
+                if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
                   AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 - 30, 5, BufferedSocket.field_p.x, 20, this.variant);
                 }
               }
@@ -2332,7 +2332,7 @@ final class LevelEntity {
               } else {
                 this.applyPlayerHorizontalInput(12);
               }
-              kf.a(this, this.field_y, 8);
+              kf.indexEnemyAtTile(this, this.field_y, 8);
               if (this.field_O) {
                 this.markEntityDefeatedAndStop(false);
                 decompiledFrameRemainder10 = (var5 != 0);
@@ -2341,7 +2341,7 @@ final class LevelEntity {
                 (decompiledFrameRemainder10 = (this.field_ib)) &&
                 (decompiledFrameRemainder10 = (0 == this.type)) &&
                 (decompiledFrameRemainder10 = !(!ch.field_a[vj.field_c][pl.field_e[10]]))) {
-                ti.field_d = 10;
+                LogoMeshMaterial.field_d = 10;
                 this.field_L = 10;
                 DropTargetWidgetContainer.field_F = 0;
                 if (cl.field_s[vj.field_c] > this.field_D) {
@@ -2383,7 +2383,7 @@ final class LevelEntity {
                   ArchiveProvider.field_a = false;
                 }
               }
-              if (vg.a(this.type, -1)) {
+              if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
                 AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -123, this, this.field_y);
               }
               var3_int = this.field_D;
@@ -2413,8 +2413,8 @@ final class LevelEntity {
                   this.field_O = this.updateEnemyHorizontalMotion(false);
                 }
               }
-              if (vg.a(this.type, -1)) {
-                kf.a(this, this.field_y, 8);
+              if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
+                kf.indexEnemyAtTile(this, this.field_y, 8);
                 if (this.field_O) {
                   this.markEntityDefeatedAndStop(false);
                   decompiledFrameRemainder10 = (var5 != 0);
@@ -2490,7 +2490,7 @@ final class LevelEntity {
               AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -102, this, this.field_y);
               discarded$2 = this.moveVerticallyWithRockCollision(120, 1);
               discarded$3 = this.advanceDefeatedEntityHorizontalMotion(false);
-              kf.a(this, this.field_y, 8);
+              kf.indexEnemyAtTile(this, this.field_y, 8);
               decompiledFrameRemainder10 = (var5 != 0);
             }
             if (decompiledFrameRemainder10) {
@@ -3630,7 +3630,7 @@ final class LevelEntity {
                     PacketBuffer.field_o[var14][var9_int][var15].drawFlippedHorizontal(0, 0);
                     if (param7 == 2) {
                       ArchiveSourceManager.field_e.bindAsRenderTarget();
-                      od.a(0, 0, 0, var16, 0, ByteStorage.field_b);
+                      SpriteRasterEffects.drawAdditiveWithShiftIntensity(0, 0, 0, var16, 0, ByteStorage.field_b);
                     }
                   }
                   SectorCacheStore.field_f.bindAsTarget(param5 ^ 20762);
@@ -3655,14 +3655,14 @@ final class LevelEntity {
                       var10 == 0) {
                       if (null == param0 &&
                         2 == param7) {
-                        od.a(var11, var13, 0, var16, 0, c.field_c[var14][var9_int][var15]);
+                        SpriteRasterEffects.drawAdditiveWithShiftIntensity(var11, var13, 0, var16, 0, c.field_c[var14][var9_int][var15]);
                         if (var17 != 0) {
-                          od.a(var11, var13, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
+                          SpriteRasterEffects.drawAdditiveWithShiftIntensity(var11, var13, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
                         }
                         if (var9_int != 2) {
                           return;
                         }
-                        this.drawThirdCharacterAttackEffect(var13, aa.field_g, -72, false, var11, RichTextWidget.field_R);
+                        this.drawThirdCharacterAttackEffect(var13, DualLinkNodeHashTable.field_g, -72, false, var11, RichTextWidget.field_R);
                         if (var27 == 0) {
                           return;
                         }
@@ -3678,12 +3678,12 @@ final class LevelEntity {
                             SoftwareRasterizer.clearRaster();
                             ArchiveSourceManager.field_e.drawScaled(var11, param1, var20, var19);
                             if (var17 != 0) {
-                              od.a(param6 + param4, param1, 0, var16, 0, ByteStorage.field_b);
+                              SpriteRasterEffects.drawAdditiveWithShiftIntensity(param6 + param4, param1, 0, var16, 0, ByteStorage.field_b);
                             }
                             if (var9_int != 2) {
                               return;
                             }
-                            this.drawThirdCharacterAttackEffect(param1, aa.field_g, -118, true, param6 + param4, RichTextWidget.field_R);
+                            this.drawThirdCharacterAttackEffect(param1, DualLinkNodeHashTable.field_g, -118, true, param6 + param4, RichTextWidget.field_R);
                             if (var27 == 0) {
                               return;
                             }
@@ -3711,12 +3711,12 @@ final class LevelEntity {
                               ModalDialogHost.field_L[1] = var12Lifetime1;
                             }
                             if (var17 != 0) {
-                              od.a(param4 + param6, param1, 0, var16, 0, ByteStorage.field_b);
+                              SpriteRasterEffects.drawAdditiveWithShiftIntensity(param4 + param6, param1, 0, var16, 0, ByteStorage.field_b);
                             }
                             if (var9_int != 2) {
                               return;
                             }
-                            this.drawThirdCharacterAttackEffect(param1, aa.field_g, -126, true, param6 + param4, RichTextWidget.field_R);
+                            this.drawThirdCharacterAttackEffect(param1, DualLinkNodeHashTable.field_g, -126, true, param6 + param4, RichTextWidget.field_R);
                             if (var27 == 0) {
                               return;
                             }
@@ -3744,12 +3744,12 @@ final class LevelEntity {
                               ModalDialogHost.field_L[0] = var11;
                             }
                             if (var17 != 0) {
-                              od.a(param4 + param6, param1, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
+                              SpriteRasterEffects.drawAdditiveWithShiftIntensity(param4 + param6, param1, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
                             }
                             if (var9_int != 2) {
                               return;
                             }
-                            this.drawThirdCharacterAttackEffect(param1, aa.field_g, -85, true, param4 + param6, RichTextWidget.field_R);
+                            this.drawThirdCharacterAttackEffect(param1, DualLinkNodeHashTable.field_g, -85, true, param4 + param6, RichTextWidget.field_R);
                             if (var27 == 0) {
                               return;
                             }
@@ -3758,12 +3758,12 @@ final class LevelEntity {
                           SoftwareRasterizer.clearRaster();
                           c.field_c[var14][var9_int][var15].drawScaled(param4 + param6, param1, var20, var19);
                           if (var17 != 0) {
-                            od.a(param4 + param6, param1, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
+                            SpriteRasterEffects.drawAdditiveWithShiftIntensity(param4 + param6, param1, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
                           }
                           if (var9_int != 2) {
                             return;
                           }
-                          this.drawThirdCharacterAttackEffect(param1, aa.field_g, param5 ^ 20793, true, param4 + param6, RichTextWidget.field_R);
+                          this.drawThirdCharacterAttackEffect(param1, DualLinkNodeHashTable.field_g, param5 ^ 20793, true, param4 + param6, RichTextWidget.field_R);
                           if (var27 == 0) {
                             return;
                           }
@@ -3782,7 +3782,7 @@ final class LevelEntity {
                         return;
                       }
                     }
-                    od.a(var11, var13, 0, var16, 0, ArchiveSourceManager.field_e);
+                    SpriteRasterEffects.drawAdditiveWithShiftIntensity(var11, var13, 0, var16, 0, ArchiveSourceManager.field_e);
                     if (var27 == 0) {
                       return;
                     }
@@ -4752,12 +4752,12 @@ final class LevelEntity {
                     this.field_L = 0;
                     decompiledFrameRemainder0 = (ea.field_e == 0);
                     if (decompiledFrameRemainder0) {
-                      rj.field_d = RichTextWidget.field_P;
+                      FieldValidationStatus.field_d = RichTextWidget.field_P;
                       decompiledFrameRemainder0 = (var5 != 0);
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ii.field_i = 50;
+                    DualLinkNodeDeque.field_i = 50;
                     be.field_d = BufferedSocket.field_p.field_db;
                     BufferedSocket.field_p.field_db = BufferedSocket.field_p.field_db + 1;
                     decompiledFrameRemainder0 = (var5 != 0);
@@ -4807,7 +4807,7 @@ final class LevelEntity {
                         }
                         this.field_L = 0;
                         if (BufferedSocket.field_p.field_db < BufferedSocket.field_p.field_d) {
-                          ii.field_i = 50;
+                          DualLinkNodeDeque.field_i = 50;
                           be.field_d = BufferedSocket.field_p.field_db;
                         }
                         BufferedSocket.field_p.field_r = this.x;
@@ -4839,11 +4839,11 @@ final class LevelEntity {
                             break;
                           }
                           if (stackIn_127_0 < stackIn_127_1) {
-                            rj.field_d = PacketBuffer.field_p;
+                            FieldValidationStatus.field_d = PacketBuffer.field_p;
                           }
                           if (stackIn_127_0 >= stackIn_127_1 ||
                             var5 != 0) {
-                            rj.field_d = ResourceArchive.field_k;
+                            FieldValidationStatus.field_d = ResourceArchive.field_k;
                             SavedGameLoadRequest.field_n = true;
                           }
                           if (BufferedSocket.field_p != null &&
@@ -4864,7 +4864,7 @@ final class LevelEntity {
                         if ((decompiledFrameRemainder0) &&
                           (decompiledFrameRemainder0 = (this.type == 19))) {
                           this.field_L = 0;
-                          rj.field_d = ArchiveNetworkClient.a(ea.field_e, (byte) 109, this.field_hb);
+                          FieldValidationStatus.field_d = ArchiveNetworkClient.a(ea.field_e, (byte) 109, this.field_hb);
                           decompiledFrameRemainder0 = (var5 != 0);
                         }
                       }
@@ -4881,13 +4881,13 @@ final class LevelEntity {
                             SocketConnector.field_k = SocketConnector.field_k + 1;
                           }
                           o.field_l = 0;
-                          ii.field_k.field_f = -1;
+                          DualLinkNodeDeque.field_k.field_f = -1;
                           if (!(MusicPatchEnvelope.field_d >= 6)) {
                             MusicPatchEnvelope.field_d = MusicPatchEnvelope.field_d + 1;
                             if (var5 != 0) {
                               if (o.field_l <= 0) {
                                 RichTextWidget.field_O = true;
-                                ii.field_k = this;
+                                DualLinkNodeDeque.field_k = this;
                                 GameApplet.field_o = 2;
                                 NetworkArchiveRequest.field_B = 0;
                                 o.field_l = 500;
@@ -4903,7 +4903,7 @@ final class LevelEntity {
                   } else {
                     if (o.field_l <= 0) {
                       RichTextWidget.field_O = true;
-                      ii.field_k = this;
+                      DualLinkNodeDeque.field_k = this;
                       GameApplet.field_o = 2;
                       NetworkArchiveRequest.field_B = 0;
                       o.field_l = 500;
@@ -5341,7 +5341,7 @@ final class LevelEntity {
           this.field_I = lh.field_B[fh.field_e];
           this.field_w = lh.field_p[fh.field_e];
           this.field_db = ah.field_f[fh.field_e];
-          this.field_K = rj.field_e[fh.field_e];
+          this.field_K = FieldValidationStatus.field_e[fh.field_e];
           if (fh.field_e == 2 &&
             null != BufferedSocket.field_p) {
             this.field_K = BufferedSocket.field_p.field_K;
@@ -5404,7 +5404,7 @@ final class LevelEntity {
           var13 = param1 % 32 - param2 * 32 / 256;
           var14 = param4 - param1 / 32;
           var15 = this.field_I;
-          if (vg.a(param5, -1)) {
+          if (TriangleMesh.isTileIndexedEnemyType(param5, -1)) {
             var15 = ki.field_e[AccountRegistrationPanel.field_T[param5]];
           }
           var16 = 32 * var14 - var13 - (var15 - this.field_I >> 1);
@@ -5454,7 +5454,7 @@ final class LevelEntity {
             this.field_L != 0 ||
             !cl.field_z) {
             if (param5 != 28) {
-              if (vg.a(param5, param6 ^ -2658)) {
+              if (TriangleMesh.isTileIndexedEnemyType(param5, param6 ^ -2658)) {
                 var20 = ae.field_s[AccountRegistrationPanel.field_T[param5]];
                 if (var21 != 0) {
                   var20 = lh.field_q[fh.field_e];
@@ -5508,7 +5508,7 @@ final class LevelEntity {
           }
           var9_intLifetime1 = var18 * (CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var16], var12Lifetime1 << 16) >> 16) + 320;
           var10Lifetime1 = 320 + var19 * (CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var17], var12Lifetime1 << 16) >> 16);
-          if (!vg.a(param5, param6 ^ -2658)) {
+          if (!TriangleMesh.isTileIndexedEnemyType(param5, param6 ^ -2658)) {
             if (this.field_I <= -var9_intLifetime1 + var10Lifetime1) {
               if (!(var10Lifetime1 - var9_intLifetime1 >= 64)) {
                 var9_intLifetime1 = (var9_intLifetime1 + var10Lifetime1) / 2 - 32;
@@ -7059,7 +7059,7 @@ final class LevelEntity {
           var10 = 0;
           if (var5 > var4_int) {
             var11 = null;
-            if (vg.a(this.type, -1)) {
+            if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
               this.drawEnemyOrProjectileFrame(param1, param2, var4_int, var6, 47, var5);
             }
             var13 = 0;
@@ -7195,7 +7195,7 @@ final class LevelEntity {
                         stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                         stackIn_132_3 = 4;
                         stackIn_133_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
-                        rd.a(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
+                        rd.drawRadialGlowParticles(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
                       }
                     }
                   } else {
@@ -7206,7 +7206,7 @@ final class LevelEntity {
                     stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                     stackIn_132_3 = 4;
                     stackIn_133_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
-                    rd.a(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
+                    rd.drawRadialGlowParticles(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
                   }
                 }
               }
@@ -7233,14 +7233,14 @@ final class LevelEntity {
                   stackIn_156_2 = ec.field_a[4].fullHeight;
                   stackIn_156_3 = 4;
                   stackIn_157_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                  rd.a(stackIn_156_0, stackIn_156_1, stackIn_156_2, stackIn_156_3, stackIn_157_4, 4, -1012815519, ec.field_a[4].fullWidth, var4_int, 2);
+                  rd.drawRadialGlowParticles(stackIn_156_0, stackIn_156_1, stackIn_156_2, stackIn_156_3, stackIn_157_4, 4, -1012815519, ec.field_a[4].fullWidth, var4_int, 2);
                   if (var19 != 0) {
                     stackIn_163_0 = p.field_f[e.b((byte) 57, 10)];
                     stackIn_163_1 = var6 + (ec.field_a[5].fullWidth >> 2);
                     stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                     stackIn_163_3 = 4;
                     stackIn_164_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                    rd.a(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
+                    rd.drawRadialGlowParticles(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
                   }
                 }
               } else {
@@ -7249,7 +7249,7 @@ final class LevelEntity {
                 stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                 stackIn_163_3 = 4;
                 stackIn_164_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                rd.a(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
+                rd.drawRadialGlowParticles(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
               }
             }
             var12 = 0;
@@ -7884,13 +7884,13 @@ final class LevelEntity {
             SecondaryNodeDeque.field_j[param1][2] = this.y;
             SecondaryNodeDeque.field_j[param1][3] = this.field_u;
           }
-          if (SecondaryNodeDeque.field_j[h.field_b[7][AccountRegistrationPanel.field_T[3]][0] - 1][0] >= 0) {
+          if (SecondaryNodeDeque.field_j[NineSliceFrame.field_b[7][AccountRegistrationPanel.field_T[3]][0] - 1][0] >= 0) {
             return;
           }
           var6 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var6 > param1))) {
-            stackIn_13_0 = 256 - (param1 - var6) * 256 / (h.field_b[7][AccountRegistrationPanel.field_T[3]][0] * 2 - 2);
+            stackIn_13_0 = 256 - (param1 - var6) * 256 / (NineSliceFrame.field_b[7][AccountRegistrationPanel.field_T[3]][0] * 2 - 2);
             if (var8 == 0) {
               var5_int = stackIn_13_0;
               this.projectEntityBoundsToScreen(param2, param0, SecondaryNodeDeque.field_j[var6][1], SecondaryNodeDeque.field_j[var6][2], SecondaryNodeDeque.field_j[var6][0], this.type, 2657, SecondaryNodeDeque.field_j[var6][3]);
@@ -8616,7 +8616,7 @@ final class LevelEntity {
             RichTextLayout.field_t = ContentTransitionDialog.field_jb;
           }
           boolean decompiledFrameCompleted0 = true;
-          od.a(param3 - (var13 - this.field_I >> 1), -32 + param2, -1, 8, 4, ea.field_h);
+          SpriteRasterEffects.drawAdditiveWithShiftIntensity(param3 - (var13 - this.field_I >> 1), -32 + param2, -1, 8, 4, ea.field_h);
           if (AccountServiceResult.field_k % 4 == 0) {
             if (var15Lifetime1 >= var16) {
               var17 = 1;
@@ -8791,7 +8791,7 @@ final class LevelEntity {
           }
           this.field_Q = this.field_Q + this.field_a;
           discarded$3 = this.advanceDefeatedEntityHorizontalMotion(false);
-          kf.a(this, this.field_y, 8);
+          kf.indexEnemyAtTile(this, this.field_y, 8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -9340,7 +9340,7 @@ final class LevelEntity {
                         decompiledFrameRemainder1 = (var15 != 0);
                       }
                       if (decompiledFrameRemainder1) {
-                        ti.field_d = this.field_L;
+                        LogoMeshMaterial.field_d = this.field_L;
                         if (9 == this.field_L) {
                           ValidationStatusIcon.field_P = true;
                           SocketConnector.field_f = true;
@@ -9569,7 +9569,7 @@ final class LevelEntity {
           if (param0 == null) {
             return false;
           }
-          if (!vg.a(param0.type, -1) &&
+          if (!TriangleMesh.isTileIndexedEnemyType(param0.type, -1) &&
             28 != param0.type) {
             stackIn_13_0 = 0;
           } else {
@@ -9635,7 +9635,7 @@ final class LevelEntity {
                 IntrusiveNodeHashTable.field_d = IntrusiveNodeHashTable.field_d + 1;
                 if (IntrusiveNodeHashTable.field_d >= 4) {
                   IntrusiveNodeHashTable.field_d = 0;
-                  ii.field_e = true;
+                  DualLinkNodeDeque.field_e = true;
                 }
               }
               ni.field_b = true;
@@ -9711,12 +9711,12 @@ final class LevelEntity {
           }
           if (param2 &&
             !param0.field_Y && (28 != param0.type &&
-            0 < h.field_b[3][AccountRegistrationPanel.field_T[param0.type]][this.variant] ||
+            0 < NineSliceFrame.field_b[3][AccountRegistrationPanel.field_T[param0.type]][this.variant] ||
             param0.type == 28)) {
             if (5 != param0.type) {
               param0.field_h = -8;
               param0.field_L = 2;
-              if (vg.a(this.type, -1)) {
+              if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
                 AccountInputValue.a(this.x, BufferedSocket.field_p.y, this.type, this, this.y, -1, 5, BufferedSocket.field_p.x, 20, this.variant);
                 if (var12 != 0) {
                   this.field_D = 1;
@@ -10068,7 +10068,7 @@ final class LevelEntity {
           }
           var3 = stackIn_21_0;
           if (DropTargetWidgetContainer.field_F == 17 &&
-            ti.field_d == 9 &&
+            LogoMeshMaterial.field_d == 9 &&
             this.field_j) {
             ValidationStatusIcon.field_P = true;
           }
@@ -10076,7 +10076,7 @@ final class LevelEntity {
             0 == this.field_Q ||
             var3 == 0)) {
             ValidationStatusIcon.field_P = false;
-            ti.field_d = 0;
+            LogoMeshMaterial.field_d = 0;
           }
           if (NanoFrameTimer.field_l) {
             NanoFrameTimer.field_l = false;
@@ -10099,7 +10099,7 @@ final class LevelEntity {
                 }
               }
               ij.field_z = true;
-              rj.field_d = k.field_h;
+              FieldValidationStatus.field_d = k.field_h;
               if (var4 == 0) {
                 return;
               }
@@ -10132,7 +10132,7 @@ final class LevelEntity {
             ch.field_a[var2_int][pl.field_e[9]] &&
             !SocketConnector.field_f) {
             this.field_L = 9;
-            ti.field_d = 9;
+            LogoMeshMaterial.field_d = 9;
             this.resetPlayerAttackSequence(9);
             this.field_kb = 0;
             if (var4 == 0) {
@@ -10141,7 +10141,7 @@ final class LevelEntity {
           }
           if (this.field_L == 0) {
             this.field_L = 3;
-            ti.field_d = 3;
+            LogoMeshMaterial.field_d = 3;
             this.resetPlayerAttackSequence(9);
             this.field_kb = 0;
           }
@@ -10439,7 +10439,7 @@ final class LevelEntity {
               }
               if (param2 != 28 ||
                 var6 != 0) {
-                if (vg.a(param2, -1)) {
+                if (TriangleMesh.isTileIndexedEnemyType(param2, -1)) {
                   this.initializeEntityTypeAttributes(param2, 93);
                   decompiledFrameRemainder0 = (7 == param2 ||
                     param2 == 22);

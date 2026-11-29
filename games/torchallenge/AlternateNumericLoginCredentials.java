@@ -48,7 +48,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
           if (var2 == null) {
             return null;
           }
-          var3 = (qk) (SocketConnector.field_e.a(true, (long)var2.hashCode()));
+          var3 = (qk) (SocketConnector.field_e.findFirstForKey(true, (long)var2.hashCode()));
           while (true) {
             if (var3 == null) {
               return null;
@@ -56,7 +56,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
             var7 = (CharSequence) ((Object) var3.field_F);
             var4 = EmailFormatValidator.a(var7, (byte) 21);
             if (!var4.equals(var2)) {
-              var3 = (qk) (SocketConnector.field_e.a((byte) 125));
+              var3 = (qk) (SocketConnector.field_e.findNextForKey((byte) 125));
               continue;
             }
             break;

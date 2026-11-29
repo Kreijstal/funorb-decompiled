@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static int field_b;
-    private ii field_a;
+    private DualLinkNodeDeque field_a;
     static int[] field_c;
     int field_e;
     private boolean field_f;
@@ -37,7 +37,7 @@ final class DiskCacheWorker implements Runnable {
         if (param0 < -49) {
           RasterBuffer.field_f = RasterBuffer.field_f - 1;
           if (0 > RasterBuffer.field_f) {
-            h.a(param2, 4);
+            NineSliceFrame.playUiSoundEffect(param2, 4);
             RasterBuffer.field_f = param1;
           }
           return;
@@ -64,7 +64,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_C = 1;
           var5 = this.field_a;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_a.a(25777));
+            var6 = (DiskArchiveRequest) (this.field_a.first(25777));
             while (var6 != null) {
               if (~(long)param2 == ~var6.field_l &&
                 var6.field_D == param0 &&
@@ -74,7 +74,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_8_0 = var4;
                 return stackIn_8_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_a.d(84));
+              var6 = (DiskArchiveRequest) (this.field_a.next(84));
             }
           }
           var4.field_y = param0.read(param2, -110);
@@ -113,7 +113,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var3 = this.field_a;
           synchronized (var3) {
-            this.field_a.a(param1, 3329);
+            this.field_a.addLast(param1, 3329);
             this.field_e = this.field_e + 1;
             this.field_a.notifyAll();
           }
@@ -182,7 +182,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_f) {
             var2 = this.field_a;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_a.c(-1));
+              var7 = (DiskArchiveRequest) (this.field_a.pollFirst(-1));
               if (var7 == null) {
                 try {
                   this.field_a.wait();
@@ -318,7 +318,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_a = new ii();
+        this.field_a = new DualLinkNodeDeque();
         this.field_e = 0;
         this.field_f = false;
         try {

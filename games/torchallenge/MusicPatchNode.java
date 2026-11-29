@@ -79,15 +79,15 @@ final class MusicPatchNode extends IntrusiveNode {
         var42 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param15 >= 0 &&
-            oc.field_e > param7) {
+            TriangleRasterViewport.field_e > param7) {
             if (param1 < 0 &&
               param5 < 0 &&
               0 > param4) {
               return;
             }
-            if (oc.field_d <= param1 &&
-              oc.field_d <= param5 &&
-              oc.field_d <= param4) {
+            if (TriangleRasterViewport.field_d <= param1 &&
+              TriangleRasterViewport.field_d <= param5 &&
+              TriangleRasterViewport.field_d <= param4) {
               return;
             }
             if (param13 != 1047574608) {
@@ -155,32 +155,32 @@ final class MusicPatchNode extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = oc.field_b[param7];
+                var36Lifetime2 = TriangleRasterViewport.field_b[param7];
                 while (param7 < param14) {
                   var37 = var17_int >> 16;
-                  if (oc.field_d > var37) {
+                  if (TriangleRasterViewport.field_d > var37) {
                     var38 = -(var17_int >> 16) + (var18 >> 16);
                     if (var38 == 0) {
                       if (var37 >= 0 &&
-                        var37 < oc.field_d) {
-                        GameApplet.a(var25, (byte) -27, param12, 0, 0, var38, var36Lifetime2 + var37, 0, var21, var29);
+                        var37 < TriangleRasterViewport.field_d) {
+                        GameApplet.blendHalfRgbScanline(var25, (byte) -27, param12, 0, 0, var38, var36Lifetime2 + var37, 0, var21, var29);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
                       var40 = (var26 - var25) / var38;
                       var41 = (var30 - var29) / var38;
-                      if (oc.field_d <= var37 + var38) {
-                        var38 = -var37 + (oc.field_d - 1);
+                      if (TriangleRasterViewport.field_d <= var37 + var38) {
+                        var38 = -var37 + (TriangleRasterViewport.field_d - 1);
                       }
                       if (var37 < 0) {
-                        GameApplet.a(var25 - var37 * var40, (byte) -61, param12, var39, var40, var38 + var37, var36Lifetime2, var41, -(var37 * var39) + var21, -(var37 * var41) + var29);
+                        GameApplet.blendHalfRgbScanline(var25 - var37 * var40, (byte) -61, param12, var39, var40, var38 + var37, var36Lifetime2, var41, -(var37 * var39) + var21, -(var37 * var41) + var29);
                       } else {
-                        GameApplet.a(var25, (byte) -44, param12, var39, var40, var38, var37 + var36Lifetime2, var41, var21, var29);
+                        GameApplet.blendHalfRgbScanline(var25, (byte) -44, param12, var39, var40, var38, var37 + var36Lifetime2, var41, var21, var29);
                       }
                     }
                   }
                   param7++;
-                  if (param7 >= oc.field_e) {
+                  if (param7 >= TriangleRasterViewport.field_e) {
                     return;
                   }
                   var21 = var21 + var23;
@@ -311,32 +311,32 @@ final class MusicPatchNode extends IntrusiveNode {
               var22 = var22 + var24 * param7;
               param7 = 0;
             }
-            var35Lifetime1 = oc.field_b[param7];
+            var35Lifetime1 = TriangleRasterViewport.field_b[param7];
             while (param15 > param7) {
               var36Lifetime1 = var17_int >> 16;
-              if (oc.field_d > var36Lifetime1) {
+              if (TriangleRasterViewport.field_d > var36Lifetime1) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
-                    var36Lifetime1 < oc.field_d) {
-                    GameApplet.a(var25, (byte) -55, param12, 0, 0, var37Lifetime1, var35Lifetime1 + var36Lifetime1, 0, var21, var29);
+                    var36Lifetime1 < TriangleRasterViewport.field_d) {
+                    GameApplet.blendHalfRgbScanline(var25, (byte) -55, param12, 0, 0, var37Lifetime1, var35Lifetime1 + var36Lifetime1, 0, var21, var29);
                   }
                 } else {
                   var38Lifetime1 = (var22 - var21) / var37Lifetime1;
                   var39Lifetime1 = (var26 - var25) / var37Lifetime1;
                   var40Lifetime1 = (var30 - var29) / var37Lifetime1;
-                  if (oc.field_d <= var36Lifetime1 + var37Lifetime1) {
-                    var37Lifetime1 = oc.field_d + (-var36Lifetime1 - 1);
+                  if (TriangleRasterViewport.field_d <= var36Lifetime1 + var37Lifetime1) {
+                    var37Lifetime1 = TriangleRasterViewport.field_d + (-var36Lifetime1 - 1);
                   }
                   if (0 <= var36Lifetime1) {
-                    GameApplet.a(var25, (byte) -118, param12, var38Lifetime1, var39Lifetime1, var37Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, var21, var29);
+                    GameApplet.blendHalfRgbScanline(var25, (byte) -118, param12, var38Lifetime1, var39Lifetime1, var37Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, var21, var29);
                   } else {
-                    GameApplet.a(var25 - var36Lifetime1 * var39Lifetime1, (byte) -118, param12, var38Lifetime1, var39Lifetime1, var37Lifetime1 + var36Lifetime1, var35Lifetime1, var40Lifetime1, var21 - var38Lifetime1 * var36Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29);
+                    GameApplet.blendHalfRgbScanline(var25 - var36Lifetime1 * var39Lifetime1, (byte) -118, param12, var38Lifetime1, var39Lifetime1, var37Lifetime1 + var36Lifetime1, var35Lifetime1, var40Lifetime1, var21 - var38Lifetime1 * var36Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29);
                   }
                 }
               }
               param7++;
-              if (param7 >= oc.field_e) {
+              if (param7 >= TriangleRasterViewport.field_e) {
                 return;
               }
               var30 = var30 + var32;

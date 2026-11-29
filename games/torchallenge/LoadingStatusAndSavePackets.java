@@ -16,8 +16,8 @@ final class LoadingStatusAndSavePackets {
         if (NameSuggestionsPanel.field_K < 2) {
           return AccountCreationResultPanel.field_Ab;
         }
-        if (null != rj.field_f) {
-          if (!rj.field_f.ensureIndexLoaded(-7957)) {
+        if (null != FieldValidationStatus.field_f) {
+          if (!FieldValidationStatus.field_f.ensureIndexLoaded(-7957)) {
             return ol.field_f;
           }
           return sd.field_g;

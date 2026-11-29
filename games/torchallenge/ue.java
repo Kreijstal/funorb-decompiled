@@ -41,67 +41,67 @@ final class ue extends IntrusiveNode {
         int var8Lifetime2;
         int var3Lifetime1;
         try {
-          ii.field_h = new Sprite[8];
+          DualLinkNodeDeque.field_h = new Sprite[8];
           var1_int = 0;
-          ii.field_h[5] = rd.field_i[6];
-          ii.field_h[2] = rd.field_i[2];
-          ii.field_h[0] = rd.field_i[0];
-          ii.field_h[7] = rd.field_i[8];
+          DualLinkNodeDeque.field_h[5] = rd.field_i[6];
+          DualLinkNodeDeque.field_h[2] = rd.field_i[2];
+          DualLinkNodeDeque.field_h[0] = rd.field_i[0];
+          DualLinkNodeDeque.field_h[7] = rd.field_i[8];
           var4 = 480 - rd.field_i[0].fullHeight * 2;
           var3 = 3;
           var2 = rd.field_i[0].fullHeight;
-          ii.field_h[3] = new Sprite(var3, 480);
-          ii.field_h[3].bindAsRenderTarget();
+          DualLinkNodeDeque.field_h[3] = new Sprite(var3, 480);
+          DualLinkNodeDeque.field_h[3].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_int, var2, var3, var4, ModalDialogHost.field_H[0], ModalDialogHost.field_H[2]);
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_int + 1, var2, 1, var4, GuestPlayConfirmationForm.field_N[0], GuestPlayConfirmationForm.field_N[2]);
-          ii.field_h[3].trimTransparentBorders();
-          ii.field_h[4] = new Sprite(var3, 480);
-          ii.field_h[4].bindAsRenderTarget();
+          DualLinkNodeDeque.field_h[3].trimTransparentBorders();
+          DualLinkNodeDeque.field_h[4] = new Sprite(var3, 480);
+          DualLinkNodeDeque.field_h[4].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_int, var2, var3, var4, ModalDialogHost.field_H[1], ModalDialogHost.field_H[3]);
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_int + 1, var2, 1, var4, GuestPlayConfirmationForm.field_N[1], GuestPlayConfirmationForm.field_N[3]);
-          ii.field_h[4].trimTransparentBorders();
+          DualLinkNodeDeque.field_h[4].trimTransparentBorders();
           var1_intLifetime1 = 0;
           var2Lifetime1 = rd.field_i[0].fullHeight;
           var3Lifetime1 = 3;
           var4Lifetime1 = -(rd.field_i[0].fullWidth * 2) + 640;
-          ii.field_h[1] = new Sprite(var3Lifetime1, 640);
-          ii.field_h[1].bindAsRenderTarget();
+          DualLinkNodeDeque.field_h[1] = new Sprite(var3Lifetime1, 640);
+          DualLinkNodeDeque.field_h[1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_intLifetime1, var2Lifetime1, var3Lifetime1, var4Lifetime1, ModalDialogHost.field_H[0], ModalDialogHost.field_H[1]);
           SoftwareRasterizer.fillRectangleVerticalGradient(1 + var1_intLifetime1, var2Lifetime1, 1, var4Lifetime1, GuestPlayConfirmationForm.field_N[0], GuestPlayConfirmationForm.field_N[1]);
           var5 = new int[640 * var3Lifetime1];
           for (var7 = 0; var7 < 640; var7++) {
             for (var8 = 0; var3Lifetime1 > var8; var8++) {
-              var5[var8 * 640 + var7] = ii.field_h[1].pixels[var8 + var7 * var3Lifetime1];
+              var5[var8 * 640 + var7] = DualLinkNodeDeque.field_h[1].pixels[var8 + var7 * var3Lifetime1];
             }
           }
-          var6 = ii.field_h[1].pixels;
-          ii.field_h[1].offsetY = 0;
-          ii.field_h[1].fullHeight = var3Lifetime1;
-          ii.field_h[1].offsetX = 0;
-          ii.field_h[1].storedWidth = 640;
-          ii.field_h[1].pixels = var5;
-          ii.field_h[1].fullWidth = 640;
-          ii.field_h[1].storedHeight = var3Lifetime1;
-          ii.field_h[1].trimTransparentBorders();
-          ii.field_h[6] = new Sprite(var3Lifetime1, 640);
-          ii.field_h[6].bindAsRenderTarget();
+          var6 = DualLinkNodeDeque.field_h[1].pixels;
+          DualLinkNodeDeque.field_h[1].offsetY = 0;
+          DualLinkNodeDeque.field_h[1].fullHeight = var3Lifetime1;
+          DualLinkNodeDeque.field_h[1].offsetX = 0;
+          DualLinkNodeDeque.field_h[1].storedWidth = 640;
+          DualLinkNodeDeque.field_h[1].pixels = var5;
+          DualLinkNodeDeque.field_h[1].fullWidth = 640;
+          DualLinkNodeDeque.field_h[1].storedHeight = var3Lifetime1;
+          DualLinkNodeDeque.field_h[1].trimTransparentBorders();
+          DualLinkNodeDeque.field_h[6] = new Sprite(var3Lifetime1, 640);
+          DualLinkNodeDeque.field_h[6].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_intLifetime1, var2Lifetime1, var3Lifetime1, var4Lifetime1, ModalDialogHost.field_H[2], ModalDialogHost.field_H[3]);
           SoftwareRasterizer.fillRectangleVerticalGradient(1 + var1_intLifetime1, var2Lifetime1, 1, var4Lifetime1, GuestPlayConfirmationForm.field_N[2], GuestPlayConfirmationForm.field_N[3]);
           for (var7Lifetime1 = 0; var7Lifetime1 < 640; var7Lifetime1++) {
             for (var8Lifetime1 = 0; var8Lifetime1 < var3Lifetime1; var8Lifetime1++) {
-              var6[var7Lifetime1 + var8Lifetime1 * 640] = ii.field_h[6].pixels[var8Lifetime1 + var7Lifetime1 * var3Lifetime1];
+              var6[var7Lifetime1 + var8Lifetime1 * 640] = DualLinkNodeDeque.field_h[6].pixels[var8Lifetime1 + var7Lifetime1 * var3Lifetime1];
             }
           }
           var8Lifetime2 = 99 % ((-63 - param0) / 49);
-          ii.field_h[6].storedWidth = 640;
-          ii.field_h[6].pixels = var6;
-          ii.field_h[6].fullHeight = var3Lifetime1;
-          ii.field_h[6].offsetY = 0;
-          ii.field_h[6].fullWidth = 640;
-          ii.field_h[6].storedHeight = var3Lifetime1;
-          ii.field_h[6].offsetX = 0;
+          DualLinkNodeDeque.field_h[6].storedWidth = 640;
+          DualLinkNodeDeque.field_h[6].pixels = var6;
+          DualLinkNodeDeque.field_h[6].fullHeight = var3Lifetime1;
+          DualLinkNodeDeque.field_h[6].offsetY = 0;
+          DualLinkNodeDeque.field_h[6].fullWidth = 640;
+          DualLinkNodeDeque.field_h[6].storedHeight = var3Lifetime1;
+          DualLinkNodeDeque.field_h[6].offsetX = 0;
           var5Lifetime1 = null;
-          ii.field_h[6].trimTransparentBorders();
+          DualLinkNodeDeque.field_h[6].trimTransparentBorders();
           var6Lifetime1 = null;
           SectorCacheStore.field_f.bindAsTarget(112);
         } catch (RuntimeException runtimeException) {
@@ -109,10 +109,10 @@ final class ue extends IntrusiveNode {
         }
     }
 
-    final static ti[] a(int param0, pa param1) {
+    final static LogoMeshMaterial[] decodeStartupLogoMaterials(int param0, pa param1) {
         int var5 = 0;
         Object stackIn_3_0 = null;
-        ti[] stackIn_13_0 = null;
+        LogoMeshMaterial[] stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -120,8 +120,8 @@ final class ue extends IntrusiveNode {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        ti[] var4 = null;
-        ti var6 = null;
+        LogoMeshMaterial[] var4 = null;
+        LogoMeshMaterial var6 = null;
         int var6_int = 0;
         int var7 = 0;
         var7 = TorChallenge.field_F ? 1 : 0;
@@ -129,16 +129,16 @@ final class ue extends IntrusiveNode {
           var2_int = param1.e(8, 118);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (ti[]) (stackIn_3_0);
+            return (LogoMeshMaterial[]) (stackIn_3_0);
           }
           if (param0 != -8191) {
             ue.clearDeclaredStaticReferences((byte) -109);
           }
           var3 = param1.e(12, param0 ^ 8171);
-          var4 = new ti[var3];
+          var4 = new LogoMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (SocketArchiveNetworkClient.a(param1, (byte) 124)) {
-              var6 = new ti();
+              var6 = new LogoMeshMaterial();
               param1.e(24, 122);
               param1.e(24, -77);
               var6.field_b = param1.e(24, -17);
@@ -183,7 +183,7 @@ final class ue extends IntrusiveNode {
         }
         if (param4 != 79) {
           pa var8 = (pa) null;
-          ue.a(71, (pa) null);
+          ue.decodeStartupLogoMaterials(71, (pa) null);
         }
         if (32 < var5) {
           var5 = 64 - var5;

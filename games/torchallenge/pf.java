@@ -29,8 +29,8 @@ final class pf {
             field_c = (BitmapFont) null;
             return -1;
           }
-          if (ii.field_a <= param0) {
-            if (ub.field_e.storedHeight + ii.field_a > param0) {
+          if (DualLinkNodeDeque.field_a <= param0) {
+            if (ub.field_e.storedHeight + DualLinkNodeDeque.field_a > param0) {
               return 1;
             }
             if (param1 == -19503) {
@@ -60,8 +60,8 @@ final class pf {
             }
             return -1;
           }
-          if (ii.field_a <= param0) {
-            if (ub.field_e.storedHeight + ii.field_a <= param0) {
+          if (DualLinkNodeDeque.field_a <= param0) {
+            if (ub.field_e.storedHeight + DualLinkNodeDeque.field_a <= param0) {
               if (param1 != -19503) {
                 field_c = (BitmapFont) null;
                 return -1;
@@ -82,8 +82,8 @@ final class pf {
         }
         if (field_e <= param2 &&
           param2 < ub.field_e.storedWidth + field_e &&
-          ii.field_a <= param0) {
-          if (ub.field_e.storedHeight + ii.field_a <= param0) {
+          DualLinkNodeDeque.field_a <= param0) {
+          if (ub.field_e.storedHeight + DualLinkNodeDeque.field_a <= param0) {
             if (param1 != -19503) {
               field_c = (BitmapFont) null;
               return -1;

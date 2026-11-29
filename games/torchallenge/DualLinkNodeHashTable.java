@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa {
+final class DualLinkNodeHashTable {
     static volatile int pressX;
     private int field_d;
     private DualLinkNode[] field_i;
@@ -14,7 +14,7 @@ final class aa {
     static String field_b;
     static int field_g;
 
-    final DualLinkNode a(boolean param0, long param1) {
+    final DualLinkNode findFirstForKey(boolean param0, long param1) {
         DualLinkNode var5 = null;
         int var6 = TorChallenge.field_F ? 1 : 0;
         this.field_e = param1;
@@ -30,73 +30,73 @@ final class aa {
         }
         this.field_j = null;
         if (!param0) {
-          aa.a(-111);
+          DualLinkNodeHashTable.clearStaticReferences(-111);
           return null;
         }
         return null;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         field_h = (String[][]) null;
         field_b = null;
         field_k = null;
         if (param0 != 2432) {
-          aa.a(-83, -115, 30, -114, -9, 120, 10, -28);
+          DualLinkNodeHashTable.drawHalfBlendedFlatTriangle(-83, -115, 30, -114, -9, 120, 10, -28);
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9 = TorChallenge.field_F ? 1 : 0;
         if (param5 == 0) {
           if (param7 > param6) {
             if (param7 < param4) {
-              ni.a(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
+              ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
               return;
             }
             if (param6 < param4) {
-              ni.a(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
+              ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
               return;
             }
-            ni.a(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
+            ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
             return;
           }
           if (param6 < param4) {
-            ni.a(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
+            ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
             return;
           }
           if (param4 > param7) {
-            ni.a(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
+            ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
             return;
           }
-          ni.a(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
+          ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
           return;
         }
         pressX = 117;
         if (param7 > param6) {
           if (param7 < param4) {
-            ni.a(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
+            ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
             return;
           }
           if (param6 < param4) {
-            ni.a(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
+            ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
             return;
           }
-          ni.a(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
+          ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
           return;
         }
         if (param6 < param4) {
-          ni.a(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
+          ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
           return;
         }
         if (param4 > param7) {
-          ni.a(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
+          ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
           return;
         }
-        ni.a(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
+        ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode findNextForKey(byte param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -141,7 +141,7 @@ final class aa {
         return var3Lifetime1;
     }
 
-    aa(int param0) {
+    DualLinkNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;
@@ -156,7 +156,7 @@ final class aa {
         }
     }
 
-    final void a(long param0, DualLinkNode param1, int param2) {
+    final void put(long param0, DualLinkNode param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (param1.secondaryPrevious != null) {

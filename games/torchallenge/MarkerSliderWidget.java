@@ -4,7 +4,7 @@
 final class MarkerSliderWidget extends InteractiveWidget {
     int field_Y;
     private GrowableIntArray field_R;
-    static rj field_S;
+    static FieldValidationStatus field_S;
     int field_W;
     private int field_Z;
     static int[] field_T;
@@ -191,7 +191,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
     static {
         field_O = new int[2][5];
         field_P = 0;
-        field_S = new rj();
+        field_S = new FieldValidationStatus();
         field_U = true;
         field_Q = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
     }

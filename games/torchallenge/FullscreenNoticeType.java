@@ -4,7 +4,7 @@
 final class FullscreenNoticeType {
     static boolean field_i;
     static int[][][] field_e;
-    static ti[] field_h;
+    static LogoMeshMaterial[] field_h;
     static int field_a;
     static String field_c;
     static String field_f;
@@ -16,7 +16,7 @@ final class FullscreenNoticeType {
 
     final static int b(int param0) {
         if (param0 != -10365) {
-          field_h = (ti[]) null;
+          field_h = (LogoMeshMaterial[]) null;
           return DialogMessagePane.field_L;
         }
         return DialogMessagePane.field_L;
@@ -109,7 +109,7 @@ final class FullscreenNoticeType {
             !WeightedLruCache.field_i) {
             cj.field_c.bindAsRenderTarget();
             WeightedLruCache.field_g.drawTransparentWithIntensity(0, 0, param8);
-            od.a(cj.field_c, 33, 30, 68, 90);
+            SpriteRasterEffects.makeSpriteRectangleOpaque(cj.field_c, 33, 30, 68, 90);
             var16.drawTransparent(0, 0);
             SectorCacheStore.field_f.bindAsTarget(119);
             WeightedLruCache.field_i = true;
@@ -186,7 +186,7 @@ final class FullscreenNoticeType {
             !WeightedLruCache.field_i) {
             cj.field_c.bindAsRenderTarget();
             WeightedLruCache.field_g.drawTransparentWithIntensity(0, 0, param8);
-            od.a(cj.field_c, 33, 30, 68, 90);
+            SpriteRasterEffects.makeSpriteRectangleOpaque(cj.field_c, 33, 30, 68, 90);
             var16.drawTransparent(0, 0);
             SectorCacheStore.field_f.bindAsTarget(119);
             WeightedLruCache.field_i = true;
@@ -263,7 +263,7 @@ final class FullscreenNoticeType {
           !WeightedLruCache.field_i) {
           cj.field_c.bindAsRenderTarget();
           WeightedLruCache.field_g.drawTransparentWithIntensity(0, 0, param8);
-          od.a(cj.field_c, 33, 30, 68, 90);
+          SpriteRasterEffects.makeSpriteRectangleOpaque(cj.field_c, 33, 30, 68, 90);
           var16.drawTransparent(0, 0);
           SectorCacheStore.field_f.bindAsTarget(119);
           WeightedLruCache.field_i = true;
@@ -345,7 +345,7 @@ final class FullscreenNoticeType {
           field_c = null;
           return;
         }
-        field_h = (ti[]) null;
+        field_h = (LogoMeshMaterial[]) null;
         field_k = (int[][]) null;
         field_f = null;
         field_c = null;

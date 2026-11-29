@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class mh {
-    static rj field_b;
+    static FieldValidationStatus field_b;
     static int field_a;
     static int[] field_d;
     static int[][] field_c;
-    static aa field_e;
+    static DualLinkNodeHashTable field_e;
     static long field_f;
 
     final static IndexedSprite[] a(int param0, ResourceArchive param1, String param2, String param3) {
@@ -70,7 +70,7 @@ final class mh {
         }
     }
 
-    final static void a(int param0, byte[] param1, int[] param2, int param3, boolean param4) {
+    final static void groupBucketedFacesByPriority(int param0, byte[] param1, int[] param2, int param3, boolean param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -88,7 +88,7 @@ final class mh {
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param4) {
-            field_e = (aa) null;
+            field_e = (DualLinkNodeHashTable) null;
           }
           var5_int = 0;
           while (true) {
@@ -198,7 +198,7 @@ final class mh {
     }
 
     static {
-        field_b = new rj();
+        field_b = new FieldValidationStatus();
         field_d = new int[5];
         field_c = new int[][]{new int[]{15, 15, 15}, new int[]{10, 10, 10}, new int[]{5, 10, 15}, new int[]{50, 50, 50}, new int[]{5, 5, 5}, new int[]{20, 20, 60}, new int[]{0, 0, 0}, new int[]{0, 0, 0}, new int[]{0}, new int[]{0}};
     }

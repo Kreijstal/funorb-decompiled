@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class jh {
-    static rj field_c;
+    static FieldValidationStatus field_c;
     static String field_a;
     static boolean[][] field_b;
 
@@ -78,7 +78,7 @@ final class jh {
     }
 
     static {
-        field_c = new rj();
+        field_c = new FieldValidationStatus();
         field_b = new boolean[][]{new boolean[]{true, true, true}, new boolean[]{true, true, true}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{true, true, true}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{true, true, true}, new boolean[]{false, false, false}, new boolean[]{false, false, false}};
         field_a = null;
     }

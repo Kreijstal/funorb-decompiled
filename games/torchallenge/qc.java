@@ -11,7 +11,7 @@ final class qc {
     static int[] field_h;
     static IndexedSprite field_c;
     static String field_b;
-    static vg[] field_a;
+    static TriangleMesh[] field_a;
 
     final static void a(byte param0, int param1, int param2, int param3, int param4) {
         hb.field_d = param2;
@@ -23,7 +23,7 @@ final class qc {
         ok.field_e = param1;
     }
 
-    final static void b(int param0) {
+    final static void clearMeshFaceBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

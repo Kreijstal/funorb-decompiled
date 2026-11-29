@@ -621,250 +621,250 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime92 = MouseInputHandler.a(95, "HELP_TEXT,0,0");
           if (null != var2Lifetime92) {
-            aa.field_h[0][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime92);
+            DualLinkNodeHashTable.field_h[0][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime92);
           }
           var2Lifetime93 = MouseInputHandler.a(95, "HELP_TEXT,0,1");
           if (var2Lifetime93 != null) {
-            aa.field_h[0][1] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime93);
+            DualLinkNodeHashTable.field_h[0][1] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime93);
           }
           var2Lifetime94 = MouseInputHandler.a(95, "HELP_TEXT,0,2");
           if (var2Lifetime94 != null) {
-            aa.field_h[0][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime94);
+            DualLinkNodeHashTable.field_h[0][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime94);
           }
           if (param1 != 0) {
             field_m = (int[]) null;
           }
           var2Lifetime95 = MouseInputHandler.a(95, "HELP_TEXT,0,3");
           if (var2Lifetime95 != null) {
-            aa.field_h[0][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime95);
+            DualLinkNodeHashTable.field_h[0][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime95);
           }
           var2Lifetime96 = MouseInputHandler.a(95, "HELP_TEXT,0,4");
           if (var2Lifetime96 != null) {
-            aa.field_h[0][4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime96);
+            DualLinkNodeHashTable.field_h[0][4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime96);
           }
           var2Lifetime97 = MouseInputHandler.a(95, "HELP_TEXT,0,5");
           if (null != var2Lifetime97) {
-            aa.field_h[0][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime97);
+            DualLinkNodeHashTable.field_h[0][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime97);
           }
           var2Lifetime98 = MouseInputHandler.a(95, "HELP_TEXT,0,6");
           if (var2Lifetime98 != null) {
-            aa.field_h[0][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime98);
+            DualLinkNodeHashTable.field_h[0][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime98);
           }
           var2Lifetime99 = MouseInputHandler.a(95, "HELP_TEXT,0,7");
           if (null != var2Lifetime99) {
-            aa.field_h[0][7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime99);
+            DualLinkNodeHashTable.field_h[0][7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime99);
           }
           var2Lifetime100 = MouseInputHandler.a(95, "HELP_TEXT,0,8");
           if (var2Lifetime100 != null) {
-            aa.field_h[0][8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime100);
+            DualLinkNodeHashTable.field_h[0][8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime100);
           }
           var2Lifetime101 = MouseInputHandler.a(95, "HELP_TEXT,0,9");
           if (var2Lifetime101 != null) {
-            aa.field_h[0][9] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime101);
+            DualLinkNodeHashTable.field_h[0][9] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime101);
           }
           var2Lifetime102 = MouseInputHandler.a(95, "HELP_TEXT,0,10");
           if (null != var2Lifetime102) {
-            aa.field_h[0][10] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime102);
+            DualLinkNodeHashTable.field_h[0][10] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime102);
           }
           var2Lifetime103 = MouseInputHandler.a(95, "HELP_TEXT,0,11");
           if (var2Lifetime103 != null) {
-            aa.field_h[0][11] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime103);
+            DualLinkNodeHashTable.field_h[0][11] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime103);
           }
           var2Lifetime104 = MouseInputHandler.a(95, "HELP_TEXT,0,12");
           if (null != var2Lifetime104) {
-            aa.field_h[0][12] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime104);
+            DualLinkNodeHashTable.field_h[0][12] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime104);
           }
           var2Lifetime105 = MouseInputHandler.a(95, "HELP_TEXT,0,13");
           if (null != var2Lifetime105) {
-            aa.field_h[0][13] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime105);
+            DualLinkNodeHashTable.field_h[0][13] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime105);
           }
           var2Lifetime106 = MouseInputHandler.a(95, "HELP_TEXT,0,14");
           if (var2Lifetime106 != null) {
-            aa.field_h[0][14] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime106);
+            DualLinkNodeHashTable.field_h[0][14] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime106);
           }
           var2Lifetime107 = MouseInputHandler.a(95, "HELP_TEXT,0,15");
           if (var2Lifetime107 != null) {
-            aa.field_h[0][15] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime107);
+            DualLinkNodeHashTable.field_h[0][15] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime107);
           }
           var2Lifetime108 = MouseInputHandler.a(95, "HELP_TEXT,0,16");
           if (null != var2Lifetime108) {
-            aa.field_h[0][16] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime108);
+            DualLinkNodeHashTable.field_h[0][16] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime108);
           }
           var2Lifetime109 = MouseInputHandler.a(95, "HELP_TEXT,0,17");
           if (var2Lifetime109 != null) {
-            aa.field_h[0][17] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime109);
+            DualLinkNodeHashTable.field_h[0][17] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime109);
           }
           var2Lifetime110 = MouseInputHandler.a(95, "HELP_TEXT,1,0");
           if (null != var2Lifetime110) {
-            aa.field_h[1][0] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime110);
+            DualLinkNodeHashTable.field_h[1][0] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime110);
           }
           var2Lifetime111 = MouseInputHandler.a(95, "HELP_TEXT,1,1");
           if (null != var2Lifetime111) {
-            aa.field_h[1][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime111);
+            DualLinkNodeHashTable.field_h[1][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime111);
           }
           var2Lifetime112 = MouseInputHandler.a(95, "HELP_TEXT,1,2");
           if (var2Lifetime112 != null) {
-            aa.field_h[1][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime112);
+            DualLinkNodeHashTable.field_h[1][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime112);
           }
           var2Lifetime113 = MouseInputHandler.a(95, "HELP_TEXT,1,3");
           if (null != var2Lifetime113) {
-            aa.field_h[1][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime113);
+            DualLinkNodeHashTable.field_h[1][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime113);
           }
           var2Lifetime114 = MouseInputHandler.a(95, "HELP_TEXT,1,4");
           if (var2Lifetime114 != null) {
-            aa.field_h[1][4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime114);
+            DualLinkNodeHashTable.field_h[1][4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime114);
           }
           var2Lifetime115 = MouseInputHandler.a(95, "HELP_TEXT,1,5");
           if (var2Lifetime115 != null) {
-            aa.field_h[1][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime115);
+            DualLinkNodeHashTable.field_h[1][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime115);
           }
           var2Lifetime116 = MouseInputHandler.a(95, "HELP_TEXT,1,6");
           if (null != var2Lifetime116) {
-            aa.field_h[1][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime116);
+            DualLinkNodeHashTable.field_h[1][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime116);
           }
           var2Lifetime117 = MouseInputHandler.a(95, "HELP_TEXT,1,7");
           if (null != var2Lifetime117) {
-            aa.field_h[1][7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime117);
+            DualLinkNodeHashTable.field_h[1][7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime117);
           }
           var2Lifetime118 = MouseInputHandler.a(95, "HELP_TEXT,1,8");
           if (var2Lifetime118 != null) {
-            aa.field_h[1][8] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime118);
+            DualLinkNodeHashTable.field_h[1][8] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime118);
           }
           var2Lifetime119 = MouseInputHandler.a(95, "HELP_TEXT,1,9");
           if (null != var2Lifetime119) {
-            aa.field_h[1][9] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime119);
+            DualLinkNodeHashTable.field_h[1][9] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime119);
           }
           var2Lifetime120 = MouseInputHandler.a(95, "HELP_TEXT,1,10");
           if (var2Lifetime120 != null) {
-            aa.field_h[1][10] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime120);
+            DualLinkNodeHashTable.field_h[1][10] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime120);
           }
           var2Lifetime121 = MouseInputHandler.a(95, "HELP_TEXT,1,11");
           if (var2Lifetime121 != null) {
-            aa.field_h[1][11] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime121);
+            DualLinkNodeHashTable.field_h[1][11] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime121);
           }
           var2Lifetime122 = MouseInputHandler.a(95, "HELP_TEXT,2,0");
           if (var2Lifetime122 != null) {
-            aa.field_h[2][0] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime122);
+            DualLinkNodeHashTable.field_h[2][0] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime122);
           }
           var2Lifetime123 = MouseInputHandler.a(95, "HELP_TEXT,2,1");
           if (null != var2Lifetime123) {
-            aa.field_h[2][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime123);
+            DualLinkNodeHashTable.field_h[2][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime123);
           }
           var2Lifetime124 = MouseInputHandler.a(95, "HELP_TEXT,2,2");
           if (var2Lifetime124 != null) {
-            aa.field_h[2][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime124);
+            DualLinkNodeHashTable.field_h[2][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime124);
           }
           var2Lifetime125 = MouseInputHandler.a(95, "HELP_TEXT,2,3");
           if (var2Lifetime125 != null) {
-            aa.field_h[2][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime125);
+            DualLinkNodeHashTable.field_h[2][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime125);
           }
           var2Lifetime126 = MouseInputHandler.a(95, "HELP_TEXT,2,4");
           if (null != var2Lifetime126) {
-            aa.field_h[2][4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime126);
+            DualLinkNodeHashTable.field_h[2][4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime126);
           }
           var2Lifetime127 = MouseInputHandler.a(95, "HELP_TEXT,2,5");
           if (null != var2Lifetime127) {
-            aa.field_h[2][5] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime127);
+            DualLinkNodeHashTable.field_h[2][5] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime127);
           }
           var2Lifetime128 = MouseInputHandler.a(95, "HELP_TEXT,2,6");
           if (var2Lifetime128 != null) {
-            aa.field_h[2][6] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime128);
+            DualLinkNodeHashTable.field_h[2][6] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime128);
           }
           var2Lifetime129 = MouseInputHandler.a(95, "HELP_TEXT,3,0");
           if (null != var2Lifetime129) {
-            aa.field_h[3][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime129);
+            DualLinkNodeHashTable.field_h[3][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime129);
           }
           var2Lifetime130 = MouseInputHandler.a(95, "HELP_TEXT,3,1");
           if (null != var2Lifetime130) {
-            aa.field_h[3][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime130);
+            DualLinkNodeHashTable.field_h[3][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime130);
           }
           var2Lifetime131 = MouseInputHandler.a(95, "HELP_TEXT,3,2");
           if (var2Lifetime131 != null) {
-            aa.field_h[3][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime131);
+            DualLinkNodeHashTable.field_h[3][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime131);
           }
           var2Lifetime132 = MouseInputHandler.a(95, "HELP_TEXT,3,3");
           if (var2Lifetime132 != null) {
-            aa.field_h[3][3] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime132);
+            DualLinkNodeHashTable.field_h[3][3] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime132);
           }
           var2Lifetime133 = MouseInputHandler.a(95, "HELP_TEXT,3,4");
           if (var2Lifetime133 != null) {
-            aa.field_h[3][4] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime133);
+            DualLinkNodeHashTable.field_h[3][4] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime133);
           }
           var2Lifetime134 = MouseInputHandler.a(95, "HELP_TEXT,3,5");
           if (null != var2Lifetime134) {
-            aa.field_h[3][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime134);
+            DualLinkNodeHashTable.field_h[3][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime134);
           }
           var2Lifetime135 = MouseInputHandler.a(95, "HELP_TEXT,3,6");
           if (null != var2Lifetime135) {
-            aa.field_h[3][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime135);
+            DualLinkNodeHashTable.field_h[3][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime135);
           }
           var2Lifetime136 = MouseInputHandler.a(95, "HELP_TEXT,3,7");
           if (var2Lifetime136 != null) {
-            aa.field_h[3][7] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime136);
+            DualLinkNodeHashTable.field_h[3][7] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime136);
           }
           var2Lifetime137 = MouseInputHandler.a(95, "HELP_TEXT,3,8");
           if (var2Lifetime137 != null) {
-            aa.field_h[3][8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime137);
+            DualLinkNodeHashTable.field_h[3][8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime137);
           }
           var2Lifetime138 = MouseInputHandler.a(95, "HELP_TEXT,3,9");
           if (null != var2Lifetime138) {
-            aa.field_h[3][9] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime138);
+            DualLinkNodeHashTable.field_h[3][9] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime138);
           }
           var2Lifetime139 = MouseInputHandler.a(95, "HELP_TEXT,3,10");
           if (null != var2Lifetime139) {
-            aa.field_h[3][10] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime139);
+            DualLinkNodeHashTable.field_h[3][10] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime139);
           }
           var2Lifetime140 = MouseInputHandler.a(95, "HELP_TEXT,3,11");
           if (var2Lifetime140 != null) {
-            aa.field_h[3][11] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime140);
+            DualLinkNodeHashTable.field_h[3][11] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime140);
           }
           var2Lifetime141 = MouseInputHandler.a(95, "HELP_TEXT,3,12");
           if (null != var2Lifetime141) {
-            aa.field_h[3][12] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime141);
+            DualLinkNodeHashTable.field_h[3][12] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime141);
           }
           var2Lifetime142 = MouseInputHandler.a(95, "HELP_TEXT,3,13");
           if (var2Lifetime142 != null) {
-            aa.field_h[3][13] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime142);
+            DualLinkNodeHashTable.field_h[3][13] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime142);
           }
           var2Lifetime143 = MouseInputHandler.a(95, "HELP_TEXT,4,0");
           if (var2Lifetime143 != null) {
-            aa.field_h[4][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime143);
+            DualLinkNodeHashTable.field_h[4][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime143);
           }
           var2Lifetime144 = MouseInputHandler.a(95, "HELP_TEXT,4,1");
           if (null != var2Lifetime144) {
-            aa.field_h[4][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime144);
+            DualLinkNodeHashTable.field_h[4][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime144);
           }
           var2Lifetime145 = MouseInputHandler.a(95, "HELP_TEXT,4,2");
           if (null != var2Lifetime145) {
-            aa.field_h[4][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime145);
+            DualLinkNodeHashTable.field_h[4][2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime145);
           }
           var2Lifetime146 = MouseInputHandler.a(95, "HELP_TEXT,4,3");
           if (null != var2Lifetime146) {
-            aa.field_h[4][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime146);
+            DualLinkNodeHashTable.field_h[4][3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime146);
           }
           var2Lifetime147 = MouseInputHandler.a(95, "HELP_TEXT,4,4");
           if (var2Lifetime147 != null) {
-            aa.field_h[4][4] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime147);
+            DualLinkNodeHashTable.field_h[4][4] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime147);
           }
           var2Lifetime148 = MouseInputHandler.a(95, "HELP_TEXT,4,5");
           if (null != var2Lifetime148) {
-            aa.field_h[4][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime148);
+            DualLinkNodeHashTable.field_h[4][5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime148);
           }
           var2Lifetime149 = MouseInputHandler.a(95, "HELP_TEXT,4,6");
           if (var2Lifetime149 != null) {
-            aa.field_h[4][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime149);
+            DualLinkNodeHashTable.field_h[4][6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime149);
           }
           var2Lifetime150 = MouseInputHandler.a(95, "HELP_TEXT,4,7");
           if (null != var2Lifetime150) {
-            aa.field_h[4][7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime150);
+            DualLinkNodeHashTable.field_h[4][7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime150);
           }
           var2Lifetime151 = MouseInputHandler.a(95, "HELP_TEXT,4,8");
           if (null != var2Lifetime151) {
-            aa.field_h[4][8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime151);
+            DualLinkNodeHashTable.field_h[4][8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime151);
           }
           var2Lifetime152 = MouseInputHandler.a(95, "HELP_TEXT,5,0");
           if (null != var2Lifetime152) {
-            aa.field_h[5][0] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime152);
+            DualLinkNodeHashTable.field_h[5][0] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime152);
           }
           var2Lifetime153 = MouseInputHandler.a(95, "HELP_TEXT_MISSING");
           if (null != var2Lifetime153) {
@@ -916,19 +916,19 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime165 = MouseInputHandler.a(95, "GAME_COMPLETE_TEXT,0,0");
           if (var2Lifetime165 != null) {
-            vg.field_b[0][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime165);
+            TriangleMesh.field_b[0][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime165);
           }
           var2Lifetime166 = MouseInputHandler.a(95, "GAME_COMPLETE_TEXT,0,1");
           if (null != var2Lifetime166) {
-            vg.field_b[0][1] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime166);
+            TriangleMesh.field_b[0][1] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime166);
           }
           var2Lifetime167 = MouseInputHandler.a(95, "GAME_COMPLETE_TEXT,1,0");
           if (null != var2Lifetime167) {
-            vg.field_b[1][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime167);
+            TriangleMesh.field_b[1][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime167);
           }
           var2Lifetime168 = MouseInputHandler.a(95, "GAME_COMPLETE_TEXT,1,1");
           if (var2Lifetime168 != null) {
-            vg.field_b[1][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime168);
+            TriangleMesh.field_b[1][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime168);
           }
           var2Lifetime169 = MouseInputHandler.a(95, "HELP_TEXT_ENTER_DOOR");
           if (var2Lifetime169 != null) {
@@ -1124,7 +1124,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int[] param1, byte param2, int param3, int param4) {
+    final static void blendHalfFlatScanline(int param0, int[] param1, byte param2, int param3, int param4) {
         RuntimeException runtimeException = null;
         int[] var5 = null;
         int var6 = 0;
@@ -1188,12 +1188,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final rj getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         vh var3 = null;
         RuntimeException var3_ref = null;
-        rj stackIn_2_0 = null;
-        rj stackIn_6_0 = null;
-        rj stackIn_12_0 = null;
+        FieldValidationStatus stackIn_2_0 = null;
+        FieldValidationStatus stackIn_6_0 = null;
+        FieldValidationStatus stackIn_12_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

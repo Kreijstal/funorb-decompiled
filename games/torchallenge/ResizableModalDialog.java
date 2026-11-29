@@ -125,7 +125,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var7Lifetime1++;
           var8Lifetime1++;
         }
-        rj.field_a.drawTransparent(-90 + (this.field_p + param2), 10 + param1);
+        FieldValidationStatus.field_a.drawTransparent(-90 + (this.field_p + param2), 10 + param1);
         SecondaryNodeDeque.a(5 + param2, this.field_p - 10, param1 + 35, param0 ^ -30, SocketArchiveNetworkClient.field_s);
         SecondaryNodeDeque.a(param2, this.field_p, -22 + param1 + this.field_l, param0 ^ -30, AccountInputValue.field_e);
         var4Lifetime2 = this.field_l - 79;
@@ -189,7 +189,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var5 = (-IndexedSpriteState.field_c + 250 << 8) / 50;
         }
         FullscreenFocusCanvas.a(123, NanoFrameTimer.field_t);
-        oc.c();
+        TriangleRasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         AccountServiceResult.a(3);
         if (256 > var5) {

@@ -39,7 +39,7 @@ final class vj {
         try {
           SocketArchiveNetworkClient.field_s = SpriteLoader.loadSpriteFramesByName(-128, "frame_top", "commonui", param3);
           AccountInputValue.field_e = SpriteLoader.loadSpriteFramesByName(-127, "frame_bottom", "commonui", param3);
-          rj.field_a = qk.loadRgbSpriteByName("commonui", "jagex_logo_grey", param3, 0);
+          FieldValidationStatus.field_a = qk.loadRgbSpriteByName("commonui", "jagex_logo_grey", param3, 0);
           ae.field_v = SpriteLoader.loadSpriteFramesByName(param2 ^ -23127, "button", "commonui", param3);
           ub.field_f = MidiNoteMask.loadRgbOrArgbSpriteFramesByName(param3, "commonui", 0, "validation");
           GameApplet.field_f = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo12", 0));

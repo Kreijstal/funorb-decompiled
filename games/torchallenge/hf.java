@@ -57,7 +57,7 @@ final class hf implements WidgetRenderer {
           } else {
             pi.field_c = param3;
             InteractiveWidget.field_I = param2;
-            rj.field_d = param4;
+            FieldValidationStatus.field_d = param4;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -260,7 +260,7 @@ final class hf implements WidgetRenderer {
           } else {
             pi.field_c = param3;
             InteractiveWidget.field_I = param2;
-            rj.field_d = param4;
+            FieldValidationStatus.field_d = param4;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

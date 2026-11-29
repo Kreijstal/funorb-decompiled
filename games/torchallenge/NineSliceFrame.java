@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class h {
+final class NineSliceFrame {
     static byte[][] field_a;
     static int[][][] field_b;
     private Sprite[] field_c;
@@ -9,12 +9,12 @@ final class h {
     public static void clearStaticReferences(int param0) {
         field_b = (int[][][]) null;
         if (param0 <= 9) {
-          h.clearStaticReferences(66);
+          NineSliceFrame.clearStaticReferences(66);
         }
         field_a = (byte[][]) null;
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4) {
+    final static void interpolateArrayBetweenEndpoints(int param0, int param1, int[] param2, int param3, int param4) {
         int var9 = 0;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -75,7 +75,7 @@ final class h {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void playUiSoundEffect(int param0, int param1) {
         if (param1 != 4) {
           return;
         }
@@ -84,14 +84,14 @@ final class h {
         ol.playSoundEffectAtRate(-127, var2, var3);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawNineSlice(int param0, int param1, int param2, int param3, int param4) {
         GzipDecoder.drawNineSlice(this.field_c, param0, param4, (byte) -66, param1, param3);
         if (param2 != -1) {
           this.field_c = (Sprite[]) null;
         }
     }
 
-    h(Sprite[] param0) {
+    NineSliceFrame(Sprite[] param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {

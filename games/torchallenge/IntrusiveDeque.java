@@ -165,10 +165,10 @@ final class IntrusiveDeque {
             hb.field_g = null;
             AccountRegistrationPanel.field_R = GzipDecoder.field_b.copy();
             AccountRegistrationPanel.field_R.bindAsRenderTarget();
-            ii.a(SoftwareRasterizer.width, 2 * SoftwareRasterizer.height / 3, 64, 4, 0, 0);
+            DualLinkNodeDeque.recolorGreenDominantPixels(SoftwareRasterizer.width, 2 * SoftwareRasterizer.height / 3, 64, 4, 0, 0);
             SoftwareRasterizer.setTarget(var28, var2, var3);
             SoftwareRasterizer.restoreClip(ck.field_c);
-            ii.field_a = 390 + (-ub.field_e.storedHeight + NodeHashTableIterator.field_b.storedHeight) / 2;
+            DualLinkNodeDeque.field_a = 390 + (-ub.field_e.storedHeight + NodeHashTableIterator.field_b.storedHeight) / 2;
             wc.field_b = (NodeHashTableIterator.field_b.storedWidth - ub.field_e.storedWidth) / 2 + 231;
             IterableNodeHashTable.field_c = null;
             pf.field_e = (-ub.field_e.storedWidth + NodeHashTableIterator.field_b.storedWidth) / 2 + 434;
@@ -327,10 +327,10 @@ final class IntrusiveDeque {
             NodeHashTableIterator.field_b.drawTransparent(434, 390);
             SocketConnector.field_h.drawTransparent(0, 0);
             if (ByteStorage.field_c.field_j == 1) {
-              ii.a(NodeHashTableIterator.field_b.storedWidth - 4, 7 * NodeHashTableIterator.field_b.storedHeight / 12, 64, 4, 436, 392);
+              DualLinkNodeDeque.recolorGreenDominantPixels(NodeHashTableIterator.field_b.storedWidth - 4, 7 * NodeHashTableIterator.field_b.storedHeight / 12, 64, 4, 436, 392);
             }
             stackIn_68_0 = (1 == ByteStorage.field_c.field_j);
-            tj.a(stackIn_68_0, 5106, ii.field_a, pf.field_e);
+            tj.a(stackIn_68_0, 5106, DualLinkNodeDeque.field_a, pf.field_e);
           }
           if (le.field_e != null) {
             var1_int = 357 - le.field_e.fullHeight / 2;

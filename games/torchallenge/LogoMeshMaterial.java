@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti {
+final class LogoMeshMaterial {
     static String field_a;
     static int field_e;
     int field_b;
@@ -25,7 +25,7 @@ final class ti {
           return;
         }
         String var2 = (String) null;
-        ti.a((String) null, 103);
+        LogoMeshMaterial.a((String) null, 103);
         field_c = null;
         field_a = null;
     }

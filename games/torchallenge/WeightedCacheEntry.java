@@ -24,7 +24,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         }
         for (var2 = 0; var2 < vl.field_b; var2++) {
           var3 = TextLayout.field_e[var2] * MusicPatchPcmStream.field_r[var2];
-          var10 = h.field_a[var2];
+          var10 = NineSliceFrame.field_a[var2];
           var11 = new int[var3];
           var9 = var11;
           var5 = var9;

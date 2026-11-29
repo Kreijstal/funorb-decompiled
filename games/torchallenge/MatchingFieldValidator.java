@@ -92,11 +92,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final rj getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        rj stackIn_6_0 = null;
-        rj stackIn_10_0 = null;
+        FieldValidationStatus stackIn_6_0 = null;
+        FieldValidationStatus stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;

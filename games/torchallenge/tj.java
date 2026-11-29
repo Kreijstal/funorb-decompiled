@@ -29,7 +29,7 @@ final class tj {
               var4 = ub.field_e.storedWidth - 40;
             }
           }
-          vg.a(80, var4, ub.field_e, param3, param2, 0, 30, 0, 65);
+          TriangleMesh.a(80, var4, ub.field_e, param3, param2, 0, 30, 0, 65);
           return;
         }
         if (param0) {
@@ -39,15 +39,15 @@ final class tj {
           }
           if (var4Lifetime1 < 10) {
             var4Lifetime1 = 10;
-            vg.a(80, var4Lifetime1, ub.field_e, param3, param2, 0, 30, 0, 65);
+            TriangleMesh.a(80, var4Lifetime1, ub.field_e, param3, param2, 0, 30, 0, 65);
             return;
           }
           if (-40 + ub.field_e.storedWidth >= var4Lifetime1) {
-            vg.a(80, var4Lifetime1, ub.field_e, param3, param2, 0, 30, 0, 65);
+            TriangleMesh.a(80, var4Lifetime1, ub.field_e, param3, param2, 0, 30, 0, 65);
             return;
           }
           var4Lifetime1Lifetime1 = ub.field_e.storedWidth - 40;
-          vg.a(80, var4Lifetime1Lifetime1, ub.field_e, param3, param2, 0, 30, 0, 65);
+          TriangleMesh.a(80, var4Lifetime1Lifetime1, ub.field_e, param3, param2, 0, 30, 0, 65);
         }
     }
 

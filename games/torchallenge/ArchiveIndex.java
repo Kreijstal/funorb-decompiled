@@ -21,8 +21,8 @@ final class ArchiveIndex {
     static int field_o;
     IntHashTable field_p;
     IntHashTable[] field_s;
-    static h field_f;
-    static rj field_w;
+    static NineSliceFrame field_f;
+    static FieldValidationStatus field_w;
     int[] field_t;
     static String[] field_z;
     static int[] field_u;
@@ -294,6 +294,6 @@ final class ArchiveIndex {
         field_o = 0;
         field_z = new String[]{null, "Or click", "Or click", "Or click", "Or click", "Or click", "Or click", "Or click"};
         field_u = new int[8192];
-        field_w = new rj();
+        field_w = new FieldValidationStatus();
     }
 }

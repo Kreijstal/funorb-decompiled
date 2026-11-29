@@ -93,14 +93,14 @@ final class TowerSceneRenderer {
             return 80;
           }
         } else {
-          if (null != rj.field_f) {
-            if (!rj.field_f.ensureIndexLoaded(-7957)) {
+          if (null != FieldValidationStatus.field_f) {
+            if (!FieldValidationStatus.field_f.ensureIndexLoaded(-7957)) {
               return 14;
             }
-            if (!rj.field_f.hasGroupName((byte) -39, "")) {
+            if (!FieldValidationStatus.field_f.hasGroupName((byte) -39, "")) {
               return 29;
             }
-            if (!rj.field_f.tryLoadGroupByName(param0 + 4, "")) {
+            if (!FieldValidationStatus.field_f.tryLoadGroupByName(param0 + 4, "")) {
               return 29;
             }
           }
@@ -919,7 +919,7 @@ final class TowerSceneRenderer {
             var12Lifetime1Lifetime1 = stackIn_45_0;
             this.field_h[var13][31] = (CrossfadingMidiPcmStream.a(1870096848, var8Lifetime4, ub.field_k[var9] << 16) >> 16) * var12Lifetime1Lifetime1 + ub.field_a[var9];
           }
-          h.a(0, this.field_h[var13][31], this.field_h[var13], this.field_h[var13][0], 32);
+          NineSliceFrame.interpolateArrayBetweenEndpoints(0, this.field_h[var13][31], this.field_h[var13], this.field_h[var13][0], 32);
           var13++;
         }
     }
@@ -945,7 +945,7 @@ final class TowerSceneRenderer {
             for (var5 = 0; 32 > var5; var5++) {
               cg.field_b[var3][var4][var5] = new Sprite(var5 + 1, ub.field_c[var3][var4].fullHeight);
               cg.field_b[var3][var4][var5].bindAsRenderTarget();
-              od.c(ub.field_c[var3][var4], 0, 0, var5 + 1, 0);
+              SpriteRasterEffects.drawHorizontallyDownsampledSprite(ub.field_c[var3][var4], 0, 0, var5 + 1, 0);
             }
           }
         }
@@ -956,14 +956,14 @@ final class TowerSceneRenderer {
           for (var4Lifetime1 = 0; 32 > var4Lifetime1; var4Lifetime1++) {
             fh.field_a[var3Lifetime1][var4Lifetime1] = new Sprite(var4Lifetime1 + 1, TowerWallArtwork.field_a[var3Lifetime1].fullHeight);
             fh.field_a[var3Lifetime1][var4Lifetime1].bindAsRenderTarget();
-            od.c(TowerWallArtwork.field_a[param1 * 2 + var3Lifetime1], 0, 0, 1 + var4Lifetime1, 0);
+            SpriteRasterEffects.drawHorizontallyDownsampledSprite(TowerWallArtwork.field_a[param1 * 2 + var3Lifetime1], 0, 0, 1 + var4Lifetime1, 0);
           }
         }
         for (var3Lifetime2 = 0; var3Lifetime2 < 2; var3Lifetime2++) {
           for (var4Lifetime2 = 0; 64 > var4Lifetime2; var4Lifetime2++) {
             IntrusiveDequeCursor.field_e[var3Lifetime2][var4Lifetime2] = new Sprite(var4Lifetime2 + 1, AccountServiceResult.field_a[var3Lifetime2].fullHeight);
             IntrusiveDequeCursor.field_e[var3Lifetime2][var4Lifetime2].bindAsRenderTarget();
-            od.c(AccountServiceResult.field_a[var3Lifetime2], 0, 0, 1 + var4Lifetime2, 0);
+            SpriteRasterEffects.drawHorizontallyDownsampledSprite(AccountServiceResult.field_a[var3Lifetime2], 0, 0, 1 + var4Lifetime2, 0);
           }
         }
         SectorCacheStore.field_f.bindAsTarget(102);
@@ -1108,8 +1108,8 @@ final class TowerSceneRenderer {
             SectorCacheStore.field_f.bindAsTarget(-73);
           }
         }
-        rj.field_b[0] = TowerWallArtwork.field_a[param1 * 2];
-        rj.field_b[1] = TowerWallArtwork.field_a[1 + 2 * param1];
+        FieldValidationStatus.field_b[0] = TowerWallArtwork.field_a[param1 * 2];
+        FieldValidationStatus.field_b[1] = TowerWallArtwork.field_a[1 + 2 * param1];
         for (var3_intLifetime1 = 0; var3_intLifetime1 < 2; var3_intLifetime1++) {
           AccountServiceResult.field_a[var3_intLifetime1] = be.field_f[param1 * 4 + var3_intLifetime1];
         }

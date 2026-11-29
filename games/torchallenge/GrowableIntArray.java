@@ -54,7 +54,7 @@ final class GrowableIntArray {
         String stackIn_33_0 = null;
         int stackIn_38_0 = 0;
         boolean stackIn_39_1 = false;
-        h stackIn_44_0 = null;
+        NineSliceFrame stackIn_44_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -65,7 +65,7 @@ final class GrowableIntArray {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        h var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -141,7 +141,7 @@ final class GrowableIntArray {
               }
               var9 = stackIn_44_0;
               if (var9 != null) {
-                var9.a(IntrusiveDeque.field_f + (ai.field_a << 1), var1_int, -1, -ni.field_i + var8Lifetime1, (ni.field_i << 1) + var7Lifetime1);
+                var9.drawNineSlice(IntrusiveDeque.field_f + (ai.field_a << 1), var1_int, -1, -ni.field_i + var8Lifetime1, (ni.field_i << 1) + var7Lifetime1);
               }
               var1_int = var1_int + ai.field_a;
             }

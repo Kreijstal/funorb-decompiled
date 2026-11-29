@@ -22,7 +22,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return this.field_A.position * 100 / (-this.field_F + this.field_A.payload.length);
     }
 
-    final static void j(int param0) {
+    final static void compactFaceDepthBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;

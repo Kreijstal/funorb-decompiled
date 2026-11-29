@@ -108,7 +108,7 @@ final class WhirlpoolHasher {
         try {
           var1 = new Sprite(540, 140);
           FullscreenFocusCanvas.a(-32, var1);
-          oc.c();
+          TriangleRasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           IndexedSpriteState.field_c = 0;
           AccountServiceResult.a(3);

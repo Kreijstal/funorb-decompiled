@@ -1469,11 +1469,11 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_select_alternative", false);
                 if (var2 != null) {
-                  aa.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeHashTable.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_optin_news", false);
                 if (var2 != null) {
-                  ti.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  LogoMeshMaterial.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_agreeterms", false);
                 if (var2 != null) {
@@ -2671,7 +2671,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("fs_button_cancel", false);
                 if (var2 != null) {
-                  ti.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  LogoMeshMaterial.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("fs_accept_aftercancel", false);
                 if (var2 != null) {
@@ -2859,31 +2859,31 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,1", false);
                 if (var2 != null) {
-                  ii.field_g[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeDeque.field_g[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,2", false);
                 if (var2 != null) {
-                  ii.field_g[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeDeque.field_g[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,3", false);
                 if (var2 != null) {
-                  ii.field_g[3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeDeque.field_g[3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,4", false);
                 if (var2 != null) {
-                  ii.field_g[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeDeque.field_g[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,5", false);
                 if (var2 != null) {
-                  ii.field_g[5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeDeque.field_g[5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,6", false);
                 if (null != var2) {
-                  ii.field_g[6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeDeque.field_g[6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,7", false);
                 if (null != var2) {
-                  ii.field_g[7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeDeque.field_g[7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin3,1", false);
                 if (var2 != null) {
@@ -2915,7 +2915,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("discard", false);
                 if (null != var2) {
-                  aa.field_b = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  DualLinkNodeHashTable.field_b = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin4,1", false);
                 if (null != var2) {

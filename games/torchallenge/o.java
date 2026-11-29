@@ -537,15 +537,15 @@ final class o extends IntrusiveNode {
 
     final static void a(int param0, boolean param1) {
         NodeHashTableIterator.field_a = false;
-        rj.field_g = param0;
-        if (rj.field_g == 0) {
+        FieldValidationStatus.field_g = param0;
+        if (FieldValidationStatus.field_g == 0) {
           gh.field_x = false;
         }
         if (!param1) {
           o.resetStaticState(false);
         }
         ValidatedTextField.field_ib = 0;
-        RandomAccessCacheFile.field_e = MidiNoteMask.field_k[1 + rj.field_g];
+        RandomAccessCacheFile.field_e = MidiNoteMask.field_k[1 + FieldValidationStatus.field_g];
         DefaultTextWidgetRenderer.field_o = 13;
         PcmOutputWorker.activeScreenId = 13;
         ch.b(!param1);

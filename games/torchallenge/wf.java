@@ -51,7 +51,7 @@ final class wf {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (qk) (mh.field_e.a(true, (long)var2.hashCode()));
+          var3 = (qk) (mh.field_e.findFirstForKey(true, (long)var2.hashCode()));
           if (param0 != -123) {
             var6 = (String) null;
             wf.a((byte) -81, (String) null);
@@ -66,7 +66,7 @@ final class wf {
               stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (qk) (mh.field_e.a((byte) 126));
+            var3 = (qk) (mh.field_e.findNextForKey((byte) 126));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

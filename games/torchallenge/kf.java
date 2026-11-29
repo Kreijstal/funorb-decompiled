@@ -46,7 +46,7 @@ final class kf {
         }
     }
 
-    final static int a(LevelEntity param0, int param1, int param2) {
+    final static int indexEnemyAtTile(LevelEntity param0, int param1, int param2) {
         int stackIn_4_0 = 0;
         int stackIn_13_0 = 0;
         int stackIn_21_0 = 0;
@@ -68,7 +68,7 @@ final class kf {
         try {
           var4 = -1;
           var5 = 0;
-          if (!vg.a(param0.type, -1)) {
+          if (!TriangleMesh.isTileIndexedEnemyType(param0.type, -1)) {
             if (param2 != 8) {
               field_d = 52;
             }

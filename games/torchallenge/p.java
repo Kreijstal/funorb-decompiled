@@ -11,7 +11,7 @@ final class p {
 
     final static void a(int param0) {
         ImageProducerRasterBuffer.field_t = null;
-        h.field_a = (byte[][]) null;
+        NineSliceFrame.field_a = (byte[][]) null;
         GameApplet.field_e = null;
         WhirlpoolHasher.field_m = null;
         TextLayout.field_e = null;

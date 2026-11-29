@@ -22,7 +22,7 @@ final class TowerPassageAndCombatState {
           StripedProgressWidget.field_P = ua.field_c;
           ua.field_c = false;
           ArchiveNetworkClient.field_n = e.field_o;
-          ik.field_a = aa.pressX;
+          ik.field_a = DualLinkNodeHashTable.pressX;
           if (param0 != 30210) {
             TowerPassageAndCombatState.updateNearestRocketeerActivity(71, 118, (byte) -25, 29);
           }

@@ -32,7 +32,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_h = null;
     }
 
-    abstract rj evaluateValidationStatus(byte param0);
+    abstract FieldValidationStatus evaluateValidationStatus(byte param0);
 
     public final String getValidationMessage(byte param0) {
         if (param0 != -10) {
@@ -149,7 +149,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    public final rj getValidationStatus(int param0) {
+    public final FieldValidationStatus getValidationStatus(int param0) {
         if (this.hasMissingInput(6650)) {
           return mh.field_b;
         }

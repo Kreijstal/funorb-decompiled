@@ -18,14 +18,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final rj getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        rj stackIn_2_0 = null;
-        rj stackIn_5_0 = null;
-        rj stackIn_12_0 = null;
-        rj stackIn_17_0 = null;
+        FieldValidationStatus stackIn_2_0 = null;
+        FieldValidationStatus stackIn_5_0 = null;
+        FieldValidationStatus stackIn_12_0 = null;
+        FieldValidationStatus stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -37,7 +37,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (param0 != 24) {
-            stackIn_5_0 = (rj) null;
+            stackIn_5_0 = (FieldValidationStatus) null;
             return stackIn_5_0;
           }
           if (!param1.equals(this.checkedName)) {

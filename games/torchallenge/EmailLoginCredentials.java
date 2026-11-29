@@ -9,7 +9,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     static int[][] field_h;
     static int field_j;
     private String field_f;
-    static h field_e;
+    static NineSliceFrame field_e;
 
     final am getCredentialKind(boolean param0) {
         if (!param0) {

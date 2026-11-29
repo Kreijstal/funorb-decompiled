@@ -71,7 +71,7 @@ final class MenuSelectionInput {
         Sprite var4 = null;
         int var5 = TorChallenge.field_F ? 1 : 0;
         int var1 = MusicPatchPcmStream.field_r[0] * TextLayout.field_e[0];
-        byte[] var7 = h.field_a[0];
+        byte[] var7 = NineSliceFrame.field_a[0];
         int[] var3 = new int[var1];
         Sprite var4Lifetime1;
         int var4_intLifetime1;

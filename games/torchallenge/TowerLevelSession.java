@@ -45,10 +45,10 @@ final class TowerLevelSession {
           if (ub.field_i) {
             SoftwareRasterizer.saveClip(ArchiveRequest.field_w);
           }
-          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
           NodeHashTableIterator.field_j = null;
-          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
           if (ub.field_i) {
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
@@ -87,7 +87,7 @@ final class TowerLevelSession {
             stackIn_34_1 = InteractiveWidget.field_I;
             stackIn_34_2 = 320;
             stackIn_34_3 = 384;
-            stackIn_34_4 = rj.field_d;
+            stackIn_34_4 = FieldValidationStatus.field_d;
             stackIn_34_5 = pi.field_c;
             stackIn_34_6 = 127;
             stackIn_36_7 = (DebouncedFieldValidator.field_b) || (ij.field_z);
@@ -95,9 +95,9 @@ final class TowerLevelSession {
           }
           if (ol.field_a &&
             BufferedSocket.field_p != null) {
-            BufferedSocket.field_p.projectEntityBoundsToScreen(aa.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, BufferedSocket.field_p.type, 2657, BufferedSocket.field_p.field_u);
+            BufferedSocket.field_p.projectEntityBoundsToScreen(DualLinkNodeHashTable.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, BufferedSocket.field_p.type, 2657, BufferedSocket.field_p.field_u);
             BufferedSocket.field_p.updatePlayerAnimationFrame(false, false);
-            BufferedSocket.field_p.drawLevelEntity((byte) -86, RichTextWidget.field_R, aa.field_g);
+            BufferedSocket.field_p.drawLevelEntity((byte) -86, RichTextWidget.field_R, DualLinkNodeHashTable.field_g);
           }
           this.drawAchievementNotification((byte) 6);
           return;
@@ -117,7 +117,7 @@ final class TowerLevelSession {
     final static void loadStartupLogoMeshesAndMaterials(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
-        vg var5 = null;
+        TriangleMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         pa var8 = null;
@@ -138,8 +138,8 @@ final class TowerLevelSession {
           }
           var3 = var10.readUnsignedByte(-119);
           var10.l(8);
-          FullscreenNoticeType.field_h = ue.a(-8191, var10);
-          qc.field_a = new vg[var3];
+          FullscreenNoticeType.field_h = ue.decodeStartupLogoMaterials(-8191, var10);
+          qc.field_a = new TriangleMesh[var3];
           ok.field_d = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             qc.field_a[var4] = RandomAccessCacheFile.decodeLogoMesh(var8, (byte) -25);
@@ -149,11 +149,11 @@ final class TowerLevelSession {
           var4Lifetime1 = var9;
           while (var9 < var3) {
             var5 = qc.field_a[var9];
-            var5.a(6, 6, param0 + 2682, 6, 1);
-            var5.b(-101);
+            var5.scaleVertices(6, 6, param0 + 2682, 6, 1);
+            var5.computeBoundsIfNeeded(-101);
             var6 = new int[]{var5.field_e + var5.field_p >> 1, var5.field_K + var5.field_N >> 1, var5.field_h + var5.field_B >> 1};
             ok.field_d[var9] = var6;
-            var5.a((byte) 109, -var6[0], -var6[2], -var6[1]);
+            var5.translateVertices((byte) 109, -var6[0], -var6[2], -var6[1]);
             var9++;
           }
           return;
@@ -396,21 +396,21 @@ final class TowerLevelSession {
         }
         ba.field_i.d(-1);
         ij.field_z = false;
-        rj.field_d = null;
+        FieldValidationStatus.field_d = null;
         SavedGameLoadRequest.field_n = false;
-        BufferedSocket.field_p.tickLevelEntity((byte) 29, aa.field_g);
+        BufferedSocket.field_p.tickLevelEntity((byte) 29, DualLinkNodeHashTable.field_g);
         if (0 < BufferedSocket.field_p.field_db) {
           ub.field_i = false;
           RichTextWidget.field_R = 32 * BufferedSocket.field_p.x - (-(32 * BufferedSocket.field_p.field_B / 256) - 32);
-          aa.field_g = -32 + (-240 + (64 * BufferedSocket.field_p.field_u / 256 + BufferedSocket.field_p.y * 64));
-          if (aa.field_g < 0) {
-            aa.field_g = 0;
+          DualLinkNodeHashTable.field_g = -32 + (-240 + (64 * BufferedSocket.field_p.field_u / 256 + BufferedSocket.field_p.y * 64));
+          if (DualLinkNodeHashTable.field_g < 0) {
+            DualLinkNodeHashTable.field_g = 0;
           }
-          if (aa.field_g > -480 + 64 * ba.field_i.field_a) {
-            aa.field_g = -480 + 64 * ba.field_i.field_a;
+          if (DualLinkNodeHashTable.field_g > -480 + 64 * ba.field_i.field_a) {
+            DualLinkNodeHashTable.field_g = -480 + 64 * ba.field_i.field_a;
           }
           boolean decompiledFrameRemainder0 = true;
-          this.field_e = aa.field_g;
+          this.field_e = DualLinkNodeHashTable.field_g;
           if ((BufferedSocket.field_p.field_eb &&
             !this.field_g ||
             this.field_g &&
@@ -424,9 +424,9 @@ final class TowerLevelSession {
               this.field_g = true;
               this.field_k = CrossfadingMidiPcmStream.a(1870096848, 1024, 6553);
               this.field_k = CrossfadingMidiPcmStream.a(1870096848, this.field_k, this.field_h << 16);
-              this.field_e = aa.field_g;
+              this.field_e = DualLinkNodeHashTable.field_g;
             }
-            aa.field_g = this.field_e - (CrossfadingMidiPcmStream.a(1870096848, this.field_k, (-this.field_a + 10) * (this.field_a + 10) << 16) >> 16);
+            DualLinkNodeHashTable.field_g = this.field_e - (CrossfadingMidiPcmStream.a(1870096848, this.field_k, (-this.field_a + 10) * (this.field_a + 10) << 16) >> 16);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -439,17 +439,17 @@ final class TowerLevelSession {
             if (WhirlpoolHasher.field_n > var4 &&
               WhirlpoolHasher.field_n > 0) {
               WhirlpoolHasher.field_n = WhirlpoolHasher.field_n - var4;
-              aa.field_g = aa.field_g + WhirlpoolHasher.field_n;
+              DualLinkNodeHashTable.field_g = DualLinkNodeHashTable.field_g + WhirlpoolHasher.field_n;
               this.field_e = this.field_e + WhirlpoolHasher.field_n;
               ub.field_i = true;
             }
           }
         }
-        IsaacRandom.a((byte) 89, aa.field_g);
+        IsaacRandom.a((byte) 89, DualLinkNodeHashTable.field_g);
         BufferedSocket.field_p.updatePlayerAnimationFrame(true, false);
         stackIn_180_0 = -73;
         stackIn_182_1 = (DebouncedFieldValidator.field_b) || (ij.field_z);
-        hf.updateTooltipTransitionWithIntGuard(stackIn_180_0, stackIn_182_1, InteractiveWidget.field_I, pi.field_c, rj.field_d, true);
+        hf.updateTooltipTransitionWithIntGuard(stackIn_180_0, stackIn_182_1, InteractiveWidget.field_I, pi.field_c, FieldValidationStatus.field_d, true);
         this.tickAchievementNotifications((byte) -71);
         rc.c((byte) -82);
         if (gh.field_x &&
@@ -562,27 +562,27 @@ final class TowerLevelSession {
         if (!vc.field_e) {
           cj.field_g = 20;
           ViewportSizingController.field_b = 0;
-          aa.field_f = 80;
+          DualLinkNodeHashTable.field_f = 80;
           vc.field_e = true;
           fh.field_b = 1;
         }
         ViewportSizingController.field_b = ViewportSizingController.field_b + 1;
         EmailLoginCredentials.field_d = ViewportSizingController.field_b;
-        if (!(ViewportSizingController.field_b <= aa.field_f >> 1)) {
+        if (!(ViewportSizingController.field_b <= DualLinkNodeHashTable.field_f >> 1)) {
           PcmOutputWorker.activeScreenId = 10;
           DefaultTextWidgetRenderer.field_o = 10;
-          EmailLoginCredentials.field_d = EmailLoginCredentials.field_d - (aa.field_f >> 1);
+          EmailLoginCredentials.field_d = EmailLoginCredentials.field_d - (DualLinkNodeHashTable.field_f >> 1);
           fh.field_b = -1;
         }
         if (param0 != 335) {
           return;
         }
-        if (!(ViewportSizingController.field_b <= aa.field_f)) {
+        if (!(ViewportSizingController.field_b <= DualLinkNodeHashTable.field_f)) {
           ViewportSizingController.field_b = 0;
           cj.field_g = 0;
           EmailLoginCredentials.field_d = 0;
           vc.field_e = false;
-          aa.field_f = 0;
+          DualLinkNodeHashTable.field_f = 0;
           fh.field_b = 0;
           return;
         }
@@ -665,13 +665,13 @@ final class TowerLevelSession {
           LevelDecoder.a(false, WeightedLruCache.field_c[ea.field_e], 24233, true);
         }
         if (BufferedSocket.field_p != null) {
-          aa.field_g = -32 + 64 * BufferedSocket.field_p.y + BufferedSocket.field_p.field_u * 64 / 256 - 240;
+          DualLinkNodeHashTable.field_g = -32 + 64 * BufferedSocket.field_p.y + BufferedSocket.field_p.field_u * 64 / 256 - 240;
           RichTextWidget.field_R = 32 * BufferedSocket.field_p.field_B / 256 + 32 * BufferedSocket.field_p.x + 32;
-          if (aa.field_g < 0) {
-            aa.field_g = 0;
+          if (DualLinkNodeHashTable.field_g < 0) {
+            DualLinkNodeHashTable.field_g = 0;
           }
-          if (aa.field_g > -480 + ba.field_i.field_a * 64) {
-            aa.field_g = -480 + 64 * ba.field_i.field_a;
+          if (DualLinkNodeHashTable.field_g > -480 + ba.field_i.field_a * 64) {
+            DualLinkNodeHashTable.field_g = -480 + 64 * ba.field_i.field_a;
           }
         }
         be.field_b = false;

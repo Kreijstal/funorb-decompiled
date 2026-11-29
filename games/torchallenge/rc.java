@@ -222,7 +222,7 @@ class rc extends DualLinkNode {
           var2 = var1.readUnsignedByte(-126);
           if (var2 == 0) {
             if (mh.field_e == null) {
-              mh.field_e = new aa(128);
+              mh.field_e = new DualLinkNodeHashTable(128);
               MouseWheelInput.field_a = 0;
             }
             stackIn_15_0 = (var1.readUnsignedByte(-107) != 1) ? 0 : 1;
@@ -240,12 +240,12 @@ class rc extends DualLinkNode {
             if (null == var5_ref) {
               var5_ref = wf.a((byte) -123, var6_ref);
               if (var5_ref != null) {
-                mh.field_e.a((long)var7_ref.hashCode(), var5_ref, -102);
+                mh.field_e.put((long)var7_ref.hashCode(), var5_ref, -102);
               }
             }
             if (null == var5_ref) {
               var5_ref = new qk();
-              mh.field_e.a((long)var7_ref.hashCode(), var5_ref, 118);
+              mh.field_e.put((long)var7_ref.hashCode(), var5_ref, 118);
               fieldTemp$1 = MouseWheelInput.field_a;
               MouseWheelInput.field_a = MouseWheelInput.field_a + 1;
               var5_ref.field_ob = fieldTemp$1;
@@ -280,7 +280,7 @@ class rc extends DualLinkNode {
             return;
           }
           if (SocketConnector.field_e == null) {
-            SocketConnector.field_e = new aa(128);
+            SocketConnector.field_e = new DualLinkNodeHashTable(128);
             kf.field_c = 0;
           }
           var3Lifetime1 = var1.readString(false);
@@ -293,12 +293,12 @@ class rc extends DualLinkNode {
           if (null == var6) {
             var6 = AlternateNumericLoginCredentials.a(0, var5);
             if (var6 != null) {
-              SocketConnector.field_e.a((long)EmailFormatValidator.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) 21).hashCode(), var6, -47);
+              SocketConnector.field_e.put((long)EmailFormatValidator.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) 21).hashCode(), var6, -47);
             }
           }
           if (var6 == null) {
             var6 = new qk();
-            SocketConnector.field_e.a((long)EmailFormatValidator.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) 21).hashCode(), var6, 121);
+            SocketConnector.field_e.put((long)EmailFormatValidator.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) 21).hashCode(), var6, 121);
             fieldTemp$0 = kf.field_c;
             kf.field_c = kf.field_c + 1;
             var6.field_ob = fieldTemp$0;

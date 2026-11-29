@@ -223,7 +223,7 @@ final class IsaacRandom {
               0 != ea.field_g[var2_intLifetime2].type) {
               ea.field_g[var2_intLifetime2] = ea.field_g[var2_intLifetime2].tickLevelEntity((byte) 29, param1);
               if (ea.field_g[var2_intLifetime2] != null &&
-                vg.a(ea.field_g[var2_intLifetime2].type, -1)) {
+                TriangleMesh.isTileIndexedEnemyType(ea.field_g[var2_intLifetime2].type, -1)) {
                 ea.field_g[var2_intLifetime2].updateEnemyAnimationFrame(0);
               }
             }
@@ -238,9 +238,9 @@ final class IsaacRandom {
           if (AsyncUrlDownload.field_f > 0) {
             AsyncUrlDownload.field_f = AsyncUrlDownload.field_f - 1;
           }
-          if (ii.field_i > 0) {
-            ii.field_i = ii.field_i - 1;
-            if (ii.field_i == 0) {
+          if (DualLinkNodeDeque.field_i > 0) {
+            DualLinkNodeDeque.field_i = DualLinkNodeDeque.field_i - 1;
+            if (DualLinkNodeDeque.field_i == 0) {
               be.field_d = 0;
             }
           }

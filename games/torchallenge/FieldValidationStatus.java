@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class rj {
+final class FieldValidationStatus {
     static Sprite field_a;
     static int field_g;
     static Sprite[] field_b;
@@ -20,7 +20,7 @@ final class rj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 19) {
-            rj.projectMeshAndBucketFaces((byte) -37, false, (int[]) null, (vg) null, false, true, (int[]) null);
+            FieldValidationStatus.projectMeshAndBucketFaces((byte) -37, false, (int[]) null, (TriangleMesh) null, false, true, (int[]) null);
           }
           var2 = new Sprite[9];
           var2[4] = e.createSolidColorSquare(param1, 64, (byte) -95);
@@ -33,7 +33,7 @@ final class rj {
         }
     }
 
-    final static void projectMeshAndBucketFaces(byte param0, boolean param1, int[] param2, vg param3, boolean param4, boolean param5, int[] param6) {
+    final static void projectMeshAndBucketFaces(byte param0, boolean param1, int[] param2, TriangleMesh param3, boolean param4, boolean param5, int[] param6) {
         int stackIn_65_0 = 0;
         int stackIn_65_1 = 0;
         int stackIn_74_0 = 0;
@@ -102,7 +102,7 @@ final class rj {
           var28 = param6[10] >> 2;
           var12 = param2[4] * var22 + param2[3] * var21 + param2[5] * var23 >> 14;
           if (param0 >= -20) {
-            rj.projectMeshAndBucketFaces((byte) -82, false, (int[]) null, (vg) null, true, true, (int[]) null);
+            FieldValidationStatus.projectMeshAndBucketFaces((byte) -82, false, (int[]) null, (TriangleMesh) null, true, true, (int[]) null);
           }
           var29 = param6[11] >> 2;
           var13 = var26 * param2[5] + (param2[4] * var25 + param2[3] * var24) >> 14;
@@ -119,8 +119,8 @@ final class rj {
           var9 = param6[4] * var22Lifetime1 + param6[3] * var21Lifetime1 + var23Lifetime1 * param6[5] >> -IterableNodeHashTable.field_g + 16;
           var10 = param6[8] * var23Lifetime1 + (param6[6] * var21Lifetime1 + param6[7] * var22Lifetime1) >> 16 - IterableNodeHashTable.field_g;
           var11 = var23Lifetime1 * param6[11] + var21Lifetime1 * param6[9] + param6[10] * var22Lifetime1 >> 16;
-          var21Lifetime2 = oc.field_i;
-          var22Lifetime2 = oc.field_c;
+          var21Lifetime2 = TriangleRasterViewport.field_i;
+          var22Lifetime2 = TriangleRasterViewport.field_c;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
@@ -360,7 +360,7 @@ final class rj {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearValidationAndUiResources(int param0) {
         try {
           field_f = null;
           field_h = null;
@@ -376,7 +376,7 @@ final class rj {
         }
     }
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3, int param4) {
+    final static void drawConfiguredPanelFrame(int param0, int param1, int param2, Sprite[] param3, int param4) {
         RuntimeException runtimeException = null;
         int var5_int = 0;
         int var6 = 0;
@@ -399,7 +399,7 @@ final class rj {
           var10 = TextLayout.field_d[param1][14];
           var11 = TextLayout.field_d[param1][15];
           var12 = TextLayout.field_d[param1][16];
-          AccountRequestState.a(param4, var8, var10, var9, param2, param4 - 2 * var5_int, var6, var5_int, param3, -(param0 * var9) + param4, -var11 + param2 - var10, var12, -var7 - var6 + param2, 128);
+          AccountRequestState.buildPanelFrameSprite(param4, var8, var10, var9, param2, param4 - 2 * var5_int, var6, var5_int, param3, -(param0 * var9) + param4, -var11 + param2 - var10, var12, -var7 - var6 + param2, 128);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

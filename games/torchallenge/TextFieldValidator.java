@@ -159,7 +159,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return stackIn_7_0;
     }
 
-    final rj evaluateValidationStatus(byte param0) {
+    final FieldValidationStatus evaluateValidationStatus(byte param0) {
         if (param0 < 79) {
           field_j = 104;
         }
@@ -178,7 +178,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract rj getValidationStatus(byte param0, String param1);
+    abstract FieldValidationStatus getValidationStatus(byte param0, String param1);
 
     final String evaluateValidationMessage(int param0) {
         if (param0 != 5) {
