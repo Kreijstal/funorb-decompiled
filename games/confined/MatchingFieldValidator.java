@@ -40,7 +40,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var9.appendCrc32(26199, var4);
           var9.backpatchByteLength(25859, -var4 + var9.position);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "lf.L(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "lf.L(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -85,7 +85,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -94,7 +94,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           this.field_l = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "lf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "lf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -178,7 +178,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1_ref), "lf.B(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1_ref), "lf.B(" + param0 + ')');
         }
     }
 

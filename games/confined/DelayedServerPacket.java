@@ -67,7 +67,7 @@ final class DelayedServerPacket extends IntrusiveNode {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -77,7 +77,7 @@ final class DelayedServerPacket extends IntrusiveNode {
           this.field_r = param0;
           this.field_o = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "hc.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "hc.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

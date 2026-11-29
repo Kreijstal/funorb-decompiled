@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ue extends DualLinkNode {
+class WidgetStyleNode extends DualLinkNode {
     static String field_s;
     static RgbSprite[] field_u;
     static int field_t;
@@ -12,10 +12,10 @@ class ue extends DualLinkNode {
         field_u = null;
     }
 
-    ue() {
+    WidgetStyleNode() {
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void configureOverlayFontMetrics(int param0, int param1, int param2, int param3, int param4) {
         BeamSoundSource.field_z = param2;
         BasicMine.field_Z = param1;
         if (param4 != 243) {

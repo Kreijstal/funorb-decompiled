@@ -153,7 +153,7 @@ final class EnemyFighter extends EnemyShip {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -243,7 +243,7 @@ final class EnemyFighter extends EnemyShip {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -298,7 +298,7 @@ final class EnemyFighter extends EnemyShip {
             this.field_Eb.writeRotationMatrix((byte) 110, var8);
             this.transformLocalPointToWorld(false, var8, 0, RankingAndClientResources.field_b);
             this.field_ib.field_o = RasterStateSnapshot.field_o;
-            this.field_ib.field_t = rn.field_c;
+            this.field_ib.field_t = AnimationArchiveAndDialogResources.field_c;
             this.field_ib.field_p = ProgressMessageDialog.field_sb;
             this.field_ib.field_m = -var8[6];
             this.field_ib.field_w = true;
@@ -318,7 +318,7 @@ final class EnemyFighter extends EnemyShip {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -445,7 +445,7 @@ final class EnemyFighter extends EnemyShip {
           } else {
             stackIn_46_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(')').toString());
         }
     }
 
@@ -678,7 +678,7 @@ final class EnemyFighter extends EnemyShip {
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param20).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param20).append(')').toString());
         }
     }
 
@@ -764,7 +764,7 @@ final class EnemyFighter extends EnemyShip {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

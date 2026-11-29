@@ -7,7 +7,7 @@ final class EmailValidationError {
     static volatile int field_a;
     static GameMenuDialog field_b;
 
-    final static RgbSprite[] a(int param0, RgbSprite[] param1) {
+    final static RgbSprite[] normalizeNineSliceSpriteBounds(int param0, RgbSprite[] param1) {
         RgbSprite dupTemp$0 = null;
         RgbSprite dupTemp$1 = null;
         RgbSprite dupTemp$2 = null;
@@ -154,11 +154,11 @@ final class EmailValidationError {
           } else {
             stackIn_46_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(')').toString());
         }
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         byte[] var3 = null;
         String stackIn_3_0 = null;
@@ -169,7 +169,7 @@ final class EmailValidationError {
         try {
           if (param0 != 0) {
             var3 = (byte[]) null;
-            EmailValidationError.a(7, (byte[]) null);
+            EmailValidationError.decodeCp1252Bytes(7, (byte[]) null);
           }
           stackIn_3_0 = ProjectileRay.decodeCp1252String(param1, param1.length, 0, 0);
           return stackIn_3_0;
@@ -183,7 +183,7 @@ final class EmailValidationError {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -202,7 +202,7 @@ final class EmailValidationError {
         return param0 & param1;
     }
 
-    final static boolean b(int param0) {
+    final static boolean getAccountCreationPreferenceFlag(int param0) {
         if (param0 != 8) {
           field_a = 74;
         }

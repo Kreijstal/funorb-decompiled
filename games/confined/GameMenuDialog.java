@@ -268,13 +268,13 @@ final class GameMenuDialog {
         }
         if (RememberedLoginMethod.field_d != 1) {
           if (null == this.field_f &&
-            !CachedArchiveSource.a(true)) {
+            !CachedArchiveSource.isGuestSessionActive(true)) {
             this.field_f = IntRecordWriteRequest.getOrRequestHighscores(0, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_f;
         } else {
           if (null == this.field_d &&
-            !CachedArchiveSource.a(true)) {
+            !CachedArchiveSource.isGuestSessionActive(true)) {
             this.field_d = IntRecordWriteRequest.getOrRequestHighscores(1, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_d;
@@ -290,7 +290,7 @@ final class GameMenuDialog {
           }
           WidgetAppearance.field_a.drawRightAligned(var4_int + 1 + ".", 115, this.field_c + var4_int * 20 + 54, var5, -1);
         }
-        var4 = km.field_b;
+        var4 = BitMathAndGameText.field_b;
         var5Lifetime1 = 1;
         if (var2 != null) {
           if (!var2.field_t) {
@@ -345,7 +345,7 @@ final class GameMenuDialog {
         if (var4 != null) {
           WidgetAppearance.field_a.drawCentred((String) (var4), 320, 144 + this.field_c, 4243584, -1);
         }
-        if (CachedArchiveSource.a(true)) {
+        if (CachedArchiveSource.isGuestSessionActive(true)) {
           WidgetAppearance.field_a.drawCentred(IncomingChatMessage.field_b, 320, this.field_c + 259, 4243584, -1);
         } else {
           if (var5Lifetime1 != 0) {
@@ -420,7 +420,7 @@ final class GameMenuDialog {
             return;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (!CachedArchiveSource.a(true)) {
+          if (!CachedArchiveSource.isGuestSessionActive(true)) {
             this.field_p.captureCurrentKey((byte) -128);
             if (this.field_p.field_i != 0 &&
               1 != this.field_p.field_i) {
@@ -613,7 +613,7 @@ final class GameMenuDialog {
         } else {
           WidgetAppearance.field_a.drawCentred(InteractiveWidget.field_J, 320, this.field_c + 36, 4243584, -1);
         }
-        if (CachedArchiveSource.a(true)) {
+        if (CachedArchiveSource.isGuestSessionActive(true)) {
           WidgetAppearance.field_a.drawCentred(IncomingChatMessage.field_b, 320, 190 + this.field_c, 4243584, -1);
         }
         if (var2 == 5 &&
@@ -827,7 +827,7 @@ final class GameMenuDialog {
           this.field_p.field_k = this.field_p.field_k + 1;
           this.field_h[fieldTemp$0] = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "jb.T(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "jb.T(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -897,7 +897,7 @@ final class GameMenuDialog {
                   var9 = var10;
                 }
               } else {
-                var8 = WidgetAppearance.field_a.stringWidth(qa.field_e);
+                var8 = WidgetAppearance.field_a.stringWidth(StartupAndHudText.field_e);
                 var10 = WidgetAppearance.field_a.stringWidth(MatchStatisticsRequest.field_p);
                 var9 = WidgetAppearance.field_a.stringWidth(DiskCacheWorker.field_k);
                 if (var10 > var8) {
@@ -1018,7 +1018,7 @@ final class GameMenuDialog {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -1063,7 +1063,7 @@ final class GameMenuDialog {
         if (this.field_e != 14) {
           return;
         }
-        WidgetAppearance.field_a.drawCentred(p.field_b, 320, 120, 4243584, -1);
+        WidgetAppearance.field_a.drawCentred(AccountMessagesAndResultFactory.field_b, 320, 120, 4243584, -1);
         WidgetAppearance.field_a.drawCentred(AccountFormAndClientSupport.getProgressStoragePrompt(this.field_t, this.field_n, 0, this.field_i), 320, 140, 4243584, -1);
         WidgetAppearance.field_a.drawCentred(ConfirmedEmailAvailabilityValidator.getDiscardProgressPrompt(this.field_n, this.field_i, 2, this.field_t), 320, 240, 4243584, -1);
         WidgetAppearance.field_a.drawCentred(AcceleratingProjectile.getDiscardResultsSuffix(this.field_i, this.field_n, -125, this.field_t), 320, 300, param0, -1);

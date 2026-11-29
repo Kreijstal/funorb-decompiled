@@ -119,7 +119,7 @@ final class AsyncUrlDownload implements Runnable {
             var3 = var4.getOutputStream();
             var3.write(17);
             var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_g.getFile() + "\n\n"));
-            var3.write(ta.encodeCp1252Bytes((byte) -126, var5));
+            var3.write(TextEncodingAndHelpArt.encodeCp1252Bytes((byte) -126, var5));
             this.field_h = new DataInputStream(var4.getInputStream());
           }
           this.field_d.position = 0;
@@ -205,7 +205,7 @@ final class AsyncUrlDownload implements Runnable {
             } else {
               stackIn_14_2 = "{...}";
             }
-            throw TextLineMetrics.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+            throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -264,7 +264,7 @@ final class AsyncUrlDownload implements Runnable {
           this.field_j = param0;
           this.field_d = new PacketBuffer(param2);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -278,7 +278,7 @@ final class AsyncUrlDownload implements Runnable {
             KeyboardInput.field_f = 0;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

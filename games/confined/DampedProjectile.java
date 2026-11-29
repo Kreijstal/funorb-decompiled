@@ -23,11 +23,11 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           int var3_int = -85 / ((-35 - param1) / 60);
           param0.onDampedProjectileContact((byte) 9, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    private final void a(int param0, MovingTunnelEntity param1) {
+    private final void handleProjectileImpact(int param0, MovingTunnelEntity param1) {
         if (this.field_X == param1 &&
           this.field_T > 0) {
           this.field_T = this.field_T + 1;
@@ -41,17 +41,17 @@ abstract class DampedProjectile extends MovingTunnelEntity {
             this.field_Y = 0.723536474622876;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
     final void onDampedProjectileContact(byte param0, DampedProjectile param1) {
         try {
           if (param0 != 9) {
-            DampedProjectile.h((byte) -107);
+            DampedProjectile.clearProjectileStatics((byte) -107);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -79,7 +79,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           }
           param1.resolveEnergyProjectileImpact((MovingTunnelEntity) (this), -127);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -112,7 +112,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           param2.writeRotationMatrix((byte) 62, var13);
           this.field_Q.setFromAxisAngle(0.04, var13[8], var13[6], var13[7], 7);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -130,18 +130,18 @@ abstract class DampedProjectile extends MovingTunnelEntity {
             this.updateForTunnelSegment(-98, -49);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    public static void h(byte param0) {
+    public static void clearProjectileStatics(byte param0) {
         if (param0 == -28) {
           field_W = null;
           field_V = null;
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        DampedProjectile.a(4, (byte) -53, (CharSequence) null);
+        DampedProjectile.parseIntWithRadix(4, (byte) -53, (CharSequence) null);
         field_W = null;
         field_V = null;
     }
@@ -154,18 +154,18 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           }
           param0.onDampedProjectileContact((byte) 9, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
     final void onMovingEntityContact(boolean param0, MovingTunnelEntity param1) {
         try {
-          this.a(116, param1);
+          this.handleProjectileImpact(116, param1);
           if (!param0) {
             this.applyDamage(-127, false, 0.5826377833815527);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -176,7 +176,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           }
           param1.applyOverlapDamageAndImpulse((MovingTunnelEntity) (this), -7442);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -187,7 +187,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
             field_W = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -213,7 +213,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -239,7 +239,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -248,7 +248,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           param1.resolveMissileImpact(false, (MovingTunnelEntity) (this));
           int var3_int = -102 / ((param0 - 14) / 53);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "sa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -262,7 +262,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
         return !(param2 < 0.0) ? param2 : 0.0;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setSelectionRepeatTiming(byte param0, int param1) {
         LoginCredentials.field_a = 20 * param1 / 50;
         if (param0 == -35) {
           ProgressMarkerRequest.field_u = 4 * param1 / 50;
@@ -272,7 +272,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
         ProgressMarkerRequest.field_u = 4 * param1 / 50;
     }
 
-    final static int a(int param0, byte param1, CharSequence param2) {
+    final static int parseIntWithRadix(int param0, byte param1, CharSequence param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -297,7 +297,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

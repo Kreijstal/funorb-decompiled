@@ -56,7 +56,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -84,7 +84,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           var15 = 0.4 * param3;
           ProjectedSpriteSupport.drawProjectedAdditiveSprite(var9_double, var15, (byte) -11, param6, var13, var11, ImageProducerRasterBuffer.field_o[(param1 & 15) >> 1], param0, param4);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "qg.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "qg.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ')');
         }
     }
 
@@ -145,7 +145,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 

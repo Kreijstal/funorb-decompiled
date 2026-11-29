@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class se {
+final class ShipGlowAndMeshSupport {
     static PcmSample field_a;
 
-    final static void a(int param0) {
+    final static void clearMeshPriorityBuckets(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -32,11 +32,11 @@ final class se {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1_ref), "se.B(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1_ref), "se.B(" + param0 + ')');
         }
     }
 
-    final static void a(TunnelCamera param0, boolean param1, double[] param2, boolean param3, double param4, double param5, PlayerShip param6) {
+    final static void drawShipSecondaryGlow(TunnelCamera param0, boolean param1, double[] param2, boolean param3, double param4, double param5, PlayerShip param6) {
         int stackIn_8_0 = 0;
         int stackIn_8_1 = 0;
         int stackIn_9_2 = 0;
@@ -128,7 +128,7 @@ final class se {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 

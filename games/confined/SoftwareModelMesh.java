@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SoftwareModelMesh extends wj {
+final class SoftwareModelMesh extends RasterModelBase {
     private int field_E;
     private byte[] field_Q;
     private byte[] field_db;
@@ -1251,7 +1251,7 @@ final class SoftwareModelMesh extends wj {
         int var10;
         int var11;
         int var12;
-        oh var13;
+        VertexNormalAccumulator var13;
         int var14;
         int var15;
         int var16;

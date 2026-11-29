@@ -32,7 +32,7 @@ final class ClusterMissile extends AcceleratingProjectile {
           this.field_bb.field_m = -var5;
           param0.addLast((IntrusiveNode) (this.field_bb), (byte) 99);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ik.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ik.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -97,7 +97,7 @@ final class ClusterMissile extends AcceleratingProjectile {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class ClusterMissile extends AcceleratingProjectile {
         try {
           AudioAndDisplayResourceSupport.playEntitySoundEffect(BytePayloadReadRequest.field_o, 96, param1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -165,7 +165,7 @@ final class ClusterMissile extends AcceleratingProjectile {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class ClusterMissile extends AcceleratingProjectile {
         try {
           AudioAndDisplayResourceSupport.playEntitySoundEffect(BytePayloadReadRequest.field_o, 96, param1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -218,7 +218,7 @@ final class ClusterMissile extends AcceleratingProjectile {
           if (var14 != 0) {
             this.drawLitEntityModel(GameSession.field_f, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.4 * this.field_C, (byte) -11, 256, -(this.field_C * var12) + this.field_D, this.field_t - this.field_C * var10, wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.4 * this.field_C, (byte) -11, 256, -(this.field_C * var12) + this.field_D, this.field_t - this.field_C * var10, InterfaceTextAndLoadingSupport.field_a, param1, param3);
           if (var14 == 0) {
             this.drawLitEntityModel(GameSession.field_f, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
@@ -245,7 +245,7 @@ final class ClusterMissile extends AcceleratingProjectile {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 

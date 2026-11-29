@@ -17,7 +17,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         var7.field_c = 81;
         var7.field_l = param3;
         int var5 = 20 + (var7.field_c + var7.field_b);
-        if (CachedArchiveSource.a(true)) {
+        if (CachedArchiveSource.isGuestSessionActive(true)) {
           var8 = new GameMenuOption(16, ValidationStatusIcon.field_Q, WidgetAppearance.field_a);
           var8.field_j = 320 - var8.field_f / 2;
           var8.field_b = var5;
@@ -25,7 +25,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var5 += 40;
         }
         if (HighscoreSubmissionRequest.field_m) {
-          var9 = new GameMenuOption(11, rn.field_d, WidgetAppearance.field_a);
+          var9 = new GameMenuOption(11, AnimationArchiveAndDialogResources.field_d, WidgetAppearance.field_a);
           var9.field_b = var5;
           var9.field_j = 320 - var9.field_f / 2;
           var5 += 40;
@@ -69,7 +69,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -105,7 +105,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

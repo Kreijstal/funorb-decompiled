@@ -74,7 +74,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           } else {
             stackIn_47_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ final class CheckboxRenderer implements WidgetRenderer {
                 break;
               }
               var7_ref_String = param1.substring(2 + var6_int, var5);
-              if (!vl.a((CharSequence) ((Object) var7_ref_String), -182)) {
+              if (!NumericTextAndOverlayState.isDecimalInteger((CharSequence) ((Object) var7_ref_String), -182)) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -239,7 +239,7 @@ final class CheckboxRenderer implements WidgetRenderer {
               break;
             }
             var9 = param1.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!vl.a((CharSequence) ((Object) var9), param2 - 1359)) {
+            if (!NumericTextAndOverlayState.isDecimalInteger((CharSequence) ((Object) var9), param2 - 1359)) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {
@@ -270,7 +270,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -410,7 +410,7 @@ final class CheckboxRenderer implements WidgetRenderer {
             } else {
               stackIn_41_2 = "{...}";
             }
-            throw TextLineMetrics.a((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param3).append(')').toString());
+            throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -444,7 +444,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           this.field_m = param6;
           this.field_n = param4;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "b.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "b.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 

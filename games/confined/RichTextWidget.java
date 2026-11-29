@@ -34,7 +34,7 @@ class RichTextWidget extends InteractiveWidget {
         try {
           this.field_n = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -123,7 +123,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ class RichTextWidget extends InteractiveWidget {
             this.field_P = this.findHotspotAt(5971, var6, var5_int);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "na.V(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "na.V(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -264,7 +264,7 @@ class RichTextWidget extends InteractiveWidget {
         int var8Lifetime1;
         var10 = Confined.field_J ? 1 : 0;
         try {
-          var1_int = uh.field_c;
+          var1_int = HudAndOverlayLayoutResources.field_c;
           var2 = 0;
           if (2 == FaceNormal.field_a) {
             var3_long = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3) - DequeWidgetContainer.field_M;
@@ -340,7 +340,7 @@ class RichTextWidget extends InteractiveWidget {
               var1_int = var1_int + SocketConnector.field_d;
             }
             if (var4 < 0) {
-              rn.field_e.drawString(var6, var8Lifetime1, ProgressMessageDialog.field_Ab + var1_int, var5, -1);
+              AnimationArchiveAndDialogResources.field_e.drawString(var6, var8Lifetime1, ProgressMessageDialog.field_Ab + var1_int, var5, -1);
               var1_int = var1_int + ChargeCannonProjectile.field_bb;
             } else {
               DialogFrameAndHudResources.field_f.drawString(var6, var8Lifetime1, var1_int + BeamSoundSource.field_z, var5, -1);
@@ -351,7 +351,7 @@ class RichTextWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "na.E(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "na.E(" + param0 + ')');
         }
     }
 
@@ -395,7 +395,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

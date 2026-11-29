@@ -43,8 +43,8 @@ final class Bzip2State {
         if (TunnelCamera.field_Z != null) {
           TunnelCamera.field_Z.snapAndPruneDialogs((byte) -3);
         }
-        if (ui.field_c != null) {
-          ui.field_c.freezeNormalProgressAnimation((byte) 127);
+        if (AccountDiagnosticsAndInterfaceResources.field_c != null) {
+          AccountDiagnosticsAndInterfaceResources.field_c.freezeNormalProgressAnimation((byte) 127);
         }
         FullscreenStatusDialog.resetTooltipState((byte) -107);
         if (param0 < -99) {

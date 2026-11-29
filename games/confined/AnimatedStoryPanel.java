@@ -93,7 +93,7 @@ final class AnimatedStoryPanel {
                     }
                     if (decompiledFrameRemainder0) {
                       if (param1 == 7) {
-                        var9 = SkeletalAnimationRig.splitOnCharacter(0, '#', qa.field_b);
+                        var9 = SkeletalAnimationRig.splitOnCharacter(0, '#', StartupAndHudText.field_b);
                         this.layoutTimedTextColumn(20, var9[1], 284, var9[2], var9[0], 0, -110);
                         this.layoutTimedTextColumn(220, var9[4], 356, var9[5], var9[3], 1, -124);
                         this.configureStoryIllustration(384, 500, new RgbSprite(24, 88), 0, 292);
@@ -188,7 +188,7 @@ final class AnimatedStoryPanel {
                           }
                         }
                         if (decompiledFrameRemainder0) {
-                          var20 = SkeletalAnimationRig.splitOnCharacter(0, '#', oh.field_e);
+                          var20 = SkeletalAnimationRig.splitOnCharacter(0, '#', VertexNormalAccumulator.field_e);
                           this.layoutTimedTextColumn(60, var20[1], 398, var20[2], var20[0], 0, -86);
                           this.layoutTimedTextColumn(20, SocketArchiveNetworkClient.field_s, 478, (String) null, (String) null, 1, -76);
                           this.configureStoryIllustration(396, 500, new RgbSprite(64, 64), 0, 406);
@@ -302,7 +302,7 @@ final class AnimatedStoryPanel {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -314,7 +314,7 @@ final class AnimatedStoryPanel {
           this.field_g = param0;
           this.field_a = param3;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "eg.K(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "eg.K(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -413,7 +413,7 @@ final class AnimatedStoryPanel {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -694,7 +694,7 @@ final class AnimatedStoryPanel {
         if (decompiledFrameRemainder0) {
           if ((this.field_h == 6) &&
             (decompiledFrameRemainder0 = (this.field_a == 350))) {
-            var4 = SkeletalAnimationRig.splitOnCharacter(0, '#', uh.field_a);
+            var4 = SkeletalAnimationRig.splitOnCharacter(0, '#', HudAndOverlayLayoutResources.field_a);
             var2 = var4;
             this.layoutTimedTextColumn(350, var4[1], 256, var4[2], var4[0], 1, -90);
             decompiledFrameRemainder0 = (var3 != 0);
@@ -932,7 +932,7 @@ final class AnimatedStoryPanel {
                 if (this.field_h != 10) {
                   var9_int = FrameTimer.field_f[this.field_h - 6];
                   SoftwareRasterizer.clearRaster();
-                  var10 = (int)(0.5 + 64.0 * uh.field_e[var9_int]);
+                  var10 = (int)(0.5 + 64.0 * HudAndOverlayLayoutResources.field_e[var9_int]);
                   var11_int = 64 - var10 >> 1;
                   SoundCache.field_i[var9_int].drawScaled(var11_int, var11_int, var10, var10);
                   TunnelEntity.field_w[15 & this.field_a >> 1].drawAdditive(0, 0, 256);
@@ -980,7 +980,7 @@ final class AnimatedStoryPanel {
             }
             var12 = var9_intLifetime1 * 7 % 18;
             SoftwareRasterizer.clearRaster();
-            var13_intLifetime1 = (int)(0.5 + uh.field_e[var12] * 64.0);
+            var13_intLifetime1 = (int)(0.5 + HudAndOverlayLayoutResources.field_e[var12] * 64.0);
             var14Lifetime1 = var13_intLifetime1;
             if (var11_int == 0) {
               var15 = 0.39269908169872414 * Math.pow(0.75, (double)var10);
@@ -1244,7 +1244,7 @@ final class AnimatedStoryPanel {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(')').toString());
         }
     }
 
@@ -1477,7 +1477,7 @@ final class AnimatedStoryPanel {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 

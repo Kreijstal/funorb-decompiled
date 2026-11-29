@@ -38,7 +38,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           this.field_T = var3_int;
           param0.field_J.recordPowerUpSpawn(var3_int, 93);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
         try {
           var7_double = this.field_C;
-          this.field_C = this.field_C * uh.field_e[this.field_T];
+          this.field_C = this.field_C * HudAndOverlayLayoutResources.field_e[this.field_T];
           if ((1 << this.field_T & 50087) == 0) {
             this.drawDepthFadedEntitySprite(SoundCache.field_i[this.field_T], true, param1, param3);
           } else {
@@ -58,7 +58,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           this.field_C = var7_double;
           this.drawAdditiveEntitySprite(123, TunnelEntity.field_w[(31 & this.field_V) >> 1], param1, param3);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -91,7 +91,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             }
             if (ArchiveIndex.field_k == 1) {
               if (ClientHudAndSessionSupport.field_a.status == 2) {
-                stackIn_17_0 = ProgressSubmissionRequest.a(-1, (byte) -121);
+                stackIn_17_0 = ProgressSubmissionRequest.handleArchiveHandshakeFailure(-1, (byte) -121);
                 return stackIn_17_0;
               }
               if (ClientHudAndSessionSupport.field_a.status == 1) {
@@ -111,13 +111,13 @@ final class PowerUpPickup extends MovingTunnelEntity {
             if (ArchiveIndex.field_k == 3) {
               if (SpatialSoundSource.field_u.availableBytes((byte) -109) <= 0) {
                 if (ArchiveTimeoutAndEffectSupport.field_a < ClientTimeAndListSupport.correctedCurrentTimeMillis(-3)) {
-                  stackIn_31_0 = ProgressSubmissionRequest.a(-2, (byte) -80);
+                  stackIn_31_0 = ProgressSubmissionRequest.handleArchiveHandshakeFailure(-2, (byte) -80);
                   return stackIn_31_0;
                 }
               } else {
                 var1_int = SpatialSoundSource.field_u.readSingleByte((byte) -5);
                 if (0 != var1_int) {
-                  stackIn_27_0 = ProgressSubmissionRequest.a(var1_int, (byte) -67);
+                  stackIn_27_0 = ProgressSubmissionRequest.handleArchiveHandshakeFailure(var1_int, (byte) -67);
                   return stackIn_27_0;
                 }
                 ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
@@ -135,7 +135,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return ProgressSubmissionRequest.a(-3, (byte) -123);
+            return ProgressSubmissionRequest.handleArchiveHandshakeFailure(-3, (byte) -123);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -154,7 +154,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         try {
           this.field_R = 2;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.BB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.BB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -271,7 +271,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             return stackIn_2_0;
           }
           if (!param2) {
-            stackIn_7_0 = rn.field_e.stringWidth(param1);
+            stackIn_7_0 = AnimationArchiveAndDialogResources.field_e.stringWidth(param1);
             return stackIn_7_0;
           }
           stackIn_5_0 = DialogFrameAndHudResources.field_f.stringWidth(param1);
@@ -286,7 +286,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -384,12 +384,12 @@ final class PowerUpPickup extends MovingTunnelEntity {
                         } else {
                           if (var4 == 7) {
                             param1.field_Pb = 1500;
-                            UiTheme.queueEntityHudMessage(ne.field_a, (TunnelEntity) (this), 119, true);
+                            UiTheme.queueEntityHudMessage(CombatAndConnectionResources.field_a, (TunnelEntity) (this), 119, true);
                             this.destroyEntity(10797);
                           } else {
                             if (var4 == 10) {
                               if (param1.field_ub >= 20) {
-                                this.queueUnavailablePowerUpMessage(rn.field_b, -104);
+                                this.queueUnavailablePowerUpMessage(AnimationArchiveAndDialogResources.field_b, -104);
                               } else {
                                 if (param1.field_ub >= 0) {
                                   var4 = 20 - param1.field_ub;
@@ -473,7 +473,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                       this.destroyEntity(10797);
                                     } else {
                                       if (var4 == 15) {
-                                        UiTheme.queueEntityHudMessage(km.field_a, (TunnelEntity) (this), 116, true);
+                                        UiTheme.queueEntityHudMessage(BitMathAndGameText.field_a, (TunnelEntity) (this), 116, true);
                                         param1.field_ib = 1500;
                                         param1.field_Bb.field_l = true;
                                         if (0 == param1.field_Bb.field_d) {
@@ -613,7 +613,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           } else {
             stackIn_155_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_154_0), ((StringBuilder) (Object) stackIn_154_1).append(stackIn_155_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_154_0), ((StringBuilder) (Object) stackIn_154_1).append(stackIn_155_2).append(')').toString());
         }
     }
 
@@ -624,7 +624,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             this.field_R = 69;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -730,7 +730,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           } else {
             stackIn_91_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_90_0), ((StringBuilder) (Object) stackIn_90_1).append(stackIn_91_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_90_0), ((StringBuilder) (Object) stackIn_90_1).append(stackIn_91_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -741,7 +741,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             this.field_T = -106;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.VA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.VA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -752,7 +752,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           }
           this.applyPowerUpToShip((byte) -113, param0);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.GB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.GB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -785,7 +785,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           this.field_K = var14 * var18[6] + var12 * var18[3] + var18[9] * var6;
           this.field_T = param2;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -811,7 +811,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -845,7 +845,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -856,7 +856,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             this.field_V = -53;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -864,7 +864,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         try {
           int var3_int = 116 % ((param0 - 14) / 53);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -875,7 +875,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             this.field_R = -82;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -885,7 +885,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             this.field_V = 72;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -896,7 +896,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             this.field_U = false;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -913,7 +913,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             this.field_V = -43;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -921,7 +921,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         try {
           int var3_int = -92 % ((-35 - param1) / 60);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -933,7 +933,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           }
           param1.onPowerUpContact(this, (byte) 107);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "cl.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

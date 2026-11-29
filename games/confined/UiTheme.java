@@ -108,7 +108,7 @@ final class UiTheme {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -204,13 +204,13 @@ final class UiTheme {
           var19 = new StatefulWidgetStyle(var4, true);
           var19.setSharedContentSprite(-69, var13);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "kc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
     final static void configureNoticeFrameStyle(int param0, int param1, NineSliceFrame param2, int param3) {
         try {
-          ll.field_a = param3;
+          CanvasAndOverlaySupport.field_a = param3;
           TunnelStarfield.field_d = param2;
           LoginFactoryAndRuntimeSupport.field_n = param1;
           if (param0 != 13421772) {
@@ -218,7 +218,7 @@ final class UiTheme {
             UiTheme.configureNoticeFrameStyle(-114, -12, (NineSliceFrame) null, 16);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kc.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "kc.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -324,7 +324,7 @@ final class UiTheme {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -354,7 +354,7 @@ final class UiTheme {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -394,7 +394,7 @@ final class UiTheme {
           SoftwareRasterizer.fillRectangle(var7 + 1, 1 + var8, 4 + var5_int, 4 + var6, this.field_p);
           this.field_i.drawString(param1, 3 + var7, var8 + (3 + this.field_i.field_y), this.field_a, -1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "kc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -403,7 +403,7 @@ final class UiTheme {
     }
 
     final static void drawPowerUpIcon(boolean param0, int param1, int param2, int param3) {
-        int var4 = (int)(uh.field_e[param2] * 48.0 + 0.5);
+        int var4 = (int)(HudAndOverlayLayoutResources.field_e[param2] * 48.0 + 0.5);
         int var5 = -var4 + 48 >> 1;
         if ((1 << param2 & 50087) != 0) {
           SoundCache.field_i[param2].drawScaledAdditive(param3 + var5, param1 + var5, var4, var4, 256);
@@ -451,11 +451,11 @@ final class UiTheme {
         BinaryBitmapFont var25 = null;
         var23 = Confined.field_J ? 1 : 0;
         try {
-          AccountFormAndClientSupport.field_d[um.field_a] = param0;
+          AccountFormAndClientSupport.field_d[HudMessagesAndGuestAction.field_a] = param0;
           if (param3) {
-            ProgressPromptAndTextSupport.field_a = ProgressPromptAndTextSupport.field_a | 1 << um.field_a;
+            ProgressPromptAndTextSupport.field_a = ProgressPromptAndTextSupport.field_a | 1 << HudMessagesAndGuestAction.field_a;
           } else {
-            ProgressPromptAndTextSupport.field_a = ProgressPromptAndTextSupport.field_a & ~(1 << um.field_a);
+            ProgressPromptAndTextSupport.field_a = ProgressPromptAndTextSupport.field_a & ~(1 << HudMessagesAndGuestAction.field_a);
           }
           if (param3) {
             stackIn_7_0 = TunnelCamera.field_I;
@@ -499,15 +499,15 @@ final class UiTheme {
               var22 = var5 + 4;
             }
             var21 = var21 - var7;
-            TextLayout.field_d[um.field_a] = var21;
+            TextLayout.field_d[HudMessagesAndGuestAction.field_a] = var21;
             var22 = var22 - (var5 - var6);
-            uh.field_g[um.field_a] = var22 << 4;
+            HudAndOverlayLayoutResources.field_g[HudMessagesAndGuestAction.field_a] = var22 << 4;
           } else {
-            TextLayout.field_d[um.field_a] = 320;
-            uh.field_g[um.field_a] = 3008;
+            TextLayout.field_d[HudMessagesAndGuestAction.field_a] = 320;
+            HudAndOverlayLayoutResources.field_g[HudMessagesAndGuestAction.field_a] = 3008;
           }
-          CollisionAndPreferenceSupport.field_a[um.field_a] = 0;
-          um.field_a = (1 + um.field_a) % 10;
+          CollisionAndPreferenceSupport.field_a[HudMessagesAndGuestAction.field_a] = 0;
+          HudMessagesAndGuestAction.field_a = (1 + HudMessagesAndGuestAction.field_a) % 10;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -525,7 +525,7 @@ final class UiTheme {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

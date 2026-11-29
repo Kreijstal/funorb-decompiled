@@ -10660,17 +10660,17 @@
       "inputTreeSha256": "3283895f8dc052748cf3c652a9fec0add07959ff5988d73f8f930e4917db949c",
       "sources": {
         "files": 341,
-        "sha256": "c8960702e4f2a5853a9775c43f52dfdb64f24304b0fbe6823f9bca68fabca1a2"
+        "sha256": "16f9485de48057ea2d51488a794fe55501e227bf9d4a0e5429429b0ff4222fbd"
       },
       "dictionary": {
         "path": "decompilation/confined-naming.json",
-        "sha256": "d38cff8ed82d6a3bb0a43b32cc3fdd59ed7f37a57164dda367b287c322b0e1db"
+        "sha256": "4003a0b03e42582a7ab73e74345c63ea29258eeb545af9784b029c33e027c848"
       },
       "readingGuide": {
         "path": "games/confined/README.md",
-        "sha256": "7028ee943ce09493c953f32e5f43f36bdc6e02c3baab232e856d59e13afeccf6"
+        "sha256": "c54ff63b447ceee49b624d11de54a583a8475fcecaa7f181789abba33baececd"
       },
-      "rulesSha256": "097527850ca3fcc84a6c3f10109e7b2a0a9e02bb0ff7857226ca39a4d09aa3bf",
+      "rulesSha256": "0db7da93a701cb922b08266cf4b4508138fe056d2c7324cc23a575df4a5b1dc6",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11943,7 +11943,7 @@
         },
         "publishedSources": {
           "files": 341,
-          "sha256": "c8960702e4f2a5853a9775c43f52dfdb64f24304b0fbe6823f9bca68fabca1a2"
+          "sha256": "16f9485de48057ea2d51488a794fe55501e227bf9d4a0e5429429b0ff4222fbd"
         }
       },
       "crazycrystals": {

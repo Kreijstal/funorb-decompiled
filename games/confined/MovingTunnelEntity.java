@@ -47,7 +47,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             this.field_K = 1.2037409437819238;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -84,7 +84,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         var11 = Confined.field_J ? 1 : 0;
         PasswordValidator.field_m = param1;
         ProgressSubmissionRequest.field_t = 1.7976931348623157e+308;
-        ll.field_b = param2;
+        CanvasAndOverlaySupport.field_b = param2;
         ExpandingPulseProjectile.field_gb = null;
         var12 = this.field_A.field_N;
         IntRecordWriteRequest.field_q = param0;
@@ -175,7 +175,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             if (!(var9 < ProgressSubmissionRequest.field_t)) {
               return;
             }
-            var11 = var5 * PasswordValidator.field_m + IntRecordWriteRequest.field_q * var3_double + var7 * ll.field_b;
+            var11 = var5 * PasswordValidator.field_m + IntRecordWriteRequest.field_q * var3_double + var7 * CanvasAndOverlaySupport.field_b;
             if (var11 >= 0.0 &&
               var9 * 0.9698463103929542 <= var11 * var11) {
               ExpandingPulseProjectile.field_gb = param0;
@@ -194,7 +194,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -261,7 +261,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -272,7 +272,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         try {
           param0.onMovingEntityContact(true, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -286,7 +286,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           int var3_int = 61 % ((14 - param0) / 53);
           param1.onMovingEntityContact(true, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -297,7 +297,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           }
           param1.onMovingEntityContact(true, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -308,7 +308,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             this.findTargetInDirection(-1.6274644343931168, -0.5484616269360983, 0.8200691142147363, true);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -330,7 +330,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         try {
           this.field_M = param5;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -375,7 +375,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           IndexedSpriteState.field_f = -var12 + var4 * var10Lifetime1;
           ProjectedSpriteSupport.field_a = var6 * var10Lifetime1 - var14;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.GA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.GA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -384,7 +384,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           param0.onMovingEntityContact(true, this);
           int var3_int = -86 / ((param1 + 35) / 60);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -438,7 +438,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           param0.field_G = param0.field_G + var15;
           param0.field_K = param0.field_K + var13;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.KA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.KA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -520,7 +520,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -531,7 +531,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           }
           param1.onMovingEntityContact(true, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -542,7 +542,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             this.field_L = -0.4803378919303036;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -606,7 +606,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           BitLengthAndHudAssets.field_a.field_v = ArchiveLoadingProgress.field_b.field_w;
           StripedProgressWidget.popSpriteRasterTarget(false);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -789,7 +789,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -800,7 +800,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             this.field_M = -0.688303011888119;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -811,7 +811,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             this.field_L = -0.23152132377068765;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.CA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.CA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -866,7 +866,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -884,7 +884,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           }
           param1.onMovingEntityContact(true, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ee.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

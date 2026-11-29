@@ -38,7 +38,7 @@ final class ClientTimeAndListSupport {
           param2.field_a.field_h = param2;
           param2.field_h.field_a = param2;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ri.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ri.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -48,7 +48,7 @@ final class ClientTimeAndListSupport {
           CheckboxWidget.detachCanvasInputListeners(AccountFormAndClientSupport.field_b, -122);
         }
         CachedTextureProvider.clearSharedMouseHandler((byte) -58);
-        BufferedSocket.b((byte) 18);
+        BufferedSocket.clearSharedMouseHandler((byte) 18);
         EnemyEnergyBolt.closeArchiveAndCacheServices((byte) 37);
         if (param0 <= 101) {
           return;
@@ -151,7 +151,7 @@ final class ClientTimeAndListSupport {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param4).append(')').toString());
         }
     }
 

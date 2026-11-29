@@ -42,7 +42,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_X = true;
           this.field_Y = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ul.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ul.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -105,7 +105,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_R = 0;
         this.notifyTextChanged((byte) -126);
         if (param0 < 13) {
-          EditableTextField.k(-26);
+          EditableTextField.getStartupLoadingMessage(-26);
         }
     }
 
@@ -342,7 +342,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_82_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_81_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_81_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -396,11 +396,11 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
-    final static String k(int param0) {
+    final static String getStartupLoadingMessage(int param0) {
         if (2 > ArchiveIndex.field_c) {
           return AccountFormAndClientSupport.field_c;
         }
@@ -477,7 +477,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -491,15 +491,15 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, String param1, int param2, int param3, int param4) {
+    final static void drawLabeledHudIcon(int param0, String param1, int param2, int param3, int param4) {
         try {
           TextHotspotBounds.field_t[param2].draw(param0, param4);
           WidgetAppearance.field_a.drawString(param1, 2 + param0, 14 + param4, 16777215, -1);
           if (param3 != -4245) {
-            EditableTextField.k(69);
+            EditableTextField.getStartupLoadingMessage(69);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ul.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ul.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -537,7 +537,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -601,7 +601,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static MeshMaterial[] a(CipherPacketBuffer param0, int param1) {
+    final static MeshMaterial[] readStartupMeshMaterials(CipherPacketBuffer param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -653,7 +653,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

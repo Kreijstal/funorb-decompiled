@@ -128,8 +128,8 @@ final class ByteArrayPoolSupport {
             if (null == HuffmanDecoder.field_a) {
               return new byte[param0];
             }
-            for (var2 = 0; vl.field_d.length > var2; var2++) {
-              if (param0 == vl.field_d[var2] &&
+            for (var2 = 0; NumericTextAndOverlayState.field_d.length > var2; var2++) {
+              if (param0 == NumericTextAndOverlayState.field_d[var2] &&
                 IndexedSpriteState.field_d[var2] > 0) {
                 dupTemp$29 = IndexedSpriteState.field_d[var2] - 1;
                 arrayValue$30 = HuffmanDecoder.field_a[var2];
@@ -160,8 +160,8 @@ final class ByteArrayPoolSupport {
             if (null == HuffmanDecoder.field_a) {
               return new byte[param0];
             }
-            for (var2Lifetime5 = 0; vl.field_d.length > var2Lifetime5; var2Lifetime5++) {
-              if (param0 == vl.field_d[var2Lifetime5] &&
+            for (var2Lifetime5 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime5; var2Lifetime5++) {
+              if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime5] &&
                 IndexedSpriteState.field_d[var2Lifetime5] > 0) {
                 dupTemp$26 = IndexedSpriteState.field_d[var2Lifetime5] - 1;
                 arrayValue$27 = HuffmanDecoder.field_a[var2Lifetime5];
@@ -185,8 +185,8 @@ final class ByteArrayPoolSupport {
           if (null == HuffmanDecoder.field_a) {
             return new byte[param0];
           }
-          for (var2Lifetime6 = 0; vl.field_d.length > var2Lifetime6; var2Lifetime6++) {
-            if (param0 == vl.field_d[var2Lifetime6] &&
+          for (var2Lifetime6 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime6; var2Lifetime6++) {
+            if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime6] &&
               IndexedSpriteState.field_d[var2Lifetime6] > 0) {
               dupTemp$23 = IndexedSpriteState.field_d[var2Lifetime6] - 1;
               arrayValue$24 = HuffmanDecoder.field_a[var2Lifetime6];
@@ -219,8 +219,8 @@ final class ByteArrayPoolSupport {
             if (null == HuffmanDecoder.field_a) {
               return new byte[param0];
             }
-            for (var2Lifetime1 = 0; vl.field_d.length > var2Lifetime1; var2Lifetime1++) {
-              if (param0 == vl.field_d[var2Lifetime1] &&
+            for (var2Lifetime1 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime1; var2Lifetime1++) {
+              if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime1] &&
                 IndexedSpriteState.field_d[var2Lifetime1] > 0) {
                 dupTemp$18 = IndexedSpriteState.field_d[var2Lifetime1] - 1;
                 arrayValue$19 = HuffmanDecoder.field_a[var2Lifetime1];
@@ -236,8 +236,8 @@ final class ByteArrayPoolSupport {
             if (null == HuffmanDecoder.field_a) {
               return new byte[param0];
             }
-            for (var2Lifetime1Lifetime1 = 0; vl.field_d.length > var2Lifetime1Lifetime1; var2Lifetime1Lifetime1++) {
-              if (param0 == vl.field_d[var2Lifetime1Lifetime1] &&
+            for (var2Lifetime1Lifetime1 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime1Lifetime1; var2Lifetime1Lifetime1++) {
+              if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime1Lifetime1] &&
                 IndexedSpriteState.field_d[var2Lifetime1Lifetime1] > 0) {
                 dupTemp$12 = IndexedSpriteState.field_d[var2Lifetime1Lifetime1] - 1;
                 arrayValue$13 = HuffmanDecoder.field_a[var2Lifetime1Lifetime1];
@@ -259,8 +259,8 @@ final class ByteArrayPoolSupport {
           if (null == HuffmanDecoder.field_a) {
             return new byte[param0];
           }
-          for (var2Lifetime1Lifetime2 = 0; vl.field_d.length > var2Lifetime1Lifetime2; var2Lifetime1Lifetime2++) {
-            if (param0 == vl.field_d[var2Lifetime1Lifetime2] &&
+          for (var2Lifetime1Lifetime2 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime1Lifetime2; var2Lifetime1Lifetime2++) {
+            if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime1Lifetime2] &&
               IndexedSpriteState.field_d[var2Lifetime1Lifetime2] > 0) {
               dupTemp$14 = IndexedSpriteState.field_d[var2Lifetime1Lifetime2] - 1;
               arrayValue$15 = HuffmanDecoder.field_a[var2Lifetime1Lifetime2];
@@ -277,8 +277,8 @@ final class ByteArrayPoolSupport {
             if (null == HuffmanDecoder.field_a) {
               return new byte[param0];
             }
-            for (var2Lifetime2 = 0; vl.field_d.length > var2Lifetime2; var2Lifetime2++) {
-              if (param0 == vl.field_d[var2Lifetime2] &&
+            for (var2Lifetime2 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime2; var2Lifetime2++) {
+              if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime2] &&
                 IndexedSpriteState.field_d[var2Lifetime2] > 0) {
                 dupTemp$2 = IndexedSpriteState.field_d[var2Lifetime2] - 1;
                 arrayValue$3 = HuffmanDecoder.field_a[var2Lifetime2];
@@ -300,8 +300,8 @@ final class ByteArrayPoolSupport {
           if (null == HuffmanDecoder.field_a) {
             return new byte[param0];
           }
-          for (var2Lifetime2Lifetime1 = 0; vl.field_d.length > var2Lifetime2Lifetime1; var2Lifetime2Lifetime1++) {
-            if (param0 == vl.field_d[var2Lifetime2Lifetime1] &&
+          for (var2Lifetime2Lifetime1 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime2Lifetime1; var2Lifetime2Lifetime1++) {
+            if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime2Lifetime1] &&
               IndexedSpriteState.field_d[var2Lifetime2Lifetime1] > 0) {
               dupTemp$5 = IndexedSpriteState.field_d[var2Lifetime2Lifetime1] - 1;
               arrayValue$6 = HuffmanDecoder.field_a[var2Lifetime2Lifetime1];
@@ -318,8 +318,8 @@ final class ByteArrayPoolSupport {
           if (null == HuffmanDecoder.field_a) {
             return new byte[param0];
           }
-          for (var2Lifetime3 = 0; vl.field_d.length > var2Lifetime3; var2Lifetime3++) {
-            if (param0 == vl.field_d[var2Lifetime3] &&
+          for (var2Lifetime3 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime3; var2Lifetime3++) {
+            if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime3] &&
               IndexedSpriteState.field_d[var2Lifetime3] > 0) {
               dupTemp$7 = IndexedSpriteState.field_d[var2Lifetime3] - 1;
               arrayValue$8 = HuffmanDecoder.field_a[var2Lifetime3];
@@ -339,8 +339,8 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime3;
         }
         if (null != HuffmanDecoder.field_a) {
-          for (var2Lifetime4 = 0; vl.field_d.length > var2Lifetime4; var2Lifetime4++) {
-            if (param0 == vl.field_d[var2Lifetime4] &&
+          for (var2Lifetime4 = 0; NumericTextAndOverlayState.field_d.length > var2Lifetime4; var2Lifetime4++) {
+            if (param0 == NumericTextAndOverlayState.field_d[var2Lifetime4] &&
               IndexedSpriteState.field_d[var2Lifetime4] > 0) {
               dupTemp$10 = IndexedSpriteState.field_d[var2Lifetime4] - 1;
               arrayValue$11 = HuffmanDecoder.field_a[var2Lifetime4];
@@ -361,7 +361,7 @@ final class ByteArrayPoolSupport {
           int var2_int = -9 / ((param1 - 20) / 56);
           MenuHitAndAudioSupport.field_a = -1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "dl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

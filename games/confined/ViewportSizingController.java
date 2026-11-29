@@ -65,7 +65,7 @@ final class ViewportSizingController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2_ref), "wi.H(" + param0 + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2_ref), "wi.H(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -156,7 +156,7 @@ final class ViewportSizingController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1_ref), "wi.F(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1_ref), "wi.F(" + param0 + ')');
         }
     }
 

@@ -255,7 +255,7 @@ final class VorbisFloor {
         var2 = this.field_h.length;
         System.arraycopy(this.field_h, 0, field_f, 0, var2);
         var3 = field_c[this.field_l - 1];
-        var4 = km.bitLength(4, var3 - 1);
+        var4 = BitMathAndGameText.bitLength(4, var3 - 1);
         field_a[0] = VorbisSample.readBits(var4);
         field_a[1] = VorbisSample.readBits(var4);
         var5 = 2;

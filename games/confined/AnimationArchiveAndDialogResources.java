@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rn {
+final class AnimationArchiveAndDialogResources {
     static double field_c;
     static ResourceArchive field_f;
     static BitmapFont field_e;

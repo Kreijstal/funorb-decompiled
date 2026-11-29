@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ta {
+final class TextEncodingAndHelpArt {
     static String field_a;
 
     final static byte[] encodeCp1252Bytes(byte param0, CharSequence param1) {
@@ -23,7 +23,7 @@ final class ta {
           var3 = new byte[var2_int];
           if (param0 != -126) {
             var7 = (String) null;
-            ta.a(126, 40, (RgbSprite) null, -29, (String) null);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(126, 40, (RgbSprite) null, -29, (String) null);
           }
           for (var4 = 0; var4 < var2_int; var4++) {
             {
@@ -134,20 +134,20 @@ final class ta {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1, RgbSprite param2, int param3, String param4) {
+    final static void drawCaptionedHelpSprite(int param0, int param1, RgbSprite param2, int param3, String param4) {
         try {
           if (param0 <= 94) {
             CharSequence var6 = (CharSequence) null;
-            ta.encodeCp1252Bytes((byte) 99, (CharSequence) null);
+            TextEncodingAndHelpArt.encodeCp1252Bytes((byte) 99, (CharSequence) null);
           }
           param2.draw(param1, param3);
           WidgetAppearance.field_a.drawCentred(param4, param2.field_t / 2 + param1, 15 + param3, 0, -1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ta.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ta.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

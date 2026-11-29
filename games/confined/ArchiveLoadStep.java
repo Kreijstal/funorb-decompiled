@@ -25,7 +25,7 @@ final class ArchiveLoadStep {
         try {
           PcmOutputWorker.sortRankingRowRange(0, KeyboardIdleAndMenuResources.field_f, AgeValidator.field_j, RankingAndClientResources.field_c, (byte) 92, param0, true);
           if (param1 != 117) {
-            ArchiveLoadStep.a(-119);
+            ArchiveLoadStep.queueQuitToWebsiteAction(-119);
           }
           for (var2_int = 0; RankingAndClientResources.field_c > var2_int; var2_int++) {
             ContentTransitionDialog.field_rb[param0 + var2_int] = var2_int;
@@ -39,11 +39,11 @@ final class ArchiveLoadStep {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "wa.C(" + param0 + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "wa.C(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static void a(int param0) {
+    final static void queueQuitToWebsiteAction(int param0) {
         DefaultTextWidgetRenderer.setPendingAccountAction((byte) -126, 17);
         if (param0 != -20683) {
           field_d = (int[]) null;

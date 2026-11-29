@@ -60,7 +60,7 @@ final class AccountTextValue {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -72,10 +72,10 @@ final class AccountTextValue {
 
     final static void showProgressNotice(int param0) {
         TunnelCamera.field_Z.closeAllDialogs((byte) 127);
-        if (ui.field_c == null) {
-          ui.field_c = new ProgressDialog(TunnelCamera.field_Z, GameAudioAndConnectionNotice.field_b);
+        if (AccountDiagnosticsAndInterfaceResources.field_c == null) {
+          AccountDiagnosticsAndInterfaceResources.field_c = new ProgressDialog(TunnelCamera.field_Z, GameAudioAndConnectionNotice.field_b);
         }
-        TunnelCamera.field_Z.showDialog(ui.field_c, param0);
+        TunnelCamera.field_Z.showDialog(AccountDiagnosticsAndInterfaceResources.field_c, param0);
     }
 
     final boolean shouldSendInDetailsCheck(int param0) {
@@ -123,7 +123,7 @@ final class AccountTextValue {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 

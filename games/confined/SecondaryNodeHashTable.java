@@ -25,7 +25,7 @@ final class SecondaryNodeHashTable {
           param1.field_o.field_q = param1;
           param1.field_r = param0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -84,7 +84,7 @@ final class SecondaryNodeHashTable {
           IndexedSpriteLoader.field_b = param5;
           GameEffectAndFrameSupport.field_g = param4;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pb.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pb.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -138,7 +138,7 @@ final class SecondaryNodeHashTable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "pb.B(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "pb.B(" + param0 + ')');
         }
     }
 

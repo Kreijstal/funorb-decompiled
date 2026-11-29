@@ -57,9 +57,9 @@ final class MatchStatisticsRequest extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               GameMenuOption.decodePackedMatchStatistics(var15, (byte) -45);
               if (0 == var6_intLifetime1) {
-                PowerUpPickup.appendRankingSample(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) -127, ll.field_d);
+                PowerUpPickup.appendRankingSample(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) -127, CanvasAndOverlaySupport.field_d);
               } else {
-                PowerUpPickup.appendRankingSample(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, ll.field_d);
+                PowerUpPickup.appendRankingSample(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, CanvasAndOverlaySupport.field_d);
               }
             }
             ArchiveLoadStep.sortMatchStatisticRows(var5, (byte) 117);
@@ -109,7 +109,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "cc.F(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "cc.F(" + param0 + ')');
         }
     }
 
@@ -164,7 +164,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

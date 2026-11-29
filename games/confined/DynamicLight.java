@@ -81,9 +81,9 @@ final class DynamicLight extends IntrusiveNode {
             }
             if (AccountConnectionState.field_d == PacketAndAccountNameSupport.field_a &&
               ProgressDialog.pollIncomingBytes(8, (byte) -120)) {
-              uh.field_b = QuickChatParameterType.field_c.readLong((byte) -68);
+              HudAndOverlayLayoutResources.field_b = QuickChatParameterType.field_c.readLong((byte) -68);
               QuickChatParameterType.field_c.position = 0;
-              wb.writeLoginPacket(param3, PacketBuffer.field_o, param0, 25444, param1);
+              InterfaceTextAndLoadingSupport.writeLoginPacket(param3, PacketBuffer.field_o, param0, 25444, param1);
               AccountConnectionState.field_d = ValidationStatusWidget.field_ab;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -235,7 +235,7 @@ final class DynamicLight extends IntrusiveNode {
             } else {
               stackIn_105_2 = "{...}";
             }
-            throw TextLineMetrics.a((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(',').append(param5).append(')').toString());
+            throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -255,7 +255,7 @@ final class DynamicLight extends IntrusiveNode {
         try {
           this.field_r = param0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "oi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "oi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

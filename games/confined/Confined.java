@@ -23,10 +23,10 @@ public final class Confined extends NetworkGameClient {
           MouseInput.clearStaticReferences(param0 ^ 4891);
           ResourceArchive.clearStaticReferences((byte) -63);
           DialogFrameAndHudResources.clearStaticReferences(-89);
-          ProgressAndSpriteArchiveSupport.a(7526);
+          ProgressAndSpriteArchiveSupport.clearUiActionReference(7526);
           NetworkGameClient.clearAppletSharedReferences((byte) 82);
           ClientException.clearArchiveAndDialogStatics(3);
-          GameAppletShell.b(32575);
+          GameAppletShell.clearAppletShellStatics(32575);
           AsyncUrlDownload.clearStaticReferences(param0 - 13733);
           MouseWheelInput.clearMouseWheelInputStatics((byte) 81);
           SoftwareRasterizer.clearStaticReferences();
@@ -36,13 +36,13 @@ public final class Confined extends NetworkGameClient {
           ProgressPromptAndTextSupport.clearPromptAndTextStatics(-172274096);
           ScaledSpriteFrameFactory.clearEffectFrameSupportStatics(-12435);
           OverlayStateSupport.clearOverlaySupportStatics((byte) -54);
-          km.clearStaticReferences(11645);
+          BitMathAndGameText.clearStaticReferences(11645);
           ArchiveStartupSupport.clearStaticReferences((byte) -87);
           AccountNameAndChatSupport.clearStaticReferences((byte) -99);
           ShieldSirenAndHelpText.clearStaticReferences(-10619);
           ArchiveLoadingStateAndAssets.clearStaticReferences((byte) 46);
           IncomingChatMessage.clearStaticReferences(-113);
-          ta.clearStaticReferences(27616);
+          TextEncodingAndHelpArt.clearStaticReferences(27616);
           MenuHitAndAudioSupport.resetStaticState((byte) -117);
           CollisionAndPreferenceSupport.resetStaticState((byte) 90);
           FrameTimer.clearStaticReferences((byte) 1);
@@ -75,7 +75,7 @@ public final class Confined extends NetworkGameClient {
           HomingProjectile.clearDeclaredStaticReferences(-126);
           ExpandingPulseProjectile.clearDistortionEffectStatics(109);
           AcceleratingProjectile.resetStaticState((byte) -128);
-          DampedProjectile.h((byte) -28);
+          DampedProjectile.clearProjectileStatics((byte) -28);
           PowerUpPickup.clearStaticReferences(false);
           ShockwaveBlast.clearTunnelEntityStatics(1072);
           ClusterMissileShell.clearDeclaredStaticReferences(-27552);
@@ -100,8 +100,8 @@ public final class Confined extends NetworkGameClient {
           DialogFrameAndTextSupport.clearDialogFrameStatics(false);
           PcmOutputWorker.clearStaticReferences(param0 - 135);
           CameraSpaceTriangleRasterizer.clearStaticReferences();
-          uh.clearStaticReferences((byte) -56);
-          p.clearStaticReferences(101);
+          HudAndOverlayLayoutResources.clearStaticReferences((byte) -56);
+          AccountMessagesAndResultFactory.clearStaticReferences(101);
           ArchiveNetworkClient.clearArchiveTransportStatics((byte) -88);
           DiskCacheWorker.clearStaticReferences((byte) -119);
           ArchiveSourceManager.clearStaticReferences((byte) -35);
@@ -109,7 +109,7 @@ public final class Confined extends NetworkGameClient {
           BufferedSocket.clearStaticReferences(116);
           PacketAndAccountNameSupport.clearStaticReferences((byte) 116);
           NineSliceAndAchievementSupport.clearFrameAndAchievementStatics(0);
-          ui.a((byte) 110);
+          AccountDiagnosticsAndInterfaceResources.clearDiagnosticsAndInterfaceStatics((byte) 110);
           AccountCreationResultPanel.clearStaticReferences((byte) -39);
           ProgressDialog.clearChatCountsAndSharedText((byte) -87);
           StandardContentDialog.discardDeclaredStaticReferences(111);
@@ -124,22 +124,22 @@ public final class Confined extends NetworkGameClient {
           SkeletalAnimationRig.clearAnimationRigStatics(-94);
           CanvasRasterBufferFactory.clearStaticReferences(param0 ^ -14138);
           FaceNormal.clearStaticReferences((byte) 75);
-          oh.clearStaticReferences(-32313);
+          VertexNormalAccumulator.clearStaticReferences(-32313);
           ConcussionMissile.clearDeclaredStaticReferences(param0 + 64);
           HomingMissile.clearDeclaredStaticReferences(15);
           ClusterMissile.clearStaticReferences(true);
-          NuclearMissile.m(-11008);
+          NuclearMissile.clearMissileSharedResources(-11008);
           BasicMine.clearStaticReferences((byte) -91);
           ClusterMine.clearDeclaredStaticReferences(-127);
           SkeletalAnimationFrame.clearStaticReferences();
-          ArchiveIndex.a((byte) -21);
+          ArchiveIndex.clearEnemyLaserAudioReference((byte) -21);
           GzipDecompressor.clearStaticReferences(-121);
           ArchiveProvider.clearStaticReferences(15866);
-          ne.clearStaticReferences((byte) 39);
+          CombatAndConnectionResources.clearStaticReferences((byte) 39);
           PlayerEnergyBolt.releaseDeclaredStaticReferences(119);
           EnemyEnergyBolt.clearStaticReferences(true);
           ChargeCannonProjectile.releaseDeclaredStaticReferences(param0 ^ -30194);
-          ue.clearDeclaredStaticReferences(param0 - 152);
+          WidgetStyleNode.clearDeclaredStaticReferences(param0 - 152);
           GameMenuOption.clearStaticReferences(true);
           MenuSelectionInput.clearStaticReferences((byte) 46);
           AccountNameAndFrameSupport.clearMenuAndTooltipStatics(0);
@@ -154,14 +154,14 @@ public final class Confined extends NetworkGameClient {
           ArchiveAndAccountStartup.clearStaticReferences(param0 ^ 198);
           AchievementUnlockEvent.clearStaticReferences(-22861);
           AnimationLoadingAndConnectionState.clearStaticReferences(param0 - 120);
-          ll.clearStaticReferences(false);
+          CanvasAndOverlaySupport.clearStaticReferences(false);
           TextAndHitTestSupport.clearStaticReferences((byte) -115);
           KeyboardIdleAndMenuResources.clearStaticReferences(0);
           LoginPacketMethod.resetStaticState(false);
           LoginCredentials.clearStaticReferences((byte) -64);
           BrowserRedirectPacketReader.clearStaticReferences(param0 - 16993);
           StartupAssetAndAccountSupport.clearStartupAssetStatics(false);
-          wb.b(-8854);
+          InterfaceTextAndLoadingSupport.clearSharedInterfaceSprite(-8854);
           TunnelStarfield.resetStaticState(-126);
           RaisedMenuButtonResources.clearStaticReferences(0);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 104);
@@ -180,7 +180,7 @@ public final class Confined extends NetworkGameClient {
           GameEffectAndFrameSupport.clearStaticReferences((byte) -38);
           FullscreenStatusDialog.clearStaticReferences((byte) 122);
           PendingAccountFormState.clearStaticReferences(param0 ^ -193);
-          DefaultTextWidgetRenderer.b(param0 - 193);
+          DefaultTextWidgetRenderer.clearTextRendererStatics(param0 - 193);
           AccountDialogState.clearStaticReferences(false);
           MeshMaterial.clearStaticReferences((byte) 105);
           StartupLogoMesh.clearStaticReferences(param0 - 192);
@@ -207,8 +207,8 @@ public final class Confined extends NetworkGameClient {
           ResizableModalDialog.clearDeclaredStaticReferences((byte) -117);
           ModalDialog.releaseDeclaredStaticReferences(-1);
           DequeWidgetContainer.clearDeclaredStaticReferences(52);
-          se.clearStaticReferences((byte) -122);
-          rn.clearStaticReferences((byte) 123);
+          ShipGlowAndMeshSupport.clearStaticReferences((byte) -122);
+          AnimationArchiveAndDialogResources.clearStaticReferences((byte) 123);
           QuickChatPhraseDefinition.clearDeclaredStaticReferences(122);
           CanvasHostSupport.clearStaticReferences((byte) -48);
           QuickChatPhraseArchive.clearStaticReferences(-108);
@@ -216,12 +216,12 @@ public final class Confined extends NetworkGameClient {
           StartupLogoAndDisplayOptions.clearStaticReferences((byte) 99);
           HuffmanDecoder.clearStaticReferences(true);
           RankingAndClientResources.resetStaticState((byte) 58);
-          qa.clearStaticReferences(param0 ^ -234);
+          StartupAndHudText.clearStaticReferences(param0 ^ -234);
           SocketConnector.clearStaticReferences((byte) 122);
           ProxyAuthenticationRequiredException.resetStaticState((byte) -95);
           NanoFrameTimer.clearStaticReferences(-93);
           ImageProducerRasterBuffer.clearStaticReferences(-45);
-          vl.clearStaticReferences(-14578);
+          NumericTextAndOverlayState.clearStaticReferences(-14578);
           DisplayMode.clearStaticReferences((byte) 123);
           ProjectedBeam.clearStaticReferences(12259);
           BeamSoundSource.clearSpriteLoaderStatics(3981);
@@ -256,7 +256,7 @@ public final class Confined extends NetworkGameClient {
           WeightedCacheEntry.clearStaticReferences(30661);
           StrongCacheEntry.resetStaticState(20);
           ProxySocketConnector.clearStaticReferences(param0 ^ -211);
-          qk.clearStaticReferences(param0 - 81);
+          MouseIdleAndGameOverState.clearStaticReferences(param0 - 81);
           IntrusiveNodeHashTableIterator.clearStaticReferences((byte) -91);
           SecondaryNodeDequeIterator.clearStaticReferences(-125);
           HighscoresRequest.clearStaticReferences(-1362);
@@ -271,7 +271,7 @@ public final class Confined extends NetworkGameClient {
           ContactEntry.clearStaticReferences(param0 ^ 11084);
           MatchStatisticsRequest.clearMatchStatisticsStatics(true);
           ArchiveLoadStep.clearLoadStepStatisticsScratch((byte) -114);
-          ProgressMarkerRequest.a((byte) -3);
+          ProgressMarkerRequest.clearProgressRequestStatics((byte) -3);
           ProgressSubmissionRequest.clearStaticReferences(92);
           AccountRequestState.releaseStatics(-340);
           AccountServiceResult.clearStaticReferences(-116);
@@ -306,7 +306,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "Confined.E(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "Confined.E(" + param0 + ')');
         }
         if (GameAppletShell.field_k != 0) {
           field_J = (var3 == 0);
@@ -335,7 +335,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "Confined.F(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "Confined.F(" + param0 + ')');
         }
     }
 
@@ -371,10 +371,10 @@ public final class Confined extends NetworkGameClient {
             decompiledFrameRemainder0 = (var3 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (!qa.field_a) {
+            if (!StartupAndHudText.field_a) {
               this.loadGameAssets((byte) -95);
             }
-            if (qa.field_a) {
+            if (StartupAndHudText.field_a) {
               if (!DiskCacheWorker.hasInitialAccountSetupCompleted(false)) {
                 StartupAssetAndAccountSupport.pollStartupProgressMarkers(0);
               }
@@ -382,7 +382,7 @@ public final class Confined extends NetworkGameClient {
                 this.updateGameAndMenu(false);
               }
             }
-            if (!CachedArchiveSource.a(true)) {
+            if (!CachedArchiveSource.isGuestSessionActive(true)) {
               do {
                 var2 = (ProgressSubmissionRequest) (DebouncedFieldValidator.field_c.removeFirst(param0 ^ -2));
                 if (var2 == null) {
@@ -428,7 +428,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2_ref), "Confined.H(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2_ref), "Confined.H(" + param0 + ')');
         }
     }
 
@@ -489,16 +489,16 @@ public final class Confined extends NetworkGameClient {
           }
           var3 = stackIn_9_0;
           if (DequeWidgetContainer.shouldShowStartupProgress(15214)) {
-            wf.a(-78, (java.awt.Canvas) (var2), var3 != 0);
+            StartupScreenRenderer.drawStartupScreen(-78, (java.awt.Canvas) (var2), var3 != 0);
             return;
           }
-          if (!qa.field_a) {
-            wb.a((java.awt.Canvas) (var2), 0);
+          if (!StartupAndHudText.field_a) {
+            InterfaceTextAndLoadingSupport.drawLoadingProgressToCanvas((java.awt.Canvas) (var2), 0);
             return;
           }
           if (!DiskCacheWorker.hasInitialAccountSetupCompleted(false)) {
             PacketAndLoadingSupport.setLoadingStatus(GameMenuOption.field_c, 10265, 100.0f);
-            wb.a((java.awt.Canvas) (var2), 0);
+            InterfaceTextAndLoadingSupport.drawLoadingProgressToCanvas((java.awt.Canvas) (var2), 0);
             return;
           }
           IntArrayReadRequest.buildNextPaletteChunk(511);
@@ -519,7 +519,7 @@ public final class Confined extends NetworkGameClient {
             SoftwareRasterizer.drawVerticalLineAlpha(319, 200, 12, 16777215, 64);
             SoftwareRasterizer.drawVerticalLineAlpha(320, 200, 12, 16777215, 64);
           }
-          ne.drawHudMessages(-11);
+          CombatAndConnectionResources.drawHudMessages(-11);
           if (!HighscoresRequest.field_v.field_y &&
             null == HighscoresRequest.field_v.field_K) {
             if (!(HighscoresRequest.field_v.field_x.field_t > 0) ||
@@ -640,7 +640,7 @@ public final class Confined extends NetworkGameClient {
           }
           if (StartupLogoAndDisplayOptions.field_a &&
             0 == (32 & ArchiveIndex.field_a)) {
-            TunnelCamera.field_I.drawCentred(qk.field_b, 320, 196, 16777215, -1);
+            TunnelCamera.field_I.drawCentred(MouseIdleAndGameOverState.field_b, 320, 196, 16777215, -1);
           }
           if (ProjectedSpriteSupport.field_b >= 0 &&
             0 == (32 & ProjectedSpriteSupport.field_b)) {
@@ -669,16 +669,16 @@ public final class Confined extends NetworkGameClient {
               PrimaryNodeDeque.drawLabeledHudCount(PlayerEnergyBolt.field_db, 128, (byte) -30, 384, 17, HighscoresRequest.field_v.field_B.field_ab);
             }
             if (HighscoresRequest.field_v.field_B.field_cb) {
-              EditableTextField.a(8, EntityShieldEffects.field_k, 10, param0 ^ -55445, 432);
+              EditableTextField.drawLabeledHudIcon(8, EntityShieldEffects.field_k, 10, param0 ^ -55445, 432);
             }
             if (HighscoresRequest.field_v.field_B.field_eb) {
-              EditableTextField.a(48, UiTheme.field_r, 11, -4245, 432);
+              EditableTextField.drawLabeledHudIcon(48, UiTheme.field_r, 11, -4245, 432);
             }
             if (HighscoresRequest.field_v.field_B.field_Sb) {
-              EditableTextField.a(88, AccountAndHighscoreSubmission.field_b, 12, param0 - 55445, 432);
+              EditableTextField.drawLabeledHudIcon(88, AccountAndHighscoreSubmission.field_b, 12, param0 - 55445, 432);
             }
             if (HighscoresRequest.field_v.field_B.field_rb) {
-              EditableTextField.a(128, AwtRasterBuffer.field_g, 13, -4245, 432);
+              EditableTextField.drawLabeledHudIcon(128, AwtRasterBuffer.field_g, 13, -4245, 432);
             }
             if (HighscoresRequest.field_v.field_B.field_Bb.field_b > 8) {
               ClientHudAndSessionSupport.drawHudIconCount(272, 30613, HighscoresRequest.field_v.field_B.field_Bb.field_b - 8, 4, 384);
@@ -728,7 +728,7 @@ public final class Confined extends NetworkGameClient {
                 WidgetAppearance.field_a.drawString(IntArrayReadRequest.field_q, var4, 398, 16777215, -1);
                 var4 = -3 + (var4 - ProgressMarkerRequest.field_t[0].field_t);
                 ProgressMarkerRequest.field_t[0].draw(var4, 386);
-                WidgetAppearance.field_a.drawRightAligned(ll.field_c, 521, 422, 16777215, -1);
+                WidgetAppearance.field_a.drawRightAligned(CanvasAndOverlaySupport.field_c, 521, 422, 16777215, -1);
                 var4 = HighscoresRequest.field_v.field_J.field_o;
                 decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_x.field_t <= 0);
                 if (decompiledFrameRemainder0) {
@@ -774,24 +774,24 @@ public final class Confined extends NetworkGameClient {
               EmailValidationError.field_b.drawHelpMenu((byte) -124);
             }
           }
-          if (vl.field_b) {
+          if (NumericTextAndOverlayState.field_b) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 256 - AnimatedStoryPanel.field_i);
           }
           boolean decompiledSharedTail0 = !(ExplosionEffect.isDisplayOptionsOpen(-58));
           if (!decompiledSharedTail0) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, 640, 480);
-            SoftwareRasterizer.fillRectangleAlpha(-30 - GameSession.getDialogContentWidth(param0 ^ 43292) / 2 + 320, 240 - IntrusiveNodeHashTable.a(true) / 2 - 20, 60 + GameSession.getDialogContentWidth(24860), IntrusiveNodeHashTable.a(true) + 40, 0, 150);
+            SoftwareRasterizer.fillRectangleAlpha(-30 - GameSession.getDialogContentWidth(param0 ^ 43292) / 2 + 320, 240 - IntrusiveNodeHashTable.getOverlayMenuContentHeight(true) / 2 - 20, 60 + GameSession.getDialogContentWidth(24860), IntrusiveNodeHashTable.getOverlayMenuContentHeight(true) + 40, 0, 150);
             RegistrationAgreementPane.drawOverlayMenu(-1101556575);
             decompiledSharedTail0 = (var23 != 0);
           }
           if ((decompiledSharedTail0) &&
             (ExplosionEffect.refreshIdleDeadlineAndCheckLoading((byte) 92))) {
-            ArchiveProvider.a((byte) -108, var3 != 0);
+            ArchiveProvider.drawAccountDialogBackdrop((byte) -108, var3 != 0);
           }
           if (0 < FullscreenNoticeType.field_e) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, FullscreenNoticeType.field_e * 256 / 20);
           }
-          ll.drawRasterToCanvas(0, 0, (java.awt.Canvas) (var2), -107);
+          CanvasAndOverlaySupport.drawRasterToCanvas(0, 0, (java.awt.Canvas) (var2), -107);
           if (param0 != 51200) {
             field_L = true;
           }
@@ -799,7 +799,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2_ref), "Confined.B(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2_ref), "Confined.B(" + param0 + ')');
         }
     }
 
@@ -998,7 +998,7 @@ public final class Confined extends NetworkGameClient {
                   DialWidgetRenderer.field_m.scaleFrameTranslations(var4Lifetime2, 61, var6Lifetime1Lifetime1, 192);
                   var5Lifetime1++;
                 }
-                GameMenuDialog.scaleArrayInPlace((byte) -109, 1.5 / (double)var4Lifetime2, vl.field_c[var2_int]);
+                GameMenuDialog.scaleArrayInPlace((byte) -109, 1.5 / (double)var4Lifetime2, NumericTextAndOverlayState.field_c[var2_int]);
                 var2_int++;
                 continue scanLoop1;
               }
@@ -1035,7 +1035,7 @@ public final class Confined extends NetworkGameClient {
             PacketAndLoadingSupport.setLoadingStatus(GrowableIntArray.field_a, 10265, 66.0f);
             this.renderClientFrame(51200);
             DropTargetWidgetContainer.field_M = BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "shields_invincible_flash_small", 1, "");
-            ue.field_u = ScaledSpriteFrameFactory.buildScaledEffectFrames(8364, DropTargetWidgetContainer.field_M, 96);
+            WidgetStyleNode.field_u = ScaledSpriteFrameFactory.buildScaledEffectFrames(8364, DropTargetWidgetContainer.field_M, 96);
             TextAndHitTestSupport.field_c = BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "shields_invincible_flash_large", 1, "");
             PacketAndLoadingSupport.setLoadingStatus(GrowableIntArray.field_a, 10265, 70.0f);
             this.renderClientFrame(51200);
@@ -1053,15 +1053,15 @@ public final class Confined extends NetworkGameClient {
                 PacketAndLoadingSupport.setLoadingStatus(GrowableIntArray.field_a, 10265, 76.0f);
                 this.renderClientFrame(51200);
                 ImageProducerRasterBuffer.field_o = BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "charge_cannon_blast", 1, "");
-                wb.field_a = ProgressMessageDialog.loadNamedRgbSprite(false, "missile_flame", "", ProgressPromptAndTextSupport.field_d);
+                InterfaceTextAndLoadingSupport.field_a = ProgressMessageDialog.loadNamedRgbSprite(false, "missile_flame", "", ProgressPromptAndTextSupport.field_d);
                 IntrusiveDeque.field_c = ProgressMessageDialog.loadNamedRgbSprite(false, "interface", "", ProgressPromptAndTextSupport.field_d);
                 TextHotspotBounds.field_t = BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "interface_icons", param0 + 96, "");
                 DialogFrameAndHudResources.field_c = BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "interface_bars", 1, "");
                 ProgressMarkerRequest.field_t = BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "interface_confined_decoration", 1, "");
-                BeveledCheckboxRenderer.field_a = EmailValidationError.a(126, BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "menu_frame", 1, ""));
-                AcceleratingProjectile.field_T = EmailValidationError.a(123, BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "menu_button_frame", 1, ""));
-                RaisedMenuButtonResources.field_c = EmailValidationError.a(param0 ^ -44, BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "menu_button_frame_raised", 1, ""));
-                ui.field_a = ProgressMessageDialog.loadNamedRgbSprite(false, "normal_key", "", ProgressPromptAndTextSupport.field_d);
+                BeveledCheckboxRenderer.field_a = EmailValidationError.normalizeNineSliceSpriteBounds(126, BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "menu_frame", 1, ""));
+                AcceleratingProjectile.field_T = EmailValidationError.normalizeNineSliceSpriteBounds(123, BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "menu_button_frame", 1, ""));
+                RaisedMenuButtonResources.field_c = EmailValidationError.normalizeNineSliceSpriteBounds(param0 ^ -44, BeamSoundSource.loadNamedRgbSpriteFrames(ProgressPromptAndTextSupport.field_d, "menu_button_frame_raised", 1, ""));
+                AccountDiagnosticsAndInterfaceResources.field_a = ProgressMessageDialog.loadNamedRgbSprite(false, "normal_key", "", ProgressPromptAndTextSupport.field_d);
                 DraggableWidgetContainer.field_J = ProgressMessageDialog.loadNamedRgbSprite(false, "wide_key", "", ProgressPromptAndTextSupport.field_d);
                 MatchingFieldValidator.field_j = ProgressMessageDialog.loadNamedRgbSprite(false, "arrow_keys", "", ProgressPromptAndTextSupport.field_d);
                 CheckboxWidget.field_U = ProgressMessageDialog.loadNamedRgbSprite(false, "mouse", "", ProgressPromptAndTextSupport.field_d);
@@ -1121,7 +1121,7 @@ public final class Confined extends NetworkGameClient {
             ArchiveLoadingStateAndAssets.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "wing-pod-ambient").toPcmSample();
             ClientTimeAndListSupport.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "player-explode").toPcmSample();
             MouseWheelInput.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "wing-pod-explode").toPcmSample();
-            ne.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-on-fire").toPcmSample();
+            CombatAndConnectionResources.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-on-fire").toPcmSample();
             GameCanvas.field_d = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "power-up-collected").toPcmSample();
             DisplayMode.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-shield-fizzle").toPcmSample();
             HuffmanDecoder.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-shield-fizzle").toPcmSample();
@@ -1149,7 +1149,7 @@ public final class Confined extends NetworkGameClient {
             HomingProjectile.field_T = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-laser-ambient").toPcmSample();
             AccountDialogState.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-electrocute-ambient").toPcmSample();
             IntArrayReadRequest.field_r = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-electrocute-ambient").toPcmSample();
-            se.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-electrocute-trying").toPcmSample();
+            ShipGlowAndMeshSupport.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-electrocute-trying").toPcmSample();
             BeamSoundSource.field_F = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "electrocute-thunder").toPcmSample();
             ProgressSubmissionRequest.field_p = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-charge").toPcmSample();
             EnemyEnergyBolt.field_cb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-fire").toPcmSample();
@@ -1221,9 +1221,9 @@ public final class Confined extends NetworkGameClient {
           if (param0 != -95) {
             field_K = (StartupLogoMesh[]) null;
           }
-          DampedProjectile.a((byte) -35, 50);
+          DampedProjectile.setSelectionRepeatTiming((byte) -35, 50);
           TriangleRasterizer.setClip(0, 0, 640, 376);
-          TriangleRasterizer.rebuildPaletteWithGamma(ProgressAndSpriteArchiveSupport.a(true));
+          TriangleRasterizer.rebuildPaletteWithGamma(ProgressAndSpriteArchiveSupport.getDisplayGamma(true));
           IntHashTable.field_a = RawPcmStream.createForPlaybackRate(AccountReconnectAndClientResources.field_b, 100, 0);
           IntHashTable.field_a.setLoopCount(-1);
           GameAudioAndConnectionNotice.field_a.addChildStream(IntHashTable.field_a);
@@ -1238,12 +1238,12 @@ public final class Confined extends NetworkGameClient {
           ClusterMissileShell.configureMenuThemeFromSprites(480, 320, RaisedMenuButtonResources.field_c, BeveledCheckboxRenderer.field_a, AcceleratingProjectile.field_T, 4243584, (byte) -126, 240, 9805732, 30, 5, 16777215, WidgetAppearance.field_a, 20, WidgetAppearance.field_a, 16, 50, 20, 0, 20, 16);
           MeshMaterial.field_d.addListener(WingPod.field_R);
           Quaternion.field_e = ProxySocketConnector.createOptionsMenu(false, (byte) 55);
-          qa.field_a = true;
+          StartupAndHudText.field_a = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref3 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2_ref3), "Confined.T(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2_ref3), "Confined.T(" + param0 + ')');
         }
     }
 
@@ -1274,7 +1274,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1_ref), "Confined.P(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1_ref), "Confined.P(" + param0 + ')');
         }
     }
 
@@ -1291,7 +1291,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "Confined.R(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "Confined.R(" + param0 + ')');
         }
     }
 
@@ -1314,7 +1314,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "Confined.M(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "Confined.M(" + param0 + ')');
         }
     }
 
@@ -1322,7 +1322,7 @@ public final class Confined extends NetworkGameClient {
         try {
           this.startWithDefaultHeight(15, "confined", 640);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "Confined.init()");
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "Confined.init()");
         }
     }
 
@@ -1383,7 +1383,7 @@ public final class Confined extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder2 = true;
           if (FullscreenNoticeType.field_e == 20 &&
-            !CachedArchiveSource.a(true)) {
+            !CachedArchiveSource.isGuestSessionActive(true)) {
             if (null != TunnelMesh.field_J) {
               AccountAndHighscoreSubmission.queueHighscoreSubmission(TunnelMesh.field_J, -1, 3);
             }
@@ -1414,7 +1414,7 @@ public final class Confined extends NetworkGameClient {
                 }
               }
               if (decompiledFrameRemainder2) {
-                ProgressSubmissionRequest.a(false, -73);
+                ProgressSubmissionRequest.showOptionsOrProgressConfirmation(false, -73);
               }
             }
           }
@@ -1446,7 +1446,7 @@ public final class Confined extends NetworkGameClient {
             }
             return;
           }
-          if (vl.field_b) {
+          if (NumericTextAndOverlayState.field_b) {
             AnimatedStoryPanel.field_i = AnimatedStoryPanel.field_i - 1;
             WingPod.field_R.setPlaybackVolume(AnimatedStoryPanel.field_i * AccountNameDecodingSupport.field_f >> 9);
             if (0 == AnimatedStoryPanel.field_i) {
@@ -1457,7 +1457,7 @@ public final class Confined extends NetworkGameClient {
               WingPod.field_R.setPlaybackVolume(AccountNameDecodingSupport.field_f * 64 >> 7);
               WingPod.field_R.queueOrderChange(DirectByteStorage.field_j[0], 32);
               Quaternion.field_e = ProxySocketConnector.createOptionsMenu(false, (byte) 55);
-              ProgressSubmissionRequest.a(false, 36);
+              ProgressSubmissionRequest.showOptionsOrProgressConfirmation(false, 36);
               HighscoresRequest.field_v.stopSceneSoundSources(-87);
               HighscoresRequest.field_v = new GameSession();
               EnemyShip.field_rb = -1;
@@ -1473,11 +1473,11 @@ public final class Confined extends NetworkGameClient {
                 }
               }
               AnimatedStoryPanel.field_i = 256;
-              vl.field_b = false;
+              NumericTextAndOverlayState.field_b = false;
               return;
             }
           }
-          if (!vl.field_b &&
+          if (!NumericTextAndOverlayState.field_b &&
             !HighscoresRequest.field_v.field_y &&
             null == HighscoresRequest.field_v.field_K &&
             !StartupLogoAndDisplayOptions.field_a &&
@@ -1549,7 +1549,7 @@ public final class Confined extends NetworkGameClient {
           if ((decompiledFrameRemainder1) &&
             (decompiledFrameCompleted1)) {
             while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
-              if (vl.field_b) {
+              if (NumericTextAndOverlayState.field_b) {
                 continue;
               }
               stackIn_214_0 = HighscoresRequest.field_v.field_y;
@@ -1667,7 +1667,7 @@ public final class Confined extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "Confined.Q(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "Confined.Q(" + param0 + ')');
         }
     }
 

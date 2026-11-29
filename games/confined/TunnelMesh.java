@@ -139,7 +139,7 @@ final class TunnelMesh {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class TunnelMesh {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -324,7 +324,7 @@ final class TunnelMesh {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(')').toString());
         }
     }
 
@@ -615,7 +615,7 @@ final class TunnelMesh {
           var6 = (DynamicLight) (param2.beginForward(-118));
           while (true) {
             if (var6 == null) {
-              var6_double = (double)ProgressAndSpriteArchiveSupport.a(true);
+              var6_double = (double)ProgressAndSpriteArchiveSupport.getDisplayGamma(true);
               for (var8 = 0; var8 < this.field_a; var8++) {
                 var9 = -param3.field_O + this.field_r[var8];
                 for (var11 = 0; this.field_f > var11; var11++) {
@@ -703,7 +703,7 @@ final class TunnelMesh {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_49_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_49_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
         }
     }
 
@@ -753,7 +753,7 @@ final class TunnelMesh {
           this.field_h = this.field_h - var11Lifetime1;
           this.field_u = this.field_u - (var7Lifetime1 * var15 - var13 * var9Lifetime1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "lc.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "lc.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -854,7 +854,7 @@ final class TunnelMesh {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
         }
     }
 

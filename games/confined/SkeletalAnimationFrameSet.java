@@ -43,13 +43,13 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
           return true;
         }
         if (this.field_v == null) {
-          if (!rn.field_f.tryLoadGroup(this.field_w, 0)) {
+          if (!AnimationArchiveAndDialogResources.field_f.tryLoadGroup(this.field_w, 0)) {
             return false;
           }
-          var26 = rn.field_f.getFileIds((byte) -112, this.field_w);
+          var26 = AnimationArchiveAndDialogResources.field_f.getFileIds((byte) -112, this.field_w);
           this.field_v = new byte[var26.length][];
           for (var3_int = 0; var26.length > var3_int; var3_int++) {
-            this.field_v[var3_int] = rn.field_f.getFile((byte) -2, this.field_w, var26[var3_int]);
+            this.field_v[var3_int] = AnimationArchiveAndDialogResources.field_f.getFile((byte) -2, this.field_w, var26[var3_int]);
           }
         }
         var2 = 1;
@@ -68,9 +68,9 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
           return false;
         }
         var3 = new PrimaryNodeDeque();
-        var4Lifetime1 = rn.field_f.getFileCapacity(this.field_w, (byte) -121);
+        var4Lifetime1 = AnimationArchiveAndDialogResources.field_f.getFileCapacity(this.field_w, (byte) -121);
         this.field_t = new SkeletalAnimationFrame[var4Lifetime1];
-        var28 = rn.field_f.getFileIds((byte) -115, this.field_w);
+        var28 = AnimationArchiveAndDialogResources.field_f.getFileIds((byte) -115, this.field_w);
         for (var6 = 0; var6 < var28.length; var6++) {
           var29 = this.field_v[var6];
           var8 = new PacketBuffer(var29);
@@ -145,7 +145,7 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw TextLineMetrics.a((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+            throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -166,7 +166,7 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
             } else {
               TunnelMesh.field_J = new HighscoreSubmissionRequest(1, 65534, GameMenuOption.field_h + HighscoresRequest.field_v.field_B.field_yb, ArchiveIndex.field_g + HighscoresRequest.field_v.field_J.field_o, -HighscoresRequest.field_v.field_h + ArchiveLoadingStateAndAssets.field_a, SliderRenderer.field_i, new int[]{HighscoresRequest.field_v.field_J.field_o + (HighscoresRequest.field_v.field_h * 25 - 1)});
             }
-            if (!CachedArchiveSource.a(true)) {
+            if (!CachedArchiveSource.isGuestSessionActive(true)) {
               AccountAndHighscoreSubmission.queueHighscoreSubmission(TunnelMesh.field_J, -1, 3);
             }
             InteractiveWidget.field_K = true;

@@ -80,7 +80,7 @@ final class TrackerModule {
         int var1 = -52 / ((-60 - param0) / 49);
     }
 
-    final static String a(boolean param0, CharSequence param1, byte param2) {
+    final static String getDisplayNameStructureError(boolean param0, CharSequence param1, byte param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;
@@ -155,7 +155,7 @@ final class TrackerModule {
           } else {
             stackIn_40_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -333,7 +333,7 @@ final class TrackerModule {
           }
           this.loadPendingSamples(false);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "vk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "vk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

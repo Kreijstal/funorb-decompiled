@@ -26,7 +26,7 @@ final class ArchiveIndex {
     static int field_a;
     private int[] field_e;
 
-    public static void a(byte param0) {
+    public static void clearEnemyLaserAudioReference(byte param0) {
         field_b = null;
         if (param0 != -21) {
           ArchiveIndex.createCachedResourceArchive(86, false, (byte) 113, true, -103, true);
@@ -42,7 +42,7 @@ final class ArchiveIndex {
           Throwable decompiledCaughtException = null;
           try {
             if (param2 >= -44) {
-              ArchiveIndex.a((byte) -3);
+              ArchiveIndex.clearEnemyLaserAudioReference((byte) -3);
             }
             var6 = null;
             var7 = null;
@@ -291,7 +291,7 @@ final class ArchiveIndex {
           } else {
             stackIn_104_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(')').toString());
         }
     }
 
@@ -315,7 +315,7 @@ final class ArchiveIndex {
           }
           this.decode(0, param0);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "we.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "we.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

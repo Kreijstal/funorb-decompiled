@@ -86,7 +86,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         var10.field_c = 50;
         var10.field_k = 500;
         int var3 = 20 + var10.field_c + var10.field_b;
-        if (!CachedArchiveSource.a(true)) {
+        if (!CachedArchiveSource.isGuestSessionActive(true)) {
           var10.addOption((byte) -83, new GameMenuOption(18, IntArrayReadRequest.field_s, WidgetAppearance.field_a));
           var10.addOption((byte) -84, new GameMenuOption(18, ProxyAuthenticationRequiredException.field_a, WidgetAppearance.field_a));
           var8.addOption((byte) -103, new GameMenuOption(19, DialogFrameAndHudResources.field_e[0], WidgetAppearance.field_a));
@@ -150,7 +150,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
         var12.field_j = 320 - var12.field_f / 2;
         var10.addOption((byte) -60, var12);
-        if (CachedArchiveSource.a(true)) {
+        if (CachedArchiveSource.isGuestSessionActive(true)) {
           var10.initializeSelection(param0, 26206, 0);
         } else {
           var10.initializeSelection(param0, 26206, 2 + WingPod.field_W);
@@ -203,7 +203,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -241,7 +241,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -327,7 +327,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -345,7 +345,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         try {
           param0.copyStateStylesTo(-29066, this, param1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "qh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "qh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -360,7 +360,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           this.field_B[param2].field_g = param1;
           var4_intLifetime1 = -53 % ((2 - param0) / 55);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "qh.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "qh.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

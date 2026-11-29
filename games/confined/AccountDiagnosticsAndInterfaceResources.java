@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ui {
+final class AccountDiagnosticsAndInterfaceResources {
     static String field_d;
     static ProgressDialog field_c;
     static RgbSprite field_a;
     static String field_e;
     static String field_b;
 
-    final static String a(int param0) {
+    final static String formatIncomingPacketDiagnostics(int param0) {
         String var1;
         int var2;
         int var3;
@@ -82,7 +82,7 @@ final class ui {
         return var1Lifetime2;
     }
 
-    public static void a(byte param0) {
+    public static void clearDiagnosticsAndInterfaceStatics(byte param0) {
         field_e = null;
         field_a = null;
         field_c = null;
@@ -91,7 +91,7 @@ final class ui {
           field_d = null;
           return;
         }
-        ui.a(43);
+        AccountDiagnosticsAndInterfaceResources.formatIncomingPacketDiagnostics(43);
         field_b = null;
         field_d = null;
     }

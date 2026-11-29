@@ -21,7 +21,7 @@ final class SliderRenderer implements WidgetRenderer {
             SliderRenderer.clearSliderRendererStatics(108);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "rc.A(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "rc.A(" + param0 + ')');
         }
     }
 
@@ -38,7 +38,7 @@ final class SliderRenderer implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "rc.D(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "rc.D(" + param0 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class SliderRenderer implements WidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -139,13 +139,13 @@ final class SliderRenderer implements WidgetRenderer {
           if (param0 >= -112) {
             field_a = (String) null;
           }
-          var5_int = km.bitLength(4, 3 * (param3 - param1));
+          var5_int = BitMathAndGameText.bitLength(4, 3 * (param3 - param1));
           var6 = 3 * param1;
           var7 = var5_int - 10;
           MenuHitAndAudioSupport.clearMeshDepthBuckets((byte) 110);
           if (param4.field_A > 0 &&
             null != param4.field_P) {
-            se.a(0);
+            ShipGlowAndMeshSupport.clearMeshPriorityBuckets(0);
           }
           FullscreenStatusDialog.field_jb = 0;
           var8 = 0;
@@ -244,7 +244,7 @@ final class SliderRenderer implements WidgetRenderer {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
         }
     }
 
@@ -273,7 +273,7 @@ final class SliderRenderer implements WidgetRenderer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -323,13 +323,13 @@ final class SliderRenderer implements WidgetRenderer {
           if (param0 >= -112) {
             field_a = (String) null;
           }
-          var5_int = km.bitLength(4, 3 * (param3 - param1));
+          var5_int = BitMathAndGameText.bitLength(4, 3 * (param3 - param1));
           var6 = 3 * param1;
           var7 = var5_int - 10;
           MenuHitAndAudioSupport.clearMeshDepthBuckets((byte) 110);
           if (param4.field_A > 0 &&
             null != param4.field_P) {
-            se.a(0);
+            ShipGlowAndMeshSupport.clearMeshPriorityBuckets(0);
           }
           FullscreenStatusDialog.field_jb = 0;
           var8 = 0;
@@ -428,7 +428,7 @@ final class SliderRenderer implements WidgetRenderer {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
         }
     }
 }

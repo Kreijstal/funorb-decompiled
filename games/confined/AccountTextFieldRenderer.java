@@ -35,7 +35,7 @@ class AccountTextFieldRenderer extends DefaultTextWidgetRenderer {
           }
           super.paintWidget((byte) -113, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "db.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "db.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 

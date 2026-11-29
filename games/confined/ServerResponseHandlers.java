@@ -181,13 +181,13 @@ final class ServerResponseHandlers {
             var6_ref_bj.unlink(true);
             return;
           }
-          ShockwaveBlast.reportClientError("HS1: " + ui.a(param0 ^ -10970), true, (Throwable) null);
+          ShockwaveBlast.reportClientError("HS1: " + AccountDiagnosticsAndInterfaceResources.formatIncomingPacketDiagnostics(param0 ^ -10970), true, (Throwable) null);
           ProjectedBeam.closeAccountConnection(102);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "md.C(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "md.C(" + param0 + ')');
         }
     }
 
@@ -392,7 +392,7 @@ final class ServerResponseHandlers {
             } else {
               stackIn_69_2 = "{...}";
             }
-            throw TextLineMetrics.a((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_68_1).append(stackIn_69_2).append(',').append(param1).append(')').toString());
+            throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_68_1).append(stackIn_69_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -477,7 +477,7 @@ final class ServerResponseHandlers {
             var12.unlink(true);
           } else {
             if (var2 != 2) {
-              ShockwaveBlast.reportClientError("A1: " + ui.a(10), true, (Throwable) null);
+              ShockwaveBlast.reportClientError("A1: " + AccountDiagnosticsAndInterfaceResources.formatIncomingPacketDiagnostics(10), true, (Throwable) null);
               ProjectedBeam.closeAccountConnection(122);
             } else {
               var14 = (ProgressMarkerRequest) (DebouncedFieldValidator.field_d.beginForward(121));
@@ -495,7 +495,7 @@ final class ServerResponseHandlers {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "md.B(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "md.B(" + param0 + ')');
         }
     }
 

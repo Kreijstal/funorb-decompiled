@@ -33,7 +33,7 @@ class UiWidget extends IntrusiveNode {
             this.setBounds(-49, 87, 70, 119, -98);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "fj.K(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "fj.K(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -113,7 +113,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -154,44 +154,44 @@ class UiWidget extends IntrusiveNode {
           incrementValue$13 = param0;
           param0--;
           if (incrementValue$13 == 0) {
-            ta.a(113, 76, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
-            ta.a(116, 118, ui.field_a, 124, BitLengthAndHudAssets.field_d);
-            ta.a(120, 142, ui.field_a, 124, DropTargetWidgetContainer.field_L);
-            ta.a(108, 166, ui.field_a, 124, HighscoresRequest.field_x);
-            ta.a(96, 190, ui.field_a, 124, PlayerEnergyBolt.field_db);
-            ta.a(99, 130, ui.field_a, 148, EntityShieldEffects.field_k);
-            ta.a(100, 154, ui.field_a, 148, UiTheme.field_r);
-            ta.a(116, 178, ui.field_a, 148, AccountAndHighscoreSubmission.field_b);
-            ta.a(114, 202, ui.field_a, 148, AwtRasterBuffer.field_g);
-            ta.a(115, 400, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(113, 76, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(116, 118, AccountDiagnosticsAndInterfaceResources.field_a, 124, BitLengthAndHudAssets.field_d);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(120, 142, AccountDiagnosticsAndInterfaceResources.field_a, 124, DropTargetWidgetContainer.field_L);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(108, 166, AccountDiagnosticsAndInterfaceResources.field_a, 124, HighscoresRequest.field_x);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(96, 190, AccountDiagnosticsAndInterfaceResources.field_a, 124, PlayerEnergyBolt.field_db);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(99, 130, AccountDiagnosticsAndInterfaceResources.field_a, 148, EntityShieldEffects.field_k);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(100, 154, AccountDiagnosticsAndInterfaceResources.field_a, 148, UiTheme.field_r);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(116, 178, AccountDiagnosticsAndInterfaceResources.field_a, 148, AccountAndHighscoreSubmission.field_b);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(114, 202, AccountDiagnosticsAndInterfaceResources.field_a, 148, AwtRasterBuffer.field_g);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(115, 400, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
             MatchingFieldValidator.field_j.draw(448, 148);
             var2_int = WidgetAppearance.field_a.stringWidth(HuffmanDecoder.field_e);
             var3 = (-var2_int + 578) / 2;
             WidgetAppearance.field_a.drawString(HuffmanDecoder.field_e, var3, 76, 16777215, -1);
-            CachedArchiveSource.a(2652240, 70, (byte) 58, 94, -8 + var3, 70);
-            CachedArchiveSource.a(2652240, 70, (byte) 126, 94, 94, 166);
-            CachedArchiveSource.a(2652240, 70, (byte) 23, 484, var3 - (-var2_int - 8), 70);
-            CachedArchiveSource.a(2652240, 70, (byte) 53, 484, 484, 142);
-            CachedArchiveSource.a(7370619, 120, (byte) 52, 166, 166, 104);
-            CachedArchiveSource.a(7370619, 104, (byte) 36, 180, 166, 104);
+            CachedArchiveSource.drawThickHelpLine(2652240, 70, (byte) 58, 94, -8 + var3, 70);
+            CachedArchiveSource.drawThickHelpLine(2652240, 70, (byte) 126, 94, 94, 166);
+            CachedArchiveSource.drawThickHelpLine(2652240, 70, (byte) 23, 484, var3 - (-var2_int - 8), 70);
+            CachedArchiveSource.drawThickHelpLine(2652240, 70, (byte) 53, 484, 484, 142);
+            CachedArchiveSource.drawThickHelpLine(7370619, 120, (byte) 52, 166, 166, 104);
+            CachedArchiveSource.drawThickHelpLine(7370619, 104, (byte) 36, 180, 166, 104);
             WidgetAppearance.field_a.drawString(Quaternion.field_a, 188, 110, 9805732, -1);
             WidgetAppearance.field_a.drawString(FullscreenNoticeType.field_d, 220, 142, 9805732, -1);
             WidgetAppearance.field_a.drawString(MatchingFieldValidator.field_h, 232, 166, 9805732, -1);
             var4 = WidgetAppearance.field_a.stringWidth(WidgetAppearance.field_b);
             var5 = (512 - var4) / 2;
             WidgetAppearance.field_a.drawString(WidgetAppearance.field_b, var5, 220, 16777215, -1);
-            CachedArchiveSource.a(2652240, 206, (byte) 88, 94, 94, 288);
-            CachedArchiveSource.a(2652240, 214, (byte) 19, -8 + var5, 94, 214);
-            CachedArchiveSource.a(2652240, 214, (byte) 122, 418, var5 - (-var4 - 8), 214);
-            CachedArchiveSource.a(2652240, 214, (byte) 107, 418, 418, 206);
+            CachedArchiveSource.drawThickHelpLine(2652240, 206, (byte) 88, 94, 94, 288);
+            CachedArchiveSource.drawThickHelpLine(2652240, 214, (byte) 19, -8 + var5, 94, 214);
+            CachedArchiveSource.drawThickHelpLine(2652240, 214, (byte) 122, 418, var5 - (-var4 - 8), 214);
+            CachedArchiveSource.drawThickHelpLine(2652240, 214, (byte) 107, 418, 418, 206);
             WidgetAppearance.field_a.drawString(BufferedRandomAccessFile.field_i, 84, 306, 4243584, -1);
             var6 = 234;
-            CachedArchiveSource.a(2652240, 188, (byte) 54, 556, 526, 188);
-            CachedArchiveSource.a(2652240, 188, (byte) 49, 556, 556, 260);
-            CachedArchiveSource.a(2652240, 260, (byte) 81, 548, 556, 260);
+            CachedArchiveSource.drawThickHelpLine(2652240, 188, (byte) 54, 556, 526, 188);
+            CachedArchiveSource.drawThickHelpLine(2652240, 188, (byte) 49, 556, 556, 260);
+            CachedArchiveSource.drawThickHelpLine(2652240, 260, (byte) 81, 548, 556, 260);
             WidgetAppearance.field_a.drawRightAligned(ValidationStatusIcon.field_T, 540, 12 + var6, 4243584, -1);
             var6 += 20;
-            WidgetAppearance.field_a.drawRightAligned(ue.field_s, 540, 12 + var6, 4243584, -1);
+            WidgetAppearance.field_a.drawRightAligned(WidgetStyleNode.field_s, 540, 12 + var6, 4243584, -1);
             var6 += 20;
             WidgetAppearance.field_a.drawRightAligned(NanoFrameTimer.field_k, 540, var6 + 12, 4243584, -1);
             var6 += 20;
@@ -200,38 +200,38 @@ class UiWidget extends IntrusiveNode {
           param0--;
           if (incrementValue$14 == 0) {
             CheckboxWidget.field_U.draw(90, 160);
-            ta.a(121, 204, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
-            ta.a(103, 246, ui.field_a, 174, BitLengthAndHudAssets.field_d);
-            ta.a(120, 270, ui.field_a, 174, DropTargetWidgetContainer.field_L);
-            ta.a(120, 294, ui.field_a, 174, HighscoresRequest.field_x);
-            ta.a(102, 318, ui.field_a, 174, PlayerEnergyBolt.field_db);
-            ta.a(106, 258, ui.field_a, 198, EntityShieldEffects.field_k);
-            ta.a(98, 282, ui.field_a, 198, UiTheme.field_r);
-            ta.a(117, 306, ui.field_a, 198, AccountAndHighscoreSubmission.field_b);
-            ta.a(100, 330, ui.field_a, 198, AwtRasterBuffer.field_g);
-            ta.a(106, 528, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
-            CachedArchiveSource.a(7370619, 170, (byte) 55, 294, 294, 154);
-            CachedArchiveSource.a(7370619, 154, (byte) 49, 308, 294, 154);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(121, 204, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(103, 246, AccountDiagnosticsAndInterfaceResources.field_a, 174, BitLengthAndHudAssets.field_d);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(120, 270, AccountDiagnosticsAndInterfaceResources.field_a, 174, DropTargetWidgetContainer.field_L);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(120, 294, AccountDiagnosticsAndInterfaceResources.field_a, 174, HighscoresRequest.field_x);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(102, 318, AccountDiagnosticsAndInterfaceResources.field_a, 174, PlayerEnergyBolt.field_db);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(106, 258, AccountDiagnosticsAndInterfaceResources.field_a, 198, EntityShieldEffects.field_k);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(98, 282, AccountDiagnosticsAndInterfaceResources.field_a, 198, UiTheme.field_r);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(117, 306, AccountDiagnosticsAndInterfaceResources.field_a, 198, AccountAndHighscoreSubmission.field_b);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(100, 330, AccountDiagnosticsAndInterfaceResources.field_a, 198, AwtRasterBuffer.field_g);
+            TextEncodingAndHelpArt.drawCaptionedHelpSprite(106, 528, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
+            CachedArchiveSource.drawThickHelpLine(7370619, 170, (byte) 55, 294, 294, 154);
+            CachedArchiveSource.drawThickHelpLine(7370619, 154, (byte) 49, 308, 294, 154);
             WidgetAppearance.field_a.drawString(ClientHudAndSessionSupport.field_b, 316, 160, 9805732, -1);
             WidgetAppearance.field_a.drawString(FullscreenNoticeType.field_d, 348, 192, 9805732, -1);
             WidgetAppearance.field_a.drawString(MatchingFieldValidator.field_h, 360, 216, 9805732, -1);
             WidgetAppearance.field_a.drawParagraph(AnimatedStoryPanel.field_m, 92, 60, 472, 100, 4243584, -1, 0, 0, 20);
-            CachedArchiveSource.a(2652240, 70, (byte) 34, 76, 84, 70);
-            CachedArchiveSource.a(2652240, 70, (byte) 81, 76, 76, 234);
-            CachedArchiveSource.a(2652240, 234, (byte) 31, 84, 76, 234);
+            CachedArchiveSource.drawThickHelpLine(2652240, 70, (byte) 34, 76, 84, 70);
+            CachedArchiveSource.drawThickHelpLine(2652240, 70, (byte) 81, 76, 76, 234);
+            CachedArchiveSource.drawThickHelpLine(2652240, 234, (byte) 31, 84, 76, 234);
             WidgetAppearance.field_a.drawString(AccountNameAndFrameSupport.field_a, 121, 126, 4243584, -1);
-            CachedArchiveSource.a(2652240, 120, (byte) 31, 105, 113, 120);
-            CachedArchiveSource.a(2652240, 120, (byte) 97, 105, 105, 158);
-            CachedArchiveSource.a(2652240, 144, (byte) 99, 170, 105, 144);
-            CachedArchiveSource.a(2652240, 144, (byte) 110, 135, 135, 158);
-            CachedArchiveSource.a(2652240, 144, (byte) 115, 170, 170, 264);
-            CachedArchiveSource.a(2652240, 256, (byte) 33, 222, 222, 264);
+            CachedArchiveSource.drawThickHelpLine(2652240, 120, (byte) 31, 105, 113, 120);
+            CachedArchiveSource.drawThickHelpLine(2652240, 120, (byte) 97, 105, 105, 158);
+            CachedArchiveSource.drawThickHelpLine(2652240, 144, (byte) 99, 170, 105, 144);
+            CachedArchiveSource.drawThickHelpLine(2652240, 144, (byte) 110, 135, 135, 158);
+            CachedArchiveSource.drawThickHelpLine(2652240, 144, (byte) 115, 170, 170, 264);
+            CachedArchiveSource.drawThickHelpLine(2652240, 256, (byte) 33, 222, 222, 264);
             var2_intLifetime1 = WidgetAppearance.field_a.stringWidth(RockObstacle.field_U);
             var3Lifetime1 = (768 - var2_intLifetime1) / 2;
-            CachedArchiveSource.a(2652240, 264, (byte) 14, var3Lifetime1 - 8, 170, 264);
+            CachedArchiveSource.drawThickHelpLine(2652240, 264, (byte) 14, var3Lifetime1 - 8, 170, 264);
             WidgetAppearance.field_a.drawString(RockObstacle.field_U, var3Lifetime1, 270, 4243584, -1);
-            CachedArchiveSource.a(2652240, 264, (byte) 34, 546, var2_intLifetime1 + (var3Lifetime1 + 8), 264);
-            CachedArchiveSource.a(2652240, 264, (byte) 37, 546, 546, 256);
+            CachedArchiveSource.drawThickHelpLine(2652240, 264, (byte) 34, 546, var2_intLifetime1 + (var3Lifetime1 + 8), 264);
+            CachedArchiveSource.drawThickHelpLine(2652240, 264, (byte) 37, 546, 546, 256);
             WidgetAppearance.field_a.drawString(SkeletalAnimationFrameSet.field_u, 76, 308, 4243584, -1);
           }
           incrementValue$15 = param0;
@@ -253,15 +253,15 @@ class UiWidget extends IntrusiveNode {
                   continue;
                 }
               } else {
-                CachedArchiveSource.a(1088164, 104, (byte) 89, 112, 112, 70);
-                CachedArchiveSource.a(1088164, 70, (byte) 50, 212, 112, 70);
+                CachedArchiveSource.drawThickHelpLine(1088164, 104, (byte) 89, 112, 112, 70);
+                CachedArchiveSource.drawThickHelpLine(1088164, 70, (byte) 50, 212, 112, 70);
                 WidgetAppearance.field_a.drawParagraph(LightningArc.field_ib, 220, 60, 340, 40, 4243584, -1, 0, 0, 20);
-                CachedArchiveSource.a(10110754, 120, (byte) 110, 232, 176, 120);
+                CachedArchiveSource.drawThickHelpLine(10110754, 120, (byte) 110, 232, 176, 120);
                 WidgetAppearance.field_a.drawParagraph(StrongCacheEntry.field_z, 240, 110, 320, 40, 4243584, -1, 0, 0, 20);
-                CachedArchiveSource.a(11038741, 136, (byte) 107, 144, 144, 204);
-                CachedArchiveSource.a(11038741, 204, (byte) 52, 212, 144, 204);
-                CachedArchiveSource.a(11038741, 204, (byte) 87, 212, 212, 170);
-                CachedArchiveSource.a(11038741, 170, (byte) 104, 218, 212, 170);
+                CachedArchiveSource.drawThickHelpLine(11038741, 136, (byte) 107, 144, 144, 204);
+                CachedArchiveSource.drawThickHelpLine(11038741, 204, (byte) 52, 212, 144, 204);
+                CachedArchiveSource.drawThickHelpLine(11038741, 204, (byte) 87, 212, 212, 170);
+                CachedArchiveSource.drawThickHelpLine(11038741, 170, (byte) 104, 218, 212, 170);
                 WidgetAppearance.field_a.drawParagraph(AccountReconnectAndClientResources.field_d, 226, 160, 334, 60, 4243584, -1, 0, 0, 20);
                 SoftwareRasterizer.setClip(90, 0, 640, 254);
                 IntrusiveDeque.field_c.draw(-470, 224);
@@ -288,12 +288,12 @@ class UiWidget extends IntrusiveNode {
             WidgetAppearance.field_a.drawParagraph(ChargeCannonProjectile.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(StartupAssetAndAccountSupport.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(ShockwaveBlast.field_H, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{BitLengthAndHudAssets.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{BitLengthAndHudAssets.field_d}, HudAndOverlayLayoutResources.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$17 = param0;
           param0--;
           if (incrementValue$17 == 0 &&
-            !ll.drawLockedAchievementPreview(0, 1)) {
+            !CanvasAndOverlaySupport.drawLockedAchievementPreview(0, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 3, 96);
             UiTheme.drawPowerUpIcon(false, 129, 11, 76);
             UiTheme.drawPowerUpIcon(false, 194, 6, 96);
@@ -309,7 +309,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$18 = param0;
           param0--;
           if (0 == incrementValue$18 &&
-            !ll.drawLockedAchievementPreview(1, 1)) {
+            !CanvasAndOverlaySupport.drawLockedAchievementPreview(1, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 12, 76);
             UiTheme.drawPowerUpIcon(false, 129, 5, 96);
             UiTheme.drawPowerUpIcon(false, 194, 17, 76);
@@ -322,7 +322,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$19 = param0;
           param0--;
           if (incrementValue$19 == 0 &&
-            !ll.drawLockedAchievementPreview(2, 1)) {
+            !CanvasAndOverlaySupport.drawLockedAchievementPreview(2, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 2, 96);
             UiTheme.drawPowerUpIcon(false, 129, 8, 76);
             UiTheme.drawPowerUpIcon(false, 194, 16, 96);
@@ -335,7 +335,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$20 = param0;
           param0--;
           if (0 == incrementValue$20 &&
-            !ll.drawLockedAchievementPreview(3, 1)) {
+            !CanvasAndOverlaySupport.drawLockedAchievementPreview(3, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 4, 76);
             UiTheme.drawPowerUpIcon(false, 129, 9, 96);
             UiTheme.drawPowerUpIcon(false, 194, 15, 76);
@@ -348,13 +348,13 @@ class UiWidget extends IntrusiveNode {
           incrementValue$21 = param0;
           param0--;
           if (incrementValue$21 == 0 &&
-            !ll.drawLockedAchievementPreview(6, 1)) {
+            !CanvasAndOverlaySupport.drawLockedAchievementPreview(6, 1)) {
             var2_intLifetime3 = 64;
             WidgetAppearance.field_a.drawParagraph(AccountRequestState.field_c, 76, 56, 130, 100, 9805732, -1, 2, 1, 18);
-            CachedArchiveSource.a(7370619, 106, (byte) 53, 227, 214, 106);
-            CachedArchiveSource.a(7370619, 65, (byte) 18, 227, 227, 147);
-            CachedArchiveSource.a(7370619, 65, (byte) 35, 240, 227, 65);
-            CachedArchiveSource.a(7370619, 147, (byte) 83, 240, 227, 147);
+            CachedArchiveSource.drawThickHelpLine(7370619, 106, (byte) 53, 227, 214, 106);
+            CachedArchiveSource.drawThickHelpLine(7370619, 65, (byte) 18, 227, 227, 147);
+            CachedArchiveSource.drawThickHelpLine(7370619, 65, (byte) 35, 240, 227, 65);
+            CachedArchiveSource.drawThickHelpLine(7370619, 147, (byte) 83, 240, 227, 147);
             WidgetAppearance.field_a.drawRightAligned(CachedArchiveSource.field_F + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
             WidgetAppearance.field_a.drawString("10000, 20000, 30000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
@@ -364,10 +364,10 @@ class UiWidget extends IntrusiveNode {
             WidgetAppearance.field_a.drawRightAligned(RichTextWidget.field_Q + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
             WidgetAppearance.field_a.drawString("25000, 45000, 65000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
-            WidgetAppearance.field_a.drawRightAligned(km.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
+            WidgetAppearance.field_a.drawRightAligned(BitMathAndGameText.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
             WidgetAppearance.field_a.drawString("35000, 75000, 115000, ...", 400, var2_intLifetime3 + 12, 4243584, -1);
             var2_intLifetime3 += 18;
-            WidgetAppearance.field_a.drawRightAligned(ne.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
+            WidgetAppearance.field_a.drawRightAligned(CombatAndConnectionResources.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
             WidgetAppearance.field_a.drawString("55000, 95000, 135000, ...", 400, 12 + var2_intLifetime3, 4243584, -1);
             var2_intLifetime3 += 18;
             var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(ShieldSirenAndHelpText.field_b, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
@@ -383,7 +383,7 @@ class UiWidget extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "fj.AB(" + param0 + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "fj.AB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -442,7 +442,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -468,7 +468,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -527,7 +527,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -652,7 +652,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -726,7 +726,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -750,7 +750,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -788,7 +788,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -842,7 +842,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -857,7 +857,7 @@ class UiWidget extends IntrusiveNode {
           this.field_n = param4;
           this.field_F = param2;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "fj.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "fj.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 

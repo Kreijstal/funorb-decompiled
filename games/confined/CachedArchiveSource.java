@@ -32,7 +32,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         ArchiveRequest var3 = (ArchiveRequest) (this.field_i.findByKey(1, (long)param0));
         if (!param1) {
           String var4 = (String) null;
-          CachedArchiveSource.a(17, (String) null, (String) null);
+          CachedArchiveSource.showLoginFormWithPrefill(17, (String) null, (String) null);
         }
         if (var3 != null) {
           return var3.getProgressPercent((byte) 100);
@@ -40,7 +40,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return 0;
     }
 
-    final static void a(int param0, String param1, String param2) {
+    final static void showLoginFormWithPrefill(int param0, String param1, String param2) {
         if (param0 != -1) {
           return;
         }
@@ -51,7 +51,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           IntRecordWriteRequest.field_p = new LoginPanel(param1, param2, false, true, true);
           DialogFrameAndHudResources.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "tj.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "tj.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -244,7 +244,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return var4;
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5) {
+    final static void drawThickHelpLine(int param0, int param1, byte param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(-1 + param4, param1 - 1, param3 - 1, -1 + param5, param0);
         SoftwareRasterizer.drawLine(param4, param1 - 1, param3, -1 + param5, param0);
         SoftwareRasterizer.drawLine(param4 - 1, param1, param3 - 1, param5, param0);
@@ -363,7 +363,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var5), "tj.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var5), "tj.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -510,7 +510,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           return;
         }
         if (0 >= SkeletalAnimationFrameSet.field_x) {
-          var2 = (!CachedArchiveSource.a(true)) ? 1 : 0;
+          var2 = (!CachedArchiveSource.isGuestSessionActive(true)) ? 1 : 0;
         } else {
           if (null == BytePayloadWriteRequest.field_m) {
             DialogFrameAndHudResources.field_d = EnemyShip.createFullscreenCanvas(2401, AccountDialogState.field_d, 640, 0, 0, 480);
@@ -673,7 +673,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isGuestSessionActive(boolean param0) {
         if (!param0) {
           return false;
         }
@@ -754,7 +754,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

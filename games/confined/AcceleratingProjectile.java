@@ -23,7 +23,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           this.field_X = param3;
           new SpatialSoundSource((TunnelEntity) (this), param5).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -35,7 +35,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
             this.onPowerUpContact((PowerUpPickup) null, (byte) 40);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -108,7 +108,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           this.field_ab.multiplyRotation(-57, AccountNameDecodingSupport.field_e);
           new SpatialSoundSource((TunnelEntity) (this), param9).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -134,7 +134,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           param1.applyDamage(14170, param0, this.field_X);
           this.destroyEntity(10797);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.SA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.SA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -177,7 +177,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -202,7 +202,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -237,7 +237,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -265,7 +265,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           this.field_D = this.field_D + var13[11] * param1.field_C;
           new SpatialSoundSource((TunnelEntity) (this), param5).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -276,7 +276,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           }
           param1.onAcceleratingProjectileContact(73, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -287,7 +287,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         try {
           param1.applyOverlapDamageAndImpulse((MovingTunnelEntity) (this), -7442);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -299,7 +299,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
             this.dispatchEntityCollision((TunnelEntity) null, -105);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -325,7 +325,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           int var3_int = -66 / ((-35 - param1) / 60);
           param0.onAcceleratingProjectileContact(-43, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -358,7 +358,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         try {
           param1.onAcceleratingProjectileContact(param0 ^ -53, this);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ah.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -366,7 +366,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         if (param0 != 20253) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, rn.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, DialWidgetRenderer.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, AnimationLoadingAndConnectionState.field_a, SkeletalAnimationRig.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
+        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, AnimationArchiveAndDialogResources.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, DialWidgetRenderer.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, AnimationLoadingAndConnectionState.field_a, SkeletalAnimationRig.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
     }
 
     final boolean isAlliedWithPlayer(int param0) {
@@ -421,7 +421,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -452,7 +452,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

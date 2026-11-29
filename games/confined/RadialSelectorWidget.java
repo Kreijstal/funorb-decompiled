@@ -39,7 +39,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (this.field_W * this.field_W <= var9 * var9 + var8_int * var8_int) {
             return true;
           }
-          var10 = Math.atan2((double)var9, (double)var8_int) - ne.field_c;
+          var10 = Math.atan2((double)var9, (double)var8_int) - CombatAndConnectionResources.field_c;
           if (0.0 > var10) {
             var10 = var10 - 3.141592653589793 / (double)this.field_Q;
           } else {
@@ -65,7 +65,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

@@ -19,7 +19,7 @@ final class NineSliceFrame {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ji.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ji.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -84,7 +84,7 @@ final class NineSliceFrame {
               }
             }
             if (decompiledFrameRemainder0) {
-              ShockwaveBlast.reportClientError("LR1: " + ui.a(10), true, (Throwable) null);
+              ShockwaveBlast.reportClientError("LR1: " + AccountDiagnosticsAndInterfaceResources.formatIncomingPacketDiagnostics(10), true, (Throwable) null);
               ProjectedBeam.closeAccountConnection(121);
             }
           }
@@ -93,7 +93,7 @@ final class NineSliceFrame {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "ji.C(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "ji.C(" + param0 + ')');
         }
     }
 

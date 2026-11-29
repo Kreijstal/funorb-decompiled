@@ -45,7 +45,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "ud.B(" + param0 + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "ud.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -75,7 +75,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               NineSliceFrame.field_d = ProgressMarkerRequest.createAccountErrorResult(4, param2, param1);
               return;
             }
-            NineSliceFrame.field_d = p.createAccountSuggestionsResult(26663, param3);
+            NineSliceFrame.field_d = AccountMessagesAndResultFactory.createAccountSuggestionsResult(26663, param3);
             return;
           }
           stackIn_6_0 = 125;
@@ -98,7 +98,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -122,7 +122,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           this.field_t = param0;
           this.field_u = param4;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ud.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ud.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
         }
     }
 

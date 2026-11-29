@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class StartupAndHudText {
     static int field_c;
     static String field_b;
     static boolean field_a;

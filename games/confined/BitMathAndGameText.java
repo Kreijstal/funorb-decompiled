@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class km {
+final class BitMathAndGameText {
     static String field_a;
     static String field_b;
 
@@ -44,7 +44,7 @@ final class km {
         field_b = null;
         field_a = null;
         if (param0 != 11645) {
-          km.clearStaticReferences(66);
+          BitMathAndGameText.clearStaticReferences(66);
         }
     }
 

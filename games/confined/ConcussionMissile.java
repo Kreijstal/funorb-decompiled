@@ -14,7 +14,7 @@ final class ConcussionMissile extends AcceleratingProjectile {
         try {
           AudioAndDisplayResourceSupport.playEntitySoundEffect(SocketConnector.field_a, 96, param1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "th.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "th.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -24,7 +24,7 @@ final class ConcussionMissile extends AcceleratingProjectile {
         try {
           AudioAndDisplayResourceSupport.playEntitySoundEffect(SocketConnector.field_a, 96, param1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "th.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "th.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -80,7 +80,7 @@ final class ConcussionMissile extends AcceleratingProjectile {
           if (var14 != 0) {
             this.drawLitEntityModel(QuickChatParameterType.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.2 * this.field_C, (byte) -11, 256, this.field_D - this.field_C * var12, -(this.field_C * var10) + this.field_t, wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.2 * this.field_C, (byte) -11, 256, this.field_D - this.field_C * var12, -(this.field_C * var10) + this.field_t, InterfaceTextAndLoadingSupport.field_a, param1, param3);
           if (var14 != 0) {
             return;
           }
@@ -108,7 +108,7 @@ final class ConcussionMissile extends AcceleratingProjectile {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class ConcussionMissile extends AcceleratingProjectile {
           this.field_db.field_p = this.field_D - this.field_C * var9;
           param0.addLast((IntrusiveNode) (this.field_db), (byte) 125);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "th.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "th.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

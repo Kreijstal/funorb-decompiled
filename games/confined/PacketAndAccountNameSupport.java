@@ -6,7 +6,7 @@ import java.io.*;
 final class PacketAndAccountNameSupport {
     static AccountConnectionPhase field_a;
 
-    final static boolean a(ContactEntry param0, int param1, ContactEntry param2) {
+    final static boolean sortsAfterContact(ContactEntry param0, int param1, ContactEntry param2) {
         int var3_int = 0;
         int var4 = 0;
         ContactEntry var5 = null;
@@ -29,7 +29,7 @@ final class PacketAndAccountNameSupport {
           }
           if (param1 != 200) {
             var5 = (ContactEntry) null;
-            PacketAndAccountNameSupport.a((ContactEntry) null, -40, (ContactEntry) null);
+            PacketAndAccountNameSupport.sortsAfterContact((ContactEntry) null, -40, (ContactEntry) null);
           }
           if (StageDirector.field_t == param2.field_kb) {
             var3_int += 200;
@@ -55,7 +55,7 @@ final class PacketAndAccountNameSupport {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -63,12 +63,12 @@ final class PacketAndAccountNameSupport {
         try {
           if (param0 != -15912) {
             ContactEntry var3 = (ContactEntry) null;
-            PacketAndAccountNameSupport.a((ContactEntry) null, -108, (ContactEntry) null);
+            PacketAndAccountNameSupport.sortsAfterContact((ContactEntry) null, -108, (ContactEntry) null);
           }
           ArchiveRequest.field_s = param1;
           DefaultTextWidgetRenderer.setPendingAccountAction((byte) -115, 12);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "tb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "tb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -105,7 +105,7 @@ final class PacketAndAccountNameSupport {
               }
               if (param1 <= 103) {
                 var3 = (ContactEntry) null;
-                PacketAndAccountNameSupport.a((ContactEntry) null, -29, (ContactEntry) null);
+                PacketAndAccountNameSupport.sortsAfterContact((ContactEntry) null, -29, (ContactEntry) null);
               }
               return;
             }
@@ -162,7 +162,7 @@ final class PacketAndAccountNameSupport {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -213,7 +213,7 @@ final class PacketAndAccountNameSupport {
         RuntimeException var3_ref = null;
         var5 = Confined.field_J ? 1 : 0;
         try {
-          var3 = TrackerModule.a(param2, param1, (byte) -2);
+          var3 = TrackerModule.getDisplayNameStructureError(param2, param1, (byte) -2);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;
@@ -241,7 +241,7 @@ final class PacketAndAccountNameSupport {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
         }
     }
 

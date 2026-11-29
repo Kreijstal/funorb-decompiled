@@ -147,7 +147,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             } else {
               stackIn_27_2 = "{...}";
             }
-            throw TextLineMetrics.a((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param2).append(')').toString());
+            throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -229,7 +229,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           var3.writeByte(119, param2.field_m);
           int var4 = 2 % ((-44 - param0) / 35);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kd.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "kd.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -337,7 +337,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_p.readFully(this.field_m.payload, 49, var5, this.field_m.position);
                 if (this.field_d != 0) {
                   for (var6 = 0; var5 > var6; var6++) {
-                    this.field_m.payload[this.field_m.position + var6] = (byte)km.bitwiseXor((int) this.field_m.payload[this.field_m.position + var6], (int) this.field_d);
+                    this.field_m.payload[this.field_m.position + var6] = (byte)BitMathAndGameText.bitwiseXor((int) this.field_m.payload[this.field_m.position + var6], (int) this.field_d);
                   }
                 }
                 this.field_m.position = this.field_m.position + var5;
@@ -411,7 +411,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_p.readFully(this.field_f.field_A.payload, -99, var6, this.field_f.field_A.position);
                 if (this.field_d != 0) {
                   for (var7 = 0; var7 < var6; var7++) {
-                    this.field_f.field_A.payload[this.field_f.field_A.position + var7] = (byte)km.bitwiseXor((int) this.field_f.field_A.payload[this.field_f.field_A.position + var7], (int) this.field_d);
+                    this.field_f.field_A.payload[this.field_f.field_A.position + var7] = (byte)BitMathAndGameText.bitwiseXor((int) this.field_f.field_A.payload[this.field_f.field_A.position + var7], (int) this.field_d);
                   }
                 }
                 this.field_f.field_B = this.field_f.field_B + var6;

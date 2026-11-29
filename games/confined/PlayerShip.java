@@ -127,7 +127,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.H(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.H(" + param0 + ')');
         }
     }
 
@@ -186,7 +186,7 @@ final class PlayerShip extends MovingTunnelEntity {
         this.field_vb = false;
         this.field_Fb = false;
         try {
-          this.field_db = new SpatialSoundSource((TunnelEntity) (this), se.field_a);
+          this.field_db = new SpatialSoundSource((TunnelEntity) (this), ShipGlowAndMeshSupport.field_a);
           this.field_db.field_m = 0;
           this.field_V = new SpatialSoundSource((TunnelEntity) (this), BeamSoundSource.field_F);
           this.field_V.field_m = 0;
@@ -206,7 +206,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -218,7 +218,7 @@ final class PlayerShip extends MovingTunnelEntity {
           field_W = null;
           field_Ib = null;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dj.J(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "dj.J(" + param0 + ')');
         }
     }
 
@@ -240,7 +240,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1_ref), "dj.B(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1_ref), "dj.B(" + param0 + ')');
         }
     }
 
@@ -1126,7 +1126,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     break;
                   }
                   this.transformLocalPointToWorld(false, var3, var18 * 3, OverlayStateSupport.field_c);
-                  this.field_Ab[var18].configureStraightBeam(RasterStateSnapshot.field_o, var11, this.field_bb[2 + var18 * 3], var14, var16, ProgressMessageDialog.field_sb, rn.field_c, this.field_bb[var18 * 3], false, this.field_bb[1 + 3 * var18]);
+                  this.field_Ab[var18].configureStraightBeam(RasterStateSnapshot.field_o, var11, this.field_bb[2 + var18 * 3], var14, var16, ProgressMessageDialog.field_sb, AnimationArchiveAndDialogResources.field_c, this.field_bb[var18 * 3], false, this.field_bb[1 + 3 * var18]);
                   this.field_Ab[var18].field_Q.field_m = this.field_Q * 96 >> 3;
                   this.field_A.field_b.addLast((IntrusiveNode) (this.field_Ab[var18]), (byte) -64);
                   var18++;
@@ -1141,7 +1141,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   if (stackIn_527_0 != null) {
                     var19.field_Z.captureEntityMotion(param0 ^ 11792);
                     var19.transformLocalPointToWorld(false, var3, 0, ProxySocketConnector.field_g);
-                    var19.field_Q.configureStraightBeam(RasterStateSnapshot.field_o, var11, var19.field_T[2], var14, var12_double, ProgressMessageDialog.field_sb, rn.field_c, var19.field_T[0], false, var19.field_T[1]);
+                    var19.field_Q.configureStraightBeam(RasterStateSnapshot.field_o, var11, var19.field_T[2], var14, var12_double, ProgressMessageDialog.field_sb, AnimationArchiveAndDialogResources.field_c, var19.field_T[0], false, var19.field_T[1]);
                     if (null != var19.field_Q.field_Q) {
                       var19.field_Q.field_Q.field_m = this.field_Q * 96 >> 3;
                     }
@@ -1351,7 +1351,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var3_ref), "dj.S(" + param0 + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var3_ref), "dj.S(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1368,7 +1368,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.JA(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.JA(" + param0 + ')');
         }
     }
 
@@ -1409,7 +1409,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dj.PA(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "dj.PA(" + param0 + ')');
         }
     }
 
@@ -1418,7 +1418,7 @@ final class PlayerShip extends MovingTunnelEntity {
           super.shiftWorldOrigin(param0, param1, param2, param3);
           this.field_Lb.shiftSnapshotOrigin(param0, param3, param2, 47);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dj.MB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "dj.MB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -1455,7 +1455,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1483,7 +1483,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.K(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.K(" + param0 + ')');
         }
     }
 
@@ -1507,7 +1507,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var5), "dj.T(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var5), "dj.T(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -1604,7 +1604,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.RA(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.RA(" + param0 + ')');
         }
     }
 
@@ -1619,7 +1619,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.TA(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.TA(" + param0 + ')');
         }
     }
 
@@ -1644,7 +1644,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1670,7 +1670,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.N(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.N(" + param0 + ')');
         }
     }
 
@@ -1697,7 +1697,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1716,7 +1716,7 @@ final class PlayerShip extends MovingTunnelEntity {
           this.field_ob = 0;
           this.field_Hb = 65536;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dj.NA(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "dj.NA(" + param0 + ')');
         }
     }
 
@@ -1745,7 +1745,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -1754,7 +1754,7 @@ final class PlayerShip extends MovingTunnelEntity {
           this.field_X = true;
           super.resolveTunnelWallContact(param0, param1, param2, param3, param4, param5, param6);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dj.FA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "dj.FA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -1769,7 +1769,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.EB(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.EB(" + param0 + ')');
         }
     }
 
@@ -2032,7 +2032,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.MA(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.MA(" + param0 + ')');
         }
     }
 
@@ -2051,7 +2051,7 @@ final class PlayerShip extends MovingTunnelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var2), "dj.R(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var2), "dj.R(" + param0 + ')');
         }
     }
 
@@ -2077,7 +2077,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -2104,7 +2104,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -2134,7 +2134,7 @@ final class PlayerShip extends MovingTunnelEntity {
           if (this.field_lb >= 16) {
             var7Lifetime1 = new double[12];
             this.field_jb.writeRotationMatrix((byte) 114, var7Lifetime1);
-            se.a(param3, false, var7Lifetime1, true, 0.015625 * (double)this.field_lb, param1, this);
+            ShipGlowAndMeshSupport.drawShipSecondaryGlow(param3, false, var7Lifetime1, true, 0.015625 * (double)this.field_lb, param1, this);
           }
           var7_int = ServerResponseHandlers.shouldDrawInternalView(-123) ? 1 : 0;
           if (this.field_N &&
@@ -2191,7 +2191,7 @@ final class PlayerShip extends MovingTunnelEntity {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
         }
     }
 

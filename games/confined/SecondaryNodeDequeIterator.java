@@ -35,8 +35,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var3 = 94 % ((53 - param0) / 46);
           var4 = var10.readUnsignedByte(32);
           var5 = var10.readInt((byte) 46);
-          if (var5 >= 0 && (qk.field_a == 0 ||
-            !(var5 > qk.field_a))) {
+          if (var5 >= 0 && (MouseIdleAndGameOverState.field_a == 0 ||
+            !(var5 > MouseIdleAndGameOverState.field_a))) {
             if (var4 == 0) {
               var13 = new byte[var5];
               var11 = var13;
@@ -46,8 +46,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
               return stackIn_7_0;
             }
             var6 = var10.readInt((byte) 51);
-            if (var6 >= 0 && (qk.field_a == 0 ||
-              !(qk.field_a < var6))) {
+            if (var6 >= 0 && (MouseIdleAndGameOverState.field_a == 0 ||
+              !(MouseIdleAndGameOverState.field_a < var6))) {
               var14 = new byte[var6];
               var12 = var14;
               var7 = var12;
@@ -75,7 +75,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -141,7 +141,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -153,14 +153,14 @@ final class SecondaryNodeDequeIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static void a(int param0, int param1) {
-        ue.field_t = param1 >> 4 & 3;
+    final static void decodePackedChatFilterSettings(int param0, int param1) {
+        WidgetStyleNode.field_t = param1 >> 4 & 3;
         LoginFactoryAndRuntimeSupport.field_m = (12 & param1) >> 2;
         if (param0 > -121) {
           field_e = (String) null;
         }
-        if (!(ue.field_t <= 2)) {
-          ue.field_t = 2;
+        if (!(WidgetStyleNode.field_t <= 2)) {
+          WidgetStyleNode.field_t = 2;
         }
         if (2 < LoginFactoryAndRuntimeSupport.field_m) {
           LoginFactoryAndRuntimeSupport.field_m = 2;
@@ -188,7 +188,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           this.lastReturned = null;
           this.nextNode = this.deque.sentinel.field_o;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "tm.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "tm.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

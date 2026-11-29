@@ -16,7 +16,7 @@ final class IntrusiveNodeHashTable implements Iterable {
     static String field_d;
     static java.awt.Font field_f;
 
-    final static int a(boolean param0) {
+    final static int getOverlayMenuContentHeight(boolean param0) {
         if (!param0) {
           return -80;
         }
@@ -72,7 +72,7 @@ final class IntrusiveNodeHashTable implements Iterable {
           param0.field_h.field_a = param0;
           param0.field_i = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gh.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "gh.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

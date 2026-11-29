@@ -15,7 +15,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           }
           param0.writeBase38String(11404, this.field_j);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ai.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ai.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -24,7 +24,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           this.field_h = param0;
           this.field_j = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ai.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ai.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -244,7 +244,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           } else {
             stackIn_75_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(')').toString());
         }
     }
 
@@ -265,7 +265,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         RuntimeException var21 = null;
         try {
           DialogFrameAndTextSupport.configureDialogFontsAndAnchor(param0, param7, param17, 2);
-          ue.a(param5, param11, param2, param9, 243);
+          WidgetStyleNode.configureOverlayFontMetrics(param5, param11, param2, param9, 243);
           RasterStateSnapshot.setAccountDialogCenter(param15, (byte) -12, param18);
           var21_int = -30 % ((-19 - param12) / 55);
           SecondaryNodeHashTable.configureMenuFrameStyles(param13, (byte) -71, param8, param16, param10, param14);
@@ -306,7 +306,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
         }
     }
 

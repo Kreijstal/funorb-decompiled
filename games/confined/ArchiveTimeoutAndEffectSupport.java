@@ -18,7 +18,7 @@ final class ArchiveTimeoutAndEffectSupport {
         try {
           param0.field_M.field_w = (double)param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "fl.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "fl.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

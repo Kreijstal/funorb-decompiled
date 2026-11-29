@@ -83,7 +83,7 @@ final class AccountNameAndChatSupport {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -123,7 +123,7 @@ final class AccountNameAndChatSupport {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_a == ParticleCloud.field_R[var4].field_a) {
               var5 = ParticleCloud.field_R[var4].getChatVisibilityClass(-97);
-              if (um.field_b < ProgressDialog.field_lb[var5]) {
+              if (HudMessagesAndGuestAction.field_b < ProgressDialog.field_lb[var5]) {
                 ProgressDialog.field_lb[var5] = ProgressDialog.field_lb[var5] - 1;
                 decompiledFrameRemainder0 = false;
               }
@@ -149,7 +149,7 @@ final class AccountNameAndChatSupport {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -221,7 +221,7 @@ final class AccountNameAndChatSupport {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 

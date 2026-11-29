@@ -13,17 +13,17 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
     static PcmSample field_p;
     int field_n;
 
-    final static void c(int param0) {
+    final static void consumeProgressResponseByte(int param0) {
         Quaternion.field_i = false;
         if (param0 == -52) {
           QuickChatParameterType.field_c.readUnsignedByte(32);
           return;
         }
-        ProgressSubmissionRequest.a(94, (byte) -124);
+        ProgressSubmissionRequest.handleArchiveHandshakeFailure(94, (byte) -124);
         QuickChatParameterType.field_c.readUnsignedByte(32);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void showOptionsOrProgressConfirmation(boolean param0, int param1) {
         boolean stackIn_13_0 = false;
         boolean stackIn_13_1 = false;
         boolean stackIn_14_2 = false;
@@ -35,7 +35,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
         int var2;
         var2 = 96 % ((param1 + 16) / 47);
         AccountConnectionPhase.field_b = false;
-        if (!CachedArchiveSource.a(true)) {
+        if (!CachedArchiveSource.isGuestSessionActive(true)) {
           if (StrongCacheEntry.field_B != 0) {
             UiTheme.field_o = true;
           }
@@ -87,7 +87,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
         field_s = null;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int handleArchiveHandshakeFailure(int param0, byte param1) {
         int var2 = 0;
         int var3 = Confined.field_J ? 1 : 0;
         int var2Lifetime1;

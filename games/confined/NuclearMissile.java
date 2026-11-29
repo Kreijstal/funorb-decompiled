@@ -63,7 +63,7 @@ final class NuclearMissile extends AcceleratingProjectile {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -74,7 +74,7 @@ final class NuclearMissile extends AcceleratingProjectile {
           AudioAndDisplayResourceSupport.playEntitySoundEffect(MatchingFieldValidator.field_i, 96, param1);
           this.field_gb = 64.0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "gi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -105,7 +105,7 @@ final class NuclearMissile extends AcceleratingProjectile {
           this.field_cb.field_u = 50.0;
           param0.addLast((IntrusiveNode) (this.field_cb), (byte) 123);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gi.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "gi.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -148,7 +148,7 @@ final class NuclearMissile extends AcceleratingProjectile {
           if (var14 != 0) {
             this.drawLitEntityModel(RockObstacle.field_T, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.5 * this.field_C, (byte) -11, 256, -(this.field_C * var12) + this.field_D, -(this.field_C * var10) + this.field_t, wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.5 * this.field_C, (byte) -11, 256, -(this.field_C * var12) + this.field_D, -(this.field_C * var10) + this.field_t, InterfaceTextAndLoadingSupport.field_a, param1, param3);
           if (var14 != 0) {
             return;
           }
@@ -176,11 +176,11 @@ final class NuclearMissile extends AcceleratingProjectile {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
-    public static void m(int param0) {
+    public static void clearMissileSharedResources(int param0) {
         field_db = null;
         field_fb = null;
         field_bb = null;
@@ -326,11 +326,11 @@ final class NuclearMissile extends AcceleratingProjectile {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
-    final static ResourceArchive a(int param0, boolean param1, boolean param2, int param3, boolean param4) {
+    final static ResourceArchive createStartupResourceArchive(int param0, boolean param1, boolean param2, int param3, boolean param4) {
         if (!param2) {
           return (ResourceArchive) null;
         }

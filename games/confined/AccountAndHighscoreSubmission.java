@@ -13,7 +13,7 @@ final class AccountAndHighscoreSubmission {
           AccountDialogState.field_c = new ProgressMessageDialog(TunnelCamera.field_Z, WhirlpoolHasher.field_k, param2, IntrusiveNode.field_f, DiskCacheWorker.field_f);
           TunnelCamera.field_Z.showDialog(AccountDialogState.field_c, 0);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "r.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "r.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -25,7 +25,7 @@ final class AccountAndHighscoreSubmission {
         try {
           MatchingFieldValidator.writeHighscoreSubmission(param2, 102, param0);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "r.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "r.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

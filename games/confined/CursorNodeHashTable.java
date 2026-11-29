@@ -36,11 +36,11 @@ final class CursorNodeHashTable {
           param0.field_h.field_a = param0;
           param0.field_i = param2;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "vh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "vh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void b(int param0) {
+    final static void enterAccountFailureDisplay(int param0) {
         if (param0 != -4749) {
           field_e = (BufferedRandomAccessFile[]) null;
         }
@@ -133,7 +133,7 @@ final class CursorNodeHashTable {
     final IntrusiveNode first(boolean param0) {
         this.field_f = 0;
         if (!param0) {
-          CursorNodeHashTable.b(-33);
+          CursorNodeHashTable.enterAccountFailureDisplay(-33);
           return this.next(110);
         }
         return this.next(110);

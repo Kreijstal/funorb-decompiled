@@ -100,7 +100,7 @@ class IntrusiveNode {
           StripedProgressWidget.popSpriteRasterTarget(false);
           LoginCredentials.field_d = new RgbSprite[]{var16, var13, var12};
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "rk.AD(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "rk.AD(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -130,7 +130,7 @@ class IntrusiveNode {
 
     final static void clearLoginScreenName(byte param0) {
         String var2 = (String) null;
-        CachedArchiveSource.a(-1, "", (String) null);
+        CachedArchiveSource.showLoginFormWithPrefill(-1, "", (String) null);
         int var1 = -49 / ((82 - param0) / 34);
     }
 

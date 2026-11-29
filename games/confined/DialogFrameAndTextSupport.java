@@ -32,9 +32,9 @@ final class DialogFrameAndTextSupport {
             }
             var3 = param1.substring(param0, var2_int);
             var4 = param1.substring(var2_int + 1);
-            var5 = ll.validateEmailLocalPart(var3, true);
+            var5 = CanvasAndOverlaySupport.validateEmailLocalPart(var3, true);
             if (var5 == null) {
-              stackIn_13_0 = ll.validateEmailDomain((byte) 57, var4);
+              stackIn_13_0 = CanvasAndOverlaySupport.validateEmailDomain((byte) 57, var4);
               return stackIn_13_0;
             }
             stackIn_11_0 = var5;
@@ -52,7 +52,7 @@ final class DialogFrameAndTextSupport {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -118,7 +118,7 @@ final class DialogFrameAndTextSupport {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -126,11 +126,11 @@ final class DialogFrameAndTextSupport {
         try {
           DialogFrameAndHudResources.field_f = param2;
           CanvasHostSupport.field_a = param1;
-          rn.field_e = param0;
+          AnimationArchiveAndDialogResources.field_e = param0;
           RasterStateSnapshot.setAccountDialogCenter(SoftwareRasterizer.field_g / 2, (byte) -12, SoftwareRasterizer.field_l / param3);
-          ue.a(param0.field_D + param0.field_y, param2.field_y + param2.field_D, param2.field_y, param0.field_y, 243);
+          WidgetStyleNode.configureOverlayFontMetrics(param0.field_D + param0.field_y, param2.field_y + param2.field_D, param2.field_y, param0.field_y, 243);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "nl.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "nl.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

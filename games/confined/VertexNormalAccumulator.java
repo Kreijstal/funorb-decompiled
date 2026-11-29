@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class VertexNormalAccumulator {
     int field_f;
     static String field_e;
     int field_b;
@@ -15,7 +15,7 @@ final class oh {
         field_a = null;
         field_d = null;
         if (param0 != -32313) {
-          oh.clearStaticReferences(115);
+          VertexNormalAccumulator.clearStaticReferences(115);
           field_e = null;
           return;
         }

@@ -3,7 +3,7 @@
  */
 final class MeshData extends CanvasRasterBufferFactory {
     short[] field_U;
-    oh[] field_I;
+    VertexNormalAccumulator[] field_I;
     short[] field_p;
     private static int field_N;
     private int[][] field_O;
@@ -16,7 +16,7 @@ final class MeshData extends CanvasRasterBufferFactory {
     int[] field_S;
     private byte[] field_l;
     int[] field_q;
-    oh[] field_r;
+    VertexNormalAccumulator[] field_r;
     int[] field_i;
     byte[] field_n;
     int[] field_h;
@@ -75,7 +75,7 @@ final class MeshData extends CanvasRasterBufferFactory {
         return var2;
     }
 
-    final wj createModelWithLightTransform(int param0, int param1, int param2, int param3, int param4, int[] param5) {
+    final RasterModelBase createModelWithLightTransform(int param0, int param1, int param2, int param3, int param4, int[] param5) {
         return this.createModel(param0, param1, param2 * param5[3] + param3 * param5[4] + param4 * param5[5] >> 16, param2 * param5[6] + param3 * param5[7] + param4 * param5[8] >> 16, param2 * param5[9] + param3 * param5[10] + param4 * param5[11] >> 16);
     }
 
@@ -525,8 +525,8 @@ final class MeshData extends CanvasRasterBufferFactory {
         }
     }
 
-    final wj createModel(int param0, int param1, int param2, int param3, int param4) {
-        return (wj) ((Object) new SoftwareModelMesh(this, param0, param1, param2, param3, param4));
+    final RasterModelBase createModel(int param0, int param1, int param2, int param3, int param4) {
+        return (RasterModelBase) ((Object) new SoftwareModelMesh(this, param0, param1, param2, param3, param4));
     }
 
     final void buildSkinGroups() {
@@ -650,16 +650,16 @@ final class MeshData extends CanvasRasterBufferFactory {
         int var14;
         int var15;
         FaceNormal var16;
-        oh var17;
-        oh var18;
-        oh var19;
+        VertexNormalAccumulator var17;
+        VertexNormalAccumulator var18;
+        VertexNormalAccumulator var19;
         int var1Lifetime1;
         if (this.field_I != null) {
           return;
         }
-        this.field_I = new oh[this.field_R];
+        this.field_I = new VertexNormalAccumulator[this.field_R];
         for (var1 = 0; var1 < this.field_R; var1++) {
-          this.field_I[var1] = new oh();
+          this.field_I[var1] = new VertexNormalAccumulator();
         }
         var1Lifetime1 = 0;
         while (true) {

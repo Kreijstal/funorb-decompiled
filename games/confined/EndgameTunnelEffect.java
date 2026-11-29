@@ -49,7 +49,7 @@ final class EndgameTunnelEffect {
     }
 
     final static void showAccountNameInLoginPanel(int param0) {
-        CachedArchiveSource.a(param0 ^ 18996, EnemyFighter.field_Jb, (String) null);
+        CachedArchiveSource.showLoginFormWithPrefill(param0 ^ 18996, EnemyFighter.field_Jb, (String) null);
         if (param0 != -18997) {
           field_h = (PcmSample) null;
         }
@@ -92,7 +92,7 @@ final class EndgameTunnelEffect {
           DelegatingCanvas.field_a = true;
           DelayedServerPacket.field_u = AccountRequestState.field_e;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "un.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "un.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

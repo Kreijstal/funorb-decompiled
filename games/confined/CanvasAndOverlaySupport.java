@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ll {
+final class CanvasAndOverlaySupport {
     static double field_b;
     static String field_c;
     static int field_d;
@@ -30,7 +30,7 @@ final class ll {
         try {
           if (param0 != 57) {
             var9 = (java.awt.Canvas) null;
-            ll.drawRasterToCanvas(-57, -32, (java.awt.Canvas) null, 90);
+            CanvasAndOverlaySupport.drawRasterToCanvas(-57, -32, (java.awt.Canvas) null, 90);
           }
           var2_int = param1.length();
           if (var2_int == 0) {
@@ -67,7 +67,7 @@ final class ll {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -103,7 +103,7 @@ final class ll {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -118,7 +118,7 @@ final class ll {
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          ll.clearStaticReferences(false);
+          CanvasAndOverlaySupport.clearStaticReferences(false);
         }
         field_c = null;
     }
@@ -215,7 +215,7 @@ final class ll {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(')').toString());
         }
     }
 

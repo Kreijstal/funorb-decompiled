@@ -17,7 +17,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
         try {
           this.field_f = true;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gj.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "gj.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -28,7 +28,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
         try {
           LoginPacketMethod.exitFullscreenAndDisposeFrame(this.field_e, param1, true);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gj.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "gj.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -84,7 +84,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
               } else {
                 var8 = param2;
                 IsaacRandom.publishAccountNameSuggestions(-7212, var8);
-                IntrusiveDeque.field_e = p.createAccountSuggestionsResult(26663, param2);
+                IntrusiveDeque.field_e = AccountMessagesAndResultFactory.createAccountSuggestionsResult(26663, param2);
               }
             }
           }
@@ -110,7 +110,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
         }
     }
 

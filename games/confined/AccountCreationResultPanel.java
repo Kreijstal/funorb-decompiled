@@ -55,7 +55,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton(NuclearMissile.field_fb, (WidgetEventListener) (this), false);
             }
             if (param2.statusCode == 3) {
-              var5.addActionButton(0, ui.field_d, 7);
+              var5.addActionButton(0, AccountDiagnosticsAndInterfaceResources.field_d, 7);
             } else {
               if (6 == param2.statusCode) {
                 var5.addActionButton(0, NetworkArchiveRequest.field_y, 9);
@@ -85,7 +85,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -101,7 +101,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           LabeledWidgetContainer.beginLoginWithStoredAccount(31);
           this.closeDialog(10);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "v.FA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "v.FA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -150,7 +150,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_Hb = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "v.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "v.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

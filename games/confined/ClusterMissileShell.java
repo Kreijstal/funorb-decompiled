@@ -50,7 +50,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           this.field_db.field_x = -var6;
           param0.addLast((IntrusiveNode) (this.field_db), (byte) 104);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mm.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mm.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -132,7 +132,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           this.field_G = var34 * var39[10];
           this.field_K = var39[9] * var34;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -146,7 +146,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
             this.field_ib = (TunnelEntity) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mm.DC(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mm.DC(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -194,7 +194,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           if (var14 != 0) {
             this.drawLitEntityModel(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          ProjectedSpriteSupport.drawProjectedAdditiveSprite(this.field_E - var8 * this.field_C, 0.2 * this.field_C, (byte) -11, 256, -(var12 * this.field_C) + this.field_D, this.field_t - this.field_C * var10, wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(this.field_E - var8 * this.field_C, 0.2 * this.field_C, (byte) -11, 256, -(var12 * this.field_C) + this.field_D, this.field_t - this.field_C * var10, InterfaceTextAndLoadingSupport.field_a, param1, param3);
           if (var14 == 0) {
             this.drawLitEntityModel(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
@@ -224,7 +224,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -281,7 +281,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
         }
     }
 
@@ -325,7 +325,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           }
           param0.onClusterShellContact(this, false);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mm.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mm.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

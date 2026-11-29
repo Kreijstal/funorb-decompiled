@@ -37,7 +37,7 @@ final class ShockwaveBlast extends ExplosionEffect {
               PasswordFieldRenderer.field_y = !param0 ? -1 : -2;
               AccountConnectionState.field_d = LoginPacketMethod.field_g;
               var5.position = 0;
-              StageDirector.writeConnectionHandshakeHeader(ProxyAuthenticationRequiredException.field_b, CursorNodeHashTable.field_a, InteractiveWidget.field_M, (byte) 40, qa.field_c);
+              StageDirector.writeConnectionHandshakeHeader(ProxyAuthenticationRequiredException.field_b, CursorNodeHashTable.field_a, InteractiveWidget.field_M, (byte) 40, StartupAndHudText.field_c);
               PacketAndAccountNameSupport.flushOutgoingPackets(-1, 116);
             } catch (IOException iOException) {
               AccountConnectionState.field_d = NetworkGameClient.field_q;
@@ -103,7 +103,7 @@ final class ShockwaveBlast extends ExplosionEffect {
             stackIn_14_2 = null;
             stackIn_14_3 = null;
             stackIn_14_4 = UiTheme.field_k.getCodeBase();
-            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(uh.field_f).append("&u=");
+            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(HudAndOverlayLayoutResources.field_f).append("&u=");
             if (UiTheme.field_f == null) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
@@ -138,7 +138,7 @@ final class ShockwaveBlast extends ExplosionEffect {
           this.onMovingEntityContact(true, (MovingTunnelEntity) (param1));
           int var3_int = -24 / ((14 - param0) / 53);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -148,7 +148,7 @@ final class ShockwaveBlast extends ExplosionEffect {
           this.field_Q = param2 * this.field_C;
           this.field_R = this.field_C * param3;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -159,7 +159,7 @@ final class ShockwaveBlast extends ExplosionEffect {
             field_H = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -214,7 +214,7 @@ final class ShockwaveBlast extends ExplosionEffect {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -226,7 +226,7 @@ final class ShockwaveBlast extends ExplosionEffect {
             this.onExpandingPulseContact(true, (ExpandingPulseProjectile) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -237,7 +237,7 @@ final class ShockwaveBlast extends ExplosionEffect {
             this.onExpandingPulseContact(false, (ExpandingPulseProjectile) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -273,7 +273,7 @@ final class ShockwaveBlast extends ExplosionEffect {
           param1.field_K = param1.field_K + var3_double * var11;
           param1.field_G = param1.field_G + var5 * var11;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -284,7 +284,7 @@ final class ShockwaveBlast extends ExplosionEffect {
         try {
           this.onMovingEntityContact(true, (MovingTunnelEntity) (param1));
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -488,7 +488,7 @@ final class ShockwaveBlast extends ExplosionEffect {
           } else {
             stackIn_78_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -497,7 +497,7 @@ final class ShockwaveBlast extends ExplosionEffect {
           this.onMovingEntityContact(true, (MovingTunnelEntity) (param0));
           int var3_int = 66 % ((-35 - param1) / 60);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -514,7 +514,7 @@ final class ShockwaveBlast extends ExplosionEffect {
             this.field_R = 0.5049676490090665;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mb.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "mb.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

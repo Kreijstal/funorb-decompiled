@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uh {
+final class HudAndOverlayLayoutResources {
     static int field_f;
     static double[] field_e;
     static long field_b;

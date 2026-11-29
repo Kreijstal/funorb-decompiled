@@ -36,12 +36,12 @@ final class PacketAndLoadingSupport {
     final static void setLoadingStatus(String param0, int param1, float param2) {
         try {
           ProxySocketConnector.field_h = param2;
-          ui.field_b = param0;
+          AccountDiagnosticsAndInterfaceResources.field_b = param0;
           if (param1 != 10265) {
             field_d = (String[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "jc.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "jc.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

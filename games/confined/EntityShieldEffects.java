@@ -73,7 +73,7 @@ final class EntityShieldEffects {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -218,7 +218,7 @@ final class EntityShieldEffects {
                 ByteArrayPoolSupport.field_d[(30 & this.field_m) >> 1].drawScaledAdditive(0, 0, 640, 376, var4);
               }
               if (var3 > 0) {
-                stackIn_14_0 = ue.field_u[this.field_m >> 1 & 3];
+                stackIn_14_0 = WidgetStyleNode.field_u[this.field_m >> 1 & 3];
                 stackIn_14_1 = 0;
                 stackIn_14_2 = 0;
                 stackIn_14_3 = 640;
@@ -253,7 +253,7 @@ final class EntityShieldEffects {
           }
           if (var4Lifetime3 <= 0) {
             if (var3 > 0) {
-              stackIn_31_0 = ue.field_u[this.field_m >> 1 & 3];
+              stackIn_31_0 = WidgetStyleNode.field_u[this.field_m >> 1 & 3];
               stackIn_31_1 = 0;
               stackIn_31_2 = 0;
               stackIn_31_3 = 640;
@@ -271,7 +271,7 @@ final class EntityShieldEffects {
           if (var3 <= 0) {
             return;
           }
-          stackIn_37_0 = ue.field_u[this.field_m >> 1 & 3];
+          stackIn_37_0 = WidgetStyleNode.field_u[this.field_m >> 1 & 3];
           stackIn_37_1 = 0;
           stackIn_37_2 = 0;
           stackIn_37_3 = 640;
@@ -309,7 +309,7 @@ final class EntityShieldEffects {
             }
             if (var4Lifetime1 <= 0) {
               if (var3Lifetime1 > 0) {
-                stackIn_55_0 = ue.field_u[this.field_m >> 1 & 3];
+                stackIn_55_0 = WidgetStyleNode.field_u[this.field_m >> 1 & 3];
                 stackIn_55_1 = 0;
                 stackIn_55_2 = 0;
                 stackIn_55_3 = 640;
@@ -324,7 +324,7 @@ final class EntityShieldEffects {
             } else {
               ByteArrayPoolSupport.field_d[(30 & this.field_m) >> 1].drawScaledAdditive(0, 0, 640, 376, var4Lifetime1);
               if (var3Lifetime1 > 0) {
-                stackIn_61_0 = ue.field_u[this.field_m >> 1 & 3];
+                stackIn_61_0 = WidgetStyleNode.field_u[this.field_m >> 1 & 3];
                 stackIn_61_1 = 0;
                 stackIn_61_2 = 0;
                 stackIn_61_3 = 640;
@@ -360,7 +360,7 @@ final class EntityShieldEffects {
         }
         if (var4Lifetime2 <= 0) {
           if (var3Lifetime1 > 0) {
-            stackIn_78_0 = ue.field_u[this.field_m >> 1 & 3];
+            stackIn_78_0 = WidgetStyleNode.field_u[this.field_m >> 1 & 3];
             stackIn_78_1 = 0;
             stackIn_78_2 = 0;
             stackIn_78_3 = 640;
@@ -375,7 +375,7 @@ final class EntityShieldEffects {
         } else {
           ByteArrayPoolSupport.field_d[(30 & this.field_m) >> 1].drawScaledAdditive(0, 0, 640, 376, var4Lifetime2);
           if (var3Lifetime1 > 0) {
-            stackIn_84_0 = ue.field_u[this.field_m >> 1 & 3];
+            stackIn_84_0 = WidgetStyleNode.field_u[this.field_m >> 1 & 3];
             stackIn_84_1 = 0;
             stackIn_84_2 = 0;
             stackIn_84_3 = 640;
@@ -602,7 +602,7 @@ final class EntityShieldEffects {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -654,7 +654,7 @@ final class EntityShieldEffects {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -774,7 +774,7 @@ final class EntityShieldEffects {
           this.field_g.field_w = param0.field_C;
           this.field_g.field_m = 0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ek.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ek.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

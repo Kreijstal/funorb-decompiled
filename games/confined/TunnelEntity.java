@@ -62,7 +62,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -186,7 +186,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param9).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param9).append(')').toString());
         }
     }
 
@@ -222,7 +222,7 @@ abstract class TunnelEntity extends DualLinkNode {
         if (SoftwareModelMesh.field_j >= SoftwareModelMesh.field_G) {
           return;
         }
-        wb.field_b = param0;
+        InterfaceTextAndLoadingSupport.field_b = param0;
         IntrusiveNode.field_j = param1;
         var19 = WhirlpoolHasher.field_e.field_z;
         var17 = var19;
@@ -348,7 +348,7 @@ abstract class TunnelEntity extends DualLinkNode {
             this.field_A = (GameSession) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.IC(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.IC(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -361,7 +361,7 @@ abstract class TunnelEntity extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          rn.field_c = param3[2 + param2] * param1[9] + (param3[1 + param2] * param1[6] + (this.field_E + param1[3] * param3[param2]));
+          AnimationArchiveAndDialogResources.field_c = param3[2 + param2] * param1[9] + (param3[1 + param2] * param1[6] + (this.field_E + param1[3] * param3[param2]));
           if (param0) {
             field_x = (PcmSample) null;
           }
@@ -384,7 +384,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -437,7 +437,7 @@ abstract class TunnelEntity extends DualLinkNode {
             var15 = param0[2 + var9];
             this.transformLocalPointToWorld(false, var50, var9, param4);
             var51 = param1.getPositionAndVelocity(3008);
-            var18 = var51[0] - rn.field_c;
+            var18 = var51[0] - AnimationArchiveAndDialogResources.field_c;
             var20 = -RasterStateSnapshot.field_o + var51[1];
             var22 = -ProgressMessageDialog.field_sb + var51[2];
             var24 = Math.sqrt(var22 * var22 + (var20 * var20 + var18 * var18));
@@ -500,7 +500,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param5).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -532,13 +532,13 @@ abstract class TunnelEntity extends DualLinkNode {
         }
         param0 = param0 + ((var5 - param2) * 640 + (var3 - param1));
         var7 = 640 - (var4 - var3);
-        var8 = (double)wb.field_b / (double)IntrusiveNode.field_j;
+        var8 = (double)InterfaceTextAndLoadingSupport.field_b / (double)IntrusiveNode.field_j;
         var10 = var5;
         while (var10 < var6) {
           var11 = var3;
           while (var11 < var4) {
             if (WhirlpoolHasher.field_e.field_z[param0] == 0) {
-              var12 = wb.field_b - (int)(Math.sqrt((double)((var11 - param1) * (var11 - param1) + (var10 - param2) * (var10 - param2))) * var8);
+              var12 = InterfaceTextAndLoadingSupport.field_b - (int)(Math.sqrt((double)((var11 - param1) * (var11 - param1) + (var10 - param2) * (var10 - param2))) * var8);
               if (var12 > (ChargeCannonProjectile.field_gb[param0] & 255)) {
                 ChargeCannonProjectile.field_gb[param0] = (byte)var12;
               }
@@ -620,7 +620,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param7).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -640,7 +640,7 @@ abstract class TunnelEntity extends DualLinkNode {
             this.getTargetSelectionPenalty(9);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.TD(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.TD(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -652,7 +652,7 @@ abstract class TunnelEntity extends DualLinkNode {
             TunnelEntity.findSecondaryContactByName((String) null, true);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.AE(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + (param8 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.AE(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + (param8 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -664,7 +664,7 @@ abstract class TunnelEntity extends DualLinkNode {
             this.onDampedProjectileContact((byte) -43, (DampedProjectile) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.DC(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.DC(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -829,7 +829,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
         }
     }
 
@@ -865,7 +865,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -873,7 +873,7 @@ abstract class TunnelEntity extends DualLinkNode {
         try {
           int var3_int = 26 / ((-2 - param1) / 62);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -932,7 +932,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -941,7 +941,7 @@ abstract class TunnelEntity extends DualLinkNode {
           int var6_int = -120 % ((-70 - param0) / 41);
           ProjectedSpriteSupport.drawProjectedAdditiveSprite(this.field_E, this.field_C, (byte) -11, 256, this.field_D, this.field_t, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.KD(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.KD(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -1028,7 +1028,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -1089,7 +1089,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1150,7 +1150,7 @@ abstract class TunnelEntity extends DualLinkNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -1202,7 +1202,7 @@ abstract class TunnelEntity extends DualLinkNode {
             this.updateForTunnelSegment(-85, 27);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.GB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.GB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -1214,7 +1214,7 @@ abstract class TunnelEntity extends DualLinkNode {
             this.drawEntityModelWithFade(107, (MeshData) null, 5, (Quaternion) null, -102, (DynamicLight) null, -0.8503192618374721, (TunnelCamera) null, (PrimaryNodeDeque) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.VA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.VA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -1227,7 +1227,7 @@ abstract class TunnelEntity extends DualLinkNode {
           this.field_C = param4;
           this.field_D = param3;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "pm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

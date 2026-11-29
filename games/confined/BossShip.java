@@ -174,7 +174,7 @@ final class BossShip extends EnemyShip {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ final class BossShip extends EnemyShip {
           this.field_nb.captureEntityMotion(118);
           this.field_Zb = param3;
           this.aimAtPlayer(EmailValidationError.field_c[3 * param3], EmailValidationError.field_c[2 + 3 * param3], false, EmailValidationError.field_c[1 + 3 * param3]);
-          var7_int = vl.field_c[param3].length / 3;
+          var7_int = NumericTextAndOverlayState.field_c[param3].length / 3;
           this.field_bc = new double[3 * var7_int];
           this.field_ic = new ProjectileRay[var7_int];
           for (var8_int = 0; var8_int < var7_int; var8_int++) {
@@ -321,7 +321,7 @@ final class BossShip extends EnemyShip {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -342,15 +342,15 @@ final class BossShip extends EnemyShip {
         var2 = var5;
         this.field_Eb.writeRotationMatrix((byte) 91, var7);
         if (this.field_zb == 0) {
-          var3 = new ConcussionMissile(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 1], vl.field_c[this.field_Zb][2 + this.field_Tb]);
+          var3 = new ConcussionMissile(this.field_A, (MovingTunnelEntity) (this), var7, NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb], NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb + 1], NumericTextAndOverlayState.field_c[this.field_Zb][2 + this.field_Tb]);
         } else {
           if (this.field_zb == 1) {
-            var3 = new HomingMissile(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2]);
+            var3 = new HomingMissile(this.field_A, (MovingTunnelEntity) (this), var7, NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb], NumericTextAndOverlayState.field_c[this.field_Zb][1 + this.field_Tb], NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb + 2]);
           } else {
-            var3 = new ClusterMissile(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 1], vl.field_c[this.field_Zb][this.field_Tb + 2]);
+            var3 = new ClusterMissile(this.field_A, (MovingTunnelEntity) (this), var7, NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb], NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb + 1], NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb + 2]);
           }
         }
-        this.field_Tb = (this.field_Tb + 3) % vl.field_c[this.field_Zb].length;
+        this.field_Tb = (this.field_Tb + 3) % NumericTextAndOverlayState.field_c[this.field_Zb].length;
         return (TunnelEntity) (var3);
     }
 
@@ -485,7 +485,7 @@ final class BossShip extends EnemyShip {
             }
           }
         }
-        this.steerHardpointDirectionsTowardTarget(this.field_bc, this.field_A.field_B, 0.08, this.field_Eb, vl.field_c[this.field_Zb], -105);
+        this.steerHardpointDirectionsTowardTarget(this.field_bc, this.field_A.field_B, 0.08, this.field_Eb, NumericTextAndOverlayState.field_c[this.field_Zb], -105);
         if (!this.field_ac) {
           this.field_S = false;
           if (this.field_Sb <= 0) {
@@ -575,13 +575,13 @@ final class BossShip extends EnemyShip {
           if (var9Lifetime1 * var9Lifetime1 > var7Lifetime1 * var7Lifetime1 + (var5Lifetime2 * var5Lifetime2 + var3Lifetime1 * var3Lifetime1)) {
             var21 = new double[12];
             this.field_Eb.writeRotationMatrix((byte) 95, var21);
-            for (var12 = 0; vl.field_c[this.field_Zb].length > var12; var12 += 3) {
-              this.transformLocalPointToWorld(false, var21, var12, vl.field_c[this.field_Zb]);
-              this.field_ib.field_t = rn.field_c;
+            for (var12 = 0; NumericTextAndOverlayState.field_c[this.field_Zb].length > var12; var12 += 3) {
+              this.transformLocalPointToWorld(false, var21, var12, NumericTextAndOverlayState.field_c[this.field_Zb]);
+              this.field_ib.field_t = AnimationArchiveAndDialogResources.field_c;
               this.field_ib.field_o = RasterStateSnapshot.field_o;
               this.field_ib.field_p = ProgressMessageDialog.field_sb;
               var13 = this.field_ic[var12 / 3];
-              var13.configureStraightBeam(RasterStateSnapshot.field_o, 16744512, this.field_bc[2 + var12], 0.5, 1.0, ProgressMessageDialog.field_sb, rn.field_c, this.field_bc[var12], false, this.field_bc[1 + var12]);
+              var13.configureStraightBeam(RasterStateSnapshot.field_o, 16744512, this.field_bc[2 + var12], 0.5, 1.0, ProgressMessageDialog.field_sb, AnimationArchiveAndDialogResources.field_c, this.field_bc[var12], false, this.field_bc[1 + var12]);
               this.field_A.field_b.addLast((IntrusiveNode) (var13), (byte) 123);
             }
           }
@@ -599,7 +599,7 @@ final class BossShip extends EnemyShip {
           this.field_fc = 200;
           this.field_cc.removeSpatialSound(128);
           this.field_cc = null;
-          this.field_Gb = new SpatialSoundSource((TunnelEntity) (this), ne.field_b, 0);
+          this.field_Gb = new SpatialSoundSource((TunnelEntity) (this), CombatAndConnectionResources.field_b, 0);
           this.field_Gb.field_m = 192;
           this.field_Gb.field_w = this.field_C * 2.0;
           this.field_Kb = new SpatialSoundSource((TunnelEntity) (this), ArchiveSourceManager.field_b[this.field_Zb], 0);
@@ -681,7 +681,7 @@ final class BossShip extends EnemyShip {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -692,7 +692,7 @@ final class BossShip extends EnemyShip {
           }
           super.onMovingEntityContact(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "wc.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "wc.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -703,8 +703,8 @@ final class BossShip extends EnemyShip {
         double[] var4 = new double[12];
         double[] var2 = var4;
         this.field_Eb.writeRotationMatrix((byte) 26, var4);
-        EnemyEnergyBolt var3 = new EnemyEnergyBolt(this.field_A, (MovingTunnelEntity) (this), var4, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2], this.field_Y, this.field_db);
-        this.field_Tb = (3 + this.field_Tb) % vl.field_c[this.field_Zb].length;
+        EnemyEnergyBolt var3 = new EnemyEnergyBolt(this.field_A, (MovingTunnelEntity) (this), var4, NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb], NumericTextAndOverlayState.field_c[this.field_Zb][1 + this.field_Tb], NumericTextAndOverlayState.field_c[this.field_Zb][this.field_Tb + 2], this.field_Y, this.field_db);
+        this.field_Tb = (3 + this.field_Tb) % NumericTextAndOverlayState.field_c[this.field_Zb].length;
         return (TunnelEntity) ((Object) var3);
     }
 

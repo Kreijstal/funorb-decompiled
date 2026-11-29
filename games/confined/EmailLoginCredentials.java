@@ -16,7 +16,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           param0.addKeyListener(EntityMotionSnapshot.field_p);
           param0.addFocusListener(EntityMotionSnapshot.field_p);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ii.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ii.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -28,7 +28,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           param0.writePrefixedString(this.field_h, (byte) 46);
           param0.writeBase38String(11404, this.field_j);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ii.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ii.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -82,11 +82,11 @@ final class EmailLoginCredentials extends LoginCredentials {
               if (var3 != CollisionAndPreferenceSupport.field_a[var1_int]) {
                 stackIn_19_0 = ((1 << var1_int & ProgressPromptAndTextSupport.field_a) != 0) ? 1024 : 512;
                 var4 = stackIn_19_0 / (CollisionAndPreferenceSupport.field_a[var1_int] + 8);
-                var5 = uh.field_g[var1_int] - var4;
+                var5 = HudAndOverlayLayoutResources.field_g[var1_int] - var4;
                 if (var5 < 4 + var2 << 4) {
                   var5 = var2 + 4 << 4;
                 }
-                uh.field_g[var1_int] = var5;
+                HudAndOverlayLayoutResources.field_g[var1_int] = var5;
               } else {
                 AccountFormAndClientSupport.field_d[var1_int] = null;
               }
@@ -96,7 +96,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1), "ii.C(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1), "ii.C(" + param0 + ')');
         }
     }
 
@@ -105,7 +105,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           this.field_h = param0;
           this.field_j = param1;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ii.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ii.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

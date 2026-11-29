@@ -42,7 +42,7 @@ final class DisplayMode {
             ChargeCannonProjectile.field_db = param0;
             BasicMine.field_ab = param1;
             WeightedCacheEntry.field_s = param10;
-            qa.field_c = param3;
+            StartupAndHudText.field_c = param3;
             if (null != IndexedSpriteState.field_k.field_n) {
               try {
                 KeyboardInput.field_b = new BufferedRandomAccessFile(IndexedSpriteState.field_k.field_n, 64, 0);
@@ -69,7 +69,7 @@ final class DisplayMode {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw TextLineMetrics.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -66,21 +66,21 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     final void setCenteredSize(int param0, int param1, int param2) {
         if (param0 <= -30) {
-          this.setBounds(-127, param2, qk.field_c - param1 >> 1, param1, GuestPlayConfirmationForm.field_L - param2 >> 1);
+          this.setBounds(-127, param2, MouseIdleAndGameOverState.field_c - param1 >> 1, param1, GuestPlayConfirmationForm.field_L - param2 >> 1);
           return;
         }
         field_P = false;
-        this.setBounds(-127, param2, qk.field_c - param1 >> 1, param1, GuestPlayConfirmationForm.field_L - param2 >> 1);
+        this.setBounds(-127, param2, MouseIdleAndGameOverState.field_c - param1 >> 1, param1, GuestPlayConfirmationForm.field_L - param2 >> 1);
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(GuestPlayConfirmationForm.field_L - param1 >> 1, qk.field_c - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(GuestPlayConfirmationForm.field_L - param1 >> 1, MouseIdleAndGameOverState.field_c - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_V = 0;
           this.field_H = false;
           this.field_L = param0;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "oe.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "oe.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

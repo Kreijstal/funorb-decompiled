@@ -22,7 +22,7 @@ final class ArchiveStartupSupport {
           IncomingChatMessage.field_l = new DiskCacheWorker(param6);
           ProgressMessageDialog.field_vb = new ArchiveSourceManager(IntRecordWriteRequest.field_s, IncomingChatMessage.field_l);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ng.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ng.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
         }
     }
 
@@ -33,13 +33,13 @@ final class ArchiveStartupSupport {
 
     final static void setAnimationResourceArchives(ResourceArchive param0, int param1, ResourceArchive param2) {
         try {
-          rn.field_f = param2;
+          AnimationArchiveAndDialogResources.field_f = param2;
           EndgameTunnelEffect.field_a = param0;
           if (param1 != -15518) {
             field_a = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ng.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ng.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

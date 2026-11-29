@@ -28,7 +28,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           for (var5_int = param1; param2 > var5_int; var5_int++) {
             fieldTemp$0 = this.position;
             this.position = this.position + 1;
-            param0[var5_int + param3] = (byte)(this.payload[fieldTemp$0] - this.field_q.nextInt(km.bitwiseXor(param1, 256)));
+            param0[var5_int + param3] = (byte)(this.payload[fieldTemp$0] - this.field_q.nextInt(BitMathAndGameText.bitwiseXor(param1, 256)));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -41,7 +41,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -63,7 +63,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           int var3_int = -124 % ((17 - param1) / 51);
           this.field_q = new IsaacRandom(param0);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "hb.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "hb.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -136,7 +136,7 @@ final class CipherPacketBuffer extends PacketBuffer {
             BeamSoundSource.field_I = RichTextLayout.field_t;
           }
           if (DampedProjectile.field_R &&
-            LightningArc.field_qb == qa.field_f) {
+            LightningArc.field_qb == StartupAndHudText.field_f) {
             LightningArc.field_qb = 0;
             DampedProjectile.field_R = false;
           }
@@ -153,7 +153,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(')').toString());
         }
     }
 

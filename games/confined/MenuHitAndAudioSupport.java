@@ -19,7 +19,7 @@ final class MenuHitAndAudioSupport {
         var8 = Confined.field_J ? 1 : 0;
         try {
           var3_int = param0;
-          var4 = uh.field_c;
+          var4 = HudAndOverlayLayoutResources.field_c;
           while (var3_int < ByteArrayPoolSupport.field_c.length) {
             var5 = LabeledWidgetContainer.field_T[var3_int];
             if (var5 < 0) {
@@ -41,7 +41,7 @@ final class MenuHitAndAudioSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var3), "ab.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var3), "ab.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -76,7 +76,7 @@ final class MenuHitAndAudioSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1_ref), "ab.A(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1_ref), "ab.A(" + param0 + ')');
         }
     }
 

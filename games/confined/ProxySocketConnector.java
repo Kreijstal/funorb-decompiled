@@ -146,7 +146,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -342,7 +342,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -389,7 +389,7 @@ final class ProxySocketConnector extends SocketConnector {
             if (!StartupLogoAndDisplayOptions.field_a &&
               null == HighscoresRequest.field_v.field_K) {
               var12.addOption((byte) -71, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, WidgetAppearance.field_a));
-              var15 = new GameMenuOption(5, qa.field_e, WidgetAppearance.field_a);
+              var15 = new GameMenuOption(5, StartupAndHudText.field_e, WidgetAppearance.field_a);
               var16 = new GameMenuOption(6, MatchStatisticsRequest.field_p, WidgetAppearance.field_a);
               var5 = var15.field_f;
               if (var16.field_f > var5) {
@@ -530,7 +530,7 @@ final class ProxySocketConnector extends SocketConnector {
             } else {
               if (null == HighscoresRequest.field_v.field_K) {
                 var12.addOption((byte) -71, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, WidgetAppearance.field_a));
-                var26 = new GameMenuOption(5, qa.field_e, WidgetAppearance.field_a);
+                var26 = new GameMenuOption(5, StartupAndHudText.field_e, WidgetAppearance.field_a);
                 var27 = new GameMenuOption(6, MatchStatisticsRequest.field_p, WidgetAppearance.field_a);
                 var5 = var26.field_f;
                 if (var27.field_f > var5) {
@@ -653,7 +653,7 @@ final class ProxySocketConnector extends SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw TextLineMetrics.a((Throwable) ((Object) var1_ref), "og.E(" + param0 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) var1_ref), "og.E(" + param0 + ')');
         }
     }
 
@@ -670,7 +670,7 @@ final class ProxySocketConnector extends SocketConnector {
           AccountAndLogoSupport.buildStartupLogoGlowSprite((byte) -85);
           GuestPlayConfirmationForm.field_H = 0 - ArchiveNameHashAndStartupState.field_g;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "og.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "og.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

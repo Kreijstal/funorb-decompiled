@@ -13,7 +13,7 @@ final class ProgressAndSpriteArchiveSupport {
             ProgressAndSpriteArchiveSupport.loadNamedSpriteFrames((String) null, -44, (ResourceArchive) null, (String) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ua.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "ua.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -60,20 +60,20 @@ final class ProgressAndSpriteArchiveSupport {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
-    final static float a(boolean param0) {
+    final static float getDisplayGamma(boolean param0) {
         if (!param0) {
           return 0.5023189783096313f;
         }
         return 0.800000011920929f - 0.0015625000232830644f * (float)SoundCache.field_l;
     }
 
-    public static void a(int param0) {
+    public static void clearUiActionReference(int param0) {
         if (param0 != 7526) {
-          ProgressAndSpriteArchiveSupport.a(true);
+          ProgressAndSpriteArchiveSupport.getDisplayGamma(true);
           field_a = null;
           return;
         }

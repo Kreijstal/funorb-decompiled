@@ -12,7 +12,7 @@ final class IntrusiveNodeHashTableIterator implements Iterator {
     private IntrusiveNodeHashTable field_a;
 
     final static void applyDisplayBrightness(byte param0) {
-        TriangleRasterizer.setRandomizedGamma(ProgressAndSpriteArchiveSupport.a(true));
+        TriangleRasterizer.setRandomizedGamma(ProgressAndSpriteArchiveSupport.getDisplayGamma(true));
         if (param0 >= -104) {
           IntrusiveNodeHashTableIterator.clearStaticReferences((byte) -125);
           Quaternion.field_h = 512;
@@ -66,7 +66,7 @@ final class IntrusiveNodeHashTableIterator implements Iterator {
           this.field_a = param0;
           this.reset(1);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "o.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "o.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

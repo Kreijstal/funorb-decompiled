@@ -10,13 +10,13 @@ abstract class ArchiveProvider {
     static String field_d;
     static int field_g;
 
-    final static void a(int param0, String param1) {
+    final static void ignoreCountryListResponse(int param0, String param1) {
         try {
           if (param0 != 13) {
             ArchiveProvider.clearStaticReferences(-71);
           }
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "tk.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "tk.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -26,7 +26,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int param0, int param1);
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawAccountDialogBackdrop(byte param0, boolean param1) {
         ByteArrayPoolSupport.drawAccountDialogBackdrop(param1, true, true);
         if (param0 >= -89) {
           field_e = (String[]) null;

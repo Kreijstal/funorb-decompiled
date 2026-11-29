@@ -25,7 +25,7 @@ final class ProgressMarkerRequest extends IntrusiveNode {
           var3.message = param1;
           var3.statusCode = param2;
           if (param0 != 4) {
-            ProgressMarkerRequest.a((byte) 14);
+            ProgressMarkerRequest.clearProgressRequestStatics((byte) 14);
           }
           stackIn_3_0 = var3;
           return stackIn_3_0;
@@ -39,11 +39,11 @@ final class ProgressMarkerRequest extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearProgressRequestStatics(byte param0) {
         if (param0 == -3) {
           field_r = null;
           field_q = null;
@@ -64,7 +64,7 @@ final class ProgressMarkerRequest extends IntrusiveNode {
           Quaternion.playSpatialOneShot(param0, 0, param2, false, param3);
           int var4_int = -74 / ((param1 + 76) / 32);
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "gd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

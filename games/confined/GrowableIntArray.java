@@ -78,7 +78,7 @@ final class GrowableIntArray {
             var61 = var45.field_P;
             IsaacRandom.groupBucketedMeshFacesByPriority(-1257536924, 0, GameMenuOption.field_g, 0, var61);
           } else {
-            wb.a(-60);
+            InterfaceTextAndLoadingSupport.compactMeshDepthBucketIndices(-60);
           }
           var55 = new int[param5.field_g];
           var50 = var55;
@@ -210,7 +210,7 @@ final class GrowableIntArray {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 

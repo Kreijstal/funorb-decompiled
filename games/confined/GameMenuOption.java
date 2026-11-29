@@ -38,10 +38,10 @@ final class GameMenuOption {
           WidgetStyleProperties.field_R = WidgetStyleProperties.field_R + (param0.readUnsignedShort((byte) 25) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(32);
           WidgetStyleProperties.field_R = WidgetStyleProperties.field_R + (var2_intLifetime1 >> 6);
-          ll.field_d = var2_intLifetime1 << 15 & 2064384;
-          ll.field_d = ll.field_d + (param0.readUnsignedByte(32) << 7);
+          CanvasAndOverlaySupport.field_d = var2_intLifetime1 << 15 & 2064384;
+          CanvasAndOverlaySupport.field_d = CanvasAndOverlaySupport.field_d + (param0.readUnsignedByte(32) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(32);
-          ll.field_d = ll.field_d + (var2_intLifetime2 >> 1);
+          CanvasAndOverlaySupport.field_d = CanvasAndOverlaySupport.field_d + (var2_intLifetime2 >> 1);
           PlayerShip.field_gb = var2_intLifetime2 << 16 & 65536;
           PlayerShip.field_gb = PlayerShip.field_gb + param0.readUnsignedShort((byte) 25);
           if (param1 == -45) {
@@ -59,7 +59,7 @@ final class GameMenuOption {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw TextLineMetrics.a((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class GameMenuOption {
           this.field_f = 100 + param2.stringWidth(this.field_a);
           this.field_i = 30;
         } catch (RuntimeException runtimeException) {
-          throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "bd.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextLineMetrics.wrapClientException((Throwable) ((Object) runtimeException), "bd.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
