@@ -31,7 +31,7 @@ class AudioOutput {
             this.flushDevice();
           } catch (Exception exception) {
             this.closeDevice();
-            this.field_k = lk.correctedCurrentTimeMillis(0) + 2000L;
+            this.field_k = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0) + 2000L;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -150,7 +150,7 @@ class AudioOutput {
           if (this.field_m) {
             return;
           }
-          var1 = lk.correctedCurrentTimeMillis(0);
+          var1 = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
           try {
             if (var1 > this.field_n + 6000L) {
               this.field_n = var1 - 6000L;
@@ -158,7 +158,7 @@ class AudioOutput {
             while (var1 > this.field_n + 5000L) {
               this.skipFrames(256);
               this.field_n = this.field_n + (long)(256000 / field_p);
-              var1 = lk.correctedCurrentTimeMillis(0);
+              var1 = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -391,7 +391,7 @@ class AudioOutput {
         if (this.field_j != null) {
           this.field_j.mixInto(param0, 0, param1);
         }
-        this.field_n = lk.correctedCurrentTimeMillis(0);
+        this.field_n = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
     }
 
     final synchronized void dispose() {
@@ -423,7 +423,7 @@ class AudioOutput {
     AudioOutput() {
         this.field_d = 32;
         this.field_m = false;
-        this.field_n = lk.correctedCurrentTimeMillis(0);
+        this.field_n = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
         this.field_t = new PcmStream[8];
         this.field_u = 0;
         this.field_h = new PcmStream[8];

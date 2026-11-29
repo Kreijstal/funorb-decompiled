@@ -86,7 +86,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void a(byte param0) {
+    final static void checkShutdownGuard(byte param0) {
         int var1 = -128 / ((-25 - param0) / 47);
     }
 
@@ -96,7 +96,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     final static void requestLoginScreenRefresh(int param0, int param1, Sprite[] param2, int param3, int param4, int param5, BitmapFont param6, int param7, int param8, Sprite[] param9, boolean param10) {
         try {
-          je.refreshLoginScreenState(-11);
+          AccountAndLoadingPrompts.refreshLoginScreenState(-11);
           if (param10) {
             field_a = -111;
           }
@@ -149,7 +149,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             return stackIn_3_0;
           }
           if (null == LoginCredentialType.field_b &&
-            !gk.a(false, 127)) {
+            !UpdateHandshakeAndSpriteResources.advanceUpdateSocketHandshake(false, 127)) {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
@@ -161,38 +161,38 @@ final class ProxyAuthenticationRequiredException extends IOException {
               if (param5) {
                 var9 = var9 | 1;
               }
-              d.field_d.position = 0;
-              d.field_d.writeInt(param2 - 94, d.field_c.nextInt());
-              d.field_d.writeInt(param2 ^ 110, d.field_c.nextInt());
-              d.field_d.writePrefixedString(var14, 123);
-              d.field_d.writePrefixedString(var8, 125);
+              ClientErrorReporter.field_d.position = 0;
+              ClientErrorReporter.field_d.writeInt(param2 - 94, ClientErrorReporter.field_c.nextInt());
+              ClientErrorReporter.field_d.writeInt(param2 ^ 110, ClientErrorReporter.field_c.nextInt());
+              ClientErrorReporter.field_d.writePrefixedString(var14, 123);
+              ClientErrorReporter.field_d.writePrefixedString(var8, 125);
               var15 = (CharSequence) ((Object) param3);
-              d.field_d.writePrefixedString(ValidationStatusWidget.sanitizeAsciiAccountName((byte) 107, var15), param2 ^ -120);
-              d.field_d.writeShort(param4, -159688920);
-              d.field_d.writeByte(6389, param0);
-              d.field_d.writeByte(6389, var9);
+              ClientErrorReporter.field_d.writePrefixedString(ValidationStatusWidget.sanitizeAsciiAccountName((byte) 107, var15), param2 ^ -120);
+              ClientErrorReporter.field_d.writeShort(param4, -159688920);
+              ClientErrorReporter.field_d.writeByte(6389, param0);
+              ClientErrorReporter.field_d.writeByte(6389, var9);
               LoginPanel.field_D.writeByte(6389, 18);
               LoginPanel.field_D.position = LoginPanel.field_D.position + 2;
               var10 = LoginPanel.field_D.position;
-              var11_ref_String = wk.readSavedAppletSettings(AppletHostLookup.getActiveApplet(116), (byte) -45);
+              var11_ref_String = DialogTransitionState.readSavedAppletSettings(AppletHostLookup.getActiveApplet(116), (byte) -45);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
               LoginPanel.field_D.writeString(92, var11_ref_String);
-              WidgetStyleDefinition.writeEncryptedLoginPayload(kb.field_p, EmailValidationError.field_f, LoginPanel.field_D, (byte) -123, d.field_d);
+              WidgetStyleDefinition.writeEncryptedLoginPayload(WidgetStyleNodeBase.field_p, EmailValidationError.field_f, LoginPanel.field_D, (byte) -123, ClientErrorReporter.field_d);
               LoginPanel.field_D.backpatchShortLength(-109, LoginPanel.field_D.position - var10);
             } else {
-              d.field_d.position = 0;
-              d.field_d.writeInt(param2 - 96, d.field_c.nextInt());
-              d.field_d.writeInt(-103, d.field_c.nextInt());
-              stackIn_13_0 = d.field_d;
+              ClientErrorReporter.field_d.position = 0;
+              ClientErrorReporter.field_d.writeInt(param2 - 96, ClientErrorReporter.field_c.nextInt());
+              ClientErrorReporter.field_d.writeInt(-103, ClientErrorReporter.field_c.nextInt());
+              stackIn_13_0 = ClientErrorReporter.field_d;
               if (param6.shouldSendInLogin((byte) -121)) {
                 stackIn_14_1 = var14;
               } else {
                 stackIn_14_1 = "";
               }
               ((PacketBuffer) (Object) stackIn_13_0).writePrefixedString(stackIn_14_1, 126);
-              stackIn_16_0 = d.field_d;
+              stackIn_16_0 = ClientErrorReporter.field_d;
               if (param1.shouldSendInLogin((byte) -121)) {
                 stackIn_17_1 = var8;
               } else {
@@ -202,23 +202,23 @@ final class ProxyAuthenticationRequiredException extends IOException {
               LoginPanel.field_D.writeByte(6389, 16);
               LoginPanel.field_D.position = LoginPanel.field_D.position + 1;
               var9 = LoginPanel.field_D.position;
-              WidgetStyleDefinition.writeEncryptedLoginPayload(kb.field_p, EmailValidationError.field_f, LoginPanel.field_D, (byte) -108, d.field_d);
+              WidgetStyleDefinition.writeEncryptedLoginPayload(WidgetStyleNodeBase.field_p, EmailValidationError.field_f, LoginPanel.field_D, (byte) -108, ClientErrorReporter.field_d);
               LoginPanel.field_D.backpatchByteLength((byte) -42, -var9 + LoginPanel.field_D.position);
             }
-            rb.flushGamePacketBuffer(-1, -377);
+            GamePacketSupport.flushGamePacketBuffer(-1, -377);
             InteractiveWidget.field_z = LoadingProgressState.field_b;
           }
           if (LoadingProgressState.field_b == InteractiveWidget.field_z &&
-            TextLayout.a(1, 0)) {
+            TextLayout.tryReadGameConnectionBytes(1, 0)) {
             var9Lifetime1 = WordLanguage.field_l.readUnsignedByte((byte) 97);
             WordLanguage.field_l.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              InteractiveWidget.field_z = aa.field_b;
+              InteractiveWidget.field_z = AccountAndGraphicsLoadingResources.field_b;
               DialWidget.field_F = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                tb.setAppletStartupMarker(AppletHostLookup.getActiveApplet(param2 ^ -66), true);
+                LoginPacketAndOverlayResources.setAppletStartupMarker(AppletHostLookup.getActiveApplet(param2 ^ -66), true);
                 Transmogrify.field_B = TextHotspotBounds.field_j;
                 NamedSpriteLoader.closeGameConnection(1);
                 MusicPatchPcmStream.field_k = false;
@@ -227,21 +227,21 @@ final class ProxyAuthenticationRequiredException extends IOException {
               }
               if (99 != var9Lifetime1) {
                 InteractiveWidget.field_z = StartupResourceLoader.field_f;
-                tg.field_a = -1;
+                DisplayNameAndMenuLayout.field_a = -1;
                 DebouncedFieldValidator.field_e = var9Lifetime1;
               } else {
-                TextLayout.a(GuestPlayConfirmationForm.a((byte) -114), 0);
+                TextLayout.tryReadGameConnectionBytes(GuestPlayConfirmationForm.getLoginResponseByteCount((byte) -114), 0);
                 ClientExceptionFactory.field_f = new Boolean(GameLoadRequest.readBooleanResponse((byte) -87, WordLanguage.field_l));
                 WordLanguage.field_l.position = 0;
               }
             }
           }
-          if (aa.field_b == InteractiveWidget.field_z) {
+          if (AccountAndGraphicsLoadingResources.field_b == InteractiveWidget.field_z) {
             var9Lifetime2 = 2;
-            if (TextLayout.a(var9Lifetime2, 0)) {
+            if (TextLayout.tryReadGameConnectionBytes(var9Lifetime2, 0)) {
               var10Lifetime1 = WordLanguage.field_l.readUnsignedShort((byte) -102);
               WordLanguage.field_l.position = 0;
-              if (TextLayout.a(var10Lifetime1, 0)) {
+              if (TextLayout.tryReadGameConnectionBytes(var10Lifetime1, 0)) {
                 var11 = DialWidget.field_F.length;
                 for (var12 = 0; var11 > var12; var12++) {
                   DialWidget.field_F[var12] = WordLanguage.field_l.readPrefixedString(26);
@@ -254,11 +254,11 @@ final class ProxyAuthenticationRequiredException extends IOException {
             }
           }
           if (StartupResourceLoader.field_f == InteractiveWidget.field_z &&
-            GameKeyHandler.a(0)) {
+            GameKeyHandler.tryReadVariableLengthGamePacket(0)) {
             if (DebouncedFieldValidator.field_e == 255) {
               var9_ref_String = WordLanguage.field_l.readNullableString(-1640531527);
               if (var9_ref_String != null) {
-                v.writeAppletSettingsCookie(0, var9_ref_String, AppletHostLookup.getActiveApplet(114));
+                AppletNavigationAndCookies.writeAppletSettingsCookie(0, var9_ref_String, AppletHostLookup.getActiveApplet(114));
               }
             } else {
               Transmogrify.field_B = WordLanguage.field_l.readString(param2 + 12257);
@@ -270,7 +270,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           if (null == LoginCredentialType.field_b) {
             if (MusicPatchPcmStream.field_k) {
-              if (mc.getMillisSinceLastPacketRead(true) <= 30000L) {
+              if (CountdownAndDialogAssets.getMillisSinceLastPacketRead(true) <= 30000L) {
                 Transmogrify.field_B = AlternateUsernameLoginCredentials.field_s;
               } else {
                 Transmogrify.field_B = LoadingCanvasPresenter.field_h;

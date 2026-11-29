@@ -25,7 +25,7 @@ final class GameSubmissionSupport {
             GameSubmissionSupport.clearSharedSoundArray((byte) 21);
           }
           while (var5 != null) {
-            de.a(var5, param1, 2);
+            SharedTextAndAccountResults.writeAchievementProgressRequest(var5, param1, 2);
             stackIn_9_0 = GzipDecompressor.field_d;
             stackIn_10_1 = !(param0);
             var5 = (PendingAchievementProgressRequest) (((IntrusiveDeque) (Object) stackIn_9_0).nextForward(stackIn_10_1));
@@ -51,7 +51,7 @@ final class GameSubmissionSupport {
     final static void initializeClientMenu(int param0) {
         IterableNodeHashTable.field_e = DialWidget.getTooltipTheme((byte) -122);
         ResourceArchive.field_f = new ModalDialogHost();
-        AccountRegistrationPanel.a(true, true, 170);
+        AccountRegistrationPanel.openLoginPanelWithFlags(true, true, 170);
         if (param0 >= 54) {
           return;
         }
@@ -82,7 +82,7 @@ final class GameSubmissionSupport {
             decompiledFrameRemainder0 = (SocketArchiveNetworkClient.field_v == null);
           }
           if (decompiledFrameRemainder0) {
-            if (!lk.field_c) {
+            if (!ClientClockAndArchiveSupport.field_c) {
               if (ModalDialogHost.field_y >= SecondaryLinkDeque.field_d) {
                 stackIn_16_0 = (SecondaryLinkDeque.field_d + TextLinkRenderer.field_g > ModalDialogHost.field_y) ? 1 : 0;
               } else {
@@ -95,7 +95,7 @@ final class GameSubmissionSupport {
             if (param0 == null) {
               ModalDialogHost.field_y = 0;
             } else {
-              if (lk.field_c) {
+              if (ClientClockAndArchiveSupport.field_c) {
                 ModalDialogHost.field_y = SecondaryLinkDeque.field_d;
               } else {
                 if (var2_int != 0) {
@@ -106,31 +106,31 @@ final class GameSubmissionSupport {
               }
             }
             if (param0 != null) {
-              lk.field_c = false;
+              ClientClockAndArchiveSupport.field_c = false;
             } else {
               if (var2_int != 0) {
-                lk.field_c = true;
+                ClientClockAndArchiveSupport.field_c = true;
               }
             }
             MouseInputHandler.field_d = StartupMenuSupport.field_f;
-            og.field_e = ArchiveIndex.field_d;
+            DialogAndOverlayRendering.field_e = ArchiveIndex.field_d;
           }
           SocketArchiveNetworkClient.field_v = param0;
           if (param1 <= 121) {
             field_b = -62;
           }
-          if (!lk.field_c &&
+          if (!ClientClockAndArchiveSupport.field_c &&
             ModalDialogHost.field_y < SecondaryLinkDeque.field_d &&
             IntrusiveDequeIterator.field_a) {
-            og.field_e = ArchiveIndex.field_d;
+            DialogAndOverlayRendering.field_e = ArchiveIndex.field_d;
             MouseInputHandler.field_d = StartupMenuSupport.field_f;
             ModalDialogHost.field_y = 0;
           }
           StartupMenuSupport.field_f = -1;
-          if (lk.field_c &&
+          if (ClientClockAndArchiveSupport.field_c &&
             AchievementUnlockEvent.field_j == ModalDialogHost.field_y) {
             ModalDialogHost.field_y = 0;
-            lk.field_c = false;
+            ClientClockAndArchiveSupport.field_c = false;
           }
           ArchiveIndex.field_d = -1;
           return;
@@ -159,7 +159,7 @@ final class GameSubmissionSupport {
           if (param0 < 82) {
             GameSubmissionSupport.clearSharedSoundArray((byte) -117);
           }
-          stackIn_3_0 = cc.decodeCp1252String(0, 15923, param1.length, param1);
+          stackIn_3_0 = SpriteDecodeAndTextResources.decodeCp1252String(0, 15923, param1.length, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -27,7 +27,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           if (param1 > -55) {
             var4 = (PlatformTaskDispatcher) null;
-            TextFieldValidator.a(120, 109, 17, (String) null, 22, -46, 96, -16, (PlatformTaskDispatcher) null);
+            TextFieldValidator.initializeArchiveLoadingServices(120, 109, 17, (String) null, 22, -46, 96, -16, (PlatformTaskDispatcher) null);
             this.recordInputChange(true);
           } else {
             this.recordInputChange(true);
@@ -47,16 +47,16 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract rc getValidationStatus(int param0, String param1);
+    abstract InputValidationIssue getValidationStatus(int param0, String param1);
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void setOverlayAnchorPosition(boolean param0, int param1, int param2) {
         MidiNoteMask.field_j = param1;
         if (param0) {
-          TextFieldValidator.a(false, -47, 24);
-          lb.field_j = param2;
+          TextFieldValidator.setOverlayAnchorPosition(false, -47, 24);
+          AccountInputAndLoginState.field_j = param2;
           return;
         }
-        lb.field_j = param2;
+        AccountInputAndLoginState.field_j = param2;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -84,8 +84,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = hd.replaceCharacter('_', (byte) -81, "", param0);
-          var3 = DraggableWidgetContainer.b(-1, param0);
+          param0 = OverlayTextAndLoginSupport.replaceCharacter('_', (byte) -81, "", param0);
+          var3 = DraggableWidgetContainer.reverseString(-1, param0);
           if (param1 < 85) {
             field_i = (int[]) null;
           }
@@ -132,17 +132,17 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    final static void a(int param0, int param1, int param2, String param3, int param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
+    final static void initializeArchiveLoadingServices(int param0, int param1, int param2, String param3, int param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
         try {
-          ne.field_b = param6;
-          c.field_b = param0;
+          LanguageLoadingAndAchievementSupport.field_b = param6;
+          RasterClipAndTutorialResources.field_b = param0;
           WordLanguage.field_i = param3;
           MouseInputHandler.field_a = param8;
           if (param2 <= 37) {
             PlatformTaskDispatcher var10 = (PlatformTaskDispatcher) null;
-            TextFieldValidator.a(44, 91, 102, (String) null, 8, 17, 66, 2, (PlatformTaskDispatcher) null);
+            TextFieldValidator.initializeArchiveLoadingServices(44, 91, 102, (String) null, 8, 17, 66, 2, (PlatformTaskDispatcher) null);
           }
-          of.field_c = param1;
+          DisplayNameAndTextResources.field_c = param1;
           IntrusiveDequeIterator.field_c = param4;
           ArchiveSourceManager.field_h = param5;
           ArchiveNetworkClient.field_f = param7;
@@ -154,7 +154,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final rc evaluateValidationStatus(int param0) {
+    final InputValidationIssue evaluateValidationStatus(int param0) {
         if (param0 == 20456) {
           return this.getValidationStatus(95, this.field_h.field_k);
         }

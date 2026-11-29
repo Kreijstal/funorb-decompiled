@@ -35,14 +35,14 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final rc getValidationStatus(int param0, String param1) {
+    final InputValidationIssue getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
         CharSequence var5 = null;
         CharSequence var6 = null;
-        rc stackIn_4_0 = null;
-        rc stackIn_9_0 = null;
+        InputValidationIssue stackIn_4_0 = null;
+        InputValidationIssue stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -58,7 +58,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_4_0;
           }
           var6 = (CharSequence) ((Object) param1);
-          var3_int = aa.parseDecimalInt(97, var6);
+          var3_int = AccountAndGraphicsLoadingResources.parseDecimalInt(97, var6);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return ClientConnectionState.field_b;

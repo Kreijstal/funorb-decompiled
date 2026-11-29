@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetStyleDefinition extends kb {
+class WidgetStyleDefinition extends WidgetStyleNodeBase {
     private String field_x;
     private boolean field_W;
     private String field_D;

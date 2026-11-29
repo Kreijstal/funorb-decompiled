@@ -12,7 +12,7 @@ final class TextLineMetrics {
     int[] field_g;
     static String field_e;
 
-    final static void a(int param0, int param1, int param2, long param3, PlatformTaskDispatcher param4, int param5, int param6, boolean param7, int param8, String param9, boolean param10, int param11, int param12, int param13) {
+    final static void initializeGameConnectionState(int param0, int param1, int param2, long param3, PlatformTaskDispatcher param4, int param5, int param6, boolean param7, int param8, String param9, boolean param10, int param11, int param12, int param13) {
         try {
           RuntimeException stackIn_12_0 = null;
           StringBuilder stackIn_12_1 = null;
@@ -26,7 +26,7 @@ final class TextLineMetrics {
             WordLanguage.field_l = new BitPacketBuffer(param1);
             LoginPanel.field_D = new BitPacketBuffer(param6);
             NameSuggestionsPanel.field_x = param12;
-            ua.field_c = param8;
+            TileLayoutAndRequestSupport.field_c = param8;
             MusicPatchNode.field_D = param10;
             DiskArchiveRequest.field_w = param5;
             UpdateServerConnector.field_d = param9;
@@ -183,7 +183,7 @@ final class TextLineMetrics {
         this.field_f = param1;
     }
 
-    final static int a(int param0, int param1) {
+    final static int measureIntegerBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {

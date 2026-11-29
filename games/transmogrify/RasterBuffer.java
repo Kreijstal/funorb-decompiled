@@ -12,7 +12,7 @@ abstract class RasterBuffer {
 
     abstract void initialize(int param0, int param1, java.awt.Component param2, byte param3);
 
-    final static void a(boolean param0, int param1) {
+    final static void drawStartupModalBackdrop(boolean param0, int param1) {
         if (param1 != 793) {
           return;
         }
@@ -36,7 +36,7 @@ abstract class RasterBuffer {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         RuntimeException var2 = null;
         java.awt.Canvas var3 = null;
         RuntimeException stackIn_7_0 = null;
@@ -46,14 +46,14 @@ abstract class RasterBuffer {
         try {
           if (param1 != 13861) {
             var3 = (java.awt.Canvas) null;
-            RasterBuffer.a((java.awt.Canvas) null, -52);
+            RasterBuffer.attachCanvasInputListeners((java.awt.Canvas) null, -52);
           }
           BitPacketBuffer.attachKeyboardListeners((java.awt.Component) ((Object) param0), param1 - 13863);
           PendingAchievementSubmission.attachMouseListeners((java.awt.Component) ((Object) param0), 0);
-          if (null == ga.field_a) {
+          if (null == StartupLogoAndLoginPreferences.field_a) {
             return;
           }
-          ga.field_a.attach(false, (java.awt.Component) ((Object) param0));
+          StartupLogoAndLoginPreferences.field_a.attach(false, (java.awt.Component) ((Object) param0));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

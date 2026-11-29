@@ -61,7 +61,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == this.field_y) {
-            UsernameLoginCredentials.b(480);
+            UsernameLoginCredentials.showLoginPromptAndMarkActive(480);
             this.field_w.closeDialog(77);
           }
           if (param1 == 17) {
@@ -111,7 +111,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_w = param0;
           this.field_y = new InteractiveWidget(StripedProgressWidget.field_I, (WidgetEventListener) null);
           this.field_y.field_q = (WidgetRenderer) ((Object) new ActionButtonRenderer());
-          var7 = SliderRenderer.substituteIndexedPlaceholders(ua.field_b, new String[]{this.getAgreementLinkOpeningTag(300), this.getAgreementLinkClosingTag(-71)}, (byte) -123);
+          var7 = SliderRenderer.substituteIndexedPlaceholders(TileLayoutAndRequestSupport.field_b, new String[]{this.getAgreementLinkOpeningTag(300), this.getAgreementLinkClosingTag(-71)}, (byte) -123);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(MenuTheme.field_h, 0, 0, 0, 0, 16777215, -1, 3, 0, MenuTheme.field_h.field_y, -1, 2147483647, true);
           this.field_z = new RichTextWidget(var7, var4);
@@ -144,14 +144,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var6 = Transmogrify.field_A ? 1 : 0;
         try {
           if (0 == param2) {
-            mh.a(param1 ^ 8389, "terms.ws");
+            ArchiveAndClientRequestSupport.queueAppletPageNavigation(param1 ^ 8389, "terms.ws");
           } else {
             if (param2 != 1) {
               if (param2 == 2) {
-                mh.a(param1 ^ 8389, "conduct.ws");
+                ArchiveAndClientRequestSupport.queueAppletPageNavigation(param1 ^ 8389, "conduct.ws");
               }
             } else {
-              mh.a(11207, "privacy.ws");
+              ArchiveAndClientRequestSupport.queueAppletPageNavigation(11207, "privacy.ws");
             }
           }
           if (param1 == 2818) {

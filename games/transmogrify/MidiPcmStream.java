@@ -419,7 +419,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void handleAchievementServiceReply(boolean param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -445,7 +445,7 @@ final class MidiPcmStream extends PcmStream {
           }
           var2 = var12.readUnsignedByte((byte) 27);
           if (var2 == 0) {
-            var10 = StandardContentDialog.c(false);
+            var10 = StandardContentDialog.allocateServiceResultValues(false);
             var16 = var10;
             var13 = var16;
             var3 = var13;
@@ -481,12 +481,12 @@ final class MidiPcmStream extends PcmStream {
                 NamedSpriteLoader.closeGameConnection(1);
                 return;
               }
-              var15.field_g = StandardContentDialog.c(false);
+              var15.field_g = StandardContentDialog.allocateServiceResultValues(false);
               var15.field_k = var15.field_g[0];
               var15.field_i = true;
               var15.unlink(5);
             } else {
-              d.a((Throwable) null, 63, "A1: " + ProgressMessageDialog.q(48));
+              ClientErrorReporter.reportClientError((Throwable) null, 63, "A1: " + ProgressMessageDialog.formatGamePacketDiagnostics(48));
               NamedSpriteLoader.closeGameConnection(1);
             }
           }
@@ -771,7 +771,7 @@ final class MidiPcmStream extends PcmStream {
         return 0;
     }
 
-    final synchronized void a(boolean param0, int param1) {
+    final synchronized void setMidiStreamVolume(boolean param0, int param1) {
         if (!param0) {
           this.field_B = 32;
         }
@@ -844,7 +844,7 @@ final class MidiPcmStream extends PcmStream {
           var3_int = var3_int + ((this.field_M[param0.field_u] - 8192) * this.field_F[param0.field_u] >> 12);
           if (param1 < 82) {
             var9 = (BitPacketBuffer) null;
-            MidiPcmStream.a((byte) 127, (BitPacketBuffer) null);
+            MidiPcmStream.writeReadyReflectionCheckResults((byte) 127, (BitPacketBuffer) null);
           }
           var4 = param0.field_s;
           if (var4.field_a > 0 && (!(var4.field_e <= 0) ||
@@ -882,7 +882,7 @@ final class MidiPcmStream extends PcmStream {
         return this.field_I.hasMidiData();
     }
 
-    final static void a(byte param0, BitPacketBuffer param1) {
+    final static void writeReadyReflectionCheckResults(byte param0, BitPacketBuffer param1) {
         try {
           int var6 = 0;
           int var11_int = 0;

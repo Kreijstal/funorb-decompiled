@@ -37,30 +37,30 @@ final class WordSubmissionController {
             stackIn_8_0 = !(WordDictionary.field_e);
             WordDictionary.field_e = stackIn_8_0;
             if (WordDictionary.field_e) {
-              ByteArrayPoolSupport.a((byte) 115, FullscreenFocusCanvas.field_d[7]);
-              ContentTransitionDialog.field_S.resetSelection(LoginCredentials.a(param0 + 23327, PacketBuffer.field_j, SecondaryLinkDeque.field_a), 1, (byte) -112, param1);
+              ByteArrayPoolSupport.playSoundEffectAtDefaultSettings((byte) 115, FullscreenFocusCanvas.field_d[7]);
+              ContentTransitionDialog.field_S.resetSelection(LoginCredentials.hitTestMenuButtonIndex(param0 + 23327, PacketBuffer.field_j, SecondaryLinkDeque.field_a), 1, (byte) -112, param1);
               return;
             }
           }
           if (var2_int >= 0) {
-            if (AccountRegistrationPanel.a(false, 0)) {
-              for (var3_int = 0; var3_int < ua.bonusWords.length; var3_int++) {
-                if (ua.bonusWords[var3_int].equalsIgnoreCase(of.wordBuffer.toString())) {
+            if (AccountRegistrationPanel.isStartupFeatureEnabled(false, 0)) {
+              for (var3_int = 0; var3_int < TileLayoutAndRequestSupport.bonusWords.length; var3_int++) {
+                if (TileLayoutAndRequestSupport.bonusWords[var3_int].equalsIgnoreCase(DisplayNameAndTextResources.wordBuffer.toString())) {
                   SingleChildWidgetContainer.unlockAchievement(0, 240, 15);
                 }
               }
             }
-            discarded$0 = IterableNodeHashTable.usedWords[n.submittedWordCount].append((CharSequence) ((Object) of.wordBuffer));
-            IterableNodeHashTable.wordScores[n.submittedWordCount] = var2_int;
+            discarded$0 = IterableNodeHashTable.usedWords[WhirlpoolAndFullscreenPrompt.submittedWordCount].append((CharSequence) ((Object) DisplayNameAndTextResources.wordBuffer));
+            IterableNodeHashTable.wordScores[WhirlpoolAndFullscreenPrompt.submittedWordCount] = var2_int;
             DirectByteStorage.field_j = DirectByteStorage.field_j + (var2_int << 6);
-            eh.totalScore = eh.totalScore + var2_int;
+            TextLayoutAndTileSupport.totalScore = TextLayoutAndTileSupport.totalScore + var2_int;
             var16 = FullscreenFocusCanvas.field_d[10].field_l;
             var13 = var16;
             var3 = var13;
-            var4 = var3[(2147483647 & bc.field_b) % var16.length];
+            var4 = var3[(2147483647 & DecodedSpritePixels.field_b) % var16.length];
             PasswordFieldPainter.field_t = PasswordFieldPainter.field_t + var4 * GuestPlayConfirmationForm.field_B;
             QueuedPayloadRequest.field_l = QueuedPayloadRequest.field_l + var4;
-            ByteArrayPoolSupport.a((byte) 123, FullscreenFocusCanvas.field_d[1]);
+            ByteArrayPoolSupport.playSoundEffectAtDefaultSettings((byte) 123, FullscreenFocusCanvas.field_d[1]);
             var5 = var2_int;
             if (var2_int > 0) {
               var6 = 0;
@@ -71,10 +71,10 @@ final class WordSubmissionController {
                 }
                 break;
               }
-              wk.field_d = wk.field_d + var6;
-              var7 = BufferedSocket.a((byte) -39, IterableNodeHashTable.usedWords[n.submittedWordCount].toString(), true);
-              if (!(0 >= n.submittedWordCount)) {
-                eh.totalScore = eh.totalScore + var7;
+              DialogTransitionState.field_d = DialogTransitionState.field_d + var6;
+              var7 = BufferedSocket.scoreNovelTextSubstrings((byte) -39, IterableNodeHashTable.usedWords[WhirlpoolAndFullscreenPrompt.submittedWordCount].toString(), true);
+              if (!(0 >= WhirlpoolAndFullscreenPrompt.submittedWordCount)) {
+                TextLayoutAndTileSupport.totalScore = TextLayoutAndTileSupport.totalScore + var7;
                 var5 = var5 + var7;
                 GameKeyHandler.field_c = GameKeyHandler.field_c + var7;
                 DirectByteStorage.field_j = DirectByteStorage.field_j + (var7 << 6);
@@ -83,17 +83,17 @@ final class WordSubmissionController {
             regionExit1: {
               boolean decompiledFrameCompleted0 = true;
               boolean decompiledFrameRemainder0 = true;
-              n.submittedWordCount = n.submittedWordCount + 1;
-              rb.field_a = rb.field_a + field_a;
+              WhirlpoolAndFullscreenPrompt.submittedWordCount = WhirlpoolAndFullscreenPrompt.submittedWordCount + 1;
+              GamePacketSupport.field_a = GamePacketSupport.field_a + field_a;
               Bzip2State.field_A = 0;
               GameSubmissionSupport.field_b = 0;
               field_a = 0;
               var6Lifetime1 = 0;
-              if (n.submittedWordCount == 10) {
-                rb.field_a = rb.field_a / 10;
+              if (WhirlpoolAndFullscreenPrompt.submittedWordCount == 10) {
+                GamePacketSupport.field_a = GamePacketSupport.field_a / 10;
                 var7 = 0;
                 for (var8 = 0; var8 < AchievementNotice.field_n.length; var8++) {
-                  if (AchievementNotice.field_n[var8] > rb.field_a) {
+                  if (AchievementNotice.field_n[var8] > GamePacketSupport.field_a) {
                     var7 += 5;
                     continue;
                   }
@@ -106,20 +106,20 @@ final class WordSubmissionController {
                   }
                 }
                 var7 = var8 * var7 / 10;
-                wk.field_d = wk.field_d + var7;
-                EmailFormatValidator.field_n = EmailFormatValidator.field_n - (wk.field_d << 5);
-                eh.totalScore = eh.totalScore + wk.field_d;
-                DirectByteStorage.field_j = DirectByteStorage.field_j + (wk.field_d << 5);
-                IsaacRandom.b(true);
-                if (100 <= wk.field_d) {
+                DialogTransitionState.field_d = DialogTransitionState.field_d + var7;
+                EmailFormatValidator.field_n = EmailFormatValidator.field_n - (DialogTransitionState.field_d << 5);
+                TextLayoutAndTileSupport.totalScore = TextLayoutAndTileSupport.totalScore + DialogTransitionState.field_d;
+                DirectByteStorage.field_j = DirectByteStorage.field_j + (DialogTransitionState.field_d << 5);
+                IsaacRandom.submitEligibleScore(true);
+                if (100 <= DialogTransitionState.field_d) {
                   if (SingleChildWidgetContainer.unlockAchievement(0, 243, 12)) {
                     var6Lifetime1++;
                   }
-                  if (wk.field_d >= 150 &&
+                  if (DialogTransitionState.field_d >= 150 &&
                     SingleChildWidgetContainer.unlockAchievement(0, 242, 13)) {
                     var6Lifetime1++;
                   }
-                  if (eh.totalScore >= 600 &&
+                  if (TextLayoutAndTileSupport.totalScore >= 600 &&
                     SingleChildWidgetContainer.unlockAchievement(0, 241, 14)) {
                     var6Lifetime1++;
                   }
@@ -144,17 +144,17 @@ final class WordSubmissionController {
                     SingleChildWidgetContainer.unlockAchievement(0, 248, 7)) {
                     var6Lifetime1++;
                   }
-                  if (eh.totalScore >= 300) {
-                    var6Lifetime1 = var6Lifetime1 + (-200 + eh.totalScore) / 100;
+                  if (TextLayoutAndTileSupport.totalScore >= 300) {
+                    var6Lifetime1 = var6Lifetime1 + (-200 + TextLayoutAndTileSupport.totalScore) / 100;
                   }
-                  if (800 > eh.totalScore) {
-                    if (400 > eh.totalScore) {
-                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[9]);
+                  if (800 > TextLayoutAndTileSupport.totalScore) {
+                    if (400 > TextLayoutAndTileSupport.totalScore) {
+                      MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, false, AlternateUsernameLoginCredentials.field_u[9]);
                     } else {
-                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[8]);
+                      MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, false, AlternateUsernameLoginCredentials.field_u[8]);
                     }
                   } else {
-                    MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[7]);
+                    MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, false, AlternateUsernameLoginCredentials.field_u[7]);
                   }
                   if ((var6Lifetime1 == 0)) {
                     var6Lifetime1++;
@@ -162,26 +162,26 @@ final class WordSubmissionController {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  if (eh.totalScore >= 300) {
-                    var6Lifetime1 = var6Lifetime1 + (-200 + eh.totalScore) / 100;
+                  if (TextLayoutAndTileSupport.totalScore >= 300) {
+                    var6Lifetime1 = var6Lifetime1 + (-200 + TextLayoutAndTileSupport.totalScore) / 100;
                   }
-                  if (800 > eh.totalScore) {
-                    if (400 > eh.totalScore) {
-                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[9]);
+                  if (800 > TextLayoutAndTileSupport.totalScore) {
+                    if (400 > TextLayoutAndTileSupport.totalScore) {
+                      MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, false, AlternateUsernameLoginCredentials.field_u[9]);
                     } else {
-                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[8]);
+                      MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, false, AlternateUsernameLoginCredentials.field_u[8]);
                     }
                   } else {
-                    MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[7]);
+                    MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, false, AlternateUsernameLoginCredentials.field_u[7]);
                   }
                   if (var6Lifetime1 == 0) {
                     var6Lifetime1++;
                   }
-                  if (eh.totalScore >= 600) {
+                  if (TextLayoutAndTileSupport.totalScore >= 600) {
                     if (SingleChildWidgetContainer.unlockAchievement(0, 255, 0)) {
                       var6Lifetime1++;
                     }
-                    if (1000 <= eh.totalScore &&
+                    if (1000 <= TextLayoutAndTileSupport.totalScore &&
                       SingleChildWidgetContainer.unlockAchievement(param0 + 22991, 254, 1)) {
                       var6Lifetime1++;
                     }
@@ -229,11 +229,11 @@ final class WordSubmissionController {
                 }
               }
               if (decompiledFrameCompleted0) {
-                if (eh.totalScore >= 600) {
+                if (TextLayoutAndTileSupport.totalScore >= 600) {
                   if (SingleChildWidgetContainer.unlockAchievement(0, 255, 0)) {
                     var6Lifetime1++;
                   }
-                  if (1000 <= eh.totalScore &&
+                  if (1000 <= TextLayoutAndTileSupport.totalScore &&
                     SingleChildWidgetContainer.unlockAchievement(param0 + 22991, 254, 1)) {
                     var6Lifetime1++;
                   }
@@ -277,8 +277,8 @@ final class WordSubmissionController {
                 var6Lifetime1++;
               }
             }
-            if (1 < n.submittedWordCount) {
-              var10Lifetime1 = IterableNodeHashTable.usedWords[-2 + n.submittedWordCount].length();
+            if (1 < WhirlpoolAndFullscreenPrompt.submittedWordCount) {
+              var10Lifetime1 = IterableNodeHashTable.usedWords[-2 + WhirlpoolAndFullscreenPrompt.submittedWordCount].length();
               if (var10Lifetime1 == var9) {
                 if (var7 != var10Lifetime1) {
                   if (var7 >= 3 + var10Lifetime1 &&
@@ -301,26 +301,26 @@ final class WordSubmissionController {
             }
             if (var6Lifetime1 != 1) {
               if (var6Lifetime1 == 2) {
-                jj.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[11]);
-                jj.playSoundEffect((byte) 95, 256, FullscreenFocusCanvas.field_d[8]);
+                SoundEffectsAndDateLabels.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[11]);
+                SoundEffectsAndDateLabels.playSoundEffect((byte) 95, 256, FullscreenFocusCanvas.field_d[8]);
                 GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[11], (byte) 125, 40);
                 GameApplet.playSoundEffect(0, FullscreenFocusCanvas.field_d[8], (byte) 127, 40);
               } else {
                 if (3 == var6Lifetime1) {
-                  jj.playSoundEffect((byte) 90, 0, FullscreenFocusCanvas.field_d[9]);
+                  SoundEffectsAndDateLabels.playSoundEffect((byte) 90, 0, FullscreenFocusCanvas.field_d[9]);
                   GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[9], (byte) 125, 40);
                 } else {
                   if (var6Lifetime1 == 4) {
-                    jj.playSoundEffect((byte) 85, 0, FullscreenFocusCanvas.field_d[12]);
+                    SoundEffectsAndDateLabels.playSoundEffect((byte) 85, 0, FullscreenFocusCanvas.field_d[12]);
                     GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[12], (byte) 125, 40);
                   } else {
                     if (var6Lifetime1 == 5) {
-                      jj.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[10]);
+                      SoundEffectsAndDateLabels.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[10]);
                       GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[10], (byte) 127, 40);
                     } else {
                       if (var6Lifetime1 > 0) {
-                        jj.playSoundEffect((byte) 115, 0, FullscreenFocusCanvas.field_d[12]);
-                        jj.playSoundEffect((byte) 119, 256, FullscreenFocusCanvas.field_d[10]);
+                        SoundEffectsAndDateLabels.playSoundEffect((byte) 115, 0, FullscreenFocusCanvas.field_d[12]);
+                        SoundEffectsAndDateLabels.playSoundEffect((byte) 119, 256, FullscreenFocusCanvas.field_d[10]);
                         GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[12], (byte) 127, 40);
                         GameApplet.playSoundEffect(0, FullscreenFocusCanvas.field_d[10], (byte) 126, 40);
                       }
@@ -329,10 +329,10 @@ final class WordSubmissionController {
                 }
               }
             } else {
-              jj.playSoundEffect((byte) 78, 0, FullscreenFocusCanvas.field_d[11]);
+              SoundEffectsAndDateLabels.playSoundEffect((byte) 78, 0, FullscreenFocusCanvas.field_d[11]);
               GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[11], (byte) 127, 40);
             }
-            if (n.submittedWordCount > 1 &&
+            if (WhirlpoolAndFullscreenPrompt.submittedWordCount > 1 &&
               0 == var6Lifetime1) {
               ClientConnectionState.field_a = 4;
             }
@@ -344,11 +344,11 @@ final class WordSubmissionController {
               ClientConnectionState.field_a = 17;
             }
             PasswordValidator.field_m = 1500;
-            if (10 == n.submittedWordCount) {
+            if (10 == WhirlpoolAndFullscreenPrompt.submittedWordCount) {
               ClientConnectionState.field_a = 28;
             }
           } else {
-            ByteArrayPoolSupport.a((byte) 98, FullscreenFocusCanvas.field_d[2]);
+            ByteArrayPoolSupport.playSoundEffectAtDefaultSettings((byte) 98, FullscreenFocusCanvas.field_d[2]);
           }
           if (param0 != -22991) {
             field_a = -122;
@@ -368,7 +368,7 @@ final class WordSubmissionController {
           field_a = -68;
         }
         AchievementUnlockEvent.field_k = param1;
-        hd.field_d = param0;
+        OverlayTextAndLoginSupport.field_d = param0;
     }
 
     static {

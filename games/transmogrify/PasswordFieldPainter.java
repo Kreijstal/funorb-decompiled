@@ -18,7 +18,7 @@ final class PasswordFieldPainter extends BorderedTextFieldPainter {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > 53) {
-            stackIn_4_0 = hk.a(0, param0.field_k.length(), '*');
+            stackIn_4_0 = OverlayFontSetup.buildCharacterFilledString(0, param0.field_k.length(), '*');
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

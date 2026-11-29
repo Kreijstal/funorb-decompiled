@@ -24,7 +24,7 @@ class BorderedTextFieldPainter extends DefaultTextWidgetRenderer {
         int var4Lifetime1;
         var6 = Transmogrify.field_A ? 1 : 0;
         try {
-          of.wordBuffer.setLength(0);
+          DisplayNameAndTextResources.wordBuffer.setLength(0);
           if (param0 >= -107) {
             stackIn_3_0 = 87;
             return stackIn_3_0;
@@ -43,18 +43,18 @@ class BorderedTextFieldPainter extends DefaultTextWidgetRenderer {
           for (var4 = 0; var4 < var9.length; var4++) {
             var5 = var9[var4];
             if (var5 != null) {
-              discarded$1 = of.wordBuffer.append((char)(255 & var5.letter));
+              discarded$1 = DisplayNameAndTextResources.wordBuffer.append((char)(255 & var5.letter));
               var2 = var2 != 0 | var5.doublesWordScore ? 1 : 0;
               var1_int = var1_int + (var5.baseValue + (var5.carryoverFlag << 1));
               continue;
             }
             break;
           }
-          var7 = of.wordBuffer.toString();
+          var7 = DisplayNameAndTextResources.wordBuffer.toString();
           var8 = 0;
           var4Lifetime1 = var8;
           while (true) {
-            if (var8 >= n.submittedWordCount) {
+            if (var8 >= WhirlpoolAndFullscreenPrompt.submittedWordCount) {
               if (var2 == 0) {
                 return var1_int;
               }

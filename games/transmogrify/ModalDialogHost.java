@@ -18,7 +18,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         field_B = null;
     }
 
-    final static void a(boolean param0, byte param1, java.awt.Canvas param2) {
+    final static void renderStartupScreen(boolean param0, byte param1, java.awt.Canvas param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -44,15 +44,15 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             }
           } else {
             var3_int = 0;
-            if (kb.field_l) {
-              kb.field_l = false;
+            if (WidgetStyleNodeBase.field_l) {
+              WidgetStyleNodeBase.field_l = false;
               var3_int = 1;
             }
-            GuestPlayConfirmationForm.drawStartupProgressBar(BufferedSocket.field_a, (byte) -119, CachedArchiveSource.getStartupLoadingStagePercent(71), mh.getStartupLoadingMessage(100), var3_int != 0);
+            GuestPlayConfirmationForm.drawStartupProgressBar(BufferedSocket.field_a, (byte) -119, CachedArchiveSource.getStartupLoadingStagePercent(71), ArchiveAndClientRequestSupport.getStartupLoadingMessage(100), var3_int != 0);
           }
           if (param1 <= 63) {
             var5 = (java.awt.Canvas) null;
-            ModalDialogHost.a(false, (byte) -103, (java.awt.Canvas) null);
+            ModalDialogHost.renderStartupScreen(false, (byte) -103, (java.awt.Canvas) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -140,7 +140,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_v = (UiWidget) ((Object) this.getTopOpenDialog((byte) -107));
     }
 
-    final static String a(boolean param0, CharSequence param1) {
+    final static String getDisplayNameCandidateError(boolean param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -151,7 +151,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (!param0) {
             field_B = (String) null;
           }
-          stackIn_3_0 = tg.getDisplayNameValidationError(-54, false, param1);
+          stackIn_3_0 = DisplayNameAndMenuLayout.getDisplayNameValidationError(-54, false, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -53,7 +53,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         field_T = null;
     }
 
-    final static int s(int param0) {
+    final static int pollFullscreenStatusOverlayAction(int param0) {
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -86,14 +86,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             SecondaryLinkDeque.field_c.field_d >= 0) {
             var3 = AccountServiceResult.field_d[SecondaryLinkDeque.field_c.field_d];
             if (var3 == 2) {
-              i.a(false);
+              ClientAppletAndStartupResources.resetOverlayModeResources(false);
             } else if (var3 == 5) {
-              i.a(false);
+              ClientAppletAndStartupResources.resetOverlayModeResources(false);
             }
           } else {
             if (var2 != 0 &&
               EmailValidationError.field_a != 2) {
-              i.a(false);
+              ClientAppletAndStartupResources.resetOverlayModeResources(false);
             }
           }
           if (param0 < 107) {
@@ -101,7 +101,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           if (0 == var3 &&
             EmailValidationError.field_a == 2) {
-            var4 = -c.field_c + lk.correctedCurrentTimeMillis(0);
+            var4 = -RasterClipAndTutorialResources.field_c + ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
               DynamicTextParameterType.showGameOverlay((byte) 79, true, 5);
@@ -125,7 +125,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           this.field_A = false;
           return;
         }
-        FullscreenStatusDialog.s(109);
+        FullscreenStatusDialog.pollFullscreenStatusOverlayAction(109);
         this.field_A = false;
     }
 
@@ -144,10 +144,10 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param1 != BorderedTextFieldPainter.field_o) {
             if (SingleChildWidgetContainer.field_w == param1) {
               this.field_h = this.field_h + 10;
-              var3 = n.field_b;
+              var3 = WhirlpoolAndFullscreenPrompt.field_b;
               if (ClientConnectionState.canUseAdaptiveWindowSize(-106)) {
                 this.field_h = this.field_h + 20;
-                var3 = lk.field_a;
+                var3 = ClientClockAndArchiveSupport.field_a;
               }
             } else {
               if (RegistrationAgreementPane.field_A == param1) {
@@ -234,9 +234,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static boolean c(boolean param0) {
+    final static boolean isFullscreenStatusOverlayActive(boolean param0) {
         if (!param0) {
-          FullscreenStatusDialog.c(true);
+          FullscreenStatusDialog.isFullscreenStatusOverlayActive(true);
           return MusicPatchPcmStream.field_n;
         }
         return MusicPatchPcmStream.field_n;

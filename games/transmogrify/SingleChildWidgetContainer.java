@@ -8,7 +8,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     static FullscreenNoticeType field_w;
     UiWidget field_v;
     static int[] field_t;
-    static rc field_u;
+    static InputValidationIssue field_u;
 
     boolean pointerPressed(int param0, int param1, UiWidget param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
@@ -160,12 +160,12 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void c(boolean param0) {
+    final static void restoreGraphicsState(boolean param0) {
         RasterStateSnapshot var1_ref = null;
         Object var1 = null;
         RasterStateSnapshot var1_refLifetime1;
         if (!param0) {
-          SingleChildWidgetContainer.c(false);
+          SingleChildWidgetContainer.restoreGraphicsState(false);
           var1_ref = (RasterStateSnapshot) (AccountServiceResult.field_c.removeLast(-9424));
           if (var1_ref == null) {
             throw new IllegalStateException();
@@ -254,7 +254,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static ContactListEntry b(String param0, byte param1) {
+    final static ContactListEntry findIgnoredPlayerByName(String param0, byte param1) {
         String var2 = null;
         ContactListEntry var3 = null;
         String var4 = null;
@@ -269,7 +269,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException var2_ref = null;
         var5 = Transmogrify.field_A ? 1 : 0;
         try {
-          if (null == rb.field_b) {
+          if (null == GamePacketSupport.field_b) {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
@@ -280,7 +280,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (ContactListEntry) (rb.field_b.findFirstByKey((long)var2.hashCode(), (byte) -50));
+          var3 = (ContactListEntry) (GamePacketSupport.field_b.findFirstByKey((long)var2.hashCode(), (byte) -50));
           while (true) {
             if (var3 == null) {
               return null;
@@ -291,7 +291,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               var4 = var3.field_eb;
             }
             if (!var4.equals(var2)) {
-              var3 = (ContactListEntry) (rb.field_b.findNextByKey(93));
+              var3 = (ContactListEntry) (GamePacketSupport.field_b.findNextByKey(93));
               continue;
             }
             break;
@@ -448,17 +448,17 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         ArchiveRequest.unlockedAchievementMask = ArchiveRequest.unlockedAchievementMask | var3;
         StrongCacheEntry.field_u = StrongCacheEntry.field_u | var3;
         CrossfadingMidiPcmStream.field_u.addLast(new AchievementUnlockEvent(param2), -99);
-        if (IntrusiveDeque.b((byte) 78)) {
+        if (IntrusiveDeque.isInteractiveLoginEnabled((byte) 78)) {
           ArchiveRequest.unlockedAchievementMask = ArchiveRequest.unlockedAchievementMask | var3;
         }
         if (ArchiveSourceManager.field_b) {
           return true;
         }
-        if (!IntrusiveDeque.b((byte) 74)) {
-          MusicPatchEnvelope.a(GuestPlayConfirmationForm.field_B, StartupUiAssetGate.field_b, param1, PasswordFieldPainter.field_t, param2, QueuedPayloadRequest.field_l, 4, 75);
+        if (!IntrusiveDeque.isInteractiveLoginEnabled((byte) 74)) {
+          MusicPatchEnvelope.createAndQueueAchievementNotice(GuestPlayConfirmationForm.field_B, StartupUiAssetGate.field_b, param1, PasswordFieldPainter.field_t, param2, QueuedPayloadRequest.field_l, 4, 75);
           return true;
         }
-        mc.field_c.addLast(new AchievementNotice(param2, param1, PasswordFieldPainter.field_t, StartupUiAssetGate.field_b, GuestPlayConfirmationForm.field_B, QueuedPayloadRequest.field_l), -94);
+        CountdownAndDialogAssets.field_c.addLast(new AchievementNotice(param2, param1, PasswordFieldPainter.field_t, StartupUiAssetGate.field_b, GuestPlayConfirmationForm.field_B, QueuedPayloadRequest.field_l), -94);
         return true;
     }
 
@@ -539,6 +539,6 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     static {
         field_t = new int[4];
         field_w = new FullscreenNoticeType();
-        field_u = new rc();
+        field_u = new InputValidationIssue();
     }
 }

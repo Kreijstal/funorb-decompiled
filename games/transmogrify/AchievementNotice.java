@@ -26,7 +26,7 @@ final class AchievementNotice extends IntrusiveNode {
         field_l = null;
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -35,8 +35,8 @@ final class AchievementNotice extends IntrusiveNode {
         try {
           ContentTransitionDialog.detachKeyboardListeners(37, (java.awt.Component) ((Object) param0));
           MusicPatchNode.detachMouseListeners((byte) 104, (java.awt.Component) ((Object) param0));
-          if (ga.field_a != null) {
-            ga.field_a.detach((byte) -88, (java.awt.Component) ((Object) param0));
+          if (StartupLogoAndLoginPreferences.field_a != null) {
+            StartupLogoAndLoginPreferences.field_a.detach((byte) -88, (java.awt.Component) ((Object) param0));
           }
           if (param1 >= 95) {
             return;

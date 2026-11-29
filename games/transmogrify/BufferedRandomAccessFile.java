@@ -160,7 +160,7 @@ final class BufferedRandomAccessFile {
         if (param0) {
           var4++;
         }
-        return og.field_c[var4];
+        return DialogAndOverlayRendering.field_c[var4];
     }
 
     final static Sprite[] createSolidNineSliceSprites(int param0, int param1, int param2, int param3) {

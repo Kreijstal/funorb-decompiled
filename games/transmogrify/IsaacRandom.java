@@ -13,11 +13,11 @@ final class IsaacRandom {
     static int field_b;
     static int field_h;
 
-    final static void b(boolean param0) {
+    final static void submitEligibleScore(boolean param0) {
         if (!param0) {
           return;
         }
-        if (eh.totalScore <= 0) {
+        if (TextLayoutAndTileSupport.totalScore <= 0) {
           FullscreenNoticeType.field_c = null;
           return;
         }
@@ -29,7 +29,7 @@ final class IsaacRandom {
           FullscreenNoticeType.field_c = null;
           return;
         }
-        if (IntrusiveDeque.b((byte) 92)) {
+        if (IntrusiveDeque.isInteractiveLoginEnabled((byte) 92)) {
           FullscreenNoticeType.field_c = null;
           return;
         }
@@ -37,7 +37,7 @@ final class IsaacRandom {
           FullscreenNoticeType.field_c = null;
           return;
         }
-        ArchiveRequest.field_t = IntrusiveDequeIterator.queueAndSendScoreSubmission(bc.field_b, 36, new int[]{(eh.totalScore << 6) + MouseInputHandler.field_c.field_o}, 3, qf.field_e, EmailFormatValidator.field_n, 65506, 29, DirectByteStorage.field_j);
+        ArchiveRequest.field_t = IntrusiveDequeIterator.queueAndSendScoreSubmission(DecodedSpritePixels.field_b, 36, new int[]{(TextLayoutAndTileSupport.totalScore << 6) + MouseInputHandler.field_c.field_o}, 3, QuickChatAndAccountPrompts.field_e, EmailFormatValidator.field_n, 65506, 29, DirectByteStorage.field_j);
         FullscreenNoticeType.field_c = null;
     }
 

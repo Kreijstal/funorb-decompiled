@@ -3,7 +3,7 @@
  */
 final class ClientConnectionState {
     static int[] field_f;
-    static rc field_b;
+    static InputValidationIssue field_b;
     static int field_g;
     static MouseInputHandler field_e;
     static int field_c;
@@ -50,7 +50,7 @@ final class ClientConnectionState {
         field_b = null;
     }
 
-    final static void a(int param0, String param1) {
+    final static void setLoginPacketExtraString(int param0, String param1) {
         try {
           if (param0 != -23883) {
             ClientConnectionState.resetStaticState(true);
@@ -91,7 +91,7 @@ final class ClientConnectionState {
               if (param1 < (long)param0) {
                 var7Lifetime4 = var9 + "; Discard;";
               } else {
-                var7Lifetime4 = var9 + "; Expires=" + SoftwareMesh.formatCookieExpiryDate(lk.correctedCurrentTimeMillis(0) + param1 * 1000L, (byte) -78) + "; Max-Age=" + param1;
+                var7Lifetime4 = var9 + "; Expires=" + SoftwareMesh.formatCookieExpiryDate(ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0) + param1 * 1000L, (byte) -78) + "; Max-Age=" + param1;
               }
               JavaScriptBridge.evaluate(12, "document.cookie=\"" + var7Lifetime4 + "\"", param4);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -158,7 +158,7 @@ final class ClientConnectionState {
           }
           field_f[var1] = var0;
         }
-        field_b = new rc();
+        field_b = new InputValidationIssue();
         field_g = 0;
         field_e = new MouseInputHandler();
         field_d = "en-gb";

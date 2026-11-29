@@ -71,7 +71,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = Transmogrify.field_A ? 1 : 0;
         try {
-          var17 = new PacketBuffer(lk.decompressArchiveContainer(-110, param0));
+          var17 = new PacketBuffer(ClientClockAndArchiveSupport.decompressArchiveContainer(-110, param0));
           var4 = var17.readUnsignedByte((byte) 85);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -284,7 +284,7 @@ final class ArchiveIndex {
         int var2 = Transmogrify.field_A ? 1 : 0;
         int var1_intLifetime1;
         try {
-          th.field_c.resetTiming(0);
+          LeaderboardAndShuffleText.field_c.resetTiming(0);
           for (var1_int = 0; var1_int < 32; var1_int++) {
             CheckboxStyle.field_b[var1_int] = 0L;
           }
@@ -325,7 +325,7 @@ final class ArchiveIndex {
             EmailValidationError.field_h = ModalDialog.createAccountErrorResult(242763393, param2, param0);
           } else {
             stackIn_7_0 = !(WidgetStateStyle.field_j >= 13);
-            EmailValidationError.field_h = de.createAccountSuccessResult(stackIn_7_0, (byte) -116);
+            EmailValidationError.field_h = SharedTextAndAccountResults.createAccountSuccessResult(stackIn_7_0, (byte) -116);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -352,7 +352,7 @@ final class ArchiveIndex {
         if (param0 <= 116) {
           return true;
         }
-        return c.field_d;
+        return RasterClipAndTutorialResources.field_d;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -367,7 +367,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_r = v.computeCrc32Prefix(param0, param0.length, (byte) 40);
+          this.field_r = AppletNavigationAndCookies.computeCrc32Prefix(param0, param0.length, (byte) 40);
           if (this.field_r != param1) {
             throw new RuntimeException();
           }
@@ -375,7 +375,7 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_e = n.whirlpoolDigest(param0, param0.length, -5705, 0);
+            this.field_e = WhirlpoolAndFullscreenPrompt.whirlpoolDigest(param0, param0.length, -5705, 0);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (param2[var4_int] != this.field_e[var4_int]) {
                 throw new RuntimeException();

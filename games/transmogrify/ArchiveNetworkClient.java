@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveNetworkClient {
-    static wk field_r;
+    static DialogTransitionState field_r;
     static String field_o;
     SecondaryLinkDeque field_c;
     SecondaryLinkDeque field_h;
@@ -38,7 +38,7 @@ abstract class ArchiveNetworkClient {
         return this.field_a.countNodes((byte) 16) + this.field_n.countNodes((byte) 16);
     }
 
-    public static void c(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == -21) {
           field_d = null;
           field_o = null;
@@ -46,7 +46,7 @@ abstract class ArchiveNetworkClient {
           return;
         }
         MidiPcmStream var2 = (MidiPcmStream) null;
-        ArchiveNetworkClient.a((java.awt.Component) null, 16, -39, (PlatformTaskDispatcher) null, (MidiPcmStream) null, true);
+        ArchiveNetworkClient.initializeGameAudio((java.awt.Component) null, 16, -39, (PlatformTaskDispatcher) null, (MidiPcmStream) null, true);
         field_d = null;
         field_o = null;
         field_r = null;
@@ -60,7 +60,7 @@ abstract class ArchiveNetworkClient {
         return this.getPriorityRequestCount((byte) 72) >= 20 ? true : false;
     }
 
-    final static void a(java.awt.Component param0, int param1, int param2, PlatformTaskDispatcher param3, MidiPcmStream param4, boolean param5) {
+    final static void initializeGameAudio(java.awt.Component param0, int param1, int param2, PlatformTaskDispatcher param3, MidiPcmStream param4, boolean param5) {
         try {
           DequeWidgetContainer.initializeAudioOutputs(param0, param1, 22290, param4, param5, param1, param3, 1024);
           if (param2 != -21) {
@@ -99,7 +99,7 @@ abstract class ArchiveNetworkClient {
           return var8;
         }
         var9 = (MidiPcmStream) null;
-        ArchiveNetworkClient.a((java.awt.Component) null, -79, 112, (PlatformTaskDispatcher) null, (MidiPcmStream) null, false);
+        ArchiveNetworkClient.initializeGameAudio((java.awt.Component) null, -79, 112, (PlatformTaskDispatcher) null, (MidiPcmStream) null, false);
         var8.field_j = var6;
         if (param2) {
           if (this.getPriorityRequestCount((byte) -110) >= 20) {
@@ -140,7 +140,7 @@ abstract class ArchiveNetworkClient {
 
     static {
         field_o = "Please send me news and updates (I can unsubscribe at any time)";
-        field_r = new wk();
+        field_r = new DialogTransitionState();
         field_d = "You have <%0> unread messages!";
     }
 }

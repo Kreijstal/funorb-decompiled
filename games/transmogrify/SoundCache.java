@@ -70,7 +70,7 @@ final class SoundCache {
         }
     }
 
-    final static void a(int param0) {
+    final static void openBlankAccountLogin(int param0) {
         if (param0 != 858) {
           return;
         }
@@ -151,17 +151,17 @@ final class SoundCache {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void resendQueuedServiceRequests(boolean param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         QueuedServiceRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
-          var4 = (QueuedServiceRequest) (mh.field_e.beginForward((byte) -95));
+          var4 = (QueuedServiceRequest) (ArchiveAndClientRequestSupport.field_e.beginForward((byte) -95));
           while (var4 != null) {
             BufferedSocket.writeQueuedServiceRequest((byte) 83, var4, param1);
-            var4 = (QueuedServiceRequest) (mh.field_e.nextForward(true));
+            var4 = (QueuedServiceRequest) (ArchiveAndClientRequestSupport.field_e.nextForward(true));
           }
           if (!param0) {
             return;

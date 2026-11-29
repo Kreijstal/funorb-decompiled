@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ByteArrayPoolSupport {
-    final static SoundPlaybackNode a(byte param0, PcmSample param1) {
+    final static SoundPlaybackNode playSoundEffectAtDefaultSettings(byte param0, PcmSample param1) {
         RuntimeException var2 = null;
         PcmSample var3 = null;
         SoundPlaybackNode stackIn_3_0 = null;
@@ -13,9 +13,9 @@ final class ByteArrayPoolSupport {
         try {
           if (param0 <= 77) {
             var3 = (PcmSample) null;
-            ByteArrayPoolSupport.a((byte) -63, (PcmSample) null);
+            ByteArrayPoolSupport.playSoundEffectAtDefaultSettings((byte) -63, (PcmSample) null);
           }
-          stackIn_3_0 = ic.registerSoundEffectPlayback(PcmSampleStream.createForPlaybackRate(param1, 100, 96), 4);
+          stackIn_3_0 = SoundPlaybackAndDrawingState.registerSoundEffectPlayback(PcmSampleStream.createForPlaybackRate(param1, 100, 96), 4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -45,21 +45,21 @@ final class ByteArrayPoolSupport {
         byte[] var4;
         byte[] var3_ref_byte__Lifetime1;
         if (param0 == 100 &&
-          cc.field_a > 0) {
+          SpriteDecodeAndTextResources.field_a > 0) {
           fieldTemp$4 = SecondaryNodeDeque.field_a;
-          fieldTemp$5 = cc.field_a - 1;
-          cc.field_a = cc.field_a - 1;
+          fieldTemp$5 = SpriteDecodeAndTextResources.field_a - 1;
+          SpriteDecodeAndTextResources.field_a = SpriteDecodeAndTextResources.field_a - 1;
           var2_ref_byte__ = fieldTemp$4[fieldTemp$5];
-          SecondaryNodeDeque.field_a[cc.field_a] = null;
+          SecondaryNodeDeque.field_a[SpriteDecodeAndTextResources.field_a] = null;
           return var2_ref_byte__;
         }
         var2 = 11 % ((param1 + 3) / 47);
         if (5000 == param0 &&
-          th.field_a > 0) {
-          fieldTemp$6 = th.field_a - 1;
-          th.field_a = th.field_a - 1;
+          LeaderboardAndShuffleText.field_a > 0) {
+          fieldTemp$6 = LeaderboardAndShuffleText.field_a - 1;
+          LeaderboardAndShuffleText.field_a = LeaderboardAndShuffleText.field_a - 1;
           var3_ref_byte__ = UpdateServerConnector.field_e[fieldTemp$6];
-          UpdateServerConnector.field_e[th.field_a] = null;
+          UpdateServerConnector.field_e[LeaderboardAndShuffleText.field_a] = null;
           return var3_ref_byte__;
         }
         if (param0 == 30000 &&
@@ -70,15 +70,15 @@ final class ByteArrayPoolSupport {
           CacheEntry.field_p[MenuPageLayouts.field_f] = null;
           return var3_ref_byte__Lifetime1;
         }
-        if (null != lb.field_c) {
-          for (var3 = 0; var3 < de.field_b.length; var3++) {
-            if (param0 == de.field_b[var3] &&
+        if (null != AccountInputAndLoginState.field_c) {
+          for (var3 = 0; var3 < SharedTextAndAccountResults.field_b.length; var3++) {
+            if (param0 == SharedTextAndAccountResults.field_b[var3] &&
               HuffmanDecoder.field_b[var3] > 0) {
               dupTemp$8 = HuffmanDecoder.field_b[var3] - 1;
-              arrayValue$9 = lb.field_c[var3];
+              arrayValue$9 = AccountInputAndLoginState.field_c[var3];
               HuffmanDecoder.field_b[var3] = dupTemp$8;
               var4 = arrayValue$9[dupTemp$8];
-              lb.field_c[var3][HuffmanDecoder.field_b[var3]] = null;
+              AccountInputAndLoginState.field_c[var3][HuffmanDecoder.field_b[var3]] = null;
               return var4;
             }
           }

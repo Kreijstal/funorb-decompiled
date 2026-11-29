@@ -89,7 +89,7 @@ final class SliderWidget extends InteractiveWidget {
         }
     }
 
-    final static boolean a(String param0, byte param1, String param2) {
+    final static boolean containsNameOrReversedName(String param0, byte param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -100,8 +100,8 @@ final class SliderWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = hd.replaceCharacter('_', (byte) -81, "", param0);
-          var3 = DraggableWidgetContainer.b(-1, param2);
+          param0 = OverlayTextAndLoginSupport.replaceCharacter('_', (byte) -81, "", param0);
+          var3 = DraggableWidgetContainer.reverseString(-1, param2);
           if (param1 != 34) {
             SliderWidget.clearStaticReferences((byte) -127);
           }

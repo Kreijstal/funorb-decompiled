@@ -65,7 +65,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param0.length;
             this.field_y = new String[var3_int];
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
-              this.field_y[var4_int] = DebouncedFieldValidator.a((CharSequence) ((Object) param0[var4_int]), true).replace(' ', ' ');
+              this.field_y[var4_int] = DebouncedFieldValidator.formatBase37DisplayName((CharSequence) ((Object) param0[var4_int]), true).replace(' ', ' ');
             }
             var4 = new TextLinkRenderer(MenuTheme.field_h, 0, 1);
             this.field_C = new InteractiveWidget[var3_int + 1];
@@ -76,7 +76,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_C[var5] = new InteractiveWidget(this.field_y[var5], (WidgetEventListener) (this));
               this.field_C[var5].field_q = (WidgetRenderer) ((Object) var4);
-              this.field_C[var5].field_j = ae.field_c;
+              this.field_C[var5].field_j = AccountNameSuggestionText.field_c;
               this.field_C[var5].setBounds(param1 ^ 17099, var5 * 16 + 20, 0, 80, 15);
               this.addChild((UiWidget) (this.field_C[var5]), (byte) -125);
             }
@@ -139,7 +139,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void blendRgbGradientSpanHalfOpacity(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int[] var10 = null;
         int var11 = 0;
         int var12 = 0;
@@ -271,7 +271,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         int var5 = -1 % ((77 - param3) / 34);
         BitmapFont var6 = MenuTheme.field_h;
         if (null != this.field_y) {
-          var6.drawParagraph(ae.field_d, param0 + this.field_p, this.field_n + param1, this.field_l, 20, 16777215, -1, 0, 0, var6.field_t + var6.field_y);
+          var6.drawParagraph(AccountNameSuggestionText.field_d, param0 + this.field_p, this.field_n + param1, this.field_l, 20, 16777215, -1, 0, 0, var6.field_t + var6.field_y);
         }
     }
 

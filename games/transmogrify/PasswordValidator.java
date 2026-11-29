@@ -9,21 +9,21 @@ final class PasswordValidator extends TextFieldValidator {
     static int[] field_j;
     static boolean field_n;
 
-    final rc getValidationStatus(int param0, String param1) {
+    final InputValidationIssue getValidationStatus(int param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        rc stackIn_2_0 = null;
-        rc stackIn_5_0 = null;
-        rc stackIn_9_0 = null;
-        rc stackIn_13_0 = null;
+        InputValidationIssue stackIn_2_0 = null;
+        InputValidationIssue stackIn_5_0 = null;
+        InputValidationIssue stackIn_9_0 = null;
+        InputValidationIssue stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 95) {
-            stackIn_2_0 = (rc) null;
+            stackIn_2_0 = (InputValidationIssue) null;
             return stackIn_2_0;
           }
           var3 = this.field_o.field_k.toLowerCase();
@@ -143,15 +143,15 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (vj.isPasswordLengthInvalid(-23424, var5)) {
+          if (PasswordLengthAndByteBuckets.isPasswordLengthInvalid(-23424, var5)) {
             stackIn_6_0 = ValidationStatusWidget.field_I;
             return stackIn_6_0;
           }
-          if (ga.containsNonAlphanumericCharacters(var5, 3336)) {
+          if (StartupLogoAndLoginPreferences.containsNonAlphanumericCharacters(var5, 3336)) {
             stackIn_10_0 = StripedProgressWidget.field_H;
             return stackIn_10_0;
           }
-          if (ValidationStatusIcon.a(1, var5)) {
+          if (ValidationStatusIcon.hasUniformCharactersFromOffset(1, var5)) {
             stackIn_14_0 = DualLinkNode.field_i;
             return stackIn_14_0;
           }
@@ -164,10 +164,10 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_33_0;
           }
           if (AccountNameValidationResult.excludesTextAndItsReverse((byte) 19, var5, var6)) {
-            stackIn_22_0 = ae.field_b;
+            stackIn_22_0 = AccountNameSuggestionText.field_b;
             return stackIn_22_0;
           }
-          if (SliderWidget.a(var6, (byte) 34, var5)) {
+          if (SliderWidget.containsNameOrReversedName(var6, (byte) 34, var5)) {
             stackIn_26_0 = IntrusiveDeque.field_c;
             return stackIn_26_0;
           }
@@ -175,7 +175,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_31_0 = ValidationStatusWidget.field_I;
             return stackIn_31_0;
           }
-          stackIn_29_0 = ae.field_b;
+          stackIn_29_0 = AccountNameSuggestionText.field_b;
           return stackIn_29_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -274,7 +274,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void clearPasswordValidatorStaticsWhenGuarded(byte param0, String param1) {
         try {
           if (param0 > -99) {
             PasswordValidator.clearDeclaredStaticReferences((byte) -60);
@@ -284,9 +284,9 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean g(int param0) {
+    final static boolean isAccountCreationPromptActive(int param0) {
         int var1 = -97 % ((18 - param0) / 49);
-        return lb.field_d;
+        return AccountInputAndLoginState.field_d;
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {

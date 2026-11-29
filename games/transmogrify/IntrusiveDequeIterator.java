@@ -86,7 +86,7 @@ final class IntrusiveDequeIterator {
             if (var5 < 0) {
               var4 = var4 + SingleChildWidgetContainer.field_x;
             } else {
-              var6 = uc.measureOverlayText(AsyncUrlDownload.field_f[var3_int], false, true);
+              var6 = OverlayTextAndClientControls.measureOverlayText(AsyncUrlDownload.field_f[var3_int], false, true);
               var7 = -(var6 >> 1) + MidiNoteMask.field_j;
               var4 = var4 + DialogMessagePane.field_D;
               if (EmailValidationError.containsPoint(param2, (byte) 12, var4, (PendingAchievementSubmission.field_o << 1) + ClientConnectionState.field_c, param1, var7 - EmailFormatValidator.field_m, var6 + (EmailFormatValidator.field_m << 1))) {
@@ -190,7 +190,7 @@ final class IntrusiveDequeIterator {
         while (param1 != 0L) {
           var7 = param1;
           param1 = param1 / 37L;
-          var9 = cc.field_g[(int)(-(param1 * 37L) + var7)];
+          var9 = SpriteDecodeAndTextResources.field_g[(int)(-(param1 * 37L) + var7)];
           if (var9 == 95) {
             var10 = -1 + var6.length();
             var9 = 160;
@@ -230,13 +230,13 @@ final class IntrusiveDequeIterator {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = lb.validateEmailLocalPart(var3, 5507);
+            var5 = AccountInputAndLoginState.validateEmailLocalPart(var3, 5507);
             if (param1 != 2993) {
               stackIn_11_0 = (EmailValidationError) null;
               return stackIn_11_0;
             }
             if (var5 == null) {
-              return mh.a(var4, 46);
+              return ArchiveAndClientRequestSupport.validateEmailDomain(var4, 46);
             }
             stackIn_15_0 = var5;
             return stackIn_15_0;

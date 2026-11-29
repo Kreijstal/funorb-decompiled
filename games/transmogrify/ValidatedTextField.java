@@ -48,7 +48,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    final static boolean e(boolean param0) {
+    final static boolean canAttemptAutomaticReconnect(boolean param0) {
         if (param0) {
           return false;
         }
@@ -56,7 +56,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return false;
         }
         if (!RegistrationAgreementPane.field_x) {
-          return !i.b(true) ? true : false;
+          return !ClientAppletAndStartupResources.isFullscreenStatusSessionConnected(true) ? true : false;
         }
         return false;
     }
@@ -69,11 +69,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 4) {
-          FullscreenNoticeType.a((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), SecondaryLinkDeque.field_a);
+          FullscreenNoticeType.setTextFieldPointerCoordinates((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), SecondaryLinkDeque.field_a);
           return this.field_j;
         }
         this.field_Q = (FieldValidator) null;
-        FullscreenNoticeType.a((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), SecondaryLinkDeque.field_a);
+        FullscreenNoticeType.setTextFieldPointerCoordinates((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), SecondaryLinkDeque.field_a);
         return this.field_j;
     }
 

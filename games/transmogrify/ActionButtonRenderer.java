@@ -14,16 +14,16 @@ final class ActionButtonRenderer extends DefaultTextWidgetRenderer {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
         if (param0 > 59) {
-          var3[4] = DiskCacheWorker.a(param1, 64, (byte) -51);
+          var3[4] = DiskCacheWorker.createSolidSquareSprite(param1, 64, (byte) -51);
           return var2;
         }
-        ActionButtonRenderer.b(126);
-        var3[4] = DiskCacheWorker.a(param1, 64, (byte) -51);
+        ActionButtonRenderer.setRequestedDialogAction(126);
+        var3[4] = DiskCacheWorker.createSolidSquareSprite(param1, 64, (byte) -51);
         return var2;
     }
 
-    final static void b(int param0) {
-        ReflectionCheckRequest.a(114, param0);
+    final static void setRequestedDialogAction(int param0) {
+        ReflectionCheckRequest.setPendingDialogAction(114, param0);
     }
 
     final static void packFaceBuckets(int param0) {
@@ -35,13 +35,13 @@ final class ActionButtonRenderer extends DefaultTextWidgetRenderer {
         RuntimeException var1 = null;
         var4 = Transmogrify.field_A ? 1 : 0;
         try {
-          var1_int = mh.field_b[0];
+          var1_int = ArchiveAndClientRequestSupport.field_b[0];
           if (param0 != 1702) {
             field_u = 119;
           }
-          for (var2 = 1; mh.field_b.length > var2; var2++) {
-            var3 = mh.field_b[var2];
-            ArrayBlockSupport.copyIntRange(i.field_b, var2 << 4, i.field_b, var1_int, var3);
+          for (var2 = 1; ArchiveAndClientRequestSupport.field_b.length > var2; var2++) {
+            var3 = ArchiveAndClientRequestSupport.field_b[var2];
+            ArrayBlockSupport.copyIntRange(ClientAppletAndStartupResources.field_b, var2 << 4, ClientAppletAndStartupResources.field_b, var1_int, var3);
             var1_int = var1_int + var3;
           }
           return;
@@ -55,7 +55,7 @@ final class ActionButtonRenderer extends DefaultTextWidgetRenderer {
     private ActionButtonRenderer(int param0, int param1, int param2) {
         this.field_t = param1;
         this.field_i = ArchiveRequest.field_q;
-        this.field_q = mc.field_b;
+        this.field_q = CountdownAndDialogAssets.field_b;
         this.field_s = param0;
         this.field_o = param2;
     }
@@ -98,7 +98,7 @@ final class ActionButtonRenderer extends DefaultTextWidgetRenderer {
             }
           }
           var8 = stackIn_13_0;
-          GrowableIntArray.a(this.field_q, var8, (param4.field_h - this.field_q[0].field_s >> 1) + (param1 + param4.field_n), param4.field_l, (byte) 15, param4.field_p + param0);
+          GrowableIntArray.drawTintedHorizontalSpriteStrip(this.field_q, var8, (param4.field_h - this.field_q[0].field_s >> 1) + (param1 + param4.field_n), param4.field_l, (byte) 15, param4.field_p + param0);
           stackIn_16_0 = (!param2) ? 7105644 : 16777215;
           var9 = stackIn_16_0;
           this.field_i.drawParagraph(param4.field_k, param0 + param4.field_p, param4.field_n + (param1 - 2), param4.field_l, param4.field_h, var9, -1, 1, 1, this.field_i.field_y);

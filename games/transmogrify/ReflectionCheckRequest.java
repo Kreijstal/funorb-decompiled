@@ -16,10 +16,10 @@ final class ReflectionCheckRequest extends IntrusiveNode {
 
     final static LoginFieldValue createCurrentLoginFieldValue(int param0) {
         if (param0 <= 0) {
-          return new LoginFieldValue(RichTextWidget.h(23), uf.isAccountNameValidationPending((byte) -76));
+          return new LoginFieldValue(RichTextWidget.getLoginNameForDialog(23), AccountNameAndEmailValidation.isAccountNameValidationPending((byte) -76));
         }
         field_n = -53;
-        return new LoginFieldValue(RichTextWidget.h(23), uf.isAccountNameValidationPending((byte) -76));
+        return new LoginFieldValue(RichTextWidget.getLoginNameForDialog(23), AccountNameAndEmailValidation.isAccountNameValidationPending((byte) -76));
     }
 
     public static void clearStaticReferences(int param0) {
@@ -30,19 +30,19 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         field_l = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setPendingDialogAction(int param0, int param1) {
         GameSessionSummary.field_e = param1;
         if (param0 < 104) {
-          ReflectionCheckRequest.a((byte) -122);
+          ReflectionCheckRequest.getOverlayContentHeight((byte) -122);
         }
     }
 
-    final static int a(byte param0) {
+    final static int getOverlayContentHeight(byte param0) {
         if (param0 != 101) {
           field_l = (String[]) null;
-          return mf.field_d;
+          return DisplayNameAndSessionState.field_d;
         }
-        return mf.field_d;
+        return DisplayNameAndSessionState.field_d;
     }
 
     ReflectionCheckRequest() {

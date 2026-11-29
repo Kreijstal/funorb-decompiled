@@ -10,7 +10,7 @@ abstract class LoginCredentials {
     static String field_e;
     static String field_c;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int hitTestMenuButtonIndex(int param0, int param1, int param2) {
         if (param1 < 224) {
           if (param1 < param0) {
             return -1;

@@ -74,7 +74,7 @@ final class StartupLogoRenderer {
           }
           var7Lifetime1 = 0;
           var8Lifetime1 = HuffmanDecoder.sampleFixedPointSine(4096, var6Lifetime1) >> 8;
-          var9Lifetime1 = DualLinkNode.a(-124, var6Lifetime1) >> 8;
+          var9Lifetime1 = DualLinkNode.lookupFixedPointCosine(-124, var6Lifetime1) >> 8;
           if (PacketBuffer.field_j != -1 &&
             -1 != SecondaryLinkDeque.field_a) {
             var7Lifetime1 = -320 + PacketBuffer.field_j;
@@ -103,7 +103,7 @@ final class StartupLogoRenderer {
             var17Lifetime1 = StandardContentDialog.field_eb[var16];
             LogoPoseCalculator.computeLogoPartPose(var16, -95);
             for (var18 = 0; 3 > var18; var18++) {
-              GzipDecompressor.field_a[var18] = GzipDecompressor.field_a[var18] + ae.field_a[var15][var18];
+              GzipDecompressor.field_a[var18] = GzipDecompressor.field_a[var18] + AccountNameSuggestionText.field_a[var15][var18];
             }
             StartupResourceLoader.projectMeshAndBucketFaces((byte) 119, GameScenarioDefinition.field_n, true, false, var17Lifetime1, false, GzipDecompressor.field_a);
             MenuTheme.shadeMeshFacesAndRasterize(var12Lifetime1, var14, var7Lifetime1, var8Lifetime1, -110, var13Lifetime1, var17Lifetime1, var9Lifetime1);
@@ -124,8 +124,8 @@ final class StartupLogoRenderer {
     }
 
     final static IndexedSprite createDecodedIndexedSprite(int param0) {
-        IndexedSprite var1 = new IndexedSprite(NetworkArchiveRequest.field_y, FullscreenStatusDialog.field_U, BufferedSocket.field_j[0], Bzip2State.field_a[0], ql.field_b[0], wk.field_b[param0], Bzip2State.field_K[0], EditableTextField.field_D);
-        MidiNoteMask.d(param0 ^ 9);
+        IndexedSprite var1 = new IndexedSprite(NetworkArchiveRequest.field_y, FullscreenStatusDialog.field_U, BufferedSocket.field_j[0], Bzip2State.field_a[0], FullscreenAndSoundFactories.field_b[0], DialogTransitionState.field_b[param0], Bzip2State.field_K[0], EditableTextField.field_D);
+        MidiNoteMask.clearSpriteDecodeBuffers(param0 ^ 9);
         return var1;
     }
 

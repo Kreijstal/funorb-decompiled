@@ -19,7 +19,7 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static LoginCredentials a(String param0, long param1, boolean param2, String param3, int param4) {
+    final static LoginCredentials createLoginCredentials(String param0, long param1, boolean param2, String param3, int param4) {
         RuntimeException var6 = null;
         EmailLoginCredentials stackIn_5_0 = null;
         AlternateUsernameLoginCredentials stackIn_9_0 = null;
@@ -65,7 +65,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, Sprite[] param1, int param2, int param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
@@ -144,7 +144,7 @@ final class ArchiveSourceManager {
             }
             var18 = var14;
             var19 = var15;
-            SoftwareRasterizer.saveClip(cc.field_d);
+            SoftwareRasterizer.saveClip(SpriteDecodeAndTextResources.field_d);
             if (var19 < var18) {
               var19 = param4 + param0 * var8 / (var8 + var9);
               var18 = param4 + param0 * var8 / (var8 + var9);
@@ -152,22 +152,22 @@ final class ArchiveSourceManager {
             if (param1[0] != null) {
               SoftwareRasterizer.intersectClip(param3, param4, var16, var18);
               param1[0].draw(param3, param4);
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (null != param1[2]) {
               SoftwareRasterizer.intersectClip(var17, param4, var10, var18);
               param1[2].draw(var13, param4);
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (null != param1[6]) {
               SoftwareRasterizer.intersectClip(param3, var19, var16, var11);
               param1[6].draw(param3, var15);
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (null != param1[8]) {
               SoftwareRasterizer.intersectClip(var17, var19, var10, var11);
               param1[8].draw(var13, var15);
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (param1[1] != null &&
               param1[1].field_r != 0) {
@@ -175,7 +175,7 @@ final class ArchiveSourceManager {
               for (var20 = var12; var20 < var13; var20 = var20 + param1[1].field_r) {
                 param1[1].draw(var20, param4);
               }
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (param1[7] != null &&
               param1[7].field_r != 0) {
@@ -183,7 +183,7 @@ final class ArchiveSourceManager {
               for (var20Lifetime1 = var12; var13 > var20Lifetime1; var20Lifetime1 = var20Lifetime1 + param1[7].field_r) {
                 param1[7].draw(var20Lifetime1, var15);
               }
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (null != param1[3] &&
               param1[3].field_s != 0) {
@@ -191,7 +191,7 @@ final class ArchiveSourceManager {
               for (var20Lifetime2 = var14; var15 > var20Lifetime2; var20Lifetime2 = var20Lifetime2 + param1[3].field_s) {
                 param1[3].draw(param3, var20Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (null != param1[5] &&
               0 != param1[5].field_s) {
@@ -199,7 +199,7 @@ final class ArchiveSourceManager {
               for (var20Lifetime3 = var14; var20Lifetime3 < var15; var20Lifetime3 = var20Lifetime3 + param1[5].field_s) {
                 param1[5].draw(var13, var20Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
             }
             if (null != param1[4] &&
               param1[4].field_r != 0 &&
@@ -210,7 +210,7 @@ final class ArchiveSourceManager {
                   param1[4].draw(var21, var20Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(cc.field_d);
+              SoftwareRasterizer.restoreClip(SpriteDecodeAndTextResources.field_d);
               return;
             }
             return;
@@ -349,7 +349,7 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var15 = n.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), -5705, 5);
+        var15 = WhirlpoolAndFullscreenPrompt.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), -5705, 5);
         for (var7 = 0; var7 < 64; var7++) {
           if (var15[var7] != var5[var7 + 1]) {
             throw new RuntimeException();

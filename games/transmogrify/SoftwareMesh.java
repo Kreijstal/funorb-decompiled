@@ -120,18 +120,18 @@ final class SoftwareMesh {
     }
 
     final static String formatCookieExpiryDate(long param0, byte param1) {
-        v.field_a.setTime(new Date(param0));
-        int var3 = v.field_a.get(7);
-        int var4 = v.field_a.get(5);
-        int var5 = v.field_a.get(2);
-        int var6 = v.field_a.get(1);
-        int var7 = v.field_a.get(11);
+        AppletNavigationAndCookies.field_a.setTime(new Date(param0));
+        int var3 = AppletNavigationAndCookies.field_a.get(7);
+        int var4 = AppletNavigationAndCookies.field_a.get(5);
+        int var5 = AppletNavigationAndCookies.field_a.get(2);
+        int var6 = AppletNavigationAndCookies.field_a.get(1);
+        int var7 = AppletNavigationAndCookies.field_a.get(11);
         if (param1 >= -76) {
           SoftwareMesh.formatCookieExpiryDate(-53L, (byte) 59);
         }
-        int var8 = v.field_a.get(12);
-        int var9 = v.field_a.get(13);
-        return bh.field_b[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + jj.field_b[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        int var8 = AppletNavigationAndCookies.field_a.get(12);
+        int var9 = AppletNavigationAndCookies.field_a.get(13);
+        return WeekdayNamesAndMenuAssets.field_b[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + SoundEffectsAndDateLabels.field_b[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     public static void clearStaticReferences(int param0) {

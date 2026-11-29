@@ -145,17 +145,17 @@ final class NodeHashTableIterator implements Iterator {
         var3 = -1;
         var4 = -1;
         for (var5 = 0; 12 > var5; var5++) {
-          if (null != wk.carryoverRack.tiles[var5] &&
-            wk.carryoverRack.tiles[var5].letter == param0) {
-            if (var4 < wk.carryoverRack.tiles[var5].field_l) {
+          if (null != DialogTransitionState.carryoverRack.tiles[var5] &&
+            DialogTransitionState.carryoverRack.tiles[var5].letter == param0) {
+            if (var4 < DialogTransitionState.carryoverRack.tiles[var5].field_l) {
               var3 = var5;
-              var2 = wk.carryoverRack;
-              var4 = wk.carryoverRack.tiles[var5].field_l;
+              var2 = DialogTransitionState.carryoverRack;
+              var4 = DialogTransitionState.carryoverRack.tiles[var5].field_l;
             }
-            if (wk.carryoverRack.tiles[var5].doublesWordScore) {
+            if (DialogTransitionState.carryoverRack.tiles[var5].doublesWordScore) {
               var3 = var5;
               var4 = 2147483647;
-              var2 = wk.carryoverRack;
+              var2 = DialogTransitionState.carryoverRack;
             }
           }
         }

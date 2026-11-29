@@ -79,7 +79,7 @@ final class PendingAchievementSubmission extends IntrusiveNode {
               NamedSpriteLoader.closeGameConnection(1);
               return;
             }
-            var5_int = -var9.position + tg.field_a;
+            var5_int = -var9.position + DisplayNameAndMenuLayout.field_a;
             var11 = var4_ref_oi.field_m;
             var10 = var11;
             var6 = var10;
@@ -110,7 +110,7 @@ final class PendingAchievementSubmission extends IntrusiveNode {
               decompiledFrameRemainder0 = false;
             }
             else {
-              d.a((Throwable) null, 46, "LR1: " + ProgressMessageDialog.q(48));
+              ClientErrorReporter.reportClientError((Throwable) null, 46, "LR1: " + ProgressMessageDialog.formatGamePacketDiagnostics(48));
               NamedSpriteLoader.closeGameConnection(1);
             }
           }

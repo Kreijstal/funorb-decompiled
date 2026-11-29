@@ -48,11 +48,11 @@ final class GzipDecompressor {
     private GzipDecompressor(int param0, int param1, int param2) {
     }
 
-    final static void a(int param0) {
+    final static void initializeGameMenuPages(int param0) {
         MenuPageLayouts.field_h[4] = new int[]{5};
         int var1 = -67 / ((param0 + 11) / 43);
         MusicPatchPcmStream.field_l[4] = new GameMenuScreen(4);
-        tg.defineMenuPageLayout(2, 43, new int[]{8, 9, 10, 5}, (byte) 98, 400, 30, 396);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(2, 43, new int[]{8, 9, 10, 5}, (byte) 98, 400, 30, 396);
         MusicPatchPcmStream.field_l[2] = new GameMenuScreen(2);
     }
 
@@ -100,8 +100,8 @@ final class GzipDecompressor {
         if (null == StartupLogoCompositor.field_c) {
           return;
         }
-        AchievementNotice.a(StartupLogoCompositor.field_c, (byte) 106);
-        StartupLogoCompositor.field_c.exitFullscreen(-100, lk.field_b);
+        AchievementNotice.detachCanvasInputListeners(StartupLogoCompositor.field_c, (byte) 106);
+        StartupLogoCompositor.field_c.exitFullscreen(-100, ClientClockAndArchiveSupport.field_b);
         if (param0 == 5) {
           StartupLogoCompositor.field_c = null;
           if (GameMenuScreen.field_b != null) {

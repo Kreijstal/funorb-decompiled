@@ -94,14 +94,14 @@ final class BitPacketBuffer extends PacketBuffer {
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (uf.isPlayerNameSeparator(param1.charAt(var2_int), (byte) -108)) {
+            if (AccountNameAndEmailValidation.isPlayerNameSeparator(param1.charAt(var2_int), (byte) -108)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (uf.isPlayerNameSeparator(param1.charAt(var3 - 1), (byte) -56)) {
+            if (AccountNameAndEmailValidation.isPlayerNameSeparator(param1.charAt(var3 - 1), (byte) -56)) {
               var3--;
               continue;
             }
@@ -158,8 +158,8 @@ final class BitPacketBuffer extends PacketBuffer {
           if (param1 != -62) {
             BitPacketBuffer.clearStaticReferences(-31);
           }
-          if (WhirlpoolHasher.a(param2, 0, param3, param0)) {
-            stackIn_6_0 = AccountRequestState.a((byte) 113);
+          if (WhirlpoolHasher.decodeArchiveSpriteGroup(param2, 0, param3, param0)) {
+            stackIn_6_0 = AccountRequestState.buildDecodedIndexedSprites((byte) 113);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -213,14 +213,14 @@ final class BitPacketBuffer extends PacketBuffer {
         while (param0 > var4) {
           incrementValue$0 = var3;
           var3++;
-          var5 = var5 + ((this.payload[incrementValue$0] & kb.field_m[var4]) << -var4 + param0);
+          var5 = var5 + ((this.payload[incrementValue$0] & WidgetStyleNodeBase.field_m[var4]) << -var4 + param0);
           param0 = param0 - var4;
           var4 = 8;
         }
         if (param0 != var4) {
-          var5 = var5 + (this.payload[var3] >> -param0 + var4 & kb.field_m[param0]);
+          var5 = var5 + (this.payload[var3] >> -param0 + var4 & WidgetStyleNodeBase.field_m[param0]);
         } else {
-          var5 = var5 + (kb.field_m[var4] & this.payload[var3]);
+          var5 = var5 + (WidgetStyleNodeBase.field_m[var4] & this.payload[var3]);
         }
         if (param1 != 1522829539) {
           this.beginBitAccess((byte) -80);

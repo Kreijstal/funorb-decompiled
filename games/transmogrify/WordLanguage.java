@@ -106,7 +106,7 @@ final class WordLanguage {
             this.dictionary.generateAllowedLetterSequence(param1, LeaderboardRequest.field_o, false, 3670);
             var3_int = 0;
             for (var4 = 0; 256 > var4; var4++) {
-              ic.field_c[var4] = 0;
+              SoundPlaybackAndDrawingState.field_c[var4] = 0;
             }
             var7 = 0;
             var4Lifetime1 = var7;
@@ -115,8 +115,8 @@ final class WordLanguage {
               if (-1 < this.field_d.indexOf(var5)) {
                 var3_int = 1;
               }
-              dupTemp$0 = ic.field_c[var5] + 1;
-              ic.field_c[var5] = dupTemp$0;
+              dupTemp$0 = SoundPlaybackAndDrawingState.field_c[var5] + 1;
+              SoundPlaybackAndDrawingState.field_c[var5] = dupTemp$0;
               if (dupTemp$0 == 4) {
                 continue scanLoop1;
               }
@@ -235,7 +235,7 @@ final class WordLanguage {
               var16 = 0;
               try {
                 var27 = (CharSequence) ((Object) var13.substring(3));
-                var15 = aa.parseDecimalInt(-104, var27);
+                var15 = AccountAndGraphicsLoadingResources.parseDecimalInt(-104, var27);
                 if (var15 > 0) {
                   var24 = var14.toCharArray();
                   for (var18 = 0; var24.length > var18; var18++) {
@@ -291,7 +291,7 @@ final class WordLanguage {
           this.field_c = stackIn_54_1;
           if (var7 != null) {
             try {
-              aa.parseDecimalInt(89, (CharSequence) (var7));
+              AccountAndGraphicsLoadingResources.parseDecimalInt(89, (CharSequence) (var7));
               decompiledRegionSelector0 = 0;
             } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

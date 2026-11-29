@@ -12,7 +12,7 @@ class InteractiveWidget extends UiWidget {
     private boolean field_w;
     boolean field_y;
 
-    final static int a(int param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(int param0, char param1, CharSequence param2) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
@@ -98,9 +98,9 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void d(byte param0) {
+    final static void setActiveAppletStartupMarker(byte param0) {
         int var1 = -62 / ((37 - param0) / 44);
-        tb.setAppletStartupMarker(AppletHostLookup.getActiveApplet(119), true);
+        LoginPacketAndOverlayResources.setAppletStartupMarker(AppletHostLookup.getActiveApplet(119), true);
     }
 
     InteractiveWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
@@ -262,7 +262,7 @@ class InteractiveWidget extends UiWidget {
     final void pointerReleased(int param0, int param1, UiWidget param2, int param3, int param4, int param5) {
         try {
           if (param3 != -1) {
-            InteractiveWidget.d((byte) 20);
+            InteractiveWidget.setActiveAppletStartupMarker((byte) 20);
           }
           if (this.field_m != null &&
             this.field_m instanceof WidgetPointerListener) {
@@ -330,7 +330,7 @@ class InteractiveWidget extends UiWidget {
                 return stackIn_3_0;
               }
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param2, false, "getcookies"));
-              var4 = IterableNodeHashTable.a(';', var3, 0);
+              var4 = IterableNodeHashTable.splitStringOnCharacter(';', var3, 0);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

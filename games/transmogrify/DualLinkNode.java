@@ -8,7 +8,7 @@ class DualLinkNode extends IntrusiveNode {
     DualLinkNode field_g;
     static String field_i;
 
-    final static int a(int param0, int param1) {
+    final static int lookupFixedPointCosine(int param0, int param1) {
         int var2 = -12 % ((-73 - param0) / 47);
         param1 = param1 & 8191;
         if (param1 < 4096) {
@@ -36,57 +36,57 @@ class DualLinkNode extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
+    final static void drawFlatTriangleHalfOpacity(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
         int var9 = Transmogrify.field_A ? 1 : 0;
         if (param4 < -117) {
           if (param5 >= param6) {
             if (param3 > param5) {
-              DebouncedFieldValidator.a(param2, param5, param0, param1, param7, true, param6, param3, SoftwareRasterizer.field_h);
+              DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param2, param5, param0, param1, param7, true, param6, param3, SoftwareRasterizer.field_h);
               return;
             }
             if (param6 >= param3) {
-              DebouncedFieldValidator.a(param0, param6, param7, param1, param2, true, param3, param5, SoftwareRasterizer.field_h);
+              DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param0, param6, param7, param1, param2, true, param3, param5, SoftwareRasterizer.field_h);
               return;
             }
-            DebouncedFieldValidator.a(param0, param3, param2, param1, param7, true, param6, param5, SoftwareRasterizer.field_h);
+            DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param0, param3, param2, param1, param7, true, param6, param5, SoftwareRasterizer.field_h);
             return;
           }
           if (param6 < param3) {
-            DebouncedFieldValidator.a(param2, param6, param7, param1, param0, true, param5, param3, SoftwareRasterizer.field_h);
+            DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param2, param6, param7, param1, param0, true, param5, param3, SoftwareRasterizer.field_h);
             return;
           }
           if (param3 > param5) {
-            DebouncedFieldValidator.a(param7, param3, param2, param1, param0, true, param5, param6, SoftwareRasterizer.field_h);
+            DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param7, param3, param2, param1, param0, true, param5, param6, SoftwareRasterizer.field_h);
             return;
           }
-          DebouncedFieldValidator.a(param7, param5, param0, param1, param2, true, param3, param6, SoftwareRasterizer.field_h);
+          DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param7, param5, param0, param1, param2, true, param3, param6, SoftwareRasterizer.field_h);
           return;
         }
-        DualLinkNode.a(-105, -75);
+        DualLinkNode.lookupFixedPointCosine(-105, -75);
         if (param5 >= param6) {
           if (param3 > param5) {
-            DebouncedFieldValidator.a(param2, param5, param0, param1, param7, true, param6, param3, SoftwareRasterizer.field_h);
+            DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param2, param5, param0, param1, param7, true, param6, param3, SoftwareRasterizer.field_h);
             return;
           }
           if (param6 >= param3) {
-            DebouncedFieldValidator.a(param0, param6, param7, param1, param2, true, param3, param5, SoftwareRasterizer.field_h);
+            DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param0, param6, param7, param1, param2, true, param3, param5, SoftwareRasterizer.field_h);
             return;
           }
-          DebouncedFieldValidator.a(param0, param3, param2, param1, param7, true, param6, param5, SoftwareRasterizer.field_h);
+          DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param0, param3, param2, param1, param7, true, param6, param5, SoftwareRasterizer.field_h);
           return;
         }
         if (param6 < param3) {
-          DebouncedFieldValidator.a(param2, param6, param7, param1, param0, true, param5, param3, SoftwareRasterizer.field_h);
+          DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param2, param6, param7, param1, param0, true, param5, param3, SoftwareRasterizer.field_h);
           return;
         }
         if (param3 > param5) {
-          DebouncedFieldValidator.a(param7, param3, param2, param1, param0, true, param5, param6, SoftwareRasterizer.field_h);
+          DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param7, param3, param2, param1, param0, true, param5, param6, SoftwareRasterizer.field_h);
           return;
         }
-        DebouncedFieldValidator.a(param7, param5, param0, param1, param2, true, param3, param6, SoftwareRasterizer.field_h);
+        DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(param7, param5, param0, param1, param2, true, param3, param6, SoftwareRasterizer.field_h);
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void drawClippedDottedRectangle(int param0, int param1, int param2, byte param3, int param4) {
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;

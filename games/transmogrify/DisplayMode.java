@@ -69,32 +69,32 @@ final class DisplayMode {
           var4 = NodeHashTableIterator.readBooleanBit(-1, param1) ? 1 : 0;
           var5 = new SoftwareMesh();
           var5.field_M = (short)param1.readBits(16, 1522829539);
-          var5.field_v = lb.readDeltaEncodedShortArray(var5.field_v, 256, 16, param1);
-          var5.field_d = lb.readDeltaEncodedShortArray(var5.field_d, 256, 16, param1);
-          var5.field_B = lb.readDeltaEncodedShortArray(var5.field_B, 256, 16, param1);
+          var5.field_v = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_v, 256, 16, param1);
+          var5.field_d = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_d, 256, 16, param1);
+          var5.field_B = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_B, 256, 16, param1);
           var5.field_C = (short)param1.readBits(16, 1522829539);
-          var5.field_o = lb.readDeltaEncodedShortArray(var5.field_o, 256, 16, param1);
-          var5.field_s = lb.readDeltaEncodedShortArray(var5.field_s, 256, 16, param1);
-          var5.field_G = lb.readDeltaEncodedShortArray(var5.field_G, 256, 16, param1);
+          var5.field_o = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_o, 256, 16, param1);
+          var5.field_s = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_s, 256, 16, param1);
+          var5.field_G = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_G, 256, 16, param1);
           if (var3 != 0) {
             var5.field_l = (short)param1.readBits(16, 1522829539);
-            var5.field_e = lb.readDeltaEncodedShortArray(var5.field_e, 256, 16, param1);
-            var5.field_F = lb.readDeltaEncodedShortArray(var5.field_F, 256, 16, param1);
-            var5.field_L = lb.readDeltaEncodedShortArray(var5.field_L, 256, 16, param1);
-            var5.field_b = lb.readDeltaEncodedShortArray(var5.field_b, 256, 16, param1);
-            var5.field_n = lb.readDeltaEncodedShortArray(var5.field_n, 256, 16, param1);
-            var5.field_J = lb.readDeltaEncodedShortArray(var5.field_J, 256, 16, param1);
+            var5.field_e = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_e, 256, 16, param1);
+            var5.field_F = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_F, 256, 16, param1);
+            var5.field_L = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_L, 256, 16, param1);
+            var5.field_b = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_b, 256, 16, param1);
+            var5.field_n = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_n, 256, 16, param1);
+            var5.field_J = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_J, 256, 16, param1);
           }
           if (var4 != 0) {
             param1.readBits(16, 1522829539);
-            var5.field_N = lb.readDeltaEncodedShortArray(var5.field_N, 256, 16, param1);
-            var5.field_H = lb.readDeltaEncodedShortArray(var5.field_H, 256, 16, param1);
-            var5.field_h = lb.readDeltaEncodedShortArray(var5.field_h, 256, 16, param1);
-            var5.field_A = lb.readDeltaEncodedShortArray(var5.field_A, 256, 16, param1);
-            var5.field_r = lb.readDeltaEncodedShortArray(var5.field_r, 256, 16, param1);
+            var5.field_N = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_N, 256, 16, param1);
+            var5.field_H = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_H, 256, 16, param1);
+            var5.field_h = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_h, 256, 16, param1);
+            var5.field_A = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_A, 256, 16, param1);
+            var5.field_r = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_r, 256, 16, param1);
           }
           if (NodeHashTableIterator.readBooleanBit(-1, param1)) {
-            var5.field_f = lb.readDeltaEncodedShortArray(var5.field_f, 256, 16, param1);
+            var5.field_f = AccountInputAndLoginState.readDeltaEncodedShortArray(var5.field_f, 256, 16, param1);
           }
           if (NodeHashTableIterator.readBooleanBit(-1, param1)) {
             var5.field_y = ByteStorage.readDeltaEncodedByteArray(-39, param1, var5.field_y, 16);

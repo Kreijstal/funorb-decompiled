@@ -36,19 +36,19 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
           IntHashTable.field_a = AchievementNotice.field_l;
           if (255 == param3) {
             stackIn_12_0 = !(WidgetStateStyle.field_j >= 13);
-            de.field_a = de.createAccountSuccessResult(stackIn_12_0, (byte) -116);
+            SharedTextAndAccountResults.field_a = SharedTextAndAccountResults.createAccountSuccessResult(stackIn_12_0, (byte) -116);
             var6 = (String[]) null;
             ByteStorage.updateNameSuggestions(false, (String[]) null);
           } else {
             if (param3 < 100) {
-              de.field_a = ModalDialog.createAccountErrorResult(242763393, param2, param3);
+              SharedTextAndAccountResults.field_a = ModalDialog.createAccountErrorResult(242763393, param2, param3);
             } else {
               if (param3 > 105) {
-                de.field_a = ModalDialog.createAccountErrorResult(242763393, param2, param3);
+                SharedTextAndAccountResults.field_a = ModalDialog.createAccountErrorResult(242763393, param2, param3);
               } else {
                 var4 = args;
                 ByteStorage.updateNameSuggestions(false, var4);
-                de.field_a = ValidationStatusIcon.createAccountSuggestionsResult(args, (byte) -128);
+                SharedTextAndAccountResults.field_a = ValidationStatusIcon.createAccountSuggestionsResult(args, (byte) -128);
               }
             }
           }
@@ -80,9 +80,9 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
         }
         if (null == ArchiveSourceManager.field_k) {
           ArchiveSourceManager.field_k = new int[param1 * 2];
-          if (null == bh.field_a ||
-            !(param1 <= bh.field_a.length)) {
-            bh.field_a = new int[param1 * 2];
+          if (null == WeekdayNamesAndMenuAssets.field_a ||
+            !(param1 <= WeekdayNamesAndMenuAssets.field_a.length)) {
+            WeekdayNamesAndMenuAssets.field_a = new int[param1 * 2];
           }
           if (null == AccountRequestState.field_a ||
             !(AccountRequestState.field_a.length >= param1)) {
@@ -92,55 +92,55 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
             PasswordValidator.field_j.length >= param1) {
             if (param2 != 24070) {
               PendingServiceAcknowledgement.resetAccountDialogState((byte) -97);
-              if (tb.field_d == null ||
-                !(tb.field_d.length >= param1)) {
-                tb.field_d = new int[param1 * 2];
+              if (LoginPacketAndOverlayResources.field_d == null ||
+                !(LoginPacketAndOverlayResources.field_d.length >= param1)) {
+                LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
               }
-              if (lk.field_d == null ||
-                !(lk.field_d.length >= param1 + param0)) {
-                lk.field_d = new int[(param1 + param0) * 2];
+              if (ClientClockAndArchiveSupport.field_d == null ||
+                !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+                ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
               }
               if (DialRenderer.field_h == null ||
                 !(DialRenderer.field_h.length >= param1)) {
                 DialRenderer.field_h = new boolean[2 * param1];
               }
             } else {
-              if (tb.field_d == null) {
-                tb.field_d = new int[param1 * 2];
-                if (lk.field_d == null ||
-                  !(lk.field_d.length >= param1 + param0)) {
-                  lk.field_d = new int[(param1 + param0) * 2];
+              if (LoginPacketAndOverlayResources.field_d == null) {
+                LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
+                if (ClientClockAndArchiveSupport.field_d == null ||
+                  !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+                  ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                 }
                 if (DialRenderer.field_h == null ||
                   !(DialRenderer.field_h.length >= param1)) {
                   DialRenderer.field_h = new boolean[2 * param1];
                 }
               } else {
-                if (tb.field_d.length < param1) {
-                  tb.field_d = new int[param1 * 2];
-                  if (lk.field_d == null ||
-                    !(lk.field_d.length >= param1 + param0)) {
-                    lk.field_d = new int[(param1 + param0) * 2];
+                if (LoginPacketAndOverlayResources.field_d.length < param1) {
+                  LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
+                  if (ClientClockAndArchiveSupport.field_d == null ||
+                    !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+                    ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                   }
                   if (DialRenderer.field_h == null ||
                     !(DialRenderer.field_h.length >= param1)) {
                     DialRenderer.field_h = new boolean[2 * param1];
                   }
                 } else {
-                  if (lk.field_d == null) {
-                    lk.field_d = new int[(param1 + param0) * 2];
+                  if (ClientClockAndArchiveSupport.field_d == null) {
+                    ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                     if (DialRenderer.field_h == null ||
                       !(DialRenderer.field_h.length >= param1)) {
                       DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
-                    if (lk.field_d.length >= param1 + param0) {
+                    if (ClientClockAndArchiveSupport.field_d.length >= param1 + param0) {
                       if (DialRenderer.field_h == null ||
                         !(DialRenderer.field_h.length >= param1)) {
                         DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
-                      lk.field_d = new int[(param1 + param0) * 2];
+                      ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                       if (DialRenderer.field_h == null ||
                         !(DialRenderer.field_h.length >= param1)) {
                         DialRenderer.field_h = new boolean[2 * param1];
@@ -150,9 +150,9 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
                 }
               }
             }
-            rc.field_c = -2147483648;
+            InputValidationIssue.field_c = -2147483648;
             TextLayout.field_a = 2147483647;
-            ua.field_d = 2147483647;
+            TileLayoutAndRequestSupport.field_d = 2147483647;
             MatchingFieldValidator.field_l = 0;
             MenuPageTransitions.field_a = -2147483648;
             return;
@@ -161,13 +161,13 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
           if (param2 != 24070) {
             PendingServiceAcknowledgement.resetAccountDialogState((byte) -97);
           }
-          if (tb.field_d == null ||
-            !(tb.field_d.length >= param1)) {
-            tb.field_d = new int[param1 * 2];
+          if (LoginPacketAndOverlayResources.field_d == null ||
+            !(LoginPacketAndOverlayResources.field_d.length >= param1)) {
+            LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
           }
-          if (lk.field_d == null ||
-            !(lk.field_d.length >= param1 + param0)) {
-            lk.field_d = new int[(param1 + param0) * 2];
+          if (ClientClockAndArchiveSupport.field_d == null ||
+            !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+            ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
           }
           if (DialRenderer.field_h == null ||
             !(DialRenderer.field_h.length >= param1)) {
@@ -176,9 +176,9 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
         } else {
           if (ArchiveSourceManager.field_k.length < param1) {
             ArchiveSourceManager.field_k = new int[param1 * 2];
-            if (null == bh.field_a ||
-              !(param1 <= bh.field_a.length)) {
-              bh.field_a = new int[param1 * 2];
+            if (null == WeekdayNamesAndMenuAssets.field_a ||
+              !(param1 <= WeekdayNamesAndMenuAssets.field_a.length)) {
+              WeekdayNamesAndMenuAssets.field_a = new int[param1 * 2];
             }
             if (null == AccountRequestState.field_a ||
               !(AccountRequestState.field_a.length >= param1)) {
@@ -188,55 +188,55 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
               PasswordValidator.field_j.length >= param1) {
               if (param2 != 24070) {
                 PendingServiceAcknowledgement.resetAccountDialogState((byte) -97);
-                if (tb.field_d == null ||
-                  !(tb.field_d.length >= param1)) {
-                  tb.field_d = new int[param1 * 2];
+                if (LoginPacketAndOverlayResources.field_d == null ||
+                  !(LoginPacketAndOverlayResources.field_d.length >= param1)) {
+                  LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
                 }
-                if (lk.field_d == null ||
-                  !(lk.field_d.length >= param1 + param0)) {
-                  lk.field_d = new int[(param1 + param0) * 2];
+                if (ClientClockAndArchiveSupport.field_d == null ||
+                  !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+                  ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                 }
                 if (DialRenderer.field_h == null ||
                   !(DialRenderer.field_h.length >= param1)) {
                   DialRenderer.field_h = new boolean[2 * param1];
                 }
               } else {
-                if (tb.field_d == null) {
-                  tb.field_d = new int[param1 * 2];
-                  if (lk.field_d == null ||
-                    !(lk.field_d.length >= param1 + param0)) {
-                    lk.field_d = new int[(param1 + param0) * 2];
+                if (LoginPacketAndOverlayResources.field_d == null) {
+                  LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
+                  if (ClientClockAndArchiveSupport.field_d == null ||
+                    !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+                    ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                   }
                   if (DialRenderer.field_h == null ||
                     !(DialRenderer.field_h.length >= param1)) {
                     DialRenderer.field_h = new boolean[2 * param1];
                   }
                 } else {
-                  if (tb.field_d.length < param1) {
-                    tb.field_d = new int[param1 * 2];
-                    if (lk.field_d == null ||
-                      !(lk.field_d.length >= param1 + param0)) {
-                      lk.field_d = new int[(param1 + param0) * 2];
+                  if (LoginPacketAndOverlayResources.field_d.length < param1) {
+                    LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
+                    if (ClientClockAndArchiveSupport.field_d == null ||
+                      !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+                      ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                     }
                     if (DialRenderer.field_h == null ||
                       !(DialRenderer.field_h.length >= param1)) {
                       DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
-                    if (lk.field_d == null) {
-                      lk.field_d = new int[(param1 + param0) * 2];
+                    if (ClientClockAndArchiveSupport.field_d == null) {
+                      ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                       if (DialRenderer.field_h == null ||
                         !(DialRenderer.field_h.length >= param1)) {
                         DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
-                      if (lk.field_d.length >= param1 + param0) {
+                      if (ClientClockAndArchiveSupport.field_d.length >= param1 + param0) {
                         if (DialRenderer.field_h == null ||
                           !(DialRenderer.field_h.length >= param1)) {
                           DialRenderer.field_h = new boolean[2 * param1];
                         }
                       } else {
-                        lk.field_d = new int[(param1 + param0) * 2];
+                        ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                         if (DialRenderer.field_h == null ||
                           !(DialRenderer.field_h.length >= param1)) {
                           DialRenderer.field_h = new boolean[2 * param1];
@@ -246,9 +246,9 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
                   }
                 }
               }
-              rc.field_c = -2147483648;
+              InputValidationIssue.field_c = -2147483648;
               TextLayout.field_a = 2147483647;
-              ua.field_d = 2147483647;
+              TileLayoutAndRequestSupport.field_d = 2147483647;
               MatchingFieldValidator.field_l = 0;
               MenuPageTransitions.field_a = -2147483648;
               return;
@@ -257,22 +257,22 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
             if (param2 != 24070) {
               PendingServiceAcknowledgement.resetAccountDialogState((byte) -97);
             }
-            if (tb.field_d == null ||
-              !(tb.field_d.length >= param1)) {
-              tb.field_d = new int[param1 * 2];
+            if (LoginPacketAndOverlayResources.field_d == null ||
+              !(LoginPacketAndOverlayResources.field_d.length >= param1)) {
+              LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
             }
-            if (lk.field_d == null ||
-              !(lk.field_d.length >= param1 + param0)) {
-              lk.field_d = new int[(param1 + param0) * 2];
+            if (ClientClockAndArchiveSupport.field_d == null ||
+              !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+              ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
             }
             if (DialRenderer.field_h == null ||
               !(DialRenderer.field_h.length >= param1)) {
               DialRenderer.field_h = new boolean[2 * param1];
             }
           } else {
-            if (null == bh.field_a ||
-              !(param1 <= bh.field_a.length)) {
-              bh.field_a = new int[param1 * 2];
+            if (null == WeekdayNamesAndMenuAssets.field_a ||
+              !(param1 <= WeekdayNamesAndMenuAssets.field_a.length)) {
+              WeekdayNamesAndMenuAssets.field_a = new int[param1 * 2];
             }
             if (null == AccountRequestState.field_a ||
               !(AccountRequestState.field_a.length >= param1)) {
@@ -282,24 +282,24 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
               PasswordValidator.field_j.length >= param1) {
               if (param2 != 24070) {
                 PendingServiceAcknowledgement.resetAccountDialogState((byte) -97);
-                if (tb.field_d == null ||
-                  !(tb.field_d.length >= param1)) {
-                  tb.field_d = new int[param1 * 2];
+                if (LoginPacketAndOverlayResources.field_d == null ||
+                  !(LoginPacketAndOverlayResources.field_d.length >= param1)) {
+                  LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
                 }
-                if (lk.field_d == null) {
-                  lk.field_d = new int[(param1 + param0) * 2];
+                if (ClientClockAndArchiveSupport.field_d == null) {
+                  ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                   if (DialRenderer.field_h == null ||
                     !(DialRenderer.field_h.length >= param1)) {
                     DialRenderer.field_h = new boolean[2 * param1];
                   }
                 } else {
-                  if (lk.field_d.length >= param1 + param0) {
+                  if (ClientClockAndArchiveSupport.field_d.length >= param1 + param0) {
                     if (DialRenderer.field_h == null ||
                       !(DialRenderer.field_h.length >= param1)) {
                       DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
-                    lk.field_d = new int[(param1 + param0) * 2];
+                    ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                     if (DialRenderer.field_h == null ||
                       !(DialRenderer.field_h.length >= param1)) {
                       DialRenderer.field_h = new boolean[2 * param1];
@@ -307,22 +307,22 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
                   }
                 }
               } else {
-                if (tb.field_d == null) {
-                  tb.field_d = new int[param1 * 2];
-                  if (lk.field_d == null) {
-                    lk.field_d = new int[(param1 + param0) * 2];
+                if (LoginPacketAndOverlayResources.field_d == null) {
+                  LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
+                  if (ClientClockAndArchiveSupport.field_d == null) {
+                    ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                     if (DialRenderer.field_h == null ||
                       !(DialRenderer.field_h.length >= param1)) {
                       DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
-                    if (lk.field_d.length >= param1 + param0) {
+                    if (ClientClockAndArchiveSupport.field_d.length >= param1 + param0) {
                       if (DialRenderer.field_h == null ||
                         !(DialRenderer.field_h.length >= param1)) {
                         DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
-                      lk.field_d = new int[(param1 + param0) * 2];
+                      ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                       if (DialRenderer.field_h == null ||
                         !(DialRenderer.field_h.length >= param1)) {
                         DialRenderer.field_h = new boolean[2 * param1];
@@ -330,21 +330,21 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
                     }
                   }
                 } else {
-                  if (tb.field_d.length >= param1) {
-                    if (lk.field_d == null) {
-                      lk.field_d = new int[(param1 + param0) * 2];
+                  if (LoginPacketAndOverlayResources.field_d.length >= param1) {
+                    if (ClientClockAndArchiveSupport.field_d == null) {
+                      ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                       if (DialRenderer.field_h == null ||
                         !(DialRenderer.field_h.length >= param1)) {
                         DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
-                      if (lk.field_d.length >= param1 + param0) {
+                      if (ClientClockAndArchiveSupport.field_d.length >= param1 + param0) {
                         if (DialRenderer.field_h == null ||
                           !(DialRenderer.field_h.length >= param1)) {
                           DialRenderer.field_h = new boolean[2 * param1];
                         }
                       } else {
-                        lk.field_d = new int[(param1 + param0) * 2];
+                        ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                         if (DialRenderer.field_h == null ||
                           !(DialRenderer.field_h.length >= param1)) {
                           DialRenderer.field_h = new boolean[2 * param1];
@@ -352,21 +352,21 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
                       }
                     }
                   } else {
-                    tb.field_d = new int[param1 * 2];
-                    if (lk.field_d == null) {
-                      lk.field_d = new int[(param1 + param0) * 2];
+                    LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
+                    if (ClientClockAndArchiveSupport.field_d == null) {
+                      ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                       if (DialRenderer.field_h == null ||
                         !(DialRenderer.field_h.length >= param1)) {
                         DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
-                      if (lk.field_d.length >= param1 + param0) {
+                      if (ClientClockAndArchiveSupport.field_d.length >= param1 + param0) {
                         if (DialRenderer.field_h == null ||
                           !(DialRenderer.field_h.length >= param1)) {
                           DialRenderer.field_h = new boolean[2 * param1];
                         }
                       } else {
-                        lk.field_d = new int[(param1 + param0) * 2];
+                        ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
                         if (DialRenderer.field_h == null ||
                           !(DialRenderer.field_h.length >= param1)) {
                           DialRenderer.field_h = new boolean[2 * param1];
@@ -376,9 +376,9 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
                   }
                 }
               }
-              rc.field_c = -2147483648;
+              InputValidationIssue.field_c = -2147483648;
               TextLayout.field_a = 2147483647;
-              ua.field_d = 2147483647;
+              TileLayoutAndRequestSupport.field_d = 2147483647;
               MatchingFieldValidator.field_l = 0;
               MenuPageTransitions.field_a = -2147483648;
               return;
@@ -387,13 +387,13 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
             if (param2 != 24070) {
               PendingServiceAcknowledgement.resetAccountDialogState((byte) -97);
             }
-            if (tb.field_d == null ||
-              !(tb.field_d.length >= param1)) {
-              tb.field_d = new int[param1 * 2];
+            if (LoginPacketAndOverlayResources.field_d == null ||
+              !(LoginPacketAndOverlayResources.field_d.length >= param1)) {
+              LoginPacketAndOverlayResources.field_d = new int[param1 * 2];
             }
-            if (lk.field_d == null ||
-              !(lk.field_d.length >= param1 + param0)) {
-              lk.field_d = new int[(param1 + param0) * 2];
+            if (ClientClockAndArchiveSupport.field_d == null ||
+              !(ClientClockAndArchiveSupport.field_d.length >= param1 + param0)) {
+              ClientClockAndArchiveSupport.field_d = new int[(param1 + param0) * 2];
             }
             if (DialRenderer.field_h == null ||
               !(DialRenderer.field_h.length >= param1)) {
@@ -401,9 +401,9 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
             }
           }
         }
-        rc.field_c = -2147483648;
+        InputValidationIssue.field_c = -2147483648;
         TextLayout.field_a = 2147483647;
-        ua.field_d = 2147483647;
+        TileLayoutAndRequestSupport.field_d = 2147483647;
         MatchingFieldValidator.field_l = 0;
         MenuPageTransitions.field_a = -2147483648;
     }
@@ -487,9 +487,9 @@ final class PendingServiceAcknowledgement extends IntrusiveNode {
     }
 
     final static void resetAccountDialogState(byte param0) {
-        aa.field_g = false;
-        lb.field_d = false;
-        ReflectionCheckRequest.a(121, -1);
+        AccountAndGraphicsLoadingResources.field_g = false;
+        AccountInputAndLoginState.field_d = false;
+        ReflectionCheckRequest.setPendingDialogAction(121, -1);
         int var1 = -100 % ((44 - param0) / 47);
         ArchiveRequest.field_v = RichTextLayout.field_n;
         IntHashTable.field_a = RichTextLayout.field_n;

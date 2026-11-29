@@ -18,7 +18,7 @@ public final class Transmogrify extends SessionGameApplet {
           if (StartupLogoCompositor.field_c != null) {
             GzipDecompressor.restoreWindowedDisplay(5);
           }
-          WeightedLruCache.a(true);
+          WeightedLruCache.shutdownGameClient(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -32,7 +32,7 @@ public final class Transmogrify extends SessionGameApplet {
           field_B = null;
           field_E = null;
           if (param0 != 0) {
-            Transmogrify.d(false);
+            Transmogrify.canLeaveGameForLogin(false);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "Transmogrify.L(" + param0 + ')');
@@ -53,11 +53,11 @@ public final class Transmogrify extends SessionGameApplet {
         AchievementNotice var5 = null;
         var4 = field_A ? 1 : 0;
         try {
-          AccountCreationResultPanel.v(107);
+          AccountCreationResultPanel.serviceAudioAndPruneFinishedEffects(107);
           if (null != StartupLogoCompositor.field_c &&
             StartupLogoCompositor.field_c.field_c) {
             GzipDecompressor.restoreWindowedDisplay(5);
-            wk.showFullscreenFocusFailure((byte) -120);
+            DialogTransitionState.showFullscreenFocusFailure((byte) -120);
           }
           stackIn_7_1 = 10017;
           stackIn_8_2 = (StartupLogoCompositor.field_c != null);
@@ -72,51 +72,51 @@ public final class Transmogrify extends SessionGameApplet {
           if (StartupMenuSupport.shouldKeepAccountMenuOpen(63)) {
             this.updateLoginFlow(false);
             if (StartupMenuSupport.shouldKeepAccountMenuOpen(72)) {
-              if (DialRenderer.b(-120)) {
+              if (DialRenderer.isGameViewReady(-120)) {
                 discarded$0 = this.loadGameAssets((byte) -96, false);
               }
               return;
             }
-            if (!IntrusiveDeque.b((byte) 99)) {
-              FullscreenNoticeType.field_c = NetworkArchiveRequest.a(29, (byte) -76, 3, 10, 1);
+            if (!IntrusiveDeque.isInteractiveLoginEnabled((byte) 99)) {
+              FullscreenNoticeType.field_c = NetworkArchiveRequest.queueLeaderboardRequestIfAbsent(29, (byte) -76, 3, 10, 1);
             }
           }
           boolean decompiledFrameRemainder0 = true;
           if (!IterableNodeHashTable.field_h) {
-            BufferedSocket.a(true, StartupLogoRenderer.field_a);
+            BufferedSocket.pollAccountDialogInput(true, StartupLogoRenderer.field_a);
             if (this.loadGameAssets((byte) -96, true)) {
               this.startMenuAudio(32198);
               IterableNodeHashTable.field_h = true;
             }
           } else {
-            if (!IntrusiveDeque.b((byte) 95) &&
+            if (!IntrusiveDeque.isInteractiveLoginEnabled((byte) 95) &&
               !StartupUiAssetGate.field_a &&
-              lb.field_i != 2) {
-              if (kb.field_n != null &&
-                kb.field_n.field_i) {
-                StrongCacheEntry.field_u = StrongCacheEntry.field_u & ~kb.field_n.field_k;
-                ArchiveRequest.unlockedAchievementMask = ArchiveRequest.unlockedAchievementMask | kb.field_n.field_k;
-                kb.field_n = null;
-                MatchingFieldValidator.b((byte) -27);
-                GzipDecompressor.a(-117);
+              AccountInputAndLoginState.field_i != 2) {
+              if (WidgetStyleNodeBase.field_n != null &&
+                WidgetStyleNodeBase.field_n.field_i) {
+                StrongCacheEntry.field_u = StrongCacheEntry.field_u & ~WidgetStyleNodeBase.field_n.field_k;
+                ArchiveRequest.unlockedAchievementMask = ArchiveRequest.unlockedAchievementMask | WidgetStyleNodeBase.field_n.field_k;
+                WidgetStyleNodeBase.field_n = null;
+                MatchingFieldValidator.resetOverlayDialogs((byte) -27);
+                GzipDecompressor.initializeGameMenuPages(-117);
                 StartupUiAssetGate.field_a = true;
                 if (((CachedArchiveSource.field_q == 6)) &&
                   ((0 == StrongCacheEntry.field_u))) {
-                  qf.field_d = 2;
+                  QuickChatAndAccountPrompts.field_d = 2;
                   CachedArchiveSource.field_q = 2;
                 }
               } else {
-                LoadingProgressState.setLoadingProgress((byte) -123, 100.0f, gk.field_a);
+                LoadingProgressState.setLoadingProgress((byte) -123, 100.0f, UpdateHandshakeAndSpriteResources.field_a);
               }
               decompiledFrameRemainder0 = false;
             }
             else {
-              if (!FullscreenStatusDialog.c(true)) {
-                if (!ByteStorage.b(-1)) {
+              if (!FullscreenStatusDialog.isFullscreenStatusOverlayActive(true)) {
+                if (!ByteStorage.refreshLoginRetryDeadlineAndCheckMode(-1)) {
                   if (IntrusiveDequeIterator.field_d < 169) {
                     IntrusiveDequeIterator.field_d = IntrusiveDequeIterator.field_d + GameApplet.field_f;
                     if (169 <= IntrusiveDequeIterator.field_d) {
-                      MidiNoteMask.a(17099, true, AlternateUsernameLoginCredentials.field_u[6]);
+                      MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, true, AlternateUsernameLoginCredentials.field_u[6]);
                     }
                   } else {
                     this.updateMenuTransition(11179);
@@ -132,20 +132,20 @@ public final class Transmogrify extends SessionGameApplet {
                       if (null != StartupLogoCompositor.field_c) {
                         GzipDecompressor.restoreWindowedDisplay(5);
                       }
-                      DraggableWidgetContainer.a((byte) 120, AppletHostLookup.getActiveApplet(85));
+                      DraggableWidgetContainer.openAppletQuitPage((byte) 120, AppletHostLookup.getActiveApplet(85));
                       break;
                     case 2364824:
-                      ProxyAuthenticationRequiredException.a((byte) -77);
+                      ProxyAuthenticationRequiredException.checkShutdownGuard((byte) -77);
                       break;
                     default:
                       break;
                   }
                 }
               } else {
-                if (lb.field_i != 0) {
+                if (AccountInputAndLoginState.field_i != 0) {
                   this.updateMenuTransition(11179);
                 } else {
-                  var2_int = FullscreenStatusDialog.s(120);
+                  var2_int = FullscreenStatusDialog.pollFullscreenStatusOverlayAction(120);
                   if (var2_int != 3) {
                     if (var2_int != 2) {
                       if (var2_int == 4) {
@@ -157,32 +157,32 @@ public final class Transmogrify extends SessionGameApplet {
                   } else {
                     ByteStorage.configureClientDisplay(true, true);
                   }
-                  if (!FullscreenStatusDialog.c(true)) {
+                  if (!FullscreenStatusDialog.isFullscreenStatusOverlayActive(true)) {
                     MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].resetSelection(true, 256);
                   }
                 }
               }
             }
           }
-          if (!IntrusiveDeque.b((byte) 122)) {
+          if (!IntrusiveDeque.isInteractiveLoginEnabled((byte) 122)) {
             while (true) {
-              var5 = (AchievementNotice) (mc.field_c.removeFirst(-128));
+              var5 = (AchievementNotice) (CountdownAndDialogAssets.field_c.removeFirst(-128));
               if (var5 == null) {
                 break;
               }
-              GrowableIntArray.a(var5, (byte) -10, 4);
+              GrowableIntArray.queueAndSubmitAchievementNotice(var5, (byte) -10, 4);
             }
           }
           while (BufferedSocket.pollIncomingGamePacket(TextLinkRenderer.field_c, (byte) 114)) {
             this.dispatchCommonPacket(-89);
           }
-          rb.flushGamePacketBuffer(0, -377);
-          stackIn_95_0 = (!ValidatedTextField.e(false)) ? 0 : 1;
+          GamePacketSupport.flushGamePacketBuffer(0, -377);
+          stackIn_95_0 = (!ValidatedTextField.canAttemptAutomaticReconnect(false)) ? 0 : 1;
           var2_int = stackIn_95_0;
           if (var2_int != 0) {
             var3 = this.reconnectAndResendRequests((byte) 102);
             if (var3 == 2) {
-              ProxyAuthenticationRequiredException.requestLoginScreenRefresh(240, 10, eh.field_c, 3, IntrusiveNode.field_d.field_y, 320, IntrusiveNode.field_d, IntrusiveNode.field_d.field_y * 3 / 2, 3, SecondaryNodeDeque.field_h, false);
+              ProxyAuthenticationRequiredException.requestLoginScreenRefresh(240, 10, TextLayoutAndTileSupport.field_c, 3, IntrusiveNode.field_d.field_y, 320, IntrusiveNode.field_d, IntrusiveNode.field_d.field_y * 3 / 2, 3, SecondaryNodeDeque.field_h, false);
             }
           }
           return;
@@ -228,7 +228,7 @@ public final class Transmogrify extends SessionGameApplet {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            MidiPcmStream.a((byte) 65, var1);
+            MidiPcmStream.writeReadyReflectionCheckResults((byte) 65, var1);
             LoginPanel.field_D.backpatchByteLength((byte) -42, var1.position - var2);
           }
           return;
@@ -291,53 +291,53 @@ public final class Transmogrify extends SessionGameApplet {
         int var2_intLifetime1;
         var4 = field_A ? 1 : 0;
         try {
-          if (lb.field_i != 0) {
-            if (1 != lb.field_i) {
-              if (2 == lb.field_i) {
-                if (IntrusiveDeque.b((byte) 104)) {
+          if (AccountInputAndLoginState.field_i != 0) {
+            if (1 != AccountInputAndLoginState.field_i) {
+              if (2 == AccountInputAndLoginState.field_i) {
+                if (IntrusiveDeque.isInteractiveLoginEnabled((byte) 104)) {
                   CachedArchiveSource.field_q = DirectByteStorage.field_i;
                 } else {
-                  kb.field_n = LogoPoseCalculator.queueGameLoadRequest((byte) 12, 4);
-                  IsaacRandom.b(true);
-                  FullscreenNoticeType.field_c = NetworkArchiveRequest.a(29, (byte) 114, 3, 10, 1);
+                  WidgetStyleNodeBase.field_n = LogoPoseCalculator.queueGameLoadRequest((byte) 12, 4);
+                  IsaacRandom.submitEligibleScore(true);
+                  FullscreenNoticeType.field_c = NetworkArchiveRequest.queueLeaderboardRequestIfAbsent(29, (byte) 114, 3, 10, 1);
                   CachedArchiveSource.field_q = DraggableWidgetContainer.field_y;
                 }
                 if (CachedArchiveSource.field_q == -2) {
                   CachedArchiveSource.field_q = 0;
                   ByteStorage.configureClientDisplay(true, true);
                 }
-                lb.field_i = 3;
-                qf.field_d = CachedArchiveSource.field_q;
+                AccountInputAndLoginState.field_i = 3;
+                QuickChatAndAccountPrompts.field_d = CachedArchiveSource.field_q;
               } else {
                 MidiPcmStream.field_q = MidiPcmStream.field_q - 1;
                 if (MidiPcmStream.field_q == 0) {
-                  lb.field_i = 0;
+                  AccountInputAndLoginState.field_i = 0;
                 }
               }
             } else {
               MidiPcmStream.field_q = MidiPcmStream.field_q + 1;
               if (MidiPcmStream.field_q == 16) {
-                if (FullscreenStatusDialog.c(true)) {
-                  ImageProducerRasterBuffer.d((byte) 91);
+                if (FullscreenStatusDialog.isFullscreenStatusOverlayActive(true)) {
+                  ImageProducerRasterBuffer.restartAccountLoginPanel((byte) 91);
                 } else {
-                  UiWidget.b(false);
+                  UiWidget.restartFlaggedLoginPanel(false);
                 }
-                lb.field_i = 2;
+                AccountInputAndLoginState.field_i = 2;
               }
             }
           } else {
-            if (~CachedArchiveSource.field_q == ~qf.field_d) {
+            if (~CachedArchiveSource.field_q == ~QuickChatAndAccountPrompts.field_d) {
               if (CachedArchiveSource.field_q == -1) {
                 RasterStateSnapshot.tickGameAndProcessTileInput(80);
-                if (qf.field_d == 1) {
+                if (QuickChatAndAccountPrompts.field_d == 1) {
                   GameLoadRequest.field_j = GameLoadRequest.field_j + 1;
                   DropTargetWidgetContainer.field_z = 0;
                 }
               } else {
                 MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].updateMenuInput((byte) 122);
                 if (GameLoadRequest.field_j > 2 &&
-                  n.submittedWordCount < 10) {
-                  wk.field_c = wk.field_c + 1;
+                  WhirlpoolAndFullscreenPrompt.submittedWordCount < 10) {
+                  DialogTransitionState.field_c = DialogTransitionState.field_c + 1;
                   WordSubmissionController.field_a = WordSubmissionController.field_a + 1;
                 }
               }
@@ -346,13 +346,13 @@ public final class Transmogrify extends SessionGameApplet {
               MidiPcmStream.field_q = MidiPcmStream.field_q + 1;
               if (16 != fieldTemp$0) {
                 if (MidiPcmStream.field_q == 1 &&
-                  qf.field_d >= 0) {
+                  QuickChatAndAccountPrompts.field_d >= 0) {
                   if (-1 != CachedArchiveSource.field_q) {
-                    MusicPatchPcmStream.field_l[qf.field_d].resetSelection(MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].field_j.field_f, param0 ^ 10923);
+                    MusicPatchPcmStream.field_l[QuickChatAndAccountPrompts.field_d].resetSelection(MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].field_j.field_f, param0 ^ 10923);
                   } else {
-                    MusicPatchPcmStream.field_l[qf.field_d].resetSelection(false, 256);
+                    MusicPatchPcmStream.field_l[QuickChatAndAccountPrompts.field_d].resetSelection(false, 256);
                   }
-                  if (qf.field_d == 5) {
+                  if (QuickChatAndAccountPrompts.field_d == 5) {
                     var2_int = 130;
                     var3 = IntrusiveNode.field_d.field_t + (IntrusiveNode.field_d.field_D + 4);
                     var2_int = var2_int + var3 * IntrusiveNode.field_d.lineCount(ProgressDialog.field_Q, 341);
@@ -437,22 +437,22 @@ public final class Transmogrify extends SessionGameApplet {
                   FullscreenNoticeType.field_c = null;
                 }
                 if (CachedArchiveSource.field_q == 5 &&
-                  IntrusiveDeque.b((byte) 99)) {
+                  IntrusiveDeque.isInteractiveLoginEnabled((byte) 99)) {
                   ArchiveRequest.unlockedAchievementMask = 0;
                   StrongCacheEntry.field_u = 0;
-                  mc.field_c.clear(-1);
+                  CountdownAndDialogAssets.field_c.clear(-1);
                   SecondaryNodeDeque.field_g = 0;
                 }
                 MidiPcmStream.field_q = 0;
-                CachedArchiveSource.field_q = qf.field_d;
+                CachedArchiveSource.field_q = QuickChatAndAccountPrompts.field_d;
                 if (CachedArchiveSource.field_q == 0) {
-                  MidiNoteMask.a(17099, true, AlternateUsernameLoginCredentials.field_u[6]);
+                  MidiNoteMask.switchMusicTrackAtDefaultVolume(17099, true, AlternateUsernameLoginCredentials.field_u[6]);
                 }
               }
               GameSubmissionSupport.field_b = GameSubmissionSupport.field_b + 1;
               if (GameLoadRequest.field_j > 2 &&
-                10 > n.submittedWordCount) {
-                wk.field_c = wk.field_c + 1;
+                10 > WhirlpoolAndFullscreenPrompt.submittedWordCount) {
+                DialogTransitionState.field_c = DialogTransitionState.field_c + 1;
                 WordSubmissionController.field_a = WordSubmissionController.field_a + 1;
               }
             }
@@ -504,23 +504,23 @@ public final class Transmogrify extends SessionGameApplet {
             } else {
               stackIn_12_0 = MouseWheelInput.field_b;
             }
-            ModalDialogHost.a(stackIn_12_0, (byte) 119, (java.awt.Canvas) (var11));
+            ModalDialogHost.renderStartupScreen(stackIn_12_0, (byte) 119, (java.awt.Canvas) (var11));
             return;
           }
           if (!IterableNodeHashTable.field_h) {
             LoadingCanvasPresenter.paintLoadingScreen(false, (java.awt.Canvas) (var11));
             return;
           }
-          if (!IntrusiveDeque.b((byte) 119) &&
+          if (!IntrusiveDeque.isInteractiveLoginEnabled((byte) 119) &&
             !StartupUiAssetGate.field_a) {
             LoadingCanvasPresenter.paintLoadingScreen(false, (java.awt.Canvas) (var11));
             return;
           }
-          if (CachedArchiveSource.field_q != qf.field_d) {
-            if (qf.field_d == -1) {
+          if (CachedArchiveSource.field_q != QuickChatAndAccountPrompts.field_d) {
+            if (QuickChatAndAccountPrompts.field_d == -1) {
               CheckboxStyle.drawGameScene(param0 ^ 15706, 0);
             } else {
-              MusicPatchPcmStream.field_l[qf.field_d].drawMenu(param0 ^ 29608, 0);
+              MusicPatchPcmStream.field_l[QuickChatAndAccountPrompts.field_d].drawMenu(param0 ^ 29608, 0);
             }
             if (CachedArchiveSource.field_q != -1) {
               MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].drawMenu(param0 ^ 29608, (MidiPcmStream.field_q << 1) - (MidiPcmStream.field_q << 5));
@@ -534,7 +534,7 @@ public final class Transmogrify extends SessionGameApplet {
                 if (IntrusiveDequeIterator.field_d < 151) {
                   RichTextLayout.field_h.drawOpaque(0, 0);
                   if (25 <= IntrusiveDequeIterator.field_d) {
-                    var3_ref_ti__ = gk.field_c;
+                    var3_ref_ti__ = UpdateHandshakeAndSpriteResources.field_c;
                     for (var4 = 0; var3_ref_ti__.length > var4; var4++) {
                       var5_ref_ti = var3_ref_ti__[var4];
                       var5_ref_ti.draw(0, 0);
@@ -549,7 +549,7 @@ public final class Transmogrify extends SessionGameApplet {
                     var4 = IntrusiveDequeIterator.field_d * 480 / 25;
                     var5 = -var3 + 640 >> 1;
                     var6 = -var4 + 480 >> 1;
-                    var7_ref_ti__ = gk.field_c;
+                    var7_ref_ti__ = UpdateHandshakeAndSpriteResources.field_c;
                     for (var8 = 0; var8 < var7_ref_ti__.length; var8++) {
                       var9 = var7_ref_ti__[var8];
                       var9.drawScaled(var5, var6, var3, var4);
@@ -608,24 +608,24 @@ public final class Transmogrify extends SessionGameApplet {
           if (param0 != 15648) {
             return;
           }
-          if (FullscreenStatusDialog.c(true)) {
+          if (FullscreenStatusDialog.isFullscreenStatusOverlayActive(true)) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, 640, 480);
-            og.drawOverlayPanel(false);
+            DialogAndOverlayRendering.drawOverlayPanel(false);
           }
-          if (0 != lb.field_i) {
+          if (0 != AccountInputAndLoginState.field_i) {
             var3Lifetime1 = 256 * MidiPcmStream.field_q / 16;
             if (var3Lifetime1 > 0) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_c, SoftwareRasterizer.field_g, 0, var3Lifetime1);
             }
           }
-          if (ByteStorage.b(-1) &&
-            !FullscreenStatusDialog.c(true)) {
+          if (ByteStorage.refreshLoginRetryDeadlineAndCheckMode(-1) &&
+            !FullscreenStatusDialog.isFullscreenStatusOverlayActive(true)) {
             if (null != StartupLogoCompositor.field_c) {
               stackIn_88_0 = true;
             } else {
               stackIn_88_0 = MouseWheelInput.field_b;
             }
-            RasterBuffer.a(stackIn_88_0, 793);
+            RasterBuffer.drawStartupModalBackdrop(stackIn_88_0, 793);
           }
           DelegatingCanvas.drawRasterToCanvas(0, 0, (byte) 119, (java.awt.Canvas) (var11));
           return;
@@ -691,7 +691,7 @@ public final class Transmogrify extends SessionGameApplet {
                       LeaderboardPlayerEntry.field_d.tryLoadAllGroups(32031)) {
                       if (PendingAchievementProgressRequest.field_g.ensureIndexLoaded((byte) -128) &&
                         PendingAchievementProgressRequest.field_g.tryLoadGroupByName((byte) 123, "")) {
-                        if (AccountRegistrationPanel.a(false, 0) && (!PendingAchievementProgressRequest.field_g.ensureIndexLoaded((byte) -113) ||
+                        if (AccountRegistrationPanel.isStartupFeatureEnabled(false, 0) && (!PendingAchievementProgressRequest.field_g.ensureIndexLoaded((byte) -113) ||
                           !PendingAchievementProgressRequest.field_g.tryLoadGroupByName((byte) 121, "halloween"))) {
                           LoadingProgressState.setLoadingProgress((byte) 36, 50.0f, DialogMessagePane.formatArchiveLoadingStatus(EmailValidationError.field_e, (byte) 114, ArchiveProvider.field_c, PendingAchievementProgressRequest.field_g, "halloween"));
                           return false;
@@ -699,19 +699,19 @@ public final class Transmogrify extends SessionGameApplet {
                         if (LoginCredentials.field_a.ensureIndexLoaded((byte) -118) &&
                           LoginCredentials.field_a.tryLoadAllGroups(32031)) {
                           if (!AccountNameAvailabilityValidator.field_k.tryLoadGroupByName((byte) 126, "arialish12")) {
-                            LoadingProgressState.setLoadingProgress((byte) -128, 52.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 102, i.field_c, AccountNameAvailabilityValidator.field_k, "arialish12"));
+                            LoadingProgressState.setLoadingProgress((byte) -128, 52.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 102, ClientAppletAndStartupResources.field_c, AccountNameAvailabilityValidator.field_k, "arialish12"));
                             return false;
                           }
                           if (!SessionGameApplet.field_y.tryLoadGroupByName((byte) 118, "arialish12")) {
-                            LoadingProgressState.setLoadingProgress((byte) -125, 52.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 106, i.field_c, AccountNameAvailabilityValidator.field_k, "arialish12"));
+                            LoadingProgressState.setLoadingProgress((byte) -125, 52.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 106, ClientAppletAndStartupResources.field_c, AccountNameAvailabilityValidator.field_k, "arialish12"));
                             return false;
                           }
                           if (!AccountNameAvailabilityValidator.field_k.tryLoadGroupByName((byte) -13, "arialish20")) {
-                            LoadingProgressState.setLoadingProgress((byte) 83, 53.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 106, i.field_c, AccountNameAvailabilityValidator.field_k, "arialish20"));
+                            LoadingProgressState.setLoadingProgress((byte) 83, 53.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 106, ClientAppletAndStartupResources.field_c, AccountNameAvailabilityValidator.field_k, "arialish20"));
                             return false;
                           }
                           if (!SessionGameApplet.field_y.tryLoadGroupByName((byte) 117, "arialish20")) {
-                            LoadingProgressState.setLoadingProgress((byte) -123, 53.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 123, i.field_c, AccountNameAvailabilityValidator.field_k, "arialish20"));
+                            LoadingProgressState.setLoadingProgress((byte) -123, 53.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 123, ClientAppletAndStartupResources.field_c, AccountNameAvailabilityValidator.field_k, "arialish20"));
                             return false;
                           }
                           if (LogoPoseCalculator.field_a.ensureIndexLoaded((byte) -124) &&
@@ -720,9 +720,9 @@ public final class Transmogrify extends SessionGameApplet {
                             if (!param1) {
                               return false;
                             }
-                            MatchingFieldValidator.b((byte) -121);
+                            MatchingFieldValidator.resetOverlayDialogs((byte) -121);
                             this.renderFrame(15648);
-                            rc.field_a = new SoundCache(NamedSpriteLoader.field_a, BoundedRandomAccessFile.field_h);
+                            InputValidationIssue.field_a = new SoundCache(NamedSpriteLoader.field_a, BoundedRandomAccessFile.field_h);
                             FullscreenFocusCanvas.field_d[0] = SynthesizedSoundEffect.loadByName(NamedSpriteLoader.field_a, "", "trans16_button_click").toPcmSample();
                             FullscreenFocusCanvas.field_d[1] = SynthesizedSoundEffect.loadByName(NamedSpriteLoader.field_a, "", "trans01_submit_accept").toPcmSample();
                             FullscreenFocusCanvas.field_d[2] = SynthesizedSoundEffect.loadByName(NamedSpriteLoader.field_a, "", "trans02_submit_decline").toPcmSample();
@@ -736,28 +736,28 @@ public final class Transmogrify extends SessionGameApplet {
                             ArchiveIndex.resetFrameTimingAndInputHistory(-6491);
                             return false;
                           }
-                          LoadingProgressState.setLoadingProgress((byte) -4, 54.0f, MouseWheelInput.a(LogoPoseCalculator.field_a, (byte) -38));
+                          LoadingProgressState.setLoadingProgress((byte) -4, 54.0f, MouseWheelInput.formatArchiveGroupLoadingProgress(LogoPoseCalculator.field_a, (byte) -38));
                           return false;
                         }
-                        LoadingProgressState.setLoadingProgress((byte) 11, 51.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 75, i.field_c, LoginCredentials.field_a, ""));
+                        LoadingProgressState.setLoadingProgress((byte) 11, 51.0f, DialogMessagePane.formatArchiveLoadingStatus(ByteStorage.field_a, (byte) 75, ClientAppletAndStartupResources.field_c, LoginCredentials.field_a, ""));
                         return false;
                       }
-                      LoadingProgressState.setLoadingProgress((byte) -128, 50.0f, DialogMessagePane.formatArchiveLoadingStatus(GameMenuScreen.field_a, (byte) 73, aa.field_f, PendingAchievementProgressRequest.field_g, ""));
+                      LoadingProgressState.setLoadingProgress((byte) -128, 50.0f, DialogMessagePane.formatArchiveLoadingStatus(GameMenuScreen.field_a, (byte) 73, AccountAndGraphicsLoadingResources.field_f, PendingAchievementProgressRequest.field_g, ""));
                       return false;
                     }
-                    LoadingProgressState.setLoadingProgress((byte) -128, 49.0f, DialogMessagePane.formatArchiveLoadingStatus(i.field_d, (byte) 97, LoginMethod.field_e, LeaderboardPlayerEntry.field_d, ""));
+                    LoadingProgressState.setLoadingProgress((byte) -128, 49.0f, DialogMessagePane.formatArchiveLoadingStatus(ClientAppletAndStartupResources.field_d, (byte) 97, LoginMethod.field_e, LeaderboardPlayerEntry.field_d, ""));
                     return false;
                   }
-                  LoadingProgressState.setLoadingProgress((byte) 25, 48.0f, ImageProducerRasterBuffer.formatArchiveLoadingProgress(LoginMethod.field_e, CachedArchiveSource.field_n, 0, i.field_d, 32389));
+                  LoadingProgressState.setLoadingProgress((byte) 25, 48.0f, ImageProducerRasterBuffer.formatArchiveLoadingProgress(LoginMethod.field_e, CachedArchiveSource.field_n, 0, ClientAppletAndStartupResources.field_d, 32389));
                   return false;
                 }
-                LoadingProgressState.setLoadingProgress((byte) -10, 2.0f, DialogMessagePane.formatArchiveLoadingStatus(i.field_d, (byte) 74, LoginMethod.field_e, BoundedRandomAccessFile.field_h, ""));
+                LoadingProgressState.setLoadingProgress((byte) -10, 2.0f, DialogMessagePane.formatArchiveLoadingStatus(ClientAppletAndStartupResources.field_d, (byte) 74, LoginMethod.field_e, BoundedRandomAccessFile.field_h, ""));
                 return false;
               }
               LoadingProgressState.setLoadingProgress((byte) 90, 1.0f, DialogMessagePane.formatArchiveLoadingStatus(LabeledWidgetContainer.field_H, (byte) 71, IndexedSpriteState.field_e, NamedSpriteLoader.field_a, ""));
               return false;
             }
-            LoadingProgressState.setLoadingProgress((byte) -121, 0.0f, DialogMessagePane.formatArchiveLoadingStatus(GameMenuScreen.field_a, (byte) 100, aa.field_f, AccountNameAvailabilityValidator.field_k, "basic"));
+            LoadingProgressState.setLoadingProgress((byte) -121, 0.0f, DialogMessagePane.formatArchiveLoadingStatus(GameMenuScreen.field_a, (byte) 100, AccountAndGraphicsLoadingResources.field_f, AccountNameAvailabilityValidator.field_k, "basic"));
             return false;
           }
           if (null != BoundedRandomAccessFile.field_h) {
@@ -795,12 +795,12 @@ public final class Transmogrify extends SessionGameApplet {
           if (CachedArchiveSource.field_n != null) {
             for (var3_intLifetime1 = 0; 10 > var3_intLifetime1; var3_intLifetime1++) {
               if (AlternateUsernameLoginCredentials.field_u[var3_intLifetime1] != null &&
-                !GuestPlayConfirmationForm.field_D.prepareTrackSamples(176400, false, rc.field_a, AlternateUsernameLoginCredentials.field_u[var3_intLifetime1], CachedArchiveSource.field_n)) {
+                !GuestPlayConfirmationForm.field_D.prepareTrackSamples(176400, false, InputValidationIssue.field_a, AlternateUsernameLoginCredentials.field_u[var3_intLifetime1], CachedArchiveSource.field_n)) {
                 return false;
               }
             }
             GuestPlayConfirmationForm.field_D.releasePatchSampleIds(true);
-            rc.field_a = null;
+            InputValidationIssue.field_a = null;
             CachedArchiveSource.field_n = null;
             ArchiveIndex.resetFrameTimingAndInputHistory(-6491);
             return false;
@@ -816,53 +816,53 @@ public final class Transmogrify extends SessionGameApplet {
           if (RichTextWidget.field_A == null) {
             var21 = SessionGameApplet.field_y.getFileByName("", (byte) 92, "arialish20");
             IntrusiveNode.field_d = ProxyAuthenticationRequiredException.createBitmapFontFromGlyphSprites(var21, 98, AppletSessionCookieWriter.field_a);
-            og.field_a = ua.loadBitmapFontByName(PendingAchievementProgressRequest.field_g, "", 32, LoginCredentials.field_a, "arialish20narrow");
-            RichTextWidget.field_A = eh.buildBitmapFontFromGlyphSprites(AppletSessionCookieWriter.field_a, param0 ^ -96, var21, 255, 119);
+            DialogAndOverlayRendering.field_a = TileLayoutAndRequestSupport.loadBitmapFontByName(PendingAchievementProgressRequest.field_g, "", 32, LoginCredentials.field_a, "arialish20narrow");
+            RichTextWidget.field_A = TextLayoutAndTileSupport.buildBitmapFontFromGlyphSprites(AppletSessionCookieWriter.field_a, param0 ^ -96, var21, 255, 119);
             RichTextWidget.field_A.field_K[1] = new int[]{0, 16777215, 7829367};
-            hk.field_a = PendingScoreSubmission.loadSpriteFontByName("", AccountNameAvailabilityValidator.field_k, (byte) 72, SessionGameApplet.field_y, "arialish12");
+            OverlayFontSetup.field_a = PendingScoreSubmission.loadSpriteFontByName("", AccountNameAvailabilityValidator.field_k, (byte) 72, SessionGameApplet.field_y, "arialish12");
             AppletSessionCookieWriter.field_a = null;
             IntrusiveNode.field_d.setInlineSprites(TextLayout.field_c, (int[]) null);
-            hk.field_a.setInlineSprites(TextLayout.field_c, (int[]) null);
+            OverlayFontSetup.field_a.setInlineSprites(TextLayout.field_c, (int[]) null);
             LoginPanel.field_z = NamedSpriteLoader.loadSpriteByName("basic", "unachieved", AccountNameAvailabilityValidator.field_k, param0 ^ 33);
-            MusicPatchEnvelope.a(LoginPanel.field_z, (byte) 59);
+            MusicPatchEnvelope.padSpriteDimensionsToMultipleOfFour(LoginPanel.field_z, (byte) 59);
             var4Lifetime1 = IntrusiveNode.field_d.field_t + IntrusiveNode.field_d.field_y;
-            c.field_a = NamedSpriteLoader.loadSpriteByName("basic", "orbcoin", AccountNameAvailabilityValidator.field_k, param0 ^ 33);
+            RasterClipAndTutorialResources.field_a = NamedSpriteLoader.loadSpriteByName("basic", "orbcoin", AccountNameAvailabilityValidator.field_k, param0 ^ 33);
             AccountNameAvailabilityValidator.field_k = null;
             SessionGameApplet.field_y = null;
-            og.field_b = new Sprite(var4Lifetime1, var4Lifetime1);
-            og.field_b.bindAsRenderTarget();
-            c.field_a.drawDownscaledAreaAveraged(0, 0, var4Lifetime1, var4Lifetime1);
-            c.field_a = null;
+            DialogAndOverlayRendering.field_b = new Sprite(var4Lifetime1, var4Lifetime1);
+            DialogAndOverlayRendering.field_b.bindAsRenderTarget();
+            RasterClipAndTutorialResources.field_a.drawDownscaledAreaAveraged(0, 0, var4Lifetime1, var4Lifetime1);
+            RasterClipAndTutorialResources.field_a = null;
             DualLinkNode.field_k.setAsRasterTarget(115);
             NameSuggestionsPanel.field_B = NamedSpriteLoader.loadSpriteByName("", "background", PendingAchievementProgressRequest.field_g, param0 - 28);
             StripedProgressWidget.field_F = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 127, "", "hostanims_uniq");
             ModalDialog.field_B = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 125, "", "dialog_frame");
             SecondaryNodeDeque.field_h = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 125, "", "button_frame");
-            eh.field_c = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 121, "", "button_frame_hi");
+            TextLayoutAndTileSupport.field_c = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 121, "", "button_frame_hi");
             GuestPlayConfirmationForm.field_x = new TintedButtonSprites(MusicPatchPcmStream.loadIndexedSpritesByName((byte) -43, PendingAchievementProgressRequest.field_g, "var_button", ""));
-            var5_int = IntrusiveNode.field_d.stringWidth(mc.countdownLabels[0]);
-            var6_int = IntrusiveNode.field_d.stringWidth(mc.countdownLabels[1]);
+            var5_int = IntrusiveNode.field_d.stringWidth(CountdownAndDialogAssets.countdownLabels[0]);
+            var6_int = IntrusiveNode.field_d.stringWidth(CountdownAndDialogAssets.countdownLabels[1]);
             if (var5_int < var6_int) {
               var5_int = var6_int;
             }
-            var6_intLifetime3 = IntrusiveNode.field_d.stringWidth(mc.countdownLabels[2]);
-            tb.field_b = new Sprite[3];
+            var6_intLifetime3 = IntrusiveNode.field_d.stringWidth(CountdownAndDialogAssets.countdownLabels[2]);
+            LoginPacketAndOverlayResources.field_b = new Sprite[3];
             if (var6_intLifetime3 > var5_int) {
               var5_int = var6_intLifetime3;
             }
             var5_int += 16;
             var7_int = 4 + IntrusiveNode.field_d.field_y + IntrusiveNode.field_d.field_t;
             for (var8_int = 0; var8_int < 3; var8_int++) {
-              tb.field_b[var8_int] = new Sprite(var5_int, var7_int);
-              tb.field_b[var8_int].bindAsRenderTarget();
-              ArchiveSourceManager.a(var7_int, ModalDialog.field_B, -28018, 0, 0, var5_int);
+              LoginPacketAndOverlayResources.field_b[var8_int] = new Sprite(var5_int, var7_int);
+              LoginPacketAndOverlayResources.field_b[var8_int].bindAsRenderTarget();
+              ArchiveSourceManager.drawNineSliceFrame(var7_int, ModalDialog.field_B, -28018, 0, 0, var5_int);
               for (var9_int = 0; SoftwareRasterizer.field_h.length > var9_int; var9_int++) {
                 if (SoftwareRasterizer.field_h[var9_int] != 0 &&
                   7500402 > SoftwareRasterizer.field_h[var9_int]) {
                   SoftwareRasterizer.field_h[var9_int] = 7500402;
                 }
               }
-              IntrusiveNode.field_d.drawCentred(mc.countdownLabels[var8_int], var5_int >> 1, IntrusiveNode.field_d.field_y + 2, 1, -1);
+              IntrusiveNode.field_d.drawCentred(CountdownAndDialogAssets.countdownLabels[var8_int], var5_int >> 1, IntrusiveNode.field_d.field_y + 2, 1, -1);
             }
             DualLinkNode.field_k.setAsRasterTarget(param0 + 199);
             ArchiveIndex.resetFrameTimingAndInputHistory(-6491);
@@ -882,7 +882,7 @@ public final class Transmogrify extends SessionGameApplet {
             GameScenarioDefinition.field_r[4] = new Sprite(640, 480);
             var12 = new Sprite(640, 480);
             var12.bindAsRenderTarget();
-            ArchiveSourceManager.a(377, DisplayNameSelectionPanel.field_C, -28018, 258, 72, 361);
+            ArchiveSourceManager.drawNineSliceFrame(377, DisplayNameSelectionPanel.field_C, -28018, 258, 72, 361);
             ModalDialog.field_y.drawSilhouette(337, 14, 0);
             for (var4Lifetime2 = 0; var4Lifetime2 < SoftwareRasterizer.field_h.length; var4Lifetime2++) {
               if (SoftwareRasterizer.field_h[var4Lifetime2] != 0) {
@@ -891,25 +891,25 @@ public final class Transmogrify extends SessionGameApplet {
             }
             GameScenarioDefinition.field_r[4].bindAsRenderTarget();
             AccountServiceResult.field_e.drawOpaque(0, 0);
-            if (!AccountRegistrationPanel.a(false, 0)) {
+            if (!AccountRegistrationPanel.isStartupFeatureEnabled(false, 0)) {
               NamedSpriteLoader.loadSpriteByName("", "achievementsbg_nobox", PendingAchievementProgressRequest.field_g, -126).draw(0, 0);
             } else {
               NamedSpriteLoader.loadSpriteByName("halloween", "achievementsbg_nobox", PendingAchievementProgressRequest.field_g, 18).draw(0, 0);
             }
             var12.drawWithOpacity(0, 0, 166);
-            IntrusiveNode.a(LoginCredentials.field_d, 377, 7, 258, 2363394, 361, 72);
+            IntrusiveNode.drawTintedNineSliceFrame(LoginCredentials.field_d, 377, 7, 258, 2363394, 361, 72);
             ModalDialog.field_y.draw(337, 14);
             GameScenarioDefinition.field_r[6] = GameScenarioDefinition.field_r[4];
             GameScenarioDefinition.field_r[1] = new Sprite(640, 480);
             GameScenarioDefinition.field_r[1].bindAsRenderTarget();
             AccountServiceResult.field_e.drawOpaque(0, 0);
-            if (!AccountRegistrationPanel.a(false, 0)) {
+            if (!AccountRegistrationPanel.isStartupFeatureEnabled(false, 0)) {
               NamedSpriteLoader.loadSpriteByName("", "pausemenu_nobox", PendingAchievementProgressRequest.field_g, ~param0).draw(0, 0);
             } else {
               NamedSpriteLoader.loadSpriteByName("halloween", "pausemenu_nobox", PendingAchievementProgressRequest.field_g, -127).draw(0, 0);
             }
-            IntrusiveNode.a(LoginCredentials.field_d, 347, param0 + 103, 140, 2363394, 361, 72);
-            IntrusiveNode.a(DisplayNameSelectionPanel.field_C, 347, 7, 140, 16777215, 361, 72);
+            IntrusiveNode.drawTintedNineSliceFrame(LoginCredentials.field_d, 347, param0 + 103, 140, 2363394, 361, 72);
+            IntrusiveNode.drawTintedNineSliceFrame(DisplayNameSelectionPanel.field_C, 347, 7, 140, 16777215, 361, 72);
             SecondaryNodeDeque.field_d.draw(219, 14);
             DualLinkNode.field_k.setAsRasterTarget(param0 ^ -47);
             GameScenarioDefinition.field_r[7] = GameScenarioDefinition.field_r[1];
@@ -917,7 +917,7 @@ public final class Transmogrify extends SessionGameApplet {
             return false;
           }
           if (GameScenarioDefinition.field_r[0] == null) {
-            if (AccountRegistrationPanel.a(false, 0)) {
+            if (AccountRegistrationPanel.isStartupFeatureEnabled(false, 0)) {
               GameScenarioDefinition.field_r[0] = NanoFrameTimer.decodeSpriteFromPixelData(NamedSpriteLoader.loadSpriteByName("halloween", "mainmenu_packed", PendingAchievementProgressRequest.field_g, -125), false, (byte) 101);
             } else {
               GameScenarioDefinition.field_r[0] = NanoFrameTimer.decodeSpriteFromPixelData(NamedSpriteLoader.loadSpriteByName("", "mainmenu_packed", PendingAchievementProgressRequest.field_g, -5), false, (byte) -93);
@@ -936,17 +936,17 @@ public final class Transmogrify extends SessionGameApplet {
             GameScenarioDefinition.field_r[2] = new Sprite(640, 480);
             GameScenarioDefinition.field_r[2].bindAsRenderTarget();
             RichTextLayout.field_h.drawOpaque(0, 0);
-            if (AccountRegistrationPanel.a(false, 0)) {
+            if (AccountRegistrationPanel.isStartupFeatureEnabled(false, 0)) {
               NamedSpriteLoader.loadSpriteByName("halloween", "highscorebg_nobox", PendingAchievementProgressRequest.field_g, -127).draw(0, 0);
             } else {
               NamedSpriteLoader.loadSpriteByName("", "highscorebg_nobox", PendingAchievementProgressRequest.field_g, -126).draw(0, 0);
             }
             ContentTransitionDialog.field_R.draw(10, 10);
-            IntrusiveNode.a(LoginCredentials.field_d, 377, 7, 217, 2363394, 361, 20);
-            IntrusiveNode.a(DisplayNameSelectionPanel.field_C, 377, param0 + 103, 217, 16777215, 361, 20);
+            IntrusiveNode.drawTintedNineSliceFrame(LoginCredentials.field_d, 377, 7, 217, 2363394, 361, 20);
+            IntrusiveNode.drawTintedNineSliceFrame(DisplayNameSelectionPanel.field_C, 377, param0 + 103, 217, 16777215, 361, 20);
             DualLinkNode.field_k.setAsRasterTarget(117);
             PendingAchievementSubmission.field_l = NamedSpriteLoader.loadSpriteByName("", "intro_bigstar", PendingAchievementProgressRequest.field_g, param0 ^ -58);
-            gk.field_c = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 124, "", "intro_stars");
+            UpdateHandshakeAndSpriteResources.field_c = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 124, "", "intro_stars");
             SliderRenderer.field_h = NamedSpriteLoader.loadSpriteByName("", "intro_host", PendingAchievementProgressRequest.field_g, -124);
             StrongCacheEntry.field_r = NamedSpriteLoader.loadSpriteByName("", "intro_hostess", PendingAchievementProgressRequest.field_g, 95);
             ArchiveRequest.field_s = NanoFrameTimer.decodeSpriteFromPixelData(NamedSpriteLoader.loadSpriteByName("", "intro_logo_packed", PendingAchievementProgressRequest.field_g, param0 - 31), false, (byte) 126);
@@ -959,17 +959,17 @@ public final class Transmogrify extends SessionGameApplet {
             var13 = AccountNameValidationResult.field_h;
             for (var4Lifetime3 = 0; var13.length > var4Lifetime3; var4Lifetime3++) {
               var14 = var13[var4Lifetime3];
-              MusicPatchEnvelope.a(var14, (byte) 110);
+              MusicPatchEnvelope.padSpriteDimensionsToMultipleOfFour(var14, (byte) 110);
             }
-            if (AccountRegistrationPanel.a(false, 0)) {
+            if (AccountRegistrationPanel.isStartupFeatureEnabled(false, 0)) {
               SliderRenderer.field_h = NamedSpriteLoader.loadSpriteByName("halloween", "intro_host", PendingAchievementProgressRequest.field_g, -128);
               StrongCacheEntry.field_r = NamedSpriteLoader.loadSpriteByName("halloween", "intro_hostess", PendingAchievementProgressRequest.field_g, 59);
               StripedProgressWidget.field_F = ContextualRuntimeException.loadSpriteFramesByName(PendingAchievementProgressRequest.field_g, (byte) 127, "halloween", "hostanims_uniq");
               GameScenarioDefinition.field_r[3] = NamedSpriteLoader.loadSpriteByName("halloween", "instructions_bg", PendingAchievementProgressRequest.field_g, -12);
               NameSuggestionsPanel.field_B = NamedSpriteLoader.loadSpriteByName("halloween", "background", PendingAchievementProgressRequest.field_g, 19);
             }
-            hk.a(IntrusiveNode.field_d, param0 + 98, 400, IntrusiveNode.field_d);
-            MusicPatchPcmStream.configureOverlayLayout(16, (byte) 108, 8, 2, new NineSliceSpriteRenderer(SecondaryNodeDeque.field_h), new NineSliceSpriteRenderer(eh.field_c));
+            OverlayFontSetup.configureOverlayFonts(IntrusiveNode.field_d, param0 + 98, 400, IntrusiveNode.field_d);
+            MusicPatchPcmStream.configureOverlayLayout(16, (byte) 108, 8, 2, new NineSliceSpriteRenderer(SecondaryNodeDeque.field_h), new NineSliceSpriteRenderer(TextLayoutAndTileSupport.field_c));
             LoadingProgressState.setProgressDialogBorder(new NineSliceSpriteRenderer(ModalDialog.field_B), 10, 10, param0 + 211);
             ArchiveIndex.resetFrameTimingAndInputHistory(-6491);
             return false;
@@ -979,7 +979,7 @@ public final class Transmogrify extends SessionGameApplet {
               MusicPatchPcmStream.field_l[var3_intLifetime2] = new GameMenuScreen(var3_intLifetime2);
             }
             CachedArchiveSource.field_q = 0;
-            TextLinkRenderer.a(118);
+            TextLinkRenderer.measureAccountLabelAndMenuMetrics(118);
             ArchiveIndex.resetFrameTimingAndInputHistory(-6491);
             return true;
           }
@@ -1011,14 +1011,14 @@ public final class Transmogrify extends SessionGameApplet {
             }
           }
           var6 = BufferedRandomAccessFile.field_l[PendingScoreSubmission.field_n];
-          var17 = NodeHashTableIterator.createLetterTile(de.field_d, 1, var6, (byte) 60, var6.field_d.charAt(0));
+          var17 = NodeHashTableIterator.createLetterTile(SharedTextAndAccountResults.field_d, 1, var6, (byte) 60, var6.field_d.charAt(0));
           var17.destinationX = 1000;
           var8 = var17;
           var8.x = 1000;
           ValidationStatusWidget.captureIndexedTileSprite(1, 1, var17, 0);
           TextLayout.field_c[1].field_h = var6.field_c.field_D + 8;
           var17.recycleTile(1);
-          dupTemp$1 = NodeHashTableIterator.createLetterTile(de.field_d, 1, var6, (byte) 88, var6.field_n.charAt(1));
+          dupTemp$1 = NodeHashTableIterator.createLetterTile(SharedTextAndAccountResults.field_d, 1, var6, (byte) 88, var6.field_n.charAt(1));
           GameSessionSummary.field_p = dupTemp$1;
           var18 = dupTemp$1;
           var7 = var18;
@@ -1048,9 +1048,9 @@ public final class Transmogrify extends SessionGameApplet {
         }
         try {
           var2.setChannelProgram(128, 9, -23780);
-          ArchiveNetworkClient.a((java.awt.Component) ((Object) AchievementNotice.field_k), 22050, -21, lk.field_b, var2, true);
-          uc.setMusicVolume(128, (byte) -119);
-          u.field_b = 4473924;
+          ArchiveNetworkClient.initializeGameAudio((java.awt.Component) ((Object) AchievementNotice.field_k), 22050, -21, ClientClockAndArchiveSupport.field_b, var2, true);
+          OverlayTextAndClientControls.setMusicVolume(128, (byte) -119);
+          StartupLogoAndArchiveText.field_b = 4473924;
           field_D = 128;
           SecondaryNodeDeque.field_b = 255;
           this.configureOptionalPacketHandlers(true, false, false, false, (byte) 9);
@@ -1064,11 +1064,11 @@ public final class Transmogrify extends SessionGameApplet {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (!IntrusiveDeque.b((byte) 126) &&
-            kb.field_n == null) {
-            kb.field_n = LogoPoseCalculator.queueGameLoadRequest((byte) 12, 4);
+          if (!IntrusiveDeque.isInteractiveLoginEnabled((byte) 126) &&
+            WidgetStyleNodeBase.field_n == null) {
+            WidgetStyleNodeBase.field_n = LogoPoseCalculator.queueGameLoadRequest((byte) 12, 4);
           }
-          MidiNoteMask.a(param0 - 15099, false, AlternateUsernameLoginCredentials.field_u[0]);
+          MidiNoteMask.switchMusicTrackAtDefaultVolume(param0 - 15099, false, AlternateUsernameLoginCredentials.field_u[0]);
           if (param0 != 32198) {
             this.clearAppletStatics(9);
           }
@@ -1080,7 +1080,7 @@ public final class Transmogrify extends SessionGameApplet {
         }
     }
 
-    final static boolean d(boolean param0) {
+    final static boolean canLeaveGameForLogin(boolean param0) {
         RuntimeException var1 = null;
         RuntimeException decompiledCaughtException = null;
         try {
@@ -1120,7 +1120,7 @@ public final class Transmogrify extends SessionGameApplet {
           LeaderboardPlayerEntry.field_d = MatchingFieldValidator.openGameArchive((byte) -82, 5);
           LogoPoseCalculator.field_a = MatchingFieldValidator.openGameArchive((byte) -82, 6);
           LoginCredentials.field_a = MatchingFieldValidator.openGameArchive((byte) -82, 7);
-          of.populateLocalizedMenuLabels(22);
+          DisplayNameAndTextResources.populateLocalizedMenuLabels(22);
           if (param0 != -7632) {
             Transmogrify.readIncomingString(115);
           }
@@ -1137,10 +1137,10 @@ public final class Transmogrify extends SessionGameApplet {
           Transmogrify.clearStaticReferences(0);
           IntrusiveDeque.clearStaticReferences((byte) -115);
           UpdateServerConnector.clearStaticReferences((byte) 67);
-          kb.clearStaticReferences(false);
+          WidgetStyleNodeBase.clearStaticReferences(false);
           StartupLogoCompositor.clearStaticReferences(-31455);
-          i.clearStaticReferences(true);
-          ArchiveNetworkClient.c(-21);
+          ClientAppletAndStartupResources.clearStaticReferences(true);
+          ArchiveNetworkClient.clearStaticReferences(-21);
           DiskCacheWorker.clearStaticReferences(107);
           ArchiveSourceManager.clearStaticReferences((byte) 127);
           BufferedRandomAccessFile.clearStaticReferences(-11509);
@@ -1148,26 +1148,26 @@ public final class Transmogrify extends SessionGameApplet {
           ResourceArchive.clearStaticReferences(-120);
           SessionGameApplet.clearStaticReferences((byte) -49);
           ContextualRuntimeException.clearSharedClientReferences(6);
-          GameApplet.f(-121);
+          GameApplet.clearAppletStyleAndPasswordPrompt(-121);
           AsyncUrlDownload.resetStaticState((byte) -62);
           GameKeyHandler.clearStaticReferences((byte) -127);
           MouseInputHandler.clearStaticReferences(74);
           MouseWheelInput.resetStaticState(false);
           SoftwareRasterizer.clearStaticReferences();
-          mh.clearStaticReferences(0);
+          ArchiveAndClientRequestSupport.clearStaticReferences(0);
           AppletSessionCookieWriter.clearStaticReferences(param0 - 5);
           PacketBuffer.clearStaticReferences((byte) -99);
-          lk.resetStaticState((byte) -124);
-          bc.clearStaticReferences(122);
-          n.clearStaticReferences(false);
+          ClientClockAndArchiveSupport.resetStaticState((byte) -124);
+          DecodedSpritePixels.clearStaticReferences(122);
+          WhirlpoolAndFullscreenPrompt.clearStaticReferences(false);
           LoadingProgressState.clearLoadingProgressResources(true);
-          ql.clearStaticReferences(100);
-          ne.clearStaticReferences((byte) 68);
-          aa.clearStaticReferences(param0 ^ 3);
+          FullscreenAndSoundFactories.clearStaticReferences(100);
+          LanguageLoadingAndAchievementSupport.clearStaticReferences((byte) 68);
+          AccountAndGraphicsLoadingResources.clearStaticReferences(param0 ^ 3);
           GameSessionSummary.clearStaticReferences((byte) -121);
-          ok.clearStaticReferences(42);
+          AppletLinksAndLoginPanel.clearStaticReferences(42);
           Cp1252ExtensionTable.clearStaticReferences((byte) 22);
-          of.clearStaticReferences(-21068);
+          DisplayNameAndTextResources.clearStaticReferences(-21068);
           FrameTimer.clearStaticReferences(0);
           RasterBuffer.clearStaticReferences((byte) 119);
           StartupResourceLoader.clearStaticReferences(127);
@@ -1177,26 +1177,26 @@ public final class Transmogrify extends SessionGameApplet {
           SoundCache.clearStaticReferences(116);
           GameMenuScreen.clearStaticReferences((byte) -60);
           WordLanguage.clearStaticReferences((byte) -41);
-          gk.clearStaticReferences(9);
+          UpdateHandshakeAndSpriteResources.clearStaticReferences(9);
           IntrusiveNode.resetStaticState(false);
           MidiPcmStream.resetStaticState(-122);
           MidiFileReader.clearStaticReferences();
-          MusicPatchPcmStream.b(false);
+          MusicPatchPcmStream.clearStaticReferences(false);
           AudioOutput.clearStaticReferences();
           CrossfadingMidiPcmStream.clearStaticReferences(param0 ^ 111);
-          ga.resetStaticState(true);
+          StartupLogoAndLoginPreferences.resetStaticState(true);
           MenuSelectionInput.clearStaticReferences(-84);
           NineSliceSpriteRenderer.clearStaticReferences((byte) -119);
           LogoPoseCalculator.clearStaticReferences((byte) 108);
           BitmapFont.clearStaticReferences();
-          tb.clearStaticReferences(true);
-          fj.clearStaticReferences((byte) -101);
+          LoginPacketAndOverlayResources.clearStaticReferences(true);
+          LoadingLabelAndScreenOptionIcons.clearStaticReferences((byte) -101);
           ArchiveIndex.clearStaticReferences((byte) 99);
           GzipDecompressor.clearStaticReferences(69);
           ArchiveProvider.clearStaticReferences((byte) -46);
           WordDictionary.resetStaticState(1);
-          lb.clearStaticReferences((byte) 103);
-          il.clearStaticReferences((byte) -24);
+          AccountInputAndLoginState.clearStaticReferences((byte) 103);
+          ConnectionErrorAndDialogLayout.clearStaticReferences((byte) -24);
           ModalDialogHost.clearStaticReferences(param0 ^ param0);
           AccountCreationResultPanel.clearStaticReferences(true);
           ProgressDialog.clearStaticReferences((byte) 4);
@@ -1205,14 +1205,14 @@ public final class Transmogrify extends SessionGameApplet {
           AccountRegistrationPanel.clearStaticReferences((byte) 66);
           GuestPlayConfirmationForm.clearStaticReferences(486302657);
           LoginPanel.clearStaticReferences(param0 + 124);
-          DisplayNameSelectionPanel.l(-123);
+          DisplayNameSelectionPanel.clearStaticReferences(-123);
           LoginFieldValue.clearStaticReferences((byte) -15);
           MenuTheme.clearStaticReferences((byte) -126);
-          jj.clearStaticReferences(96);
+          SoundEffectsAndDateLabels.clearStaticReferences(96);
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
-          hk.clearStaticReferences((byte) 35);
+          OverlayFontSetup.clearStaticReferences((byte) 35);
           DualLinkNode.clearDeclaredStaticReferences((byte) 18);
           IndexedSpriteState.clearStaticReferences(false);
           SpriteState.clearStaticReferences((byte) 99);
@@ -1221,52 +1221,52 @@ public final class Transmogrify extends SessionGameApplet {
           TileRack.clearStaticReferences((byte) -119);
           LongKeyObjectTable.clearStaticReferences(102);
           LetterTile.clearSharedTileResources((byte) -15);
-          ua.clearStaticReferences(-124);
+          TileLayoutAndRequestSupport.clearStaticReferences(-124);
           BitPacketBuffer.clearStaticReferences(param0 ^ 252);
-          d.clearStaticReferences(1);
-          uc.resetStaticState(0);
-          eh.clearStaticReferences((byte) 26);
-          ic.clearStaticReferences(param0 ^ 2);
-          bh.resetStaticState(126);
+          ClientErrorReporter.clearStaticReferences(1);
+          OverlayTextAndClientControls.resetStaticState(0);
+          TextLayoutAndTileSupport.clearStaticReferences((byte) 26);
+          SoundPlaybackAndDrawingState.clearStaticReferences(param0 ^ 2);
+          WeekdayNamesAndMenuAssets.resetStaticState(126);
           LoginCredentialType.clearStaticReferences((byte) -119);
           LoginCredentials.clearStaticReferences(false);
           IsaacRandom.clearStaticReferences((byte) 118);
-          mc.clearStaticReferences(true);
+          CountdownAndDialogAssets.clearStaticReferences(true);
           PcmOutputWorker.clearStaticReferences(-106);
           DelayedPcmStream.clearStaticReferences(0);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 107);
           SecondaryLinkDeque.clearStaticReferences(-123);
           NetworkArchiveRequest.clearStaticReferences(124);
           SectorCacheStore.clearStaticReferences((byte) 116);
-          CachedArchiveSource.c((byte) 113);
+          CachedArchiveSource.clearArchiveAndStatusResources((byte) 113);
           BoundedRandomAccessFile.clearStaticReferences(54);
           GameSubmissionSupport.clearSharedSoundArray((byte) 66);
           ArchiveRequest.clearStaticReferences(true);
           SocketConnector.clearStaticReferences(0);
           WhirlpoolHasher.clearStaticReferences(7);
-          IntHashTable.a(8192);
+          IntHashTable.clearStaticReferences(8192);
           ByteStorage.clearStaticReferences(48);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences((byte) -37);
           ClientExceptionFactory.resetStaticState(807);
           FullscreenStatusDialog.releaseDeclaredStaticReferences(5);
-          u.clearStaticReferences((byte) 125);
-          DefaultTextWidgetRenderer.a(95);
+          StartupLogoAndArchiveText.clearStaticReferences((byte) 125);
+          DefaultTextWidgetRenderer.clearNameCharacterTable(95);
           RasterViewport.clearStaticReferences();
-          hd.clearStaticReferences((byte) -104);
+          OverlayTextAndLoginSupport.clearStaticReferences((byte) -104);
           MeshMaterial.clearStaticReferences(-27273);
           SoftwareMesh.clearStaticReferences(62);
           StartupLogoRenderer.clearStaticReferences(false);
-          qf.clearStaticReferences(param0 ^ 3);
-          uf.resetStaticState(103);
-          tg.resetStaticState(false);
-          de.clearStaticReferences((byte) -79);
-          th.clearStaticReferences((byte) -42);
-          ae.clearStaticReferences(-116);
+          QuickChatAndAccountPrompts.clearStaticReferences(param0 ^ 3);
+          AccountNameAndEmailValidation.resetStaticState(103);
+          DisplayNameAndMenuLayout.resetStaticState(false);
+          SharedTextAndAccountResults.clearStaticReferences((byte) -79);
+          LeaderboardAndShuffleText.clearStaticReferences((byte) -42);
+          AccountNameSuggestionText.clearStaticReferences(-116);
           WidgetStyleDefinition.clearStaticReferences((byte) -79);
           SecondaryLinkHashTable.clearStaticReferences((byte) 83);
           DelegatingCanvas.clearSeedFileReference(param0 ^ -23430);
-          c.clearStaticReferences(param0 + 18123);
+          RasterClipAndTutorialResources.clearStaticReferences(param0 + 18123);
           ReflectionCheckRequest.clearStaticReferences(param0 - 1);
           MenuPageLayouts.clearStaticReferences(127);
           CheckboxRenderer.clearStaticReferences(66);
@@ -1279,18 +1279,18 @@ public final class Transmogrify extends SessionGameApplet {
           ModalDialog.clearStaticReferences(param0 - 116);
           DequeWidgetContainer.clearWidgetContainerStaticReferences(32);
           StartupMenuSupport.clearStaticReferences(param0 ^ 31);
-          cc.clearStaticReferences(true);
+          SpriteDecodeAndTextResources.clearStaticReferences(true);
           GameScenarioDefinition.clearStaticReferences(false);
           NamedSpriteLoader.resetStaticState(1);
           GameScenarioRepository.clearStaticReferences(7);
           WeightedLruCache.clearStaticReferences(66);
-          vj.clearStaticReferences((byte) 40);
+          PasswordLengthAndByteBuckets.clearStaticReferences((byte) 40);
           HuffmanDecoder.clearStaticReferences((byte) -102);
-          rb.clearStaticReferences(-53);
+          GamePacketSupport.clearStaticReferences(-53);
           AppletHostLookup.clearStaticReferences(-19424);
           NanoFrameTimer.clearDeclaredStaticReferences(123);
           ImageProducerRasterBuffer.resetStaticState((byte) 107);
-          og.clearStaticReferences(false);
+          DialogAndOverlayRendering.clearStaticReferences(false);
           DisplayMode.clearStaticReferences(param0 + 17);
           MidiNoteMask.resetStaticState((byte) 126);
           MusicPatch.clearStaticReferences((byte) 106);
@@ -1306,13 +1306,13 @@ public final class Transmogrify extends SessionGameApplet {
           ValidationStatusWidget.clearDeclaredStaticReferences(-128);
           CheckboxWidget.clearStaticReferences((byte) 16);
           TextFieldValidator.clearStaticReferences((byte) 122);
-          v.clearCookieDateCalendar(17320);
+          AppletNavigationAndCookies.clearCookieDateCalendar(17320);
           RegistrationAgreementPane.resetStaticState(1843);
           DialWidget.clearStaticReferences(43);
           SliderWidget.clearStaticReferences((byte) 114);
           SoundFilter.clearStaticReferences();
           AchievementUnlockEvent.resetStaticState((byte) -110);
-          mf.clearStaticReferences(true);
+          DisplayNameAndSessionState.clearStaticReferences(true);
           ProxySocketConnector.clearProxyConnectorStaticState(-114);
           DirectByteStorage.clearStaticReferences((byte) 118);
           RichTextLayout.clearStaticReferences(-1);
@@ -1323,7 +1323,7 @@ public final class Transmogrify extends SessionGameApplet {
           SecondaryNodeDeque.clearStaticReferences(17205);
           CacheEntry.clearCacheEntryStaticReferences(false);
           StrongCacheEntry.clearStaticReferences((byte) 105);
-          je.clearStaticReferences((byte) -128);
+          AccountAndLoadingPrompts.clearStaticReferences((byte) -128);
           NodeHashTableIterator.clearStaticReferences((byte) -117);
           SecondaryNodeDequeIterator.clearStaticReferences(20738);
           LeaderboardRequest.clearStaticReferences(0);
@@ -1361,9 +1361,9 @@ public final class Transmogrify extends SessionGameApplet {
           PasswordValidator.clearDeclaredStaticReferences((byte) 54);
           EmailFormatValidator.clearDeclaredStaticReferences((byte) 118);
           AgeValidator.clearStaticReferences(true);
-          wk.clearStaticReferences(-30254);
+          DialogTransitionState.clearStaticReferences(-30254);
           TextHotspotBounds.clearStaticReferences(param0 ^ -115);
-          rc.clearStaticReferences(true);
+          InputValidationIssue.clearStaticReferences(true);
           DebouncedFieldValidator.clearStaticReferences(param0 ^ -577295245);
           EmailValidationError.clearStaticReferences(4);
           this.field_q = null;

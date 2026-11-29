@@ -274,8 +274,8 @@ final class ProxySocketConnector extends SocketConnector {
             ProxySocketConnector.clearProxyConnectorStaticState(-7);
           }
           if (var2 == 0) {
-            if (rb.field_b == null) {
-              rb.field_b = new SecondaryLinkHashTable(128);
+            if (GamePacketSupport.field_b == null) {
+              GamePacketSupport.field_b = new SecondaryLinkHashTable(128);
               AccountNameValidationResult.field_d = 0;
             }
             stackIn_15_0 = (1 != var1.readUnsignedByte((byte) 113)) ? 0 : 1;
@@ -284,21 +284,21 @@ final class ProxySocketConnector extends SocketConnector {
             if (var3_int != 0) {
               var1.readString(param0 ^ -12255);
             }
-            var5_ref = SingleChildWidgetContainer.b(var4_ref_String, (byte) 51);
+            var5_ref = SingleChildWidgetContainer.findIgnoredPlayerByName(var4_ref_String, (byte) 51);
             var6_ref = var1.readString(12248);
             var7_ref = BitPacketBuffer.normalizePlayerName((byte) -128, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (null == var5_ref) {
-              var5_ref = SingleChildWidgetContainer.b(var6_ref, (byte) 51);
+              var5_ref = SingleChildWidgetContainer.findIgnoredPlayerByName(var6_ref, (byte) 51);
               if (null != var5_ref) {
-                rb.field_b.put(19200, (long)var7_ref.hashCode(), var5_ref);
+                GamePacketSupport.field_b.put(19200, (long)var7_ref.hashCode(), var5_ref);
               }
             }
             if (var5_ref == null) {
               var5_ref = new ContactListEntry();
-              rb.field_b.put(19200, (long)var7_ref.hashCode(), var5_ref);
+              GamePacketSupport.field_b.put(19200, (long)var7_ref.hashCode(), var5_ref);
               fieldTemp$1 = AccountNameValidationResult.field_d;
               AccountNameValidationResult.field_d = AccountNameValidationResult.field_d + 1;
               var5_ref.field_hb = fieldTemp$1;
@@ -321,7 +321,7 @@ final class ProxySocketConnector extends SocketConnector {
               return;
             }
             if (4 != var2) {
-              d.a((Throwable) null, param0 - 117, "F1: " + ProgressMessageDialog.q(48));
+              ClientErrorReporter.reportClientError((Throwable) null, param0 - 117, "F1: " + ProgressMessageDialog.formatGamePacketDiagnostics(48));
               NamedSpriteLoader.closeGameConnection(1);
               return;
             }
@@ -342,9 +342,9 @@ final class ProxySocketConnector extends SocketConnector {
           }
           var4_ref_StringLifetime1 = var1.readString(param0 + 12255);
           var5 = var1.readString(param0 + 12255);
-          var6 = ModalDialog.a(124, var4_ref_StringLifetime1);
+          var6 = ModalDialog.findFriendByName(124, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = ModalDialog.a(param0 ^ -111, var5);
+            var6 = ModalDialog.findFriendByName(param0 ^ -111, var5);
             if (null != var6) {
               LetterTile.field_u.put(19200, (long)BitPacketBuffer.normalizePlayerName((byte) -128, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6);
             }
@@ -379,7 +379,7 @@ final class ProxySocketConnector extends SocketConnector {
               return;
             }
           }
-          FrameTimer.a(var7, (byte) 125, var6);
+          FrameTimer.insertNodeBefore(var7, (byte) 125, var6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

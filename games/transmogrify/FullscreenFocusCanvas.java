@@ -21,8 +21,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         SocketArchiveNetworkClient.field_v = null;
         ModalDialogHost.field_y = 0;
         MouseInputHandler.field_d = -1;
-        og.field_e = param0;
-        lk.field_c = false;
+        DialogAndOverlayRendering.field_e = param0;
+        ClientClockAndArchiveSupport.field_c = false;
     }
 
     public static void clearFullscreenCanvasStaticReferences(int param0) {
@@ -45,7 +45,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     final static void showPostLoginMessageDialog(int param0) {
         ResourceArchive.field_f.closeAllDialogs(31410);
         if (null == QueuedPayloadRequest.field_m) {
-          QueuedPayloadRequest.field_m = new ProgressDialog(ResourceArchive.field_f, tg.field_c);
+          QueuedPayloadRequest.field_m = new ProgressDialog(ResourceArchive.field_f, DisplayNameAndMenuLayout.field_c);
           if (param0 >= -9) {
             FullscreenFocusCanvas.clearFullscreenCanvasStaticReferences(54);
             ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
@@ -70,7 +70,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         try {
-          ra.exitFullscreenAndDisposeFrame(param1, this.field_f, 100);
+          FullscreenAndLogoSupport.exitFullscreenAndDisposeFrame(param1, this.field_f, 100);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "dg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

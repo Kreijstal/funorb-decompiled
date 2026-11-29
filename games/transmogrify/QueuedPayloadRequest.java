@@ -11,7 +11,7 @@ final class QueuedPayloadRequest extends IntrusiveNode {
     static boolean field_i;
 
     final static void handleServiceRequestAcknowledgement(int param0) {
-        QueuedServiceRequest var1 = (QueuedServiceRequest) (mh.field_e.beginForward((byte) -95));
+        QueuedServiceRequest var1 = (QueuedServiceRequest) (ArchiveAndClientRequestSupport.field_e.beginForward((byte) -95));
         if (var1 == null) {
           NamedSpriteLoader.closeGameConnection(1);
           return;
@@ -47,7 +47,7 @@ final class QueuedPayloadRequest extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, byte param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         CharSequence var3 = null;

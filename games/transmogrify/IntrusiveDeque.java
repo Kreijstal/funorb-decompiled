@@ -50,8 +50,8 @@ final class IntrusiveDeque {
           if (param3 != -57) {
             field_a = (String[]) null;
           }
-          if (WhirlpoolHasher.a(param1, 0, param0, param2)) {
-            return AccountServiceResult.a(31151);
+          if (WhirlpoolHasher.decodeArchiveSpriteGroup(param1, 0, param0, param2)) {
+            return AccountServiceResult.buildDecodedOpaqueBitmapSprites(31151);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -68,7 +68,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isInteractiveLoginEnabled(byte param0) {
         if (param0 < 65) {
           field_c = (String) null;
           return RegistrationAgreementPane.field_x;
@@ -187,7 +187,7 @@ final class IntrusiveDeque {
           this.iterationCursor = null;
           return;
         }
-        IntrusiveDeque.b((byte) 115);
+        IntrusiveDeque.isInteractiveLoginEnabled((byte) 115);
         while (true) {
           var5 = this.sentinel.next;
           if (this.sentinel != var5) {

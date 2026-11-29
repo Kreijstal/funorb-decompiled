@@ -254,7 +254,7 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime35 = GzipDecompressor.readLocalizedResource(10, "shuffle");
           if (var2Lifetime35 != null) {
-            th.shuffleLabel = GameSubmissionSupport.decodeCp1252Bytes(125, var2Lifetime35);
+            LeaderboardAndShuffleText.shuffleLabel = GameSubmissionSupport.decodeCp1252Bytes(125, var2Lifetime35);
           }
           var2Lifetime36 = GzipDecompressor.readLocalizedResource(10, "variety_bonus");
           if (var2Lifetime36 != null) {
@@ -274,7 +274,7 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime40 = GzipDecompressor.readLocalizedResource(10, "ok");
           if (var2Lifetime40 != null) {
-            il.field_a = GameSubmissionSupport.decodeCp1252Bytes(124, var2Lifetime40);
+            ConnectionErrorAndDialogLayout.field_a = GameSubmissionSupport.decodeCp1252Bytes(124, var2Lifetime40);
           }
           var2Lifetime41 = GzipDecompressor.readLocalizedResource(10, "cancel");
           if (var2Lifetime41 != null) {
@@ -302,19 +302,19 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime47 = GzipDecompressor.readLocalizedResource(10, "halloweenAchievemnts,0");
           if (null != var2Lifetime47) {
-            ua.bonusWords[0] = GameSubmissionSupport.decodeCp1252Bytes(123, var2Lifetime47);
+            TileLayoutAndRequestSupport.bonusWords[0] = GameSubmissionSupport.decodeCp1252Bytes(123, var2Lifetime47);
           }
           var2Lifetime48 = GzipDecompressor.readLocalizedResource(10, "halloweenAchievemnts,1");
           if (null != var2Lifetime48) {
-            ua.bonusWords[1] = GameSubmissionSupport.decodeCp1252Bytes(104, var2Lifetime48);
+            TileLayoutAndRequestSupport.bonusWords[1] = GameSubmissionSupport.decodeCp1252Bytes(104, var2Lifetime48);
           }
           var2Lifetime49 = GzipDecompressor.readLocalizedResource(10, "halloweenAchievemnts,2");
           if (null != var2Lifetime49) {
-            ua.bonusWords[2] = GameSubmissionSupport.decodeCp1252Bytes(99, var2Lifetime49);
+            TileLayoutAndRequestSupport.bonusWords[2] = GameSubmissionSupport.decodeCp1252Bytes(99, var2Lifetime49);
           }
           var2Lifetime50 = GzipDecompressor.readLocalizedResource(10, "halloweenAchievemnts,3");
           if (var2Lifetime50 != null) {
-            ua.bonusWords[3] = GameSubmissionSupport.decodeCp1252Bytes(124, var2Lifetime50);
+            TileLayoutAndRequestSupport.bonusWords[3] = GameSubmissionSupport.decodeCp1252Bytes(124, var2Lifetime50);
           }
           var2Lifetime51 = GzipDecompressor.readLocalizedResource(10, "all");
           if (var2Lifetime51 != null) {
@@ -326,7 +326,7 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime53 = GzipDecompressor.readLocalizedResource(10, "besteach");
           if (var2Lifetime53 != null) {
-            uc.field_b = GameSubmissionSupport.decodeCp1252Bytes(83, var2Lifetime53);
+            OverlayTextAndClientControls.field_b = GameSubmissionSupport.decodeCp1252Bytes(83, var2Lifetime53);
           }
           var2Lifetime54 = GzipDecompressor.readLocalizedResource(10, "languagecolon");
           if (null != var2Lifetime54) {
@@ -374,15 +374,15 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime65 = GzipDecompressor.readLocalizedResource(10, "readysetgo_str,0");
           if (var2Lifetime65 != null) {
-            mc.countdownLabels[0] = GameSubmissionSupport.decodeCp1252Bytes(124, var2Lifetime65);
+            CountdownAndDialogAssets.countdownLabels[0] = GameSubmissionSupport.decodeCp1252Bytes(124, var2Lifetime65);
           }
           var2Lifetime66 = GzipDecompressor.readLocalizedResource(10, "readysetgo_str,1");
           if (var2Lifetime66 != null) {
-            mc.countdownLabels[1] = GameSubmissionSupport.decodeCp1252Bytes(109, var2Lifetime66);
+            CountdownAndDialogAssets.countdownLabels[1] = GameSubmissionSupport.decodeCp1252Bytes(109, var2Lifetime66);
           }
           var2Lifetime67 = GzipDecompressor.readLocalizedResource(10, "readysetgo_str,2");
           if (var2Lifetime67 != null) {
-            mc.countdownLabels[2] = GameSubmissionSupport.decodeCp1252Bytes(83, var2Lifetime67);
+            CountdownAndDialogAssets.countdownLabels[2] = GameSubmissionSupport.decodeCp1252Bytes(83, var2Lifetime67);
           }
           AccountServiceResult.field_h = null;
           return;

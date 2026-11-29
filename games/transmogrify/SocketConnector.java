@@ -4,7 +4,7 @@
 import java.io.*;
 
 abstract class SocketConnector {
-    static rc field_d;
+    static InputValidationIssue field_d;
     int field_e;
     static IntrusiveDeque field_b;
     static int[] field_c;
@@ -19,14 +19,14 @@ abstract class SocketConnector {
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
           MusicPatchNode.field_g = param0;
-          var2 = (SoundPlaybackNode) (lb.field_f.beginForward((byte) -95));
+          var2 = (SoundPlaybackNode) (AccountInputAndLoginState.field_f.beginForward((byte) -95));
           while (var2 != null) {
             if (!var2.field_i.isLinked(param1 - 9948)) {
               var2.unlink(param1 - 9951);
             } else {
               var2.field_j.setVolume(128 + var2.field_k * MusicPatchNode.field_g >> 8);
             }
-            var2 = (SoundPlaybackNode) (lb.field_f.nextForward(true));
+            var2 = (SoundPlaybackNode) (AccountInputAndLoginState.field_f.nextForward(true));
           }
           if (param1 != 9956) {
             SocketConnector.drawModalBackdrop(true, true, 47);
@@ -107,10 +107,10 @@ abstract class SocketConnector {
 
     final static ResourceArchive openStartupArchive(boolean param0, byte param1, int param2, int param3, boolean param4) {
         if (param1 == 77) {
-          return mh.openCachedArchive(-26159, param4, param0, false, param2, param3);
+          return ArchiveAndClientRequestSupport.openCachedArchive(-26159, param4, param0, false, param2, param3);
         }
         SocketConnector.openStartupArchive(true, (byte) 79, -120, 125, true);
-        return mh.openCachedArchive(-26159, param4, param0, false, param2, param3);
+        return ArchiveAndClientRequestSupport.openCachedArchive(-26159, param4, param0, false, param2, param3);
     }
 
     final static void openAccountLoginPanel(String param0, int param1, String param2) {
@@ -118,9 +118,9 @@ abstract class SocketConnector {
           if (null != SecondaryNodeDequeIterator.field_d) {
             SecondaryNodeDequeIterator.field_d.closeDialog(77);
           }
-          ok.field_a = new LoginPanel(param0, param2, false, true, true);
+          AppletLinksAndLoginPanel.field_a = new LoginPanel(param0, param2, false, true, true);
           int var3_int = -114 / ((57 - param1) / 56);
-          LogoPoseCalculator.field_d.replaceContent(-88, ok.field_a);
+          LogoPoseCalculator.field_d.replaceContent(-88, AppletLinksAndLoginPanel.field_a);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ec.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -135,7 +135,7 @@ abstract class SocketConnector {
     }
 
     static {
-        field_d = new rc();
+        field_d = new InputValidationIssue();
         field_c = new int[8192];
         field_b = new IntrusiveDeque();
     }

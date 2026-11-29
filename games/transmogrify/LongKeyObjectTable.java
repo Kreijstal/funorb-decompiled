@@ -107,7 +107,7 @@ final class LongKeyObjectTable {
           var6Lifetime1 = array$1;
           this.field_c[(int)MusicPatchPcmStream.bitwiseAnd(param2, (long)(-1 + this.field_b))] = array$1;
           ArrayBlockSupport.copyObjectRange(var7, 0, var5Lifetime1, 0, var7.length);
-          ArrayBlockSupport.a(var8, 0, var6Lifetime1, 0, var8.length);
+          ArrayBlockSupport.copyLongArrayRange(var8, 0, var6Lifetime1, 0, var8.length);
           var5Lifetime1[var7.length] = param0;
           var6Lifetime1[var8.length] = param2;
           return;

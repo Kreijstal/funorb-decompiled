@@ -90,26 +90,26 @@ abstract class ByteStorage {
         int var3;
         var3 = Transmogrify.field_A ? 1 : 0;
         if (UsernameLoginCredentials.field_o <= 0) {
-          if (!IntrusiveDeque.b((byte) 73)) {
+          if (!IntrusiveDeque.isInteractiveLoginEnabled((byte) 73)) {
             var2 = 1;
           } else {
             var2 = 0;
           }
         } else {
           if (GameMenuScreen.field_b == null) {
-            StartupLogoCompositor.field_c = ql.a(0, 0, lk.field_b, 0, 640, 480);
+            StartupLogoCompositor.field_c = FullscreenAndSoundFactories.createFullscreenFocusCanvas(0, 0, ClientClockAndArchiveSupport.field_b, 0, 640, 480);
             if (null != StartupLogoCompositor.field_c) {
               var2 = 2;
-              RasterBuffer.a(StartupLogoCompositor.field_c, 13861);
+              RasterBuffer.attachCanvasInputListeners(StartupLogoCompositor.field_c, 13861);
             } else {
               var2 = 3;
             }
           } else {
             StartupLogoCompositor.field_c = GameMenuScreen.field_b.enterFullscreen((byte) -18);
-            MusicPatchNode.a(-14226, 2);
+            MusicPatchNode.notifyAppletResize(-14226, 2);
             if (null != StartupLogoCompositor.field_c) {
               var2 = 2;
-              RasterBuffer.a(StartupLogoCompositor.field_c, 13861);
+              RasterBuffer.attachCanvasInputListeners(StartupLogoCompositor.field_c, 13861);
             } else {
               var2 = 3;
             }
@@ -122,7 +122,7 @@ abstract class ByteStorage {
         if (param0) {
           return;
         }
-        ByteStorage.b(1);
+        ByteStorage.refreshLoginRetryDeadlineAndCheckMode(1);
     }
 
     final static byte[] readDeltaEncodedByteArray(int param0, BitPacketBuffer param1, byte[] param2, int param3) {
@@ -262,10 +262,10 @@ abstract class ByteStorage {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean refreshLoginRetryDeadlineAndCheckMode(int param0) {
         AccountRequestState.field_b = true;
         if (param0 == -1) {
-          qf.field_b = lk.correctedCurrentTimeMillis(param0 + 1) + 15000L;
+          QuickChatAndAccountPrompts.field_b = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(param0 + 1) + 15000L;
           return 11 == AlphaWidgetContainer.field_y ? true : false;
         }
         return false;

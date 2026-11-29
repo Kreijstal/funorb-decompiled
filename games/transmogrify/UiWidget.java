@@ -119,12 +119,12 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void restartFlaggedLoginPanel(boolean param0) {
         if (!RegistrationAgreementPane.field_x) {
           throw new IllegalStateException();
         }
         PasswordValidator.field_n = true;
-        n.a(true, param0);
+        WhirlpoolAndFullscreenPrompt.showLoginPanel(true, param0);
         AlphaWidgetContainer.field_y = 0;
     }
 
@@ -491,8 +491,8 @@ class UiWidget extends IntrusiveNode {
             var5 != 0) {
             this.handleWheel(param1, SecondaryLinkDeque.field_a, this, param0, StartupLogoRenderer.field_a, -17, PacketBuffer.field_j);
           }
-          if (tg.field_d != 0) {
-            if (this.pointerPressed(TextLineMetrics.field_b, tg.field_d, this, param1, -30386, LoginCredentialType.field_c, param0)) {
+          if (DisplayNameAndMenuLayout.field_d != 0) {
+            if (this.pointerPressed(TextLineMetrics.field_b, DisplayNameAndMenuLayout.field_d, this, param1, -30386, LoginCredentialType.field_c, param0)) {
               param2 = false;
             } else {
               if (var5 != 0) {
@@ -513,7 +513,7 @@ class UiWidget extends IntrusiveNode {
           }
         } else {
           if (var5 != 0 &&
-            0 != tg.field_d) {
+            0 != DisplayNameAndMenuLayout.field_d) {
             this.blur(-29113);
           }
         }
@@ -532,9 +532,9 @@ class UiWidget extends IntrusiveNode {
         for (var5_int = 0; var5_int <= var4; var5_int++) {
           this.drawWidget(param2, param0, var5_int, (byte) 123);
         }
-        String var5 = ra.getVisibleTooltipText((byte) 113);
+        String var5 = FullscreenAndLogoSupport.getVisibleTooltipText((byte) 113);
         if (var5 != null) {
-          IterableNodeHashTable.field_e.drawTooltip(og.field_e, 60, var5, MouseInputHandler.field_d);
+          IterableNodeHashTable.field_e.drawTooltip(DialogAndOverlayRendering.field_e, 60, var5, MouseInputHandler.field_d);
         }
     }
 

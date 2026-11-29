@@ -129,7 +129,7 @@ final class DialWidget extends InteractiveWidget {
             }
             break;
           }
-          eh.returnTileToRack((LetterTile) (var1), 67);
+          TextLayoutAndTileSupport.returnTileToRack((LetterTile) (var1), 67);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

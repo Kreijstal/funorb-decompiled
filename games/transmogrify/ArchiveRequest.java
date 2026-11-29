@@ -14,14 +14,14 @@ abstract class ArchiveRequest extends DualLinkNode {
     static int unlockedAchievementMask;
     static BitmapFont field_q;
 
-    final static String a(byte param0, int param1) {
+    final static String formatPageNumberAndCount(byte param0, int param1) {
         int var2 = -95 % ((param0 - 72) / 37);
         return param1 + "/" + IntHashTable.field_b.length;
     }
 
-    final static DynamicTextParameterType[] d(int param0) {
+    final static DynamicTextParameterType[] listClientParameterTypes(int param0) {
         if (param0 == -26481) {
-          return new DynamicTextParameterType[]{WordLanguage.field_m, og.field_d, PacketBuffer.field_l, field_u, PcmOutputWorker.field_e, gk.field_b, StandardContentDialog.field_db, gk.field_d, QueuedPayloadRequest.field_g, CrossfadingMidiPcmStream.field_m, u.field_c, kb.field_q, ProgressMessageDialog.field_cb, TextHotspotBounds.field_g};
+          return new DynamicTextParameterType[]{WordLanguage.field_m, DialogAndOverlayRendering.field_d, PacketBuffer.field_l, field_u, PcmOutputWorker.field_e, UpdateHandshakeAndSpriteResources.field_b, StandardContentDialog.field_db, UpdateHandshakeAndSpriteResources.field_d, QueuedPayloadRequest.field_g, CrossfadingMidiPcmStream.field_m, StartupLogoAndArchiveText.field_c, WidgetStyleNodeBase.field_q, ProgressMessageDialog.field_cb, TextHotspotBounds.field_g};
         }
         return (DynamicTextParameterType[]) null;
     }

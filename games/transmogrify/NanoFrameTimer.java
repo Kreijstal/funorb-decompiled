@@ -46,7 +46,7 @@ final class NanoFrameTimer extends FrameTimer {
         RuntimeException var1 = null;
         var2 = Transmogrify.field_A ? 1 : 0;
         try {
-          if (ae.a(-12863)) {
+          if (AccountNameSuggestionText.hasOpenOverlayDialog(-12863)) {
             PendingAchievementProgressRequest.field_k.processPointerInput(AccountNameValidationResult.field_f, SliderRenderer.field_a, true, 4);
             PendingAchievementProgressRequest.field_k.advanceDialogs(param0 ^ param0);
             while (NamedSpriteLoader.pollKeyEvent(param0 ^ -121)) {
@@ -110,12 +110,12 @@ final class NanoFrameTimer extends FrameTimer {
           var17 = var16;
           var17.position = param0.length - 2;
           ArchiveProvider.field_b = var17.readUnsignedShort((byte) -126);
-          wk.field_b = new int[ArchiveProvider.field_b];
+          DialogTransitionState.field_b = new int[ArchiveProvider.field_b];
           LongKeyObjectTable.field_e = new byte[ArchiveProvider.field_b][];
-          ql.field_b = new int[ArchiveProvider.field_b];
+          FullscreenAndSoundFactories.field_b = new int[ArchiveProvider.field_b];
           BufferedSocket.field_j = new int[ArchiveProvider.field_b];
           Bzip2State.field_a = new int[ArchiveProvider.field_b];
-          cc.field_e = new boolean[ArchiveProvider.field_b];
+          SpriteDecodeAndTextResources.field_e = new boolean[ArchiveProvider.field_b];
           Bzip2State.field_K = new byte[ArchiveProvider.field_b][];
           var17.position = param0.length - (7 + ArchiveProvider.field_b * 8);
           NetworkArchiveRequest.field_y = var17.readUnsignedShort((byte) -122);
@@ -131,10 +131,10 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime1++;
           }
           for (var4Lifetime2 = 0; ArchiveProvider.field_b > var4Lifetime2; var4Lifetime2++) {
-            ql.field_b[var4Lifetime2] = var17.readUnsignedShort((byte) -115);
+            FullscreenAndSoundFactories.field_b[var4Lifetime2] = var17.readUnsignedShort((byte) -115);
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < ArchiveProvider.field_b; var4Lifetime3++) {
-            wk.field_b[var4Lifetime3] = var17.readUnsignedShort((byte) -112);
+            DialogTransitionState.field_b[var4Lifetime3] = var17.readUnsignedShort((byte) -112);
           }
           var17.position = -(3 * (-1 + var3)) + param0.length - 7 - ArchiveProvider.field_b * 8;
           EditableTextField.field_D = new int[var3];
@@ -146,8 +146,8 @@ final class NanoFrameTimer extends FrameTimer {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; var4Lifetime5 < ArchiveProvider.field_b; var4Lifetime5++) {
-            var5Lifetime1 = ql.field_b[var4Lifetime5];
-            var6 = wk.field_b[var4Lifetime5];
+            var5Lifetime1 = FullscreenAndSoundFactories.field_b[var4Lifetime5];
+            var6 = DialogTransitionState.field_b[var4Lifetime5];
             var7 = var6 * var5Lifetime1;
             var20 = new byte[var7];
             var18 = var20;
@@ -200,7 +200,7 @@ final class NanoFrameTimer extends FrameTimer {
                 }
               }
             }
-            cc.field_e[var4Lifetime5] = var10 != 0;
+            SpriteDecodeAndTextResources.field_e[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -323,7 +323,7 @@ final class NanoFrameTimer extends FrameTimer {
         var21 = Transmogrify.field_A ? 1 : 0;
         try {
           param0.normalizeCanvas();
-          var3_int = ga.a(param0.field_w[0], (byte) -107);
+          var3_int = StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[0], (byte) -107);
           var4 = (var3_int & 252) >> 2;
           if (var4 > 0) {
             throw new IllegalArgumentException();
@@ -337,7 +337,7 @@ final class NanoFrameTimer extends FrameTimer {
           while (var9 <= var5) {
             incrementValue$5 = var6;
             var6++;
-            var7 = var10 * ga.a(param0.field_w[incrementValue$5], (byte) -85) + var7;
+            var7 = var10 * StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[incrementValue$5], (byte) -85) + var7;
             var9++;
             var10 = var10 * 255;
           }
@@ -349,7 +349,7 @@ final class NanoFrameTimer extends FrameTimer {
             while (var12 < 4) {
               incrementValue$4 = var6;
               var6++;
-              var11 = var13 * ga.a(param0.field_w[incrementValue$4], (byte) -42) + var11;
+              var11 = var13 * StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[incrementValue$4], (byte) -42) + var11;
               var12++;
               var13 = var13 * 255;
             }
@@ -359,17 +359,17 @@ final class NanoFrameTimer extends FrameTimer {
             }
             var25[var10Lifetime1] = var11;
           }
-          var10Lifetime2 = 255 * ga.a(param0.field_w[var6], (byte) -86) + ga.a(param0.field_w[var6 + 1], (byte) -81);
+          var10Lifetime2 = 255 * StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6], (byte) -86) + StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6 + 1], (byte) -81);
           var6 += 2;
-          var11Lifetime1 = 255 * ga.a(param0.field_w[var6], (byte) -90) + ga.a(param0.field_w[1 + var6], (byte) -41);
+          var11Lifetime1 = 255 * StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6], (byte) -90) + StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[1 + var6], (byte) -41);
           var6 += 2;
-          var12Lifetime1 = 255 * ga.a(param0.field_w[var6], (byte) -92) + ga.a(param0.field_w[1 + var6], (byte) -119);
+          var12Lifetime1 = 255 * StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6], (byte) -92) + StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[1 + var6], (byte) -119);
           var6 += 2;
-          var13Lifetime1 = ga.a(param0.field_w[var6], (byte) -121) * 255 + ga.a(param0.field_w[var6 + 1], (byte) -113);
+          var13Lifetime1 = StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6], (byte) -121) * 255 + StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6 + 1], (byte) -113);
           var6 += 2;
-          var14 = 255 * ga.a(param0.field_w[var6], (byte) -87) + ga.a(param0.field_w[1 + var6], (byte) -60);
+          var14 = 255 * StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6], (byte) -87) + StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[1 + var6], (byte) -60);
           var6 += 2;
-          var15 = ga.a(param0.field_w[var6], (byte) -128) * 255 + ga.a(param0.field_w[var6 + 1], (byte) -113);
+          var15 = StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6], (byte) -128) * 255 + StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[var6 + 1], (byte) -113);
           var6 += 2;
           var16 = new Sprite(var14, var15);
           var16.field_l = var11Lifetime1;
@@ -383,7 +383,7 @@ final class NanoFrameTimer extends FrameTimer {
             while (var5 >= var19) {
               incrementValue$3 = var6;
               var6++;
-              var18 = var20 * ga.a(param0.field_w[incrementValue$3], (byte) -108) + var18;
+              var18 = var20 * StartupLogoAndLoginPreferences.readPackedGreenBlueNibbles(param0.field_w[incrementValue$3], (byte) -108) + var18;
               var20 = var20 * 255;
               var19++;
             }

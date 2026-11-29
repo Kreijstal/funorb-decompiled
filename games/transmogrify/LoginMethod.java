@@ -10,7 +10,7 @@ final class LoginMethod {
 
     final static PcmStreamMixer getSoundEffectMixer(byte param0) {
         int var1 = 126 % ((24 - param0) / 47);
-        return of.field_a;
+        return DisplayNameAndTextResources.field_a;
     }
 
     public final String toString() {

@@ -31,7 +31,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param0, false, "getcookies"));
-              var4 = IterableNodeHashTable.a(';', var3, 0);
+              var4 = IterableNodeHashTable.splitStringOnCharacter(';', var3, 0);
               for (var5 = param1; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -64,13 +64,13 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final rc getValidationStatus(int param0, String param1) {
+    final InputValidationIssue getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        rc stackIn_5_0 = null;
-        rc stackIn_8_0 = null;
-        rc stackIn_10_0 = null;
+        InputValidationIssue stackIn_5_0 = null;
+        InputValidationIssue stackIn_8_0 = null;
+        InputValidationIssue stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -79,7 +79,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_3_0 = (IntrusiveDequeIterator.validateEmailAddress(param1, 2993) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 != 95) {
-            stackIn_5_0 = (rc) null;
+            stackIn_5_0 = (InputValidationIssue) null;
             return stackIn_5_0;
           }
           if (var3_int != 0) {
@@ -112,7 +112,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(95, param1) == SocketConnector.field_d) {
-            stackIn_3_0 = uc.field_c;
+            stackIn_3_0 = OverlayTextAndClientControls.field_c;
             return stackIn_3_0;
           }
           if (param0 != -1) {
@@ -141,25 +141,25 @@ final class EmailFormatValidator extends TextFieldValidator {
         int var1 = 57 / ((-83 - param0) / 34);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    final static void appendScoreSummarySample(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         ReflectionCheckRequest.field_q[MatchingFieldValidator.field_l] = param4;
-        lk.field_d[MatchingFieldValidator.field_l] = MatchingFieldValidator.field_l;
+        ClientClockAndArchiveSupport.field_d[MatchingFieldValidator.field_l] = MatchingFieldValidator.field_l;
         ArchiveSourceManager.field_k[MatchingFieldValidator.field_l] = param0;
-        if (param0 < ua.field_d) {
+        if (param0 < TileLayoutAndRequestSupport.field_d) {
           TextLayout.field_a = param0;
         }
-        if (!(param0 <= rc.field_c)) {
+        if (!(param0 <= InputValidationIssue.field_c)) {
           MenuPageTransitions.field_a = param0;
         }
-        bh.field_a[MatchingFieldValidator.field_l] = param3;
+        WeekdayNamesAndMenuAssets.field_a[MatchingFieldValidator.field_l] = param3;
         AccountRequestState.field_a[MatchingFieldValidator.field_l] = param2;
         PasswordValidator.field_j[MatchingFieldValidator.field_l] = param1;
         int var6 = param2 + param3 + param1;
         if (param5) {
-          EmailFormatValidator.a(59, 57, -75, 24, 38, false);
+          EmailFormatValidator.appendScoreSummarySample(59, 57, -75, 24, 38, false);
         }
         int var7 = var6 == 0 ? 0 : param3 * 1000 / var6;
-        tb.field_d[MatchingFieldValidator.field_l] = var7;
+        LoginPacketAndOverlayResources.field_d[MatchingFieldValidator.field_l] = var7;
         MatchingFieldValidator.field_l = MatchingFieldValidator.field_l + 1;
         if (!(MenuPageTransitions.field_a >= var7)) {
           MenuPageTransitions.field_a = var7;

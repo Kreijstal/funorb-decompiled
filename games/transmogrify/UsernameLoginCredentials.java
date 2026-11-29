@@ -11,22 +11,22 @@ class UsernameLoginCredentials extends LoginCredentials {
     private String field_n;
     static int field_h;
 
-    final static void b(int param0) {
+    final static void showLoginPromptAndMarkActive(int param0) {
         if (param0 == 480) {
           MenuPageLayouts.showAccountPromptWithMessages(param0 ^ 410, true, LeaderboardPlayerEntry.field_h, DirectByteStorage.field_g);
-          hd.field_b = true;
+          OverlayTextAndLoginSupport.field_b = true;
           return;
         }
-        UsernameLoginCredentials.b(122);
+        UsernameLoginCredentials.showLoginPromptAndMarkActive(122);
         MenuPageLayouts.showAccountPromptWithMessages(param0 ^ 410, true, LeaderboardPlayerEntry.field_h, DirectByteStorage.field_g);
-        hd.field_b = true;
+        OverlayTextAndLoginSupport.field_b = true;
     }
 
     final void writeCredentials(byte param0, PacketBuffer param1) {
         try {
           param1.writeLong(1908720528, this.field_m);
           if (param0 > -50) {
-            UsernameLoginCredentials.b(-65);
+            UsernameLoginCredentials.showLoginPromptAndMarkActive(-65);
           }
           param1.writeBase38String((byte) 112, this.field_n);
         } catch (RuntimeException runtimeException) {

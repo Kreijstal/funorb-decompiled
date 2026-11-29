@@ -24,11 +24,11 @@ final class SecondaryLinkDeque {
 
     final static void openAccountPromptFromMenu(int param0) {
         PendingServiceAcknowledgement.resetAccountDialogState((byte) 115);
-        lb.field_d = true;
+        AccountInputAndLoginState.field_d = true;
         AccountRegistrationPanel.field_I = true;
         ResourceArchive.field_f.closeAllDialogs(param0 ^ -12743);
         if (param0 == -19317) {
-          jj.showAccountPrompt(false, LabeledWidgetContainer.field_E, param0 + 21019);
+          SoundEffectsAndDateLabels.showAccountPrompt(false, LabeledWidgetContainer.field_E, param0 + 21019);
           return;
         }
     }

@@ -45,8 +45,8 @@ final class StartupMenuSupport {
 
     final static void startLoginWithSelectedName(String param0, boolean param1) {
         try {
-          ClientConnectionState.a(-23883, param0);
-          jj.showAccountPrompt(param1, AppletSessionCookieWriter.field_c, 1702);
+          ClientConnectionState.setLoginPacketExtraString(-23883, param0);
+          SoundEffectsAndDateLabels.showAccountPrompt(param1, AppletSessionCookieWriter.field_c, 1702);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "rd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -59,8 +59,8 @@ final class StartupMenuSupport {
         }
         boolean decompiledFrameRemainder0 = true;
         if (ResizableModalDialog.field_L >= 20 &&
-          DialRenderer.b(-120) && (!(IntHashTable.field_d > 0) ||
-          Transmogrify.d(false))) {
+          DialRenderer.isGameViewReady(-120) && (!(IntHashTable.field_d > 0) ||
+          Transmogrify.canLeaveGameForLogin(false))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
         }

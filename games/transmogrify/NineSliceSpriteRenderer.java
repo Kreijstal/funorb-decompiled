@@ -7,11 +7,11 @@ final class NineSliceSpriteRenderer {
     static PacketBuffer field_b;
 
     final void drawNineSlice(int param0, int param1, int param2, byte param3, int param4) {
-        ArchiveSourceManager.a(param4, this.field_c, -28018, param2, param1, param0);
+        ArchiveSourceManager.drawNineSliceFrame(param4, this.field_c, -28018, param2, param1, param0);
         int var6 = 110 / ((-9 - param3) / 42);
     }
 
-    final static void a(int param0) {
+    final static void resetOverlayPresentation(int param0) {
         if (param0 != 0) {
           NineSliceSpriteRenderer.clearStaticReferences((byte) -65);
           if (null != ResourceArchive.field_f) {
@@ -47,15 +47,15 @@ final class NineSliceSpriteRenderer {
           return;
         }
         if (param0 % 10L == 0L) {
-          bc.sleepIgnoringInterrupts(-1L + param0, -23850);
-          bc.sleepIgnoringInterrupts(1L, -23850);
+          DecodedSpritePixels.sleepIgnoringInterrupts(-1L + param0, -23850);
+          DecodedSpritePixels.sleepIgnoringInterrupts(1L, -23850);
           if (param1 > -76) {
             field_a = false;
             return;
           }
           return;
         }
-        bc.sleepIgnoringInterrupts(param0, -23850);
+        DecodedSpritePixels.sleepIgnoringInterrupts(param0, -23850);
         if (param1 > -76) {
           field_a = false;
           return;

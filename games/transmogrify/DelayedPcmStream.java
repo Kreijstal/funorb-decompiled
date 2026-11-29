@@ -85,7 +85,7 @@ final class DelayedPcmStream extends PcmStream {
         this.field_k = this.field_k - param0;
     }
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean hasAtMostOneSetBit(byte param0, int param1) {
         if (param0 != -106) {
           return true;
         }

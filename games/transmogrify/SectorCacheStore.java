@@ -377,7 +377,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont buildBitmapFontFromDecodedGlyphs(byte[] param0, int param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         byte[] var3 = null;
@@ -394,10 +394,10 @@ final class SectorCacheStore {
           }
           if (param1 != 21725) {
             var3 = (byte[]) null;
-            SectorCacheStore.a((byte[]) null, 124);
+            SectorCacheStore.buildBitmapFontFromDecodedGlyphs((byte[]) null, 124);
           }
-          var2 = new CoverageBitmapFont(param0, BufferedSocket.field_j, Bzip2State.field_a, ql.field_b, wk.field_b, EditableTextField.field_D, Bzip2State.field_K);
-          MidiNoteMask.d(120);
+          var2 = new CoverageBitmapFont(param0, BufferedSocket.field_j, Bzip2State.field_a, FullscreenAndSoundFactories.field_b, DialogTransitionState.field_b, EditableTextField.field_D, Bzip2State.field_K);
+          MidiNoteMask.clearSpriteDecodeBuffers(120);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

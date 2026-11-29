@@ -116,7 +116,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static int a(byte param0, String param1, boolean param2) {
+    final static int scoreNovelTextSubstrings(byte param0, String param1, boolean param2) {
         int var10_int = 0;
         StringBuilder discarded$0 = null;
         int stackIn_6_0 = 0;
@@ -253,8 +253,8 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(boolean param0, int param1) {
-        IntrusiveNode.a(-1);
+    final static void pollAccountDialogInput(boolean param0, int param1) {
+        IntrusiveNode.pollLoginDialogActionCode(-1);
         if (!param0) {
           BufferedSocket.clearStaticReferences(-59);
         }
@@ -315,13 +315,13 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void e(int param0) {
+    final static void clearCachedAccountImages(int param0) {
         if (param0 != 0) {
           String var2 = (String) null;
-          BufferedSocket.a((byte) -24, (String) null, true);
+          BufferedSocket.scoreNovelTextSubstrings((byte) -24, (String) null, true);
         }
         AppletHostLookup.field_a = null;
-        hk.field_c = null;
+        OverlayFontSetup.field_c = null;
     }
 
     final void checkWriteError(int param0) throws IOException {
@@ -421,7 +421,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            d.a((Throwable) ((Object) var1_ref), 28, (String) null);
+            ClientErrorReporter.reportClientError((Throwable) ((Object) var1_ref), 28, (String) null);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -442,7 +442,7 @@ final class BufferedSocket implements Runnable {
 
     final static String getRememberedAccountName(int param0) {
         if (param0 > -100) {
-          BufferedSocket.a(false, 74);
+          BufferedSocket.pollAccountDialogInput(false, 74);
         }
         if (NodeHashTableIterator.field_a == null) {
           return "";
@@ -468,16 +468,16 @@ final class BufferedSocket implements Runnable {
           if (FullscreenStatusDialog.field_Q != InteractiveWidget.field_z) {
             return false;
           }
-          var2_long = lk.correctedCurrentTimeMillis(0);
-          if (aa.field_a != 0 &&
+          var2_long = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
+          if (AccountAndGraphicsLoadingResources.field_a != 0 &&
             AgeValidator.field_k < 0) {
             var4_ref_b = (DelayedGamePacket) (RichTextWidget.field_C.beginForward((byte) -95));
             if (var4_ref_b != null &&
               var4_ref_b.field_g < var2_long) {
               var4_ref_b.unlink(5);
-              tg.field_a = var4_ref_b.field_h.length;
+              DisplayNameAndMenuLayout.field_a = var4_ref_b.field_h.length;
               WordLanguage.field_l.position = 0;
-              for (var5_int = 0; tg.field_a > var5_int; var5_int++) {
+              for (var5_int = 0; DisplayNameAndMenuLayout.field_a > var5_int; var5_int++) {
                 WordLanguage.field_l.payload[var5_int] = var4_ref_b.field_h[var5_int];
               }
               AlternateUsernameLoginCredentials.field_t = WordLanguage.field_k;
@@ -493,17 +493,17 @@ final class BufferedSocket implements Runnable {
           while (true) {
             if (0 > AgeValidator.field_k) {
               WordLanguage.field_l.position = 0;
-              if (!TextLayout.a(1, 0)) {
+              if (!TextLayout.tryReadGameConnectionBytes(1, 0)) {
                 return false;
               }
               AgeValidator.field_k = WordLanguage.field_l.readCipheredByte(-12135);
               WordLanguage.field_l.position = 0;
-              tg.field_a = param0[AgeValidator.field_k];
+              DisplayNameAndMenuLayout.field_a = param0[AgeValidator.field_k];
             }
-            if (!GameKeyHandler.a(0)) {
+            if (!GameKeyHandler.tryReadVariableLengthGamePacket(0)) {
               return false;
             }
-            if (aa.field_a == 0) {
+            if (AccountAndGraphicsLoadingResources.field_a == 0) {
               AlternateUsernameLoginCredentials.field_t = WordLanguage.field_k;
               WordLanguage.field_k = FullscreenFocusCanvas.field_a;
               FullscreenFocusCanvas.field_a = DebouncedFieldValidator.field_e;
@@ -511,15 +511,15 @@ final class BufferedSocket implements Runnable {
               AgeValidator.field_k = -1;
               return true;
             }
-            var4 = aa.field_a;
+            var4 = AccountAndGraphicsLoadingResources.field_a;
             if (InteractiveWidget.field_x != 0.0) {
-              var4 = (int)((double)var4 + d.field_c.nextGaussian() * InteractiveWidget.field_x);
+              var4 = (int)((double)var4 + ClientErrorReporter.field_c.nextGaussian() * InteractiveWidget.field_x);
               if (0 > var4) {
                 var4 = 0;
               }
             }
-            var5 = new DelayedGamePacket((long)var4 + var2_long, AgeValidator.field_k, new byte[tg.field_a]);
-            for (var6 = 0; tg.field_a > var6; var6++) {
+            var5 = new DelayedGamePacket((long)var4 + var2_long, AgeValidator.field_k, new byte[DisplayNameAndMenuLayout.field_a]);
+            for (var6 = 0; DisplayNameAndMenuLayout.field_a > var6; var6++) {
               var5.field_h[var6] = WordLanguage.field_l.payload[var6];
             }
             RichTextWidget.field_C.addLast(var5, -100);

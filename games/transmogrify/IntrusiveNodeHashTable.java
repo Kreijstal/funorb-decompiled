@@ -77,7 +77,7 @@ final class IntrusiveNodeHashTable {
           return this.next(71);
         }
         PcmStream var3 = (PcmStream) null;
-        IntrusiveNodeHashTable.a((PcmStream) null, 122, -2);
+        IntrusiveNodeHashTable.createDelayedPcmStream((PcmStream) null, 122, -2);
         this.field_f = 0;
         return this.next(71);
     }
@@ -100,7 +100,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static DelayedPcmStream a(PcmStream param0, int param1, int param2) {
+    final static DelayedPcmStream createDelayedPcmStream(PcmStream param0, int param1, int param2) {
         RuntimeException var3 = null;
         DelayedPcmStream stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

@@ -31,7 +31,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = Transmogrify.field_A ? 1 : 0;
         int var2 = this.field_h >> 1;
         Sprite var3 = new Sprite(var2, this.field_h);
-        CrossfadingMidiPcmStream.a(var3, 256);
+        CrossfadingMidiPcmStream.pushSpriteRasterTarget(var3, 256);
         for (var4 = 0; var4 < this.field_h; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (-var4 + this.field_h));
@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 != -29239) {
           field_E = (String[]) null;
         }
-        SingleChildWidgetContainer.c(true);
+        SingleChildWidgetContainer.restoreGraphicsState(true);
         return var3;
     }
 
@@ -81,7 +81,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        CrossfadingMidiPcmStream.a(var14, param0 + 166);
+        CrossfadingMidiPcmStream.pushSpriteRasterTarget(var14, param0 + 166);
         int var5 = this.field_h >> 1;
         if (param0 != 90) {
           discarded$0 = this.createCapMask(50);
@@ -101,7 +101,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(var7 + this.field_t, var6, this.field_t, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_t + var7, var6, this.field_t, var12Lifetime1);
         }
-        SingleChildWidgetContainer.c(true);
+        SingleChildWidgetContainer.restoreGraphicsState(true);
         return var14;
     }
 
@@ -160,7 +160,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Transmogrify.field_A ? 1 : 0;
         try {
           var5_int = this.field_l + param3;
-          c.pushAndIntersectRasterClip(var5_int - this.field_y.field_n, this.field_y.field_n + param3, (byte) -50, this.field_h + param2, param2);
+          RasterClipAndTutorialResources.pushAndIntersectRasterClip(var5_int - this.field_y.field_n, this.field_y.field_n + param3, (byte) -50, this.field_h + param2, param2);
           var6 = -this.field_G + param3;
           if (param0 != -57) {
             discarded$0 = this.createCapMask(-123);
@@ -169,23 +169,23 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(var6, param2);
             var6 = var6 + param1.field_n;
           }
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
           if (param3 + this.field_y.field_n >= SoftwareRasterizer.field_d) {
-            CrossfadingMidiPcmStream.a(this.field_K, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(this.field_K, 256);
             param1.draw(-this.field_G, 0);
             param1.draw(this.field_t * 2 - this.field_G, 0);
             this.field_C.drawMultiply(0, 0);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             this.field_K.draw(param3, param2);
           }
           if (var5_int - this.field_y.field_n <= SoftwareRasterizer.field_b) {
-            CrossfadingMidiPcmStream.a(this.field_K, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(this.field_K, 256);
             for (var7 = this.field_G + this.field_l - this.field_y.field_n; 2 * this.field_t < var7; var7 = var7 - 2 * this.field_t) {
             }
             param1.draw(-var7, 0);
             param1.draw(this.field_t * 2 - var7, 0);
             this.field_y.drawMultiply(0, 0);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             this.field_K.draw(-this.field_y.field_n + var5_int, param2);
             return;
           }
@@ -217,9 +217,9 @@ final class StripedProgressWidget extends UiWidget {
         int var7 = this.field_n + param1;
         this.drawStripeTexture((byte) -57, this.field_D[0], var7, var6);
         if (65536 > this.field_J) {
-          c.pushAndIntersectRasterClip(this.field_l + var6, (this.field_l * this.field_J >> 16) + var6, (byte) -50, this.field_h + var7, var7);
+          RasterClipAndTutorialResources.pushAndIntersectRasterClip(this.field_l + var6, (this.field_l * this.field_J >> 16) + var6, (byte) -50, this.field_h + var7, var7);
           this.drawStripeTexture((byte) -57, this.field_D[1], var7, var6);
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
         }
     }
 

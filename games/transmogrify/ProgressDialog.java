@@ -109,7 +109,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadStartupLogoMeshes(ResourceArchive param0, boolean param1) {
         int var3 = 0;
         int var4 = 0;
         SoftwareMesh var5 = null;
@@ -133,10 +133,10 @@ final class ProgressDialog extends ResizableModalDialog {
           var11.beginBitAccess((byte) 106);
           if (!param1) {
             var8 = (ResourceArchive) null;
-            ProgressDialog.a((ResourceArchive) null, true);
+            ProgressDialog.loadStartupLogoMeshes((ResourceArchive) null, true);
           }
-          EditableTextField.field_L = u.decodeLogoMaterials(var11, (byte) 26);
-          ae.field_a = new int[var3][];
+          EditableTextField.field_L = StartupLogoAndArchiveText.decodeLogoMaterials(var11, (byte) 26);
+          AccountNameSuggestionText.field_a = new int[var3][];
           StandardContentDialog.field_eb = new SoftwareMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
             StandardContentDialog.field_eb[var4] = DisplayMode.decodeLogoMesh(param1, var9);
@@ -149,7 +149,7 @@ final class ProgressDialog extends ResizableModalDialog {
             var5.scaleVertices(1, -22861, 6, 6, 6);
             var5.computeVertexBounds(22856);
             var6 = new int[]{var5.field_t + var5.field_P >> 1, var5.field_u + var5.field_O >> 1, var5.field_k + var5.field_i >> 1};
-            ae.field_a[var10] = var6;
+            AccountNameSuggestionText.field_a[var10] = var6;
             var5.translateVertices(-var6[2], -var6[0], -var6[1], (byte) -127);
             var10++;
           }

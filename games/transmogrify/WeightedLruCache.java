@@ -47,7 +47,7 @@ final class WeightedLruCache {
     public static void clearStaticReferences(int param0) {
         field_e = null;
         if (param0 <= 27) {
-          WeightedLruCache.a(true);
+          WeightedLruCache.shutdownGameClient(true);
           field_d = null;
           return;
         }
@@ -65,16 +65,16 @@ final class WeightedLruCache {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void shutdownGameClient(boolean param0) {
         GzipDecompressor.restoreWindowedDisplay(5);
         if (null != AchievementNotice.field_k) {
-          AchievementNotice.a(AchievementNotice.field_k, (byte) 118);
-          RichTextLayout.a(false);
-          lk.b(false);
-          eh.closeUpdateServiceAndCacheFiles((byte) 99);
-          if (ua.canSendGameServiceRequests((byte) 69)) {
+          AchievementNotice.detachCanvasInputListeners(AchievementNotice.field_k, (byte) 118);
+          RichTextLayout.releaseKeyboardHandler(false);
+          ClientClockAndArchiveSupport.releaseMouseHandler(false);
+          TextLayoutAndTileSupport.closeUpdateServiceAndCacheFiles((byte) 99);
+          if (TileLayoutAndRequestSupport.canSendGameServiceRequests((byte) 69)) {
             LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
-            rb.flushGamePacketBuffer(0, -377);
+            GamePacketSupport.flushGamePacketBuffer(0, -377);
           }
           NamedSpriteLoader.closeGameConnection(1);
           if (param0) {
@@ -83,12 +83,12 @@ final class WeightedLruCache {
           WeightedLruCache.increaseSoundEffectVolume((byte) 48);
           return;
         }
-        RichTextLayout.a(false);
-        lk.b(false);
-        eh.closeUpdateServiceAndCacheFiles((byte) 99);
-        if (ua.canSendGameServiceRequests((byte) 69)) {
+        RichTextLayout.releaseKeyboardHandler(false);
+        ClientClockAndArchiveSupport.releaseMouseHandler(false);
+        TextLayoutAndTileSupport.closeUpdateServiceAndCacheFiles((byte) 99);
+        if (TileLayoutAndRequestSupport.canSendGameServiceRequests((byte) 69)) {
           LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
-          rb.flushGamePacketBuffer(0, -377);
+          GamePacketSupport.flushGamePacketBuffer(0, -377);
         }
         NamedSpriteLoader.closeGameConnection(1);
         if (param0) {

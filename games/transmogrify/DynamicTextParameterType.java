@@ -22,10 +22,10 @@ final class DynamicTextParameterType {
           if (param1) {
             DynamicTextParameterType.resendQueuedScoreRequests(-55, false);
           }
-          var5 = (LeaderboardRequest) (mh.field_a.beginForward((byte) -95));
+          var5 = (LeaderboardRequest) (ArchiveAndClientRequestSupport.field_a.beginForward((byte) -95));
           while (var5 != null) {
             LoginCredentialType.writeLeaderboardRequest(param0, var5, -31995);
-            var5 = (LeaderboardRequest) (mh.field_a.nextForward(true));
+            var5 = (LeaderboardRequest) (ArchiveAndClientRequestSupport.field_a.nextForward(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -125,7 +125,7 @@ final class DynamicTextParameterType {
             AccountServiceResult.field_d[0] = 5;
           } else if (EmailValidationError.field_a != 2) {
             if (EmailValidationError.field_a == 3) {
-              if (!lk.field_b.privilegedTasksEnabled) {
+              if (!ClientClockAndArchiveSupport.field_b.privilegedTasksEnabled) {
                 var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, MusicPatchEnvelope.field_m, GameKeyHandler.field_b, (byte) -103);
               } else {
                 var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, SoftwareMesh.field_x, GameKeyHandler.field_b, (byte) -118);
@@ -145,7 +145,7 @@ final class DynamicTextParameterType {
               GameKeyHandler.field_a[-1 + var4] = 0;
               AccountServiceResult.field_d[0] = 5;
             } else if (4 == EmailValidationError.field_a) {
-              var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, n.field_b, GameKeyHandler.field_b, (byte) -111);
+              var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, WhirlpoolAndFullscreenPrompt.field_b, GameKeyHandler.field_b, (byte) -111);
               var4 = 2 + var3_int;
               AsyncUrlDownload.field_f = new String[var4];
               GameKeyHandler.field_a = new int[var4];
@@ -198,8 +198,8 @@ final class DynamicTextParameterType {
             }
             AlternateUsernameLoginCredentials.field_p = new String[var4];
             ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, 0, AlternateUsernameLoginCredentials.field_p, 0, var4);
-            ne.field_a = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, 1 + var4, ne.field_a, 0, -1 + (var3_int - var4));
+            LanguageLoadingAndAchievementSupport.field_a = new String[-1 + var3_int - var4];
+            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, 1 + var4, LanguageLoadingAndAchievementSupport.field_a, 0, -1 + (var3_int - var4));
             var4 = -1;
             var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, SliderRenderer.substituteIndexedPlaceholders(ModalDialog.field_C, new String[]{"<br><%0><br>"}, (byte) -46), GameKeyHandler.field_b, (byte) 112);
             for (var5 = 0; var3_int > var5; var5++) {
@@ -214,18 +214,18 @@ final class DynamicTextParameterType {
             }
             LoadingCanvasPresenter.field_i = new String[var4];
             ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, 0, LoadingCanvasPresenter.field_i, 0, var4);
-            th.field_d = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, var4 + 1, th.field_d, 0, -1 - var4 + var3_int);
+            LeaderboardAndShuffleText.field_d = new String[-1 + var3_int - var4];
+            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, var4 + 1, LeaderboardAndShuffleText.field_d, 0, -1 - var4 + var3_int);
             if (LoadingCanvasPresenter.field_i.length <= AlternateUsernameLoginCredentials.field_p.length) {
               stackIn_65_0 = AlternateUsernameLoginCredentials.field_p.length;
             } else {
               stackIn_65_0 = LoadingCanvasPresenter.field_i.length;
             }
             var5 = stackIn_65_0;
-            if (ne.field_a.length >= th.field_d.length) {
-              stackIn_68_0 = ne.field_a.length;
+            if (LanguageLoadingAndAchievementSupport.field_a.length >= LeaderboardAndShuffleText.field_d.length) {
+              stackIn_68_0 = LanguageLoadingAndAchievementSupport.field_a.length;
             } else {
-              stackIn_68_0 = th.field_d.length;
+              stackIn_68_0 = LeaderboardAndShuffleText.field_d.length;
             }
             var6 = stackIn_68_0;
             var7 = var5 + 7 + var6;
@@ -260,16 +260,16 @@ final class DynamicTextParameterType {
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
               stackIn_80_0 = AsyncUrlDownload.field_f;
               stackIn_80_1 = 7 - (-var5 - var8Lifetime3);
-              stackIn_80_2 = ~th.field_d.length;
+              stackIn_80_2 = ~LeaderboardAndShuffleText.field_d.length;
               stackIn_80_3 = ~var8Lifetime3;
               if (stackIn_80_2 >= stackIn_80_3) {
                 stackIn_83_2 = "";
               } else {
-                stackIn_83_2 = th.field_d[var8Lifetime3];
+                stackIn_83_2 = LeaderboardAndShuffleText.field_d[var8Lifetime3];
               }
               stackIn_80_0[stackIn_80_1] = stackIn_83_2;
             }
-            c.field_c = lk.correctedCurrentTimeMillis(0);
+            RasterClipAndTutorialResources.field_c = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
           }
           SecondaryLinkDeque.field_c.field_a = AccountServiceResult.field_d.length;
           var3_intLifetime1 = 0;
@@ -277,7 +277,7 @@ final class DynamicTextParameterType {
             stackIn_89_0 = AsyncUrlDownload.field_f[var4Lifetime1];
             stackIn_89_1 = false;
             stackIn_90_2 = !(0 > GameKeyHandler.field_a[var4Lifetime1]);
-            var5Lifetime1 = uc.measureOverlayText(stackIn_89_0, stackIn_89_1, stackIn_90_2);
+            var5Lifetime1 = OverlayTextAndClientControls.measureOverlayText(stackIn_89_0, stackIn_89_1, stackIn_90_2);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -287,51 +287,51 @@ final class DynamicTextParameterType {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = uc.measureOverlayText(var11, false, false);
+              var7Lifetime1 = OverlayTextAndClientControls.measureOverlayText(var11, false, false);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = ne.field_a;
+            var4_ref_String__Lifetime1 = LanguageLoadingAndAchievementSupport.field_a;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = uc.measureOverlayText(var12, false, false);
+              var7Lifetime1Lifetime1 = OverlayTextAndClientControls.measureOverlayText(var12, false, false);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
             }
           }
-          ic.field_b = MidiNoteMask.field_j - (var3_intLifetime1 >> 1);
+          SoundPlaybackAndDrawingState.field_b = MidiNoteMask.field_j - (var3_intLifetime1 >> 1);
           ProxyAuthenticationRequiredException.field_a = MidiNoteMask.field_j - (-var3_intLifetime1 + (var3_intLifetime1 >> 1));
-          mf.field_d = (DialogMessagePane.field_D + PendingAchievementSubmission.field_o << 1) * SecondaryLinkDeque.field_c.field_a;
+          DisplayNameAndSessionState.field_d = (DialogMessagePane.field_D + PendingAchievementSubmission.field_o << 1) * SecondaryLinkDeque.field_c.field_a;
           for (var4Lifetime2 = 0; var4Lifetime2 < AsyncUrlDownload.field_f.length; var4Lifetime2++) {
-            stackIn_113_0 = mf.field_d;
+            stackIn_113_0 = DisplayNameAndSessionState.field_d;
             if (GameKeyHandler.field_a[var4Lifetime2] >= 0) {
               stackIn_114_1 = ClientConnectionState.field_c;
             } else {
               stackIn_114_1 = SingleChildWidgetContainer.field_x;
             }
-            mf.field_d = stackIn_113_0 + stackIn_114_1;
+            DisplayNameAndSessionState.field_d = stackIn_113_0 + stackIn_114_1;
           }
-          ActionButtonRenderer.field_u = -(mf.field_d >> 1) + lb.field_j;
+          ActionButtonRenderer.field_u = -(DisplayNameAndSessionState.field_d >> 1) + AccountInputAndLoginState.field_j;
           if (param0 <= 33) {
             return;
           }
-          jj.field_c = new int[AsyncUrlDownload.field_f.length][];
+          SoundEffectsAndDateLabels.field_c = new int[AsyncUrlDownload.field_f.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = ActionButtonRenderer.field_u;
           while (AsyncUrlDownload.field_f.length > var4Lifetime3) {
             var6Lifetime1 = GameKeyHandler.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = uc.measureOverlayText(AsyncUrlDownload.field_f[var4Lifetime3], false, true);
+              var7Lifetime2 = OverlayTextAndClientControls.measureOverlayText(AsyncUrlDownload.field_f[var4Lifetime3], false, true);
               var5Lifetime3 = var5Lifetime3 + DialogMessagePane.field_D;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + MidiNoteMask.field_j;
-              jj.field_c[var4Lifetime3] = new int[4];
-              jj.field_c[var4Lifetime3][0] = var8Lifetime1 - EmailFormatValidator.field_m;
-              jj.field_c[var4Lifetime3][1] = var5Lifetime3;
-              jj.field_c[var4Lifetime3][2] = (EmailFormatValidator.field_m << 1) + var7Lifetime2;
+              SoundEffectsAndDateLabels.field_c[var4Lifetime3] = new int[4];
+              SoundEffectsAndDateLabels.field_c[var4Lifetime3][0] = var8Lifetime1 - EmailFormatValidator.field_m;
+              SoundEffectsAndDateLabels.field_c[var4Lifetime3][1] = var5Lifetime3;
+              SoundEffectsAndDateLabels.field_c[var4Lifetime3][2] = (EmailFormatValidator.field_m << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + (DialogMessagePane.field_D + (PendingAchievementSubmission.field_o << 1) + ClientConnectionState.field_c);
-              jj.field_c[var4Lifetime3][3] = ClientConnectionState.field_c + (PendingAchievementSubmission.field_o << 1);
+              SoundEffectsAndDateLabels.field_c[var4Lifetime3][3] = ClientConnectionState.field_c + (PendingAchievementSubmission.field_o << 1);
             } else {
               var5Lifetime3 = var5Lifetime3 + SingleChildWidgetContainer.field_x;
             }

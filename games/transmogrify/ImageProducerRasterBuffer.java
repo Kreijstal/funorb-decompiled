@@ -28,7 +28,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         try {
           if (param4 != 32389) {
             var6 = (int[]) null;
-            ImageProducerRasterBuffer.a(61, 83, (byte) 125, 103, 62, -127, (int[]) null, -45);
+            ImageProducerRasterBuffer.drawAdditiveOuterGlow(61, 83, (byte) 125, 103, 62, -127, (int[]) null, -45);
           }
           if (param1.ensureIndexLoaded((byte) -127)) {
             stackIn_6_0 = param0 + " - " + param1.getGroupLoadPercent(true, param2) + "%";
@@ -99,12 +99,12 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void d(byte param0) {
+    final static void restartAccountLoginPanel(byte param0) {
         if (!RegistrationAgreementPane.field_x) {
           throw new IllegalStateException();
         }
         PasswordValidator.field_n = true;
-        n.a(false, false);
+        WhirlpoolAndFullscreenPrompt.showLoginPanel(false, false);
         if (param0 != 91) {
           return;
         }
@@ -135,7 +135,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5, int[] param6, int param7) {
+    final static void drawAdditiveOuterGlow(int param0, int param1, byte param2, int param3, int param4, int param5, int[] param6, int param7) {
         RuntimeException stackIn_111_0 = null;
         StringBuilder stackIn_111_1 = null;
         String stackIn_112_2 = null;
@@ -608,12 +608,12 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           var4 = (AchievementNotice) (ArchiveRequest.field_r.beginForward((byte) -95));
           while (var4 != null) {
-            ne.writeAchievementSubmission((byte) 7, var4, param1);
+            LanguageLoadingAndAchievementSupport.writeAchievementSubmission((byte) 7, var4, param1);
             var4 = (AchievementNotice) (ArchiveRequest.field_r.nextForward(true));
           }
           var2 = LabeledWidgetContainer.field_G.beginForward((byte) -95);
           while (var2 != null) {
-            Bzip2State.a(2, param1);
+            Bzip2State.writeServiceSubtypeAndId(2, param1);
             var2 = LabeledWidgetContainer.field_G.nextForward(true);
           }
           return;

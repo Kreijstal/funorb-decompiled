@@ -11,7 +11,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     static String field_e;
     private DualLinkNode field_b;
 
-    final static void b(int param0) {
+    final static void handleQueuedServiceAcknowledgement(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -30,10 +30,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (var2 != 0) {
             if (1 == var2) {
               var3 = var8.readInt((byte) -122);
-              var4 = (QueuedPayloadRequest) (mf.field_b.beginForward((byte) -95));
+              var4 = (QueuedPayloadRequest) (DisplayNameAndSessionState.field_b.beginForward((byte) -95));
               while (var4 != null) {
                 if (var4.field_j != var3) {
-                  var4 = (QueuedPayloadRequest) (mf.field_b.nextForward(true));
+                  var4 = (QueuedPayloadRequest) (DisplayNameAndSessionState.field_b.nextForward(true));
                   continue;
                 }
                 break;
@@ -44,7 +44,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               }
               var4.unlink(5);
             } else {
-              d.a((Throwable) null, 13, "A1: " + ProgressMessageDialog.q(48));
+              ClientErrorReporter.reportClientError((Throwable) null, 13, "A1: " + ProgressMessageDialog.formatGamePacketDiagnostics(48));
               NamedSpriteLoader.closeGameConnection(1);
             }
           } else {

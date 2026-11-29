@@ -42,7 +42,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.invalidateCheckedName(7);
           }
           var5 = (CharSequence) ((Object) param1);
-          var3 = ModalDialogHost.a(true, var5);
+          var3 = ModalDialogHost.getDisplayNameCandidateError(true, var5);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;
@@ -79,7 +79,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static SocketConnector a(boolean param0, String param1, int param2) {
+    final static SocketConnector createProxySocketConnector(boolean param0, String param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         SocketConnector stackIn_2_0 = null;
@@ -117,20 +117,20 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final rc getValidationStatus(int param0, String param1) {
+    final InputValidationIssue getValidationStatus(int param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        rc stackIn_3_0 = null;
-        rc stackIn_11_0 = null;
-        rc stackIn_16_0 = null;
+        InputValidationIssue stackIn_3_0 = null;
+        InputValidationIssue stackIn_11_0 = null;
+        InputValidationIssue stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!DisplayNameSelectionPanel.a(var4, (byte) -114)) {
+          if (!DisplayNameSelectionPanel.isValidDisplayNameCandidate(var4, (byte) -114)) {
             stackIn_3_0 = SocketConnector.field_d;
             return stackIn_3_0;
           }
@@ -168,7 +168,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(int param0, Random param1, boolean param2) {
+    final static int nextIntBelowBound(int param0, Random param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -185,7 +185,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param0 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (DelayedPcmStream.a((byte) -106, param0)) {
+          if (DelayedPcmStream.hasAtMostOneSetBit((byte) -106, param0)) {
             stackIn_6_0 = (int)((long)param0 * ((long)param1.nextInt() & 4294967295L) >> 32);
             return stackIn_6_0;
           }
@@ -194,7 +194,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var4 = param1.nextInt();
           } while (var3_int <= var4);
           if (!param2) {
-            stackIn_13_0 = ic.positiveRemainder(param0, (byte) -70, var4);
+            stackIn_13_0 = SoundPlaybackAndDrawingState.positiveRemainder(param0, (byte) -70, var4);
             return stackIn_13_0;
           }
           stackIn_11_0 = -58;

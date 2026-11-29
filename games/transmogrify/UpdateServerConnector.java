@@ -32,12 +32,12 @@ final class UpdateServerConnector {
           }
           try {
             if (0 == DiskArchiveRequest.field_A) {
-              UsernameLoginCredentials.field_j = MouseInputHandler.field_a.requestDirectSocket(60, WordLanguage.field_i, c.field_b);
+              UsernameLoginCredentials.field_j = MouseInputHandler.field_a.requestDirectSocket(60, WordLanguage.field_i, RasterClipAndTutorialResources.field_b);
               DiskArchiveRequest.field_A = DiskArchiveRequest.field_A + 1;
             }
             if (DiskArchiveRequest.field_A == 1) {
               if (UsernameLoginCredentials.field_j.status == 2) {
-                stackIn_16_0 = og.handleUpdateConnectionFailure(2, -1);
+                stackIn_16_0 = DialogAndOverlayRendering.handleUpdateConnectionFailure(2, -1);
                 return stackIn_16_0;
               }
               if (1 == UsernameLoginCredentials.field_j.status) {
@@ -47,23 +47,23 @@ final class UpdateServerConnector {
             if (DiskArchiveRequest.field_A == param0) {
               Bzip2State.field_y = new BufferedSocket((java.net.Socket) (UsernameLoginCredentials.field_j.result), MouseInputHandler.field_a);
               var2 = new PacketBuffer(13);
-              AsyncUrlDownload.writeUpdateHandshakeHeader(116, of.field_c, var2, ArchiveNetworkClient.field_f, IntrusiveDequeIterator.field_c);
+              AsyncUrlDownload.writeUpdateHandshakeHeader(116, DisplayNameAndTextResources.field_c, var2, ArchiveNetworkClient.field_f, IntrusiveDequeIterator.field_c);
               var2.writeByte(param0 + 6387, 15);
               var2.writeInt(-109, ArchiveSourceManager.field_h);
               Bzip2State.field_y.enqueueWrite((byte) 9, var2.payload, 13, 0);
               DiskArchiveRequest.field_A = DiskArchiveRequest.field_A + 1;
-              ValidationStatusWidget.field_G = 30000L + lk.correctedCurrentTimeMillis(param0 ^ 2);
+              ValidationStatusWidget.field_G = 30000L + ClientClockAndArchiveSupport.correctedCurrentTimeMillis(param0 ^ 2);
             }
             if (DiskArchiveRequest.field_A == 3) {
               if (Bzip2State.field_y.availableBytes((byte) -125) <= 0) {
-                if (ValidationStatusWidget.field_G < lk.correctedCurrentTimeMillis(0)) {
-                  stackIn_32_0 = og.handleUpdateConnectionFailure(2, -2);
+                if (ValidationStatusWidget.field_G < ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0)) {
+                  stackIn_32_0 = DialogAndOverlayRendering.handleUpdateConnectionFailure(2, -2);
                   return stackIn_32_0;
                 }
               } else {
                 var1_int = Bzip2State.field_y.readByteOrEof(1);
                 if (var1_int != 0) {
-                  stackIn_27_0 = og.handleUpdateConnectionFailure(param0 ^ 0, var1_int);
+                  stackIn_27_0 = DialogAndOverlayRendering.handleUpdateConnectionFailure(param0 ^ 0, var1_int);
                   return stackIn_27_0;
                 }
                 DiskArchiveRequest.field_A = DiskArchiveRequest.field_A + 1;
@@ -82,7 +82,7 @@ final class UpdateServerConnector {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return og.handleUpdateConnectionFailure(2, -3);
+            return DialogAndOverlayRendering.handleUpdateConnectionFailure(2, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -106,23 +106,23 @@ final class UpdateServerConnector {
     final static void returnToLoginPanel(int param0) {
         String var1 = null;
         String var1Lifetime1;
-        if (!lb.field_d) {
+        if (!AccountInputAndLoginState.field_d) {
           throw new IllegalStateException();
         }
         int var2 = 33 / ((-70 - param0) / 55);
         if (null == SecondaryNodeDequeIterator.field_d) {
-          var1 = lb.getPrefilledLoginName(true);
-          ok.field_a = new LoginPanel(var1, (String) null, true, false, false);
+          var1 = AccountInputAndLoginState.getPrefilledLoginName(true);
+          AppletLinksAndLoginPanel.field_a = new LoginPanel(var1, (String) null, true, false, false);
           ResourceArchive.field_f.showDialog((UiWidget) (LogoPoseCalculator.field_d), (byte) -71);
-          LogoPoseCalculator.field_d.replaceContent(-122, ok.field_a);
+          LogoPoseCalculator.field_d.replaceContent(-122, AppletLinksAndLoginPanel.field_a);
           LogoPoseCalculator.field_d.finishResize(27830);
           return;
         }
         SecondaryNodeDequeIterator.field_d.closeDialog(77);
-        var1Lifetime1 = lb.getPrefilledLoginName(true);
-        ok.field_a = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
+        var1Lifetime1 = AccountInputAndLoginState.getPrefilledLoginName(true);
+        AppletLinksAndLoginPanel.field_a = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
         ResourceArchive.field_f.showDialog((UiWidget) (LogoPoseCalculator.field_d), (byte) -71);
-        LogoPoseCalculator.field_d.replaceContent(-122, ok.field_a);
+        LogoPoseCalculator.field_d.replaceContent(-122, AppletLinksAndLoginPanel.field_a);
         LogoPoseCalculator.field_d.finishResize(27830);
     }
 

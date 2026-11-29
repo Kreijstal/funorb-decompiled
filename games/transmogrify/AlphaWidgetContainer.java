@@ -57,14 +57,14 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var10 = Transmogrify.field_A ? 1 : 0;
         try {
           var7_int = LeaderboardPlayerEntry.alignLengthToEightBytes(0, param5);
-          if (null == i.field_a) {
-            i.field_a = new java.security.SecureRandom();
+          if (null == ClientAppletAndStartupResources.field_a) {
+            ClientAppletAndStartupResources.field_a = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = i.field_a.nextInt();
+            var8[var9] = ClientAppletAndStartupResources.field_a.nextInt();
           }
           if (NineSliceSpriteRenderer.field_b == null ||
             !(var7_int <= NineSliceSpriteRenderer.field_b.payload.length)) {
@@ -142,9 +142,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         int var6 = -59 / ((77 - param3) / 34);
         Sprite var7 = new Sprite(this.field_v.field_l, this.field_v.field_h);
-        CrossfadingMidiPcmStream.a(var7, 256);
+        CrossfadingMidiPcmStream.pushSpriteRasterTarget(var7, 256);
         this.field_v.drawWidget(0, 0, param2, (byte) -117);
-        SingleChildWidgetContainer.c(true);
+        SingleChildWidgetContainer.restoreGraphicsState(true);
         var7.drawWithOpacity(this.field_p + param0, this.field_n + param1, this.field_A);
     }
 
@@ -155,8 +155,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (null != Bzip2State.field_h) {
           Bzip2State.field_h.dispose();
         }
-        if (u.field_a != null) {
-          u.field_a.dispose();
+        if (StartupLogoAndArchiveText.field_a != null) {
+          StartupLogoAndArchiveText.field_a.dispose();
         }
     }
 

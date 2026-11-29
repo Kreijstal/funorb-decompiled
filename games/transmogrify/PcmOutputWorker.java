@@ -33,11 +33,11 @@ final class PcmOutputWorker implements Runnable {
             }
             NineSliceSpriteRenderer.sleepMillis(10L, -108);
             Object var5 = (Object) null;
-            IntHashTable.a(this.field_b, (Object) null, -125);
+            IntHashTable.postAwtWakeupEvent(this.field_b, (Object) null, -125);
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          d.a((Throwable) ((Object) exception), -14, (String) null);
+          ClientErrorReporter.reportClientError((Throwable) ((Object) exception), -14, (String) null);
         } finally {
           this.field_d = false;
         }

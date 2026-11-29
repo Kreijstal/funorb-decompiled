@@ -6,7 +6,7 @@ final class TextLinkRenderer implements WidgetRenderer {
     static int[] field_c;
     private BitmapFont field_f;
     private int field_b;
-    static rc field_a;
+    static InputValidationIssue field_a;
     static int field_e;
     private int field_d;
 
@@ -34,7 +34,7 @@ final class TextLinkRenderer implements WidgetRenderer {
             return stackIn_5_0;
           }
           if (param0 != 3249872) {
-            TextLinkRenderer.a(-89);
+            TextLinkRenderer.measureAccountLabelAndMenuMetrics(-89);
           }
           if (param1.equals("S")) {
             stackIn_10_0 = Short.TYPE;
@@ -83,9 +83,9 @@ final class TextLinkRenderer implements WidgetRenderer {
         field_a = null;
     }
 
-    final static void a(int param0) {
-        DisplayNameSelectionPanel.field_z = IntrusiveNode.field_d.stringWidth(de.field_c[12]);
-        int var1 = IntrusiveNode.field_d.stringWidth(de.field_c[13]);
+    final static void measureAccountLabelAndMenuMetrics(int param0) {
+        DisplayNameSelectionPanel.field_z = IntrusiveNode.field_d.stringWidth(SharedTextAndAccountResults.field_c[12]);
+        int var1 = IntrusiveNode.field_d.stringWidth(SharedTextAndAccountResults.field_c[13]);
         if (DisplayNameSelectionPanel.field_z < var1) {
           DisplayNameSelectionPanel.field_z = var1;
         }
@@ -219,7 +219,7 @@ final class TextLinkRenderer implements WidgetRenderer {
                 var11 = var11 + (-var9 + param4.field_h >> 1);
               }
             }
-            DualLinkNode.a(var8 + 4, -2 + var10, 2 + var11, (byte) -107, var9);
+            DualLinkNode.drawClippedDottedRectangle(var8 + 4, -2 + var10, 2 + var11, (byte) -107, var9);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -255,6 +255,6 @@ final class TextLinkRenderer implements WidgetRenderer {
     static {
         field_g = 250;
         field_c = new int[256];
-        field_a = new rc();
+        field_a = new InputValidationIssue();
     }
 }

@@ -120,9 +120,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var10 = this.getUnalignedTextOriginX(239, param3, param0, var9);
             var11 = this.getTextOriginY(param3, -83, param2) + Math.max(0, var8.field_a);
             var12 = this.getTextOriginY(param3, -102, param2) + Math.min(this.getTextAreaHeight(param3, 15065), Math.min(var8.field_f, 1 + var7 < var14.field_b.length ? var13.field_b[1 + var7].field_a : var8.field_f));
-            c.pushAndIntersectRasterClip(param0 - (-param3.field_p - param3.field_l), param3.field_p + param0, (byte) -50, param3.field_h + param2 + param3.field_n, param2 + param3.field_n);
+            RasterClipAndTutorialResources.pushAndIntersectRasterClip(param0 - (-param3.field_p - param3.field_l), param3.field_p + param0, (byte) -50, param3.field_h + param2 + param3.field_n, param2 + param3.field_n);
             IterableNodeHashTable.field_e.drawThemeLine(var10, this.field_n, var12, var11, var10, (byte) 119);
-            SingleChildWidgetContainer.c(param4);
+            SingleChildWidgetContainer.restoreGraphicsState(param4);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "h.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -168,7 +168,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(-1, var8);
             var11 = var18.getLineIndexForTextOffset(-1, var9);
-            c.pushAndIntersectRasterClip(param2 + (param0.field_p + param0.field_l), param0.field_p + param2, (byte) -50, param0.field_h + (param1 + param0.field_n), param1 + param0.field_n);
+            RasterClipAndTutorialResources.pushAndIntersectRasterClip(param2 + (param0.field_p + param0.field_l), param0.field_p + param2, (byte) -50, param0.field_h + (param1 + param0.field_n), param1 + param0.field_n);
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_b[var12];
               if (var10 != var12) {
@@ -189,7 +189,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_21_0;
               IterableNodeHashTable.field_e.fillThemeRectangleAlpha(this.field_g >>> 24, this.field_c + (param1 + param0.field_n - (-param0.field_o - var13.field_a)), var15 - var14, this.getUnalignedTextOriginX(239, param0, param2, var14), this.field_g, var13.field_f, 4);
             }
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             return;
           }
           return;
@@ -514,7 +514,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, boolean param3) {
+    final static boolean shouldSortScoreSummaryRowBefore(int param0, int param1, int param2, boolean param3) {
         int var4;
         int var5;
         if (param3) {
@@ -524,17 +524,17 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (ArchiveSourceManager.field_k[param0] > ArchiveSourceManager.field_k[param1]) {
             return false;
           }
-          if (tb.field_d[param1] > tb.field_d[param0]) {
+          if (LoginPacketAndOverlayResources.field_d[param1] > LoginPacketAndOverlayResources.field_d[param0]) {
             return true;
           }
-          if (tb.field_d[param1] < tb.field_d[param0]) {
+          if (LoginPacketAndOverlayResources.field_d[param1] < LoginPacketAndOverlayResources.field_d[param0]) {
             return false;
           }
         } else {
-          if (tb.field_d[param1] > tb.field_d[param0]) {
+          if (LoginPacketAndOverlayResources.field_d[param1] > LoginPacketAndOverlayResources.field_d[param0]) {
             return true;
           }
-          if (tb.field_d[param0] > tb.field_d[param1]) {
+          if (LoginPacketAndOverlayResources.field_d[param0] > LoginPacketAndOverlayResources.field_d[param1]) {
             return false;
           }
           if (ArchiveSourceManager.field_k[param0] < ArchiveSourceManager.field_k[param1]) {
@@ -544,8 +544,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             return false;
           }
         }
-        var4 = PasswordValidator.field_j[param0] + bh.field_a[param0] + AccountRequestState.field_a[param0];
-        var5 = PasswordValidator.field_j[param1] + (AccountRequestState.field_a[param1] + bh.field_a[param1]);
+        var4 = PasswordValidator.field_j[param0] + WeekdayNamesAndMenuAssets.field_a[param0] + AccountRequestState.field_a[param0];
+        var5 = PasswordValidator.field_j[param1] + (AccountRequestState.field_a[param1] + WeekdayNamesAndMenuAssets.field_a[param1]);
         if (param2 != -7079) {
           field_l = (char[]) null;
         }
@@ -578,7 +578,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             this.findTextOffsetAtScreenPosition(-60, (byte) -69, -117, 8, -43, (UiWidget) null);
           }
           boolean decompiledFrameRemainder0 = true;
-          c.pushAndIntersectRasterClip(param2.field_l + param1 + param2.field_p, param1 + param2.field_p, (byte) -50, param2.field_h + param0 + param2.field_n, param0 + param2.field_n);
+          RasterClipAndTutorialResources.pushAndIntersectRasterClip(param2.field_l + param1 + param2.field_p, param1 + param2.field_p, (byte) -50, param2.field_h + param0 + param2.field_n, param0 + param2.field_n);
           var9_int = this.getTextAreaWidth(0, param2);
           var10 = this.getTextAreaHeight(param2, 15065);
           if (!this.field_j) {
@@ -613,7 +613,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           } else {
             this.field_i.drawParagraph(this.resolveDisplayText(param2, 108), this.getUnalignedTextOriginX(239, param2, param1, param6), this.getUnalignedTextOriginY(param2, (byte) 123, param5, param0), var9_int, var10, param4, param7, this.field_b, this.field_a, this.field_e);
           }
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -658,9 +658,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearNameCharacterTable(int param0) {
         if (param0 != 95) {
-          DefaultTextWidgetRenderer.a(103, 33, -47, false);
+          DefaultTextWidgetRenderer.shouldSortScoreSummaryRowBefore(103, 33, -47, false);
         }
         field_l = null;
     }

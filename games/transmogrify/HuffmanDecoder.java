@@ -22,8 +22,8 @@ final class HuffmanDecoder {
             stackIn_2_0 = (CoverageBitmapFont) null;
             return stackIn_2_0;
           }
-          if (WhirlpoolHasher.a(param4, 0, param2, param1)) {
-            stackIn_7_0 = SectorCacheStore.a(param3.getFile((byte) -93, param4, param2), 21725);
+          if (WhirlpoolHasher.decodeArchiveSpriteGroup(param4, 0, param2, param1)) {
+            stackIn_7_0 = SectorCacheStore.buildBitmapFontFromDecodedGlyphs(param3.getFile((byte) -93, param4, param2), 21725);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

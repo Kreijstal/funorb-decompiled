@@ -151,7 +151,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static int a(int param0, int param1, CharSequence param2) {
+    final static int parseIntInRadixForMarkup(int param0, int param1, CharSequence param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -379,7 +379,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -418,10 +418,10 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           var7 = new AccountCreationResultPanel(ResourceArchive.field_f, param0);
           ResourceArchive.field_f.showDialog((UiWidget) (var7), (byte) -71);
-          if (!PacketBuffer.f((byte) 105)) {
-            ArchiveRequest.field_v = of.field_d;
+          if (!PacketBuffer.hasActiveAppletStartupMarker((byte) 105)) {
+            ArchiveRequest.field_v = DisplayNameAndTextResources.field_d;
             EmailValidationError.field_h = null;
-            c.field_d = param3;
+            RasterClipAndTutorialResources.field_d = param3;
             WidgetStateStyle.field_j = param6;
             DirectByteStorage.field_g = param1;
             LoginCredentials.field_g = param5;
@@ -527,11 +527,11 @@ final class MusicPatchPcmStream extends PcmStream {
             if (var19 == 0) {
               if (stackIn_13_0) {
                 var12 = GameSessionSummary.field_a[var9];
-                var13 = d.field_a[var9];
+                var13 = ClientErrorReporter.field_a[var9];
                 var14 = -var12 + GameSessionSummary.field_a[var10];
                 var15 = GameSessionSummary.field_a[var11] - var12;
-                var16 = d.field_a[var10] - var13;
-                var17 = d.field_a[var11] - var13;
+                var16 = ClientErrorReporter.field_a[var10] - var13;
+                var17 = ClientErrorReporter.field_a[var11] - var13;
               }
               if (!stackIn_13_0 ||
                 !(-(var15 * var16) + var17 * var14 >= 0)) {
@@ -542,14 +542,14 @@ final class MusicPatchPcmStream extends PcmStream {
                     var14 = DelayedPcmStream.field_l[var11];
                     if (-2147483648 != var14) {
                       var15 = -var6 + (var13Lifetime1 + var12Lifetime1 + var14);
-                      stackIn_36_0 = -1 + mh.field_b.length;
+                      stackIn_36_0 = -1 + ArchiveAndClientRequestSupport.field_b.length;
                       if (var7 >= 0) {
                         stackIn_37_1 = var15 >> var7;
                       } else {
                         stackIn_37_1 = var15 << -var7;
                       }
                       var16 = stackIn_36_0 - stackIn_37_1;
-                      var17 = mh.field_b[var16];
+                      var17 = ArchiveAndClientRequestSupport.field_b[var16];
                       while (true) {
                         if (0 != var17 >> 4) {
                           var16--;
@@ -559,14 +559,14 @@ final class MusicPatchPcmStream extends PcmStream {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = mh.field_b[var16];
+                          var17 = ArchiveAndClientRequestSupport.field_b[var16];
                           continue;
                         }
                         stackIn_48_0Lifetime1 = var17;
                         stackIn_48_1Lifetime1 = var16 << 4;
                         var18 = stackIn_48_0Lifetime1 + stackIn_48_1Lifetime1;
-                        i.field_b[var18] = var8;
-                        mh.field_b[var16] = var17 + 1;
+                        ClientAppletAndStartupResources.field_b[var18] = var8;
+                        ArchiveAndClientRequestSupport.field_b[var16] = var17 + 1;
                         if (param2.field_w > 0 &&
                           param2.field_y != null) {
                           dupTemp$0 = param2.field_y[var8];
@@ -774,11 +774,11 @@ final class MusicPatchPcmStream extends PcmStream {
             if (var19 == 0) {
               if (stackIn_13_0) {
                 var12 = GameSessionSummary.field_a[var9];
-                var13 = d.field_a[var9];
+                var13 = ClientErrorReporter.field_a[var9];
                 var14 = -var12 + GameSessionSummary.field_a[var10];
                 var15 = GameSessionSummary.field_a[var11] - var12;
-                var16 = d.field_a[var10] - var13;
-                var17 = d.field_a[var11] - var13;
+                var16 = ClientErrorReporter.field_a[var10] - var13;
+                var17 = ClientErrorReporter.field_a[var11] - var13;
               }
               if (!stackIn_13_0 ||
                 !(-(var15 * var16) + var17 * var14 >= 0)) {
@@ -789,14 +789,14 @@ final class MusicPatchPcmStream extends PcmStream {
                     var14 = DelayedPcmStream.field_l[var11];
                     if (-2147483648 != var14) {
                       var15 = -var6 + (var13Lifetime1 + var12Lifetime1 + var14);
-                      stackIn_36_0 = -1 + mh.field_b.length;
+                      stackIn_36_0 = -1 + ArchiveAndClientRequestSupport.field_b.length;
                       if (var7 >= 0) {
                         stackIn_37_1 = var15 >> var7;
                       } else {
                         stackIn_37_1 = var15 << -var7;
                       }
                       var16 = stackIn_36_0 - stackIn_37_1;
-                      var17 = mh.field_b[var16];
+                      var17 = ArchiveAndClientRequestSupport.field_b[var16];
                       while (true) {
                         if (0 != var17 >> 4) {
                           var16--;
@@ -806,14 +806,14 @@ final class MusicPatchPcmStream extends PcmStream {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = mh.field_b[var16];
+                          var17 = ArchiveAndClientRequestSupport.field_b[var16];
                           continue;
                         }
                         stackIn_48_0Lifetime1 = var17;
                         stackIn_48_1Lifetime1 = var16 << 4;
                         var18 = stackIn_48_0Lifetime1 + stackIn_48_1Lifetime1;
-                        i.field_b[var18] = var8;
-                        mh.field_b[var16] = var17 + 1;
+                        ClientAppletAndStartupResources.field_b[var18] = var8;
+                        ArchiveAndClientRequestSupport.field_b[var16] = var17 + 1;
                         if (param2.field_w > 0 &&
                           param2.field_y != null) {
                           dupTemp$0 = param2.field_y[var8];

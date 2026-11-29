@@ -39,18 +39,18 @@ final class QueuedServiceRequest extends IntrusiveNode {
         return var2;
     }
 
-    final static boolean d(int param0) {
+    final static boolean isLoginModeUsingDisplayName(int param0) {
         if (param0 == 4819119) {
-          return IntHashTable.field_a == of.field_d ? true : false;
+          return IntHashTable.field_a == DisplayNameAndTextResources.field_d ? true : false;
         }
         Object var2 = (Object) null;
         QueuedServiceRequest.extractBytes((Object) null, true, (byte) 13);
-        return IntHashTable.field_a == of.field_d ? true : false;
+        return IntHashTable.field_a == DisplayNameAndTextResources.field_d ? true : false;
     }
 
     final static void selectLocalizedStartupMessages(int param0, int param1) {
-        vj.field_a = GameSessionPacketDecoder.field_a[param1];
-        ByteStorage.field_c = je.field_b[param1];
+        PasswordLengthAndByteBuckets.field_a = GameSessionPacketDecoder.field_a[param1];
+        ByteStorage.field_c = AccountAndLoadingPrompts.field_b[param1];
         SoundPlaybackNode.field_h = ScoreSubmissionPacketWriter.field_a[param1];
         if (param0 != 1856642) {
           QueuedServiceRequest.selectLocalizedStartupMessages(96, -117);
@@ -58,7 +58,7 @@ final class QueuedServiceRequest extends IntrusiveNode {
     }
 
     final static void initializeStartupInterface(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3, byte param4) {
-        CacheEntry.field_l = bh.a(-70, "");
+        CacheEntry.field_l = WeekdayNamesAndMenuAssets.createAccountNameValidationResult(-70, "");
         if (param4 < 93) {
           return;
         }

@@ -33,9 +33,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               if (this.field_w == param0) {
                 if (!this.field_K) {
                   if (this.field_E) {
-                    MusicPatchNode.a((byte) -128);
+                    MusicPatchNode.showGuestPlayConfirmationForm((byte) -128);
                   } else {
-                    ActionButtonRenderer.b(param1 - 13);
+                    ActionButtonRenderer.setRequestedDialogAction(param1 - 13);
                   }
                 } else {
                   AppletSessionCookieWriter.queueBrowserPacketAction((byte) 81);
@@ -95,10 +95,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     private final void submitLogin(byte param0) {
-        if (PasswordValidator.g(-43) ||
+        if (PasswordValidator.isAccountCreationPromptActive(-43) ||
           !(this.field_L.field_k.length() <= 0) &&
           !(this.field_G.field_k.length() <= 0)) {
-          hd.showLoginPrompt(this.field_G.field_k, this.field_L.field_k, -4776);
+          OverlayTextAndLoginSupport.showLoginPrompt(this.field_G.field_k, this.field_L.field_k, -4776);
         }
         if (param0 != -123) {
           field_D = (BitPacketBuffer) null;
@@ -170,10 +170,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_w = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_y) {
-              this.field_J = new InteractiveWidget(je.field_c, (WidgetEventListener) (this));
+              this.field_J = new InteractiveWidget(AccountAndLoadingPrompts.field_c, (WidgetEventListener) (this));
             }
           } else {
-            this.field_A = new InteractiveWidget(rc.field_b, (WidgetEventListener) null);
+            this.field_A = new InteractiveWidget(InputValidationIssue.field_b, (WidgetEventListener) null);
             this.field_w = new InteractiveWidget(LeaderboardPlayerEntry.field_b, (WidgetEventListener) null);
             this.field_L.field_t = false;
           }
@@ -189,7 +189,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_J.field_q = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_J) {
-            this.field_J.field_j = uf.field_b;
+            this.field_J.field_j = AccountNameAndEmailValidation.field_b;
           }
           if (!this.field_K) {
             if (!this.field_E) {
@@ -199,7 +199,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_w.field_q = (WidgetRenderer) ((Object) new TextLinkRenderer());
             }
           } else {
-            this.field_w.field_j = je.field_a;
+            this.field_w.field_j = AccountAndLoadingPrompts.field_a;
           }
           this.field_n = 15;
           var7 = MenuTheme.field_h;
@@ -207,11 +207,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_n = this.field_n + (var7.textHeight(this.field_B, this.field_l - 40, var7.field_y) + 5);
           }
           var8 = SoftwareMesh.field_q;
-          var9 = ga.readRememberedLoginMethod(125, AppletHostLookup.getActiveApplet(81));
-          if (aa.field_d == var9) {
+          var9 = StartupLogoAndLoginPreferences.readRememberedLoginMethod(125, AppletHostLookup.getActiveApplet(81));
+          if (AccountAndGraphicsLoadingResources.field_d == var9) {
             var8 = SecondaryNodeDeque.field_c;
           } else {
-            if (of.field_f == var9) {
+            if (DisplayNameAndTextResources.field_f == var9) {
               var8 = GrowableIntArray.field_b;
             }
           }
@@ -280,12 +280,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void a(MusicTrack param0, boolean param1, int param2, int param3, byte param4) {
+    final static void switchMusicTrackWithTransition(MusicTrack param0, boolean param1, int param2, int param3, byte param4) {
         if (param4 < 0) {
           return;
         }
         try {
-          jj.field_a.switchTrack(param3, !param1 ? true : false, param2, 1000000, param0, 100);
+          SoundEffectsAndDateLabels.field_a.switchTrack(param3, !param1 ? true : false, param2, 1000000, param0, 100);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ff.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -381,7 +381,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void a(byte param0) {
+    final static void openAccountLoginPrompt(byte param0) {
         int var1 = -124 / ((param0 + 63) / 57);
         String var2 = (String) null;
         SocketConnector.openAccountLoginPanel(DirectByteStorage.field_g, -126, (String) null);

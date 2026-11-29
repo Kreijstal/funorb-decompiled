@@ -6,11 +6,11 @@ final class FullscreenNoticeType {
     static String field_a;
     static int field_b;
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void setTextFieldPointerCoordinates(byte param0, int param1, int param2) {
         ArchiveIndex.field_d = param2;
         StartupMenuSupport.field_f = param1;
         if (param0 < 106) {
-          FullscreenNoticeType.a((byte) 102, -98, 95);
+          FullscreenNoticeType.setTextFieldPointerCoordinates((byte) 102, -98, 95);
         }
     }
 

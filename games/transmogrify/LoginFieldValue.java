@@ -3,7 +3,7 @@
  */
 final class LoginFieldValue {
     private String field_e;
-    static wk field_b;
+    static DialogTransitionState field_b;
     static ResourceArchive field_a;
     static String field_d;
     private boolean field_c;
@@ -12,7 +12,7 @@ final class LoginFieldValue {
         LeaderboardPlayerEntry.field_f = new AccountRegistrationPanel();
         LogoPoseCalculator.field_d.replaceContent(96, LeaderboardPlayerEntry.field_f);
         if (param0 != 0) {
-          LoginFieldValue.b(3);
+          LoginFieldValue.getAudioBufferDurationMillis(3);
         }
     }
 
@@ -27,7 +27,7 @@ final class LoginFieldValue {
         field_b = null;
     }
 
-    final static int b(int param0) {
+    final static int getAudioBufferDurationMillis(int param0) {
         if (param0 != 0) {
           return 124;
         }
@@ -108,6 +108,6 @@ final class LoginFieldValue {
 
     static {
         field_d = "You have 1 unread message!";
-        field_b = new wk();
+        field_b = new DialogTransitionState();
     }
 }

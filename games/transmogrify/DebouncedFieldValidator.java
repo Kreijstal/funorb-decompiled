@@ -10,7 +10,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static int field_f;
     static int field_e;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7, int[] param8) {
+    final static void rasterizeFlatTriangleHalfOpacity(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7, int[] param8) {
         RuntimeException stackIn_80_0 = null;
         StringBuilder stackIn_80_1 = null;
         String stackIn_81_2 = null;
@@ -265,9 +265,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    abstract rc evaluateValidationStatus(int param0);
+    abstract InputValidationIssue evaluateValidationStatus(int param0);
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String formatBase37DisplayName(CharSequence param0, boolean param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_5_0 = null;
@@ -300,10 +300,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     }
 
     public final void recordInputChange(boolean param0) {
-        this.field_d = lk.correctedCurrentTimeMillis(0);
+        this.field_d = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
         if (!param0) {
           int[] var3 = (int[]) null;
-          DebouncedFieldValidator.a(-41, -118, 56, -109, 40, false, 51, 94, (int[]) null);
+          DebouncedFieldValidator.rasterizeFlatTriangleHalfOpacity(-41, -118, 56, -109, 40, false, 51, 94, (int[]) null);
         }
     }
 
@@ -311,21 +311,21 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(-16000)) {
           return null;
         }
-        if (350L + this.field_d <= lk.correctedCurrentTimeMillis(param0 ^ param0)) {
+        if (350L + this.field_d <= ClientClockAndArchiveSupport.correctedCurrentTimeMillis(param0 ^ param0)) {
           return this.evaluateValidationMessage(param0 ^ 30523);
         }
         return null;
     }
 
-    public final rc getValidationStatus(int param0) {
+    public final InputValidationIssue getValidationStatus(int param0) {
         if (this.hasMissingInput(param0 - 43835)) {
-          return bc.field_a;
+          return DecodedSpritePixels.field_a;
         }
         if (param0 != 27835) {
           CharSequence var3 = (CharSequence) null;
-          DebouncedFieldValidator.a((CharSequence) null, false);
+          DebouncedFieldValidator.formatBase37DisplayName((CharSequence) null, false);
         }
-        if (lk.correctedCurrentTimeMillis(0) >= this.field_d + 350L) {
+        if (ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0) >= this.field_d + 350L) {
           return this.evaluateValidationStatus(20456);
         }
         return TextLinkRenderer.field_a;

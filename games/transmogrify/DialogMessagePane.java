@@ -92,7 +92,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_E[var6_int];
             if (-1 != var7) {
-              ReflectionCheckRequest.a(param1 + 99, this.field_E[var6_int]);
+              ReflectionCheckRequest.setPendingDialogAction(param1 + 99, this.field_E[var6_int]);
             } else {
               this.field_x.closeDialog(77);
             }

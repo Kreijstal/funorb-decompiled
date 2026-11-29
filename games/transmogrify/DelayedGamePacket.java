@@ -15,7 +15,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean isPlayerInFriendsList(String param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -24,7 +24,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 24) {
-            stackIn_6_0 = (null != ModalDialog.a(param1 ^ 108, param0));
+            stackIn_6_0 = (null != ModalDialog.findFriendByName(param1 ^ 108, param0));
             return stackIn_6_0;
           }
           return false;

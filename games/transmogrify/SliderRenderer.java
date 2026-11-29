@@ -6,7 +6,7 @@ final class SliderRenderer implements WidgetRenderer {
     private int field_b;
     private int field_c;
     private int field_g;
-    static wk field_d;
+    static DialogTransitionState field_d;
     static int field_a;
     private int field_j;
     static Sprite field_h;
@@ -115,7 +115,7 @@ final class SliderRenderer implements WidgetRenderer {
                 continue;
               }
               var5++;
-              var8 = aa.parseDecimalInt(55, (CharSequence) ((Object) var7_ref_String));
+              var8 = AccountAndGraphicsLoadingResources.parseDecimalInt(55, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (-var5 + var6_int + param1[var8].length());
               continue;
             }
@@ -152,7 +152,7 @@ final class SliderRenderer implements WidgetRenderer {
               continue;
             }
             var5Lifetime1++;
-            var10 = aa.parseDecimalInt(66, (CharSequence) ((Object) var9));
+            var10 = AccountAndGraphicsLoadingResources.parseDecimalInt(66, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param0.substring(var7, var8Lifetime1));
             discarded$1 = var6.append(param1[var10]);
             var7 = var5Lifetime1;
@@ -200,6 +200,6 @@ final class SliderRenderer implements WidgetRenderer {
     }
 
     static {
-        field_d = new wk();
+        field_d = new DialogTransitionState();
     }
 }

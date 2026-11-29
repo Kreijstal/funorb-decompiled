@@ -39,7 +39,7 @@ final class StartupLogoCompositor {
         if (200 < MusicPatch.field_l) {
           var5 = (-MusicPatch.field_l + 250 << 8) / 50;
         }
-        CrossfadingMidiPcmStream.a(IsaacRandom.field_f, 256);
+        CrossfadingMidiPcmStream.pushSpriteRasterTarget(IsaacRandom.field_f, 256);
         if (param2 != 116) {
           StartupLogoCompositor.clearStaticReferences(-11);
           RasterViewport.syncViewportToRasterClip();
@@ -48,7 +48,7 @@ final class StartupLogoCompositor {
           if (256 > var5) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_c, SoftwareRasterizer.field_g, 0, 256 - var5);
           }
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
           if (150 > MusicPatch.field_l) {
             IsaacRandom.field_f.drawHalfSize(var3, var4);
           } else {
@@ -75,14 +75,14 @@ final class StartupLogoCompositor {
           StartupLogoRenderer.drawStartupLogoMeshes((byte) 16);
           if (256 > var5) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_c, SoftwareRasterizer.field_g, 0, 256 - var5);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             if (150 > MusicPatch.field_l) {
               IsaacRandom.field_f.drawHalfSize(var3, var4);
             } else {
               ClientExceptionFactory.field_c.drawWithOpacity(var3 + 15, var4 + 10, var5);
             }
           } else {
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             if (150 > MusicPatch.field_l) {
               IsaacRandom.field_f.drawHalfSize(var3, var4);
               var6 = MusicPatch.field_l - 125;
@@ -93,7 +93,7 @@ final class StartupLogoCompositor {
                   if (var6 < 20) {
                     var7 = var6 * 256 / 20;
                   }
-                  tb.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
+                  LoginPacketAndOverlayResources.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
                 }
               } else {
                 if (var6 >= 50) {
@@ -103,7 +103,7 @@ final class StartupLogoCompositor {
                     if (var6 < 20) {
                       var7 = var6 * 256 / 20;
                     }
-                    tb.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
+                    LoginPacketAndOverlayResources.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
                   }
                 } else {
                   if (20 > var6) {
@@ -115,7 +115,7 @@ final class StartupLogoCompositor {
                       if (var6 < 20) {
                         var7 = var6 * 256 / 20;
                       }
-                      tb.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
+                      LoginPacketAndOverlayResources.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
                     }
                   } else {
                     if (var6 < 30) {
@@ -126,7 +126,7 @@ final class StartupLogoCompositor {
                         if (var6 < 20) {
                           var7 = var6 * 256 / 20;
                         }
-                        tb.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
+                        LoginPacketAndOverlayResources.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
                       }
                     } else {
                       var7 = 256 * (50 - var6) / 20;
@@ -137,7 +137,7 @@ final class StartupLogoCompositor {
                         if (var6 < 20) {
                           var7 = var6 * 256 / 20;
                         }
-                        tb.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
+                        LoginPacketAndOverlayResources.field_e.drawWithOpacity(15 + var3, var4 + 10, var7 * var5 >> 8);
                       }
                     }
                   }
@@ -169,7 +169,7 @@ final class StartupLogoCompositor {
           if (var6Lifetime1 < 20) {
             var7Lifetime1 = var6Lifetime1 * 256 / 20;
           }
-          tb.field_e.drawWithOpacity(15 + var3, var4 + 10, var7Lifetime1 * var5 >> 8);
+          LoginPacketAndOverlayResources.field_e.drawWithOpacity(15 + var3, var4 + 10, var7Lifetime1 * var5 >> 8);
         }
         return;
     }

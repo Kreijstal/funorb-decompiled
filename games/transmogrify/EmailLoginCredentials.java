@@ -99,7 +99,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             stackIn_4_0 = "submission_rack";
             return stackIn_4_0;
           }
-          if (wk.carryoverRack == param1) {
+          if (DialogTransitionState.carryoverRack == param1) {
             stackIn_12_0 = "carryover_rack";
             return stackIn_12_0;
           }
@@ -133,8 +133,8 @@ final class EmailLoginCredentials extends LoginCredentials {
           if (param3) {
             field_j = -83L;
           }
-          if (WhirlpoolHasher.a(param1, 0, param0, param2)) {
-            return lk.a(true);
+          if (WhirlpoolHasher.decodeArchiveSpriteGroup(param1, 0, param0, param2)) {
+            return ClientClockAndArchiveSupport.buildFirstDecodedBitmapSprite(true);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

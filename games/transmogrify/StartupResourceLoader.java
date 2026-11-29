@@ -136,7 +136,7 @@ final class StartupResourceLoader {
           var7_int = 2147483647;
           var8 = -2147483648;
           if (param0 < 72) {
-            StartupResourceLoader.b(-92);
+            StartupResourceLoader.showPostLoginDialogWithAction(-92);
           }
           var21 = param1[3] >> 2;
           var22 = param1[4] >> 2;
@@ -189,7 +189,7 @@ final class StartupResourceLoader {
                   DelayedPcmStream.field_l[var23Lifetime2] = -2147483648;
                 } else {
                   GameSessionSummary.field_a[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
-                  d.field_a[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  ClientErrorReporter.field_a[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
                   }
@@ -278,7 +278,7 @@ final class StartupResourceLoader {
                   var21Lifetime2 = param4.field_L[var18];
                   ModalDialog.field_w[var18] = var15 * var21Lifetime2 + (var9 * var19 + var12 * var20) >> 16;
                   MusicPatchEnvelope.field_j[var18] = var19 * var10 + (var20 * var13 + var21Lifetime2 * var16) >> 16;
-                  d.field_b[var18] = var21Lifetime2 * var17 + (var14 * var20 + var19 * var11) >> 16;
+                  ClientErrorReporter.field_b[var18] = var21Lifetime2 * var17 + (var14 * var20 + var19 * var11) >> 16;
                   var18++;
                 }
               }
@@ -315,10 +315,10 @@ final class StartupResourceLoader {
         }
     }
 
-    final static void b(int param0) {
+    final static void showPostLoginDialogWithAction(int param0) {
         try {
           FullscreenFocusCanvas.showPostLoginMessageDialog(-81);
-          ReflectionCheckRequest.a(119, param0);
+          ReflectionCheckRequest.setPendingDialogAction(119, param0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gg.D(" + param0 + ')');
         }

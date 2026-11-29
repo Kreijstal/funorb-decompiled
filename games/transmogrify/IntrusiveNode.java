@@ -30,7 +30,7 @@ class IntrusiveNode {
         }
     }
 
-    final static void a(Sprite[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawTintedNineSliceFrame(Sprite[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var22 = 0;
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
@@ -186,7 +186,7 @@ class IntrusiveNode {
         }
     }
 
-    final static int a(int param0) {
+    final static int pollLoginDialogActionCode(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -209,15 +209,15 @@ class IntrusiveNode {
           }
           if (GameSessionSummary.field_e != -1) {
             var1_int = GameSessionSummary.field_e;
-            ReflectionCheckRequest.a(124, -1);
+            ReflectionCheckRequest.setPendingDialogAction(124, -1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }
-          if (aa.field_g) {
+          if (AccountAndGraphicsLoadingResources.field_g) {
             stackIn_13_0 = 3;
             return stackIn_13_0;
           }
-          if (IntHashTable.field_a == of.field_d) {
+          if (IntHashTable.field_a == DisplayNameAndTextResources.field_d) {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }
@@ -225,7 +225,7 @@ class IntrusiveNode {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }
-          if (of.field_d != ArchiveRequest.field_v) {
+          if (DisplayNameAndTextResources.field_d != ArchiveRequest.field_v) {
             stackIn_24_0 = -1;
             return stackIn_24_0;
           }

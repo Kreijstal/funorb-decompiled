@@ -9,7 +9,7 @@ final class IntHashTable {
     static String[] field_b;
     static String field_f;
 
-    final static void a(PlatformTaskDispatcher param0, Object param1, int param2) {
+    final static void postAwtWakeupEvent(PlatformTaskDispatcher param0, Object param1, int param2) {
         int var3_int = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -127,14 +127,14 @@ final class IntHashTable {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_f = null;
         field_e = null;
         field_a = null;
         field_b = null;
         if (param0 != 8192) {
           Object var2 = (Object) null;
-          IntHashTable.a((PlatformTaskDispatcher) null, (Object) null, -100);
+          IntHashTable.postAwtWakeupEvent((PlatformTaskDispatcher) null, (Object) null, -100);
         }
     }
 

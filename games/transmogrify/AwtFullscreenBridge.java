@@ -13,10 +13,10 @@ final class AwtFullscreenBridge {
           }
           this.field_b = null;
         }
-        this.a((java.awt.Frame) null, (byte) -70);
+        this.setFullscreenWindow((java.awt.Frame) null, (byte) -70);
     }
 
-    private final void a(java.awt.Frame param0, byte param1) {
+    private final void setFullscreenWindow(java.awt.Frame param0, byte param1) {
         if (param1 > -57) {
           this.field_b = (java.awt.DisplayMode) null;
         }
@@ -73,7 +73,7 @@ final class AwtFullscreenBridge {
         }
         param0.setUndecorated(true);
         param0.enableInputMethods(false);
-        this.a(param0, (byte) -80);
+        this.setFullscreenWindow(param0, (byte) -80);
         if (0 == param4) {
           var6 = this.field_b.getRefreshRate();
           var7 = this.field_a.getDisplayModes();

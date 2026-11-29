@@ -6,7 +6,7 @@ final class MenuPageTransitions {
     private static String field_z;
 
     final static void scheduleMenuPageTransition(int param0, int param1, byte param2) {
-        lb.field_i = 1;
+        AccountInputAndLoginState.field_i = 1;
         DraggableWidgetContainer.field_y = param1;
         if (param2 < 81) {
           return;

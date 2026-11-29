@@ -389,7 +389,7 @@ final class ResourceArchive {
             var9 = QueuedServiceRequest.extractBytes(this.field_h[param2], false, (byte) 16);
           }
           try {
-            var36 = lk.decompressArchiveContainer(70, var9);
+            var36 = ClientClockAndArchiveSupport.decompressArchiveContainer(70, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -399,7 +399,7 @@ final class ResourceArchive {
             stackIn_35_0 = var11_ref_RuntimeException;
             stackIn_35_1 = new StringBuilder();
             stackIn_36_2 = (param1 != null);
-            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(v.computeCrc32Prefix(var9, var9.length, (byte) 40)).append(" ").append(v.computeCrc32Prefix(var9, var9.length - 2, (byte) 40)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_r).toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(AppletNavigationAndCookies.computeCrc32Prefix(var9, var9.length, (byte) 40)).append(" ").append(AppletNavigationAndCookies.computeCrc32Prefix(var9, var9.length - 2, (byte) 40)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_r).toString());
           }
           if (this.field_a) {
             this.field_h[param2] = null;

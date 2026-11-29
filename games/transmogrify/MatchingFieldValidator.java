@@ -50,17 +50,17 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void b(byte param0) {
+    final static void resetOverlayDialogs(byte param0) {
         int var1 = 118 / ((68 - param0) / 37);
-        NineSliceSpriteRenderer.a(0);
+        NineSliceSpriteRenderer.resetOverlayPresentation(0);
     }
 
-    final rc getValidationStatus(int param0, String param1) {
+    final InputValidationIssue getValidationStatus(int param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        rc stackIn_7_0 = null;
-        rc stackIn_11_0 = null;
+        InputValidationIssue stackIn_7_0 = null;
+        InputValidationIssue stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -100,10 +100,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static ResourceArchive openGameArchive(byte param0, int param1) {
         if (param0 == -82) {
-          return mh.openCachedArchive(-26159, false, true, false, 1, param1);
+          return ArchiveAndClientRequestSupport.openCachedArchive(-26159, false, true, false, 1, param1);
         }
         field_k = 79;
-        return mh.openCachedArchive(-26159, false, true, false, 1, param1);
+        return ArchiveAndClientRequestSupport.openCachedArchive(-26159, false, true, false, 1, param1);
     }
 
     final String getValidationMessage(int param0, String param1) {

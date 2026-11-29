@@ -32,7 +32,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, Sprite[] param3, int param4) {
+    final static void drawTiledHorizontalFrameStrip(int param0, boolean param1, int param2, Sprite[] param3, int param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -81,7 +81,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiLetter(char param0, int param1) {
         if (param1 > -11) {
           return true;
         }

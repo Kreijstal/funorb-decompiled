@@ -86,8 +86,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != ClientConnectionState.field_e) {
             BufferedSocket.field_l = 0;
             NameSuggestionsPanel.field_w = param0.getX();
-            ga.field_b = param0.getY();
-            lk.correctedCurrentTimeMillis(0);
+            StartupLogoAndLoginPreferences.field_b = param0.getY();
+            ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               WordDictionary.field_b = 2;
               MatchingFieldValidator.field_k = 2;
@@ -242,10 +242,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             var2 = (PacketBuffer.field_j - 34) / AccountRegistrationPanel.field_K.field_n;
             if (var2 >= 0 &&
               var2 < 12 &&
-              wk.carryoverRack.tiles[var2] == null &&
+              DialogTransitionState.carryoverRack.tiles[var2] == null &&
               SecondaryLinkDeque.field_a >= 190 &&
               SecondaryLinkDeque.field_a < 190 + AccountRegistrationPanel.field_K.field_m) {
-              var1 = wk.carryoverRack;
+              var1 = DialogTransitionState.carryoverRack;
             } else {
               var2 = (-161 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
               if (var2 >= 0 &&

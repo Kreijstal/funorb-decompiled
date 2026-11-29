@@ -64,13 +64,13 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static Sprite a(int param0, int param1, byte param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, byte param2) {
         int var4 = 0;
         int var5 = Transmogrify.field_A ? 1 : 0;
         Sprite var6 = new Sprite(param1, param1);
         Sprite var3 = var6;
         if (param2 >= -18) {
-          DiskCacheWorker.b(92);
+          DiskCacheWorker.getAccountLoginStatusMessage(92);
         }
         for (var4 = 0; var4 < var3.field_w.length; var4++) {
           var6.field_w[var4] = param0;
@@ -93,7 +93,7 @@ final class DiskCacheWorker implements Runnable {
             this.field_c.notifyAll();
           }
           if (param0 != -4574) {
-            DiskCacheWorker.a(3, 60, (byte) 39);
+            DiskCacheWorker.createSolidSquareSprite(3, 60, (byte) 39);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -214,12 +214,12 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static String b(int param0) {
+    final static String getAccountLoginStatusMessage(int param0) {
         int var1 = -99 / ((-15 - param0) / 46);
-        if (ArchiveRequest.field_v == of.field_d) {
+        if (ArchiveRequest.field_v == DisplayNameAndTextResources.field_d) {
           return LoginCredentials.field_g;
         }
-        if (IntHashTable.field_a == of.field_d) {
+        if (IntHashTable.field_a == DisplayNameAndTextResources.field_d) {
           return RichTextLayout.field_g;
         }
         if (!CacheEntry.field_l.hasValidationResult(-26753)) {
@@ -282,7 +282,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              d.a((Throwable) ((Object) var2_ref), 100, (String) null);
+              ClientErrorReporter.reportClientError((Throwable) ((Object) var2_ref), 100, (String) null);
               decompiledRegionSelector1 = 0;
             }
             if (decompiledRegionSelector1 != 0) {

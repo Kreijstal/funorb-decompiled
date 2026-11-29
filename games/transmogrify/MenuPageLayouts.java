@@ -29,7 +29,7 @@ final class MenuPageLayouts {
         try {
           LoginCredentials.field_c = param2;
           ValidationStatusWidget.field_F = param3;
-          jj.showAccountPrompt(param1, AppletSessionCookieWriter.field_c, 1702);
+          SoundEffectsAndDateLabels.showAccountPrompt(param1, AppletSessionCookieWriter.field_c, 1702);
           if (param0 < 58) {
             MenuPageLayouts.clearStaticReferences(-9);
           }
@@ -226,13 +226,13 @@ final class MenuPageLayouts {
         field_a = new int[8];
         field_b = new int[8];
         field_e = new int[8];
-        tg.defineMenuPageLayout(0, 30, new int[]{0, 3, 17, 12, 13, 4, 2, 14, 11}, (byte) 68, 435, 210, 130);
-        tg.defineMenuPageLayout(1, 30, new int[]{1, 12, 13, 4, 3, 7}, (byte) 50, 435, 210, 130);
-        tg.defineMenuPageLayout(7, 30, new int[]{21, 12, 13, 4, 3, 22}, (byte) 43, 435, 210, 130);
-        tg.defineMenuPageLayout(2, 43, new int[]{15, 5}, (byte) 78, 520, 274, 396);
-        tg.defineMenuPageLayout(3, 43, new int[]{18, 6, 19, 20}, (byte) 69, 540, 30, 420);
-        tg.defineMenuPageLayout(4, 43, new int[]{15, 5}, (byte) 71, 565, 312, 394);
-        tg.defineMenuPageLayout(6, 43, new int[]{2, 5}, (byte) 91, 565, 312, 394);
-        tg.defineMenuPageLayout(5, 43, new int[]{15, 16}, (byte) 57, 443, 197, 260);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(0, 30, new int[]{0, 3, 17, 12, 13, 4, 2, 14, 11}, (byte) 68, 435, 210, 130);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(1, 30, new int[]{1, 12, 13, 4, 3, 7}, (byte) 50, 435, 210, 130);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(7, 30, new int[]{21, 12, 13, 4, 3, 22}, (byte) 43, 435, 210, 130);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(2, 43, new int[]{15, 5}, (byte) 78, 520, 274, 396);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(3, 43, new int[]{18, 6, 19, 20}, (byte) 69, 540, 30, 420);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(4, 43, new int[]{15, 5}, (byte) 71, 565, 312, 394);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(6, 43, new int[]{2, 5}, (byte) 91, 565, 312, 394);
+        DisplayNameAndMenuLayout.defineMenuPageLayout(5, 43, new int[]{15, 16}, (byte) 57, 443, 197, 260);
     }
 }

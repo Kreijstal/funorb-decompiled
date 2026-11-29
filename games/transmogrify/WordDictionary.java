@@ -31,7 +31,7 @@ final class WordDictionary {
           for (var3_int = 0; var3_int < param1.length - 2; var3_int++) {
             var4 = 1;
             for (var5 = var3_int; param1.length > var5; var5++) {
-              var4 = this.findTrieChild(0, var4, de.encodeCp1252Character(33, param1[var5]), this.field_g);
+              var4 = this.findTrieChild(0, var4, SharedTextAndAccountResults.encodeCp1252Character(33, param1[var5]), this.field_g);
               if (var4 != 0) {
                 if (!this.isTerminalWordNode(var4, this.field_g, true)) {
                   continue;
@@ -48,7 +48,7 @@ final class WordDictionary {
           while (var3_intLifetime1 >= 2) {
             var4Lifetime1 = 1;
             for (var5Lifetime1 = var3_intLifetime1; var5Lifetime1 >= 0; var5Lifetime1--) {
-              var4Lifetime1 = this.findTrieChild(0, var4Lifetime1, de.encodeCp1252Character(106, param1[var5Lifetime1]), this.field_g);
+              var4Lifetime1 = this.findTrieChild(0, var4Lifetime1, SharedTextAndAccountResults.encodeCp1252Character(106, param1[var5Lifetime1]), this.field_g);
               if (var4Lifetime1 != 0) {
                 if (!this.isTerminalWordNode(var4Lifetime1, this.field_g, true)) {
                   continue;
@@ -132,18 +132,18 @@ final class WordDictionary {
     final static Sprite[] createSolidPanelSprites(int param0, int param1, int param2, int param3, int param4) {
         int var5 = -101 / ((param3 - 78) / 48);
         Sprite[] var6 = new Sprite[9];
-        Sprite dupTemp$0 = DiskCacheWorker.a(param1, param4, (byte) -20);
+        Sprite dupTemp$0 = DiskCacheWorker.createSolidSquareSprite(param1, param4, (byte) -20);
         var6[6] = dupTemp$0;
         var6[3] = dupTemp$0;
         var6[2] = dupTemp$0;
         var6[1] = dupTemp$0;
         var6[0] = dupTemp$0;
-        Sprite dupTemp$1 = DiskCacheWorker.a(param2, param4, (byte) -31);
+        Sprite dupTemp$1 = DiskCacheWorker.createSolidSquareSprite(param2, param4, (byte) -31);
         var6[8] = dupTemp$1;
         var6[7] = dupTemp$1;
         var6[5] = dupTemp$1;
         if (param0 != 0) {
-          var6[4] = DiskCacheWorker.a(param0, 64, (byte) -103);
+          var6[4] = DiskCacheWorker.createSolidSquareSprite(param0, 64, (byte) -103);
         }
         return var6;
     }
@@ -310,7 +310,7 @@ final class WordDictionary {
                 stackIn_10_1 = 256;
               }
               var7 = stackIn_9_0[stackIn_10_1];
-              var5_int = var7[AccountNameAvailabilityValidator.a(var7.length, param1, false)] & 255;
+              var5_int = var7[AccountNameAvailabilityValidator.nextIntBelowBound(var7.length, param1, false)] & 255;
               param0[var6] = BoundedRandomAccessFile.decodeCp1252Byte(68, (byte)var5_int);
             }
             if (!this.containsNoRestrictedWords((byte) -119, param0)) {
@@ -368,7 +368,7 @@ final class WordDictionary {
           while (var6 < param1.length) {
             var7 = 0;
             if (param1[var6] != 0) {
-              var7 = de.encodeCp1252Character(11, param1[var6]);
+              var7 = SharedTextAndAccountResults.encodeCp1252Character(11, param1[var6]);
             }
             var5 = this.findTrieChild(0, var5, (byte) var7, this.field_h);
             if (var5 != 0) {
@@ -400,13 +400,13 @@ final class WordDictionary {
         try {
           DynamicTextParameterType.field_a = CheckboxRenderer.getTargetFramesPerSecond(-125) * param1 / 1000;
           NanoFrameTimer.loadStartupLogoAudio(param3, (byte) -80);
-          ProgressDialog.a(param3, true);
-          v.loadStartupLogoFinalFrame((byte) 118, param3);
+          ProgressDialog.loadStartupLogoMeshes(param3, true);
+          AppletNavigationAndCookies.loadStartupLogoFinalFrame((byte) 118, param3);
           if (param2 != 22313) {
             field_f = (String) null;
           }
           StartupMenuSupport.initializeLogoRasterization(true);
-          ra.buildStartupLogoSprite(0);
+          FullscreenAndLogoSupport.buildStartupLogoSprite(0);
           MusicPatch.field_l = -DynamicTextParameterType.field_a + 0;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ad.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

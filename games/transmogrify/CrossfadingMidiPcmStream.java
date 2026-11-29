@@ -181,9 +181,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         return 2;
     }
 
-    final static void a(Sprite param0, int param1) {
+    final static void pushSpriteRasterTarget(Sprite param0, int param1) {
         try {
-          og.pushRasterState((byte) 92);
+          DialogAndOverlayRendering.pushRasterState((byte) 92);
           if (param1 != 256) {
             CrossfadingMidiPcmStream.pollAccountCreationResult((byte) 117);
           }
@@ -404,7 +404,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             this.firstChildStream();
           }
           param2.setChannelGain(-1, param3, 0);
-          param2.a(true, param0);
+          param2.setMidiStreamVolume(true, param0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "oj.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

@@ -36,7 +36,7 @@ final class ClientExceptionFactory {
         }
         try {
           if (QueuedPayloadRequest.field_m == null) {
-            QueuedPayloadRequest.field_m = new ProgressDialog(ResourceArchive.field_f, tg.field_c);
+            QueuedPayloadRequest.field_m = new ProgressDialog(ResourceArchive.field_f, DisplayNameAndMenuLayout.field_c);
             ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
           }
           QueuedPayloadRequest.field_m.setProgress(param2, param1, (byte) -27, param3);

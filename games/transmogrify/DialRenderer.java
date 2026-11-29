@@ -76,7 +76,7 @@ final class DialRenderer implements WidgetRenderer {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGameViewReady(int param0) {
         if (param0 > -45) {
           field_a = (String) null;
           if (AlphaWidgetContainer.field_y < 10) {
@@ -102,7 +102,7 @@ final class DialRenderer implements WidgetRenderer {
         field_h = null;
     }
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void drawTextButtonWithPointerHover(int param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException runtimeException = null;
         int var9_int = 0;
         int var10 = 0;

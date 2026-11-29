@@ -11212,17 +11212,17 @@
       "inputTreeSha256": "faa6d117084c568bd9d39988182d22f1769d14a933f457095f67da827eb4807d",
       "sources": {
         "files": 299,
-        "sha256": "a1607ce1ecafc98d4f74af76a70145183386f2d2daeee2cdf5224ee7b73f349f"
+        "sha256": "d148717c307e52889a258285bcd991d7d0d13964c98293b86142f6495255c892"
       },
       "dictionary": {
         "path": "decompilation/transmogrify-naming.json",
-        "sha256": "a6fcd0815a414848833afbae2b43f0610d3bf0d86a7d3f8c2174c11e33681213"
+        "sha256": "6f32c7bb002264b2d5e52e9bc2c381a3828b2cdb85134a9910b1d555811c8bc9"
       },
       "readingGuide": {
         "path": "games/transmogrify/README.md",
-        "sha256": "9041b6876e82e035f2c23469c0c8d777e9d12d69e187077792deb7ed2ddbfe74"
+        "sha256": "1febf5cf370888c0d6e8923181ad1009584690f68ef58a04a01b922ecb8010b4"
       },
-      "rulesSha256": "0750b7dec28a4ec2e45b7027333295f194c727567825d850acef6890fb306478",
+      "rulesSha256": "5aec8ea4b9e11900162de4f9d9674f194d862acabdbb018565b594c8a9ed710f",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13547,7 +13547,7 @@
         },
         "publishedSources": {
           "files": 299,
-          "sha256": "a1607ce1ecafc98d4f74af76a70145183386f2d2daeee2cdf5224ee7b73f349f"
+          "sha256": "d148717c307e52889a258285bcd991d7d0d13964c98293b86142f6495255c892"
         }
       },
       "vertigo2": {

@@ -125,9 +125,9 @@ abstract class TextLayout {
             }
           }
           for (var1_intLifetime1 = 0; 12 > var1_intLifetime1; var1_intLifetime1++) {
-            var8 = wk.carryoverRack.tiles[var1_intLifetime1];
+            var8 = DialogTransitionState.carryoverRack.tiles[var1_intLifetime1];
             if (var8 != null) {
-              if (var8.rack == wk.carryoverRack &&
+              if (var8.rack == DialogTransitionState.carryoverRack &&
                 var8.slot == var1_intLifetime1) {
                 stackIn_23_0 = "";
               } else {
@@ -159,16 +159,16 @@ abstract class TextLayout {
           }
           var1 = (LetterTile) (ClientExceptionFactory.field_e.beginForward((byte) -95));
           while (null != var1) {
-            if (var1.rack != de.field_d &&
+            if (var1.rack != SharedTextAndAccountResults.field_d &&
               var1.destinationX != -2147483648) {
               System.out.println("Floating tile " + var1.letter + " with dest " + var1.destinationX + "," + var1.destinationY + " believes itself to be at " + EmailLoginCredentials.rackName(82, var1.rack) + "[" + var1.slot + "]");
               var2_int = 0;
               for (var3_int = 0; 12 > var3_int; var3_int++) {
-                if (wk.carryoverRack.tiles[var3_int] != null) {
+                if (DialogTransitionState.carryoverRack.tiles[var3_int] != null) {
                   continue;
                 }
                 var2_int = 1;
-                var1.moveToRack(var3_int, 28, wk.carryoverRack);
+                var1.moveToRack(var3_int, 28, DialogTransitionState.carryoverRack);
                 break;
               }
               if (var2_int != 0) {
@@ -197,9 +197,9 @@ abstract class TextLayout {
             }
           }
           for (var2_intLifetime2 = 0; var2_intLifetime2 < 12; var2_intLifetime2++) {
-            var12 = wk.carryoverRack.tiles[var2_intLifetime2];
+            var12 = DialogTransitionState.carryoverRack.tiles[var2_intLifetime2];
             if (var12 != null) {
-              var12.moveToRack(var2_intLifetime2, 28, wk.carryoverRack);
+              var12.moveToRack(var2_intLifetime2, 28, DialogTransitionState.carryoverRack);
             }
           }
           for (var2_intLifetime3 = 0; var2_intLifetime3 < 8; var2_intLifetime3++) {
@@ -222,7 +222,7 @@ abstract class TextLayout {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean tryReadGameConnectionBytes(int param0, int param1) {
         try {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
@@ -240,7 +240,7 @@ abstract class TextLayout {
                 var2_int = -WordLanguage.field_l.position + param0;
               }
               LoginCredentialType.field_b.readFully(WordLanguage.field_l.position, var2_int, WordLanguage.field_l.payload, 5768);
-              CheckboxRenderer.field_q = lk.correctedCurrentTimeMillis(param1 ^ 0);
+              CheckboxRenderer.field_q = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(param1 ^ 0);
               WordLanguage.field_l.position = WordLanguage.field_l.position + var2_int;
               if (param0 > WordLanguage.field_l.position) {
                 return false;
@@ -252,7 +252,7 @@ abstract class TextLayout {
               field_a = 89;
             }
             if (var2_int >= 0 &&
-              mc.getMillisSinceLastPacketRead(true) <= 30000L) {
+              CountdownAndDialogAssets.getMillisSinceLastPacketRead(true) <= 30000L) {
               return false;
             }
             NamedSpriteLoader.closeGameConnection(1);

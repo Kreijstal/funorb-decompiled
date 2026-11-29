@@ -24,7 +24,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openAppletQuitPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -182,7 +182,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static String b(int param0, String param1) {
+    final static String reverseString(int param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -232,19 +232,19 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (param0 != 42) {
             field_y = -80;
           }
-          if (of.field_d == IntHashTable.field_a) {
+          if (DisplayNameAndTextResources.field_d == IntHashTable.field_a) {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
           if (IntHashTable.field_a == AchievementNotice.field_l &&
             param1.equals(RichTextLayout.field_g)) {
             IntHashTable.field_a = RichTextLayout.field_n;
-            stackIn_11_0 = de.field_a;
+            stackIn_11_0 = SharedTextAndAccountResults.field_a;
             return stackIn_11_0;
           }
           RichTextLayout.field_g = param1;
-          IntHashTable.field_a = of.field_d;
-          de.field_a = null;
+          IntHashTable.field_a = DisplayNameAndTextResources.field_d;
+          SharedTextAndAccountResults.field_a = null;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

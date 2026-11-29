@@ -11,7 +11,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static long[] field_ib;
     private boolean field_eb;
 
-    final static String q(int param0) {
+    final static String formatGamePacketDiagnostics(int param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -26,9 +26,9 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param0 != 48) {
           field_cb = (DynamicTextParameterType) null;
         }
-        if (tg.field_a > 0) {
+        if (DisplayNameAndMenuLayout.field_a > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; var2 < tg.field_a; var2++) {
+          for (var2 = 0; var2 < DisplayNameAndMenuLayout.field_a; var2++) {
             var7 = var1 + ' ';
             var3 = 255 & WordLanguage.field_l.payload[var2];
             var4 = var3 >> 4;
@@ -82,7 +82,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_fb.setColours(true, 4210752, param0);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_hb, cc.field_b);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_hb, SpriteDecodeAndTextResources.field_b);
         var2.addActionButton(MidiPcmStream.field_L, 15, 1);
         this.replaceContent(-21, var2);
     }
@@ -110,13 +110,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var6 = new DialogMessagePane(this, this.field_hb, param0);
           if (5 != param1) {
             if (param1 == 256) {
-              var6.addListenerButton((WidgetEventListener) (this), 8283, rc.field_b);
+              var6.addListenerButton((WidgetEventListener) (this), 8283, InputValidationIssue.field_b);
             } else {
               stackIn_12_0 = var6;
               if (!this.field_eb) {
                 stackIn_13_1 = GrowableIntArray.field_f;
               } else {
-                stackIn_13_1 = rc.field_b;
+                stackIn_13_1 = InputValidationIssue.field_b;
               }
               ((DialogMessagePane) (Object) stackIn_12_0).addActionButton(stackIn_13_1, -1, 1);
             }
@@ -130,7 +130,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (param1 != 4) {
               if (6 != param1) {
                 if (param1 == 9) {
-                  var6.addListenerButton((WidgetEventListener) (this), param2 + 8287, of.field_b);
+                  var6.addListenerButton((WidgetEventListener) (this), param2 + 8287, DisplayNameAndTextResources.field_b);
                 }
               } else {
                 var6.addActionButton(DialogMessagePane.field_C, 9, param2 ^ -3);
@@ -189,12 +189,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           UpdateServerConnector.returnToLoginPanel(param0 - 202);
         } else {
           if (this.field_jb) {
-            LoginPanel.a((byte) -124);
+            LoginPanel.openAccountLoginPrompt((byte) -124);
           }
         }
     }
 
-    final static Sprite[] a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static Sprite[] loadBitmapSpritesByName(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -213,7 +213,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           var4_int = param1.getGroupIdByName(81, param0);
           var5 = param1.getFileIdByName(-1, param3, var4_int);
-          stackIn_3_0 = cc.a(var5, param1, -42, var4_int);
+          stackIn_3_0 = SpriteDecodeAndTextResources.loadBitmapSpritesFromArchive(var5, param1, -42, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -254,7 +254,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_gb) {
             RasterStateSnapshot.openAppletRelativePage(AppletHostLookup.getActiveApplet(105), 6, "tochangedisplayname.ws");
           } else {
-            ReflectionCheckRequest.a(123, 3);
+            ReflectionCheckRequest.setPendingDialogAction(123, 3);
             this.closeDialog(77);
           }
           return;

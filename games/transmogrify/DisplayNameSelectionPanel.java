@@ -17,7 +17,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(FieldValidatorProvider param0, byte param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        rc var4 = null;
+        InputValidationIssue var4 = null;
         int var5 = 0;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -114,7 +114,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             discarded$1 = this.addLabeledFieldWithDefaultValidationMessage(21, 119, (String) null, (UiWidget) null, (String) null, (byte) 74);
           }
           if (param0 == this.field_w) {
-            SoundCache.a(param1 + 841);
+            SoundCache.openBlankAccountLogin(param1 + 841);
             return;
           }
           if (this.field_x != param0) {
@@ -180,7 +180,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiWidget var2 = new UiWidget(WidgetStyleDefinition.field_P, var1, (WidgetEventListener) null);
         this.field_x = new InteractiveWidget(Transmogrify.field_E, (WidgetEventListener) null);
         this.field_w = new InteractiveWidget(SliderWidget.field_D, (WidgetEventListener) null);
-        this.field_D.field_j = mf.field_a;
+        this.field_D.field_j = DisplayNameAndSessionState.field_a;
         this.field_D.setFieldValidator(-65, new AccountNameAvailabilityValidator(this.field_D));
         this.field_x.field_t = false;
         this.field_x.field_q = (WidgetRenderer) ((Object) new ActionButtonRenderer());
@@ -214,14 +214,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    public static void l(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_F = null;
         field_I = null;
         field_H = null;
         field_C = null;
         if (param0 >= -3) {
           CharSequence var2 = (CharSequence) null;
-          DisplayNameSelectionPanel.a((CharSequence) null, (byte) -90);
+          DisplayNameSelectionPanel.isValidDisplayNameCandidate((CharSequence) null, (byte) -90);
         }
     }
 
@@ -304,7 +304,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static boolean a(CharSequence param0, byte param1) {
+    final static boolean isValidDisplayNameCandidate(CharSequence param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

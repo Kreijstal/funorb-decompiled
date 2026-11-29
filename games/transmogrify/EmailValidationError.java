@@ -49,7 +49,7 @@ final class EmailValidationError {
             if (var3_int >= param0.length()) {
               return true;
             }
-            if (bc.a(param0.charAt(var3_int), -161)) {
+            if (DecodedSpritePixels.isAcceptedDisplayNameCharacter(param0.charAt(var3_int), -161)) {
               var3_int++;
               continue;
             }

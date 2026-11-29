@@ -29,7 +29,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, int param2, byte param3) {
         String var5;
-        rc var6;
+        InputValidationIssue var6;
         int var7;
         TextWidgetRenderer var9;
         int var10;
@@ -40,7 +40,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         Sprite var15;
         Sprite var16;
         Sprite var17;
-        rc var6Lifetime1;
+        InputValidationIssue var6Lifetime1;
         regionExit1: {
           regionExit2: {
             regionExit3: {
@@ -89,20 +89,20 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_H &&
             this.field_H.field_n >= var12 &&
             var13 <= this.field_H.field_m) {
-            CrossfadingMidiPcmStream.a(this.field_H, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(this.field_H, 256);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_H = new Sprite(var12, var13);
-            CrossfadingMidiPcmStream.a(this.field_H, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(this.field_H, 256);
           }
           var15.drawRotatedAbout(112, 144, var15.field_r << 4, var15.field_s << 4, -this.field_K << 10, 4096);
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
           this.field_H.drawAdditive(var10 - (var15.field_r >> 1), var11 - var15.field_s, 256);
         }
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, MouseWheelInput.b(true));
+        super(param1, MouseWheelInput.getSharedTextWidgetRenderer(true));
         try {
           this.field_J = param1;
           this.field_L = param0;
@@ -131,7 +131,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           if (null == TextLayout.field_c[param1]) {
             TextLayout.field_c[param1] = new IndexedSprite(AccountRegistrationPanel.field_K.field_n, AccountRegistrationPanel.field_K.field_m, 256);
-            TextLayout.field_c[param1].field_h = hk.field_a.field_y;
+            TextLayout.field_c[param1].field_h = OverlayFontSetup.field_a.field_y;
           }
           if (null == SocketArchiveNetworkClient.field_s) {
             SocketArchiveNetworkClient.field_s = new Sprite(AccountRegistrationPanel.field_K.field_n, AccountRegistrationPanel.field_K.field_m);

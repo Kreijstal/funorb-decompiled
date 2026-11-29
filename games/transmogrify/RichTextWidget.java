@@ -184,7 +184,7 @@ class RichTextWidget extends InteractiveWidget {
         return (TextHotspotBounds) null;
     }
 
-    final static Boolean d(boolean param0) {
+    final static Boolean takePendingServerBooleanResult(boolean param0) {
         if (!param0) {
           field_A = (PalettedBitmapFont) null;
         }
@@ -225,14 +225,14 @@ class RichTextWidget extends InteractiveWidget {
         return this.field_D[this.field_B.field_n];
     }
 
-    final static String h(int param0) {
-        if (ArchiveRequest.field_v == of.field_d) {
+    final static String getLoginNameForDialog(int param0) {
+        if (ArchiveRequest.field_v == DisplayNameAndTextResources.field_d) {
           return DirectByteStorage.field_g;
         }
         if (!CacheEntry.field_l.hasValidationResult(-26753)) {
           return CacheEntry.field_l.getRequestedName((byte) 85);
         }
-        if (IntHashTable.field_a == of.field_d) {
+        if (IntHashTable.field_a == DisplayNameAndTextResources.field_d) {
           return CacheEntry.field_l.getRequestedName((byte) -85);
         }
         int var1 = 25 % ((-59 - param0) / 35);
@@ -278,7 +278,7 @@ class RichTextWidget extends InteractiveWidget {
           var8 = var10.getTextOriginX(9112, (UiWidget) (this), param0);
           var9 = var10.getTextOriginY((UiWidget) (this), 62, param1);
           do {
-            DualLinkNode.a(2 + var7.field_q, var7.field_i + (var8 - 2), -2 + var9 + var7.field_h, (byte) -120, var7.field_o + 2);
+            DualLinkNode.drawClippedDottedRectangle(2 + var7.field_q, var7.field_i + (var8 - 2), -2 + var9 + var7.field_h, (byte) -120, var7.field_o + 2);
             var7 = var7.field_s;
           } while (var7 != null);
         }

@@ -6,8 +6,8 @@ final class AppletHostLookup {
     static java.awt.Font field_a;
 
     final static java.applet.Applet getActiveApplet(int param0) {
-        if (null != i.field_f) {
-          return i.field_f;
+        if (null != ClientAppletAndStartupResources.field_f) {
+          return ClientAppletAndStartupResources.field_f;
         }
         if (param0 <= 63) {
           return (java.applet.Applet) null;

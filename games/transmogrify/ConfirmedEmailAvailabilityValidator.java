@@ -30,7 +30,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             stackIn_11_0 = UsernameLoginCredentials.field_i;
             return stackIn_11_0;
           }
-          stackIn_9_0 = hk.field_b;
+          stackIn_9_0 = OverlayFontSetup.field_b;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -57,7 +57,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(LoginFieldValue param0, LoginFieldValue param1, byte param2) {
+    final static int advanceLoginExchangeForCredentials(LoginFieldValue param0, LoginFieldValue param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
@@ -93,12 +93,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final rc getValidationStatus(int param0, String param1) {
+    final InputValidationIssue getValidationStatus(int param0, String param1) {
         AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
-        rc stackIn_3_0 = null;
-        rc stackIn_8_0 = null;
-        rc stackIn_13_0 = null;
+        InputValidationIssue stackIn_3_0 = null;
+        InputValidationIssue stackIn_8_0 = null;
+        InputValidationIssue stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -109,7 +109,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_l)) {
-            var3 = AchievementUnlockEvent.a(17118, param1);
+            var3 = AchievementUnlockEvent.prepareValidationForChangedLoginName(17118, param1);
             if (!var3.hasValidationResult(-26753)) {
               stackIn_8_0 = SingleChildWidgetContainer.field_u;
               return stackIn_8_0;

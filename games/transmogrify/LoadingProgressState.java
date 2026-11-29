@@ -49,7 +49,7 @@ final class LoadingProgressState {
         RuntimeException decompiledCaughtException = null;
         var4 = Transmogrify.field_A ? 1 : 0;
         try {
-          var5 = mh.field_b;
+          var5 = ArchiveAndClientRequestSupport.field_b;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;

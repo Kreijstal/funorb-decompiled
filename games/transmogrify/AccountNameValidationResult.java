@@ -98,7 +98,7 @@ final class AccountNameValidationResult {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = DraggableWidgetContainer.b(-1, param2);
+          var3 = DraggableWidgetContainer.reverseString(-1, param2);
           if (param0 != 19) {
             field_d = 73;
           }

@@ -8,7 +8,7 @@ final class AchievementUnlockEvent extends IntrusiveNode {
     static int field_h;
     int field_i;
 
-    final static AccountNameValidationResult a(int param0, String param1) {
+    final static AccountNameValidationResult prepareValidationForChangedLoginName(int param0, String param1) {
         RuntimeException var2 = null;
         AccountNameValidationResult stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
@@ -21,7 +21,7 @@ final class AchievementUnlockEvent extends IntrusiveNode {
           }
           if (CacheEntry.field_l.hasValidationResult(-26753) &&
             !param1.equals(CacheEntry.field_l.getRequestedName((byte) -41))) {
-            CacheEntry.field_l = bh.a(param0 ^ -17080, param1);
+            CacheEntry.field_l = WeekdayNamesAndMenuAssets.createAccountNameValidationResult(param0 ^ -17080, param1);
           }
           stackIn_7_0 = CacheEntry.field_l;
           return stackIn_7_0;
@@ -62,7 +62,7 @@ final class AchievementUnlockEvent extends IntrusiveNode {
           ArrayBlockSupport.copyByteRange(param1, 0, var3, 0, var2_int);
           if (param0 != -29) {
             var4 = (String) null;
-            AchievementUnlockEvent.a(-109, (String) null);
+            AchievementUnlockEvent.prepareValidationForChangedLoginName(-109, (String) null);
           }
           stackIn_3_0 = var3;
           return stackIn_3_0;

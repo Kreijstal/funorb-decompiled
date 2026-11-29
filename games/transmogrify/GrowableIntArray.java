@@ -10,10 +10,10 @@ final class GrowableIntArray {
     private int field_e;
     static String field_f;
 
-    final static void a(AchievementNotice param0, byte param1, int param2) {
+    final static void queueAndSubmitAchievementNotice(AchievementNotice param0, byte param1, int param2) {
         try {
           ArchiveRequest.field_r.addLast(param0, -101);
-          ne.writeAchievementSubmission((byte) 7, param0, param2);
+          LanguageLoadingAndAchievementSupport.writeAchievementSubmission((byte) 7, param0, param2);
           if (param1 != -10) {
             GrowableIntArray.clearStaticReferences((byte) 61);
           }
@@ -69,7 +69,7 @@ final class GrowableIntArray {
         return this.field_g[param0];
     }
 
-    final static void a(Sprite[] param0, int param1, int param2, int param3, byte param4, int param5) {
+    final static void drawTintedHorizontalSpriteStrip(Sprite[] param0, int param1, int param2, int param3, byte param4, int param5) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -134,7 +134,7 @@ final class GrowableIntArray {
           return 1 + this.field_a;
         }
         AchievementNotice var3 = (AchievementNotice) null;
-        GrowableIntArray.a((AchievementNotice) null, (byte) -123, -32);
+        GrowableIntArray.queueAndSubmitAchievementNotice((AchievementNotice) null, (byte) -123, -32);
         return 1 + this.field_a;
     }
 

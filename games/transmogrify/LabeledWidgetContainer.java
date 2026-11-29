@@ -100,7 +100,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static FrameTimer j(int param0) {
+    final static FrameTimer createAdaptiveFrameTimer(int param0) {
         if (param0 != 0) {
           field_G = (IntrusiveDeque) null;
           return (FrameTimer) ((Object) new NanoFrameTimer());

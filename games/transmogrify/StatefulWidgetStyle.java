@@ -41,7 +41,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             stackIn_3_0 = (UiWidget) (param4);
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          c.pushAndIntersectRasterClip(param4.field_p + (param0 + param4.field_l), param4.field_p + param0, (byte) -50, param4.field_n + (param1 + param4.field_h), param4.field_n + param1);
+          RasterClipAndTutorialResources.pushAndIntersectRasterClip(param4.field_p + (param0 + param4.field_l), param4.field_p + param0, (byte) -50, param4.field_n + (param1 + param4.field_h), param4.field_n + param1);
           if (var10 != null) {
             param2 = param2 & var10.field_t;
           }
@@ -82,7 +82,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             }
           }
           this.field_p.drawWidgetAppearance((byte) 21, this, param1, param4, param0);
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

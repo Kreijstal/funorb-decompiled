@@ -36,18 +36,18 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         var7 = Transmogrify.field_A ? 1 : 0;
         try {
           if (param0 == this.field_z) {
-            SoundCache.a(858);
+            SoundCache.openBlankAccountLogin(858);
           } else {
             if (param0 != this.field_w) {
               if (this.field_C == param0) {
-                StartupResourceLoader.b(4);
+                StartupResourceLoader.showPostLoginDialogWithAction(4);
               }
             } else {
               LoginFieldValue.showAccountRegistrationForm(param1 - 17);
             }
           }
           if (param1 != 17) {
-            GuestPlayConfirmationForm.l(-1);
+            GuestPlayConfirmationForm.getOverlayContentWidth(-1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -66,7 +66,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
-        this.field_w = new InteractiveWidget(je.field_c, (WidgetEventListener) null);
+        this.field_w = new InteractiveWidget(AccountAndLoadingPrompts.field_c, (WidgetEventListener) null);
         this.field_z = new InteractiveWidget(ArchiveIndex.field_a, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(AlphaWidgetContainer.field_z, (WidgetEventListener) null);
         ActionButtonRenderer var1 = new ActionButtonRenderer();
@@ -81,7 +81,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_w.setBounds(96, -(var2 * 2) - 78 + this.field_h, this.field_l - var3 >> 1, var3, 30);
         this.field_z.field_m = (WidgetEventListener) (this);
         this.field_w.field_m = (WidgetEventListener) (this);
-        this.field_w.field_j = uf.field_b;
+        this.field_w.field_j = AccountNameAndEmailValidation.field_b;
         this.field_C.field_m = (WidgetEventListener) (this);
         this.field_C.field_j = DialRenderer.field_a;
         this.addChild((UiWidget) (this.field_z), (byte) -81);
@@ -89,13 +89,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.addChild((UiWidget) (this.field_C), (byte) -125);
     }
 
-    final static int l(int param0) {
+    final static int getOverlayContentWidth(int param0) {
         if (param0 == -889) {
-          return -ic.field_b + ProxyAuthenticationRequiredException.field_a;
+          return -SoundPlaybackAndDrawingState.field_b + ProxyAuthenticationRequiredException.field_a;
         }
         String var2 = (String) null;
         GuestPlayConfirmationForm.drawTintedButtonWithLabel(80, 5, -66, 13, 33, false, (String) null, -125, -49, (byte) -7);
-        return -ic.field_b + ProxyAuthenticationRequiredException.field_a;
+        return -SoundPlaybackAndDrawingState.field_b + ProxyAuthenticationRequiredException.field_a;
     }
 
     final void drawWidget(int param0, int param1, int param2, byte param3) {
@@ -212,7 +212,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           }
           return param0;
         }
-        GuestPlayConfirmationForm.l(100);
+        GuestPlayConfirmationForm.getOverlayContentWidth(100);
         var2Lifetime1 = param0;
         if (var2Lifetime1 == 32) {
           return '_';
@@ -366,10 +366,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               param0 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (hk.field_c == null) {
-                hk.field_c = AchievementNotice.field_k.createImage(304, 34);
+              if (OverlayFontSetup.field_c == null) {
+                OverlayFontSetup.field_c = AchievementNotice.field_k.createImage(304, 34);
               }
-              var11 = hk.field_c.getGraphics();
+              var11 = OverlayFontSetup.field_c.getGraphics();
               var11.setColor(param0);
               var11.drawRect(0, 0, 303, 33);
               var11.fillRect(2, 2, param2 * 3, 30);
@@ -379,7 +379,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               var11.setFont(AppletHostLookup.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param3, (-(6 * param3.length()) + 304) / 2, 22);
-              var10.drawImage(hk.field_c, -152 + SliderWidget.field_E / 2, ModalDialog.field_x / 2 - 18, (java.awt.image.ImageObserver) null);
+              var10.drawImage(OverlayFontSetup.field_c, -152 + SliderWidget.field_E / 2, ModalDialog.field_x / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
@@ -475,7 +475,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_x = null;
     }
 
-    final static int a(byte param0) {
+    final static int getLoginResponseByteCount(byte param0) {
         if (param0 > -102) {
           String var2 = (String) null;
           GuestPlayConfirmationForm.drawStartupProgressBar((java.awt.Color) null, (byte) -6, -86, (String) null, false);

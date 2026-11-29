@@ -127,9 +127,9 @@ final class BoundedRandomAccessFile {
         int var1;
         int var2;
         var2 = Transmogrify.field_A ? 1 : 0;
-        tg.field_c = null;
-        aa.field_g = false;
-        if (lb.field_d) {
+        DisplayNameAndMenuLayout.field_c = null;
+        AccountAndGraphicsLoadingResources.field_g = false;
+        if (AccountInputAndLoginState.field_d) {
           SecondaryNodeDequeIterator.field_d.showConnectionFailure(2121792);
           if (param0 == -4690) {
             return;
@@ -140,11 +140,11 @@ final class BoundedRandomAccessFile {
         var1 = IntHashTable.field_d;
         if (var1 > 0) {
           if (var1 != 1) {
-            tg.field_c = SliderRenderer.substituteIndexedPlaceholders(ArchiveNetworkClient.field_d, new String[]{Integer.toString(var1)}, (byte) -78);
+            DisplayNameAndMenuLayout.field_c = SliderRenderer.substituteIndexedPlaceholders(ArchiveNetworkClient.field_d, new String[]{Integer.toString(var1)}, (byte) -78);
           } else {
-            tg.field_c = LoginFieldValue.field_d;
+            DisplayNameAndMenuLayout.field_c = LoginFieldValue.field_d;
           }
-          tg.field_c = wk.joinText(73, new CharSequence[]{(CharSequence) ((Object) tg.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_b)});
+          DisplayNameAndMenuLayout.field_c = DialogTransitionState.joinText(73, new CharSequence[]{(CharSequence) ((Object) DisplayNameAndMenuLayout.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_b)});
         }
         SecondaryNodeDequeIterator.field_d.closeDialog(77);
         FullscreenFocusCanvas.showPostLoginMessageDialog(-86);

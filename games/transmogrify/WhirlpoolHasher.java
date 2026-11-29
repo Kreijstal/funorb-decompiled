@@ -85,7 +85,7 @@ final class WhirlpoolHasher {
         return;
     }
 
-    final static int b(byte param0) {
+    final static int pollArchiveStartupStatus(byte param0) {
         if (param0 != -6) {
           return 92;
         }
@@ -96,7 +96,7 @@ final class WhirlpoolHasher {
         return 0;
     }
 
-    final static boolean a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static boolean decodeArchiveSpriteGroup(int param0, int param1, int param2, ResourceArchive param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;

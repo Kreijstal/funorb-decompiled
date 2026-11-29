@@ -116,7 +116,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static boolean f(byte param0) {
+    final static boolean hasActiveAppletStartupMarker(byte param0) {
         int var1 = -82 % ((param0 + 57) / 51);
         return EmailFormatValidator.isAppletStartupMarkerSet(AppletHostLookup.getActiveApplet(81), 0);
     }
@@ -138,7 +138,7 @@ class PacketBuffer extends IntrusiveNode {
         throw new IllegalArgumentException();
     }
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, ResourceArchive param2, int param3, int param4) {
+    final static BinaryBitmapFont loadBitmapFontFromArchives(int param0, ResourceArchive param1, ResourceArchive param2, int param3, int param4) {
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_2_0 = null;
         BinaryBitmapFont stackIn_7_0 = null;
@@ -153,7 +153,7 @@ class PacketBuffer extends IntrusiveNode {
             stackIn_2_0 = (BinaryBitmapFont) null;
             return stackIn_2_0;
           }
-          if (!WhirlpoolHasher.a(param4, 0, param3, param2)) {
+          if (!WhirlpoolHasher.decodeArchiveSpriteGroup(param4, 0, param3, param2)) {
             return null;
           }
           stackIn_7_0 = ViewportSizingController.createBitmapFontFromDecodedGlyphs(param1.getFile((byte) -93, param4, param3), 0);
@@ -214,7 +214,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final int readUnsignedShortOrInt(int param0) {
         if (param0 != -16777216) {
-          PacketBuffer.f((byte) -10);
+          PacketBuffer.hasActiveAppletStartupMarker((byte) -10);
         }
         if (this.payload[this.position] >= 0) {
           return this.readUnsignedShort((byte) -111);
@@ -243,7 +243,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.payload[fieldTemp$1] != 0);
         var4 = -var3 + this.position - 1;
         if (var4 != 0) {
-          return cc.decodeCp1252String(var3, 15923, var4, this.payload);
+          return SpriteDecodeAndTextResources.decodeCp1252String(var3, 15923, var4, this.payload);
         }
         return "";
     }
@@ -265,7 +265,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param0);
-          this.position = this.position + rb.encodeCp1252Subsequence(this.position, var4, this.payload, param0.length(), (byte) -116, 0);
+          this.position = this.position + GamePacketSupport.encodeCp1252Subsequence(this.position, var4, this.payload, param0.length(), (byte) -116, 0);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;
@@ -372,7 +372,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var5 = (CharSequence) ((Object) param1);
-          this.position = this.position + rb.encodeCp1252Subsequence(this.position, var5, this.payload, param1.length(), (byte) -116, 0);
+          this.position = this.position + GamePacketSupport.encodeCp1252Subsequence(this.position, var5, this.payload, param1.length(), (byte) -116, 0);
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
@@ -483,7 +483,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.payload[fieldTemp$0] != 0);
         var3 = -var2 + this.position - 1;
         if (var3 != 0) {
-          return cc.decodeCp1252String(var2, 15923, var3, this.payload);
+          return SpriteDecodeAndTextResources.decodeCp1252String(var2, 15923, var3, this.payload);
         }
         return "";
     }

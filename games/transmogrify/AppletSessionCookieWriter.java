@@ -28,7 +28,7 @@ final class AppletSessionCookieWriter {
               JavaScriptBridge.evaluate(-108, "document.cookie=\"" + var5 + "\"", param0);
             } catch (Throwable throwable) {
             }
-            ok.a(9507, param0);
+            AppletLinksAndLoginPanel.updateAppletWebsiteLinks(9507, param0);
           } catch (RuntimeException runtimeException) {
             throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -61,7 +61,7 @@ final class AppletSessionCookieWriter {
             AppletSessionCookieWriter.showLoginFailure(-113, 32, (String) null);
           }
           while (var2_int > var4) {
-            var3 = de.encodeCp1252Character(33, param1.charAt(var4)) + (-var3 + (var3 << 5));
+            var3 = SharedTextAndAccountResults.encodeCp1252Character(33, param1.charAt(var4)) + (-var3 + (var3 << 5));
             var4++;
           }
           stackIn_6_0 = var3;
@@ -165,19 +165,19 @@ final class AppletSessionCookieWriter {
         RuntimeException var3 = null;
         try {
           AccountRegistrationPanel.field_I = false;
-          aa.field_g = false;
+          AccountAndGraphicsLoadingResources.field_g = false;
           var3_int = -66 % ((-23 - param1) / 41);
           if (null != SecondaryNodeDequeIterator.field_d &&
             SecondaryNodeDequeIterator.field_d.field_A) {
             var4 = 1;
             if (param0 == 8) {
               param0 = 2;
-              if (lb.field_d) {
+              if (AccountInputAndLoginState.field_d) {
                 param2 = ArchiveProvider.field_a;
               } else {
                 param2 = UsernameLoginCredentials.field_k;
               }
-              ok.field_a.setAccountAndClearPassword(ValidationStatusWidget.field_F, 30);
+              AppletLinksAndLoginPanel.field_a.setAccountAndClearPassword(ValidationStatusWidget.field_F, 30);
             }
             if (10 == param0) {
               var4 = 0;
@@ -187,15 +187,15 @@ final class AppletSessionCookieWriter {
               if (AccountRegistrationPanel.field_I) {
                 param2 = SliderRenderer.substituteIndexedPlaceholders(TextLineMetrics.field_e, new String[]{param2}, (byte) -113);
               }
-              if (hd.field_b) {
+              if (OverlayTextAndLoginSupport.field_b) {
                 param2 = GzipDecompressor.field_c;
               }
               SecondaryNodeDequeIterator.field_d.showResult(param2, param0, -4);
             }
             if (param0 != 256 &&
               param0 != 10 &&
-              !lb.field_d) {
-              ok.field_a.clearCredentials(-31891);
+              !AccountInputAndLoginState.field_d) {
+              AppletLinksAndLoginPanel.field_a.clearCredentials(-31891);
               return;
             }
           }
@@ -219,7 +219,7 @@ final class AppletSessionCookieWriter {
           String var2 = (String) null;
           AppletSessionCookieWriter.showLoginFailure(92, 22, (String) null);
         }
-        ReflectionCheckRequest.a(param0 ^ 60, 17);
+        ReflectionCheckRequest.setPendingDialogAction(param0 ^ 60, 17);
     }
 
     final static void appendCachedClientSeed(PacketBuffer param0, boolean param1) {

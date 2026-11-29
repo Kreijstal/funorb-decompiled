@@ -10,14 +10,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static int[] c(boolean param0) {
+    final static int[] allocateServiceResultValues(boolean param0) {
         if (param0) {
-          StandardContentDialog.c(false);
+          StandardContentDialog.allocateServiceResultValues(false);
         }
         return new int[8];
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeRgbGradientTriangleHalfOpacity(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -150,14 +150,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
                         var38 = -1 + RasterViewport.field_i - var37;
                       }
                       if (var37 >= 0) {
-                        NameSuggestionsPanel.a(var40, var39, param8 ^ 99, param7, var21, var36Lifetime2 + var37, var25, var41, var29, var38);
+                        NameSuggestionsPanel.blendRgbGradientSpanHalfOpacity(var40, var39, param8 ^ 99, param7, var21, var36Lifetime2 + var37, var25, var41, var29, var38);
                       } else {
-                        NameSuggestionsPanel.a(var40, var39, param8 + 99, param7, -(var39 * var37) + var21, var36Lifetime2, var25 - var37 * var40, var41, -(var41 * var37) + var29, var37 + var38);
+                        NameSuggestionsPanel.blendRgbGradientSpanHalfOpacity(var40, var39, param8 + 99, param7, -(var39 * var37) + var21, var36Lifetime2, var25 - var37 * var40, var41, -(var41 * var37) + var29, var37 + var38);
                       }
                     } else {
                       if (var37 >= 0 &&
                         RasterViewport.field_i > var37) {
-                        NameSuggestionsPanel.a(0, 0, 99, param7, var21, var36Lifetime2 + var37, var25, 0, var29, var38);
+                        NameSuggestionsPanel.blendRgbGradientSpanHalfOpacity(0, 0, 99, param7, var21, var36Lifetime2 + var37, var25, 0, var29, var38);
                       }
                     }
                   }
@@ -306,14 +306,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
                     var37Lifetime1 = RasterViewport.field_i + (-var36Lifetime1 - 1);
                   }
                   if (var36Lifetime1 >= 0) {
-                    NameSuggestionsPanel.a(var39Lifetime1, var38Lifetime1, 99, param7, var21, var35Lifetime1 + var36Lifetime1, var25, var40Lifetime1, var29, var37Lifetime1);
+                    NameSuggestionsPanel.blendRgbGradientSpanHalfOpacity(var39Lifetime1, var38Lifetime1, 99, param7, var21, var35Lifetime1 + var36Lifetime1, var25, var40Lifetime1, var29, var37Lifetime1);
                   } else {
-                    NameSuggestionsPanel.a(var39Lifetime1, var38Lifetime1, 99, param7, var21 - var38Lifetime1 * var36Lifetime1, var35Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, var40Lifetime1, var29 - var40Lifetime1 * var36Lifetime1, var36Lifetime1 + var37Lifetime1);
+                    NameSuggestionsPanel.blendRgbGradientSpanHalfOpacity(var39Lifetime1, var38Lifetime1, 99, param7, var21 - var38Lifetime1 * var36Lifetime1, var35Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, var40Lifetime1, var29 - var40Lifetime1 * var36Lifetime1, var36Lifetime1 + var37Lifetime1);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     RasterViewport.field_i > var36Lifetime1) {
-                    NameSuggestionsPanel.a(0, 0, param8 ^ 99, param7, var21, var35Lifetime1 + var36Lifetime1, var25, 0, var29, var37Lifetime1);
+                    NameSuggestionsPanel.blendRgbGradientSpanHalfOpacity(0, 0, param8 ^ 99, param7, var21, var35Lifetime1 + var36Lifetime1, var25, 0, var29, var37Lifetime1);
                   }
                 }
               }
@@ -366,7 +366,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         field_db = null;
     }
 
-    final static void q(int param0) {
+    final static void setStartupFeatureMask(int param0) {
         StrongCacheEntry.field_t = param0;
     }
 

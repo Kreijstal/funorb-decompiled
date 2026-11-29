@@ -31,12 +31,12 @@ abstract class FrameTimer {
         field_c = null;
     }
 
-    final static void a(int param0, boolean param1, String param2, boolean param3) {
+    final static void rebuildAccountLoginDialog(int param0, boolean param1, String param2, boolean param3) {
         try {
           PendingServiceAcknowledgement.resetAccountDialogState((byte) -87);
           ResourceArchive.field_f.closeAllDialogs(31410);
-          ok.field_a = new LoginPanel(ValidationStatusWidget.field_F, (String) null, lb.field_d, param3, param1);
-          LogoPoseCalculator.field_d = new StandardContentDialog(ResourceArchive.field_f, ok.field_a);
+          AppletLinksAndLoginPanel.field_a = new LoginPanel(ValidationStatusWidget.field_F, (String) null, AccountInputAndLoginState.field_d, param3, param1);
+          LogoPoseCalculator.field_d = new StandardContentDialog(ResourceArchive.field_f, AppletLinksAndLoginPanel.field_a);
           ResourceArchive.field_f.showDialog((UiWidget) (LogoPoseCalculator.field_d), (byte) -71);
           int var4_int = 70 % ((param0 - 41) / 32);
         } catch (RuntimeException runtimeException) {
@@ -44,7 +44,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(IntrusiveNode param0, byte param1, IntrusiveNode param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, byte param1, IntrusiveNode param2) {
         try {
           if (param2.previous != null) {
             param2.unlink(5);

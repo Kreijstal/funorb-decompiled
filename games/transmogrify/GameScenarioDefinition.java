@@ -204,7 +204,7 @@ final class GameScenarioDefinition extends DualLinkNode {
               this.field_o = new int[var4_int];
               for (var5 = 0; var4_int > var5; var5++) {
                 var6 = param2.readUnsignedShort((byte) -126);
-                var7 = kb.findParameterTypeById(var6, true);
+                var7 = WidgetStyleNodeBase.findParameterTypeById(var6, true);
                 if (var7 != null) {
                   this.field_o[var5] = var6;
                   array$0 = new int[var7.field_b];
@@ -220,7 +220,7 @@ final class GameScenarioDefinition extends DualLinkNode {
               }
             }
           } else {
-            this.field_s = IterableNodeHashTable.a('<', param2.readString(param0 - 20264), 0);
+            this.field_s = IterableNodeHashTable.splitStringOnCharacter('<', param2.readString(param0 - 20264), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

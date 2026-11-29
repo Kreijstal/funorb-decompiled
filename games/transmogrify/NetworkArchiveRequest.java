@@ -12,7 +12,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     final byte[] getData(int param0) {
         if (param0 != 256) {
-          NetworkArchiveRequest.a(-53, (byte) -56, 97, -54, -113);
+          NetworkArchiveRequest.queueLeaderboardRequestIfAbsent(-53, (byte) -56, 97, -54, -113);
           if (this.field_m) {
             throw new RuntimeException();
           }
@@ -52,25 +52,25 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return this.field_B.position * 100 / (-this.field_z + this.field_B.payload.length);
     }
 
-    final static LeaderboardRequest a(int param0, byte param1, int param2, int param3, int param4) {
+    final static LeaderboardRequest queueLeaderboardRequestIfAbsent(int param0, byte param1, int param2, int param3, int param4) {
         LeaderboardRequest var5;
         int var6;
         int var7;
         LeaderboardRequest var5Lifetime1;
         var7 = Transmogrify.field_A ? 1 : 0;
-        var5 = (LeaderboardRequest) (mh.field_a.beginForward((byte) -95));
+        var5 = (LeaderboardRequest) (ArchiveAndClientRequestSupport.field_a.beginForward((byte) -95));
         while (var5 != null) {
           if (~param0 == ~var5.field_j) {
             return var5;
           }
-          var5 = (LeaderboardRequest) (mh.field_a.nextForward(true));
+          var5 = (LeaderboardRequest) (ArchiveAndClientRequestSupport.field_a.nextForward(true));
         }
         var5Lifetime1 = new LeaderboardRequest();
         var6 = -119 / ((32 - param1) / 36);
         var5Lifetime1.field_n = param4;
         var5Lifetime1.field_j = param0;
         var5Lifetime1.field_h = param3;
-        mh.field_a.addLast(var5Lifetime1, -84);
+        ArchiveAndClientRequestSupport.field_a.addLast(var5Lifetime1, -84);
         LoginCredentialType.writeLeaderboardRequest(param2, var5Lifetime1, -31995);
         return var5Lifetime1;
     }

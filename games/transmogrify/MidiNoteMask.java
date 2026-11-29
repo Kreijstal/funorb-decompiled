@@ -18,7 +18,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, boolean param1, MusicTrack param2) {
+    final static void switchMusicTrackAtDefaultVolume(int param0, boolean param1, MusicTrack param2) {
         try {
           if (param0 != 17099) {
             field_j = -73;
@@ -29,14 +29,14 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void d(int param0) {
-        ql.field_b = null;
+    final static void clearSpriteDecodeBuffers(int param0) {
+        FullscreenAndSoundFactories.field_b = null;
         BufferedSocket.field_j = null;
         Bzip2State.field_a = null;
         Bzip2State.field_K = (byte[][]) null;
         int var1 = -77 % ((param0 - 71) / 46);
         EditableTextField.field_D = null;
-        wk.field_b = null;
+        DialogTransitionState.field_b = null;
     }
 
     MidiNoteMask(byte[] param0) {

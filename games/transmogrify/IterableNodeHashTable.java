@@ -43,7 +43,7 @@ final class IterableNodeHashTable implements Iterable {
           param0.previous.next = param0;
           if (param1 < 60) {
             String var6 = (String) null;
-            IterableNodeHashTable.a('X', (String) null, -67);
+            IterableNodeHashTable.splitStringOnCharacter('X', (String) null, -67);
           }
           param0.next.previous = param0;
           param0.key = param2;
@@ -52,7 +52,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static String[] a(char param0, String param1, int param2) {
+    final static String[] splitStringOnCharacter(char param0, String param1, int param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -71,7 +71,7 @@ final class IterableNodeHashTable implements Iterable {
         var9 = Transmogrify.field_A ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param1);
-          var3_int = InteractiveWidget.a(param2 ^ 126, param0, var10);
+          var3_int = InteractiveWidget.countCharacterOccurrences(param2 ^ 126, param0, var10);
           var4 = new String[1 + var3_int];
           var5 = param2;
           var6 = 0;
@@ -108,7 +108,7 @@ final class IterableNodeHashTable implements Iterable {
         throw new Error();
     }
 
-    final static void a(byte param0) {
+    final static void snapshotPointerInputForFrame(byte param0) {
         int var1 = 0;
         Throwable decompiledCaughtException = null;
         Object var2 = null;
@@ -121,9 +121,9 @@ final class IterableNodeHashTable implements Iterable {
           SecondaryLinkDeque.field_a = AccountServiceResult.field_i;
           IntrusiveDequeIterator.field_a = AccountNameAvailabilityValidator.field_j;
           AccountNameAvailabilityValidator.field_j = false;
-          tg.field_d = WordDictionary.field_b;
+          DisplayNameAndMenuLayout.field_d = WordDictionary.field_b;
           TextLineMetrics.field_b = NameSuggestionsPanel.field_w;
-          LoginCredentialType.field_c = ga.field_b;
+          LoginCredentialType.field_c = StartupLogoAndLoginPreferences.field_b;
           WordDictionary.field_b = 0;
         }
     }

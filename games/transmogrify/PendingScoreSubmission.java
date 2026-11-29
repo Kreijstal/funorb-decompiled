@@ -23,21 +23,21 @@ final class PendingScoreSubmission extends IntrusiveNode {
         Throwable decompiledCaughtException = null;
         RuntimeException var4_ref = null;
         try {
-          if (null != jj.field_a) {
-            LoginPanel.a(param2, param0, param1, 1048576, (byte) 40);
+          if (null != SoundEffectsAndDateLabels.field_a) {
+            LoginPanel.switchMusicTrackWithTransition(param2, param0, param1, 1048576, (byte) 40);
           }
           if (null != GuestPlayConfirmationForm.field_D) {
             var4 = Bzip2State.field_h;
             synchronized (var4) {
               GuestPlayConfirmationForm.field_D.setChannelGain(-1, param1, 0);
-              if (d.field_e == param2) {
+              if (ClientErrorReporter.field_e == param2) {
                 return;
               }
               GuestPlayConfirmationForm.field_D.stopPlayback(16);
               Bzip2State.field_h.flushAndMarkDrainCheck();
-              d.field_e = param2;
-              if (d.field_e != null) {
-                GuestPlayConfirmationForm.field_D.playTrack(-63, param0, d.field_e);
+              ClientErrorReporter.field_e = param2;
+              if (ClientErrorReporter.field_e != null) {
+                GuestPlayConfirmationForm.field_D.playTrack(-63, param0, ClientErrorReporter.field_e);
               }
             }
           }
@@ -87,7 +87,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
           }
           var5_int = param1.getGroupIdByName(114, param4);
           var6 = param1.getFileIdByName(param2 - 73, param0, var5_int);
-          stackIn_4_0 = PacketBuffer.a(-123, param3, param1, var5_int, var6);
+          stackIn_4_0 = PacketBuffer.loadBitmapFontFromArchives(-123, param3, param1, var5_int, var6);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

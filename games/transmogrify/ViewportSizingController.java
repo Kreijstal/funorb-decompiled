@@ -239,7 +239,7 @@ final class ViewportSizingController {
         this.field_r.resizeViewport(this.field_a, this.field_o, -23222);
         if (param0 == -18) {
           TintedButtonSprites.field_c = false;
-          var2 = ql.a(0, 0, lk.field_b, 0, this.field_a, this.field_o);
+          var2 = FullscreenAndSoundFactories.createFullscreenFocusCanvas(0, 0, ClientClockAndArchiveSupport.field_b, 0, this.field_a, this.field_o);
           if (var2 == null) {
             this.restoreWindowedSize((byte) -125);
           }
@@ -247,7 +247,7 @@ final class ViewportSizingController {
         }
         this.applyAdaptiveSize((byte) -73);
         TintedButtonSprites.field_c = false;
-        var2Lifetime1 = ql.a(0, 0, lk.field_b, 0, this.field_a, this.field_o);
+        var2Lifetime1 = FullscreenAndSoundFactories.createFullscreenFocusCanvas(0, 0, ClientClockAndArchiveSupport.field_b, 0, this.field_a, this.field_o);
         if (var2Lifetime1 == null) {
           this.restoreWindowedSize((byte) -125);
         }
@@ -334,7 +334,7 @@ final class ViewportSizingController {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              d.a((Throwable) null, param0 - 180, "MGR1: " + param3);
+              ClientErrorReporter.reportClientError((Throwable) null, param0 - 180, "MGR1: " + param3);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -381,8 +381,8 @@ final class ViewportSizingController {
             stackIn_5_0 = (BinaryBitmapFont) null;
             return stackIn_5_0;
           }
-          var2 = new BinaryBitmapFont(param0, BufferedSocket.field_j, Bzip2State.field_a, ql.field_b, wk.field_b, Bzip2State.field_K);
-          MidiNoteMask.d(-109);
+          var2 = new BinaryBitmapFont(param0, BufferedSocket.field_j, Bzip2State.field_a, FullscreenAndSoundFactories.field_b, DialogTransitionState.field_b, Bzip2State.field_K);
+          MidiNoteMask.clearSpriteDecodeBuffers(-109);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

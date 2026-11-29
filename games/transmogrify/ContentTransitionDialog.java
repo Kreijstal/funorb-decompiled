@@ -3,7 +3,7 @@
  */
 abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_X;
-    private wk field_W;
+    private DialogTransitionState field_W;
     private UiWidget field_V;
     static MenuSelectionInput field_S;
     private int field_ab;

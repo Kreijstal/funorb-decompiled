@@ -7,7 +7,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     static boolean[] field_B;
     private int field_C;
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasUniformCharactersFromOffset(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -71,39 +71,39 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var5 = this.field_p + (param0 + (this.field_l >> 1));
         int var6 = param1 - (-this.field_n - (this.field_h >> 1));
         int var9 = -100 % ((param3 - 77) / 34);
-        rc var8 = this.field_A.getValidationStatus(27835);
+        InputValidationIssue var8 = this.field_A.getValidationStatus(27835);
         if (var8 == TextLinkRenderer.field_a) {
           var16 = UpdateServerConnector.field_b[0];
           var10 = var16.field_r << 1;
           var11 = var16.field_s << 1;
           if (null == EmailFormatValidator.field_l) {
             EmailFormatValidator.field_l = new Sprite(var10, var11);
-            CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
             var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_s << 4, -this.field_C << 10, 4096);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             EmailFormatValidator.field_l.drawAdditive(-var16.field_r + var5, var6 - var16.field_s, 256);
             return;
           }
           if (var10 > EmailFormatValidator.field_l.field_n) {
             EmailFormatValidator.field_l = new Sprite(var10, var11);
-            CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
             var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_s << 4, -this.field_C << 10, 4096);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             EmailFormatValidator.field_l.drawAdditive(-var16.field_r + var5, var6 - var16.field_s, 256);
             return;
           }
           if (EmailFormatValidator.field_l.field_m < var11) {
             EmailFormatValidator.field_l = new Sprite(var10, var11);
-            CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
             var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_s << 4, -this.field_C << 10, 4096);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             EmailFormatValidator.field_l.drawAdditive(-var16.field_r + var5, var6 - var16.field_s, 256);
             return;
           }
-          CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+          CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
           SoftwareRasterizer.clearRaster();
           var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_s << 4, -this.field_C << 10, 4096);
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
           EmailFormatValidator.field_l.drawAdditive(-var16.field_r + var5, var6 - var16.field_s, 256);
           return;
         }
@@ -113,32 +113,32 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var11Lifetime1 = var17.field_s << 1;
           if (null == EmailFormatValidator.field_l) {
             EmailFormatValidator.field_l = new Sprite(var10Lifetime1, var11Lifetime1);
-            CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
             var17.drawRotatedAbout(112, 144, var17.field_r << 4, var17.field_s << 4, -this.field_C << 10, 4096);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             EmailFormatValidator.field_l.drawAdditive(-var17.field_r + var5, var6 - var17.field_s, 256);
             return;
           }
           if (var10Lifetime1 > EmailFormatValidator.field_l.field_n) {
             EmailFormatValidator.field_l = new Sprite(var10Lifetime1, var11Lifetime1);
-            CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
             var17.drawRotatedAbout(112, 144, var17.field_r << 4, var17.field_s << 4, -this.field_C << 10, 4096);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             EmailFormatValidator.field_l.drawAdditive(-var17.field_r + var5, var6 - var17.field_s, 256);
             return;
           }
           if (EmailFormatValidator.field_l.field_m < var11Lifetime1) {
             EmailFormatValidator.field_l = new Sprite(var10Lifetime1, var11Lifetime1);
-            CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+            CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
             var17.drawRotatedAbout(112, 144, var17.field_r << 4, var17.field_s << 4, -this.field_C << 10, 4096);
-            SingleChildWidgetContainer.c(true);
+            SingleChildWidgetContainer.restoreGraphicsState(true);
             EmailFormatValidator.field_l.drawAdditive(-var17.field_r + var5, var6 - var17.field_s, 256);
             return;
           }
-          CrossfadingMidiPcmStream.a(EmailFormatValidator.field_l, 256);
+          CrossfadingMidiPcmStream.pushSpriteRasterTarget(EmailFormatValidator.field_l, 256);
           SoftwareRasterizer.clearRaster();
           var17.drawRotatedAbout(112, 144, var17.field_r << 4, var17.field_s << 4, -this.field_C << 10, 4096);
-          SingleChildWidgetContainer.c(true);
+          SingleChildWidgetContainer.restoreGraphicsState(true);
           EmailFormatValidator.field_l.drawAdditive(-var17.field_r + var5, var6 - var17.field_s, 256);
           return;
         }

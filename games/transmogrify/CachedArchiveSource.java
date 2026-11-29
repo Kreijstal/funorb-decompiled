@@ -26,7 +26,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     static ResourceArchive field_n;
     static int field_x;
 
-    public static void c(byte param0) {
+    public static void clearArchiveAndStatusResources(byte param0) {
         if (param0 <= 92) {
           CachedArchiveSource.getStartupLoadingStagePercent(-13);
         }
@@ -122,7 +122,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (this.field_v.field_p != null &&
                 null != this.field_v.field_p[param0]) {
                 var30 = this.field_v.field_p[param0];
-                var29 = n.whirlpoolDigest(var5, var18.length - 2, -5705, 0);
+                var29 = WhirlpoolAndFullscreenPrompt.whirlpoolDigest(var5, var18.length - 2, -5705, 0);
                 var11 = 0;
                 var9 = var11;
                 while (var11 < 64) {
@@ -175,7 +175,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (this.field_v.field_p != null &&
               null != this.field_v.field_p[param0]) {
               var27 = this.field_v.field_p[param0];
-              var28 = n.whirlpoolDigest(var5, var18.length - 2, -5705, 0);
+              var28 = WhirlpoolAndFullscreenPrompt.whirlpoolDigest(var5, var18.length - 2, -5705, 0);
               for (var9 = 0; var9 < 64; var9++) {
                 if (var27[var9] != var28[var9]) {
                   throw new RuntimeException();
@@ -416,13 +416,13 @@ final class CachedArchiveSource extends ArchiveProvider {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ga.containsNonAlphanumericCharacters(param0, 3336)) {
+          if (StartupLogoAndLoginPreferences.containsNonAlphanumericCharacters(param0, 3336)) {
             return false;
           }
-          if (ValidationStatusIcon.a(1, param0)) {
+          if (ValidationStatusIcon.hasUniformCharactersFromOffset(1, param0)) {
             return false;
           }
-          if (vj.isPasswordLengthInvalid(-23424, param0)) {
+          if (PasswordLengthAndByteBuckets.isPasswordLengthInvalid(-23424, param0)) {
             return false;
           }
           if (param2.length() == param1) {
@@ -431,7 +431,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (AccountNameValidationResult.excludesTextAndItsReverse((byte) 19, param0, param2)) {
             return false;
           }
-          if (SliderWidget.a(param2, (byte) 34, param0)) {
+          if (SliderWidget.containsNameOrReversedName(param2, (byte) 34, param0)) {
             return false;
           }
           if (!TextFieldValidator.containsNameOrReverse(param2, (byte) 117, param0)) {
@@ -574,7 +574,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           this.field_g = (DiskCacheWorker) null;
         }
         if (this.field_j &&
-          this.field_l <= lk.correctedCurrentTimeMillis(0)) {
+          this.field_l <= ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0)) {
           var2 = (ArchiveRequest) (this.field_m.first(1000));
           while (var2 != null) {
             if (!var2.field_m) {
@@ -589,7 +589,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_m.next(58));
           }
-          this.field_l = lk.correctedCurrentTimeMillis(0) + 1000L;
+          this.field_l = ClientClockAndArchiveSupport.correctedCurrentTimeMillis(0) + 1000L;
         }
     }
 
@@ -605,7 +605,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     }
 
     final static LoginFieldValue getStoredLoginFieldValue(int param0) {
-        String var1 = DiskCacheWorker.b(-89);
+        String var1 = DiskCacheWorker.getAccountLoginStatusMessage(-89);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
@@ -613,7 +613,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         if (param0 < 5) {
           return (LoginFieldValue) null;
         }
-        return new LoginFieldValue(DiskCacheWorker.b(-127), QueuedServiceRequest.d(4819119));
+        return new LoginFieldValue(DiskCacheWorker.getAccountLoginStatusMessage(-127), QueuedServiceRequest.isLoginModeUsingDisplayName(4819119));
     }
 
     final int getGroupRequestProgressPercent(int param0, int param1) {

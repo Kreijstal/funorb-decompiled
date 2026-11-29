@@ -33,9 +33,9 @@ final class GameSessionPacketDecoder {
         LetterTile.field_m = var8.readLong((byte) -51);
         if (CheckboxStyle.field_a != 2) {
           ProxyAuthenticationRequiredException.field_b = 0;
-          u.field_d = 0;
+          StartupLogoAndArchiveText.field_d = 0;
         } else {
-          u.field_d = var8.readUnsignedShort((byte) -108);
+          StartupLogoAndArchiveText.field_d = var8.readUnsignedShort((byte) -108);
           ProxyAuthenticationRequiredException.field_b = var8.readUnsignedMedium((byte) 124);
         }
         if (param1 != 9) {
@@ -43,11 +43,11 @@ final class GameSessionPacketDecoder {
         }
         stackIn_11_0 = (var8.readUnsignedByte((byte) 92) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        kb.field_o = var8.readString(12248);
+        WidgetStyleNodeBase.field_o = var8.readString(12248);
         if (var4 != 0) {
           MenuPageLayouts.field_i = var8.readString(param1 ^ 12241);
         } else {
-          MenuPageLayouts.field_i = kb.field_o;
+          MenuPageLayouts.field_i = WidgetStyleNodeBase.field_o;
         }
         if (CheckboxStyle.field_a == 1) {
           var8.readUnsignedShort((byte) -90);
@@ -59,7 +59,7 @@ final class GameSessionPacketDecoder {
           }
         }
         if (!param0) {
-          LogoPoseCalculator.field_c = u.readHuffmanCompressedText(false, 80, var8);
+          LogoPoseCalculator.field_c = StartupLogoAndArchiveText.readHuffmanCompressedText(false, 80, var8);
           ContentTransitionDialog.field_T = null;
           return new GameSessionSummary(param0);
         }
@@ -76,7 +76,7 @@ final class GameSessionPacketDecoder {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          d.a((Throwable) ((Object) var6), -120, "CC1");
+          ClientErrorReporter.reportClientError((Throwable) ((Object) var6), -120, "CC1");
           ContentTransitionDialog.field_T = null;
           LogoPoseCalculator.field_c = null;
           return new GameSessionSummary(param0);

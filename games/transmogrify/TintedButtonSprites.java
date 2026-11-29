@@ -66,14 +66,14 @@ final class TintedButtonSprites {
           if (param3 < this.field_a[4].field_f + this.field_a[2].field_f + this.field_a[0].field_f) {
             throw new RuntimeException();
           }
-          SoftwareRasterizer.saveClip(ic.field_d);
+          SoftwareRasterizer.saveClip(SoundPlaybackAndDrawingState.field_d);
           this.field_a[0].draw(param4, param1);
           var10Lifetime1 = param4 + (-this.field_a[4].field_f - this.field_a[2].field_f + param3 + this.field_a[0].field_f >> 1);
           SoftwareRasterizer.intersectClip(param4 + this.field_a[0].field_f, 0, var10Lifetime1, 480);
           for (var11Lifetime1 = param4 + this.field_a[0].field_f; var11Lifetime1 < var10Lifetime1; var11Lifetime1 = var11Lifetime1 + this.field_a[1].field_f) {
             this.field_a[1].draw(var11Lifetime1, param1);
           }
-          SoftwareRasterizer.restoreClip(ic.field_d);
+          SoftwareRasterizer.restoreClip(SoundPlaybackAndDrawingState.field_d);
           this.field_a[2].drawOpaque(var10Lifetime1, param1);
           var11Lifetime1 = -this.field_a[4].field_f + (param4 + param3);
           SoftwareRasterizer.intersectClip(var10Lifetime1 + this.field_a[2].field_f, 0, var11Lifetime1, 480);
@@ -85,14 +85,14 @@ final class TintedButtonSprites {
           if (param3 < this.field_a[4].field_f + this.field_a[2].field_f + this.field_a[0].field_f) {
             throw new RuntimeException();
           }
-          SoftwareRasterizer.saveClip(ic.field_d);
+          SoftwareRasterizer.saveClip(SoundPlaybackAndDrawingState.field_d);
           this.field_a[0].draw(param4, param1);
           var10Lifetime1 = param4 + (-this.field_a[4].field_f - this.field_a[2].field_f + param3 + this.field_a[0].field_f >> 1);
           SoftwareRasterizer.intersectClip(param4 + this.field_a[0].field_f, 0, var10Lifetime1, 480);
           for (var11Lifetime1 = param4 + this.field_a[0].field_f; var11Lifetime1 < var10Lifetime1; var11Lifetime1 = var11Lifetime1 + this.field_a[1].field_f) {
             this.field_a[1].draw(var11Lifetime1, param1);
           }
-          SoftwareRasterizer.restoreClip(ic.field_d);
+          SoftwareRasterizer.restoreClip(SoundPlaybackAndDrawingState.field_d);
           this.field_a[2].drawOpaque(var10Lifetime1, param1);
           var11Lifetime1 = -this.field_a[4].field_f + (param4 + param3);
           SoftwareRasterizer.intersectClip(var10Lifetime1 + this.field_a[2].field_f, 0, var11Lifetime1, 480);
@@ -100,16 +100,16 @@ final class TintedButtonSprites {
             this.field_a[3].draw(var12Lifetime1, param1);
           }
         }
-        SoftwareRasterizer.restoreClip(ic.field_d);
+        SoftwareRasterizer.restoreClip(SoundPlaybackAndDrawingState.field_d);
         this.field_a[4].draw(var11Lifetime1, param1);
     }
 
-    final static int a(int param0, boolean param1, int param2, boolean param3) {
+    final static int pollLoginDialogAction(int param0, boolean param1, int param2, boolean param3) {
         if (!param3) {
-          TintedButtonSprites.a(124, true, 121, true);
-          return IntrusiveNode.a(-1);
+          TintedButtonSprites.pollLoginDialogAction(124, true, 121, true);
+          return IntrusiveNode.pollLoginDialogActionCode(-1);
         }
-        return IntrusiveNode.a(-1);
+        return IntrusiveNode.pollLoginDialogActionCode(-1);
     }
 
     final int getBaseSpriteHeight(boolean param0) {

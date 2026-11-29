@@ -28,8 +28,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_w = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_G = new InteractiveWidget(ModalDialogHost.field_A, (WidgetEventListener) null);
         this.field_A = new InteractiveWidget(ArchiveIndex.field_a, (WidgetEventListener) null);
-        this.field_J.field_j = mf.field_a;
-        this.field_y.field_j = aa.field_c;
+        this.field_J.field_j = DisplayNameAndSessionState.field_a;
+        this.field_y.field_j = AccountAndGraphicsLoadingResources.field_c;
         this.field_E.field_j = ProgressDialog.field_V;
         this.field_F.field_j = GameApplet.field_g;
         this.field_x.field_j = AppletSessionCookieWriter.field_b;
@@ -53,7 +53,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         PasswordFieldPainter dupTemp$1 = new PasswordFieldPainter(10000536);
         this.field_x.field_q = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_F.field_q = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = SliderRenderer.substituteIndexedPlaceholders(gk.field_g, new String[]{this.getLinkOpenMarkup(-122), this.getLinkCloseMarkup(106)}, (byte) -72);
+        String var2 = SliderRenderer.substituteIndexedPlaceholders(UpdateHandshakeAndSpriteResources.field_g, new String[]{this.getLinkOpenMarkup(-122), this.getLinkCloseMarkup(106)}, (byte) -72);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, 74, EditableTextField.field_I, this.field_y, var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(66, this.field_E, 20, "", 170, SecondaryNodeDeque.field_i, var3) + 5);
@@ -119,17 +119,17 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return;
           }
           if (0 == param2) {
-            mh.a(11207, "terms.ws");
+            ArchiveAndClientRequestSupport.queueAppletPageNavigation(11207, "terms.ws");
             return;
           }
           if (param2 == 1) {
-            mh.a(11207, "privacy.ws");
+            ArchiveAndClientRequestSupport.queueAppletPageNavigation(11207, "privacy.ws");
             return;
           }
           if (param2 != 2) {
             return;
           }
-          mh.a(param1 + 8389, "conduct.ws");
+          ArchiveAndClientRequestSupport.queueAppletPageNavigation(param1 + 8389, "conduct.ws");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -145,9 +145,9 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static boolean a(boolean param0, int param1) {
+    final static boolean isStartupFeatureEnabled(boolean param0, int param1) {
         if (param0) {
-          AccountRegistrationPanel.a(false, -117);
+          AccountRegistrationPanel.isStartupFeatureEnabled(false, -117);
           if (param1 == -1) {
             return true;
           }
@@ -205,7 +205,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
 
     private final String getLinkCloseMarkup(int param0) {
         if (param0 < 0) {
-          AccountRegistrationPanel.a(true, 45);
+          AccountRegistrationPanel.isStartupFeatureEnabled(true, 45);
           return "</col></u>";
         }
         return "</col></u>";
@@ -296,7 +296,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(byte param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        rc var4 = null;
+        InputValidationIssue var4 = null;
         int var5 = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -315,7 +315,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == TextLinkRenderer.field_a) {
             return false;
           }
-          if (var4 != bc.field_a) {
+          if (var4 != DecodedSpritePixels.field_a) {
             return true;
           }
           return false;
@@ -345,7 +345,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             field_K = (Sprite) null;
           }
           if (param0 == this.field_A) {
-            MusicPatchNode.a((byte) -127);
+            MusicPatchNode.showGuestPlayConfirmationForm((byte) -127);
             return;
           }
           if (param0 != this.field_G) {
@@ -419,13 +419,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void openLoginPanelWithFlags(boolean param0, boolean param1, int param2) {
         if (param2 == 170) {
-          FrameTimer.a(param2 - 280, param0, (String) null, param1);
+          FrameTimer.rebuildAccountLoginDialog(param2 - 280, param0, (String) null, param1);
           return;
         }
         field_I = false;
-        FrameTimer.a(param2 - 280, param0, (String) null, param1);
+        FrameTimer.rebuildAccountLoginDialog(param2 - 280, param0, (String) null, param1);
     }
 
     private final boolean submitRegistration(int param0) {

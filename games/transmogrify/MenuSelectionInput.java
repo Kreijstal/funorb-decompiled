@@ -22,16 +22,16 @@ final class MenuSelectionInput {
         this.field_h = 0;
         this.field_b = 0;
         this.field_c = 0;
-        if (tg.field_d != 0) {
+        if (DisplayNameAndMenuLayout.field_d != 0) {
           this.field_f = true;
-          this.field_e = tg.field_d;
+          this.field_e = DisplayNameAndMenuLayout.field_d;
           this.field_d = param1;
-          this.field_c = tg.field_d;
-          this.field_h = tg.field_d;
-          this.field_g = uf.field_a;
+          this.field_c = DisplayNameAndMenuLayout.field_d;
+          this.field_h = DisplayNameAndMenuLayout.field_d;
+          this.field_g = AccountNameAndEmailValidation.field_a;
         }
         if (this.field_e == 0) {
-          if (tg.field_d == 0) {
+          if (DisplayNameAndMenuLayout.field_d == 0) {
             if (DelayedGamePacket.field_k != 0) {
               if (param0 > -105) {
                 this.isPointerHeld((byte) 29);
@@ -113,7 +113,7 @@ final class MenuSelectionInput {
             this.field_g = this.field_g - 1;
           } else {
             this.field_g = this.field_g - 1;
-            if (tg.field_d != 0) {
+            if (DisplayNameAndMenuLayout.field_d != 0) {
               if (param0 > -105) {
                 this.isPointerHeld((byte) 29);
               }
@@ -170,7 +170,7 @@ final class MenuSelectionInput {
             return;
           }
         }
-        if (tg.field_d == 0 &&
+        if (DisplayNameAndMenuLayout.field_d == 0 &&
           DelayedGamePacket.field_k == 0) {
           this.field_e = 0;
         }

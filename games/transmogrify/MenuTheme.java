@@ -87,7 +87,7 @@ final class MenuTheme {
           if (var44.field_y != null &&
             var44.field_w > 1) {
             var60 = var44.field_y;
-            vj.reorderIndexesByByteBucket(DebouncedFieldValidator.field_c, var60, (byte) -69, 0, 0);
+            PasswordLengthAndByteBuckets.reorderIndexesByByteBucket(DebouncedFieldValidator.field_c, var60, (byte) -69, 0, 0);
           } else {
             ActionButtonRenderer.packFaceBuckets(1702);
           }
@@ -98,7 +98,7 @@ final class MenuTheme {
           var64 = new int[param6.field_l];
           var62 = ModalDialog.field_w;
           var63 = MusicPatchEnvelope.field_j;
-          var61 = d.field_b;
+          var61 = ClientErrorReporter.field_b;
           for (var13 = 0; var13 < param6.field_l; var13++) {
             var14 = var61[var13] * param7 + (param2 * var62[var13] + param3 * var63[var13]) >> 8;
             if (var14 < 0) {
@@ -127,7 +127,7 @@ final class MenuTheme {
             var64[var13] = var15Lifetime2;
           }
           for (var13Lifetime1 = 0; var13Lifetime1 < IsaacRandom.field_h; var13Lifetime1++) {
-            var14Lifetime1 = i.field_b[var13Lifetime1];
+            var14Lifetime1 = ClientAppletAndStartupResources.field_b[var13Lifetime1];
             var15Lifetime1 = param6.field_o[var14Lifetime1];
             var16 = param6.field_s[var14Lifetime1];
             var17 = param6.field_G[var14Lifetime1];
@@ -160,11 +160,11 @@ final class MenuTheme {
             }
             var21 = stackIn_39_0;
             var22 = GameSessionSummary.field_a[var15Lifetime1];
-            var23 = d.field_a[var15Lifetime1];
+            var23 = ClientErrorReporter.field_a[var15Lifetime1];
             var24 = GameSessionSummary.field_a[var16];
-            var25 = d.field_a[var16];
+            var25 = ClientErrorReporter.field_a[var16];
             var26 = GameSessionSummary.field_a[var17];
-            var27 = d.field_a[var17];
+            var27 = ClientErrorReporter.field_a[var17];
             if (var18 == var19 &&
               var20 == var19) {
               var28 = var54[var18];
@@ -179,7 +179,7 @@ final class MenuTheme {
               var32 = var30 & 65280;
               var33 = (16711908 & var32 * var28) >>> 8 | (-16711885 & var28 * var31) >>> 8;
               var33 = var33 + var29 * 65793;
-              DualLinkNode.a(var22, (var33 & 16711422) >> 1, var26, var27, (byte) -127, var23, var25, var24);
+              DualLinkNode.drawFlatTriangleHalfOpacity(var22, (var33 & 16711422) >> 1, var26, var27, (byte) -127, var23, var25, var24);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -360,10 +360,10 @@ final class MenuTheme {
           var2 = var28.readUnsignedByte((byte) 114);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort((byte) -97);
-            var4 = (LeaderboardRequest) (mh.field_a.beginForward((byte) -95));
+            var4 = (LeaderboardRequest) (ArchiveAndClientRequestSupport.field_a.beginForward((byte) -95));
             while (var4 != null) {
               if (~var3 != ~var4.field_j) {
-                var4 = (LeaderboardRequest) (mh.field_a.nextForward(true));
+                var4 = (LeaderboardRequest) (ArchiveAndClientRequestSupport.field_a.nextForward(true));
                 continue;
               }
               break;
@@ -472,7 +472,7 @@ final class MenuTheme {
             var6_ref_am.field_o = var4_long;
             var6_ref_am.unlink(param0 - 11);
           } else {
-            d.a((Throwable) null, 94, "HS1: " + ProgressMessageDialog.q(48));
+            ClientErrorReporter.reportClientError((Throwable) null, 94, "HS1: " + ProgressMessageDialog.formatGamePacketDiagnostics(48));
             NamedSpriteLoader.closeGameConnection(1);
           }
           if (param0 != 16) {
@@ -545,7 +545,7 @@ final class MenuTheme {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createStateStyle((byte) -21, 4).setDrawBaseBeforeOverrides(true, 256).setBackgroundSprites(var5, (byte) 32);
-          var4.createStateStyle((byte) -21, 5).setBackgroundSprites(bh.a(65793, -118, 0, 0, 0), (byte) 32).setDrawBaseBeforeOverrides(true, 256).setTextColor(-116, -1);
+          var4.createStateStyle((byte) -21, 5).setBackgroundSprites(WeekdayNamesAndMenuAssets.createNineSliceBorderSprites(65793, -118, 0, 0, 0), (byte) 32).setDrawBaseBeforeOverrides(true, 256).setTextColor(-116, -1);
           this.field_d = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetStyle(var4, true);
           var6.field_b = 0;

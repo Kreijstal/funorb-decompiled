@@ -29,13 +29,13 @@ final class GameSessionSummary {
             this.field_b > 0) {
             return 2;
           }
-          if (~this.field_c == ~ua.field_e) {
+          if (~this.field_c == ~TileLayoutAndRequestSupport.field_e) {
             return 1;
           }
           if (ContextualRuntimeException.field_c != 2) {
             return 0;
           }
-          if (DelayedGamePacket.a(this.field_m, (byte) 24)) {
+          if (DelayedGamePacket.isPlayerInFriendsList(this.field_m, (byte) 24)) {
             return 1;
           }
           return 0;
@@ -49,13 +49,13 @@ final class GameSessionSummary {
           this.field_b > 0) {
           return 2;
         }
-        if (~this.field_c == ~ua.field_e) {
+        if (~this.field_c == ~TileLayoutAndRequestSupport.field_e) {
           return 1;
         }
         if (ContextualRuntimeException.field_c != 2) {
           return 0;
         }
-        if (DelayedGamePacket.a(this.field_m, (byte) 24)) {
+        if (DelayedGamePacket.isPlayerInFriendsList(this.field_m, (byte) 24)) {
           return 1;
         }
         return 0;
@@ -117,7 +117,7 @@ final class GameSessionSummary {
     GameSessionSummary(boolean param0) {
         this.field_g = ContentTransitionDialog.field_bb;
         this.field_i = CheckboxStyle.field_a;
-        this.field_l = u.field_d;
+        this.field_l = StartupLogoAndArchiveText.field_d;
         this.field_m = MenuPageLayouts.field_i;
         if (param0) {
           this.field_j = ContentTransitionDialog.field_T;

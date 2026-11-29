@@ -28,7 +28,7 @@ final class CheckboxStyle implements WidgetRenderer {
           }
           var9 = -113 / ((param3 - 51) / 47);
           if (param4.isFocused((byte) -109)) {
-            DualLinkNode.a(param4.field_l - 4, var6_int + 2, var7 + 2, (byte) -86, param4.field_h - 4);
+            DualLinkNode.drawClippedDottedRectangle(param4.field_l - 4, var6_int + 2, var7 + 2, (byte) -86, param4.field_h - 4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -124,9 +124,9 @@ final class CheckboxStyle implements WidgetRenderer {
               var2_int += 750;
             }
           }
-          var3Lifetime1 = hk.field_a.stringWidth(MusicPatchPcmStream.field_p);
-          hk.field_a.setColours(10325023, -1);
-          hk.field_a.drawTextRunWithOffsets(MusicPatchPcmStream.field_p, 34 + (12 * AccountRegistrationPanel.field_K.field_n - var3Lifetime1 >> 1), param1 + ((-hk.field_a.field_y + AccountRegistrationPanel.field_K.field_m - hk.field_a.field_t >> 1) + 114 + hk.field_a.field_y), (int[]) null, StartupResourceLoadStep.field_e);
+          var3Lifetime1 = OverlayFontSetup.field_a.stringWidth(MusicPatchPcmStream.field_p);
+          OverlayFontSetup.field_a.setColours(10325023, -1);
+          OverlayFontSetup.field_a.drawTextRunWithOffsets(MusicPatchPcmStream.field_p, 34 + (12 * AccountRegistrationPanel.field_K.field_n - var3Lifetime1 >> 1), param1 + ((-OverlayFontSetup.field_a.field_y + AccountRegistrationPanel.field_K.field_m - OverlayFontSetup.field_a.field_t >> 1) + 114 + OverlayFontSetup.field_a.field_y), (int[]) null, StartupResourceLoadStep.field_e);
           if (0 <= PendingAchievementSubmission.field_j &&
             3 > PendingAchievementSubmission.field_j) {
             var4_int = 10;
@@ -136,21 +136,21 @@ final class CheckboxStyle implements WidgetRenderer {
             }
             if (PendingAchievementSubmission.field_j == 1) {
               ValidationStatusWidget.captureIndexedTileSprite(1, 0, GameSessionSummary.field_p, WordSubmissionController.field_a);
-              var4_int = var4_int + (SocketArchiveNetworkClient.field_s.field_m - hk.field_a.field_y);
+              var4_int = var4_int + (SocketArchiveNetworkClient.field_s.field_m - OverlayFontSetup.field_a.field_y);
               var5_ref = FullscreenStatusDialog.field_W;
             }
             if (PendingAchievementSubmission.field_j == 2) {
               var5_ref = ProxySocketConnector.field_g;
             }
             if (var5_ref != null) {
-              var6 = 4 + (hk.field_a.field_t + hk.field_a.field_y);
-              var7 = hk.field_a.lineCount((String) (var5_ref), 160) * var6;
-              ArchiveSourceManager.a(var4_int + 10 + var7, ModalDialog.field_B, -28018, 451, LeaderboardRequest.field_i + 237 + param1, 180);
-              hk.field_a.drawParagraph((String) (var5_ref), 461, LeaderboardRequest.field_i + 247 + param1, 160, var7, 0, -1, 1, 0, var6);
+              var6 = 4 + (OverlayFontSetup.field_a.field_t + OverlayFontSetup.field_a.field_y);
+              var7 = OverlayFontSetup.field_a.lineCount((String) (var5_ref), 160) * var6;
+              ArchiveSourceManager.drawNineSliceFrame(var4_int + 10 + var7, ModalDialog.field_B, -28018, 451, LeaderboardRequest.field_i + 237 + param1, 180);
+              OverlayFontSetup.field_a.drawParagraph((String) (var5_ref), 461, LeaderboardRequest.field_i + 247 + param1, 160, var7, 0, -1, 1, 0, var6);
             }
           } else {
             if (StripedProgressWidget.field_F != null) {
-              var16 = StripedProgressWidget.field_F[StartupMenuSupport.field_c[gk.field_e]];
+              var16 = StripedProgressWidget.field_F[StartupMenuSupport.field_c[UpdateHandshakeAndSpriteResources.field_e]];
               var4 = var16;
               if (PendingAchievementSubmission.field_j == 3) {
                 var5 = LeaderboardRequest.field_i + 413;
@@ -162,7 +162,7 @@ final class CheckboxStyle implements WidgetRenderer {
             }
           }
           var17 = new StringBuilder(4);
-          var5Lifetime1 = wk.field_c / 50;
+          var5Lifetime1 = DialogTransitionState.field_c / 50;
           if (param0 <= 84) {
             CheckboxStyle.clearStaticReferences(1);
           }
@@ -180,31 +180,31 @@ final class CheckboxStyle implements WidgetRenderer {
           boolean decompiledFrameRemainder0 = true;
           IntrusiveNode.field_d.drawRightAligned(var17.toString(), 250, 333 + param1, 255, -1);
           var7Lifetime1 = BorderedTextFieldPainter.scoreSubmittedWord((byte) -111);
-          if (n.submittedWordCount != 10 && (!TintedButtonSprites.field_d ||
-            2 != n.submittedWordCount)) {
+          if (WhirlpoolAndFullscreenPrompt.submittedWordCount != 10 && (!TintedButtonSprites.field_d ||
+            2 != WhirlpoolAndFullscreenPrompt.submittedWordCount)) {
             if (var7Lifetime1 >= 0 &&
               Bzip2State.field_A >= 6) {
               if (TintedButtonSprites.field_d &&
-                n.submittedWordCount == 0 &&
+                WhirlpoolAndFullscreenPrompt.submittedWordCount == 0 &&
                 var7Lifetime1 > 0) {
                 var8_int = 128 + (int)(Math.sin(3.141592653589793 * (double)WordSubmissionController.field_a / 50.0) * 64.0);
-                ImageProducerRasterBuffer.a(param1 + 376, 264, (byte) 98, 164, 13, GuestPlayConfirmationForm.field_x.getBaseSpriteHeight(true) - 10, NetworkArchiveRequest.field_x, var8_int);
+                ImageProducerRasterBuffer.drawAdditiveOuterGlow(param1 + 376, 264, (byte) 98, 164, 13, GuestPlayConfirmationForm.field_x.getBaseSpriteHeight(true) - 10, NetworkArchiveRequest.field_x, var8_int);
               }
-              DialRenderer.a(param1 + 376, SocketArchiveNetworkClient.field_z + var7Lifetime1, 39935, 16776867, 164, 16710412, 264, -10, 39935);
+              DialRenderer.drawTextButtonWithPointerHover(param1 + 376, SocketArchiveNetworkClient.field_z + var7Lifetime1, 39935, 16776867, 164, 16710412, 264, -10, 39935);
             } else {
-              DialRenderer.a(param1 + 376, ModalDialogHost.field_z, 39935, 8421504, 164, 8421504, 264, -10, 39935);
+              DialRenderer.drawTextButtonWithPointerHover(param1 + 376, ModalDialogHost.field_z, 39935, 8421504, 164, 8421504, 264, -10, 39935);
             }
             decompiledFrameRemainder0 = false;
           }
           else {
             if (2 <= Bzip2State.field_A) {
-              DialRenderer.a(376 + param1, AccountRequestState.field_c, 39935, 16776867, 164, 16710412, 264, -10, 39935);
+              DialRenderer.drawTextButtonWithPointerHover(376 + param1, AccountRequestState.field_c, 39935, 16776867, 164, 16710412, 264, -10, 39935);
             } else {
-              DialRenderer.a(376 + param1, AccountRequestState.field_c, 39935, 8421504, 164, 8421504, 264, -10, 39935);
+              DialRenderer.drawTextButtonWithPointerHover(376 + param1, AccountRequestState.field_c, 39935, 8421504, 164, 8421504, 264, -10, 39935);
             }
           }
           stackIn_55_0 = param1 + 376;
-          stackIn_55_1 = th.shuffleLabel;
+          stackIn_55_1 = LeaderboardAndShuffleText.shuffleLabel;
           stackIn_55_2 = 16711680;
           if (Bzip2State.field_A != 6) {
             stackIn_56_3 = 8421504;
@@ -217,40 +217,40 @@ final class CheckboxStyle implements WidgetRenderer {
           } else {
             stackIn_59_5 = 16710412;
           }
-          DialRenderer.a(stackIn_55_0, stackIn_55_1, stackIn_55_2, stackIn_56_3, stackIn_58_4, stackIn_59_5, 134, -10, 16711680);
+          DialRenderer.drawTextButtonWithPointerHover(stackIn_55_0, stackIn_55_1, stackIn_55_2, stackIn_56_3, stackIn_58_4, stackIn_59_5, 134, -10, 16711680);
           if (3 != Bzip2State.field_A &&
             Bzip2State.field_A != 4) {
             if (Bzip2State.field_A == 0) {
               var8 = DirectByteStorage.field_f;
             } else {
               if (Bzip2State.field_A < 6) {
-                var8 = hd.field_c;
+                var8 = OverlayTextAndLoginSupport.field_c;
               } else {
-                var8 = lb.field_g;
+                var8 = AccountInputAndLoginState.field_g;
               }
             }
             SoundPlaybackNode.submissionRack.drawTilesInClipRegions(false, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
-            wk.carryoverRack.drawTilesInClipRegions(false, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
+            DialogTransitionState.carryoverRack.drawTilesInClipRegions(false, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
             MusicPatch.newRack.drawTilesInClipRegions(false, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
             SoundPlaybackNode.submissionRack.drawTilesInClipRegions(true, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
-            wk.carryoverRack.drawTilesInClipRegions(true, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
+            DialogTransitionState.carryoverRack.drawTilesInClipRegions(true, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
             MusicPatch.newRack.drawTilesInClipRegions(true, WordSubmissionController.field_a, 3, (int[][]) (var8), param1);
           } else {
-            SoundPlaybackNode.submissionRack.drawTilesInClipRegions(false, WordSubmissionController.field_a, 3, il.field_c, param1);
+            SoundPlaybackNode.submissionRack.drawTilesInClipRegions(false, WordSubmissionController.field_a, 3, ConnectionErrorAndDialogLayout.field_c, param1);
             MusicPatch.newRack.drawTilesInClipRegions(false, WordSubmissionController.field_a, 3, GameScenarioRepository.field_a, param1);
-            SoundPlaybackNode.submissionRack.drawTilesInClipRegions(true, WordSubmissionController.field_a, 3, il.field_c, param1);
+            SoundPlaybackNode.submissionRack.drawTilesInClipRegions(true, WordSubmissionController.field_a, 3, ConnectionErrorAndDialogLayout.field_c, param1);
             MusicPatch.newRack.drawTilesInClipRegions(true, WordSubmissionController.field_a, 3, GameScenarioRepository.field_a, param1);
           }
-          if (0 == n.submittedWordCount) {
+          if (0 == WhirlpoolAndFullscreenPrompt.submittedWordCount) {
             var8Lifetime1 = null;
             if (Bzip2State.field_A == 1) {
-              var8Lifetime1 = tb.field_b[0];
+              var8Lifetime1 = LoginPacketAndOverlayResources.field_b[0];
             }
             if (2 == Bzip2State.field_A) {
-              var8Lifetime1 = tb.field_b[1];
+              var8Lifetime1 = LoginPacketAndOverlayResources.field_b[1];
             }
             if (Bzip2State.field_A == 4) {
-              var8Lifetime1 = tb.field_b[2];
+              var8Lifetime1 = LoginPacketAndOverlayResources.field_b[2];
             }
             if (var8Lifetime1 != null &&
               WordSubmissionController.field_a < 50) {
@@ -262,34 +262,34 @@ final class CheckboxStyle implements WidgetRenderer {
           if (null != GameSessionSummary.field_d) {
             GameSessionSummary.field_d.draw(WordSubmissionController.field_a, param1, 1, 0);
           }
-          if (n.submittedWordCount > 0) {
+          if (WhirlpoolAndFullscreenPrompt.submittedWordCount > 0) {
             var8_intLifetime1 = GameSubmissionSupport.field_b % 58;
             for (var9Lifetime1 = 0; ImageProducerRasterBuffer.field_i.length > var9Lifetime1; var9Lifetime1++) {
               var10Lifetime1 = -var9Lifetime1 + var8_intLifetime1 >> 3;
               var11 = (ImageProducerRasterBuffer.field_i[var9Lifetime1] + 10 * (GameSubmissionSupport.field_b / 58)) % 187;
               var12 = var11 + 442;
-              var13 = (n.submittedWordCount - 1) * 12 + DraggableWidgetContainer.field_G[var9Lifetime1];
+              var13 = (WhirlpoolAndFullscreenPrompt.submittedWordCount - 1) * 12 + DraggableWidgetContainer.field_G[var9Lifetime1];
               if (var10Lifetime1 >= 0 &&
                 var10Lifetime1 < 5) {
-                DirectByteStorage.field_d[cc.field_f[var9Lifetime1] * 5 + var10Lifetime1].draw(var12, var13 + param1);
+                DirectByteStorage.field_d[SpriteDecodeAndTextResources.field_f[var9Lifetime1] * 5 + var10Lifetime1].draw(var12, var13 + param1);
               }
             }
           }
-          for (var8_intLifetime2 = 0; n.submittedWordCount > var8_intLifetime2; var8_intLifetime2++) {
-            hk.field_a.drawRightAligned(var8_intLifetime2 + 1 + ". ", 464, 53 + (12 * var8_intLifetime2 + param1), 16711680, -1);
-            hk.field_a.drawString(IterableNodeHashTable.usedWords[var8_intLifetime2].toString(), 464, param1 + (12 * var8_intLifetime2 + 53), 16711680, -1);
-            hk.field_a.drawRightAligned(Integer.toString(IterableNodeHashTable.wordScores[var8_intLifetime2]), 627, param1 + 12 * var8_intLifetime2 + 53, 16711680, -1);
+          for (var8_intLifetime2 = 0; WhirlpoolAndFullscreenPrompt.submittedWordCount > var8_intLifetime2; var8_intLifetime2++) {
+            OverlayFontSetup.field_a.drawRightAligned(var8_intLifetime2 + 1 + ". ", 464, 53 + (12 * var8_intLifetime2 + param1), 16711680, -1);
+            OverlayFontSetup.field_a.drawString(IterableNodeHashTable.usedWords[var8_intLifetime2].toString(), 464, param1 + (12 * var8_intLifetime2 + 53), 16711680, -1);
+            OverlayFontSetup.field_a.drawRightAligned(Integer.toString(IterableNodeHashTable.wordScores[var8_intLifetime2]), 627, param1 + 12 * var8_intLifetime2 + 53, 16711680, -1);
           }
-          hk.field_a.drawString(GameSessionSummary.varietyBonusLabel, 464, param1 + 173, 16711680, -1);
-          hk.field_a.drawRightAligned(Integer.toString(GameKeyHandler.field_c), 627, 173 + param1, 16711680, -1);
-          if (n.submittedWordCount == 10) {
-            hk.field_a.drawString(StartupLogoCompositor.timeBonusLabel, 464, 185 + param1, 16711680, -1);
-            hk.field_a.drawRightAligned(Integer.toString(wk.field_d), 627, 185 + param1, 16711680, -1);
+          OverlayFontSetup.field_a.drawString(GameSessionSummary.varietyBonusLabel, 464, param1 + 173, 16711680, -1);
+          OverlayFontSetup.field_a.drawRightAligned(Integer.toString(GameKeyHandler.field_c), 627, 173 + param1, 16711680, -1);
+          if (WhirlpoolAndFullscreenPrompt.submittedWordCount == 10) {
+            OverlayFontSetup.field_a.drawString(StartupLogoCompositor.timeBonusLabel, 464, 185 + param1, 16711680, -1);
+            OverlayFontSetup.field_a.drawRightAligned(Integer.toString(DialogTransitionState.field_d), 627, 185 + param1, 16711680, -1);
           }
-          hk.field_a.drawString(ValidationStatusIcon.field_D, 464, 197 + param1, 16711680, -1);
-          hk.field_a.drawRightAligned(Integer.toString(eh.totalScore), 627, 197 + param1, 16711680, -1);
+          OverlayFontSetup.field_a.drawString(ValidationStatusIcon.field_D, 464, 197 + param1, 16711680, -1);
+          OverlayFontSetup.field_a.drawRightAligned(Integer.toString(TextLayoutAndTileSupport.totalScore), 627, 197 + param1, 16711680, -1);
           if (WordDictionary.field_e) {
-            ArchiveSourceManager.a(136, ModalDialog.field_B, -28018, 180, param1 + 88, 280);
+            ArchiveSourceManager.drawNineSliceFrame(136, ModalDialog.field_B, -28018, 180, param1 + 88, 280);
             IntrusiveNode.field_d.drawParagraph(PendingServiceAcknowledgement.skipRoundPrompt, 190, param1 + 93, 260, 80, 0, -1, 1, 0, IntrusiveNode.field_d.field_y + 3);
             stackIn_103_0 = 65280;
             stackIn_103_1 = 80;
@@ -297,7 +297,7 @@ final class CheckboxStyle implements WidgetRenderer {
             stackIn_103_3 = 16710412;
             stackIn_103_4 = param1 + 183;
             stackIn_104_5 = (0 == ContentTransitionDialog.field_S.field_d);
-            GuestPlayConfirmationForm.drawTintedButtonWithLabel(stackIn_103_0, stackIn_103_1, stackIn_103_2, stackIn_103_3, stackIn_103_4, stackIn_104_5, il.field_a, 224, 65280, (byte) -50);
+            GuestPlayConfirmationForm.drawTintedButtonWithLabel(stackIn_103_0, stackIn_103_1, stackIn_103_2, stackIn_103_3, stackIn_103_4, stackIn_104_5, ConnectionErrorAndDialogLayout.field_a, 224, 65280, (byte) -50);
             stackIn_106_0 = 16711680;
             stackIn_106_1 = 80;
             stackIn_106_2 = 16776867;

@@ -267,7 +267,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void k(int param0) {
+    final static void resetArchiveConnectionFailureCounters(int param0) {
         GameLoadRequest.field_h.field_p = param0;
         GameLoadRequest.field_h.field_k = 0;
     }
@@ -276,12 +276,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           AudioOutput.configureAudio(param5, param4, 10);
           Bzip2State.field_h = AudioOutput.createOutput(param6, param0, 0, param1);
-          u.field_a = AudioOutput.createOutput(param6, param0, 1, param7);
-          of.field_a = new PcmStreamMixer();
+          StartupLogoAndArchiveText.field_a = AudioOutput.createOutput(param6, param0, 1, param7);
+          DisplayNameAndTextResources.field_a = new PcmStreamMixer();
           NamedSpriteLoader.field_b = param7 * 1000 / param5;
-          u.field_a.setRootStream(of.field_a);
+          StartupLogoAndArchiveText.field_a.setRootStream(DisplayNameAndTextResources.field_a);
           GuestPlayConfirmationForm.field_D = param3;
-          GuestPlayConfirmationForm.field_D.setMasterVolume((byte) 107, lb.field_a);
+          GuestPlayConfirmationForm.field_D.setMasterVolume((byte) 107, AccountInputAndLoginState.field_a);
           Bzip2State.field_h.setRootStream(GuestPlayConfirmationForm.field_D);
           if (param2 != 22290) {
             ResourceArchive var9 = (ResourceArchive) null;
@@ -317,7 +317,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         field_v = null;
         field_t = null;
         if (param0 != 32) {
-          DequeWidgetContainer.k(-45);
+          DequeWidgetContainer.resetArchiveConnectionFailureCounters(-45);
         }
     }
 
@@ -340,21 +340,21 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          ua.field_f = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 127, "commonui", "frame_top");
+          TileLayoutAndRequestSupport.field_f = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 127, "commonui", "frame_top");
           ArchiveRequest.field_l = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 125, "commonui", "frame_bottom");
           LoadingProgressState.field_a = NamedSpriteLoader.loadSpriteByName("commonui", "jagex_logo_grey", param2, 113);
-          mc.field_b = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 125, "commonui", "button");
-          UpdateServerConnector.field_b = ProgressMessageDialog.a("commonui", param2, (byte) -46, "validation");
-          MenuSelectionInput.field_i = (BitmapFont) ((Object) ua.loadBitmapFontByName(param2, "commonui", 32, param1, "arezzo12"));
-          MenuTheme.field_h = (BitmapFont) ((Object) ua.loadBitmapFontByName(param2, "commonui", 32, param1, "arezzo14"));
-          ArchiveRequest.field_q = (BitmapFont) ((Object) ua.loadBitmapFontByName(param2, "commonui", param3 - 2394310, param1, "arezzo14bold"));
+          CountdownAndDialogAssets.field_b = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 125, "commonui", "button");
+          UpdateServerConnector.field_b = ProgressMessageDialog.loadBitmapSpritesByName("commonui", param2, (byte) -46, "validation");
+          MenuSelectionInput.field_i = (BitmapFont) ((Object) TileLayoutAndRequestSupport.loadBitmapFontByName(param2, "commonui", 32, param1, "arezzo12"));
+          MenuTheme.field_h = (BitmapFont) ((Object) TileLayoutAndRequestSupport.loadBitmapFontByName(param2, "commonui", 32, param1, "arezzo14"));
+          ArchiveRequest.field_q = (BitmapFont) ((Object) TileLayoutAndRequestSupport.loadBitmapFontByName(param2, "commonui", param3 - 2394310, param1, "arezzo14bold"));
           var17 = new Sprite(param0.getFileByName("", (byte) 100, "button.gif"), (java.awt.Component) ((Object) AchievementNotice.field_k));
-          gk.a("commonui", param3 ^ -2392393, param2, "dropdown");
+          UpdateHandshakeAndSpriteResources.loadIndexedSpriteByName("commonui", param3 ^ -2392393, param2, "dropdown");
           var5 = MusicPatchPcmStream.loadIndexedSpritesByName((byte) -43, param2, "screen_options", "commonui");
           NanoFrameTimer.field_h = new IndexedSprite[4];
-          fj.field_a = new IndexedSprite[4];
-          eh.field_b = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{fj.field_a, NanoFrameTimer.field_h, eh.field_b};
+          LoadingLabelAndScreenOptionIcons.field_a = new IndexedSprite[4];
+          TextLayoutAndTileSupport.field_b = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{LoadingLabelAndScreenOptionIcons.field_a, NanoFrameTimer.field_h, TextLayoutAndTileSupport.field_b};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -370,11 +370,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = qf.a(var5[var9], var19[var11_int], -2);
+              var14[var11_int] = QuickChatAndAccountPrompts.copyIndexedSpriteWithPalette(var5[var9], var19[var11_int], -2);
             }
           }
           var9Lifetime1 = var17.field_m;
-          og.pushRasterState((byte) 108);
+          DialogAndOverlayRendering.pushRasterState((byte) 108);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_c, SoftwareRasterizer.field_g);
           var15 = new Sprite(var9Lifetime1, var9Lifetime1);
@@ -387,8 +387,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           var12 = new Sprite(-(2 * var9Lifetime1) + var17.field_n, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          SingleChildWidgetContainer.c(true);
-          mc.field_b = new Sprite[]{var15, var12, var11};
+          SingleChildWidgetContainer.restoreGraphicsState(true);
+          CountdownAndDialogAssets.field_b = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "aj.QB(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

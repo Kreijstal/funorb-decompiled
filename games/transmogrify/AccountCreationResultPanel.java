@@ -9,11 +9,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(InteractiveWidget param0, int param1, int param2, int param3, int param4) {
         if (this.field_nb) {
-          AccountRegistrationPanel.a(true, false, 170);
+          AccountRegistrationPanel.openLoginPanelWithFlags(true, false, 170);
           return;
         }
         try {
-          UsernameLoginCredentials.b(480);
+          UsernameLoginCredentials.showLoginPromptAndMarkActive(480);
           this.closeDialog(77);
           if (param1 != 17) {
             this.field_lb = true;
@@ -45,7 +45,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (!param1) {
-                  InteractiveWidget.d((byte) 117);
+                  InteractiveWidget.setActiveAppletStartupMarker((byte) 117);
                 }
                 this.field_nb = true;
                 var4 = MidiNoteMask.field_l;
@@ -99,7 +99,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void v(int param0) {
+    final static void serviceAudioAndPruneFinishedEffects(int param0) {
         SoundPlaybackNode var1 = null;
         int var2 = 0;
         boolean stackIn_20_0 = false;
@@ -109,19 +109,19 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         var2 = Transmogrify.field_A ? 1 : 0;
         try {
           Bzip2State.field_h.serviceOutput();
-          u.field_a.serviceOutput();
+          StartupLogoAndArchiveText.field_a.serviceOutput();
           AlternateUsernameLoginCredentials.field_q = AlternateUsernameLoginCredentials.field_q - 1;
           if (param0 < 106) {
             field_kb = (byte[]) null;
           }
           if (0 == AlternateUsernameLoginCredentials.field_q) {
             AlternateUsernameLoginCredentials.field_q = 200;
-            var1 = (SoundPlaybackNode) (lb.field_f.beginForward((byte) -95));
+            var1 = (SoundPlaybackNode) (AccountInputAndLoginState.field_f.beginForward((byte) -95));
             while (var1 != null) {
               if (!var1.field_i.isLinked(8)) {
                 var1.unlink(5);
               }
-              var1 = (SoundPlaybackNode) (lb.field_f.nextForward(true));
+              var1 = (SoundPlaybackNode) (AccountInputAndLoginState.field_f.nextForward(true));
             }
             if (PasswordFieldPainter.field_q != null) {
               var1Lifetime1 = (SoundPlaybackNode) (PasswordFieldPainter.field_q.beginForward((byte) -95));
@@ -138,7 +138,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (stackIn_20_0) {
               return;
             }
-            d.field_e = null;
+            ClientErrorReporter.field_e = null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

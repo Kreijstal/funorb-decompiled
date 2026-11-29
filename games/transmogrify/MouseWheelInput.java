@@ -7,7 +7,7 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(int param0);
 
-    final static String a(ResourceArchive param0, byte param1) {
+    final static String formatArchiveGroupLoadingProgress(ResourceArchive param0, byte param1) {
         int var6 = 0;
         int[] var2 = null;
         RuntimeException var2_ref = null;
@@ -45,7 +45,7 @@ abstract class MouseWheelInput {
               var4 = var4 + param0.getGroupLoadPercent(true, var7);
             }
           }
-          stackIn_14_0 = ne.field_c + " - " + var4 / (-1 + var9.length) + "%";
+          stackIn_14_0 = LanguageLoadingAndAchievementSupport.field_c + " - " + var4 / (-1 + var9.length) + "%";
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -61,14 +61,14 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static DefaultTextWidgetRenderer b(boolean param0) {
-        if (null == eh.field_e) {
-          eh.field_e = new DefaultTextWidgetRenderer(MenuSelectionInput.field_i, 20, 0, 0, 0, 11579568, -1, 0, 0, MenuSelectionInput.field_i.field_y, -1, 2147483647, true);
+    final static DefaultTextWidgetRenderer getSharedTextWidgetRenderer(boolean param0) {
+        if (null == TextLayoutAndTileSupport.field_e) {
+          TextLayoutAndTileSupport.field_e = new DefaultTextWidgetRenderer(MenuSelectionInput.field_i, 20, 0, 0, 0, 11579568, -1, 0, 0, MenuSelectionInput.field_i.field_y, -1, 2147483647, true);
         }
         if (!param0) {
-          MouseWheelInput.b(false);
+          MouseWheelInput.getSharedTextWidgetRenderer(false);
         }
-        return eh.field_e;
+        return TextLayoutAndTileSupport.field_e;
     }
 
     public static void resetStaticState(boolean param0) {

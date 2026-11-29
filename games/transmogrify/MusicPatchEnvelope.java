@@ -49,7 +49,7 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static void a(Sprite param0, byte param1) {
+    final static void padSpriteDimensionsToMultipleOfFour(Sprite param0, byte param1) {
         int var6 = 0;
         int var7 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -99,11 +99,11 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static AchievementNotice a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static AchievementNotice createAndQueueAchievementNotice(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         AchievementNotice var8 = new AchievementNotice(param4, param2, param3, param1, param0, param5);
         int var9 = -40 % ((param7 - 6) / 59);
         ArchiveRequest.field_r.addLast(var8, -107);
-        ne.writeAchievementSubmission((byte) 7, var8, param6);
+        LanguageLoadingAndAchievementSupport.writeAchievementSubmission((byte) 7, var8, param6);
         return var8;
     }
 
@@ -124,7 +124,7 @@ final class MusicPatchEnvelope {
           try {
             if (param0 != 1) {
               var2 = (Sprite) null;
-              MusicPatchEnvelope.a((Sprite) null, (byte) 65);
+              MusicPatchEnvelope.padSpriteDimensionsToMultipleOfFour((Sprite) null, (byte) 65);
             }
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
             return stackIn_3_0;
