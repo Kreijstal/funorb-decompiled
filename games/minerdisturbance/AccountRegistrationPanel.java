@@ -274,7 +274,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         field_N = null;
     }
 
-    final static FrameTimer f(byte param0) {
+    final static FrameTimer createFrameClock(byte param0) {
         if (param0 != -2) {
           return (FrameTimer) null;
         }
@@ -408,8 +408,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(FinishEditingAction.field_d, 0, 0, 0, 0, 16777215, -1, 0, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
         this.field_L = new RichTextWidget(var2, var5);
         this.field_L.field_n = "";
-        this.field_L.setHotspotTooltip(-115, 0, wk.field_d);
-        this.field_L.setHotspotTooltip(-68, 1, wk.field_d);
+        this.field_L.setHotspotTooltip(-115, 0, ExpansionPanelState.field_d);
+        this.field_L.setHotspotTooltip(-68, 1, ExpansionPanelState.field_d);
         this.field_L.field_y = (WidgetEventListener) (this);
         this.field_L.setTextBounds(46, -90 + this.field_v, 32088, var3);
         var3 = var3 + (15 + this.field_L.field_q);
@@ -457,7 +457,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         return AccountNameAvailabilityValidator.beginAccountCreation(this.field_I.field_s, var2, this, this.field_V.field_H, param0 ^ 82, this.field_J.field_s, this.field_P.field_s);
     }
 
-    final static void n(int param0) {
+    final static void drawClientNoticeContents(int param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         String stackIn_25_0 = null;
@@ -541,7 +541,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             }
             stackIn_40_0 = var6;
             stackIn_41_1 = !(0 > var4);
-            var7Lifetime1 = PlaceBouldersEditorTool.a(stackIn_40_0, stackIn_41_1, -15388);
+            var7Lifetime1 = PlaceBouldersEditorTool.measureMenuRowText(stackIn_40_0, stackIn_41_1, -15388);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + PlaceRockEditorTool.field_e;
             if (0 <= var4) {
               var1_int = var1_int + SpriteState.field_z;

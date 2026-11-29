@@ -4,7 +4,7 @@
 final class MonotonicClientClock {
     static int[] field_a;
 
-    public static void a(int param0) {
+    public static void clearClockSharedArray(int param0) {
         if (param0 != 8192) {
           MonotonicClientClock.correctedCurrentTimeMillis((byte) 91);
           field_a = null;

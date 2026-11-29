@@ -45,7 +45,7 @@ final class ArchiveIndex {
         } else {
           SoftwareRasterizer.clearRaster();
         }
-        AccountTextInput.a(0, param0);
+        AccountTextInput.drawDialogLayers(0, param0);
     }
 
     final static void openSubscriptionPage(java.applet.Applet param0, int param1) {
@@ -326,7 +326,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = MinerDisturbance.field_ab;
         try {
-          var17 = new PacketBuffer(in.decompressArchiveContainer(param1, param0 - 2));
+          var17 = new PacketBuffer(ClientTextSupport.decompressArchiveContainer(param1, param0 - 2));
           var4 = var17.readUnsignedByte((byte) -54);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -496,7 +496,7 @@ final class ArchiveIndex {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearArchiveIndexSharedReferences(int param0) {
         field_e = null;
         field_j = null;
         if (param0 != 16704) {
@@ -547,7 +547,7 @@ final class ArchiveIndex {
           return true;
         }
         PcmOutputWorker.field_f = 15000L + MonotonicClientClock.correctedCurrentTimeMillis((byte) -19);
-        return fh.field_b == 11 ? true : false;
+        return ClientStartupState.field_b == 11 ? true : false;
     }
 
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {

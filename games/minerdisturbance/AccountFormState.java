@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kb {
+final class AccountFormState {
     static AccountRegistrationPanel field_b;
     static int field_c;
     static QuickChatParameterType field_e;
@@ -26,7 +26,7 @@ final class kb {
         if (!param1) {
           return new String(var3);
         }
-        kb.clearStaticReferences((byte) 81);
+        AccountFormState.clearStaticReferences((byte) 81);
         return new String(var3);
     }
 

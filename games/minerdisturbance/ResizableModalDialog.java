@@ -23,7 +23,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.snapDialogAnimation(false);
     }
 
-    final static void p(int param0) {
+    final static void resetFrameTimingHistory(int param0) {
         int var1_int = 0;
         int var2 = MinerDisturbance.field_ab;
         int var1_intLifetime1;
@@ -33,7 +33,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           ClientStartupSupport.field_d.resetTiming(true);
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            fb.field_e[var1_int] = 0L;
+            MineAchievementDescriptions.field_e[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             ClientConnectionSupport.field_f[var1_intLifetime1] = 0L;
@@ -143,7 +143,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param0 != 21533) {
           return;
         }
-        fh.field_a.draw(-90 + param2 + this.field_v, param1 + 10);
+        ClientStartupState.field_a.draw(-90 + param2 + this.field_v, param1 + 10);
         ProxyAuthenticationRequiredException.drawHorizontalThreeSlice(param1 + 35, param0 - 21532, 5 + param2, -10 + this.field_v, DisplayMode.field_e);
         ProxyAuthenticationRequiredException.drawHorizontalThreeSlice(-22 + this.field_q + param1, param0 - 21532, param2, this.field_v, PlaceBonesEditorTool.field_d);
         var6Lifetime2 = 127;
@@ -181,7 +181,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param0 < 2) {
           return true;
         }
-        return -FillOilEditorTool.field_g + (MidiPcmStream.field_X + GuestPlayConfirmationForm.field_M * NineSliceFrame.field_b) == 11055064 + a.field_c ? true : false;
+        return -FillOilEditorTool.field_g + (MidiPcmStream.field_X + GuestPlayConfirmationForm.field_M * NineSliceFrame.field_b) == 11055064 + MineScoreAndPlayerAssets.field_c ? true : false;
     }
 
     ResizableModalDialog(ModalDialogHost param0, int param1, int param2) {
@@ -190,7 +190,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.field_O = 0;
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void pushIntersectedRasterClip(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 != 8) {
           field_N = (String) null;
         }
@@ -216,7 +216,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    public static void g(byte param0) {
+    public static void clearDialogSharedResources(byte param0) {
         field_Y = (String[][]) null;
         field_P = null;
         field_V = null;

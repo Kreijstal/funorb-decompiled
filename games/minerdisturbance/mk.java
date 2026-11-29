@@ -25,7 +25,7 @@ final class mk implements WidgetRenderer {
     final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = null;
         if (param0 > 76) {
-          var1 = new IndexedSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], SavedDataReadRequest.field_p);
+          var1 = new IndexedSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], SpriteDecodeWidths.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], SavedDataReadRequest.field_p);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) 24);
           return var1;
         }

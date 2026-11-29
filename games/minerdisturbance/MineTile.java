@@ -1183,7 +1183,7 @@ final class MineTile {
               var12 = var7;
               var7 = var12;
             } else {
-              var7 = a.field_a[PlaceGoldOreEditorTool.field_c];
+              var7 = MineScoreAndPlayerAssets.field_a[PlaceGoldOreEditorTool.field_c];
             }
           }
           if (MidiPcmStream.field_K != 1) {
@@ -1211,7 +1211,7 @@ final class MineTile {
                 if (ArchiveNetworkClient.field_h == 5) {
                   FullscreenFrameDisposer.field_c[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 } else {
-                  rd.field_b[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  AppletStartupSupport.field_b[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
               }
             }
@@ -1240,7 +1240,7 @@ final class MineTile {
                 if (ArchiveNetworkClient.field_h == 5) {
                   FullscreenFrameDisposer.field_c[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 } else {
-                  rd.field_b[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  AppletStartupSupport.field_b[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
               }
             }
@@ -1447,7 +1447,7 @@ final class MineTile {
               }
               if (var8 != 0 &&
                 var9.field_U >= 0 && (!var9.field_b ||
-                qe.field_b[9])) {
+                MineEquipmentState.field_b[9])) {
                 var25Lifetime1 = var9.field_U;
                 if (!field_J ||
                   !(var7Lifetime1 >= field_D - ClientException.field_d)) {
@@ -1758,8 +1758,8 @@ final class MineTile {
           var8Lifetime1 = var6 - GzipDecompressor.field_a.field_x - 1;
           var9Lifetime1 = var7 - 1;
           var10Lifetime1 = DequeWidgetContainer.field_E;
-          if (!qe.field_b[19]) {
-            if (!qe.field_b[2]) {
+          if (!MineEquipmentState.field_b[19]) {
+            if (!MineEquipmentState.field_b[2]) {
               if (var10Lifetime1 < 450) {
                 var11Lifetime1 = 0;
                 if (var10Lifetime1 < 250 &&
@@ -1843,7 +1843,7 @@ final class MineTile {
               SoftwareRasterizer.drawCircleOutline(var8Lifetime1 + (GzipDecompressor.field_a.field_x >> 1), var9Lifetime1 + (GzipDecompressor.field_a.field_A >> 1), (GzipDecompressor.field_a.field_A >> 1) + 2, 16774927);
             }
           }
-          if (!qe.field_b[16]) {
+          if (!MineEquipmentState.field_b[16]) {
             var11Lifetime2 = Bzip2State.field_C;
             if (var11Lifetime2 < 0) {
               var12Lifetime1 = var6 + 28;
@@ -1997,7 +1997,7 @@ final class MineTile {
         field_O = new MineFluidGrid(32, 24 * field_N[AchievementPopupEntry.field_o]);
         MineTile.generateNextMineSection();
         MineTile.generateNextMineSection();
-        if (qe.field_b[10]) {
+        if (MineEquipmentState.field_b[10]) {
           for (var0Lifetime1 = 0; var0Lifetime1 < 5; var0Lifetime1++) {
             MineTile.generateNextMineSection();
           }
@@ -2067,7 +2067,7 @@ final class MineTile {
           field_u == field_N[AchievementPopupEntry.field_o] &&
           ValidatedTextField.field_V) {
           fn.unlockMineAchievement(10, 245, 3);
-          if (a.field_c == 0) {
+          if (MineScoreAndPlayerAssets.field_c == 0) {
             fn.unlockMineAchievement(30, 225, 3);
           }
         }
@@ -2789,7 +2789,7 @@ final class MineTile {
         field_l = field_l + 0.1;
         if (EmailValidationError.a(18740, 0) &&
           AchievementPopupEntry.field_o == 0 &&
-          a.field_c >= (field_F ^ 238298623) &&
+          MineScoreAndPlayerAssets.field_c >= (field_F ^ 238298623) &&
           !field_J &&
           ValidatedTextField.field_V &&
           SavedDataWriteRequest.field_t > 120 &&

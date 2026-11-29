@@ -289,7 +289,7 @@ final class ResourceArchive {
             var9 = BeveledFrameFactory.extractBytes(false, true, this.field_i[param0]);
           }
           try {
-            var36 = in.decompressArchiveContainer(var9, 0);
+            var36 = ClientTextSupport.decompressArchiveContainer(var9, 0);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -825,7 +825,7 @@ final class ResourceArchive {
         if (param0 != 0) {
           return;
         }
-        de.field_a.replaceContent((byte) -103, (UiWidget) (FullscreenStatusDialog.field_Z));
+        ActiveDialogState.field_a.replaceContent((byte) -103, (UiWidget) (FullscreenStatusDialog.field_Z));
     }
 
     final int getFileCapacity(int param0, int param1) {

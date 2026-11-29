@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak {
+final class RequiredMineHintGate {
     static LoginMethodPreference field_b;
     static Sprite[] field_a;
     static Sprite field_c;

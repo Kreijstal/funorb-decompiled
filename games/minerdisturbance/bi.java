@@ -83,7 +83,7 @@ final class bi extends IntrusiveNode {
           var2 = (CharSequence) null;
           bi.hasValidDisplayNameCharacters(false, true, (CharSequence) null);
         }
-        stackIn_6_0 = (fh.field_b >= 10) && (13 <= SavedDataReadRequest.field_u);
+        stackIn_6_0 = (ClientStartupState.field_b >= 10) && (13 <= SavedDataReadRequest.field_u);
         return stackIn_6_0;
     }
 

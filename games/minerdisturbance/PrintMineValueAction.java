@@ -52,15 +52,15 @@ final class PrintMineValueAction implements MineEditorAction {
         try {
           var6 = RankingQuery.field_o;
           synchronized (var6) {
-            if (de.field_b == param1) {
+            if (ActiveDialogState.field_b == param1) {
               return;
             }
             if (param3 != 1) {
               PrintMineValueAction.clearStaticReferences(-97);
             }
-            de.field_b = param1;
-            if (null != de.field_b) {
-              km.field_a.scheduleMidiTrackSwitch(de.field_b, param4, param0, param5, param2, -22604);
+            ActiveDialogState.field_b = param1;
+            if (null != ActiveDialogState.field_b) {
+              km.field_a.scheduleMidiTrackSwitch(ActiveDialogState.field_b, param4, param0, param5, param2, -22604);
             }
           }
           return;

@@ -115,13 +115,13 @@ final class StripedProgressWidget extends UiWidget {
         return var3;
     }
 
-    final static void a(BitmapFont param0, BitmapFont param1, int param2, int param3) {
+    final static void configureNoticeFontsAndCenter(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
           ValidationStatusWidget.field_S = param3;
           IntrusiveDeque.field_b = param0;
           if (param2 < 86) {
             BitmapFont var5 = (BitmapFont) null;
-            StripedProgressWidget.a((BitmapFont) null, (BitmapFont) null, -28, -53);
+            StripedProgressWidget.configureNoticeFontsAndCenter((BitmapFont) null, (BitmapFont) null, -28, -53);
           }
           gh.field_b = param1;
           ti.setNoticeCenter((byte) 88, SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_g / 2);
@@ -131,7 +131,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -172,10 +172,10 @@ final class StripedProgressWidget extends UiWidget {
         var8 = MinerDisturbance.field_ab;
         try {
           var5_int = param2 + this.field_v;
-          ResizableModalDialog.a(param1, param2 + this.field_F.field_y, (byte) 8, -this.field_F.field_y + var5_int, this.field_q + param1);
+          ResizableModalDialog.pushIntersectedRasterClip(param1, param2 + this.field_F.field_y, (byte) 8, -this.field_F.field_y + var5_int, this.field_q + param1);
           if (param0 != 21984) {
             var9 = (CharSequence) null;
-            StripedProgressWidget.a(-125, (CharSequence) null);
+            StripedProgressWidget.isDecimalInteger(-125, (CharSequence) null);
           }
           for (var6 = param2 - this.field_D; var5_int > var6; var6 = var6 + param3.field_y) {
             param3.draw(var6, param1);
@@ -221,13 +221,13 @@ final class StripedProgressWidget extends UiWidget {
         }
         if (param0 != 4) {
           BitmapFont var7 = (BitmapFont) null;
-          StripedProgressWidget.a((BitmapFont) null, (BitmapFont) null, -20, 96);
+          StripedProgressWidget.configureNoticeFontsAndCenter((BitmapFont) null, (BitmapFont) null, -20, 96);
         }
         int var5 = param1 + this.field_u;
         int var6 = this.field_t + param2;
         this.drawStripeTexture(param0 + 21980, var6, var5, this.field_E[0]);
         if (this.field_R < 65536) {
-          ResizableModalDialog.a(var6, (this.field_v * this.field_R >> 16) + var5, (byte) 8, this.field_v + var5, var6 + this.field_q);
+          ResizableModalDialog.pushIntersectedRasterClip(var6, (this.field_v * this.field_R >> 16) + var5, (byte) 8, this.field_v + var5, var6 + this.field_q);
           this.drawStripeTexture(21984, var6, var5, this.field_E[1]);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
         }

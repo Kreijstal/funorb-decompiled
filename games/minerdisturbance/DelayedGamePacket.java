@@ -81,7 +81,7 @@ final class DelayedGamePacket extends IntrusiveNode {
             ClientConnectionSupport.sortRankingRows(var5, -14391);
             var6 = new String[2][var5];
             var18 = new int[2][4 * var5];
-            var8 = fb.field_c;
+            var8 = MineAchievementDescriptions.field_c;
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {

@@ -1015,14 +1015,14 @@ final class MidiPcmStream extends PcmStream {
             stackIn_12_3 = null;
             stackIn_12_4 = CenterCameraOnMinerAction.field_d.getCodeBase();
             stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(PlaceGoldOreEditorTool.field_h).append("&u=");
-            if (kf.field_a == null) {
+            if (MineMenuInitialization.field_a == null) {
               stackIn_13_2 = null;
               stackIn_13_3 = null;
               stackIn_13_6 = "" + DelayedGamePacket.field_n;
             } else {
               stackIn_13_2 = null;
               stackIn_13_3 = null;
-              stackIn_13_6 = kf.field_a;
+              stackIn_13_6 = MineMenuInitialization.field_a;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_12_0).requestUrlStream((byte) stackIn_12_1, new java.net.URL(stackIn_12_4, ((StringBuilder) (Object) stackIn_12_5).append(stackIn_13_6).append("&v1=").append(PlatformTaskDispatcher.field_s).append("&v2=").append(PlatformTaskDispatcher.field_b).append("&e=").append(var7).toString()));
             while (var4.status == 0) {

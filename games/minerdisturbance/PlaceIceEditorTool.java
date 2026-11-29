@@ -248,7 +248,7 @@ final class PlaceIceEditorTool implements MineEditorAction {
           }
         }
         SecondaryNodeDequeIterator.field_d = 2147483647;
-        fb.field_c = 0;
+        MineAchievementDescriptions.field_c = 0;
         AccountRequestState.field_g = -2147483648;
         he.field_e = 2147483647;
         if (param1 != 11760) {

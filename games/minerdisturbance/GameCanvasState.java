@@ -7,7 +7,7 @@ final class GameCanvasState {
     static String field_d;
     static int field_a;
 
-    public static void a(byte param0) {
+    public static void clearGameCanvasAndSprites(byte param0) {
         field_c = null;
         if (param0 < 101) {
           GameCanvasState.clearFacePriorityCounts(-123);

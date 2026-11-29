@@ -180,7 +180,7 @@ final class FullscreenNoticeType {
         }
         jb.field_q = true;
         AccountServiceResult.openLoginPanelForGuestUpgrade((byte) -101, false);
-        fh.field_b = 0;
+        ClientStartupState.field_b = 0;
     }
 
     static {

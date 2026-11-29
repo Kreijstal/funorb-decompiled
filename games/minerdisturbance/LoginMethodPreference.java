@@ -74,7 +74,7 @@ final class LoginMethodPreference {
         }
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int findNoticeOptionAtPoint(int param0, byte param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -92,7 +92,7 @@ final class LoginMethodPreference {
           while (var3_int < MarkerSlider.field_K.length) {
             var5 = IsaacRandom.field_m[var3_int];
             if (0 <= var5) {
-              var6 = PlaceBouldersEditorTool.a(MarkerSlider.field_K[var3_int], true, -15388);
+              var6 = PlaceBouldersEditorTool.measureMenuRowText(MarkerSlider.field_K[var3_int], true, -15388);
               var7 = -(var6 >> 1) + PlaceRockEditorTool.field_e;
               var4 = var4 + SpriteState.field_z;
               if (InteractiveWidget.a(103, var4, RasterTargetSnapshot.field_u + (OutgoingGamePacketState.field_d << 1), var7 - FillWaterEditorTool.field_a, param0, (FillWaterEditorTool.field_a << 1) + var6, param2)) {
@@ -106,7 +106,7 @@ final class LoginMethodPreference {
             var3_int++;
           }
           if (param1 <= 123) {
-            LoginMethodPreference.a(-11, (byte) 112, -37);
+            LoginMethodPreference.findNoticeOptionAtPoint(-11, (byte) 112, -37);
           }
           stackIn_16_0 = -1;
           return stackIn_16_0;

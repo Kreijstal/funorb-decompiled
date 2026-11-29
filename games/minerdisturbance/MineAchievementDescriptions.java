@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb {
+final class MineAchievementDescriptions {
     static int[] field_b;
     static String[] field_g;
     static String field_a;

@@ -28,7 +28,7 @@ final class NamedRgbSpriteLoader {
           if (GamePacketInput.excludesTextAndItsReverse(param2, 0, param0)) {
             return false;
           }
-          if (a.containsTextOrReverseIgnoringUnderscores((byte) -33, param2, param0)) {
+          if (MineScoreAndPlayerAssets.containsTextOrReverseIgnoringUnderscores((byte) -33, param2, param0)) {
             return false;
           }
           if (DisplayNameSelectionPanel.a(param0, param2, 14965)) {

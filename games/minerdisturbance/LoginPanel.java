@@ -180,9 +180,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (null != this.field_J) {
             this.field_J.field_A = (WidgetRenderer) ((Object) var6);
           }
-          this.field_P.field_n = in.field_a;
+          this.field_P.field_n = ClientTextSupport.field_a;
           if (null != this.field_J) {
-            this.field_J.field_n = ha.field_f;
+            this.field_J.field_n = AccountTextSupport.field_f;
           }
           if (this.field_N) {
             this.field_Q.field_n = ClientStartupSupport.field_c;
@@ -201,7 +201,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = MouseWheelInput.field_c;
           var9 = ModalDialogHost.readRememberedLoginMethod(28, RichTextLayout.getActiveApplet(-83));
-          if (var9 != ak.field_b) {
+          if (var9 != RequiredMineHintGate.field_b) {
             if (var9 == ArchiveLoadRequirement.field_e) {
               var8 = FillWaterEditorTool.field_b;
             }
@@ -385,8 +385,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param1.charAt(var6);
-            if (AgeValidator.a((char) var7, 96)) {
-              var8 = ha.normalizeAccountNameCharacter(242, (char) var7);
+            if (AgeValidator.isAllowedAccountNameCharacter((char) var7, 96)) {
+              var8 = AccountTextSupport.normalizeAccountNameCharacter(242, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
               }

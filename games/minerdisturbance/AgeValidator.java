@@ -7,7 +7,7 @@ final class AgeValidator extends TextFieldValidator {
     static int field_j;
     static String field_i;
 
-    public static void f(int param0) {
+    public static void clearCanvasAndAchievementReferences(int param0) {
         if (param0 != -27836) {
           AgeValidator.g(-60);
         }
@@ -16,7 +16,7 @@ final class AgeValidator extends TextFieldValidator {
         field_i = null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAllowedAccountNameCharacter(char param0, int param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -135,7 +135,7 @@ final class AgeValidator extends TextFieldValidator {
             this.getValidationMessage((byte) 97, (String) null);
           }
           var5 = (CharSequence) ((Object) param0);
-          if (!StripedProgressWidget.a(-19804, var5)) {
+          if (!StripedProgressWidget.isDecimalInteger(-19804, var5)) {
             stackIn_5_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_5_0;
           }

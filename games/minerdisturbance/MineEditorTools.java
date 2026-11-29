@@ -143,16 +143,16 @@ final class MineEditorTools {
               PlaceSilverOreEditorTool.field_e[var4][var5].field_E = false;
               PlaceSilverOreEditorTool.field_e[var4][var5].field_v = false;
               PlaceSilverOreEditorTool.field_e[var4][var5].field_b = false;
-              if (ha.field_e == 0) {
+              if (AccountTextSupport.field_e == 0) {
                 MineTile.field_O.clearTileFluids(var5, var4, 4);
               } else {
-                if (ha.field_e == 1) {
+                if (AccountTextSupport.field_e == 1) {
                   MineTile.field_O.fillTileWithGas(var5, var4, (byte) -48);
                 } else {
-                  if (ha.field_e == 2) {
+                  if (AccountTextSupport.field_e == 2) {
                     MineTile.field_O.fillTileWithWater(var4, 4, var5);
                   } else {
-                    if (ha.field_e != 3) {
+                    if (AccountTextSupport.field_e != 3) {
                       if (PlaceGoldOreEditorTool.field_a != 4) {
                         return;
                       }
@@ -235,16 +235,16 @@ final class MineEditorTools {
           PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_E = false;
           PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_v = false;
           PlaceSilverOreEditorTool.field_e[var4Lifetime1][var5Lifetime1].field_b = false;
-          if (ha.field_e == 0) {
+          if (AccountTextSupport.field_e == 0) {
             MineTile.field_O.clearTileFluids(var5Lifetime1, var4Lifetime1, 4);
           } else {
-            if (ha.field_e == 1) {
+            if (AccountTextSupport.field_e == 1) {
               MineTile.field_O.fillTileWithGas(var5Lifetime1, var4Lifetime1, (byte) -48);
             } else {
-              if (ha.field_e == 2) {
+              if (AccountTextSupport.field_e == 2) {
                 MineTile.field_O.fillTileWithWater(var4Lifetime1, 4, var5Lifetime1);
               } else {
-                if (ha.field_e != 3) {
+                if (AccountTextSupport.field_e != 3) {
                   if (PlaceGoldOreEditorTool.field_a != 4) {
                     return;
                   }

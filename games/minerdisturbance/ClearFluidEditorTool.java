@@ -17,7 +17,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
           field_b = true;
         }
         PlaceGoldOreEditorTool.field_a = 3;
-        ha.field_e = 0;
+        AccountTextSupport.field_e = 0;
     }
 
     final static Sprite[] buildDecodedRgbSpriteFrames(int param0) {
@@ -29,13 +29,13 @@ final class ClearFluidEditorTool implements MineEditorAction {
         int var7 = MinerDisturbance.field_ab;
         Sprite[] var1 = new Sprite[BeveledFrameFactory.field_d];
         for (var2 = 0; BeveledFrameFactory.field_d > var2; var2++) {
-          var3 = MusicPatchEnvelope.field_e[var2] * qk.field_b[var2];
+          var3 = MusicPatchEnvelope.field_e[var2] * SpriteDecodeWidths.field_b[var2];
           var4 = ClientException.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = SavedDataReadRequest.field_p[c.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
+          var1[var2] = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
         }
         if (param0 > -27) {
           ClearFluidEditorTool.buildDecodedRgbSpriteFrames(-122);
@@ -56,7 +56,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
         try {
           if (SavedDataReadRequest.field_u >= 10) {
             if (UiWidget.hasStartupIntroFinished(-63)) {
-              if (fh.field_b != 0) {
+              if (ClientStartupState.field_b != 0) {
                 IsaacRandom.a(-752960408, param1);
               } else {
                 ArchiveIndex.a(false, -47, param2);
@@ -124,7 +124,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearMineBackgroundAssets(int param0) {
         field_d = null;
         field_c = (Sprite[][]) null;
         if (param0 != 0) {

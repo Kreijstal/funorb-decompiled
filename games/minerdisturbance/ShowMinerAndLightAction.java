@@ -65,40 +65,40 @@ final class ShowMinerAndLightAction implements MineEditorAction {
           if ((long)param1 >= 16777216L) {
             if (268435456L <= (long)param1) {
               if ((long)param1 >= 1073741824L) {
-                return kf.field_e[param1 >> 24];
+                return MineMenuInitialization.field_e[param1 >> 24];
               }
-              return kf.field_e[param1 >> 22] >> 1;
+              return MineMenuInitialization.field_e[param1 >> 22] >> 1;
             }
             if ((long)param1 < 67108864L) {
-              return kf.field_e[param1 >> 18] >> 3;
+              return MineMenuInitialization.field_e[param1 >> 18] >> 3;
             }
-            return kf.field_e[param1 >> 20] >> 2;
+            return MineMenuInitialization.field_e[param1 >> 20] >> 2;
           }
           if ((long)param1 >= 1048576L) {
             if (4194304L > (long)param1) {
-              return kf.field_e[param1 >> 14] >> 5;
+              return MineMenuInitialization.field_e[param1 >> 14] >> 5;
             }
-            return kf.field_e[param1 >> 16] >> 4;
+            return MineMenuInitialization.field_e[param1 >> 16] >> 4;
           }
           if ((long)param1 < 262144L) {
-            return kf.field_e[param1 >> 10] >> 7;
+            return MineMenuInitialization.field_e[param1 >> 10] >> 7;
           }
-          return kf.field_e[param1 >> 12] >> 6;
+          return MineMenuInitialization.field_e[param1 >> 12] >> 6;
         }
         if ((long)param1 >= 256L) {
           if (4096L > (long)param1) {
             if ((long)param1 >= 1024L) {
-              return kf.field_e[param1 >> 4] >> 10;
+              return MineMenuInitialization.field_e[param1 >> 4] >> 10;
             }
-            return kf.field_e[param1 >> 2] >> 11;
+            return MineMenuInitialization.field_e[param1 >> 2] >> 11;
           }
           if ((long)param1 >= 16384L) {
-            return kf.field_e[param1 >> 8] >> 8;
+            return MineMenuInitialization.field_e[param1 >> 8] >> 8;
           }
-          return kf.field_e[param1 >> 6] >> 9;
+          return MineMenuInitialization.field_e[param1 >> 6] >> 9;
         }
         if (param1 >= 0) {
-          return kf.field_e[param1] >> 12;
+          return MineMenuInitialization.field_e[param1] >> 12;
         }
         if (param0 == -1237818874) {
           return -1;

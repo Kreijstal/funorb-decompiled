@@ -175,7 +175,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var13 = MinerDisturbance.field_ab;
         var6 = this.field_V.getValidationStatus(24595);
         if (MenuSelectionInput.field_f == var6) {
-          var17 = in.field_c;
+          var17 = ClientTextSupport.field_c;
           if (!var17.equals(this.field_s)) {
             this.field_s = var17;
             this.rebuildHotspotBounds((byte) -108);
@@ -225,7 +225,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (var6 == RichTextLayout.field_o) {
-          var22 = in.field_c;
+          var22 = ClientTextSupport.field_c;
           if (!var22.equals(this.field_s)) {
             this.field_s = var22;
             this.rebuildHotspotBounds((byte) -108);

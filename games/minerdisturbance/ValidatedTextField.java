@@ -102,14 +102,14 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           var4 = RankingQuery.field_o;
           synchronized (var4) {
             km.field_a.setChannelGain(param2, true, -1);
-            if (param0 == de.field_b) {
+            if (param0 == ActiveDialogState.field_b) {
               return;
             }
             km.field_a.stopPlayback((byte) 108);
             RankingQuery.field_o.flushAndMarkDrainCheck();
-            de.field_b = param0;
-            if (de.field_b != null) {
-              km.field_a.playTrack(param1, de.field_b, (byte) 2);
+            ActiveDialogState.field_b = param0;
+            if (ActiveDialogState.field_b != null) {
+              km.field_a.playTrack(param1, ActiveDialogState.field_b, (byte) 2);
             }
           }
           return;

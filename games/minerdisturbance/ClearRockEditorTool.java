@@ -6,7 +6,7 @@ final class ClearRockEditorTool implements MineEditorAction {
     static String field_c;
     static String field_a;
 
-    public static void a(int param0) {
+    public static void clearSharedTileTextAndArtwork(int param0) {
         field_c = null;
         if (param0 != -9392) {
           ClearRockEditorTool.notifyBrowserResizeState((byte) -55, 29);

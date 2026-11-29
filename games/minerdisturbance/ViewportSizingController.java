@@ -250,7 +250,7 @@ final class ViewportSizingController {
     final void updateViewport(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
-        if (null != kf.field_d) {
+        if (null != MineMenuInitialization.field_d) {
           return;
         }
         if (PlaceMythEditorTool.field_a > 0) {

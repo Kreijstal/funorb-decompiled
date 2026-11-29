@@ -20,11 +20,11 @@ final class MineGridAndClientState {
         try {
           MusicPatchPcmStream.field_y = param7;
           ProgressDialog.field_fb = param1;
-          fb.field_a = param3;
+          MineAchievementDescriptions.field_a = param3;
           if (param6 != 20) {
             field_a = (String) null;
           }
-          kb.field_a = param8;
+          AccountFormState.field_a = param8;
           IntHashTable.field_a = param5;
           ph.field_f = param2;
           BeveledFrameFactory.field_c = param4;

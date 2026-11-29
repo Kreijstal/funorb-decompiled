@@ -62,7 +62,7 @@ final class SoftwareMesh {
     }
 
     final static int b(boolean param0) {
-        if (!fh.field_d &&
+        if (!ClientStartupState.field_d &&
           CipherPacketBuffer.field_w <= WeightedLruCache.field_e &&
           ValidationStatusIcon.field_K + CipherPacketBuffer.field_w > WeightedLruCache.field_e) {
           return DropTargetWidgetContainer.field_K;

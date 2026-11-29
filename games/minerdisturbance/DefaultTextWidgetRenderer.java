@@ -115,7 +115,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1, boolean param2, boolean param3, boolean param4, int param5) {
+    final static ResourceArchive createCachedResourceArchive(int param0, int param1, boolean param2, boolean param3, boolean param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -260,7 +260,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var8.field_i;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            ResizableModalDialog.a(param3 + param4.field_t, param1 + param4.field_u, (byte) 8, param1 + param4.field_u + param4.field_v, param4.field_q + (param3 + param4.field_t));
+            ResizableModalDialog.pushIntersectedRasterClip(param3 + param4.field_t, param1 + param4.field_u, (byte) 8, param1 + param4.field_u + param4.field_v, param4.field_q + (param3 + param4.field_t));
             AccountRequestState.field_c.drawWidgetLine(var10, var12, var11, (byte) 97, var10, this.field_a);
             PlaceEffluviumOreEditorTool.popRasterTarget(true);
           }
@@ -297,7 +297,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var13 = MinerDisturbance.field_ab;
         try {
           boolean decompiledFrameRemainder0 = true;
-          ResizableModalDialog.a(param7.field_t + param4, param6 + param7.field_u, (byte) 8, param6 - (-param7.field_u - param7.field_v), param7.field_q + param4 + param7.field_t);
+          ResizableModalDialog.pushIntersectedRasterClip(param7.field_t + param4, param6 + param7.field_u, (byte) 8, param6 - (-param7.field_u - param7.field_v), param7.field_q + param4 + param7.field_t);
           var9_int = this.getTextAreaWidth(param7, false);
           var10 = this.getTextAreaHeight(param7, 0);
           if (!this.field_f) {
@@ -546,7 +546,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset((byte) 39, var8);
             var11 = var18.getLineIndexForTextOffset((byte) 39, var9);
-            ResizableModalDialog.a(param1.field_t + param2, param3 + param1.field_u, (byte) 8, param1.field_u + (param3 + param1.field_v), param1.field_q + (param1.field_t + param2));
+            ResizableModalDialog.pushIntersectedRasterClip(param1.field_t + param2, param3 + param1.field_u, (byte) 8, param1.field_u + (param3 + param1.field_v), param1.field_q + (param1.field_t + param2));
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_f[var12];
               if (var10 == var12) {

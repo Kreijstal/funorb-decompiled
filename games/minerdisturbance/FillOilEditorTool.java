@@ -48,17 +48,17 @@ final class FillOilEditorTool implements MineEditorAction {
     public final void activateEditorAction(boolean param0) {
         if (param0) {
           field_d = (String) null;
-          ha.field_e = 3;
+          AccountTextSupport.field_e = 3;
           PlaceGoldOreEditorTool.field_a = 3;
           return;
         }
-        ha.field_e = 3;
+        AccountTextSupport.field_e = 3;
         PlaceGoldOreEditorTool.field_a = 3;
     }
 
     final static void createMembershipExpansionPanel(int param0, IndexedSprite[] param1) {
         try {
-          wk.field_a = new MembershipExpansionPanel(GzipDecompressor.field_b, HighscoreRequest.field_o, param1, new String[]{HighscoreSubmissionQueue.field_b, fb.field_d, IndexedSpriteState.field_c, DefaultTextWidgetRenderer.field_g, SoundEffectPlayback.field_r, MusicPatch.field_u, wd.field_b});
+          ExpansionPanelState.field_a = new MembershipExpansionPanel(GzipDecompressor.field_b, HighscoreRequest.field_o, param1, new String[]{HighscoreSubmissionQueue.field_b, MineAchievementDescriptions.field_d, IndexedSpriteState.field_c, DefaultTextWidgetRenderer.field_g, SoundEffectPlayback.field_r, MusicPatch.field_u, wd.field_b});
           if (param0 != 3) {
             field_i = (String[]) null;
           }

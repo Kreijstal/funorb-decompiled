@@ -9,7 +9,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract MineHintAndSpriteState getValidationStatus(String param0, int param1);
 
-    public static void d(boolean param0) {
+    public static void clearTextValidatorSharedReferences(boolean param0) {
         try {
           field_f = null;
           field_h = (long[][]) null;
@@ -163,14 +163,14 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           }
           if (var2 != 1) {
             if (2 == var2) {
-              if (1 == ha.field_g) {
-                ha.field_g = 2;
+              if (1 == AccountTextSupport.field_g) {
+                AccountTextSupport.field_g = 2;
               }
               return;
             }
             if (3 == var2) {
-              if (ha.field_g == 2) {
-                ha.field_g = 1;
+              if (AccountTextSupport.field_g == 2) {
+                AccountTextSupport.field_g = 1;
               }
               return;
             }
@@ -182,7 +182,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               }
               return;
             }
-            ha.field_g = 1;
+            AccountTextSupport.field_g = 1;
             var3 = var1.readString(false);
             AccountRequestState.field_j = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte((byte) -54);

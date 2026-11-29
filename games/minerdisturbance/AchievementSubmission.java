@@ -85,7 +85,7 @@ final class AchievementSubmission extends IntrusiveNode {
           var41 = var49;
           var8 = var41;
           var64 = new int[param4.field_g];
-          var62 = fb.field_b;
+          var62 = MineAchievementDescriptions.field_b;
           if (param0 != -1) {
             AchievementSubmission.getDefaultWidgetTheme(-76);
           }
@@ -123,19 +123,19 @@ final class AchievementSubmission extends IntrusiveNode {
             var15Lifetime1 = param4.field_e[var14Lifetime1];
             var16 = param4.field_O[var14Lifetime1];
             var17 = param4.field_F[var14Lifetime1];
-            if (param4.field_f[var14Lifetime1] >= fb.field_b.length) {
+            if (param4.field_f[var14Lifetime1] >= MineAchievementDescriptions.field_b.length) {
               stackIn_27_0 = -1;
             } else {
               stackIn_27_0 = param4.field_f[var14Lifetime1];
             }
             var18 = stackIn_27_0;
-            if (param4.field_w[var14Lifetime1] >= fb.field_b.length) {
+            if (param4.field_w[var14Lifetime1] >= MineAchievementDescriptions.field_b.length) {
               stackIn_30_0 = -1;
             } else {
               stackIn_30_0 = param4.field_w[var14Lifetime1];
             }
             var19 = stackIn_30_0;
-            if (fb.field_b.length <= param4.field_d[var14Lifetime1]) {
+            if (MineAchievementDescriptions.field_b.length <= param4.field_d[var14Lifetime1]) {
               stackIn_33_0 = -1;
             } else {
               stackIn_33_0 = param4.field_d[var14Lifetime1];

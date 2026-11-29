@@ -32,7 +32,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = dh.field_d;
+            stackIn_4_0 = MineRankDescriptions.field_d;
             return stackIn_4_0;
           }
           if (var2_int > 63) {

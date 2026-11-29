@@ -61,7 +61,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearMouseInputSharedSprite(boolean param0) {
         if (!param0) {
           ChatHistoryEntry var2 = (ChatHistoryEntry) null;
           MouseInputHandler.appendBoundedChatHistory((ChatHistoryEntry) null, -124);

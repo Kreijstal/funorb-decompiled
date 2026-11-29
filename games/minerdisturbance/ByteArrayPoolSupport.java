@@ -61,14 +61,14 @@ final class ByteArrayPoolSupport {
             if (dk.field_d == null) {
               return new byte[param1];
             }
-            for (var3 = 0; qe.field_a.length > var3; var3++) {
-              if (param1 == qe.field_a[var3] &&
-                qk.field_a[var3] > 0) {
-                dupTemp$6 = qk.field_a[var3] - 1;
+            for (var3 = 0; MineEquipmentState.field_a.length > var3; var3++) {
+              if (param1 == MineEquipmentState.field_a[var3] &&
+                SpriteDecodeWidths.field_a[var3] > 0) {
+                dupTemp$6 = SpriteDecodeWidths.field_a[var3] - 1;
                 arrayValue$7 = dk.field_d[var3];
-                qk.field_a[var3] = dupTemp$6;
+                SpriteDecodeWidths.field_a[var3] = dupTemp$6;
                 var4 = arrayValue$7[dupTemp$6];
-                dk.field_d[var3][qk.field_a[var3]] = null;
+                dk.field_d[var3][SpriteDecodeWidths.field_a[var3]] = null;
                 return var4;
               }
             }
@@ -94,14 +94,14 @@ final class ByteArrayPoolSupport {
           if (dk.field_d == null) {
             return new byte[param1];
           }
-          for (var3Lifetime4 = 0; qe.field_a.length > var3Lifetime4; var3Lifetime4++) {
-            if (param1 == qe.field_a[var3Lifetime4] &&
-              qk.field_a[var3Lifetime4] > 0) {
-              dupTemp$11 = qk.field_a[var3Lifetime4] - 1;
+          for (var3Lifetime4 = 0; MineEquipmentState.field_a.length > var3Lifetime4; var3Lifetime4++) {
+            if (param1 == MineEquipmentState.field_a[var3Lifetime4] &&
+              SpriteDecodeWidths.field_a[var3Lifetime4] > 0) {
+              dupTemp$11 = SpriteDecodeWidths.field_a[var3Lifetime4] - 1;
               arrayValue$12 = dk.field_d[var3Lifetime4];
-              qk.field_a[var3Lifetime4] = dupTemp$11;
+              SpriteDecodeWidths.field_a[var3Lifetime4] = dupTemp$11;
               var4Lifetime4 = arrayValue$12[dupTemp$11];
-              dk.field_d[var3Lifetime4][qk.field_a[var3Lifetime4]] = null;
+              dk.field_d[var3Lifetime4][SpriteDecodeWidths.field_a[var3Lifetime4]] = null;
               return var4Lifetime4;
             }
           }
@@ -129,14 +129,14 @@ final class ByteArrayPoolSupport {
           if (dk.field_d == null) {
             return new byte[param1];
           }
-          for (var3Lifetime1 = 0; qe.field_a.length > var3Lifetime1; var3Lifetime1++) {
-            if (param1 == qe.field_a[var3Lifetime1] &&
-              qk.field_a[var3Lifetime1] > 0) {
-              dupTemp$22 = qk.field_a[var3Lifetime1] - 1;
+          for (var3Lifetime1 = 0; MineEquipmentState.field_a.length > var3Lifetime1; var3Lifetime1++) {
+            if (param1 == MineEquipmentState.field_a[var3Lifetime1] &&
+              SpriteDecodeWidths.field_a[var3Lifetime1] > 0) {
+              dupTemp$22 = SpriteDecodeWidths.field_a[var3Lifetime1] - 1;
               arrayValue$23 = dk.field_d[var3Lifetime1];
-              qk.field_a[var3Lifetime1] = dupTemp$22;
+              SpriteDecodeWidths.field_a[var3Lifetime1] = dupTemp$22;
               var4Lifetime1 = arrayValue$23[dupTemp$22];
-              dk.field_d[var3Lifetime1][qk.field_a[var3Lifetime1]] = null;
+              dk.field_d[var3Lifetime1][SpriteDecodeWidths.field_a[var3Lifetime1]] = null;
               return var4Lifetime1;
             }
           }
@@ -154,14 +154,14 @@ final class ByteArrayPoolSupport {
           if (dk.field_d == null) {
             return new byte[param1];
           }
-          for (var3Lifetime2 = 0; qe.field_a.length > var3Lifetime2; var3Lifetime2++) {
-            if (param1 == qe.field_a[var3Lifetime2] &&
-              qk.field_a[var3Lifetime2] > 0) {
-              dupTemp$18 = qk.field_a[var3Lifetime2] - 1;
+          for (var3Lifetime2 = 0; MineEquipmentState.field_a.length > var3Lifetime2; var3Lifetime2++) {
+            if (param1 == MineEquipmentState.field_a[var3Lifetime2] &&
+              SpriteDecodeWidths.field_a[var3Lifetime2] > 0) {
+              dupTemp$18 = SpriteDecodeWidths.field_a[var3Lifetime2] - 1;
               arrayValue$19 = dk.field_d[var3Lifetime2];
-              qk.field_a[var3Lifetime2] = dupTemp$18;
+              SpriteDecodeWidths.field_a[var3Lifetime2] = dupTemp$18;
               var4Lifetime2 = arrayValue$19[dupTemp$18];
-              dk.field_d[var3Lifetime2][qk.field_a[var3Lifetime2]] = null;
+              dk.field_d[var3Lifetime2][SpriteDecodeWidths.field_a[var3Lifetime2]] = null;
               return var4Lifetime2;
             }
           }
@@ -178,14 +178,14 @@ final class ByteArrayPoolSupport {
         if (dk.field_d == null) {
           return new byte[param1];
         }
-        for (var3Lifetime3 = 0; qe.field_a.length > var3Lifetime3; var3Lifetime3++) {
-          if (param1 == qe.field_a[var3Lifetime3] &&
-            qk.field_a[var3Lifetime3] > 0) {
-            dupTemp$14 = qk.field_a[var3Lifetime3] - 1;
+        for (var3Lifetime3 = 0; MineEquipmentState.field_a.length > var3Lifetime3; var3Lifetime3++) {
+          if (param1 == MineEquipmentState.field_a[var3Lifetime3] &&
+            SpriteDecodeWidths.field_a[var3Lifetime3] > 0) {
+            dupTemp$14 = SpriteDecodeWidths.field_a[var3Lifetime3] - 1;
             arrayValue$15 = dk.field_d[var3Lifetime3];
-            qk.field_a[var3Lifetime3] = dupTemp$14;
+            SpriteDecodeWidths.field_a[var3Lifetime3] = dupTemp$14;
             var4Lifetime3 = arrayValue$15[dupTemp$14];
-            dk.field_d[var3Lifetime3][qk.field_a[var3Lifetime3]] = null;
+            dk.field_d[var3Lifetime3][SpriteDecodeWidths.field_a[var3Lifetime3]] = null;
             return var4Lifetime3;
           }
         }

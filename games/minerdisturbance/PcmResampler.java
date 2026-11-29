@@ -11,7 +11,7 @@ final class PcmResampler {
     private int[][] field_a;
     static String field_d;
 
-    public static void a(int param0) {
+    public static void clearAccountPromptResources(int param0) {
         field_c = null;
         field_g = null;
         field_f = null;

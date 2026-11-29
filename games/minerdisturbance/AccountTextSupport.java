@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha {
+final class AccountTextSupport {
     static String field_f;
     static int field_e;
     static Sprite field_a;
@@ -36,7 +36,7 @@ final class ha {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_4_0 = dh.field_d;
+            stackIn_4_0 = MineRankDescriptions.field_d;
             return stackIn_4_0;
           }
           if (64 < var2_int) {
@@ -45,7 +45,7 @@ final class ha {
           }
           if (param0 != 92) {
             var7 = (String) null;
-            ha.validateEmailLocalPart(2, (String) null);
+            AccountTextSupport.validateEmailLocalPart(2, (String) null);
           }
           if (34 == param1.charAt(0)) {
             if (param1.charAt(-1 + var2_int) != 34) {
@@ -113,7 +113,7 @@ final class ha {
         int var3;
         var3 = MinerDisturbance.field_ab;
         if (param0 != 242) {
-          ha.a((byte) 76);
+          AccountTextSupport.clearAccountTextReferences((byte) 76);
         }
         var2 = param1;
         if (var2 != 32 &&
@@ -197,18 +197,18 @@ final class ha {
         return '_';
     }
 
-    public static void a(byte param0) {
+    public static void clearAccountTextReferences(byte param0) {
         field_d = null;
         field_c = null;
         field_a = null;
         field_f = null;
         if (param0 != 28) {
           String var2 = (String) null;
-          ha.validateEmailLocalPart(-127, (String) null);
+          AccountTextSupport.validateEmailLocalPart(-127, (String) null);
         }
     }
 
-    final static int a(CharSequence param0, int param1, int param2) {
+    final static int parseIntWithRadix(CharSequence param0, int param1, int param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -219,7 +219,7 @@ final class ha {
         try {
           if (param2 != 92) {
             var4 = (String) null;
-            ha.validateEmailLocalPart(91, (String) null);
+            AccountTextSupport.validateEmailLocalPart(91, (String) null);
           }
           stackIn_3_0 = GzipDecompressor.parseInteger(param0, true, true, param1);
           return stackIn_3_0;

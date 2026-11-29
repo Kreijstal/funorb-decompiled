@@ -8,7 +8,7 @@ final class SpriteFrameLoader {
     static Sprite field_a;
     static long field_d;
 
-    public static void a(byte param0) {
+    public static void clearSpriteLoaderReferences(byte param0) {
         field_e = null;
         field_c = null;
         field_b = null;

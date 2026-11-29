@@ -185,7 +185,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedLevelText(boolean param0) {
         field_g = null;
         field_f = null;
         field_c = null;

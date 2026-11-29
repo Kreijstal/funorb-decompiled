@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fh {
+final class ClientStartupState {
     static Sprite field_a;
     static ResourceArchive field_c;
     static Sprite field_e;
@@ -13,7 +13,7 @@ final class fh {
         field_c = null;
         field_a = null;
         if (param0 != -12661) {
-          fh.clearStaticReferences(62);
+          ClientStartupState.clearStaticReferences(62);
           field_e = null;
           return;
         }

@@ -33,7 +33,7 @@ final class CenterCameraOnMinerAction implements MineEditorAction {
         MembershipExpansionPanel.field_i = true;
     }
 
-    final static Boolean a(int param0) {
+    final static Boolean takeEmailAvailabilityResponse(int param0) {
         int var2 = 10 % ((param0 - 16) / 60);
         Boolean var1 = IsaacRandom.field_a;
         IsaacRandom.field_a = null;

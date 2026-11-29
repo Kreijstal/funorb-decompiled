@@ -178,13 +178,13 @@ class UiWidget extends IntrusiveNode {
 
     final static void openAccountCreationForm(int param0) {
         if (param0 == 26313) {
-          kb.field_b = new AccountRegistrationPanel();
-          de.field_a.replaceContent((byte) -65, (UiWidget) (kb.field_b));
+          AccountFormState.field_b = new AccountRegistrationPanel();
+          ActiveDialogState.field_a.replaceContent((byte) -65, (UiWidget) (AccountFormState.field_b));
           return;
         }
         UiWidget.countCharacterOccurrences((byte) 55, 'ﾗ', (CharSequence) null);
-        kb.field_b = new AccountRegistrationPanel();
-        de.field_a.replaceContent((byte) -65, (UiWidget) (kb.field_b));
+        AccountFormState.field_b = new AccountRegistrationPanel();
+        ActiveDialogState.field_a.replaceContent((byte) -65, (UiWidget) (AccountFormState.field_b));
     }
 
     final boolean processKeyInput(byte param0, int param1, char param2) {
@@ -497,7 +497,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var6 = a.a(true);
+        var6 = MineScoreAndPlayerAssets.a(true);
         if (var6 != null) {
           AccountRequestState.field_c.drawTooltip(MusicPatchEnvelope.field_l, DelimitedTextField.field_q, var6, (byte) 49);
         }

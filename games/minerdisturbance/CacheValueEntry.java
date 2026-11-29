@@ -78,7 +78,7 @@ abstract class CacheValueEntry extends DualLinkNode {
           if (2 == PlaceRockEditorTool.field_f) {
             return false;
           }
-          if (!qe.field_b[4]) {
+          if (!MineEquipmentState.field_b[4]) {
             return false;
           }
           if (PlaceSnowEditorTool.field_d < -30 &&
@@ -123,7 +123,7 @@ abstract class CacheValueEntry extends DualLinkNode {
           if (AccountRequestState.field_k >= 0 &&
             !GuestPlayConfirmationForm.field_O[99] &&
             2 != PlaceRockEditorTool.field_f &&
-            qe.field_b[4]) {
+            MineEquipmentState.field_b[4]) {
             if (PlaceSnowEditorTool.field_d < -30 &&
               PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k - 1][SavedDataWriteRequest.field_t].isSolidTile()) {
               if (MidiPcmStream.field_K == -1) {
@@ -153,7 +153,7 @@ abstract class CacheValueEntry extends DualLinkNode {
         if (2 == PlaceRockEditorTool.field_f) {
           return false;
         }
-        if (!qe.field_b[4]) {
+        if (!MineEquipmentState.field_b[4]) {
           return false;
         }
         if (PlaceSnowEditorTool.field_d >= -30) {
@@ -195,7 +195,7 @@ abstract class CacheValueEntry extends DualLinkNode {
         return false;
     }
 
-    final static Sprite a(int param0, ResourceArchive param1, byte param2, int param3) {
+    final static Sprite loadFirstRgbOrArgbSpriteById(int param0, ResourceArchive param1, byte param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;

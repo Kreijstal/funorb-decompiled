@@ -58,18 +58,18 @@ final class ClientConnectionSupport {
         RuntimeException decompiledCaughtException = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          SingleChildWidgetContainer.a(0, AccountRequestState.field_g, fb.field_c, -125, true, he.field_e, param0);
+          SingleChildWidgetContainer.a(0, AccountRequestState.field_g, MineAchievementDescriptions.field_c, -125, true, he.field_e, param0);
           if (param1 != -14391) {
             ClientConnectionSupport.closeGameConnection(-79);
           }
-          for (var2_int = 0; fb.field_c > var2_int; var2_int++) {
+          for (var2_int = 0; MineAchievementDescriptions.field_c > var2_int; var2_int++) {
             BoundedRandomAccessFile.field_a[param0 + var2_int] = var2_int;
           }
-          SingleChildWidgetContainer.a(param0, PlaceBonesEditorTool.field_c, param0 + fb.field_c, -2, false, SecondaryNodeDequeIterator.field_d, param0 + param0);
-          if (fb.field_c <= param0) {
+          SingleChildWidgetContainer.a(param0, PlaceBonesEditorTool.field_c, param0 + MineAchievementDescriptions.field_c, -2, false, SecondaryNodeDequeIterator.field_d, param0 + param0);
+          if (MineAchievementDescriptions.field_c <= param0) {
             return;
           }
-          fb.field_c = param0;
+          MineAchievementDescriptions.field_c = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

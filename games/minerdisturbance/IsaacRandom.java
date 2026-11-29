@@ -34,7 +34,7 @@ final class IsaacRandom {
           return;
         }
         try {
-          if (11 == fh.field_b) {
+          if (11 == ClientStartupState.field_b) {
             DisplaySupport.clearDeclaredStaticReferences(114);
           }
           LoadingProgressSupport.updateLoadingProgressDialog((byte) -63, MouseWheelInput.field_d, HuffmanDecoder.field_a, ResourceArchive.field_c);

@@ -295,7 +295,7 @@ final class WidgetAppearance {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMenuLayoutReferences(int param0) {
         field_g = (int[][]) null;
         field_i = null;
         if (param0 != 19) {

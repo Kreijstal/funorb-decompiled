@@ -111,7 +111,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            rd.field_f = ContactListEntry.field_rb;
+            AppletStartupSupport.field_f = ContactListEntry.field_rb;
           }
           if (param0 != 0) {
             this.field_i = true;
@@ -131,7 +131,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public final void windowActivated(java.awt.event.WindowEvent param0) {
     }
 
-    public static void f(int param0) {
+    public static void clearGameShellSharedReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -166,7 +166,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (PcmOutputWorker.field_h == this &&
             !RichTextWidget.field_J) {
             FullscreenStatusDialog.field_cb = true;
-            if (dh.field_e &&
+            if (MineRankDescriptions.field_e &&
               -DisplaySupport.field_e + MonotonicClientClock.correctedCurrentTimeMillis((byte) 113) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
@@ -300,7 +300,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (StripedProgressWidget.a(-19804, (CharSequence) ((Object) var4)) &&
+                      if (StripedProgressWidget.isDecimalInteger(-19804, (CharSequence) ((Object) var4)) &&
                         !(NamedSpriteLoader.parseDecimalInt((CharSequence) ((Object) var4), true) >= 10)) {
                         this.showErrorPage((byte) -128, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -339,7 +339,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_84_0 < stackIn_84_1) {
                     break;
                   }
-                  dh.field_e = true;
+                  MineRankDescriptions.field_e = true;
                   break;
                 }
               }
@@ -361,7 +361,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.recreateGameCanvas(-10);
                 ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, RasterTargetSnapshot.field_x, (java.awt.Component) ((Object) GameCanvasState.field_c), MineMenuPage.field_a);
                 this.initializeClient(47);
-                ClientStartupSupport.field_d = AccountRegistrationPanel.f((byte) -2);
+                ClientStartupSupport.field_d = AccountRegistrationPanel.createFrameClock((byte) -2);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (IsaacRandom.field_k != 0L) {
@@ -503,8 +503,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             return;
           }
           var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) -26);
-          var4 = fb.field_e[HighscoreSubmission.field_p];
-          fb.field_e[HighscoreSubmission.field_p] = var2_long;
+          var4 = MineAchievementDescriptions.field_e[HighscoreSubmission.field_p];
+          MineAchievementDescriptions.field_e[HighscoreSubmission.field_p] = var2_long;
           HighscoreSubmission.field_p = HighscoreSubmission.field_p + 1 & 31;
           if (var4 != 0L &&
             var2_long > var4) {
@@ -667,7 +667,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           GameCanvasState.field_c.addFocusListener((java.awt.event.FocusListener) (this));
           GameCanvasState.field_c.requestFocus();
-          rd.field_f = true;
+          AppletStartupSupport.field_f = true;
           ContactListEntry.field_rb = true;
           FullscreenStatusDialog.field_cb = true;
           fa.field_a = false;

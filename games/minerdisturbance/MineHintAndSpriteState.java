@@ -53,7 +53,7 @@ final class MineHintAndSpriteState {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearSavedDataQueueAndArtwork(boolean param0) {
         field_b = null;
         field_a = null;
         field_d = null;

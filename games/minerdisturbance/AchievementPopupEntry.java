@@ -87,9 +87,9 @@ final class AchievementPopupEntry extends IntrusiveNode {
     final static boolean a(boolean param0) {
         if (!param0) {
           field_o = -3;
-          return rd.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
+          return AppletStartupSupport.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
         }
-        return rd.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
+        return AppletStartupSupport.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
     }
 
     AchievementPopupEntry(int param0) {

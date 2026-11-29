@@ -29,8 +29,8 @@ final class AccountNameSuggestionSupport {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (kb.field_b != null) {
-            kb.field_b.field_U.setNameSuggestions((byte) -123, args);
+          if (AccountFormState.field_b != null) {
+            AccountFormState.field_b.field_U.setNameSuggestions((byte) -123, args);
           }
           if (param1 != 18423) {
             var3 = (String[]) null;
@@ -55,7 +55,7 @@ final class AccountNameSuggestionSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAccountSuggestionReferences(int param0) {
         field_a = null;
         field_b = null;
         if (param0 != 10) {

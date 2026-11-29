@@ -68,10 +68,10 @@ final class ChatHistoryEntry {
           if (param0 < 25) {
             return 26;
           }
-          if (kf.field_f == this.field_k) {
+          if (MineMenuInitialization.field_f == this.field_k) {
             return 1;
           }
-          if (ha.field_g != 2) {
+          if (AccountTextSupport.field_g != 2) {
             return 0;
           }
           if (fa.a(this.field_m, (byte) 66)) {
@@ -82,10 +82,10 @@ final class ChatHistoryEntry {
         if (param0 < 25) {
           return 26;
         }
-        if (kf.field_f == this.field_k) {
+        if (MineMenuInitialization.field_f == this.field_k) {
           return 1;
         }
-        if (ha.field_g != 2) {
+        if (AccountTextSupport.field_g != 2) {
           return 0;
         }
         if (fa.a(this.field_m, (byte) 66)) {

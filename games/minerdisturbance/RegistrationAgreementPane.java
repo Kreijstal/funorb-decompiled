@@ -24,8 +24,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var4 = new DefaultTextWidgetRenderer(FinishEditingAction.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
           this.field_L = new RichTextWidget(var7, var4);
           this.field_L.field_n = "";
-          this.field_L.setHotspotTooltip(-24, 0, wk.field_d);
-          this.field_L.setHotspotTooltip(-100, 1, wk.field_d);
+          this.field_L.setHotspotTooltip(-24, 0, ExpansionPanelState.field_d);
+          this.field_L.setHotspotTooltip(-100, 1, ExpansionPanelState.field_d);
           this.field_L.field_v = -40 + this.field_v;
           this.field_L.field_y = (WidgetEventListener) (this);
           this.field_L.setTextBounds(26, -40 + this.field_v, 32088, var3);

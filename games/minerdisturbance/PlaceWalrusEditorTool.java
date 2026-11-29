@@ -42,7 +42,7 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
           return 0;
         }
         var1 = 78 % ((-29 - param0) / 54);
-        if (0 == kb.field_c) {
+        if (0 == AccountFormState.field_c) {
           if (!ArchiveLoadRequirement.field_i.ensureIndexLoaded((byte) 125)) {
             return 20;
           }

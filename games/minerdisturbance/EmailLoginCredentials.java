@@ -176,8 +176,8 @@ final class EmailLoginCredentials extends LoginCredentials {
             if (0 < GuestPlayConfirmationForm.field_R) {
               GuestPlayConfirmationForm.field_R = GuestPlayConfirmationForm.field_R - 1;
             }
-            var3 = 20 + (-ak.field_c.field_x + 640) - EditableTextField.field_L;
-            var4 = 500 - ak.field_c.field_A;
+            var3 = 20 + (-RequiredMineHintGate.field_c.field_x + 640) - EditableTextField.field_L;
+            var4 = 500 - RequiredMineHintGate.field_c.field_A;
             if (RasterTargetSnapshot.field_w >= var3 &&
               640 > RasterTargetSnapshot.field_w &&
               var4 <= NodeHashTableIterator.field_e &&

@@ -144,8 +144,8 @@ final class IntrusiveNodeHashTable {
         if (param1 >= -44) {
           field_f = 31;
           ArchiveRequest.field_B = null;
-          var2 = kb.field_a;
-          kb.field_a = BeveledFrameFactory.field_c;
+          var2 = AccountFormState.field_a;
+          AccountFormState.field_a = BeveledFrameFactory.field_c;
           BeveledFrameFactory.field_c = var2;
           if (param0 == 51) {
             CenterCameraOnMinerAction.field_c.field_j = 2;
@@ -171,8 +171,8 @@ final class IntrusiveNodeHashTable {
           return -1;
         }
         ArchiveRequest.field_B = null;
-        var2Lifetime1 = kb.field_a;
-        kb.field_a = BeveledFrameFactory.field_c;
+        var2Lifetime1 = AccountFormState.field_a;
+        AccountFormState.field_a = BeveledFrameFactory.field_c;
         BeveledFrameFactory.field_c = var2Lifetime1;
         if (param0 == 51) {
           CenterCameraOnMinerAction.field_c.field_j = 2;

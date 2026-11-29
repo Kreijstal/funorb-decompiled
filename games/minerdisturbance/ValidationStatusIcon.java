@@ -96,70 +96,70 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var15 = AccountServiceResult.field_g[0];
           var9 = var15.field_x << 1;
           var10 = var15.field_A << 1;
-          if (ha.field_d == null) {
-            ha.field_d = new Sprite(var9, var10);
-            ArchiveProvider.a(ha.field_d, 127);
+          if (AccountTextSupport.field_d == null) {
+            AccountTextSupport.field_d = new Sprite(var9, var10);
+            ArchiveProvider.a(AccountTextSupport.field_d, 127);
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
             PlaceEffluviumOreEditorTool.popRasterTarget(true);
-            ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
+            AccountTextSupport.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
             return;
           }
-          if (ha.field_d.field_y < var9) {
-            ha.field_d = new Sprite(var9, var10);
-            ArchiveProvider.a(ha.field_d, 127);
+          if (AccountTextSupport.field_d.field_y < var9) {
+            AccountTextSupport.field_d = new Sprite(var9, var10);
+            ArchiveProvider.a(AccountTextSupport.field_d, 127);
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
             PlaceEffluviumOreEditorTool.popRasterTarget(true);
-            ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
+            AccountTextSupport.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
             return;
           }
-          if (ha.field_d.field_C >= var10) {
-            ArchiveProvider.a(ha.field_d, 125);
+          if (AccountTextSupport.field_d.field_C >= var10) {
+            ArchiveProvider.a(AccountTextSupport.field_d, 125);
             SoftwareRasterizer.clearRaster();
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
             PlaceEffluviumOreEditorTool.popRasterTarget(true);
-            ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
+            AccountTextSupport.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
             return;
           }
-          ha.field_d = new Sprite(var9, var10);
-          ArchiveProvider.a(ha.field_d, 127);
+          AccountTextSupport.field_d = new Sprite(var9, var10);
+          ArchiveProvider.a(AccountTextSupport.field_d, 127);
           var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
-          ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
+          AccountTextSupport.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
           return;
         }
         if (RichTextLayout.field_o == var8) {
           var16 = AccountServiceResult.field_g[0];
           var9Lifetime1 = var16.field_x << 1;
           var10Lifetime1 = var16.field_A << 1;
-          if (ha.field_d == null) {
-            ha.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
-            ArchiveProvider.a(ha.field_d, 127);
+          if (AccountTextSupport.field_d == null) {
+            AccountTextSupport.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
+            ArchiveProvider.a(AccountTextSupport.field_d, 127);
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
             PlaceEffluviumOreEditorTool.popRasterTarget(true);
-            ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
+            AccountTextSupport.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
             return;
           }
-          if (ha.field_d.field_y < var9Lifetime1) {
-            ha.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
-            ArchiveProvider.a(ha.field_d, 127);
+          if (AccountTextSupport.field_d.field_y < var9Lifetime1) {
+            AccountTextSupport.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
+            ArchiveProvider.a(AccountTextSupport.field_d, 127);
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
             PlaceEffluviumOreEditorTool.popRasterTarget(true);
-            ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
+            AccountTextSupport.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
             return;
           }
-          if (ha.field_d.field_C >= var10Lifetime1) {
-            ArchiveProvider.a(ha.field_d, 125);
+          if (AccountTextSupport.field_d.field_C >= var10Lifetime1) {
+            ArchiveProvider.a(AccountTextSupport.field_d, 125);
             SoftwareRasterizer.clearRaster();
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
             PlaceEffluviumOreEditorTool.popRasterTarget(true);
-            ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
+            AccountTextSupport.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
             return;
           }
-          ha.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
-          ArchiveProvider.a(ha.field_d, 127);
+          AccountTextSupport.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
+          ArchiveProvider.a(AccountTextSupport.field_d, 127);
           var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
-          ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
+          AccountTextSupport.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
           return;
         }
         if (var8 == CsvAndClientPacketSupport.field_d) {

@@ -35,7 +35,7 @@ final class fn extends IntrusiveNode {
           }
           try {
             if (AlternateEncodedNameLoginCredentials.field_m == 0) {
-              ArchiveRequest.field_B = ProgressDialog.field_fb.requestDirectSocket(fb.field_a, kb.field_a, (byte) 60);
+              ArchiveRequest.field_B = ProgressDialog.field_fb.requestDirectSocket(MineAchievementDescriptions.field_a, AccountFormState.field_a, (byte) 60);
               AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
             }
             if (1 == AlternateEncodedNameLoginCredentials.field_m) {

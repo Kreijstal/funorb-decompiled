@@ -73,7 +73,7 @@ final class NodeHashTableIterator implements Iterator {
             if (km.field_a.isMidiReady((byte) -114)) {
               return;
             }
-            de.field_b = null;
+            ActiveDialogState.field_b = null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -17,7 +17,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
         PlaceGoldOreEditorTool.field_a = 2;
     }
 
-    final static int a(String param0, boolean param1, int param2) {
+    final static int measureMenuRowText(String param0, boolean param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
@@ -57,7 +57,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
         if (!bi.a(-11)) {
           return true;
         }
-        if (a.field_d <= 0) {
+        if (MineScoreAndPlayerAssets.field_d <= 0) {
           return false;
         }
         if (!ClearFluidEditorTool.b(false)) {

@@ -18,7 +18,7 @@ final class EmailAvailabilityQuery {
         int var9Lifetime1;
         DisplayMode.field_e = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("frame_top", param0, "commonui", (byte) 126);
         PlaceBonesEditorTool.field_d = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("frame_bottom", param0, "commonui", (byte) 118);
-        fh.field_a = DelayedGamePacket.loadNamedRgbSprite("jagex_logo_grey", param2 - 29571, "commonui", param0);
+        ClientStartupState.field_a = DelayedGamePacket.loadNamedRgbSprite("jagex_logo_grey", param2 - 29571, "commonui", param0);
         FullscreenNoticeType.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("button", param0, "commonui", (byte) 109);
         AccountServiceResult.field_g = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("validation", param0, 10, "commonui");
         AchievementSubmission.field_q = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo12", param0));
@@ -29,8 +29,8 @@ final class EmailAvailabilityQuery {
         IndexedSprite[] var5 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("screen_options", "commonui", param0, 1);
         DequeWidgetContainer.field_F = new IndexedSprite[4];
         kc.field_f = new IndexedSprite[4];
-        qe.field_c = new IndexedSprite[4];
-        IndexedSprite[][] var6 = new IndexedSprite[][]{DequeWidgetContainer.field_F, kc.field_f, qe.field_c};
+        MineEquipmentState.field_c = new IndexedSprite[4];
+        IndexedSprite[][] var6 = new IndexedSprite[][]{DequeWidgetContainer.field_F, kc.field_f, MineEquipmentState.field_c};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;

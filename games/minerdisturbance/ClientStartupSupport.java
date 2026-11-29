@@ -10,12 +10,12 @@ final class ClientStartupSupport {
     static String field_c;
     static int field_e;
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, int param3, boolean param4) {
+    final static ResourceArchive openStartupArchive(boolean param0, int param1, boolean param2, int param3, boolean param4) {
         if (param4) {
-          return DefaultTextWidgetRenderer.a(-104, param1, false, param2, param0, param3);
+          return DefaultTextWidgetRenderer.createCachedResourceArchive(-104, param1, false, param2, param0, param3);
         }
         field_c = (String) null;
-        return DefaultTextWidgetRenderer.a(-104, param1, false, param2, param0, param3);
+        return DefaultTextWidgetRenderer.createCachedResourceArchive(-104, param1, false, param2, param0, param3);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -32,13 +32,13 @@ final class ClientStartupSupport {
     }
 
     final static void enterInteractiveLoginStage(byte param0) {
-        if (fh.field_b == 10) {
+        if (ClientStartupState.field_b == 10) {
           InteractiveLoginLauncher.launchInteractiveLogin((byte) 117);
-          fh.field_b = 11;
+          ClientStartupState.field_b = 11;
         } else {
           if (!ClearFluidEditorTool.b(false)) {
             InteractiveLoginLauncher.launchInteractiveLogin((byte) 117);
-            fh.field_b = 11;
+            ClientStartupState.field_b = 11;
           }
         }
         if (param0 > -2) {
@@ -47,7 +47,7 @@ final class ClientStartupSupport {
         HuffmanDecoder.field_a = true;
     }
 
-    final static boolean a(ResourceArchive param0, byte param1) {
+    final static boolean tryLoadStartupArchiveGroups(ResourceArchive param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

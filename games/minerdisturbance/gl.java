@@ -20,24 +20,24 @@ final class gl extends IntrusiveNode {
           if (param1 == 25) {
             return;
           }
-          gl.a(-79);
+          gl.clearMineSoundAndTextReferences(-79);
           return;
         }
         if (!BeveledFrameFactory.field_b) {
           if (param1 == 25) {
             return;
           }
-          gl.a(-79);
+          gl.clearMineSoundAndTextReferences(-79);
           return;
         }
         ValidatedTextField.field_X[param0] = true;
         if (param1 == 25) {
           return;
         }
-        gl.a(-79);
+        gl.clearMineSoundAndTextReferences(-79);
     }
 
-    public static void a(int param0) {
+    public static void clearMineSoundAndTextReferences(int param0) {
         field_u = null;
         field_x = null;
         if (param0 != -2869) {

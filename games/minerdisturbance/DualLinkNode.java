@@ -86,14 +86,14 @@ class DualLinkNode extends IntrusiveNode {
               if (MineDebrisParticle.field_t[var1_int].isSamplePositionOutOfRange()) {
                 MineDebrisParticle.field_t[var1_int] = null;
               } else {
-                kf.removeSoundEffectFromMixer(MineDebrisParticle.field_t[var1_int], (byte) -113);
+                MineMenuInitialization.removeSoundEffectFromMixer(MineDebrisParticle.field_t[var1_int], (byte) -113);
               }
             }
             if (gl.field_u[var1_int] != null) {
               if (gl.field_u[var1_int].isSamplePositionOutOfRange()) {
                 gl.field_u[var1_int] = null;
               } else {
-                kf.removeSoundEffectFromMixer(gl.field_u[var1_int], (byte) -54);
+                MineMenuInitialization.removeSoundEffectFromMixer(gl.field_u[var1_int], (byte) -54);
               }
             }
           }

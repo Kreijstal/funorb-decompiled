@@ -107,7 +107,7 @@ final class AccountTextInput {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawDialogLayers(int param0, boolean param1) {
         mb.field_b.drawAllLayers(0, param0, -114);
     }
 

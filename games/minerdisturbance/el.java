@@ -8,8 +8,8 @@ final class el {
     static char field_d;
 
     final static void playMusicForMine(int param0, int param1) {
-        if (DualLinkNode.field_s != de.field_b &&
-          GrowableIntArray.field_e != de.field_b) {
+        if (DualLinkNode.field_s != ActiveDialogState.field_b &&
+          GrowableIntArray.field_e != ActiveDialogState.field_b) {
           if (param1 != -5629) {
             el.playMusicForMine(53, -55);
           }

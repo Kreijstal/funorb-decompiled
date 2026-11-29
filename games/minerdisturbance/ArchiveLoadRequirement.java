@@ -28,7 +28,7 @@ final class ArchiveLoadRequirement {
         String var7;
         String var8;
         var5 = MinerDisturbance.field_ab;
-        var6 = "(" + HighscoreRequest.field_s + " " + rd.field_a + " " + MeshMaterial.field_a + ") " + AlphaWidgetContainer.field_K;
+        var6 = "(" + HighscoreRequest.field_s + " " + AppletStartupSupport.field_a + " " + MeshMaterial.field_a + ") " + AlphaWidgetContainer.field_K;
         var1 = var6;
         if (PlaceRockEditorTool.field_d > 0) {
           var1 = var6 + ":";

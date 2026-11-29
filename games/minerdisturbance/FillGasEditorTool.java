@@ -13,7 +13,7 @@ final class FillGasEditorTool implements MineEditorAction {
 
     public final void activateEditorAction(boolean param0) {
         PlaceGoldOreEditorTool.field_a = 3;
-        ha.field_e = 1;
+        AccountTextSupport.field_e = 1;
         if (param0) {
           FillGasEditorTool.clearStaticReferences(-48);
         }

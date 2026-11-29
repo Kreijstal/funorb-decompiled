@@ -416,28 +416,28 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         WeightedLruCache.field_e = WeightedLruCache.field_e + 1;
         if (DropTargetWidgetContainer.field_K == param0) {
           DropTargetWidgetContainer.field_K = param0;
-          if (!fh.field_d &&
+          if (!ClientStartupState.field_d &&
             CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
             WeightedLruCache.field_e = 0;
             GamePacketInput.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
-          if (fh.field_d) {
+          if (ClientStartupState.field_d) {
             if (WeightedLruCache.field_e != DropTargetWidgetContainer.field_M) {
               return;
             }
             WeightedLruCache.field_e = 0;
-            fh.field_d = false;
+            ClientStartupState.field_d = false;
           }
           return;
         }
-        if (fh.field_d) {
+        if (ClientStartupState.field_d) {
           var2 = 0;
           if (-1 == param0) {
             WeightedLruCache.field_e = 0;
           } else {
-            if (!fh.field_d &&
+            if (!ClientStartupState.field_d &&
               var2 == 0) {
               WeightedLruCache.field_e = 0;
             } else {
@@ -447,24 +447,24 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           GamePacketInput.field_c = RasterTargetSnapshot.field_w;
           GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           if (param0 != -1) {
-            fh.field_d = false;
+            ClientStartupState.field_d = false;
           } else {
             if (var2 != 0) {
-              fh.field_d = true;
+              ClientStartupState.field_d = true;
             }
           }
           DropTargetWidgetContainer.field_K = param0;
-          if (!fh.field_d &&
+          if (!ClientStartupState.field_d &&
             CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
             WeightedLruCache.field_e = 0;
             GamePacketInput.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
-          if (fh.field_d &&
+          if (ClientStartupState.field_d &&
             WeightedLruCache.field_e == DropTargetWidgetContainer.field_M) {
             WeightedLruCache.field_e = 0;
-            fh.field_d = false;
+            ClientStartupState.field_d = false;
           }
           return;
         }
@@ -473,7 +473,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (-1 == param0) {
             WeightedLruCache.field_e = 0;
           } else {
-            if (!fh.field_d &&
+            if (!ClientStartupState.field_d &&
               var2Lifetime1 == 0) {
               WeightedLruCache.field_e = 0;
             } else {
@@ -483,24 +483,24 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           GamePacketInput.field_c = RasterTargetSnapshot.field_w;
           GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           if (param0 != -1) {
-            fh.field_d = false;
+            ClientStartupState.field_d = false;
           } else {
             if (var2Lifetime1 != 0) {
-              fh.field_d = true;
+              ClientStartupState.field_d = true;
             }
           }
           DropTargetWidgetContainer.field_K = param0;
-          if (!fh.field_d &&
+          if (!ClientStartupState.field_d &&
             CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
             WeightedLruCache.field_e = 0;
             GamePacketInput.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
-          if (fh.field_d &&
+          if (ClientStartupState.field_d &&
             WeightedLruCache.field_e == DropTargetWidgetContainer.field_M) {
             WeightedLruCache.field_e = 0;
-            fh.field_d = false;
+            ClientStartupState.field_d = false;
           }
           return;
         }
@@ -509,27 +509,27 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (-1 == param0) {
           WeightedLruCache.field_e = 0;
         } else {
-          if (!fh.field_d &&
+          if (!ClientStartupState.field_d &&
             var2Lifetime2 == 0) {
             WeightedLruCache.field_e = 0;
             GamePacketInput.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
             if (param0 != -1) {
-              fh.field_d = false;
+              ClientStartupState.field_d = false;
             } else {
             }
             DropTargetWidgetContainer.field_K = param0;
-            if (!fh.field_d &&
+            if (!ClientStartupState.field_d &&
               CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
               EmailFormatValidator.field_i) {
               WeightedLruCache.field_e = 0;
               GamePacketInput.field_c = RasterTargetSnapshot.field_w;
               GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
             }
-            if (fh.field_d &&
+            if (ClientStartupState.field_d &&
               WeightedLruCache.field_e == DropTargetWidgetContainer.field_M) {
               WeightedLruCache.field_e = 0;
-              fh.field_d = false;
+              ClientStartupState.field_d = false;
             }
             return;
           }
@@ -538,28 +538,28 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         GamePacketInput.field_c = RasterTargetSnapshot.field_w;
         GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
         if (param0 != -1) {
-          fh.field_d = false;
+          ClientStartupState.field_d = false;
         } else {
           if (var2Lifetime2 != 0) {
-            fh.field_d = true;
+            ClientStartupState.field_d = true;
           }
         }
         DropTargetWidgetContainer.field_K = param0;
-        if (!fh.field_d &&
+        if (!ClientStartupState.field_d &&
           CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
           EmailFormatValidator.field_i) {
           WeightedLruCache.field_e = 0;
           GamePacketInput.field_c = RasterTargetSnapshot.field_w;
           GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
         }
-        if (!fh.field_d) {
+        if (!ClientStartupState.field_d) {
           return;
         }
         if (WeightedLruCache.field_e != DropTargetWidgetContainer.field_M) {
           return;
         }
         WeightedLruCache.field_e = 0;
-        fh.field_d = false;
+        ClientStartupState.field_d = false;
         return;
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de {
+final class ActiveDialogState {
     static String field_c;
     static MusicTrack field_b;
     static StandardContentDialog field_a;

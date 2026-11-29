@@ -19,28 +19,28 @@ final class WhirlpoolHasher {
     static String field_n;
 
     final static void appendRankingRow(int param0, int param1, int param2, boolean param3, int param4, int param5) {
-        ti.field_I[fb.field_c] = param2;
-        BoundedRandomAccessFile.field_a[fb.field_c] = fb.field_c;
-        IntrusiveNode.field_h[fb.field_c] = param0;
+        ti.field_I[MineAchievementDescriptions.field_c] = param2;
+        BoundedRandomAccessFile.field_a[MineAchievementDescriptions.field_c] = MineAchievementDescriptions.field_c;
+        IntrusiveNode.field_h[MineAchievementDescriptions.field_c] = param0;
         if (!(he.field_e <= param0)) {
           SecondaryNodeDequeIterator.field_d = param0;
         }
         if (param0 > AccountRequestState.field_g) {
           PlaceBonesEditorTool.field_c = param0;
         }
-        ContentTransitionDialog.field_db[fb.field_c] = param4;
-        qa.field_c[fb.field_c] = param5;
-        ToggleEndGameScreenAction.field_a[fb.field_c] = param1;
+        ContentTransitionDialog.field_db[MineAchievementDescriptions.field_c] = param4;
+        qa.field_c[MineAchievementDescriptions.field_c] = param5;
+        ToggleEndGameScreenAction.field_a[MineAchievementDescriptions.field_c] = param1;
         int var6 = param1 + (param5 + param4);
         int var7 = var6 == 0 ? 0 : param4 * 1000 / var6;
-        ModalDialog.field_L[fb.field_c] = var7;
+        ModalDialog.field_L[MineAchievementDescriptions.field_c] = var7;
         if (PlaceBonesEditorTool.field_c < var7) {
           PlaceBonesEditorTool.field_c = var7;
         }
         if (!(SecondaryNodeDequeIterator.field_d <= var7)) {
           SecondaryNodeDequeIterator.field_d = var7;
         }
-        fb.field_c = fb.field_c + 1;
+        MineAchievementDescriptions.field_c = MineAchievementDescriptions.field_c + 1;
         if (!param3) {
           field_f = false;
         }

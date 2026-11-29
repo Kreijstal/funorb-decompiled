@@ -194,7 +194,7 @@ final class MembershipExpansionPanel {
         try {
           var7 = param2.getParameter("currency");
           if (var7 != null &&
-            StripedProgressWidget.a(-19804, (CharSequence) ((Object) var7))) {
+            StripedProgressWidget.isDecimalInteger(-19804, (CharSequence) ((Object) var7))) {
             this.field_m = NamedSpriteLoader.parseDecimalInt((CharSequence) ((Object) var7), param3);
           } else {
             this.field_m = 2;
@@ -271,23 +271,23 @@ final class MembershipExpansionPanel {
           var3Lifetime1 += 91;
         }
         this.drawExpansionSlide((byte) 72);
-        if (wk.field_c != null &&
-          wk.field_c.ensureIndexLoaded((byte) 105) &&
-          wk.field_c.tryLoadGroupByName(false, "members_expansion_screen") &&
-          wk.field_c.tryLoadGroupByName(false, "arialish12") &&
-          wk.field_c.tryLoadGroupByName(false, "pump32") &&
+        if (ExpansionPanelState.field_c != null &&
+          ExpansionPanelState.field_c.ensureIndexLoaded((byte) 105) &&
+          ExpansionPanelState.field_c.tryLoadGroupByName(false, "members_expansion_screen") &&
+          ExpansionPanelState.field_c.tryLoadGroupByName(false, "arialish12") &&
+          ExpansionPanelState.field_c.tryLoadGroupByName(false, "pump32") &&
           null != AccountCreationResultPanel.field_xb &&
           AccountCreationResultPanel.field_xb.ensureIndexLoaded((byte) 95) &&
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "arialish12") &&
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "pump32")) {
-          RegistrationAgreementPane.field_K = SoftwareMesh.loadNamedIndexedSprite("members_expansion_screen", wk.field_c, "frame", (byte) -77);
-          ah.field_d = DelayedGamePacket.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", wk.field_c);
-          MineDepthProfile.field_m = rd.loadNamedBinaryBitmapFont("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
-          DualLinkNode.field_r = EmailLoginCredentials.loadNamedCoverageBitmapFont(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
-          DisplaySupport.field_c = LoginDialogSupport.loadNamedRgbOrArgbSprite("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
-          ClientException.field_f = LoginDialogSupport.loadNamedRgbOrArgbSprite("button_text", wk.field_c, param0 - 235, "members_expansion_screen");
-          PcmResampler.field_g = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("button_highlights", wk.field_c, 10, "members_expansion_screen");
-          wk.field_c = null;
+          RegistrationAgreementPane.field_K = SoftwareMesh.loadNamedIndexedSprite("members_expansion_screen", ExpansionPanelState.field_c, "frame", (byte) -77);
+          ah.field_d = DelayedGamePacket.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", ExpansionPanelState.field_c);
+          MineDepthProfile.field_m = AppletStartupSupport.loadNamedBinaryBitmapFont("arialish12", -102, AccountCreationResultPanel.field_xb, ExpansionPanelState.field_c, "");
+          DualLinkNode.field_r = EmailLoginCredentials.loadNamedCoverageBitmapFont(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", ExpansionPanelState.field_c);
+          DisplaySupport.field_c = LoginDialogSupport.loadNamedRgbOrArgbSprite("benefit_orbs", ExpansionPanelState.field_c, -115, "members_expansion_screen");
+          ClientException.field_f = LoginDialogSupport.loadNamedRgbOrArgbSprite("button_text", ExpansionPanelState.field_c, param0 - 235, "members_expansion_screen");
+          PcmResampler.field_g = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("button_highlights", ExpansionPanelState.field_c, 10, "members_expansion_screen");
+          ExpansionPanelState.field_c = null;
           AccountCreationResultPanel.field_xb = null;
         }
         this.prepareExpansionTitleAndPriceArtwork(param0 ^ -27);

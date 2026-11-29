@@ -67,7 +67,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
         if (null != PacketBuffer.field_r) {
           if (!PacketBuffer.field_r.ensureIndexLoaded((byte) 107)) {
-            return ge.field_d;
+            return MineAudioAndAssetSupport.field_d;
           }
           return ProxySocketConnector.field_g;
         }

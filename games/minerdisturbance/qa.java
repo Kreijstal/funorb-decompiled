@@ -26,7 +26,7 @@ final class qa {
         return var8;
     }
 
-    public static void a(byte param0) {
+    public static void clearPlatformAndStatisticsReferences(byte param0) {
         field_a = null;
         field_b = (byte[][]) null;
         field_c = null;

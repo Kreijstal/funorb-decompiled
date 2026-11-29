@@ -32,7 +32,7 @@ final class EncodedNameLoginSupport {
             return stackIn_3_0;
           }
           if (param3) {
-            EncodedNameLoginSupport.a(false);
+            EncodedNameLoginSupport.clearEncodedNameCredentialKind(false);
           }
           if (1 == param1) {
             var10 = param0[param2];
@@ -78,7 +78,7 @@ final class EncodedNameLoginSupport {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearEncodedNameCredentialKind(boolean param0) {
         field_a = null;
         if (!param0) {
           CharSequence[] var2 = (CharSequence[]) null;

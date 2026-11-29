@@ -31,7 +31,7 @@ final class NanoFrameTimer extends FrameTimer {
         return 0L;
     }
 
-    public static void b(int param0) {
+    public static void clearFrameTimerSharedReferences(int param0) {
         field_j = null;
         if (param0 != 10) {
           NanoFrameTimer.b((byte) 102);

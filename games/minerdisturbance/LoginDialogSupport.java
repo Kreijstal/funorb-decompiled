@@ -79,7 +79,7 @@ final class LoginDialogSupport {
           if (param2 > -92) {
             field_a = (IntrusiveDeque) null;
           }
-          stackIn_3_0 = CacheValueEntry.a(var5, param1, (byte) -79, var4_int);
+          stackIn_3_0 = CacheValueEntry.loadFirstRgbOrArgbSpriteById(var5, param1, (byte) -79, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -115,8 +115,8 @@ final class LoginDialogSupport {
             field_a = (IntrusiveDeque) null;
           }
           MidiPcmStream.field_D = new LoginPanel(ViewportSizingController.field_a, (String) null, MusicPatchPcmStream.field_B, param1, param3);
-          de.field_a = new StandardContentDialog(mb.field_b, MidiPcmStream.field_D);
-          mb.field_b.showDialog(1, de.field_a);
+          ActiveDialogState.field_a = new StandardContentDialog(mb.field_b, MidiPcmStream.field_D);
+          mb.field_b.showDialog(1, ActiveDialogState.field_a);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "bb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

@@ -121,7 +121,7 @@ final class MineAchievementMenu {
     final static void initializeMineMenuPages(int param0) {
         int[] var2 = new int[]{14, 1, 5, 6, 12, 2, 3, 4};
         int[] var1 = var2;
-        WidgetAppearance.field_i[4] = new MineMenuPage(4, var1, 10, 200, kb.field_c == 2 ? 350 : 320, 270, 270 / var2.length, true, 1);
+        WidgetAppearance.field_i[4] = new MineMenuPage(4, var1, 10, 200, AccountFormState.field_c == 2 ? 350 : 320, 270, 270 / var2.length, true, 1);
         int[] var3 = new int[]{13, 1, 19, 5, 6, 12, 3, 17};
         var1 = var3;
         WidgetAppearance.field_i[0] = new MineMenuPage(0, var1, 10, 180, 320, 280, 280 / var3.length, true, 1);

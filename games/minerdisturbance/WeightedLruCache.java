@@ -66,10 +66,10 @@ final class WeightedLruCache {
             var5.captureCameraOffsets(false);
           }
           if (!DialogMessagePane.a((byte) 95)) {
-            return ak.hasPendingRequiredMineHint(-92);
+            return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
           }
           fn.unlockMineAchievement(27, 228, 3);
-          return ak.hasPendingRequiredMineHint(-92);
+          return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
         }
         if (!DebouncedFieldValidator.field_b.isEmpty((byte) 123)) {
           var4 = (MineHintPopup) (DebouncedFieldValidator.field_b.beginForward(120));
@@ -85,10 +85,10 @@ final class WeightedLruCache {
           ((MineHintPopup) (var1)).captureCameraOffsets(false);
         }
         if (!DialogMessagePane.a((byte) 95)) {
-          return ak.hasPendingRequiredMineHint(-92);
+          return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
         }
         fn.unlockMineAchievement(27, 228, 3);
-        return ak.hasPendingRequiredMineHint(-92);
+        return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
     }
 
     final static void a(byte param0) {
@@ -188,11 +188,11 @@ final class WeightedLruCache {
 
     final static void c(int param0) {
         if (param0 <= -94) {
-          de.field_a.replaceContent((byte) -116, (UiWidget) (new GuestPlayConfirmationForm()));
+          ActiveDialogState.field_a.replaceContent((byte) -116, (UiWidget) (new GuestPlayConfirmationForm()));
           return;
         }
         field_c = (String) null;
-        de.field_a.replaceContent((byte) -116, (UiWidget) (new GuestPlayConfirmationForm()));
+        ActiveDialogState.field_a.replaceContent((byte) -116, (UiWidget) (new GuestPlayConfirmationForm()));
     }
 
     private WeightedLruCache() throws Throwable {

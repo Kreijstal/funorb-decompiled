@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ge {
+final class MineAudioAndAssetSupport {
     static FullscreenNoticeType field_a;
     static String field_h;
     static ResourceArchive field_e;
@@ -27,7 +27,7 @@ final class ge {
             for (var3_int = 0; var3_int < 25; var3_int++) {
               if (MineFluidGrid.field_l[var3_int] == param0 &&
                 null != MineDebrisParticle.field_t[var3_int]) {
-                kf.removeSoundEffectFromMixer(MineDebrisParticle.field_t[var3_int], (byte) -114);
+                MineMenuInitialization.removeSoundEffectFromMixer(MineDebrisParticle.field_t[var3_int], (byte) -114);
                 MineDebrisParticle.field_t[var3_int] = null;
                 return;
               }
@@ -39,7 +39,7 @@ final class ge {
           while (var5 < 25) {
             if (IterableNodeHashTable.field_c[var5] == param0 &&
               null != gl.field_u[var5]) {
-              kf.removeSoundEffectFromMixer(gl.field_u[var5], (byte) -111);
+              MineMenuInitialization.removeSoundEffectFromMixer(gl.field_u[var5], (byte) -111);
               gl.field_u[var5] = null;
               return;
             }
@@ -80,7 +80,7 @@ final class ge {
           if (param1 != -569) {
             field_d = (String) null;
           }
-          var2 = new CoverageBitmapFont(param0, QuickChatParameterType.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
+          var2 = new CoverageBitmapFont(param0, QuickChatParameterType.field_d, EmailLoginCredentials.field_e, SpriteDecodeWidths.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) -111);
           stackIn_6_0 = var2;
           return stackIn_6_0;

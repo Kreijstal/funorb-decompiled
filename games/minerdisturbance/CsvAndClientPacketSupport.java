@@ -125,7 +125,7 @@ final class CsvAndClientPacketSupport {
         var5 = MinerDisturbance.field_ab;
         try {
           if (param0 != 65) {
-            CsvAndClientPacketSupport.a(-58);
+            CsvAndClientPacketSupport.clearSharedTextAndSprites(-58);
           }
           var2 = new IntrusiveDeque();
           while (param1.payload.length > param1.position) {
@@ -177,7 +177,7 @@ final class CsvAndClientPacketSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSharedTextAndSprites(int param0) {
         if (param0 <= -99) {
           field_c = null;
           field_d = null;

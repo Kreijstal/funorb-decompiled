@@ -248,10 +248,10 @@ final class MineEntity {
                       var4 = 61;
                     }
                     if (0 <= this.field_i) {
-                      a.field_a[var4].draw(var2_int, var3);
+                      MineScoreAndPlayerAssets.field_a[var4].draw(var2_int, var3);
                       return;
                     }
-                    a.field_a[var4].drawHorizontalFlip(var2_int, var3);
+                    MineScoreAndPlayerAssets.field_a[var4].drawHorizontalFlip(var2_int, var3);
                     return;
                   }
                   if (21 == this.field_h) {
@@ -300,7 +300,7 @@ final class MineEntity {
                       if (var4Lifetime3 > 255) {
                         var4Lifetime3 = 255;
                       }
-                      a.field_a[-12 + (this.field_h + 37)].drawTransparentWithIntensity(var2_int, var3, var4Lifetime3);
+                      MineScoreAndPlayerAssets.field_a[-12 + (this.field_h + 37)].drawTransparentWithIntensity(var2_int, var3, var4Lifetime3);
                       return;
                     }
                   } else {
@@ -310,7 +310,7 @@ final class MineEntity {
                         return;
                       }
                       if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
-                        a.field_a[62].draw(var2_int, var3);
+                        MineScoreAndPlayerAssets.field_a[62].draw(var2_int, var3);
                         return;
                       }
                     }
@@ -1104,12 +1104,12 @@ final class MineEntity {
                     !WidgetStyleProperties.field_mb[var5Lifetime8]) && (var5Lifetime8 != 10 &&
                     12 != var5Lifetime8 &&
                     var5Lifetime8 != 13) && (var5Lifetime8 != 1 ||
-                    qe.field_b[0]) && (var5Lifetime8 != 19 ||
-                    qe.field_b[2]) && (var5Lifetime8 != 0 ||
-                    !qe.field_b[1]) && (var5Lifetime8 != 2 ||
-                    !qe.field_b[19]) && (!qe.field_b[var5Lifetime8] &&
+                    MineEquipmentState.field_b[0]) && (var5Lifetime8 != 19 ||
+                    MineEquipmentState.field_b[2]) && (var5Lifetime8 != 0 ||
+                    !MineEquipmentState.field_b[1]) && (var5Lifetime8 != 2 ||
+                    !MineEquipmentState.field_b[19]) && (!MineEquipmentState.field_b[var5Lifetime8] &&
                     100.0 * Math.random() < 25.0)) {
-                    qe.field_b[var5Lifetime8] = true;
+                    MineEquipmentState.field_b[var5Lifetime8] = true;
                     MineEditorTools.field_d = 0;
                     ArchiveNetworkClient.field_h = -var5Lifetime8 * 3 - 3;
                     LoadingStatusDisplay.field_c = var5Lifetime8;
@@ -1162,7 +1162,7 @@ final class MineEntity {
                     fn.unlockMineAchievement(21, 234, 3);
                   }
                 }
-                a.field_c = a.field_c + var4Lifetime1Lifetime1;
+                MineScoreAndPlayerAssets.field_c = MineScoreAndPlayerAssets.field_c + var4Lifetime1Lifetime1;
                 if (6 == var3Lifetime1 ||
                   3 == var3Lifetime1 ||
                   var3Lifetime1 == 2 ||
@@ -1349,7 +1349,7 @@ final class MineEntity {
                     this.field_p == SavedDataWriteRequest.field_t) {
                     fn.unlockMineAchievement(23, 232, 3);
                     var12 = 1000 * var3Lifetime1;
-                    a.field_c = a.field_c + var12;
+                    MineScoreAndPlayerAssets.field_c = MineScoreAndPlayerAssets.field_c + var12;
                     var13 = var12;
                     var14 = ProgressMessageDialog.field_sb % 3;
                     if (0 == var14) {
@@ -1418,7 +1418,7 @@ final class MineEntity {
               for (var4Lifetime3 = 0; var4Lifetime3 < 1000; var4Lifetime3++) {
                 if (null != SocketArchiveNetworkClient.field_p[var4Lifetime3] &&
                   SocketArchiveNetworkClient.field_p[var4Lifetime3] == this) {
-                  ge.stopTrackedMineSound(var4Lifetime3, (byte) 85, true);
+                  MineAudioAndAssetSupport.stopTrackedMineSound(var4Lifetime3, (byte) 85, true);
                   break;
                 }
               }
@@ -1458,7 +1458,7 @@ final class MineEntity {
                         SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_n <= this.field_n + 1 &&
                         this.field_p + 1 >= SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_p) {
                         SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_b = 250;
-                        ge.stopTrackedMineSound(var4Lifetime3Lifetime1, (byte) 85, false);
+                        MineAudioAndAssetSupport.stopTrackedMineSound(var4Lifetime3Lifetime1, (byte) 85, false);
                       }
                     } else {
                       if (SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_h == 6) {
@@ -1467,7 +1467,7 @@ final class MineEntity {
                           SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_n <= this.field_n + 1 &&
                           SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_p <= this.field_p + 1) {
                           SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_b = 250;
-                          ge.stopTrackedMineSound(var4Lifetime3Lifetime1, (byte) 85, true);
+                          MineAudioAndAssetSupport.stopTrackedMineSound(var4Lifetime3Lifetime1, (byte) 85, true);
                         }
                       } else {
                         if (SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_h == 17 &&

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wk {
+final class ExpansionPanelState {
     static MembershipExpansionPanel field_a;
     static ResourceArchive field_c;
     static String field_d;

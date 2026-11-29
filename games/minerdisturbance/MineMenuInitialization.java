@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class MineMenuInitialization {
     static String[] field_c;
     static String field_a;
     static String field_b;
@@ -22,9 +22,9 @@ final class kf {
         AlphaWidgetContainer.field_J = 4;
         int[] var3 = new int[]{24, 23, 22, 1, 2, 3, 4};
         int[] var2 = var3;
-        WidgetAppearance.field_i[4] = new MineMenuPage(4, var2, 10, 200, kb.field_c != 2 ? 320 : 350, 270, 270 / var3.length, true, 1);
+        WidgetAppearance.field_i[4] = new MineMenuPage(4, var2, 10, 200, AccountFormState.field_c != 2 ? 320 : 350, 270, 270 / var3.length, true, 1);
         var2 = new int[]{11, 0, 10, 18};
-        WidgetAppearance.field_i[1] = new MineMenuPage(1, var2, 320, 430, 640, 320, kb.field_c == 2 ? 210 : 160, false, 1);
+        WidgetAppearance.field_i[1] = new MineMenuPage(1, var2, 320, 430, 640, 320, AccountFormState.field_c == 2 ? 210 : 160, false, 1);
         int[] var4 = new int[]{0};
         WidgetAppearance.field_i[3] = new MineMenuPage(3, var4, 320, 430, 640, 320, 320, false, 1);
         int[] var5 = new int[]{7, 8, 9, 0};
@@ -32,7 +32,7 @@ final class kf {
         WidgetAppearance.field_i[2] = new MineMenuPage(2, var2, 320, 372, 640, 320, 600 / (var5.length - 1), false, 1);
         int[] var6 = new int[]{13, 1, 19, 5, 6, 3, 17};
         var2 = var6;
-        WidgetAppearance.field_i[0] = new MineMenuPage(0, var2, 10, 240, kb.field_c == 2 ? 350 : 320, 240, 240 / var6.length, true, 1);
+        WidgetAppearance.field_i[0] = new MineMenuPage(0, var2, 10, 240, AccountFormState.field_c == 2 ? 350 : 320, 240, 240 / var6.length, true, 1);
         int[] var7 = new int[]{2, 0};
         WidgetAppearance.field_i[5] = new MineMenuPage(5, var7, 320, 430, 640, 320, 320, false, 1);
         int[] var8 = new int[]{16, 15};
@@ -59,7 +59,7 @@ final class kf {
         try {
           ArchiveLoadRequirement.field_f.removeChildStream(param0);
           if (param1 >= -36) {
-            kf.clearStaticReferences(96);
+            MineMenuInitialization.clearStaticReferences(96);
           }
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "kf.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

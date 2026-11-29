@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rd {
+final class AppletStartupSupport {
     static Sprite[] field_b;
     static boolean field_f;
     static String field_e;
@@ -29,7 +29,7 @@ final class rd {
           try {
             if (param0 != 27) {
               var8 = (java.applet.Applet) null;
-              rd.isAppletStartupMarkerSet((byte) -104, (java.applet.Applet) null);
+              AppletStartupSupport.isAppletStartupMarkerSet((byte) -104, (java.applet.Applet) null);
             }
             if (MenuSelectionInput.field_q) {
               return true;
@@ -97,7 +97,7 @@ final class rd {
           var5_int = param3.getGroupIdByName(-89, param0);
           var6 = param3.getFileIdByName(param4, var5_int, -80);
           if (param1 >= -64) {
-            rd.clearStaticReferences((byte) -105);
+            AppletStartupSupport.clearStaticReferences((byte) -105);
           }
           stackIn_3_0 = dl.loadBinaryBitmapFontById(param2, var6, var5_int, (byte) 122, param3);
           return stackIn_3_0;

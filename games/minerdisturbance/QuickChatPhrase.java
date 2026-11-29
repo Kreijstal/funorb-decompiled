@@ -37,7 +37,7 @@ final class QuickChatPhrase extends DualLinkNode {
                 this.field_v = new int[var4_int][];
                 for (var5 = 0; var5 < var4_int; var5++) {
                   var6 = param2.readUnsignedShort(-103);
-                  var7 = in.findQuickChatParameterTypeById(var6, (byte) 77);
+                  var7 = ClientTextSupport.findQuickChatParameterTypeById(var6, (byte) 77);
                   if (var7 != null) {
                     this.field_x[var5] = var6;
                     array$0 = new int[var7.field_a];

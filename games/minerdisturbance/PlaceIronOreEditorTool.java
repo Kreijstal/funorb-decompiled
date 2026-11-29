@@ -236,11 +236,11 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               }
               ti.field_J = IncomingGamePacketState.field_a.readString(false);
               var12 = (CharSequence) ((Object) ti.field_J);
-              in.field_b = LoginPanel.normalizeAccountName(-95, var12);
-              a.field_d = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
+              ClientTextSupport.field_b = LoginPanel.normalizeAccountName(-95, var12);
+              MineScoreAndPlayerAssets.field_d = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
               GuestPlayConfirmationForm.field_Q = SoftwareMesh.field_c;
               if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == WeightedLruCache.field_i) {
-                ak.field_b.rememberLoginMethod(RichTextLayout.getActiveApplet(-122), 447616545);
+                RequiredMineHintGate.field_b.rememberLoginMethod(RichTextLayout.getActiveApplet(-122), 447616545);
               } else {
                 if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == EncodedNameLoginSupport.field_a) {
                   ArchiveLoadRequirement.field_e.rememberLoginMethod(RichTextLayout.getActiveApplet(-116), 447616545);

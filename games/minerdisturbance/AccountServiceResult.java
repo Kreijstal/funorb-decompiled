@@ -90,7 +90,7 @@ final class AccountServiceResult {
             LoginMethodPreference.field_h.closeDialog(2121792);
           }
           MidiPcmStream.field_D = new LoginPanel(param1, param0, false, true, true);
-          de.field_a.replaceContent((byte) -126, (UiWidget) (MidiPcmStream.field_D));
+          ActiveDialogState.field_a.replaceContent((byte) -126, (UiWidget) (MidiPcmStream.field_D));
           if (param2 == -1) {
             return;
           }
@@ -144,7 +144,7 @@ final class AccountServiceResult {
               var4.position = 0;
               stackIn_9_0 = (!param0) ? -1 : -2;
               HighscoreRequest.field_s = stackIn_9_0;
-              rd.field_a = stackIn_9_0;
+              AppletStartupSupport.field_a = stackIn_9_0;
               MeshMaterial.field_a = stackIn_9_0;
               GuestPlayConfirmationForm.field_Q = AchievementPopupEntry.field_p;
               ClearRockEditorTool.writeConnectionPreamble(AchievementPopupEntry.field_q, OutgoingGamePacketState.field_c, LoginMethodPreference.field_c, ii.field_a, -80);
@@ -176,7 +176,7 @@ final class AccountServiceResult {
         }
         jb.field_q = param0;
         AccountServiceResult.openLoginPanelForGuestUpgrade((byte) -122, true);
-        fh.field_b = 0;
+        ClientStartupState.field_b = 0;
     }
 
     static {

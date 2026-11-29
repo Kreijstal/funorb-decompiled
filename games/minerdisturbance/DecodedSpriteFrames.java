@@ -30,7 +30,7 @@ final class DecodedSpriteFrames {
           DecodedSpriteFrames.buildDecodedRgbOrArgbSpriteFrames(45);
         }
         for (var2 = 0; BeveledFrameFactory.field_d > var2; var2++) {
-          var3 = qk.field_b[var2] * MusicPatchEnvelope.field_e[var2];
+          var3 = SpriteDecodeWidths.field_b[var2] * MusicPatchEnvelope.field_e[var2];
           var21 = ClientException.field_b[var2];
           if (!ContentTransitionDialog.field_gb[var2]) {
             var10 = new int[var3];
@@ -38,7 +38,7 @@ final class DecodedSpriteFrames {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = SavedDataReadRequest.field_p[c.bitwiseAnd(255, (int) var21[var6])];
             }
-            var1[var2] = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var22);
+            var1[var2] = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var22);
           } else {
             var16 = AwtRasterBuffer.field_a[var2];
             var12 = var16;
@@ -50,14 +50,14 @@ final class DecodedSpriteFrames {
             for (var7 = 0; var3 > var7; var7++) {
               var6_ref_int__[var7] = SpriteState.bitwiseOr(SavedDataReadRequest.field_p[c.bitwiseAnd(255, (int) var21[var7])], c.bitwiseAnd(-16777216, var16[var7] << 24));
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var17));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var17));
           }
         }
         LoginCredentialKind.clearSpriteDecodeBuffers((byte) -120);
         return var1;
     }
 
-    public static void a(byte param0) {
+    public static void clearDecodedSpriteSharedReferences(byte param0) {
         field_a = null;
         field_b = null;
         field_c = null;

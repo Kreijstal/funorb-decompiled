@@ -192,9 +192,9 @@ class WidgetStyleProperties extends ja {
           }
           var1 = LoginCredentials.c(105);
           MidiPcmStream.field_D = new LoginPanel(var1, (String) null, param0, false, false);
-          mb.field_b.showDialog(1, de.field_a);
-          de.field_a.replaceContent((byte) -127, (UiWidget) (MidiPcmStream.field_D));
-          de.field_a.finishResize(24619);
+          mb.field_b.showDialog(1, ActiveDialogState.field_a);
+          ActiveDialogState.field_a.replaceContent((byte) -127, (UiWidget) (MidiPcmStream.field_D));
+          ActiveDialogState.field_a.finishResize(24619);
           return;
         }
         throw new IllegalStateException();

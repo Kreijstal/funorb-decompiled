@@ -61,7 +61,7 @@ final class MinerMarket {
           if (this.field_f == 0 &&
             !this.hasIncompleteEquipmentSelection(-7)) {
             for (var5 = 0; var5 < 21; var5++) {
-              FinishEditingAction.field_b[var5] = qe.field_b[var5];
+              FinishEditingAction.field_b[var5] = MineEquipmentState.field_b[var5];
             }
             this.field_o = true;
             ValidatedTextField.field_V = true;
@@ -75,18 +75,18 @@ final class MinerMarket {
         if (param2 == -2) {
           this.field_j[21] = 2;
           if (ah.field_f != 0) {
-            if (qe.field_b[2] &&
-              qe.field_b[0] &&
-              qe.field_b[16] &&
-              qe.field_b[7] &&
-              qe.field_b[6] &&
-              qe.field_b[3]) {
-              var5_ref_boolean__ = qe.field_b;
-              var6 = qe.field_b;
-              var7 = qe.field_b;
-              var8 = qe.field_b;
-              qe.field_b[3] = false;
-              var9 = qe.field_b;
+            if (MineEquipmentState.field_b[2] &&
+              MineEquipmentState.field_b[0] &&
+              MineEquipmentState.field_b[16] &&
+              MineEquipmentState.field_b[7] &&
+              MineEquipmentState.field_b[6] &&
+              MineEquipmentState.field_b[3]) {
+              var5_ref_boolean__ = MineEquipmentState.field_b;
+              var6 = MineEquipmentState.field_b;
+              var7 = MineEquipmentState.field_b;
+              var8 = MineEquipmentState.field_b;
+              MineEquipmentState.field_b[3] = false;
+              var9 = MineEquipmentState.field_b;
               this.field_j[0] = 2;
               this.field_f = 6;
               this.field_j[6] = 2;
@@ -105,16 +105,16 @@ final class MinerMarket {
             }
           } else {
             if (this.field_f == 0 &&
-              qe.field_b[2] &&
-              qe.field_b[0] &&
-              qe.field_b[3] &&
-              qe.field_b[7] &&
-              qe.field_b[6]) {
-              var5_ref_boolean__ = qe.field_b;
-              var6 = qe.field_b;
-              var7 = qe.field_b;
-              qe.field_b[6] = false;
-              var8 = qe.field_b;
+              MineEquipmentState.field_b[2] &&
+              MineEquipmentState.field_b[0] &&
+              MineEquipmentState.field_b[3] &&
+              MineEquipmentState.field_b[7] &&
+              MineEquipmentState.field_b[6]) {
+              var5_ref_boolean__ = MineEquipmentState.field_b;
+              var6 = MineEquipmentState.field_b;
+              var7 = MineEquipmentState.field_b;
+              MineEquipmentState.field_b[6] = false;
+              var8 = MineEquipmentState.field_b;
               this.field_j[2] = 2;
               this.field_f = 5;
               var8[7] = false;
@@ -130,19 +130,19 @@ final class MinerMarket {
               return;
             }
           }
-          if (!qe.field_b[3]) {
+          if (!MineEquipmentState.field_b[3]) {
             this.field_j[3] = 2;
           }
-          if (!qe.field_b[2]) {
+          if (!MineEquipmentState.field_b[2]) {
             this.field_j[2] = 2;
           }
-          if (!qe.field_b[6]) {
+          if (!MineEquipmentState.field_b[6]) {
             this.field_j[6] = 2;
           }
-          if (!qe.field_b[7]) {
+          if (!MineEquipmentState.field_b[7]) {
             this.field_j[7] = 2;
           }
-          if (!qe.field_b[0]) {
+          if (!MineEquipmentState.field_b[0]) {
             this.field_j[0] = 2;
           }
           for (var5Lifetime1 = 0; var5Lifetime1 < 21; var5Lifetime1++) {
@@ -151,17 +151,17 @@ final class MinerMarket {
               var5Lifetime1 != 6 &&
               var5Lifetime1 != 7 &&
               3 != var5Lifetime1 && (ah.field_f != 1 ||
-              var5Lifetime1 != 16) && qe.field_b[var5Lifetime1]) {
+              var5Lifetime1 != 16) && MineEquipmentState.field_b[var5Lifetime1]) {
               this.field_j[var5Lifetime1] = 2;
-              qe.field_b[var5Lifetime1] = false;
+              MineEquipmentState.field_b[var5Lifetime1] = false;
               this.field_f = this.field_f + this.field_g[var5Lifetime1];
             }
           }
           IncomingGamePacketState.setGameScoreMultiplier(1, param1 - 22174);
-          qe.field_b[7] = true;
-          qe.field_b[2] = true;
-          qe.field_b[3] = true;
-          qe.field_b[0] = true;
+          MineEquipmentState.field_b[7] = true;
+          MineEquipmentState.field_b[2] = true;
+          MineEquipmentState.field_b[3] = true;
+          MineEquipmentState.field_b[0] = true;
           if (ah.field_f == 1) {
             stackIn_63_1 = 6;
           } else {
@@ -169,14 +169,14 @@ final class MinerMarket {
           }
           this.field_f = stackIn_63_1;
           if (ah.field_f == 1) {
-            if (!qe.field_b[16]) {
+            if (!MineEquipmentState.field_b[16]) {
               this.field_j[16] = 2;
             }
-            qe.field_b[16] = true;
+            MineEquipmentState.field_b[16] = true;
           }
-          qe.field_b[6] = true;
+          MineEquipmentState.field_b[6] = true;
           for (var5Lifetime1Lifetime1 = 0; 21 > var5Lifetime1Lifetime1; var5Lifetime1Lifetime1++) {
-            if (qe.field_b[var5Lifetime1Lifetime1]) {
+            if (MineEquipmentState.field_b[var5Lifetime1Lifetime1]) {
               this.field_f = this.field_f - this.field_g[var5Lifetime1Lifetime1];
             }
           }
@@ -197,34 +197,34 @@ final class MinerMarket {
           stackIn_102_0 = (this.field_g[param2] > this.field_f) ? 0 : 1;
           var5Lifetime2 = stackIn_102_0;
           if (param2 == 2 &&
-            qe.field_b[19]) {
+            MineEquipmentState.field_b[19]) {
             this.field_j[19] = 2;
             var5Lifetime2 = 1;
-            qe.field_b[19] = false;
+            MineEquipmentState.field_b[19] = false;
             this.field_f = this.field_f + this.field_g[19];
           } else if (19 == param2 &&
-            qe.field_b[2] &&
+            MineEquipmentState.field_b[2] &&
             this.field_f + this.field_g[2] >= this.field_g[19]) {
             var5Lifetime2 = 1;
             this.field_j[2] = 2;
-            qe.field_b[2] = false;
+            MineEquipmentState.field_b[2] = false;
             this.field_f = this.field_f + this.field_g[2];
           } else if (0 == param2 &&
-            qe.field_b[1]) {
+            MineEquipmentState.field_b[1]) {
             this.field_j[1] = 2;
             var5Lifetime2 = 1;
-            qe.field_b[1] = false;
+            MineEquipmentState.field_b[1] = false;
             this.field_f = this.field_f + this.field_g[1];
           } else if (param2 == 1 &&
-            qe.field_b[0] &&
+            MineEquipmentState.field_b[0] &&
             this.field_g[1] <= this.field_g[0] + this.field_f) {
-            qe.field_b[0] = false;
+            MineEquipmentState.field_b[0] = false;
             var5Lifetime2 = 1;
             this.field_j[0] = 2;
             this.field_f = this.field_f + this.field_g[0];
           } else {
             if (param2 == 12) {
-              if (!qe.field_b[12]) {
+              if (!MineEquipmentState.field_b[12]) {
                 if (var5Lifetime2 != 0) {
                   IncomingGamePacketState.setGameScoreMultiplier(MarkerSlider.getGameScoreMultiplier(false) * 2, -22156);
                 }
@@ -233,7 +233,7 @@ final class MinerMarket {
               }
             } else {
               if (param2 == 13) {
-                if (!qe.field_b[13]) {
+                if (!MineEquipmentState.field_b[13]) {
                   if (var5Lifetime2 != 0) {
                     IncomingGamePacketState.setGameScoreMultiplier(3 * MarkerSlider.getGameScoreMultiplier(false), -22156);
                   }
@@ -244,18 +244,18 @@ final class MinerMarket {
             }
           }
           if (var5Lifetime2 != 0 ||
-            qe.field_b[param2]) {
+            MineEquipmentState.field_b[param2]) {
             stackIn_134_1 = this.field_f;
-            if (qe.field_b[param2]) {
+            if (MineEquipmentState.field_b[param2]) {
               stackIn_135_2 = this.field_g[param2];
             } else {
               stackIn_135_2 = -this.field_g[param2];
             }
             this.field_f = stackIn_134_1 + stackIn_135_2;
             var4 = 1;
-            stackIn_137_0 = qe.field_b;
+            stackIn_137_0 = MineEquipmentState.field_b;
             stackIn_137_1 = param2;
-            stackIn_138_2 = !(qe.field_b[param2]);
+            stackIn_138_2 = !(MineEquipmentState.field_b[param2]);
             stackIn_137_0[stackIn_137_1] = stackIn_138_2;
           }
           if (var4 != 0) {
@@ -347,14 +347,14 @@ final class MinerMarket {
         if (MusicPatchPcmStream.field_B) {
           LoginMethodPreference.field_h.showConnectionFailure((byte) -97);
         } else {
-          var1 = a.field_d;
+          var1 = MineScoreAndPlayerAssets.field_d;
           if (var1 > 0) {
             if (1 != var1) {
               ProxySocketConnector.field_i = oa.substituteIndexedPlaceholders((byte) -99, SoftwareMesh.field_A, new String[]{Integer.toString(var1)});
             } else {
               ProxySocketConnector.field_i = DialWidgetRenderer.field_g;
             }
-            ProxySocketConnector.field_i = in.joinText(new CharSequence[]{(CharSequence) ((Object) ProxySocketConnector.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ClientStartupSupport.field_a)}, -1);
+            ProxySocketConnector.field_i = ClientTextSupport.joinText(new CharSequence[]{(CharSequence) ((Object) ProxySocketConnector.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ClientStartupSupport.field_a)}, -1);
           }
           LoginMethodPreference.field_h.closeDialog(2121792);
           SoftwareMesh.showProgressDialog(53);
@@ -371,18 +371,18 @@ final class MinerMarket {
         }
         var2 = 0;
         for (var3 = 0; var3 < 21; var3++) {
-          if (qe.field_b[var3]) {
+          if (MineEquipmentState.field_b[var3]) {
             var2 = var2 + this.field_g[var3];
           }
         }
-        if (qe.field_b[12] &&
-          qe.field_b[13]) {
+        if (MineEquipmentState.field_b[12] &&
+          MineEquipmentState.field_b[13]) {
           if (MarkerSlider.getGameScoreMultiplier(false) != 6) {
             IncomingGamePacketState.setGameScoreMultiplier(6, -22156);
           }
         } else {
-          if (!qe.field_b[12]) {
-            if (qe.field_b[13] &&
+          if (!MineEquipmentState.field_b[12]) {
+            if (MineEquipmentState.field_b[13] &&
               MarkerSlider.getGameScoreMultiplier(false) != 3) {
               IncomingGamePacketState.setGameScoreMultiplier(3, -22156);
             }
@@ -609,7 +609,7 @@ final class MinerMarket {
           } else {
             if (var12Lifetime1 < 21) {
               stackIn_80_0 = this.field_i[var12Lifetime1];
-              if (qe.field_b[var12Lifetime1]) {
+              if (MineEquipmentState.field_b[var12Lifetime1]) {
                 stackIn_81_1 = 0;
               } else {
                 stackIn_81_1 = 1;
@@ -619,11 +619,11 @@ final class MinerMarket {
               }
             }
             if (ah.field_f == 0) {
-              if (qe.field_b[2] &&
-                qe.field_b[0] &&
-                qe.field_b[3] &&
-                qe.field_b[7] &&
-                qe.field_b[6]) {
+              if (MineEquipmentState.field_b[2] &&
+                MineEquipmentState.field_b[0] &&
+                MineEquipmentState.field_b[3] &&
+                MineEquipmentState.field_b[7] &&
+                MineEquipmentState.field_b[6]) {
                 stackIn_92_0 = 0;
               } else {
                 stackIn_92_0 = 1;
@@ -638,12 +638,12 @@ final class MinerMarket {
               }
             }
             if (ah.field_f == 1) {
-              if (qe.field_b[2] &&
-                qe.field_b[0] &&
-                qe.field_b[3] &&
-                qe.field_b[7] &&
-                qe.field_b[6] &&
-                qe.field_b[16]) {
+              if (MineEquipmentState.field_b[2] &&
+                MineEquipmentState.field_b[0] &&
+                MineEquipmentState.field_b[3] &&
+                MineEquipmentState.field_b[7] &&
+                MineEquipmentState.field_b[6] &&
+                MineEquipmentState.field_b[16]) {
                 stackIn_110_0 = 0;
               } else {
                 stackIn_110_0 = 1;
@@ -913,21 +913,21 @@ final class MinerMarket {
             if (this.field_f < var10Lifetime1) {
               if (var13_int == 0) {
                 if (var9_intLifetime1 == 1 &&
-                  qe.field_b[0] &&
+                  MineEquipmentState.field_b[0] &&
                   this.field_f >= this.field_g[0]) {
                   stackIn_56_0 = 0;
                 } else {
                   if (var9_intLifetime1 == 0 &&
-                    qe.field_b[1]) {
+                    MineEquipmentState.field_b[1]) {
                     stackIn_56_0 = 0;
                   } else {
                     if (var9_intLifetime1 == 19 &&
-                      qe.field_b[2] &&
+                      MineEquipmentState.field_b[2] &&
                       this.field_f >= this.field_g[2]) {
                       stackIn_56_0 = 0;
                     } else {
                       if (var9_intLifetime1 == 2) {
-                        stackIn_56_0 = (!qe.field_b[19]) ? 1 : 0;
+                        stackIn_56_0 = (!MineEquipmentState.field_b[19]) ? 1 : 0;
                       } else {
                         stackIn_56_0 = 1;
                       }
@@ -1011,7 +1011,7 @@ final class MinerMarket {
         stackIn_96_2 = (-3 == this.field_a);
         this.drawMarketActionLabel(stackIn_95_1, stackIn_96_2, LoadingProgressSupport.field_v, 40, (byte) -66, false);
         if (0 == this.field_f) {
-          a.field_a[this.field_b + 16].draw(this.field_v + 590, -a.field_a[0].field_u - a.field_a[0].field_C + 480);
+          MineScoreAndPlayerAssets.field_a[this.field_b + 16].draw(this.field_v + 590, -MineScoreAndPlayerAssets.field_a[0].field_u - MineScoreAndPlayerAssets.field_a[0].field_C + 480);
         }
         var7Lifetime2 = -this.field_v - 0;
         var8 = IntrusiveDeque.field_f;
@@ -1217,14 +1217,14 @@ final class MinerMarket {
           IncomingGamePacketState.setGameScoreMultiplier(1, -22156);
           if (ah.field_f != AchievementPopupEntry.field_o) {
             for (var3_int = 0; var3_int < 21; var3_int++) {
-              qe.field_b[var3_int] = false;
+              MineEquipmentState.field_b[var3_int] = false;
             }
           } else {
             var5 = 0;
             var3_int = var5;
             while (21 > var5) {
-              qe.field_b[var5] = FinishEditingAction.field_b[var5];
-              if (qe.field_b[var5]) {
+              MineEquipmentState.field_b[var5] = FinishEditingAction.field_b[var5];
+              if (MineEquipmentState.field_b[var5]) {
                 this.field_f = this.field_f - this.field_g[var5];
                 if (var5 == 12) {
                   IncomingGamePacketState.setGameScoreMultiplier(2 * MarkerSlider.getGameScoreMultiplier(false), -22156);

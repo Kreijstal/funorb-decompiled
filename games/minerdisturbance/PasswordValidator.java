@@ -8,7 +8,7 @@ final class PasswordValidator extends TextFieldValidator {
     private EditableTextField field_k;
     static String[][][] field_i;
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] loadNamedTextResourceBytes(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         byte[] stackIn_1_0 = null;
@@ -86,7 +86,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_22_0 = MineEditorShortcut.field_r;
             return stackIn_22_0;
           }
-          if (a.containsTextOrReverseIgnoringUnderscores((byte) 121, var5, var7)) {
+          if (MineScoreAndPlayerAssets.containsTextOrReverseIgnoringUnderscores((byte) 121, var5, var7)) {
             stackIn_26_0 = MineFluidGrid.field_f;
             return stackIn_26_0;
           }

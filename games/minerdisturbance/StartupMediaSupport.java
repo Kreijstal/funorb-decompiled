@@ -15,7 +15,7 @@ final class StartupMediaSupport {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param2) {
-            StartupMediaSupport.a(4);
+            StartupMediaSupport.clearStartupMediaText(4);
           }
           stackIn_3_0 = ValidationStatusIcon.computeCrc32(-1648911295, 0, param0, param1);
           return stackIn_3_0;
@@ -103,7 +103,7 @@ final class StartupMediaSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStartupMediaText(int param0) {
         field_b = null;
         field_c = null;
         field_a = null;

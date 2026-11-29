@@ -12,7 +12,7 @@ final class GamePacketInput {
           if (param1 <= 68) {
             GamePacketInput.clearStaticReferences(-65);
           }
-          wk.field_c = param0;
+          ExpansionPanelState.field_c = param0;
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "im.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -56,8 +56,8 @@ final class GamePacketInput {
               for (var5_int = 0; PlaceRockEditorTool.field_d > var5_int; var5_int++) {
                 IncomingGamePacketState.field_a.payload[var5_int] = var4_ref_jn.field_s[var5_int];
               }
-              HighscoreRequest.field_s = rd.field_a;
-              rd.field_a = MeshMaterial.field_a;
+              HighscoreRequest.field_s = AppletStartupSupport.field_a;
+              AppletStartupSupport.field_a = MeshMaterial.field_a;
               MeshMaterial.field_a = AlphaWidgetContainer.field_K;
               AlphaWidgetContainer.field_K = var4_ref_jn.field_q;
               return true;
@@ -77,8 +77,8 @@ final class GamePacketInput {
               return false;
             }
             if (0 == SecondaryNodeDeque.field_f) {
-              HighscoreRequest.field_s = rd.field_a;
-              rd.field_a = MeshMaterial.field_a;
+              HighscoreRequest.field_s = AppletStartupSupport.field_a;
+              AppletStartupSupport.field_a = MeshMaterial.field_a;
               MeshMaterial.field_a = AlphaWidgetContainer.field_K;
               AlphaWidgetContainer.field_K = CheckboxWidgetRenderer.field_a;
               CheckboxWidgetRenderer.field_a = -1;
@@ -163,7 +163,7 @@ final class GamePacketInput {
         if (param0 <= 103) {
           return (LoginMethodPreference[]) null;
         }
-        return new LoginMethodPreference[]{ak.field_b, ArchiveLoadRequirement.field_e, ToggleEndGameScreenAction.field_d};
+        return new LoginMethodPreference[]{RequiredMineHintGate.field_b, ArchiveLoadRequirement.field_e, ToggleEndGameScreenAction.field_d};
     }
 
     final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
@@ -213,7 +213,7 @@ final class GamePacketInput {
           EmailLoginCredentials.field_e = new int[BeveledFrameFactory.field_d];
           QuickChatParameterType.field_d = new int[BeveledFrameFactory.field_d];
           MusicPatchEnvelope.field_e = new int[BeveledFrameFactory.field_d];
-          qk.field_b = new int[BeveledFrameFactory.field_d];
+          SpriteDecodeWidths.field_b = new int[BeveledFrameFactory.field_d];
           AwtRasterBuffer.field_a = new byte[BeveledFrameFactory.field_d][];
           var17.position = -(8 * BeveledFrameFactory.field_d) + param1.length - 7;
           AccountTextInput.field_c = var17.readUnsignedShort(-72);
@@ -229,7 +229,7 @@ final class GamePacketInput {
             field_a = (ChatHistoryEntry[]) null;
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < BeveledFrameFactory.field_d; var4Lifetime2++) {
-            qk.field_b[var4Lifetime2] = var17.readUnsignedShort(-120);
+            SpriteDecodeWidths.field_b[var4Lifetime2] = var17.readUnsignedShort(-120);
           }
           for (var4Lifetime3 = 0; BeveledFrameFactory.field_d > var4Lifetime3; var4Lifetime3++) {
             MusicPatchEnvelope.field_e[var4Lifetime3] = var17.readUnsignedShort(-118);
@@ -244,7 +244,7 @@ final class GamePacketInput {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; BeveledFrameFactory.field_d > var4Lifetime5; var4Lifetime5++) {
-            var5 = qk.field_b[var4Lifetime5];
+            var5 = SpriteDecodeWidths.field_b[var4Lifetime5];
             var6 = MusicPatchEnvelope.field_e[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];

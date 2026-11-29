@@ -142,7 +142,7 @@ final class dl {
             }
             var2 = 1;
           }
-          PlaceIceEditorTool.field_a.updatePointerSelection(LoginMethodPreference.a(RasterTargetSnapshot.field_w, (byte) 126, NodeHashTableIterator.field_e), LoginMethodPreference.a(TintedButtonRenderer.field_w, (byte) 124, GameAppletShell.field_e), -1);
+          PlaceIceEditorTool.field_a.updatePointerSelection(LoginMethodPreference.findNoticeOptionAtPoint(RasterTargetSnapshot.field_w, (byte) 126, NodeHashTableIterator.field_e), LoginMethodPreference.findNoticeOptionAtPoint(TintedButtonRenderer.field_w, (byte) 124, GameAppletShell.field_e), -1);
           if (PlaceIceEditorTool.field_a.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }

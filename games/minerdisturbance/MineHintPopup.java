@@ -168,7 +168,7 @@ final class MineHintPopup extends IntrusiveNode {
               stackIn_61_1 = 50;
               if (var30 != 0) {
                 if (stackIn_61_0 < stackIn_61_1) {
-                  stackIn_70_0 = fb.field_b.length;
+                  stackIn_70_0 = MineAchievementDescriptions.field_b.length;
                   stackIn_70_1 = var18;
                   break scanLoop1;
                 }
@@ -255,7 +255,7 @@ final class MineHintPopup extends IntrusiveNode {
                   if (stackIn_61_0Lifetime1 >= stackIn_61_1Lifetime1) {
                     break;
                   }
-                  stackIn_70_0 = fb.field_b.length;
+                  stackIn_70_0 = MineAchievementDescriptions.field_b.length;
                   stackIn_70_1 = var18;
                   if (var30 != 0) {
                     break scanLoop1;
@@ -266,7 +266,7 @@ final class MineHintPopup extends IntrusiveNode {
                   var19 = param0.field_C[var18];
                   var20 = param0.field_q[var18];
                   var21Lifetime2 = param0.field_B[var18];
-                  fb.field_b[var18] = var15 * var21Lifetime2 + (var20 * var12 + var9 * var19) >> 16;
+                  MineAchievementDescriptions.field_b[var18] = var15 * var21Lifetime2 + (var20 * var12 + var9 * var19) >> 16;
                   MonotonicClientClock.field_a[var18] = var10 * var19 + (var20 * var13 + var16 * var21Lifetime2) >> 16;
                   ClientTextAndRasterSupport.field_a[var18] = var17 * var21Lifetime2 + (var14 * var20 + var19 * var11) >> 16;
                   var18++;
@@ -458,8 +458,8 @@ final class MineHintPopup extends IntrusiveNode {
           var8 = stackIn_29_0;
           if (var8 != 0) {
             var9 = 0;
-            var10 = a.field_a[0].field_x >> 1;
-            var11 = a.field_a[0].field_A >> 1;
+            var10 = MineScoreAndPlayerAssets.field_a[0].field_x >> 1;
+            var11 = MineScoreAndPlayerAssets.field_a[0].field_A >> 1;
             var12 = var10 + var5 + 96;
             var13 = var11 + var6 + 96;
             var14 = var11 + var6 - 96;
@@ -603,18 +603,18 @@ final class MineHintPopup extends IntrusiveNode {
             MineAchievementMenu.field_d.drawString(ByteStorage.field_b, var10Lifetime2, (1 + var9Lifetime2) * var2_int + var11Lifetime2 + var12Lifetime2, 1, -1);
             if (var28 != 0) {
               MineAchievementMenu.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
-              MineAchievementMenu.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
+              MineAchievementMenu.field_d.drawRightAligned(MineEquipmentState.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
               MineAchievementMenu.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
             }
           } else {
             MineAchievementMenu.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
-            MineAchievementMenu.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
+            MineAchievementMenu.field_d.drawRightAligned(MineEquipmentState.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
             MineAchievementMenu.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
           }
           if (var8 != 0) {
             var14Lifetime1 = 0;
-            var15Lifetime1 = a.field_a[0].field_x >> 1;
-            var16Lifetime1 = a.field_a[0].field_A >> 1;
+            var15Lifetime1 = MineScoreAndPlayerAssets.field_a[0].field_x >> 1;
+            var16Lifetime1 = MineScoreAndPlayerAssets.field_a[0].field_A >> 1;
             var17Lifetime1 = var15Lifetime1 + (var5 + 96);
             var18Lifetime1 = var16Lifetime1 + (var6 + 96);
             var19 = var16Lifetime1 + (-96 + var6);

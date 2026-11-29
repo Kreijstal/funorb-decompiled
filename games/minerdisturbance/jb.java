@@ -81,7 +81,7 @@ final class jb extends IntrusiveNode {
           var13 = 126;
           var14 = 0;
           var15 = -1;
-          if (kb.field_c == 3) {
+          if (AccountFormState.field_c == 3) {
             var7 = 480;
           }
           ArchiveIndex.drawNineSliceFrame(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
@@ -104,10 +104,10 @@ final class jb extends IntrusiveNode {
                 if (PlaceMythEditorTool.field_a <= 0) {
                   decompiledFrameRemainder0 = !(IntrusiveNode.field_e[var18]);
                   if (decompiledFrameRemainder0) {
-                    ha.field_c.drawQuarterSize(var12, var13);
+                    AccountTextSupport.field_c.drawQuarterSize(var12, var13);
                   }
                 } else {
-                  ha.field_c.drawQuarterSize(var12, var13);
+                  AccountTextSupport.field_c.drawQuarterSize(var12, var13);
                 }
               }
             }
@@ -164,7 +164,7 @@ final class jb extends IntrusiveNode {
             var21 = 30 + (278 - var11);
             var22 = DiskCacheWorker.isBitSet(var15, var33, -827843803) ? 1 : 0;
             if (var22 == 0) {
-              ha.field_c.draw(30 + var19, var21 + 7);
+              AccountTextSupport.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;
               PrintMineValueAction.field_a.drawString(MinerMarket.field_e, 150 + var19, var21, 33023, -1);
             } else {
@@ -177,9 +177,9 @@ final class jb extends IntrusiveNode {
             var24 = 30 - var11 + 380;
             if (IntrusiveNode.field_j[var15] &&
               var22 == 0) {
-              MineAchievementMenu.field_d.drawParagraph(ge.field_b, 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
+              MineAchievementMenu.field_d.drawParagraph(MineAudioAndAssetSupport.field_b, 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
             } else {
-              var21 = var21 + MineAchievementMenu.field_d.field_N * MineAchievementMenu.field_d.drawParagraph(fb.field_g[var15], 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
+              var21 = var21 + MineAchievementMenu.field_d.field_N * MineAchievementMenu.field_d.drawParagraph(MineAchievementDescriptions.field_g[var15], 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
               if (param4 &&
                 AccountNameSuggestionSupport.field_a[var15] != null) {
                 var21 += 10;
@@ -188,14 +188,14 @@ final class jb extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var15 == 4) {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
@@ -368,7 +368,7 @@ final class jb extends IntrusiveNode {
           var13 = 126;
           var14 = 0;
           var15 = -1;
-          if (kb.field_c == 3) {
+          if (AccountFormState.field_c == 3) {
             var7 = 480;
           }
           ArchiveIndex.drawNineSliceFrame(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
@@ -391,10 +391,10 @@ final class jb extends IntrusiveNode {
                 if (PlaceMythEditorTool.field_a <= 0) {
                   decompiledFrameRemainder0 = !(IntrusiveNode.field_e[var18]);
                   if (decompiledFrameRemainder0) {
-                    ha.field_c.drawQuarterSize(var12, var13);
+                    AccountTextSupport.field_c.drawQuarterSize(var12, var13);
                   }
                 } else {
-                  ha.field_c.drawQuarterSize(var12, var13);
+                  AccountTextSupport.field_c.drawQuarterSize(var12, var13);
                 }
               }
             }
@@ -451,7 +451,7 @@ final class jb extends IntrusiveNode {
             var21 = 30 + (278 - var11);
             var22 = DiskCacheWorker.isBitSet(var15, var33, -827843803) ? 1 : 0;
             if (var22 == 0) {
-              ha.field_c.draw(30 + var19, var21 + 7);
+              AccountTextSupport.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;
               PrintMineValueAction.field_a.drawString(MinerMarket.field_e, 150 + var19, var21, 33023, -1);
             } else {
@@ -464,9 +464,9 @@ final class jb extends IntrusiveNode {
             var24 = 30 - var11 + 380;
             if (IntrusiveNode.field_j[var15] &&
               var22 == 0) {
-              MineAchievementMenu.field_d.drawParagraph(ge.field_b, 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
+              MineAchievementMenu.field_d.drawParagraph(MineAudioAndAssetSupport.field_b, 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
             } else {
-              var21 = var21 + MineAchievementMenu.field_d.field_N * MineAchievementMenu.field_d.drawParagraph(fb.field_g[var15], 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
+              var21 = var21 + MineAchievementMenu.field_d.field_N * MineAchievementMenu.field_d.drawParagraph(MineAchievementDescriptions.field_g[var15], 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
               if (param4 &&
                 AccountNameSuggestionSupport.field_a[var15] != null) {
                 var21 += 10;
@@ -475,14 +475,14 @@ final class jb extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var15 == 4) {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dh {
+final class MineRankDescriptions {
     static String[][] field_b;
     static EmailValidationError field_d;
     static boolean field_e;

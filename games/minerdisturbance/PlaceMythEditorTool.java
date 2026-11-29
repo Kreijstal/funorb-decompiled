@@ -247,14 +247,14 @@ final class PlaceMythEditorTool implements MineEditorAction {
         var3 = MinerDisturbance.field_ab;
         if (field_a > 0) {
           if (null == CachedArchiveSource.field_o) {
-            kf.field_d = ContactListEntry.createFullscreenFocusCanvas((byte) -124, 640, 0, 480, 0, qa.field_a);
+            MineMenuInitialization.field_d = ContactListEntry.createFullscreenFocusCanvas((byte) -124, 640, 0, 480, 0, qa.field_a);
           } else {
-            kf.field_d = CachedArchiveSource.field_o.enterFullscreen((byte) -70);
+            MineMenuInitialization.field_d = CachedArchiveSource.field_o.enterFullscreen((byte) -70);
             ClearRockEditorTool.notifyBrowserResizeState((byte) -128, 2);
           }
-          if (null != kf.field_d) {
+          if (null != MineMenuInitialization.field_d) {
             var2 = 2;
-            CanvasSupport.attachCanvasInputListeners((byte) -13, kf.field_d);
+            CanvasSupport.attachCanvasInputListeners((byte) -13, MineMenuInitialization.field_d);
           } else {
             var2 = 3;
           }

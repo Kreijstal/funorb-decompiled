@@ -12,7 +12,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
 
     final static boolean e(boolean param0) {
         if (param0) {
-          ConfirmedEmailAvailabilityValidator.a(16, -41);
+          ConfirmedEmailAvailabilityValidator.selectLocalizedLoadingMessages(16, -41);
           if (IncomingGamePacketState.isGuestSession(param0)) {
             return false;
           }
@@ -30,11 +30,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         return false;
     }
 
-    public static void f(int param0) {
+    public static void clearAccountValidatorText(int param0) {
         field_i = null;
         field_k = null;
         if (param0 != 4) {
-          ConfirmedEmailAvailabilityValidator.a(-85, -61);
+          ConfirmedEmailAvailabilityValidator.selectLocalizedLoadingMessages(-85, -61);
         }
     }
 
@@ -233,9 +233,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectLocalizedLoadingMessages(int param0, int param1) {
         GrowableIntArray.field_f = StripedProgressWidget.field_J[param1];
-        ge.field_d = MembershipExpansionPanel.field_k[param1];
+        MineAudioAndAssetSupport.field_d = MembershipExpansionPanel.field_k[param1];
         ProxySocketConnector.field_g = ra.field_e[param1];
         if (param0 < 77) {
           field_i = (String) null;

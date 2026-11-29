@@ -19,7 +19,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         if (param0 != 1) {
           return (ResourceArchive) null;
         }
-        return DefaultTextWidgetRenderer.a(74, param1, false, false, true, 1);
+        return DefaultTextWidgetRenderer.createCachedResourceArchive(74, param1, false, false, true, 1);
     }
 
     final static int a(boolean param0, int param1, int param2) {

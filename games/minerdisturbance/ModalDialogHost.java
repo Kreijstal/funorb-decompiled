@@ -25,8 +25,8 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             }
             return;
           }
-          if (null != kf.field_d &&
-            kf.field_d.field_b) {
+          if (null != MineMenuInitialization.field_d &&
+            MineMenuInitialization.field_d.field_b) {
             MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) 81);
             BufferedSocket.field_a.showDialog(param0 ^ 23, new FullscreenStatusDialog(BufferedSocket.field_a, ConfirmedEmailAvailabilityValidator.field_k));
           }
@@ -199,7 +199,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         try {
           var2_int = param0.length();
           if (0 == var2_int) {
-            stackIn_3_0 = dh.field_d;
+            stackIn_3_0 = MineRankDescriptions.field_d;
             return stackIn_3_0;
           }
           if (var2_int > 255) {
@@ -208,7 +208,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           }
           var3 = ClientTextAndRasterSupport.splitOnCharacter('.', param1, param0);
           if (var3.length < 2) {
-            stackIn_9_0 = dh.field_d;
+            stackIn_9_0 = MineRankDescriptions.field_d;
             return stackIn_9_0;
           }
           if (!param1) {

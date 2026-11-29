@@ -115,7 +115,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             stackIn_5_0 = null;
             return (BinaryBitmapFont) (stackIn_5_0);
           }
-          var2 = new BinaryBitmapFont(param1, QuickChatParameterType.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, ClientException.field_b);
+          var2 = new BinaryBitmapFont(param1, QuickChatParameterType.field_d, EmailLoginCredentials.field_e, SpriteDecodeWidths.field_b, MusicPatchEnvelope.field_e, ClientException.field_b);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) 106);
           stackIn_7_0 = var2;
           return stackIn_7_0;
@@ -152,7 +152,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.field_K = false;
     }
 
-    final static String a(byte[] param0, int param1) {
+    final static String decodeCp1252Bytes(byte[] param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;
@@ -246,7 +246,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3 = PlaceIceEditorTool.field_d;
           } else {
             if (ConfirmedEmailAvailabilityValidator.field_k != param1) {
-              if (param1 == ge.field_a) {
+              if (param1 == MineAudioAndAssetSupport.field_a) {
                 var3 = Bzip2State.field_F;
                 this.field_q = this.field_q + 30;
               }

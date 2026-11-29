@@ -10,7 +10,7 @@ final class ph {
     static int field_c;
     static int field_b;
 
-    public static void a(int param0) {
+    public static void clearTitleMusicAndResources(int param0) {
         field_e = null;
         field_g = null;
         if (param0 == 0) {

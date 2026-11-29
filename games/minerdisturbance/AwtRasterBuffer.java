@@ -48,7 +48,7 @@ abstract class AwtRasterBuffer {
     final static boolean canAttemptAutomaticReconnect(int param0) {
         if (param0 <= 36) {
           field_i = (BufferedSocket) null;
-          if (fh.field_b < 10) {
+          if (ClientStartupState.field_b < 10) {
             return false;
           }
           if (!SecondaryNodeDeque.field_b) {
@@ -56,7 +56,7 @@ abstract class AwtRasterBuffer {
           }
           return false;
         }
-        if (fh.field_b < 10) {
+        if (ClientStartupState.field_b < 10) {
           return false;
         }
         if (!SecondaryNodeDeque.field_b) {
@@ -147,7 +147,7 @@ abstract class AwtRasterBuffer {
             return false;
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_4_0 = in.field_b.equals(LoginPanel.normalizeAccountName(-95, var3));
+          stackIn_4_0 = ClientTextSupport.field_b.equals(LoginPanel.normalizeAccountName(-95, var3));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

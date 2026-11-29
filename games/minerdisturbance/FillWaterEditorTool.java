@@ -22,7 +22,7 @@ final class FillWaterEditorTool implements MineEditorAction {
     }
 
     public final void activateEditorAction(boolean param0) {
-        ha.field_e = 2;
+        AccountTextSupport.field_e = 2;
         PlaceGoldOreEditorTool.field_a = 3;
         if (param0) {
           this.activateEditorAction(false);

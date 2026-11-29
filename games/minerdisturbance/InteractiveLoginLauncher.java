@@ -37,7 +37,7 @@ final class InteractiveLoginLauncher {
             param0.length() != 0) {
             var2_int = param0.indexOf('@');
             if (var2_int == -1) {
-              stackIn_8_0 = dh.field_d;
+              stackIn_8_0 = MineRankDescriptions.field_d;
               return stackIn_8_0;
             }
             if (param1 > -15) {
@@ -45,7 +45,7 @@ final class InteractiveLoginLauncher {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
-            var5 = ha.validateEmailLocalPart(92, var3);
+            var5 = AccountTextSupport.validateEmailLocalPart(92, var3);
             if (var5 == null) {
               return ModalDialogHost.validateEmailDomain(var4, true);
             }

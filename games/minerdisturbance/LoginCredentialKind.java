@@ -20,7 +20,7 @@ final class LoginCredentialKind {
         int var1 = 25 % ((-35 - param0) / 32);
         EmailLoginCredentials.field_e = null;
         SavedDataReadRequest.field_p = null;
-        qk.field_b = null;
+        SpriteDecodeWidths.field_b = null;
         ClientException.field_b = (byte[][]) null;
     }
 

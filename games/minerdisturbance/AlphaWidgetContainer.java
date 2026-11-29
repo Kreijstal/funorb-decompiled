@@ -164,7 +164,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         this.field_L = 256;
     }
 
-    public static void n(int param0) {
+    public static void clearContainerSharedText(int param0) {
         field_M = (String[][]) null;
         if (param0 != 65536) {
           AlphaWidgetContainer.a(-64, -101);

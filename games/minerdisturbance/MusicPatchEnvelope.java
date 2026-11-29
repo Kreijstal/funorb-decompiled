@@ -16,7 +16,7 @@ final class MusicPatchEnvelope {
     int field_f;
     static String field_k;
 
-    public static void a(int param0) {
+    public static void clearEnvelopeSharedReferences(int param0) {
         field_i = null;
         field_e = null;
         if (param0 != -1) {
@@ -28,12 +28,12 @@ final class MusicPatchEnvelope {
     }
 
     final static void leaveFullscreenAndRestoreCanvasFocus(byte param0) {
-        if (kf.field_d == null) {
+        if (MineMenuInitialization.field_d == null) {
           return;
         }
-        AwtRasterBuffer.detachCanvasInputListeners(kf.field_d, 0);
-        kf.field_d.disposeFullscreenFrame(false, qa.field_a);
-        kf.field_d = null;
+        AwtRasterBuffer.detachCanvasInputListeners(MineMenuInitialization.field_d, 0);
+        MineMenuInitialization.field_d.disposeFullscreenFrame(false, qa.field_a);
+        MineMenuInitialization.field_d = null;
         if (CachedArchiveSource.field_o != null) {
           CachedArchiveSource.field_o.restoreWindowedSize(-86);
         }

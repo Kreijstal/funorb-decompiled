@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qe {
+final class MineEquipmentState {
     static String field_e;
     static String field_d;
     static boolean[] field_b;

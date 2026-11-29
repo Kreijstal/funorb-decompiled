@@ -22,7 +22,7 @@ final class LoadingProgressSupport extends GradientBorderTextRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 2 / ((0 - param1) / 33);
-          stackIn_1_0 = kb.repeatCharacter(param0.field_s.length(), false, '*');
+          stackIn_1_0 = AccountFormState.repeatCharacter(param0.field_s.length(), false, '*');
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -55,11 +55,11 @@ final class LoadingProgressSupport extends GradientBorderTextRenderer {
           }
           AccountRequestState.field_e.setProgress(param0 ^ 68, param3, param1, param2);
           SoftwareRasterizer.clearRaster();
-          AccountTextInput.a(0, true);
+          AccountTextInput.drawDialogLayers(0, true);
           if (param0 == -63) {
             return;
           }
-          LoadingProgressSupport.d(122);
+          LoadingProgressSupport.clearLoadingProgressResources(122);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -75,7 +75,7 @@ final class LoadingProgressSupport extends GradientBorderTextRenderer {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearLoadingProgressResources(int param0) {
         field_w = null;
         field_u = null;
         field_v = null;

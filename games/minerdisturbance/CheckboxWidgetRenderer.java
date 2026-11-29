@@ -114,7 +114,7 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
         var8 = MinerDisturbance.field_ab;
         try {
           if (param1 == null) {
-            stackIn_4_0 = rd.field_c;
+            stackIn_4_0 = AppletStartupSupport.field_c;
             return stackIn_4_0;
           }
           var3_int = param1.length();
@@ -152,10 +152,10 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
               stackIn_22_0 = FillOilEditorTool.field_d;
               return stackIn_22_0;
             }
-            stackIn_17_0 = rd.field_c;
+            stackIn_17_0 = AppletStartupSupport.field_c;
             return stackIn_17_0;
           }
-          stackIn_12_0 = rd.field_c;
+          stackIn_12_0 = AppletStartupSupport.field_c;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
