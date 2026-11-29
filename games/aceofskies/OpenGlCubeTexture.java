@@ -68,14 +68,14 @@ final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTextu
           this.field_g.a((HardwareTexture) (this), -9135);
           if (param2) {
             for (int var5_int = 0; 6 > var5_int; var5_int++) {
-              this.a((byte) -110, param1, param1, param3[var5_int], 34069 + var5_int);
+              this.uploadPackedIntMipLevels((byte) -110, param1, param1, param3[var5_int], 34069 + var5_int);
             }
             return;
           }
           int var7 = 0;
           int var5_intLifetime1 = var7;
           while (6 > var7) {
-            jaggl.OpenGL.glTexImage2Di(var7 + 34069, 0, this.a(false), param1, param1, 0, WeightedObjectCache.a(this.field_h, -29824), this.field_g.field_Bc, param3[var7], 0);
+            jaggl.OpenGL.glTexImage2Di(var7 + 34069, 0, this.getGlInternalTextureFormat(false), param1, param1, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), this.field_g.field_Bc, param3[var7], 0);
             var7++;
           }
           return;

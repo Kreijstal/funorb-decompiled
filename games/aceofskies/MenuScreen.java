@@ -580,7 +580,7 @@ final class MenuScreen {
               if (jf.field_a != null) {
                 tt.b(-32546);
               }
-              rr.a((byte) -56, EditableTextField.m(obfuscationGuard + 106));
+              rr.openQuitPage((byte) -56, EditableTextField.m(obfuscationGuard + 106));
               break;
             case 20:
               if (!this.input.isActivated((byte) 106)) {

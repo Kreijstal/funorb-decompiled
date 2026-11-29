@@ -9,7 +9,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         if (param0 != -60) {
           return false;
         }
-        return super.a(this.field_a.field_Fc, (byte) -115);
+        return super.finishBufferWrite(this.field_a.field_Fc, (byte) -115);
     }
 
     public final void a(int param0) {
@@ -30,7 +30,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         if (param1 >= -58) {
           return (jaclib.memory.Buffer) null;
         }
-        return super.a(this.field_a.field_Fc, param0, -10386);
+        return super.mapBufferForWrite(this.field_a.field_Fc, param0, -10386);
     }
 
     final static boolean a(char param0, byte param1) {

@@ -17,7 +17,7 @@ final class TextLineMetrics {
     public static void a(int param0) {
         field_a = null;
         if (param0 != -13392) {
-          TextLineMetrics.a(24, -31, -7, 40, 82);
+          TextLineMetrics.drawClippedDottedRectangle(24, -31, -7, 40, 82);
         }
         field_j = null;
         field_g = null;
@@ -58,7 +58,7 @@ final class TextLineMetrics {
         return stackIn_7_0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, int param4) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -66,7 +66,7 @@ final class TextLineMetrics {
         int var13 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param4 <= 109) {
-            TextLineMetrics.a(23, -77, 74, -119, -5);
+            TextLineMetrics.drawClippedDottedRectangle(23, -77, 74, -119, -5);
           }
           int var5_int = param3 + param2;
           int var6 = param0 + param1;

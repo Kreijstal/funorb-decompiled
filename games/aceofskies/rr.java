@@ -17,7 +17,7 @@ final class rr {
         field_b = null;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openQuitPage(byte param0, java.applet.Applet param1) {
         try {
           String stackIn_9_2 = null;
           Throwable decompiledCaughtException = null;
@@ -156,7 +156,7 @@ final class rr {
           return param0;
         }
         java.applet.Applet var3 = (java.applet.Applet) null;
-        rr.a((byte) 58, (java.applet.Applet) null);
+        rr.openQuitPage((byte) 58, (java.applet.Applet) null);
         int var2Lifetime1 = param0;
         if (32 == var2Lifetime1) {
           return '_';

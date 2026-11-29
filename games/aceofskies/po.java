@@ -91,7 +91,7 @@ final class po extends ka {
         }
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void openServerListPage(java.applet.Applet param0, byte param1) {
         try {
           String stackIn_8_2 = null;
           Throwable decompiledCaughtException = null;

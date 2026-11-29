@@ -25,7 +25,7 @@ final class du extends PacketBuffer {
         }
     }
 
-    final static void k(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         so.field_d[61] = 27;
         so.field_d[47] = 73;
         so.field_d[192] = 28;
@@ -60,7 +60,7 @@ final class du extends PacketBuffer {
           this.payload[fieldTemp$3] = (byte)(var3 >> 24);
           return;
         }
-        du.k(67);
+        du.initializePunctuationKeyMappings(67);
         int var3Lifetime1 = jaclib.memory.Stream.floatToRawIntBits(param1);
         int fieldTemp$4 = this.position;
         this.position = this.position + 1;
@@ -106,7 +106,7 @@ final class du extends PacketBuffer {
           this.payload[fieldTemp$3] = (byte)var3;
           return;
         }
-        du.k(97);
+        du.initializePunctuationKeyMappings(97);
         int fieldTemp$4 = this.position;
         this.position = this.position + 1;
         this.payload[fieldTemp$4] = (byte)(var3 >> 16);

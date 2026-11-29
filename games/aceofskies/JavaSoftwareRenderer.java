@@ -95,7 +95,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
 
     final void b(int param0) {
         int var2 = param0 - this.field_B;
-        Object var3 = this.field_F.a((byte) -16);
+        Object var3 = this.field_F.firstCachedValue((byte) -16);
         while (var3 != null) {
           ui var4 = (ui) (var3);
           if (var4.field_e) {
@@ -108,11 +108,11 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
             }
             var4.field_e = false;
           }
-          var3 = this.field_F.b(6408);
+          var3 = this.field_F.nextCachedValue(6408);
         }
         this.field_B = param0;
-        this.field_u.a((byte) -46, 5);
-        this.field_F.a((byte) -35, 5);
+        this.field_u.demoteIdleCacheEntries((byte) -46, 5);
+        this.field_F.demoteIdleCacheEntries((byte) -35, 5);
     }
 
     final void bindFramebuffer(Framebuffer param0) {

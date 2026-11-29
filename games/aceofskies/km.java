@@ -66,7 +66,7 @@ final class km {
 
     final jr a(int param0, int param1) {
         byte[] var5;
-        jr var3 = (jr) (this.field_a.a((long)param0, -94));
+        jr var3 = (jr) (this.field_a.getCachedValue((long)param0, -94));
         int var4 = -15 / ((36 - param1) / 45);
         if (var3 != null) {
           return var3;
@@ -83,7 +83,7 @@ final class km {
         if (param0 >= 32768) {
           var3Lifetime1.b(true);
         }
-        this.field_a.a((long)param0, var3Lifetime1, -105);
+        this.field_a.putUnitWeightValue((long)param0, var3Lifetime1, -105);
         return var3Lifetime1;
     }
 

@@ -10,7 +10,7 @@ final class sb {
     final HardwareTexture2D a(byte param0, int param1) {
         int stackIn_8_0 = 0;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
-        Object var3 = this.field_b.a((long)param1, -120);
+        Object var3 = this.field_b.getCachedValue((long)param1, -120);
         if (var3 != null) {
           return (HardwareTexture2D) (var3);
         }
@@ -34,7 +34,7 @@ final class sb {
             boolean stackIn_15_4 = (0 == var5.field_k) ? false : true;
             HardwareTexture2D var13 = ((HardwareRenderer) (Object) stackIn_14_0).a(stackIn_14_1, stackIn_14_2, stackIn_14_3, stackIn_15_4, var6);
             var13.a(var5.field_l, var5.field_d, (byte) -127);
-            this.field_b.a((long)param1, var13, -123);
+            this.field_b.putUnitWeightValue((long)param1, var13, -123);
             if (param0 != -69) {
               byte[] var9 = (byte[]) null;
               sb.a((byte[][]) null, 68, 35, (int[]) null, (int[]) null, (byte[][]) null, 64, (byte[]) null);
@@ -50,7 +50,7 @@ final class sb {
             boolean stackIn_21_4 = (0 == var5.field_k) ? false : true;
             HardwareTexture2D var14 = ((HardwareRenderer) (Object) stackIn_20_0).a(stackIn_20_1, stackIn_20_2, stackIn_20_3, stackIn_21_4, var6);
             var14.a(var5.field_l, var5.field_d, (byte) -127);
-            this.field_b.a((long)param1, var14, -123);
+            this.field_b.putUnitWeightValue((long)param1, var14, -123);
             if (param0 != -69) {
               byte[] var9Lifetime5 = (byte[]) null;
               sb.a((byte[][]) null, 68, 35, (int[]) null, (int[]) null, (byte[][]) null, 64, (byte[]) null);
@@ -65,7 +65,7 @@ final class sb {
           boolean stackIn_27_4 = (0 == var5.field_k) ? false : true;
           HardwareTexture2D var4 = ((HardwareRenderer) (Object) stackIn_26_0).a(stackIn_26_1, stackIn_26_2, stackIn_26_3, stackIn_27_4, var6);
           var4.a(var5.field_l, var5.field_d, (byte) -127);
-          this.field_b.a((long)param1, var4, -123);
+          this.field_b.putUnitWeightValue((long)param1, var4, -123);
           if (param0 == -69) {
             return var4;
           }
@@ -82,7 +82,7 @@ final class sb {
           boolean stackIn_59_1 = (var5.field_k == 0) ? false : true;
           HardwareTexture2D var22 = ((HardwareRenderer) (Object) stackIn_58_0).a(stackIn_59_1, var6, var12, IterableNodeHashTable.field_g, (byte) 40, var6);
           var22.a(var5.field_l, var5.field_d, (byte) -127);
-          this.field_b.a((long)param1, var22, -123);
+          this.field_b.putUnitWeightValue((long)param1, var22, -123);
           if (param0 == -69) {
             return var22;
           }
@@ -100,7 +100,7 @@ final class sb {
           HardwareTexture2D var19 = ((HardwareRenderer) (Object) stackIn_37_0).a(stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4, var6);
           HardwareTexture2D var4Lifetime1 = var19;
           var19.a(var5.field_l, var5.field_d, (byte) -127);
-          this.field_b.a((long)param1, var19, -123);
+          this.field_b.putUnitWeightValue((long)param1, var19, -123);
           if (param0 == -69) {
             return var19;
           }
@@ -118,7 +118,7 @@ final class sb {
           HardwareTexture2D var21 = ((HardwareRenderer) (Object) stackIn_51_0).a(stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_52_4, var6);
           HardwareTexture2D var4Lifetime2 = var21;
           var21.a(var5.field_l, var5.field_d, (byte) -127);
-          this.field_b.a((long)param1, var21, -123);
+          this.field_b.putUnitWeightValue((long)param1, var21, -123);
           if (param0 == -69) {
             return var21;
           }
@@ -135,7 +135,7 @@ final class sb {
         HardwareTexture2D var20 = ((HardwareRenderer) (Object) stackIn_44_0).a(stackIn_44_1, stackIn_44_2, stackIn_44_3, stackIn_45_4, var6);
         HardwareTexture2D var4Lifetime3 = var20;
         var20.a(var5.field_l, var5.field_d, (byte) -127);
-        this.field_b.a((long)param1, var20, -123);
+        this.field_b.putUnitWeightValue((long)param1, var20, -123);
         if (param0 == -69) {
           return var20;
         }
@@ -148,7 +148,7 @@ final class sb {
         if (param0 <= 110) {
           return;
         }
-        this.field_b.a((byte) -117, 5);
+        this.field_b.demoteIdleCacheEntries((byte) -117, 5);
     }
 
     final static int a(byte[][] param0, int param1, int param2, int[] param3, int[] param4, byte[][] param5, int param6, byte[] param7) {

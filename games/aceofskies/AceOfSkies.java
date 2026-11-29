@@ -1082,7 +1082,7 @@ public final class AceOfSkies extends NetworkGameClient {
                       tt.b(-32546);
                     }
                     if (var2_int == 2) {
-                      rr.a((byte) -77, EditableTextField.m(114));
+                      rr.openQuitPage((byte) -77, EditableTextField.m(114));
                     }
                   }
                   decompiledSharedTail0 = ((var3));

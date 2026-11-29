@@ -157,7 +157,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
               return (HardwareTexture2D) ((Object) stackIn_12_0);
             }
             OpenGlTexture2D var10 = new OpenGlTexture2D(this, param2, BufferElementType.field_i, fk.roundUpPowerOfTwo(param1, 57), fk.roundUpPowerOfTwo(param5, 118));
-            var10.a(param0, (byte) -124, 0, 0, param6, param4, param5, param2, param1);
+            var10.uploadFloatTextureRegion(param0, (byte) -124, 0, 0, param6, param4, param5, param2, param1);
             OpenGlTexture2D stackIn_10_0 = var10;
             return (HardwareTexture2D) ((Object) stackIn_10_0);
           }
@@ -639,8 +639,8 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
             OpenGlVertexBuffer var10 = this.field_Gc[var8];
             int var11 = 0;
             int var12 = var10.c((byte) 56);
-            long var13 = var10.b((byte) 96);
-            var10.b(-17310);
+            long var13 = var10.getClientBufferAddress((byte) 96);
+            var10.bindBufferObject(-17310);
             for (int var15 = 0; var9.a((byte) 90) > var15; var15++) {
               rl var16 = var9.b(var15, 121);
               if (rl.field_b == var16) {
@@ -1060,7 +1060,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
               return (HardwareTexture2D) ((Object) stackIn_10_0);
             }
             OpenGlTexture2D var10 = new OpenGlTexture2D(this, param2, BufferElementType.field_h, fk.roundUpPowerOfTwo(param0, 40), fk.roundUpPowerOfTwo(param3, 103));
-            var10.a(0, param0, param6, param3, (byte) -29, param7, param2, 0, param5);
+            var10.uploadByteTextureRegion(0, param0, param6, param3, (byte) -29, param7, param2, 0, param5);
             OpenGlTexture2D stackIn_8_0 = var10;
             return (HardwareTexture2D) ((Object) stackIn_8_0);
           }
@@ -1228,7 +1228,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
               return (HardwareTexture2D) ((Object) stackIn_11_0);
             }
             OpenGlTexture2D var9 = new OpenGlTexture2D(this, IterableNodeHashTable.field_g, BufferElementType.field_h, fk.roundUpPowerOfTwo(param6, 25), fk.roundUpPowerOfTwo(param3, 30));
-            var9.a((byte) -106, param0, 0, param4, param6, param3, 0, param5);
+            var9.uploadIntTextureRegion((byte) -106, param0, 0, param4, param6, param3, 0, param5);
             OpenGlTexture2D stackIn_9_0 = var9;
             return (HardwareTexture2D) ((Object) stackIn_9_0);
           }

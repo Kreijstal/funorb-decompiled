@@ -20,8 +20,8 @@ final class cs {
           OpenGlRenderbuffer var7 = new OpenGlRenderbuffer(this.field_c, 6408, param1.field_l, param1.field_m);
           boolean var8 = false;
           this.field_c.a(var12, 32925);
-          var12.a(var7, 0, (byte) 119);
-          if (var12.d((byte) -64)) {
+          var12.attachRenderbuffer(var7, 0, (byte) 119);
+          if (var12.isFramebufferComplete((byte) -64)) {
             jaggl.OpenGL.glPushMatrix();
             jaggl.OpenGL.glLoadIdentity();
             jaggl.OpenGL.glMatrixMode(5889);
@@ -56,7 +56,7 @@ final class cs {
             var8 = true;
             jaggl.OpenGL.glPopMatrix();
           }
-          var12.a(0, (byte) -107);
+          var12.detachAttachment(0, (byte) -107);
           this.field_c.b((byte) -113, var12);
           boolean stackIn_11_0 = var8;
           return (stackIn_11_0);

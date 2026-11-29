@@ -17,10 +17,10 @@ final class OpenGlFramebuffer implements up {
           this.field_e = (OpenGlRenderer) null;
         }
         this.field_a = this.field_a & -5;
-        this.field_c = this.d(-15395);
+        this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
-    private final void a(int param0, int param1, int param2, nr param3) {
+    private final void attachTextureImageWithDimensions(int param0, int param1, int param2, nr param3) {
         String stackIn_13_2 = null;
         try {
           if (-1 == this.field_c) {
@@ -94,7 +94,7 @@ final class OpenGlFramebuffer implements up {
           var9Lifetime1 = (int)((double)var9Lifetime1 * var10);
           if (param0 > -106) {
             CrossfadingMidiPcmStream var20 = (CrossfadingMidiPcmStream) null;
-            OpenGlFramebuffer.a(-122, (SystemTaskService) null, (java.awt.Component) null, 3, true, (CrossfadingMidiPcmStream) null, -104, 35);
+            OpenGlFramebuffer.initializeClientAudioOutputs(-122, (SystemTaskService) null, (java.awt.Component) null, 3, true, (CrossfadingMidiPcmStream) null, -104, 35);
           }
           int var12Lifetime1 = var7Lifetime1 - var3Lifetime1;
           int var13Lifetime1 = -var4 + var8Lifetime1;
@@ -127,7 +127,7 @@ final class OpenGlFramebuffer implements up {
         }
     }
 
-    final void a(int param0, byte param1) {
+    final void detachAttachment(int param0, byte param1) {
         if (null != this.field_g[param0]) {
           this.field_g[param0].a((byte) 11);
         }
@@ -138,7 +138,7 @@ final class OpenGlFramebuffer implements up {
         this.field_g[param0] = null;
     }
 
-    private final int d(int param0) {
+    private final int getActiveFramebufferTarget(int param0) {
         if (0 != (this.field_a & 4)) {
           return 36160;
         }
@@ -160,7 +160,7 @@ final class OpenGlFramebuffer implements up {
         if (param0 != -19065) {
           return;
         }
-        this.field_c = this.d(-15395);
+        this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
     public final void c(byte param0) {
@@ -169,21 +169,21 @@ final class OpenGlFramebuffer implements up {
         if (param0 <= 79) {
           return;
         }
-        this.field_c = this.d(-15395);
+        this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
-    final void a(int param0, nr param1, int param2) {
+    final void attachTextureImage(int param0, nr param1, int param2) {
         if (param2 != -5531) {
           return;
         }
         try {
-          this.a(0, 0, param0, param1);
+          this.attachTextureImageWithDimensions(0, 0, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wj.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final void a(OpenGlRenderbuffer param0, int param1, byte param2) {
+    final void attachRenderbuffer(OpenGlRenderbuffer param0, int param1, byte param2) {
         String stackIn_14_2 = null;
         try {
           if (this.field_c == -1) {
@@ -224,7 +224,7 @@ final class OpenGlFramebuffer implements up {
           this.field_a = 59;
         }
         this.field_a = this.field_a | 2;
-        this.field_c = this.d(-15395);
+        this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
     protected final void finalize() throws Throwable {
@@ -232,7 +232,7 @@ final class OpenGlFramebuffer implements up {
         super.finalize();
     }
 
-    final static void a(int param0, SystemTaskService param1, java.awt.Component param2, int param3, boolean param4, CrossfadingMidiPcmStream param5, int param6, int param7) {
+    final static void initializeClientAudioOutputs(int param0, SystemTaskService param1, java.awt.Component param2, int param3, boolean param4, CrossfadingMidiPcmStream param5, int param6, int param7) {
         try {
           AudioOutput.configureAudio(param3, param4, 10);
           MusicPatchPcmStream.field_m = AudioOutput.createOutput(param1, param2, 0, param6);
@@ -249,7 +249,7 @@ final class OpenGlFramebuffer implements up {
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean isFramebufferComplete(byte param0) {
         int var2 = jaggl.OpenGL.glCheckFramebufferStatusEXT(this.field_c);
         if (param0 != -64) {
           return true;
@@ -264,7 +264,7 @@ final class OpenGlFramebuffer implements up {
         jaggl.OpenGL.glBindFramebufferEXT(36009, 0);
         this.field_a = this.field_a & -3;
         int var2 = -33 / ((-88 - param0) / 38);
-        this.field_c = this.d(-15395);
+        this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
     final static void e(int param0) {
@@ -281,7 +281,7 @@ final class OpenGlFramebuffer implements up {
         }
         jaggl.OpenGL.glBindFramebufferEXT(36008, 0);
         this.field_a = this.field_a & -2;
-        this.field_c = this.d(-15395);
+        this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
     OpenGlFramebuffer(OpenGlRenderer param0) {

@@ -44,7 +44,7 @@ final class wg implements WidgetRenderer {
           } else if (1 == this.field_d) {
             var10 = var10 + (-var8 + param3.field_n >> 1);
           }
-          TextLineMetrics.a(2 + var10, var8, 4 + var7, -2 + var9, 119);
+          TextLineMetrics.drawClippedDottedRectangle(2 + var10, var8, 4 + var7, -2 + var9, 119);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

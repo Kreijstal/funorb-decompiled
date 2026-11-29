@@ -1982,9 +1982,9 @@ final class OpenGlRenderer extends GraphicsRenderer {
                 this.field_s.put(106, (long)(this.field_j.getWidth() << 16 | this.field_j.getHeight()), var9);
               }
               this.field_Ec.addFirst(var3, (byte) 123);
-              this.field_y.a(var3, 8, (byte) 119);
+              this.field_y.attachRenderbuffer(var3, 8, (byte) 119);
             }
-            this.field_y.a(0, this.field_j.field_j, -5531);
+            this.field_y.attachTextureImage(0, this.field_j.field_j, -5531);
           } else {
             if (!this.field_Mb) {
               throw new RuntimeException("");
@@ -2036,8 +2036,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
           if (this.field_qb != this.field_y) {
             throw new RuntimeException();
           }
-          this.field_y.a(0, (byte) -54);
-          this.field_y.a(8, (byte) -24);
+          this.field_y.detachAttachment(0, (byte) -54);
+          this.field_y.detachAttachment(8, (byte) -24);
           this.b((byte) -113, this.field_y);
         } else {
           if (!this.field_Mb) {

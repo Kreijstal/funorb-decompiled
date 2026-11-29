@@ -57,7 +57,7 @@ final class jf implements WidgetRenderer {
           if (!param3.isFocused(28660)) {
             return;
           }
-          TextLineMetrics.a(var7 + 2, param3.field_n - 4, param3.field_q - 4, 2 + var6_int, 112);
+          TextLineMetrics.drawClippedDottedRectangle(var7 + 2, param3.field_n - 4, param3.field_q - 4, 2 + var6_int, 112);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

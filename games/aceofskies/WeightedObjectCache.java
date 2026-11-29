@@ -67,7 +67,7 @@ final class WeightedObjectCache {
         }
     }
 
-    final void a(byte param0, int param1) {
+    final void demoteIdleCacheEntries(byte param0, int param1) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         CacheReference var3 = (CacheReference) (this.field_h.a(-115));
         while (var3 != null) {
@@ -144,11 +144,11 @@ final class WeightedObjectCache {
         OpenGlRenderSprite.a(param2, param7, param4, 14250, param1, SoftwareRasterizer.framebuffer, param5, param3, param6);
     }
 
-    private final void a(int param0, CacheReference param1) {
+    private final void removeEntryAndRestoreCapacity(int param0, CacheReference param1) {
         String stackIn_8_2 = null;
         try {
           if (param0 != 6646) {
-            this.a(125L, 122);
+            this.getCachedValue(125L, 122);
           }
           if (param1 == null) {
             return;
@@ -171,7 +171,7 @@ final class WeightedObjectCache {
         }
     }
 
-    final Object a(long param0, int param1) {
+    final Object getCachedValue(long param0, int param1) {
         CacheReference var7 = (CacheReference) (this.field_b.get(param0, (byte) 106));
         if (var7 == null) {
           return null;
@@ -233,7 +233,7 @@ final class WeightedObjectCache {
         this(param0, param0);
     }
 
-    final static int a(hd param0, int param1) {
+    final static int getGlPixelFormat(hd param0, int param1) {
         String stackIn_25_2 = null;
         try {
           if (param0 == wo.field_n) {
@@ -278,7 +278,7 @@ final class WeightedObjectCache {
         }
     }
 
-    final Object b(int param0) {
+    final Object nextCachedValue(int param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         CacheReference var2 = (CacheReference) (this.field_b.next(param0 - 6533));
         while (var2 != null) {
@@ -299,19 +299,19 @@ final class WeightedObjectCache {
         return null;
     }
 
-    final void a(long param0, Object param1, int param2) {
+    final void putUnitWeightValue(long param0, Object param1, int param2) {
         try {
           if (param2 > -30) {
             Object var6 = (Object) null;
-            this.a(-60L, (byte) -4, -64, (Object) null);
+            this.putWeightedValue(-60L, (byte) -4, -64, (Object) null);
           }
-          this.a(param0, (byte) 71, 1, param1);
+          this.putWeightedValue(param0, (byte) 71, 1, param1);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "gq.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final Object a(byte param0) {
+    final Object firstCachedValue(byte param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         CacheReference var2 = (CacheReference) (this.field_b.beginIterationAtBucket(param0 ^ -16));
         while (var2 != null) {
@@ -331,9 +331,9 @@ final class WeightedObjectCache {
         return null;
     }
 
-    private final void a(int param0, long param1) {
+    private final void removeCachedValue(int param0, long param1) {
         CacheReference var4 = (CacheReference) (this.field_b.get(param1, (byte) 91));
-        this.a(6646, var4);
+        this.removeEntryAndRestoreCapacity(6646, var4);
         if (param0 > -108) {
           WeightedObjectCache.a(-85);
           return;
@@ -347,17 +347,17 @@ final class WeightedObjectCache {
         }
     }
 
-    private final void a(long param0, byte param1, int param2, Object param3) {
+    private final void putWeightedValue(long param0, byte param1, int param2, Object param3) {
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param2 > this.field_c) {
             throw new IllegalStateException();
           }
-          this.a(-111, param0);
+          this.removeCachedValue(-111, param0);
           this.field_g = this.field_g - param2;
           while (this.field_g < 0) {
             CacheReference var9 = (CacheReference) (this.field_h.b(false));
-            this.a(6646, var9);
+            this.removeEntryAndRestoreCapacity(6646, var9);
           }
           StrongCacheReference var6 = new StrongCacheReference(param3, param2);
           int var7 = -16 / ((-52 - param1) / 34);

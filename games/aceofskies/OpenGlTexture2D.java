@@ -6,7 +6,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
     private int field_k;
     static int rendererJustificationRemainderQ8;
 
-    final void a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
+    final void uploadIntTextureRegion(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
         String stackIn_6_2 = null;
         try {
           int var9_int = -48 / ((-58 - param0) / 45);
@@ -29,7 +29,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4, byte[] param5, hd param6, int param7, int param8) {
+    final void uploadByteTextureRegion(int param0, int param1, int param2, int param3, byte param4, byte[] param5, hd param6, int param7, int param8) {
         String stackIn_6_2 = null;
         String stackIn_10_2 = null;
         try {
@@ -37,7 +37,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
           jaggl.OpenGL.glPixelStorei(3317, 1);
           int var10_int = 49 % ((param4 - 67) / 37);
           jaggl.OpenGL.glPixelStorei(3314, param8);
-          jaggl.OpenGL.glTexSubImage2Dub(this.field_e, 0, param7, param0, param1, param3, WeightedObjectCache.a(param6, -29824), 5121, param5, param2);
+          jaggl.OpenGL.glTexSubImage2Dub(this.field_e, 0, param7, param0, param1, param3, WeightedObjectCache.getGlPixelFormat(param6, -29824), 5121, param5, param2);
           jaggl.OpenGL.glPixelStorei(3314, 0);
           jaggl.OpenGL.glPixelStorei(3317, 4);
           return;
@@ -61,14 +61,14 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    final void a(float[] param0, byte param1, int param2, int param3, int param4, int param5, int param6, hd param7, int param8) {
+    final void uploadFloatTextureRegion(float[] param0, byte param1, int param2, int param3, int param4, int param5, int param6, hd param7, int param8) {
         String stackIn_6_2 = null;
         String stackIn_10_2 = null;
         try {
           this.field_g.a((HardwareTexture) (this), -9135);
           int var10_int = 25 % ((param1 + 57) / 57);
           jaggl.OpenGL.glPixelStorei(3314, param5);
-          jaggl.OpenGL.glTexSubImage2Df(this.field_e, 0, param3, param2, param8, param6, WeightedObjectCache.a(param7, -29824), 5121, param0, param4);
+          jaggl.OpenGL.glTexSubImage2Df(this.field_e, 0, param3, param2, param8, param6, WeightedObjectCache.getGlPixelFormat(param7, -29824), 5121, param0, param4);
           jaggl.OpenGL.glPixelStorei(3314, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -105,13 +105,13 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
             param7 != 0 ||
             param6 != 0) {
             jaggl.OpenGL.glPixelStorei(3314, param7);
-            jaggl.OpenGL.glTexImage2Dub(this.field_e, 0, this.a(false), param2, param3, 0, WeightedObjectCache.a(this.field_h, -29824), 5121, param5, param6);
+            jaggl.OpenGL.glTexImage2Dub(this.field_e, 0, this.getGlInternalTextureFormat(false), param2, param3, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), 5121, param5, param6);
             jaggl.OpenGL.glPixelStorei(3314, 0);
           }
           if (param4 &&
             param7 == 0 &&
             param6 == 0 || AceOfSkies.obfuscationControl) {
-            this.a(this.field_e, param3, param5, param2, (byte) 107);
+            this.uploadByteMipLevels(this.field_e, param3, param5, param2, (byte) 107);
           }
           jaggl.OpenGL.glPixelStorei(3317, 4);
           return;
@@ -193,13 +193,13 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
             param7 != 0 ||
             0 != param6) {
             jaggl.OpenGL.glPixelStorei(3314, param7);
-            jaggl.OpenGL.glTexImage2Df(this.field_e, 0, this.a(false), param2, param3, 0, WeightedObjectCache.a(this.field_h, -29824), 5126, param5, 4 * param6);
+            jaggl.OpenGL.glTexImage2Df(this.field_e, 0, this.getGlInternalTextureFormat(false), param2, param3, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), 5126, param5, 4 * param6);
             jaggl.OpenGL.glPixelStorei(3314, 0);
             if (!AceOfSkies.obfuscationControl) {
               return;
             }
           }
-          this.a(param5, true, param2, param3, this.field_e);
+          this.uploadFloatMipLevels(param5, true, param2, param3, this.field_e);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -236,7 +236,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
           this.field_k = param4;
           this.field_j = param3;
           this.field_g.a((HardwareTexture) (this), -9135);
-          jaggl.OpenGL.glTexImage2Dub(this.field_e, 0, this.a(false), param3, param4, 0, WeightedObjectCache.a(this.field_h, -29824), ValidatedTextField.a(this.field_c, (byte) -96), (byte[]) null, 0);
+          jaggl.OpenGL.glTexImage2Dub(this.field_e, 0, this.getGlInternalTextureFormat(false), param3, param4, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), ValidatedTextField.a(this.field_c, (byte) -96), (byte[]) null, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -472,7 +472,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
               return;
             }
           }
-          this.a((byte) -110, param2, param1, param4, this.field_e);
+          this.uploadPackedIntMipLevels((byte) -110, param2, param1, param4, this.field_e);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

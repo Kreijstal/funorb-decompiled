@@ -17,12 +17,12 @@ abstract class OpenGlBuffer implements HardwareBuffer {
     static int[][] menuActions;
     static RenderSprite[] counterPanelSprites;
 
-    final jaclib.memory.Buffer a(jaggl.MapBuffer param0, boolean param1, int param2) {
+    final jaclib.memory.Buffer mapBufferForWrite(jaggl.MapBuffer param0, boolean param1, int param2) {
         int stackIn_9_4 = 0;
         String stackIn_25_2 = null;
         try {
           if (this.field_m == 0) {
-            this.f(-1);
+            this.createBufferObjectIfNeeded(-1);
             if (this.field_k <= 0) {
               this.field_m = 2;
               jaclib.memory.heap.NativeHeapBuffer stackIn_4_0 = this.field_f;
@@ -68,13 +68,13 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         }
     }
 
-    final void b(int param0) {
+    final void bindBufferObject(int param0) {
         if (this.field_a.field_Cc) {
           jaggl.OpenGL.glBindBufferARB(this.field_b, this.field_k);
         }
         if (param0 != -17310) {
           jaggl.MapBuffer var3 = (jaggl.MapBuffer) null;
-          this.a((jaggl.MapBuffer) null, (byte) 10);
+          this.finishBufferWrite((jaggl.MapBuffer) null, (byte) 10);
         }
     }
 
@@ -136,11 +136,11 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         }
     }
 
-    final boolean a(jaggl.MapBuffer param0, byte param1) {
+    final boolean finishBufferWrite(jaggl.MapBuffer param0, byte param1) {
         String stackIn_16_2 = null;
         try {
           if (param1 != -115) {
-            this.f(53);
+            this.createBufferObjectIfNeeded(53);
           }
           boolean var3_int = true;
           if (this.field_m != 0) {
@@ -176,7 +176,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
           return;
         }
         if (this.field_i < param1) {
-          this.f(-1);
+          this.createBufferObjectIfNeeded(-1);
           if (this.field_k > 0) {
             jaggl.OpenGL.glBindBufferARB(this.field_b, this.field_k);
             jaggl.OpenGL.glBufferDataARBub(this.field_b, param1, (byte[]) null, 0, !this.field_e ? 35044 : 35040);
@@ -212,7 +212,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         MidiNoteMask.a("", (String) null, -89);
     }
 
-    private final void f(int param0) {
+    private final void createBufferObjectIfNeeded(int param0) {
         if (~this.field_k <= param0) {
           return;
         }
@@ -225,7 +225,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         }
     }
 
-    final long b(byte param0) {
+    final long getClientBufferAddress(byte param0) {
         if (param0 <= 29) {
           return -98L;
         }

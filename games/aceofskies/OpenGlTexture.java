@@ -12,11 +12,11 @@ abstract class OpenGlTexture implements HardwareTexture {
     private ke field_a;
 
     protected final void finalize() throws Throwable {
-        this.b(-1);
+        this.queueTextureDeletion(-1);
         super.finalize();
     }
 
-    private final int c(int param0) {
+    private final int estimateTextureMemoryBytes(int param0) {
         if (param0 > -1) {
           this.field_d = 80;
         }
@@ -24,11 +24,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         return this.field_f ? 4 * var2 / 3 : var2;
     }
 
-    private final void a(int param0, int param1) {
+    private final void updateTextureMemoryAccounting(int param0, int param1) {
         this.field_g.field_jc = this.field_g.field_jc - param0;
-        this.field_g.field_jc = this.field_g.field_jc + this.c(-19);
+        this.field_g.field_jc = this.field_g.field_jc + this.estimateTextureMemoryBytes(-19);
         if (param1 != 4) {
-          this.a(false);
+          this.getGlInternalTextureFormat(false);
         }
     }
 
@@ -49,7 +49,7 @@ abstract class OpenGlTexture implements HardwareTexture {
         jaggl.OpenGL.glBindTexture(this.field_e, this.field_d);
     }
 
-    final void a(float[] param0, boolean param1, int param2, int param3, int param4) {
+    final void uploadFloatMipLevels(float[] param0, boolean param1, int param2, int param3, int param4) {
         String stackIn_29_2 = null;
         int var22 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -73,7 +73,7 @@ abstract class OpenGlTexture implements HardwareTexture {
           float[] var11 = param0;
           float[] var12 = new float[var6_int * var9 * var10];
           while (true) {
-            jaggl.OpenGL.glTexImage2Df(param4, var7, this.a(false), param2, param3, 0, WeightedObjectCache.a(this.field_h, -29824), 5126, var11, 0);
+            jaggl.OpenGL.glTexImage2Df(param4, var7, this.getGlInternalTextureFormat(false), param2, param3, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), 5126, var11, 0);
             if (1 >= var8) {
               return;
             }
@@ -123,7 +123,7 @@ abstract class OpenGlTexture implements HardwareTexture {
         }
     }
 
-    private final void d(byte param0) {
+    private final void applyTextureFilterParameters(byte param0) {
         this.field_g.a((HardwareTexture) (this), -9135);
         int var2 = 122 / ((param0 - 86) / 39);
         if (CachedArchiveProvider.field_A == this.field_a) {
@@ -135,14 +135,14 @@ abstract class OpenGlTexture implements HardwareTexture {
         }
     }
 
-    private final void b(int param0) {
+    private final void queueTextureDeletion(int param0) {
         if (param0 > ~this.field_d) {
-          this.field_g.b(param0 + 4, this.c(-88), this.field_d);
+          this.field_g.b(param0 + 4, this.estimateTextureMemoryBytes(-88), this.field_d);
           this.field_d = 0;
         }
     }
 
-    final void a(int param0, int param1, byte[] param2, int param3, byte param4) {
+    final void uploadByteMipLevels(int param0, int param1, byte[] param2, int param3, byte param4) {
         String stackIn_30_2 = null;
         int var22 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -166,7 +166,7 @@ abstract class OpenGlTexture implements HardwareTexture {
           byte[] var11 = param2;
           byte[] var12 = new byte[var10 * (var9 * var6_int)];
           while (true) {
-            jaggl.OpenGL.glTexImage2Dub(param0, var7, this.a(false), param3, param1, 0, WeightedObjectCache.a(this.field_h, -29824), 5121, var11, 0);
+            jaggl.OpenGL.glTexImage2Dub(param0, var7, this.getGlInternalTextureFormat(false), param3, param1, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), 5121, var11, 0);
             if (var8 <= 1) {
               return;
             }
@@ -216,7 +216,7 @@ abstract class OpenGlTexture implements HardwareTexture {
         }
     }
 
-    final void a(byte param0, int param1, int param2, int[] param3, int param4) {
+    final void uploadPackedIntMipLevels(byte param0, int param1, int param2, int[] param3, int param4) {
         String stackIn_29_2 = null;
         int var26 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -242,7 +242,7 @@ abstract class OpenGlTexture implements HardwareTexture {
             return;
           }
           while (true) {
-            jaggl.OpenGL.glTexImage2Di(param4, var6_int, this.a(false), param2, param1, 0, 32993, this.field_g.field_Bc, var10, 0);
+            jaggl.OpenGL.glTexImage2Di(param4, var6_int, this.getGlInternalTextureFormat(false), param2, param1, 0, 32993, this.field_g.field_Bc, var10, 0);
             if (var7 <= 1) {
               return;
             }
@@ -302,9 +302,9 @@ abstract class OpenGlTexture implements HardwareTexture {
         }
     }
 
-    final int a(boolean param0) {
+    final int getGlInternalTextureFormat(boolean param0) {
         if (param0) {
-          this.a(true);
+          this.getGlInternalTextureFormat(true);
         }
         if (this.field_c == BufferElementType.field_h) {
           if (wo.field_n == this.field_h) {
@@ -378,8 +378,8 @@ abstract class OpenGlTexture implements HardwareTexture {
           this.field_c = param3;
           jaggl.OpenGL.glGenTextures(1, GuestPlayConfirmationForm.field_w, 0);
           this.field_d = GuestPlayConfirmationForm.field_w[0];
-          this.d((byte) 127);
-          this.a(0, 4);
+          this.applyTextureFilterParameters((byte) 127);
+          this.updateTextureMemoryAccounting(0, 4);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "cq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }
@@ -390,7 +390,7 @@ abstract class OpenGlTexture implements HardwareTexture {
         try {
           if (this.field_a != param0) {
             this.field_a = param0;
-            this.d((byte) 127);
+            this.applyTextureFilterParameters((byte) 127);
           }
           if (param1 != -31662) {
             ke var4 = (ke) null;

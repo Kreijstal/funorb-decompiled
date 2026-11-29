@@ -55,7 +55,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
 
     public final boolean a(byte param0) {
         int var2 = 16 / ((param0 + 61) / 59);
-        return super.a(this.field_a.field_Qc, (byte) -115);
+        return super.finishBufferWrite(this.field_a.field_Qc, (byte) -115);
     }
 
     public final void a(int param0) {
@@ -144,7 +144,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         if (param1 != 32570) {
           this.a((byte) -43);
         }
-        return super.a(this.field_a.field_Qc, param0, -10386);
+        return super.mapBufferForWrite(this.field_a.field_Qc, param0, -10386);
     }
 
     final static int c(byte param0) {

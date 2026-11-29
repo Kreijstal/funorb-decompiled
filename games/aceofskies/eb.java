@@ -25,7 +25,7 @@ final class eb {
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param1 != 14) {
           this.field_d = (d) null;
-          Object var3 = this.field_a.a((long)param0, -105);
+          Object var3 = this.field_a.getCachedValue((long)param0, -105);
           if (var3 != null) {
             return (nr) (var3);
           }
@@ -64,7 +64,7 @@ final class eb {
             }
             nr var13 = new nr(stackIn_17_2, stackIn_17_3, stackIn_17_4, stackIn_17_5, stackIn_17_6, stackIn_18_7, var7, 0, 0, false);
             var13.a(var12.field_l, 11779, var12.field_d);
-            this.field_a.a((long)param0, var13, -46);
+            this.field_a.putUnitWeightValue((long)param0, var13, -46);
             return var13;
           }
           if (this.field_b.d()) {
@@ -88,7 +88,7 @@ final class eb {
             }
             nr var37 = new nr(stackIn_22_2, stackIn_22_3, stackIn_22_4, stackIn_22_5, stackIn_22_6, stackIn_23_7, var11, 6408);
             var37.a(var12.field_l, 11779, var12.field_d);
-            this.field_a.a((long)param0, var37, -46);
+            this.field_a.putUnitWeightValue((long)param0, var37, -46);
             return var37;
           }
           if (var12.field_q == 2) {
@@ -114,10 +114,10 @@ final class eb {
           }
           nr var18 = new nr(stackIn_32_2, stackIn_32_3, stackIn_32_4, stackIn_32_5, stackIn_32_6, stackIn_33_7, var7Lifetime1, 0, 0, false);
           var18.a(var12.field_l, 11779, var12.field_d);
-          this.field_a.a((long)param0, var18, -46);
+          this.field_a.putUnitWeightValue((long)param0, var18, -46);
           return var18;
         }
-        Object var3Lifetime1 = this.field_a.a((long)param0, -105);
+        Object var3Lifetime1 = this.field_a.getCachedValue((long)param0, -105);
         if (var3Lifetime1 != null) {
           return (nr) (var3Lifetime1);
         }
@@ -151,7 +151,7 @@ final class eb {
             }
             nr var40 = new nr(stackIn_46_2, stackIn_46_3, stackIn_46_4, stackIn_46_5, stackIn_46_6, stackIn_47_7, var59, 0, 0, false);
             var40.a(var38.field_l, 11779, var38.field_d);
-            this.field_a.a((long)param0, var40, -46);
+            this.field_a.putUnitWeightValue((long)param0, var40, -46);
             return var40;
           }
           if (!sj.a((int) var38.field_c, (byte) -125)) {
@@ -172,7 +172,7 @@ final class eb {
             }
             nr var42 = new nr(stackIn_55_2, stackIn_55_3, stackIn_55_4, stackIn_55_5, stackIn_55_6, stackIn_56_7, var60, 0, 0, false);
             var42.a(var38.field_l, 11779, var38.field_d);
-            this.field_a.a((long)param0, var42, -46);
+            this.field_a.putUnitWeightValue((long)param0, var42, -46);
             return var42;
           }
           int[] var61 = this.field_d.a(var6Lifetime1, param0, (byte) -18, true, var6Lifetime1, 0.699999988079071f);
@@ -192,7 +192,7 @@ final class eb {
           }
           nr var44 = new nr(stackIn_51_2, stackIn_51_3, stackIn_51_4, stackIn_51_5, stackIn_51_6, stackIn_52_7, var61, 0, 0, false);
           var44.a(var38.field_l, 11779, var38.field_d);
-          this.field_a.a((long)param0, var44, -46);
+          this.field_a.putUnitWeightValue((long)param0, var44, -46);
           return var44;
         }
         if (this.field_b.d()) {
@@ -216,7 +216,7 @@ final class eb {
           }
           nr var4 = new nr(stackIn_61_2, stackIn_61_3, stackIn_61_4, stackIn_61_5, stackIn_61_6, stackIn_62_7, var11Lifetime1, 6408);
           var4.a(var38.field_l, 11779, var38.field_d);
-          this.field_a.a((long)param0, var4, -46);
+          this.field_a.putUnitWeightValue((long)param0, var4, -46);
           return var4;
         }
         if (var38.field_q == 2) {
@@ -237,7 +237,7 @@ final class eb {
           }
           nr var46 = new nr(stackIn_66_2, stackIn_66_3, stackIn_66_4, stackIn_66_5, stackIn_66_6, stackIn_67_7, var62, 0, 0, false);
           var46.a(var38.field_l, 11779, var38.field_d);
-          this.field_a.a((long)param0, var46, -46);
+          this.field_a.putUnitWeightValue((long)param0, var46, -46);
           return var46;
         }
         if (!sj.a((int) var38.field_c, (byte) -125)) {
@@ -258,7 +258,7 @@ final class eb {
           }
           nr var48 = new nr(stackIn_75_2, stackIn_75_3, stackIn_75_4, stackIn_75_5, stackIn_75_6, stackIn_76_7, var63, 0, 0, false);
           var48.a(var38.field_l, 11779, var38.field_d);
-          this.field_a.a((long)param0, var48, -46);
+          this.field_a.putUnitWeightValue((long)param0, var48, -46);
           return var48;
         }
         int[] var64 = this.field_d.a(var6Lifetime1, param0, (byte) -18, true, var6Lifetime1, 0.699999988079071f);
@@ -278,7 +278,7 @@ final class eb {
         }
         nr var50 = new nr(stackIn_71_2, stackIn_71_3, stackIn_71_4, stackIn_71_5, stackIn_71_6, stackIn_72_7, var64, 0, 0, false);
         var50.a(var38.field_l, 11779, var38.field_d);
-        this.field_a.a((long)param0, var50, -46);
+        this.field_a.putUnitWeightValue((long)param0, var50, -46);
         return var50;
     }
 
@@ -292,7 +292,7 @@ final class eb {
     }
 
     final void a(int param0) {
-        this.field_a.a((byte) -86, 5);
+        this.field_a.demoteIdleCacheEntries((byte) -86, 5);
         if (param0 != 64) {
           eb.clearStaticReferences(116);
         }

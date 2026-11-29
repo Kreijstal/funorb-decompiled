@@ -80,14 +80,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            rr.a((byte) -96, EditableTextField.m(119));
+            rr.openQuitPage((byte) -96, EditableTextField.m(119));
           }
           if (6 == var4 &&
             nq.field_a) {
             SoundCache.field_d = 10;
           }
           if (var4 == 7) {
-            po.a(EditableTextField.m(param0 + 117), (byte) -104);
+            po.openServerListPage(EditableTextField.m(param0 + 117), (byte) -104);
           }
           if (var4 == param0) {
             BufferElementType.a(true, EditableTextField.m(param0 ^ 114));
@@ -379,7 +379,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         DefaultTextWidgetRenderer.a(fb.field_e, (byte) -44);
         ka.a(-31808, this.field_z, this.field_w, 5000, this.field_F, param1, this.field_A, 5000, fb.field_e, this.field_s, this.field_y, this.field_u, pt.field_b, param2);
         hh.a(this.field_F, this.field_w, this.field_y, param2, (byte) -36, pt.field_b, fb.field_e, this.field_u, this.field_s);
-        du.k(-128);
+        du.initializePunctuationKeyMappings(-128);
         SteeringMode.field_c = StrongCacheReference.createMouseWheelInput(param6 + 8180);
         cd.a(ci.field_f, 42);
         SocketArchiveNetworkClient.field_r = param0;
