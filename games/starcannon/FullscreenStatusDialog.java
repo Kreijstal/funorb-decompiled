@@ -37,7 +37,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(byte[] param0, int param1, java.math.BigInteger param2, PacketBuffer param3, int param4, byte param5, java.math.BigInteger param6) {
+    final static void writeHybridEncryptedPayload(byte[] param0, int param1, java.math.BigInteger param2, PacketBuffer param3, int param4, byte param5, java.math.BigInteger param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -57,7 +57,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         int[] var12 = null;
         int var9Lifetime1;
         try {
-          var7_int = IterableNodeHashTable.a(23201, param4);
+          var7_int = IterableNodeHashTable.roundUpToMultipleOfEight(23201, param4);
           if (TextLayout.field_e == null) {
             TextLayout.field_e = new java.security.SecureRandom();
           }

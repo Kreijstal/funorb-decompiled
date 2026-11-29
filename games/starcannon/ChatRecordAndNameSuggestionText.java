@@ -103,7 +103,7 @@ final class ChatRecordAndNameSuggestionText {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            ReflectionReplyAndUiResources.a(var1, (byte) -68);
+            ReflectionReplyAndUiResources.writeReflectionCheckResult(var1, (byte) -68);
             PlayfieldEffect.field_b.backpatchByteLength(var1.position - var2, 31700);
           }
           return;
@@ -244,7 +244,7 @@ final class ChatRecordAndNameSuggestionText {
                 continue;
               }
               var6++;
-              var9 = AccountFeedbackMessages.a((CharSequence) ((Object) var8_ref_String), 10);
+              var9 = AccountFeedbackMessages.parseSignedDecimalInt((CharSequence) ((Object) var8_ref_String), 10);
               var4 = var4 + (-var6 + var7_int + param2[var9].length());
               continue;
             }
@@ -277,7 +277,7 @@ final class ChatRecordAndNameSuggestionText {
               continue;
             }
             var6Lifetime1++;
-            var11 = AccountFeedbackMessages.a((CharSequence) ((Object) var10), 10);
+            var11 = AccountFeedbackMessages.parseSignedDecimalInt((CharSequence) ((Object) var10), 10);
             discarded$1 = var7.append(param0.substring(var8, var9Lifetime1));
             var8 = var6Lifetime1;
             discarded$2 = var7.append(param2[var11]);

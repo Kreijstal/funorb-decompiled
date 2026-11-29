@@ -68,11 +68,11 @@ class DualLinkNode extends IntrusiveNode {
         }
         Sprite var4 = new Sprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], CheckBoxWidget.field_C[0], var3);
         if (param0 >= 2) {
-          UsernameAndConfirmationResources.b((byte) -121);
+          UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) -121);
           return var4;
         }
         field_i = 55;
-        UsernameAndConfirmationResources.b((byte) -121);
+        UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) -121);
         return var4;
     }
 

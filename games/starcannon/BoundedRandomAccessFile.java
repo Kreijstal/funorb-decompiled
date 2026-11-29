@@ -162,7 +162,7 @@ final class BoundedRandomAccessFile {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               DiskCacheWorker.field_f[var6_int] = var12.readString(-103);
             }
-            NodeHashTableWithCursor.a(var5, false, var4);
+            NodeHashTableWithCursor.ensureRankingWorkspace(var5, false, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               PowerupType.a(-20954, var15);
               if (var6_intLifetime1 != 0) {

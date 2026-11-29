@@ -91,7 +91,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static PendingRankingTableRequest b(int param0, int param1, int param2, int param3, int param4) {
+    final static PendingRankingTableRequest getOrRequestRankingTable(int param0, int param1, int param2, int param3, int param4) {
         int var6 = StarCannon.field_A;
         PendingRankingTableRequest var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.beginForward(-3905));
         while (var5 != null) {
@@ -114,7 +114,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         return var5;
     }
 
-    final static ContactListEntry a(int param0, String param1) {
+    final static ContactListEntry findSocialEntryByName(int param0, String param1) {
         String var2 = null;
         ContactListEntry var3 = null;
         String var4 = null;

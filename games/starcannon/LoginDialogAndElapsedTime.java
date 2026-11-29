@@ -47,7 +47,7 @@ final class LoginDialogAndElapsedTime {
           LogoMeshAndSoftwareDrawing.loadStartupLogoMeshes(param3, (byte) 124);
           StandardContentDialog.a(false, param3);
           WeaponInstructionsAndLoginMethod.initializeLogoRasterization((byte) -68);
-          FrameTimer.c((byte) -96);
+          FrameTimer.renderStartupLogoGlow((byte) -96);
           AccountValidationResult.field_h = -EmailFormatValidator.field_k + param1;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "kg.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

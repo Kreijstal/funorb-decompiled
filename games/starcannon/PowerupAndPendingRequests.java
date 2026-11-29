@@ -31,7 +31,7 @@ final class PowerupAndPendingRequests {
           }
           DelayedPcmStream.field_q.processPointerInput((byte) -127, true, KeyboardInput.field_e, AlphaWidgetContainer.field_z);
           DelayedPcmStream.field_q.advanceDialogs(-10597);
-          while (LabeledWidgetContainer.e((byte) -123)) {
+          while (LabeledWidgetContainer.pollKeyEvent((byte) -123)) {
             DelayedPcmStream.field_q.processKeyInput(MeshVertexData.field_B, -125, StarCannon.field_E);
           }
           return;

@@ -91,7 +91,7 @@ final class LoginAndLeaderboardMenuState {
               var5.position = 0;
               BossMusicAndConnectionState.field_c = Windows1252AndPowerupState.field_b;
               SocketConnector.writeClientVersionHeader(BossMusicAndConnectionState.field_d, 32, PlayfieldEffect.field_b, PlayfieldEntity.field_s, ValidationStatusIcon.field_A);
-              WhirlpoolHasher.a(-1, (byte) 95);
+              WhirlpoolHasher.flushPendingGamePackets(-1, (byte) 95);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

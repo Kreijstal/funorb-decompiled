@@ -243,7 +243,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(int param0) {
+    final static void handleLeaderboardResponsePacket(int param0) {
         int var9_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;

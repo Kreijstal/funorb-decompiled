@@ -109,7 +109,7 @@ final class DialogFrameAndLogoTiming {
 
     final static void writeEncryptedPayload(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4) {
         try {
-          FullscreenStatusDialog.a(param0.payload, param4, param2, param1, param0.position, (byte) 99, param3);
+          FullscreenStatusDialog.writeHybridEncryptedPayload(param0.payload, param4, param2, param1, param0.position, (byte) 99, param3);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fc.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }

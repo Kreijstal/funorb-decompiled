@@ -14,7 +14,7 @@ final class AccountMenuAndOfferState {
         NetworkGameClient var3;
         if (param0 != 9476) {
           var3 = (NetworkGameClient) null;
-          AccountMenuAndOfferState.a((NetworkGameClient) null, false, (byte) -98);
+          AccountMenuAndOfferState.pollAccountMenuActions((NetworkGameClient) null, false, (byte) -98);
           if (param1 < 48) {
             if (param1 >= 65 &&
               param1 <= 90) {
@@ -88,7 +88,7 @@ final class AccountMenuAndOfferState {
         var2.writeByte(2, -120);
     }
 
-    final static int a(NetworkGameClient param0, boolean param1, byte param2) {
+    final static int pollAccountMenuActions(NetworkGameClient param0, boolean param1, byte param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

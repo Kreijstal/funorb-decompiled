@@ -12,19 +12,19 @@ public final class StarCannon extends NetworkGameClient {
 
     private final void reopenAssetArchives(int param0) {
         if (null != ChatRecordAndNameSuggestionText.field_g) {
-          MatchingFieldValidator.a(ChatRecordAndNameSuggestionText.field_g, 30962);
+          MatchingFieldValidator.loadLocalizedGameText(ChatRecordAndNameSuggestionText.field_g, 30962);
           ChatRecordAndNameSuggestionText.field_g = null;
           ModalDialogHost.j(param0 ^ -23491);
         }
-        RegistrationAndArchiveErrorText.field_h = HuffmanDecoder.a(false, 1);
-        AccountNameAvailabilityValidator.field_p = HuffmanDecoder.a(false, 2);
+        RegistrationAndArchiveErrorText.field_h = HuffmanDecoder.openGameAssetArchive(false, 1);
+        AccountNameAvailabilityValidator.field_p = HuffmanDecoder.openGameAssetArchive(false, 2);
         if (param0 != -23523) {
           return;
         }
-        RichTextLayout.field_l = HuffmanDecoder.a(false, 3);
-        ValidationStatusIcon.field_F = HuffmanDecoder.a(false, 4);
-        BoundedRandomAccessFile.field_c = HuffmanDecoder.a(false, 5);
-        StrongCacheEntry.a(FrameTimer.field_f, ProgressDialog.field_eb, param0 + 23396);
+        RichTextLayout.field_l = HuffmanDecoder.openGameAssetArchive(false, 3);
+        ValidationStatusIcon.field_F = HuffmanDecoder.openGameAssetArchive(false, 4);
+        BoundedRandomAccessFile.field_c = HuffmanDecoder.openGameAssetArchive(false, 5);
+        StrongCacheEntry.setInterfaceResourceArchives(FrameTimer.field_f, ProgressDialog.field_eb, param0 + 23396);
     }
 
     private final void renderPlayfield(int param0, int param1) {
@@ -393,10 +393,10 @@ public final class StarCannon extends NetworkGameClient {
                         {
                             var3 = DropTargetWidgetContainer.field_y.stringWidth(DequeWidgetContainer.field_w);
                             IntrusiveDequeIterator.drawNineSliceFrame(24, SpriteButtonRenderer.field_v, (byte) -127, -var3 + 604 - 17, 17 + var3, 455 + param0);
-                            LogoMeshAndSoftwareDrawing.a(param0 + 455, (byte) 122, var3 + 17, LoginIdentifier.field_e, -17 - var3 + 604, 128, 24);
+                            LogoMeshAndSoftwareDrawing.drawNineSliceFrameWithOpacity(param0 + 455, (byte) 122, var3 + 17, LoginIdentifier.field_e, -17 - var3 + 604, 128, 24);
                             DropTargetWidgetContainer.field_y.drawRightAligned(DequeWidgetContainer.field_w, 596, 472 + param0, 16777215, -1);
                             IntrusiveDequeIterator.drawNineSliceFrame(24, LoginIdentifier.field_a, (byte) 21, 604, 35, 455 + param0);
-                            LogoMeshAndSoftwareDrawing.a(455 + param0, (byte) 122, 35, UtcCalendarAndPacketHelpers.field_a, 604, 128, 24);
+                            LogoMeshAndSoftwareDrawing.drawNineSliceFrameWithOpacity(455 + param0, (byte) 122, 35, UtcCalendarAndPacketHelpers.field_a, 604, 128, 24);
                             MatchingFieldValidator.field_l.draw(609, param0 + 460);
                             DropTargetWidgetContainer.field_y.drawString(Integer.toString(MouseWheelSource.field_c), 626, 472 + param0, 16777215, -1);
                             var4_ref_String = PulsePowerAndExclusiveText.field_b;
@@ -479,11 +479,11 @@ public final class StarCannon extends NetworkGameClient {
                 case 68: {
                     var3 = DropTargetWidgetContainer.field_y.stringWidth(var4_ref_String);
                     IntrusiveDequeIterator.drawNineSliceFrame(24, SpriteButtonRenderer.field_v, (byte) -122, 1, var3 + 17, 455 + param0);
-                    LogoMeshAndSoftwareDrawing.a(param0 + 455, (byte) 122, var3 + 17, LoginIdentifier.field_e, 1, 128, 24);
+                    LogoMeshAndSoftwareDrawing.drawNineSliceFrameWithOpacity(param0 + 455, (byte) 122, var3 + 17, LoginIdentifier.field_e, 1, 128, 24);
                     DropTargetWidgetContainer.field_y.drawString(var4_ref_String, 10, 472 + param0, 16777215, -1);
                     var8 = 23 + var3;
                     IntrusiveDequeIterator.drawNineSliceFrame(24, LoginIdentifier.field_a, (byte) -115, var8 - 5, 10 + var7 * 5, param0 + 455);
-                    LogoMeshAndSoftwareDrawing.a(param0 + 455, (byte) 122, 10 + var7 * 5, UtcCalendarAndPacketHelpers.field_a, var8 - 5, 128, 24);
+                    LogoMeshAndSoftwareDrawing.drawNineSliceFrameWithOpacity(param0 + 455, (byte) 122, 10 + var7 * 5, UtcCalendarAndPacketHelpers.field_a, var8 - 5, 128, 24);
                     var9 = 0;
                     statePc = 69;
                     continue scanLoop1;
@@ -596,7 +596,7 @@ public final class StarCannon extends NetworkGameClient {
                         {
                             var3 = DropTargetWidgetContainer.field_y.stringWidth(BaseMenuWidgetStyle.field_o);
                             IntrusiveDequeIterator.drawNineSliceFrame(24, SpriteButtonRenderer.field_v, (byte) -118, -var3 + 311, 17 + var3, -param0 + 1);
-                            LogoMeshAndSoftwareDrawing.a(1 - param0, (byte) 122, var3 + 17, LoginIdentifier.field_e, 311 - var3, 128, 24);
+                            LogoMeshAndSoftwareDrawing.drawNineSliceFrameWithOpacity(1 - param0, (byte) 122, var3 + 17, LoginIdentifier.field_e, 311 - var3, 128, 24);
                             DropTargetWidgetContainer.field_y.drawRightAligned(BaseMenuWidgetStyle.field_o, 320, -param0 + 18, 16777215, -1);
                             var17 = Integer.toString(var9);
                             var3 = 11 + DropTargetWidgetContainer.field_y.stringWidth(var17);
@@ -620,7 +620,7 @@ public final class StarCannon extends NetworkGameClient {
                 }
                 case 90: {
                     IntrusiveDequeIterator.drawNineSliceFrame(24, LoginIdentifier.field_a, (byte) -113, 328, var3, -param0 + 1);
-                    LogoMeshAndSoftwareDrawing.a(-param0 + 1, (byte) 122, var3, UtcCalendarAndPacketHelpers.field_a, 328, 128, 24);
+                    LogoMeshAndSoftwareDrawing.drawNineSliceFrameWithOpacity(-param0 + 1, (byte) 122, var3, UtcCalendarAndPacketHelpers.field_a, 328, 128, 24);
                     DropTargetWidgetContainer.field_y.drawString(var17, 333, -param0 + 18, 16777215, -1);
                     statePc = 91;
                     continue scanLoop1;
@@ -1579,7 +1579,7 @@ public final class StarCannon extends NetworkGameClient {
             if (!CheckBoxWidget.f(-23093)) {
               if (BoundedRandomAccessFile.a(false)) {
                 stackIn_39_1 = (null != MenuSelectionInput.field_a);
-                var2 = AccountMenuAndOfferState.a((NetworkGameClient) (this), stackIn_39_1, (byte) 112);
+                var2 = AccountMenuAndOfferState.pollAccountMenuActions((NetworkGameClient) (this), stackIn_39_1, (byte) 112);
                 if (var2 == 1) {
                   PendingHighscoreSubmission.a(0);
                 }
@@ -1625,7 +1625,7 @@ public final class StarCannon extends NetworkGameClient {
             BufferedSocket.enqueueAchievementSubmission(4, (byte) -41, var5_ref);
           }
         }
-        WhirlpoolHasher.a(0, (byte) 95);
+        WhirlpoolHasher.flushPendingGamePackets(0, (byte) 95);
         while (DelayedPacketAndLoginHelpers.pollIncomingGamePacket(LoginCredentialType.field_k, (byte) -99)) {
           this.dispatchCommonPacket(true);
         }
@@ -1761,22 +1761,22 @@ public final class StarCannon extends NetworkGameClient {
                       ModalDialogHost.j(param1 ^ -1412);
                       return;
                     }
-                    LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.a(MenuSelectionInput.field_f, FrameTimer.field_f, (byte) -38, FullscreenNoticeType.field_a, "basic"), -13923, 60.0f);
+                    LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.formatArchiveGroupLoadingProgress(MenuSelectionInput.field_f, FrameTimer.field_f, (byte) -38, FullscreenNoticeType.field_a, "basic"), -13923, 60.0f);
                     return;
                   }
-                  LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.a(LoginCredentialType.field_g, BoundedRandomAccessFile.field_c, (byte) -38, SliderWidget.field_D, ""), -13923, 50.0f);
+                  LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.formatArchiveGroupLoadingProgress(LoginCredentialType.field_g, BoundedRandomAccessFile.field_c, (byte) -38, SliderWidget.field_D, ""), -13923, 50.0f);
                   return;
                 }
-                LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.a(MenuSelectionInput.field_f, ValidationStatusIcon.field_F, (byte) -38, FullscreenNoticeType.field_a, ""), param1 - 12479, 40.0f);
+                LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.formatArchiveGroupLoadingProgress(MenuSelectionInput.field_f, ValidationStatusIcon.field_F, (byte) -38, FullscreenNoticeType.field_a, ""), param1 - 12479, 40.0f);
                 return;
               }
-              LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.a(ResizableModalDialog.field_U, RichTextLayout.field_l, (byte) -38, BitPacketBuffer.field_l, ""), -13923, 30.0f);
+              LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.formatArchiveGroupLoadingProgress(ResizableModalDialog.field_U, RichTextLayout.field_l, (byte) -38, BitPacketBuffer.field_l, ""), -13923, 30.0f);
               return;
             }
-            LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.a(StandardContentDialog.field_ib, AccountNameAvailabilityValidator.field_p, (byte) -38, TextLayout.field_g, ""), -13923, 20.0f);
+            LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.formatArchiveGroupLoadingProgress(StandardContentDialog.field_ib, AccountNameAvailabilityValidator.field_p, (byte) -38, TextLayout.field_g, ""), -13923, 20.0f);
             return;
           }
-          LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.a(StandardContentDialog.field_ib, RegistrationAndArchiveErrorText.field_h, (byte) -38, TextLayout.field_g, ""), param1 ^ 13249, 10.0f);
+          LoginIdentifier.setLoadingProgress(SecondaryNodeDeque.formatArchiveGroupLoadingProgress(StandardContentDialog.field_ib, RegistrationAndArchiveErrorText.field_h, (byte) -38, TextLayout.field_g, ""), param1 ^ 13249, 10.0f);
           return;
         }
         if (null != RichTextLayout.field_l) {
@@ -1932,10 +1932,10 @@ public final class StarCannon extends NetworkGameClient {
         DropTargetWidgetContainer.field_y = UsernameLoginCredentials.loadBitmapFontByName("", ValidationStatusIcon.field_F, "b12", param1 + 1443, BoundedRandomAccessFile.field_c);
         PowerupDescriptionsAndTypes.field_b = UsernameLoginCredentials.loadBitmapFontByName("", ValidationStatusIcon.field_F, "font", -1, BoundedRandomAccessFile.field_c);
         var20 = SecondaryNodeDequeIterator.loadNamedSpriteFrames("screenshots", -105, "", ValidationStatusIcon.field_F);
-        ByteStorage.a(DequeWidgetContainer.loadNamedSprite("", 59, "mbfg", ValidationStatusIcon.field_F), -60, GameTitleAndFullscreenText.field_g);
+        ByteStorage.setMembershipPanelArtworkAndText(DequeWidgetContainer.loadNamedSprite("", 59, "mbfg", ValidationStatusIcon.field_F), -60, GameTitleAndFullscreenText.field_g);
         QuickChatDefinitionCache.a(DequeWidgetContainer.loadNamedSprite("", param1 ^ -1510, "mb_logo", ValidationStatusIcon.field_F), param1 + 1319);
         DelayedPcmStream.a(0, 125, 123, PowerupDescriptionsAndTypes.field_b, 1500, -52, 9, 9, 16777215, 0, DequeWidgetContainer.loadNamedSprite("", 60, "mbpb", ValidationStatusIcon.field_F));
-        NameValidationAndMenuSelection.a(126, var20);
+        NameValidationAndMenuSelection.setSlideshowSprites(126, var20);
         ProgressDialog.field_eb = null;
         var4_array = new IndexedSprite[1];
         var4_array[0] = DropTargetWidgetContainer.field_w[16 + AccountValidationResult.field_e];
@@ -2774,7 +2774,7 @@ public final class StarCannon extends NetworkGameClient {
           DraggableWidgetContainer.field_G = 0;
           ClientErrorReportingAndSignupText.field_e = "hahahah";
         }
-        while (LabeledWidgetContainer.e((byte) 103)) {
+        while (LabeledWidgetContainer.pollKeyEvent((byte) 103)) {
           stackIn_513_0 = ~field_E;
           stackIn_513_1 = -1;
           if (stackIn_513_0 < stackIn_513_1) {
@@ -3192,8 +3192,8 @@ public final class StarCannon extends NetworkGameClient {
         RegistrationAndArchiveErrorText.clearStaticReferences(87);
         PasswordHintAndPopupResources.clearStaticReferences(-76);
         NetworkGameClient.clearStaticReferences((byte) 39);
-        ClientException.b((byte) 70);
-        GameApplet.c(1719);
+        ClientException.clearStaticReferences((byte) 70);
+        GameApplet.clearAppletShellReferences(1719);
         AsyncUrlDownload.clearStaticReferences((byte) 121);
         MouseInput.clearStaticReferences(true);
         MouseWheelSource.clearStaticReferences(15686);
@@ -3216,7 +3216,7 @@ public final class StarCannon extends NetworkGameClient {
         PasswordErrorAndFrameResources.clearStaticReferences(4);
         TooltipAndIndexedSpriteSupport.clearStaticReferences(0);
         LevelFourAndEmailValidation.clearStaticReferences(false);
-        FrameTimer.a(0);
+        FrameTimer.clearStartupResourceReferences(0);
         AwtRasterBuffer.clearDeclaredStaticReferences(-124);
         StartupAssetLoadingSequence.clearStaticReferences(89);
         FullscreenFocusCanvas.clearStaticReferences(-1);
@@ -3228,7 +3228,7 @@ public final class StarCannon extends NetworkGameClient {
         MusicTrackData.a((byte) -113);
         TrackerMusicPlayer.clearStaticReferences();
         AudioOutput.clearStaticReferences();
-        ArchiveNetworkClient.g((byte) 101);
+        ArchiveNetworkClient.clearArchiveClientReferences((byte) 101);
         DiskCacheWorker.resetStaticState((byte) 27);
         BufferedRandomAccessFile.clearStaticReferences(-12539);
         BufferedSocket.resetStaticState(105);
@@ -3348,8 +3348,8 @@ public final class StarCannon extends NetworkGameClient {
         StripedProgressWidget.clearStaticReferences(1851621384);
         NameSuggestionsPanel.clearStaticReferences(-16);
         RichTextWidget.clearDeclaredStaticReferences((byte) 119);
-        ValidationStatusIcon.e(934716193);
-        ValidationStatusWidget.f(-200);
+        ValidationStatusIcon.clearArchiveAndUiReferences(934716193);
+        ValidationStatusWidget.clearTextWidgetReferences(-200);
         CheckBoxWidget.resetStaticState(13329);
         TextFieldValidator.d((byte) 100);
         InstructionsAndAchievementResources.clearStaticReferences(-117);
@@ -3364,7 +3364,7 @@ public final class StarCannon extends NetworkGameClient {
         DraggableWidgetContainer.clearStaticReferences(-123);
         DropTargetWidgetContainer.resetDeclaredStaticState(9392);
         PowerupType.clearStaticReferences(4432);
-        IterableNodeHashTable.a(false);
+        IterableNodeHashTable.clearStaticReferences(false);
         SecondaryNodeDeque.clearStaticReferences(-110);
         WeightedCacheEntry.clearStaticReferences(1);
         StrongCacheEntry.clearDeclaredStaticReferences(99);
@@ -3385,7 +3385,7 @@ public final class StarCannon extends NetworkGameClient {
         SolidSpriteFactoryAndAppletState.clearAppletAndSpriteSupportReferences(-113);
         QuickChatHelpAndProjection.clearStaticReferences(-91);
         PendingAchievementStatusRequest.clearStaticReferences(-1);
-        PendingAchievementSubmission.a(9681);
+        PendingAchievementSubmission.clearAchievementStaticReferences(9681);
         AccountRequestState.releaseStatics(true);
         AccountServiceResult.clearStaticReferences(-1);
         AccountValidationResult.resetStaticState(-115);
@@ -3407,7 +3407,7 @@ public final class StarCannon extends NetworkGameClient {
         PasswordValidator.clearStaticReferences((byte) -98);
         ConfirmedEmailAvailabilityValidator.clearDeclaredStaticReferences(1);
         AgeValidator.clearDeclaredStaticReferences(24979);
-        MatchingFieldValidator.e((byte) 114);
+        MatchingFieldValidator.clearGameTextAndSpriteReferences((byte) 114);
         FullscreenAndMenuSpriteState.clearStaticReferences((byte) 92);
         TextHotspotBounds.a(false);
         WeaponInstructionsAndLoginMethod.clearStaticReferences(11);

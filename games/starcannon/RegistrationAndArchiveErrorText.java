@@ -151,7 +151,7 @@ final class RegistrationAndArchiveErrorText {
               if (param0 != 816415832) {
                 RegistrationAndArchiveErrorText.a(16, -122);
               }
-              var3 = NodeHashTableIterator.a(127, var4, param1).getFile();
+              var3 = NodeHashTableIterator.applySessionOverridesToUrl(127, var4, param1).getFile();
               JavaScriptBridge.callWithArguments(new Object[]{"home", var3 + "home.ws"}, param1, "updatelinks", param0 ^ -816443192);
               JavaScriptBridge.callWithArguments(new Object[]{"gamelist", var3 + "togamelist.ws"}, param1, "updatelinks", param0 - 816443336);
               JavaScriptBridge.callWithArguments(new Object[]{"serverlist", var3 + "toserverlist.ws"}, param1, "updatelinks", -27504);

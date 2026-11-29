@@ -39,7 +39,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_4_0 = BufferedSocket.field_n;
             return stackIn_4_0;
           }
-          if (!CommonUiAndMeshRenderingSupport.a(var3, var4, -28169)) {
+          if (!CommonUiAndMeshRenderingSupport.isAcceptablePassword(var3, var4, -28169)) {
             stackIn_8_0 = BufferedSocket.field_n;
             return stackIn_8_0;
           }
@@ -118,7 +118,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_26_0 = PasswordHintAndPopupResources.field_c;
             return stackIn_26_0;
           }
-          if (!AccountTextComparisonAndLayout.a(var5, var3, true)) {
+          if (!AccountTextComparisonAndLayout.containsNameOrReverseWithoutUnderscores(var5, var3, true)) {
             stackIn_31_0 = BenefitsScreenResources.field_g;
             return stackIn_31_0;
           }
@@ -336,7 +336,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static Sprite[] createNineSlicePanelSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         Sprite[] var10;

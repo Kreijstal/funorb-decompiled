@@ -21,7 +21,7 @@ final class DelayedPcmStream extends PcmStream {
         field_j = null;
     }
 
-    final static String a(int param0, String param1, String param2, String param3) {
+    final static String replaceSubstring(int param0, String param1, String param2, String param3) {
         int var4 = 0;
         if (param0 == -1) {
           var4 = param1.indexOf(param3);
@@ -97,7 +97,7 @@ final class DelayedPcmStream extends PcmStream {
         return 0;
     }
 
-    final static void d(int param0) {
+    final static void clearMeshPriorityCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

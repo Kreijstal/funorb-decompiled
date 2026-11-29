@@ -12,7 +12,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int param0, boolean param1);
 
-    final static int b(int param0, int param1) {
+    final static int sinFixed2048(int param0, int param1) {
         if (param1 != 2047) {
           field_f = (PcmStreamMixer) null;
           return RasterProjectionTables.field_b[param0 & 2047];
@@ -29,7 +29,7 @@ abstract class ArchiveProvider {
           field_e = null;
           return;
         }
-        ArchiveProvider.b(-127, 29);
+        ArchiveProvider.sinFixed2048(-127, 29);
         field_b = null;
         field_g = null;
         field_a = null;

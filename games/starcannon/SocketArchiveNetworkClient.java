@@ -394,7 +394,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           var6 = 3 * param0;
           var7 = var5_int - 10;
-          DelayedPcmStream.d(-121);
+          DelayedPcmStream.clearMeshPriorityCounts(-121);
           if (param2.field_O > 0 &&
             param2.field_u != null) {
             FullscreenNoticeType.a(-5607);

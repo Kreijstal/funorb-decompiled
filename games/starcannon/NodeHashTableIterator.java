@@ -61,10 +61,10 @@ final class NodeHashTableIterator implements Iterator {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        NodeHashTableIterator.a(124, (java.net.URL) null, (java.applet.Applet) null);
+        NodeHashTableIterator.applySessionOverridesToUrl(124, (java.net.URL) null, (java.applet.Applet) null);
     }
 
-    final static java.net.URL a(int param0, java.net.URL param1, java.applet.Applet param2) {
+    final static java.net.URL applySessionOverridesToUrl(int param0, java.net.URL param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_2_0 = null;

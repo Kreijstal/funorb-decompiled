@@ -68,7 +68,7 @@ abstract class TextLayout {
             TextLayout.b(121);
           }
           var2 = 0;
-          while (LabeledWidgetContainer.e((byte) -115)) {
+          while (LabeledWidgetContainer.pollKeyEvent((byte) -115)) {
             SoundCache.field_c.handleVerticalNavigation(0);
             if (SoundCache.field_c.isClickOrConfirmRequested(param0 - 31380)) {
               var1_int = 1;

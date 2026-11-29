@@ -8,7 +8,7 @@ final class HuffmanDecoder {
     private int[] field_b;
     static String field_e;
 
-    final int a(byte param0, byte[] param1, int param2, byte[] param3, int param4, int param5) {
+    final int decompressHuffman(byte param0, byte[] param1, int param2, byte[] param3, int param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -226,7 +226,7 @@ final class HuffmanDecoder {
         field_d = null;
     }
 
-    final static ResourceArchive a(boolean param0, int param1) {
+    final static ResourceArchive openGameAssetArchive(boolean param0, int param1) {
         if (param0) {
           HuffmanDecoder.clearStaticReferences(true);
         }
@@ -237,7 +237,7 @@ final class HuffmanDecoder {
         throw new Error();
     }
 
-    final static PasswordRuleResultAndLinePainter a(String param0, int param1) {
+    final static PasswordRuleResultAndLinePainter validateEmailDomain(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
@@ -282,7 +282,7 @@ final class HuffmanDecoder {
               return stackIn_20_0;
             }
             var6 = var4[var5];
-            var7 = LabeledWidgetContainer.a(-127, var6);
+            var7 = LabeledWidgetContainer.validateEmailDomainLabel(-127, var6);
             if (var7 == null) {
               var5++;
               continue;

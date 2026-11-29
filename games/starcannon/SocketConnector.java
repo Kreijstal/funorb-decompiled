@@ -182,7 +182,7 @@ abstract class SocketConnector {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
           }
-          UsernameAndConfirmationResources.b((byte) 105);
+          UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) 105);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

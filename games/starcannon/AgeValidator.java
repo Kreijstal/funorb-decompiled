@@ -96,7 +96,7 @@ final class AgeValidator extends TextFieldValidator {
             field_j = (String[]) null;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = AccountFeedbackMessages.a(var5, 10);
+          var3_int = AccountFeedbackMessages.parseSignedDecimalInt(var5, 10);
           if (0 < var3_int &&
             var3_int <= 130) {
             return PlayfieldEntity.field_x;
@@ -137,7 +137,7 @@ final class AgeValidator extends TextFieldValidator {
           if (param0 < 89) {
             field_m = -11;
           }
-          stackIn_5_0 = (null != DisplayNameSelectionPanel.a(120, param1));
+          stackIn_5_0 = (null != DisplayNameSelectionPanel.findSocialEntryByName(120, param1));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

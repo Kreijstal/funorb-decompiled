@@ -371,11 +371,11 @@ final class LogoMeshAndSoftwareDrawing {
         }
         if (param0 <= 5) {
           var18 = (Sprite[]) null;
-          LogoMeshAndSoftwareDrawing.a(91, (byte) 22, 82, (Sprite[]) null, 63, -26, -49);
+          LogoMeshAndSoftwareDrawing.drawNineSliceFrameWithOpacity(91, (byte) 22, 82, (Sprite[]) null, 63, -26, -49);
         }
     }
 
-    final static void a(int param0, byte param1, int param2, Sprite[] param3, int param4, int param5, int param6) {
+    final static void drawNineSliceFrameWithOpacity(int param0, byte param1, int param2, Sprite[] param3, int param4, int param5, int param6) {
         int var22 = 0;
         int stackIn_11_0 = 0;
         int stackIn_14_0 = 0;

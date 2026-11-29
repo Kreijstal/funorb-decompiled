@@ -42,7 +42,7 @@ class RichTextWidget extends InteractiveWidget {
         if (param1 != -25343) {
           return (Sprite[]) null;
         }
-        return PasswordValidator.a(1, param4, 1, param3, 3, param0, 3, 1, param2);
+        return PasswordValidator.createNineSlicePanelSprites(1, param4, 1, param3, 3, param0, 3, 1, param2);
     }
 
     final static void clearStaticReferences(byte param0) {

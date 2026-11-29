@@ -131,10 +131,10 @@ final class ClientErrorReportingAndSignupText {
               var3 = var3 + param1;
             }
             AppletWindowAndBenefitsState.a((byte) -126, var3);
-            var6 = DelayedPcmStream.a(-1, var3, "%3a", ":");
-            var7 = DelayedPcmStream.a(-1, var6, "%40", "@");
-            var8 = DelayedPcmStream.a(-1, var7, "%26", "&");
-            var9 = DelayedPcmStream.a(-1, var8, "%23", "#");
+            var6 = DelayedPcmStream.replaceSubstring(-1, var3, "%3a", ":");
+            var7 = DelayedPcmStream.replaceSubstring(-1, var6, "%40", "@");
+            var8 = DelayedPcmStream.replaceSubstring(-1, var7, "%26", "&");
+            var9 = DelayedPcmStream.replaceSubstring(-1, var8, "%23", "#");
             if (null == IterableNodeHashTable.field_b) {
               return;
             }

@@ -128,7 +128,7 @@ final class RichTextLayout extends TextLayout {
           }
           DialogFrameAndLogoTiming.writeEncryptedPayload(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
           PlayfieldEffect.field_b.backpatchShortLength((byte) 88, -var5_int + PlayfieldEffect.field_b.position);
-          WhirlpoolHasher.a(-1, (byte) 95);
+          WhirlpoolHasher.flushPendingGamePackets(-1, (byte) 95);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

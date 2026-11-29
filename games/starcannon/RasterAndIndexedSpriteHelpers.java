@@ -130,7 +130,7 @@ final class RasterAndIndexedSpriteHelpers {
             return stackIn_2_0;
           }
           if (AccountValidationResult.decodeArchivedSpriteSheet((byte) 126, param3, param2, param1)) {
-            return DraggableWidgetContainer.h(126);
+            return DraggableWidgetContainer.buildDecodedIndexedSprites(126);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

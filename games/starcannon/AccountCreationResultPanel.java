@@ -68,7 +68,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             IntrusiveDequeIterator.openAccountLoginPanel(true, false, 2);
             return;
           }
-          StrongCacheEntry.f((byte) -80);
+          StrongCacheEntry.startLoginFromSavedCredentials((byte) -80);
           if (param2) {
             this.showAccountCreationConnectionFailure(108);
             this.closeDialog(-115);

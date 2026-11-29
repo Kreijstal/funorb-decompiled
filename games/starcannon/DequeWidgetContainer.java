@@ -434,7 +434,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(NodeHashTableIterator.a(127, var2, param0), "_top");
+              param0.getAppletContext().showDocument(NodeHashTableIterator.applySessionOverridesToUrl(127, var2, param0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -1178,9 +1178,9 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           var5_ref_StringLifetime1 = var1.readString(-39);
           var6_ref = var1.readString(-107);
-          var7_ref = DisplayNameSelectionPanel.a(120, var5_ref_StringLifetime1);
+          var7_ref = DisplayNameSelectionPanel.findSocialEntryByName(120, var5_ref_StringLifetime1);
           if (var7_ref == null) {
-            var7_ref = DisplayNameSelectionPanel.a(120, var6_ref);
+            var7_ref = DisplayNameSelectionPanel.findSocialEntryByName(120, var6_ref);
             if (null != var7_ref) {
               StartupAndTriangleRenderingSupport.field_d.put(2, (long)CheckBoxRenderer.normalizeAccountName(107, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
             }

@@ -48,7 +48,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearTextWidgetReferences(int param0) {
         if (param0 == -200) {
           field_I = null;
           field_J = null;
@@ -508,7 +508,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 field_J = (String) null;
               }
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(NodeHashTableIterator.a(127, var2, param0), "_top");
+              param0.getAppletContext().showDocument(NodeHashTableIterator.applySessionOverridesToUrl(127, var2, param0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

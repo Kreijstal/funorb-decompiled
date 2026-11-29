@@ -174,7 +174,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var3 = decompiledCaughtException;
             }
             if (param1) {
-              GameApplet.c(81);
+              GameApplet.clearAppletShellReferences(81);
             }
             try {
               this.getAppletContext().showDocument(new java.net.URL(this.getCodeBase(), "error_game_" + param0 + ".ws"), "_top");
@@ -266,7 +266,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (IntrusiveDequeIterator.isDecimalInteger(6, (CharSequence) ((Object) var4)) &&
-                        !(AccountFeedbackMessages.a((CharSequence) ((Object) var4), 10) >= 10)) {
+                        !(AccountFeedbackMessages.parseSignedDecimalInt((CharSequence) ((Object) var4), 10) >= 10)) {
                         this.showErrorPage("wrongjava", false);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -323,10 +323,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 WeightedCacheEntry.recordMaximumHeapMegabytes((byte) -6);
-                this.e(-121);
+                this.replaceGameCanvas(-121);
                 DisplayNameSelectionPanel.field_y = CanvasAndAudioSetup.createComponentRasterBuffer(ArchiveNetworkClient.field_n, (java.awt.Component) ((Object) DialogMessagePane.field_E), DiskCacheWorker.field_d, -21880);
                 this.initializeClient(-108);
-                WeaponInstructionsAndLoginMethod.field_d = AccountValidationResult.a(true);
+                WeaponInstructionsAndLoginMethod.field_d = AccountValidationResult.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != SliderTrackRenderer.field_b) {
@@ -519,7 +519,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowDeactivated(java.awt.event.WindowEvent param0) {
     }
 
-    public static void c(int param0) {
+    public static void clearAppletShellReferences(int param0) {
         try {
           field_d = null;
           if (param0 != 1719) {
@@ -617,7 +617,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final synchronized void e(int param0) {
+    final synchronized void replaceGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3_ref_java_awt_Insets = null;
         int var3 = 0;

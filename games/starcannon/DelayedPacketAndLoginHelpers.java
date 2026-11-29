@@ -103,7 +103,7 @@ final class DelayedPacketAndLoginHelpers {
         return (java.applet.Applet) ((Object) AppletWindowAndBenefitsState.field_b);
     }
 
-    final static LoginCredentials a(boolean param0, byte param1, String param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(boolean param0, byte param1, String param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;

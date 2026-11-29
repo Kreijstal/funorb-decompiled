@@ -265,7 +265,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(String param0, java.applet.Applet param1, int param2) {
+    final static void openRelativeBrowserPage(String param0, java.applet.Applet param1, int param2) {
         try {
           int var3_int = 0;
           Exception var3 = null;
@@ -281,7 +281,7 @@ final class DiskCacheWorker implements Runnable {
             try {
               var3_int = -20 / ((param2 - 8) / 58);
               var4 = new java.net.URL(param1.getCodeBase(), param0);
-              var4 = NodeHashTableIterator.a(127, var4, param1);
+              var4 = NodeHashTableIterator.applySessionOverridesToUrl(127, var4, param1);
               NetworkGameClient.openExternalUrl(true, var4.toString(), 64, param1);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

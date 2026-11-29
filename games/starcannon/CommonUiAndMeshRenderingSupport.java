@@ -78,7 +78,7 @@ final class CommonUiAndMeshRenderingSupport {
         return (char)var2;
     }
 
-    final static void a(int param0, int param1, int param2, MeshVertexData param3, int param4, int param5, int param6, int param7) {
+    final static void drawLitMeshFaces(int param0, int param1, int param2, MeshVertexData param3, int param4, int param5, int param6, int param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -281,7 +281,7 @@ final class CommonUiAndMeshRenderingSupport {
         }
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean isAcceptablePassword(String param0, String param1, int param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
@@ -311,7 +311,7 @@ final class CommonUiAndMeshRenderingSupport {
           if (BitPacketBuffer.containsNameOrReverse(param1, (byte) -113, param0)) {
             return false;
           }
-          if (!AccountTextComparisonAndLayout.a(param1, param0, true)) {
+          if (!AccountTextComparisonAndLayout.containsNameOrReverseWithoutUnderscores(param1, param0, true)) {
             return true;
           }
           return false;

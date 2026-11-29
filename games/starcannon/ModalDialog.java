@@ -304,7 +304,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           var2_int = -11 % ((29 - param1) / 41);
           var3 = new BinaryBitmapFont(param0, DialogFrameAndLogoTiming.field_d, field_H, AsyncUrlDownload.field_d, CheckBoxWidget.field_C, FullscreenAndMenuSpriteState.field_c);
-          UsernameAndConfirmationResources.b((byte) -49);
+          UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) -49);
           stackIn_4_0 = var3;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

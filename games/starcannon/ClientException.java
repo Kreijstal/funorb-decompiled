@@ -20,7 +20,7 @@ final class ClientException extends RuntimeException {
         return null;
     }
 
-    public static void b(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_c = null;
         if (param0 <= 40) {
           ClientException.a(78);

@@ -89,7 +89,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadLocalizedGameText(ResourceArchive param0, int param1) {
         RuntimeException stackIn_373_0 = null;
         StringBuilder stackIn_373_1 = null;
         String stackIn_374_2 = null;
@@ -636,7 +636,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearGameTextAndSpriteReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -673,7 +673,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param1 != -26188) {
-            MatchingFieldValidator.e((byte) 95);
+            MatchingFieldValidator.clearGameTextAndSpriteReferences((byte) 95);
           }
           if (!param0.equals(this.field_n.field_k)) {
             stackIn_16_0 = BufferedSocket.field_n;

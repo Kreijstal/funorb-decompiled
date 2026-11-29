@@ -28,7 +28,7 @@ final class UtcCalendarAndPacketHelpers {
               var3_int = param1;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + GraphicsAndResumeMenuLabels.field_a.a((byte) 125, param0.payload, var3_int, var4, param0.position, 0);
+            param0.position = param0.position + GraphicsAndResumeMenuLabels.field_a.decompressHuffman((byte) 125, param0.payload, var3_int, var4, param0.position, 0);
             var5 = ReflectionCheckRequest.decodeCp1252String(param2, param2 ^ 71, var4, var3_int);
             stackIn_3_0 = var5;
             return stackIn_3_0;

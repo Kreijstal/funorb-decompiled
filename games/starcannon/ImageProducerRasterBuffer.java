@@ -210,7 +210,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         try {
           ArchiveProvider.field_b.processPointerInput((byte) -117, true, SecondaryNodeDequeIterator.field_h, AlternateUsernameLoginCredentials.field_j);
           ArchiveProvider.field_b.advanceDialogs(-10597);
-          while (LabeledWidgetContainer.e((byte) 107)) {
+          while (LabeledWidgetContainer.pollKeyEvent((byte) 107)) {
             ArchiveProvider.field_b.processKeyInput(MeshVertexData.field_B, -119, StarCannon.field_E);
           }
           if (AccountNameNormalization.field_a != -1) {

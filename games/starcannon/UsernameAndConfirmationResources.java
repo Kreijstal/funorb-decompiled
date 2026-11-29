@@ -15,7 +15,7 @@ final class UsernameAndConfirmationResources {
         field_b = null;
     }
 
-    final static void b(byte param0) {
+    final static void clearSpriteDecodeBuffers(byte param0) {
         DialogFrameAndLogoTiming.field_d = null;
         CheckBoxWidget.field_C = null;
         FullscreenAndMenuSpriteState.field_c = (byte[][]) null;

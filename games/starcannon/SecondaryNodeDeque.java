@@ -33,7 +33,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final static String a(String param0, ResourceArchive param1, byte param2, String param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, ResourceArchive param1, byte param2, String param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_4_0 = null;
         String stackIn_6_0 = null;

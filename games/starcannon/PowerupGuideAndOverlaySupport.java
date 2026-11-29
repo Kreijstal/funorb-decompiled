@@ -20,7 +20,7 @@ final class PowerupGuideAndOverlaySupport {
         try {
           for (var2_int = 0; var2_int < param1.length(); var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!ArchiveNetworkClient.a((char) var3, false) &&
+            if (!ArchiveNetworkClient.isAsciiLetter((char) var3, false) &&
               !GameTitleAndFullscreenText.isAsciiDigit(48, (char) var3)) {
               return true;
             }
@@ -57,12 +57,12 @@ final class PowerupGuideAndOverlaySupport {
         if (DialogMessagePane.field_E != null) {
           AchievementUnlockNotice.detachCanvasInputListeners(DialogMessagePane.field_E, false);
         }
-        NameValidationAndMenuSelection.a((byte) 98);
+        NameValidationAndMenuSelection.releaseKeyboardInputLock((byte) 98);
         SpriteAlignmentAndEntityQueue.a(1392);
         LevelFourAndEmailValidation.closeArchiveConnections(79);
         if (IsaacRandom.b(param0 - 127)) {
           PlayfieldEffect.field_b.writeCipheredByte((byte) 76, 1);
-          WhirlpoolHasher.a(0, (byte) 95);
+          WhirlpoolHasher.flushPendingGamePackets(0, (byte) 95);
         }
         SignupAndLowGraphicsResources.a((byte) 27);
     }

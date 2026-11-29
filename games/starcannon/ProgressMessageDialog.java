@@ -26,7 +26,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!MouseInput.isOfflineMode(112)) {
-            ReflectionReplyAndUiResources.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
+            ReflectionReplyAndUiResources.createAndQueueAchievementSubmission(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
             return;
           }
           SecondaryNodeDeque.field_e.addLast(86, new PendingAchievementSubmission(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, PendingAchievementStatusRequest.field_h));
@@ -38,7 +38,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (!MouseInput.isOfflineMode(112)) {
-          ReflectionReplyAndUiResources.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
+          ReflectionReplyAndUiResources.createAndQueueAchievementSubmission(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
           return;
         }
         SecondaryNodeDeque.field_e.addLast(86, new PendingAchievementSubmission(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, PendingAchievementStatusRequest.field_h));
@@ -90,7 +90,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             GraphicsAndResumeMenuLabels.setAccountDialogResult(3, 0);
             this.closeDialog(125);
           } else {
-            DiskCacheWorker.a("tochangedisplayname.ws", DelayedPacketAndLoginHelpers.getActiveApplet(90), 100);
+            DiskCacheWorker.openRelativeBrowserPage("tochangedisplayname.ws", DelayedPacketAndLoginHelpers.getActiveApplet(90), 100);
           }
           if (!param2) {
             return;

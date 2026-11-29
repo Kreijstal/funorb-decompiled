@@ -444,7 +444,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_K.field_k);
         } catch (NumberFormatException numberFormatException) {
         }
-        return WhirlpoolHasher.a(this.field_D.field_z, this.field_L.field_k, this.field_J.field_k, var2, this.field_z.field_k, 0, this);
+        return WhirlpoolHasher.beginAccountCreation(this.field_D.field_z, this.field_L.field_k, this.field_J.field_k, var2, this.field_z.field_k, 0, this);
     }
 
     final static void a(int[] param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {

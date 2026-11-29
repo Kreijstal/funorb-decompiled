@@ -95,7 +95,7 @@ final class ReflectionReplyAndUiResources extends IntrusiveNode {
         }
     }
 
-    final static PendingAchievementSubmission a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static PendingAchievementSubmission createAndQueueAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         PendingAchievementSubmission var8 = new PendingAchievementSubmission(param7, param0, param2, param4, param3, param1);
         DelegatingCanvas.field_f.addLast(101, var8);
         if (param5 != -1893600464) {
@@ -105,7 +105,7 @@ final class ReflectionReplyAndUiResources extends IntrusiveNode {
         return var8;
     }
 
-    final static void a(BitPacketBuffer param0, byte param1) {
+    final static void writeReflectionCheckResult(BitPacketBuffer param0, byte param1) {
         try {
           int var10_int = 0;
           RuntimeException stackIn_65_0 = null;

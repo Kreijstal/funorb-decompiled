@@ -6,7 +6,7 @@ final class NameValidationAndMenuSelection {
     static int field_b;
     static String field_c;
 
-    final static void a(byte param0) {
+    final static void releaseKeyboardInputLock(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -31,11 +31,11 @@ final class NameValidationAndMenuSelection {
         field_a = null;
         if (param0 != -1) {
           Sprite[] var2 = (Sprite[]) null;
-          NameValidationAndMenuSelection.a(-118, (Sprite[]) null);
+          NameValidationAndMenuSelection.setSlideshowSprites(-118, (Sprite[]) null);
         }
     }
 
-    final static void a(int param0, Sprite[] param1) {
+    final static void setSlideshowSprites(int param0, Sprite[] param1) {
         RuntimeException var2 = null;
         Sprite[] var3 = null;
         RuntimeException stackIn_8_0 = null;
@@ -52,7 +52,7 @@ final class NameValidationAndMenuSelection {
             return;
           }
           var3 = (Sprite[]) null;
-          NameValidationAndMenuSelection.a(117, (Sprite[]) null);
+          NameValidationAndMenuSelection.setSlideshowSprites(117, (Sprite[]) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

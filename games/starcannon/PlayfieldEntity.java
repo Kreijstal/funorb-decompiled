@@ -1474,7 +1474,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               DialogFrameAndLogoTiming.writeEncryptedPayload(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
               PlayfieldEffect.field_b.backpatchByteLength(PlayfieldEffect.field_b.position - var9, 31700);
             }
-            WhirlpoolHasher.a(-1, (byte) 95);
+            WhirlpoolHasher.flushPendingGamePackets(-1, (byte) 95);
             BossMusicAndConnectionState.field_c = BenefitsScreenResources.field_a;
           }
           if (BenefitsScreenResources.field_a == BossMusicAndConnectionState.field_c &&

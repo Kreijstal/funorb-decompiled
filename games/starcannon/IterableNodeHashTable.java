@@ -33,14 +33,14 @@ final class IterableNodeHashTable implements Iterable {
         return var5;
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_b = null;
         if (param0) {
-          IterableNodeHashTable.a(44);
+          IterableNodeHashTable.isAccountValidationPending(44);
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int roundUpToMultipleOfEight(int param0, int param1) {
         int var3 = 0;
         int var2 = 0;
         int var3Lifetime1;
@@ -51,7 +51,7 @@ final class IterableNodeHashTable implements Iterable {
           var3 = var2 + param1;
           return var3;
         }
-        IterableNodeHashTable.a(-51, -124);
+        IterableNodeHashTable.roundUpToMultipleOfEight(-51, -124);
         var3Lifetime1 = var2 + param1;
         return var3Lifetime1;
     }
@@ -73,7 +73,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAccountValidationPending(int param0) {
         if (param0 >= -44) {
           return true;
         }

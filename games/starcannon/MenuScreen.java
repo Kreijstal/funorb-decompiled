@@ -1368,7 +1368,7 @@ final class MenuScreen {
         regionExit1: {
           if (!MouseInput.isOfflineMode(73)) {
             if (LoadingTextAndAchievementArtwork.field_a == null) {
-              LoadingTextAndAchievementArtwork.field_a = DisplayNameSelectionPanel.b(3, 1, 1, -84, 10);
+              LoadingTextAndAchievementArtwork.field_a = DisplayNameSelectionPanel.getOrRequestRankingTable(3, 1, 1, -84, 10);
             }
             var4_ref_vc = LoadingTextAndAchievementArtwork.field_a;
             if (!var4_ref_vc.field_j) {
@@ -1378,7 +1378,7 @@ final class MenuScreen {
                 var3 = HuffmanDecoder.field_a;
                 var5 = var4_ref_vc.field_n[RasterAndIndexedSpriteHelpers.field_a];
                 var20 = var4_ref_vc.field_o[RasterAndIndexedSpriteHelpers.field_a];
-                var7 = DraggableWidgetContainer.a(RasterAndIndexedSpriteHelpers.field_a, -1, StartupAndTriangleRenderingSupport.field_f, var4_ref_vc);
+                var7 = DraggableWidgetContainer.findSubmittedScoreRow(RasterAndIndexedSpriteHelpers.field_a, -1, StartupAndTriangleRenderingSupport.field_f, var4_ref_vc);
                 var8 = var16.field_p + 120;
                 var9 = 0;
                 while (var9 < 10) {
@@ -1465,7 +1465,7 @@ final class MenuScreen {
             UsernameLoginCredentials.transitionToMenu(param0 ^ -109, 0, true);
           }
         }
-        while (LabeledWidgetContainer.e((byte) -81)) {
+        while (LabeledWidgetContainer.pollKeyEvent((byte) -81)) {
           stackIn_25_0 = -14;
           stackIn_25_1 = ~MeshVertexData.field_B;
           if (stackIn_25_0 != stackIn_25_1) {

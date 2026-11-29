@@ -110,7 +110,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
             DialogFrameAndLogoTiming.field_c = 2;
           } else {
             if (IntrusiveDequeIterator.isDecimalInteger(6, (CharSequence) ((Object) var7))) {
-              DialogFrameAndLogoTiming.field_c = AccountFeedbackMessages.a((CharSequence) ((Object) var7), 10);
+              DialogFrameAndLogoTiming.field_c = AccountFeedbackMessages.parseSignedDecimalInt((CharSequence) ((Object) var7), 10);
             } else {
               DialogFrameAndLogoTiming.field_c = 2;
             }

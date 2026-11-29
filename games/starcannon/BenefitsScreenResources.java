@@ -249,7 +249,7 @@ final class BenefitsScreenResources {
             } else {
               stackIn_49_2 = 4;
             }
-            var3Lifetime4 = (stackIn_48_0 * ArchiveProvider.b(stackIn_48_1 << stackIn_49_2, 2047) >> 16) + 40;
+            var3Lifetime4 = (stackIn_48_0 * ArchiveProvider.sinFixed2048(stackIn_48_1 << stackIn_49_2, 2047) >> 16) + 40;
             if (var3Lifetime4 > 0) {
               PasswordHintAndPopupResources.field_a.drawAdditive(230, 389, var3Lifetime4);
               PasswordHintAndPopupResources.field_a.drawAdditive(232, 389, var3Lifetime4);
@@ -281,7 +281,7 @@ final class BenefitsScreenResources {
             LoginIdentifier.field_b.draw(586, var2Lifetime4);
             if (var2Lifetime4 < PowerupGuideAndOverlaySupport.field_c &&
               AccountCreationPhaseAndText.field_b.field_v + var2Lifetime4 > PowerupGuideAndOverlaySupport.field_c) {
-              var3Lifetime5 = (ArchiveProvider.b(Bzip2State.field_a << 4, 2047) * 40 >> 16) + 40;
+              var3Lifetime5 = (ArchiveProvider.sinFixed2048(Bzip2State.field_a << 4, 2047) * 40 >> 16) + 40;
               if (0 < var3Lifetime5) {
                 if (269 - AccountCreationPhaseAndText.field_b.field_u < AgeAndAchievementMenuResources.field_d &&
                   AgeAndAchievementMenuResources.field_d < 269) {

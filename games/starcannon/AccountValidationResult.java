@@ -30,7 +30,7 @@ final class AccountValidationResult {
           if (var5 == null) {
             return false;
           }
-          DelegatingCanvas.a(var5, 0);
+          DelegatingCanvas.decodeIndexedSpriteSheet(var5, 0);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -100,7 +100,7 @@ final class AccountValidationResult {
         return this.field_f;
     }
 
-    final static FrameTimer a(boolean param0) {
+    final static FrameTimer createGameClock(boolean param0) {
         if (!param0) {
           return (FrameTimer) null;
         }

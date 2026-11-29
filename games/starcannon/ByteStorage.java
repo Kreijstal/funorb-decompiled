@@ -41,7 +41,7 @@ abstract class ByteStorage {
         return PasswordRuleResultAndLinePainter.field_b;
     }
 
-    final static Boolean c(byte param0) {
+    final static Boolean takePendingLoginBooleanReply(byte param0) {
         Boolean var1 = SolidSpriteFactoryAndAppletState.field_g;
         int var2 = -38 % ((param0 - 14) / 60);
         SolidSpriteFactoryAndAppletState.field_g = null;
@@ -55,7 +55,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static void a(Sprite param0, int param1, String param2) {
+    final static void setMembershipPanelArtworkAndText(Sprite param0, int param1, String param2) {
         IntrusiveDequeIterator.field_c = param0;
         if (param1 > -54) {
           return;

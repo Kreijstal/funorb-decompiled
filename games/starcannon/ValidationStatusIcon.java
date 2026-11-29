@@ -145,7 +145,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearArchiveAndUiReferences(int param0) {
         field_I = null;
         field_C = null;
         if (param0 != 934716193) {

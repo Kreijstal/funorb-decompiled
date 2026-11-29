@@ -40,13 +40,13 @@ abstract class ArchiveNetworkClient {
 
     abstract void resetAfterValidationFailure(byte param0);
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiLetter(char param0, boolean param1) {
         RuntimeException var2 = null;
         boolean stackIn_16_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            ArchiveNetworkClient.a('￣', true);
+            ArchiveNetworkClient.isAsciiLetter('￣', true);
           }
           stackIn_16_0 = ((!(param0 < 65) &&
             !(param0 > 90)) ||
@@ -89,7 +89,7 @@ abstract class ArchiveNetworkClient {
           var8.field_w = param4;
           var8.field_o = param3;
           if (param2 != -28612) {
-            ArchiveNetworkClient.g((byte) -10);
+            ArchiveNetworkClient.clearArchiveClientReferences((byte) -10);
           }
           var8.field_j = var6_long;
           if (param3) {
@@ -3161,7 +3161,7 @@ abstract class ArchiveNetworkClient {
         decompiledBody.run();
     }
 
-    public static void g(byte param0) {
+    public static void clearArchiveClientReferences(byte param0) {
         try {
           int var1_int = 106 / ((param0 + 35) / 51);
           field_j = null;
@@ -3209,7 +3209,7 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static int a(int param0, Random param1, int param2) {
+    final static int nextBoundedRandomInt(int param0, Random param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -3228,7 +3228,7 @@ abstract class ArchiveNetworkClient {
           if (param0 != 2) {
             field_j = (WidgetThemeAndAccountAlphabet) null;
           }
-          if (LabeledWidgetContainer.a(param2, 111)) {
+          if (LabeledWidgetContainer.hasAtMostOneSetBit(param2, 111)) {
             stackIn_10_0 = (int)((4294967295L & (long)param1.nextInt()) * (long)param2 >> 32);
             return stackIn_10_0;
           }

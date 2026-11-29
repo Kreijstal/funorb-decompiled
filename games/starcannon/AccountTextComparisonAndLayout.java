@@ -7,7 +7,7 @@ final class AccountTextComparisonAndLayout {
     static int[] field_a;
     static int[] field_c;
 
-    final static boolean a(String param0, String param1, boolean param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, String param1, boolean param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;

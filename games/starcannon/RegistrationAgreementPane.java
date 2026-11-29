@@ -110,7 +110,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == this.field_y) {
-            StrongCacheEntry.f((byte) -80);
+            StrongCacheEntry.startLoginFromSavedCredentials((byte) -80);
             this.field_z.closeDialog(-94);
           }
           if (!param2) {
@@ -176,7 +176,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 200) {
-            stackIn_4_0 = AccountRequestState.a(param1, false, false);
+            stackIn_4_0 = AccountRequestState.hasValidDisplayNameCharacters(param1, false, false);
             return stackIn_4_0;
           }
           return true;

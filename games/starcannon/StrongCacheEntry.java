@@ -35,7 +35,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           return 255 & param1;
         }
         ResourceArchive var3 = (ResourceArchive) null;
-        StrongCacheEntry.a((ResourceArchive) null, (ResourceArchive) null, 8);
+        StrongCacheEntry.setInterfaceResourceArchives((ResourceArchive) null, (ResourceArchive) null, 8);
         return 255 & param1;
     }
 
@@ -117,7 +117,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         field_q = null;
     }
 
-    final static void f(byte param0) {
+    final static void startLoginFromSavedCredentials(byte param0) {
         if (param0 != -80) {
           return;
         }
@@ -147,7 +147,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         return false;
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, int param2) {
+    final static void setInterfaceResourceArchives(ResourceArchive param0, ResourceArchive param1, int param2) {
         try {
           CalendarAndArchiveResources.field_a = param0;
           AccountRequestState.field_a = param1;

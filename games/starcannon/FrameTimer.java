@@ -13,7 +13,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(byte param0, long param1);
 
-    final static void c(byte param0) {
+    final static void renderStartupLogoGlow(byte param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;
@@ -41,7 +41,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static int a(boolean param0, int param1, String param2, String param3, int param4, String param5, byte param6) {
+    final static int pollAccountCreationRequest(boolean param0, int param1, String param2, String param3, int param4, String param5, byte param6) {
         LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
         LoginIdentifier var8 = null;
@@ -90,11 +90,11 @@ abstract class FrameTimer {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStartupResourceReferences(int param0) {
         field_a = null;
         field_e = null;
         if (param0 != 0) {
-          FrameTimer.c((byte) -66);
+          FrameTimer.renderStartupLogoGlow((byte) -66);
         }
         field_g = null;
         field_f = null;

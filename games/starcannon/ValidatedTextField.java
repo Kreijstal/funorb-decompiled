@@ -126,7 +126,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var4 = param1.substring(var2_int + 1);
             var5 = DequeWidgetContainer.a((byte) 63, var3);
             if (var5 == null) {
-              return HuffmanDecoder.a(var4, 112);
+              return HuffmanDecoder.validateEmailDomain(var4, 112);
             }
             stackIn_14_0 = var5;
             return stackIn_14_0;

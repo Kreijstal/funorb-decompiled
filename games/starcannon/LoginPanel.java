@@ -39,7 +39,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], CheckBoxWidget.field_C[var2], var11);
         }
         var2Lifetime1 = 57 / ((47 - param0) / 46);
-        UsernameAndConfirmationResources.b((byte) -82);
+        UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) -82);
         return var1;
     }
 

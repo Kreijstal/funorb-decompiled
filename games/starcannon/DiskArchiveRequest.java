@@ -22,10 +22,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final static LoginIdentifier d(byte param0) {
         if (param0 == 10) {
-          return new LoginIdentifier(AccountIdentifierAndBytePoolState.a(29084), IterableNodeHashTable.a(-86));
+          return new LoginIdentifier(AccountIdentifierAndBytePoolState.a(29084), IterableNodeHashTable.isAccountValidationPending(-86));
         }
         field_x = (PasswordRuleResultAndLinePainter) null;
-        return new LoginIdentifier(AccountIdentifierAndBytePoolState.a(29084), IterableNodeHashTable.a(-86));
+        return new LoginIdentifier(AccountIdentifierAndBytePoolState.a(29084), IterableNodeHashTable.isAccountValidationPending(-86));
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

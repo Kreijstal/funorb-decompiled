@@ -17,7 +17,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, int param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_30_0 = 0;

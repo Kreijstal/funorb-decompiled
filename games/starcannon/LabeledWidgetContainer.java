@@ -88,7 +88,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_z = null;
     }
 
-    final static boolean e(byte param0) {
+    final static boolean pollKeyEvent(byte param0) {
         Object var1 = null;
         int var2 = 0;
         Throwable var3 = null;
@@ -108,7 +108,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return stackIn_6_0;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasAtMostOneSetBit(int param0, int param1) {
         if (param1 < 10) {
           field_y = -37;
         }
@@ -251,7 +251,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static PasswordRuleResultAndLinePainter a(int param0, String param1) {
+    final static PasswordRuleResultAndLinePainter validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -277,7 +277,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return stackIn_8_0;
           }
           if (param0 >= -67) {
-            LabeledWidgetContainer.e((byte) 85);
+            LabeledWidgetContainer.pollKeyEvent((byte) 85);
           }
           for (var3 = 0; var3 < var2_int; var3++) {
             var4 = param1.charAt(var3);

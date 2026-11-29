@@ -21,7 +21,7 @@ final class AccountRequestState {
         throw new IllegalStateException();
     }
 
-    final static boolean a(CharSequence param0, boolean param1, boolean param2) {
+    final static boolean hasValidDisplayNameCharacters(CharSequence param0, boolean param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -31,7 +31,7 @@ final class AccountRequestState {
         RuntimeException decompiledCaughtException = null;
         var4 = StarCannon.field_A;
         try {
-          if (!DraggableWidgetContainer.a((byte) -79, param1, param0)) {
+          if (!DraggableWidgetContainer.hasValidAccountNameStructure((byte) -79, param1, param0)) {
             return false;
           }
           if (param2) {
@@ -57,7 +57,7 @@ final class AccountRequestState {
         }
     }
 
-    final static Sprite[] a(int param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSprites(int param0) {
         int var2 = 0;
         int var6_int = 0;
         int var7 = 0;
@@ -97,7 +97,7 @@ final class AccountRequestState {
             var1[var2] = (Sprite) ((Object) new ArgbSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], CheckBoxWidget.field_C[var2], var16));
           }
         }
-        UsernameAndConfirmationResources.b((byte) -104);
+        UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) -104);
         return var1;
     }
 

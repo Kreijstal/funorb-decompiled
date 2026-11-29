@@ -109,7 +109,7 @@ final class GzipDecompressor {
               PowerupGuideAndOverlaySupport.field_d[var18] = PowerupGuideAndOverlaySupport.field_d[var18] + PcmOutputWorker.field_h[var15][var18];
             }
             FullscreenNoticeResources.projectMeshAndBucketFaces(false, false, 88, PowerupGuideAndOverlaySupport.field_d, var17, ChatRecordAndNameSuggestionText.field_l, true);
-            CommonUiAndMeshRenderingSupport.a(var9Lifetime1, param0 ^ -1196711933, var12Lifetime1, var17, var14, var8Lifetime1, var7Lifetime1, var13Lifetime1);
+            CommonUiAndMeshRenderingSupport.drawLitMeshFaces(var9Lifetime1, param0 ^ -1196711933, var12Lifetime1, var17, var14, var8Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -333,7 +333,7 @@ final class GzipDecompressor {
                 return stackIn_66_0;
               }
             }
-            while (LabeledWidgetContainer.e((byte) 93)) {
+            while (LabeledWidgetContainer.pollKeyEvent((byte) 93)) {
               EventQueueAndGameDataSupport.field_a.handleArrowNavigation(0, param1 - 101);
               if (EventQueueAndGameDataSupport.field_a.isClickOrConfirmRequested(0)) {
                 if (EventQueueAndGameDataSupport.field_a.field_k == 0) {

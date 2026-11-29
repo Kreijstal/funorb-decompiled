@@ -157,7 +157,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             }
             if (BossMusicAndConnectionState.field_c == Windows1252AndPowerupState.field_b) {
               if (!param3) {
-                LoginAndLeaderboardMenuState.field_h = DelayedPacketAndLoginHelpers.a(false, (byte) -49, param5, param0);
+                LoginAndLeaderboardMenuState.field_h = DelayedPacketAndLoginHelpers.createLoginCredentialsFromText(false, (byte) -49, param5, param0);
               } else {
                 var10 = (String) null;
                 LoginAndLeaderboardMenuState.field_h = ArchiveRequest.createLoginCredentials(param0, -66, BoundedRandomAccessFile.field_a, (String) null, false);
@@ -165,7 +165,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               PlayfieldEffect.field_b.position = 0;
               PlayfieldEffect.field_b.writeByte(14, -51);
               PlayfieldEffect.field_b.writeByte(LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1).field_j, -92);
-              WhirlpoolHasher.a(-1, (byte) 95);
+              WhirlpoolHasher.flushPendingGamePackets(-1, (byte) 95);
               BossMusicAndConnectionState.field_c = GameTitleAndFullscreenText.field_d;
             }
             if (param4 != -1) {

@@ -76,7 +76,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(int param0, int param1, PendingHighscoreSubmission param2, PendingRankingTableRequest param3) {
+    final static int findSubmittedScoreRow(int param0, int param1, PendingHighscoreSubmission param2, PendingRankingTableRequest param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -119,7 +119,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             }
             if (param1 != -1) {
               var9 = (CharSequence) null;
-              DraggableWidgetContainer.a((byte) -65, true, (CharSequence) null);
+              DraggableWidgetContainer.hasValidAccountNameStructure((byte) -65, true, (CharSequence) null);
             }
             stackIn_23_0 = -1;
             return stackIn_23_0;
@@ -248,7 +248,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static IndexedSprite[] h(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSprites(int param0) {
         int var2 = 0;
         int var3 = StarCannon.field_A;
         IndexedSprite[] var1 = new IndexedSprite[AccountTextComparisonAndLayout.field_b];
@@ -257,7 +257,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           var1[var2] = new IndexedSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], CheckBoxWidget.field_C[var2], FullscreenAndMenuSpriteState.field_c[var2], ArchiveDataAndUnreadMessageState.field_g);
         }
         var2Lifetime1 = -67 / ((-49 - param0) / 58);
-        UsernameAndConfirmationResources.b((byte) 123);
+        UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) 123);
         return var1;
     }
 
@@ -268,7 +268,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean a(byte param0, boolean param1, CharSequence param2) {
+    final static boolean hasValidAccountNameStructure(byte param0, boolean param1, CharSequence param2) {
         int var6 = 0;
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;

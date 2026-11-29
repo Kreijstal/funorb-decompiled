@@ -27,14 +27,14 @@ final class WhirlpoolHasher {
         field_b = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void flushPendingGamePackets(int param0, byte param1) {
         try {
           IOException iOException = null;
           AccountRegistrationPanel var3 = null;
           Throwable decompiledCaughtException = null;
           if (param1 != 95) {
             var3 = (AccountRegistrationPanel) null;
-            WhirlpoolHasher.a(true, (String) null, (String) null, 96, (String) null, 67, (AccountRegistrationPanel) null);
+            WhirlpoolHasher.beginAccountCreation(true, (String) null, (String) null, 96, (String) null, 67, (AccountRegistrationPanel) null);
           }
           if (null != StartupAndTriangleRenderingSupport.field_b && (0 > param0 ||
             IncomingChatAndAccountDialog.field_a == BossMusicAndConnectionState.field_c)) {
@@ -212,7 +212,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static boolean a(boolean param0, String param1, String param2, int param3, String param4, int param5, AccountRegistrationPanel param6) {
+    final static boolean beginAccountCreation(boolean param0, String param1, String param2, int param3, String param4, int param5, AccountRegistrationPanel param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_14_0 = null;

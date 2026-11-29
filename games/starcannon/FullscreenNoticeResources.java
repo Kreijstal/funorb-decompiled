@@ -303,7 +303,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         RuntimeException var2 = null;
         try {
           var2_int = -20 / ((param0 + 78) / 48);
-          stackIn_1_0 = ArchiveNetworkClient.a(2, GzipDecompressor.field_c, param1);
+          stackIn_1_0 = ArchiveNetworkClient.nextBoundedRandomInt(2, GzipDecompressor.field_c, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -183,7 +183,7 @@ final class NodeHashTableWithCursor {
         return var5Lifetime1;
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void ensureRankingWorkspace(int param0, boolean param1, int param2) {
         if (null == RankedRowsAndReconnectState.field_c) {
           RankedRowsAndReconnectState.field_c = new int[param2 * 2];
           if (null == AwtRasterBuffer.field_f ||
