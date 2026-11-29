@@ -350,7 +350,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (80 != var6) {
             return false;
           }
-          if (wa.field_j[81]) {
+          if (PendingGameSubmission.field_j[81]) {
             stackIn_14_0 = this.focusPreviousChild(0, param2);
           } else {
             stackIn_14_0 = this.focusNextChild((byte) 119, param2);

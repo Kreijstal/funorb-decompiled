@@ -56,8 +56,8 @@ final class ClientStateMarker {
         ClientRuntimeException.pushSpriteRasterTarget(var1, 6);
         MeshRasterState.b();
         SoftwareRasterizer.clearRaster();
-        mc.field_k = 0;
-        rg.b(0);
+        PendingIntArrayQuery.field_k = 0;
+        StartupLogoRenderer.drawStartupLogoMeshes(0);
         RgbSprite var2 = var1.copy();
         for (var3 = 0; var3 < 15; var3++) {
           var2.drawSilhouette(-2, -2, 16777215);

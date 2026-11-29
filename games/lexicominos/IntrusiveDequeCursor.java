@@ -156,23 +156,23 @@ final class IntrusiveDequeCursor {
     }
 
     final static void advanceStartupLogoTick(int param0) {
-        if (mc.field_k == -tf.field_c + 0) {
-          mc.field_k = mc.field_k + 1;
+        if (PendingIntArrayQuery.field_k == -tf.field_c + 0) {
+          PendingIntArrayQuery.field_k = PendingIntArrayQuery.field_k + 1;
           if (param0 < -30) {
             return;
           }
           field_e = 88L;
           return;
         }
-        if (250 - tf.field_c != mc.field_k) {
-          mc.field_k = mc.field_k + 1;
+        if (250 - tf.field_c != PendingIntArrayQuery.field_k) {
+          PendingIntArrayQuery.field_k = PendingIntArrayQuery.field_k + 1;
           if (param0 < -30) {
             return;
           }
           field_e = 88L;
           return;
         }
-        mc.field_k = mc.field_k + 1;
+        PendingIntArrayQuery.field_k = PendingIntArrayQuery.field_k + 1;
         if (param0 < -30) {
           return;
         }

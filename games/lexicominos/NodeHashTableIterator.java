@@ -87,9 +87,9 @@ final class NodeHashTableIterator implements Iterator {
           SpriteGeometry.a(param1 ^ param1, param0);
           ClientRuntimeException.loadStartupLogoMeshesAndMaterials(0, param0);
           WordTileAnimation.loadStartupLogoFinalFrameSlices(false, param0);
-          MusicPatchNode.b(-110);
+          MusicPatchNode.initializeLogoSpecularTable(-110);
           ClientStateMarker.prepareStartupLogoGlow(19681);
-          mc.field_k = 0 - tf.field_c;
+          PendingIntArrayQuery.field_k = 0 - tf.field_c;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "vk.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

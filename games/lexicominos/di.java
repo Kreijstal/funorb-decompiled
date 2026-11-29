@@ -28,7 +28,7 @@ final class di extends id {
           if (param0 != 349) {
             di.clearStaticReferences(false);
           }
-          stackIn_3_0 = nh.a('*', param1.field_u.length(), (byte) 67);
+          stackIn_3_0 = GameMusicSelector.repeatCharacter('*', param1.field_u.length(), (byte) 67);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

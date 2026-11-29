@@ -69,7 +69,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           if (ResourceArchive.containsNonAsciiAlphanumeric(var5, (byte) 50)) {
-            stackIn_12_0 = rg.field_d;
+            stackIn_12_0 = StartupLogoRenderer.field_d;
             return stackIn_12_0;
           }
           if (hd.a(var5, 17)) {

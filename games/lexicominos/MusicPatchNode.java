@@ -38,7 +38,7 @@ final class MusicPatchNode extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void b(int param0) {
+    final static void initializeLogoSpecularTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -72,7 +72,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetTooltipState(byte param0) {
         CachedArchiveSource.field_m = 0;
         PendingHighScoreSubmission.field_p = null;
         af.field_b = false;
@@ -83,7 +83,7 @@ final class MusicPatchNode extends IntrusiveNode {
         WeightedLruCache.field_g = -1;
     }
 
-    final static boolean a(byte param0, boolean param1, int param2, int param3) {
+    final static boolean rankingEntryPrecedes(byte param0, boolean param1, int param2, int param3) {
         int var4;
         int var5;
         if (!param1) {
@@ -114,7 +114,7 @@ final class MusicPatchNode extends IntrusiveNode {
           }
         }
         if (param0 < 13) {
-          MusicPatchNode.b(73);
+          MusicPatchNode.initializeLogoSpecularTable(73);
         }
         var4 = MidiPcmStream.field_N[param3] + FullscreenNoticeType.field_a[param3] + DropTargetWidgetContainer.field_D[param3];
         var5 = MidiPcmStream.field_N[param2] + FullscreenNoticeType.field_a[param2] + DropTargetWidgetContainer.field_D[param2];

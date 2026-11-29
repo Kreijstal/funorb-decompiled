@@ -62,7 +62,7 @@ final class ChatMessage {
             for (var6_int = 0; var6_int < var3; var6_int++) {
               var9[var6_int] = DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var20[var6_int])];
             }
-            var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], rg.field_c[var2], pb.field_h[var2], bd.field_m[var2], var21);
+            var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], pb.field_h[var2], bd.field_m[var2], var21);
           } else {
             var22 = MidiPcmStream.field_o[var2];
             var16 = new int[var3];
@@ -71,7 +71,7 @@ final class ChatMessage {
             for (var7 = 0; var3 > var7; var7++) {
               var6[var7] = FrameTimer.bitwiseOr(vg.bitwiseAnd(255, (int) var22[var7]) << 24, DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var20[var7])]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], rg.field_c[var2], pb.field_h[var2], bd.field_m[var2], var16));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], pb.field_h[var2], bd.field_m[var2], var16));
           }
         }
         GzipDecompressor.a(12428);
@@ -104,7 +104,7 @@ final class ChatMessage {
             ChatMessage.resetStaticState(true);
           }
           var5 = param2.getFileIdByName(param1, -27964, var4_int);
-          stackIn_3_0 = CrossfadingMidiPcmStream.a(param2, var4_int, (byte) -108, var5);
+          stackIn_3_0 = CrossfadingMidiPcmStream.loadFirstRgbSpriteById(param2, var4_int, (byte) -108, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

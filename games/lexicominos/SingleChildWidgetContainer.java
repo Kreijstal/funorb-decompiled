@@ -30,7 +30,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var6 != 80) {
             return false;
           }
-          if (wa.field_j[81]) {
+          if (PendingGameSubmission.field_j[81]) {
             stackIn_10_0 = this.focusPreviousChild(param2, 20638);
           } else {
             stackIn_10_0 = this.focusNextChild(param2, 32);

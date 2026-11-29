@@ -98,7 +98,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = var4.success;
           }
           if (!this.nameAvailable) {
-            stackIn_15_0 = nh.field_b;
+            stackIn_15_0 = GameMusicSelector.field_b;
             return stackIn_15_0;
           }
           if (param0 != -126) {

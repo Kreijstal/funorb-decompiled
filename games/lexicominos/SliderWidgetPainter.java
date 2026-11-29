@@ -79,7 +79,7 @@ final class SliderWidgetPainter implements WidgetRenderer {
         if (param0 != 23440) {
           return false;
         }
-        return 250 < mc.field_k ? true : false;
+        return 250 < PendingIntArrayQuery.field_k ? true : false;
     }
 
     SliderWidgetPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {

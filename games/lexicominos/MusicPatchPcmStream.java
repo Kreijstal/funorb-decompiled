@@ -54,7 +54,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 stackIn_8_1 = 92;
                 stackIn_8_2 = (MusicPatchNode) (param1);
                 stackIn_9_3 = !(param1.field_p.field_k[param1.field_q] >= 0);
-                ((MidiPcmStream) (Object) stackIn_8_0).a((byte) stackIn_8_1, stackIn_8_2, stackIn_9_3);
+                ((MidiPcmStream) (Object) stackIn_8_0).applySampleStartOffset((byte) stackIn_8_1, stackIn_8_2, stackIn_9_3);
               }
               if (0 > param1.field_p.field_k[param1.field_q]) {
                 param1.field_C.setLoopCount(-1);
@@ -125,7 +125,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 stackIn_11_1 = 92;
                 stackIn_11_2 = (MusicPatchNode) (param3);
                 stackIn_12_3 = !(param3.field_p.field_k[param3.field_q] >= 0);
-                ((MidiPcmStream) (Object) stackIn_11_0).a((byte) stackIn_11_1, stackIn_11_2, stackIn_12_3);
+                ((MidiPcmStream) (Object) stackIn_11_0).applySampleStartOffset((byte) stackIn_11_1, stackIn_11_2, stackIn_12_3);
                 param3.field_C.rampVolume(var9, var11.getTargetVolume());
               }
               if (param3.field_p.field_k[param3.field_q] < 0) {
@@ -261,8 +261,8 @@ final class MusicPatchPcmStream extends PcmStream {
         var2 = Lexicominos.field_L ? 1 : 0;
         try {
           if (!cg.a(75)) {
-            if (null != ff.field_b &&
-              ff.field_b.focusLost) {
+            if (null != LitMeshRenderer.field_b &&
+              LitMeshRenderer.field_b.focusLost) {
               af.a(-98);
               LoginPanel.field_L.showDialog(-14579, new FullscreenStatusDialog(LoginPanel.field_L, qg.field_a));
             }

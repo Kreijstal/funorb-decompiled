@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nh {
+final class GameMusicSelector {
     static ArchiveSourceManager field_a;
     static String field_b;
     static RgbSprite[] field_c;
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void switchToGameMusicTrack(int param0, int param1, int param2, boolean param3) {
         if (ImageProducerRasterBuffer.field_i[param2] == null) {
           return;
         }
@@ -14,7 +14,7 @@ final class nh {
         if (param0 != 0) {
           return;
         }
-        CrossfadingMidiPcmStream.field_n.a((byte) 76, param1, ImageProducerRasterBuffer.field_i[AgeValidator.field_n], (param3 ? 30 : 60) * AudioOutput.field_r / 22050);
+        CrossfadingMidiPcmStream.field_n.switchTrack((byte) 76, param1, ImageProducerRasterBuffer.field_i[AgeValidator.field_n], (param3 ? 30 : 60) * AudioOutput.field_r / 22050);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -26,7 +26,7 @@ final class nh {
         field_a = null;
     }
 
-    final static IndexedSprite a(String param0, ResourceArchive param1, boolean param2, String param3) {
+    final static IndexedSprite loadIndexedSpriteByName(String param0, ResourceArchive param1, boolean param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -75,7 +75,7 @@ final class nh {
         }
     }
 
-    final static String a(char param0, int param1, byte param2) {
+    final static String repeatCharacter(char param0, int param1, byte param2) {
         int var4 = 0;
         int var5 = Lexicominos.field_L ? 1 : 0;
         if (param2 < 44) {

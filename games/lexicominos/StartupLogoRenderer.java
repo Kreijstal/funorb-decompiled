@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rg {
+final class StartupLogoRenderer {
     static int[] field_c;
     static int field_b;
     static String field_d;
     static String field_a;
 
-    final static void a(RgbSprite[] param0, int param1, byte param2, int param3) {
+    final static void configurePopupFrame(RgbSprite[] param0, int param1, byte param2, int param3) {
         AccountRequestState.field_a = new wh(param0);
         wh.field_f = param3;
         if (param2 != -105) {
@@ -21,7 +21,7 @@ final class rg {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearKeyboardInputHandler(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (param0 >= -91) {
@@ -35,16 +35,16 @@ final class rg {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearLogoSupportReferences(int param0) {
         field_a = null;
         if (param0 != 0) {
-          rg.b(8);
+          StartupLogoRenderer.drawStartupLogoMeshes(8);
         }
         field_c = null;
         field_d = null;
     }
 
-    final static void b(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -89,7 +89,7 @@ final class rg {
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_pk = RadialSelectorWidget.field_J[var3];
-            var4_ref_pk.a((byte) -50);
+            var4_ref_pk.ensureVertexBounds((byte) -50);
             AccountCreationResultPanel.b(var3, -119);
             var5 = var4_ref_pk.field_v + var4_ref_pk.field_m >> 1;
             var6 = var4_ref_pk.field_G + var4_ref_pk.field_M >> 1;
@@ -105,7 +105,7 @@ final class rg {
           var3Lifetime1 = RadialSelectorWidget.field_M[9] >> 8;
           var4 = RadialSelectorWidget.field_M[10] >> 8;
           var5Lifetime1 = RadialSelectorWidget.field_M[11] >> 8;
-          var6Lifetime1 = mc.field_k << 4;
+          var6Lifetime1 = PendingIntArrayQuery.field_k << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = m.sampleFixedPointSine(var6Lifetime1, (byte) 30) >> 8;
           var9Lifetime1 = DequeWidgetContainer.a(-95, var6Lifetime1) >> 8;
@@ -140,7 +140,7 @@ final class rg {
               WordBoardDictionary.field_l[var18] = WordBoardDictionary.field_l[var18] + uj.field_f[var15][var18];
             }
             MouseInputHandler.a(WordBoardDictionary.field_l, true, RadialSelectorWidget.field_M, false, false, var17, (byte) -58);
-            ff.a(var13Lifetime1, var7Lifetime1, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, (byte) -116, var17);
+            LitMeshRenderer.drawLitMeshFaces(var13Lifetime1, var7Lifetime1, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, (byte) -116, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

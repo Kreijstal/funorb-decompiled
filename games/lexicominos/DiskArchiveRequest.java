@@ -17,7 +17,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void a(int param0, mc param1, boolean param2) {
+    final static void a(int param0, PendingIntArrayQuery param1, boolean param2) {
         BitPacketBuffer var3 = SpriteGeometry.field_q;
         var3.writeCipheredByte(param0, 0);
         var3.writeByte(2, -1);
@@ -79,7 +79,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   }
                   if (var5 >= 2 &&
                     !param2) {
-                    stackIn_31_0 = rg.field_a;
+                    stackIn_31_0 = StartupLogoRenderer.field_a;
                     return stackIn_31_0;
                   }
                 }

@@ -25,7 +25,7 @@ final class ViewportSizingController {
 
     final void updateViewport(int param0) {
         int fieldTemp$0 = 0;
-        if (ff.field_b != null) {
+        if (LitMeshRenderer.field_b != null) {
           return;
         }
         if (jd.field_c <= 0) {
@@ -411,7 +411,7 @@ final class ViewportSizingController {
           SingleChildWidgetContainer.field_x = new int[BitPacketBuffer.field_t];
           MidiPcmStream.field_o = new byte[BitPacketBuffer.field_t][];
           QuickChatPhrase.field_w = new boolean[BitPacketBuffer.field_t];
-          rg.field_c = new int[BitPacketBuffer.field_t];
+          StartupLogoRenderer.field_c = new int[BitPacketBuffer.field_t];
           pb.field_h = new int[BitPacketBuffer.field_t];
           BufferedRandomAccessFile.field_f = new byte[BitPacketBuffer.field_t][];
           bd.field_m = new int[BitPacketBuffer.field_t];
@@ -423,7 +423,7 @@ final class ViewportSizingController {
             SingleChildWidgetContainer.field_x[var4] = var16.readUnsignedShort(-1698573656);
           }
           for (var4Lifetime1 = 0; BitPacketBuffer.field_t > var4Lifetime1; var4Lifetime1++) {
-            rg.field_c[var4Lifetime1] = var17.readUnsignedShort(-1698573656);
+            StartupLogoRenderer.field_c[var4Lifetime1] = var17.readUnsignedShort(-1698573656);
           }
           for (var4Lifetime2 = 0; BitPacketBuffer.field_t > var4Lifetime2; var4Lifetime2++) {
             pb.field_h[var4Lifetime2] = var17.readUnsignedShort(param0 - 1698573762);

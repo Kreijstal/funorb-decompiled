@@ -459,7 +459,7 @@ final class RasterState extends IntrusiveNode {
           ResizableModalDialog.field_Q = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo14", false, param1, param0));
           FullscreenFocusCanvas.field_c = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo14bold", false, param1, param0));
           var18 = new RgbSprite(param2.getFileByName((byte) 127, "", "button.gif"), (java.awt.Component) ((Object) CachedArchiveSource.field_y));
-          nh.a("commonui", param0, false, "dropdown");
+          GameMusicSelector.loadIndexedSpriteByName("commonui", param0, false, "dropdown");
           var5 = PacketBuffer.a(param0, "commonui", true, "screen_options");
           ArchiveRequest.field_u = new IndexedSprite[4];
           FullscreenNoticeType.field_d = new IndexedSprite[4];

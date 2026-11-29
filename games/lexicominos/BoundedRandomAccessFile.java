@@ -79,7 +79,7 @@ final class BoundedRandomAccessFile {
         if (param0 <= 98) {
           return -34;
         }
-        nh.field_a.pollArchiveSources(72);
+        GameMusicSelector.field_a.pollArchiveSources(72);
         if (LoginCredentials.field_b.pollNetwork((byte) 80)) {
           return 0;
         }

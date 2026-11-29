@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class wa extends IntrusiveNode {
+final class PendingGameSubmission extends IntrusiveNode {
     int field_h;
     int field_o;
     int field_n;
@@ -30,7 +30,7 @@ final class wa extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void closeArchiveAndCacheServices(int param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;
@@ -89,7 +89,7 @@ final class wa extends IntrusiveNode {
         field_j = null;
     }
 
-    private wa() throws Throwable {
+    private PendingGameSubmission() throws Throwable {
         throw new Error();
     }
 

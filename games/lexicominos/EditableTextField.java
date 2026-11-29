@@ -149,7 +149,7 @@ class EditableTextField extends InteractiveWidget {
               }
               if (param1 == 96) {
                 if (this.field_F > 0) {
-                  if (!wa.field_j[82]) {
+                  if (!PendingGameSubmission.field_j[82]) {
                     stackIn_47_1 = -1 + this.field_F;
                   } else {
                     stackIn_47_1 = this.findPreviousWordBoundary(-1);
@@ -171,24 +171,24 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(false);
                     return true;
                   }
-                  if (wa.field_j[82] &&
+                  if (PendingGameSubmission.field_j[82] &&
                     param1 == 65) {
                     this.cutSelection(67);
                     return true;
                   }
-                  if (wa.field_j[82] &&
+                  if (PendingGameSubmission.field_j[82] &&
                     param1 == 66) {
                     this.copySelection(-1);
                     return true;
                   }
-                  if (wa.field_j[82] &&
+                  if (PendingGameSubmission.field_j[82] &&
                     param1 == 67) {
                     this.pasteClipboardText((byte) 113);
                     return true;
                   }
                 } else {
                   if (this.field_F < this.field_u.length()) {
-                    if (!wa.field_j[82]) {
+                    if (!PendingGameSubmission.field_j[82]) {
                       stackIn_20_1 = 1 + this.field_F;
                     } else {
                       stackIn_20_1 = this.findNextWordBoundary(32);
@@ -408,7 +408,7 @@ class EditableTextField extends InteractiveWidget {
 
     private final void moveCaret(int param0, int param1) {
         this.field_F = param0;
-        if (!wa.field_j[81]) {
+        if (!PendingGameSubmission.field_j[81]) {
           this.field_I = this.field_F;
         }
         int var3 = 79 % ((-75 - param1) / 40);

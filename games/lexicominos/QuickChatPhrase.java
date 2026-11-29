@@ -103,7 +103,7 @@ final class QuickChatPhrase extends DualLinkNode {
           stackIn_4_1 = !(param0);
           var2 = ((BitPacketBuffer) (Object) stackIn_3_0).readUnsignedByte(stackIn_4_1);
           if (var2 == 0) {
-            var11 = MusicPatch.b(26770);
+            var11 = MusicPatch.newAchievementValueArray(26770);
             var16 = var11;
             var14 = var16;
             var3 = var14;
@@ -131,7 +131,7 @@ final class QuickChatPhrase extends DualLinkNode {
                   ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-68);
                   return;
                 }
-                var13.field_k = MusicPatch.b(26770);
+                var13.field_k = MusicPatch.newAchievementValueArray(26770);
                 var13.field_i = var13.field_k[0];
                 var13.field_h = true;
                 var13.unlink((byte) -116);

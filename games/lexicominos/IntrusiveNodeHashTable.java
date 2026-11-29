@@ -252,7 +252,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void a(byte param0, wa param1, int param2) {
+    final static void a(byte param0, PendingGameSubmission param1, int param2) {
         int var4 = 0;
         BitPacketBuffer var5 = SpriteGeometry.field_q;
         var5.writeCipheredByte(param2, 0);

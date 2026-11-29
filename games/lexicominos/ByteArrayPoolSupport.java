@@ -78,11 +78,11 @@ final class ByteArrayPoolSupport {
         byte[] var2_ref_byte__Lifetime1;
         byte[] var2_ref_byte__Lifetime2;
         if (param1 == 100 &&
-          mc.field_l > 0) {
-          fieldTemp$3 = mc.field_l - 1;
-          mc.field_l = mc.field_l - 1;
+          PendingIntArrayQuery.field_l > 0) {
+          fieldTemp$3 = PendingIntArrayQuery.field_l - 1;
+          PendingIntArrayQuery.field_l = PendingIntArrayQuery.field_l - 1;
           var2_ref_byte__ = m.field_a[fieldTemp$3];
-          m.field_a[mc.field_l] = null;
+          m.field_a[PendingIntArrayQuery.field_l] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&

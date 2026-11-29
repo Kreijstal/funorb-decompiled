@@ -113,7 +113,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           var4 = new nj[var3];
           for (var5 = 0; var5 < var3; var5++) {
-            if (MidiPcmStream.a(true, param0)) {
+            if (MidiPcmStream.readBooleanBit(true, param0)) {
               var6 = new nj();
               param0.readBits(24, 26527);
               param0.readBits(24, 26527);

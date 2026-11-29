@@ -25,7 +25,7 @@ final class ProgressDialog extends ResizableModalDialog {
           MusicPatchEnvelope.field_i = param0;
           LoginCredentials.field_b = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           AccountCreationResultPanel.field_pb = new DiskCacheWorker(param3);
-          nh.field_a = new ArchiveSourceManager(LoginCredentials.field_b, AccountCreationResultPanel.field_pb);
+          GameMusicSelector.field_a = new ArchiveSourceManager(LoginCredentials.field_b, AccountCreationResultPanel.field_pb);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uk.M(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

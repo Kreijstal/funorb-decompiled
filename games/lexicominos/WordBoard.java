@@ -433,15 +433,15 @@ final class WordBoard {
           boolean decompiledFrameCompleted1 = true;
           if (var5 == 2) {
             if (this.field_b >= 0) {
-              var5_ref_boolean__ = wa.field_j;
-              var6_ref_boolean__ = wa.field_j;
-              var7_ref_boolean__ = wa.field_j;
+              var5_ref_boolean__ = PendingGameSubmission.field_j;
+              var6_ref_boolean__ = PendingGameSubmission.field_j;
+              var7_ref_boolean__ = PendingGameSubmission.field_j;
               var8 = ArchiveLoadStep.field_c;
-              var9 = wa.field_j;
-              var10_ref_boolean__ = wa.field_j;
+              var9 = PendingGameSubmission.field_j;
+              var10_ref_boolean__ = PendingGameSubmission.field_j;
               var11_int = GzipDecompressor.field_e;
-              var12 = wa.field_j;
-              wa.field_j[83] = false;
+              var12 = PendingGameSubmission.field_j;
+              PendingGameSubmission.field_j[83] = false;
               var12[99] = false;
               var10_ref_boolean__[var11_int] = false;
               var9[98] = false;
@@ -620,12 +620,12 @@ final class WordBoard {
                   }
                   if (var5 != 0 &&
                     !fg.field_b) {
-                    nh.a(param0 - 1, 40000 * (this.field_d - 1) + 1000000, 5, false);
+                    GameMusicSelector.switchToGameMusicTrack(param0 - 1, 40000 * (this.field_d - 1) + 1000000, 5, false);
                     this.field_k = true;
                   } else {
                     if (var5 == 0 &&
                       fg.field_b) {
-                      nh.a(0, 1000000 + (this.field_d - 1) * 40000, ArchiveIndex.field_q, true);
+                      GameMusicSelector.switchToGameMusicTrack(0, 1000000 + (this.field_d - 1) * 40000, ArchiveIndex.field_q, true);
                     }
                   }
                   fg.field_b = var5 != 0;
@@ -757,7 +757,7 @@ final class WordBoard {
           } else {
             stackIn_16_2 = ArchiveIndex.field_q;
           }
-          nh.a(stackIn_15_0, stackIn_15_1, stackIn_16_2, false);
+          GameMusicSelector.switchToGameMusicTrack(stackIn_15_0, stackIn_15_1, stackIn_16_2, false);
           this.field_A = false;
           this.field_O = false;
           this.field_E = false;
@@ -766,13 +766,13 @@ final class WordBoard {
           this.field_s = this.field_s + 1;
           this.field_x = false;
           if (0 > this.field_b) {
-            this.field_O = wa.field_j[97];
-            this.field_v = wa.field_j[96];
-            stackIn_61_1 = (wa.field_j[99]) || (wa.field_j[83]);
+            this.field_O = PendingGameSubmission.field_j[97];
+            this.field_v = PendingGameSubmission.field_j[96];
+            stackIn_61_1 = (PendingGameSubmission.field_j[99]) || (PendingGameSubmission.field_j[83]);
             this.field_E = stackIn_61_1;
-            stackIn_66_1 = (wa.field_j[ArchiveLoadStep.field_c]) || (wa.field_j[98]);
+            stackIn_66_1 = (PendingGameSubmission.field_j[ArchiveLoadStep.field_c]) || (PendingGameSubmission.field_j[98]);
             this.field_A = stackIn_66_1;
-            this.field_x = wa.field_j[GzipDecompressor.field_e];
+            this.field_x = PendingGameSubmission.field_j[GzipDecompressor.field_e];
           } else {
             if (0 == this.field_b) {
               if (this.field_g.field_g.field_a <= 9 && (!(this.field_g.field_a.field_a >= 1) ||
@@ -1528,7 +1528,7 @@ final class WordBoard {
                   !this.field_h) {
                   AccountRequestState.field_d = GrowableIntArray.a(65526, 9, this.field_i, 3, this.field_f, (byte) 56, this.field_R, new int[]{64 * this.field_J + this.field_m.field_i}, this.field_a);
                 }
-                nh.a(0, 1000000, 7, true);
+                GameMusicSelector.switchToGameMusicTrack(0, 1000000, 7, true);
               }
             }
           } else {

@@ -154,7 +154,7 @@ final class IntHashTable {
 
     final static String b(int param0) {
         if (bk.field_c == DualLinkNode.field_i) {
-          return wa.field_k;
+          return PendingGameSubmission.field_k;
         }
         if (param0 != 1) {
           field_d = (String) null;

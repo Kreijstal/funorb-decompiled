@@ -24,7 +24,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     static CrossfadingMidiPcmStream field_n;
     static int[] field_C;
 
-    final synchronized void a(byte param0, int param1, MusicTrack param2, int param3) {
+    final synchronized void switchTrack(byte param0, int param1, MusicTrack param2, int param3) {
         try {
           this.switchTrack(256, param3, false, param2, param1, (byte) 91);
           int var5_int = 83 / ((param0 + 55) / 51);
@@ -53,12 +53,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          param3.a(-1, param2, false);
+          param3.setChannelGain(-1, param2, false);
           if (param0 > -88) {
             this.field_o = true;
-            param3.b(-180, param1);
+            param3.setMidiTimeScale(-180, param1);
           } else {
-            param3.b(-180, param1);
+            param3.setMidiTimeScale(-180, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -75,7 +75,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(HighScoreTable param0, byte param1, int param2) {
+    final static void writeHighScoreTableRequest(HighScoreTable param0, byte param1, int param2) {
         BitPacketBuffer var3 = null;
         if (param1 > -91) {
           return;
@@ -350,7 +350,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               }
               this.field_B = param3;
               if (param3 != null) {
-                this.field_A.a(34, false, param3);
+                this.field_A.startTrack(34, false, param3);
                 this.configureSynthesizer(-117, param4, param0, this.field_A);
               }
             } else {
@@ -359,7 +359,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               }
               this.field_t = param3;
               if (param3 != null) {
-                this.field_s.a(94, false, param3);
+                this.field_s.startTrack(94, false, param3);
                 this.configureSynthesizer(-101, param4, param0, this.field_s);
               }
             }
@@ -399,7 +399,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               stackIn_49_0 = this.field_s;
               stackIn_49_1 = 46;
               stackIn_50_2 = !(param2);
-              ((MidiPcmStream) (Object) stackIn_49_0).a(stackIn_49_1, stackIn_50_2, param3);
+              ((MidiPcmStream) (Object) stackIn_49_0).startTrack(stackIn_49_1, stackIn_50_2, param3);
               this.configureSynthesizer(-116, param4, param0, this.field_s);
             }
             this.field_x = -param1;
@@ -413,7 +413,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             stackIn_41_0 = this.field_A;
             stackIn_41_1 = 27;
             stackIn_42_2 = !(param2);
-            ((MidiPcmStream) (Object) stackIn_41_0).a(stackIn_41_1, stackIn_42_2, param3);
+            ((MidiPcmStream) (Object) stackIn_41_0).startTrack(stackIn_41_1, stackIn_42_2, param3);
             this.configureSynthesizer(-124, param4, param0, this.field_A);
           }
           this.field_x = param1;
@@ -436,7 +436,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         return null;
     }
 
-    public static void a(byte param0) {
+    public static void clearMusicSupportReferences(byte param0) {
         if (param0 > 113) {
           field_l = null;
           field_C = null;
@@ -445,7 +445,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           return;
         }
         HighScoreTable var2 = (HighScoreTable) null;
-        CrossfadingMidiPcmStream.a((HighScoreTable) null, (byte) 38, -34);
+        CrossfadingMidiPcmStream.writeHighScoreTableRequest((HighScoreTable) null, (byte) 38, -34);
         field_l = null;
         field_C = null;
         field_n = null;
@@ -465,7 +465,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         this.field_u = param1;
     }
 
-    final static RgbSprite a(ResourceArchive param0, int param1, byte param2, int param3) {
+    final static RgbSprite loadFirstRgbSpriteById(ResourceArchive param0, int param1, byte param2, int param3) {
         RuntimeException var4 = null;
         RgbSprite stackIn_2_0 = null;
         Object stackIn_5_0 = null;

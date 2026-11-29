@@ -100,7 +100,7 @@ abstract class ByteStorage {
             var9 = param4;
             var10 = param5;
             for (var11 = param1; param6 > var11; var11++) {
-              var12 = ff.field_a[var11];
+              var12 = LitMeshRenderer.field_a[var11];
               if (param2) {
                 stackIn_25_0 = DisplayMode.field_g[var12];
               } else {
@@ -112,10 +112,10 @@ abstract class ByteStorage {
                   var10 = var13;
                 }
               } else {
-                ff.field_a[var11] = ff.field_a[var8];
+                LitMeshRenderer.field_a[var11] = LitMeshRenderer.field_a[var8];
                 incrementValue$0 = var8;
                 var8++;
-                ff.field_a[incrementValue$0] = var12;
+                LitMeshRenderer.field_a[incrementValue$0] = var12;
                 if (var13 < var9) {
                   var9 = var13;
                 }
@@ -127,11 +127,11 @@ abstract class ByteStorage {
           }
           for (var7_intLifetime1 = param6 - 1; param1 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param1; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
-              var9Lifetime1 = ff.field_a[var8Lifetime1];
-              var10Lifetime1 = ff.field_a[1 + var8Lifetime1];
-              if (MusicPatchNode.a((byte) 63, param2, var10Lifetime1, var9Lifetime1)) {
-                ff.field_a[var8Lifetime1] = var10Lifetime1;
-                ff.field_a[1 + var8Lifetime1] = var9Lifetime1;
+              var9Lifetime1 = LitMeshRenderer.field_a[var8Lifetime1];
+              var10Lifetime1 = LitMeshRenderer.field_a[1 + var8Lifetime1];
+              if (MusicPatchNode.rankingEntryPrecedes((byte) 63, param2, var10Lifetime1, var9Lifetime1)) {
+                LitMeshRenderer.field_a[var8Lifetime1] = var10Lifetime1;
+                LitMeshRenderer.field_a[1 + var8Lifetime1] = var9Lifetime1;
               }
             }
           }
@@ -161,7 +161,7 @@ abstract class ByteStorage {
           }
           if (param0 == 255) {
             stackIn_11_0 = !(cg.field_l >= 13);
-            ValidationStatusWidget.field_T = mc.createAccountSuccessResult(stackIn_11_0, param1 ^ -6168);
+            ValidationStatusWidget.field_T = PendingIntArrayQuery.createAccountSuccessResult(stackIn_11_0, param1 ^ -6168);
           } else {
             if (param0 >= 100 &&
               param0 <= 105) {

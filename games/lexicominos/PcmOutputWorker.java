@@ -39,7 +39,7 @@ final class PcmOutputWorker implements Runnable {
           LocalizedGameTextLoader.field_d = param0;
           Lexicominos.field_H = param3;
           cg.field_l = param2;
-          wa.field_k = param5;
+          PendingGameSubmission.field_k = param5;
           bk.field_c = DualLinkNode.field_i;
           ValidationStatusWidget.field_T = null;
           DisplayMode.field_d = param6;

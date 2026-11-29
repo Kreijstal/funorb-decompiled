@@ -136,7 +136,7 @@ final class BufferedSocket implements Runnable {
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
-              var11 = ff.field_a[var9];
+              var11 = LitMeshRenderer.field_a[var9];
               var6[0][var10] = ByteArrayPoolSupport.field_a[var11];
               var19[0][4 * var10] = DisplayMode.field_g[var11];
               var19[0][1 + 4 * var10] = DropTargetWidgetContainer.field_D[var11];
@@ -154,7 +154,7 @@ final class BufferedSocket implements Runnable {
             var14 = 0;
             var10Lifetime1 = var14;
             while (var8 > var9Lifetime1) {
-              var11Lifetime1 = ff.field_a[var5 + var9Lifetime1];
+              var11Lifetime1 = LitMeshRenderer.field_a[var5 + var9Lifetime1];
               var6[1][var14] = ByteArrayPoolSupport.field_a[var11Lifetime1];
               var19[1][var14 * 4] = DisplayMode.field_g[var11Lifetime1];
               var19[1][1 + 4 * var14] = DropTargetWidgetContainer.field_D[var11Lifetime1];
@@ -597,10 +597,10 @@ final class BufferedSocket implements Runnable {
           return;
         }
         if ((long)param0 == param1 % 10L) {
-          wa.sleepIgnoringInterrupts((byte) 5, -1L + param1);
-          wa.sleepIgnoringInterrupts((byte) 5, 1L);
+          PendingGameSubmission.sleepIgnoringInterrupts((byte) 5, -1L + param1);
+          PendingGameSubmission.sleepIgnoringInterrupts((byte) 5, 1L);
         } else {
-          wa.sleepIgnoringInterrupts((byte) 5, param1);
+          PendingGameSubmission.sleepIgnoringInterrupts((byte) 5, param1);
         }
     }
 

@@ -41,9 +41,9 @@ final class FloatingScoreLabel extends IntrusiveNode {
     final static boolean pollMasterArchiveIndex(byte param0) {
         if (param0 != -53) {
           FloatingScoreLabel.pollMasterArchiveIndex((byte) 85);
-          return nh.field_a.loadMasterIndex(-79);
+          return GameMusicSelector.field_a.loadMasterIndex(-79);
         }
-        return nh.field_a.loadMasterIndex(-79);
+        return GameMusicSelector.field_a.loadMasterIndex(-79);
     }
 
     public static void clearStaticReferences(byte param0) {

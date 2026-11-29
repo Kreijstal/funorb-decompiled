@@ -59,7 +59,7 @@ final class DirectByteStorage extends ByteStorage {
             return;
           }
           for (var2_int = 0; var2_int < AlternateBase37LoginCredentials.field_o; var2_int++) {
-            ff.field_a[var2_int + param1] = var2_int;
+            LitMeshRenderer.field_a[var2_int + param1] = var2_int;
           }
           ByteStorage.a(param1 + param1, param1, false, -93, DropTargetWidgetContainer.field_G, TextLayout.field_d, AlternateBase37LoginCredentials.field_o + param1);
           if (param1 < AlternateBase37LoginCredentials.field_o) {

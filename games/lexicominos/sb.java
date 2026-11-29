@@ -12,7 +12,7 @@ final class sb {
     static int field_d;
 
     final static void a(int param0) {
-        MusicPatch.c(-6399);
+        MusicPatch.resetAccountFlow(-6399);
         DualLinkNode.field_k = true;
         SectorCacheStore.field_g = true;
         CachedArchiveSource.field_A.closeAllDialogs(0);

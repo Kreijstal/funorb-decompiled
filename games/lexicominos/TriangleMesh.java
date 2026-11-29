@@ -44,7 +44,7 @@ final class TriangleMesh {
     short[] field_K;
     int field_O;
 
-    public static void a(int param0) {
+    public static void clearMeshSupportReferences(int param0) {
         if (param0 != 15569) {
           TriangleMesh.drawClippedDottedRectangle(-101, 70, -94, -69, -87);
         }
@@ -52,7 +52,7 @@ final class TriangleMesh {
         field_n = null;
     }
 
-    final void a(byte param0) {
+    final void ensureVertexBounds(byte param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -105,20 +105,20 @@ final class TriangleMesh {
         this.field_G = var6;
         if (param0 != -50) {
           var13 = (PlatformTaskDispatcher) null;
-          TriangleMesh.a((PlatformTaskDispatcher) null, 77);
+          TriangleMesh.isPlatformFullscreenAvailable((PlatformTaskDispatcher) null, 77);
         }
         this.field_M = var3;
         this.field_O = var4;
     }
 
-    private final void b(int param0) {
+    private final void invalidateVertexBounds(int param0) {
         this.field_f = false;
         if (param0 != 2933) {
           this.field_q = (short[]) null;
         }
     }
 
-    final static boolean a(PlatformTaskDispatcher param0, int param1) {
+    final static boolean isPlatformFullscreenAvailable(PlatformTaskDispatcher param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -127,7 +127,7 @@ final class TriangleMesh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -74) {
-            TriangleMesh.a(-91);
+            TriangleMesh.clearMeshSupportReferences(-91);
           }
           stackIn_3_0 = param0.isFullscreenAvailable(0);
           return stackIn_3_0;
@@ -145,7 +145,7 @@ final class TriangleMesh {
         }
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void translateVertices(int param0, int param1, boolean param2, int param3) {
         int var5 = 0;
         int var6 = Lexicominos.field_L ? 1 : 0;
         for (var5 = 0; var5 < this.field_w; var5++) {
@@ -154,9 +154,9 @@ final class TriangleMesh {
           this.field_g[var5] = (short)(this.field_g[var5] + param0);
         }
         if (param2) {
-          this.a(-72, 18, true, -78);
+          this.translateVertices(-72, 18, true, -78);
         }
-        this.b(2933);
+        this.invalidateVertexBounds(2933);
     }
 
     final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, int param4) {
@@ -274,7 +274,7 @@ final class TriangleMesh {
         }
     }
 
-    final void a(int param0, int param1, byte param2, int param3, int param4) {
+    final void scaleVertices(int param0, int param1, byte param2, int param3, int param4) {
         int var6 = 0;
         int var7 = Lexicominos.field_L ? 1 : 0;
         for (var6 = 0; this.field_w > var6; var6++) {
@@ -282,9 +282,9 @@ final class TriangleMesh {
           this.field_I[var6] = (short)(this.field_I[var6] * param1 / param3);
           this.field_g[var6] = (short)(this.field_g[var6] * param0 / param3);
         }
-        this.b(2933);
+        this.invalidateVertexBounds(2933);
         if (param2 <= 44) {
-          TriangleMesh.a(-33);
+          TriangleMesh.clearMeshSupportReferences(-33);
         }
     }
 

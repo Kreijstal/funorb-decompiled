@@ -125,9 +125,9 @@ final class fb implements WidgetRenderer {
         if (param0 != -107) {
           return;
         }
-        if (null == ff.field_a ||
-          !(param1 + param2 <= ff.field_a.length)) {
-          ff.field_a = new int[(param2 + param1) * 2];
+        if (null == LitMeshRenderer.field_a ||
+          !(param1 + param2 <= LitMeshRenderer.field_a.length)) {
+          LitMeshRenderer.field_a = new int[(param2 + param1) * 2];
         }
         if (null == f.field_h ||
           !(f.field_h.length >= param2)) {

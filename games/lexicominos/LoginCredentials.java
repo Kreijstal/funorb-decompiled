@@ -120,7 +120,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "ticketing_xunread");
                 if (var2 != null) {
-                  mc.field_m = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  PendingIntArrayQuery.field_m = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "ticketing_gotowebsite");
                 if (null != var2) {
@@ -1591,7 +1591,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_username_unavailable");
                 if (var2 != null) {
-                  nh.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  GameMusicSelector.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_username_available");
                 if (var2 != null) {
@@ -1611,11 +1611,11 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_doublespace");
                 if (var2 != null) {
-                  rg.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  StartupLogoRenderer.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_passchars");
                 if (null != var2) {
-                  rg.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  StartupLogoRenderer.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_passrepeated");
                 if (null != var2) {

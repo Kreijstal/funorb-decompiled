@@ -50,11 +50,11 @@ final class ClientRuntimeException extends RuntimeException {
           var4Lifetime1 = var9;
           while (var3 > var9) {
             var5 = RadialSelectorWidget.field_J[var9];
-            var5.a(6, 6, (byte) 52, 1, 6);
-            var5.a((byte) -50);
+            var5.scaleVertices(6, 6, (byte) 52, 1, 6);
+            var5.ensureVertexBounds((byte) -50);
             var6 = new int[]{var5.field_v + var5.field_m >> 1, var5.field_M + var5.field_G >> 1, var5.field_F + var5.field_O >> 1};
             uj.field_f[var9] = var6;
-            var5.a(-var6[2], -var6[1], false, -var6[0]);
+            var5.translateVertices(-var6[2], -var6[1], false, -var6[0]);
             var9++;
           }
           return;

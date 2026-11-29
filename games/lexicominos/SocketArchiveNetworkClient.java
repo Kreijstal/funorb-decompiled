@@ -92,7 +92,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (StandardContentDialog.field_fb != null) {
           StandardContentDialog.field_fb.freezeNormalProgressAnimation(param0 + 4239142);
         }
-        MusicPatchNode.a((byte) -52);
+        MusicPatchNode.resetTooltipState((byte) -52);
     }
 
     private final void sendConnectionState(int param0, boolean param1) {
@@ -429,7 +429,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             SocketArchiveNetworkClient.e((byte) 68);
           }
           if (0 < jd.field_c &&
-            TriangleMesh.a(jh.field_a, -104)) {
+            TriangleMesh.isPlatformFullscreenAvailable(jh.field_a, -104)) {
             qc.field_a[2] = new int[]{6, 4, 7, 10, 8, 11};
             qc.field_c[2] = -(43 * qc.field_a[2].length / 2) + 225;
             vg.field_d[2] = new GameMenuController(param0, 2);

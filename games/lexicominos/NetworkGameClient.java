@@ -91,7 +91,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int discarded$4 = 0;
         int var3 = Lexicominos.field_L ? 1 : 0;
         if (FallingLetterPiece.isMainUiReady(118)) {
-          discarded$1 = this.processAccountUiActions(false, 0, null != ff.field_b ? true : false);
+          discarded$1 = this.processAccountUiActions(false, 0, null != LitMeshRenderer.field_b ? true : false);
         } else {
           if (10 > PacketBuffer.field_i) {
           } else {
@@ -144,7 +144,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3Lifetime2;
         var5 = Lexicominos.field_L ? 1 : 0;
         if (null != MouseInputHandler.field_a) {
-          if (ff.field_b == null) {
+          if (LitMeshRenderer.field_b == null) {
             var6 = jd.a(-88);
             var4 = var6.getSize();
             MouseInputHandler.field_a.setRequestedSize(var4.height, (byte) -65, var4.width);
@@ -171,7 +171,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             sc.a(2, (byte) -128, RichTextLayout.field_i);
             DropTargetWidgetContainer.i(57);
             MusicPatchPcmStream.field_o = true;
-            mc.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
+            PendingIntArrayQuery.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
           }
         }
         if (PendingHighScoreSubmission.field_r == -1 ||
@@ -187,7 +187,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (-1 != PendingHighScoreSubmission.field_r &&
             0 != PendingHighScoreSubmission.field_r) {
-            mc.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
+            PendingIntArrayQuery.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
           }
         }
         if (PendingHighScoreSubmission.field_r != -1 &&
@@ -237,7 +237,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if ((PendingHighScoreSubmission.field_r != -1 &&
           PendingHighScoreSubmission.field_r != 0 ||
           d.a((byte) -24)) &&
-          mc.field_i <= rf.correctedCurrentTimeMillis(0)) {
+          PendingIntArrayQuery.field_i <= rf.correctedCurrentTimeMillis(0)) {
           MusicPatchPcmStream.field_o = false;
           if (PendingHighScoreSubmission.field_r != -1 &&
             PendingHighScoreSubmission.field_r != 0) {
@@ -307,7 +307,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           GzipDecompressor.field_a = null;
           DisplayMode.field_h = null;
           ej.field_d = null;
-          mc.a(-116, (java.applet.Applet) (this));
+          PendingIntArrayQuery.checkAppletUsernameParameter(-116, (java.applet.Applet) (this));
           SectorCacheStore.b(5);
           PacketBuffer.field_i = 10;
         }
@@ -373,7 +373,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             vh.a(false, 4);
           }
           if (TileDropComponent.field_o[4]) {
-            MidiPcmStream.f(5, -2212);
+            MidiPcmStream.resendPendingGameRequests(5, -2212);
           }
           if (TileDropComponent.field_o[5]) {
             bd.a(6, -4584);
@@ -483,7 +483,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           AlphaWidgetContainer.a((byte) 83);
           sc.a(var2, (byte) 99, MusicPatch.field_p);
           MusicPatchPcmStream.field_o = true;
-          mc.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
+          PendingIntArrayQuery.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
           return var2;
         }
         if (IntrusiveDequeCursor.field_g != 11) {
@@ -552,7 +552,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
             var11 = ModalDialog.e((byte) -117);
             if (var11 != null) {
-              mc.a(var11.booleanValue(), 0);
+              PendingIntArrayQuery.setLoginIdentifierValidationResult(var11.booleanValue(), 0);
             }
           }
           if (var4 == 2) {
@@ -689,7 +689,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             rb.a(false);
           } else {
             if (2 == var2) {
-              MidiPcmStream.d(0);
+              MidiPcmStream.handleHighScoreResponse(0);
             } else {
               if (var2 == 3) {
                 QuickChatPhrase.handleAchievementResponse(false);

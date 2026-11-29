@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc extends IntrusiveNode {
+final class PendingIntArrayQuery extends IntrusiveNode {
     static long field_i;
     static String field_m;
     static int field_k;
@@ -9,7 +9,7 @@ final class mc extends IntrusiveNode {
     static int field_l;
     int field_j;
 
-    final static void a(boolean param0, int param1) {
+    final static void setLoginIdentifierValidationResult(boolean param0, int param1) {
         qa.field_c.setValidationResult((byte) 121, param0);
         if (param1 != 0) {
           field_m = (String) null;
@@ -26,15 +26,15 @@ final class mc extends IntrusiveNode {
         return (AccountServiceResult) null;
     }
 
-    public static void a(int param0) {
+    public static void clearUnreadMessageText(int param0) {
         field_m = null;
         if (param0 != 29407) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          mc.a(-53, (java.applet.Applet) null);
+          PendingIntArrayQuery.checkAppletUsernameParameter(-53, (java.applet.Applet) null);
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(int param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -45,7 +45,7 @@ final class mc extends IntrusiveNode {
         try {
           var2 = param1.getParameter("username");
           if (param0 >= -115) {
-            mc.a(false, 109);
+            PendingIntArrayQuery.setLoginIdentifierValidationResult(false, 109);
           }
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
@@ -68,7 +68,7 @@ final class mc extends IntrusiveNode {
         }
     }
 
-    private mc() throws Throwable {
+    private PendingIntArrayQuery() throws Throwable {
         throw new Error();
     }
 

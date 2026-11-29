@@ -169,7 +169,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var4 = (HighScoreTable) (il.field_b.beginForward(true));
           while (var4 != null) {
-            CrossfadingMidiPcmStream.a(var4, (byte) -123, param0);
+            CrossfadingMidiPcmStream.writeHighScoreTableRequest(var4, (byte) -123, param0);
             var4 = (HighScoreTable) (il.field_b.nextForward(2));
           }
           return;

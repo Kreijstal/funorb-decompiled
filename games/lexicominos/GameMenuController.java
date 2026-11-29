@@ -522,29 +522,29 @@ final class GameMenuController {
                                                 }
                                               } else {
                                                 if (this.field_c.isPreviousOptionRequested(471859200)) {
-                                                  stackIn_257_0 = rg.field_b;
+                                                  stackIn_257_0 = StartupLogoRenderer.field_b;
                                                   while (true) {
                                                     if (stackIn_257_0 == 0) {
-                                                      rg.field_b = id.field_w.length;
+                                                      StartupLogoRenderer.field_b = id.field_w.length;
                                                     }
-                                                    rg.field_b = rg.field_b - 1;
-                                                    if (!id.field_w[rg.field_b].field_e) {
+                                                    StartupLogoRenderer.field_b = StartupLogoRenderer.field_b - 1;
+                                                    if (!id.field_w[StartupLogoRenderer.field_b].field_e) {
                                                       break;
                                                     }
-                                                    stackIn_257_0 = rg.field_b;
+                                                    stackIn_257_0 = StartupLogoRenderer.field_b;
                                                   }
                                                 }
                                                 if (this.field_c.isNextOptionRequested(-98)) {
-                                                  stackIn_265_0 = rg.field_b;
+                                                  stackIn_265_0 = StartupLogoRenderer.field_b;
                                                   while (true) {
-                                                    rg.field_b = stackIn_265_0 + 1;
-                                                    if (rg.field_b == id.field_w.length) {
-                                                      rg.field_b = 0;
+                                                    StartupLogoRenderer.field_b = stackIn_265_0 + 1;
+                                                    if (StartupLogoRenderer.field_b == id.field_w.length) {
+                                                      StartupLogoRenderer.field_b = 0;
                                                     }
-                                                    if (!id.field_w[rg.field_b].field_e) {
+                                                    if (!id.field_w[StartupLogoRenderer.field_b].field_e) {
                                                       break;
                                                     }
-                                                    stackIn_265_0 = rg.field_b;
+                                                    stackIn_265_0 = StartupLogoRenderer.field_b;
                                                   }
                                                 }
                                               }
@@ -579,9 +579,9 @@ final class GameMenuController {
                                           }
                                         } else {
                                           if (this.field_c.isActivationRequested(0)) {
-                                            if (null == ff.field_b) {
+                                            if (null == LitMeshRenderer.field_b) {
                                               var4_int = param1 ? 1 : 0;
-                                              DiskCacheWorker.a(3 * KeyboardInputHandler.field_a.field_E >> 1, 4, 320, jh.field_b, 12, KeyboardInputHandler.field_a, 4, (byte) -33, nh.field_c, var4_int != 0, 1 + KeyboardInputHandler.field_a.field_E, 240);
+                                              DiskCacheWorker.a(3 * KeyboardInputHandler.field_a.field_E >> 1, 4, 320, jh.field_b, 12, KeyboardInputHandler.field_a, 4, (byte) -33, GameMusicSelector.field_c, var4_int != 0, 1 + KeyboardInputHandler.field_a.field_E, 240);
                                             } else {
                                               af.a(-85);
                                             }
@@ -712,11 +712,11 @@ final class GameMenuController {
                 } else {
                   DraggableWidgetContainer.field_N = null;
                   if (PendingAchievementSubmission.field_i >= 2 &&
-                    wa.field_j[82]) {
+                    PendingGameSubmission.field_j[82]) {
                     oe.field_a = 0;
                   }
                   AccountRequestState.field_d = null;
-                  IntHashTable.field_c = new WordBoard(this.field_k, id.field_w[rg.field_b], new Random());
+                  IntHashTable.field_c = new WordBoard(this.field_k, id.field_w[StartupLogoRenderer.field_b], new Random());
                   this.field_k.a((byte) 126, param1, -1, 2);
                   AccountRequestState.a(960000, IntHashTable.field_c.field_I, -128);
                 }
@@ -1808,7 +1808,7 @@ final class GameMenuController {
                   wc.field_c[-1 + tg.field_j / 4].draw(163, var4_int);
                 }
               } else {
-                var6 = id.field_w[rg.field_b].field_h;
+                var6 = id.field_w[StartupLogoRenderer.field_b].field_h;
                 var6.draw(199 + (-var6.field_p + 36 >> 1), (24 - var6.field_u >> 1) + 9 + var4_int);
               }
             } else {

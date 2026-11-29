@@ -69,7 +69,7 @@ final class MusicPatch extends IntrusiveNode {
             }
           }
           if (param2 < 76) {
-            MusicPatch.c(true);
+            MusicPatch.clearMusicPatchSupportReferences(true);
           }
           stackIn_23_0 = var5_int;
           return stackIn_23_0 != 0;
@@ -99,23 +99,23 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearMusicPatchSupportReferences(boolean param0) {
         field_p = null;
         field_j = null;
         if (param0) {
-          MusicPatch.b(-51);
+          MusicPatch.newAchievementValueArray(-51);
         }
         field_s = null;
     }
 
-    final static int[] b(int param0) {
+    final static int[] newAchievementValueArray(int param0) {
         if (param0 != 26770) {
-          MusicPatch.c(true);
+          MusicPatch.clearMusicPatchSupportReferences(true);
         }
         return new int[8];
     }
 
-    final static void c(int param0) {
+    final static void resetAccountFlow(int param0) {
         AccountRequestValue.field_d = false;
         DualLinkNode.field_k = false;
         AccountTextSupport.setAccountDialogResult(param0 ^ -6357, -1);

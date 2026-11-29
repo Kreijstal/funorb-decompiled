@@ -16,9 +16,9 @@ class DualLinkNode extends IntrusiveNode {
         if (param0) {
           field_i = (AccountRequestState) null;
           if (null == CachedArchiveSource.field_y) {
-            rg.a(-124);
+            StartupLogoRenderer.clearKeyboardInputHandler(-124);
             SocialContactEntry.clearMouseInputHandler(249);
-            wa.a(-45);
+            PendingGameSubmission.closeArchiveAndCacheServices(-45);
             if (!IntHashTable.a(1)) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
               return;
@@ -29,9 +29,9 @@ class DualLinkNode extends IntrusiveNode {
             return;
           }
           jd.a(CachedArchiveSource.field_y, 160);
-          rg.a(-124);
+          StartupLogoRenderer.clearKeyboardInputHandler(-124);
           SocialContactEntry.clearMouseInputHandler(249);
-          wa.a(-45);
+          PendingGameSubmission.closeArchiveAndCacheServices(-45);
           if (IntHashTable.a(1)) {
             SpriteGeometry.field_q.writeCipheredByte(1, 0);
             WhirlpoolHasher.a(0, -1);
@@ -43,9 +43,9 @@ class DualLinkNode extends IntrusiveNode {
         }
         if (null != CachedArchiveSource.field_y) {
           jd.a(CachedArchiveSource.field_y, 160);
-          rg.a(-124);
+          StartupLogoRenderer.clearKeyboardInputHandler(-124);
           SocialContactEntry.clearMouseInputHandler(249);
-          wa.a(-45);
+          PendingGameSubmission.closeArchiveAndCacheServices(-45);
           if (!IntHashTable.a(1)) {
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
@@ -55,9 +55,9 @@ class DualLinkNode extends IntrusiveNode {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
           return;
         }
-        rg.a(-124);
+        StartupLogoRenderer.clearKeyboardInputHandler(-124);
         SocialContactEntry.clearMouseInputHandler(249);
-        wa.a(-45);
+        PendingGameSubmission.closeArchiveAndCacheServices(-45);
         if (!IntHashTable.a(1)) {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
           return;

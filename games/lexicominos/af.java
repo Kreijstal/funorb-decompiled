@@ -13,14 +13,14 @@ final class af {
     }
 
     final static void a(int param0) {
-        if (null == ff.field_b) {
+        if (null == LitMeshRenderer.field_b) {
           return;
         }
         if (param0 >= -50) {
           field_b = false;
-          jd.a(ff.field_b, 160);
-          ff.field_b.exitFullscreen(false, jh.field_a);
-          ff.field_b = null;
+          jd.a(LitMeshRenderer.field_b, 160);
+          LitMeshRenderer.field_b.exitFullscreen(false, jh.field_a);
+          LitMeshRenderer.field_b = null;
           if (null != MouseInputHandler.field_a) {
             MouseInputHandler.field_a.restoreWindowedSize((byte) -110);
             CachedArchiveSource.field_y.requestFocus();
@@ -29,9 +29,9 @@ final class af {
           CachedArchiveSource.field_y.requestFocus();
           return;
         }
-        jd.a(ff.field_b, 160);
-        ff.field_b.exitFullscreen(false, jh.field_a);
-        ff.field_b = null;
+        jd.a(LitMeshRenderer.field_b, 160);
+        LitMeshRenderer.field_b.exitFullscreen(false, jh.field_a);
+        LitMeshRenderer.field_b = null;
         if (null == MouseInputHandler.field_a) {
           CachedArchiveSource.field_y.requestFocus();
           return;

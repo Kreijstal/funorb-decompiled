@@ -19,7 +19,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         int var5Lifetime1;
         var6 = Lexicominos.field_L ? 1 : 0;
         var2 = 0;
-        var3 = mc.field_k;
+        var3 = PendingIntArrayQuery.field_k;
         if (var3 < 5) {
           var2 = 8192 * var3 * var3 / 1100;
         } else {
@@ -207,7 +207,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 }
               }
             } else {
-              var4 = nh.field_b;
+              var4 = GameMusicSelector.field_b;
               if (null != this.field_rb) {
                 this.field_rb.onNameSuggestionsRefreshRequested((byte) -12);
               }
@@ -278,10 +278,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        mc var4 = null;
+        PendingIntArrayQuery var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        wa var5_ref_wa = null;
+        PendingGameSubmission var5_ref_wa = null;
         int[] var6 = null;
         int var8 = 0;
         BitPacketBuffer var10 = null;
@@ -296,7 +296,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           }
           var3 = var10.readUnsignedByte(true);
           if (var2 == 0) {
-            var4 = (mc) (vh.field_a.beginForward(true));
+            var4 = (PendingIntArrayQuery) (vh.field_a.beginForward(true));
             if (var4 == null) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-72);
               return;
@@ -316,11 +316,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           }
           if (1 == var2) {
             var4_int = var10.readSignedSmart((byte) -10);
-            var5_ref_wa = (wa) (AccountRequestState.field_b.beginForward(true));
+            var5_ref_wa = (PendingGameSubmission) (AccountRequestState.field_b.beginForward(true));
             while (var5_ref_wa != null) {
               if (var3 != var5_ref_wa.field_o ||
                 var5_ref_wa.field_h != var4_int) {
-                var5_ref_wa = (wa) (AccountRequestState.field_b.nextForward(2));
+                var5_ref_wa = (PendingGameSubmission) (AccountRequestState.field_b.nextForward(2));
                 continue;
               }
               break;
@@ -373,7 +373,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5 = 0;
               var2 = var5;
               while (var5 < 112) {
-                wa.field_j[var5] = false;
+                PendingGameSubmission.field_j[var5] = false;
                 var5++;
               }
               vg.field_b = ud.field_a;
@@ -382,10 +382,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var2 = IterableNodeHashTable.field_e[ud.field_a];
                 ud.field_a = 1 + ud.field_a & 127;
                 if (var2 >= 0) {
-                  wa.field_j[var2] = true;
+                  PendingGameSubmission.field_j[var2] = true;
                   continue;
                 }
-                wa.field_j[~var2] = false;
+                PendingGameSubmission.field_j[~var2] = false;
               }
             }
             if (param0 != -7) {

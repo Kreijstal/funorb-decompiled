@@ -31,34 +31,34 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         int var7Lifetime4Lifetime1;
         int var7Lifetime9;
         var8 = Lexicominos.field_L ? 1 : 0;
-        if (0 > mc.field_k) {
+        if (0 > PendingIntArrayQuery.field_k) {
           return;
         }
         var3 = -135 + param0;
         var4 = -35 + param2;
         var5 = 256;
-        if (mc.field_k < 75) {
-          var5 = (mc.field_k << 8) / 75;
+        if (PendingIntArrayQuery.field_k < 75) {
+          var5 = (PendingIntArrayQuery.field_k << 8) / 75;
         }
-        if (mc.field_k > 200) {
-          var5 = (250 - mc.field_k << 8) / 50;
+        if (PendingIntArrayQuery.field_k > 200) {
+          var5 = (250 - PendingIntArrayQuery.field_k << 8) / 50;
         }
         ClientRuntimeException.pushSpriteRasterTarget(BufferedRandomAccessFile.field_d, param1 ^ 144);
         MeshRasterState.b();
         SoftwareRasterizer.clearRaster();
-        rg.b(0);
+        StartupLogoRenderer.drawStartupLogoMeshes(0);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_a, 0, -var5 + 256);
           pd.a(param1 ^ -22835);
-          if (param1 <= mc.field_k) {
+          if (param1 <= PendingIntArrayQuery.field_k) {
             PendingHighScoreSubmission.field_n.drawWithOpacity(var3 + 15, var4 + 10, var5);
           } else {
             BufferedRandomAccessFile.field_d.drawHalfSize(var3, var4);
           }
-          var6 = mc.field_k - 125;
+          var6 = PendingIntArrayQuery.field_k - 125;
           if (var6 > 0) {
             if (var6 >= 50) {
-              var6 = mc.field_k - 140;
+              var6 = PendingIntArrayQuery.field_k - 140;
               if (var6 > 0) {
                 var7 = 256;
                 if (var6 < 20) {
@@ -80,7 +80,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               t.field_a.drawAdditive(var3, var4, var7Lifetime9);
             }
           }
-          var6Lifetime4 = mc.field_k - 140;
+          var6Lifetime4 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime4 > 0) {
             var7Lifetime8 = 256;
             if (var6Lifetime4 < 20) {
@@ -91,9 +91,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         pd.a(param1 ^ -22835);
-        if (param1 > mc.field_k) {
+        if (param1 > PendingIntArrayQuery.field_k) {
           BufferedRandomAccessFile.field_d.drawHalfSize(var3, var4);
-          var6Lifetime1 = mc.field_k - 125;
+          var6Lifetime1 = PendingIntArrayQuery.field_k - 125;
           if (var6Lifetime1 > 0 &&
             var6Lifetime1 < 50) {
             if (var6Lifetime1 >= 20) {
@@ -108,7 +108,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               t.field_a.drawAdditive(var3, var4, var7Lifetime1);
             }
           }
-          var6Lifetime1Lifetime1 = mc.field_k - 140;
+          var6Lifetime1Lifetime1 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime1Lifetime1 > 0) {
             var7Lifetime1Lifetime1 = 256;
             if (var6Lifetime1Lifetime1 < 20) {
@@ -119,9 +119,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         PendingHighScoreSubmission.field_n.drawWithOpacity(var3 + 15, var4 + 10, var5);
-        var6Lifetime2 = mc.field_k - 125;
+        var6Lifetime2 = PendingIntArrayQuery.field_k - 125;
         if (var6Lifetime2 <= 0) {
-          var6Lifetime2 = mc.field_k - 140;
+          var6Lifetime2 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime2 > 0) {
             var7Lifetime2 = 256;
             if (var6Lifetime2 < 20) {
@@ -132,7 +132,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         if (var6Lifetime2 >= 50) {
-          var6Lifetime2 = mc.field_k - 140;
+          var6Lifetime2 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime2 > 0) {
             var7Lifetime3 = 256;
             if (var6Lifetime2 < 20) {
@@ -145,7 +145,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         if (var6Lifetime2 < 20) {
           var7Lifetime4 = var6Lifetime2 * 256 / 20;
           t.field_a.drawAdditive(var3, var4, var7Lifetime4);
-          var6Lifetime2 = mc.field_k - 140;
+          var6Lifetime2 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime2 > 0) {
             var7Lifetime4Lifetime1 = 256;
             if (var6Lifetime2 < 20) {
@@ -157,7 +157,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
         if (30 > var6Lifetime2) {
           t.field_a.drawAdditive(var3, var4, 256);
-          var6Lifetime2 = mc.field_k - 140;
+          var6Lifetime2 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime2 > 0) {
             var7Lifetime5 = 256;
             if (var6Lifetime2 < 20) {
@@ -169,7 +169,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
         var7Lifetime6 = 256 * (50 - var6Lifetime2) / 20;
         t.field_a.drawAdditive(var3, var4, var7Lifetime6);
-        var6Lifetime3 = mc.field_k - 140;
+        var6Lifetime3 = PendingIntArrayQuery.field_k - 140;
         if (var6Lifetime3 > 0) {
           var7Lifetime7 = 256;
           if (var6Lifetime3 < 20) {
@@ -215,7 +215,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         int var6Lifetime1;
         int var7Lifetime1;
         p.field_d[AlternateBase37LoginCredentials.field_o] = param4;
-        ff.field_a[AlternateBase37LoginCredentials.field_o] = AlternateBase37LoginCredentials.field_o;
+        LitMeshRenderer.field_a[AlternateBase37LoginCredentials.field_o] = AlternateBase37LoginCredentials.field_o;
         DisplayMode.field_g[AlternateBase37LoginCredentials.field_o] = param2;
         if (rb.field_a >= param2) {
           if (param2 < DisplayNameSelectionPanel.field_D) {
