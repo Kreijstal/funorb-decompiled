@@ -24,7 +24,7 @@ final class PlayfieldEntity extends IntrusiveNode {
     static ResourceArchive field_y;
     int field_f;
 
-    private final boolean a(int param0, byte param1, int param2, int param3, int param4, int param5, PlayfieldEffect[] param6) {
+    private final boolean applyPlayerProjectileHits(int param0, byte param1, int param2, int param3, int param4, int param5, PlayfieldEffect[] param6) {
         int var11 = 0;
         int fieldTemp$0 = 0;
         int stackIn_55_0 = 0;
@@ -120,7 +120,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void b(byte param0) {
+    private final void advancePositionWithVelocity(byte param0) {
         int var3;
         var3 = StarCannon.field_A;
         this.field_g = this.field_g + Math.abs(this.field_n);
@@ -208,7 +208,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void d(int param0) {
+    private final void applyCollisionDamageOrStartHitCooldown(int param0) {
         if (param0 == SpriteState.field_p &&
           UtcCalendarAndPacketHelpers.field_d > 0) {
           FrameTimer.field_e.field_k = FrameTimer.field_e.field_k - 1;
@@ -221,7 +221,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    final static int e(int param0) {
+    final static int pollArchiveDownloadState(int param0) {
         LoginScreenState.field_b.pollArchiveSources((byte) -71);
         if (!LoginAndLeaderboardMenuState.field_b.pollNetwork((byte) -62)) {
           return PcmOutputWorker.a((byte) 125);
@@ -232,7 +232,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         return 0;
     }
 
-    private final void a(PcmStreamMixer param0, PlayfieldEffect[] param1, boolean param2, StarCannon param3) {
+    private final void updatePlayerShip(PcmStreamMixer param0, PlayfieldEffect[] param1, boolean param2, StarCannon param3) {
         int stackIn_28_0 = 0;
         int stackIn_30_1 = 0;
         RuntimeException stackIn_63_0 = null;
@@ -294,14 +294,14 @@ final class PlayfieldEntity extends IntrusiveNode {
               var6Lifetime1 = AccountValidationResult.field_e;
               if (var6Lifetime1 != 0) {
                 if (var6Lifetime1 == 1) {
-                  this.a(param1, -70, param3, var5_int, param0);
+                  this.fireSecondWeaponModePattern(param1, -70, param3, var5_int, param0);
                 } else {
                   if (var6Lifetime1 == 2) {
-                    this.a(-76, param1, param0, param3);
+                    this.fireThirdWeaponModePattern(-76, param1, param0, param3);
                   }
                 }
               } else {
-                this.a(param3, var5_int, param1, (byte) -52, param0);
+                this.fireStandardWeaponPattern(param3, var5_int, param1, (byte) -52, param0);
               }
             }
             this.field_r = 0;
@@ -372,7 +372,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             }
             this.field_z = this.field_z + 10;
           }
-          this.b((byte) -24);
+          this.advancePositionWithVelocity((byte) -24);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -400,7 +400,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    final boolean a(PlayfieldEffect[] param0, StarCannon param1, int param2) {
+    final boolean updatePlayfieldEntity(PlayfieldEffect[] param0, StarCannon param1, int param2) {
         int stackIn_13_0 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -449,7 +449,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 }
                 case 2: {
                     try {
-                        this.b((byte) 102);
+                        this.advancePositionWithVelocity((byte) 102);
                         statePc = 3;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_2) {
@@ -636,7 +636,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void a(StarCannon param0, int param1, PlayfieldEffect[] param2, byte param3, PcmStreamMixer param4) {
+    private final void fireStandardWeaponPattern(StarCannon param0, int param1, PlayfieldEffect[] param2, byte param3, PcmStreamMixer param4) {
         RuntimeException stackIn_108_0 = null;
         StringBuilder stackIn_108_1 = null;
         String stackIn_109_2 = null;
@@ -658,32 +658,32 @@ final class PlayfieldEntity extends IntrusiveNode {
                 if (var6_int != 3) {
                   if (4 == var6_int) {
                     if (this.field_j >= 5) {
-                      this.a(65535, -13, -256, -16 + param1, -48, 1, param2, -116);
-                      this.a(65535, -13, -256, 8 - param1, 48, 1, param2, -120);
-                      this.a(65535, -18, -256, param1 - 11, 8, 1, param2, -59);
-                      this.a(65535, -18, -256, -param1 + 3, -8, 1, param2, param3 - 15);
+                      this.spawnStandardProjectile(65535, -13, -256, -16 + param1, -48, 1, param2, -116);
+                      this.spawnStandardProjectile(65535, -13, -256, 8 - param1, 48, 1, param2, -120);
+                      this.spawnStandardProjectile(65535, -18, -256, param1 - 11, 8, 1, param2, -59);
+                      this.spawnStandardProjectile(65535, -18, -256, -param1 + 3, -8, 1, param2, param3 - 15);
                       LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 12, 67);
                       this.field_j = 0;
                     }
                   } else {
                     if (var6_int == 5) {
                       if (this.field_j >= 5) {
-                        this.a(65535, -7, -256, -16 + param1, -48, 1, param2, -62);
-                        this.a(-26, 65535, param2, -107, 8, -384, 2, 1, -12 + param1);
-                        this.a(-26, 65535, param2, -119, -8, -384, 2, 1, 3 - param1);
-                        this.a(65535, -7, -256, -param1 + 8, 48, 1, param2, param3 - 38);
+                        this.spawnStandardProjectile(65535, -7, -256, -16 + param1, -48, 1, param2, -62);
+                        this.spawnProjectileFromShip(-26, 65535, param2, -107, 8, -384, 2, 1, -12 + param1);
+                        this.spawnProjectileFromShip(-26, 65535, param2, -119, -8, -384, 2, 1, 3 - param1);
+                        this.spawnStandardProjectile(65535, -7, -256, -param1 + 8, 48, 1, param2, param3 - 38);
                         LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 11, 67);
                         this.field_j = 0;
                       }
                     } else {
                       if (6 == var6_int) {
                         if (5 <= this.field_j) {
-                          this.a(65535, -7, -256, param1 - 20, -48, 1, param2, -123);
-                          this.a(-26, 65535, param2, param3 - 65, 8, -384, 2, 1, -12 + param1);
-                          this.a(65535, -22, -256, -6, -24, 1, param2, -108);
-                          this.a(65535, -22, -256, -2, 24, 1, param2, -118);
-                          this.a(-26, 65535, param2, param3 ^ 74, -8, -384, 2, 1, -param1 + 3);
-                          this.a(65535, -7, -256, -param1 + 12, 48, 1, param2, param3 - 30);
+                          this.spawnStandardProjectile(65535, -7, -256, param1 - 20, -48, 1, param2, -123);
+                          this.spawnProjectileFromShip(-26, 65535, param2, param3 - 65, 8, -384, 2, 1, -12 + param1);
+                          this.spawnStandardProjectile(65535, -22, -256, -6, -24, 1, param2, -108);
+                          this.spawnStandardProjectile(65535, -22, -256, -2, 24, 1, param2, -118);
+                          this.spawnProjectileFromShip(-26, 65535, param2, param3 ^ 74, -8, -384, 2, 1, -param1 + 3);
+                          this.spawnStandardProjectile(65535, -7, -256, -param1 + 12, 48, 1, param2, param3 - 30);
                           LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 67);
                           this.field_j = 0;
                         }
@@ -696,19 +696,19 @@ final class PlayfieldEntity extends IntrusiveNode {
                                   if (var6_int != 12) {
                                     if (var6_int == 13) {
                                       if (3 == this.field_j) {
-                                        this.a(-22, 65535, param2, -119, -16, -384, 2, 1, -7);
-                                        this.a(-22, 65535, param2, -105, 16, -384, 2, 1, -2);
+                                        this.spawnProjectileFromShip(-22, 65535, param2, -119, -16, -384, 2, 1, -7);
+                                        this.spawnProjectileFromShip(-22, 65535, param2, -105, 16, -384, 2, 1, -2);
                                       }
                                       if (this.field_j >= 5) {
                                         this.field_j = 0;
-                                        this.a(-6, 65535, param2, -108, -80, -384, 2, 1, param1 - 22);
-                                        this.a(-7, 65535, param2, -114, -64, -384, 2, 1, -20 + param1);
-                                        this.a(-18, 65535, param2, -119, 8, -384, 2, 1, -12 + param1);
-                                        this.a(-22, 16776960, param2, -104, -32, -384, 4, 1, -7);
-                                        this.a(-22, 16776960, param2, -117, 32, -384, 4, 1, -2);
-                                        this.a(-18, 65535, param2, -112, -8, -384, 2, 1, 3 - param1);
-                                        this.a(-7, 65535, param2, -124, 64, -384, 2, 1, 12 - param1);
-                                        this.a(-6, 65535, param2, -113, 80, -384, 2, 1, -param1 + 14);
+                                        this.spawnProjectileFromShip(-6, 65535, param2, -108, -80, -384, 2, 1, param1 - 22);
+                                        this.spawnProjectileFromShip(-7, 65535, param2, -114, -64, -384, 2, 1, -20 + param1);
+                                        this.spawnProjectileFromShip(-18, 65535, param2, -119, 8, -384, 2, 1, -12 + param1);
+                                        this.spawnProjectileFromShip(-22, 16776960, param2, -104, -32, -384, 4, 1, -7);
+                                        this.spawnProjectileFromShip(-22, 16776960, param2, -117, 32, -384, 4, 1, -2);
+                                        this.spawnProjectileFromShip(-18, 65535, param2, -112, -8, -384, 2, 1, 3 - param1);
+                                        this.spawnProjectileFromShip(-7, 65535, param2, -124, 64, -384, 2, 1, 12 - param1);
+                                        this.spawnProjectileFromShip(-6, 65535, param2, -113, 80, -384, 2, 1, -param1 + 14);
                                         LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                       }
                                     } else {
@@ -716,164 +716,164 @@ final class PlayfieldEntity extends IntrusiveNode {
                                         if (var6_int != 15) {
                                           if (16 == var6_int) {
                                             if (3 == this.field_j) {
-                                              this.a(-18, 16776960, param2, -115, 4, -384, 1, 1, -12 + param1);
-                                              this.a(-22, 16776960, param2, -126, -16, -384, 4, 1, -7);
-                                              this.a(-22, 16776960, param2, -122, 16, -384, 4, 1, -2);
-                                              this.a(-18, 16776960, param2, -122, -4, -384, 1, 1, -param1 + 3);
+                                              this.spawnProjectileFromShip(-18, 16776960, param2, -115, 4, -384, 1, 1, -12 + param1);
+                                              this.spawnProjectileFromShip(-22, 16776960, param2, -126, -16, -384, 4, 1, -7);
+                                              this.spawnProjectileFromShip(-22, 16776960, param2, -122, 16, -384, 4, 1, -2);
+                                              this.spawnProjectileFromShip(-18, 16776960, param2, -122, -4, -384, 1, 1, -param1 + 3);
                                               LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, param3 + 64, 0, 12, 50);
                                             }
                                             if (this.field_j >= 5) {
                                               this.field_j = 0;
-                                              this.a(-6, 65535, param2, param3 - 69, -80, -384, 2, 1, param1 - 22);
-                                              this.a(-7, 16776960, param2, param3 - 71, -64, -384, 4, 1, -20 + param1);
-                                              this.a(-18, 16776960, param2, -122, 8, -384, 4, 1, -12 + param1);
-                                              this.a(-22, 16776960, param2, param3 ^ 75, -32, -384, 4, 1, -7);
-                                              this.a(-22, 16776960, param2, -113, 32, -384, 4, 1, -2);
-                                              this.a(-18, 16776960, param2, param3 ^ 64, -8, -384, 4, 1, 3 - param1);
-                                              this.a(-7, 16776960, param2, -116, 64, -384, 4, 1, 12 - param1);
-                                              this.a(-6, 65535, param2, -126, 80, -384, 2, 1, 14 - param1);
+                                              this.spawnProjectileFromShip(-6, 65535, param2, param3 - 69, -80, -384, 2, 1, param1 - 22);
+                                              this.spawnProjectileFromShip(-7, 16776960, param2, param3 - 71, -64, -384, 4, 1, -20 + param1);
+                                              this.spawnProjectileFromShip(-18, 16776960, param2, -122, 8, -384, 4, 1, -12 + param1);
+                                              this.spawnProjectileFromShip(-22, 16776960, param2, param3 ^ 75, -32, -384, 4, 1, -7);
+                                              this.spawnProjectileFromShip(-22, 16776960, param2, -113, 32, -384, 4, 1, -2);
+                                              this.spawnProjectileFromShip(-18, 16776960, param2, param3 ^ 64, -8, -384, 4, 1, 3 - param1);
+                                              this.spawnProjectileFromShip(-7, 16776960, param2, -116, 64, -384, 4, 1, 12 - param1);
+                                              this.spawnProjectileFromShip(-6, 65535, param2, -126, 80, -384, 2, 1, 14 - param1);
                                               LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                             }
                                           } else {
                                             if (var6_int == 17) {
                                               if (this.field_j == 3) {
-                                                this.a(-22, 16777215, param2, -121, -16, -384, 8, 1, -7);
-                                                this.a(-22, 16777215, param2, -110, 16, -384, 8, 1, -2);
+                                                this.spawnProjectileFromShip(-22, 16777215, param2, -121, -16, -384, 8, 1, -7);
+                                                this.spawnProjectileFromShip(-22, 16777215, param2, -110, 16, -384, 8, 1, -2);
                                                 LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, param3 ^ -64, 0, 12, 50);
                                               }
                                               if (this.field_j >= 5) {
                                                 this.field_j = 0;
-                                                this.a(-6, 65535, param2, -123, -80, -384, 2, 1, param1 - 22);
-                                                this.a(-7, 16776960, param2, param3 ^ 76, -64, -384, 4, 1, param1 - 20);
-                                                this.a(-18, 16777215, param2, -126, 8, -384, 8, 1, param1 - 12);
-                                                this.a(-22, 16777215, param2, -126, -32, -384, 8, 1, -7);
-                                                this.a(-22, 16777215, param2, param3 - 72, 32, -384, 8, 1, -2);
-                                                this.a(-18, 16777215, param2, -113, -8, -384, 8, 1, 3 - param1);
-                                                this.a(-7, 16776960, param2, -120, 64, -384, 4, 1, 12 - param1);
-                                                this.a(-6, 65535, param2, -104, 80, -384, 2, 1, 14 - param1);
+                                                this.spawnProjectileFromShip(-6, 65535, param2, -123, -80, -384, 2, 1, param1 - 22);
+                                                this.spawnProjectileFromShip(-7, 16776960, param2, param3 ^ 76, -64, -384, 4, 1, param1 - 20);
+                                                this.spawnProjectileFromShip(-18, 16777215, param2, -126, 8, -384, 8, 1, param1 - 12);
+                                                this.spawnProjectileFromShip(-22, 16777215, param2, -126, -32, -384, 8, 1, -7);
+                                                this.spawnProjectileFromShip(-22, 16777215, param2, param3 - 72, 32, -384, 8, 1, -2);
+                                                this.spawnProjectileFromShip(-18, 16777215, param2, -113, -8, -384, 8, 1, 3 - param1);
+                                                this.spawnProjectileFromShip(-7, 16776960, param2, -120, 64, -384, 4, 1, 12 - param1);
+                                                this.spawnProjectileFromShip(-6, 65535, param2, -104, 80, -384, 2, 1, 14 - param1);
                                                 LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                               }
                                             }
                                           }
                                         } else {
                                           if (3 == this.field_j) {
-                                            this.a(-22, 65535, param2, -114, -16, -384, 2, 1, -7);
-                                            this.a(-22, 65535, param2, -122, 16, -384, 2, 1, -2);
+                                            this.spawnProjectileFromShip(-22, 65535, param2, -114, -16, -384, 2, 1, -7);
+                                            this.spawnProjectileFromShip(-22, 65535, param2, -122, 16, -384, 2, 1, -2);
                                             LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
                                           }
                                           if (this.field_j >= 5) {
                                             this.field_j = 0;
-                                            this.a(-6, 65535, param2, -121, -80, -384, 1, 1, -22 + param1);
-                                            this.a(-7, 16776960, param2, -124, -64, -384, 4, 1, -20 + param1);
-                                            this.a(-18, 16776960, param2, -112, 8, -384, 4, 1, param1 - 12);
-                                            this.a(-22, 16776960, param2, -109, -32, -384, 4, 1, -7);
-                                            this.a(-22, 16776960, param2, -123, 32, -384, 4, 1, -2);
-                                            this.a(-18, 16776960, param2, -121, -8, -384, 4, 1, 3 - param1);
-                                            this.a(-7, 16776960, param2, param3 ^ 88, 64, -384, 4, 1, -param1 + 12);
-                                            this.a(-6, 65535, param2, -105, 80, -384, 1, 1, -param1 + 14);
+                                            this.spawnProjectileFromShip(-6, 65535, param2, -121, -80, -384, 1, 1, -22 + param1);
+                                            this.spawnProjectileFromShip(-7, 16776960, param2, -124, -64, -384, 4, 1, -20 + param1);
+                                            this.spawnProjectileFromShip(-18, 16776960, param2, -112, 8, -384, 4, 1, param1 - 12);
+                                            this.spawnProjectileFromShip(-22, 16776960, param2, -109, -32, -384, 4, 1, -7);
+                                            this.spawnProjectileFromShip(-22, 16776960, param2, -123, 32, -384, 4, 1, -2);
+                                            this.spawnProjectileFromShip(-18, 16776960, param2, -121, -8, -384, 4, 1, 3 - param1);
+                                            this.spawnProjectileFromShip(-7, 16776960, param2, param3 ^ 88, 64, -384, 4, 1, -param1 + 12);
+                                            this.spawnProjectileFromShip(-6, 65535, param2, -105, 80, -384, 1, 1, -param1 + 14);
                                             LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 5, 12, 0, 12, 50);
                                           }
                                         }
                                       } else {
                                         if (this.field_j == 3) {
-                                          this.a(-22, 65535, param2, -122, -16, -384, 2, 1, -7);
-                                          this.a(-22, 65535, param2, -107, 16, -384, 2, 1, -2);
+                                          this.spawnProjectileFromShip(-22, 65535, param2, -122, -16, -384, 2, 1, -7);
+                                          this.spawnProjectileFromShip(-22, 65535, param2, -107, 16, -384, 2, 1, -2);
                                           LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
                                         }
                                         if (this.field_j >= 5) {
                                           this.field_j = 0;
-                                          this.a(-6, 65535, param2, param3 ^ 75, -80, -384, 1, 1, param1 - 22);
-                                          this.a(-7, 65535, param2, -106, -64, -384, 2, 1, -20 + param1);
-                                          this.a(-18, 16776960, param2, param3 - 65, 8, -384, 4, 1, -12 + param1);
-                                          this.a(-22, 16776960, param2, param3 ^ 68, -32, -384, 4, 1, -7);
-                                          this.a(-22, 16776960, param2, -122, 32, -384, 4, 1, -2);
-                                          this.a(-18, 16776960, param2, param3 - 55, -8, -384, 4, 1, 3 - param1);
-                                          this.a(-7, 65535, param2, -109, 64, -384, 2, 1, -param1 + 12);
-                                          this.a(-6, 65535, param2, -119, 80, -384, 1, 1, 14 - param1);
+                                          this.spawnProjectileFromShip(-6, 65535, param2, param3 ^ 75, -80, -384, 1, 1, param1 - 22);
+                                          this.spawnProjectileFromShip(-7, 65535, param2, -106, -64, -384, 2, 1, -20 + param1);
+                                          this.spawnProjectileFromShip(-18, 16776960, param2, param3 - 65, 8, -384, 4, 1, -12 + param1);
+                                          this.spawnProjectileFromShip(-22, 16776960, param2, param3 ^ 68, -32, -384, 4, 1, -7);
+                                          this.spawnProjectileFromShip(-22, 16776960, param2, -122, 32, -384, 4, 1, -2);
+                                          this.spawnProjectileFromShip(-18, 16776960, param2, param3 - 55, -8, -384, 4, 1, 3 - param1);
+                                          this.spawnProjectileFromShip(-7, 65535, param2, -109, 64, -384, 2, 1, -param1 + 12);
+                                          this.spawnProjectileFromShip(-6, 65535, param2, -119, 80, -384, 1, 1, 14 - param1);
                                           LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 50);
                                         }
                                       }
                                     }
                                   } else {
                                     if (this.field_j == 3) {
-                                      this.a(-22, 65535, param2, -125, -16, -384, 2, 1, -7);
-                                      this.a(-22, 65535, param2, -109, 16, -384, 2, 1, -2);
+                                      this.spawnProjectileFromShip(-22, 65535, param2, -125, -16, -384, 2, 1, -7);
+                                      this.spawnProjectileFromShip(-22, 65535, param2, -109, 16, -384, 2, 1, -2);
                                     }
                                     if (this.field_j >= 5) {
-                                      this.a(-6, 65535, param2, param3 - 54, -80, -384, 2, 1, param1 - 22);
-                                      this.a(-7, 65535, param2, -111, -64, -384, 2, 1, param1 - 20);
-                                      this.a(-18, 65535, param2, param3 - 63, 8, -384, 2, 1, param1 - 12);
-                                      this.a(-22, 65535, param2, -104, -32, -384, 2, 1, -7);
-                                      this.a(-22, 65535, param2, param3 ^ 91, 32, -384, 2, 1, -2);
-                                      this.a(-18, 65535, param2, -121, -8, -384, 2, 1, 3 - param1);
-                                      this.a(-7, 65535, param2, -126, 64, -384, 2, 1, -param1 + 12);
-                                      this.a(-6, 65535, param2, param3 ^ 67, 80, -384, 2, 1, -param1 + 14);
+                                      this.spawnProjectileFromShip(-6, 65535, param2, param3 - 54, -80, -384, 2, 1, param1 - 22);
+                                      this.spawnProjectileFromShip(-7, 65535, param2, -111, -64, -384, 2, 1, param1 - 20);
+                                      this.spawnProjectileFromShip(-18, 65535, param2, param3 - 63, 8, -384, 2, 1, param1 - 12);
+                                      this.spawnProjectileFromShip(-22, 65535, param2, -104, -32, -384, 2, 1, -7);
+                                      this.spawnProjectileFromShip(-22, 65535, param2, param3 ^ 91, 32, -384, 2, 1, -2);
+                                      this.spawnProjectileFromShip(-18, 65535, param2, -121, -8, -384, 2, 1, 3 - param1);
+                                      this.spawnProjectileFromShip(-7, 65535, param2, -126, 64, -384, 2, 1, -param1 + 12);
+                                      this.spawnProjectileFromShip(-6, 65535, param2, param3 ^ 67, 80, -384, 2, 1, -param1 + 14);
                                       LoginMethodCookie.a(9 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 12, 50);
                                       this.field_j = 0;
                                     }
                                   }
                                 } else {
                                   if (5 <= this.field_j) {
-                                    this.a(-6, 65535, param2, -128, -80, -384, 2, 1, -22 + param1);
-                                    this.a(-7, 65535, param2, param3 - 76, -64, -384, 2, 1, param1 - 20);
-                                    this.a(-18, 65535, param2, -125, 8, -384, 2, 1, -12 + param1);
-                                    this.a(-22, 65535, param2, -118, -32, -384, 2, 1, -7);
-                                    this.a(-22, 65535, param2, -105, 32, -384, 2, 1, -2);
-                                    this.a(-18, 65535, param2, -123, -8, -384, 2, 1, -param1 + 3);
-                                    this.a(-7, 65535, param2, -124, 64, -384, 2, 1, -param1 + 12);
-                                    this.a(-6, 65535, param2, param3 - 56, 80, -384, 2, 1, -param1 + 14);
+                                    this.spawnProjectileFromShip(-6, 65535, param2, -128, -80, -384, 2, 1, -22 + param1);
+                                    this.spawnProjectileFromShip(-7, 65535, param2, param3 - 76, -64, -384, 2, 1, param1 - 20);
+                                    this.spawnProjectileFromShip(-18, 65535, param2, -125, 8, -384, 2, 1, -12 + param1);
+                                    this.spawnProjectileFromShip(-22, 65535, param2, -118, -32, -384, 2, 1, -7);
+                                    this.spawnProjectileFromShip(-22, 65535, param2, -105, 32, -384, 2, 1, -2);
+                                    this.spawnProjectileFromShip(-18, 65535, param2, -123, -8, -384, 2, 1, -param1 + 3);
+                                    this.spawnProjectileFromShip(-7, 65535, param2, -124, 64, -384, 2, 1, -param1 + 12);
+                                    this.spawnProjectileFromShip(-6, 65535, param2, param3 - 56, 80, -384, 2, 1, -param1 + 14);
                                     LoginMethodCookie.a(9 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 11, 50);
                                     this.field_j = 0;
                                   }
                                 }
                               } else {
                                 if (5 <= this.field_j) {
-                                  this.a(-6, 65535, param2, -109, -80, -384, 1, 1, -22 + param1);
-                                  this.a(-7, 65535, param2, param3 - 60, -64, -384, 2, 1, param1 - 20);
-                                  this.a(-18, 65535, param2, -116, 8, -384, 2, 1, param1 - 12);
-                                  this.a(-22, 65535, param2, -122, -32, -384, 2, 1, -7);
-                                  this.a(-22, 65535, param2, -113, 32, -384, 2, 1, -2);
-                                  this.a(-18, 65535, param2, -104, -8, -384, 2, 1, 3 - param1);
-                                  this.a(-7, 65535, param2, -119, 64, -384, 2, 1, -param1 + 12);
-                                  this.a(-6, 65535, param2, -106, 80, -384, 1, 1, 14 - param1);
+                                  this.spawnProjectileFromShip(-6, 65535, param2, -109, -80, -384, 1, 1, -22 + param1);
+                                  this.spawnProjectileFromShip(-7, 65535, param2, param3 - 60, -64, -384, 2, 1, param1 - 20);
+                                  this.spawnProjectileFromShip(-18, 65535, param2, -116, 8, -384, 2, 1, param1 - 12);
+                                  this.spawnProjectileFromShip(-22, 65535, param2, -122, -32, -384, 2, 1, -7);
+                                  this.spawnProjectileFromShip(-22, 65535, param2, -113, 32, -384, 2, 1, -2);
+                                  this.spawnProjectileFromShip(-18, 65535, param2, -104, -8, -384, 2, 1, 3 - param1);
+                                  this.spawnProjectileFromShip(-7, 65535, param2, -119, 64, -384, 2, 1, -param1 + 12);
+                                  this.spawnProjectileFromShip(-6, 65535, param2, -106, 80, -384, 1, 1, 14 - param1);
                                   LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
                                   this.field_j = 0;
                                 }
                               }
                             } else {
                               if (5 <= this.field_j) {
-                                this.a(-6, 65535, param2, -125, -80, -384, 1, 1, -22 + param1);
-                                this.a(-7, 65535, param2, -124, -64, -384, 1, 1, -20 + param1);
-                                this.a(-18, 65535, param2, -112, 8, -384, 2, 1, param1 - 12);
-                                this.a(-22, 65535, param2, param3 - 53, -32, -384, 2, 1, -7);
-                                this.a(-22, 65535, param2, -120, 32, -384, 2, 1, -2);
-                                this.a(-18, 65535, param2, -124, -8, -384, 2, 1, 3 - param1);
-                                this.a(-7, 65535, param2, -128, 64, -384, 1, 1, -param1 + 12);
-                                this.a(-6, 65535, param2, param3 - 54, 80, -384, 1, 1, -param1 + 14);
+                                this.spawnProjectileFromShip(-6, 65535, param2, -125, -80, -384, 1, 1, -22 + param1);
+                                this.spawnProjectileFromShip(-7, 65535, param2, -124, -64, -384, 1, 1, -20 + param1);
+                                this.spawnProjectileFromShip(-18, 65535, param2, -112, 8, -384, 2, 1, param1 - 12);
+                                this.spawnProjectileFromShip(-22, 65535, param2, param3 - 53, -32, -384, 2, 1, -7);
+                                this.spawnProjectileFromShip(-22, 65535, param2, -120, 32, -384, 2, 1, -2);
+                                this.spawnProjectileFromShip(-18, 65535, param2, -124, -8, -384, 2, 1, 3 - param1);
+                                this.spawnProjectileFromShip(-7, 65535, param2, -128, 64, -384, 1, 1, -param1 + 12);
+                                this.spawnProjectileFromShip(-6, 65535, param2, param3 - 54, 80, -384, 1, 1, -param1 + 14);
                                 LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
                                 this.field_j = 0;
                               }
                             }
                           } else {
                             if (5 <= this.field_j) {
-                              this.a(-7, 65535, param2, -115, -64, -384, 2, 1, -20 + param1);
-                              this.a(-18, 65535, param2, -110, 8, -384, 2, 1, param1 - 12);
-                              this.a(-22, 65535, param2, param3 - 58, -32, -384, 2, 1, -7);
-                              this.a(-22, 65535, param2, -121, 32, -384, 2, 1, -2);
-                              this.a(-18, 65535, param2, -127, -8, -384, 2, 1, -param1 + 3);
-                              this.a(-7, 65535, param2, -110, 64, -384, 2, 1, 12 - param1);
+                              this.spawnProjectileFromShip(-7, 65535, param2, -115, -64, -384, 2, 1, -20 + param1);
+                              this.spawnProjectileFromShip(-18, 65535, param2, -110, 8, -384, 2, 1, param1 - 12);
+                              this.spawnProjectileFromShip(-22, 65535, param2, param3 - 58, -32, -384, 2, 1, -7);
+                              this.spawnProjectileFromShip(-22, 65535, param2, -121, 32, -384, 2, 1, -2);
+                              this.spawnProjectileFromShip(-18, 65535, param2, -127, -8, -384, 2, 1, -param1 + 3);
+                              this.spawnProjectileFromShip(-7, 65535, param2, -110, 64, -384, 2, 1, 12 - param1);
                               LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 50);
                               this.field_j = 0;
                             }
                           }
                         } else {
                           if (this.field_j >= 5) {
-                            this.a(65535, -7, -256, -20 + param1, -64, 1, param2, param3 ^ 72);
-                            this.a(-18, 65535, param2, -109, 8, -384, 2, 1, param1 - 12);
-                            this.a(-22, 65535, param2, -125, -32, -384, 2, 1, -7);
-                            this.a(-22, 65535, param2, -114, 32, -384, 2, 1, -2);
-                            this.a(-18, 65535, param2, -125, -8, -384, 2, 1, -param1 + 3);
-                            this.a(65535, -7, -256, 12 - param1, 64, 1, param2, -66);
+                            this.spawnStandardProjectile(65535, -7, -256, -20 + param1, -64, 1, param2, param3 ^ 72);
+                            this.spawnProjectileFromShip(-18, 65535, param2, -109, 8, -384, 2, 1, param1 - 12);
+                            this.spawnProjectileFromShip(-22, 65535, param2, -125, -32, -384, 2, 1, -7);
+                            this.spawnProjectileFromShip(-22, 65535, param2, -114, 32, -384, 2, 1, -2);
+                            this.spawnProjectileFromShip(-18, 65535, param2, -125, -8, -384, 2, 1, -param1 + 3);
+                            this.spawnStandardProjectile(65535, -7, -256, 12 - param1, 64, 1, param2, -66);
                             LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 7 / 10, param3 ^ -64, 0, 11, 50);
                             this.field_j = 0;
                           }
@@ -883,28 +883,28 @@ final class PlayfieldEntity extends IntrusiveNode {
                   }
                 } else {
                   if (5 <= this.field_j) {
-                    this.a(65535, -13, -256, -16 + param1, -32, 1, param2, -66);
-                    this.a(65535, -13, -256, -param1 + 8, 32, 1, param2, -113);
-                    this.a(65535, -22, -256, -4, 0, 1, param2, param3 - 22);
+                    this.spawnStandardProjectile(65535, -13, -256, -16 + param1, -32, 1, param2, -66);
+                    this.spawnStandardProjectile(65535, -13, -256, -param1 + 8, 32, 1, param2, -113);
+                    this.spawnStandardProjectile(65535, -22, -256, -4, 0, 1, param2, param3 - 22);
                     LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 11, 67);
                     this.field_j = 0;
                   }
                 }
               } else {
                 if (5 <= this.field_j) {
-                  this.a(65535, -13, -256, param1 - 16, -16, 1, param2, -84);
-                  this.a(65535, -13, -256, -param1 + 8, 16, 1, param2, -109);
+                  this.spawnStandardProjectile(65535, -13, -256, param1 - 16, -16, 1, param2, -84);
+                  this.spawnStandardProjectile(65535, -13, -256, -param1 + 8, 16, 1, param2, -109);
                   LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 75);
                   this.field_j = 0;
                 }
               }
             } else {
               if (this.field_j == 5) {
-                this.a(65535, -13, -256, -16 + param1, -32, 1, param2, -122);
-                this.a(65535, -13, -256, -param1 + 8, 32, 1, param2, -112);
+                this.spawnStandardProjectile(65535, -13, -256, -16 + param1, -32, 1, param2, -122);
+                this.spawnStandardProjectile(65535, -13, -256, -param1 + 8, 32, 1, param2, -112);
               }
               if (this.field_j == 10) {
-                this.a(65535, -22, -256, -4, 0, 1, param2, -106);
+                this.spawnStandardProjectile(65535, -22, -256, -4, 0, 1, param2, -106);
               }
               if (this.field_j % 5 == 0) {
                 LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 75);
@@ -915,10 +915,10 @@ final class PlayfieldEntity extends IntrusiveNode {
             }
           } else {
             if (this.field_j == 4) {
-              this.a(65535, -13, -256, param1 - 16, -16, 1, param2, -99);
+              this.spawnStandardProjectile(65535, -13, -256, param1 - 16, -16, 1, param2, -99);
             }
             if (this.field_j == 8) {
-              this.a(65535, -13, -256, -param1 + 8, 16, 1, param2, -118);
+              this.spawnStandardProjectile(65535, -13, -256, -param1 + 8, 16, 1, param2, -118);
             }
             if ((3 & this.field_j) == 0) {
               LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 12, 75);
@@ -929,7 +929,7 @@ final class PlayfieldEntity extends IntrusiveNode {
           }
           if (param3 != -52) {
             var8 = (PcmStreamMixer) null;
-            this.a((PlayfieldEffect[]) null, -4, (StarCannon) null, -30, (PcmStreamMixer) null);
+            this.fireSecondWeaponModePattern((PlayfieldEffect[]) null, -4, (StarCannon) null, -30, (PcmStreamMixer) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -958,7 +958,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, int param1, PlayfieldEffect[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    private final void spawnProjectileFromShip(int param0, int param1, PlayfieldEffect[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         PlayfieldEffect var10 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -988,7 +988,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void submitIdentifierAndStartLogin(byte param0, String param1) {
         try {
           LastLoginAndArchiveState.a(param1, 8192);
           int var2_int = -81 / ((-14 - param0) / 60);
@@ -998,7 +998,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, PlayfieldEffect[] param5, int param6, int param7, int param8, int param9) {
+    private final void spawnProjectileAtHorizontalOffset(int param0, int param1, int param2, int param3, int param4, PlayfieldEffect[] param5, int param6, int param7, int param8, int param9) {
         PlayfieldEffect[] var12 = null;
         PlayfieldEffect var13 = null;
         RuntimeException stackIn_7_0 = null;
@@ -1013,7 +1013,7 @@ final class PlayfieldEntity extends IntrusiveNode {
           }
           if (param7 != -11) {
             var12 = (PlayfieldEffect[]) null;
-            this.a(-54, 82, -43, 39, 0, -17, (PlayfieldEffect[]) null, 10);
+            this.spawnStandardProjectile(-54, 82, -43, 39, 0, -17, (PlayfieldEffect[]) null, 10);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1030,7 +1030,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, PlayfieldEffect[] param1, PcmStreamMixer param2, StarCannon param3) {
+    private final void fireThirdWeaponModePattern(int param0, PlayfieldEffect[] param1, PcmStreamMixer param2, StarCannon param3) {
         RuntimeException stackIn_176_0 = null;
         StringBuilder stackIn_176_1 = null;
         String stackIn_177_2 = null;
@@ -1055,7 +1055,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               if (var6 == 2) {
                 if (this.field_j == 4 ||
                   this.field_j == 8) {
-                  this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
+                  this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
                 }
                 if (this.field_j == 4) {
                   LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 80);
@@ -1069,8 +1069,8 @@ final class PlayfieldEntity extends IntrusiveNode {
                     if (var6 == 5) {
                       if (3 == this.field_j ||
                         this.field_j == 6) {
-                        this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
-                        this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
+                        this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
+                        this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                       }
                       if (3 == this.field_j) {
                         LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 18, 80);
@@ -1083,14 +1083,14 @@ final class PlayfieldEntity extends IntrusiveNode {
                         if (var6 != 7) {
                           if (var6 == 8) {
                             if (this.field_j == 2) {
-                              this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -4);
-                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                              this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 4);
+                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -4);
+                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 4);
                               LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
                             }
                             if (5 == this.field_j) {
-                              this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
-                              this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
+                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
+                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                             }
                             if (this.field_j >= 5) {
                               this.field_j = 0;
@@ -1098,12 +1098,12 @@ final class PlayfieldEntity extends IntrusiveNode {
                           } else {
                             if (var6 == 9) {
                               if (2 == this.field_j) {
-                                this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
+                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
                                 LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                               }
                               if (this.field_j == 4) {
-                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
                               }
                               if (this.field_j >= 4) {
                                 this.field_j = 0;
@@ -1112,14 +1112,14 @@ final class PlayfieldEntity extends IntrusiveNode {
                               if (var6 != 10) {
                                 if (11 == var6) {
                                   if (this.field_j == 2) {
-                                    this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -8);
-                                    this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                    this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 8);
+                                    this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -8);
+                                    this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                    this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 8);
                                     LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 18, 100);
                                   }
                                   if (this.field_j == 4) {
-                                    this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                    this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                    this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                    this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
                                   }
                                   if (this.field_j >= 4) {
                                     this.field_j = 0;
@@ -1127,14 +1127,14 @@ final class PlayfieldEntity extends IntrusiveNode {
                                 } else {
                                   if (var6 == 12) {
                                     if (this.field_j == 2) {
-                                      this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -8);
-                                      this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                      this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 8);
+                                      this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -8);
+                                      this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                      this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 8);
                                       LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
                                     }
                                     if (4 == this.field_j) {
-                                      this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                      this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                      this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                      this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
                                     }
                                     if (this.field_j >= 4) {
                                       this.field_j = 0;
@@ -1142,14 +1142,14 @@ final class PlayfieldEntity extends IntrusiveNode {
                                   } else {
                                     if (var6 == 13) {
                                       if (this.field_j == 2) {
-                                        this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
-                                        this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                        this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
+                                        this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
+                                        this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                        this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                         LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
                                       }
                                       if (4 == this.field_j) {
-                                        this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                        this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                        this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                        this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
                                       }
                                       if (this.field_j >= 4) {
                                         this.field_j = 0;
@@ -1159,18 +1159,18 @@ final class PlayfieldEntity extends IntrusiveNode {
                                         if (var6 != 15) {
                                           if (var6 == 16) {
                                             if (this.field_j == 2) {
-                                              this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, -12);
-                                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
-                                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
-                                              this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 65535, -11, 2, -12);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
                                               LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 17, 50);
                                             }
                                             if (this.field_j == 4) {
-                                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
-                                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
-                                              this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 12);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 12);
                                             }
                                             if (this.field_j >= 4) {
                                               this.field_j = 0;
@@ -1178,24 +1178,24 @@ final class PlayfieldEntity extends IntrusiveNode {
                                           } else {
                                             if (17 == var6) {
                                               if (2 == this.field_j) {
-                                                this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, -12);
-                                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
-                                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
-                                                this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 65535, -11, 2, -12);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
                                                 LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 16, 100);
                                               }
                                               if (this.field_j == 4) {
-                                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
-                                                this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, -10);
-                                                this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, -6);
-                                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                                this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, -2);
-                                                this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 2);
-                                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
-                                                this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 6);
-                                                this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 10);
-                                                this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 12);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, -10);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, -6);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, -2);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 2);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 6);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 10);
+                                                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 12);
                                                 LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                                               }
                                               if (this.field_j >= 4) {
@@ -1205,18 +1205,18 @@ final class PlayfieldEntity extends IntrusiveNode {
                                           }
                                         } else {
                                           if (this.field_j == 2) {
-                                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -12);
-                                            this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
-                                            this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                            this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
-                                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 12);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -12);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 12);
                                             LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                                           }
                                           if (this.field_j == 4) {
-                                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -12);
-                                            this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                            this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
-                                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 12);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -12);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 12);
                                           }
                                           if (this.field_j >= 4) {
                                             this.field_j = 0;
@@ -1224,18 +1224,18 @@ final class PlayfieldEntity extends IntrusiveNode {
                                         }
                                       } else {
                                         if (2 == this.field_j) {
-                                          this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -12);
-                                          this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
-                                          this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                          this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
-                                          this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 12);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -12);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 12);
                                           LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
                                         }
                                         if (4 == this.field_j) {
-                                          this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -12);
-                                          this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                          this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
-                                          this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 12);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -12);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 12);
                                         }
                                         if (4 <= this.field_j) {
                                           this.field_j = 0;
@@ -1246,12 +1246,12 @@ final class PlayfieldEntity extends IntrusiveNode {
                                 }
                               } else {
                                 if (this.field_j == 2) {
-                                  this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
+                                  this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                   LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
                                 }
                                 if (4 == this.field_j) {
-                                  this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
-                                  this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
+                                  this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
+                                  this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 4);
                                 }
                                 if (4 <= this.field_j) {
                                   this.field_j = 0;
@@ -1261,13 +1261,13 @@ final class PlayfieldEntity extends IntrusiveNode {
                           }
                         } else {
                           if (2 == this.field_j) {
-                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
-                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
+                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
+                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                             LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
                           }
                           if (this.field_j == 4) {
-                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
-                            this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
+                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
+                            this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                           }
                           if (this.field_j >= 4) {
                             this.field_j = 0;
@@ -1275,13 +1275,13 @@ final class PlayfieldEntity extends IntrusiveNode {
                         }
                       } else {
                         if (this.field_j == 2) {
-                          this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
-                          this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
+                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
+                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                           LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 75);
                         }
                         if (this.field_j == 5) {
-                          this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
-                          this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
+                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
+                          this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                         }
                         if (this.field_j >= 5) {
                           this.field_j = 0;
@@ -1290,11 +1290,11 @@ final class PlayfieldEntity extends IntrusiveNode {
                     }
                   } else {
                     if (this.field_j == 2) {
-                      this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
+                      this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                       LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 17, 80);
                     }
                     if (4 == this.field_j) {
-                      this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
+                      this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
                     }
                     if (this.field_j >= 4) {
                       this.field_j = 0;
@@ -1306,8 +1306,8 @@ final class PlayfieldEntity extends IntrusiveNode {
                   }
                   if (3 == this.field_j ||
                     this.field_j == 6) {
-                    this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -4);
-                    this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 4);
+                    this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -4);
+                    this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 4);
                   }
                   if (this.field_j >= 6) {
                     this.field_j = 0;
@@ -1317,7 +1317,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             } else {
               if (this.field_j == 3 ||
                 this.field_j == 6) {
-                this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
+                this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
               }
               if (this.field_j == 3) {
                 LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
@@ -1329,7 +1329,7 @@ final class PlayfieldEntity extends IntrusiveNode {
           } else {
             if (this.field_j == 4 ||
               this.field_j == 8) {
-              this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
+              this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
             }
             if (this.field_j == 4) {
               LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
@@ -1366,9 +1366,9 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, PlayfieldEffect[] param6, int param7) {
+    private final void spawnStandardProjectile(int param0, int param1, int param2, int param3, int param4, int param5, PlayfieldEffect[] param6, int param7) {
         try {
-          this.a(param1, param0, param6, -108, param4, param2, 1, param5, param3);
+          this.spawnProjectileFromShip(param1, param0, param6, -108, param4, param2, 1, param5, param3);
           if (param7 > -54) {
             this.field_t = -2;
           }
@@ -1377,7 +1377,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, boolean param1, String param2, byte param3, LoginIdentifier param4, LoginIdentifier param5, int param6) {
+    final static int pollAccountCreationOrLookupRequest(int param0, boolean param1, String param2, byte param3, LoginIdentifier param4, LoginIdentifier param5, int param6) {
         int var12 = 0;
         int stackIn_4_0 = 0;
         PacketBuffer stackIn_9_0 = null;
@@ -1416,7 +1416,7 @@ final class PlayfieldEntity extends IntrusiveNode {
           var13 = param5.getIdentifier(123);
           var8 = param4.getIdentifier(123);
           if (StartupAndTriangleRenderingSupport.field_b == null &&
-            !LoginAndLeaderboardMenuState.a((byte) -68, false)) {
+            !LoginAndLeaderboardMenuState.pollAccountSocketConnection((byte) -68, false)) {
             stackIn_4_0 = -1;
             return stackIn_4_0;
           }
@@ -1478,7 +1478,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             BossMusicAndConnectionState.field_c = BenefitsScreenResources.field_a;
           }
           if (BenefitsScreenResources.field_a == BossMusicAndConnectionState.field_c &&
-            NetworkGameClient.a(param3 ^ 122, 1)) {
+            NetworkGameClient.pollIncomingPacketBytes(param3 ^ 122, 1)) {
             var9Lifetime1 = RichTextLayout.field_p.readUnsignedByte(param3 ^ 7907);
             RichTextLayout.field_p.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -1499,7 +1499,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 SpriteBackedWidgetStyle.field_g = -1;
                 SocketArchiveNetworkClient.field_t = var9Lifetime1;
               } else {
-                NetworkGameClient.a(124, WeightedObjectCache.a(true));
+                NetworkGameClient.pollIncomingPacketBytes(124, WeightedObjectCache.a(true));
                 SolidSpriteFactoryAndAppletState.field_g = new Boolean(LevelFourAndEmailValidation.a(RichTextLayout.field_p, param3 - 6));
                 RichTextLayout.field_p.position = 0;
               }
@@ -1507,10 +1507,10 @@ final class PlayfieldEntity extends IntrusiveNode {
           }
           if (ArchiveConnectionAndLogoAudioSupport.field_a == BossMusicAndConnectionState.field_c) {
             var9Lifetime2 = 2;
-            if (NetworkGameClient.a(125, var9Lifetime2)) {
+            if (NetworkGameClient.pollIncomingPacketBytes(125, var9Lifetime2)) {
               var10Lifetime1 = RichTextLayout.field_p.readUnsignedShort(param3 ^ -1174051986);
               RichTextLayout.field_p.position = 0;
-              if (NetworkGameClient.a(126, var10Lifetime1)) {
+              if (NetworkGameClient.pollIncomingPacketBytes(126, var10Lifetime1)) {
                 var11 = ProgressMessageDialog.field_nb.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   ProgressMessageDialog.field_nb[var12] = RichTextLayout.field_p.readPrefixedString(-12287);
@@ -1631,7 +1631,7 @@ final class PlayfieldEntity extends IntrusiveNode {
           }
           if (param2 != 4) {
             var9 = (LoginIdentifier) null;
-            PlayfieldEntity.a(62, false, (String) null, (byte) 43, (LoginIdentifier) null, (LoginIdentifier) null, -127);
+            PlayfieldEntity.pollAccountCreationOrLookupRequest(62, false, (String) null, (byte) 43, (LoginIdentifier) null, (LoginIdentifier) null, -127);
           }
           var4_int = param1 + param0;
           var5 = 0;
@@ -1668,7 +1668,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    private final void a(PlayfieldEffect[] param0, int param1, StarCannon param2, int param3, PcmStreamMixer param4) {
+    private final void fireSecondWeaponModePattern(PlayfieldEffect[] param0, int param1, StarCannon param2, int param3, PcmStreamMixer param4) {
         RuntimeException stackIn_374_0 = null;
         StringBuilder stackIn_374_1 = null;
         String stackIn_375_2 = null;
@@ -1687,10 +1687,10 @@ final class PlayfieldEntity extends IntrusiveNode {
             if (var6_int != 1) {
               if (var6_int == 2) {
                 if (this.field_j == 4) {
-                  this.a(-11, 65280, param0, -128, -32, -64, 2, 11, -param3 - 12);
+                  this.spawnProjectileFromShip(-11, 65280, param0, -128, -32, -64, 2, 11, -param3 - 12);
                 }
                 if (6 == this.field_j) {
-                  this.a(-11, 65280, param0, -113, 32, -64, 2, 11, 4 - param3);
+                  this.spawnProjectileFromShip(-11, 65280, param0, -113, 32, -64, 2, 11, 4 - param3);
                 }
                 if (this.field_j == 4 ||
                   6 == this.field_j) {
@@ -1702,22 +1702,22 @@ final class PlayfieldEntity extends IntrusiveNode {
               } else {
                 if (var6_int == 3) {
                   if (this.field_j == 8) {
-                    this.a(-11, 65280, param0, -104, -32, -64, 2, 11, -12 - param3);
+                    this.spawnProjectileFromShip(-11, 65280, param0, -104, -32, -64, 2, 11, -12 - param3);
                   }
                   if (this.field_j == 12) {
-                    this.a(-11, 65280, param0, -106, 32, -64, 2, 11, -param3 + 4);
+                    this.spawnProjectileFromShip(-11, 65280, param0, -106, 32, -64, 2, 11, -param3 + 4);
                   }
                   if (10 == this.field_j) {
-                    this.a(-9, 65280, param0, -109, -128, -16, 2, 11, -param3 - 16);
+                    this.spawnProjectileFromShip(-9, 65280, param0, -109, -128, -16, 2, 11, -param3 - 16);
                   }
                   if (this.field_j == 14) {
-                    this.a(-9, 65280, param0, -112, 128, -16, 2, 11, -param3 + 8);
+                    this.spawnProjectileFromShip(-9, 65280, param0, -112, 128, -16, 2, 11, -param3 + 8);
                   }
                   if (this.field_j == 16) {
-                    this.a(-10, 65280, param0, -128, -96, -32, 2, 11, -14 - param3);
+                    this.spawnProjectileFromShip(-10, 65280, param0, -128, -96, -32, 2, 11, -14 - param3);
                   }
                   if (20 == this.field_j) {
-                    this.a(-10, 65280, param0, -107, 96, -32, 2, 11, -param3 + 6);
+                    this.spawnProjectileFromShip(-10, 65280, param0, -107, 96, -32, 2, 11, -param3 + 6);
                   }
                   if (0 == (3 & this.field_j) &&
                     this.field_j > 4) {
@@ -1730,22 +1730,22 @@ final class PlayfieldEntity extends IntrusiveNode {
                   if (var6_int != 4) {
                     if (var6_int == 5) {
                       if (this.field_j == 4) {
-                        this.a(-11, 65280, param0, -120, -32, -64, 2, 11, -param3 - 12);
+                        this.spawnProjectileFromShip(-11, 65280, param0, -120, -32, -64, 2, 11, -param3 - 12);
                       }
                       if (this.field_j == 5) {
-                        this.a(-9, 65280, param0, -112, -128, -16, 2, 11, -16 - param3);
+                        this.spawnProjectileFromShip(-9, 65280, param0, -112, -128, -16, 2, 11, -16 - param3);
                       }
                       if (this.field_j == 6) {
-                        this.a(-11, 65280, param0, -118, 32, -64, 2, 11, -param3 + 4);
+                        this.spawnProjectileFromShip(-11, 65280, param0, -118, 32, -64, 2, 11, -param3 + 4);
                       }
                       if (this.field_j == 7) {
-                        this.a(-9, 65280, param0, -104, 128, -16, 2, 11, 8 - param3);
+                        this.spawnProjectileFromShip(-9, 65280, param0, -104, 128, -16, 2, 11, 8 - param3);
                       }
                       if (this.field_j == 8) {
-                        this.a(-10, 65280, param0, -122, -96, -32, 2, 11, -param3 - 14);
+                        this.spawnProjectileFromShip(-10, 65280, param0, -122, -96, -32, 2, 11, -param3 - 14);
                       }
                       if (10 == this.field_j) {
-                        this.a(-10, 65280, param0, -127, 96, -32, 2, 11, 6 - param3);
+                        this.spawnProjectileFromShip(-10, 65280, param0, -127, 96, -32, 2, 11, 6 - param3);
                       }
                       if (this.field_j == 5 ||
                         10 == this.field_j) {
@@ -1758,22 +1758,22 @@ final class PlayfieldEntity extends IntrusiveNode {
                       if (var6_int != 6) {
                         if (var6_int == 7) {
                           if (this.field_j == 4) {
-                            this.a(-11, 16776960, param0, -114, -32, -64, 4, 11, -param3 - 12);
+                            this.spawnProjectileFromShip(-11, 16776960, param0, -114, -32, -64, 4, 11, -param3 - 12);
                           }
                           if (6 == this.field_j) {
-                            this.a(-11, 16776960, param0, -107, 32, -64, 4, 11, 4 - param3);
+                            this.spawnProjectileFromShip(-11, 16776960, param0, -107, 32, -64, 4, 11, 4 - param3);
                           }
                           if (this.field_j == 8) {
-                            this.a(-10, 16776960, param0, -115, -96, -32, 4, 11, -14 - param3);
+                            this.spawnProjectileFromShip(-10, 16776960, param0, -115, -96, -32, 4, 11, -14 - param3);
                           }
                           if (this.field_j == 10) {
-                            this.a(-10, 16776960, param0, -108, 96, -32, 4, 11, 6 - param3);
+                            this.spawnProjectileFromShip(-10, 16776960, param0, -108, 96, -32, 4, 11, 6 - param3);
                           }
                           if (5 == this.field_j) {
-                            this.a(-9, 65280, param0, -121, -128, -16, 2, 11, -param3 - 16);
+                            this.spawnProjectileFromShip(-9, 65280, param0, -121, -128, -16, 2, 11, -param3 - 16);
                           }
                           if (this.field_j == 7) {
-                            this.a(-9, 65280, param0, -117, 128, -16, 2, 11, 8 - param3);
+                            this.spawnProjectileFromShip(-9, 65280, param0, -117, 128, -16, 2, 11, 8 - param3);
                           }
                           if (this.field_j == 5 ||
                             this.field_j == 10) {
@@ -1788,22 +1788,22 @@ final class PlayfieldEntity extends IntrusiveNode {
                               if (10 != var6_int) {
                                 if (var6_int == 11) {
                                   if (this.field_j == 4) {
-                                    this.a(-11, 16776960, param0, -125, -32, -64, 4, 11, -param3 - 12);
-                                    this.a(-9, 16776960, param0, -116, -128, -16, 4, 11, -16 - param3);
-                                    this.a(-7, 65280, param0, -115, -256, 0, 2, 11, -20 - param3);
+                                    this.spawnProjectileFromShip(-11, 16776960, param0, -125, -32, -64, 4, 11, -param3 - 12);
+                                    this.spawnProjectileFromShip(-9, 16776960, param0, -116, -128, -16, 4, 11, -16 - param3);
+                                    this.spawnProjectileFromShip(-7, 65280, param0, -115, -256, 0, 2, 11, -20 - param3);
                                   }
                                   if (this.field_j == 6) {
-                                    this.a(-11, 16776960, param0, -106, 32, -64, 4, 11, 4 - param3);
-                                    this.a(-9, 16776960, param0, -105, 128, -16, 4, 11, -param3 + 8);
-                                    this.a(-7, 65280, param0, -120, 256, 0, 2, 11, -param3 + 12);
+                                    this.spawnProjectileFromShip(-11, 16776960, param0, -106, 32, -64, 4, 11, 4 - param3);
+                                    this.spawnProjectileFromShip(-9, 16776960, param0, -105, 128, -16, 4, 11, -param3 + 8);
+                                    this.spawnProjectileFromShip(-7, 65280, param0, -120, 256, 0, 2, 11, -param3 + 12);
                                   }
                                   if (this.field_j == 8) {
-                                    this.a(-10, 16776960, param0, -111, -96, -32, 4, 11, -14 - param3);
-                                    this.a(-8, 16776960, param0, -124, -192, -8, 4, 11, -param3 - 18);
+                                    this.spawnProjectileFromShip(-10, 16776960, param0, -111, -96, -32, 4, 11, -14 - param3);
+                                    this.spawnProjectileFromShip(-8, 16776960, param0, -124, -192, -8, 4, 11, -param3 - 18);
                                   }
                                   if (10 == this.field_j) {
-                                    this.a(-10, 16776960, param0, -127, 96, -32, 4, 11, 6 - param3);
-                                    this.a(-8, 16776960, param0, -123, 192, -8, 4, 11, -param3 + 10);
+                                    this.spawnProjectileFromShip(-10, 16776960, param0, -127, 96, -32, 4, 11, 6 - param3);
+                                    this.spawnProjectileFromShip(-8, 16776960, param0, -123, 192, -8, 4, 11, -param3 + 10);
                                   }
                                   if (this.field_j == 5 ||
                                     this.field_j == 10) {
@@ -1818,26 +1818,26 @@ final class PlayfieldEntity extends IntrusiveNode {
                                       if (var6_int != 14) {
                                         if (var6_int == 15) {
                                           if (2 == this.field_j) {
-                                            this.a(-11, 16776960, param0, -127, -32, -64, 4, 11, -12 - param3);
-                                            this.a(-11, 16776960, param0, -116, 32, -64, 4, 11, -param3 + 4);
-                                            this.a(-9, 65280, param0, -119, -128, -16, 2, 11, -param3 - 16);
-                                            this.a(-9, 65280, param0, -110, 128, -16, 2, 11, 8 - param3);
+                                            this.spawnProjectileFromShip(-11, 16776960, param0, -127, -32, -64, 4, 11, -12 - param3);
+                                            this.spawnProjectileFromShip(-11, 16776960, param0, -116, 32, -64, 4, 11, -param3 + 4);
+                                            this.spawnProjectileFromShip(-9, 65280, param0, -119, -128, -16, 2, 11, -param3 - 16);
+                                            this.spawnProjectileFromShip(-9, 65280, param0, -110, 128, -16, 2, 11, 8 - param3);
                                           }
                                           if (3 == this.field_j) {
-                                            this.a(-10, 65280, param0, -108, -96, -32, 2, 11, -param3 - 14);
-                                            this.a(-10, 65280, param0, -104, 96, -32, 2, 11, 6 - param3);
-                                            this.a(-11, 65280, param0, -123, -32, -64, 2, 11, -12 - param3);
-                                            this.a(-9, 65280, param0, -125, -256, 0, 2, 11, -param3 - 16);
+                                            this.spawnProjectileFromShip(-10, 65280, param0, -108, -96, -32, 2, 11, -param3 - 14);
+                                            this.spawnProjectileFromShip(-10, 65280, param0, -104, 96, -32, 2, 11, 6 - param3);
+                                            this.spawnProjectileFromShip(-11, 65280, param0, -123, -32, -64, 2, 11, -12 - param3);
+                                            this.spawnProjectileFromShip(-9, 65280, param0, -125, -256, 0, 2, 11, -param3 - 16);
                                           }
                                           if (4 == this.field_j) {
-                                            this.a(-11, 65280, param0, -104, 32, -64, 2, 11, -param3 + 4);
-                                            this.a(-10, 65280, param0, -106, -192, -8, 2, 11, -14 - param3);
-                                            this.a(-9, 65280, param0, -118, 256, 0, 2, 11, 8 - param3);
+                                            this.spawnProjectileFromShip(-11, 65280, param0, -104, 32, -64, 2, 11, -param3 + 4);
+                                            this.spawnProjectileFromShip(-10, 65280, param0, -106, -192, -8, 2, 11, -14 - param3);
+                                            this.spawnProjectileFromShip(-9, 65280, param0, -118, 256, 0, 2, 11, 8 - param3);
                                           }
                                           if (this.field_j == 5) {
-                                            this.a(-10, 65280, param0, -104, 192, -8, 2, 11, -param3 + 6);
-                                            this.a(-11, 65280, param0, -105, -64, -48, 1, 11, -param3 - 13);
-                                            this.a(-11, 65280, param0, -112, 64, -48, 1, 11, 5 - param3);
+                                            this.spawnProjectileFromShip(-10, 65280, param0, -104, 192, -8, 2, 11, -param3 + 6);
+                                            this.spawnProjectileFromShip(-11, 65280, param0, -105, -64, -48, 1, 11, -param3 - 13);
+                                            this.spawnProjectileFromShip(-11, 65280, param0, -112, 64, -48, 1, 11, 5 - param3);
                                           }
                                           if (this.field_j == 5) {
                                             LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
@@ -1848,26 +1848,26 @@ final class PlayfieldEntity extends IntrusiveNode {
                                         } else {
                                           if (var6_int == 16) {
                                             if (this.field_j == 2) {
-                                              this.a(-11, 16776960, param0, -104, -32, -64, 4, 11, -param3 - 12);
-                                              this.a(-11, 16776960, param0, -116, 32, -64, 4, 11, -param3 + 4);
-                                              this.a(-9, 65280, param0, -110, -128, -16, 2, 11, -param3 - 16);
-                                              this.a(-9, 65280, param0, -122, 128, -16, 2, 11, 8 - param3);
+                                              this.spawnProjectileFromShip(-11, 16776960, param0, -104, -32, -64, 4, 11, -param3 - 12);
+                                              this.spawnProjectileFromShip(-11, 16776960, param0, -116, 32, -64, 4, 11, -param3 + 4);
+                                              this.spawnProjectileFromShip(-9, 65280, param0, -110, -128, -16, 2, 11, -param3 - 16);
+                                              this.spawnProjectileFromShip(-9, 65280, param0, -122, 128, -16, 2, 11, 8 - param3);
                                             }
                                             if (3 == this.field_j) {
-                                              this.a(-10, 16776960, param0, -109, -96, -32, 4, 11, -param3 - 14);
-                                              this.a(-10, 16776960, param0, -104, 96, -32, 4, 11, 6 - param3);
-                                              this.a(-11, 65280, param0, -124, -32, -64, 2, 11, -param3 - 12);
-                                              this.a(-9, 65280, param0, -115, -256, 0, 2, 11, -16 - param3);
+                                              this.spawnProjectileFromShip(-10, 16776960, param0, -109, -96, -32, 4, 11, -param3 - 14);
+                                              this.spawnProjectileFromShip(-10, 16776960, param0, -104, 96, -32, 4, 11, 6 - param3);
+                                              this.spawnProjectileFromShip(-11, 65280, param0, -124, -32, -64, 2, 11, -param3 - 12);
+                                              this.spawnProjectileFromShip(-9, 65280, param0, -115, -256, 0, 2, 11, -16 - param3);
                                             }
                                             if (this.field_j == 4) {
-                                              this.a(-11, 65280, param0, -114, 32, -64, 2, 11, 4 - param3);
-                                              this.a(-10, 65280, param0, -115, -192, -8, 2, 11, -14 - param3);
-                                              this.a(-9, 65280, param0, -119, 256, 0, 2, 11, -param3 + 8);
+                                              this.spawnProjectileFromShip(-11, 65280, param0, -114, 32, -64, 2, 11, 4 - param3);
+                                              this.spawnProjectileFromShip(-10, 65280, param0, -115, -192, -8, 2, 11, -14 - param3);
+                                              this.spawnProjectileFromShip(-9, 65280, param0, -119, 256, 0, 2, 11, -param3 + 8);
                                             }
                                             if (this.field_j == 5) {
-                                              this.a(-10, 65280, param0, -104, 192, -8, 2, 11, 6 - param3);
-                                              this.a(-11, 65280, param0, -114, -64, -48, 1, 11, -13 - param3);
-                                              this.a(-11, 65280, param0, -105, 64, -48, 1, 11, 5 - param3);
+                                              this.spawnProjectileFromShip(-10, 65280, param0, -104, 192, -8, 2, 11, 6 - param3);
+                                              this.spawnProjectileFromShip(-11, 65280, param0, -114, -64, -48, 1, 11, -13 - param3);
+                                              this.spawnProjectileFromShip(-11, 65280, param0, -105, 64, -48, 1, 11, 5 - param3);
                                             }
                                             if (5 == this.field_j) {
                                               LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
@@ -1878,40 +1878,40 @@ final class PlayfieldEntity extends IntrusiveNode {
                                           } else {
                                             if (var6_int == 17) {
                                               if (this.field_j == 2) {
-                                                this.a(-11, 16777215, param0, -106, -32, -64, 8, 11, -param3 - 12);
+                                                this.spawnProjectileFromShip(-11, 16777215, param0, -106, -32, -64, 8, 11, -param3 - 12);
                                               }
                                               if (this.field_j == 2) {
-                                                this.a(-11, 16777215, param0, -108, 32, -64, 8, 11, 4 - param3);
+                                                this.spawnProjectileFromShip(-11, 16777215, param0, -108, 32, -64, 8, 11, 4 - param3);
                                               }
                                               if (this.field_j == 3) {
-                                                this.a(-10, 16777215, param0, -110, -96, -32, 8, 11, -param3 - 14);
+                                                this.spawnProjectileFromShip(-10, 16777215, param0, -110, -96, -32, 8, 11, -param3 - 14);
                                               }
                                               if (this.field_j == 3) {
-                                                this.a(-10, 16777215, param0, -123, 96, -32, 8, 11, -param3 + 6);
+                                                this.spawnProjectileFromShip(-10, 16777215, param0, -123, 96, -32, 8, 11, -param3 + 6);
                                               }
                                               if (this.field_j == 2) {
-                                                this.a(-9, 16776960, param0, -124, -128, -16, 4, 11, -16 - param3);
+                                                this.spawnProjectileFromShip(-9, 16776960, param0, -124, -128, -16, 4, 11, -16 - param3);
                                               }
                                               if (this.field_j == 2) {
-                                                this.a(-9, 16776960, param0, -113, 128, -16, 4, 11, 8 - param3);
+                                                this.spawnProjectileFromShip(-9, 16776960, param0, -113, 128, -16, 4, 11, 8 - param3);
                                               }
                                               if (3 == this.field_j) {
-                                                this.a(-11, 16776960, param0, -109, -32, -64, 4, 11, -param3 - 12);
+                                                this.spawnProjectileFromShip(-11, 16776960, param0, -109, -32, -64, 4, 11, -param3 - 12);
                                               }
                                               if (this.field_j == 4) {
-                                                this.a(-11, 16776960, param0, -107, 32, -64, 4, 11, 4 - param3);
+                                                this.spawnProjectileFromShip(-11, 16776960, param0, -107, 32, -64, 4, 11, 4 - param3);
                                               }
                                               if (this.field_j == 4) {
-                                                this.a(-10, 65280, param0, -113, -192, -8, 2, 11, -param3 - 14);
+                                                this.spawnProjectileFromShip(-10, 65280, param0, -113, -192, -8, 2, 11, -param3 - 14);
                                               }
                                               if (this.field_j == 5) {
-                                                this.a(-10, 65280, param0, -117, 192, -8, 2, 11, -param3 + 6);
+                                                this.spawnProjectileFromShip(-10, 65280, param0, -117, 192, -8, 2, 11, -param3 + 6);
                                               }
                                               if (this.field_j == 3) {
-                                                this.a(-9, 65280, param0, -110, -256, 0, 2, 11, -param3 - 16);
+                                                this.spawnProjectileFromShip(-9, 65280, param0, -110, -256, 0, 2, 11, -param3 - 16);
                                               }
                                               if (4 == this.field_j) {
-                                                this.a(-9, 65280, param0, -121, 256, 0, 2, 11, 8 - param3);
+                                                this.spawnProjectileFromShip(-9, 65280, param0, -121, 256, 0, 2, 11, 8 - param3);
                                               }
                                               if (5 == this.field_j) {
                                                 LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
@@ -1924,26 +1924,26 @@ final class PlayfieldEntity extends IntrusiveNode {
                                         }
                                       } else {
                                         if (this.field_j == 2) {
-                                          this.a(-11, 65280, param0, -115, -32, -64, 2, 11, -param3 - 12);
-                                          this.a(-11, 65280, param0, -119, 32, -64, 2, 11, -param3 + 4);
-                                          this.a(-9, 65280, param0, -108, -128, -16, 2, 11, -param3 - 16);
-                                          this.a(-9, 65280, param0, -110, 128, -16, 2, 11, 8 - param3);
+                                          this.spawnProjectileFromShip(-11, 65280, param0, -115, -32, -64, 2, 11, -param3 - 12);
+                                          this.spawnProjectileFromShip(-11, 65280, param0, -119, 32, -64, 2, 11, -param3 + 4);
+                                          this.spawnProjectileFromShip(-9, 65280, param0, -108, -128, -16, 2, 11, -param3 - 16);
+                                          this.spawnProjectileFromShip(-9, 65280, param0, -110, 128, -16, 2, 11, 8 - param3);
                                         }
                                         if (this.field_j == 3) {
-                                          this.a(-10, 65280, param0, -127, -96, -32, 2, 11, -param3 - 14);
-                                          this.a(-10, 65280, param0, -119, 96, -32, 2, 11, 6 - param3);
-                                          this.a(-11, 65280, param0, -105, -32, -64, 2, 11, -param3 - 12);
-                                          this.a(-9, 65280, param0, -122, -256, 0, 2, 11, -param3 - 16);
+                                          this.spawnProjectileFromShip(-10, 65280, param0, -127, -96, -32, 2, 11, -param3 - 14);
+                                          this.spawnProjectileFromShip(-10, 65280, param0, -119, 96, -32, 2, 11, 6 - param3);
+                                          this.spawnProjectileFromShip(-11, 65280, param0, -105, -32, -64, 2, 11, -param3 - 12);
+                                          this.spawnProjectileFromShip(-9, 65280, param0, -122, -256, 0, 2, 11, -param3 - 16);
                                         }
                                         if (this.field_j == 4) {
-                                          this.a(-11, 65280, param0, -125, 32, -64, 2, 11, -param3 + 4);
-                                          this.a(-10, 65280, param0, -108, -192, -8, 2, 11, -14 - param3);
-                                          this.a(-9, 65280, param0, -118, 256, 0, 2, 11, 8 - param3);
+                                          this.spawnProjectileFromShip(-11, 65280, param0, -125, 32, -64, 2, 11, -param3 + 4);
+                                          this.spawnProjectileFromShip(-10, 65280, param0, -108, -192, -8, 2, 11, -14 - param3);
+                                          this.spawnProjectileFromShip(-9, 65280, param0, -118, 256, 0, 2, 11, 8 - param3);
                                         }
                                         if (this.field_j == 5) {
-                                          this.a(-10, 65280, param0, -127, 192, -8, 2, 11, -param3 + 6);
-                                          this.a(-11, 65280, param0, -120, -64, -48, 1, 11, -param3 - 13);
-                                          this.a(-11, 65280, param0, -106, 64, -48, 1, 11, 5 - param3);
+                                          this.spawnProjectileFromShip(-10, 65280, param0, -127, 192, -8, 2, 11, -param3 + 6);
+                                          this.spawnProjectileFromShip(-11, 65280, param0, -120, -64, -48, 1, 11, -param3 - 13);
+                                          this.spawnProjectileFromShip(-11, 65280, param0, -106, 64, -48, 1, 11, 5 - param3);
                                         }
                                         if (this.field_j == 5) {
                                           LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
@@ -1954,32 +1954,32 @@ final class PlayfieldEntity extends IntrusiveNode {
                                       }
                                     } else {
                                       if (this.field_j == 2) {
-                                        this.a(-11, 16776960, param0, -113, -32, -64, 4, 11, -param3 - 12);
-                                        this.a(-9, 16776960, param0, -108, -128, -16, 4, 11, -param3 - 16);
+                                        this.spawnProjectileFromShip(-11, 16776960, param0, -113, -32, -64, 4, 11, -param3 - 12);
+                                        this.spawnProjectileFromShip(-9, 16776960, param0, -108, -128, -16, 4, 11, -param3 - 16);
                                       }
                                       if (3 == this.field_j) {
-                                        this.a(-11, 16776960, param0, -116, 32, -64, 4, 11, 4 - param3);
-                                        this.a(-9, 16776960, param0, -123, 128, -16, 4, 11, 8 - param3);
+                                        this.spawnProjectileFromShip(-11, 16776960, param0, -116, 32, -64, 4, 11, 4 - param3);
+                                        this.spawnProjectileFromShip(-9, 16776960, param0, -123, 128, -16, 4, 11, 8 - param3);
                                       }
                                       if (4 == this.field_j) {
-                                        this.a(-10, 16776960, param0, -109, -96, -32, 4, 11, -14 - param3);
+                                        this.spawnProjectileFromShip(-10, 16776960, param0, -109, -96, -32, 4, 11, -14 - param3);
                                       }
                                       if (5 == this.field_j) {
-                                        this.a(-10, 16776960, param0, -119, 96, -32, 4, 11, 6 - param3);
+                                        this.spawnProjectileFromShip(-10, 16776960, param0, -119, 96, -32, 4, 11, 6 - param3);
                                       }
                                       if (this.field_j == 7) {
-                                        this.a(-11, 16776960, param0, -120, -32, -64, 4, 11, -12 - param3);
-                                        this.a(-9, 16776960, param0, -119, -256, 0, 4, 11, -param3 - 16);
+                                        this.spawnProjectileFromShip(-11, 16776960, param0, -120, -32, -64, 4, 11, -12 - param3);
+                                        this.spawnProjectileFromShip(-9, 16776960, param0, -119, -256, 0, 4, 11, -param3 - 16);
                                       }
                                       if (this.field_j == 8) {
-                                        this.a(-11, 16776960, param0, -128, 32, -64, 4, 11, 4 - param3);
-                                        this.a(-9, 16776960, param0, -122, 256, 0, 4, 11, -param3 + 8);
+                                        this.spawnProjectileFromShip(-11, 16776960, param0, -128, 32, -64, 4, 11, 4 - param3);
+                                        this.spawnProjectileFromShip(-9, 16776960, param0, -122, 256, 0, 4, 11, -param3 + 8);
                                       }
                                       if (9 == this.field_j) {
-                                        this.a(-10, 16776960, param0, -109, -192, -8, 4, 11, -param3 - 14);
+                                        this.spawnProjectileFromShip(-10, 16776960, param0, -109, -192, -8, 4, 11, -param3 - 14);
                                       }
                                       if (this.field_j == 10) {
-                                        this.a(-10, 16776960, param0, -122, 192, -8, 4, 11, -param3 + 6);
+                                        this.spawnProjectileFromShip(-10, 16776960, param0, -122, 192, -8, 4, 11, -param3 + 6);
                                       }
                                       if (this.field_j == 5 ||
                                         this.field_j == 10) {
@@ -1991,32 +1991,32 @@ final class PlayfieldEntity extends IntrusiveNode {
                                     }
                                   } else {
                                     if (this.field_j == 2) {
-                                      this.a(-11, 16776960, param0, -115, -32, -64, 4, 11, -12 - param3);
-                                      this.a(-9, 65280, param0, -118, -128, -16, 2, 11, -param3 - 16);
+                                      this.spawnProjectileFromShip(-11, 16776960, param0, -115, -32, -64, 4, 11, -12 - param3);
+                                      this.spawnProjectileFromShip(-9, 65280, param0, -118, -128, -16, 2, 11, -param3 - 16);
                                     }
                                     if (this.field_j == 3) {
-                                      this.a(-11, 16776960, param0, -107, 32, -64, 4, 11, -param3 + 4);
-                                      this.a(-9, 65280, param0, -110, 128, -16, 2, 11, -param3 + 8);
+                                      this.spawnProjectileFromShip(-11, 16776960, param0, -107, 32, -64, 4, 11, -param3 + 4);
+                                      this.spawnProjectileFromShip(-9, 65280, param0, -110, 128, -16, 2, 11, -param3 + 8);
                                     }
                                     if (this.field_j == 4) {
-                                      this.a(-10, 16776960, param0, -112, -96, -32, 4, 11, -14 - param3);
+                                      this.spawnProjectileFromShip(-10, 16776960, param0, -112, -96, -32, 4, 11, -14 - param3);
                                     }
                                     if (this.field_j == 5) {
-                                      this.a(-10, 16776960, param0, -125, 96, -32, 4, 11, 6 - param3);
+                                      this.spawnProjectileFromShip(-10, 16776960, param0, -125, 96, -32, 4, 11, 6 - param3);
                                     }
                                     if (this.field_j == 7) {
-                                      this.a(-11, 16776960, param0, -124, -32, -64, 4, 11, -param3 - 12);
-                                      this.a(-9, 65280, param0, -125, -256, 0, 2, 11, -param3 - 16);
+                                      this.spawnProjectileFromShip(-11, 16776960, param0, -124, -32, -64, 4, 11, -param3 - 12);
+                                      this.spawnProjectileFromShip(-9, 65280, param0, -125, -256, 0, 2, 11, -param3 - 16);
                                     }
                                     if (this.field_j == 8) {
-                                      this.a(-11, 16776960, param0, -118, 32, -64, 4, 11, -param3 + 4);
-                                      this.a(-9, 65280, param0, -120, 256, 0, 2, 11, -param3 + 8);
+                                      this.spawnProjectileFromShip(-11, 16776960, param0, -118, 32, -64, 4, 11, -param3 + 4);
+                                      this.spawnProjectileFromShip(-9, 65280, param0, -120, 256, 0, 2, 11, -param3 + 8);
                                     }
                                     if (this.field_j == 9) {
-                                      this.a(-10, 16776960, param0, -123, -192, -8, 4, 11, -param3 - 14);
+                                      this.spawnProjectileFromShip(-10, 16776960, param0, -123, -192, -8, 4, 11, -param3 - 14);
                                     }
                                     if (this.field_j == 10) {
-                                      this.a(-10, 16776960, param0, -104, 192, -8, 4, 11, 6 - param3);
+                                      this.spawnProjectileFromShip(-10, 16776960, param0, -104, 192, -8, 4, 11, 6 - param3);
                                     }
                                     if (this.field_j == 5 ||
                                       this.field_j == 10) {
@@ -2029,20 +2029,20 @@ final class PlayfieldEntity extends IntrusiveNode {
                                 }
                               } else {
                                 if (this.field_j == 4) {
-                                  this.a(-11, 16776960, param0, -124, -32, -64, 4, 11, -param3 - 12);
-                                  this.a(-9, 16776960, param0, -115, -128, -16, 4, 11, -param3 - 16);
+                                  this.spawnProjectileFromShip(-11, 16776960, param0, -124, -32, -64, 4, 11, -param3 - 12);
+                                  this.spawnProjectileFromShip(-9, 16776960, param0, -115, -128, -16, 4, 11, -param3 - 16);
                                 }
                                 if (6 == this.field_j) {
-                                  this.a(-11, 16776960, param0, -125, 32, -64, 4, 11, -param3 + 4);
-                                  this.a(-9, 16776960, param0, -109, 128, -16, 4, 11, -param3 + 8);
+                                  this.spawnProjectileFromShip(-11, 16776960, param0, -125, 32, -64, 4, 11, -param3 + 4);
+                                  this.spawnProjectileFromShip(-9, 16776960, param0, -109, 128, -16, 4, 11, -param3 + 8);
                                 }
                                 if (this.field_j == 8) {
-                                  this.a(-10, 16776960, param0, -109, -96, -32, 4, 11, -14 - param3);
-                                  this.a(-8, 65280, param0, -108, -192, -8, 2, 11, -18 - param3);
+                                  this.spawnProjectileFromShip(-10, 16776960, param0, -109, -96, -32, 4, 11, -14 - param3);
+                                  this.spawnProjectileFromShip(-8, 65280, param0, -108, -192, -8, 2, 11, -18 - param3);
                                 }
                                 if (this.field_j == 10) {
-                                  this.a(-10, 16776960, param0, -111, 96, -32, 4, 11, -param3 + 6);
-                                  this.a(-8, 65280, param0, -128, 192, -8, 2, 11, -param3 + 10);
+                                  this.spawnProjectileFromShip(-10, 16776960, param0, -111, 96, -32, 4, 11, -param3 + 6);
+                                  this.spawnProjectileFromShip(-8, 65280, param0, -128, 192, -8, 2, 11, -param3 + 10);
                                 }
                                 if (this.field_j == 5 ||
                                   this.field_j == 10) {
@@ -2054,20 +2054,20 @@ final class PlayfieldEntity extends IntrusiveNode {
                               }
                             } else {
                               if (this.field_j == 4) {
-                                this.a(-11, 16776960, param0, -112, -32, -64, 4, 11, -12 - param3);
-                                this.a(-9, 65280, param0, -108, -128, -16, 2, 11, -16 - param3);
+                                this.spawnProjectileFromShip(-11, 16776960, param0, -112, -32, -64, 4, 11, -12 - param3);
+                                this.spawnProjectileFromShip(-9, 65280, param0, -108, -128, -16, 2, 11, -16 - param3);
                               }
                               if (6 == this.field_j) {
-                                this.a(-11, 16776960, param0, -110, 32, -64, 4, 11, 4 - param3);
-                                this.a(-9, 65280, param0, -108, 128, -16, 2, 11, -param3 + 8);
+                                this.spawnProjectileFromShip(-11, 16776960, param0, -110, 32, -64, 4, 11, 4 - param3);
+                                this.spawnProjectileFromShip(-9, 65280, param0, -108, 128, -16, 2, 11, -param3 + 8);
                               }
                               if (this.field_j == 8) {
-                                this.a(-10, 16776960, param0, -122, -96, -32, 4, 11, -14 - param3);
-                                this.a(-8, 65280, param0, -105, -192, -8, 2, 11, -18 - param3);
+                                this.spawnProjectileFromShip(-10, 16776960, param0, -122, -96, -32, 4, 11, -14 - param3);
+                                this.spawnProjectileFromShip(-8, 65280, param0, -105, -192, -8, 2, 11, -18 - param3);
                               }
                               if (this.field_j == 10) {
-                                this.a(-10, 16776960, param0, -108, 96, -32, 4, 11, 6 - param3);
-                                this.a(-8, 65280, param0, -123, 192, -8, 2, 11, -param3 + 10);
+                                this.spawnProjectileFromShip(-10, 16776960, param0, -108, 96, -32, 4, 11, 6 - param3);
+                                this.spawnProjectileFromShip(-8, 65280, param0, -123, 192, -8, 2, 11, -param3 + 10);
                               }
                               if (this.field_j == 5 ||
                                 this.field_j == 10) {
@@ -2079,18 +2079,18 @@ final class PlayfieldEntity extends IntrusiveNode {
                             }
                           } else {
                             if (this.field_j == 2) {
-                              this.a(-11, 65280, param0, -126, -32, -64, 2, 11, -12 - param3);
-                              this.a(-9, 65280, param0, -114, -128, -16, 2, 11, -param3 - 16);
+                              this.spawnProjectileFromShip(-11, 65280, param0, -126, -32, -64, 2, 11, -12 - param3);
+                              this.spawnProjectileFromShip(-9, 65280, param0, -114, -128, -16, 2, 11, -param3 - 16);
                             }
                             if (this.field_j == 3) {
-                              this.a(-11, 65280, param0, -126, 32, -64, 2, 11, 4 - param3);
-                              this.a(-9, 65280, param0, -105, 128, -16, 2, 11, 8 - param3);
+                              this.spawnProjectileFromShip(-11, 65280, param0, -126, 32, -64, 2, 11, 4 - param3);
+                              this.spawnProjectileFromShip(-9, 65280, param0, -105, 128, -16, 2, 11, 8 - param3);
                             }
                             if (4 == this.field_j) {
-                              this.a(-10, 65280, param0, -110, -96, -32, 2, 11, -param3 - 14);
+                              this.spawnProjectileFromShip(-10, 65280, param0, -110, -96, -32, 2, 11, -param3 - 14);
                             }
                             if (this.field_j == 5) {
-                              this.a(-10, 65280, param0, -111, 96, -32, 2, 11, -param3 + 6);
+                              this.spawnProjectileFromShip(-10, 65280, param0, -111, 96, -32, 2, 11, -param3 + 6);
                             }
                             if (5 == this.field_j) {
                               LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 13, 30);
@@ -2102,22 +2102,22 @@ final class PlayfieldEntity extends IntrusiveNode {
                         }
                       } else {
                         if (this.field_j == 4) {
-                          this.a(-11, 16776960, param0, -113, -32, -64, 4, 11, -12 - param3);
+                          this.spawnProjectileFromShip(-11, 16776960, param0, -113, -32, -64, 4, 11, -12 - param3);
                         }
                         if (this.field_j == 6) {
-                          this.a(-11, 16776960, param0, -113, 32, -64, 4, 11, -param3 + 4);
+                          this.spawnProjectileFromShip(-11, 16776960, param0, -113, 32, -64, 4, 11, -param3 + 4);
                         }
                         if (8 == this.field_j) {
-                          this.a(-10, 65280, param0, -119, -96, -32, 2, 11, -14 - param3);
+                          this.spawnProjectileFromShip(-10, 65280, param0, -119, -96, -32, 2, 11, -14 - param3);
                         }
                         if (10 == this.field_j) {
-                          this.a(-10, 65280, param0, -109, 96, -32, 2, 11, -param3 + 6);
+                          this.spawnProjectileFromShip(-10, 65280, param0, -109, 96, -32, 2, 11, -param3 + 6);
                         }
                         if (this.field_j == 5) {
-                          this.a(-9, 65280, param0, -120, -128, -16, 2, 11, -16 - param3);
+                          this.spawnProjectileFromShip(-9, 65280, param0, -120, -128, -16, 2, 11, -16 - param3);
                         }
                         if (this.field_j == 7) {
-                          this.a(-9, 65280, param0, -127, 128, -16, 2, 11, 8 - param3);
+                          this.spawnProjectileFromShip(-9, 65280, param0, -127, 128, -16, 2, 11, 8 - param3);
                         }
                         if (5 == this.field_j ||
                           this.field_j == 10) {
@@ -2130,16 +2130,16 @@ final class PlayfieldEntity extends IntrusiveNode {
                     }
                   } else {
                     if (this.field_j == 4) {
-                      this.a(-11, 65280, param0, -115, -32, -64, 2, 11, -param3 - 12);
+                      this.spawnProjectileFromShip(-11, 65280, param0, -115, -32, -64, 2, 11, -param3 - 12);
                     }
                     if (this.field_j == 6) {
-                      this.a(-11, 65280, param0, -125, 32, -64, 2, 11, -param3 + 4);
+                      this.spawnProjectileFromShip(-11, 65280, param0, -125, 32, -64, 2, 11, -param3 + 4);
                     }
                     if (this.field_j == 8) {
-                      this.a(-10, 65280, param0, -113, -96, -32, 2, 11, -param3 - 14);
+                      this.spawnProjectileFromShip(-10, 65280, param0, -113, -96, -32, 2, 11, -param3 - 14);
                     }
                     if (this.field_j == 10) {
-                      this.a(-10, 65280, param0, -111, 96, -32, 2, 11, 6 - param3);
+                      this.spawnProjectileFromShip(-10, 65280, param0, -111, 96, -32, 2, 11, 6 - param3);
                     }
                     if (this.field_j == 5 ||
                       this.field_j == 10) {
@@ -2153,16 +2153,16 @@ final class PlayfieldEntity extends IntrusiveNode {
               }
             } else {
               if (this.field_j == 5) {
-                this.a(-13, 16776960, param0, -119, -64, -64, 4, 11, -16 + param3);
+                this.spawnProjectileFromShip(-13, 16776960, param0, -119, -64, -64, 4, 11, -16 + param3);
               }
               if (this.field_j == 15) {
-                this.a(-13, 65280, param0, -112, 64, -64, 2, 11, -param3 + 8);
+                this.spawnProjectileFromShip(-13, 65280, param0, -112, 64, -64, 2, 11, -param3 + 8);
               }
               if (this.field_j == 25) {
-                this.a(-13, 65280, param0, -106, -64, -64, 2, 11, param3 - 16);
+                this.spawnProjectileFromShip(-13, 65280, param0, -106, -64, -64, 2, 11, param3 - 16);
               }
               if (this.field_j == 35) {
-                this.a(-13, 16776960, param0, -109, 64, -64, 4, 11, -param3 + 8);
+                this.spawnProjectileFromShip(-13, 16776960, param0, -109, 64, -64, 4, 11, -param3 + 8);
               }
               if (this.field_j % 6 == 0) {
                 LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 15, 75);
@@ -2173,10 +2173,10 @@ final class PlayfieldEntity extends IntrusiveNode {
             }
           } else {
             if (this.field_j == 4) {
-              this.a(-13, 65280, param0, -125, -64, -64, 2, 11, param3 - 16);
+              this.spawnProjectileFromShip(-13, 65280, param0, -125, -64, -64, 2, 11, param3 - 16);
             }
             if (this.field_j == 12) {
-              this.a(-13, 65280, param0, -128, 64, -64, 2, 11, 8 - param3);
+              this.spawnProjectileFromShip(-13, 65280, param0, -128, 64, -64, 2, 11, 8 - param3);
             }
             if (this.field_j == 4 ||
               this.field_j == 12) {
@@ -2216,7 +2216,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void drawPlayfieldEntity(int param0, int param1) {
         int stackIn_107_0 = 0;
         int var3;
         int var4;

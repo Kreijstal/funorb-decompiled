@@ -29,7 +29,7 @@ abstract class ArchiveNetworkClient {
           if (param0 != -79) {
             this.field_o = (LoginAndLeaderboardMenuState) null;
           }
-          stackIn_4_0 = this.field_o.b((byte) 122) + this.field_k.b((byte) 126);
+          stackIn_4_0 = this.field_o.size((byte) 122) + this.field_k.size((byte) 126);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -96,12 +96,12 @@ abstract class ArchiveNetworkClient {
             if (20 <= this.getPriorityRequestCount((byte) -127)) {
               throw new RuntimeException();
             }
-            this.field_m.a(param2 + 50809, var8);
+            this.field_m.addLast(param2 + 50809, var8);
           } else {
             if (this.getPrefetchRequestCount((byte) -79) >= 20) {
               throw new RuntimeException();
             }
-            this.field_o.a(param2 + 50809, var8);
+            this.field_o.addLast(param2 + 50809, var8);
           }
           stackIn_17_0 = var8;
           return stackIn_17_0;
@@ -3200,7 +3200,7 @@ abstract class ArchiveNetworkClient {
           if (param0 > -15) {
             this.close(-89);
           }
-          stackIn_4_0 = this.field_m.b((byte) 116) + this.field_i.b((byte) 112);
+          stackIn_4_0 = this.field_m.size((byte) 116) + this.field_i.size((byte) 112);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

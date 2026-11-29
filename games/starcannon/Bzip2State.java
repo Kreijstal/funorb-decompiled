@@ -75,19 +75,19 @@ final class Bzip2State {
           return true;
         }
         if (SpriteBackedWidgetStyle.field_g == -1) {
-          if (!NetworkGameClient.a(126, 1)) {
+          if (!NetworkGameClient.pollIncomingPacketBytes(126, 1)) {
             return false;
           }
           SpriteBackedWidgetStyle.field_g = RichTextLayout.field_p.readUnsignedByte(7909);
           RichTextLayout.field_p.position = 0;
         }
         if (-2 != SpriteBackedWidgetStyle.field_g) {
-          return NetworkGameClient.a(125, SpriteBackedWidgetStyle.field_g);
+          return NetworkGameClient.pollIncomingPacketBytes(125, SpriteBackedWidgetStyle.field_g);
         }
-        if (NetworkGameClient.a(125, 2)) {
+        if (NetworkGameClient.pollIncomingPacketBytes(125, 2)) {
           SpriteBackedWidgetStyle.field_g = RichTextLayout.field_p.readUnsignedShort(-1174051992);
           RichTextLayout.field_p.position = 0;
-          return NetworkGameClient.a(125, SpriteBackedWidgetStyle.field_g);
+          return NetworkGameClient.pollIncomingPacketBytes(125, SpriteBackedWidgetStyle.field_g);
         }
         return false;
     }

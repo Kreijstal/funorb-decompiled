@@ -24,7 +24,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName((byte) -126)) {
           return;
         }
-        PlayfieldEntity.a((byte) 79, this.field_A.field_k);
+        PlayfieldEntity.submitIdentifierAndStartLogin((byte) 79, this.field_A.field_k);
     }
 
     final void updatePointer(int param0, int param1, UiWidget param2, int param3) {
@@ -365,7 +365,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             field_y = (AwtRasterBuffer) null;
           }
           if (param0 == this.field_C) {
-            NetworkGameClient.k(-1108);
+            NetworkGameClient.showDefaultLoginDialog(-1108);
             return;
           }
           if (this.field_E != param0) {

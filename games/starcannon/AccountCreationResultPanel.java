@@ -25,7 +25,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             field_tb = (DelayedPcmStream) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = PlayfieldEntity.a(0, false, (String) null, (byte) 6, param1, param2, 0);
+          stackIn_3_0 = PlayfieldEntity.pollAccountCreationOrLookupRequest(0, false, (String) null, (byte) 6, param1, param2, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

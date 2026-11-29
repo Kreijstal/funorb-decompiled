@@ -14,7 +14,7 @@ final class LoginAndLeaderboardMenuState {
     private DualLinkNode field_g;
     static String field_e;
 
-    public static void b(int param0) {
+    public static void clearLoginAndLeaderboardReferences(int param0) {
         field_e = null;
         field_b = null;
         field_f = null;
@@ -24,13 +24,13 @@ final class LoginAndLeaderboardMenuState {
           field_h = null;
           return;
         }
-        LoginAndLeaderboardMenuState.a(107, false);
+        LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(107, false);
         field_a = null;
         field_c = (int[][]) null;
         field_h = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void selectLocalizedLoadingMessages(int param0, boolean param1) {
         AccountRequestState.field_c = ProxyAuthenticationRequiredException.field_b[param0];
         MeshVertexData.field_L = StripedProgressWidget.field_A[param0];
         if (!param1) {
@@ -39,10 +39,10 @@ final class LoginAndLeaderboardMenuState {
         HuffmanDecoder.field_e = LoadingTextAndDialogState.field_d[param0];
     }
 
-    final void a(int param0, DualLinkNode param1) {
+    final void addLast(int param0, DualLinkNode param1) {
         try {
           if (param0 != 22197) {
-            this.b((byte) 89);
+            this.size((byte) 89);
           }
           if (null != param1.secondaryPrevious) {
             param1.unlinkSecondary(-6242);
@@ -56,7 +56,7 @@ final class LoginAndLeaderboardMenuState {
         }
     }
 
-    final static boolean a(byte param0, boolean param1) {
+    final static boolean pollAccountSocketConnection(byte param0, boolean param1) {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;
@@ -109,7 +109,7 @@ final class LoginAndLeaderboardMenuState {
         }
     }
 
-    final int b(byte param0) {
+    final int size(byte param0) {
         int var2 = 0;
         DualLinkNode var3 = this.field_i.secondaryNext;
         while (this.field_i != var3) {
@@ -122,7 +122,7 @@ final class LoginAndLeaderboardMenuState {
         return -57;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode beginForward(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 < 119) {
@@ -144,11 +144,11 @@ final class LoginAndLeaderboardMenuState {
         return null;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 >= -10) {
-          this.b((byte) -41);
+          this.size((byte) -41);
           var2 = this.field_g;
           if (this.field_i != var2) {
             this.field_g = var2.secondaryNext;
@@ -166,10 +166,10 @@ final class LoginAndLeaderboardMenuState {
         return null;
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_i.secondaryNext;
         if (param0 != 8) {
-          this.c(-118);
+          this.removeFirst(-118);
           if (var2 != this.field_i) {
             var2.unlinkSecondary(-6242);
             return var2;

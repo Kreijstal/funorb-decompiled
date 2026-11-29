@@ -54,7 +54,7 @@ final class DialogFrameAndLogoTiming {
         try {
           DelayedPcmStream.field_o = SecondaryNodeDequeIterator.loadNamedSpriteFrames("frame_top", 112, "commonui", param3);
           ArchiveProvider.field_e = SecondaryNodeDequeIterator.loadNamedSpriteFrames("frame_bottom", 122, "commonui", param3);
-          DisplayMode.field_g = DequeWidgetContainer.a("commonui", 63, "jagex_logo_grey", param3);
+          DisplayMode.field_g = DequeWidgetContainer.loadNamedSprite("commonui", 63, "jagex_logo_grey", param3);
           CachedArchiveSource.field_r = SecondaryNodeDequeIterator.loadNamedSpriteFrames("button", 94, "commonui", param3);
           FrameTimer.field_g = PendingAchievementSubmission.loadRgbSpriteFramesByName(-990, "commonui", param3, "validation");
           LogoMeshAndSoftwareDrawing.field_b = (BitmapFont) ((Object) NodeHashTableWithCursor.loadNamedBitmapFont(param3, "commonui", true, "arezzo12", param1));

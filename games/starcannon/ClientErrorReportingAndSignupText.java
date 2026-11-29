@@ -224,7 +224,7 @@ final class ClientErrorReportingAndSignupText {
             field_e = (String) null;
           }
           DialogFrameAndLogoTiming.a(param0, (byte) -102, param20);
-          MenuScreen.a(param12, param5, param2, -20, param18, param9);
+          MenuScreen.configureMenuButtonStyles(param12, param5, param2, -20, param18, param9);
           RadialSelectorWidget.a(param10, param11, param4, true);
           RotarySelectorRenderer.setMenuTextLayoutMetrics(param14, param6, (byte) -68, param7);
           return;

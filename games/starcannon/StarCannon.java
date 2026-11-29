@@ -10,7 +10,7 @@ public final class StarCannon extends NetworkGameClient {
     static char field_E;
     public static int field_A;
 
-    private final void t(int param0) {
+    private final void reopenAssetArchives(int param0) {
         if (null != ChatRecordAndNameSuggestionText.field_g) {
           MatchingFieldValidator.a(ChatRecordAndNameSuggestionText.field_g, 30962);
           ChatRecordAndNameSuggestionText.field_g = null;
@@ -27,7 +27,7 @@ public final class StarCannon extends NetworkGameClient {
         StrongCacheEntry.a(FrameTimer.field_f, ProgressDialog.field_eb, param0 + 23396);
     }
 
-    private final void b(int param0, int param1) {
+    private final void renderPlayfield(int param0, int param1) {
         IndexedSprite dupTemp$2 = null;
         IndexedSprite dupTemp$3 = null;
         PlayfieldEffect stackIn_3_0 = null;
@@ -210,7 +210,7 @@ public final class StarCannon extends NetworkGameClient {
                     } else {
                         /* Inlined CFG state: 23. */
                         {
-                            var15.a(65535, 320 - FrameTimer.field_e.field_f);
+                            var15.drawPlayfieldEntity(65535, 320 - FrameTimer.field_e.field_f);
                             var15 = (PlayfieldEntity) (AccountRegistrationPanel.field_y.nextForward(-16913));
                             statePc = 22;
                             continue scanLoop1;
@@ -1053,17 +1053,17 @@ public final class StarCannon extends NetworkGameClient {
         }
     }
 
-    final void c(boolean param0) {
+    final void startOrAdvanceGameplayPhase(boolean param0) {
         MouseWheelSource.field_c = MouseWheelSource.field_c + 1;
         FullscreenCountdownAndTooltipState.field_l = 0;
         LoginMethodCookie.a(96, 12, 0, 23, 100);
         LoginMethodCookie.a(255, 12, 1200, 45, 100);
         if (!param0) {
-          this.q(-66);
+          this.upgradeCentralCompanion(-66);
         }
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, boolean param3) {
+    final static String getSaveResultsRequirementLine(boolean param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;
@@ -1080,7 +1080,7 @@ public final class StarCannon extends NetworkGameClient {
         return RadialSelectorWidget.field_A[var4];
     }
 
-    final void n(int param0) {
+    final void upgradePairedCompanions(int param0) {
         int var3;
         var3 = field_A;
         if (UtcCalendarAndPacketHelpers.field_c != 0) {
@@ -1120,13 +1120,13 @@ public final class StarCannon extends NetworkGameClient {
         }
     }
 
-    final void q(int param0) {
+    final void upgradeCentralCompanion(int param0) {
         int var3;
         ResourceArchive var4;
         var3 = field_A;
         if (param0 != -19049) {
           var4 = (ResourceArchive) null;
-          StarCannon.a((ResourceArchive) null, false, 0, (ResourceArchive) null, (ResourceArchive) null);
+          StarCannon.initializeAccountInterface((ResourceArchive) null, false, 0, (ResourceArchive) null, (ResourceArchive) null);
         }
         if (PlayfieldEntity.field_w != 0) {
           if (PlayfieldEntity.field_w != 1) {
@@ -1169,7 +1169,7 @@ public final class StarCannon extends NetworkGameClient {
         this.startWithDefaultSize(-15028, 10, "starcannon");
     }
 
-    private final void p(int param0) {
+    private final void spawnWaveForModeThree(int param0) {
         PlayfieldEntity stackIn_43_0 = null;
         boolean stackIn_44_1 = false;
         PlayfieldEntity stackIn_53_0 = null;
@@ -1320,7 +1320,7 @@ public final class StarCannon extends NetworkGameClient {
         }
     }
 
-    private final void o(int param0) {
+    private final void spawnWaveForModeZero(int param0) {
         int stackIn_50_0 = 0;
         int stackIn_51_1 = 0;
         int stackIn_70_0 = 0;
@@ -1546,7 +1546,7 @@ public final class StarCannon extends NetworkGameClient {
           this.disposeClient(-100);
         }
         if (StripedProgressWidget.field_E) {
-          this.t(-23523);
+          this.reopenAssetArchives(-23523);
           StripedProgressWidget.field_E = false;
         }
         if (ProxyAuthenticationRequiredException.c(4)) {
@@ -1555,12 +1555,12 @@ public final class StarCannon extends NetworkGameClient {
             if (!NodeHashTableWithCursor.isLoadingViewReady((byte) -78)) {
               return;
             }
-            this.c(false, -1444);
+            this.loadGameAssetsAndInitialize(false, -1444);
             return;
           }
         }
         if (!ContactListEntry.field_ib) {
-          this.c(true, param0 ^ -1252);
+          this.loadGameAssetsAndInitialize(true, param0 ^ -1252);
         } else {
           if (null != RankedRowsAndReconnectState.field_a) {
             if (RankedRowsAndReconnectState.field_a.field_n) {
@@ -1593,11 +1593,11 @@ public final class StarCannon extends NetworkGameClient {
                   AlphaWidgetContainer.clearStaticReferences(-1);
                 }
               } else {
-                this.b(true);
+                this.updateMenuBackground(true);
               }
             } else {
               if (TextLineMetrics.field_e != 0) {
-                this.b(true);
+                this.updateMenuBackground(true);
               } else {
                 var2 = TextLayout.b(31380);
                 if (var2 == 2) {
@@ -1610,7 +1610,7 @@ public final class StarCannon extends NetworkGameClient {
                   PendingRankingTableRequest.a(0, (byte) 60, 0);
                 }
                 if (!CheckBoxWidget.f(param0 - 23413)) {
-                  IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].b(true, 0);
+                  IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].initializeMenuSelection(true, 0);
                 }
               }
             }
@@ -1641,7 +1641,7 @@ public final class StarCannon extends NetworkGameClient {
         }
     }
 
-    private final void c(boolean param0, int param1) {
+    private final void loadGameAssetsAndInitialize(boolean param0, int param1) {
         Sprite dupTemp$0 = null;
         int var8 = 0;
         int var7 = 0;
@@ -1858,9 +1858,9 @@ public final class StarCannon extends NetworkGameClient {
           var8_ref_hl = UtcCalendarAndPacketHelpers.field_a[7];
           var8_ref_hl.field_q = 4;
           var7_ref_hl.field_q = 4;
-          MatchingFieldValidator.field_l = DequeWidgetContainer.a("", param1 ^ -1534, "life_icon", ValidationStatusIcon.field_F);
-          PasswordErrorAndFrameResources.field_e = DequeWidgetContainer.a("", 41, "main_border", ValidationStatusIcon.field_F);
-          NanoFrameTimer.field_i = DequeWidgetContainer.a("", 45, "main_inner", ValidationStatusIcon.field_F);
+          MatchingFieldValidator.field_l = DequeWidgetContainer.loadNamedSprite("", param1 ^ -1534, "life_icon", ValidationStatusIcon.field_F);
+          PasswordErrorAndFrameResources.field_e = DequeWidgetContainer.loadNamedSprite("", 41, "main_border", ValidationStatusIcon.field_F);
+          NanoFrameTimer.field_i = DequeWidgetContainer.loadNamedSprite("", 45, "main_inner", ValidationStatusIcon.field_F);
           BaseMenuWidgetStyle.field_p = SecondaryNodeDequeIterator.loadNamedSpriteFrames("menu_border", param1 ^ -1532, "", ValidationStatusIcon.field_F);
           DisplayMode.field_f = SecondaryNodeDequeIterator.loadNamedSpriteFrames("menu_innerborder", 98, "", ValidationStatusIcon.field_F);
           var18 = SecondaryNodeDequeIterator.loadNamedSpriteFrames("headers", 117, "", ValidationStatusIcon.field_F);
@@ -1890,40 +1890,40 @@ public final class StarCannon extends NetworkGameClient {
         if (null == DialogMessagePane.field_y[3]) {
           LoginIdentifier.setLoadingProgress(SliderWidget.field_C, -13923, 90.0f);
           this.renderClientFrame((byte) 22);
-          DequeWidgetContainer.a("", 93, "mainmenubar", ValidationStatusIcon.field_F);
+          DequeWidgetContainer.loadNamedSprite("", 93, "mainmenubar", ValidationStatusIcon.field_F);
           AlphaWidgetContainer.field_A = SecondaryNodeDequeIterator.loadNamedSpriteFrames("zenon", 102, "", ValidationStatusIcon.field_F);
-          DequeWidgetContainer.a("", 120, "moon", ValidationStatusIcon.field_F);
-          DequeWidgetContainer.a("", param1 ^ -1487, "stars", ValidationStatusIcon.field_F);
-          LoginFieldRenderer.field_q = DequeWidgetContainer.a("", param1 + 1531, "nebula", ValidationStatusIcon.field_F);
-          MouseWheelSource.field_e = DequeWidgetContainer.a("", 125, "titlepic", ValidationStatusIcon.field_F);
-          SpriteButtonRenderer.field_r = DequeWidgetContainer.a("", 91, "title2", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[0] = DequeWidgetContainer.a("", 54, "sp0", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[1] = DequeWidgetContainer.a("", 116, "sp1", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[2] = DequeWidgetContainer.a("", 52, "sp2", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[3] = DequeWidgetContainer.a("", param1 + 1531, "sp3", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[4] = DequeWidgetContainer.a("", 43, "sp4", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[5] = DequeWidgetContainer.a("", 44, "sp5", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[6] = DequeWidgetContainer.a("", 93, "sp6", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[7] = DequeWidgetContainer.a("", param1 + 1497, "sp7", ValidationStatusIcon.field_F);
-          EventQueueAndGameDataSupport.field_b[8] = DequeWidgetContainer.a("", 36, "sp8", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[0] = DequeWidgetContainer.a("", 47, "s0", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[1] = DequeWidgetContainer.a("", 107, "s1", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[2] = DequeWidgetContainer.a("", 86, "s2", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[3] = DequeWidgetContainer.a("", 23, "s3", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[4] = DequeWidgetContainer.a("", 20, "s4", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[5] = DequeWidgetContainer.a("", 82, "s5", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[6] = DequeWidgetContainer.a("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1506), "s6", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[7] = DequeWidgetContainer.a("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1419), "s7", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[8] = DequeWidgetContainer.a("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1423), "s8", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[9] = DequeWidgetContainer.a("", 124, "s9", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[10] = DequeWidgetContainer.a("", param1 + 1532, "s10", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[11] = DequeWidgetContainer.a("", 21, "s11", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[12] = DequeWidgetContainer.a("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1478), "s12", ValidationStatusIcon.field_F);
-          BenefitsScreenResources.field_b[13] = DequeWidgetContainer.a("", param1 + 1523, "s13", ValidationStatusIcon.field_F);
-          DialogMessagePane.field_y[0] = DequeWidgetContainer.a("", 76, "ap0", ValidationStatusIcon.field_F);
-          DialogMessagePane.field_y[1] = DequeWidgetContainer.a("", 69, "ap1", ValidationStatusIcon.field_F);
-          DialogMessagePane.field_y[2] = DequeWidgetContainer.a("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1497), "ap2", ValidationStatusIcon.field_F);
-          DialogMessagePane.field_y[3] = DequeWidgetContainer.a("", 100, "ap3", ValidationStatusIcon.field_F);
+          DequeWidgetContainer.loadNamedSprite("", 120, "moon", ValidationStatusIcon.field_F);
+          DequeWidgetContainer.loadNamedSprite("", param1 ^ -1487, "stars", ValidationStatusIcon.field_F);
+          LoginFieldRenderer.field_q = DequeWidgetContainer.loadNamedSprite("", param1 + 1531, "nebula", ValidationStatusIcon.field_F);
+          MouseWheelSource.field_e = DequeWidgetContainer.loadNamedSprite("", 125, "titlepic", ValidationStatusIcon.field_F);
+          SpriteButtonRenderer.field_r = DequeWidgetContainer.loadNamedSprite("", 91, "title2", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[0] = DequeWidgetContainer.loadNamedSprite("", 54, "sp0", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[1] = DequeWidgetContainer.loadNamedSprite("", 116, "sp1", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[2] = DequeWidgetContainer.loadNamedSprite("", 52, "sp2", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[3] = DequeWidgetContainer.loadNamedSprite("", param1 + 1531, "sp3", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[4] = DequeWidgetContainer.loadNamedSprite("", 43, "sp4", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[5] = DequeWidgetContainer.loadNamedSprite("", 44, "sp5", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[6] = DequeWidgetContainer.loadNamedSprite("", 93, "sp6", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[7] = DequeWidgetContainer.loadNamedSprite("", param1 + 1497, "sp7", ValidationStatusIcon.field_F);
+          EventQueueAndGameDataSupport.field_b[8] = DequeWidgetContainer.loadNamedSprite("", 36, "sp8", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[0] = DequeWidgetContainer.loadNamedSprite("", 47, "s0", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[1] = DequeWidgetContainer.loadNamedSprite("", 107, "s1", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[2] = DequeWidgetContainer.loadNamedSprite("", 86, "s2", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[3] = DequeWidgetContainer.loadNamedSprite("", 23, "s3", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[4] = DequeWidgetContainer.loadNamedSprite("", 20, "s4", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[5] = DequeWidgetContainer.loadNamedSprite("", 82, "s5", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[6] = DequeWidgetContainer.loadNamedSprite("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1506), "s6", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[7] = DequeWidgetContainer.loadNamedSprite("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1419), "s7", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[8] = DequeWidgetContainer.loadNamedSprite("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1423), "s8", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[9] = DequeWidgetContainer.loadNamedSprite("", 124, "s9", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[10] = DequeWidgetContainer.loadNamedSprite("", param1 + 1532, "s10", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[11] = DequeWidgetContainer.loadNamedSprite("", 21, "s11", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[12] = DequeWidgetContainer.loadNamedSprite("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1478), "s12", ValidationStatusIcon.field_F);
+          BenefitsScreenResources.field_b[13] = DequeWidgetContainer.loadNamedSprite("", param1 + 1523, "s13", ValidationStatusIcon.field_F);
+          DialogMessagePane.field_y[0] = DequeWidgetContainer.loadNamedSprite("", 76, "ap0", ValidationStatusIcon.field_F);
+          DialogMessagePane.field_y[1] = DequeWidgetContainer.loadNamedSprite("", 69, "ap1", ValidationStatusIcon.field_F);
+          DialogMessagePane.field_y[2] = DequeWidgetContainer.loadNamedSprite("", FullscreenCountdownAndTooltipState.bitwiseXor(param1, -1497), "ap2", ValidationStatusIcon.field_F);
+          DialogMessagePane.field_y[3] = DequeWidgetContainer.loadNamedSprite("", 100, "ap3", ValidationStatusIcon.field_F);
           ModalDialogHost.j(32);
           return;
         }
@@ -1932,19 +1932,19 @@ public final class StarCannon extends NetworkGameClient {
         DropTargetWidgetContainer.field_y = UsernameLoginCredentials.a("", ValidationStatusIcon.field_F, "b12", param1 + 1443, BoundedRandomAccessFile.field_c);
         PowerupDescriptionsAndTypes.field_b = UsernameLoginCredentials.a("", ValidationStatusIcon.field_F, "font", -1, BoundedRandomAccessFile.field_c);
         var20 = SecondaryNodeDequeIterator.loadNamedSpriteFrames("screenshots", -105, "", ValidationStatusIcon.field_F);
-        ByteStorage.a(DequeWidgetContainer.a("", 59, "mbfg", ValidationStatusIcon.field_F), -60, GameTitleAndFullscreenText.field_g);
-        QuickChatDefinitionCache.a(DequeWidgetContainer.a("", param1 ^ -1510, "mb_logo", ValidationStatusIcon.field_F), param1 + 1319);
-        DelayedPcmStream.a(0, 125, 123, PowerupDescriptionsAndTypes.field_b, 1500, -52, 9, 9, 16777215, 0, DequeWidgetContainer.a("", 60, "mbpb", ValidationStatusIcon.field_F));
+        ByteStorage.a(DequeWidgetContainer.loadNamedSprite("", 59, "mbfg", ValidationStatusIcon.field_F), -60, GameTitleAndFullscreenText.field_g);
+        QuickChatDefinitionCache.a(DequeWidgetContainer.loadNamedSprite("", param1 ^ -1510, "mb_logo", ValidationStatusIcon.field_F), param1 + 1319);
+        DelayedPcmStream.a(0, 125, 123, PowerupDescriptionsAndTypes.field_b, 1500, -52, 9, 9, 16777215, 0, DequeWidgetContainer.loadNamedSprite("", 60, "mbpb", ValidationStatusIcon.field_F));
         NameValidationAndMenuSelection.a(126, var20);
         ProgressDialog.field_eb = null;
         var4_array = new IndexedSprite[1];
         var4_array[0] = DropTargetWidgetContainer.field_w[16 + AccountValidationResult.field_e];
         DropTargetWidgetContainer.field_y.setInlineSprites(var4_array, (int[]) null);
-        ProgressDialog.field_V = DequeWidgetContainer.a("basic", 111, "unachieved", FrameTimer.field_f);
+        ProgressDialog.field_V = DequeWidgetContainer.loadNamedSprite("basic", 111, "unachieved", FrameTimer.field_f);
         SpriteAlignmentAndEntityQueue.a(ProgressDialog.field_V, (byte) -100);
-        AccountSessionAndAchievementIconState.field_a = DequeWidgetContainer.a("basic", param1 ^ -1517, "locked", FrameTimer.field_f);
+        AccountSessionAndAchievementIconState.field_a = DequeWidgetContainer.loadNamedSprite("basic", param1 ^ -1517, "locked", FrameTimer.field_f);
         SpriteAlignmentAndEntityQueue.a(AccountSessionAndAchievementIconState.field_a, (byte) -100);
-        var21 = DequeWidgetContainer.a("basic", 104, "orbcoin", FrameTimer.field_f);
+        var21 = DequeWidgetContainer.loadNamedSprite("basic", 104, "orbcoin", FrameTimer.field_f);
         var6 = PowerupDescriptionsAndTypes.field_b.field_p + PowerupDescriptionsAndTypes.field_b.field_q;
         RadialSelectorWidget.field_J = new Sprite(var6, var6);
         RadialSelectorWidget.field_J.bindAsRenderTarget();
@@ -2005,7 +2005,7 @@ public final class StarCannon extends NetworkGameClient {
         return;
     }
 
-    private final void m(byte param0) {
+    private final void updateGameplayTick(byte param0) {
         PcmSampleStream dupTemp$0 = null;
         int stackIn_103_0 = 0;
         int stackIn_103_1 = 0;
@@ -2602,16 +2602,16 @@ public final class StarCannon extends NetworkGameClient {
         }
         if (WhirlpoolHasher.field_e > 200) {
           if (PendingAchievementStatusRequest.field_h == 0) {
-            this.o(0);
+            this.spawnWaveForModeZero(0);
           }
           if (PendingAchievementStatusRequest.field_h == 1) {
-            this.l((byte) 91);
+            this.spawnWaveForModeOne((byte) 91);
           }
           if (2 == PendingAchievementStatusRequest.field_h) {
-            this.k((byte) 104);
+            this.spawnWaveForModeTwo((byte) 104);
           }
           if (PendingAchievementStatusRequest.field_h == 3) {
-            this.p(-256);
+            this.spawnWaveForModeThree(-256);
           }
         }
         if (FullscreenCountdownAndTooltipState.field_l < 96) {
@@ -2621,7 +2621,7 @@ public final class StarCannon extends NetworkGameClient {
         var3Lifetime3 = -64 / ((38 - param0) / 48);
         var9 = (PlayfieldEntity) (AccountRegistrationPanel.field_y.beginForward(-3905));
         while (var9 != null) {
-          stackOut_347_0 = var9.a(FullscreenFocusCanvas.field_c, this, 114);
+          stackOut_347_0 = var9.updatePlayfieldEntity(FullscreenFocusCanvas.field_c, this, 114);
           stackIn_353_0 = stackOut_347_0 ? 1 : 0;
           stackIn_348_0 = stackOut_347_0;
           if (!stackIn_348_0) {
@@ -2941,7 +2941,7 @@ public final class StarCannon extends NetworkGameClient {
         return;
     }
 
-    final void s(int param0) {
+    final void increaseShotAcceleration(int param0) {
         MenuScreen.field_j = MenuScreen.field_j + 5;
         FullscreenCountdownAndTooltipState.field_l = 0;
         LoginMethodCookie.a(96, 12, 0, 28, 100);
@@ -2951,14 +2951,14 @@ public final class StarCannon extends NetworkGameClient {
         LoginMethodCookie.a(255, 12, 1200, 37, 100);
     }
 
-    final void u(int param0) {
+    final void increaseWeaponLevel(int param0) {
         MatchingFieldValidator.field_m = MatchingFieldValidator.field_m + 1;
         FullscreenCountdownAndTooltipState.field_l = 0;
         LoginMethodCookie.a(96, param0 - 88, 0, 30, 100);
         LoginMethodCookie.a(255, param0 ^ 104, 1200, 35, param0);
     }
 
-    private final void l(byte param0) {
+    private final void spawnWaveForModeOne(byte param0) {
         int stackIn_47_0 = 0;
         int stackIn_60_0 = 0;
         PlayfieldEntity stackIn_65_0 = null;
@@ -2991,7 +2991,7 @@ public final class StarCannon extends NetworkGameClient {
           var2 = ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
         }
         if (param0 != 91) {
-          this.l((byte) 51);
+          this.spawnWaveForModeOne((byte) 51);
         }
         regionExit1: {
           var3 = FullscreenNoticeResources.b(35, 640);
@@ -3280,7 +3280,7 @@ public final class StarCannon extends NetworkGameClient {
         LoginCredentialType.clearStaticReferences((byte) -104);
         LoginCredentials.a((byte) -22);
         SocketArchiveNetworkClient.clearStaticReferences((byte) -98);
-        LoginAndLeaderboardMenuState.b(126);
+        LoginAndLeaderboardMenuState.clearLoginAndLeaderboardReferences(126);
         NetworkArchiveRequest.clearDeclaredStaticReferences((byte) 108);
         DiskArchiveRequest.clearDeclaredStaticReferences(-64);
         CachedArchiveSource.clearStaticReferences((byte) 113);
@@ -3324,7 +3324,7 @@ public final class StarCannon extends NetworkGameClient {
         SingleChildWidgetContainer.resetStaticState(0);
         ResizableModalDialog.releaseDeclaredStaticReferences(false);
         ModalDialog.clearDeclaredStaticReferences((byte) -37);
-        DequeWidgetContainer.e((byte) 73);
+        DequeWidgetContainer.clearContainerStaticReferences((byte) 73);
         IntrusiveDequeIterator.clearStaticReferences(125);
         ArchiveConnectionAndLogoAudioSupport.clearStaticReferences((byte) -107);
         ScoreAndInputEventState.resetStaticState(426388817);
@@ -3450,7 +3450,7 @@ public final class StarCannon extends NetworkGameClient {
           return;
         }
         if (param0 != 22) {
-          this.l((byte) -102);
+          this.spawnWaveForModeOne((byte) -102);
         }
         if (!ContactListEntry.field_ib) {
           TextHotspotBounds.a((java.awt.Canvas) (var2), (byte) -128);
@@ -3499,54 +3499,54 @@ public final class StarCannon extends NetworkGameClient {
           if (MeshProjectionAndWidgetDefaults.field_c <= 25) {
             var3_intLifetime1 = -MeshProjectionAndWidgetDefaults.field_c + 25 << 2;
             if (-1 == field_z) {
-              this.b(var3_intLifetime1, 7306);
+              this.renderPlayfield(var3_intLifetime1, 7306);
             }
             if (ValidationStatusWidget.field_L == -1) {
-              this.b(-var3_intLifetime1 + 100, 7306);
+              this.renderPlayfield(-var3_intLifetime1 + 100, 7306);
             }
             if (3 == ValidationStatusWidget.field_L &&
               1 == field_z) {
-              this.b(0, 7306);
+              this.renderPlayfield(0, 7306);
             }
             if (ValidationStatusWidget.field_L == 1 &&
               field_z == 3) {
-              this.b(0, param0 + 7284);
+              this.renderPlayfield(0, param0 + 7284);
             }
             if (field_z >= 0) {
-              IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].a(320, var3_intLifetime1);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].drawMenuTransition(320, var3_intLifetime1);
             }
           }
           if (MeshProjectionAndWidgetDefaults.field_c > 25 &&
             ValidationStatusWidget.field_L >= 0) {
             var3_intLifetime1Lifetime1 = -25 + MeshProjectionAndWidgetDefaults.field_c << 2;
             if (ValidationStatusWidget.field_L == -1) {
-              this.b(var3_intLifetime1Lifetime1, 7306);
+              this.renderPlayfield(var3_intLifetime1Lifetime1, 7306);
             }
             if (field_z == -1) {
-              this.b(-var3_intLifetime1Lifetime1 + 100, 7306);
+              this.renderPlayfield(-var3_intLifetime1Lifetime1 + 100, 7306);
             }
             if (ValidationStatusWidget.field_L == 3 &&
               field_z == 1) {
-              this.b(0, 7306);
+              this.renderPlayfield(0, 7306);
             }
             if (1 == ValidationStatusWidget.field_L &&
               3 == field_z) {
-              this.b(0, 7306);
+              this.renderPlayfield(0, 7306);
             }
-            IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].a(320, var3_intLifetime1Lifetime1);
+            IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].drawMenuTransition(320, var3_intLifetime1Lifetime1);
           }
         } else {
           if (field_z == -1) {
-            this.b(100, 7306);
+            this.renderPlayfield(100, 7306);
           } else {
             if (field_z == 1) {
-              this.b(0, 7306);
+              this.renderPlayfield(0, 7306);
             }
             if (3 == field_z &&
               ProgressDialog.field_cb == 1) {
-              this.b(0, 7306);
+              this.renderPlayfield(0, 7306);
             }
-            IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].a(320, 100);
+            IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].drawMenuTransition(320, 100);
           }
         }
         var3 = (AchievementUnlockNotice) (PasswordErrorAndFrameResources.field_a.beginForward(-3905));
@@ -3616,7 +3616,7 @@ public final class StarCannon extends NetworkGameClient {
         WhirlpoolHasher.field_l = 0;
         Windows1252AndPowerupState.field_c = -2;
         FullscreenFocusCanvas.field_d = 2;
-        this.a(false, false, false, true, -752);
+        this.configurePacketTypes(false, false, false, true, -752);
         HyperlinkRendererAndOfferParameters.readMembershipOfferParameters(0, -75, 16777215, 0, PendingAchievementStatusRequest.field_l, (java.applet.Applet) (this));
     }
 
@@ -3632,7 +3632,7 @@ public final class StarCannon extends NetworkGameClient {
         }
         PowerupGuideAndOverlaySupport.a(2);
         if (param0 != -25109) {
-          this.m((byte) 25);
+          this.updateGameplayTick((byte) 25);
         }
     }
 
@@ -3644,7 +3644,7 @@ public final class StarCannon extends NetworkGameClient {
         field_y = null;
     }
 
-    private final void b(boolean param0) {
+    private final void updateMenuBackground(boolean param0) {
         int fieldTemp$0 = 0;
         int var3;
         var3 = field_A;
@@ -3729,9 +3729,9 @@ public final class StarCannon extends NetworkGameClient {
         } else {
           if (ValidationStatusWidget.field_L == field_z) {
             if (field_z != -1) {
-              IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].b(0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[field_z].updateMenuInput(0);
             } else {
-              this.m((byte) 110);
+              this.updateGameplayTick((byte) 110);
             }
           } else {
             MeshProjectionAndWidgetDefaults.field_c = MeshProjectionAndWidgetDefaults.field_c + 1;
@@ -3745,7 +3745,7 @@ public final class StarCannon extends NetworkGameClient {
           }
         }
         if (!param0) {
-          this.t(-117);
+          this.reopenAssetArchives(-117);
         }
     }
 
@@ -3754,7 +3754,7 @@ public final class StarCannon extends NetworkGameClient {
         this.field_B = 0;
     }
 
-    final static void a(ResourceArchive param0, boolean param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static void initializeAccountInterface(ResourceArchive param0, boolean param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         try {
           LoadingTextAndDialogState.field_a = SectorCacheStore.a("", 15);
           if (param2 != -20169) {
@@ -3770,7 +3770,7 @@ public final class StarCannon extends NetworkGameClient {
         }
     }
 
-    private final void k(byte param0) {
+    private final void spawnWaveForModeTwo(byte param0) {
         int stackIn_58_0 = 0;
         int stackIn_59_1 = 0;
         int stackIn_67_0 = 0;
@@ -3998,7 +3998,7 @@ public final class StarCannon extends NetworkGameClient {
           }
         }
         if (param0 < 79) {
-          this.o(112);
+          this.spawnWaveForModeZero(112);
         }
     }
 

@@ -123,7 +123,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
             }
             if (param1 != 1) {
               return;
@@ -136,7 +136,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
             }
             if (param1 != 1) {
               return;
@@ -153,7 +153,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
             }
             if (param1 != 1) {
               return;
@@ -166,7 +166,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
             }
             if (param1 != 1) {
               return;

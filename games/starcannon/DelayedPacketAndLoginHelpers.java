@@ -47,7 +47,7 @@ final class DelayedPacketAndLoginHelpers {
           while (true) {
             if (CachedArchiveSource.field_C < 0) {
               RichTextLayout.field_p.position = 0;
-              if (!NetworkGameClient.a(125, 1)) {
+              if (!NetworkGameClient.pollIncomingPacketBytes(125, 1)) {
                 return false;
               }
               CachedArchiveSource.field_C = RichTextLayout.field_p.readCipheredByte(255);

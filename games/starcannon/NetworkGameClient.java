@@ -52,7 +52,7 @@ abstract class NetworkGameClient extends GameApplet {
         return var2;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean pollIncomingPacketBytes(int param0, int param1) {
         try {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
@@ -129,7 +129,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
     }
 
-    final static void a(boolean param0, String param1, int param2, java.applet.Applet param3) {
+    final static void openExternalUrl(boolean param0, String param1, int param2, java.applet.Applet param3) {
         try {
           RuntimeException stackIn_10_0 = null;
           StringBuilder stackIn_10_1 = null;
@@ -147,7 +147,7 @@ abstract class NetworkGameClient extends GameApplet {
             try {
               param3.getAppletContext().showDocument(new java.net.URL(param1), "_blank");
               if (param2 != 64) {
-                NetworkGameClient.h(-67);
+                NetworkGameClient.pollMasterArchiveIndex(-67);
               }
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -186,7 +186,7 @@ abstract class NetworkGameClient extends GameApplet {
         DelegatingCanvas.writeAppletSessionCookie(0, var3, DelayedPacketAndLoginHelpers.getActiveApplet(110));
     }
 
-    private final static boolean h(int param0) {
+    private final static boolean pollMasterArchiveIndex(int param0) {
         if (param0 != -28050) {
           return false;
         }
@@ -233,11 +233,11 @@ abstract class NetworkGameClient extends GameApplet {
                             if (var2 != 11 &&
                               var2 != 12) {
                               if (var2 == 13) {
-                                DequeWidgetContainer.f((byte) 78);
+                                DequeWidgetContainer.handleContactUpdatePacket((byte) 78);
                                 return;
                               }
                               if (17 == var2) {
-                                this.i((byte) 74);
+                                this.handleOpenUrlPacket((byte) 74);
                                 return;
                               }
                               if (var2 == 18) {
@@ -322,7 +322,7 @@ abstract class NetworkGameClient extends GameApplet {
           AccountValidationResult.field_j == 0) {
           stackIn_23_0 = (AccountValidationResult.field_j != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_23_0;
-          AccountValidationResult.field_j = PlayfieldEntity.e(~param1);
+          AccountValidationResult.field_j = PlayfieldEntity.pollArchiveDownloadState(~param1);
           if (var3Lifetime1 != 0 &&
             AccountValidationResult.field_j == 0 &&
             11 == LoginScreenState.field_a &&
@@ -394,7 +394,7 @@ abstract class NetworkGameClient extends GameApplet {
           CommonUiAndMeshRenderingSupport.field_a = false;
         }
         if (IntrusiveDeque.field_d == 0 &&
-          NetworkGameClient.h(-28050)) {
+          NetworkGameClient.pollMasterArchiveIndex(-28050)) {
           IntrusiveDeque.field_d = 1;
         }
         if (IntrusiveDeque.field_d == 1) {
@@ -432,7 +432,7 @@ abstract class NetworkGameClient extends GameApplet {
           ValidationStatusIcon.clearStaticReferences((byte) 109);
           PowerupType.field_b = ValidationStatusWidget.field_J;
           FullscreenNoticeResources.field_t = false;
-          StarCannon.a(SpriteAlignmentAndEntityQueue.field_b, QuickChatHelpAndProjection.field_i, -20169, PlayfieldEntity.field_y, Bzip2State.field_k);
+          StarCannon.initializeAccountInterface(SpriteAlignmentAndEntityQueue.field_b, QuickChatHelpAndProjection.field_i, -20169, PlayfieldEntity.field_y, Bzip2State.field_k);
           if (FullscreenStatusDialog.field_X ||
             AccountValidationResult.field_g != null) {
             stackIn_104_0 = AccountValidationResult.field_g;
@@ -507,7 +507,7 @@ abstract class NetworkGameClient extends GameApplet {
         return this.processAccountUiActions(param0 ^ 26, true, param1);
     }
 
-    private final void e(byte param0) {
+    private final void enablePacketTypeOne(byte param0) {
         RadialSelectorWidget.field_D[1] = true;
         if (param0 != -6) {
           this.updateLoginFlow((byte) 11);
@@ -520,7 +520,7 @@ abstract class NetworkGameClient extends GameApplet {
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         InstructionsAndAchievementResources.field_b = this.field_n;
-        LoginAndLeaderboardMenuState.a(InstructionsAndAchievementResources.field_b, param4);
+        LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(InstructionsAndAchievementResources.field_b, param4);
         ProxyAuthenticationRequiredException.initializeGameConnectionState(this.field_u, InstructionsAndAchievementResources.field_b, 5000, LogoMeshAndSoftwareDrawing.field_e, param6, 22692, this.field_l, this.field_s, this.field_w, this.field_v, this.field_p, 5000, param0, this.field_q);
         LeaderboardFilterAndInputState.a(InstructionsAndAchievementResources.field_b, this.field_p, LogoMeshAndSoftwareDrawing.field_e, this.field_q, 78, this.field_w, param0, this.field_u, this.field_v);
         AccountCreationPhaseAndText.initializePunctuationKeyMappings(4039);
@@ -535,7 +535,7 @@ abstract class NetworkGameClient extends GameApplet {
         ValidatedTextField.k(126);
     }
 
-    private final void j(int param0) {
+    private final void enablePacketTypeTwo(int param0) {
         int discarded$0 = 0;
         RadialSelectorWidget.field_D[2] = true;
         if (param0 != -1) {
@@ -676,14 +676,14 @@ abstract class NetworkGameClient extends GameApplet {
         }
     }
 
-    final static void k(int param0) {
+    final static void showDefaultLoginDialog(int param0) {
         LoginDialogAndElapsedTime.replaceLoginDialog((String) null, "", (byte) 92);
         if (param0 != -1108) {
-          NetworkGameClient.k(-89);
+          NetworkGameClient.showDefaultLoginDialog(-89);
         }
     }
 
-    private final void i(int param0) {
+    private final void enablePacketTypeFour(int param0) {
         int var2 = 28 % ((param0 + 8) / 35);
         RadialSelectorWidget.field_D[4] = true;
     }
@@ -726,7 +726,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void enableCommonPacketTypes(boolean param0, int param1) {
         RadialSelectorWidget.field_D[16] = true;
         RadialSelectorWidget.field_D[7] = true;
         RadialSelectorWidget.field_D[18] = true;
@@ -736,20 +736,20 @@ abstract class NetworkGameClient extends GameApplet {
         RadialSelectorWidget.field_D[param1] = true;
     }
 
-    final void a(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
-        this.a(false, 0);
+    final void configurePacketTypes(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
+        this.enableCommonPacketTypes(false, 0);
         if (param0) {
-          this.e((byte) -6);
+          this.enablePacketTypeOne((byte) -6);
         }
         if (param3) {
-          this.j(-1);
+          this.enablePacketTypeTwo(-1);
         }
         if (param1) {
-          this.i(-57);
+          this.enablePacketTypeFour(-57);
         }
         if (param4 == -752) {
           if (param2) {
-            this.l(98);
+            this.enablePacketTypeFive(98);
           }
           return;
         }
@@ -801,16 +801,16 @@ abstract class NetworkGameClient extends GameApplet {
         return var2;
     }
 
-    private final void i(byte param0) {
+    private final void handleOpenUrlPacket(byte param0) {
         int var2 = RichTextLayout.field_p.readUnsignedByte(7909);
         if (param0 < 20) {
-          this.a(true, -88);
+          this.enableCommonPacketTypes(true, -88);
         }
         int var3 = (1 & var2) != 0 ? 1 : 0;
         int var4 = SpriteBackedWidgetStyle.field_g - 1;
         byte[] var5 = new byte[var4];
         RichTextLayout.field_p.readCipheredBytes(var4, (byte) -54, var5, 0);
-        NetworkGameClient.a(var3 != 0, DualLinkNode.a(127, var5), 64, DelayedPacketAndLoginHelpers.getActiveApplet(126));
+        NetworkGameClient.openExternalUrl(var3 != 0, DualLinkNode.a(127, var5), 64, DelayedPacketAndLoginHelpers.getActiveApplet(126));
     }
 
     private final void readAppletParameters(int param0, String param1, int param2, int param3, byte param4) {
@@ -885,7 +885,7 @@ abstract class NetworkGameClient extends GameApplet {
     protected NetworkGameClient() {
     }
 
-    private final void l(int param0) {
+    private final void enablePacketTypeFive(int param0) {
         RadialSelectorWidget.field_D[5] = true;
         if (param0 <= 97) {
           this.field_q = -96;

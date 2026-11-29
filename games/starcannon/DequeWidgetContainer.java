@@ -44,7 +44,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            DequeWidgetContainer.e((byte) 0);
+            DequeWidgetContainer.clearContainerStaticReferences((byte) 0);
           }
           stackIn_7_0 = (null != this.getFocusedChild(1));
           return stackIn_7_0;
@@ -165,7 +165,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             }
           }
           if (param0 >= -25) {
-            DequeWidgetContainer.a((String) null, -7, (String) null, (ResourceArchive) null);
+            DequeWidgetContainer.loadNamedSprite((String) null, -7, (String) null, (ResourceArchive) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -175,7 +175,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static Sprite a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static Sprite loadNamedSprite(String param0, int param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -578,7 +578,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void e(int param0) {
+    final static void openServerListPage(int param0) {
         try {
           GraphicsAndResumeMenuLabels.a(4, 0);
           if (param0 >= -18) {
@@ -717,7 +717,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearContainerStaticReferences(byte param0) {
         field_x = null;
         field_t = null;
         field_w = null;
@@ -1082,7 +1082,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void f(byte param0) {
+    final static void handleContactUpdatePacket(byte param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_11_0 = 0;

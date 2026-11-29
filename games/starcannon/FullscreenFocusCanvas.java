@@ -151,7 +151,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           int var8Lifetime1;
           try {
             if (StartupAndTriangleRenderingSupport.field_b == null &&
-              !LoginAndLeaderboardMenuState.a((byte) -68, param3)) {
+              !LoginAndLeaderboardMenuState.pollAccountSocketConnection((byte) -68, param3)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
@@ -173,7 +173,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               FullscreenFocusCanvas.a((Sprite[]) null, -12, 123, (Sprite[]) null, 4, 6, -76, 11, true, -78, -110, (BitmapFont) null, 9, 62, (BitmapFont) null);
             }
             if (GameTitleAndFullscreenText.field_d == BossMusicAndConnectionState.field_c &&
-              NetworkGameClient.a(127, 1)) {
+              NetworkGameClient.pollIncomingPacketBytes(127, 1)) {
               var6_int = RichTextLayout.field_p.readUnsignedByte(7909);
               RichTextLayout.field_p.position = 0;
               if (var6_int == 0) {
@@ -185,7 +185,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               }
             }
             if (BossMusicAndConnectionState.field_c == UsernameLoginCredentials.field_f &&
-              NetworkGameClient.a(127, 8)) {
+              NetworkGameClient.pollIncomingPacketBytes(127, 8)) {
               WeightedCacheEntry.field_o = RichTextLayout.field_p.readLong((byte) 5);
               RichTextLayout.field_p.position = 0;
               RichTextLayout.a(param3, LoginAndLeaderboardMenuState.field_h, 0, param2, param1);
@@ -193,7 +193,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             }
             boolean decompiledFrameRemainder0 = true;
             if (DebouncedFieldValidator.field_a == BossMusicAndConnectionState.field_c &&
-              NetworkGameClient.a(123, 1)) {
+              NetworkGameClient.pollIncomingPacketBytes(123, 1)) {
               var6_intLifetime1 = RichTextLayout.field_p.readUnsignedByte(7909);
               RegistrationAndArchiveErrorText.field_c = null;
               SocketArchiveNetworkClient.field_t = var6_intLifetime1;

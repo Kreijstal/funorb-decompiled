@@ -67,13 +67,13 @@ final class BenefitsScreenResources {
             null != AccountRequestState.field_a &&
             AccountRequestState.field_a.ensureIndexLoaded((byte) 110) &&
             AccountRequestState.field_a.tryLoadGroupByName("benefits", -9883)) {
-            DelayedPcmStream.field_k = DequeWidgetContainer.a("benefits", 32, "headline", CalendarAndArchiveResources.field_a);
-            ConfirmedEmailAvailabilityValidator.field_q = DequeWidgetContainer.a("benefits", 86, "blurbpane", CalendarAndArchiveResources.field_a);
-            PasswordHintAndPopupResources.field_a = DequeWidgetContainer.a("benefits", 106, "button", CalendarAndArchiveResources.field_a);
-            PendingHighscoreSubmission.field_f = DequeWidgetContainer.a("benefits", 17, "signup_text", CalendarAndArchiveResources.field_a);
-            SpriteState.field_z = DequeWidgetContainer.a("benefits", 71, "menu_text", CalendarAndArchiveResources.field_a);
-            KeyboardInput.field_c = DequeWidgetContainer.a("benefits", 32, "button_frame", CalendarAndArchiveResources.field_a);
-            AccountCreationPhaseAndText.field_b = DequeWidgetContainer.a("benefits", 123, "arrow", CalendarAndArchiveResources.field_a);
+            DelayedPcmStream.field_k = DequeWidgetContainer.loadNamedSprite("benefits", 32, "headline", CalendarAndArchiveResources.field_a);
+            ConfirmedEmailAvailabilityValidator.field_q = DequeWidgetContainer.loadNamedSprite("benefits", 86, "blurbpane", CalendarAndArchiveResources.field_a);
+            PasswordHintAndPopupResources.field_a = DequeWidgetContainer.loadNamedSprite("benefits", 106, "button", CalendarAndArchiveResources.field_a);
+            PendingHighscoreSubmission.field_f = DequeWidgetContainer.loadNamedSprite("benefits", 17, "signup_text", CalendarAndArchiveResources.field_a);
+            SpriteState.field_z = DequeWidgetContainer.loadNamedSprite("benefits", 71, "menu_text", CalendarAndArchiveResources.field_a);
+            KeyboardInput.field_c = DequeWidgetContainer.loadNamedSprite("benefits", 32, "button_frame", CalendarAndArchiveResources.field_a);
+            AccountCreationPhaseAndText.field_b = DequeWidgetContainer.loadNamedSprite("benefits", 123, "arrow", CalendarAndArchiveResources.field_a);
             HighscoreAndBackdropResources.field_b = (BitmapFont) ((Object) UsernameLoginCredentials.a("benefits", CalendarAndArchiveResources.field_a, "large_font", -1, AccountRequestState.field_a));
             QuickChatHelpAndProjection.field_d = (BitmapFont) ((Object) UsernameLoginCredentials.a("benefits", CalendarAndArchiveResources.field_a, "small_font", -1, AccountRequestState.field_a));
             var28 = SoftwareRasterizer.field_a;

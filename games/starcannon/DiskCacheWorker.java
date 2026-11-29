@@ -111,7 +111,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_c) {
             var2 = this.field_a;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_a.c(8));
+              var7 = (DiskArchiveRequest) (this.field_a.removeFirst(8));
               if (var7 != null) {
                 this.field_h = this.field_h - 1;
                 decompiledRegionSelector0 = 1;
@@ -157,7 +157,7 @@ final class DiskCacheWorker implements Runnable {
 
     private final void enqueue(int param0, DiskArchiveRequest param1) {
         synchronized (this.field_a) {
-          this.field_a.a(22197, param1);
+          this.field_a.addLast(22197, param1);
           this.field_h = this.field_h + 1;
           this.field_a.notifyAll();
           if (param0 <= 11) {
@@ -229,7 +229,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_v = 1;
           var5 = this.field_a;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_a.a((byte) 122));
+            var6 = (DiskArchiveRequest) (this.field_a.beginForward((byte) 122));
             while (var6 != null) {
               if ((long)param2 == var6.field_j &&
                 var6.field_t == param0 &&
@@ -239,7 +239,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_8_0 = var4;
                 return stackIn_8_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_a.a(-14));
+              var6 = (DiskArchiveRequest) (this.field_a.nextForward(-14));
             }
           }
           var4.field_u = param0.read(param2, (byte) 114);
@@ -282,7 +282,7 @@ final class DiskCacheWorker implements Runnable {
               var3_int = -20 / ((param2 - 8) / 58);
               var4 = new java.net.URL(param1.getCodeBase(), param0);
               var4 = NodeHashTableIterator.a(127, var4, param1);
-              NetworkGameClient.a(true, var4.toString(), 64, param1);
+              NetworkGameClient.openExternalUrl(true, var4.toString(), 64, param1);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
