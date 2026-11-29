@@ -119,7 +119,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackStringLocal2;
           }
           if (this.getValidationStatus(stringArgument1, (byte) -40) != ReturnedShapeUpdate.validationStatusState0005) {
-            return MixedSupport077.stringState0331;
+            return AccountAndLobbyLabels.stringState0331;
           }
           stackStringLocal3 = ArchiveNetworkClient.stringState0107;
           return stackStringLocal3;

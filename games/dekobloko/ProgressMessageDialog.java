@@ -135,7 +135,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (integerArgument3 != 4) {
               if (6 != integerArgument3) {
                 if (integerArgument3 == 9) {
-                  uiComponentPart008Local10.addListenerButton(127, MixedSupport096.stringState0410, (WidgetEventListener) (this));
+                  uiComponentPart008Local10.addListenerButton(127, AccountRequestAndQuickChatSupport.stringState0410, (WidgetEventListener) (this));
                 }
               } else {
                 uiComponentPart008Local10.addActionButton(BirthDateInput.stringState0580, 9, 14);

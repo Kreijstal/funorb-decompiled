@@ -85,7 +85,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         DelayedInboundPacket.layoutLobbyGameList((byte) -103);
         IterableNodeCollection.sceneWidgetState0126.setBoundsAndResetScroll(ValidationStatusIcon.sceneWidgetState0035.integerState0896, 0, -40 + ValidationStatusIcon.sceneWidgetState0035.integerState0915, 40, 0);
         MixedSupport095.sceneWidgetState0095.setBoundsAndResetScroll(TextFieldValidator.sceneWidgetState0151.integerState0896, 0, 0, 30, 0);
-        MixedSupport077.sceneWidgetState0074.setBoundsAndResetScroll(TextFieldValidator.sceneWidgetState0151.integerState0896, integerArgument1 ^ 5, 30, -70 + (TextFieldValidator.sceneWidgetState0151.integerState0915 - 2), 0);
+        AccountAndLobbyLabels.sceneWidgetState0074.setBoundsAndResetScroll(TextFieldValidator.sceneWidgetState0151.integerState0896, integerArgument1 ^ 5, 30, -70 + (TextFieldValidator.sceneWidgetState0151.integerState0915 - 2), 0);
         MixedSupport033.sceneWidgetState0025.setBoundsAndResetScroll(68, integerArgument1 ^ 5, 5, 30, 5);
         ContactListState.sceneWidgetState0016.setBoundsAndResetScroll(78, 0, 5, 30, 75);
         MixedSupport121.sceneWidgetState0118.setBoundsAndResetScroll(48, 0, 5, 30, 155);
@@ -93,7 +93,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         int integerLocal2 = !ChatHistoryAndReportState.booleanState0133 ? 200 : 250;
         EmailValidationError.sceneWidgetState0058.setBoundsAndResetScroll(363 - integerLocal2, integerArgument1 - 5, 5, 30, 5 + integerLocal2);
         QuickChatHelpPanel.sceneWidgetState0006.setBoundsAndResetScroll(-370 + (TextFieldValidator.sceneWidgetState0151.integerState0896 - 5), 0, 5, 30, 370);
-        AccountFormSupport.sceneWidgetPart008State0003.setScrollPaneBounds(6, 37, MixedSupport139.integerState0855, 5, -10 + (MixedSupport077.sceneWidgetState0074.integerState0915 - 32), MixedSupport077.sceneWidgetState0074.integerState0896 - 5 - 5, 2);
+        AccountFormSupport.sceneWidgetPart008State0003.setScrollPaneBounds(6, 37, MixedSupport139.integerState0855, 5, -10 + (AccountAndLobbyLabels.sceneWidgetState0074.integerState0915 - 32), AccountAndLobbyLabels.sceneWidgetState0074.integerState0896 - 5 - 5, 2);
         int integerLocal3 = (TextFieldValidator.sceneWidgetState0151.integerState0896 + 2) / 2;
         MixedSupport088.sceneWidgetState0092.setBoundsAndResetScroll(integerLocal3 - 2, 0, TextFieldValidator.sceneWidgetState0151.integerState0915 - 40, 40, 0);
         if (!ChatHistoryAndReportState.booleanState0133) {
@@ -194,10 +194,10 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           sceneWidgetLocal45.integerState0916 = 1;
           DirectByteStorage.sceneWidgetState0034 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
           DirectByteStorage.sceneWidgetState0034.integerState0916 = 1;
-          IterableNodeCollection.sceneWidgetState0126 = new SceneWidget(0L, LobbyGameContextSupport.sceneWidgetState0047, MixedSupport096.stringState0411.toUpperCase());
+          IterableNodeCollection.sceneWidgetState0126 = new SceneWidget(0L, LobbyGameContextSupport.sceneWidgetState0047, AccountRequestAndQuickChatSupport.stringState0411.toUpperCase());
           MixedSupport095.sceneWidgetState0095 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086, AnimatedTextPopup.stringState0267.toUpperCase());
-          MixedSupport077.sceneWidgetState0074 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
-          MixedSupport033.sceneWidgetState0025 = new SceneWidget(0L, MenuEffectsAndRankingRequests.sceneWidgetState0029, MixedSupport077.stringState0333);
+          AccountAndLobbyLabels.sceneWidgetState0074 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
+          MixedSupport033.sceneWidgetState0025 = new SceneWidget(0L, MenuEffectsAndRankingRequests.sceneWidgetState0029, AccountAndLobbyLabels.stringState0333);
           ContactListState.sceneWidgetState0016 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, TranslatedUiText.stringState0352);
           MixedSupport121.sceneWidgetState0118 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, DebouncedFieldValidator.stringState0038);
           RegistrationAgreementPane.sceneWidgetState0079 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, DualNode.stringState0044);
@@ -222,16 +222,16 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           DraggableWidgetContainer.sceneWidgetState0109 = new SceneWidget(stackLongLocal7, stackSceneWidgetLocal8, ((String) (Object) stackStringLocal11).toUpperCase());
           TextFieldValidator.sceneWidgetState0151 = new SceneWidget(0L, (SceneWidget) null);
           TextFieldValidator.sceneWidgetState0151.addChild(MixedSupport095.sceneWidgetState0095, -16834);
-          TextFieldValidator.sceneWidgetState0151.addChild(MixedSupport077.sceneWidgetState0074, -16834);
-          MixedSupport077.sceneWidgetState0074.addChild(MixedSupport033.sceneWidgetState0025, -16834);
-          MixedSupport077.sceneWidgetState0074.addChild(ContactListState.sceneWidgetState0016, -16834);
-          MixedSupport077.sceneWidgetState0074.addChild(MixedSupport121.sceneWidgetState0118, -16834);
+          TextFieldValidator.sceneWidgetState0151.addChild(AccountAndLobbyLabels.sceneWidgetState0074, -16834);
+          AccountAndLobbyLabels.sceneWidgetState0074.addChild(MixedSupport033.sceneWidgetState0025, -16834);
+          AccountAndLobbyLabels.sceneWidgetState0074.addChild(ContactListState.sceneWidgetState0016, -16834);
+          AccountAndLobbyLabels.sceneWidgetState0074.addChild(MixedSupport121.sceneWidgetState0118, -16834);
           if (ChatHistoryAndReportState.booleanState0133) {
-            MixedSupport077.sceneWidgetState0074.addChild(RegistrationAgreementPane.sceneWidgetState0079, -16834);
+            AccountAndLobbyLabels.sceneWidgetState0074.addChild(RegistrationAgreementPane.sceneWidgetState0079, -16834);
           }
-          MixedSupport077.sceneWidgetState0074.addChild(EmailValidationError.sceneWidgetState0058, -16834);
-          MixedSupport077.sceneWidgetState0074.addChild(QuickChatHelpPanel.sceneWidgetState0006, -16834);
-          MixedSupport077.sceneWidgetState0074.addChild(AccountFormSupport.sceneWidgetPart008State0003, integerArgument5 - 7940);
+          AccountAndLobbyLabels.sceneWidgetState0074.addChild(EmailValidationError.sceneWidgetState0058, -16834);
+          AccountAndLobbyLabels.sceneWidgetState0074.addChild(QuickChatHelpPanel.sceneWidgetState0006, -16834);
+          AccountAndLobbyLabels.sceneWidgetState0074.addChild(AccountFormSupport.sceneWidgetPart008State0003, integerArgument5 - 7940);
           if (ChatHistoryAndReportState.booleanState0133) {
             TextFieldValidator.sceneWidgetState0151.addChild(MixedSupport088.sceneWidgetState0092, -16834);
           }
@@ -266,7 +266,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           ComponentDecorator.sceneWidgetState0078 = new SceneWidget(0L, LobbyGameContextSupport.sceneWidgetState0047, LobbyLabelsAndMode.stringState0389.toUpperCase());
           UiTextAndColourSupport.sceneWidgetState0033 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086);
           QuickChatParameterKind.sceneWidgetState0102 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
-          MixedSupport077.sceneWidgetState0075 = new SceneWidget(0L, ArchiveContainerDecoder.sceneWidgetState0051, QuickChatHelpPanel.stringState0056.toUpperCase());
+          AccountAndLobbyLabels.sceneWidgetState0075 = new SceneWidget(0L, ArchiveContainerDecoder.sceneWidgetState0051, QuickChatHelpPanel.stringState0056.toUpperCase());
           GameConnectionStage.sceneWidgetArrayState0008 = new SceneWidget[4 + integerArgument13];
           AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001 = new IconLabelWidget[integerArgument13 + 4][];
           GameConnectionStage.sceneWidgetArrayState0008[0] = new SceneWidget(0L, HighscorePlayerNameEntry.sceneWidgetState0110, GameSession.stringState0439);
@@ -284,7 +284,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             }
           }
           GameConnectionStage.sceneWidgetArrayState0008[2] = new SceneWidget(0L, HighscorePlayerNameEntry.sceneWidgetState0110, StatefulWidgetPainter.stringState0040);
-          AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[2] = new IconLabelWidget[]{new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, LobbyGameContextSupport.stringState0220), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, LobbyAssetsAndLogoEffects.rgbSpriteArrayState0002[0], GameDomainSupport004.stringState0284), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, LobbyAssetsAndLogoEffects.rgbSpriteArrayState0002[1], MixedSupport051.stringState0214)};
+          AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[2] = new IconLabelWidget[]{new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, LobbyGameContextSupport.stringState0220), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, LobbyAssetsAndLogoEffects.rgbSpriteArrayState0002[0], GameDomainSupport004.stringState0284), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, LobbyAssetsAndLogoEffects.rgbSpriteArrayState0002[1], LocalPlayerAndMenuState.stringState0214)};
           if (AbuseReportPanel.integerState0506 > 1) {
             GameConnectionStage.sceneWidgetArrayState0008[3] = new SceneWidget(0L, HighscorePlayerNameEntry.sceneWidgetState0110, ByteStorage.stringState0351);
             sceneWidgetPart009ArrayLocal2 = new IconLabelWidget[AbuseReportPanel.integerState0506 + 1];
@@ -344,7 +344,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           AsyncUrlDownload.sceneWidgetState0093 = new SceneWidget(0L, (SceneWidget) null);
           AsyncUrlDownload.sceneWidgetState0093.addChild(UiTextAndColourSupport.sceneWidgetState0033, -16834);
           AsyncUrlDownload.sceneWidgetState0093.addChild(QuickChatParameterKind.sceneWidgetState0102, -16834);
-          QuickChatParameterKind.sceneWidgetState0102.addChild(MixedSupport077.sceneWidgetState0075, -16834);
+          QuickChatParameterKind.sceneWidgetState0102.addChild(AccountAndLobbyLabels.sceneWidgetState0075, -16834);
           for (integerLocal47 = 0; integerLocal47 < 4 + integerArgument13; integerLocal47++) {
             if ((integerLocal47 != 1 ||
               !(MarkerSliderWidget.integerArrayState0014.length < 2)) && (integerLocal47 != 3 ||
@@ -443,7 +443,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         this.interactiveComponentState0011.setBounds(30, 100, 10 + (140 + (-integerLocal1 + this.integerState0107 >> 1)), 2 + (20 + (this.integerState0108 - integerArgument1) >> 1), integerArgument1 ^ -16565);
     }
 
-    final static void performAction1044(byte byteArgument1, int integerArgument2) {
+    final static void writeChatVisibilitySettings(byte byteArgument1, int integerArgument2) {
         if (byteArgument1 < 80) {
           stringState0348 = (String) null;
         }
@@ -476,7 +476,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
 
     BirthDateChatEnableForm(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         super(integerArgument1, integerArgument2, integerArgument3, integerArgument4, (WidgetRenderer) null);
-        this.uiComponentPart024State0001 = new BirthDateTextFields(new MixedSupport024(10000536), AccountFormSupport.booleanState0057, 0, 0, 140, 25);
+        this.uiComponentPart024State0001 = new BirthDateTextFields(new FramedAccountTextStyle(10000536), AccountFormSupport.booleanState0057, 0, 0, 140, 25);
         this.uiComponentPart024State0001.attachDateValidator((byte) 79, new BirthDateValidator());
         this.interactiveComponentState0011 = new InteractiveComponent(MultiplayerSessionState.stringState0163, (WidgetEventListener) (this));
         this.uiComponentArrayState0001 = new UiComponent[]{(UiComponent) ((Object) this.uiComponentPart024State0001), (UiComponent) ((Object) this.interactiveComponentState0011)};

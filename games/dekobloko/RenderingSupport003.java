@@ -255,7 +255,7 @@ final class RenderingSupport003 {
     final static void performAction0568(byte byteArgument1) {
         BirthDateTextFields.stringArrayState0032 = new String[NetworkArchiveRequestManager.integerState0598];
         BirthDateTextFields.stringArrayState0032[18] = AbstractSprite.stringState0202;
-        BirthDateTextFields.stringArrayState0032[17] = MixedSupport128.stringState0555;
+        BirthDateTextFields.stringArrayState0032[17] = MenuAndChatPrivacySupport.stringState0555;
         BirthDateTextFields.stringArrayState0032[5] = NineSliceSprite.stringState0073;
         BirthDateTextFields.stringArrayState0032[4] = CacheWorkQueue.stringState0264;
         BirthDateTextFields.stringArrayState0032[9] = PopupActionMenu.stringState0194;

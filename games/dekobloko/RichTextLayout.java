@@ -311,7 +311,7 @@ final class RichTextLayout extends TextLayout {
           return null;
         }
         if (LoginPanel.integerState0274 + MixedSupport088.integerState0545 > EmailValidationError.integerState0341) {
-          return MixedSupport066.stringState0295;
+          return LocalIdentityAndFriendsPanel.stringState0295;
         }
         if (!booleanArgument1) {
           RichTextLayout.computeString0397(true);

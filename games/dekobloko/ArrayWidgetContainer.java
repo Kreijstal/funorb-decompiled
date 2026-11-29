@@ -547,14 +547,14 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
               integerLocal20 != 0) {
               stringLocal15 = stringLocal14;
             }
-            sceneWidgetPart014Local16 = ValidationStatusIcon.computeSceneWidgetPart0140551(-3805, stringLocal14);
+            sceneWidgetPart014Local16 = ValidationStatusIcon.findIgnoredPlayerByName(-3805, stringLocal14);
             stringLocal18 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
             stringLocal19 = ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal14), (byte) 2);
             if (null == stringLocal19) {
               stringLocal19 = stringLocal14;
             }
             if (null == sceneWidgetPart014Local16) {
-              sceneWidgetPart014Local16 = ValidationStatusIcon.computeSceneWidgetPart0140551(-3805, stringLocal18);
+              sceneWidgetPart014Local16 = ValidationStatusIcon.findIgnoredPlayerByName(-3805, stringLocal18);
               if (null != sceneWidgetPart014Local16) {
                 LobbyPanelTransitions.secondaryNodeHashTableState0001.put(sceneWidgetPart014Local16, -1, (long)stringLocal19.hashCode());
               }
@@ -597,8 +597,8 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             BufferedFile.performAction1112((byte) 12, integerLocal13);
             return;
           }
-          if (MixedSupport081.secondaryNodeHashTableState0003 == null) {
-            MixedSupport081.secondaryNodeHashTableState0003 = new SecondaryNodeHashTable(128);
+          if (LobbyGameAndFriendState.secondaryNodeHashTableState0003 == null) {
+            LobbyGameAndFriendState.secondaryNodeHashTableState0003 = new SecondaryNodeHashTable(128);
             RegistrationAgreementPane.integerState0502 = 0;
           }
           objectLocal21 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
@@ -611,12 +611,12 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           if (null == sceneWidgetPart014Local24) {
             sceneWidgetPart014Local24 = MixedSupport029.findFriendByName(stringLocal23, (byte) 71);
             if (null != sceneWidgetPart014Local24) {
-              MixedSupport081.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
+              LobbyGameAndFriendState.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
             }
           }
           if (sceneWidgetPart014Local24 == null) {
             sceneWidgetPart014Local24 = new LobbyContactRow();
-            MixedSupport081.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
+            LobbyGameAndFriendState.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
             integerLocal2 = RegistrationAgreementPane.integerState0502;
             RegistrationAgreementPane.integerState0502 = RegistrationAgreementPane.integerState0502 + 1;
             sceneWidgetPart014Local24.integerState0920 = integerLocal2;
@@ -633,7 +633,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           scanLoop1: while (true) {
             boolean frameRemainderLocal25 = true;
             if (sceneWidgetPart014Local17 != null) {
-              stackOut_56_0 = BirthDateTextFields.computeBoolean1276(sceneWidgetPart014Local17, sceneWidgetPart014Local24, false);
+              stackOut_56_0 = BirthDateTextFields.shouldSortFriendAfter(sceneWidgetPart014Local17, sceneWidgetPart014Local24, false);
               stackIntegerLocal5 = stackOut_56_0 ? 1 : 0;
               stackBooleanLocal4 = stackOut_56_0;
               frameRemainderLocal25 = (integerLocal20 == 0);

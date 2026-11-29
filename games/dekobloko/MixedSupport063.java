@@ -29,7 +29,7 @@ final class MixedSupport063 {
           try {
             LabeledWidgetContainer.cipherPacketBufferState0001 = new CipherPacketBuffer(integerArgument4);
             SocketFactory.cipherPacketBufferState0002 = new CipherPacketBuffer(integerArgument5);
-            MixedSupport081.stringState0340 = stringArgument14;
+            LobbyGameAndFriendState.stringState0340 = stringArgument14;
             GzipDecompressor.platformServiceState0002 = platformServiceArgument3;
             if (!booleanArgument12) {
               return;
@@ -878,7 +878,7 @@ final class MixedSupport063 {
         return (byte) integerLocal7;
     }
 
-    final static String computeString0755(String stringArgument1, String stringArgument2, String stringArgument3, int integerArgument4) {
+    final static String replaceAllLiteral(String stringArgument1, String stringArgument2, String stringArgument3, int integerArgument4) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

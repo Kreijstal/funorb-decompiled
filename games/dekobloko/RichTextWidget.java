@@ -36,7 +36,7 @@ class RichTextWidget extends InteractiveComponent {
 
     final static void performAction1363(boolean booleanArgument1, byte byteArgument2) {
         if (BucketBoard.booleanState0109) {
-          MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport063.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
+          LocalPlayerAndMenuState.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport063.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
           return;
         }
         if (AbuseReportPanel.booleanState0114) {

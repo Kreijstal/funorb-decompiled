@@ -49,11 +49,11 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         this.interactiveComponentState0012.booleanState0035 = false;
         this.interactiveComponentState0012.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedButtonPainter());
         this.interactiveComponentState0013.callbackContract004State0006 = (WidgetRenderer) ((Object) new LinkWidgetPainter());
-        this.uiComponentPart021State0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
-        MixedSupport024 cachedMixedSupport024Local2 = new MixedSupport024(10000536);
+        this.uiComponentPart021State0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedAccountTextStyle(10000536));
+        FramedAccountTextStyle cachedMixedSupport024Local2 = new FramedAccountTextStyle(10000536);
         this.uiComponentPart021State0004.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport024Local2);
         this.uiComponentPart021State0007.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport024Local2);
-        this.uiComponentPart021State0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
+        this.uiComponentPart021State0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedAccountTextStyle(10000536));
         this.uiComponentPart009State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport121());
         ChatHistorySupport cachedMixedSupport050Local3 = new ChatHistorySupport(10000536);
         this.uiComponentPart021State0006.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
@@ -64,9 +64,9 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithValidationMessage(this.uiComponentPart021State0004, IntHashTable.stringState0378, 20, (byte) -44, 170, integerLocal5, ""));
         integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0005, integerLocal5, LobbyPanelRenderer.stringState0087, 170);
         integerLocal5 = integerLocal5 + (this.addLabeledFieldWithDefaultValidationMessage(125, this.uiComponentPart021State0006, integerLocal5, PlayerMenuAndTooltipSupport.stringState0518, EmailDomainLabelValidator.stringState0191, 170) + 5);
-        integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithDefaultValidationMessage(114, this.uiComponentPart021State0002, integerLocal5, MixedSupport109.stringState0476, RememberedLoginMethod.stringState0260, 170));
+        integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithDefaultValidationMessage(114, this.uiComponentPart021State0002, integerLocal5, ChatFilterAndMembershipState.stringState0476, RememberedLoginMethod.stringState0260, 170));
         integerLocal5 = integerLocal5 + this.addLabeledFieldWithValidationIcon(WhirlpoolHasher.stringState0444, (byte) -107, this.uiComponentPart021State0003, 170, integerLocal5);
-        LabeledWidgetContainer uiComponentPart006Local6 = new LabeledWidgetContainer(46, integerLocal5, -90 + this.integerState0107, 25, this.uiComponentPart009State0001, true, -120 + this.integerState0107, 5, InterfaceSpriteThemeBuilder.bitmapFontState0006, 11579568, MixedSupport051.stringState0211);
+        LabeledWidgetContainer uiComponentPart006Local6 = new LabeledWidgetContainer(46, integerLocal5, -90 + this.integerState0107, 25, this.uiComponentPart009State0001, true, -120 + this.integerState0107, 5, InterfaceSpriteThemeBuilder.bitmapFontState0006, 11579568, LocalPlayerAndMenuState.stringState0211);
         this.addChild(uiComponentPart006Local6, (byte) -55);
         integerLocal5 = integerLocal5 + uiComponentPart006Local6.integerState0108;
         DefaultTextWidgetRenderer mixedSupport001Local7 = new DefaultTextWidgetRenderer(MenuBackgroundState.bitmapFontState0015, 0, 0, 0, 0, 16777215, -1, 0, 0, MenuBackgroundState.bitmapFontState0015.integerState0518, -1, 2147483647, true);

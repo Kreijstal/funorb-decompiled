@@ -43,7 +43,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         pcmStreamMixerState0001 = null;
     }
 
-    final static void performAction0362(int integerArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3) {
+    final static void initializeContactLists(int integerArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3) {
         try {
           if (sceneWidgetArgument3.nodeDequeState0034 == null) {
             sceneWidgetArgument3.nodeDequeState0034 = new NodeDeque();
@@ -51,8 +51,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (null == sceneWidgetArgument2.nodeDequeState0034) {
             sceneWidgetArgument2.nodeDequeState0034 = new NodeDeque();
           }
-          if (null == MixedSupport081.secondaryNodeHashTableState0003) {
-            MixedSupport081.secondaryNodeHashTableState0003 = new SecondaryNodeHashTable(64);
+          if (null == LobbyGameAndFriendState.secondaryNodeHashTableState0003) {
+            LobbyGameAndFriendState.secondaryNodeHashTableState0003 = new SecondaryNodeHashTable(64);
           }
           if (null == LobbyPanelTransitions.secondaryNodeHashTableState0001) {
             LobbyPanelTransitions.secondaryNodeHashTableState0001 = new SecondaryNodeHashTable(64);
@@ -68,7 +68,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static void performAction0361(int integerArgument1, int integerArgument2) {
+    final static void resendPendingHighscoreRequests(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         HighscoreSubmission mixedSupport072Local2 = null;
         HighscoreTableRequest mixedSupport068Local3 = null;
@@ -105,7 +105,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (integerArgument1 >= -34) {
           return false;
         }
-        return MixedSupport109.isAppletStartupMarkerSet(DraggableWidgetContainer.getActiveApplet(25144), (byte) -78);
+        return ChatFilterAndMembershipState.isAppletStartupMarkerSet(DraggableWidgetContainer.getActiveApplet(25144), (byte) -78);
     }
 
     SecondaryNodeDequeIterator(IterableNodeCollection iterableNodeCollectionArgument1) {

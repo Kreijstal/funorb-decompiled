@@ -86,7 +86,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
         try {
           MatchingFieldValidator.performAction1426(ClientPlatformUtilities.sceneWidgetState0028, NameSuggestionsPanel.sceneWidgetState0019, sceneWidgetState0125, NodeDequeCursor.sceneWidgetState0104, HighscorePlayerNameEntry.sceneWidgetState0110, booleanArgument3, QuickChatAndWidgetSupport.sceneWidgetState0146, ProxyAuthenticationRequiredException.sceneWidgetState0017, TextLineMetrics.renderingSupport009State0004, AsyncUrlDownload.sceneWidgetState0094, (byte) 103, MixedSupport123.sceneWidgetPart006State0002);
           AlphaWidgetContainer.rgbSpriteArrayState0010 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "chatfilter");
-          HighscorePlayerNameEntry.stringArrayState0044[2] = MixedSupport081.stringState0341;
+          HighscorePlayerNameEntry.stringArrayState0044[2] = LobbyGameAndFriendState.stringState0341;
           HighscorePlayerNameEntry.stringArrayState0044[0] = MarkerSliderPainter.stringState0452;
           HighscorePlayerNameEntry.stringArrayState0044[1] = DialWidgetPainter.stringState0033;
           GameDomainSupport004.initializeQuickChatResources((byte) 116, MixedSupport121.renderingSupport009State0006, resourceArchiveArgument4);
@@ -122,7 +122,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
     }
 
     final static void performAction1625(byte byteArgument1) {
-        MixedSupport129 mixedSupport129Local1 = (MixedSupport129) (RichTextWidget.nodeDequeState0026.beginBackward((byte) -121));
+        DisplayNameAndMeshSupport mixedSupport129Local1 = (DisplayNameAndMeshSupport) (RichTextWidget.nodeDequeState0026.beginBackward((byte) -121));
         int integerLocal2 = -11 % ((byteArgument1 - 19) / 35);
         if (mixedSupport129Local1 == null) {
           NodeHashTable.performAction1498(66);

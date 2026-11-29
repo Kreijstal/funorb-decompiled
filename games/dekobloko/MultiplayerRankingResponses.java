@@ -88,7 +88,7 @@ final class MultiplayerRankingResponses {
               integerArrayArrayLocal11[0][1 + integerLocal14 * 4] = AppletSessionCookie.integerArrayState0173[integerLocal15];
               integerArrayArrayLocal11[0][2 + 4 * integerLocal14] = FullscreenNoticeType.integerArrayState0150[integerLocal15];
               integerArrayArrayLocal11[0][3 + integerLocal14 * 4] = ByteStorage.integerArrayState0157[integerLocal15];
-              if (MixedSupport066.computeBoolean0829(ResizableModalDialog.stringArrayState0046[integerLocal15], true) &&
+              if (LocalIdentityAndFriendsPanel.matchesLocalDisplayName(ResizableModalDialog.stringArrayState0046[integerLocal15], true) &&
                 AppletSessionCookie.integerArrayState0173[integerLocal15] + (FullscreenNoticeType.integerArrayState0150[integerLocal15] + ByteStorage.integerArrayState0157[integerLocal15]) == 0) {
                 stringArrayArrayLocal10[0][integerLocal14] = null;
                 integerLocal14--;
@@ -106,7 +106,7 @@ final class MultiplayerRankingResponses {
               integerArrayArrayLocal11[1][1 + 4 * integerLocal17] = AppletSessionCookie.integerArrayState0173[integerLocal22];
               integerArrayArrayLocal11[1][4 * integerLocal17 + 2] = FullscreenNoticeType.integerArrayState0150[integerLocal22];
               integerArrayArrayLocal11[1][4 * integerLocal17 + 3] = ByteStorage.integerArrayState0157[integerLocal22];
-              if (MixedSupport066.computeBoolean0829(ResizableModalDialog.stringArrayState0046[integerLocal22], true) &&
+              if (LocalIdentityAndFriendsPanel.matchesLocalDisplayName(ResizableModalDialog.stringArrayState0046[integerLocal22], true) &&
                 FullscreenNoticeType.integerArrayState0150[integerLocal22] + AppletSessionCookie.integerArrayState0173[integerLocal22] + ByteStorage.integerArrayState0157[integerLocal22] == 0) {
                 stringArrayArrayLocal10[1][integerLocal17] = null;
                 integerLocal17--;

@@ -28,7 +28,7 @@ final class PlayerContextMenu {
           }
           stringLocal1 = this.getContextPlayerDisplayName(-116);
           String stringLocal2 = stringLocal1;
-          this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(104, MixedSupport077.stringState0332, new String[]{stringLocal1}), 17, integerArgument1 ^ 89);
+          this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(104, AccountAndLobbyLabels.stringState0332, new String[]{stringLocal1}), 17, integerArgument1 ^ 89);
         }
         if (integerArgument1 == 17) {
           return;
@@ -126,7 +126,7 @@ final class PlayerContextMenu {
           }
           if (this.longState0041 != MixedSupport127.longState0050 &&
             AccountValidationResult.sceneWidgetPart013State0001 != null &&
-            QuickChatMenu.computeBoolean0716(true)) {
+            QuickChatMenu.isLocalPlayerGameHost(true)) {
             sceneWidgetPart012Local4 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
             sceneWidgetPart012Local1 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(this.longState0041, (byte) 58);
             stringLocal2 = this.getContextPlayerDisplayName(-124);
@@ -172,7 +172,7 @@ final class PlayerContextMenu {
         if (AccountValidationResult.sceneWidgetPart013State0001 == null) {
           return;
         }
-        if (!QuickChatMenu.computeBoolean0716(true)) {
+        if (!QuickChatMenu.isLocalPlayerGameHost(true)) {
           return;
         }
         sceneWidgetPart012Local6 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
@@ -233,7 +233,7 @@ final class PlayerContextMenu {
         }
         stringLocal1 = sceneWidgetPart013Local3.stringState0585;
         if (sceneWidgetPart013Local3.booleanState0200) {
-          this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(124, MixedSupport024.stringState0118, new String[]{stringLocal1}), 2, 73);
+          this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(124, FramedAccountTextStyle.stringState0118, new String[]{stringLocal1}), 2, 73);
           this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(89, ChatMessage.stringState0239, new String[]{stringLocal1}), 3, 126);
         } else {
           if (sceneWidgetPart013Local3.booleanState0205) {
@@ -272,19 +272,19 @@ final class PlayerContextMenu {
           return true;
         }
         if (integerArgument1 == 18) {
-          BirthDateTextFields.performAction1272(38, this.longState0041, this.stringState0418);
+          BirthDateTextFields.setPrivateChatRecipient(38, this.longState0041, this.stringState0418);
           return true;
         }
         if (integerArgument1 == 11) {
-          MixedSupport031.performAction0418(this.integerState0580, integerArgument2, 0, (byte) 73);
+          MixedSupport031.setChatChannelVisibility(this.integerState0580, integerArgument2, 0, (byte) 73);
           return true;
         }
         if (integerArgument1 == 12) {
-          MixedSupport031.performAction0418(this.integerState0580, integerArgument2, 1, (byte) 91);
+          MixedSupport031.setChatChannelVisibility(this.integerState0580, integerArgument2, 1, (byte) 91);
           return true;
         }
         if (integerArgument1 == 13) {
-          MixedSupport031.performAction0418(this.integerState0580, integerArgument2, 2, (byte) 91);
+          MixedSupport031.setChatChannelVisibility(this.integerState0580, integerArgument2, 2, (byte) 91);
           return true;
         }
         if (14 == integerArgument1) {
@@ -298,7 +298,7 @@ final class PlayerContextMenu {
         if (integerArgument1 != 19) {
           return false;
         }
-        ReturnedShapeUpdate.computeBoolean1759(this.integerArrayState0181, this.longState0041, this.stringState0418, byteArgument3 - 28, this.integerState0580);
+        ReturnedShapeUpdate.openQuickChatShortcuts(this.integerArrayState0181, this.longState0041, this.stringState0418, byteArgument3 - 28, this.integerState0580);
         return true;
     }
 
@@ -571,17 +571,17 @@ final class PlayerContextMenu {
           stringLocal1 = AccountDialogAndChatSupport.requestAddFriend(integerArgument1, 0, this.stringState0418);
           if (stringLocal1 != null) {
             stringLocal2 = (String) null;
-            ContentTransitionDialog.performAction0184(this.stringState0418, (String) null, stringLocal1, (byte) -79, 2, 0);
+            ContentTransitionDialog.addLocalChatMessage(this.stringState0418, (String) null, stringLocal1, (byte) -79, 2, 0);
             return true;
           }
           return true;
         }
         if (integerArgument2 != 5) {
           if (integerArgument2 == 6) {
-            stringLocal3 = ArchiveNetworkClient.computeString0351(this.stringState0418, 127, integerArgument1);
+            stringLocal3 = ArchiveNetworkClient.requestAddIgnore(this.stringState0418, 127, integerArgument1);
             if (stringLocal3 != null) {
               stringLocal5 = (String) null;
-              ContentTransitionDialog.performAction0184(this.stringState0418, (String) null, stringLocal3, (byte) -79, 2, 0);
+              ContentTransitionDialog.addLocalChatMessage(this.stringState0418, (String) null, stringLocal3, (byte) -79, 2, 0);
               return true;
             }
             return true;
@@ -589,12 +589,12 @@ final class PlayerContextMenu {
           if (7 != integerArgument2) {
             return false;
           }
-          stringLocal7 = HighscorePlayerNameEntry.computeString1491(this.stringState0418, this.stringState0417, integerArgument1, (byte) 126);
+          stringLocal7 = HighscorePlayerNameEntry.requestRemoveIgnore(this.stringState0418, this.stringState0417, integerArgument1, (byte) 126);
           if (stringLocal7 == null) {
             return true;
           }
           stringLocal8 = (String) null;
-          ContentTransitionDialog.performAction0184(this.stringState0418, (String) null, stringLocal7, (byte) -79, 2, 0);
+          ContentTransitionDialog.addLocalChatMessage(this.stringState0418, (String) null, stringLocal7, (byte) -79, 2, 0);
           return true;
         }
         stringLocal4 = RegistrationAgreementPane.computeString1033(integerArgument1, this.stringState0418, false);
@@ -602,7 +602,7 @@ final class PlayerContextMenu {
           return true;
         }
         stringLocal6 = (String) null;
-        ContentTransitionDialog.performAction0184(this.stringState0418, (String) null, stringLocal4, (byte) -79, 2, 0);
+        ContentTransitionDialog.addLocalChatMessage(this.stringState0418, (String) null, stringLocal4, (byte) -79, 2, 0);
         return true;
     }
 

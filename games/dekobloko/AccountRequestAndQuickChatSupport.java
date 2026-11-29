@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport096 {
+final class AccountRequestAndQuickChatSupport {
     static String stringState0407;
     static String stringState0408;
     static ResourceArchive resourceArchiveState0014;
@@ -9,7 +9,7 @@ final class MixedSupport096 {
     static String stringState0410;
     static String stringState0411;
 
-    final static String computeString1212(int integerArgument1) {
+    final static String getPasswordForAccountRequest(int integerArgument1) {
         if (GameAssets.mixedSupport004State0004 == AccountFieldStatusIndicator.mixedSupport004State0003) {
           return LobbyRoomRow.stringState0586;
         }
@@ -31,7 +31,7 @@ final class MixedSupport096 {
         stringState0411 = null;
     }
 
-    final static boolean computeBoolean1213(int integerArgument1, int integerArgument2, long longArgument3, String stringArgument4, int[] integerArrayArgument5) {
+    final static boolean canOpenQuickChatShortcuts(int integerArgument1, int integerArgument2, long longArgument3, String stringArgument4, int[] integerArrayArgument5) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -46,7 +46,7 @@ final class MixedSupport096 {
           }
           boolean frameRemainderLocal9 = true;
           if (integerArrayArgument5 != null && (integerArgument1 != 2 ||
-            HighscorePlayerNameEntry.computeBoolean1490(stringArgument4, 120, longArgument3))) {
+            HighscorePlayerNameEntry.canSendPrivateQuickChatTo(stringArgument4, 120, longArgument3))) {
             stackBooleanLocal2 = true;
             frameRemainderLocal9 = false;
           }

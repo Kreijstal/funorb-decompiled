@@ -188,7 +188,7 @@ final class GameDomainSupport004 {
         try {
           integerLocal2 = 0;
           for (integerLocal1 = 0; integerArrayArgument1.length > integerLocal1; integerLocal1++) {
-            integerLocal2 = integerLocal2 + MixedSupport051.countSetBits(integerArrayArgument1[integerLocal1], -127);
+            integerLocal2 = integerLocal2 + LocalPlayerAndMenuState.countSetBits(integerArrayArgument1[integerLocal1], -127);
           }
           if (integerArgument2 < 94) {
             integerArrayLocal5 = (int[]) null;

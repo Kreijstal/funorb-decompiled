@@ -39,7 +39,7 @@ final class AccountDialogAndChatSupport {
         integerLocal18 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (charSequenceArgument3 == null) {
-            stackStringLocal2 = MixedSupport024.stringState0119;
+            stackStringLocal2 = FramedAccountTextStyle.stringState0119;
             return stackStringLocal2;
           }
           integerLocal13 = charSequenceArgument3.length();
@@ -48,8 +48,8 @@ final class AccountDialogAndChatSupport {
             stringLocal15 = ComponentContainer.normalizeAccountName(charSequenceArgument3, (byte) 2);
             if (stringLocal15 != null &&
               1 <= stringLocal15.length()) {
-              if (!MixedSupport129.computeBoolean1650(stringLocal15.charAt(0), 32) &&
-                !MixedSupport129.computeBoolean1650(stringLocal15.charAt(-1 + stringLocal15.length()), 32)) {
+              if (!DisplayNameAndMeshSupport.isDisplayNameSeparator(stringLocal15.charAt(0), 32) &&
+                !DisplayNameAndMeshSupport.isDisplayNameSeparator(stringLocal15.charAt(-1 + stringLocal15.length()), 32)) {
                 if (byteArgument2 <= 12) {
                   stackStringLocal6 = (String) null;
                   return stackStringLocal6;
@@ -57,7 +57,7 @@ final class AccountDialogAndChatSupport {
                 integerLocal16 = 0;
                 for (integerLocal1 = 0; charSequenceArgument3.length() > integerLocal1; integerLocal1++) {
                   integerLocal17 = charSequenceArgument3.charAt(integerLocal1);
-                  if (!MixedSupport129.computeBoolean1650((char) integerLocal17, 32)) {
+                  if (!DisplayNameAndMeshSupport.isDisplayNameSeparator((char) integerLocal17, 32)) {
                     integerLocal16 = 0;
                   } else {
                     integerLocal16++;
@@ -77,10 +77,10 @@ final class AccountDialogAndChatSupport {
               stackStringLocal5 = BirthDateValidator.stringState0446;
               return stackStringLocal5;
             }
-            stackStringLocal4 = MixedSupport024.stringState0119;
+            stackStringLocal4 = FramedAccountTextStyle.stringState0119;
             return stackStringLocal4;
           }
-          stackStringLocal3 = MixedSupport024.stringState0119;
+          stackStringLocal3 = FramedAccountTextStyle.stringState0119;
           return stackStringLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal19) {
           caughtExceptionLocal12 = caughtParameterLocal19;
@@ -104,7 +104,7 @@ final class AccountDialogAndChatSupport {
           if (integerArgument3 > -21) {
             stringState0464 = (String) null;
           }
-          MixedSupport077.longState0029 = longArgument1;
+          AccountAndLobbyLabels.longState0029 = longArgument1;
           LobbyPanelRenderer.booleanState0020 = true;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "rb.E(" + longArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ')');
@@ -189,7 +189,7 @@ final class AccountDialogAndChatSupport {
         RuntimeException caughtExceptionLocal16 = null;
         try {
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
-          if (!DisplayMode.computeBoolean0340(charSequenceLocal4, (byte) -70)) {
+          if (!DisplayMode.isValidDisplayName(charSequenceLocal4, (byte) -70)) {
             stackStringLocal5 = RenderingSupport003.stringState0199;
             return stackStringLocal5;
           }
@@ -197,11 +197,11 @@ final class AccountDialogAndChatSupport {
             stackStringLocal6 = MixedSupport005.stringState0020;
             return stackStringLocal6;
           }
-          if (MixedSupport066.computeBoolean0829(stringArgument3, true)) {
+          if (LocalIdentityAndFriendsPanel.matchesLocalDisplayName(stringArgument3, true)) {
             stackStringLocal7 = NodeHashTable.stringState0506;
             return stackStringLocal7;
           }
-          if (WhirlpoolHasher.computeBoolean1345(stringArgument3, integerArgument2 ^ 3)) {
+          if (WhirlpoolHasher.isFriendByName(stringArgument3, integerArgument2 ^ 3)) {
             stackStringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(111, MixedSupport033.stringState0162, new String[]{stringArgument3});
             return stackStringLocal8;
           }

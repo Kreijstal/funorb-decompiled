@@ -18,7 +18,7 @@ abstract class ArchiveNetworkClient {
     byte byteState0001;
     NetworkArchiveRequest resourceSupport004State0001;
 
-    final static String computeString0351(String stringArgument1, int integerArgument2, int integerArgument3) {
+    final static String requestAddIgnore(String stringArgument1, int integerArgument2, int integerArgument3) {
         String stackStringLocal1 = null;
         String stackStringLocal2 = null;
         String stackStringLocal3 = null;
@@ -37,11 +37,11 @@ abstract class ArchiveNetworkClient {
         CharSequence charSequenceLocal16 = null;
         try {
           charSequenceLocal16 = (CharSequence) ((Object) stringArgument1);
-          if (!DisplayMode.computeBoolean0340(charSequenceLocal16, (byte) -70)) {
+          if (!DisplayMode.isValidDisplayName(charSequenceLocal16, (byte) -70)) {
             stackStringLocal1 = RenderingSupport003.stringState0199;
             return stackStringLocal1;
           }
-          if (MixedSupport066.computeBoolean0829(stringArgument1, true)) {
+          if (LocalIdentityAndFriendsPanel.matchesLocalDisplayName(stringArgument1, true)) {
             stackStringLocal2 = NodeHashTable.stringState0506;
             return stackStringLocal2;
           }
@@ -57,7 +57,7 @@ abstract class ArchiveNetworkClient {
             stackStringLocal5 = ContentTransitionDialog.stringState0065;
             return stackStringLocal5;
           }
-          if (WhirlpoolHasher.computeBoolean1345(stringArgument1, 3)) {
+          if (WhirlpoolHasher.isFriendByName(stringArgument1, 3)) {
             stackStringLocal6 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MusicTrackPlayback.stringState0369, new String[]{stringArgument1});
             return stackStringLocal6;
           }
@@ -114,7 +114,7 @@ abstract class ArchiveNetworkClient {
               if (BirthDateInput.booleanState0198) {
                 stringArgument1 = QuickChatAndWidgetSupport.stringState0600;
               } else {
-                stringArgument1 = MixedSupport024.stringState0115;
+                stringArgument1 = FramedAccountTextStyle.stringState0115;
               }
               MixedSupport025.uiComponentPart013State0001.setAccountAndClearPassword(PlayerNamePrompt.stringState0217, 30534);
             }
@@ -127,7 +127,7 @@ abstract class ArchiveNetworkClient {
                 stringArgument1 = NodeHashTableIterator.substituteIndexedPlaceholders(103, NodeHashTableIterator.stringState0099, new String[]{stringArgument1});
               }
               if (DisplayMode.booleanState0025) {
-                stringArgument1 = MixedSupport109.stringState0477;
+                stringArgument1 = ChatFilterAndMembershipState.stringState0477;
               }
               MultiplayerRankingTable.uiComponentPart012State0001.showResult((byte) 48, stringArgument1, integerArgument3);
             }
@@ -141,7 +141,7 @@ abstract class ArchiveNetworkClient {
             return;
           }
           stringLocal3 = (String) null;
-          ArchiveNetworkClient.computeString0351((String) null, 52, 86);
+          ArchiveNetworkClient.requestAddIgnore((String) null, 52, 86);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

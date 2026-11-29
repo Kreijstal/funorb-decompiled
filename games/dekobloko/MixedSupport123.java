@@ -26,8 +26,8 @@ final class MixedSupport123 {
           integerLocal3 = 0;
           integerLocal5 = 0;
           while (DualNodeDeque.computeBoolean0027(52)) {
-            MixedSupport066.mixedSupport116State0001.handleVerticalNavigation(-111);
-            if (MixedSupport066.mixedSupport116State0001.isActivationRequested((byte) 114)) {
+            LocalIdentityAndFriendsPanel.mixedSupport116State0001.handleVerticalNavigation(-111);
+            if (LocalIdentityAndFriendsPanel.mixedSupport116State0001.isActivationRequested((byte) 114)) {
               integerLocal3 = 1;
             }
             if (KeyboardEventState.integerState0931 != 13) {
@@ -35,14 +35,14 @@ final class MixedSupport123 {
             }
             integerLocal5 = 1;
           }
-          MixedSupport066.mixedSupport116State0001.updatePointerSelection(MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), -20563, MixedSupport126.computeInteger1627(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
-          if (MixedSupport066.mixedSupport116State0001.isActivationRequested((byte) 114)) {
+          LocalIdentityAndFriendsPanel.mixedSupport116State0001.updatePointerSelection(MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), -20563, MixedSupport126.computeInteger1627(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
+          if (LocalIdentityAndFriendsPanel.mixedSupport116State0001.isActivationRequested((byte) 114)) {
             integerLocal3 = 1;
           }
           integerLocal6 = 0;
           if (integerLocal3 != 0 &&
-            MixedSupport066.mixedSupport116State0001.integerState0754 >= 0) {
-            integerLocal6 = BirthDateValidator.integerArrayState0192[MixedSupport066.mixedSupport116State0001.integerState0754];
+            LocalIdentityAndFriendsPanel.mixedSupport116State0001.integerState0754 >= 0) {
+            integerLocal6 = BirthDateValidator.integerArrayState0192[LocalIdentityAndFriendsPanel.mixedSupport116State0001.integerState0754];
             if (2 == integerLocal6 ||
               integerLocal6 == 5) {
               DelayedInboundPacket.resetClientNotice(false);
@@ -58,7 +58,7 @@ final class MixedSupport123 {
           }
           if (integerLocal6 == 0 &&
             2 == StatefulWidgetPainter.integerState0054) {
-            longLocal7 = MixedSupport062.correctedCurrentTimeMillis(4) - MixedSupport024.longState0007;
+            longLocal7 = MixedSupport062.correctedCurrentTimeMillis(4) - FramedAccountTextStyle.longState0007;
             integerLocal8 = (int)((10999L - longLocal7) / 1000L);
             if (0 >= integerLocal8) {
               integerLocal6 = 2;

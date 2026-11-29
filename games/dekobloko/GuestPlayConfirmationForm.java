@@ -149,26 +149,26 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             return stackIntegerLocal1;
           }
           if (booleanArgument2) {
-            MixedSupport109.mixedSupport116State0003.updatePointerSelection(LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), -20563, LobbySocialTabs.hitTestMembershipBenefitsButton(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
-            if (MixedSupport109.mixedSupport116State0003.isActivationRequested((byte) 114)) {
-              if (MixedSupport109.mixedSupport116State0003.integerState0754 == 0) {
+            ChatFilterAndMembershipState.mixedSupport116State0003.updatePointerSelection(LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), -20563, LobbySocialTabs.hitTestMembershipBenefitsButton(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
+            if (ChatFilterAndMembershipState.mixedSupport116State0003.isActivationRequested((byte) 114)) {
+              if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 0) {
                 stackIntegerLocal2 = 3;
                 return stackIntegerLocal2;
               }
-              if (MixedSupport109.mixedSupport116State0003.integerState0754 == 1) {
+              if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 1) {
                 stackIntegerLocal3 = 2;
                 return stackIntegerLocal3;
               }
             }
             stackIntegerLocal4 = -125;
             while (DualNodeDeque.computeBoolean0027(stackIntegerLocal4)) {
-              MixedSupport109.mixedSupport116State0003.handleArrowNavigation((byte) 58, 0);
-              if (MixedSupport109.mixedSupport116State0003.isActivationRequested((byte) 114)) {
-                if (MixedSupport109.mixedSupport116State0003.integerState0754 == 0) {
+              ChatFilterAndMembershipState.mixedSupport116State0003.handleArrowNavigation((byte) 58, 0);
+              if (ChatFilterAndMembershipState.mixedSupport116State0003.isActivationRequested((byte) 114)) {
+                if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 0) {
                   stackIntegerLocal5 = 3;
                   return stackIntegerLocal5;
                 }
-                if (1 == MixedSupport109.mixedSupport116State0003.integerState0754) {
+                if (1 == ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754) {
                   stackIntegerLocal6 = 1;
                   return stackIntegerLocal6;
                 }

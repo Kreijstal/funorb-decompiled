@@ -202,7 +202,7 @@ final class NodeHashTableIterator implements Iterator {
                 break;
               }
               stringLocal17 = stringArgument2.substring(2 + integerLocal15, integerLocal14);
-              if (!DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal17))) {
+              if (!DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal17))) {
                 continue;
               }
               if (integerLocal11 <= integerLocal14) {
@@ -238,7 +238,7 @@ final class NodeHashTableIterator implements Iterator {
               break;
             }
             stringLocal20 = stringArgument2.substring(2 + integerLocal24, integerLocal23);
-            if (!DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal20))) {
+            if (!DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal20))) {
               continue;
             }
             if (integerLocal23 >= integerLocal11) {
@@ -359,7 +359,7 @@ final class NodeHashTableIterator implements Iterator {
                 break;
               }
               stringLocal17 = stringArgument2.substring(2 + integerLocal15, integerLocal14);
-              if (!DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal17))) {
+              if (!DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal17))) {
                 continue;
               }
               if (integerLocal11 <= integerLocal14) {
@@ -395,7 +395,7 @@ final class NodeHashTableIterator implements Iterator {
               break;
             }
             stringLocal20 = stringArgument2.substring(2 + integerLocal24, integerLocal23);
-            if (!DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal20))) {
+            if (!DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal20))) {
               continue;
             }
             if (integerLocal23 >= integerLocal11) {

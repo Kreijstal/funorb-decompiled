@@ -55,7 +55,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException caughtExceptionLocal10 = null;
         try {
           charSequenceLocal3 = (CharSequence) ((Object) stringArgument1);
-          if (!DualNode.computeBoolean0128((byte) 98, charSequenceLocal3)) {
+          if (!DualNode.isValidDecimalInteger((byte) 98, charSequenceLocal3)) {
             stackValidationStatusLocal5 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal5;
           }

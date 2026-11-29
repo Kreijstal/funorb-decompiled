@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport081 {
+final class LobbyGameAndFriendState {
     static SecondaryNodeHashTable secondaryNodeHashTableState0003;
     static int[] integerArrayState0153;
     static int integerState0501;
@@ -152,7 +152,7 @@ final class MixedSupport081 {
             stackIntegerLocal5 = (ClientNoticeAndMenuFrameState.booleanState0047) ? 0 : 1;
             integerLocal59 = stackIntegerLocal5;
           } else {
-            if (QuickChatMenu.computeBoolean0716(true)) {
+            if (QuickChatMenu.isLocalPlayerGameHost(true)) {
               stackIntegerLocal4 = (!sceneWidgetPart013Argument1.booleanState0204) ? 1 : 0;
             } else {
               stackIntegerLocal4 = 0;
@@ -199,7 +199,7 @@ final class MixedSupport081 {
               stackSceneWidgetPart009Local9.booleanState0217 = stackBooleanLocal10;
             }
             if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][2].booleanState0211) {
-              if (!QuickChatMenu.computeBoolean0716(true)) {
+              if (!QuickChatMenu.isLocalPlayerGameHost(true)) {
                 PlayerMenuAndTooltipSupport.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(82, HashNode.stringState0050, new String[]{AccountValidationResult.sceneWidgetPart013State0001.stringState0585});
               } else {
                 PlayerMenuAndTooltipSupport.stringState0515 = ComponentContainer.stringState0309;
@@ -286,7 +286,7 @@ final class MixedSupport081 {
           }
           if (byteArgument4 >= -121) {
             sceneWidgetPart013Local87 = (LobbyRoomRow) null;
-            MixedSupport081.performAction1030((LobbyRoomRow) null, false, -56, (byte) 50);
+            LobbyGameAndFriendState.performAction1030((LobbyRoomRow) null, false, -56, (byte) 50);
           }
           stackIntegerLocal26 = (!booleanArgument2) ? 1 : 0;
           for (integerLocal97 = stackIntegerLocal26; integerLocal97 < 3; integerLocal97++) {
@@ -367,10 +367,10 @@ final class MixedSupport081 {
               integerLocal73 = 0;
               if (integerLocal59 != 0 &&
                 0 <= integerLocal67) {
-                if (MixedSupport004.integerArrayArrayState0003 != null &&
-                  null != MixedSupport004.integerArrayArrayState0003[integerLocal63] &&
-                  0 < (MixedSupport004.integerArrayArrayState0003[integerLocal63][integerLocal67] & ~MixedSupport127.integerState0793)) {
-                  integerLocal73 = LobbyContactRow.highestOneBit((byte) -93, ~MixedSupport127.integerState0793 & MixedSupport004.integerArrayArrayState0003[integerLocal63][integerLocal67]);
+                if (AccountFlowStage.integerArrayArrayState0003 != null &&
+                  null != AccountFlowStage.integerArrayArrayState0003[integerLocal63] &&
+                  0 < (AccountFlowStage.integerArrayArrayState0003[integerLocal63][integerLocal67] & ~MixedSupport127.integerState0793)) {
+                  integerLocal73 = LobbyContactRow.highestOneBit((byte) -93, ~MixedSupport127.integerState0793 & AccountFlowStage.integerArrayArrayState0003[integerLocal63][integerLocal67]);
                   integerLocal72 = 1;
                 }
                 if (null != StartupArchiveLoadQueue.booleanArrayArrayState0001 &&
@@ -600,7 +600,7 @@ final class MixedSupport081 {
                 }
                 if (objectLocal80 != null) {
                   objectLocal80 = "<col=A00000>" + (String) (objectLocal80);
-                  stringLocal93 = MixedSupport063.computeString0755("<br>", (String) (objectLocal80), "<br><col=A00000>", 0);
+                  stringLocal93 = MixedSupport063.replaceAllLiteral("<br>", (String) (objectLocal80), "<br><col=A00000>", 0);
                   if (objectLocal79 != null) {
                     objectLocal79 = (String) (objectLocal79) + "<br>" + stringLocal93;
                   } else {
@@ -678,7 +678,7 @@ final class MixedSupport081 {
           integerLocal3 = 1;
           if (byteArgument2 >= -99) {
             sceneWidgetPart013Local5 = (LobbyRoomRow) null;
-            MixedSupport081.performAction1030((LobbyRoomRow) null, false, -98, (byte) -9);
+            LobbyGameAndFriendState.performAction1030((LobbyRoomRow) null, false, -98, (byte) -9);
           }
           while (true) {
             if (stringArgument1.length() <= integerLocal3) {

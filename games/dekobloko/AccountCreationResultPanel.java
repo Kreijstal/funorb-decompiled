@@ -200,7 +200,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               stringLocal5 = mixedSupport016Argument2.stringState0075;
               if (mixedSupport016Argument2.integerState0101 == 248) {
                 if (!booleanArgument1) {
-                  MixedSupport066.performAction0828((byte) -36);
+                  LocalIdentityAndFriendsPanel.performAction0828((byte) -36);
                 }
                 this.booleanState0226 = true;
                 stringLocal5 = DualNodeDeque.stringState0007;
@@ -273,7 +273,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (integerArgument1 <= 17) {
           return true;
         }
-        stackBooleanLocal1 = (MixedSupport077.displayModeControllerState0001 != null) && (MixedSupport077.displayModeControllerState0001.canResize(0));
+        stackBooleanLocal1 = (AccountAndLobbyLabels.displayModeControllerState0001 != null) && (AccountAndLobbyLabels.displayModeControllerState0001.canResize(0));
         return stackBooleanLocal1;
     }
 
@@ -313,7 +313,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           }
           if (integerLocal8 != 0) {
             if (mixedSupport056Local7.sceneWidgetState0049 == null ||
-              MixedSupport109.booleanState0162) {
+              ChatFilterAndMembershipState.booleanState0162) {
               if (null == mixedSupport056Local7.sceneWidgetState0049) {
                 ClientThemeSetup.integerState0067 = ClientThemeSetup.integerState0067 + 1;
               }
@@ -352,11 +352,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         integerLocal16 = -integerLocal15 + integerLocal4 + (NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0895 + NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0915);
         NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0915 = NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0915 - integerLocal16;
         NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0903 = NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0903 + integerLocal16;
-        if (MixedSupport109.booleanState0162) {
+        if (ChatFilterAndMembershipState.booleanState0162) {
           NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0915 = integerLocal15;
         }
-        if (MixedSupport109.booleanState0162) {
-          MixedSupport109.booleanState0162 = false;
+        if (ChatFilterAndMembershipState.booleanState0162) {
+          ChatFilterAndMembershipState.booleanState0162 = false;
           ProxySocketFactory.booleanState0169 = true;
           NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0903 = NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0089.integerState0915 - NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0915;
           NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0904 = 0;

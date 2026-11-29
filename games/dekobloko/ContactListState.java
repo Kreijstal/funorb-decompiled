@@ -38,10 +38,10 @@ final class ContactListState {
           if (!booleanArgument1) {
             ContactListState.resetContactLists(true);
           }
-          dualNodeLocal1 = MixedSupport081.secondaryNodeHashTableState0003.first(-9443);
+          dualNodeLocal1 = LobbyGameAndFriendState.secondaryNodeHashTableState0003.first(-9443);
           while (dualNodeLocal1 != null) {
             dualNodeLocal1.unlinkSecondary((byte) 105);
-            dualNodeLocal1 = MixedSupport081.secondaryNodeHashTableState0003.next(-112);
+            dualNodeLocal1 = LobbyGameAndFriendState.secondaryNodeHashTableState0003.next(-112);
           }
           dualNodeLocal3 = LobbyPanelTransitions.secondaryNodeHashTableState0001.first(-9443);
           while (dualNodeLocal3 != null) {

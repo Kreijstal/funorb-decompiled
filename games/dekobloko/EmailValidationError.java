@@ -115,7 +115,7 @@ final class EmailValidationError {
           return;
         }
         if (ComponentContainer.sceneWidgetState0069 == null) {
-          MixedSupport066.sceneWidgetState0068 = null;
+          LocalIdentityAndFriendsPanel.sceneWidgetState0068 = null;
           return;
         }
         ContextualClientException.sceneWidgetState0057 = StartupFrameRenderer.sceneWidgetState0067;
@@ -124,7 +124,7 @@ final class EmailValidationError {
         ComponentContainer.sceneWidgetState0069 = null;
         AccountCreationResultPanel.sceneWidgetState0150.integerState0899 = -1;
         AccountCreationResultPanel.sceneWidgetState0150.integerState0889 = -1;
-        MixedSupport066.sceneWidgetState0068 = null;
+        LocalIdentityAndFriendsPanel.sceneWidgetState0068 = null;
     }
 
     static {

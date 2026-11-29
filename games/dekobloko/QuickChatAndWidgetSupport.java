@@ -106,7 +106,7 @@ final class QuickChatAndWidgetSupport {
         try {
           mixedSupport038Local2 = (LevelProgressUpdate) (AccountValidationResult.nodeDequeState0003.beginBackward((byte) 119));
           while (mixedSupport038Local2 != null) {
-            MixedSupport081.writeLevelProgressUpdate(true, mixedSupport038Local2, integerArgument2);
+            LobbyGameAndFriendState.writeLevelProgressUpdate(true, mixedSupport038Local2, integerArgument2);
             mixedSupport038Local2 = (LevelProgressUpdate) (AccountValidationResult.nodeDequeState0003.nextBackward(true));
           }
           if (integerArgument1 != 3) {

@@ -191,7 +191,7 @@ final class ReturnedShape {
           if (stringLocal2 == null) {
             AccountDialogAndChatSupport.integerState0683 = 2;
           } else {
-            if (!DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal2))) {
+            if (!DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal2))) {
               AccountDialogAndChatSupport.integerState0683 = 2;
             } else {
               AccountDialogAndChatSupport.integerState0683 = StartupArchiveLoadQueue.computeInteger0191((byte) -33, (CharSequence) ((Object) stringLocal2));

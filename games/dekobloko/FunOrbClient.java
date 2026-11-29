@@ -75,7 +75,7 @@ abstract class FunOrbClient extends GameApplet {
               }
             }
             if (integerLocal7 == 2) {
-              integerLocal16 = NodeDequeCursor.computeInteger1419(MixedSupport096.computeString1212(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), MixedSupport033.computeString0493(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.computeBoolean1537(1));
+              integerLocal16 = NodeDequeCursor.computeInteger1419(AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), MixedSupport033.getEmailForAccountRequest(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.computeBoolean1537(1));
               if (integerLocal16 != -1) {
                 EmailValidationError.performAction0770(StandardContentDialog.stringArrayState0030, integerLocal16, EditableTextField.stringState0483, 0);
                 EditableTextField.stringState0483 = null;
@@ -89,7 +89,7 @@ abstract class FunOrbClient extends GameApplet {
                 WidgetStateStyle.performAction1551((byte) -115);
               }
               if (!booleanArgument3) {
-                integerLocal17 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(-48), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, false);
+                integerLocal17 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(-48), this.booleanState0008, AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), (byte) 55, this.integerState0056, false);
                 if (-1 != integerLocal17) {
                   if (integerLocal17 != 0) {
                     ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, 0, integerLocal17);
@@ -110,7 +110,7 @@ abstract class FunOrbClient extends GameApplet {
                 MixedSupport134.booleanState0194 = true;
                 MixedSupport052.integerState0269 = 10;
               } else {
-                DualNode.performAction0131(DraggableWidgetContainer.getActiveApplet(25144), (byte) -57);
+                DualNode.clearSessionCookieAndReload(DraggableWidgetContainer.getActiveApplet(25144), (byte) -57);
               }
             }
             if (integerLocal7 == 5) {
@@ -124,7 +124,7 @@ abstract class FunOrbClient extends GameApplet {
               AchievementSubmission.openServerListPage((byte) 96, DraggableWidgetContainer.getActiveApplet(25144));
             }
             if (8 == integerLocal7) {
-              DualNode.performAction0131(DraggableWidgetContainer.getActiveApplet(25144), (byte) -57);
+              DualNode.clearSessionCookieAndReload(DraggableWidgetContainer.getActiveApplet(25144), (byte) -57);
             }
             if (9 == integerLocal7) {
               HashNode.openSupportPage(-114, DraggableWidgetContainer.getActiveApplet(25144));
@@ -275,13 +275,13 @@ abstract class FunOrbClient extends GameApplet {
         int integerLocal16;
         integerLocal13 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (MixedSupport077.displayModeControllerState0001 != null) {
+          if (AccountAndLobbyLabels.displayModeControllerState0001 != null) {
             if (null == MultiplayerRankingTable.fullscreenCanvasState0001) {
               containerLocal14 = TextFieldValidator.computeContainer1829((byte) 126);
               dimensionLocal12 = containerLocal14.getSize();
-              MixedSupport077.displayModeControllerState0001.setRequestedSize(dimensionLocal12.width, false, dimensionLocal12.height);
+              AccountAndLobbyLabels.displayModeControllerState0001.setRequestedSize(dimensionLocal12.width, false, dimensionLocal12.height);
             }
-            MixedSupport077.displayModeControllerState0001.updateSize(false);
+            AccountAndLobbyLabels.displayModeControllerState0001.updateSize(false);
           }
           SoftwareFramebuffer.drainKeyboardEventsToFrameState(19012);
           FullscreenCanvas.snapshotMouseInput(-2);
@@ -552,7 +552,7 @@ abstract class FunOrbClient extends GameApplet {
                             ProgressDialog.performAction1389(QuickChatPhraseArchive.integerState0759, GzipDecompressor.platformServiceState0003, 4210752, LabeledWidgetContainer.cipherPacketBufferState0001);
                           } else {
                             if (integerLocal4 == 16) {
-                              TextFieldValidator.performAction1828(140);
+                              TextFieldValidator.readCurrentDisplayName(140);
                             } else {
                               if (integerLocal4 != 11 &&
                                 integerLocal4 != 12) {
@@ -684,7 +684,7 @@ abstract class FunOrbClient extends GameApplet {
             stackIntegerLocal3 = -1;
             return stackIntegerLocal3;
           }
-          integerLocal8 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(integerArgument1 - 68), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, true);
+          integerLocal8 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(integerArgument1 - 68), this.booleanState0008, AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), (byte) 55, this.integerState0056, true);
           if (-1 == integerLocal8) {
             stackIntegerLocal4 = -1;
             return stackIntegerLocal4;
@@ -953,7 +953,7 @@ abstract class FunOrbClient extends GameApplet {
               ProgressDialog.performAction1392(-20494, 2);
             }
             if (PasswordValidator.booleanArrayState0010[2]) {
-              SecondaryNodeDequeIterator.performAction0361(-111, 3);
+              SecondaryNodeDequeIterator.resendPendingHighscoreRequests(-111, 3);
             }
             if (PasswordValidator.booleanArrayState0010[3]) {
               ArchiveProvider.performAction1165(false, 4);

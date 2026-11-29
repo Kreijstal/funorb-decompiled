@@ -14,7 +14,7 @@ final class ClientPlatformUtilities {
     static int integerState0222;
 
     final static void performAction0505(int integerArgument1, byte byteArgument2, boolean booleanArgument3, int integerArgument4) {
-        UiTextAndColourSupport.drawOutlinedText(integerArgument1 + 20, 256, 16777215, MixedSupport129.stringState0559, integerArgument4 + 4, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(integerArgument1 + 20, 256, 16777215, DisplayNameAndMeshSupport.stringState0559, integerArgument4 + 4, SceneWidget.renderingSupport009State0007);
         integerArgument1 += 26;
         UiTextAndColourSupport.drawOutlinedText(12 + integerArgument1, 256, 16777215, GameplayControls.stringArrayState0056[0], 4 + integerArgument4, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[0].draw(122 + integerArgument4, integerArgument1);

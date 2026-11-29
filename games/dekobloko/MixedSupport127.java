@@ -5,7 +5,7 @@ final class MixedSupport127 {
     static MouseWheelInput mouseWheelInputState0001;
     static boolean booleanState0191;
     static long longState0050;
-    static MixedSupport004 mixedSupport004State0005;
+    static AccountFlowStage mixedSupport004State0005;
     static int integerState0793;
     static String stringState0553;
     static String stringState0554;
@@ -255,7 +255,7 @@ final class MixedSupport127 {
 
     static {
         booleanState0191 = true;
-        mixedSupport004State0005 = new MixedSupport004();
+        mixedSupport004State0005 = new AccountFlowStage();
         stringState0553 = "Accept";
         stringState0554 = "Lobby";
     }

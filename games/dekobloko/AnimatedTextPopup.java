@@ -495,8 +495,8 @@ final class AnimatedTextPopup extends HashNode {
         ProxyAuthenticationRequiredException.performAction0332(byteArgument1 - 76, PasswordValidator.stringState0527, LobbyRoomRow.stringState0586, true);
         DisplayMode.booleanState0025 = true;
         if (byteArgument1 != -51) {
-          MixedSupport129 mixedSupport129Local1 = (MixedSupport129) null;
-          AnimatedTextPopup.performAction0748((MixedSupport129) null, (byte) 121, -105);
+          DisplayNameAndMeshSupport mixedSupport129Local1 = (DisplayNameAndMeshSupport) null;
+          AnimatedTextPopup.performAction0748((DisplayNameAndMeshSupport) null, (byte) 121, -105);
         }
     }
 
@@ -518,14 +518,14 @@ final class AnimatedTextPopup extends HashNode {
         this.performAction0745(-integerLocal2 - integerLocal3, integerArgument3, integerArgument7, -integerLocal1, integerLocal1, (byte) 72, booleanArgument5, integerArgument1, 10000, integerArgument6, -integerLocal3 + integerLocal2, integerArgument4, 10000);
     }
 
-    final static void performAction0748(MixedSupport129 mixedSupport129Argument1, byte byteArgument2, int integerArgument3) {
+    final static void performAction0748(DisplayNameAndMeshSupport mixedSupport129Argument1, byte byteArgument2, int integerArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         try {
           cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
           cipherPacketBufferLocal1.writeCipheredByte(integerArgument3, byteArgument2 ^ 70);
           if (byteArgument2 != -70) {
-            MixedSupport129 mixedSupport129Local2 = (MixedSupport129) null;
-            AnimatedTextPopup.performAction0748((MixedSupport129) null, (byte) -31, 108);
+            DisplayNameAndMeshSupport mixedSupport129Local2 = (DisplayNameAndMeshSupport) null;
+            AnimatedTextPopup.performAction0748((DisplayNameAndMeshSupport) null, (byte) -31, 108);
           }
           cipherPacketBufferLocal1.writeByte(true, mixedSupport129Argument1.integerState0800);
           cipherPacketBufferLocal1.writeShort(-1, mixedSupport129Argument1.integerState0801);

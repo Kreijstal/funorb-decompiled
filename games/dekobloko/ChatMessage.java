@@ -28,7 +28,7 @@ final class ChatMessage {
             return 1;
           }
           if (2 == ThemeTips.integerState0351 &&
-            WhirlpoolHasher.computeBoolean1345(this.stringState0238, 3)) {
+            WhirlpoolHasher.isFriendByName(this.stringState0238, 3)) {
             return 1;
           }
           if (byteArgument1 == 94) {
@@ -44,7 +44,7 @@ final class ChatMessage {
         if (byteArgument1 != -53) {
           return false;
         }
-        return HighscorePlayerNameEntry.computeBoolean1490(TextLayout.stringState0081, 113, LoginCredentialPayload.longState0017);
+        return HighscorePlayerNameEntry.canSendPrivateQuickChatTo(TextLayout.stringState0081, 113, LoginCredentialPayload.longState0017);
     }
 
     final static void performAction0668(java.awt.Canvas canvasArgument1, byte byteArgument2) {

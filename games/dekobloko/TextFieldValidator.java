@@ -22,10 +22,10 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage(this.uiComponentPart028State0009.stringState0078, (byte) -11);
     }
 
-    final static void performAction1828(int integerArgument1) {
+    final static void readCurrentDisplayName(int integerArgument1) {
         AppletSessionCookie.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
         CharSequence charSequenceLocal1 = (CharSequence) ((Object) AppletSessionCookie.stringState0372);
-        MixedSupport051.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
+        LocalPlayerAndMenuState.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
         if (integerArgument1 != 140) {
           TextFieldValidator.computeContainer1829((byte) 98);
         }
@@ -57,7 +57,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           return (java.awt.Container) ((Object) LobbyPanelTransitions.frameState0001);
         }
         if (byteArgument1 <= 123) {
-          TextFieldValidator.performAction1828(74);
+          TextFieldValidator.readCurrentDisplayName(74);
           return (java.awt.Container) ((Object) DraggableWidgetContainer.getActiveApplet(25144));
         }
         return (java.awt.Container) ((Object) DraggableWidgetContainer.getActiveApplet(25144));

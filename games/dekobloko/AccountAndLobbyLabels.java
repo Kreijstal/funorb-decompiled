@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport077 {
+final class AccountAndLobbyLabels {
     static String stringState0330;
     static String stringState0331;
     static SceneWidget sceneWidgetState0074;

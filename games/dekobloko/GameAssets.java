@@ -11,7 +11,7 @@ final class GameAssets {
     static PcmStreamMixer pcmStreamMixerState0004;
     static long longState0046;
     static int integerState0747;
-    static MixedSupport004 mixedSupport004State0004;
+    static AccountFlowStage mixedSupport004State0004;
 
     public static void performAction1493(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
@@ -37,7 +37,7 @@ final class GameAssets {
 
     final static void performAction1494(int integerArgument1) {
         try {
-          MixedSupport066.stringState0295 = null;
+          LocalIdentityAndFriendsPanel.stringState0295 = null;
           MixedSupport145.booleanState0222 = false;
           AccountFieldStatusIndicator.integerState0573 = -1;
           ClientException.integerState0142 = -1;
@@ -438,7 +438,7 @@ final class GameAssets {
         byte[] byteArrayLocal265;
         byte[] byteArrayLocal266;
         try {
-          MixedSupport096.resourceArchiveState0014 = resourceArchiveArgument2;
+          AccountRequestAndQuickChatSupport.resourceArchiveState0014 = resourceArchiveArgument2;
           byteArrayLocal5 = GameTextResources.readNamedGameText(-24, "gamename");
           if (byteArrayLocal5 != null) {
             StandardContentDialog.stringState0425 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal5, 2);
@@ -688,7 +688,7 @@ final class GameAssets {
           }
           byteArrayLocal67 = GameTextResources.readNamedGameText(-18, "unlock_masterchallenge_members");
           if (null != byteArrayLocal67) {
-            MixedSupport109.stringState0478 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal67, 2);
+            ChatFilterAndMembershipState.stringState0478 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal67, 2);
           }
           byteArrayLocal68 = GameTextResources.readNamedGameText(-21, "achievement_names,0");
           if (byteArrayLocal68 != null) {
@@ -1128,7 +1128,7 @@ final class GameAssets {
           }
           byteArrayLocal177 = GameTextResources.readNamedGameText(-46, "instructions_titles_thecontrols");
           if (null != byteArrayLocal177) {
-            MixedSupport129.stringState0559 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal177, 2);
+            DisplayNameAndMeshSupport.stringState0559 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal177, 2);
           }
           byteArrayLocal178 = GameTextResources.readNamedGameText(-116, "instructions_titles_thetwist");
           if (byteArrayLocal178 != null) {
@@ -1168,7 +1168,7 @@ final class GameAssets {
           }
           byteArrayLocal187 = GameTextResources.readNamedGameText(-52, "instructions_multiplayer_solids");
           if (byteArrayLocal187 != null) {
-            MixedSupport024.stringState0116 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal187, 2);
+            FramedAccountTextStyle.stringState0116 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal187, 2);
           }
           byteArrayLocal188 = GameTextResources.readNamedGameText(-69, "instructions_singleplayer_solids");
           if (null != byteArrayLocal188) {
@@ -1436,7 +1436,7 @@ final class GameAssets {
           }
           byteArrayLocal254 = GameTextResources.readNamedGameText(-93, "finish_name");
           if (byteArrayLocal254 != null) {
-            MixedSupport096.stringState0409 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal254, 2);
+            AccountRequestAndQuickChatSupport.stringState0409 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal254, 2);
           }
           byteArrayLocal255 = GameTextResources.readNamedGameText(-60, "you_win");
           if (byteArrayLocal255 != null) {
@@ -1486,7 +1486,7 @@ final class GameAssets {
           if (byteArrayLocal266 != null) {
             StandardContentDialog.stringState0424 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal266, 2);
           }
-          MixedSupport096.resourceArchiveState0014 = null;
+          AccountRequestAndQuickChatSupport.resourceArchiveState0014 = null;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal267) {
           caughtExceptionLocal4 = caughtParameterLocal267;

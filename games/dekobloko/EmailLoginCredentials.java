@@ -13,7 +13,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
 
     final static LoginCredentials computeLoginCredentials1145(byte byteArgument1) {
         int integerLocal1 = 82 % ((byteArgument1 + 59) / 56);
-        return new LoginCredentials(MixedSupport033.computeString0493(116), QuickChatCategoryArchive.computeBoolean0476((byte) -126));
+        return new LoginCredentials(MixedSupport033.getEmailForAccountRequest(116), QuickChatCategoryArchive.isAccountValidationPending((byte) -126));
     }
 
     final void writeLoginCredentials(PacketBuffer packetBufferArgument1, byte byteArgument2) {

@@ -991,7 +991,7 @@ final class GameSession {
           if (integerLocal89 == 3 &&
             this.integerState0641 != 3) {
             stringLocal48 = this.mixedSupport028State0001.stringArrayState0009[integerLocal75];
-            this.nodeDequeState0024.addFirst(new AnimatedTextPopup(NodeHashTableIterator.substituteIndexedPlaceholders(108, MixedSupport096.stringState0409, new String[]{stringLocal48}), 8, true), integerArgument1 + 2775);
+            this.nodeDequeState0024.addFirst(new AnimatedTextPopup(NodeHashTableIterator.substituteIndexedPlaceholders(108, AccountRequestAndQuickChatSupport.stringState0409, new String[]{stringLocal48}), 8, true), integerArgument1 + 2775);
           }
           if (this.booleanState0140 &&
             this.integerState0607 == 10) {
@@ -5059,7 +5059,7 @@ final class GameSession {
           renderingSupport009Local6.drawString(mixedSupport112Argument1.stringState0488, integerLocal1 + 1, integerLocal7 + (integerLocal2 - 1), 0, -1);
           renderingSupport009Local6.drawString(mixedSupport112Argument1.stringState0488, -1 + integerLocal1, 1 + integerLocal2 + integerLocal7, 0, -1);
           renderingSupport009Local6.drawString(mixedSupport112Argument1.stringState0488, integerLocal1 + 1, 1 + (integerLocal7 + integerLocal2), 0, -1);
-          renderingSupport009Local6.drawString(MixedSupport063.computeString0755("<b>", mixedSupport112Argument1.stringState0488, "<col=FFFFFF>", 0), integerLocal1, integerLocal2 + integerLocal7, mixedSupport112Argument1.integerState0724, -1);
+          renderingSupport009Local6.drawString(MixedSupport063.replaceAllLiteral("<b>", mixedSupport112Argument1.stringState0488, "<col=FFFFFF>", 0), integerLocal1, integerLocal2 + integerLocal7, mixedSupport112Argument1.integerState0724, -1);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qc.G(" + (mixedSupport112Argument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }

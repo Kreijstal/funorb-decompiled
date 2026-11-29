@@ -133,7 +133,7 @@ final class StartupArchiveLoadStep {
             rgbSpriteLocal24 = new RgbSprite(195, 221);
             integerLocal17 = rgbSpriteLocal24.integerState0258 / 2;
             rgbSpriteLocal24.bindAsRenderTarget();
-            AppletPageNavigation.bitmapFontState0002.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(84, MixedSupport004.stringState0015, new String[]{SoftwareFramebuffer.stringState0617}), integerLocal17, 40, 16777215, -1);
+            AppletPageNavigation.bitmapFontState0002.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(84, AccountFlowStage.stringState0015, new String[]{SoftwareFramebuffer.stringState0617}), integerLocal17, 40, 16777215, -1);
             MixedSupport013.bitmapFontState0007.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(90, RichTextWidget.stringState0450, new String[]{SoftwareFramebuffer.stringState0617}), integerLocal17, 60, 16777215, -1);
             AppletPageNavigation.bitmapFontState0002.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(126, ScorePopup.stringState0486, new String[]{PlayerNameAvailabilityValidator.stringState0291}), integerLocal17, 110, 16777215, -1);
             MixedSupport013.bitmapFontState0007.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(94, SocketFactory.stringState0611, new String[]{PlayerNameAvailabilityValidator.stringState0291}), integerLocal17, 130, 16777215, -1);
@@ -284,17 +284,17 @@ final class StartupArchiveLoadStep {
             null != WidgetThemeAndTooltipRenderer.rgbSpriteState0008) {
             RichTextLayout.rgbSpriteState0015.draw(231, 390);
             rgbSpriteLocal10 = NetworkArchiveRequest.rgbSpriteState0043;
-            if (MixedSupport109.mixedSupport116State0003.integerState0754 == 0) {
+            if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 0) {
               rgbSpriteLocal10 = AsyncUrlDownload.rgbSpriteState0037;
             }
             rgbSpriteLocal10.draw(0, 0);
             stackIntegerLocal1 = AccountDialogAndChatSupport.integerState0682;
-            if (0 == MixedSupport109.mixedSupport116State0003.integerState0754) {
+            if (0 == ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754) {
               stackIntegerLocal2 = 4;
             } else {
               stackIntegerLocal2 = 3;
             }
-            integerLocal35 = (MixedSupport051.getFixedPointSine(stackIntegerLocal1 << stackIntegerLocal2, (byte) -122) * 40 >> 16) + 40;
+            integerLocal35 = (LocalPlayerAndMenuState.getFixedPointSine(stackIntegerLocal1 << stackIntegerLocal2, (byte) -122) * 40 >> 16) + 40;
             if (integerLocal35 > 0) {
               RichTextLayout.rgbSpriteState0015.drawAdditive(230, 389, integerLocal35);
               RichTextLayout.rgbSpriteState0015.drawAdditive(232, 389, integerLocal35);
@@ -307,19 +307,19 @@ final class StartupArchiveLoadStep {
             }
             stackIntegerLocal3 = MixedSupport025.integerState0151;
             stackIntegerLocal4 = MenuSelectionInput.integerState0751;
-            stackBooleanLocal5 = (MixedSupport109.mixedSupport116State0003.integerState0754 == 0);
+            stackBooleanLocal5 = (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 0);
             LobbySocialTabs.drawMembershipBenefitsButton(stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 40);
           }
           if (null != RichTextLayout.rgbSpriteState0015 &&
             WidgetThemeAndTooltipRenderer.rgbSpriteState0008 != null) {
             RichTextLayout.rgbSpriteState0015.draw(434, 390);
             GzipDecompressor.rgbSpriteState0031.draw(0, 0);
-            if (MixedSupport109.mixedSupport116State0003.integerState0754 == 1) {
+            if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 1) {
               LobbyContactRow.recolorGreenPixelsInClip(31, 436, 7 * RichTextLayout.rgbSpriteState0015.integerState0255 / 12, 392, 64, -4 + RichTextLayout.rgbSpriteState0015.integerState0258);
             }
             stackIntegerLocal6 = MenuSelectionInput.integerState0753;
             stackIntegerLocal7 = SecondaryNodeDequeIterator.integerState0138;
-            stackBooleanLocal8 = (MixedSupport109.mixedSupport116State0003.integerState0754 == 1);
+            stackBooleanLocal8 = (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 1);
             LobbySocialTabs.drawMembershipBenefitsButton(stackIntegerLocal6, stackIntegerLocal7, stackBooleanLocal8, 40);
           }
           if (null != RenderingSupport003.rgbSpriteState0017) {
@@ -328,7 +328,7 @@ final class StartupArchiveLoadStep {
             MixedSupport073.rgbSpriteState0028.draw(586, integerLocal11);
             if (integerLocal11 < MixedSupport101.integerState0590 &&
               integerLocal11 + RenderingSupport003.rgbSpriteState0017.integerState0255 > MixedSupport101.integerState0590) {
-              integerLocal36 = (40 * MixedSupport051.getFixedPointSine(AccountDialogAndChatSupport.integerState0682 << 4, (byte) -122) >> 16) + 40;
+              integerLocal36 = (40 * LocalPlayerAndMenuState.getFixedPointSine(AccountDialogAndChatSupport.integerState0682 << 4, (byte) -122) >> 16) + 40;
               if (0 < integerLocal36) {
                 if (HashNode.integerState0069 > 269 - RenderingSupport003.rgbSpriteState0017.integerState0258 &&
                   HashNode.integerState0069 < 269) {

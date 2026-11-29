@@ -107,7 +107,7 @@ final class DialWidget extends InteractiveComponent {
         int integerLocal9;
         int integerLocal10;
         if (!ProxyAuthenticationRequiredException.booleanState0024) {
-          rgbSpriteLocal5 = MixedSupport128.rgbSpriteState0060;
+          rgbSpriteLocal5 = MenuAndChatPrivacySupport.rgbSpriteState0060;
           integerLocal9 = 320 * (MenuTransitionTimer.integerState0848 * MenuTransitionTimer.integerState0848) / 900;
           stackIntegerLocal3 = (!IconLabelWidget.booleanState0151) ? 0 : 1;
           integerLocal8 = stackIntegerLocal3;
@@ -118,7 +118,7 @@ final class DialWidget extends InteractiveComponent {
           rgbSpriteLocal5 = MenuBackgroundState.rgbSpriteState0020;
           stackIntegerLocal1 = (!MouseInput.booleanState0223) ? 0 : 1;
           integerLocal8 = stackIntegerLocal1;
-          rgbSpriteLocal6 = MixedSupport128.rgbSpriteState0060;
+          rgbSpriteLocal6 = MenuAndChatPrivacySupport.rgbSpriteState0060;
           stackIntegerLocal2 = (!IconLabelWidget.booleanState0151) ? 0 : 1;
           integerLocal7 = stackIntegerLocal2;
           integerLocal9 = 320 - MenuTransitionTimer.integerState0848 * MenuTransitionTimer.integerState0848 * 320 / 900;

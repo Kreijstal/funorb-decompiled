@@ -109,7 +109,7 @@ final class WeightedObjectCache {
         SceneWidget sceneWidgetLocal3 = null;
         try {
           DefaultTextWidgetRenderer.rgbSpriteState0001 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument1, "display_name_changed", "basic", integerArgument2 ^ 24181);
-          MixedSupport066.sceneWidgetPart010State0003 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, MixedSupport088.stringState0370, UiTextAndColourSupport.stringState0184);
+          LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, MixedSupport088.stringState0370, UiTextAndColourSupport.stringState0184);
           RenderingSupport003.sceneWidgetPart010State0001 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, BirthDateChatEnableForm.stringState0349, UsernameLoginCredentials.stringState0630);
           ValidationStatus.sceneWidgetState0112 = new SceneWidget(0L, (SceneWidget) null);
           EmailValidationError.sceneWidgetState0060 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
@@ -120,14 +120,14 @@ final class WeightedObjectCache {
           ValidationStatus.sceneWidgetState0112.addChild(EmailValidationError.sceneWidgetState0060, -16834);
           ValidationStatus.sceneWidgetState0112.addChild(TabbedPane.sceneWidgetState0114, -16834);
           ValidationStatus.sceneWidgetState0112.addChild(TextLayout.sceneWidgetState0010, -16834);
-          ValidationStatus.sceneWidgetState0112.addChild(MixedSupport066.sceneWidgetPart010State0003, integerArgument2 ^ -16309);
+          ValidationStatus.sceneWidgetState0112.addChild(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003, integerArgument2 ^ -16309);
           ValidationStatus.sceneWidgetState0112.addChild(EmailValidationError.sceneWidgetState0059, -16834);
-          MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.inheritDefinedStyleProperties(integerArgument2 ^ -32262, StrongObjectCacheEntry.sceneWidgetState0125);
-          MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.integerState0885 = 1;
+          LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.inheritDefinedStyleProperties(integerArgument2 ^ -32262, StrongObjectCacheEntry.sceneWidgetState0125);
+          LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.integerState0885 = 1;
           if (integerArgument2 != 32373) {
             WeightedObjectCache.performAction0922((byte) 92);
           }
-          sceneWidgetLocal1 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089;
+          sceneWidgetLocal1 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089;
           sceneWidgetLocal2 = sceneWidgetLocal1;
           sceneWidgetLocal2.integerState0916 = 1;
           RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089.inheritDefinedStyleProperties(integerArgument2 - 32488, StrongObjectCacheEntry.sceneWidgetState0125);

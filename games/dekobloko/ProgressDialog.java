@@ -58,7 +58,7 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final static void performAction1392(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
-        MixedSupport129 mixedSupport129Local2 = null;
+        DisplayNameAndMeshSupport mixedSupport129Local2 = null;
         RuntimeException caughtExceptionLocal3 = null;
         RuntimeException runtimeExceptionLocal4 = null;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -66,10 +66,10 @@ final class ProgressDialog extends ResizableModalDialog {
           if (integerArgument1 != -20494) {
             stringState0460 = (String) null;
           }
-          mixedSupport129Local2 = (MixedSupport129) (RichTextWidget.nodeDequeState0026.beginBackward((byte) 125));
+          mixedSupport129Local2 = (DisplayNameAndMeshSupport) (RichTextWidget.nodeDequeState0026.beginBackward((byte) 125));
           while (mixedSupport129Local2 != null) {
             AnimatedTextPopup.performAction0748(mixedSupport129Local2, (byte) -70, integerArgument2);
-            mixedSupport129Local2 = (MixedSupport129) (RichTextWidget.nodeDequeState0026.nextBackward(true));
+            mixedSupport129Local2 = (DisplayNameAndMeshSupport) (RichTextWidget.nodeDequeState0026.nextBackward(true));
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal5) {

@@ -50,9 +50,9 @@ final class ScorePopup extends HashNode {
           }
           boolean frameRemainderLocal9 = true;
           if (stringArgument1 != null) {
-            frameRemainderLocal9 = !(stringArgument1.equals(MixedSupport066.stringState0295));
+            frameRemainderLocal9 = !(stringArgument1.equals(LocalIdentityAndFriendsPanel.stringState0295));
           } else {
-            frameRemainderLocal9 = (null == MixedSupport066.stringState0295);
+            frameRemainderLocal9 = (null == LocalIdentityAndFriendsPanel.stringState0295);
           }
           if (frameRemainderLocal9) {
             if (!MixedSupport145.booleanState0222) {
@@ -88,7 +88,7 @@ final class ScorePopup extends HashNode {
             ClientException.integerState0142 = SessionAndPrivateChatState.integerState0790;
             AccountFieldStatusIndicator.integerState0573 = integerState0726;
           }
-          MixedSupport066.stringState0295 = stringArgument1;
+          LocalIdentityAndFriendsPanel.stringState0295 = stringArgument1;
           if (!MixedSupport145.booleanState0222 &&
             MixedSupport088.integerState0545 > EmailValidationError.integerState0341 &&
             MixedSupport101.booleanState0135) {

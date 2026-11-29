@@ -53,10 +53,10 @@ final class MixedSupport079 {
           objectLocal6 = RegistrationAgreementPane.computeString1033(integerArgument3, stringLocal2, false);
         }
         if (ArchiveProvider.integerState0555 == 2) {
-          objectLocal6 = ArchiveNetworkClient.computeString0351(stringLocal2, 127, integerArgument3);
+          objectLocal6 = ArchiveNetworkClient.requestAddIgnore(stringLocal2, 127, integerArgument3);
         }
         if (ArchiveProvider.integerState0555 == 3) {
-          objectLocal6 = HighscorePlayerNameEntry.computeString1491(stringLocal2, stringLocal2, integerArgument3, (byte) 125);
+          objectLocal6 = HighscorePlayerNameEntry.requestRemoveIgnore(stringLocal2, stringLocal2, integerArgument3, (byte) 125);
         }
         if (objectLocal6 == null) {
           MixedSupport139.sceneWidgetPart004State0001 = null;
@@ -64,7 +64,7 @@ final class MixedSupport079 {
           return;
         }
         stringLocal4 = (String) null;
-        ContentTransitionDialog.performAction0184(stringLocal2, (String) null, (String) (objectLocal6), (byte) -37, 2, 0);
+        ContentTransitionDialog.addLocalChatMessage(stringLocal2, (String) null, (String) (objectLocal6), (byte) -37, 2, 0);
         MixedSupport139.sceneWidgetPart004State0001 = null;
         ArchiveProvider.integerState0555 = -1;
         return;

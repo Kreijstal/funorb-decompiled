@@ -60,7 +60,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
           }
           integerLocal1 = resourceArchiveArgument1.getGroupIdByName(-1, stringArgument3);
           integerLocal3 = resourceArchiveArgument1.getFileIdByName(integerLocal1, 13030, stringArgument2);
-          stackRgbSpriteLocal4 = MixedSupport004.loadFirstRgbSpriteById(integerLocal3, 50, resourceArchiveArgument1, integerLocal1);
+          stackRgbSpriteLocal4 = AccountFlowStage.loadFirstRgbSpriteById(integerLocal3, 50, resourceArchiveArgument1, integerLocal1);
           return stackRgbSpriteLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal12 = caughtParameterLocal13;

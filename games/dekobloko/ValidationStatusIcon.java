@@ -150,7 +150,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
         }
     }
 
-    final static LobbyContactRow computeSceneWidgetPart0140551(int integerArgument1, String stringArgument2) {
+    final static LobbyContactRow findIgnoredPlayerByName(int integerArgument1, String stringArgument2) {
         String stringLocal1 = null;
         LobbyContactRow sceneWidgetPart014Local2 = null;
         String stringLocal3 = null;

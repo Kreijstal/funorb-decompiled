@@ -70,16 +70,16 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (byteArgument2 != -50) {
             return;
           }
-          sceneWidgetPart013Local1 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.beginBackward((byte) -99));
+          sceneWidgetPart013Local1 = (LobbyRoomRow) (LocalPlayerAndMenuState.nodeDequeState0009.beginBackward((byte) -99));
           while (sceneWidgetPart013Local1 != null) {
             if (sceneWidgetPart013Local1.sortsBeforeRoom(sceneWidgetPart013Argument1, false)) {
-              sceneWidgetPart013Local1 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.nextBackward(true));
+              sceneWidgetPart013Local1 = (LobbyRoomRow) (LocalPlayerAndMenuState.nodeDequeState0009.nextBackward(true));
               continue;
             }
             break;
           }
           if (sceneWidgetPart013Local1 == null) {
-            MixedSupport051.nodeDequeState0009.addFirst(sceneWidgetPart013Argument1, 2777);
+            LocalPlayerAndMenuState.nodeDequeState0009.addFirst(sceneWidgetPart013Argument1, 2777);
             return;
           }
           stackIntegerLocal4 = 114;

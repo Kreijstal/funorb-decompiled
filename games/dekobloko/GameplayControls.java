@@ -285,7 +285,7 @@ final class GameplayControls {
           integerLocal29 = StartupLogoAndNoticeState.integerState0250 << 4;
           integerLocal30 = 0;
           integerLocal31 = MenuSelectionInput.lookupFixedPointSine(integerLocal29, -58) >> 8;
-          integerLocal32 = MixedSupport128.computeInteger1634(integerLocal29, 112) >> 8;
+          integerLocal32 = MenuAndChatPrivacySupport.computeInteger1634(integerLocal29, 112) >> 8;
           if (-1 != HashNode.integerState0069 &&
             MixedSupport101.integerState0590 != -1) {
             integerLocal30 = -320 + HashNode.integerState0069;
@@ -317,7 +317,7 @@ final class GameplayControls {
               MixedSupport088.integerArrayState0171[integerLocal3] = MixedSupport088.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
             }
             LinkWidgetPainter.projectMeshAndBucketFaces(true, PopupActionMenu.integerArrayState0049, false, MixedSupport088.integerArrayState0171, true, false, mixedSupport138Local21);
-            MixedSupport129.performAction1653(mixedSupport138Local21, integerLocal31, integerLocal34, integerLocal30, false, integerLocal19, integerLocal32, integerLocal35);
+            DisplayNameAndMeshSupport.performAction1653(mixedSupport138Local21, integerLocal31, integerLocal34, integerLocal30, false, integerLocal19, integerLocal32, integerLocal35);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal36) {
@@ -401,7 +401,7 @@ final class GameplayControls {
           !InterfaceSpriteThemeBuilder.booleanArrayState0002[12])) {
           stackIntegerLocal1 = (StandardContentDialog.isOfflineMode(-30146)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal1;
-          stringLocal3 = MixedSupport109.stringState0478;
+          stringLocal3 = ChatFilterAndMembershipState.stringState0478;
           AccountCreationResultPanel.performAction1814(integerLocal2, -118, false, 1, booleanArgument1, stringLocal3);
           frameRemainderLocal4 = false;
         }

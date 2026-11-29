@@ -120,7 +120,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           if (integerLocal12 > 40) {
             integerLocal12 = 40;
           }
-          MixedSupport077.sceneWidgetState0075.setBoundsAndResetScroll(-5 + QuickChatParameterKind.sceneWidgetState0102.integerState0896 - 5, 0, 5, integerLocal12, 5);
+          AccountAndLobbyLabels.sceneWidgetState0075.setBoundsAndResetScroll(-5 + QuickChatParameterKind.sceneWidgetState0102.integerState0896 - 5, 0, 5, integerLocal12, 5);
           integerLocal13 = integerLocal12 + 5 + 2;
           for (integerLocal1 = 0; integerLocal1 < 4 + MixedSupport063.integerState0336; integerLocal1++) {
             if ((1 != integerLocal1 ||

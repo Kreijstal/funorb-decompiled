@@ -49,7 +49,7 @@ abstract class ArchiveProvider {
           PlayerNameAvailabilityValidator.integerState0354 = PlayerNameAvailabilityValidator.integerState0354 + 1;
           LoginCredentials.integerState0348 = 0;
           PlayerMenuAndTooltipSupport.integerState0757 = 0;
-          if (MixedSupport081.integerArrayState0153.length <= PlayerNameAvailabilityValidator.integerState0354) {
+          if (LobbyGameAndFriendState.integerArrayState0153.length <= PlayerNameAvailabilityValidator.integerState0354) {
             PlayerNameAvailabilityValidator.integerState0354 = 0;
             return;
           }
@@ -66,7 +66,7 @@ abstract class ArchiveProvider {
         PlayerNameAvailabilityValidator.integerState0354 = PlayerNameAvailabilityValidator.integerState0354 + 1;
         LoginCredentials.integerState0348 = 0;
         PlayerMenuAndTooltipSupport.integerState0757 = 0;
-        if (MixedSupport081.integerArrayState0153.length <= PlayerNameAvailabilityValidator.integerState0354) {
+        if (LobbyGameAndFriendState.integerArrayState0153.length <= PlayerNameAvailabilityValidator.integerState0354) {
           PlayerNameAvailabilityValidator.integerState0354 = 0;
           return;
         }

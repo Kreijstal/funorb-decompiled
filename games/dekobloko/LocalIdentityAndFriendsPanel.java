@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport066 {
+final class LocalIdentityAndFriendsPanel {
     static String stringState0293;
     static SceneWidget sceneWidgetState0068;
     static MenuSelectionInput mixedSupport116State0001;
@@ -33,7 +33,7 @@ final class MixedSupport066 {
         mixedSupport116State0001 = null;
     }
 
-    final static boolean computeBoolean0829(String stringArgument1, boolean booleanArgument2) {
+    final static boolean matchesLocalDisplayName(String stringArgument1, boolean booleanArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         CharSequence charSequenceLocal2 = null;
         boolean stackBooleanLocal3 = false;
@@ -46,7 +46,7 @@ final class MixedSupport066 {
             return false;
           }
           charSequenceLocal2 = (CharSequence) ((Object) stringArgument1);
-          stackBooleanLocal3 = MixedSupport051.stringState0212.equals(ComponentContainer.normalizeAccountName(charSequenceLocal2, (byte) 2));
+          stackBooleanLocal3 = LocalPlayerAndMenuState.stringState0212.equals(ComponentContainer.normalizeAccountName(charSequenceLocal2, (byte) 2));
           return stackBooleanLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

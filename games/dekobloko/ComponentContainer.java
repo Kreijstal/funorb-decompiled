@@ -195,14 +195,14 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           integerLocal11 = 0;
           integerLocal13 = charSequenceArgument1.length();
           while (integerLocal13 > integerLocal11) {
-            if (MixedSupport129.computeBoolean1650(charSequenceArgument1.charAt(integerLocal11), 32)) {
+            if (DisplayNameAndMeshSupport.isDisplayNameSeparator(charSequenceArgument1.charAt(integerLocal11), 32)) {
               integerLocal11++;
               continue;
             }
             break;
           }
           while (integerLocal11 < integerLocal13) {
-            if (MixedSupport129.computeBoolean1650(charSequenceArgument1.charAt(integerLocal13 - 1), 32)) {
+            if (DisplayNameAndMeshSupport.isDisplayNameSeparator(charSequenceArgument1.charAt(integerLocal13 - 1), 32)) {
               integerLocal13--;
               continue;
             }

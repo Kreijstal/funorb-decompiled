@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ChatHistorySupport extends MixedSupport024 {
+final class ChatHistorySupport extends FramedAccountTextStyle {
     static String stringState0208;
     static int integerState0265;
     static boolean booleanState0064;

@@ -38,7 +38,7 @@ abstract class ArchiveRequest extends DualNode {
           }
           if (2 == TextHotspotBounds.integerState0585 &&
             !ChatMessage.computeBoolean0666((byte) -53)) {
-            if (!WhirlpoolHasher.computeBoolean1345(TextLayout.stringState0081, 3)) {
+            if (!WhirlpoolHasher.isFriendByName(TextLayout.stringState0081, 3)) {
               objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(96, DraggableWidgetContainer.stringState0496, new String[]{MixedSupport029.stringState0149});
               if (integerLocal14 != 0) {
                 objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{MixedSupport029.stringState0149});
@@ -47,7 +47,7 @@ abstract class ArchiveRequest extends DualNode {
               objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{MixedSupport029.stringState0149});
             }
             if (GameDomainSupport004.booleanState0087) {
-              ContentTransitionDialog.performAction0184((String) null, (String) null, (String) (objectLocal5), (byte) 125, 2, 0);
+              ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, (String) (objectLocal5), (byte) 125, 2, 0);
               ProgressDialog.performAction1393(13);
             }
           }

@@ -332,7 +332,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           integerLocal9 += 28;
           renderingSupport007Local8.addMenuOption(gameDomainSupport002Local5, 122);
         }
-        GameMenuOption gameDomainSupport002Local11 = new GameMenuOption(13, MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
+        GameMenuOption gameDomainSupport002Local11 = new GameMenuOption(13, AccountRequestAndQuickChatSupport.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
         gameDomainSupport002Local11.integerState0174 = 320 - gameDomainSupport002Local11.integerState0176 / 2;
         gameDomainSupport002Local11.integerState0178 = integerLocal9;
         renderingSupport007Local8.addMenuOption(gameDomainSupport002Local11, 126);

@@ -202,13 +202,13 @@ final class VerticalScrollPane extends SceneWidget {
               stringLocal4 = DialogMessagePane.stringBuilderState0001.toString();
               stringLocal6 = stringLocal4;
               stringLocal24 = stringLocal4;
-              if (MixedSupport128.computeBoolean1635(integerArgument2 ^ 2049, stringLocal4)) {
+              if (MenuAndChatPrivacySupport.containsCurrentPassword(integerArgument2 ^ 2049, stringLocal4)) {
                 stringLocal12 = (String) null;
                 stringLocal11 = (String) null;
-                ContentTransitionDialog.performAction0184((String) null, (String) null, MixedSupport145.stringState0608, (byte) 90, 2, 0);
+                ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, MixedSupport145.stringState0608, (byte) 90, 2, 0);
                 stringLocal14 = (String) null;
                 stringLocal13 = (String) null;
-                ContentTransitionDialog.performAction0184((String) null, (String) null, GameConnectionStage.stringState0571, (byte) 69, 2, 0);
+                ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, GameConnectionStage.stringState0571, (byte) 69, 2, 0);
                 BufferedSocket.performAction1371((byte) 94);
               } else {
                 integerLocal5 = TextHotspotBounds.integerState0585;
@@ -217,7 +217,7 @@ final class VerticalScrollPane extends SceneWidget {
                   integerLocal5 = 1;
                 }
                 if (ReturnedShape.computeInteger1429(0, integerLocal5) == 2) {
-                  MixedSupport031.performAction0418(integerLocal5, integerArgument3, 1, (byte) 71);
+                  MixedSupport031.setChatChannelVisibility(integerLocal5, integerArgument3, 1, (byte) 71);
                 }
                 UiComponent.performAction0208(integerArgument1, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, -1, stringLocal4);
                 BufferedSocket.performAction1371((byte) 94);

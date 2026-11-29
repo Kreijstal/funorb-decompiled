@@ -393,14 +393,14 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         this.interactiveComponentState0002.booleanState0035 = false;
         this.interactiveComponentState0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedButtonPainter());
         this.interactiveComponentState0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new LinkWidgetPainter());
-        this.uiComponentPart021State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
+        this.uiComponentPart021State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedAccountTextStyle(10000536));
         int integerLocal3 = 20;
         int integerLocal4 = 4;
         uiComponentLocal2.setBounds(50, 270, 20, integerLocal3, -16555);
         int integerLocal5 = 200;
         integerLocal3 += 50;
         this.addChild(uiComponentLocal2, (byte) -55);
-        integerLocal3 = integerLocal3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(integerLocal3, 170, -107, MixedSupport109.stringState0476, this.uiComponentPart021State0001, RememberedLoginMethod.stringState0260));
+        integerLocal3 = integerLocal3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(integerLocal3, 170, -107, ChatFilterAndMembershipState.stringState0476, this.uiComponentPart021State0001, RememberedLoginMethod.stringState0260));
         this.interactiveComponentState0002.setBounds(40, integerLocal5, -integerLocal5 + 496 >> 1, integerLocal3, -16555);
         this.interactiveComponentState0001.setBounds(40, 60, 3 + integerLocal4, integerLocal3 + 15, -16555);
         this.interactiveComponentState0001.callbackContract006State0001 = (WidgetEventListener) (this);

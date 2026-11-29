@@ -50,7 +50,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
 
     final static SceneWidget computeSceneWidget1800(int integerArgument1) {
         int integerLocal1 = 12 % ((-44 - integerArgument1) / 51);
-        return MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108;
+        return LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108;
     }
 
     final void initializeFramebuffer(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4) {

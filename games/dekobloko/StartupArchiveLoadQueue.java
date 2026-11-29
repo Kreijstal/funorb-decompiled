@@ -257,7 +257,7 @@ final class StartupArchiveLoadQueue {
         }
     }
 
-    final static boolean computeBoolean0198(boolean booleanArgument1, CharSequence charSequenceArgument2, int integerArgument3) {
+    final static boolean hasValidDisplayNameStructure(boolean booleanArgument1, CharSequence charSequenceArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -283,12 +283,12 @@ final class StartupArchiveLoadQueue {
             stringLocal8 = ComponentContainer.normalizeAccountName(charSequenceArgument2, (byte) 2);
             if (stringLocal8 != null &&
               stringLocal8.length() >= 1) {
-              if (!MixedSupport129.computeBoolean1650(stringLocal8.charAt(0), 32) &&
-                !MixedSupport129.computeBoolean1650(stringLocal8.charAt(stringLocal8.length() - 1), 32)) {
+              if (!DisplayNameAndMeshSupport.isDisplayNameSeparator(stringLocal8.charAt(0), 32) &&
+                !DisplayNameAndMeshSupport.isDisplayNameSeparator(stringLocal8.charAt(stringLocal8.length() - 1), 32)) {
                 integerLocal9 = 0;
                 for (integerLocal1 = 0; charSequenceArgument2.length() > integerLocal1; integerLocal1++) {
                   integerLocal10 = charSequenceArgument2.charAt(integerLocal1);
-                  if (!MixedSupport129.computeBoolean1650((char) integerLocal10, 32)) {
+                  if (!DisplayNameAndMeshSupport.isDisplayNameSeparator((char) integerLocal10, 32)) {
                     integerLocal9 = 0;
                   } else {
                     integerLocal9++;

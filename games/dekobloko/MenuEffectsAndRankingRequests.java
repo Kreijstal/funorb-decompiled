@@ -42,9 +42,9 @@ final class MenuEffectsAndRankingRequests {
             integerLocal7 = AccountDialogAndChatSupport.integerArrayState0199[integerLocal1] >> 16 & 255;
             integerLocal8 = 255 & AccountDialogAndChatSupport.integerArrayState0199[integerLocal1];
             integerLocal9 = GameMenuPanel.lookupFixedPointSine(2047, integerLocal6) >> 6;
-            integerLocal10 = MixedSupport051.getFixedPointSine(integerLocal6, (byte) -122) >> 6;
+            integerLocal10 = LocalPlayerAndMenuState.getFixedPointSine(integerLocal6, (byte) -122) >> 6;
             integerLocal11 = GameMenuPanel.lookupFixedPointSine(2047, integerLocal8 + integerLocal6) >> 6;
-            integerLocal12 = MixedSupport051.getFixedPointSine(integerLocal6 + integerLocal8, (byte) -122) >> 6;
+            integerLocal12 = LocalPlayerAndMenuState.getFixedPointSine(integerLocal6 + integerLocal8, (byte) -122) >> 6;
             integerArrayLocal13 = new int[]{integerLocal2 + integerArgument4, integerArgument1 + integerLocal3, integerLocal9 + integerArgument4, integerArgument1 + integerLocal10, integerArgument4 + integerLocal11, integerLocal12 + integerArgument1};
             if (256 == integerArgument2) {
               PolygonScanlineRasterizer.fillPolygonAlpha(integerArrayLocal13, 16777215, integerLocal7);

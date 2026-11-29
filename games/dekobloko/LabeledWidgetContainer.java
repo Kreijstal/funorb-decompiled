@@ -134,10 +134,10 @@ final class LabeledWidgetContainer extends ComponentDecorator {
           if (MixedSupport070.integerState0395 == 0) {
             integerLocal13 = PasswordValidator.wrapBalancedText(stringLocal17, 116, 480, NetworkArchiveRequest.stringArrayState0031, SoftwareFramebuffer.bitmapFontState0021);
             integerLocal14 = integerLocal13 + 3;
-            MixedSupport129.integerArrayState0211 = new int[integerLocal14];
+            DisplayNameAndMeshSupport.integerArrayState0211 = new int[integerLocal14];
             AlphaWidgetContainer.stringArrayState0012 = new String[integerLocal14];
             for (integerLocal15 = 0; integerLocal15 < integerLocal14; integerLocal15++) {
-              MixedSupport129.integerArrayState0211[integerLocal15] = -1;
+              DisplayNameAndMeshSupport.integerArrayState0211[integerLocal15] = -1;
             }
             AlphaWidgetContainer.integerArrayState0039 = new int[2];
             for (integerLocal15 = 0; integerLocal15 < integerLocal13; integerLocal15++) {
@@ -145,10 +145,10 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             }
             AlphaWidgetContainer.stringArrayState0012[-3 + integerLocal14] = "";
             AlphaWidgetContainer.stringArrayState0012[integerLocal14 - 2] = stringLocal12;
-            MixedSupport129.integerArrayState0211[integerLocal14 - 2] = 0;
+            DisplayNameAndMeshSupport.integerArrayState0211[integerLocal14 - 2] = 0;
             AlphaWidgetContainer.integerArrayState0039[0] = 1;
             AlphaWidgetContainer.stringArrayState0012[-1 + integerLocal14] = ValidatedTextField.stringState0383;
-            MixedSupport129.integerArrayState0211[-1 + integerLocal14] = 1;
+            DisplayNameAndMeshSupport.integerArrayState0211[-1 + integerLocal14] = 1;
             AlphaWidgetContainer.integerArrayState0039[1] = 2;
           } else {
             if (MixedSupport070.integerState0395 != 1) {
@@ -156,10 +156,10 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             }
             integerLocal13 = PasswordValidator.wrapBalancedText(stringLocal17, 104, 480, NetworkArchiveRequest.stringArrayState0031, SoftwareFramebuffer.bitmapFontState0021);
             integerLocal14 = 2 + integerLocal13;
-            MixedSupport129.integerArrayState0211 = new int[integerLocal14];
+            DisplayNameAndMeshSupport.integerArrayState0211 = new int[integerLocal14];
             AlphaWidgetContainer.stringArrayState0012 = new String[integerLocal14];
             for (integerLocal15 = 0; integerLocal15 < integerLocal14; integerLocal15++) {
-              MixedSupport129.integerArrayState0211[integerLocal15] = -1;
+              DisplayNameAndMeshSupport.integerArrayState0211[integerLocal15] = -1;
             }
             AlphaWidgetContainer.integerArrayState0039 = new int[1];
             for (integerLocal15 = 0; integerLocal15 < integerLocal13; integerLocal15++) {
@@ -167,7 +167,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             }
             AlphaWidgetContainer.stringArrayState0012[integerLocal14 - 2] = "";
             AlphaWidgetContainer.stringArrayState0012[-1 + integerLocal14] = ValidatedTextField.stringState0383;
-            MixedSupport129.integerArrayState0211[-1 + integerLocal14] = 0;
+            DisplayNameAndMeshSupport.integerArrayState0211[-1 + integerLocal14] = 0;
             AlphaWidgetContainer.integerArrayState0039[0] = 2;
           }
           AccountCreationResultPanel.mixedSupport116State0004.integerState0756 = AlphaWidgetContainer.integerArrayState0039.length;
@@ -179,9 +179,9 @@ final class LabeledWidgetContainer extends ComponentDecorator {
           while (integerLocal20 < AlphaWidgetContainer.stringArrayState0012.length) {
             stackIntegerLocal2 = 0;
             stackStringLocal3 = AlphaWidgetContainer.stringArrayState0012[integerLocal20];
-            stackBooleanLocal4 = !(0 > MixedSupport129.integerArrayState0211[integerLocal20]);
+            stackBooleanLocal4 = !(0 > DisplayNameAndMeshSupport.integerArrayState0211[integerLocal20]);
             integerLocal19 = NetworkArchiveRequestManager.computeInteger1288(stackIntegerLocal2, stackStringLocal3, stackBooleanLocal4);
-            if (MixedSupport129.integerArrayState0211[integerLocal20] != -1) {
+            if (DisplayNameAndMeshSupport.integerArrayState0211[integerLocal20] != -1) {
               integerLocal19 = integerLocal19 + DebouncedFieldValidator.integerState0050 * 2;
             }
             if (integerLocal19 > integerLocal18) {
@@ -190,11 +190,11 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             integerLocal20++;
           }
           QuickChatCategory.integerState0018 = (PcmResampler.integerState0344 + CachedArchiveSource.integerState0433 << 1) * AccountCreationResultPanel.mixedSupport116State0004.integerState0756;
-          TileSpriteAssets.integerState0219 = -(integerLocal18 >> 1) + (MixedSupport004.integerState0029 + integerLocal18);
-          ArchiveIndex.integerState0021 = MixedSupport004.integerState0029 - (integerLocal18 >> 1);
+          TileSpriteAssets.integerState0219 = -(integerLocal18 >> 1) + (AccountFlowStage.integerState0029 + integerLocal18);
+          ArchiveIndex.integerState0021 = AccountFlowStage.integerState0029 - (integerLocal18 >> 1);
           for (integerLocal21 = 0; integerLocal21 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal21++) {
             stackIntegerLocal5 = QuickChatCategory.integerState0018;
-            if (MixedSupport129.integerArrayState0211[integerLocal21] < 0) {
+            if (DisplayNameAndMeshSupport.integerArrayState0211[integerLocal21] < 0) {
               stackIntegerLocal6 = ComponentDecorator.integerState0497;
             } else {
               stackIntegerLocal6 = BirthDateInput.integerState0835;

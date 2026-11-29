@@ -252,7 +252,7 @@ final class VertexMesh {
               if (integerLocal22 == 0) {
                 stackStringLocal6 = MixedSupport145.stringState0610;
               } else {
-                stackStringLocal6 = MixedSupport004.stringState0016;
+                stackStringLocal6 = AccountFlowStage.stringState0016;
               }
               stackSceneWidgetLocal4.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(stackIntegerLocal5, stackStringLocal6, new String[]{MusicTrackPlayback.sceneWidgetState0091.stringState0598});
               ComponentDecorator.sceneWidgetState0078.booleanState0212 = true;
@@ -332,7 +332,7 @@ final class VertexMesh {
                 MixedSupport122.performAction1603(integerArgument1, true);
               }
             }
-            MixedSupport081.performAction1030(ValidationStatusIcon.sceneWidgetPart013State0002, true, integerArgument1, (byte) -127);
+            LobbyGameAndFriendState.performAction1030(ValidationStatusIcon.sceneWidgetPart013State0002, true, integerArgument1, (byte) -127);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal37) {

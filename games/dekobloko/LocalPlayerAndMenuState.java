@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport051 {
+final class LocalPlayerAndMenuState {
     static String stringState0210;
     static String stringState0211;
     static String stringState0212;
@@ -34,7 +34,7 @@ final class MixedSupport051 {
           return;
         }
         MouseInput.longState0054 = MixedSupport062.correctedCurrentTimeMillis(4);
-        MixedSupport004.integerState0030 = 0;
+        AccountFlowStage.integerState0030 = 0;
     }
 
     final static void performAction0605(int integerArgument1, boolean booleanArgument2) {
@@ -58,12 +58,12 @@ final class MixedSupport051 {
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(integerArgument1 + 310, 117, 242, 6316128);
         UiTextAndColourSupport.drawOutlinedText(130, 256, 16694016, HighscoreTableRequest.stringState0303, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
-        EmailDomainLabelValidator.drawOutlinedWrappedText(120, 0, 145, MixedSupport024.stringState0116, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 320);
+        EmailDomainLabelValidator.drawOutlinedWrappedText(120, 0, 145, FramedAccountTextStyle.stringState0116, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 320);
         AppletPageNavigation.rgbSpriteState0005.draw(455 + integerArgument1, 123);
         if (!booleanArgument2) {
           UiTextAndColourSupport.drawOutlinedText(240, 256, 16694016, LoginCredentialPayload.stringState0185, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
           EmailDomainLabelValidator.drawOutlinedWrappedText(120, 0, 255, MixedSupport005.stringState0019, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 320 + integerArgument1);
-          MixedSupport077.rgbSpriteState0032.draw(465 + integerArgument1, 235);
+          AccountAndLobbyLabels.rgbSpriteState0032.draw(465 + integerArgument1, 235);
           return;
         }
     }
@@ -105,7 +105,7 @@ final class MixedSupport051 {
         return stackBooleanLocal1;
     }
 
-    final static void performAction0606(GameMenuPanel renderingSupport007Argument1, byte byteArgument2) {
+    final static void advanceOtherMenuClosingAnimations(GameMenuPanel renderingSupport007Argument1, byte byteArgument2) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -149,7 +149,7 @@ final class MixedSupport051 {
             MixedSupport033.renderingSupport007State0004.integerState0363 > 0) {
             MixedSupport033.renderingSupport007State0004.integerState0363 = MixedSupport033.renderingSupport007State0004.integerState0363 - 1;
           }
-          if (MenuBackgroundState.rgbSpriteState0020 == MixedSupport128.rgbSpriteState0060 &&
+          if (MenuBackgroundState.rgbSpriteState0020 == MenuAndChatPrivacySupport.rgbSpriteState0060 &&
             renderingSupport007Argument1 != null &&
             20 > renderingSupport007Argument1.integerState0363) {
             renderingSupport007Argument1.integerState0365 = renderingSupport007Argument1.integerState0365 + 16;

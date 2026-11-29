@@ -64,7 +64,7 @@ final class AchievementSubmission extends HashNode {
           }
         }
         if (!booleanArgument2) {
-          FullscreenStatusDialog.stringState0248 = MixedSupport077.readHuffmanCompressedText(80, 0, cipherPacketBufferLocal10);
+          FullscreenStatusDialog.stringState0248 = AccountAndLobbyLabels.readHuffmanCompressedText(80, 0, cipherPacketBufferLocal10);
           MultiplayerSessionState.integerArrayState0043 = null;
           return new ChatMessage(booleanArgument2);
         }

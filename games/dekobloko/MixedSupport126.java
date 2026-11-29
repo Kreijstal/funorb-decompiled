@@ -26,7 +26,7 @@ final class MixedSupport126 {
           integerLocal1 = 0;
           integerLocal2 = ClientPlatformUtilities.integerState0221;
           while (EditableTextField.stringArrayState0039.length > integerLocal1) {
-            integerLocal3 = MixedSupport066.integerArrayState0119[integerLocal1];
+            integerLocal3 = LocalIdentityAndFriendsPanel.integerArrayState0119[integerLocal1];
             if (integerLocal3 >= 0) {
               integerLocal4 = NodeHashTable.computeInteger1504(false, EditableTextField.stringArrayState0039[integerLocal1], true);
               integerLocal5 = BufferedSocket.integerState0661 - (integerLocal4 >> 1);

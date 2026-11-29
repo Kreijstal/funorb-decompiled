@@ -200,7 +200,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static boolean computeBoolean1345(String stringArgument1, int integerArgument2) {
+    final static boolean isFriendByName(String stringArgument1, int integerArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;

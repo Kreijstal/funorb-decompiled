@@ -35,7 +35,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             this.getValidationStatus((String) null, (byte) -35);
           }
           if (this.getValidationStatus(stringArgument1, (byte) -40) != ReturnedShapeUpdate.validationStatusState0005) {
-            return MixedSupport077.stringState0331;
+            return AccountAndLobbyLabels.stringState0331;
           }
           stackStringLocal3 = IntrusiveNodeHashTable.stringState0363;
           return stackStringLocal3;

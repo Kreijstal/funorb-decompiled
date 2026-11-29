@@ -9,7 +9,7 @@ final class ReflectionCheckRequest extends HashNode {
     int integerState0407;
     static GameConnectionStage mixedSupport132State0005;
     int[] integerArrayState0136;
-    static MixedSupport004 mixedSupport004State0002;
+    static AccountFlowStage mixedSupport004State0002;
     byte[][][] byteArrayArrayArrayState0002;
     static RgbSprite rgbSpriteState0027;
     static int[] integerArrayState0137;
@@ -51,7 +51,7 @@ final class ReflectionCheckRequest extends HashNode {
         mixedSupport132State0005 = new GameConnectionStage();
         stringState0316 = "Unable to delete friend - system busy";
         integerArrayState0137 = new int[8192];
-        mixedSupport004State0002 = new MixedSupport004();
+        mixedSupport004State0002 = new AccountFlowStage();
         mixedSupport080State0002 = new FullscreenNoticeType();
         stringState0317 = "Bugs";
     }

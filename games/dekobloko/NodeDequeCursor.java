@@ -302,7 +302,7 @@ final class NodeDequeCursor {
         }
     }
 
-    final static boolean computeBoolean1418(CharSequence charSequenceArgument1, int integerArgument2) {
+    final static boolean isValidStrictDisplayName(CharSequence charSequenceArgument1, int integerArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -311,7 +311,7 @@ final class NodeDequeCursor {
         RuntimeException caughtExceptionLocal6 = null;
         try {
           if (integerArgument2 == -27454) {
-            stackBooleanLocal2 = MixedSupport129.computeBoolean1652(charSequenceArgument1, false, 100);
+            stackBooleanLocal2 = DisplayNameAndMeshSupport.hasValidDisplayNameWithSeparators(charSequenceArgument1, false, 100);
             return stackBooleanLocal2;
           }
           return false;

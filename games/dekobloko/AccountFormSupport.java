@@ -28,7 +28,7 @@ final class AccountFormSupport {
           if (BirthDateValidator.containsNonAsciiAlphanumeric(stringArgument3, 0)) {
             return false;
           }
-          if (MixedSupport081.computeBoolean1029(stringArgument3, (byte) -111)) {
+          if (LobbyGameAndFriendState.computeBoolean1029(stringArgument3, (byte) -111)) {
             return false;
           }
           if (DekoBlokoClient.isPasswordLengthInvalid(92, stringArgument3)) {

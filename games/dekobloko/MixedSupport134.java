@@ -58,10 +58,10 @@ final class MixedSupport134 {
     final static void performAction1685(int integerArgument1) {
         if (integerArgument1 != 0) {
           MixedSupport134.performAction1685(118);
-          DualNode.performAction0127((byte) 123, GameplayControls.sceneWidgetPart005State0003);
+          DualNode.showQuickChatMenu((byte) 123, GameplayControls.sceneWidgetPart005State0003);
           return;
         }
-        DualNode.performAction0127((byte) 123, GameplayControls.sceneWidgetPart005State0003);
+        DualNode.showQuickChatMenu((byte) 123, GameplayControls.sceneWidgetPart005State0003);
     }
 
     public static void resetStaticState(int integerArgument1) {

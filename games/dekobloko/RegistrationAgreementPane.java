@@ -107,7 +107,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
         integerLocal14 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           charSequenceLocal19 = (CharSequence) ((Object) stringArgument2);
-          if (!DisplayMode.computeBoolean0340(charSequenceLocal19, (byte) -70)) {
+          if (!DisplayMode.isValidDisplayName(charSequenceLocal19, (byte) -70)) {
             stackStringLocal1 = RenderingSupport003.stringState0199;
             return stackStringLocal1;
           }

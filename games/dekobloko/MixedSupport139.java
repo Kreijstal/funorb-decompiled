@@ -23,18 +23,18 @@ final class MixedSupport139 {
         longLocal1 = MixedSupport062.correctedCurrentTimeMillis(4);
         longLocal2 = -MouseInput.longState0054 + longLocal1;
         if (longLocal2 > 30000L) {
-          MixedSupport004.integerState0030 = 0;
+          AccountFlowStage.integerState0030 = 0;
           MouseInput.longState0054 = longLocal1;
           return true;
         }
         integerLocal3 = 3000;
-        if (MixedSupport004.integerState0030 >= 7) {
+        if (AccountFlowStage.integerState0030 >= 7) {
           integerLocal3 = 12000;
         } else {
-          if (MixedSupport004.integerState0030 >= 5) {
+          if (AccountFlowStage.integerState0030 >= 5) {
             integerLocal3 = 9000;
           } else {
-            if (MixedSupport004.integerState0030 >= 3) {
+            if (AccountFlowStage.integerState0030 >= 3) {
               integerLocal3 = 6000;
             }
           }
@@ -43,7 +43,7 @@ final class MixedSupport139 {
           return false;
         }
         MouseInput.longState0054 = longLocal1;
-        MixedSupport004.integerState0030 = MixedSupport004.integerState0030 + 1;
+        AccountFlowStage.integerState0030 = AccountFlowStage.integerState0030 + 1;
         return true;
     }
 

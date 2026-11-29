@@ -627,7 +627,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (frameCompletedLocal17) {
                       stringLocal13 = stringLocal8.substring(6, integerLocal11);
-                      if (DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal13)) &&
+                      if (DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal13)) &&
                         !(StartupArchiveLoadQueue.computeInteger0191((byte) 51, (CharSequence) ((Object) stringLocal13)) >= 10)) {
                         this.showErrorPage(true, "wrongjava");
                         frameRemainderLocal15 = (integerLocal14 != 0);

@@ -45,7 +45,7 @@ final class LevelProgressStateRequest extends HashNode {
             }
             sceneWidgetPart012Local2 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.nextBackward(true));
           }
-          sceneWidgetPart013Local3 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.beginBackward((byte) 26));
+          sceneWidgetPart013Local3 = (LobbyRoomRow) (LocalPlayerAndMenuState.nodeDequeState0009.beginBackward((byte) 26));
           while (sceneWidgetPart013Local3 != null) {
             if (sceneWidgetPart013Local3.integerState0846 > 0) {
               sceneWidgetPart013Local3.integerState0846 = sceneWidgetPart013Local3.integerState0846 - 1;
@@ -56,7 +56,7 @@ final class LevelProgressStateRequest extends HashNode {
                 }
               }
             }
-            sceneWidgetPart013Local3 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.nextBackward(true));
+            sceneWidgetPart013Local3 = (LobbyRoomRow) (LocalPlayerAndMenuState.nodeDequeState0009.nextBackward(true));
           }
           sceneWidgetPart012Local7 = (LobbyPlayerRow) (IntHashTable.nodeDequeState0021.beginBackward((byte) 50));
           while (sceneWidgetPart012Local7 != null) {

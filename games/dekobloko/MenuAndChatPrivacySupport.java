@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport128 {
+final class MenuAndChatPrivacySupport {
     static RgbSprite rgbSpriteState0060;
     static String stringState0555;
     static String stringState0556;
     static String stringState0557;
 
-    final static boolean computeBoolean1635(int integerArgument1, String stringArgument2) {
+    final static boolean containsCurrentPassword(int integerArgument1, String stringArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         String stringLocal2 = null;
         boolean stackBooleanLocal3 = false;
@@ -21,7 +21,7 @@ final class MixedSupport128 {
           }
           if (integerArgument1 != 2048) {
             stringLocal2 = (String) null;
-            MixedSupport128.computeBoolean1635(-5, (String) null);
+            MenuAndChatPrivacySupport.containsCurrentPassword(-5, (String) null);
           }
           stackBooleanLocal3 = !(stringArgument2.toLowerCase().indexOf(HuffmanCodec.stringState0288.toLowerCase()) < 0);
           return stackBooleanLocal3;
@@ -47,7 +47,7 @@ final class MixedSupport128 {
           stringState0557 = null;
           return;
         }
-        MixedSupport128.computeInteger1634(-36, 12);
+        MenuAndChatPrivacySupport.computeInteger1634(-36, 12);
         stringState0557 = null;
     }
 

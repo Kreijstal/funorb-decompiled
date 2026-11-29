@@ -23,7 +23,7 @@ final class GameTextResources {
           if (integerArgument1 >= -14) {
             GameTextResources.resetStaticState(95);
           }
-          stackByteArrayLocal2 = MixedSupport096.resourceArchiveState0014.getFileByName(0, stringArgument2, "");
+          stackByteArrayLocal2 = AccountRequestAndQuickChatSupport.resourceArchiveState0014.getFileByName(0, stringArgument2, "");
           return stackByteArrayLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

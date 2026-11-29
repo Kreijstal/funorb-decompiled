@@ -82,7 +82,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
               this.interactiveComponentState0004 = new InteractiveComponent(ArchiveContainerDecoder.stringState0246, (WidgetEventListener) (this));
             }
           }
-          this.uiComponentPart028State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
+          this.uiComponentPart028State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedAccountTextStyle(10000536));
           this.uiComponentPart028State0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new ChatHistorySupport(10000536));
           mixedSupport041Local17 = new FramedButtonPainter();
           this.interactiveComponentState0005.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local17);

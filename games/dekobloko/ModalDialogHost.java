@@ -7,7 +7,7 @@ final class ModalDialogHost extends ComponentDecorator {
     static String stringState0296;
     private NodeDeque nodeDequeState0012;
     static String stringState0297;
-    static MixedSupport004 mixedSupport004State0001;
+    static AccountFlowStage mixedSupport004State0001;
     static SoundCache networkSupport011State0001;
 
     final ModalDialog getTopOpenDialog(byte byteArgument1) {
@@ -195,7 +195,7 @@ final class ModalDialogHost extends ComponentDecorator {
     final void snapAndPruneDialogs(byte byteArgument1) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (byteArgument1 != -66) {
-          mixedSupport004State0001 = (MixedSupport004) null;
+          mixedSupport004State0001 = (AccountFlowStage) null;
         }
         NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0012);
         ModalDialog uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.beginBackward((byte) 71));

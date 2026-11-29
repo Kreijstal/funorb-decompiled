@@ -70,7 +70,7 @@ final class MarkerSliderPainter implements WidgetRenderer {
           gameDomainSupport002Local4.integerState0178 = 372;
           gameDomainSupport002Local3.integerState0178 = 372;
         }
-        GameMenuOption gameDomainSupport002Local9 = new GameMenuOption(13, MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
+        GameMenuOption gameDomainSupport002Local9 = new GameMenuOption(13, AccountRequestAndQuickChatSupport.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
         gameDomainSupport002Local9.integerState0174 = -(gameDomainSupport002Local9.integerState0176 / 2) + 320;
         gameDomainSupport002Local9.integerState0178 = 415;
         renderingSupport007Local7.addMenuOption(gameDomainSupport002Local9, 115);

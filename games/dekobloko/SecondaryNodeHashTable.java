@@ -165,8 +165,8 @@ final class SecondaryNodeHashTable {
           if (null == sceneWidgetArgument1.nodeDequeState0034) {
             sceneWidgetArgument1.nodeDequeState0034 = new NodeDeque();
           }
-          MixedSupport051.nodeDequeState0009 = sceneWidgetArgument1.nodeDequeState0034;
-          MixedSupport051.nodeDequeState0009.clear(integerArgument3 ^ 105);
+          LocalPlayerAndMenuState.nodeDequeState0009 = sceneWidgetArgument1.nodeDequeState0034;
+          LocalPlayerAndMenuState.nodeDequeState0009.clear(integerArgument3 ^ 105);
           MixedSupport121.secondaryNodeHashTableState0005 = new SecondaryNodeHashTable(integerArgument10);
           if (sceneWidgetArgument6.nodeDequeState0034 == null) {
             sceneWidgetArgument6.nodeDequeState0034 = new NodeDeque();

@@ -50,7 +50,7 @@ final class IterableNodeCollection implements Iterable {
             gameDomainSupport002Local11.integerState0178 = 387;
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local11, 123);
           }
-          gameDomainSupport002Local12 = new GameMenuOption(13, MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
+          gameDomainSupport002Local12 = new GameMenuOption(13, AccountRequestAndQuickChatSupport.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
           if (integerArgument4 > -103) {
             IterableNodeCollection.performAction1656(-120);
           }
@@ -145,7 +145,7 @@ final class IterableNodeCollection implements Iterable {
         integerLocal16 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           integerLocal7 = -ArchiveIndex.integerState0021 + TileSpriteAssets.integerState0219;
-          ArchiveIndex.integerState0021 = -(integerLocal7 >> 1) + MixedSupport004.integerState0029;
+          ArchiveIndex.integerState0021 = -(integerLocal7 >> 1) + AccountFlowStage.integerState0029;
           if (integerArgument1 != 32659) {
             indexedSpriteArrayLocal17 = (IndexedSprite[]) null;
             IterableNodeCollection.performAction1658((IndexedSprite[]) null, (byte) 12);
@@ -154,7 +154,7 @@ final class IterableNodeCollection implements Iterable {
           LobbyOptionsArtwork.integerState0721 = -(QuickChatCategory.integerState0018 >> 1) + MixedSupport070.integerState0402;
           integerLocal9 = LobbyOptionsArtwork.integerState0721;
           for (integerLocal1 = 0; integerLocal1 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal1++) {
-            integerLocal10 = MixedSupport129.integerArrayState0211[integerLocal1];
+            integerLocal10 = DisplayNameAndMeshSupport.integerArrayState0211[integerLocal1];
             if (integerLocal10 >= 0) {
               if (AccountCreationResultPanel.mixedSupport116State0004.integerState0754 == integerLocal10) {
                 integerLocal11 = LobbyGameContextSupport.integerState0271;
@@ -169,7 +169,7 @@ final class IterableNodeCollection implements Iterable {
             stackStringLocal3 = stringLocal12;
             stackBooleanLocal4 = !(integerLocal10 < 0);
             integerLocal13 = NetworkArchiveRequestManager.computeInteger1288(stackIntegerLocal2, stackStringLocal3, stackBooleanLocal4);
-            integerLocal14 = -(integerLocal13 >> 1) + MixedSupport004.integerState0029;
+            integerLocal14 = -(integerLocal13 >> 1) + AccountFlowStage.integerState0029;
             if (integerLocal10 >= 0) {
               integerLocal9 = integerLocal9 + PcmResampler.integerState0344;
               if (integerLocal10 != AccountCreationResultPanel.mixedSupport116State0004.integerState0754) {

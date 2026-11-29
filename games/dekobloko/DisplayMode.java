@@ -20,12 +20,12 @@ final class DisplayMode {
         }
         int integerLocal1 = ValidationStatusIcon.sceneWidgetPart013State0002 != null ? 1 : 0;
         if (KeyboardEventState.integerState0931 == 9 &&
-          MixedSupport096.computeBoolean1213(IterableNodeCollection.integerState0802, integerArgument3 - 6772, IntrusiveNodeHashTable.longState0032, LoginPanel.stringState0226, SoftwareFramebuffer.integerArrayState0259)) {
+          AccountRequestAndQuickChatSupport.canOpenQuickChatShortcuts(IterableNodeCollection.integerState0802, integerArgument3 - 6772, IntrusiveNodeHashTable.longState0032, LoginPanel.stringState0226, SoftwareFramebuffer.integerArrayState0259)) {
           if (2 != IterableNodeCollection.integerState0802 &&
             integerLocal1 != 0) {
             return false;
           }
-          return ReturnedShapeUpdate.computeBoolean1759(SoftwareFramebuffer.integerArrayState0259, IntrusiveNodeHashTable.longState0032, LoginPanel.stringState0226, -12, IterableNodeCollection.integerState0802);
+          return ReturnedShapeUpdate.openQuickChatShortcuts(SoftwareFramebuffer.integerArrayState0259, IntrusiveNodeHashTable.longState0032, LoginPanel.stringState0226, -12, IterableNodeCollection.integerState0802);
         }
         if (KeyboardEventState.integerState0931 == 10) {
           if (integerLocal1 != 0) {
@@ -39,7 +39,7 @@ final class DisplayMode {
             return false;
           }
           if (AlternateUsernameLoginCredentials.integerState0596 == 2 &&
-            !HighscorePlayerNameEntry.computeBoolean1490(MultiplayerSessionState.stringState0164, integerArgument3 ^ 6671, MixedSupport077.longState0029)) {
+            !HighscorePlayerNameEntry.canSendPrivateQuickChatTo(MultiplayerSessionState.stringState0164, integerArgument3 ^ 6671, AccountAndLobbyLabels.longState0029)) {
             return false;
           }
           if (AlternateUsernameLoginCredentials.integerState0596 != 2 &&
@@ -88,7 +88,7 @@ final class DisplayMode {
         RichTextWidget.performAction1363(booleanArgument1, (byte) -108);
     }
 
-    final static boolean computeBoolean0340(CharSequence charSequenceArgument1, byte byteArgument2) {
+    final static boolean isValidDisplayName(CharSequence charSequenceArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -98,7 +98,7 @@ final class DisplayMode {
         RuntimeException caughtExceptionLocal7 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (!StartupArchiveLoadQueue.computeBoolean0198(true, charSequenceArgument1, 4564)) {
+          if (!StartupArchiveLoadQueue.hasValidDisplayNameStructure(true, charSequenceArgument1, 4564)) {
             return false;
           }
           for (integerLocal1 = 0; charSequenceArgument1.length() > integerLocal1; integerLocal1++) {

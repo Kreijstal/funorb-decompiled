@@ -15,10 +15,10 @@ final class HuffmanCodec {
         int integerLocal2;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (Framebuffer.integerState0192 > 0) {
-          if (MixedSupport077.displayModeControllerState0001 == null) {
+          if (AccountAndLobbyLabels.displayModeControllerState0001 == null) {
             MultiplayerRankingTable.fullscreenCanvasState0001 = HighscorePlayerNameEntry.createFullscreenCanvas(640, GzipDecompressor.platformServiceState0003, 0, 0, 82, 480);
           } else {
-            MultiplayerRankingTable.fullscreenCanvasState0001 = MixedSupport077.displayModeControllerState0001.enterFullscreen(27134);
+            MultiplayerRankingTable.fullscreenCanvasState0001 = AccountAndLobbyLabels.displayModeControllerState0001.enterFullscreen(27134);
             MixedSupport095.performAction1204(2, (byte) -30);
           }
           if (null == MultiplayerRankingTable.fullscreenCanvasState0001) {
@@ -33,7 +33,7 @@ final class HuffmanCodec {
         if (integerArgument1 != 2) {
           integerState0352 = -30;
         }
-        if (MixedSupport077.displayModeControllerState0001 == null &&
+        if (AccountAndLobbyLabels.displayModeControllerState0001 == null &&
           RememberedLoginMethod.booleanState0078) {
           ModalDialog.showClientNotice(integerArgument1 - 73, integerLocal1, booleanArgument2);
         }

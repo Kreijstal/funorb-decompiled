@@ -137,7 +137,7 @@ final class DelayedInboundPacket extends HashNode {
             for (integerLocal1 = 0; integerLocal15 > integerLocal1; integerLocal1++) {
               boolean frameCompletedLocal17 = true;
               if (mixedSupport068Argument4.longArrayArrayState0001[integerArgument3][integerLocal1] == mixedSupport072Argument2.longState0024 &&
-                MixedSupport066.computeBoolean0829(mixedSupport068Argument4.stringArrayArrayState0004[integerArgument3][integerLocal1], true)) {
+                LocalIdentityAndFriendsPanel.matchesLocalDisplayName(mixedSupport068Argument4.stringArrayArrayState0004[integerArgument3][integerLocal1], true)) {
                 for (integerLocal2 = 0; integerLocal2 < integerLocal13; integerLocal2++) {
                   if (mixedSupport068Argument4.integerArrayArrayState0014[integerArgument3][integerLocal13 * integerLocal1 + integerLocal2] != mixedSupport072Argument2.integerArrayState0139[integerLocal2]) {
                     frameCompletedLocal17 = false;

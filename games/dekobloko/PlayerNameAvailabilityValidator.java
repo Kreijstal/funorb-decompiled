@@ -33,7 +33,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             PlayerNameAvailabilityValidator.replaceCharacter('�', (String) null, (String) null, 32);
           }
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument1);
-          if (!NodeDequeCursor.computeBoolean1418(charSequenceLocal4, byteArgument2 ^ 27418)) {
+          if (!NodeDequeCursor.isValidStrictDisplayName(charSequenceLocal4, byteArgument2 ^ 27418)) {
             stackValidationStatusLocal5 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal5;
           }

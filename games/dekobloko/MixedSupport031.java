@@ -8,27 +8,27 @@ final class MixedSupport031 {
     static boolean booleanState0032;
     static ResourceArchive resourceArchiveState0005;
 
-    final static void performAction0418(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
+    final static void setChatChannelVisibility(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
         if (integerArgument1 != 0) {
           if (1 != integerArgument1) {
             if (2 == integerArgument1 &&
               integerArgument3 != PacketBuffer.integerState0936) {
               PacketBuffer.integerState0936 = integerArgument3;
-              MixedSupport109.booleanState0162 = true;
-              BirthDateChatEnableForm.performAction1044((byte) 120, integerArgument2);
+              ChatFilterAndMembershipState.booleanState0162 = true;
+              BirthDateChatEnableForm.writeChatVisibilitySettings((byte) 120, integerArgument2);
             }
           } else {
             if (KeyboardEventState.integerState0932 == integerArgument3) {
               if (2 == integerArgument1 &&
                 integerArgument3 != PacketBuffer.integerState0936) {
                 PacketBuffer.integerState0936 = integerArgument3;
-                MixedSupport109.booleanState0162 = true;
-                BirthDateChatEnableForm.performAction1044((byte) 120, integerArgument2);
+                ChatFilterAndMembershipState.booleanState0162 = true;
+                BirthDateChatEnableForm.writeChatVisibilitySettings((byte) 120, integerArgument2);
               }
             } else {
-              MixedSupport109.booleanState0162 = true;
+              ChatFilterAndMembershipState.booleanState0162 = true;
               KeyboardEventState.integerState0932 = integerArgument3;
-              BirthDateChatEnableForm.performAction1044((byte) 108, integerArgument2);
+              BirthDateChatEnableForm.writeChatVisibilitySettings((byte) 108, integerArgument2);
               if (2 == integerArgument1) {
                 if (integerArgument3 == PacketBuffer.integerState0936) {
                   if (byteArgument4 <= 67) {
@@ -37,28 +37,28 @@ final class MixedSupport031 {
                   return;
                 }
                 PacketBuffer.integerState0936 = integerArgument3;
-                MixedSupport109.booleanState0162 = true;
-                BirthDateChatEnableForm.performAction1044((byte) 120, integerArgument2);
+                ChatFilterAndMembershipState.booleanState0162 = true;
+                BirthDateChatEnableForm.writeChatVisibilitySettings((byte) 120, integerArgument2);
               }
             }
           }
         } else {
           if (BufferedSocket.integerState0667 != integerArgument3) {
-            MixedSupport109.booleanState0162 = true;
+            ChatFilterAndMembershipState.booleanState0162 = true;
             BufferedSocket.integerState0667 = integerArgument3;
-            BirthDateChatEnableForm.performAction1044((byte) 125, integerArgument2);
+            BirthDateChatEnableForm.writeChatVisibilitySettings((byte) 125, integerArgument2);
           }
           if (1 == integerArgument1 &&
             KeyboardEventState.integerState0932 != integerArgument3) {
-            MixedSupport109.booleanState0162 = true;
+            ChatFilterAndMembershipState.booleanState0162 = true;
             KeyboardEventState.integerState0932 = integerArgument3;
-            BirthDateChatEnableForm.performAction1044((byte) 108, integerArgument2);
+            BirthDateChatEnableForm.writeChatVisibilitySettings((byte) 108, integerArgument2);
           }
           if (2 == integerArgument1 &&
             integerArgument3 != PacketBuffer.integerState0936) {
             PacketBuffer.integerState0936 = integerArgument3;
-            MixedSupport109.booleanState0162 = true;
-            BirthDateChatEnableForm.performAction1044((byte) 120, integerArgument2);
+            ChatFilterAndMembershipState.booleanState0162 = true;
+            BirthDateChatEnableForm.writeChatVisibilitySettings((byte) 120, integerArgument2);
           }
         }
         if (byteArgument4 > 67) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport129 extends HashNode {
+final class DisplayNameAndMeshSupport extends HashNode {
     static int[] integerArrayState0211;
     int integerState0800;
     static String stringState0559;
@@ -232,7 +232,7 @@ final class MixedSupport129 extends HashNode {
         }
     }
 
-    final static boolean computeBoolean1652(CharSequence charSequenceArgument1, boolean booleanArgument2, int integerArgument3) {
+    final static boolean hasValidDisplayNameWithSeparators(CharSequence charSequenceArgument1, boolean booleanArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -243,11 +243,11 @@ final class MixedSupport129 extends HashNode {
         RuntimeException caughtExceptionLocal8 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (!StartupArchiveLoadQueue.computeBoolean0198(booleanArgument2, charSequenceArgument1, 4564)) {
+          if (!StartupArchiveLoadQueue.hasValidDisplayNameStructure(booleanArgument2, charSequenceArgument1, 4564)) {
             return false;
           }
           for (integerLocal1 = 0; integerLocal1 < charSequenceArgument1.length(); integerLocal1++) {
-            if (!ChatAndSpriteSupport.computeBoolean0252(charSequenceArgument1.charAt(integerLocal1), (byte) 82)) {
+            if (!ChatAndSpriteSupport.isDisplayNameCharacterWithSeparators(charSequenceArgument1.charAt(integerLocal1), (byte) 82)) {
               return false;
             }
           }
@@ -271,16 +271,16 @@ final class MixedSupport129 extends HashNode {
         integerArrayState0211 = null;
         if (integerArgument1 != -21771) {
           CharSequence charSequenceLocal1 = (CharSequence) null;
-          MixedSupport129.computeBoolean1652((CharSequence) null, false, -92);
+          DisplayNameAndMeshSupport.hasValidDisplayNameWithSeparators((CharSequence) null, false, -92);
         }
         stringState0559 = null;
     }
 
-    private MixedSupport129() throws Throwable {
+    private DisplayNameAndMeshSupport() throws Throwable {
         throw new Error();
     }
 
-    final static boolean computeBoolean1650(char characterArgument1, int integerArgument2) {
+    final static boolean isDisplayNameSeparator(char characterArgument1, int integerArgument2) {
         boolean stackBooleanLocal1 = false;
         if (integerArgument2 != 32) {
           return false;

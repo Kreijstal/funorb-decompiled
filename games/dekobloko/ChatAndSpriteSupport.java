@@ -87,7 +87,7 @@ final class ChatAndSpriteSupport {
         }
     }
 
-    final static boolean computeBoolean0252(char characterArgument1, byte byteArgument2) {
+    final static boolean isDisplayNameCharacterWithSeparators(char characterArgument1, byte byteArgument2) {
         if (byteArgument2 < 66) {
           ChatAndSpriteSupport.clearChatCategoryCounts((byte) -16);
         }

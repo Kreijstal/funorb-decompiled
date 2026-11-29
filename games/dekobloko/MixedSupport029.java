@@ -82,7 +82,7 @@ final class MixedSupport029 {
         }
     }
 
-    final static void performAction0406(int integerArgument1) {
+    final static void returnToLoginScreen(int integerArgument1) {
         if (!MixedSupport134.booleanState0194) {
           throw new IllegalStateException();
         }
@@ -112,7 +112,7 @@ final class MixedSupport029 {
         RuntimeException runtimeExceptionLocal13 = null;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (MixedSupport081.secondaryNodeHashTableState0003 == null) {
+          if (LobbyGameAndFriendState.secondaryNodeHashTableState0003 == null) {
             return null;
           }
           if (stringArgument1 == null) {
@@ -127,7 +127,7 @@ final class MixedSupport029 {
           if (stringLocal1 == null) {
             return null;
           }
-          sceneWidgetPart014Local3 = (LobbyContactRow) (MixedSupport081.secondaryNodeHashTableState0003.get(24710, (long)stringLocal1.hashCode()));
+          sceneWidgetPart014Local3 = (LobbyContactRow) (LobbyGameAndFriendState.secondaryNodeHashTableState0003.get(24710, (long)stringLocal1.hashCode()));
           while (sceneWidgetPart014Local3 != null) {
             charSequenceLocal7 = (CharSequence) ((Object) sceneWidgetPart014Local3.stringState0606);
             stringLocal4 = ComponentContainer.normalizeAccountName(charSequenceLocal7, (byte) 2);
@@ -135,7 +135,7 @@ final class MixedSupport029 {
               stackSceneWidgetPart014Local8 = sceneWidgetPart014Local3;
               return stackSceneWidgetPart014Local8;
             }
-            sceneWidgetPart014Local3 = (LobbyContactRow) (MixedSupport081.secondaryNodeHashTableState0003.nextWithSameKey(-17713));
+            sceneWidgetPart014Local3 = (LobbyContactRow) (LobbyGameAndFriendState.secondaryNodeHashTableState0003.nextWithSameKey(-17713));
           }
           return null;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {

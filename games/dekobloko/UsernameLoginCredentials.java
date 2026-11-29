@@ -79,7 +79,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
             booleanState0227 = false;
           }
           AccountValidationResult.nodeDequeState0003.addFirst(mixedSupport038Argument3, 2777);
-          MixedSupport081.writeLevelProgressUpdate(true, mixedSupport038Argument3, integerArgument2);
+          LobbyGameAndFriendState.writeLevelProgressUpdate(true, mixedSupport038Argument3, integerArgument2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wk.M(" + integerArgument1 + ',' + integerArgument2 + ',' + (mixedSupport038Argument3 != null ? "{...}" : "null") + ')');
         }
@@ -97,7 +97,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
           return;
         }
         if (integerLocal2 == 1) {
-          MixedSupport051.performAction0605(integerArgument3, false);
+          LocalPlayerAndMenuState.performAction0605(integerArgument3, false);
           return;
         }
         if (integerLocal2 == 2) {

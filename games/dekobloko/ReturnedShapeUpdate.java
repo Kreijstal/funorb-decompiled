@@ -15,7 +15,7 @@ final class ReturnedShapeUpdate extends HashNode {
     static int integerState0883;
     ReturnedShape returnedShapeState0001;
 
-    final static boolean computeBoolean1759(int[] integerArrayArgument1, long longArgument2, String stringArgument3, int integerArgument4, int integerArgument5) {
+    final static boolean openQuickChatShortcuts(int[] integerArrayArgument1, long longArgument2, String stringArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         QuickChatMenu sceneWidgetPart005Local3 = null;
@@ -27,7 +27,7 @@ final class ReturnedShapeUpdate extends HashNode {
         String stackStringLocal9 = null;
         RuntimeException caughtExceptionLocal10 = null;
         try {
-          if (!MixedSupport096.computeBoolean1213(integerArgument5, 2, longArgument2, stringArgument3, integerArrayArgument1)) {
+          if (!AccountRequestAndQuickChatSupport.canOpenQuickChatShortcuts(integerArgument5, 2, longArgument2, stringArgument3, integerArrayArgument1)) {
             return false;
           }
           if (integerArgument5 == 1) {
@@ -40,7 +40,7 @@ final class ReturnedShapeUpdate extends HashNode {
           TextLayout.stringState0081 = ComponentContainer.normalizeAccountName(charSequenceLocal4, (byte) 2);
           LoginCredentialPayload.longState0017 = longArgument2;
           sceneWidgetPart005Local3 = QuickChatAndWidgetSupport.buildQuickChatPhraseMenu(integerArrayArgument1, ArchiveIndex.sceneWidgetState0001, (byte) -127, ClientNoticeAndMenuFrameState.sceneWidgetState0031, NodeDequeCursor.sceneWidgetState0103);
-          DualNode.performAction0127((byte) 120, sceneWidgetPart005Local3);
+          DualNode.showQuickChatMenu((byte) 120, sceneWidgetPart005Local3);
           return true;
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
           caughtExceptionLocal10 = caughtParameterLocal11;

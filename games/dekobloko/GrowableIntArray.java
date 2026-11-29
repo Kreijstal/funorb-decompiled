@@ -20,20 +20,20 @@ final class GrowableIntArray {
           IOException iOExceptionLocal4 = null;
           int stackIntegerLocal5 = 0;
           Throwable caughtExceptionLocal6 = null;
-          if (MixedSupport066.asyncTaskState0004 == null) {
-            MixedSupport066.asyncTaskState0004 = GzipDecompressor.platformServiceState0002.requestSocketConnection(114, MixedSupport081.stringState0340, MixedSupport052.integerState0270);
+          if (LocalIdentityAndFriendsPanel.asyncTaskState0004 == null) {
+            LocalIdentityAndFriendsPanel.asyncTaskState0004 = GzipDecompressor.platformServiceState0002.requestSocketConnection(114, LobbyGameAndFriendState.stringState0340, MixedSupport052.integerState0270);
           }
-          if (MixedSupport066.asyncTaskState0004.integerState0510 == 0) {
+          if (LocalIdentityAndFriendsPanel.asyncTaskState0004.integerState0510 == 0) {
             return false;
           }
           cachedLongLocal1 = MixedSupport062.correctedCurrentTimeMillis(4);
           ArchiveRequestManager.longState0011 = cachedLongLocal1;
           MixedSupport095.longState0040 = cachedLongLocal1;
-          if (MixedSupport066.asyncTaskState0004.integerState0510 != 1) {
+          if (LocalIdentityAndFriendsPanel.asyncTaskState0004.integerState0510 != 1) {
             StandardContentDialog.mixedSupport132State0009 = ReflectionCheckRequest.mixedSupport132State0005;
           } else {
             try {
-              GameSession.bufferedSocketState0002 = new BufferedSocket((java.net.Socket) (MixedSupport066.asyncTaskState0004.objectState0004), GzipDecompressor.platformServiceState0002);
+              GameSession.bufferedSocketState0002 = new BufferedSocket((java.net.Socket) (LocalIdentityAndFriendsPanel.asyncTaskState0004.objectState0004), GzipDecompressor.platformServiceState0002);
               cipherPacketBufferLocal3 = LabeledWidgetContainer.cipherPacketBufferState0001;
               SocketFactory.cipherPacketBufferState0002.position = 0;
               StandardContentDialog.mixedSupport132State0009 = DebouncedFieldValidator.mixedSupport132State0001;
@@ -48,12 +48,12 @@ final class GrowableIntArray {
               caughtExceptionLocal6 = caughtParameterLocal7;
               iOExceptionLocal4 = (IOException) (Object) caughtExceptionLocal6;
               StandardContentDialog.mixedSupport132State0009 = ReflectionCheckRequest.mixedSupport132State0005;
-              MixedSupport066.asyncTaskState0004 = null;
+              LocalIdentityAndFriendsPanel.asyncTaskState0004 = null;
               integerLocal2 = 79 / ((integerArgument2 - 21) / 48);
               return true;
             }
           }
-          MixedSupport066.asyncTaskState0004 = null;
+          LocalIdentityAndFriendsPanel.asyncTaskState0004 = null;
           integerLocal2 = 79 / ((integerArgument2 - 21) / 48);
           return true;
         } catch (RuntimeException | Error uncheckedExceptionLocal8) {

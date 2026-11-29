@@ -57,7 +57,7 @@ final class PlayerNamePrompt extends SceneWidget {
             this.stringBuilderState0002.length() > 0) {
             MenuTransitionTimer.resizeBuilderWithPadding(this.stringBuilderState0002, -23510, -1 + this.stringBuilderState0002.length(), ' ');
           }
-          if (MatchingFieldValidator.computeBoolean1424(byteArgument1 ^ 9, ArchiveRequestManager.characterState0002, (CharSequence) ((Object) this.stringBuilderState0002))) {
+          if (MatchingFieldValidator.canAppendDisplayNameCharacter(byteArgument1 ^ 9, ArchiveRequestManager.characterState0002, (CharSequence) ((Object) this.stringBuilderState0002))) {
             discarded$1 = this.stringBuilderState0002.append(ArchiveRequestManager.characterState0002);
           } else {
             if (this.stringBuilderState0002.length() == 0 &&

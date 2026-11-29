@@ -93,7 +93,7 @@ final class AccountTextUtilities {
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         integerLocal1 = 116;
         SoftwareRaster.drawVerticalLine(integerArgument1 + 310, 117, 242, 6316128);
-        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 14, 256, 16694016, MixedSupport129.stringState0559, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 14, 256, 16694016, DisplayNameAndMeshSupport.stringState0559, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
         UiTextAndColourSupport.drawOutlinedText(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[0], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[0].draw(integerArgument1 + 480, integerLocal1 + 1);

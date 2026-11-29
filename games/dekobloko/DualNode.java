@@ -24,7 +24,7 @@ class DualNode extends HashNode {
         emailValidationErrorState0001 = null;
     }
 
-    final static boolean computeBoolean0128(byte byteArgument1, CharSequence charSequenceArgument2) {
+    final static boolean isValidDecimalInteger(byte byteArgument1, CharSequence charSequenceArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -62,7 +62,7 @@ class DualNode extends HashNode {
         }
     }
 
-    final static void performAction0131(java.applet.Applet appletArgument1, byte byteArgument2) {
+    final static void clearSessionCookieAndReload(java.applet.Applet appletArgument1, byte byteArgument2) {
         if (byteArgument2 != -57) {
           return;
         }
@@ -82,14 +82,14 @@ class DualNode extends HashNode {
         return this.longState0003;
     }
 
-    final static void performAction0127(byte byteArgument1, QuickChatMenu sceneWidgetPart005Argument2) {
+    final static void showQuickChatMenu(byte byteArgument1, QuickChatMenu sceneWidgetPart005Argument2) {
         if (sceneWidgetPart005Argument2 == null) {
           return;
         }
         try {
           if (byteArgument1 <= 117) {
             QuickChatMenu sceneWidgetPart005Local1 = (QuickChatMenu) null;
-            DualNode.performAction0127((byte) 85, (QuickChatMenu) null);
+            DualNode.showQuickChatMenu((byte) 85, (QuickChatMenu) null);
           }
           AbuseReportPanel.sceneWidgetPart005State0002 = sceneWidgetPart005Argument2;
           FrameTimer.sceneWidgetState0055.nodeDequeState0034.clear(110);

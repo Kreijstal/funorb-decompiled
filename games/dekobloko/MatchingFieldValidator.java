@@ -227,7 +227,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean computeBoolean1424(int integerArgument1, char characterArgument2, CharSequence charSequenceArgument3) {
+    final static boolean canAppendDisplayNameCharacter(int integerArgument1, char characterArgument2, CharSequence charSequenceArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -246,7 +246,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (12 <= integerLocal1) {
             return false;
           }
-          if (MixedSupport129.computeBoolean1650(characterArgument2, 32) &&
+          if (DisplayNameAndMeshSupport.isDisplayNameSeparator(characterArgument2, 32) &&
             0 == integerLocal1) {
             return false;
           }

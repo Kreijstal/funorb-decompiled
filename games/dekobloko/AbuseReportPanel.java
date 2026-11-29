@@ -345,7 +345,7 @@ final class AbuseReportPanel extends SceneWidget {
     }
 
     final static void buildInGameSocialPanels(int integerArgument1, boolean booleanArgument2) {
-        PcmResampler.mixedSupport006State0002 = booleanArgument2 ? new LobbySocialTabs(MixedSupport128.stringState0557, MultiplayerRankingTable.sceneWidgetState0012) : new LobbySocialTabs(MixedSupport031.stringState0152, AnimatedTextPopup.sceneWidgetState0056);
+        PcmResampler.mixedSupport006State0002 = booleanArgument2 ? new LobbySocialTabs(MenuAndChatPrivacySupport.stringState0557, MultiplayerRankingTable.sceneWidgetState0012) : new LobbySocialTabs(MixedSupport031.stringState0152, AnimatedTextPopup.sceneWidgetState0056);
         IsaacRandom.sceneWidgetState0023 = new SceneWidget(0L, (SceneWidget) null);
         IsaacRandom.sceneWidgetState0023.addChild(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001, -16834);
         IsaacRandom.sceneWidgetState0023.addChild(ComponentDecorator.sceneWidgetState0078, -16834);
@@ -429,7 +429,7 @@ final class AbuseReportPanel extends SceneWidget {
         this.integerState0507 = -2;
         try {
           this.longState0031 = longArgument13;
-          this.sceneWidgetState0082 = new SceneWidget(0L, sceneWidgetArgument7, MixedSupport128.stringState0556.toUpperCase());
+          this.sceneWidgetState0082 = new SceneWidget(0L, sceneWidgetArgument7, MenuAndChatPrivacySupport.stringState0556.toUpperCase());
           this.sceneWidgetState0082.integerState0916 = 1;
           this.addChild(this.sceneWidgetState0082, -16834);
           this.sceneWidgetState0080 = new SceneWidget(0L, sceneWidgetArgument8);
@@ -441,7 +441,7 @@ final class AbuseReportPanel extends SceneWidget {
             this.sceneWidgetState0081.integerState0916 = 1;
             this.sceneWidgetState0081.integerState0910 = 11184810;
             this.sceneWidgetState0084.addChild(this.sceneWidgetState0081, -16834);
-            this.sceneWidgetState0083 = new SceneWidget(0L, sceneWidgetArgument9, MixedSupport096.stringState0407);
+            this.sceneWidgetState0083 = new SceneWidget(0L, sceneWidgetArgument9, AccountRequestAndQuickChatSupport.stringState0407);
             this.sceneWidgetState0083.integerState0916 = 1;
             this.sceneWidgetState0083.integerState0910 = 11184810;
             this.sceneWidgetState0084.addChild(this.sceneWidgetState0083, -16834);
@@ -509,7 +509,7 @@ final class AbuseReportPanel extends SceneWidget {
             if (integerLocal56 < integerLocal57) {
               integerLocal56 = integerLocal57;
             }
-            integerLocal58 = sceneWidgetArgument7.bitmapFontState0020.stringWidth(MixedSupport066.stringState0293);
+            integerLocal58 = sceneWidgetArgument7.bitmapFontState0020.stringWidth(LocalIdentityAndFriendsPanel.stringState0293);
             if (integerLocal58 > integerLocal56) {
               integerLocal56 = integerLocal58;
             }
@@ -548,7 +548,7 @@ final class AbuseReportPanel extends SceneWidget {
               integerLocal60 = integerLocal63;
             }
             integerLocal64 = 0;
-            integerLocal64 = this.appendReportLabel(sceneWidgetArgument7, integerLocal64, integerLocal56, sceneWidgetArrayLocal15[2], 24, MixedSupport066.stringState0293);
+            integerLocal64 = this.appendReportLabel(sceneWidgetArgument7, integerLocal64, integerLocal56, sceneWidgetArrayLocal15[2], 24, LocalIdentityAndFriendsPanel.stringState0293);
             integerLocal64 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[13], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
             integerLocal64 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[21], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
             integerLocal64 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[11], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);

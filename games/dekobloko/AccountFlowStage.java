@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport004 {
+final class AccountFlowStage {
     static int[][] integerArrayArrayState0003;
     static String stringState0014;
     static int integerState0029;
@@ -22,7 +22,7 @@ final class MixedSupport004 {
             return null;
           }
           if (integerArgument2 != 50) {
-            MixedSupport004.clearStaticReferences((byte) -13);
+            AccountFlowStage.clearStaticReferences((byte) -13);
           }
           stackRgbSpriteLocal2 = VerticalScrollPane.buildFirstDecodedRgbSprite((byte) 26);
           return stackRgbSpriteLocal2;
@@ -58,7 +58,7 @@ final class MixedSupport004 {
         stringState0014 = null;
     }
 
-    final static boolean computeBoolean0053(int integerArgument1, int[] integerArrayArgument2, int[] integerArrayArgument3) {
+    final static boolean haveMatchingGameOptions(int integerArgument1, int[] integerArrayArgument2, int[] integerArrayArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;

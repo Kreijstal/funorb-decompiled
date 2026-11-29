@@ -456,7 +456,7 @@ final class ArchiveHandshakeAndRasterSupport {
           gameDomainSupport002Local3.integerState0178 = 372;
           renderingSupport007Local5.addMenuOption(gameDomainSupport002Local3, 112);
         }
-        GameMenuOption gameDomainSupport002Local7 = new GameMenuOption(13, MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
+        GameMenuOption gameDomainSupport002Local7 = new GameMenuOption(13, AccountRequestAndQuickChatSupport.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
         gameDomainSupport002Local7.integerState0174 = -(gameDomainSupport002Local7.integerState0176 / 2) + 320;
         gameDomainSupport002Local7.integerState0178 = integerArgument2;
         renderingSupport007Local5.addMenuOption(gameDomainSupport002Local7, 102);

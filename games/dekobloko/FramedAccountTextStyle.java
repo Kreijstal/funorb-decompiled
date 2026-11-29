@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class MixedSupport024 extends DefaultTextWidgetRenderer {
+class FramedAccountTextStyle extends DefaultTextWidgetRenderer {
     static String stringState0115;
     static String stringState0116;
     private static int[] integerArrayState0032;
@@ -39,9 +39,9 @@ class MixedSupport024 extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean computeBoolean0367(boolean booleanArgument1) {
+    final static boolean hasActiveGameSocket(boolean booleanArgument1) {
         if (booleanArgument1) {
-          MixedSupport024.computeBoolean0367(false);
+          FramedAccountTextStyle.hasActiveGameSocket(false);
           if (null == GameSession.bufferedSocketState0002) {
             return false;
           }
@@ -59,11 +59,11 @@ class MixedSupport024 extends DefaultTextWidgetRenderer {
         return false;
     }
 
-    MixedSupport024(BitmapFont bitmapFontArgument1, int integerArgument2) {
+    FramedAccountTextStyle(BitmapFont bitmapFontArgument1, int integerArgument2) {
         super(bitmapFontArgument1, 4, 2, 2, 2, integerArgument2, -1, 0, 1, bitmapFontArgument1.integerState0518, -1, 2147483647, false);
     }
 
-    MixedSupport024(int integerArgument1) {
+    FramedAccountTextStyle(int integerArgument1) {
         this(MenuBackgroundState.bitmapFontState0015, integerArgument1);
     }
 

@@ -155,7 +155,7 @@ final class MixedSupport033 extends HashNode {
               if (integerLocal20 < integerLocal21) {
                 integerLocal20 = integerLocal21;
               }
-              integerLocal23 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport066.stringState0294);
+              integerLocal23 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(LocalIdentityAndFriendsPanel.stringState0294);
               if (integerLocal23 > integerLocal20) {
                 integerLocal20 = integerLocal23;
               }
@@ -175,7 +175,7 @@ final class MixedSupport033 extends HashNode {
               if (integerLocal20 < integerLocal27) {
                 integerLocal20 = integerLocal27;
               }
-              integerLocal28 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport024.stringState0117);
+              integerLocal28 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(FramedAccountTextStyle.stringState0117);
               if (integerLocal20 < integerLocal28) {
                 integerLocal20 = integerLocal28;
               }
@@ -306,7 +306,7 @@ final class MixedSupport033 extends HashNode {
         stringState0161 = null;
         keyboardInputHandlerState0001 = null;
         if (integerArgument1 != 30061) {
-          MixedSupport033.computeString0493(120);
+          MixedSupport033.getEmailForAccountRequest(120);
         }
         sceneWidgetState0025 = null;
         stringState0159 = null;
@@ -334,7 +334,7 @@ final class MixedSupport033 extends HashNode {
         this.booleanState0041 = false;
     }
 
-    final static String computeString0493(int integerArgument1) {
+    final static String getEmailForAccountRequest(int integerArgument1) {
         if (AccountFieldStatusIndicator.mixedSupport004State0003 == GameAssets.mixedSupport004State0004) {
           return PasswordValidator.stringState0527;
         }

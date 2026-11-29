@@ -96,7 +96,7 @@ final class MultiplayerRankingTable extends HashNode {
           if (AccountValidationResult.sceneWidgetPart013State0001 != null && (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null ||
             AbuseReportPanel.integerArrayArrayState0017 != null ||
             MixedSupport062.integerArrayArrayState0012 != null ||
-            null != MixedSupport004.integerArrayArrayState0003)) {
+            null != AccountFlowStage.integerArrayArrayState0003)) {
             for (integerLocal21 = 0; MixedSupport063.integerState0336 > integerLocal21; integerLocal21++) {
               integerLocal22 = 255 & AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032[integerLocal21];
               if (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null &&
@@ -115,9 +115,9 @@ final class MultiplayerRankingTable extends HashNode {
                   integerLocal18 = integerLocal24;
                 }
               }
-              if (MixedSupport004.integerArrayArrayState0003 != null &&
-                null != MixedSupport004.integerArrayArrayState0003[integerLocal21]) {
-                integerLocal20 = integerLocal20 | MixedSupport004.integerArrayArrayState0003[integerLocal21][integerLocal22];
+              if (AccountFlowStage.integerArrayArrayState0003 != null &&
+                null != AccountFlowStage.integerArrayArrayState0003[integerLocal21]) {
+                integerLocal20 = integerLocal20 | AccountFlowStage.integerArrayArrayState0003[integerLocal21][integerLocal22];
               }
               if (MixedSupport062.integerArrayArrayState0012 != null &&
                 null != MixedSupport062.integerArrayArrayState0012[integerLocal21]) {
@@ -243,7 +243,7 @@ final class MultiplayerRankingTable extends HashNode {
               }
               integerLocal41 = 0;
               if (AccountValidationResult.sceneWidgetPart013State0001 != null &&
-                QuickChatMenu.computeBoolean0716(true) &&
+                QuickChatMenu.isLocalPlayerGameHost(true) &&
                 ~sceneWidgetPart012Local26.longState0048 != ~MixedSupport127.longState0050) {
                 if (null != sceneWidgetPart012Local26.sceneWidgetState0124.stringState0598) {
                   integerLocal43 = sceneWidgetPart012Local26.sceneWidgetState0124.measureUnboundedContentWidth(true) + SecondaryNodeHashTable.integerState0540 * 2;
@@ -308,7 +308,7 @@ final class MultiplayerRankingTable extends HashNode {
                 if (0 != sceneWidgetPart012Local26.sceneWidgetState0120.integerState0891) {
                   MixedSupport083.performAction1089(true, sceneWidgetPart012Local26.longState0048, integerArgument3);
                 } else {
-                  UiTextAndColourSupport.performAction0538(0, sceneWidgetPart012Local26, sceneWidgetPart008Argument4, LoginPanel.integerState0276, 0, integerArgument2 ^ 17358, TextLineMetrics.integerState0535);
+                  UiTextAndColourSupport.openLobbyPlayerContextMenu(0, sceneWidgetPart012Local26, sceneWidgetPart008Argument4, LoginPanel.integerState0276, 0, integerArgument2 ^ 17358, TextLineMetrics.integerState0535);
                 }
               } else {
                 MixedSupport013.performAction0172(sceneWidgetPart012Local26.longState0048, integerArgument3, (byte) -84);
@@ -417,9 +417,9 @@ final class MultiplayerRankingTable extends HashNode {
                       integerLocal46 = 1;
                     }
                   }
-                  if (null != MixedSupport004.integerArrayArrayState0003 &&
-                    MixedSupport004.integerArrayArrayState0003[integerLocal1] != null &&
-                    (~sceneWidgetPart012Local26.integerState0782 & MixedSupport004.integerArrayArrayState0003[integerLocal1][integerLocal45]) != 0) {
+                  if (null != AccountFlowStage.integerArrayArrayState0003 &&
+                    AccountFlowStage.integerArrayArrayState0003[integerLocal1] != null &&
+                    (~sceneWidgetPart012Local26.integerState0782 & AccountFlowStage.integerArrayArrayState0003[integerLocal1][integerLocal45]) != 0) {
                     integerLocal46 = 1;
                   }
                   if (integerLocal46 != 0) {
@@ -438,7 +438,7 @@ final class MultiplayerRankingTable extends HashNode {
                   }
                 }
                 if (sceneWidgetPart008Argument4 == ValidationStatus.sceneWidgetPart008State0006 &&
-                  QuickChatMenu.computeBoolean0716(true)) {
+                  QuickChatMenu.isLocalPlayerGameHost(true)) {
                   if (integerLocal61 != 0) {
                     objectLocal55 = stringLocal53 + "<br>" + StartupArchiveLoadStep.stringState0405 + (String) (objectLocal42);
                   } else {
@@ -452,7 +452,7 @@ final class MultiplayerRankingTable extends HashNode {
                   }
                 }
                 if (ValidationStatus.sceneWidgetPart008State0006 == sceneWidgetPart008Argument4 &&
-                  !QuickChatMenu.computeBoolean0716(true)) {
+                  !QuickChatMenu.isLocalPlayerGameHost(true)) {
                   stringLocal44 = AccountValidationResult.sceneWidgetPart013State0001.stringState0585;
                   objectLocal55 = (String) (objectLocal55) + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(116, StartupFrameRenderer.stringState0279, new String[]{stringLocal44});
                 }
@@ -536,7 +536,7 @@ final class MultiplayerRankingTable extends HashNode {
           integerLocal10 = ClientPlatformUtilities.integerState0221;
           integerLocal12 = 0;
           if (StatefulWidgetPainter.integerState0054 == 2) {
-            longLocal13 = MixedSupport062.correctedCurrentTimeMillis(4) - MixedSupport024.longState0007;
+            longLocal13 = MixedSupport062.correctedCurrentTimeMillis(4) - FramedAccountTextStyle.longState0007;
             integerLocal12 = (int)((10999L - longLocal13) / 1000L);
             if (integerLocal12 < 0) {
               integerLocal12 = 0;
@@ -547,11 +547,11 @@ final class MultiplayerRankingTable extends HashNode {
             renderingSupport007State0003 = (GameMenuPanel) null;
           }
           while (integerLocal14 < EditableTextField.stringArrayState0039.length) {
-            integerLocal15 = MixedSupport066.integerArrayState0119[integerLocal14];
+            integerLocal15 = LocalIdentityAndFriendsPanel.integerArrayState0119[integerLocal14];
             if (0 > integerLocal15) {
               integerLocal16 = TextFieldValidator.integerState0937;
             } else {
-              if (integerLocal15 != MixedSupport066.mixedSupport116State0001.integerState0754) {
+              if (integerLocal15 != LocalIdentityAndFriendsPanel.mixedSupport116State0001.integerState0754) {
                 integerLocal16 = QuickChatAndWidgetSupport.integerState0918;
               } else {
                 integerLocal16 = AppletNavigationContext.integerState0266;
@@ -601,7 +601,7 @@ final class MultiplayerRankingTable extends HashNode {
             integerLocal23 = -(integerLocal22 >> 1) + BufferedSocket.integerState0661;
             if (integerLocal15 >= 0) {
               integerLocal10 = integerLocal10 + BufferedSocket.integerState0665;
-              if (MixedSupport066.mixedSupport116State0001.integerState0754 != integerLocal15) {
+              if (LocalIdentityAndFriendsPanel.mixedSupport116State0001.integerState0754 != integerLocal15) {
                 stackMixedSupport015Local8 = AccountTextUtilities.mixedSupport015State0001;
               } else {
                 stackMixedSupport015Local8 = TextLineMetrics.mixedSupport015State0003;

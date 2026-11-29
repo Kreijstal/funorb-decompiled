@@ -329,7 +329,7 @@ final class WidgetStateStyle {
               }
               AppletSessionCookie.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
               charSequenceLocal27 = (CharSequence) ((Object) AppletSessionCookie.stringState0372);
-              MixedSupport051.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal27, (byte) 2);
+              LocalPlayerAndMenuState.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal27, (byte) 2);
               LobbyAssetsAndLogoEffects.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
               if (LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
@@ -538,8 +538,8 @@ final class WidgetStateStyle {
         LobbyPlayerRow.performAction1609(booleanArgument1, MultiplayerRankingTable.fullscreenCanvasState0001);
         MultiplayerRankingTable.fullscreenCanvasState0001.exitFullscreen(GzipDecompressor.platformServiceState0003, 115);
         MultiplayerRankingTable.fullscreenCanvasState0001 = null;
-        if (null != MixedSupport077.displayModeControllerState0001) {
-          MixedSupport077.displayModeControllerState0001.restorePreviousSize((byte) -110);
+        if (null != AccountAndLobbyLabels.displayModeControllerState0001) {
+          AccountAndLobbyLabels.displayModeControllerState0001.restorePreviousSize((byte) -110);
         }
         GameDomainSupport004.canvasState0001.requestFocus();
     }

@@ -300,7 +300,7 @@ class InteractiveComponent extends UiComponent {
         GameMenuPanel renderingSupport007Local1 = new GameMenuPanel(3);
         GameMenuPanel renderingSupport007Local2 = renderingSupport007Local1;
         renderingSupport007Local2.addMenuOption(new GameMenuOption(25, ContextualClientException.stringState0271, DefaultTextWidgetRenderer.renderingSupport009State0001), 110);
-        renderingSupport007Local2.addMenuOption(new GameMenuOption(13, booleanArgument2 ? LinkWidgetPainter.stringState0396 : MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001), 120);
+        renderingSupport007Local2.addMenuOption(new GameMenuOption(13, booleanArgument2 ? LinkWidgetPainter.stringState0396 : AccountRequestAndQuickChatSupport.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001), 120);
         renderingSupport007Local2.addMenuOption(new GameMenuOption(26, ValidatedTextField.stringState0384, DefaultTextWidgetRenderer.renderingSupport009State0001), 122);
         renderingSupport007Local1.gameDomainSupport002ArrayState0001[1].integerState0176 = 40 + DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(renderingSupport007Local1.gameDomainSupport002ArrayState0001[1].stringState0142);
         GameMenuOption gameDomainSupport002Local3 = renderingSupport007Local1.gameDomainSupport002ArrayState0001[0];

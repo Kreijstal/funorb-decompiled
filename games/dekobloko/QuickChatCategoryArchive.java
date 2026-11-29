@@ -23,7 +23,7 @@ final class QuickChatCategoryArchive {
         }
     }
 
-    final static boolean computeBoolean0476(byte byteArgument1) {
+    final static boolean isAccountValidationPending(byte byteArgument1) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException caughtExceptionLocal3 = null;
@@ -266,9 +266,9 @@ final class QuickChatCategoryArchive {
             QuickChatCategoryArchive.buildTwoAxisRotationMatrix(107, 61, (byte) -72);
           }
           integerLocal1 = MenuSelectionInput.lookupFixedPointSine(integerArgument2, -104);
-          integerLocal3 = MixedSupport128.computeInteger1634(integerArgument2, 92);
+          integerLocal3 = MenuAndChatPrivacySupport.computeInteger1634(integerArgument2, 92);
           integerLocal4 = MenuSelectionInput.lookupFixedPointSine(integerArgument1, -122);
-          integerLocal5 = MixedSupport128.computeInteger1634(integerArgument1, -63);
+          integerLocal5 = MenuAndChatPrivacySupport.computeInteger1634(integerArgument1, -63);
           integerLocal6 = (int)((long)integerLocal4 * (long)integerLocal1 >> 16);
           integerLocal7 = (int)((long)integerLocal5 * (long)integerLocal1 >> 16);
           integerLocal8 = (int)((long)integerLocal4 * (long)integerLocal3 >> 16);

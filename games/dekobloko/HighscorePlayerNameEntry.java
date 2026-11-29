@@ -13,7 +13,7 @@ final class HighscorePlayerNameEntry {
     static String[] stringArrayState0044;
     static RgbSprite rgbSpriteState0054;
 
-    final static String computeString1491(String stringArgument1, String stringArgument2, int integerArgument3, byte byteArgument4) {
+    final static String requestRemoveIgnore(String stringArgument1, String stringArgument2, int integerArgument3, byte byteArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         CipherPacketBuffer cipherPacketBufferLocal2 = null;
         int integerLocal3 = 0;
@@ -36,7 +36,7 @@ final class HighscorePlayerNameEntry {
             return stackStringLocal6;
           }
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument1);
-          if (!DisplayMode.computeBoolean0340(charSequenceLocal5, (byte) -70)) {
+          if (!DisplayMode.isValidDisplayName(charSequenceLocal5, (byte) -70)) {
             stackStringLocal7 = RenderingSupport003.stringState0199;
             return stackStringLocal7;
           }
@@ -44,7 +44,7 @@ final class HighscorePlayerNameEntry {
             stackStringLocal8 = DualNode.stringState0043;
             return stackStringLocal8;
           }
-          sceneWidgetPart014Local4 = ValidationStatusIcon.computeSceneWidgetPart0140551(-3805, stringArgument2);
+          sceneWidgetPart014Local4 = ValidationStatusIcon.findIgnoredPlayerByName(-3805, stringArgument2);
           if (sceneWidgetPart014Local4 == null) {
             stackStringLocal9 = NodeHashTableIterator.substituteIndexedPlaceholders(97, EmailFormatValidator.stringState0258, new String[]{stringArgument2});
             return stackStringLocal9;
@@ -93,7 +93,7 @@ final class HighscorePlayerNameEntry {
           return;
         }
         String stringLocal1 = (String) null;
-        HighscorePlayerNameEntry.computeString1491((String) null, (String) null, 114, (byte) 124);
+        HighscorePlayerNameEntry.requestRemoveIgnore((String) null, (String) null, 114, (byte) 124);
         stringArrayState0042 = null;
         stringArrayState0044 = null;
         stringArrayState0043 = null;
@@ -179,7 +179,7 @@ final class HighscorePlayerNameEntry {
         String[] stringArrayLocal32 = null;
         try {
           if (byteArgument6 > -2) {
-            HighscorePlayerNameEntry.computeBoolean1490((String) null, 4, -122L);
+            HighscorePlayerNameEntry.canSendPrivateQuickChatTo((String) null, 4, -122L);
           }
           stringArrayLocal32 = (String[]) null;
           PlayerNamePrompt.initializeSharedLobbyInterface(byteArrayArgument10, 1, indexedSpriteArrayArgument11, resourceArchiveArgument4, stringArrayArgument8, 3, integerArgument13, resourceArchiveArgument14, stringArrayArrayArgument7, rgbSpriteArrayArrayArgument18, booleanArgument2, integerArrayArgument5, rgbSpriteArrayArrayArgument17, byteArrayArgument3, stringArrayArrayArgument1, resourceArchiveArgument16, integerArgument19, stringArrayArgument15, integerArrayArgument12, (String[]) null);
@@ -276,7 +276,7 @@ final class HighscorePlayerNameEntry {
         }
     }
 
-    final static boolean computeBoolean1490(String stringArgument1, int integerArgument2, long longArgument3) {
+    final static boolean canSendPrivateQuickChatTo(String stringArgument1, int integerArgument2, long longArgument3) {
         LobbyContactRow sceneWidgetPart014Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         boolean stackBooleanLocal3 = false;

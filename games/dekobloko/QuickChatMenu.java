@@ -48,13 +48,13 @@ final class QuickChatMenu extends SceneWidget {
                 integerLocal3 = 1;
               }
               if (ReturnedShape.computeInteger1429(0, integerLocal3) == 2) {
-                MixedSupport031.performAction0418(integerLocal3, integerArgument1, 1, (byte) 123);
+                MixedSupport031.setChatChannelVisibility(integerLocal3, integerArgument1, 1, (byte) 123);
               }
               stringLocal5 = (String) null;
               UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, integerLocal2, (String) null);
               AccountDialogAndChatSupport.performAction1405(LoginCredentialPayload.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
               PlayerContextMenu.performAction1230(false);
-              MixedSupport051.performAction0601((byte) 11);
+              LocalPlayerAndMenuState.performAction0601((byte) 11);
             } else {
               NineSliceSprite.createQuickChatHelpPanel(8);
               PlayerContextMenu.performAction1230(false);
@@ -375,7 +375,7 @@ final class QuickChatMenu extends SceneWidget {
         }
     }
 
-    final static boolean computeBoolean0716(boolean booleanArgument1) {
+    final static boolean isLocalPlayerGameHost(boolean booleanArgument1) {
         if (!booleanArgument1) {
           rawSoundState0012 = (RawSound) null;
         }

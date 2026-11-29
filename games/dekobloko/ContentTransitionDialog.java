@@ -69,7 +69,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void performAction0184(String stringArgument1, String stringArgument2, String stringArgument3, byte byteArgument4, int integerArgument5, int integerArgument6) {
+    final static void addLocalChatMessage(String stringArgument1, String stringArgument2, String stringArgument3, byte byteArgument4, int integerArgument5, int integerArgument6) {
         ChatMessage mixedSupport056Local1 = null;
         try {
           mixedSupport056Local1 = new ChatMessage(integerArgument5, stringArgument1, integerArgument6, stringArgument2, stringArgument3);

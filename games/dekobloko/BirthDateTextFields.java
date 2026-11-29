@@ -12,7 +12,7 @@ final class BirthDateTextFields extends BirthDateInput {
     static int[] integerArrayState0184;
     private EditableTextField uiComponentPart028State0005;
 
-    final static void performAction1272(int integerArgument1, long longArgument2, String stringArgument3) {
+    final static void setPrivateChatRecipient(int integerArgument1, long longArgument2, String stringArgument3) {
         CharSequence charSequenceLocal1 = null;
         try {
           MixedSupport029.stringState0149 = stringArgument3;
@@ -197,7 +197,7 @@ final class BirthDateTextFields extends BirthDateInput {
           super.attachDateValidator((byte) 88, inputAdapter002Argument2);
           if (byteArgument1 < 74) {
             LobbyContactRow sceneWidgetPart014Local1 = (LobbyContactRow) null;
-            BirthDateTextFields.computeBoolean1276((LobbyContactRow) null, (LobbyContactRow) null, true);
+            BirthDateTextFields.shouldSortFriendAfter((LobbyContactRow) null, (LobbyContactRow) null, true);
           }
           this.uiComponentPart028State0003.callbackContract006State0001 = (WidgetEventListener) ((Object) inputAdapter002Argument2);
           this.uiComponentPart028State0004.callbackContract006State0001 = (WidgetEventListener) ((Object) inputAdapter002Argument2);
@@ -207,7 +207,7 @@ final class BirthDateTextFields extends BirthDateInput {
         }
     }
 
-    final static boolean computeBoolean1276(LobbyContactRow sceneWidgetPart014Argument1, LobbyContactRow sceneWidgetPart014Argument2, boolean booleanArgument3) {
+    final static boolean shouldSortFriendAfter(LobbyContactRow sceneWidgetPart014Argument1, LobbyContactRow sceneWidgetPart014Argument2, boolean booleanArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -222,7 +222,7 @@ final class BirthDateTextFields extends BirthDateInput {
         try {
           if (booleanArgument3) {
             sceneWidgetPart014Local4 = (LobbyContactRow) null;
-            BirthDateTextFields.computeBoolean1276((LobbyContactRow) null, (LobbyContactRow) null, true);
+            BirthDateTextFields.shouldSortFriendAfter((LobbyContactRow) null, (LobbyContactRow) null, true);
           }
           integerLocal1 = -sceneWidgetPart014Argument1.integerState0920 + sceneWidgetPart014Argument2.integerState0920;
           if (MixedSupport033.stringState0159 != sceneWidgetPart014Argument2.stringState0604) {

@@ -88,7 +88,7 @@ final class MixedSupport083 {
             sceneWidgetLocal28 = MixedSupport121.sceneWidgetState0117;
             MixedSupport121.sceneWidgetState0117.integerState0915 = 0;
             sceneWidgetLocal28.integerState0896 = 0;
-            if (QuickChatMenu.computeBoolean0716(true)) {
+            if (QuickChatMenu.isLocalPlayerGameHost(true)) {
               UiTextAndColourSupport.sceneWidgetState0033.stringState0598 = StartupFrameRenderer.stringState0278.toUpperCase();
               integerLocal30 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
               MenuEffectsAndRankingRequests.sceneWidgetState0030.setBoundsAndResetScroll(-2 + integerLocal30, 0, AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 40, 40, 0);
@@ -120,7 +120,7 @@ final class MixedSupport083 {
                 }
               }
               MusicTrackPlayback.sceneWidgetState0091.setBoundsAndResetScroll(-integerLocal30 + AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal30);
-              MusicTrackPlayback.sceneWidgetState0091.stringState0598 = MixedSupport081.stringState0342.toUpperCase();
+              MusicTrackPlayback.sceneWidgetState0091.stringState0598 = LobbyGameAndFriendState.stringState0342.toUpperCase();
               stackSceneWidgetLocal1 = MusicTrackPlayback.sceneWidgetState0091;
               stackBooleanLocal2 = (booleanArgument2) && (SceneWidgetNode.longState0023 == 0L);
               stackSceneWidgetLocal1.booleanState0212 = stackBooleanLocal2;
@@ -282,7 +282,7 @@ final class MixedSupport083 {
               if ((frameRemainderLocal61) && (!(integerLocal33 < 2) || integerLocal49 != 0) && (null != StartupArchiveLoadQueue.booleanArrayArrayState0001 ||
                 AbuseReportPanel.integerArrayArrayState0017 != null ||
                 MixedSupport062.integerArrayArrayState0012 != null ||
-                MixedSupport004.integerArrayArrayState0003 != null)) {
+                AccountFlowStage.integerArrayArrayState0003 != null)) {
                 integerLocal34 = 0;
                 integerLocal36 = 0;
                 integerLocal59 = 0;
@@ -320,9 +320,9 @@ final class MixedSupport083 {
                         integerLocal40 = integerLocal60;
                       }
                     }
-                    if (null != MixedSupport004.integerArrayArrayState0003 &&
-                      MixedSupport004.integerArrayArrayState0003[integerLocal43] != null) {
-                      integerLocal42 = integerLocal42 | MixedSupport004.integerArrayArrayState0003[integerLocal43][integerLocal44];
+                    if (null != AccountFlowStage.integerArrayArrayState0003 &&
+                      AccountFlowStage.integerArrayArrayState0003[integerLocal43] != null) {
+                      integerLocal42 = integerLocal42 | AccountFlowStage.integerArrayArrayState0003[integerLocal43][integerLocal44];
                     }
                     integerLocal43++;
                     continue;
@@ -405,14 +405,14 @@ final class MixedSupport083 {
                 stringLocal31 = AccountValidationResult.sceneWidgetPart013State0001.stringState0585;
                 UiTextAndColourSupport.sceneWidgetState0033.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(101, BoundedRandomAccessFile.stringState0232, new String[]{stringLocal31}).toUpperCase();
                 MixedSupport121.sceneWidgetState0117.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, integerArgument1 ^ 0, AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 40, 40, 0);
-                MixedSupport121.sceneWidgetState0117.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport051.stringState0210, new String[]{stringLocal31});
+                MixedSupport121.sceneWidgetState0117.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(116, LocalPlayerAndMenuState.stringState0210, new String[]{stringLocal31});
                 sceneWidgetLocal29 = MixedSupport121.sceneWidgetState0117;
               }
             } else {
               stringLocal31 = AccountValidationResult.sceneWidgetPart013State0001.stringState0585;
               UiTextAndColourSupport.sceneWidgetState0033.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(101, BoundedRandomAccessFile.stringState0232, new String[]{stringLocal31}).toUpperCase();
               MixedSupport121.sceneWidgetState0117.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, integerArgument1 ^ 0, AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 40, 40, 0);
-              MixedSupport121.sceneWidgetState0117.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport051.stringState0210, new String[]{stringLocal31});
+              MixedSupport121.sceneWidgetState0117.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(116, LocalPlayerAndMenuState.stringState0210, new String[]{stringLocal31});
               sceneWidgetLocal29 = MixedSupport121.sceneWidgetState0117;
             }
             if (SceneWidgetNode.longState0023 != 0L) {
@@ -451,7 +451,7 @@ final class MixedSupport083 {
             if (GameSession.sceneWidgetState0099.integerState0891 != 0) {
               NanoFrameTimer.booleanState0028 = false;
             }
-            MixedSupport081.performAction1030(AccountValidationResult.sceneWidgetPart013State0001, false, integerArgument5, (byte) -126);
+            LobbyGameAndFriendState.performAction1030(AccountValidationResult.sceneWidgetPart013State0001, false, integerArgument5, (byte) -126);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal65) {

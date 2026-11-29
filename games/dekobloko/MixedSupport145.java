@@ -104,7 +104,7 @@ final class MixedSupport145 {
           if (integerLocal2 > integerLocal1) {
             integerLocal1 = integerLocal2;
           }
-          integerLocal5 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport066.stringState0294);
+          integerLocal5 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(LocalIdentityAndFriendsPanel.stringState0294);
           if (integerLocal1 < integerLocal5) {
             integerLocal1 = integerLocal5;
           }
@@ -124,7 +124,7 @@ final class MixedSupport145 {
           if (integerLocal1 < integerLocal9) {
             integerLocal1 = integerLocal9;
           }
-          integerLocal10 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport024.stringState0117);
+          integerLocal10 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(FramedAccountTextStyle.stringState0117);
           if (integerLocal10 > integerLocal1) {
             integerLocal1 = integerLocal10;
           }

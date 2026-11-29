@@ -308,33 +308,33 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
           if (byteArgument3 <= 54) {
             ComponentDecorator.performAction1018((byte) -34);
           }
-          stackSceneWidgetPart008Local1 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005;
+          stackSceneWidgetPart008Local1 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005;
           stackIntegerLocal2 = ComponentContainer.integerState0377 + 2;
           stackIntegerLocal3 = (ComponentContainer.integerState0377 + 2) * (3 * integerArgument1);
           stackIntegerLocal4 = -15230;
-          stackBooleanLocal5 = (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005 == AchievementSubmission.sceneWidgetPart008State0004);
+          stackBooleanLocal5 = (LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005 == AchievementSubmission.sceneWidgetPart008State0004);
           boolean frameRemainderLocal36 = true;
           integerLocal16 = ((VerticalScrollPane) (Object) stackSceneWidgetPart008Local1).pollScrollPaneInput(stackIntegerLocal2, stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 2, booleanArgument2) ? 1 : 0;
-          nodeDequeLocal18 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.nodeDequeState0034;
+          nodeDequeLocal18 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108.nodeDequeState0034;
           objectLocal19 = null;
           if (ThemeTips.integerState0351 != 2) {
             ValidationStatus.sceneWidgetState0112.booleanState0212 = false;
             EmailValidationError.sceneWidgetState0060.stringState0598 = TextFieldValidator.stringState0633;
             if (1 == ThemeTips.integerState0351) {
-              MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = NodeHashTable.stringState0510;
+              LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = NodeHashTable.stringState0510;
               if (integerLocal33 != 0) {
-                MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = SoftwareFramebuffer.stringState0616;
+                LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = SoftwareFramebuffer.stringState0616;
               }
             } else {
-              MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = SoftwareFramebuffer.stringState0616;
+              LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = SoftwareFramebuffer.stringState0616;
             }
-            ProgressMessageDialog.performAction0591(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108, true);
+            ProgressMessageDialog.performAction0591(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108, true);
             frameRemainderLocal36 = (integerLocal33 != 0);
           }
           if (frameRemainderLocal36) {
             ValidationStatus.sceneWidgetState0112.booleanState0212 = true;
             EmailValidationError.sceneWidgetState0060.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(98, LobbyRoomRow.stringState0587, new String[]{MixedSupport033.stringState0159});
-            MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = null;
+            LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = null;
             objectLocal20 = null;
             sceneWidgetPart014Local21 = (LobbyContactRow) (nodeDequeLocal18.beginBackward((byte) -108));
             while (true) {
@@ -355,7 +355,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                     sceneWidgetPart014Local21.markChildTreeForDrawStateRefresh(-112);
                     integerLocal22 = 1;
                   }
-                  sceneWidgetPart014Local21.integerState0896 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.integerState0896;
+                  sceneWidgetPart014Local21.integerState0896 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108.integerState0896;
                   integerLocal23 = 0;
                   if (sceneWidgetPart014Local21.stringState0604 == null) {
                     integerLocal24 = 13369344;
@@ -401,7 +401,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                   if (null != sceneWidgetPart014Local21.stringState0604) {
                     stackStringLocal10 = sceneWidgetPart014Local21.stringState0604;
                   } else {
-                    stackStringLocal10 = MixedSupport109.stringState0475;
+                    stackStringLocal10 = ChatFilterAndMembershipState.stringState0475;
                   }
                   stackSceneWidgetLocal9.stringState0598 = stackStringLocal10;
                   sceneWidgetPart014Local21.sceneWidgetState0149.setBoundsAndResetScroll(80, 0, integerLocal23, ComponentContainer.integerState0377, sceneWidgetPart014Local21.integerState0896 - 80);
@@ -412,13 +412,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                     sceneWidgetPart014Local21.integerState0895 = integerLocal23 - sceneWidgetPart014Local21.integerState0915;
                   }
                   if (integerLocal22 != 0) {
-                    MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.positionWidgetBelow((SceneWidget) (objectLocal20), sceneWidgetPart014Local21, 2, 0);
+                    LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108.positionWidgetBelow((SceneWidget) (objectLocal20), sceneWidgetPart014Local21, 2, 0);
                   }
                   if (sceneWidgetPart014Local21.sceneWidgetState0148 == null ||
                     !sceneWidgetPart014Local21.sceneWidgetState0148.booleanState0218) {
                     if (sceneWidgetPart014Local21.integerState0891 != 0) {
                       stringLocal30 = sceneWidgetPart014Local21.stringState0606;
-                      PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument(stringLocal30, (int[]) null, 101, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005, sceneWidgetPart014Local21, (String) null, 0L, -1, -1);
+                      PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument(stringLocal30, (int[]) null, 101, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005, sceneWidgetPart014Local21, (String) null, 0L, -1, -1);
                       objectLocal19 = sceneWidgetPart014Local21;
                       if (sceneWidgetPart014Local21.stringState0604 != null &&
                         !LoginProgressSupport.isActivePrivateChatRecipient(-103, SceneWidget.mixedSupport099State0001.stringState0418) &&
@@ -444,16 +444,16 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                   continue;
                 }
               } else {
-                stackObjectLocal12 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106;
+                stackObjectLocal12 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106;
               }
               if (((SceneWidget) (stackObjectLocal12)).integerState0891 != 0) {
-                MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0915, MixedSupport051.stringState0213, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
+                MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0892, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0886, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0896, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0915, LocalPlayerAndMenuState.stringState0213, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
                 ArchiveProvider.integerState0555 = 0;
               }
-              if (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0891 == 0) {
+              if (LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0891 == 0) {
                 break;
               }
-              MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, ClientNoticeAndMenuFrameState.stringState0180, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
+              MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, ClientNoticeAndMenuFrameState.stringState0180, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
               ArchiveProvider.integerState0555 = 1;
               break;
             }

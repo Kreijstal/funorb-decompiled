@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountFieldStatusIndicator extends RichTextWidget {
-    static MixedSupport004 mixedSupport004State0003;
+    static AccountFlowStage mixedSupport004State0003;
     static volatile int integerState0572;
     static int integerState0573;
     private int integerState0574;
@@ -435,7 +435,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
     static {
         integerState0572 = 0;
         integerState0573 = -1;
-        mixedSupport004State0003 = new MixedSupport004();
+        mixedSupport004State0003 = new AccountFlowStage();
         stringArrayState0027 = new String[]{"All other member expansions", "Loads more Achievements", "Full community features"};
         stringState0401 = "Eight-bit";
     }

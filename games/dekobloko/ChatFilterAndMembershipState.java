@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport109 {
+final class ChatFilterAndMembershipState {
     static String stringState0475;
     static String stringState0476;
     static String stringState0477;
@@ -35,7 +35,7 @@ final class MixedSupport109 {
               stringLocal3 = (String) (JavaScriptBridge.callWithoutArguments(true, "getcookies", appletArgument1));
               stringArrayLocal4 = ResourceArchive.splitOnCharacter(';', (byte) 66, stringLocal3);
               if (byteArgument2 >= -55) {
-                MixedSupport109.clearStaticReferences(-124);
+                ChatFilterAndMembershipState.clearStaticReferences(-124);
               }
               for (integerLocal1 = 0; integerLocal1 < stringArrayLocal4.length; integerLocal1++) {
                 integerLocal5 = stringArrayLocal4[integerLocal1].indexOf('=');
