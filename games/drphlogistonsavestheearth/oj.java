@@ -622,7 +622,7 @@ final class oj {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DisplayMode.a(param1, param2, param0, (byte) -98)) {
+          if (!DisplayMode.decodeSpriteSheetFromArchive(param1, param2, param0, (byte) -98)) {
             return null;
           }
           if (param4 == 15619) {

@@ -138,35 +138,35 @@ final class MarkerSliderWidget extends InteractiveWidget {
           var4 = ti.readBooleanBit(param0, false) ? 1 : 0;
           var5 = new MutableModelMesh();
           var5.field_q = (short)param0.readBits(16, (byte) -99);
-          var5.field_J = uj.a(param0, (byte) 45, 16, var5.field_J);
-          var5.field_w = uj.a(param0, (byte) -122, 16, var5.field_w);
-          var5.field_P = uj.a(param0, (byte) -112, 16, var5.field_P);
+          var5.field_J = uj.readPackedShortArray(param0, (byte) 45, 16, var5.field_J);
+          var5.field_w = uj.readPackedShortArray(param0, (byte) -122, 16, var5.field_w);
+          var5.field_P = uj.readPackedShortArray(param0, (byte) -112, 16, var5.field_P);
           var5.field_m = (short)param0.readBits(16, (byte) 78);
-          var5.field_h = uj.a(param0, (byte) 39, 16, var5.field_h);
-          var5.field_a = uj.a(param0, (byte) 70, 16, var5.field_a);
-          var5.field_K = uj.a(param0, (byte) 71, 16, var5.field_K);
+          var5.field_h = uj.readPackedShortArray(param0, (byte) 39, 16, var5.field_h);
+          var5.field_a = uj.readPackedShortArray(param0, (byte) 70, 16, var5.field_a);
+          var5.field_K = uj.readPackedShortArray(param0, (byte) 71, 16, var5.field_K);
           if (param1 < 91) {
             MarkerSliderWidget.clearStaticReferences((byte) -124);
           }
           if (var3 != 0) {
             var5.field_H = (short)param0.readBits(16, (byte) -112);
-            var5.field_k = uj.a(param0, (byte) 108, 16, var5.field_k);
-            var5.field_B = uj.a(param0, (byte) -110, 16, var5.field_B);
-            var5.field_E = uj.a(param0, (byte) 24, 16, var5.field_E);
-            var5.field_A = uj.a(param0, (byte) 103, 16, var5.field_A);
-            var5.field_l = uj.a(param0, (byte) -107, 16, var5.field_l);
-            var5.field_e = uj.a(param0, (byte) -100, 16, var5.field_e);
+            var5.field_k = uj.readPackedShortArray(param0, (byte) 108, 16, var5.field_k);
+            var5.field_B = uj.readPackedShortArray(param0, (byte) -110, 16, var5.field_B);
+            var5.field_E = uj.readPackedShortArray(param0, (byte) 24, 16, var5.field_E);
+            var5.field_A = uj.readPackedShortArray(param0, (byte) 103, 16, var5.field_A);
+            var5.field_l = uj.readPackedShortArray(param0, (byte) -107, 16, var5.field_l);
+            var5.field_e = uj.readPackedShortArray(param0, (byte) -100, 16, var5.field_e);
           }
           if (var4 != 0) {
             param0.readBits(16, (byte) 82);
-            var5.field_z = uj.a(param0, (byte) 44, 16, var5.field_z);
-            var5.field_v = uj.a(param0, (byte) -116, 16, var5.field_v);
-            var5.field_R = uj.a(param0, (byte) 63, 16, var5.field_R);
-            var5.field_D = uj.a(param0, (byte) -113, 16, var5.field_D);
-            var5.field_L = uj.a(param0, (byte) 60, 16, var5.field_L);
+            var5.field_z = uj.readPackedShortArray(param0, (byte) 44, 16, var5.field_z);
+            var5.field_v = uj.readPackedShortArray(param0, (byte) -116, 16, var5.field_v);
+            var5.field_R = uj.readPackedShortArray(param0, (byte) 63, 16, var5.field_R);
+            var5.field_D = uj.readPackedShortArray(param0, (byte) -113, 16, var5.field_D);
+            var5.field_L = uj.readPackedShortArray(param0, (byte) 60, 16, var5.field_L);
           }
           if (ti.readBooleanBit(param0, false)) {
-            var5.field_M = uj.a(param0, (byte) 13, 16, var5.field_M);
+            var5.field_M = uj.readPackedShortArray(param0, (byte) 13, 16, var5.field_M);
           }
           if (ti.readBooleanBit(param0, false)) {
             var5.field_O = nl.a((byte) 65, 16, param0, var5.field_O);

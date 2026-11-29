@@ -20,7 +20,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         return param0 ^ param1;
     }
 
-    final static RgbSprite a(String param0, ResourceArchive param1, String param2, boolean param3) {
+    final static RgbSprite loadRgbSpriteByName(String param0, ResourceArchive param1, String param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -36,7 +36,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         try {
           var4_int = param1.getGroupIdByName(param0, (byte) -122);
           if (!param3) {
-            ProxyAuthenticationRequiredException.a(false);
+            ProxyAuthenticationRequiredException.exitFullscreen(false);
           }
           var5 = param1.getFileIdByName((byte) -91, param2, var4_int);
           stackIn_3_0 = TextHotspotBounds.a(var4_int, param1, var5, 16711680);
@@ -67,11 +67,11 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void exitFullscreen(boolean param0) {
         if (!param0) {
           field_a = (String) null;
           if (null != ArchiveSourceManager.field_l) {
-            hb.a(-5, ArchiveSourceManager.field_l);
+            hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
             ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
             ArchiveSourceManager.field_l = null;
             DiskCacheWorker.field_g.requestFocus();
@@ -82,7 +82,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (null == ArchiveSourceManager.field_l) {
           return;
         }
-        hb.a(-5, ArchiveSourceManager.field_l);
+        hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
         ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
         ArchiveSourceManager.field_l = null;
         DiskCacheWorker.field_g.requestFocus();
@@ -104,7 +104,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_g = null;
     }
 
-    final static FrameTimer a(int param0) {
+    final static FrameTimer createFrameClock(int param0) {
         if (param0 != 65280) {
           return (FrameTimer) null;
         }

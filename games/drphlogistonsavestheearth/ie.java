@@ -13,7 +13,7 @@ final class ie extends DefaultTextWidgetRenderer {
     private RgbSprite[] field_t;
     static boolean[] field_u;
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void fillGouraudTriangleHalfBlend(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var16 = 0;
         int var17 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         int var16Lifetime1;
@@ -112,7 +112,7 @@ final class ie extends DefaultTextWidgetRenderer {
         if (!param0) {
           return -SingleChildWidgetContainer.field_B + GameAppletShell.field_k;
         }
-        ie.a(9, -41, 98, 108, (byte) 5, 25, 90, -7, -48, -35, 72, 76, -77, -54, -7, 93);
+        ie.fillGouraudTriangleHalfBlend(9, -41, 98, 108, (byte) 5, 25, 90, -7, -48, -35, 72, 76, -77, -54, -7, 93);
         return -SingleChildWidgetContainer.field_B + GameAppletShell.field_k;
     }
 
@@ -124,7 +124,7 @@ final class ie extends DefaultTextWidgetRenderer {
           field_u = null;
           return;
         }
-        ie.a(18, 72, 51, -18, (byte) -114, 114, -2, 103, 120, 120, -108, -121, 76, 24, 2, -16);
+        ie.fillGouraudTriangleHalfBlend(18, 72, 51, -18, (byte) -114, 114, -2, 103, 120, 120, -108, -121, 76, 24, 2, -16);
         field_C = null;
         field_v = null;
         field_x = null;

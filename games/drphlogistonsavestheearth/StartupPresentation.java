@@ -381,7 +381,7 @@ final class StartupPresentation {
         hg.field_ob[13] = AccountCreationResultPanel.field_Db;
         hg.field_ob[2] = HighscoreSubmissionRequest.field_p;
         hg.field_ob[0] = LevelProjectile.field_s;
-        hg.field_ob[4] = ij.field_c;
+        hg.field_ob[4] = IndexedSpriteFrameLoader.field_c;
         hg.field_ob[9] = DequeCursor.field_k;
         hg.field_ob[14] = RegistrationAgreementPane.field_P;
         hg.field_ob[5] = rk.field_c;
@@ -405,13 +405,13 @@ final class StartupPresentation {
           hg.field_ob[32] = rk.field_f;
           hg.field_ob[35] = EmailFormatValidator.field_r[0];
           hg.field_ob[31] = rk.field_f;
-          kk.field_c = new String[3];
+          CommonInterfaceResources.field_c = new String[3];
           hg.field_ob[24] = LoginPacketMethod.field_g;
           hg.field_ob[36] = EmailFormatValidator.field_r[1];
           hg.field_ob[27] = rk.field_f;
-          kk.field_c[1] = SectorCacheStore.field_h;
-          kk.field_c[2] = AccountRegistrationPanel.field_U;
-          kk.field_c[0] = we.field_h;
+          CommonInterfaceResources.field_c[1] = SectorCacheStore.field_h;
+          CommonInterfaceResources.field_c[2] = AccountRegistrationPanel.field_U;
+          CommonInterfaceResources.field_c[0] = we.field_h;
           field_d = new String[3];
           field_d[0] = mj.field_t;
           field_d[2] = hb.field_m;

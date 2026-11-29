@@ -85,7 +85,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             var15_int = 42 % ((param2 + 70) / 44);
             ModalDialog.field_N = param0;
             ViewportSizingController.field_d = param11;
-            ml.field_n = param8;
+            TrackedSoundEffect.field_n = param8;
             DiskCacheWorker.field_i = param12;
             MatchingFieldValidator.field_t = param9;
             DebouncedFieldValidator.field_e = param6;

@@ -49,10 +49,10 @@ final class TextHotspotBounds extends IntrusiveNode {
             var5 = (ResourceArchive) null;
             TextHotspotBounds.a(-100, (ResourceArchive) null, -21, -59);
           }
-          if (!DisplayMode.a(param2, param1, param0, (byte) -98)) {
+          if (!DisplayMode.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) -98)) {
             return null;
           }
-          stackIn_6_0 = IsaacRandom.a(param3 ^ 16732209);
+          stackIn_6_0 = IsaacRandom.buildFirstDecodedRgbSprite(param3 ^ 16732209);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

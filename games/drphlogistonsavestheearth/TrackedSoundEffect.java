@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ml extends IntrusiveNode {
+final class TrackedSoundEffect extends IntrusiveNode {
     PcmSampleStream field_i;
     static String field_n;
     static String field_h;
@@ -11,7 +11,7 @@ final class ml extends IntrusiveNode {
     IntrusiveNode field_o;
     static String field_j;
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int hashCp1252Text(byte param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -50,7 +50,7 @@ final class ml extends IntrusiveNode {
         }
     }
 
-    final static String b(byte param0, CharSequence param1) {
+    final static String formatCanonicalDisplayName(byte param0, CharSequence param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_5_0 = null;
@@ -84,7 +84,7 @@ final class ml extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4, int param5, byte param6, int param7, int param8, int param9) {
+    final static void drawGouraudSpanHalfBlend(int param0, int param1, int param2, int param3, int[] param4, int param5, byte param6, int param7, int param8, int param9) {
         int[] var17 = null;
         int[] var10 = null;
         int var11 = 0;
@@ -132,7 +132,7 @@ final class ml extends IntrusiveNode {
         field_j = null;
     }
 
-    ml(PcmSampleStream param0, IntrusiveNode param1) {
+    TrackedSoundEffect(PcmSampleStream param0, IntrusiveNode param1) {
         try {
           this.field_i = param0;
           this.field_k = param0.getTargetVolume();

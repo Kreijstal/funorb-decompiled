@@ -82,7 +82,7 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(int param0);
 
-    final static void b(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var2 = 0;
           IOException iOException = null;

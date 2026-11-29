@@ -143,7 +143,7 @@ final class LevelActor {
               var6_intLifetime1 = 0;
               while (true) {
                 if (var6_intLifetime1 < 3) {
-                  sd.field_a.spawnLevelActor(ActorParticleTrail.nextBoundedRandomInt(32, 4, this.field_T) + (var5 - 16), true, var3, ActorParticleTrail.nextBoundedRandomInt(64, param0 + 4, this.field_T) + (var4 - 32), 0, true);
+                  LoginMethod.field_a.spawnLevelActor(ActorParticleTrail.nextBoundedRandomInt(32, 4, this.field_T) + (var5 - 16), true, var3, ActorParticleTrail.nextBoundedRandomInt(64, param0 + 4, this.field_T) + (var4 - 32), 0, true);
                   var6_intLifetime1++;
                   if (var7 == 0) {
                     continue;
@@ -153,7 +153,7 @@ final class LevelActor {
                     break;
                   }
                 }
-                th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.a(param0 + 115, (int)this.field_o), nl.field_r[var2_int]);
+                th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param0 + 115, (int)this.field_o), nl.field_r[var2_int]);
                 break;
               }
             }
@@ -187,13 +187,13 @@ final class LevelActor {
             }
           }
           if (var3 != -1) {
-            var6 = sd.field_a.spawnLevelActor(var5, true, var3, var4, 0, true);
+            var6 = LoginMethod.field_a.spawnLevelActor(var5, true, var3, var4, 0, true);
             if (61 == this.field_Q) {
               var6.field_o = var6.field_o - (double)var6.field_I;
             }
           }
           if (var2_int != -1) {
-            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.a(116, (int)this.field_o), nl.field_r[var2_int]);
+            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(116, (int)this.field_o), nl.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -373,7 +373,7 @@ final class LevelActor {
             }
           }
           if (this.field_q != null) {
-            this.field_q.setScaledPan(ConfirmedEmailAvailabilityValidator.a(124, (int)this.field_o));
+            this.field_q.setScaledPan(ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(124, (int)this.field_o));
           }
           if (this.field_o < (double)(-(100 + this.field_m))) {
             return true;
@@ -443,7 +443,7 @@ final class LevelActor {
             }
           }
           if (this.field_f != null &&
-            2 == sd.field_e &&
+            2 == LoginMethod.field_e &&
             0 < AgeValidator.field_s[this.field_Q]) {
             if (0 == (1 & this.field_e)) {
               this.field_f = ValidationStatusIcon.a(this.field_f, PcmOutputWorker.field_c[this.field_Q], AgeValidator.field_s[this.field_Q], GuestPlayConfirmationForm.field_Q[this.field_Q][this.field_E], TextHotspotBounds.field_t[this.field_Q], true);
@@ -586,14 +586,14 @@ final class LevelActor {
           if (param0 >= -34) {
             return true;
           }
-          if (null == sd.field_a) {
+          if (null == LoginMethod.field_a) {
             return false;
           }
           if (this.field_Q != 45 &&
             44 != this.field_Q) {
             return true;
           }
-          stackIn_16_0 = !(!(200.0 > AlphaWidgetContainer.vectorMagnitude(true, -sd.field_a.field_N + this.field_o, -sd.field_a.field_D + this.field_N)));
+          stackIn_16_0 = !(!(200.0 > AlphaWidgetContainer.vectorMagnitude(true, -LoginMethod.field_a.field_N + this.field_o, -LoginMethod.field_a.field_D + this.field_N)));
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -707,7 +707,7 @@ final class LevelActor {
             (decompiledFrameRemainder0)) {
             if (this.field_c <= 0 &&
               this.field_U <= 0 &&
-              Math.random() < (double)(sd.field_a.levelNumber + 1) / 100.0) {
+              Math.random() < (double)(LoginMethod.field_a.levelNumber + 1) / 100.0) {
               this.field_c = this.getDifficultyScaledAttackInterval((byte) -119, this.field_Q);
               this.field_U = 5 + ActorParticleTrail.nextBoundedRandomInt(8, 4, this.field_T);
             }
@@ -741,14 +741,14 @@ final class LevelActor {
             (decompiledFrameRemainder1)) {
             if (this.field_c < 0 &&
               0 >= this.field_U &&
-              Math.random() < (double)(sd.field_a.levelNumber + 1) / 100.0) {
+              Math.random() < (double)(LoginMethod.field_a.levelNumber + 1) / 100.0) {
               this.field_c = this.getDifficultyScaledAttackInterval((byte) -127, this.field_Q);
-              this.field_U = sd.field_a.levelNumber + 1;
+              this.field_U = LoginMethod.field_a.levelNumber + 1;
             }
             this.field_c = this.field_c - 1;
             if (0 > this.field_c &&
               0 < this.field_U &&
-              0 == this.field_V % (10 - sd.field_a.levelNumber)) {
+              0 == this.field_V % (10 - LoginMethod.field_a.levelNumber)) {
               this.field_U = this.field_U - 1;
               this.fireActorProjectile(63);
             }
@@ -849,8 +849,8 @@ final class LevelActor {
             (decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6)) {
-            var2_int = (int)(-sd.field_a.field_N + this.field_o);
-            var3 = (int)(this.field_N - sd.field_a.field_D);
+            var2_int = (int)(-LoginMethod.field_a.field_N + this.field_o);
+            var3 = (int)(this.field_N - LoginMethod.field_a.field_D);
             if (0 > this.field_u &&
               var2_int * var2_int + var3 * var3 > 5625) {
               this.field_u = this.getDifficultyScaledAttackInterval((byte) -119, this.field_Q);
@@ -1034,7 +1034,7 @@ final class LevelActor {
         var13 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           boolean decompiledFrameCompleted1 = true;
-          if (sd.field_e != 0 &&
+          if (LoginMethod.field_e != 0 &&
             !this.field_s &&
             IsaacRandom.field_j[this.field_Q] >= 0) {
             var2_int = 0;
@@ -1055,8 +1055,8 @@ final class LevelActor {
           if (this.field_Q != 42) {
             if (!this.field_s && (this.field_Q == 62 ||
               this.field_Q == 63)) {
-              var3_int = (int)sd.field_a.field_N + MusicPatchPcmStream.field_p;
-              var4 = (int)sd.field_a.field_D + MusicPatchEnvelope.field_q;
+              var3_int = (int)LoginMethod.field_a.field_N + MusicPatchPcmStream.field_p;
+              var4 = (int)LoginMethod.field_a.field_D + MusicPatchEnvelope.field_q;
               var5 = (int)(-this.field_o - (double)this.field_I + (double)var3_int);
               var6_int = (int)((double)var4 - ((double)this.field_t + this.field_N));
               var7_double = Math.atan2((double)var5, (double)var6_int) + 3.141592653589793;
@@ -1206,7 +1206,7 @@ final class LevelActor {
             var3Lifetime1 = (double)this.field_H / (double)MenuSelectionInput.field_b[this.field_Q];
             stackIn_143_0 = (this.field_Q == 18) ? 30 : 10;
             var5Lifetime2 = stackIn_143_0;
-            if (2 != sd.field_e) {
+            if (2 != LoginMethod.field_e) {
               SoftwareRasterizer.drawRectangleOutline(160, var5Lifetime2, 320, 10, 16763951);
               SoftwareRasterizer.fillRectangle(161, 1 + var5Lifetime2, 318, 8, 16711680);
               SoftwareRasterizer.fillRectangle(161, 1 + var5Lifetime2, (int)(318.0 * var3Lifetime1), 8, 65280);
@@ -1266,7 +1266,7 @@ final class LevelActor {
                 var4 = var4 + var2.substring(var3);
               }
               var5 = new java.net.URL(param1.getCodeBase(), var4);
-              param1.getAppletContext().showDocument(kk.a(var5, param1, param0 + 4767936), "_self");
+              param1.getAppletContext().showDocument(CommonInterfaceResources.applyAppletContextToNavigationUrl(var5, param1, param0 + 4767936), "_self");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -1366,8 +1366,8 @@ final class LevelActor {
             (decompiledFrameRemainder0)) {
             var2_int = (int)(250.0 / cd.getDifficultyScale((byte) 103));
             if (var2_int <= this.field_V) {
-              this.field_g = (int)sd.field_a.field_N;
-              this.field_M = (int)sd.field_a.field_D;
+              this.field_g = (int)LoginMethod.field_a.field_N;
+              this.field_M = (int)LoginMethod.field_a.field_D;
               this.field_P = 25;
               if (var4 == 0) {
                 return;
@@ -1441,7 +1441,7 @@ final class LevelActor {
             if (hc.field_G != 2) {
               return;
             }
-            this.field_M = (int)sd.field_a.field_D;
+            this.field_M = (int)LoginMethod.field_a.field_D;
             if (var4 == 0) {
               return;
             }
@@ -1450,7 +1450,7 @@ final class LevelActor {
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder5)) {
             if (hc.field_G > ActorParticleTrail.nextBoundedRandomInt(3, 4, this.field_T)) {
-              this.field_M = (int)sd.field_a.field_D + MusicPatchEnvelope.field_q;
+              this.field_M = (int)LoginMethod.field_a.field_D + MusicPatchEnvelope.field_q;
               if (var4 == 0) {
                 return;
               }
@@ -1462,7 +1462,7 @@ final class LevelActor {
           }
           if ((decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6)) {
-            this.field_M = (int)sd.field_a.field_D;
+            this.field_M = (int)LoginMethod.field_a.field_D;
             if (var4 == 0) {
               return;
             }
@@ -1475,8 +1475,8 @@ final class LevelActor {
               return;
             }
           }
-          this.field_M = (int)sd.field_a.field_D;
-          this.field_g = (int)sd.field_a.field_N;
+          this.field_M = (int)LoginMethod.field_a.field_D;
+          this.field_g = (int)LoginMethod.field_a.field_N;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1531,17 +1531,17 @@ final class LevelActor {
               var12 = var10 + 3.141592653589793;
               var10 = var10 + (double)ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_T) / 30.0;
               var12 = var12 + (double)ActorParticleTrail.nextBoundedRandomInt(10, param0 ^ 4, this.field_T) / 30.0;
-              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.a(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.a(var10, 32768), -10.0, this.field_N));
-              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.a(65535, var12), var14 * DequeWidgetContainer.a(var12, param0 ^ 32768), -10.0, this.field_N));
-              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.a(65535, var10) * -var14, DequeWidgetContainer.a(var10, 32768) * var14, -10.0, this.field_N));
-              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, var12) * -var14, DequeWidgetContainer.a(var12, 32768) * var14, -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.a(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.a(var10, 32768), -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.a(65535, var12), var14 * DequeWidgetContainer.a(var12, param0 ^ 32768), -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.a(65535, var10) * -var14, DequeWidgetContainer.a(var10, 32768) * var14, -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, var12) * -var14, DequeWidgetContainer.a(var12, 32768) * var14, -10.0, this.field_N));
               return;
             }
             if ((var23 == 18)) {
               var16 = 18;
-              var6 = -var2_double + ((double)MusicPatchPcmStream.field_p + sd.field_a.field_N);
+              var6 = -var2_double + ((double)MusicPatchPcmStream.field_p + LoginMethod.field_a.field_N);
               var4 = (double)(int)(this.field_N + 127.0);
-              var8 = -var4 + (sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
+              var8 = -var4 + (LoginMethod.field_a.field_D + (double)MusicPatchEnvelope.field_q);
               var21 = Math.sqrt(var6 * var6 + var8 * var8);
               var6 = var6 / var21;
               var8 = var8 / var21;
@@ -1554,8 +1554,8 @@ final class LevelActor {
             (decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
             var16 = 12;
-            var17 = (int)sd.field_a.field_N + MusicPatchPcmStream.field_p;
-            var18 = MusicPatchEnvelope.field_q + (int)sd.field_a.field_D;
+            var17 = (int)LoginMethod.field_a.field_N + MusicPatchPcmStream.field_p;
+            var18 = MusicPatchEnvelope.field_q + (int)LoginMethod.field_a.field_D;
             var8 = (double)(int)((double)var18 - ((double)this.field_t + this.field_N));
             var6 = (double)(int)((double)var17 - (this.field_o + (double)this.field_I));
             var19 = Math.sqrt(var6 * var6 + var8 * var8);
@@ -1579,12 +1579,12 @@ final class LevelActor {
             var10Lifetime1 = (double)this.field_V / 10.0;
             var16 = 18;
             var10Lifetime1 = var10Lifetime1 + 1.5707963267948966;
-            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.a(65535, var10Lifetime1), DequeWidgetContainer.a(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
-            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, -var10Lifetime1) * var14, DequeWidgetContainer.a(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.a(65535, var10Lifetime1), DequeWidgetContainer.a(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, -var10Lifetime1) * var14, DequeWidgetContainer.a(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
             return;
           }
           if (var16 != -1) {
-            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double, var4, var6, var8, -10.0, this.field_N));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double, var4, var6, var8, -10.0, this.field_N));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1651,8 +1651,8 @@ final class LevelActor {
             var8 = -10.0;
             var10 = this.field_j / 4.0;
             var12 = bb.field_h[this.field_Q];
-            var13 = (int)sd.field_a.field_N + MusicPatchPcmStream.field_p;
-            var14 = (int)sd.field_a.field_D + MusicPatchEnvelope.field_q;
+            var13 = (int)LoginMethod.field_a.field_N + MusicPatchPcmStream.field_p;
+            var14 = (int)LoginMethod.field_a.field_D + MusicPatchEnvelope.field_q;
             var15 = Math.atan2((double)var14 - var6, (double)var13 - var4);
             var23 = this.field_Q;
             if (var23 == 47) {
@@ -1696,8 +1696,8 @@ final class LevelActor {
                               break regionExit1;
                           }
                         }
-                        var8 = sd.field_a.field_N - this.field_o;
-                        var10 = sd.field_a.field_D - this.field_N;
+                        var8 = LoginMethod.field_a.field_N - this.field_o;
+                        var10 = LoginMethod.field_a.field_D - this.field_N;
                         var21 = Math.atan2(var8, var10);
                         var21 = var21 + (Math.random() - 0.5) / 32.0;
                         var8 = ji.a(65535, var21) * 15.0;
@@ -1708,13 +1708,13 @@ final class LevelActor {
                       }
                       var10 = 0.0;
                       var8 = 0.0;
-                      this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, (double)MusicPatchPcmStream.field_p + sd.field_a.field_N, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
-                      sd.field_a.queueEnemyProjectile(24, this.field_b);
+                      this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, (double)MusicPatchPcmStream.field_p + LoginMethod.field_a.field_N, LoginMethod.field_a.field_D + (double)MusicPatchEnvelope.field_q);
+                      LoginMethod.field_a.queueEnemyProjectile(24, this.field_b);
                       if (var24 == 0) {
                         break regionExit1;
                       }
                     }
-                    if (sd.field_a.field_fb < 0) {
+                    if (LoginMethod.field_a.field_fb < 0) {
                       if (45 == this.field_Q) {
                         var6 = 41.0 + this.field_N;
                         if ((var24 != 0) &&
@@ -1726,10 +1726,10 @@ final class LevelActor {
                           var4 = 41.0 + this.field_o;
                         }
                       }
-                      this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, sd.field_a.field_N + (double)MusicPatchPcmStream.field_p, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
+                      this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, LoginMethod.field_a.field_N + (double)MusicPatchPcmStream.field_p, LoginMethod.field_a.field_D + (double)MusicPatchEnvelope.field_q);
                       this.field_b.field_l = this.field_V;
-                      sd.field_a.setPlayerShieldStrength(-2 + sd.field_a.field_gb, param0 - 63);
-                      sd.field_a.queueEnemyProjectile(24, this.field_b);
+                      LoginMethod.field_a.setPlayerShieldStrength(-2 + LoginMethod.field_a.field_gb, param0 - 63);
+                      LoginMethod.field_a.queueEnemyProjectile(24, this.field_b);
                     }
                     return;
                   }
@@ -1862,12 +1862,12 @@ final class LevelActor {
             var19 = -3.0 * var8;
             var4 = var4 - var17 / 2.0;
             var6 = var6 - var19 / 2.0;
-            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6, 2));
-            sd.field_a.queueEnemyProjectile(param0 ^ 39, new LevelProjectile(var12, var4 + var17, var6 + var19, var8, var10, -10.0, var6, 2));
-            sd.field_a.queueEnemyProjectile(param0 - 39, new LevelProjectile(var12, -var17 + var4, var6 - var19, var8, var10, -10.0, var6, 2));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6, 2));
+            LoginMethod.field_a.queueEnemyProjectile(param0 ^ 39, new LevelProjectile(var12, var4 + var17, var6 + var19, var8, var10, -10.0, var6, 2));
+            LoginMethod.field_a.queueEnemyProjectile(param0 - 39, new LevelProjectile(var12, -var17 + var4, var6 - var19, var8, var10, -10.0, var6, 2));
             return;
           }
-          sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6));
+          LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1900,7 +1900,7 @@ final class LevelActor {
           if (param1 != 10) {
             discarded$0 = this.nextCyclicSpawnSlot((byte) -7);
           }
-          if (sd.field_a.field_fb > 0 &&
+          if (LoginMethod.field_a.field_fb > 0 &&
             this.isBossActor(-78)) {
             return false;
           }
@@ -1910,7 +1910,7 @@ final class LevelActor {
           this.field_s = stackIn_19_1;
           if (this.field_s) {
             if (MidiNoteMask.field_j[this.field_Q] != -1) {
-              var3_int = ConfirmedEmailAvailabilityValidator.a(param1 + 104, this.field_I + (int)this.field_o);
+              var3_int = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param1 + 104, this.field_I + (int)this.field_o);
               if (MidiNoteMask.field_j[this.field_Q] != 69) {
                 th.a(-27610, 48, var3_int, nl.field_r[MidiNoteMask.field_j[this.field_Q]]);
               }
@@ -1922,7 +1922,7 @@ final class LevelActor {
             if (this.field_Q == 9) {
               var3_intLifetime1 = 0;
               while (var3_intLifetime1 < 4) {
-                var4 = sd.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 8, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
+                var4 = LoginMethod.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 8, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5 = (1.0 + Math.random()) / 2.0;
                 var7 = Math.random() * 6.283185307179586;
                 var4.field_l = this.field_l + var5 * ji.a(65535, var7);
@@ -1942,7 +1942,7 @@ final class LevelActor {
               (this.field_Q == 10)) {
               var3_intLifetime1Lifetime1 = 0;
               while (var3_intLifetime1Lifetime1 < 2) {
-                var4Lifetime1 = sd.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 9, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
+                var4Lifetime1 = LoginMethod.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 9, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5Lifetime1 = (1.0 + Math.random()) / 2.0;
                 var7Lifetime1 = Math.random() * 6.283185307179586;
                 var4Lifetime1.field_l = this.field_l + var5Lifetime1 * ji.a(param1 + 65525, var7Lifetime1);
@@ -2028,7 +2028,7 @@ final class LevelActor {
             if (var2_int != 45 &&
               var2_int != 44) {
               if (this.field_s && (this.field_z > 25 ||
-                sd.field_e != 2 ||
+                LoginMethod.field_e != 2 ||
                 !(1 <= AgeValidator.field_s[this.field_Q]))) {
                 stackIn_54_0 = this.field_n[this.field_E % this.field_n.length];
                 return stackIn_54_0;
@@ -2092,11 +2092,11 @@ final class LevelActor {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -32 / ((28 - param0) / 32);
-          if (sd.field_a == null) {
+          if (LoginMethod.field_a == null) {
             stackIn_4_0 = -1.0;
             return stackIn_4_0;
           }
-          stackIn_2_0 = AlphaWidgetContainer.vectorMagnitude(true, this.field_o - sd.field_a.field_N, -sd.field_a.field_D + this.field_N);
+          stackIn_2_0 = AlphaWidgetContainer.vectorMagnitude(true, this.field_o - LoginMethod.field_a.field_N, -LoginMethod.field_a.field_D + this.field_N);
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2140,7 +2140,7 @@ final class LevelActor {
             var4 == 0) {
             if (this.field_J == 2 ||
               this.field_J == 3) {
-              sd.field_a.spawnLevelActor((int)(this.field_N + (double)this.field_t), true, 9, (int)((double)this.field_I + this.field_o), 0, true);
+              LoginMethod.field_a.spawnLevelActor((int)(this.field_N + (double)this.field_t), true, 9, (int)((double)this.field_I + this.field_o), 0, true);
             }
             var2_int = 36;
             decompiledFrameRemainder0 = false;
@@ -2149,10 +2149,10 @@ final class LevelActor {
           }
           if (decompiledFrameRemainder0) {
             var2_int = 64;
-            sd.field_a.spawnLevelActor((int)((double)this.field_t + this.field_N), true, 4, (int)((double)this.field_I + this.field_o), 0, true);
+            LoginMethod.field_a.spawnLevelActor((int)((double)this.field_t + this.field_N), true, 4, (int)((double)this.field_I + this.field_o), 0, true);
           }
           if (var2_int != -1) {
-            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.a(112, (int)this.field_o), nl.field_r[var2_int]);
+            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(112, (int)this.field_o), nl.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

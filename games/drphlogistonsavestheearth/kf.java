@@ -8,7 +8,7 @@ final class kf {
     static AccountServiceResult field_a;
     static String[] field_b;
 
-    final static void a(boolean param0, boolean param1, byte param2) {
+    final static void drawDialogScene(boolean param0, boolean param1, byte param2) {
         if (param2 >= -110) {
           field_e = (IndexedSprite[]) null;
           if (param1) {

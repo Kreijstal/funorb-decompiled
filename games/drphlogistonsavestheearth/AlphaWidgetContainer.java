@@ -20,9 +20,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static RgbSprite[] a(byte param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] createBeveledNineSliceFrame(byte param0, int param1, int param2, int param3, int param4) {
         int var5 = -126 % ((-80 - param0) / 37);
-        return DiskCacheWorker.a(123, 3, param4, param3, param1, 1, param2, 1, 1);
+        return DiskCacheWorker.buildBeveledNineSliceFrame(123, 3, param4, param3, param1, 1, param2, 1, 1);
     }
 
     final static void a(String param0, int param1, int param2) {
@@ -49,7 +49,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               DraggableWidgetContainer.field_O.setAccountAndClearPassword((byte) 37, IntHashTable.field_c);
             }
             if (param1 == 10) {
-              ByteStorage.a((byte) -31);
+              ByteStorage.showEmailLoginForm((byte) -31);
               var3_int = 0;
             }
             if (var3_int != 0) {

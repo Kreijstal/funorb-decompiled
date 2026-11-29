@@ -74,7 +74,7 @@ abstract class AwtRasterBuffer {
 
     abstract void drawImage(java.awt.Graphics param0, int param1, int param2, int param3);
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, boolean param3, boolean param4, int param5) {
+    final static ResourceArchive openCachedResourceArchive(boolean param0, int param1, boolean param2, boolean param3, boolean param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -84,7 +84,7 @@ abstract class AwtRasterBuffer {
           try {
             var6 = null;
             if (!param4) {
-              AwtRasterBuffer.a(false, -5, true, true, true, -73);
+              AwtRasterBuffer.openCachedResourceArchive(false, -5, true, true, true, -73);
             }
             var7 = null;
             if (null != MouseWheelInput.field_e.field_d) {

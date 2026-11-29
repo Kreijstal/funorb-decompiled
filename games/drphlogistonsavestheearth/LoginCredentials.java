@@ -35,7 +35,7 @@ abstract class LoginCredentials {
           if (MouseWheelInput.a(8975, param0)) {
             return false;
           }
-          if (AgeValidator.b((byte) 99, param0)) {
+          if (AgeValidator.hasUniformCharacters((byte) 99, param0)) {
             return false;
           }
           if (WidgetStyleLayer.hasInvalidPasswordLength(param0, (byte) 59)) {

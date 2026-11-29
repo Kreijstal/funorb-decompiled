@@ -12,7 +12,7 @@ final class DisplayMode {
     static String field_d;
     int field_h;
 
-    final static String a(boolean param0) {
+    final static String getLoginPasswordText(boolean param0) {
         if (TextHotspotBounds.field_q == hg.field_ub) {
           return WeightedReferenceCache.field_j;
         }
@@ -43,7 +43,7 @@ final class DisplayMode {
         return kc.field_k;
     }
 
-    final static boolean a(int param0, ResourceArchive param1, int param2, byte param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, ResourceArchive param1, int param2, byte param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -53,7 +53,7 @@ final class DisplayMode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != -98) {
-            DisplayMode.a(true);
+            DisplayMode.getLoginPasswordText(true);
           }
           var5 = param1.getFile(param2, param0, (byte) 35);
           var4 = var5;

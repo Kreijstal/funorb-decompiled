@@ -48,7 +48,7 @@ final class af {
           if (null == ArchiveSourceManager.field_l) {
             return;
           }
-          hb.a(-5, ArchiveSourceManager.field_l);
+          hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
           ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
           ArchiveSourceManager.field_l = null;
           if (null != DraggableWidgetContainer.field_V) {
@@ -60,7 +60,7 @@ final class af {
         if (null == ArchiveSourceManager.field_l) {
           return;
         }
-        hb.a(-5, ArchiveSourceManager.field_l);
+        hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
         ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
         ArchiveSourceManager.field_l = null;
         if (null != DraggableWidgetContainer.field_V) {

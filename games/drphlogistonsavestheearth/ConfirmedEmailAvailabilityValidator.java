@@ -7,7 +7,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private boolean field_s;
     private String field_p;
 
-    final static void e(int param0) {
+    final static void finishDialogAnimationsAndResetTooltip(int param0) {
         if (null != PcmResampler.field_c) {
           PcmResampler.field_c.snapAndPruneDialogs((byte) -20);
           if (null == af.field_g) {
@@ -57,11 +57,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int computeHorizontalAudioPan(int param0, int param1) {
         if (param0 >= 101) {
           return (-20480 + param1 * 64) / 320 + 128;
         }
-        ConfirmedEmailAvailabilityValidator.a(21, 94);
+        ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(21, 94);
         return (-20480 + param1 * 64) / 320 + 128;
     }
 
@@ -146,7 +146,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void applyEmailAvailabilityResult(int param0, boolean param1) {
         if (param0 != -1) {
           return;
         }

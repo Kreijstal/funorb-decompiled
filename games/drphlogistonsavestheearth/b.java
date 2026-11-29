@@ -10,7 +10,7 @@ final class b extends IntrusiveNode {
     int field_j;
     static int field_l;
 
-    public static void d(int param0) {
+    public static void clearSharedSpriteAndTimer(int param0) {
         field_i = null;
         if (param0 != -382) {
           b.createAccountSuccessResult(true, 23);
@@ -31,7 +31,7 @@ final class b extends IntrusiveNode {
           Object[] var4 = null;
           try {
             if (param0 > -115) {
-              b.a(-17, 112);
+              b.hasAtMostOneBitSet(-17, 112);
             }
             var1 = Runtime.class.getMethod("maxMemory", new Class[]{});
             if (var1 == null) {
@@ -60,7 +60,7 @@ final class b extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasAtMostOneBitSet(int param0, int param1) {
         int var2 = 85 % ((-66 - param0) / 36);
         return param1 == (param1 & -param1) ? true : false;
     }

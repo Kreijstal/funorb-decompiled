@@ -127,7 +127,7 @@ final class hb implements WidgetRenderer {
           GameAppletShell.field_h.padZerosTo((byte) -39, var7_int);
           if (param3 > -25) {
             var11 = (java.awt.Canvas) null;
-            hb.a(120, (java.awt.Canvas) null);
+            hb.detachCanvasInputListeners(120, (java.awt.Canvas) null);
           }
           GameAppletShell.field_h.encryptXtea(var14, 7221);
           if (null == SecondaryNodeHashTable.field_e ||
@@ -179,7 +179,7 @@ final class hb implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         tb.detachKeyboardListeners(param0 ^ 4, (java.awt.Component) ((Object) param1));
         DraggableWidgetContainer.detachMouseListeners((java.awt.Component) ((Object) param1), 1);
         if (param0 != -5) {

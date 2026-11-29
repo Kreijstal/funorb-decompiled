@@ -189,7 +189,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               var6 = LoginCredentials.measureMenuTextWidth(sg.field_f[var3_int], true, true);
               var4 = var4 + MusicPatch.field_h;
               var7 = -(var6 >> 1) + ji.field_f;
-              if (AgeValidator.a((SecondaryNodeDeque.field_d << 1) + var6, (byte) -108, EmailFormatValidator.field_p + (LoginPanel.field_N << 1), var4, var7 - SecondaryNodeDeque.field_d, param0, param2)) {
+              if (AgeValidator.containsPointInRectangle((SecondaryNodeDeque.field_d << 1) + var6, (byte) -108, EmailFormatValidator.field_p + (LoginPanel.field_N << 1), var4, var7 - SecondaryNodeDeque.field_d, param0, param2)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }

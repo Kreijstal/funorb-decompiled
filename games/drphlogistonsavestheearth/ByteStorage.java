@@ -8,7 +8,7 @@ abstract class ByteStorage {
     static int field_a;
     static IndexedSprite[] field_e;
 
-    final static void a(byte param0) {
+    final static void showEmailLoginForm(byte param0) {
         if (null != WeightedReferenceCache.field_a) {
           WeightedReferenceCache.field_a.closeDialog(true);
         }
@@ -17,7 +17,7 @@ abstract class ByteStorage {
         if (param0 < -11) {
           return;
         }
-        ByteStorage.a((byte) 18);
+        ByteStorage.showEmailLoginForm((byte) 18);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -32,9 +32,9 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    final static void b(int param0) {
+    final static void finishAccountDialogTransitions(int param0) {
         int var1 = -57 % ((param0 + 21) / 51);
-        ConfirmedEmailAvailabilityValidator.e(-20480);
+        ConfirmedEmailAvailabilityValidator.finishDialogAnimationsAndResetTooltip(-20480);
     }
 
     abstract void setBytes(byte[] param0, byte param1);

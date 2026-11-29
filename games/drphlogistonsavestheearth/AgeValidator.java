@@ -41,7 +41,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, byte param1, int param2, int param3, int param4, int param5, int param6) {
         boolean stackIn_8_0 = false;
         if (param1 > -32) {
           field_t = (IntrusiveDeque) null;
@@ -50,7 +50,7 @@ final class AgeValidator extends TextFieldValidator {
         return stackIn_8_0;
     }
 
-    final static void a(String param0, int param1) {
+    final static void updateTooltipState(String param0, int param1) {
         int stackIn_18_0 = 0;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
@@ -143,7 +143,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean b(byte param0, String param1) {
+    final static boolean hasUniformCharacters(byte param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -199,7 +199,7 @@ final class AgeValidator extends TextFieldValidator {
             field_s = (int[]) null;
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = hh.a(10, var5);
+          var3_int = hh.parseDecimalInteger(10, var5);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return ce.field_e;
@@ -220,9 +220,9 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          AgeValidator.a(-14, (byte) -108, 98, -109, -122, -119, -13);
+          AgeValidator.containsPointInRectangle(-14, (byte) -108, 98, -109, -122, -119, -13);
         }
         field_p = null;
         field_q = null;

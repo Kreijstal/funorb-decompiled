@@ -286,7 +286,7 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) 61);
           }
           i.field_a = LoginPacketMethod.field_a;
-          AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+          AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
         if (ProgressMessageDialog.field_sb == 0) {
@@ -308,7 +308,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
           regionExit1: {
@@ -336,18 +336,18 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               i.field_a = LoginPacketMethod.field_a;
-              AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+              AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
               return param2;
             }
           }
           if (LoginPacketMethod.field_a != 0) {
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
           if (i.field_a == 0) {
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
           this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
@@ -364,7 +364,7 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) 61);
           }
           i.field_a = LoginPacketMethod.field_a;
-          AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+          AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
         if (var5 != 0) {
@@ -387,7 +387,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
           regionExit2: {
@@ -415,17 +415,17 @@ class UiWidget extends IntrusiveNode {
               }
             }
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
           if (LoginPacketMethod.field_a != 0) {
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
           if (i.field_a == 0) {
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
           this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
@@ -442,7 +442,7 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) 61);
           }
           i.field_a = LoginPacketMethod.field_a;
-          AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+          AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
         if (0 == mh.field_f) {
@@ -463,7 +463,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           i.field_a = LoginPacketMethod.field_a;
-          AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+          AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
         if (this.pointerPressed(RegistrationAgreementPane.field_R, this, mh.field_f, (byte) 115, FullscreenStatusDialog.field_gb, param0, param1)) {
@@ -471,12 +471,12 @@ class UiWidget extends IntrusiveNode {
           if (var7 == 0) {
             if (LoginPacketMethod.field_a != 0) {
               i.field_a = LoginPacketMethod.field_a;
-              AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+              AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
               return param2;
             }
             if (i.field_a == 0) {
               i.field_a = LoginPacketMethod.field_a;
-              AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+              AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
               return param2;
             }
             this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
@@ -493,18 +493,18 @@ class UiWidget extends IntrusiveNode {
               this.blur((byte) 61);
             }
             i.field_a = LoginPacketMethod.field_a;
-            AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+            AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
         }
         if (LoginPacketMethod.field_a != 0) {
           i.field_a = LoginPacketMethod.field_a;
-          AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+          AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
         if (i.field_a == 0) {
           i.field_a = LoginPacketMethod.field_a;
-          AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+          AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
         this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
@@ -521,7 +521,7 @@ class UiWidget extends IntrusiveNode {
           this.blur((byte) 61);
         }
         i.field_a = LoginPacketMethod.field_a;
-        AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
+        AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
         return param2;
     }
 

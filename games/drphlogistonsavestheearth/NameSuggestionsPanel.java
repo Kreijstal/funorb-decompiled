@@ -1061,7 +1061,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("justplay", 0);
                 if (null != var2) {
-                  ml.field_m = mj.decodeCp1252Bytes((byte) -10, var2);
+                  TrackedSoundEffect.field_m = mj.decodeCp1252Bytes((byte) -10, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("justplay_excl", 0);
                 if (null != var2) {
@@ -1473,7 +1473,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_username_email", 0);
                 if (var2 != null) {
-                  ij.field_b = mj.decodeCp1252Bytes((byte) 19, var2);
+                  IndexedSpriteFrameLoader.field_b = mj.decodeCp1252Bytes((byte) 19, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_username", param0 ^ 7);
                 if (null != var2) {
@@ -1813,7 +1813,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("loading_fonts", 0);
                 if (var2 != null) {
-                  ij.field_a = mj.decodeCp1252Bytes((byte) -109, var2);
+                  IndexedSpriteFrameLoader.field_a = mj.decodeCp1252Bytes((byte) -109, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("loading_soundeffects", 0);
                 if (var2 != null) {
@@ -2843,7 +2843,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin1", 0);
                 if (null != var2) {
-                  ab.field_c = mj.decodeCp1252Bytes((byte) -101, var2);
+                  BalancedTextWrapper.field_c = mj.decodeCp1252Bytes((byte) -101, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin2,1", 0);
                 if (null != var2) {
@@ -2907,33 +2907,33 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin4,1", 0);
                 if (null != var2) {
-                  kk.field_d[1] = mj.decodeCp1252Bytes((byte) -113, var2);
+                  CommonInterfaceResources.field_d[1] = mj.decodeCp1252Bytes((byte) -113, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin4,2", 0);
                 if (null != var2) {
-                  kk.field_d[2] = mj.decodeCp1252Bytes((byte) -108, var2);
+                  CommonInterfaceResources.field_d[2] = mj.decodeCp1252Bytes((byte) -108, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin4,3", 0);
                 if (null != var2) {
-                  kk.field_d[3] = mj.decodeCp1252Bytes((byte) 35, var2);
+                  CommonInterfaceResources.field_d[3] = mj.decodeCp1252Bytes((byte) 35, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin4,4", 0);
                 if (var2 != null) {
-                  kk.field_d[4] = mj.decodeCp1252Bytes((byte) 77, var2);
+                  CommonInterfaceResources.field_d[4] = mj.decodeCp1252Bytes((byte) 77, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin4,5", 0);
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  kk.field_d[5] = mj.decodeCp1252Bytes((byte) -118, var2);
+                  CommonInterfaceResources.field_d[5] = mj.decodeCp1252Bytes((byte) -118, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin4,6", 0);
                 if (var2 != null) {
-                  kk.field_d[6] = mj.decodeCp1252Bytes((byte) -112, var2);
+                  CommonInterfaceResources.field_d[6] = mj.decodeCp1252Bytes((byte) -112, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin4,7", 0);
                 if (null != var2) {
-                  kk.field_d[7] = mj.decodeCp1252Bytes((byte) 118, var2);
+                  CommonInterfaceResources.field_d[7] = mj.decodeCp1252Bytes((byte) 118, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_notloggedin", 0);
                 if (null != var2) {
@@ -3279,7 +3279,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             this.field_J = new String[var3_int];
             var4_int = 0;
             while (var3_int > var4_int) {
-              this.field_J[var4_int] = ml.b((byte) 114, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
+              this.field_J[var4_int] = TrackedSoundEffect.formatCanonicalDisplayName((byte) 114, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
               var4_int++;
               if (var6 == 0) {
                 continue;

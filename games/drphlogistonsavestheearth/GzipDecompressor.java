@@ -84,8 +84,8 @@ final class GzipDecompressor {
         }
         if (null != AsyncUrlDownload.field_h &&
           param0 <= AsyncUrlDownload.field_h.length) {
-          if (kk.field_a == null) {
-            kk.field_a = new int[param0 * 2];
+          if (CommonInterfaceResources.field_a == null) {
+            CommonInterfaceResources.field_a = new int[param0 * 2];
             if (null == qj.field_d ||
               !(param0 <= qj.field_d.length)) {
               qj.field_d = new int[param0 * 2];
@@ -118,8 +118,8 @@ final class GzipDecompressor {
               }
             }
           } else {
-            if (kk.field_a.length < param0) {
-              kk.field_a = new int[param0 * 2];
+            if (CommonInterfaceResources.field_a.length < param0) {
+              CommonInterfaceResources.field_a = new int[param0 * 2];
               if (null == qj.field_d ||
                 !(param0 <= qj.field_d.length)) {
                 qj.field_d = new int[param0 * 2];
@@ -165,8 +165,8 @@ final class GzipDecompressor {
           return;
         }
         AsyncUrlDownload.field_h = new int[param0 * 2];
-        if (kk.field_a == null) {
-          kk.field_a = new int[param0 * 2];
+        if (CommonInterfaceResources.field_a == null) {
+          CommonInterfaceResources.field_a = new int[param0 * 2];
           if (null == qj.field_d ||
             !(param0 <= qj.field_d.length)) {
             qj.field_d = new int[param0 * 2];
@@ -184,7 +184,7 @@ final class GzipDecompressor {
             cb.field_c = new boolean[param0 * 2];
           }
         } else {
-          if (kk.field_a.length >= param0) {
+          if (CommonInterfaceResources.field_a.length >= param0) {
             if (null == qj.field_d ||
               !(param0 <= qj.field_d.length)) {
               qj.field_d = new int[param0 * 2];
@@ -202,7 +202,7 @@ final class GzipDecompressor {
               cb.field_c = new boolean[param0 * 2];
             }
           } else {
-            kk.field_a = new int[param0 * 2];
+            CommonInterfaceResources.field_a = new int[param0 * 2];
             if (null == qj.field_d ||
               !(param0 <= qj.field_d.length)) {
               qj.field_d = new int[param0 * 2];

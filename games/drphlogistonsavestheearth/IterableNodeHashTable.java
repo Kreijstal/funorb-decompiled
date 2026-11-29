@@ -36,7 +36,7 @@ final class IterableNodeHashTable implements Iterable {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DisplayMode.a(param0, param1, param2, (byte) -98)) {
+          if (!DisplayMode.decodeSpriteSheetFromArchive(param0, param1, param2, (byte) -98)) {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }

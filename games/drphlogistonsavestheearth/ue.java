@@ -120,7 +120,7 @@ final class ue implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void updateStartupLogoRotation(int param0, byte param1) {
         int var2;
         int var3;
         int var4;
@@ -143,7 +143,7 @@ final class ue implements WidgetRenderer {
         }
         var4 = 1;
         if (param1 < 56) {
-          ue.a(-50, (byte) 118);
+          ue.updateStartupLogoRotation(-50, (byte) 118);
         }
         var5 = 0;
         if (param0 == 3) {

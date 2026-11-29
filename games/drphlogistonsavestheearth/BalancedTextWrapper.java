@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab {
+final class BalancedTextWrapper {
     static long field_a;
     static String field_c;
     static int field_b;
@@ -13,7 +13,7 @@ final class ab {
         field_c = null;
     }
 
-    final static int a(int param0, String param1, String[] param2, BitmapFont param3, int param4) {
+    final static int wrapBalancedText(int param0, String param1, String[] param2, BitmapFont param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

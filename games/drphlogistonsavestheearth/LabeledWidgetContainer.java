@@ -175,7 +175,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         if (param0 <= 0) {
           return;
         }
-        kf.a(param1, true, (byte) -122);
+        kf.drawDialogScene(param1, true, (byte) -122);
     }
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
@@ -216,7 +216,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawAccountInterfaceToCanvas(int param0, java.awt.Canvas param1) {
         try {
           if (param0 < 8) {
             field_N = (BitPacketBuffer) null;
@@ -241,6 +241,6 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         if (param0 <= 0) {
           return;
         }
-        kf.a(param1, true, (byte) -122);
+        kf.drawDialogScene(param1, true, (byte) -122);
     }
 }

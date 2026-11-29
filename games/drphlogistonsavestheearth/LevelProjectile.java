@@ -201,7 +201,7 @@ final class LevelProjectile {
                   break regionExit1;
                 }
                 var14 = Math.atan2(this.field_c, this.field_z);
-                var16 = Math.atan2(sd.field_a.field_N - this.field_i, -this.field_m + sd.field_a.field_D);
+                var16 = Math.atan2(LoginMethod.field_a.field_N - this.field_i, -this.field_m + LoginMethod.field_a.field_D);
                 if (var14 < var16) {
                   var14 = var14 + 0.05;
                 } else {
@@ -337,7 +337,7 @@ final class LevelProjectile {
         if (param0 < 101) {
           return;
         }
-        if (2 == sd.field_e) {
+        if (2 == LoginMethod.field_e) {
           for (var5_int = 0; this.field_j.length > var5_int; var5_int++) {
             this.field_j[var5_int].drawParticleTrail(-1);
           }
@@ -366,7 +366,7 @@ final class LevelProjectile {
             stackIn_15_0 = var12;
             stackIn_15_1 = -1093327740;
             stackIn_15_2 = 16777215;
-            stackIn_16_3 = (sd.field_e == 2);
+            stackIn_16_3 = (LoginMethod.field_e == 2);
             ((BranchingArcEffect) (Object) stackIn_15_0).drawBranchingArc(stackIn_15_1, stackIn_15_2, stackIn_16_3, var4 | (var2 | var3));
           } else {
             if (26 == var17) {
@@ -401,7 +401,7 @@ final class LevelProjectile {
             }
           }
         }
-        if (sd.field_a.field_F) {
+        if (LoginMethod.field_a.field_F) {
           AccountCredentialValue.field_g.drawCentredAlpha(Integer.toString(this.field_t), (int)this.field_i, (int)this.field_m, 16777215, 16777215, 128);
         }
     }
@@ -429,7 +429,7 @@ final class LevelProjectile {
         this.field_d = param5;
         this.field_F = param6;
         if (ej.field_g[this.field_I] != -1) {
-          var15 = ConfirmedEmailAvailabilityValidator.a(127, (int)param1);
+          var15 = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(127, (int)param1);
           th.a(-27610, DualLinkNode.field_s[this.field_I], var15, nl.field_r[ej.field_g[this.field_I]]);
         }
         var15Lifetime1 = this.field_I;

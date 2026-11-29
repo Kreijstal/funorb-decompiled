@@ -5,7 +5,7 @@ final class p {
     static ArchiveNetworkClient field_a;
     static String field_b;
     static int[] field_c;
-    static sd field_d;
+    static LoginMethod field_d;
     static IndexedSprite field_e;
     static int field_f;
 
@@ -171,7 +171,7 @@ final class p {
                 return;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(kk.a(var2, param1, 4767999), "_top");
+              param1.getAppletContext().showDocument(CommonInterfaceResources.applyAppletContextToNavigationUrl(var2, param1, 4767999), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -211,6 +211,6 @@ final class p {
     static {
         field_c = new int[16384];
         field_b = "Names should contain a maximum of 12 characters";
-        field_d = new sd("email");
+        field_d = new LoginMethod("email");
     }
 }

@@ -17,11 +17,11 @@ final class hh {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        hh.a(-87, (CharSequence) null);
+        hh.parseDecimalInteger(-87, (CharSequence) null);
         field_c = null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

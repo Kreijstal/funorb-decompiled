@@ -16,7 +16,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_L = new InteractiveWidget(QuickChatPhrase.field_v, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
-        this.field_J = new InteractiveWidget(ml.field_m, (WidgetEventListener) null);
+        this.field_J = new InteractiveWidget(TrackedSoundEffect.field_m, (WidgetEventListener) null);
         ie var1 = new ie();
         this.field_L.field_l = (WidgetRenderer) ((Object) var1);
         this.field_M.field_l = (WidgetRenderer) ((Object) var1);
@@ -63,7 +63,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 ProxySocketConnector.a((byte) -123);
               }
             } else {
-              IsaacRandom.b(false);
+              IsaacRandom.showAccountCreationForm(false);
             }
           } else {
             ProgressLoadRequest.resetLoginPanel(-126);
@@ -71,7 +71,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param2) {
             return;
           }
-          GuestPlayConfirmationForm.i(99);
+          GuestPlayConfirmationForm.clearSoundAndArchiveReferences(99);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,7 +87,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearMeshDepthBucketCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -164,7 +164,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    public static void i(int param0) {
+    public static void clearSoundAndArchiveReferences(int param0) {
         if (param0 == -1) {
           field_O = null;
           field_R = null;
@@ -199,7 +199,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           try {
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param1);
-              var3 = kk.a(var3, param2, 4767999);
+              var3 = CommonInterfaceResources.applyAppletContextToNavigationUrl(var3, param2, 4767999);
               LoginPanel.openExternalUrl(var3.toString(), true, param2, (byte) 9);
               var4 = 4 % ((param0 - 33) / 48);
               return;

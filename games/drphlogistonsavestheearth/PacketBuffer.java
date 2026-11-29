@@ -537,7 +537,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final int appendCrc32(int param0, byte param1) {
         int var4 = -46 / ((83 - param1) / 33);
-        int var3 = ml.computeCrc32(this.payload, param0, this.position, false);
+        int var3 = TrackedSoundEffect.computeCrc32(this.payload, param0, this.position, false);
         this.writeInt(var3, (byte) -125);
         return var3;
     }
@@ -630,7 +630,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyCrc32(int param0) {
         this.position = this.position - 4;
-        int var2 = ml.computeCrc32(this.payload, param0, this.position, false);
+        int var2 = TrackedSoundEffect.computeCrc32(this.payload, param0, this.position, false);
         int var3 = this.readInt(param0 - 120);
         if (var2 == var3) {
           return true;
@@ -669,7 +669,7 @@ class PacketBuffer extends IntrusiveNode {
           return;
         }
         try {
-          GuestPlayConfirmationForm.field_O.addLast(new ml(param1, param1), 255);
+          GuestPlayConfirmationForm.field_O.addLast(new TrackedSoundEffect(param1, param1), 255);
           ej.field_a.addChildStream(param1);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "od.AB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

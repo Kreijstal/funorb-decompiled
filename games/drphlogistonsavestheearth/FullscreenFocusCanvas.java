@@ -43,7 +43,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadGameTextResources(ResourceArchive param0, int param1) {
         RuntimeException stackIn_489_0 = null;
         StringBuilder stackIn_489_1 = null;
         String stackIn_490_2 = null;
@@ -472,7 +472,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime70 = NodeHashTableIterator.a("FULLSCREEN", 122);
           if (var2Lifetime70 != null) {
-            ij.field_c = mj.decodeCp1252Bytes((byte) -107, var2Lifetime70);
+            IndexedSpriteFrameLoader.field_c = mj.decodeCp1252Bytes((byte) -107, var2Lifetime70);
           }
           var2Lifetime71 = NodeHashTableIterator.a("SOUND", param1 ^ 132);
           if (var2Lifetime71 != null) {
@@ -640,7 +640,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime112 = NodeHashTableIterator.a("GAME_NAME_JSTRING", 125);
           if (null != var2Lifetime112) {
-            ml.field_j = mj.decodeCp1252Bytes((byte) -105, var2Lifetime112);
+            TrackedSoundEffect.field_j = mj.decodeCp1252Bytes((byte) -105, var2Lifetime112);
           }
           var2Lifetime113 = NodeHashTableIterator.a("WEAPON_UNAVAILABLE_INDICATOR_TEXT", 123);
           if (var2Lifetime113 != null) {

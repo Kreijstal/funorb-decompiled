@@ -20,7 +20,7 @@ final class jj {
         field_d = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean ensureArchiveMasterIndexLoaded(int param0) {
         int var1 = -2 % ((param0 - 72) / 39);
         return DisplayMode.field_a.loadMasterIndex(64);
     }

@@ -33,7 +33,7 @@ final class MembershipOfferSupport {
           var6 = param0.getParameter("currency");
           if (var6 != null &&
             ContentTransitionDialog.a((CharSequence) ((Object) var6), 7552)) {
-            gd.field_a = hh.a(10, (CharSequence) ((Object) var6));
+            gd.field_a = hh.parseDecimalInteger(10, (CharSequence) ((Object) var6));
           } else {
             gd.field_a = 2;
           }

@@ -177,7 +177,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        sd var9 = null;
+        LoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -205,7 +205,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = ml.field_m;
+              stackIn_19_3 = TrackedSoundEffect.field_m;
             }
             this.field_P = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_V) {
@@ -245,7 +245,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_J != null) {
             this.field_m = this.field_m + (var7.textHeight(this.field_J, -40 + this.field_w, var7.field_x) + 5);
           }
-          var8 = ij.field_b;
+          var8 = IndexedSpriteFrameLoader.field_b;
           var9 = SecondaryNodeDeque.readRememberedLoginMethod(nb.a(-117), (byte) -87);
           if (var9 == p.field_d) {
             var8 = rc.field_c;
@@ -369,7 +369,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         try {
           if (this.field_S != param3) {
             if (param3 == this.field_K) {
-              IsaacRandom.b(!param2);
+              IsaacRandom.showAccountCreationForm(!param2);
             } else {
               if (this.field_P == param3) {
                 if (this.field_T) {

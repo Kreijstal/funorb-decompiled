@@ -106,7 +106,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
                 return;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "toserverlist.ws");
-              param1.getAppletContext().showDocument(kk.a(var2, param1, 4767999), "_top");
+              param1.getAppletContext().showDocument(CommonInterfaceResources.applyAppletContextToNavigationUrl(var2, param1, 4767999), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

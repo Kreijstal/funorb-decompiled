@@ -10,7 +10,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static RgbSprite field_a;
     static String field_g;
 
-    final static void a(PlatformTaskDispatcher param0, int param1, boolean param2, MidiPcmStream param3, byte param4, java.awt.Component param5) {
+    final static void initializeGameAudioOutputs(PlatformTaskDispatcher param0, int param1, boolean param2, MidiPcmStream param3, byte param4, java.awt.Component param5) {
         try {
           if (param4 > -91) {
             field_b = (String) null;
@@ -66,7 +66,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(byte param0);
 
-    final static void a(boolean param0, int param1, String param2, BitmapFont param3, TextLineMetrics param4) {
+    final static void computeJustifiedCaretPositions(boolean param0, int param1, String param2, BitmapFont param3, TextLineMetrics param4) {
         int var7 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -88,7 +88,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var6 = -1;
           if (param0) {
             var10 = (TextLineMetrics) null;
-            DebouncedFieldValidator.a(false, 13, (String) null, (BitmapFont) null, (TextLineMetrics) null);
+            DebouncedFieldValidator.computeJustifiedCaretPositions(false, 13, (String) null, (BitmapFont) null, (TextLineMetrics) null);
           }
           for (var7 = 1; param2.length() > var7; var7++) {
             var8 = param2.charAt(var7);
@@ -134,14 +134,14 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearCommonInterfaceReferences(int param0) {
         field_f = null;
         field_b = null;
         field_g = null;
         field_a = null;
         if (param0 <= 5) {
           TextLineMetrics var2 = (TextLineMetrics) null;
-          DebouncedFieldValidator.a(false, 91, (String) null, (BitmapFont) null, (TextLineMetrics) null);
+          DebouncedFieldValidator.computeJustifiedCaretPositions(false, 91, (String) null, (BitmapFont) null, (TextLineMetrics) null);
         }
     }
 
@@ -149,7 +149,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         this.field_d = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
         if (param0 != 87) {
           TextLineMetrics var3 = (TextLineMetrics) null;
-          DebouncedFieldValidator.a(true, 28, (String) null, (BitmapFont) null, (TextLineMetrics) null);
+          DebouncedFieldValidator.computeJustifiedCaretPositions(true, 28, (String) null, (BitmapFont) null, (TextLineMetrics) null);
         }
     }
 

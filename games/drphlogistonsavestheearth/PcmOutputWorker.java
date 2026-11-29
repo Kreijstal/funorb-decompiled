@@ -26,7 +26,7 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            kk.sleepMillis(10L, true);
+            CommonInterfaceResources.sleepMillis(10L, true);
             Object var5 = (Object) null;
             GuestSessionSupport.postAwtWakeupEvent(this.field_d, 1, (Object) null);
           }

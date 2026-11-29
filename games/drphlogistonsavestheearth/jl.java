@@ -22,7 +22,7 @@ final class jl extends IntrusiveNode {
         if (param1) {
           var4++;
         }
-        return kk.field_d[var4];
+        return CommonInterfaceResources.field_d[var4];
     }
 
     final static int measureIntegerBitLength(int param0, int param1) {

@@ -79,13 +79,13 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             null != ResourceLoadingProgress.field_g &&
             ResourceLoadingProgress.field_g.ensureIndexLoaded(0) &&
             ResourceLoadingProgress.field_g.tryLoadGroupByName(param0 ^ -11140, "benefits")) {
-            DelegatingCanvas.field_c = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "headline", true);
-            t.field_d = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "blurbpane", true);
-            r.field_b = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "button", true);
-            eg.field_d = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "signup_text", true);
-            WhirlpoolHasher.field_f = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "menu_text", true);
-            DualLinkNode.field_r = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "button_frame", true);
-            ByteArrayPoolSupport.field_c = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "arrow", true);
+            DelegatingCanvas.field_c = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "headline", true);
+            t.field_d = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "blurbpane", true);
+            r.field_b = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "button", true);
+            eg.field_d = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "signup_text", true);
+            WhirlpoolHasher.field_f = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "menu_text", true);
+            DualLinkNode.field_r = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "button_frame", true);
+            ByteArrayPoolSupport.field_c = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "arrow", true);
             md.field_a = (BitmapFont) ((Object) kc.a(ResourceLoadingProgress.field_g, ce.field_a, "benefits", 125, "large_font"));
             ByteArrayPoolSupport.field_f = (BitmapFont) ((Object) kc.a(ResourceLoadingProgress.field_g, ce.field_a, "benefits", 64, "small_font"));
             var28 = SoftwareRasterizer.field_l;

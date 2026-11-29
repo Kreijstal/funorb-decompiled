@@ -32,7 +32,7 @@ final class fj extends IntrusiveNode {
             field_i = (String[]) null;
           }
           AccountCredentialValue.setInterfaceCenter(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_k / 2, (byte) 101);
-          ImageProducerRasterBuffer.a(false, param3.field_L + param3.field_S, param1.field_L, param1.field_S + param1.field_L, param3.field_L);
+          ImageProducerRasterBuffer.setOverlayFontMetrics(false, param3.field_L + param3.field_S, param1.field_L, param1.field_S + param1.field_L, param3.field_L);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fj.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

@@ -30,7 +30,7 @@ final class lg implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          if (!ImageProducerRasterBuffer.d(0)) {
+          if (!ImageProducerRasterBuffer.hasOpenOverlayDialog(0)) {
             if (null != ArchiveSourceManager.field_l &&
               ArchiveSourceManager.field_l.focusLost) {
               af.exitFullscreen(6);

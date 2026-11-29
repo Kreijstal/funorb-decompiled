@@ -328,7 +328,7 @@ final class WhirlpoolHasher {
             field_o = (IndexedSprite) null;
           }
           while (var11.status == 0) {
-            kk.sleepMillis(10L, true);
+            CommonInterfaceResources.sleepMillis(10L, true);
           }
           var7 = (java.awt.Frame) (var11.result);
           if (var7 == null) {

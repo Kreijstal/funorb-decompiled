@@ -90,7 +90,7 @@ final class IsaacRandom {
         }
     }
 
-    final static RgbSprite a(int param0) {
+    final static RgbSprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         int var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 20529) {
@@ -328,7 +328,7 @@ final class IsaacRandom {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void showAccountCreationForm(boolean param0) {
         MidiPcmStream.field_I = new AccountRegistrationPanel();
         PcmOutputWorker.field_e.replaceContent(33, MidiPcmStream.field_I);
         if (param0) {

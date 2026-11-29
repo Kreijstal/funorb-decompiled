@@ -85,7 +85,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static RgbSprite[] buildBeveledNineSliceFrame(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int stackIn_11_0 = 0;
         int stackIn_22_0 = 0;
         int stackIn_24_0 = 0;
@@ -256,7 +256,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameSocketConnected(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 64) {
           DiskCacheWorker.createFullscreenCanvas(31, (PlatformTaskDispatcher) null, -33, -104, -11, -95);
@@ -301,7 +301,7 @@ final class DiskCacheWorker implements Runnable {
 
     public static void b(int param0) {
         if (param0 != -31553) {
-          DiskCacheWorker.a(-17);
+          DiskCacheWorker.isGameSocketConnected(-17);
         }
         field_g = null;
         field_h = null;
@@ -495,7 +495,7 @@ final class DiskCacheWorker implements Runnable {
           var2 = param0.requestThreadStart((Runnable) (this), 5, (byte) 127);
           while (true) {
             if (var2.status == 0) {
-              kk.sleepMillis(10L, true);
+              CommonInterfaceResources.sleepMillis(10L, true);
               if (var3 != 0) {
                 return;
               }

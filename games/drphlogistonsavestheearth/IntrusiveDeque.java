@@ -134,7 +134,7 @@ final class IntrusiveDeque {
     final void addLast(IntrusiveNode param0, int param1) {
         try {
           if (param1 != 255) {
-            IntrusiveDeque.b((byte) 99);
+            IntrusiveDeque.buildDecodedRgbOrArgbSprites((byte) 99);
           }
           if (null != param0.previous) {
             param0.unlink(-16175);
@@ -168,7 +168,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static RgbSprite[] b(byte param0) {
+    final static RgbSprite[] buildDecodedRgbOrArgbSprites(byte param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;

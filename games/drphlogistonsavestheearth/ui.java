@@ -99,7 +99,7 @@ final class ui {
     final static void initializeStartupLogoAnimation(PcmStreamMixer param0, byte param1, int param2, ResourceArchive param3) {
         try {
           wk.field_i = AccountNameAvailabilityValidator.d((byte) 9) * param2 / 1000;
-          c.a(false, param3);
+          c.loadStartupLogoAudio(false, param3);
           int var4_int = 17 / ((28 - param1) / 32);
           UiWidget.loadStartupLogoMeshes(param3, false);
           ea.loadStartupFinalFrameSlices(0, param3);

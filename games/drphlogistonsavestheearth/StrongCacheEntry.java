@@ -42,7 +42,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
-          if (DisplayMode.a(param0, param3, param2, (byte) -98)) {
+          if (DisplayMode.decodeSpriteSheetFromArchive(param0, param3, param2, (byte) -98)) {
             return RegistrationAgreementPane.k(24782);
           }
           return null;

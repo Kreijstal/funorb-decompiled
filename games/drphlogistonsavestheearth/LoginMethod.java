@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sd {
+final class LoginMethod {
     static String[] field_b;
     static IndexedSprite[] field_d;
     static LevelSession field_a;
@@ -13,7 +13,7 @@ final class sd {
         try {
           DropTargetWidgetContainer.writeBrowserCookie(0, this.field_f, 31536000L, param0, "jagex-last-login-method");
           if (param1 != -50) {
-            sd.resetStaticState(88);
+            LoginMethod.resetStaticState(88);
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "sd.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -38,7 +38,7 @@ final class sd {
         throw new IllegalStateException();
     }
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesLoginMethod(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -83,7 +83,7 @@ final class sd {
         field_e = 33;
     }
 
-    sd(String param0) {
+    LoginMethod(String param0) {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {

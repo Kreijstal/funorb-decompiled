@@ -8,7 +8,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     int field_w;
     static String field_u;
     static int[] field_x;
-    static sd field_A;
+    static LoginMethod field_A;
     int field_D;
     static int field_F;
     static int[] field_E;
@@ -24,7 +24,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           field_A = null;
           return;
         }
-        SpriteGeometry.h(-109);
+        SpriteGeometry.advanceToNextLevel(-109);
         field_x = null;
         field_E = null;
         field_u = null;
@@ -52,7 +52,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         this.drawRotatedAboutNearest(var6Lifetime1, var7Lifetime1, param4, param1, param3, param2);
     }
 
-    final static void h(int param0) {
+    final static void advanceToNextLevel(int param0) {
         int var1;
         int var2;
         var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -62,18 +62,18 @@ abstract class SpriteGeometry extends DualLinkNode {
         ParticleTrail.field_j = new LevelImpactEffect[3];
         if (param0 == -8372) {
           pa.field_c = -100;
-          sd.field_a.setPlayerShieldStrength(255, 0);
-          sd.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
-          sd.field_a.field_D = 190.0;
-          sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
-          sd.field_a.field_j = 0.0;
-          sd.field_a.field_c = 0.0;
-          if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+          LoginMethod.field_a.setPlayerShieldStrength(255, 0);
+          LoginMethod.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
+          LoginMethod.field_a.field_D = 190.0;
+          LoginMethod.field_a.levelNumber = LoginMethod.field_a.levelNumber + 1;
+          LoginMethod.field_a.field_j = 0.0;
+          LoginMethod.field_a.field_c = 0.0;
+          if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
             PowerUpPickup.field_t = 0;
           }
-          sd.field_a.field_T = 0;
-          sd.field_a.field_R = 0;
-          var1 = sd.field_a.levelNumber;
+          LoginMethod.field_a.field_T = 0;
+          LoginMethod.field_a.field_R = 0;
+          var1 = LoginMethod.field_a.levelNumber;
           if (var1 != 0 &&
             var1 != 3 &&
             var1 != 6) {
@@ -83,123 +83,123 @@ abstract class SpriteGeometry extends DualLinkNode {
             IterableNodeHashTable.field_d = -1;
             r.field_d = 6;
           }
-          sd.field_a.field_X = 0;
-          var1 = sd.field_a.levelNumber;
+          LoginMethod.field_a.field_X = 0;
+          var1 = LoginMethod.field_a.levelNumber;
           switch (var1) {
             case 0:
-              ByteArrayPoolSupport.a(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
               break;
             case 3:
-              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
               break;
             case 4:
-              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
               break;
             default:
               if (7 != var1 &&
                 var1 != 8) {
                 break;
               }
-              ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
-              if (sd.field_a.levelNumber >= 3) {
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
+              if (LoginMethod.field_a.levelNumber >= 3) {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
-                  sd.field_a.returnToMenuWithRunResults((byte) 69);
+                  LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
                   if (0 >= hb.field_g) {
-                    sd.field_a.returnToMenuWithRunResults((byte) 69);
+                    LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                   }
                 }
               }
-              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
               }
-              if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.returnToMenuWithRunResults((byte) 98);
+              if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
-                sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
               }
               BufferedSocket.field_a = -150;
-              sd.field_a.field_J = 0;
-              sd.field_a.resetLevelSession(86);
+              LoginMethod.field_a.field_J = 0;
+              LoginMethod.field_a.resetLevelSession(86);
               return;
             case 6:
-              ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
               break;
             case 5:
-              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
               break;
             case 2:
-              ByteArrayPoolSupport.a(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
               break;
             case 1:
-              ByteArrayPoolSupport.a(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
               break;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (sd.field_a.levelNumber >= 3) {
+          if (LoginMethod.field_a.levelNumber >= 3) {
             if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
-              sd.field_a.returnToMenuWithRunResults((byte) 69);
-              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+              LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
+              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
               }
-              if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.returnToMenuWithRunResults((byte) 98);
+              if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
-                sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
               }
               decompiledFrameRemainder0 = false;
             }
             else {
               if (0 >= hb.field_g) {
-                sd.field_a.returnToMenuWithRunResults((byte) 69);
-                if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
+                if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                   PowerUpPickup.field_t = 0;
                 }
-                if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                  ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                  sd.field_a.returnToMenuWithRunResults((byte) 98);
+                if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                  ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                  LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
                 } else {
-                  sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                  LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
                 }
                 decompiledFrameRemainder0 = false;
               }
             }
           }
           if (decompiledFrameRemainder0) {
-            if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+            if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
               PowerUpPickup.field_t = 0;
-              if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.returnToMenuWithRunResults((byte) 98);
+              if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
-                sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
               }
             } else {
-              if (DiskArchiveRequest.field_K.length > sd.field_a.levelNumber) {
-                sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+              if (DiskArchiveRequest.field_K.length > LoginMethod.field_a.levelNumber) {
+                LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
               } else {
-                ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.returnToMenuWithRunResults((byte) 98);
+                ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
               }
             }
           }
         } else {
-          SpriteGeometry.h(85);
+          SpriteGeometry.advanceToNextLevel(85);
           pa.field_c = -100;
-          sd.field_a.setPlayerShieldStrength(255, 0);
-          sd.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
-          sd.field_a.field_D = 190.0;
-          sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
-          sd.field_a.field_j = 0.0;
-          sd.field_a.field_c = 0.0;
-          if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+          LoginMethod.field_a.setPlayerShieldStrength(255, 0);
+          LoginMethod.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
+          LoginMethod.field_a.field_D = 190.0;
+          LoginMethod.field_a.levelNumber = LoginMethod.field_a.levelNumber + 1;
+          LoginMethod.field_a.field_j = 0.0;
+          LoginMethod.field_a.field_c = 0.0;
+          if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
             PowerUpPickup.field_t = 0;
           }
-          sd.field_a.field_T = 0;
-          sd.field_a.field_R = 0;
-          var1 = sd.field_a.levelNumber;
+          LoginMethod.field_a.field_T = 0;
+          LoginMethod.field_a.field_R = 0;
+          var1 = LoginMethod.field_a.levelNumber;
           if (var1 != 0 &&
             var1 != 3 &&
             var1 != 6) {
@@ -209,140 +209,140 @@ abstract class SpriteGeometry extends DualLinkNode {
             IterableNodeHashTable.field_d = -1;
             r.field_d = 6;
           }
-          sd.field_a.field_X = 0;
-          var1 = sd.field_a.levelNumber;
+          LoginMethod.field_a.field_X = 0;
+          var1 = LoginMethod.field_a.levelNumber;
           switch (var1) {
             case 0:
-              ByteArrayPoolSupport.a(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
               break;
             case 3:
-              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
-              if (sd.field_a.levelNumber >= 3) {
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
+              if (LoginMethod.field_a.levelNumber >= 3) {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
-                  sd.field_a.returnToMenuWithRunResults((byte) 69);
-                  if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                  LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
+                  if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                     PowerUpPickup.field_t = 0;
                   }
-                  if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                    ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                    sd.field_a.returnToMenuWithRunResults((byte) 98);
+                  if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                    ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                    LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
                   } else {
-                    sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                    LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
                   }
                   BufferedSocket.field_a = -150;
-                  sd.field_a.field_J = 0;
-                  sd.field_a.resetLevelSession(86);
+                  LoginMethod.field_a.field_J = 0;
+                  LoginMethod.field_a.resetLevelSession(86);
                   return;
                 }
                 if (0 >= hb.field_g) {
-                  sd.field_a.returnToMenuWithRunResults((byte) 69);
-                  if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                  LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
+                  if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                     PowerUpPickup.field_t = 0;
                   }
-                  if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                    ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                    sd.field_a.returnToMenuWithRunResults((byte) 98);
+                  if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                    ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                    LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
                   } else {
-                    sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                    LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
                   }
                   BufferedSocket.field_a = -150;
-                  sd.field_a.field_J = 0;
-                  sd.field_a.resetLevelSession(86);
+                  LoginMethod.field_a.field_J = 0;
+                  LoginMethod.field_a.resetLevelSession(86);
                   return;
                 }
               }
-              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
-                if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                  ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                  sd.field_a.returnToMenuWithRunResults((byte) 98);
+                if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                  ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                  LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
                 } else {
-                  sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                  LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
                 }
                 BufferedSocket.field_a = -150;
-                sd.field_a.field_J = 0;
-                sd.field_a.resetLevelSession(86);
+                LoginMethod.field_a.field_J = 0;
+                LoginMethod.field_a.resetLevelSession(86);
                 return;
               }
-              if (DiskArchiveRequest.field_K.length > sd.field_a.levelNumber) {
-                sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+              if (DiskArchiveRequest.field_K.length > LoginMethod.field_a.levelNumber) {
+                LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
                 BufferedSocket.field_a = -150;
-                sd.field_a.field_J = 0;
-                sd.field_a.resetLevelSession(86);
+                LoginMethod.field_a.field_J = 0;
+                LoginMethod.field_a.resetLevelSession(86);
                 return;
               }
-              ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-              sd.field_a.returnToMenuWithRunResults((byte) 98);
+              ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+              LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
               BufferedSocket.field_a = -150;
-              sd.field_a.field_J = 0;
-              sd.field_a.resetLevelSession(86);
+              LoginMethod.field_a.field_J = 0;
+              LoginMethod.field_a.resetLevelSession(86);
               return;
             case 4:
-              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
               break;
             default:
               if (7 != var1 &&
                 var1 != 8) {
                 break;
               }
-              ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
-              if (sd.field_a.levelNumber >= 3) {
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
+              if (LoginMethod.field_a.levelNumber >= 3) {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
-                  sd.field_a.returnToMenuWithRunResults((byte) 69);
+                  LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
                   if (0 >= hb.field_g) {
-                    sd.field_a.returnToMenuWithRunResults((byte) 69);
+                    LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                   }
                 }
               }
-              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
               }
-              if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
-                ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.returnToMenuWithRunResults((byte) 98);
+              if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
+                ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+                LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
-                sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+                LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
               }
               BufferedSocket.field_a = -150;
-              sd.field_a.field_J = 0;
-              sd.field_a.resetLevelSession(86);
+              LoginMethod.field_a.field_J = 0;
+              LoginMethod.field_a.resetLevelSession(86);
               return;
             case 6:
-              ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
               break;
             case 5:
-              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
               break;
             case 2:
-              ByteArrayPoolSupport.a(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
               break;
             case 1:
-              ByteArrayPoolSupport.a(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
               break;
           }
-          if (sd.field_a.levelNumber >= 3) {
+          if (LoginMethod.field_a.levelNumber >= 3) {
             if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
-              sd.field_a.returnToMenuWithRunResults((byte) 69);
+              LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
             } else {
               if (0 >= hb.field_g) {
-                sd.field_a.returnToMenuWithRunResults((byte) 69);
+                LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
               }
             }
           }
-          if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+          if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
             PowerUpPickup.field_t = 0;
           }
-          if (DiskArchiveRequest.field_K.length > sd.field_a.levelNumber) {
-            sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
+          if (DiskArchiveRequest.field_K.length > LoginMethod.field_a.levelNumber) {
+            LoginMethod.field_a.field_G = DiskArchiveRequest.field_K[LoginMethod.field_a.levelNumber];
           } else {
-            ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-            sd.field_a.returnToMenuWithRunResults((byte) 98);
+            ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
+            LoginMethod.field_a.returnToMenuWithRunResults((byte) 98);
           }
         }
         BufferedSocket.field_a = -150;
-        sd.field_a.field_J = 0;
-        sd.field_a.resetLevelSession(86);
+        LoginMethod.field_a.field_J = 0;
+        LoginMethod.field_a.resetLevelSession(86);
     }
 
     SpriteGeometry() {
@@ -350,6 +350,6 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     static {
         field_u = null;
-        field_A = new sd("");
+        field_A = new LoginMethod("");
     }
 }

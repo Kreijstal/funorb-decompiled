@@ -65,7 +65,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           fieldTemp$1 = qh.field_b;
           qh.field_b = qh.field_b + 1;
           if (fieldTemp$1 > 50) {
-            eh.field_a = true;
+            IndexedSpriteLoader.field_a = true;
             qh.field_b = qh.field_b - 50;
             DiskCacheWorker.field_g.setSize(ChatMessage.field_h, ByteStorage.field_a);
             DiskCacheWorker.field_g.setVisible(true);
@@ -148,7 +148,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (ContentTransitionDialog.a((CharSequence) ((Object) var4), 7552) &&
-                        !(hh.a(10, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(hh.parseDecimalInteger(10, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(-51, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -208,7 +208,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.rebuildGameCanvas(118);
                 ArchiveRequest.field_C = ClientResourceFactories.createComponentRasterBuffer((byte) -73, ChatMessage.field_h, (java.awt.Component) ((Object) DiskCacheWorker.field_g), ByteStorage.field_a);
                 this.initializeClient(32);
-                BufferedSocket.field_e = ProxyAuthenticationRequiredException.a(65280);
+                BufferedSocket.field_e = ProxyAuthenticationRequiredException.createFrameClock(65280);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (TooltipAndWidgetTheme.field_j != 0L) {
@@ -275,7 +275,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           NetworkArchiveRequest.field_J = true;
-          eh.field_a = true;
+          IndexedSpriteLoader.field_a = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -382,7 +382,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (hh.field_e == this &&
             !QuickChatPhrase.field_B) {
-            eh.field_a = true;
+            IndexedSpriteLoader.field_a = true;
             if (MidiPcmStream.field_x &&
               -DebouncedFieldValidator.field_c + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) > 1000L) {
               var2 = param0.getClipBounds();
@@ -712,7 +712,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           DiskCacheWorker.field_g.requestFocus();
           DequeWidgetContainer.field_C = true;
           NetworkArchiveRequest.field_J = true;
-          eh.field_a = true;
+          IndexedSpriteLoader.field_a = true;
           ValidationStatusWidget.field_U = false;
           if (param0 <= 108) {
             return;
@@ -863,7 +863,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
         try {
           TooltipAndWidgetTheme.field_j = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
-          kk.sleepMillis(5000L, true);
+          CommonInterfaceResources.sleepMillis(5000L, true);
           DiskCacheWorker.field_h = null;
           this.shutdownApplet(0, false);
         } catch (RuntimeException runtimeException) {
@@ -916,7 +916,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               var8 = ResourceLoadingProgress.field_d.requestThreadStart((Runnable) (this), 1, (byte) -128);
               while (true) {
                 if (var8.status == 0) {
-                  kk.sleepMillis(10L, true);
+                  CommonInterfaceResources.sleepMillis(10L, true);
                   if (var9 == 0) {
                     continue;
                   }

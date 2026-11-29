@@ -49,8 +49,8 @@ final class PowerUpPickup {
           }
           return;
         }
-        if (6 > sd.field_a.field_L) {
-          this.field_n = c.field_a[sd.field_a.field_L - 1];
+        if (6 > LoginMethod.field_a.field_L) {
+          this.field_n = c.field_a[LoginMethod.field_a.field_L - 1];
           if (param0 != 65) {
             this.field_e = 7;
             return;
@@ -328,7 +328,7 @@ final class PowerUpPickup {
             continue;
           }
           if (var8 < 4 &&
-            sd.field_a.field_w >= 9) {
+            LoginMethod.field_a.field_w >= 9) {
             var9 = 1;
             continue;
           }
@@ -338,12 +338,12 @@ final class PowerUpPickup {
           if (var8 >= 79) {
             continue;
           }
-          if (sd.field_a.field_L < 6) {
+          if (LoginMethod.field_a.field_L < 6) {
             continue;
           }
           var9 = 1;
         }
-        if (sd.field_a.field_A < 3 * (sd.field_a.levelNumber + 1) + 1 >> 1) {
+        if (LoginMethod.field_a.field_A < 3 * (LoginMethod.field_a.levelNumber + 1) + 1 >> 1) {
           this.field_g = 1;
         } else {
           if (var8 >= 4) {
@@ -359,7 +359,7 @@ final class PowerUpPickup {
                   if (79 <= var8) {
                     this.field_g = 2;
                   } else {
-                    if (sd.field_a.field_L >= 6) {
+                    if (LoginMethod.field_a.field_L >= 6) {
                       this.field_g = 2;
                     } else {
                       this.field_g = 7;
@@ -369,7 +369,7 @@ final class PowerUpPickup {
               }
             }
           } else {
-            if (sd.field_a.field_w < 9) {
+            if (LoginMethod.field_a.field_w < 9) {
               this.field_g = 3;
             } else {
               if (var8 < 29) {
@@ -384,7 +384,7 @@ final class PowerUpPickup {
                     if (79 <= var8) {
                       this.field_g = 2;
                     } else {
-                      if (sd.field_a.field_L >= 6) {
+                      if (LoginMethod.field_a.field_L >= 6) {
                         this.field_g = 2;
                       } else {
                         this.field_g = 7;

@@ -81,7 +81,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = hh.a(10, var13);
+                                  var10 = hh.parseDecimalInteger(10, var13);
                                   var11_ref_pe = this.field_N[var10];
                                   if (this.field_I == null) {
                                     stackIn_27_0 = var11_ref_pe.field_c;
@@ -275,7 +275,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = hh.a(10, var18);
+                                    var16_int = hh.parseDecimalInteger(10, var18);
                                     var4 = var4 + this.field_N[var16_int].field_h;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -546,7 +546,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_z = hh.a(10, var4);
+                field_z = hh.parseDecimalInteger(10, var4);
               }
             } else {
               field_y = field_w;
@@ -751,7 +751,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = hh.a(10, var10);
+                                  var9_int = hh.parseDecimalInteger(10, var10);
                                   var4 = var4 + this.field_N[var9_int].field_h;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {

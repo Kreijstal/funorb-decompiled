@@ -112,7 +112,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_11_0 = (String) (field_p);
             return stackIn_11_0;
           }
-          if (AgeValidator.b((byte) 111, var5)) {
+          if (AgeValidator.hasUniformCharacters((byte) 111, var5)) {
             stackIn_15_0 = rg.field_b;
             return stackIn_15_0;
           }

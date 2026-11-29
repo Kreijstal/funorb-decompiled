@@ -135,7 +135,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             var60 = var44.field_O;
             GameAppletShell.groupBucketedMeshFacesByPriority(var60, 63, DualLinkNode.field_h, 0, 0);
           } else {
-            AccountRequestState.a(0);
+            AccountRequestState.compactFaceDepthBuckets(0);
           }
           var54 = new int[param7.field_H];
           var49 = var54;
@@ -250,7 +250,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               var37 = var37 + var31 * 65793;
               var38 = var38 + var32 * 65793;
               var39 = var39 + var33 * 65793;
-              ie.a(var24, var23, (var39 & 65516) >> 8, var22, (byte) -38, var37 >> 8 & 255, var38 >> 16, var37 & 255, var37 >> 16, var39 >> 16, 255 & var39, (var38 & 65513) >> 8, 255 & var38, var25, var27, var26);
+              ie.fillGouraudTriangleHalfBlend(var24, var23, (var39 & 65516) >> 8, var22, (byte) -38, var37 >> 8 & 255, var38 >> 16, var37 & 255, var37 >> 16, var39 >> 16, 255 & var39, (var38 & 65513) >> 8, 255 & var38, var25, var27, var26);
             }
           }
           return;

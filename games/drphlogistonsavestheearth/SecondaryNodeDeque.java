@@ -89,16 +89,16 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static sd readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
+    final static LoginMethod readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        sd[] var3 = null;
-        sd var5 = null;
+        LoginMethod[] var3 = null;
+        LoginMethod var5 = null;
         int var6 = 0;
-        sd stackIn_6_0 = null;
-        sd stackIn_12_0 = null;
-        sd stackIn_15_0 = null;
+        LoginMethod stackIn_6_0 = null;
+        LoginMethod stackIn_12_0 = null;
+        LoginMethod stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -116,7 +116,7 @@ final class SecondaryNodeDeque implements Iterable {
           var3 = eg.getSupportedLoginMethods((byte) -128);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
-            if (var5.a(var2, 125)) {
+            if (var5.matchesLoginMethod(var2, 125)) {
               stackIn_12_0 = var5;
               return stackIn_12_0;
             }

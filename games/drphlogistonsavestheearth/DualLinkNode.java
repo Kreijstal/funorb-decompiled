@@ -16,7 +16,7 @@ class DualLinkNode extends IntrusiveNode {
     static int[] field_h;
     DualLinkNode secondaryPrevious;
 
-    final static RgbSprite[] a(byte param0, int param1) {
+    final static RgbSprite[] buildSolidCenterFillFrame(byte param0, int param1) {
         if (param0 != 121) {
           field_s = (int[]) null;
         }
@@ -26,7 +26,7 @@ class DualLinkNode extends IntrusiveNode {
         return var2;
     }
 
-    final static IndexedSprite e(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = new IndexedSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], AccountCredentialValue.field_e[0], MouseInput.field_a);
         Bzip2State.a((byte) -21);
         if (param0 != 7786) {
@@ -52,7 +52,7 @@ class DualLinkNode extends IntrusiveNode {
         field_s = null;
         field_o = null;
         if (param0 != -24338) {
-          DualLinkNode.a((byte) -37, -122);
+          DualLinkNode.buildSolidCenterFillFrame((byte) -37, -122);
         }
         field_l = null;
         field_q = null;

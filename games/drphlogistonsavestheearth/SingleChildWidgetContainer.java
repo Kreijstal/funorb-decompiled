@@ -76,7 +76,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 <= 43) {
-            SingleChildWidgetContainer.f(-83);
+            SingleChildWidgetContainer.initializePickupSpriteTable(-83);
           }
           stackIn_7_0 = (null != this.field_z) && (this.field_z.isFocused(true)) && (this.field_z.handleWheel(param0, param1, (byte) 113, param3, param4, param5, param6));
           return stackIn_7_0;
@@ -302,7 +302,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         var2Lifetime1 = -113 / ((-10 - param0) / 51);
     }
 
-    final static void f(int param0) {
+    final static void initializePickupSpriteTable(int param0) {
         cj.field_h = new IndexedSprite[8];
         cj.field_h[4] = PacketBuffer.field_k;
         cj.field_h[2] = MusicPatchEnvelope.field_b;
@@ -398,7 +398,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           field_G = null;
           return;
         }
-        SingleChildWidgetContainer.f(94);
+        SingleChildWidgetContainer.initializePickupSpriteTable(94);
         field_A = null;
         field_D = null;
         field_G = null;

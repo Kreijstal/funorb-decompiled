@@ -105,7 +105,7 @@ abstract class FrameTimer {
         }
         long var4 = this.getDelayMillis(param1 + 0);
         if (0L < var4) {
-          kk.sleepMillis(var4, true);
+          CommonInterfaceResources.sleepMillis(var4, true);
         }
         return this.advanceTicks(param0, -110);
     }

@@ -11,7 +11,7 @@ final class c {
         field_a = null;
     }
 
-    final static void a(boolean param0, ResourceArchive param1) {
+    final static void loadStartupLogoAudio(boolean param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         VorbisSample.decodeSetup(param1.getFileByName("headers.packvorbis", "", 24874));
         if (param0) {

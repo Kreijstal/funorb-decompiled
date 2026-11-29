@@ -24,7 +24,7 @@ final class QuickChatPhrase extends DualLinkNode {
           mh.field_b = param2;
         }
         AsyncUrlDownload.field_h[BranchingArcEffect.field_b] = param0;
-        kk.field_a[BranchingArcEffect.field_b] = param4;
+        CommonInterfaceResources.field_a[BranchingArcEffect.field_b] = param4;
         qj.field_d[BranchingArcEffect.field_b] = param5;
         int var6 = param4 + param0 + param5;
         if (param1 > -60) {

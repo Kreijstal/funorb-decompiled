@@ -300,13 +300,13 @@ final class ByteArrayPoolSupport {
           return;
         }
         MusicTrack var2 = (MusicTrack) null;
-        ByteArrayPoolSupport.a(-96, false, (MusicTrack) null);
+        ByteArrayPoolSupport.switchMusicTrack(-96, false, (MusicTrack) null);
         field_b = null;
         field_a = null;
         field_e = null;
     }
 
-    final static void a(int param0, boolean param1, MusicTrack param2) {
+    final static void switchMusicTrack(int param0, boolean param1, MusicTrack param2) {
         if (param2 == null ||
           param2 == SocketConnector.field_g) {
           return;

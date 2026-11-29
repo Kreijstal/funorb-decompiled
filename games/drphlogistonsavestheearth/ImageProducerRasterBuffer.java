@@ -44,7 +44,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean hasOpenOverlayDialog(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 0) {
           field_k = (IndexedSprite[]) null;
@@ -143,7 +143,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static void setOverlayFontMetrics(boolean param0, int param1, int param2, int param3, int param4) {
         ActorParticleTrail.field_g = param2;
         StartupPresentation.field_g = param1;
         if (param0) {

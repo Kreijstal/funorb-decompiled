@@ -110,7 +110,7 @@ final class hg extends hc {
           String var4 = null;
           String var5 = null;
           try {
-            ml.field_h = param2;
+            TrackedSoundEffect.field_h = param2;
             try {
               var3 = param0.getParameter("cookieprefix");
               var4 = param0.getParameter("cookiehost");

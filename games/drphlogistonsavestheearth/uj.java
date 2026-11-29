@@ -15,7 +15,7 @@ final class uj extends IntrusiveNode {
         field_i = null;
     }
 
-    final static short[] a(BitPacketBuffer param0, byte param1, int param2, short[] param3) {
+    final static short[] readPackedShortArray(BitPacketBuffer param0, byte param1, int param2, short[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

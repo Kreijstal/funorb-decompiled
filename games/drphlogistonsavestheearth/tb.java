@@ -40,7 +40,7 @@ final class tb {
           return (String) null;
         }
         if (!ResourceLoadingProgress.field_i.tryLoadGroupByName(255, "commonui")) {
-          return ij.field_a + " - " + ResourceLoadingProgress.field_i.getGroupLoadPercentByName(param0 + 10542, "commonui") + "%";
+          return IndexedSpriteFrameLoader.field_a + " - " + ResourceLoadingProgress.field_i.getGroupLoadPercentByName(param0 + 10542, "commonui") + "%";
         }
         if (!MusicPatch.field_t.ensureIndexLoaded(0)) {
           return FullscreenNoticeType.field_b;

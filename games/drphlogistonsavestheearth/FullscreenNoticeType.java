@@ -7,7 +7,7 @@ final class FullscreenNoticeType {
     static String field_b;
 
     final static void serviceAudioAndPruneStreams(byte param0) {
-        ml var1 = null;
+        TrackedSoundEffect var1 = null;
         int var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           StandardContentDialog.field_sb.serviceOutput();
@@ -18,12 +18,12 @@ final class FullscreenNoticeType {
           }
           if (vb.field_k == 0) {
             vb.field_k = 200;
-            var1 = (ml) (GuestPlayConfirmationForm.field_O.beginForward(-11151));
+            var1 = (TrackedSoundEffect) (GuestPlayConfirmationForm.field_O.beginForward(-11151));
             while (var1 != null) {
               if (!var1.field_o.isLinked(-1387)) {
                 var1.unlink(-16175);
               }
-              var1 = (ml) (GuestPlayConfirmationForm.field_O.nextForward(0));
+              var1 = (TrackedSoundEffect) (GuestPlayConfirmationForm.field_O.nextForward(0));
             }
           }
         } catch (RuntimeException runtimeException) {

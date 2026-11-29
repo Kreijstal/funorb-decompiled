@@ -154,7 +154,7 @@ final class LevelSession {
                 hc.field_K[var2].drawAdditive(var10, 0, 450);
                 var2++;
               } while (var16 == 0);
-              if (sd.field_e != 2) {
+              if (LoginMethod.field_e != 2) {
                 return;
               }
               var2 = 0;
@@ -231,11 +231,11 @@ final class LevelSession {
         } else {
           AccountRegistrationPanel.field_O.drawOpaque(0, 0);
           var3 = MouseWheelInput.field_f.field_d;
-          if (sd.field_e == 2) {
+          if (LoginMethod.field_e == 2) {
             this.drawBackgroundStreaksAndImpacts((byte) -51);
           }
           var4 = (int)((double)(-var9 * (var3 - 640)) / var7);
-          if (sd.field_e != 0) {
+          if (LoginMethod.field_e != 0) {
             this.drawCloudSilhouetteAndLightning((byte) 51, var4);
           }
           this.drawAdditiveBackgroundGlows((byte) 0, var4);
@@ -251,10 +251,10 @@ final class LevelSession {
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 262656, 11754240);
           var3 = sg.field_e.field_d;
           var4 = (int)((double)((var3 - 640) * -var9) / var7);
-          if (sd.field_e == 2) {
+          if (LoginMethod.field_e == 2) {
             this.drawBackgroundStreaksAndImpacts((byte) -101);
           }
-          if (sd.field_e != 0) {
+          if (LoginMethod.field_e != 0) {
             this.drawCloudSilhouetteAndLightning((byte) -120, var4);
           }
           this.drawAdditiveBackgroundGlows((byte) 0, var4);
@@ -267,7 +267,7 @@ final class LevelSession {
           }
         }
         SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 258, 13932);
-        if (sd.field_e != 0 &&
+        if (LoginMethod.field_e != 0 &&
           0 <= DrPhlogistonSavesTheEarth.field_K) {
           var11_ref_gg = new BranchingArcEffect(PowerUpPickup.field_a, StatefulWidgetStyle.field_y, 70, 0.0, 1.0, 1.0, 1, 1.5, 0.99, 1);
           var11_ref_gg.field_o = var9 >> 3;
@@ -282,12 +282,12 @@ final class LevelSession {
           stackIn_37_0 = var11_ref_gg;
           stackIn_37_1 = -1093327740;
           stackIn_37_2 = 16777215;
-          stackIn_38_3 = (sd.field_e == 2);
+          stackIn_38_3 = (LoginMethod.field_e == 2);
           ((BranchingArcEffect) (Object) stackIn_37_0).drawBranchingArc(stackIn_37_1, stackIn_37_2, stackIn_38_3, var14 | (var13 | var12));
         }
         var3 = uk.field_h.field_d;
         var4 = (int)((double)((var3 - 640) * -var9) / var7);
-        if (sd.field_e != 0) {
+        if (LoginMethod.field_e != 0) {
           this.drawCloudSilhouetteAndLightning((byte) -105, var4);
         }
         this.drawAdditiveBackgroundGlows((byte) 0, var4);
@@ -331,15 +331,15 @@ final class LevelSession {
           this.field_j = this.field_j - this.field_j / 20.0;
           this.field_c = this.field_c - this.field_c / 20.0;
         }
-        this.field_M.setScaledPan(ConfirmedEmailAvailabilityValidator.a(125, (int)this.field_N));
-        this.field_z.setScaledPan(ConfirmedEmailAvailabilityValidator.a(119, (int)this.field_N));
+        this.field_M.setScaledPan(ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(125, (int)this.field_N));
+        this.field_z.setScaledPan(ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(119, (int)this.field_N));
         if (param0 != -8499) {
           this.advanceImpactEffects(-18);
         }
         if (this.field_z.isSamplePositionOutOfRange() &&
           this.field_z.getSamplePosition() == ((PcmSample) (this.field_z.field_i)).field_i.length) {
           this.field_z.setSamplePosition(-1);
-          th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.a(105, (int)this.field_N), nl.field_r[8]);
+          th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(105, (int)this.field_N), nl.field_r[8]);
         }
     }
 
@@ -715,7 +715,7 @@ final class LevelSession {
           this.resolvePlayerActorCollisions((byte) -99);
         }
         this.field_S = 0;
-        var2 = ConfirmedEmailAvailabilityValidator.a(110, (int)this.field_N);
+        var2 = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(110, (int)this.field_N);
         if (this.field_w <= 0) {
           IterableNodeHashTable.field_i = false;
           var3 = 0;
@@ -736,7 +736,7 @@ final class LevelSession {
                 continue;
               }
             }
-            ByteArrayPoolSupport.a(param0 + 6110, false, dm.field_x);
+            ByteArrayPoolSupport.switchMusicTrack(param0 + 6110, false, dm.field_x);
             this.field_eb = true;
             th.a(-27610, 64, var2, nl.field_r[9]);
             this.checkLevelPerformanceAchievements(param0 ^ -6049);
@@ -914,7 +914,7 @@ final class LevelSession {
     }
 
     private final void updateBackgroundGlowTexture(int param0) {
-        if (sd.field_e != 2) {
+        if (LoginMethod.field_e != 2) {
           return;
         }
         if (param0 != 215) {
@@ -954,7 +954,7 @@ final class LevelSession {
           stackIn_13_0 = var2;
           stackIn_13_1 = -1093327740;
           stackIn_13_2 = 16777215;
-          stackIn_14_3 = (sd.field_e == 2);
+          stackIn_14_3 = (LoginMethod.field_e == 2);
           ((BranchingArcEffect) (Object) stackIn_13_0).drawBranchingArc(stackIn_13_1, stackIn_13_2, stackIn_14_3, 8405247);
           this.field_a = false;
         }
@@ -1137,7 +1137,7 @@ final class LevelSession {
               this.setPlayerShieldStrength(this.field_gb, 0);
               this.field_d[var2] = null;
               HighscoreSubmissionRequest.field_k = HighscoreSubmissionRequest.field_k | 1 << this.levelNumber;
-              DisplayNameSelectionPanel.playPannedSoundEffect(nl.field_r[70], ConfirmedEmailAvailabilityValidator.a(118, (int)this.field_N), -1321705304);
+              DisplayNameSelectionPanel.playPannedSoundEffect(nl.field_r[70], ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(118, (int)this.field_N), -1321705304);
             }
             var2++;
           }
@@ -1171,7 +1171,7 @@ final class LevelSession {
         if (BufferedSocket.field_a == -150) {
           System.gc();
         }
-        if (~ab.field_b != ~this.levelNumber) {
+        if (~BalancedTextWrapper.field_b != ~this.levelNumber) {
           this.initializeBackgroundGlowPositions((byte) 111);
         }
         if (null != this.field_I.beginForward(-11151)) {
@@ -2472,7 +2472,7 @@ final class LevelSession {
           ArchiveRequest.field_C.setAsRasterTarget(124);
           stackIn_20_0 = this.levelNumber;
         }
-        ab.field_b = stackIn_20_0;
+        BalancedTextWrapper.field_b = stackIn_20_0;
         return;
     }
 
@@ -2533,7 +2533,7 @@ final class LevelSession {
         }
         if (decompiledFrameRemainder0) {
           if (ValidationStatusIcon.field_J == 0) {
-            LevelProjectile.field_D = Math.max(1 + sd.field_a.levelNumber, LevelProjectile.field_D);
+            LevelProjectile.field_D = Math.max(1 + LoginMethod.field_a.levelNumber, LevelProjectile.field_D);
             var4 = new nl(0, -1 + LevelProjectile.field_D, 0, 0, 0, 0);
             if (GuestSessionSupport.isGuestSession(param0 - 1)) {
               AlphaWidgetContainer.field_M.addLast(var4, param0 + 254);
@@ -3284,7 +3284,7 @@ final class LevelSession {
           this.field_d = (PowerUpPickup[]) null;
         }
         if (var8.isBossActor(49)) {
-          ByteArrayPoolSupport.a(-1, true, BitPacketBuffer.field_l);
+          ByteArrayPoolSupport.switchMusicTrack(-1, true, BitPacketBuffer.field_l);
           this.field_U = true;
         }
         if (!var8.a(false) &&
@@ -3443,7 +3443,7 @@ final class LevelSession {
     }
 
     final void drawLevelFrame(int param0) {
-        if (0 != sd.field_e) {
+        if (0 != LoginMethod.field_e) {
           this.drawScrollingLevelBackground(param0 ^ 6212);
           if (DrPhlogistonSavesTheEarth.field_D) {
             SoftwareRasterizer.clearRaster();
@@ -3809,7 +3809,7 @@ final class LevelSession {
         int var5 = 0;
         int stackIn_5_0 = 0;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        if (sd.field_e != 2) {
+        if (LoginMethod.field_e != 2) {
           return;
         }
         stackIn_5_0 = (2 == this.levelNumber) ? 381 : 305;
@@ -4088,8 +4088,8 @@ final class LevelSession {
         }
         boolean decompiledFrameRemainder0 = true;
         if (GuestSessionSupport.isGuestSession(param0 ^ 31578) && (0 != ej.field_h ||
-          sd.field_a.field_H != 0 ||
-          sd.field_a.levelNumber != 0)) {
+          LoginMethod.field_a.field_H != 0 ||
+          LoginMethod.field_a.levelNumber != 0)) {
           stackIn_9_0 = true;
           decompiledFrameRemainder0 = false;
         }

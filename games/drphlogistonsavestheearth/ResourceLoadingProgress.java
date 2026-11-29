@@ -21,7 +21,7 @@ final class ResourceLoadingProgress {
           return false;
         }
         if (!LevelProjectile.field_G) {
-          return !DiskCacheWorker.a(param0 + 75) ? true : false;
+          return !DiskCacheWorker.isGameSocketConnected(param0 + 75) ? true : false;
         }
         return false;
     }
@@ -118,10 +118,10 @@ final class ResourceLoadingProgress {
     final static void shutDownDisplayAndSession(byte param0) {
         af.exitFullscreen(6);
         if (DiskCacheWorker.field_g != null) {
-          hb.a(param0 ^ -72, DiskCacheWorker.field_g);
+          hb.detachCanvasInputListeners(param0 ^ -72, DiskCacheWorker.field_g);
           oe.clearSharedKeyboardHandler(-19495);
           CachedArchiveSource.e(-86);
-          MouseWheelInput.b((byte) -120);
+          MouseWheelInput.closeArchiveAndCacheServices((byte) -120);
           if (param0 != 67) {
             field_d = (PlatformTaskDispatcher) null;
             if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
@@ -140,7 +140,7 @@ final class ResourceLoadingProgress {
         }
         oe.clearSharedKeyboardHandler(-19495);
         CachedArchiveSource.e(-86);
-        MouseWheelInput.b((byte) -120);
+        MouseWheelInput.closeArchiveAndCacheServices((byte) -120);
         if (param0 == 67) {
           if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);

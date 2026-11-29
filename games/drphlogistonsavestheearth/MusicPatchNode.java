@@ -49,8 +49,8 @@ final class MusicPatchNode extends IntrusiveNode {
             stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
-          if (DisplayMode.a(param3, param2, param0, (byte) -98)) {
-            return DualLinkNode.e(7786);
+          if (DisplayMode.decodeSpriteSheetFromArchive(param3, param2, param0, (byte) -98)) {
+            return DualLinkNode.buildFirstDecodedIndexedSprite(7786);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

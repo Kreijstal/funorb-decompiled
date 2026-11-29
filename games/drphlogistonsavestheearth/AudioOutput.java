@@ -43,7 +43,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_g.field_h = true;
             while (field_g.field_f) {
-              kk.sleepMillis(50L, true);
+              CommonInterfaceResources.sleepMillis(50L, true);
             }
             field_g = null;
           }

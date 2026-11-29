@@ -22,7 +22,7 @@ final class ti {
             }
             try {
               var5 = param1.getCodeBase();
-              var3 = kk.a(var5, param1, 4767999).getFile();
+              var3 = CommonInterfaceResources.applyAppletContextToNavigationUrl(var5, param1, 4767999).getFile();
               JavaScriptBridge.callWithArguments(param1, -11455, new Object[]{"home", var3 + "home.ws"}, "updatelinks");
               JavaScriptBridge.callWithArguments(param1, -11455, new Object[]{"gamelist", var3 + "togamelist.ws"}, "updatelinks");
               JavaScriptBridge.callWithArguments(param1, -11455, new Object[]{"serverlist", var3 + "toserverlist.ws"}, "updatelinks");

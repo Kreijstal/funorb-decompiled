@@ -113,7 +113,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_ja = r.field_c[var3];
             var4_ref_ja.computeMeshBoundsIfNeeded(32767);
-            ue.a(var3, (byte) 65);
+            ue.updateStartupLogoRotation(var3, (byte) 65);
             var5 = var4_ref_ja.field_s + var4_ref_ja.field_I >> 1;
             var6 = var4_ref_ja.field_d + var4_ref_ja.field_N >> 1;
             var7 = var4_ref_ja.field_j + var4_ref_ja.field_C >> 1;
@@ -158,7 +158,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             }
             var2[var16] = -2147483648;
             var17 = r.field_c[var16];
-            ue.a(var16, (byte) 93);
+            ue.updateStartupLogoRotation(var16, (byte) 93);
             for (var18 = 0; var18 < 3; var18++) {
               lc.field_u[var18] = lc.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
             }

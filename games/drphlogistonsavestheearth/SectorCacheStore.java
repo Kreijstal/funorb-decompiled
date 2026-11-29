@@ -17,7 +17,7 @@ final class SectorCacheStore {
         field_f = null;
         if (param0 != 0) {
           String var2 = (String) null;
-          SectorCacheStore.a((String) null, (byte) -116);
+          SectorCacheStore.hasFriendWithName((String) null, (byte) -116);
         }
         field_h = null;
         field_b = null;
@@ -65,7 +65,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -455,7 +455,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasFriendWithName(String param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

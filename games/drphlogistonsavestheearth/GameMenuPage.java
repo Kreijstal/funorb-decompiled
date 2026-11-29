@@ -63,8 +63,8 @@ final class GameMenuPage {
         var8 = var9;
         var2 = var8;
         for (var3 = -1 + AccountRegistrationPanel.field_W.length; var3 >= 0; var3--) {
-          var4 = DefaultTextWidgetRenderer.field_n[sd.field_a.levelNumber][var3];
-          var5 = kc.field_o[sd.field_a.levelNumber][var3];
+          var4 = DefaultTextWidgetRenderer.field_n[LoginMethod.field_a.levelNumber][var3];
+          var5 = kc.field_o[LoginMethod.field_a.levelNumber][var3];
           if (ul.field_d > var4) {
             var2[var3] = -var4 + ul.field_d;
           }
@@ -81,7 +81,7 @@ final class GameMenuPage {
           var6 = (int)(2.55 * (double)var9[var3]);
           if (0 < var6) {
             AccountRegistrationPanel.field_W[var3].drawAlpha(-50 + var9[var3] / 2, var9[var3] / 2 - 50, var6);
-            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
+            cb.field_b.drawParagraph(GzipDecompressor.field_a[LoginMethod.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[LoginMethod.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
         }
     }
@@ -124,8 +124,8 @@ final class GameMenuPage {
         var8 = var9;
         var2 = var8;
         for (var3 = mk.field_g.length + param0; var3 >= 0; var3--) {
-          var4 = DefaultTextWidgetRenderer.field_n[sd.field_a.levelNumber][var3];
-          var5 = kc.field_o[sd.field_a.levelNumber][var3];
+          var4 = DefaultTextWidgetRenderer.field_n[LoginMethod.field_a.levelNumber][var3];
+          var5 = kc.field_o[LoginMethod.field_a.levelNumber][var3];
           if (var4 < ul.field_d) {
             var8[var3] = -var4 + ul.field_d;
           }
@@ -144,11 +144,11 @@ final class GameMenuPage {
           var6 = (int)((double)var10[var3] * 2.55);
           if (var6 > 0) {
             mk.field_g[var3].drawAlpha(-50 + var10[var3] / 2, var10[var3] / 2 - 50, var6);
-            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
+            cb.field_b.drawParagraph(GzipDecompressor.field_a[LoginMethod.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[LoginMethod.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
         }
-        if (DefaultTextWidgetRenderer.field_n[sd.field_a.levelNumber][7] < ul.field_d &&
-          kc.field_o[sd.field_a.levelNumber][7] > ul.field_d) {
+        if (DefaultTextWidgetRenderer.field_n[LoginMethod.field_a.levelNumber][7] < ul.field_d &&
+          kc.field_o[LoginMethod.field_a.levelNumber][7] > ul.field_d) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16777215, 255 - (int)(2.5 * (double)var10[7]));
         }
     }
@@ -226,7 +226,7 @@ final class GameMenuPage {
             return;
           }
           var3_int = 255;
-          var4 = LevelImpactEffect.field_g[sd.field_a.levelNumber];
+          var4 = LevelImpactEffect.field_g[LoginMethod.field_a.levelNumber];
           if (ul.field_d < 100) {
             var3_int = (int)(2.55 * (double)ul.field_d);
           } else {
@@ -246,7 +246,7 @@ final class GameMenuPage {
             var6 = 0;
           }
           param1[0].drawAlpha(var5, var6, var3_int);
-          cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][0], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][0], 405, 640, var3_int * 65793, -1, 0, 0, cb.field_b.field_x);
+          cb.field_b.drawParagraph(GzipDecompressor.field_a[LoginMethod.field_a.levelNumber][0], 225, WidgetStyleLayer.field_f[LoginMethod.field_a.levelNumber][0], 405, 640, var3_int * 65793, -1, 0, 0, cb.field_b.field_x);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -300,22 +300,22 @@ final class GameMenuPage {
         int var3Lifetime1;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var2 = -122 / ((param0 + 76) / 50);
-        if (8 == sd.field_a.levelNumber) {
-          ByteArrayPoolSupport.a(-1, true, ml.field_l);
+        if (8 == LoginMethod.field_a.levelNumber) {
+          ByteArrayPoolSupport.switchMusicTrack(-1, true, TrackedSoundEffect.field_l);
         }
         var3 = 0;
         if (r.field_d != this.field_c) {
-          var3Lifetime1 = -1 + sd.field_a.levelNumber;
+          var3Lifetime1 = -1 + LoginMethod.field_a.levelNumber;
         } else {
-          var3Lifetime1 = sd.field_a.levelNumber;
+          var3Lifetime1 = LoginMethod.field_a.levelNumber;
         }
         if (hh.field_d[var3Lifetime1] == null) {
-          if (sd.field_a.levelNumber != 8) {
-            SpriteGeometry.h(-8372);
+          if (LoginMethod.field_a.levelNumber != 8) {
+            SpriteGeometry.advanceToNextLevel(-8372);
           }
         } else {
           if (var3Lifetime1 == 2 &&
-            sd.field_e == 2) {
+            LoginMethod.field_e == 2) {
             SpriteAndRasterEffects.drawRippledSpriteReflection(DequeCursor.field_h, 360, (double)lf.field_b / 6.0);
             var4 = (int)(Math.exp((double)(-lf.field_b) / 25.0) * -200.0);
             this.drawMenuHeaderAndPanel(cj.field_g, 0, var4, -50);
@@ -333,7 +333,7 @@ final class GameMenuPage {
         int var2Lifetime1;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         ul.field_d = ul.field_d + 1;
-        var2 = sd.field_a.levelNumber;
+        var2 = LoginMethod.field_a.levelNumber;
         if (var2 == 0) {
           this.b((byte) -114);
         } else {
@@ -474,7 +474,7 @@ final class GameMenuPage {
           this.drawMenuHeaderAndPanel((IndexedSprite) null, 32, 19, -17);
         }
         if (CursorBackedSecondaryDeque.field_d ||
-          LevelImpactEffect.field_g[sd.field_a.levelNumber] < ul.field_d) {
+          LevelImpactEffect.field_g[LoginMethod.field_a.levelNumber] < ul.field_d) {
           RasterStateSnapshot.switchGameMenuPage(-80, false, -1);
           ul.field_d = 0;
         }
@@ -503,24 +503,24 @@ final class GameMenuPage {
         MouseWheelInput.field_f.drawWithIndexedSkipRuns(0, 200 + var2 / 2);
         this.drawMenuHeaderAndPanel(oj.field_d, 170, var2, -50);
         stackIn_3_0 = (ej.field_h != 0);
-        stackIn_6_1 = (sd.field_a.field_H == 0) ? false : true;
+        stackIn_6_1 = (LoginMethod.field_a.field_H == 0) ? false : true;
         stackIn_8_2 = -125;
-        stackIn_9_3 = (sd.field_a.levelNumber == 0) ? false : true;
+        stackIn_9_3 = (LoginMethod.field_a.levelNumber == 0) ? false : true;
         var4 = WhirlpoolHasher.a(stackIn_3_0, stackIn_6_1, stackIn_8_2, stackIn_9_3);
         if (var4 == null) {
           var4 = ProgressDialog.field_nb[7];
         }
-        var5 = ab.field_c + " " + var4 + " " + ph.field_i;
+        var5 = BalancedTextWrapper.field_c + " " + var4 + " " + ph.field_i;
         if (param0) {
           return;
         }
         stackIn_16_0 = (0 != ej.field_h);
-        stackIn_19_1 = (0 == sd.field_a.levelNumber) ? false : true;
-        stackIn_22_2 = (sd.field_a.field_H == 0) ? false : true;
+        stackIn_19_1 = (0 == LoginMethod.field_a.levelNumber) ? false : true;
+        stackIn_22_2 = (LoginMethod.field_a.field_H == 0) ? false : true;
         stackIn_25_3 = (param0) ? false : true;
         var4Lifetime1 = jl.a(stackIn_16_0, stackIn_19_1, stackIn_22_2, stackIn_25_3);
         if (var4Lifetime1 == null) {
-          var4Lifetime1 = kk.field_d[7];
+          var4Lifetime1 = CommonInterfaceResources.field_d[7];
         }
         var6 = "<br><br>" + gd.field_e + " " + RegistrationAgreementPane.field_P + " " + var4Lifetime1;
         var3.drawParagraph(var5 + " " + var6, 50, 130 + var2, 540, 480, 0, -1, 1, 0, var3.field_E);
@@ -580,7 +580,7 @@ final class GameMenuPage {
         if (param0 <= 71) {
           this.field_a = 105;
         }
-        var2 = sd.field_a.levelNumber;
+        var2 = LoginMethod.field_a.levelNumber;
         if (var2 != 0) {
           if (var2 == 1) {
             this.drawSingleActIntroSlide(false, MembershipOfferSupport.field_a);
@@ -838,8 +838,8 @@ final class GameMenuPage {
         } else {
           LevelActor.field_h = null;
           ob.field_b = null;
-          sd.field_a = new LevelSession(param0);
-          SpriteGeometry.h(-8372);
+          LoginMethod.field_a = new LevelSession(param0);
+          SpriteGeometry.advanceToNextLevel(-8372);
         }
     }
 
@@ -953,7 +953,7 @@ final class GameMenuPage {
           field_f = (IndexedSprite[]) null;
         }
         if (0 == (!CursorBackedSecondaryDeque.field_d ? 1 : 0) ||
-          LevelImpactEffect.field_g[sd.field_a.levelNumber] < ul.field_d) {
+          LevelImpactEffect.field_g[LoginMethod.field_a.levelNumber] < ul.field_d) {
           RasterStateSnapshot.switchGameMenuPage(-63, false, -1);
           ul.field_d = 0;
         }
@@ -984,8 +984,8 @@ final class GameMenuPage {
           return;
         }
         while (var3 >= 0) {
-          var4 = DefaultTextWidgetRenderer.field_n[sd.field_a.levelNumber][var3];
-          var5 = kc.field_o[sd.field_a.levelNumber][var3];
+          var4 = DefaultTextWidgetRenderer.field_n[LoginMethod.field_a.levelNumber][var3];
+          var5 = kc.field_o[LoginMethod.field_a.levelNumber][var3];
           if (ul.field_d > var4) {
             var2[var3] = ul.field_d - var4;
           }
@@ -1002,7 +1002,7 @@ final class GameMenuPage {
           var6 = (int)((double)var9[var3] * 2.55);
           if (var6 > 0) {
             pc.field_b[var3].drawAlpha(-50 + var9[var3] / 2, -50 + var9[var3] / 2, var6);
-            cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
+            cb.field_b.drawParagraph(GzipDecompressor.field_a[LoginMethod.field_a.levelNumber][var3], 225, WidgetStyleLayer.field_f[LoginMethod.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
           var3--;
         }
@@ -1108,7 +1108,7 @@ final class GameMenuPage {
             return;
           }
           if (var8 == 19) {
-            var9 = var22 + kk.field_c[sd.field_e];
+            var9 = var22 + CommonInterfaceResources.field_c[LoginMethod.field_e];
           } else {
             if (18 == var8) {
               var9 = var22 + StartupPresentation.field_d[hc.field_G];
@@ -1221,11 +1221,11 @@ final class GameMenuPage {
         }
         if (11 == this.field_c) {
           stackIn_6_0 = 21;
-          stackIn_7_1 = (eh.a(-875)) ? false : true;
+          stackIn_7_1 = (IndexedSpriteLoader.a(-875)) ? false : true;
           var2 = LoginPanel.updateMembershipSlidesWithIntGuard(stackIn_6_0, stackIn_7_1);
           if (var2 == 3) {
             if (null != ArchiveSourceManager.field_l) {
-              ProxyAuthenticationRequiredException.a(true);
+              ProxyAuthenticationRequiredException.exitFullscreen(true);
             }
             p.openSubscriptionPage(-161, nb.a(97));
           }
@@ -1331,7 +1331,7 @@ final class GameMenuPage {
         }
         stackIn_5_0 = !(CursorBackedSecondaryDeque.field_d);
         if (!stackIn_5_0 ||
-          !(ul.field_d <= LevelImpactEffect.field_g[sd.field_a.levelNumber])) {
+          !(ul.field_d <= LevelImpactEffect.field_g[LoginMethod.field_a.levelNumber])) {
           RasterStateSnapshot.switchGameMenuPage(-125, true, -1);
           ul.field_d = 0;
         }
@@ -1342,7 +1342,7 @@ final class GameMenuPage {
           this.field_g = -103;
         }
         if (CursorBackedSecondaryDeque.field_d ||
-          ul.field_d > LevelImpactEffect.field_g[sd.field_a.levelNumber]) {
+          ul.field_d > LevelImpactEffect.field_g[LoginMethod.field_a.levelNumber]) {
           RasterStateSnapshot.switchGameMenuPage(-79, false, -1);
           ul.field_d = 0;
         }
@@ -1382,8 +1382,8 @@ final class GameMenuPage {
               if (null == nb.field_a) {
                 nb.field_a = ResourceArchive.createTerrainProfileBuffer((byte) 74);
               }
-              sd.field_a = new LevelSession(7);
-              sd.field_a.field_G = nb.field_a;
+              LoginMethod.field_a = new LevelSession(7);
+              LoginMethod.field_a.field_G = nb.field_a;
               RasterStateSnapshot.switchGameMenuPage(-57, param2, -1);
             } else {
               LevelActor.field_h = null;
@@ -1443,7 +1443,7 @@ final class GameMenuPage {
                                         if (var7 != 15) {
                                           if (var7 == 16) {
                                             if (this.field_e.isActivationRequested(-748)) {
-                                              var7 = sd.field_a.levelNumber;
+                                              var7 = LoginMethod.field_a.levelNumber;
                                               var8 = DefaultTextWidgetRenderer.field_n[var7].length;
                                               if (this.field_c == 6) {
                                                 if (DefaultTextWidgetRenderer.field_n[var7][-1 + var8] >= ul.field_d) {
@@ -1466,15 +1466,15 @@ final class GameMenuPage {
                                               if (var7 != 18) {
                                                 if (19 == var7) {
                                                   if (this.field_e.isNextOptionRequested((byte) 59)) {
-                                                    sd.field_e = sd.field_e + 1;
-                                                    if (2 < sd.field_e) {
-                                                      sd.field_e = 0;
+                                                    LoginMethod.field_e = LoginMethod.field_e + 1;
+                                                    if (2 < LoginMethod.field_e) {
+                                                      LoginMethod.field_e = 0;
                                                     }
                                                   }
                                                   if (this.field_e.isPreviousOptionRequested(-85)) {
-                                                    sd.field_e = sd.field_e - 1;
-                                                    if (sd.field_e < 0) {
-                                                      sd.field_e = 2;
+                                                    LoginMethod.field_e = LoginMethod.field_e - 1;
+                                                    if (LoginMethod.field_e < 0) {
+                                                      LoginMethod.field_e = 2;
                                                     }
                                                   }
                                                 } else {
@@ -1680,11 +1680,11 @@ final class GameMenuPage {
                                           }
                                         } else {
                                           if (this.field_e.isActivationRequested(-748)) {
-                                            if (8 == sd.field_a.levelNumber) {
-                                              sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
+                                            if (8 == LoginMethod.field_a.levelNumber) {
+                                              LoginMethod.field_a.levelNumber = LoginMethod.field_a.levelNumber + 1;
                                               RasterStateSnapshot.switchGameMenuPage(-72, param2, 2);
                                             } else {
-                                              SpriteGeometry.h(param1 - 8452);
+                                              SpriteGeometry.advanceToNextLevel(param1 - 8452);
                                             }
                                           }
                                         }
@@ -1757,8 +1757,8 @@ final class GameMenuPage {
                             }
                           } else {
                             if (this.field_e.isActivationRequested(-748)) {
-                              if (!sd.field_a.requiresLoginForRunResults(31578)) {
-                                sd.field_a.returnToMenuWithRunResults((byte) 120);
+                              if (!LoginMethod.field_a.requiresLoginForRunResults(31578)) {
+                                LoginMethod.field_a.returnToMenuWithRunResults((byte) 120);
                               } else {
                                 RasterStateSnapshot.switchGameMenuPage(param1 - 190, param2, 5);
                               }
@@ -1772,7 +1772,7 @@ final class GameMenuPage {
                   } else {
                     if (this.field_e.isActivationRequested(-748)) {
                       if (null != ArchiveSourceManager.field_l) {
-                        ProxyAuthenticationRequiredException.a(true);
+                        ProxyAuthenticationRequiredException.exitFullscreen(true);
                       } else {
                         StartupPresentation.configureStartupMenuPresentation(param2, (byte) -121);
                       }
@@ -1998,7 +1998,7 @@ final class GameMenuPage {
           }
         }
         if (5 == this.field_c) {
-          var25.drawString(BufferedRandomAccessFile.field_i + ": " + sd.field_a.field_H, 310, var25.field_E + (150 + var4), 4210752, -1);
+          var25.drawString(BufferedRandomAccessFile.field_i + ": " + LoginMethod.field_a.field_H, 310, var25.field_E + (150 + var4), 4210752, -1);
         }
         return;
     }
@@ -2051,8 +2051,8 @@ final class GameMenuPage {
         var7 = 0;
         stackIn_3_0 = (!IterableNodeHashTable.field_i) ? 0 : 1;
         var7Lifetime1 = stackIn_3_0;
-        if (null != sd.field_a) {
-          var6 = sd.field_a.levelNumber;
+        if (null != LoginMethod.field_a) {
+          var6 = LoginMethod.field_a.levelNumber;
         }
         if (DefaultTextWidgetRenderer.field_f.length > var6) {
           var9 = rc.field_a[var6][var7Lifetime1];
@@ -2095,8 +2095,8 @@ final class GameMenuPage {
                     var13 == 0 &&
                     null != LevelActor.field_h &&
                     LevelActor.field_h.field_n == var30[var18] &&
-                    null != sd.field_a &&
-                    sd.field_a.field_H == var20) {
+                    null != LoginMethod.field_a &&
+                    LoginMethod.field_a.field_H == var20) {
                     SoftwareRasterizer.drawRectangleOutlineAlpha(300, -var4.field_x + var17, 241, var5, 0, (int)(64.0 * ji.a(65535, (double)ul.field_d / 30.0)) + 128);
                     var13 = 1;
                     var19 = 16711680;
@@ -2109,10 +2109,10 @@ final class GameMenuPage {
                 }
                 var17 = var17 + var5;
               }
-              if (((null != sd.field_a)) &&
+              if (((null != LoginMethod.field_a)) &&
                 ((var13 == 0))) {
                 var4.drawString(SecondaryNodeDequeIterator.field_d, 325, var17, 16711680, -1);
-                var4.drawRightAligned(Integer.toString(sd.field_a.field_H), 535, var17, 16711680, -1);
+                var4.drawRightAligned(Integer.toString(LoginMethod.field_a.field_H), 535, var17, 16711680, -1);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -2148,7 +2148,7 @@ final class GameMenuPage {
         int var9Lifetime1;
         int var8Lifetime1Lifetime1;
         var11 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        if (sd.field_e == 0) {
+        if (LoginMethod.field_e == 0) {
           return;
         }
         var3 = ji.a(65535, (double)lf.field_b / 100.0) * 0.75;
@@ -2163,7 +2163,7 @@ final class GameMenuPage {
           var8Lifetime1 = 100 + (int)(Math.tan(var3) * (double)(430 + (param0 - var10)));
           var9 = 100 + (int)((double)(430 + (param0 - var10)) * Math.tan(var3 + 0.25));
           SoftwareRasterizer.setClip(var8Lifetime1, var10, var9, 1 + var10);
-          if (2 == sd.field_e) {
+          if (2 == LoginMethod.field_e) {
             SoftwareRasterizer.addRadialGlow(1600, 430 + param0 << 4, 4800, 92, var13);
           } else {
             SoftwareRasterizer.fillCircleAlpha(100, 430 + param0, 300, 16777215, 128);
@@ -2171,7 +2171,7 @@ final class GameMenuPage {
           var8Lifetime1Lifetime1 = (int)((double)(430 + (param0 - var10)) * Math.tan(var5)) + 540;
           var9Lifetime1 = 540 + (int)((double)(430 + param0 - var10) * Math.tan(var5 + 0.25));
           SoftwareRasterizer.setClip(var8Lifetime1Lifetime1, var10, var9Lifetime1, 1 + var10);
-          if (2 == sd.field_e) {
+          if (2 == LoginMethod.field_e) {
             SoftwareRasterizer.addRadialGlow(8640, 430 + param0 << 4, 4800, 92, var13);
           } else {
             SoftwareRasterizer.fillCircleAlpha(540, param0 + 430, 300, 16777215, 128);

@@ -56,14 +56,14 @@ final class TooltipAndWidgetTheme {
         }
         var5[4] = (RgbSprite) ((Object) var18);
         var4.createAppearanceForState((byte) 104, 4).setDrawBaseBeforeOverrides((byte) 125, true).setFrameSprites(var5, -111);
-        var4.createAppearanceForState((byte) 124, 5).setFrameSprites(AlphaWidgetContainer.a((byte) 58, 0, 65793, 0, 0), -86).setDrawBaseBeforeOverrides((byte) 108, true).setTextColor(256, -1);
+        var4.createAppearanceForState((byte) 124, 5).setFrameSprites(AlphaWidgetContainer.createBeveledNineSliceFrame((byte) 58, 0, 65793, 0, 0), -86).setDrawBaseBeforeOverrides((byte) 108, true).setTextColor(256, -1);
         this.field_b = (WidgetRenderer) ((Object) var4);
         StatefulWidgetStyle var6 = new StatefulWidgetStyle(var4, true);
         var6.field_p = 0;
         StatefulWidgetStyle var7 = new StatefulWidgetStyle(var4, true);
         var7.field_p = 0;
-        var7.setSharedFrameSprites(0, DualLinkNode.a((byte) 121, 8947848));
-        var7.createAppearanceForState((byte) 65, 1).setFrameSprites(DualLinkNode.a((byte) 121, 11184810), -87).setTextColor(256, 2236962);
+        var7.setSharedFrameSprites(0, DualLinkNode.buildSolidCenterFillFrame((byte) 121, 8947848));
+        var7.createAppearanceForState((byte) 65, 1).setFrameSprites(DualLinkNode.buildSolidCenterFillFrame((byte) 121, 11184810), -87).setTextColor(256, 2236962);
         this.field_h = (WidgetRenderer) ((Object) new hb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
         lg discarded$0 = new lg(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
         fm discarded$1 = new fm(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
@@ -199,14 +199,14 @@ final class TooltipAndWidgetTheme {
             } else {
               var13 = var8;
             }
-            if (null == sd.field_b) {
-              sd.field_b = new String[16];
+            if (null == LoginMethod.field_b) {
+              LoginMethod.field_b = new String[16];
             }
-            var12Lifetime1 = this.field_g.wrapText(param2, new int[]{var13}, sd.field_b);
+            var12Lifetime1 = this.field_g.wrapText(param2, new int[]{var13}, LoginMethod.field_b);
             var9 = 0;
             var10 = var10 + var7 * (-1 + var12Lifetime1);
             for (var14Lifetime2 = 0; var14Lifetime2 < var12Lifetime1; var14Lifetime2++) {
-              var15 = this.field_g.stringWidth(sd.field_b[var14Lifetime2]);
+              var15 = this.field_g.stringWidth(LoginMethod.field_b[var14Lifetime2]);
               if (var15 > var9) {
                 var9 = var15;
               }

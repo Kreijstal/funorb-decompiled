@@ -29,10 +29,10 @@ final class RasterStateSnapshot extends IntrusiveNode {
           th.field_a[r.field_d].initializeMenuPageSelection(param1, (byte) 89);
         }
         if (0 == r.field_d) {
-          ByteArrayPoolSupport.a(-1, true, PasswordValidator.field_q);
+          ByteArrayPoolSupport.switchMusicTrack(-1, true, PasswordValidator.field_q);
         } else {
           if (r.field_d == -2) {
-            ByteArrayPoolSupport.a(-1, true, PasswordValidator.field_q);
+            ByteArrayPoolSupport.switchMusicTrack(-1, true, PasswordValidator.field_q);
           }
         }
         if (r.field_d != 11) {
@@ -50,7 +50,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
           if (null == CachedArchiveSource.field_q) {
-            CachedArchiveSource.field_q = DraggableWidgetContainer.field_I.requestDirectSocket(ml.field_n, TextFieldValidator.field_o, 105);
+            CachedArchiveSource.field_q = DraggableWidgetContainer.field_I.requestDirectSocket(TrackedSoundEffect.field_n, TextFieldValidator.field_o, 105);
           }
           if (CachedArchiveSource.field_q.status == 0) {
             return false;

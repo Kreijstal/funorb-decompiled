@@ -27,21 +27,21 @@ final class RichTextLayout extends TextLayout {
         try {
           if (SocketConnector.field_f < 10) {
             var3_int = 0;
-            if (eh.field_a) {
+            if (IndexedSpriteLoader.field_a) {
               var3_int = 1;
-              eh.field_a = false;
+              IndexedSpriteLoader.field_a = false;
             }
             t.drawStartupProgressBar(var3_int != 0, GzipDecompressor.getAssetLoadingProgress(true), tb.b((byte) -81), 2, BufferedSocket.field_g);
           } else {
             if (!StartupPresentation.hasStartupLogoFinished((byte) -81)) {
               SoftwareRasterizer.clearRaster();
-              SectorCacheStore.a(param1 + 11435, 320, 240);
+              SectorCacheStore.drawStartupLogoAnimation(param1 + 11435, 320, 240);
               DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, param1 - 423, param2, 0);
             } else {
               if (af.field_b != 0) {
-                LabeledWidgetContainer.a(107, param2);
+                LabeledWidgetContainer.drawAccountInterfaceToCanvas(107, param2);
               } else {
-                kf.a(param0, false, (byte) -125);
+                kf.drawDialogScene(param0, false, (byte) -125);
                 DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, -120, param2, 0);
               }
             }
@@ -181,7 +181,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_1 = this.computeJustificationStep(param1, var14, param0.stringWidth(var14), 0);
               }
-              DebouncedFieldValidator.a(stackIn_42_0, stackIn_43_1, var14, param0, var15);
+              DebouncedFieldValidator.computeJustifiedCaretPositions(stackIn_42_0, stackIn_43_1, var14, param0, var15);
             }
             this.field_a[var13Lifetime1] = var15;
             var12 = var12 + param4;
@@ -230,7 +230,7 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_a[0] = param2;
           var8.field_a[param1.length()] = param0.stringWidth(param1) + param2;
-          DebouncedFieldValidator.a(false, 0, param1, param0, var8);
+          DebouncedFieldValidator.computeJustifiedCaretPositions(false, 0, param1, param0, var8);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "o.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -258,7 +258,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param0.stringWidth(param3);
           var8.field_a[0] = -(var7 >> 1) + param1;
           var8.field_a[param3.length()] = (var7 >> 1) + param1;
-          DebouncedFieldValidator.a(param4, 0, param3, param0, var8);
+          DebouncedFieldValidator.computeJustifiedCaretPositions(param4, 0, param3, param0, var8);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "o.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -287,7 +287,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_a[0] = -param0.stringWidth(param4) + param1;
           var9.field_a[param4.length()] = param1;
-          DebouncedFieldValidator.a(param2, 0, param4, param0, var9);
+          DebouncedFieldValidator.computeJustifiedCaretPositions(param2, 0, param4, param0, var9);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "o.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

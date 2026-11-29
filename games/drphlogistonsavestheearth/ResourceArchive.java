@@ -368,7 +368,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_b.field_s.findIndex(ml.a((byte) -86, var4), param0 - 256);
+          var3_int = this.field_b.field_s.findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var4), param0 - 256);
           stackIn_7_0 = this.tryLoadGroup(var3_int, 29691);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -465,7 +465,7 @@ final class ResourceArchive {
             this.getGroupLoadPercent(-107, -32);
           }
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_b.field_s.findIndex(ml.a((byte) -86, var4), -1);
+          var3_int = this.field_b.field_s.findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var4), -1);
           if (var3_int >= 0) {
             return true;
           }
@@ -539,12 +539,12 @@ final class ResourceArchive {
           param1 = param1.toLowerCase();
           param2 = param2.toLowerCase();
           var7 = (CharSequence) ((Object) param1);
-          var4_int = this.field_b.field_s.findIndex(ml.a((byte) -86, var7), -1);
+          var4_int = this.field_b.field_s.findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var7), -1);
           if (!this.validateGroupId(var4_int, (byte) 14)) {
             return false;
           }
           var8 = (CharSequence) ((Object) param2);
-          var5 = this.field_b.field_b[var4_int].findIndex(ml.a((byte) -86, var8), -1);
+          var5 = this.field_b.field_b[var4_int].findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var8), -1);
           stackIn_10_0 = this.tryLoadFile(var4_int, var5, -52);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -665,13 +665,13 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var7 = (CharSequence) ((Object) param0);
-          var4_int = this.field_b.field_s.findIndex(ml.a((byte) -86, var7), -1);
+          var4_int = this.field_b.field_s.findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var7), -1);
           if (!this.validateGroupId(var4_int, (byte) 14)) {
             stackIn_7_0 = null;
             return (byte[]) (stackIn_7_0);
           }
           var8 = (CharSequence) ((Object) param1);
-          var5 = this.field_b.field_b[var4_int].findIndex(ml.a((byte) -86, var8), -1);
+          var5 = this.field_b.field_b[var4_int].findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var8), -1);
           stackIn_9_0 = this.getFile(var4_int, var5, (byte) 35);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -748,7 +748,7 @@ final class ResourceArchive {
             return stackIn_6_0;
           }
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_b.field_s.findIndex(ml.a((byte) -86, var4), -1);
+          var3_int = this.field_b.field_s.findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var4), -1);
           if (this.validateGroupId(var3_int, (byte) 14)) {
             stackIn_11_0 = var3_int;
             return stackIn_11_0;
@@ -826,7 +826,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_b.field_s.findIndex(ml.a((byte) -86, var4), -1);
+          var3_int = this.field_b.field_s.findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var4), -1);
           stackIn_6_0 = this.getGroupLoadPercent(-100, var3_int);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -910,7 +910,7 @@ final class ResourceArchive {
             return stackIn_5_0;
           }
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_b.field_b[param2].findIndex(ml.a((byte) -86, var5), -1);
+          var4_int = this.field_b.field_b[param2].findIndex(TrackedSoundEffect.hashCp1252Text((byte) -86, var5), -1);
           if (this.validateFileId(param2, var4_int, 0)) {
             return var4_int;
           }

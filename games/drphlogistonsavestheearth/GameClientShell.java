@@ -52,7 +52,7 @@ abstract class GameClientShell extends GameAppletShell {
         if (ByteArrayPoolSupport.field_e != null) {
           ProgressMessageDialog.field_sb = ByteArrayPoolSupport.field_e.pollRotation(0);
         }
-        if (DiskCacheWorker.a(64)) {
+        if (DiskCacheWorker.isGameSocketConnected(64)) {
           var3 = 1200 * AccountNameAvailabilityValidator.d((byte) 9);
           if (this.field_r ||
             !(MatchingFieldValidator.c(false) <= var3) &&
@@ -63,7 +63,7 @@ abstract class GameClientShell extends GameAppletShell {
             AlphaWidgetContainer.a(EmailFormatValidator.field_u, 2, 120);
             fj.e(115);
             EmailLoginCredentials.field_j = true;
-            ab.field_a = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 15000L;
+            BalancedTextWrapper.field_a = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 15000L;
           }
         }
         if (mh.field_d == -1 ||
@@ -79,7 +79,7 @@ abstract class GameClientShell extends GameAppletShell {
           }
           if (mh.field_d != -1 &&
             mh.field_d != 0) {
-            ab.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
+            BalancedTextWrapper.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           }
         }
         if (mh.field_d != -1 &&
@@ -129,7 +129,7 @@ abstract class GameClientShell extends GameAppletShell {
         if ((-1 != mh.field_d &&
           0 != mh.field_d ||
           ResourceLoadingProgress.canAttemptAutomaticReconnect(-11)) &&
-          InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) >= ab.field_a) {
+          InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) >= BalancedTextWrapper.field_a) {
           EmailLoginCredentials.field_j = false;
           if (mh.field_d != -1 &&
             mh.field_d != 0) {
@@ -142,7 +142,7 @@ abstract class GameClientShell extends GameAppletShell {
           EditableTextField.field_S = false;
         }
         if (0 == SocketConnector.field_f &&
-          jj.b(-98)) {
+          jj.ensureArchiveMasterIndexLoaded(-98)) {
           SocketConnector.field_f = 1;
         }
         if (SocketConnector.field_f == 1) {
@@ -238,7 +238,7 @@ abstract class GameClientShell extends GameAppletShell {
         }
         if (!param0 &&
           ValidationStatusWidget.field_U) {
-          hb.a(-5, DiskCacheWorker.field_g);
+          hb.detachCanvasInputListeners(-5, DiskCacheWorker.field_g);
           this.rebuildGameCanvas(118);
           ej.a(DiskCacheWorker.field_g, (byte) 95);
         }
@@ -297,7 +297,7 @@ abstract class GameClientShell extends GameAppletShell {
         if (EmailLoginCredentials.field_j) {
           return -1;
         }
-        var2 = f.a(this.field_u, -50, true, DisplayMode.a(false), IntrusiveDeque.getCurrentLoginIdentifier(-61), this.field_y);
+        var2 = f.a(this.field_u, -50, true, DisplayMode.getLoginPasswordText(false), IntrusiveDeque.getCurrentLoginIdentifier(-61), this.field_y);
         if (var2 == -1) {
           return -1;
         }
@@ -309,7 +309,7 @@ abstract class GameClientShell extends GameAppletShell {
           MusicPatchPcmStream.e(11);
           AlphaWidgetContainer.a(MusicPatchNode.field_p, var2, 105);
           EmailLoginCredentials.field_j = true;
-          ab.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(param0);
+          BalancedTextWrapper.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(param0);
           return var2;
         }
         if (af.field_b != 11) {
@@ -666,11 +666,11 @@ abstract class GameClientShell extends GameAppletShell {
             }
             var11 = qj.a(-11);
             if (var11 != null) {
-              ConfirmedEmailAvailabilityValidator.a(-1, var11.booleanValue());
+              ConfirmedEmailAvailabilityValidator.applyEmailAvailabilityResult(-1, var11.booleanValue());
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = hb.a(-60, DisplayMode.a(false), this.field_u, MatchingFieldValidator.e((byte) 127), MidiPcmStream.getAccountCreationAge(109), IntrusiveDeque.getCurrentLoginIdentifier(-51), ImageProducerRasterBuffer.a(true));
+            var5_intLifetime1 = hb.a(-60, DisplayMode.getLoginPasswordText(false), this.field_u, MatchingFieldValidator.e((byte) 127), MidiPcmStream.getAccountCreationAge(109), IntrusiveDeque.getCurrentLoginIdentifier(-51), ImageProducerRasterBuffer.a(true));
             if (var5_intLifetime1 != -1) {
               WeightedCacheEntry.completeAccountCreationRequest(var5_intLifetime1, MusicPatchNode.field_p, (byte) 117, LevelImpactEffect.field_m);
               MusicPatchNode.field_p = null;
@@ -686,7 +686,7 @@ abstract class GameClientShell extends GameAppletShell {
             if (param1) {
               EmailLoginCredentials.field_j = false;
             } else {
-              var5_intLifetime2 = f.a(this.field_u, -73, false, DisplayMode.a(false), IntrusiveDeque.getCurrentLoginIdentifier(89), this.field_y);
+              var5_intLifetime2 = f.a(this.field_u, -73, false, DisplayMode.getLoginPasswordText(false), IntrusiveDeque.getCurrentLoginIdentifier(89), this.field_y);
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   AlphaWidgetContainer.a(MusicPatchNode.field_p, var5_intLifetime2, 79);

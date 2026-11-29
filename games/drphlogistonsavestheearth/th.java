@@ -169,7 +169,7 @@ final class th {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 120) {
-            stackIn_4_0 = ml.computeCrc32(param0, 0, param2, false);
+            stackIn_4_0 = TrackedSoundEffect.computeCrc32(param0, 0, param2, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = 87;

@@ -25,12 +25,12 @@ final class eg {
         return var3;
     }
 
-    final static sd[] getSupportedLoginMethods(byte param0) {
+    final static LoginMethod[] getSupportedLoginMethods(byte param0) {
         if (param0 < -103) {
-          return new sd[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
+          return new LoginMethod[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
         }
         eg.alignLengthToEightBytes(99, 71);
-        return new sd[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
+        return new LoginMethod[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
     }
 
     final static int parseIntInRadix(int param0, int param1, CharSequence param2) {

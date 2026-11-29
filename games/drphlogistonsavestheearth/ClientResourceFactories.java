@@ -14,7 +14,7 @@ final class ClientResourceFactories {
         if (param0 != 3) {
           return (ResourceArchive) null;
         }
-        return AwtRasterBuffer.a(true, param1, false, false, true, 1);
+        return AwtRasterBuffer.openCachedResourceArchive(true, param1, false, false, true, 1);
     }
 
     final static AwtRasterBuffer createComponentRasterBuffer(byte param0, int param1, java.awt.Component param2, int param3) {
@@ -143,7 +143,7 @@ final class ClientResourceFactories {
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(kk.a(var2, param0, 4767999), "_top");
+              param0.getAppletContext().showDocument(CommonInterfaceResources.applyAppletContextToNavigationUrl(var2, param0, 4767999), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

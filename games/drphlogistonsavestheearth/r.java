@@ -144,14 +144,14 @@ final class r {
                         var38 = -1 + (-var37 + RasterProjectionViewport.field_f);
                       }
                       if (var37 >= 0) {
-                        ml.a(var39, var37 + var36Lifetime2, var38, var25, param5, var40, (byte) -104, var29, var21, var41);
+                        TrackedSoundEffect.drawGouraudSpanHalfBlend(var39, var37 + var36Lifetime2, var38, var25, param5, var40, (byte) -104, var29, var21, var41);
                       } else {
-                        ml.a(var39, var36Lifetime2, var37 + var38, var25 - var37 * var40, param5, var40, (byte) 109, -(var41 * var37) + var29, -(var37 * var39) + var21, var41);
+                        TrackedSoundEffect.drawGouraudSpanHalfBlend(var39, var36Lifetime2, var37 + var38, var25 - var37 * var40, param5, var40, (byte) 109, -(var41 * var37) + var29, -(var37 * var39) + var21, var41);
                       }
                     } else {
                       if (0 <= var37 &&
                         RasterProjectionViewport.field_f > var37) {
-                        ml.a(0, var37 + var36Lifetime2, var38, var25, param5, 0, (byte) -128, var29, var21, 0);
+                        TrackedSoundEffect.drawGouraudSpanHalfBlend(0, var37 + var36Lifetime2, var38, var25, param5, 0, (byte) -128, var29, var21, 0);
                       }
                     }
                   }
@@ -295,7 +295,7 @@ final class r {
                 if (var37Lifetime1 == 0) {
                   if (0 <= var36Lifetime1 &&
                     var36Lifetime1 < RasterProjectionViewport.field_f) {
-                    ml.a(0, var36Lifetime1 + var35Lifetime1, var37Lifetime1, var25, param5, 0, (byte) 104, var29, var21, 0);
+                    TrackedSoundEffect.drawGouraudSpanHalfBlend(0, var36Lifetime1 + var35Lifetime1, var37Lifetime1, var25, param5, 0, (byte) 104, var29, var21, 0);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -305,9 +305,9 @@ final class r {
                     var37Lifetime1 = -1 + (RasterProjectionViewport.field_f - var36Lifetime1);
                   }
                   if (var36Lifetime1 >= 0) {
-                    ml.a(var38Lifetime1, var36Lifetime1 + var35Lifetime1, var37Lifetime1, var25, param5, var39Lifetime1, (byte) 115, var29, var21, var40Lifetime1);
+                    TrackedSoundEffect.drawGouraudSpanHalfBlend(var38Lifetime1, var36Lifetime1 + var35Lifetime1, var37Lifetime1, var25, param5, var39Lifetime1, (byte) 115, var29, var21, var40Lifetime1);
                   } else {
-                    ml.a(var38Lifetime1, var35Lifetime1, var37Lifetime1 + var36Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, param5, var39Lifetime1, (byte) -104, -(var36Lifetime1 * var40Lifetime1) + var29, var21 - var36Lifetime1 * var38Lifetime1, var40Lifetime1);
+                    TrackedSoundEffect.drawGouraudSpanHalfBlend(var38Lifetime1, var35Lifetime1, var37Lifetime1 + var36Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, param5, var39Lifetime1, (byte) -104, -(var36Lifetime1 * var40Lifetime1) + var29, var21 - var36Lifetime1 * var38Lifetime1, var40Lifetime1);
                   }
                 }
               }

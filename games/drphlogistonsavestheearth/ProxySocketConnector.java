@@ -5,7 +5,7 @@ import java.io.*;
 import java.util.*;
 
 final class ProxySocketConnector extends SocketConnector {
-    static sd field_q;
+    static LoginMethod field_q;
     private java.net.ProxySelector field_k;
     static String[] field_p;
     static int[] field_m;
@@ -243,7 +243,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendQueuedHighscoreRequests(int param0, byte param1) {
         int var3 = 0;
         HighscoreSubmissionRequest var4 = null;
         vb var5 = null;
@@ -276,7 +276,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 >= -17) {
           ProxySocketConnector.clearDeclaredStaticReferences(-43);
         }
-        sd.a((byte) -124);
+        LoginMethod.a((byte) -124);
         TooltipAndWidgetTheme.setPendingDialogAction(4, 11649);
     }
 
@@ -393,7 +393,7 @@ final class ProxySocketConnector extends SocketConnector {
     static {
         field_p = new String[]{"£3.20", "€4.25", "US$ 5.00", "Can$ 4.95", "Aus$ 6.50", "Krn 29.95", "", "Rp 160", "Rng 17.95", "NZ$ 7.95", "SG$ 6.95", "Krn 44.95", "R$ 7,00"};
         field_m = new int[8192];
-        field_q = new sd("usename");
+        field_q = new LoginMethod("usename");
         field_j = new String[]{"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
         field_l = "Warning: if you quit, you will lose any game you are in the middle of!";
     }

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kk {
+final class CommonInterfaceResources {
     static IndexedSprite[][] field_b;
     static String[] field_c;
     static int[] field_a;
     static String[] field_d;
 
-    final static java.net.URL a(java.net.URL param0, java.applet.Applet param1, int param2) {
+    final static java.net.URL applyAppletContextToNavigationUrl(java.net.URL param0, java.applet.Applet param1, int param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_10_0 = null;
@@ -28,9 +28,9 @@ final class kk {
             var4Lifetime2 = var3;
           }
           var4Lifetime1 = null;
-          if (ml.field_h != null &&
-            !ml.field_h.equals(param1.getParameter("session"))) {
-            var4Lifetime1 = ml.field_h;
+          if (TrackedSoundEffect.field_h != null &&
+            !TrackedSoundEffect.field_h.equals(param1.getParameter("session"))) {
+            var4Lifetime1 = TrackedSoundEffect.field_h;
           }
           if (param2 != 4767999) {
             field_c = (String[]) null;
@@ -67,7 +67,7 @@ final class kk {
         field_b = (IndexedSprite[][]) null;
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var18 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -89,15 +89,15 @@ final class kk {
         try {
           ob.field_f = SocketArchiveNetworkClient.a("commonui", param1, -125, "frame_top");
           kc.field_i = SocketArchiveNetworkClient.a("commonui", param1, -115, "frame_bottom");
-          ParticleTrail.field_l = ProxyAuthenticationRequiredException.a("commonui", param1, "jagex_logo_grey", true);
+          ParticleTrail.field_l = ProxyAuthenticationRequiredException.loadRgbSpriteByName("commonui", param1, "jagex_logo_grey", true);
           rk.field_d = SocketArchiveNetworkClient.a("commonui", param1, -120, "button");
           MutableModelMesh.field_n = ea.loadRgbSpriteFramesByName("validation", "commonui", 0, param1);
           LoginCredentials.field_d = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo12", "commonui", param1, 126));
           DualLinkNode.field_i = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14", "commonui", param1, -100));
           AccountAndArchiveServices.field_e = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14bold", "commonui", param1, 106));
           var18 = new RgbSprite(param3.getFileByName("button.gif", "", 24874), (java.awt.Component) ((Object) DiskCacheWorker.field_g));
-          eh.a("commonui", (byte) -45, param1, "dropdown");
-          var5 = ij.a("screen_options", (byte) 113, param1, "commonui");
+          IndexedSpriteLoader.loadIndexedSpriteByName("commonui", (byte) -45, param1, "dropdown");
+          var5 = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("screen_options", (byte) 113, param1, "commonui");
           ClientResourceFactories.field_d = new IndexedSprite[4];
           AccountRequestState.field_b = new IndexedSprite[4];
           gd.field_b = new IndexedSprite[4];
@@ -153,7 +153,7 @@ final class kk {
           BitPacketBuffer.sleepIgnoringInterrupts(param0, (byte) -124);
         }
         if (!param1) {
-          kk.sleepMillis(-113L, false);
+          CommonInterfaceResources.sleepMillis(-113L, false);
         }
     }
 

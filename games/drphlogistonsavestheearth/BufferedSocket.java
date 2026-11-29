@@ -201,7 +201,7 @@ final class BufferedSocket implements Runnable {
           }
           if (this.field_m != null) {
             while (this.field_m.status == 0) {
-              kk.sleepMillis(1L, true);
+              CommonInterfaceResources.sleepMillis(1L, true);
             }
             if (this.field_m.status == 1) {
               try {

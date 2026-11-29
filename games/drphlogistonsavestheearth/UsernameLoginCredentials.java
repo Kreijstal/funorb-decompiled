@@ -22,7 +22,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         if (param4 != 8) {
           field_k = (IndexedSprite) null;
         }
-        return AwtRasterBuffer.a(param1, param2, false, param0, true, param3);
+        return AwtRasterBuffer.openCachedResourceArchive(param1, param2, false, param0, true, param3);
     }
 
     LoginPacketMethod getLoginMethod(byte param0) {
