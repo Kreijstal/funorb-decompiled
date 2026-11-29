@@ -130,7 +130,7 @@ abstract class RasterBuffer {
                   ContentTransitionDialog.field_P[var24Lifetime2] = var30Lifetime1;
                 }
                 if (param4) {
-                  aa.field_c[var24Lifetime2] = var28Lifetime1 >> IndexedSpriteLoader.field_e;
+                  AppletStartupMarker.field_c[var24Lifetime2] = var28Lifetime1 >> IndexedSpriteLoader.field_e;
                   IconCheckboxRenderer.field_b[var24Lifetime2] = var29Lifetime1 >> IndexedSpriteLoader.field_e;
                   MouseHandler.field_b[var24Lifetime2] = var30Lifetime1;
                 }
@@ -156,7 +156,7 @@ abstract class RasterBuffer {
                   var27Lifetime1Lifetime1 = param0.field_w[var24Lifetime2];
                   ClientClock.field_e[var24Lifetime2] = (var19 * var27Lifetime1Lifetime1 + var13 * var25Lifetime1Lifetime1 + var16 * var26Lifetime1Lifetime1 >> 16) + var10;
                   SavedRasterState.field_k[var24Lifetime2] = (var27Lifetime1Lifetime1 * var20 + (var17 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var14) >> 16) + var11;
-                  wb.field_g[var24Lifetime2] = (var27Lifetime1Lifetime1 * var21 + (var25Lifetime1Lifetime1 * var15 + var26Lifetime1Lifetime1 * var18) >> 16) + var12;
+                  AccountValidationStatus.field_g[var24Lifetime2] = (var27Lifetime1Lifetime1 * var21 + (var25Lifetime1Lifetime1 * var15 + var26Lifetime1Lifetime1 * var18) >> 16) + var12;
                   var25Lifetime1Lifetime1 = param0.field_A[var24Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_y[var24Lifetime2];
                   var27Lifetime1Lifetime1 = param0.field_j[var24Lifetime2];
@@ -167,7 +167,7 @@ abstract class RasterBuffer {
                   var26Lifetime1Lifetime1 = param0.field_J[var24Lifetime2];
                   var27Lifetime1Lifetime1 = param0.field_q[var24Lifetime2];
                   LoginCredentialKind.field_e[var24Lifetime2] = (var25Lifetime1Lifetime1 * var13 + var16 * var26Lifetime1Lifetime1 + var19 * var27Lifetime1Lifetime1 >> 16) + var10;
-                  nk.field_a[var24Lifetime2] = var11 + (var20 * var27Lifetime1Lifetime1 + var14 * var25Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var17 >> 16);
+                  VertexNormal.field_a[var24Lifetime2] = var11 + (var20 * var27Lifetime1Lifetime1 + var14 * var25Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var17 >> 16);
                   KeyHandler.field_b[var24Lifetime2] = var12 + (var25Lifetime1Lifetime1 * var15 - (-(var26Lifetime1Lifetime1 * var18) - var27Lifetime1Lifetime1 * var21) >> 16);
                   var24Lifetime2++;
                   if (var31 != 0) {
@@ -208,7 +208,7 @@ abstract class RasterBuffer {
                   var22Lifetime2 = param0.field_K[var19];
                   WidgetThemeAndTooltipStyle.field_f[var19] = var13 * var21 + var20 * var10 + var16 * var22Lifetime2 >> 16;
                   PendingByteArrayRequest.field_m[var19] = var17 * var22Lifetime2 + (var14 * var21 + var20 * var11) >> 16;
-                  fl.field_d[var19] = var20 * var12 - (-(var15 * var21) - var18 * var22Lifetime2) >> 16;
+                  RepeatedCharacterCheck.field_d[var19] = var20 * var12 - (-(var15 * var21) - var18 * var22Lifetime2) >> 16;
                   var19++;
                 }
               }

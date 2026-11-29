@@ -90,7 +90,7 @@ final class GameConnectionSetup {
             StandardContentDialog.field_fb = new CipheredBitPacketBuffer(param0);
             PasswordFieldRenderer.field_v = param4;
             ProxyAuthenticationRequiredException.field_b = param7;
-            t.field_f = param12;
+            ClientShutdown.field_f = param12;
             TextLineMetrics.field_f = param13;
             GamePacketState.field_d = param10;
             LoginCredentialsFactory.field_d = param3;

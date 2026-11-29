@@ -129,7 +129,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, param3, param4, (byte) 38, param6) &&
             this.field_u instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.field_u)).findTextOffsetAtScreenPosition(-109, (UiWidget) (this), param4, KeyHandler.field_a, param6, ni.field_e);
+            var8_int = ((TextWidgetRenderer) ((Object) this.field_u)).findTextOffsetAtScreenPosition(-109, (UiWidget) (this), param4, KeyHandler.field_a, param6, StartupUiState.field_e);
             stackIn_4_1 = 81;
             if (var8_int == -1) {
               stackIn_5_2 = 0;
@@ -272,7 +272,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_o == 1) {
             if (this.field_u instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_u);
-              var6 = var5.findTextOffsetAtScreenPosition(73, (UiWidget) (this), param2, KeyHandler.field_a, param0, ni.field_e);
+              var6 = var5.findTextOffsetAtScreenPosition(73, (UiWidget) (this), param2, KeyHandler.field_a, param0, StartupUiState.field_e);
               if (-1 != var6) {
                 if (this.field_L &&
                   var6 < this.field_F &&
@@ -320,7 +320,7 @@ class EditableTextField extends InteractiveWidget {
           var10.beginBitAccess(8);
           TooltipState.field_d = IntrusiveNodeHashTable.a(var10, -1);
           RegistrationAgreementPane.field_B = new StartupLogoMesh[var3];
-          bi.field_s = new int[var3][];
+          ClientRecordNode.field_s = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
             RegistrationAgreementPane.field_B[var4] = ResourceArchive.decodeLogoMesh(16, var8);
           }
@@ -335,7 +335,7 @@ class EditableTextField extends InteractiveWidget {
             var5.scaleVertices(-12966, 6, 1, 6, 6);
             var5.ensureMeshBounds((byte) -53);
             var6 = new int[]{var5.field_F + var5.field_t >> 1, var5.field_x + var5.field_G >> 1, var5.field_u + var5.field_k >> 1};
-            bi.field_s[var9] = var6;
+            ClientRecordNode.field_s[var9] = var6;
             var5.translateVertices((byte) 108, -var6[1], -var6[2], -var6[0]);
             var9++;
           }

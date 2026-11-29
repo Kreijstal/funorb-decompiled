@@ -251,7 +251,7 @@ final class PendingByteArrayRequest extends IntrusiveNode {
           }
           var2Lifetime28 = ImageProducerRasterBuffer.a(false, "levelcolonno");
           if (null != var2Lifetime28) {
-            hh.field_d = GuestPlayConfirmationForm.a(0, var2Lifetime28);
+            DialRenderer.field_d = GuestPlayConfirmationForm.a(0, var2Lifetime28);
           }
           var2Lifetime29 = ImageProducerRasterBuffer.a(false, "gravitywell");
           if (var2Lifetime29 != null) {
@@ -267,7 +267,7 @@ final class PendingByteArrayRequest extends IntrusiveNode {
           }
           var2Lifetime32 = ImageProducerRasterBuffer.a(false, "shoots");
           if (null != var2Lifetime32) {
-            mc.field_b = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime32);
+            RadixParsingSupport.field_b = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime32);
           }
           var2Lifetime33 = ImageProducerRasterBuffer.a(false, "homesin");
           if (null != var2Lifetime33) {
@@ -319,7 +319,7 @@ final class PendingByteArrayRequest extends IntrusiveNode {
           }
           var2Lifetime45 = ImageProducerRasterBuffer.a(false, "lastscorecolon");
           if (var2Lifetime45 != null) {
-            vg.field_s = GuestPlayConfirmationForm.a(0, var2Lifetime45);
+            TextFieldRenderer.field_s = GuestPlayConfirmationForm.a(0, var2Lifetime45);
           }
           var2Lifetime46 = ImageProducerRasterBuffer.a(false, "highscorecaps");
           if (null != var2Lifetime46) {
@@ -459,7 +459,7 @@ final class PendingByteArrayRequest extends IntrusiveNode {
           }
           var2Lifetime80 = ImageProducerRasterBuffer.a(false, "scancaps");
           if (var2Lifetime80 != null) {
-            wb.field_i = GuestPlayConfirmationForm.a(0, var2Lifetime80);
+            AccountValidationStatus.field_i = GuestPlayConfirmationForm.a(0, var2Lifetime80);
           }
           var2Lifetime81 = ImageProducerRasterBuffer.a(false, "anomaly_detected");
           if (var2Lifetime81 != null) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LoginCredentialsFactory {
-    static wb field_a;
+    static AccountValidationStatus field_a;
     static int field_d;
     static int field_c;
     static int field_b;
@@ -237,7 +237,7 @@ final class LoginCredentialsFactory {
     }
 
     static {
-        field_a = new wb();
+        field_a = new AccountValidationStatus();
         field_c = -1;
         field_b = 4;
     }

@@ -13,15 +13,15 @@ final class EmailDomainLabelValidator {
         field_b = (int[][]) null;
     }
 
-    final static wb validateEmailDomainLabel(int param0, String param1) {
+    final static AccountValidationStatus validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        wb stackIn_3_0 = null;
-        wb stackIn_7_0 = null;
-        wb stackIn_17_0 = null;
-        wb stackIn_21_0 = null;
+        AccountValidationStatus stackIn_3_0 = null;
+        AccountValidationStatus stackIn_7_0 = null;
+        AccountValidationStatus stackIn_17_0 = null;
+        AccountValidationStatus stackIn_21_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;

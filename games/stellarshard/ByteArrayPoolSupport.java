@@ -149,11 +149,11 @@ final class ByteArrayPoolSupport {
         return var4;
     }
 
-    final static li findQuickChatParameterType(int param0, byte param1) {
+    final static QuickChatParameterType findQuickChatParameterType(int param0, byte param1) {
         int var3 = 0;
-        li[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        li[] var5;
+        QuickChatParameterType[] var5;
         var4 = stellarshard.field_B;
         var5 = PasswordValidator.e((byte) 33);
         var2 = var5;

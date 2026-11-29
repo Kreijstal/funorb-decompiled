@@ -23,9 +23,9 @@ final class IntrusiveDeque {
         if (param0 != -2290) {
           IntrusiveDeque.clearStaticReferences(false);
         }
-        if (ob.field_b != null) {
-          ob.field_b.close(true);
-          ob.field_b = null;
+        if (GameSocketState.field_b != null) {
+          GameSocketState.field_b.close(true);
+          GameSocketState.field_b = null;
         }
     }
 

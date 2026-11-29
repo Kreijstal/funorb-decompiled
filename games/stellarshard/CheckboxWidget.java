@@ -194,8 +194,8 @@ final class CheckboxWidget extends InteractiveWidget {
             var3 = (CharSequence) null;
             CheckboxWidget.encodeBase37AccountName((CharSequence) null, (byte) -126);
           }
-          if (og.field_c != null) {
-            og.field_c.detach(24186, (java.awt.Component) ((Object) param1));
+          if (ProxySocketConnectorFactory.field_c != null) {
+            ProxySocketConnectorFactory.field_c.detach(24186, (java.awt.Component) ((Object) param1));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

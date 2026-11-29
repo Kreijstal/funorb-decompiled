@@ -185,10 +185,10 @@ final class SliderRenderer implements WidgetRenderer {
               var6[0][var10] = SocketArchiveNetworkClient.field_t[var11];
               var20[0][var10 * 4] = GuestPlayConfirmationForm.field_B[var11];
               var20[0][4 * var10 + 1] = PcmOutputWorker.field_g[var11];
-              var20[0][2 + var10 * 4] = wb.field_e[var11];
+              var20[0][2 + var10 * 4] = AccountValidationStatus.field_e[var11];
               var20[0][4 * var10 + 3] = ArchiveLoadStep.field_f[var11];
               if (PendingRankingTableRequest.a(120, SocketArchiveNetworkClient.field_t[var11]) &&
-                ArchiveLoadStep.field_f[var11] + PcmOutputWorker.field_g[var11] + wb.field_e[var11] == 0) {
+                ArchiveLoadStep.field_f[var11] + PcmOutputWorker.field_g[var11] + AccountValidationStatus.field_e[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -203,10 +203,10 @@ final class SliderRenderer implements WidgetRenderer {
               var6[1][var15] = SocketArchiveNetworkClient.field_t[var11Lifetime1];
               var20[1][4 * var15] = GuestPlayConfirmationForm.field_B[var11Lifetime1];
               var20[1][4 * var15 + 1] = PcmOutputWorker.field_g[var11Lifetime1];
-              var20[1][4 * var15 + 2] = wb.field_e[var11Lifetime1];
+              var20[1][4 * var15 + 2] = AccountValidationStatus.field_e[var11Lifetime1];
               var20[1][3 + var15 * 4] = ArchiveLoadStep.field_f[var11Lifetime1];
               if (PendingRankingTableRequest.a(112, SocketArchiveNetworkClient.field_t[var11Lifetime1]) &&
-                0 == PcmOutputWorker.field_g[var11Lifetime1] - (-wb.field_e[var11Lifetime1] - ArchiveLoadStep.field_f[var11Lifetime1])) {
+                0 == PcmOutputWorker.field_g[var11Lifetime1] - (-AccountValidationStatus.field_e[var11Lifetime1] - ArchiveLoadStep.field_f[var11Lifetime1])) {
                 var6[1][var15] = null;
                 var15--;
               }

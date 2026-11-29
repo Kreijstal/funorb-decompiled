@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PasswordFieldRenderer extends vg {
-    static li field_u;
+final class PasswordFieldRenderer extends TextFieldRenderer {
+    static QuickChatParameterType field_u;
     static PlatformTaskDispatcher field_v;
     static int field_w;
     static String field_x;
@@ -89,7 +89,7 @@ final class PasswordFieldRenderer extends vg {
     }
 
     static {
-        field_u = new li(2, 4, 4, 0);
+        field_u = new QuickChatParameterType(2, 4, 4, 0);
         field_x = "Quit";
     }
 }

@@ -32,7 +32,7 @@ final class ChatHistory {
             }
             var2 = 1;
           }
-          LoginCredentialKind.field_i.updateMenuSelection(KeyHandler.a(KeyHandler.field_a, ni.field_e, -94), KeyHandler.a(oc.field_e, FullscreenNoticeType.field_b, -119), -1);
+          LoginCredentialKind.field_i.updateMenuSelection(KeyHandler.a(KeyHandler.field_a, StartupUiState.field_e, -94), KeyHandler.a(ReflectionCheckQueue.field_e, FullscreenNoticeType.field_b, -119), -1);
           if (LoginCredentialKind.field_i.isSelectionActivated(-62)) {
             var1_int = 1;
           }

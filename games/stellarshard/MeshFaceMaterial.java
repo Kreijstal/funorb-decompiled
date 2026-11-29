@@ -76,7 +76,7 @@ final class MeshFaceMaterial {
         if (param0 < 79) {
           MeshFaceMaterial.queueSingleValueProgressQuery(-83);
         }
-        return wb.field_c;
+        return AccountValidationStatus.field_c;
     }
 
     public static void clearMaterialSupportReferences(int param0) {

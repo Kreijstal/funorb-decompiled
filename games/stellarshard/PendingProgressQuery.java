@@ -33,7 +33,7 @@ final class PendingProgressQuery extends IntrusiveNode {
             var8 = param4[1].field_w;
             param4[0].drawTintedGray(param5, param3, param1);
             param4[2].drawTintedGray(-var7 + param2 + param5, param3, param1);
-            SoftwareRasterizer.saveClip(og.field_b);
+            SoftwareRasterizer.saveClip(ProxySocketConnectorFactory.field_b);
             SoftwareRasterizer.intersectClip(var6_int + param5, param3, param2 + param5 - var7, param4[1].field_x + param3);
             var9 = var6_int + param5;
             var10 = -var7 + (param5 + param2);
@@ -43,7 +43,7 @@ final class PendingProgressQuery extends IntrusiveNode {
             if (param0 > -38) {
               field_o = -74;
             }
-            SoftwareRasterizer.restoreClip(og.field_b);
+            SoftwareRasterizer.restoreClip(ProxySocketConnectorFactory.field_b);
             return;
           }
           return;

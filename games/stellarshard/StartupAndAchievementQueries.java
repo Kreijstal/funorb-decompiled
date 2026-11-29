@@ -26,7 +26,7 @@ final class StartupAndAchievementQueries {
           }
           TextFieldValidator.e(25536);
           LoginHandshakeStage.buildStartupLogoGlowSprite((byte) -84);
-          ni.field_d = 0 - StatefulSpriteWidgetRenderer.field_p;
+          StartupUiState.field_d = 0 - StatefulSpriteWidgetRenderer.field_p;
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ab.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

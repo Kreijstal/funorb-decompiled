@@ -35,7 +35,7 @@ final class TooltipUpdater {
           if (TextLayout.field_b == -1 &&
             -1 == ClientException.field_c) {
             ClientException.field_c = KeyHandler.field_a;
-            TextLayout.field_b = ni.field_e;
+            TextLayout.field_b = StartupUiState.field_e;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {

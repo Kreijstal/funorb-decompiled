@@ -25,16 +25,16 @@ abstract class ByteStorage {
 
     abstract void setBytes(byte[] param0, byte param1);
 
-    final static wb a(int param0, String param1) {
+    final static AccountValidationStatus a(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        wb var5 = null;
+        AccountValidationStatus var5 = null;
         int var6 = 0;
-        wb stackIn_4_0 = null;
-        wb stackIn_7_0 = null;
-        wb stackIn_11_0 = null;
+        AccountValidationStatus stackIn_4_0 = null;
+        AccountValidationStatus stackIn_7_0 = null;
+        AccountValidationStatus stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

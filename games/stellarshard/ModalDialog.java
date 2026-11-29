@@ -6,7 +6,7 @@ abstract class ModalDialog extends WidgetContainer {
     private ModalDialogHost field_H;
     boolean field_G;
     static Sprite field_F;
-    static li field_C;
+    static QuickChatParameterType field_C;
     static String field_D;
     static String field_B;
 
@@ -171,7 +171,7 @@ abstract class ModalDialog extends WidgetContainer {
     }
 
     static {
-        field_C = new li(12, 0, 1, 0);
+        field_C = new QuickChatParameterType(12, 0, 1, 0);
         field_D = "Checking";
         field_B = "Unable to connect to the data server. Please check any firewall you are using.";
     }

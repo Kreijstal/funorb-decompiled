@@ -9,33 +9,33 @@ final class KeyboardMappingSupport {
 
     final static void initializePunctuationKeyMappings(byte param0) {
         if (param0 <= -54) {
-          hd.field_a[46] = 72;
-          hd.field_a[93] = 43;
-          hd.field_a[91] = 42;
-          hd.field_a[520] = 59;
-          hd.field_a[222] = 58;
-          hd.field_a[192] = 28;
-          hd.field_a[44] = 71;
-          hd.field_a[45] = 26;
-          hd.field_a[47] = 73;
-          hd.field_a[92] = 74;
-          hd.field_a[59] = 57;
-          hd.field_a[61] = 27;
+          KeyCodeMap.field_a[46] = 72;
+          KeyCodeMap.field_a[93] = 43;
+          KeyCodeMap.field_a[91] = 42;
+          KeyCodeMap.field_a[520] = 59;
+          KeyCodeMap.field_a[222] = 58;
+          KeyCodeMap.field_a[192] = 28;
+          KeyCodeMap.field_a[44] = 71;
+          KeyCodeMap.field_a[45] = 26;
+          KeyCodeMap.field_a[47] = 73;
+          KeyCodeMap.field_a[92] = 74;
+          KeyCodeMap.field_a[59] = 57;
+          KeyCodeMap.field_a[61] = 27;
           return;
         }
         KeyboardMappingSupport.clearKeyboardMappingReferences(true);
-        hd.field_a[46] = 72;
-        hd.field_a[93] = 43;
-        hd.field_a[91] = 42;
-        hd.field_a[520] = 59;
-        hd.field_a[222] = 58;
-        hd.field_a[192] = 28;
-        hd.field_a[44] = 71;
-        hd.field_a[45] = 26;
-        hd.field_a[47] = 73;
-        hd.field_a[92] = 74;
-        hd.field_a[59] = 57;
-        hd.field_a[61] = 27;
+        KeyCodeMap.field_a[46] = 72;
+        KeyCodeMap.field_a[93] = 43;
+        KeyCodeMap.field_a[91] = 42;
+        KeyCodeMap.field_a[520] = 59;
+        KeyCodeMap.field_a[222] = 58;
+        KeyCodeMap.field_a[192] = 28;
+        KeyCodeMap.field_a[44] = 71;
+        KeyCodeMap.field_a[45] = 26;
+        KeyCodeMap.field_a[47] = 73;
+        KeyCodeMap.field_a[92] = 74;
+        KeyCodeMap.field_a[59] = 57;
+        KeyCodeMap.field_a[61] = 27;
     }
 
     public static void clearKeyboardMappingReferences(boolean param0) {

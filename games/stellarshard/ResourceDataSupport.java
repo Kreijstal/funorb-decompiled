@@ -4,7 +4,7 @@
 abstract class ResourceDataSupport {
     static String field_c;
     static IntrusiveDeque field_a;
-    static li field_b;
+    static QuickChatParameterType field_b;
 
     final static void drawSessionMenuFrameAndOptions(int param0) {
         int var1 = AccountFlowDefaults.getSessionMenuWidth((byte) 125);
@@ -90,14 +90,14 @@ abstract class ResourceDataSupport {
           var7 = param2[1].field_w;
           param2[0].draw(param3, param4);
           param2[2].draw(-var6 + param0 + param3, param4);
-          SoftwareRasterizer.saveClip(og.field_b);
+          SoftwareRasterizer.saveClip(ProxySocketConnectorFactory.field_b);
           SoftwareRasterizer.intersectClip(var5_int + param3, param4, -var6 + param3 + param0, param2[1].field_x + param4);
           var8 = param3 + var5_int;
           var9 = -var6 + (param3 + param0);
           for (param3 = var8; param3 < var9; param3 = param3 + var7) {
             param2[1].draw(param3, param4);
           }
-          SoftwareRasterizer.restoreClip(og.field_b);
+          SoftwareRasterizer.restoreClip(ProxySocketConnectorFactory.field_b);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "tf.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -106,6 +106,6 @@ abstract class ResourceDataSupport {
     static {
         field_c = "Not yet achieved";
         field_a = new IntrusiveDeque();
-        field_b = new li(15, 0, 1, 0);
+        field_b = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

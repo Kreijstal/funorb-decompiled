@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SoftwareModelMesh extends bj {
+final class SoftwareModelMesh extends PerspectiveModel {
     private int[] field_h;
     private int[] field_z;
     private int[] field_e;
@@ -991,13 +991,13 @@ final class SoftwareModelMesh extends bj {
         int var10;
         int var11;
         int var12;
-        nk var13;
+        VertexNormal var13;
         int var14;
         int var15;
         int var16;
         int[] var17;
-        l var18;
-        l var19;
+        FaceNormal var18;
+        FaceNormal var19;
         int[] var20;
         int var9Lifetime1;
         int var10Lifetime1;

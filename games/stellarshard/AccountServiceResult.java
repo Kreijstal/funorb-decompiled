@@ -27,7 +27,7 @@ final class AccountServiceResult {
         RuntimeException decompiledCaughtException = null;
         var6 = stellarshard.field_B;
         try {
-          var2 = bi.getCookieValue(param0, "jagex-last-login-method", 61);
+          var2 = ClientRecordNode.getCookieValue(param0, "jagex-last-login-method", 61);
           if (var2 == null) {
             stackIn_4_0 = SavedRasterState.field_m;
             return stackIn_4_0;
@@ -92,7 +92,7 @@ final class AccountServiceResult {
           var4_int = param2.getGroupIdByName(param0, (byte) -118);
           var5 = 102 / ((31 - param1) / 48);
           var6 = param2.getFileIdByName(var4_int, param3, (byte) -11);
-          stackIn_1_0 = wb.a(var6, var4_int, param2, 55);
+          stackIn_1_0 = AccountValidationStatus.loadRgbSpriteFramesById(var6, var4_int, param2, 55);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

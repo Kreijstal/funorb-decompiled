@@ -36,7 +36,7 @@ final class ArchiveLoadStep {
             field_a = 32L;
           }
           if (ProxyAuthenticationRequiredException.a(param0, (byte) -5, param2, param1)) {
-            return vg.buildFirstDecodedRgbSprite((byte) -118);
+            return TextFieldRenderer.buildFirstDecodedRgbSprite((byte) -118);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

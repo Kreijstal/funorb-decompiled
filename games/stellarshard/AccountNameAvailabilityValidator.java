@@ -123,7 +123,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!PasswordValidator.a(var4, 72)) {
-            stackIn_2_0 = qj.field_c;
+            stackIn_2_0 = GameFontResources.field_c;
             return stackIn_2_0;
           }
           if (param0 <= 10) {
@@ -141,9 +141,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.nameAvailable) {
-            stackIn_15_0 = lg.field_c;
+            stackIn_15_0 = AccountTextCharacterCheck.field_c;
           } else {
-            stackIn_15_0 = qj.field_c;
+            stackIn_15_0 = GameFontResources.field_c;
           }
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

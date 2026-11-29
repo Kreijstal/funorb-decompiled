@@ -78,8 +78,8 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var4 = new DefaultTextWidgetRenderer(WidgetStyleProperties.field_V, 0, 0, 0, 0, 16777215, -1, 3, 0, WidgetStyleProperties.field_V.field_N, -1, 2147483647, true);
           this.field_G = new RichTextWidget(var7, var4);
           this.field_G.field_x = "";
-          this.field_G.setHotspotTooltip(ni.field_b, 0, 1);
-          this.field_G.setHotspotTooltip(ni.field_b, 1, 1);
+          this.field_G.setHotspotTooltip(StartupUiState.field_b, 0, 1);
+          this.field_G.setHotspotTooltip(StartupUiState.field_b, 1, 1);
           this.field_G.field_v = (WidgetEventListener) (this);
           this.field_G.field_p = -40 + this.field_p;
           this.field_G.setTextBounds(-40 + this.field_p, (byte) -11, 26, var3);

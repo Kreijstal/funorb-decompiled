@@ -47,33 +47,33 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         String var8 = null;
         int var9 = stellarshard.field_B;
         param6 += 24;
-        int var7_int = 48 + l.field_f.stringWidth(AppletPageLauncher.field_b) + ChatMessage.field_f[param1];
-        if (!(l.field_f.stringWidth(param0) <= -ChatMessage.field_f[param1] + (var7_int - 48))) {
-          var7_int = 48 + (l.field_f.stringWidth(param0) + ChatMessage.field_f[param1]);
+        int var7_int = 48 + FaceNormal.field_f.stringWidth(AppletPageLauncher.field_b) + ChatMessage.field_f[param1];
+        if (!(FaceNormal.field_f.stringWidth(param0) <= -ChatMessage.field_f[param1] + (var7_int - 48))) {
+          var7_int = 48 + (FaceNormal.field_f.stringWidth(param0) + ChatMessage.field_f[param1]);
         }
-        AchievementNotification.field_n[0].draw(param4 - var7_int / 2, -(AchievementNotification.field_n[0].field_x / 2) + (2 + param6) + (-(l.field_f.field_N / 2) + 2));
+        AchievementNotification.field_n[0].draw(param4 - var7_int / 2, -(AchievementNotification.field_n[0].field_x / 2) + (2 + param6) + (-(FaceNormal.field_f.field_N / 2) + 2));
         SoftwareRasterizer.setClip(-(var7_int / 2) + (param4 + AchievementNotification.field_n[0].field_w), 0, -AchievementNotification.field_n[2].field_w + param4 + var7_int / 2, 480);
         for (var8_int = AchievementNotification.field_n[0].field_w + param4 - var7_int / 2; -AchievementNotification.field_n[2].field_w + var7_int / 2 + param4 > var8_int; var8_int = var8_int + AchievementNotification.field_n[1].field_w) {
-          AchievementNotification.field_n[1].draw(var8_int, 2 + (2 + param6) + (-(l.field_f.field_N / 2) - AchievementNotification.field_n[0].field_x / 2));
+          AchievementNotification.field_n[1].draw(var8_int, 2 + (2 + param6) + (-(FaceNormal.field_f.field_N / 2) - AchievementNotification.field_n[0].field_x / 2));
         }
         SoftwareRasterizer.resetClip();
-        AchievementNotification.field_n[2].draw(-AchievementNotification.field_n[2].field_w + (param4 + var7_int / 2), 2 + (param6 - (-2 + l.field_f.field_N / 2)) - AchievementNotification.field_n[0].field_x / 2);
+        AchievementNotification.field_n[2].draw(-AchievementNotification.field_n[2].field_w + (param4 + var7_int / 2), 2 + (param6 - (-2 + FaceNormal.field_f.field_N / 2)) - AchievementNotification.field_n[0].field_x / 2);
         if (!(ChatMessage.field_f[param1] <= 0)) {
-          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, param6 + 2 - (l.field_f.field_N / 2 - 2) << 4, 512, ChatMessage.field_f[param1] * 4, ModalDialogHost.field_I);
-          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, -(l.field_f.field_N / 2) + 2 + param6 + 2 << 4, 512, ChatMessage.field_f[param1] * 4, ModalDialogHost.field_I);
-          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, -(l.field_f.field_N / 2) + (2 + param6 + 2) << 4, 256, ChatMessage.field_f[param1] * 2, ModalDialogHost.field_B);
-          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, 2 - l.field_f.field_N / 2 + (2 + param6) << 4, 256, ChatMessage.field_f[param1] * 2, ModalDialogHost.field_B);
+          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, param6 + 2 - (FaceNormal.field_f.field_N / 2 - 2) << 4, 512, ChatMessage.field_f[param1] * 4, ModalDialogHost.field_I);
+          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, -(FaceNormal.field_f.field_N / 2) + 2 + param6 + 2 << 4, 512, ChatMessage.field_f[param1] * 4, ModalDialogHost.field_I);
+          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, -(FaceNormal.field_f.field_N / 2) + (2 + param6 + 2) << 4, 256, ChatMessage.field_f[param1] * 2, ModalDialogHost.field_B);
+          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, 2 - FaceNormal.field_f.field_N / 2 + (2 + param6) << 4, 256, ChatMessage.field_f[param1] * 2, ModalDialogHost.field_B);
         }
         if (param3) {
           return;
         }
         try {
           var8 = IterableNodeHashTable.replaceAllLiteral(param0, "<col", "<", -101);
-          l.field_f.drawCentred(var8, -1 + param4, param6, 0, -1);
-          l.field_f.drawCentred(var8, 1 + param4, param6, 0, -1);
-          l.field_f.drawCentred(var8, param4 + 1, -1 + param6, 0, -1);
-          l.field_f.drawCentred(var8, 1 + param4, param6 + 1, 0, -1);
-          l.field_f.drawCentred(param0, param4, param6, param5, param2);
+          FaceNormal.field_f.drawCentred(var8, -1 + param4, param6, 0, -1);
+          FaceNormal.field_f.drawCentred(var8, 1 + param4, param6, 0, -1);
+          FaceNormal.field_f.drawCentred(var8, param4 + 1, -1 + param6, 0, -1);
+          FaceNormal.field_f.drawCentred(var8, 1 + param4, param6 + 1, 0, -1);
+          FaceNormal.field_f.drawCentred(param0, param4, param6, param5, param2);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ic.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }

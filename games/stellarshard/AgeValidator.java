@@ -18,7 +18,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 23 / ((param0 - 20) / 40);
-          if (this.getValidationStatus((byte) 98, param1) != qj.field_c) {
+          if (this.getValidationStatus((byte) 98, param1) != GameFontResources.field_c) {
             return null;
           }
           stackIn_3_0 = DisplayMode.field_g;
@@ -91,7 +91,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!RichTextWidget.a((byte) 19, var4)) {
-            stackIn_3_0 = qj.field_c;
+            stackIn_3_0 = GameFontResources.field_c;
             return stackIn_3_0;
           }
           if (param0 <= 10) {
@@ -101,9 +101,9 @@ final class AgeValidator extends TextFieldValidator {
           var3_int = ResourceArchive.parseDecimalInt(var5, (byte) 125);
           if (0 < var3_int &&
             130 >= var3_int) {
-            return lg.field_c;
+            return AccountTextCharacterCheck.field_c;
           }
-          stackIn_10_0 = qj.field_c;
+          stackIn_10_0 = GameFontResources.field_c;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

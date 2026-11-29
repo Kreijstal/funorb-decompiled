@@ -56,9 +56,9 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         StrongObjectCacheEntry.field_z = var9.readString((byte) 122);
         var5 = -101 % ((param1 - 46) / 36);
         if (var4 == 0) {
-          oe.field_d = StrongObjectCacheEntry.field_z;
+          FullscreenFrameFactory.field_d = StrongObjectCacheEntry.field_z;
         } else {
-          oe.field_d = var9.readString((byte) 110);
+          FullscreenFrameFactory.field_d = var9.readString((byte) 110);
         }
         if (ValidationStatusIcon.field_J == 1) {
           var9.readUnsignedShort((byte) 105);
@@ -70,7 +70,7 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
           }
         }
         if (!param0) {
-          IntrusiveDequeCursor.field_b = ni.readHuffmanCompressedText(false, 80, var9);
+          IntrusiveDequeCursor.field_b = StartupUiState.readHuffmanCompressedText(false, 80, var9);
           NanoFrameTimer.field_k = null;
           return new ChatMessage(param0);
         }
@@ -78,7 +78,7 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         try {
           var10 = PcmResampler.field_e.getQuickChatPhrase(32767, var6);
           IntrusiveDequeCursor.field_b = var10.formatPhrasePreview(0);
-          if (!oe.field_d.equals(ArchiveProvider.field_b)) {
+          if (!FullscreenFrameFactory.field_d.equals(ArchiveProvider.field_b)) {
             stackIn_23_0 = var10.field_y;
           } else {
             stackIn_23_0 = null;

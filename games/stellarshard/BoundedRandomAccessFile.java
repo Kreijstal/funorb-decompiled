@@ -26,7 +26,7 @@ final class BoundedRandomAccessFile {
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
         try {
-          RankingRowSorter.sortRankingRowRange(0, 1, PendingRankingListRequest.field_q, BufferedSocket.field_b, param0, true, oe.field_c);
+          RankingRowSorter.sortRankingRowRange(0, 1, PendingRankingListRequest.field_q, BufferedSocket.field_b, param0, true, FullscreenFrameFactory.field_c);
           if (param1 < 7) {
             field_f = (String[]) null;
           }
@@ -111,7 +111,7 @@ final class BoundedRandomAccessFile {
 
     final static int getSessionMenuHeight(byte param0) {
         int var1 = -119 % ((11 - param0) / 34);
-        return fl.field_a;
+        return RepeatedCharacterCheck.field_a;
     }
 
     public static void clearRankingAndRenderReferences(byte param0) {
@@ -132,7 +132,7 @@ final class BoundedRandomAccessFile {
         int var7;
         var7 = stellarshard.field_B;
         var2 = 0;
-        var3 = ni.field_d;
+        var3 = StartupUiState.field_d;
         if (var3 >= 5) {
           if (var3 >= 105) {
             if (var3 < 120) {

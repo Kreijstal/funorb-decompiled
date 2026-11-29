@@ -61,7 +61,7 @@ final class AchievementRecorder {
 
     final static void recordAchievementEarned(int param0, int param1, int param2) {
         ArchiveIndex.field_d = ArchiveIndex.field_d + param1;
-        lg.field_f = lg.field_f + NineSliceRenderer.field_b * param1;
+        AccountTextCharacterCheck.field_f = AccountTextCharacterCheck.field_f + NineSliceRenderer.field_b * param1;
         int var3 = param2 << param1;
         if ((var3 & ScorePopup.field_d) != 0) {
           return;
@@ -73,10 +73,10 @@ final class AchievementRecorder {
           return;
         }
         if (DualLinkNode.a(-1)) {
-          GamePacketState.field_c.addLast(-47, new PendingProgressSubmission(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
+          GamePacketState.field_c.addLast(-47, new PendingProgressSubmission(param1, param0, PendingRankingTableRequest.field_p, AccountTextCharacterCheck.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
           return;
         }
-        IntHashTable.queueProgressSubmission(ArchiveIndex.field_d, NineSliceRenderer.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);
+        IntHashTable.queueProgressSubmission(ArchiveIndex.field_d, NineSliceRenderer.field_b, (byte) 15, PendingRankingTableRequest.field_p, AccountTextCharacterCheck.field_f, param1, param0, 4);
     }
 
     public static void clearStaticReferences(int param0) {

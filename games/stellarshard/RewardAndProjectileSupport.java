@@ -12,14 +12,14 @@ final class RewardAndProjectileSupport {
           stellarshard.field_U[0] = stellarshard.field_U[0] - 5;
           return 2;
         }
-        if (0 < mk.field_k &&
+        if (0 < PendingClientRecord.field_k &&
           2 <= stellarshard.field_U[6] &&
           5 <= stellarshard.field_U[1]) {
           stellarshard.field_U[1] = stellarshard.field_U[1] - 5;
           stellarshard.field_U[6] = stellarshard.field_U[6] - 2;
           return 6;
         }
-        if (mk.field_k > 0 &&
+        if (PendingClientRecord.field_k > 0 &&
           stellarshard.field_U[7] >= 3 &&
           stellarshard.field_U[3] >= 3) {
           stellarshard.field_U[3] = stellarshard.field_U[3] - 3;
@@ -41,28 +41,28 @@ final class RewardAndProjectileSupport {
           stellarshard.field_U[8] = stellarshard.field_U[8] - 2;
           return 10;
         }
-        if (mk.field_k > 0 &&
+        if (PendingClientRecord.field_k > 0 &&
           stellarshard.field_U[13] >= 2 &&
           stellarshard.field_U[12] >= 2) {
           stellarshard.field_U[13] = stellarshard.field_U[13] - 2;
           stellarshard.field_U[12] = stellarshard.field_U[12] - 2;
           return 13;
         }
-        if (mk.field_k > 0 &&
+        if (PendingClientRecord.field_k > 0 &&
           stellarshard.field_U[12] >= 2 &&
           stellarshard.field_U[9] >= 2) {
           stellarshard.field_U[12] = stellarshard.field_U[12] - 2;
           stellarshard.field_U[9] = stellarshard.field_U[9] - 2;
           return 12;
         }
-        if (mk.field_k > 0 &&
+        if (PendingClientRecord.field_k > 0 &&
           stellarshard.field_U[15] >= 2 &&
           stellarshard.field_U[14] >= 2) {
           stellarshard.field_U[14] = stellarshard.field_U[14] - 2;
           stellarshard.field_U[15] = stellarshard.field_U[15] - 2;
           return 15;
         }
-        if (mk.field_k > 0 &&
+        if (PendingClientRecord.field_k > 0 &&
           stellarshard.field_U[14] >= 2 &&
           stellarshard.field_U[4] >= 10) {
           stellarshard.field_U[4] = stellarshard.field_U[4] - 10;

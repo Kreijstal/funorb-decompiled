@@ -244,10 +244,10 @@ abstract class TextLayout {
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
         try {
-          var4 = (PendingHighscoreSubmission) (wb.field_f.beginForward(-77));
+          var4 = (PendingHighscoreSubmission) (AccountValidationStatus.field_f.beginForward(-77));
           while (var4 != null) {
             MatchingFieldValidator.writeHighscoreSubmissionPacket(param1, var4, (byte) 80);
-            var4 = (PendingHighscoreSubmission) (wb.field_f.nextForward((byte) 120));
+            var4 = (PendingHighscoreSubmission) (AccountValidationStatus.field_f.nextForward((byte) 120));
           }
           if (param0 >= -104) {
             TextLayout.a((byte) -101, false);

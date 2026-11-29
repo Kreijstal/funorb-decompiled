@@ -138,7 +138,7 @@ final class GzipDecompressor {
             stackIn_13_0 = !(PendingRankingRequest.field_k >= 13);
             NineSliceRenderer.field_d = SingleChildWidgetContainer.createAccountSuccessResult(stackIn_13_0, 0);
             var6 = (String[]) null;
-            mk.a((String[]) null, true);
+            PendingClientRecord.publishAccountNameSuggestions((String[]) null, true);
             return;
           }
           if (param1 < 100) {
@@ -150,7 +150,7 @@ final class GzipDecompressor {
             return;
           }
           var4 = param3;
-          mk.a(var4, true);
+          PendingClientRecord.publishAccountNameSuggestions(var4, true);
           NineSliceRenderer.field_d = ObjectCacheEntry.createAccountSuggestionsResult(true, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

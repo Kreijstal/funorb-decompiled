@@ -305,7 +305,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var4 = (CharSequence) ((Object) param0);
-          this.position = this.position + qi.encodeCp1252Subsequence(this.payload, param1 + 9689, this.position, 0, var4, param0.length());
+          this.position = this.position + GameTickState.encodeCp1252Subsequence(this.payload, param1 + 9689, this.position, 0, var4, param0.length());
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
@@ -483,7 +483,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var5 = (CharSequence) ((Object) param1);
-          this.position = this.position + qi.encodeCp1252Subsequence(this.payload, -53, this.position, 0, var5, param1.length());
+          this.position = this.position + GameTickState.encodeCp1252Subsequence(this.payload, -53, this.position, 0, var5, param1.length());
           int var4 = 89 % ((37 - param0) / 39);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;

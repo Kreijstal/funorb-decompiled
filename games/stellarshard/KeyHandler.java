@@ -39,7 +39,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
           while (var3_int < stellarshard.field_L.length) {
             var5 = RegistrationAgreementPane.field_J[var3_int];
             if (var5 < 0) {
-              var4 = var4 + l.field_e;
+              var4 = var4 + FaceNormal.field_e;
             } else {
               var6 = GameEntity.measureSelectedFontTextWidthWithIntGuard(-103, stellarshard.field_L[var3_int], true);
               var4 = var4 + Base37LoginCredentials.field_f;
@@ -70,11 +70,11 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
             if (var2_int != 0 &&
               var2_int != 65535 &&
               WeightedObjectCache.isSupportedCp1252KeyCharacter((char) var2_int, (byte) -79)) {
-              var3 = 127 & 1 + l.field_h;
+              var3 = 127 & 1 + FaceNormal.field_h;
               if (var3 != FullscreenNoticeType.field_a) {
-                AccountDialogState.field_d[l.field_h] = -1;
-                GameApplet.field_i[l.field_h] = (char)var2_int;
-                l.field_h = var3;
+                AccountDialogState.field_d[FaceNormal.field_h] = -1;
+                GameApplet.field_i[FaceNormal.field_h] = (char)var2_int;
+                FaceNormal.field_h = var3;
               }
             }
           }
@@ -98,8 +98,8 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
             FrameTimingHistory.field_e = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              hd.field_a.length > var2_int) {
-              var2_int = hd.field_a[var2_int];
+              KeyCodeMap.field_a.length > var2_int) {
+              var2_int = KeyCodeMap.field_a[var2_int];
               if ((var2_int & 128) != 0) {
                 var2_int = -1;
               }
@@ -108,18 +108,18 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
             }
             if (GuestPlayConfirmationForm.field_H >= 0 &&
               var2_int >= 0) {
-              ob.field_c[GuestPlayConfirmationForm.field_H] = var2_int;
+              GameSocketState.field_c[GuestPlayConfirmationForm.field_H] = var2_int;
               GuestPlayConfirmationForm.field_H = GuestPlayConfirmationForm.field_H + 1 & 127;
               if (GuestPlayConfirmationForm.field_H == ChatHistory.field_e) {
                 GuestPlayConfirmationForm.field_H = -1;
               }
             }
             if (var2_int >= 0) {
-              var3 = 1 + l.field_h & 127;
+              var3 = 1 + FaceNormal.field_h & 127;
               if (var3 != FullscreenNoticeType.field_a) {
-                AccountDialogState.field_d[l.field_h] = var2_int;
-                GameApplet.field_i[l.field_h] = (char)0;
-                l.field_h = var3;
+                AccountDialogState.field_d[FaceNormal.field_h] = var2_int;
+                GameApplet.field_i[FaceNormal.field_h] = (char)0;
+                FaceNormal.field_h = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -157,14 +157,14 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
             FrameTimingHistory.field_e = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              hd.field_a.length > var2_int) {
-              var2_int = hd.field_a[var2_int] & -129;
+              KeyCodeMap.field_a.length > var2_int) {
+              var2_int = KeyCodeMap.field_a[var2_int] & -129;
             } else {
               var2_int = -1;
             }
             if (GuestPlayConfirmationForm.field_H >= 0 &&
               var2_int >= 0) {
-              ob.field_c[GuestPlayConfirmationForm.field_H] = ~var2_int;
+              GameSocketState.field_c[GuestPlayConfirmationForm.field_H] = ~var2_int;
               GuestPlayConfirmationForm.field_H = GuestPlayConfirmationForm.field_H + 1 & 127;
               if (ChatHistory.field_e == GuestPlayConfirmationForm.field_H) {
                 GuestPlayConfirmationForm.field_H = -1;
@@ -190,14 +190,14 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static wb a(String param0, int param1) {
+    final static AccountValidationStatus a(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        wb stackIn_3_0 = null;
-        wb stackIn_13_0 = null;
+        AccountValidationStatus stackIn_3_0 = null;
+        AccountValidationStatus stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -205,7 +205,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         var5 = stellarshard.field_B;
         try {
           if (param1 < 31) {
-            stackIn_3_0 = (wb) null;
+            stackIn_3_0 = (AccountValidationStatus) null;
             return stackIn_3_0;
           }
           var2_int = param0.length();

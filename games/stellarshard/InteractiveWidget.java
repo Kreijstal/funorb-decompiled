@@ -224,11 +224,11 @@ class InteractiveWidget extends UiWidget {
           }
           if (this.field_o != 0 &&
             ArchiveNetworkClient.field_n != this.field_o) {
-            if (this.containsPointer((byte) 126, param0, KeyHandler.field_a, ni.field_e, param2) &&
+            if (this.containsPointer((byte) 126, param0, KeyHandler.field_a, StartupUiState.field_e, param2) &&
               ArchiveNetworkClient.field_n == 0) {
-              this.activateFromInput(KeyHandler.field_a - param0, ni.field_e - param2, this.field_o, 119);
+              this.activateFromInput(KeyHandler.field_a - param0, StartupUiState.field_e - param2, this.field_o, 119);
             }
-            this.pointerReleased(KeyHandler.field_a, -128, param3, param2, param0, ni.field_e);
+            this.pointerReleased(KeyHandler.field_a, -128, param3, param2, param0, StartupUiState.field_e);
           }
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ig.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

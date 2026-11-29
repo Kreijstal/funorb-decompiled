@@ -18,7 +18,7 @@ final class ClientInputTiming {
         if (param0 < 31) {
           return true;
         }
-        return ni.field_d > 250 ? true : false;
+        return StartupUiState.field_d > 250 ? true : false;
     }
 
     public static void clearStaticReferences(byte param0) {

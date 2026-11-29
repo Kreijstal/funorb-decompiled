@@ -78,7 +78,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var6.addActionButton(-31805, 7, ClientInputTiming.field_a);
           } else {
             if (param1 == 4) {
-              var6.addActionButton(param2 ^ -31858, 8, ra.field_a);
+              var6.addActionButton(param2 ^ -31858, 8, MouseHandlerCleanup.field_a);
             } else {
               if (param1 != 6) {
                 if (param1 == 9) {
@@ -172,13 +172,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.field_cb.setColours(65280, 4210752, 2121792);
         if (param0 == 52) {
           var2 = new DialogMessagePane(this, this.field_jb, BoundedRandomAccessFile.field_e);
-          var2.addActionButton(-31805, 15, vg.field_q);
+          var2.addActionButton(-31805, 15, TextFieldRenderer.field_q);
           this.replaceContent(var2, 23143);
           return;
         }
         ProgressMessageDialog.m(-107);
         var2Lifetime1 = new DialogMessagePane(this, this.field_jb, BoundedRandomAccessFile.field_e);
-        var2Lifetime1.addActionButton(-31805, 15, vg.field_q);
+        var2Lifetime1.addActionButton(-31805, 15, TextFieldRenderer.field_q);
         this.replaceContent(var2Lifetime1, 23143);
     }
 

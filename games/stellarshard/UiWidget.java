@@ -40,7 +40,7 @@ class UiWidget extends IntrusiveNode {
           if (param1) {
             return;
           }
-          var5_int = this.containsPointer((byte) 126, param0, KeyHandler.field_a, ni.field_e, param2) ? 1 : 0;
+          var5_int = this.containsPointer((byte) 126, param0, KeyHandler.field_a, StartupUiState.field_e, param2) ? 1 : 0;
           stackIn_4_0 = this.field_q;
           if (var5_int != 0) {
             stackIn_5_1 = 0;
@@ -210,9 +210,9 @@ class UiWidget extends IntrusiveNode {
             if (param0) {
               if (SessionDisplaySettings.field_b != 0 &&
                 var5 != 0) {
-                this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, SessionDisplaySettings.field_b, param3);
+                this.handleWheel(param2, KeyHandler.field_a, this, StartupUiState.field_e, 63, SessionDisplaySettings.field_b, param3);
                 if (ClientInputTiming.field_c != 0) {
-                  if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
+                  if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, ReflectionCheckQueue.field_e, param3, (byte) 88, param2)) {
                     param0 = false;
                   } else {
                     this.blur(true);
@@ -228,7 +228,7 @@ class UiWidget extends IntrusiveNode {
                         TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                         return param0;
                       }
-                      this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+                      this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
                       var15 = TextFieldValidator.field_e;
                       var6 = var15;
                       if (var15 != null) {
@@ -257,7 +257,7 @@ class UiWidget extends IntrusiveNode {
                   TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
-                this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+                this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
                 var17 = TextFieldValidator.field_e;
                 var6 = var17;
                 if (var17 != null) {
@@ -287,7 +287,7 @@ class UiWidget extends IntrusiveNode {
                 return param0;
               }
               if (ClientInputTiming.field_c != 0) {
-                if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
+                if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, ReflectionCheckQueue.field_e, param3, (byte) 88, param2)) {
                   param0 = false;
                 } else {
                   if (var5 != 0) {
@@ -300,7 +300,7 @@ class UiWidget extends IntrusiveNode {
                           TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                           return param0;
                         }
-                        this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+                        this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
                         var19 = TextFieldValidator.field_e;
                         var6 = var19;
                         if (var19 != null) {
@@ -332,7 +332,7 @@ class UiWidget extends IntrusiveNode {
                 TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
-              this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+              this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
               var20 = TextFieldValidator.field_e;
               if (var20 != null) {
                 if (var20.field_v instanceof WidgetDropListener) {
@@ -359,7 +359,7 @@ class UiWidget extends IntrusiveNode {
           if (param0) {
             if (SessionDisplaySettings.field_b == 0) {
               if (ClientInputTiming.field_c != 0) {
-                if (!this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
+                if (!this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, ReflectionCheckQueue.field_e, param3, (byte) 88, param2)) {
                   if (var5 != 0) {
                     this.blur(true);
                     if (var7 != 0) {
@@ -380,7 +380,7 @@ class UiWidget extends IntrusiveNode {
                 TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
-              this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+              this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
               var8 = TextFieldValidator.field_e;
               var6 = var8;
               if (var8 != null) {
@@ -400,7 +400,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (var5 == 0) {
               if (ClientInputTiming.field_c != 0 &&
-                this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
+                this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, ReflectionCheckQueue.field_e, param3, (byte) 88, param2)) {
                 param0 = false;
               }
               if (0 != ArchiveNetworkClient.field_n) {
@@ -413,7 +413,7 @@ class UiWidget extends IntrusiveNode {
                 TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
-              this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+              this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
               var9 = TextFieldValidator.field_e;
               var6 = var9;
               if (var9 != null) {
@@ -431,9 +431,9 @@ class UiWidget extends IntrusiveNode {
               TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
-            this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, SessionDisplaySettings.field_b, param3);
+            this.handleWheel(param2, KeyHandler.field_a, this, StartupUiState.field_e, 63, SessionDisplaySettings.field_b, param3);
             if (ClientInputTiming.field_c != 0) {
-              if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
+              if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, ReflectionCheckQueue.field_e, param3, (byte) 88, param2)) {
                 param0 = false;
               } else {
                 this.blur(true);
@@ -449,7 +449,7 @@ class UiWidget extends IntrusiveNode {
                     TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                     return param0;
                   }
-                  this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+                  this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
                   var11 = TextFieldValidator.field_e;
                   var6 = var11;
                   if (var11 != null) {
@@ -478,7 +478,7 @@ class UiWidget extends IntrusiveNode {
               TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
-            this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
+            this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, StartupUiState.field_e);
             var13 = TextFieldValidator.field_e;
             var6 = var13;
             if (var13 != null) {
@@ -906,8 +906,8 @@ class UiWidget extends IntrusiveNode {
               !(PcmOutputWorker.field_g.length >= param1)) {
               PcmOutputWorker.field_g = new int[2 * param1];
             }
-            if (null == wb.field_e) {
-              wb.field_e = new int[param1 * 2];
+            if (null == AccountValidationStatus.field_e) {
+              AccountValidationStatus.field_e = new int[param1 * 2];
               if (null == ArchiveLoadStep.field_f ||
                 !(param1 <= ArchiveLoadStep.field_f.length)) {
                 ArchiveLoadStep.field_f = new int[param1 * 2];
@@ -925,7 +925,7 @@ class UiWidget extends IntrusiveNode {
                 ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
               }
             } else {
-              if (param1 <= wb.field_e.length) {
+              if (param1 <= AccountValidationStatus.field_e.length) {
                 if (null == ArchiveLoadStep.field_f ||
                   !(param1 <= ArchiveLoadStep.field_f.length)) {
                   ArchiveLoadStep.field_f = new int[param1 * 2];
@@ -943,7 +943,7 @@ class UiWidget extends IntrusiveNode {
                   ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                 }
               } else {
-                wb.field_e = new int[param1 * 2];
+                AccountValidationStatus.field_e = new int[param1 * 2];
                 if (null == ArchiveLoadStep.field_f ||
                   !(param1 <= ArchiveLoadStep.field_f.length)) {
                   ArchiveLoadStep.field_f = new int[param1 * 2];
@@ -968,9 +968,9 @@ class UiWidget extends IntrusiveNode {
                 !(PcmOutputWorker.field_g.length >= param1)) {
                 PcmOutputWorker.field_g = new int[2 * param1];
               }
-              if (null == wb.field_e ||
-                !(param1 <= wb.field_e.length)) {
-                wb.field_e = new int[param1 * 2];
+              if (null == AccountValidationStatus.field_e ||
+                !(param1 <= AccountValidationStatus.field_e.length)) {
+                AccountValidationStatus.field_e = new int[param1 * 2];
               }
               if (null == ArchiveLoadStep.field_f ||
                 !(param1 <= ArchiveLoadStep.field_f.length)) {
@@ -994,8 +994,8 @@ class UiWidget extends IntrusiveNode {
                 !(PcmOutputWorker.field_g.length >= param1)) {
                 PcmOutputWorker.field_g = new int[2 * param1];
               }
-              if (null == wb.field_e) {
-                wb.field_e = new int[param1 * 2];
+              if (null == AccountValidationStatus.field_e) {
+                AccountValidationStatus.field_e = new int[param1 * 2];
                 if (null == ArchiveLoadStep.field_f ||
                   !(param1 <= ArchiveLoadStep.field_f.length)) {
                   ArchiveLoadStep.field_f = new int[param1 * 2];
@@ -1013,7 +1013,7 @@ class UiWidget extends IntrusiveNode {
                   ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                 }
               } else {
-                if (param1 <= wb.field_e.length) {
+                if (param1 <= AccountValidationStatus.field_e.length) {
                   if (null == ArchiveLoadStep.field_f ||
                     !(param1 <= ArchiveLoadStep.field_f.length)) {
                     ArchiveLoadStep.field_f = new int[param1 * 2];
@@ -1031,7 +1031,7 @@ class UiWidget extends IntrusiveNode {
                     ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
                   }
                 } else {
-                  wb.field_e = new int[param1 * 2];
+                  AccountValidationStatus.field_e = new int[param1 * 2];
                   if (null == ArchiveLoadStep.field_f ||
                     !(param1 <= ArchiveLoadStep.field_f.length)) {
                     ArchiveLoadStep.field_f = new int[param1 * 2];
@@ -1059,7 +1059,7 @@ class UiWidget extends IntrusiveNode {
             UiWidget.alignLengthToEightBytes((byte) 107, 88);
           }
           PendingProgressQuery.field_k = 2147483647;
-          oe.field_c = -2147483648;
+          FullscreenFrameFactory.field_c = -2147483648;
           return;
         }
         AccountNameAvailabilityValidator.field_n = new int[param1 * 2];
@@ -1071,9 +1071,9 @@ class UiWidget extends IntrusiveNode {
           !(PcmOutputWorker.field_g.length >= param1)) {
           PcmOutputWorker.field_g = new int[2 * param1];
         }
-        if (null == wb.field_e ||
-          !(param1 <= wb.field_e.length)) {
-          wb.field_e = new int[param1 * 2];
+        if (null == AccountValidationStatus.field_e ||
+          !(param1 <= AccountValidationStatus.field_e.length)) {
+          AccountValidationStatus.field_e = new int[param1 * 2];
         }
         if (null == ArchiveLoadStep.field_f ||
           !(param1 <= ArchiveLoadStep.field_f.length)) {
@@ -1098,7 +1098,7 @@ class UiWidget extends IntrusiveNode {
           UiWidget.alignLengthToEightBytes((byte) 107, 88);
         }
         PendingProgressQuery.field_k = 2147483647;
-        oe.field_c = -2147483648;
+        FullscreenFrameFactory.field_c = -2147483648;
     }
 
     UiWidget(int param0, int param1, int param2, int param3, WidgetRenderer param4, WidgetEventListener param5) {

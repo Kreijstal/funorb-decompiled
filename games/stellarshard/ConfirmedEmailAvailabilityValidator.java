@@ -4,7 +4,7 @@
 final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private MatchingFieldValidator field_m;
     private String field_l;
-    static li field_n;
+    static QuickChatParameterType field_n;
     static String field_o;
     private boolean field_k;
 
@@ -39,8 +39,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_m.getValidationStatus((byte) 86, param1) == qj.field_c) {
-            stackIn_2_0 = qj.field_c;
+          if (this.field_m.getValidationStatus((byte) 86, param1) == GameFontResources.field_c) {
+            stackIn_2_0 = GameFontResources.field_c;
             return stackIn_2_0;
           }
           if (!param1.equals(this.field_l)) {
@@ -56,9 +56,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_m = (MatchingFieldValidator) null;
           }
           if (this.field_k) {
-            stackIn_14_0 = lg.field_c;
+            stackIn_14_0 = AccountTextCharacterCheck.field_c;
           } else {
-            stackIn_14_0 = qj.field_c;
+            stackIn_14_0 = GameFontResources.field_c;
           }
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -80,7 +80,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         Base37DisplayNameDecoder.field_c = 100 * param0 / 150;
         Base37DisplayNameDecoder.field_d = (param0 << 16) / 150;
         if (param1 != 63) {
-          field_n = (li) null;
+          field_n = (QuickChatParameterType) null;
         }
     }
 
@@ -105,13 +105,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_m.getValidationStatus((byte) 22, param1) == qj.field_c) {
+          if (this.field_m.getValidationStatus((byte) 22, param1) == GameFontResources.field_c) {
             stackIn_3_0 = this.field_m.getValidationMessage((byte) -58, param1);
             return stackIn_3_0;
           }
           var3_int = -107 % ((20 - param0) / 40);
-          if (this.getValidationStatus((byte) 99, param1) != qj.field_c) {
-            return oe.field_b;
+          if (this.getValidationStatus((byte) 99, param1) != GameFontResources.field_c) {
+            return FullscreenFrameFactory.field_b;
           }
           stackIn_7_0 = WeightedObjectCache.field_b;
           return stackIn_7_0;
@@ -139,6 +139,6 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
 
     static {
         field_o = " seconds";
-        field_n = new li(11, 0, 1, 2);
+        field_n = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

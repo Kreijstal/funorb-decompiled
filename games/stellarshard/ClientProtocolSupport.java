@@ -29,14 +29,14 @@ final class ClientProtocolSupport {
         var10 = stellarshard.field_B;
         try {
           var7_int = UiWidget.alignLengthToEightBytes((byte) -12, param5);
-          if (null == wb.field_a) {
-            wb.field_a = new java.security.SecureRandom();
+          if (null == AccountValidationStatus.field_a) {
+            AccountValidationStatus.field_a = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; 4 > var9; var9++) {
-            var8[var9] = wb.field_a.nextInt();
+            var8[var9] = AccountValidationStatus.field_a.nextInt();
           }
           if (null == DisplayMode.field_b ||
             !(DisplayMode.field_b.payload.length >= var7_int)) {

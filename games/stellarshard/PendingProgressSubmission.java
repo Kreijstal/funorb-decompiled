@@ -66,7 +66,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
               if (var4 == LoginCredentialKind.field_i.field_f) {
                 var5 = field_k;
               } else {
-                var5 = lg.field_b;
+                var5 = AccountTextCharacterCheck.field_b;
               }
             }
             var6 = stellarshard.field_L[var3];
@@ -125,8 +125,8 @@ final class PendingProgressSubmission extends IntrusiveNode {
               var1_int = var1_int + Base37LoginCredentials.field_h;
             }
             if (var4 < 0) {
-              LoginInterfaceSupport.field_c.drawString(var6, var8Lifetime1, var1_int + mc.field_a, var5, -1);
-              var1_int = var1_int + l.field_e;
+              LoginInterfaceSupport.field_c.drawString(var6, var8Lifetime1, var1_int + RadixParsingSupport.field_a, var5, -1);
+              var1_int = var1_int + FaceNormal.field_e;
             } else {
               AccountRegistrationPanel.field_E.drawString(var6, var8Lifetime1, var1_int + RadialSelectorWidget.field_M, var5, -1);
               var1_int = var1_int + (IsaacRandom.field_a + (Base37LoginCredentials.field_f + Base37LoginCredentials.field_h));

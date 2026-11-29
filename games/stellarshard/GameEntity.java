@@ -106,7 +106,7 @@ final class GameEntity {
           if (var16 < param5) {
             var19 = (var18 << 4) - param12;
             var20 = (var16 << param4) / param6;
-            var21 = ni.field_f[var20] * param10 >> 15;
+            var21 = StartupUiState.field_f[var20] * param10 >> 15;
             var22 = var18 + (var19 * var21 + 131072 >> 18);
             if (var22 > 639) {
               var22 = 639;
@@ -116,7 +116,7 @@ final class GameEntity {
               var23 = 0;
             }
             var24 = SoftwareRasterizer.field_a[var23 * 640 + var22];
-            var25 = 64 + (ni.field_c[var20] * param10 >> 17);
+            var25 = 64 + (StartupUiState.field_c[var20] * param10 >> 17);
             if (var25 < 0) {
               var25 = -var25;
             }
@@ -145,7 +145,7 @@ final class GameEntity {
           }
           var19Lifetime1 = (var18Lifetime1 << 4) - param12;
           var20Lifetime1 = (var16Lifetime1 << param4) / param6;
-          var21Lifetime1 = ni.field_f[var20Lifetime1] * param10 >> 15;
+          var21Lifetime1 = StartupUiState.field_f[var20Lifetime1] * param10 >> 15;
           var22Lifetime1 = var18Lifetime1 + (var19Lifetime1 * var21Lifetime1 + 131072 >> 18);
           if (var22Lifetime1 < 0) {
             var22Lifetime1 = 0;
@@ -155,7 +155,7 @@ final class GameEntity {
             var23Lifetime1 = 0;
           }
           var24Lifetime1 = SoftwareRasterizer.field_a[var23Lifetime1 * 640 + var22Lifetime1];
-          var25Lifetime1 = 64 + (ni.field_c[var20Lifetime1] * param10 >> 17);
+          var25Lifetime1 = 64 + (StartupUiState.field_c[var20Lifetime1] * param10 >> 17);
           if (var25Lifetime1 < 0) {
             var25Lifetime1 = -var25Lifetime1;
           }
@@ -612,9 +612,9 @@ final class GameEntity {
             this.velocityY = this.velocityY - Math.cos(3.141592653589793 * (double)this.heading * 2.0 / 256.0) * 0.1;
             this.velocityX = this.velocityX - Math.sin(2.0 * ((double)this.heading * 3.141592653589793) / 256.0) * 0.1;
             if (MouseWheelInput.field_e &&
-              og.field_a <= 0) {
+              ProxySocketConnectorFactory.field_a <= 0) {
               TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[35], 100, SessionInputState.field_h);
-              og.field_a = 7;
+              ProxySocketConnectorFactory.field_a = 7;
             }
             for (var2Lifetime1 = 0; var2Lifetime1 > this.field_g; var2Lifetime1 -= 10) {
               var3 = new ProjectileAndImpactEffect(1, this);
@@ -687,7 +687,7 @@ final class GameEntity {
             stackIn_13_2 = null;
             stackIn_13_3 = null;
             stackIn_13_4 = StatefulSpriteWidgetRenderer.field_u.getCodeBase();
-            stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(lg.field_d).append("&u=");
+            stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(AccountTextCharacterCheck.field_d).append("&u=");
             if (BoundedRandomAccessFile.field_c != null) {
               stackIn_14_2 = null;
               stackIn_14_3 = null;
@@ -720,12 +720,12 @@ final class GameEntity {
 
     final static void setOverlayFontMetrics(int param0, int param1, int param2, int param3, int param4) {
         RadialSelectorWidget.field_M = param0;
-        mc.field_a = param3;
+        RadixParsingSupport.field_a = param3;
         if (param1 != -29770) {
           String var6 = (String) null;
           GameEntity.measureSelectedFontTextWidthWithIntGuard(-45, (String) null, false);
         }
-        l.field_e = param2;
+        FaceNormal.field_e = param2;
         IsaacRandom.field_a = param4;
     }
 
@@ -766,7 +766,7 @@ final class GameEntity {
           if (var16 < param5) {
             var19 = (var18 << 4) - param12;
             var20 = (var16 << param4) / param6;
-            var21 = ni.field_f[var20] * param10 >> 15;
+            var21 = StartupUiState.field_f[var20] * param10 >> 15;
             var22 = var18 + (var19 * var21 + 131072 >> 18);
             if (var22 > 639) {
               var22 = 639;
@@ -776,7 +776,7 @@ final class GameEntity {
               var23 = 479;
             }
             var24 = SoftwareRasterizer.field_a[var23 * 640 + var22];
-            var25 = 64 + (ni.field_c[var20] * param10 >> 17);
+            var25 = 64 + (StartupUiState.field_c[var20] * param10 >> 17);
             if (var25 < 0) {
               throw new Error();
             }
@@ -805,7 +805,7 @@ final class GameEntity {
           }
           var19Lifetime1 = (var18Lifetime1 << 4) - param12;
           var20Lifetime1 = (var16Lifetime1 << param4) / param6;
-          var21Lifetime1 = ni.field_f[var20Lifetime1] * param10 >> 15;
+          var21Lifetime1 = StartupUiState.field_f[var20Lifetime1] * param10 >> 15;
           var22Lifetime1 = var18Lifetime1 + (var19Lifetime1 * var21Lifetime1 + 131072 >> 18);
           if (var22Lifetime1 < 0) {
             var22Lifetime1 = 0;
@@ -815,7 +815,7 @@ final class GameEntity {
             var23Lifetime1 = 479;
           }
           var24Lifetime1 = SoftwareRasterizer.field_a[var23Lifetime1 * 640 + var22Lifetime1];
-          var25Lifetime1 = 64 + (ni.field_c[var20Lifetime1] * param10 >> 17);
+          var25Lifetime1 = 64 + (StartupUiState.field_c[var20Lifetime1] * param10 >> 17);
           if (var25Lifetime1 < 0) {
             var25Lifetime1 = -var25Lifetime1;
           }
@@ -876,7 +876,7 @@ final class GameEntity {
         int var7;
         int var8;
         int var9;
-        bj var9_ref_bj;
+        PerspectiveModel var9_ref_bj;
         int var10;
         int var11;
         int var12;
@@ -1166,10 +1166,10 @@ final class GameEntity {
           }
           if (this.kind == 11 &&
             16 != this.field_c &&
-            qi.level == 1 &&
+            GameTickState.level == 1 &&
             null == IsaacRandom.field_j) {
             SoftwareRasterizer.drawRectangleOutline(24 + var2 - ArchiveRequest.field_s / 2, -(ArchiveRequest.field_s / 2) + var3 + 24, ArchiveRequest.field_s + 48, 48 + ArchiveRequest.field_s, 65535);
-            stackIn_176_0 = qj.field_a;
+            stackIn_176_0 = GameFontResources.field_a;
             stackIn_176_1 = ValidationStatusWidget.field_P;
             stackIn_176_2 = 48 + var2;
             stackIn_176_3 = 24 + var3;
@@ -1177,10 +1177,10 @@ final class GameEntity {
             ((BinaryBitmapFont) (Object) stackIn_176_0).drawCentred(stackIn_176_1, stackIn_176_2, stackIn_176_3, stackIn_177_4, 0);
           }
           if (this.kind == 13 &&
-            4 == qi.level &&
+            4 == GameTickState.level &&
             IsaacRandom.field_j == null) {
             SoftwareRasterizer.drawRectangleOutline(24 + (var2 - ArchiveRequest.field_s / 2), -(ArchiveRequest.field_s / 2) + 24 + var3, 48 + ArchiveRequest.field_s, ArchiveRequest.field_s + 48, 16711680);
-            stackIn_184_0 = qj.field_a;
+            stackIn_184_0 = GameFontResources.field_a;
             stackIn_184_1 = FrameTimer.field_d;
             stackIn_184_2 = 48 + var2;
             stackIn_184_3 = 24 + var3;
@@ -1194,11 +1194,11 @@ final class GameEntity {
               var5 = (int)(8.0 * (Math.sin(3.141592653589793 * (double)this.heading / 128.0) * (double)(-50 + this.field_i)) / 25.0);
               SoftwareRasterizer.addRadialGlow(var4 + 48 + var2 << 4, var5 + var3 + 48 << 4, (this.field_i - 50) / 10 + 5 << 4, 255, AccountServiceResult.field_c);
             }
-            if (qi.level == 5 &&
+            if (GameTickState.level == 5 &&
               null == IsaacRandom.field_j) {
               SoftwareRasterizer.drawRectangleOutline(var2 - (-24 + ArchiveRequest.field_s / 2), -(ArchiveRequest.field_s / 2) + (24 + var3), 48 + ArchiveRequest.field_s, 48 + ArchiveRequest.field_s, 16711680);
-              stackIn_197_0 = qj.field_a;
-              stackIn_197_1 = mc.field_b;
+              stackIn_197_0 = GameFontResources.field_a;
+              stackIn_197_1 = RadixParsingSupport.field_b;
               stackIn_197_2 = var2 + 48;
               stackIn_197_3 = var3 + 24;
               stackIn_198_4 = (5 > ArchiveRequest.field_s) ? 16777215 : 16711680;
@@ -1206,10 +1206,10 @@ final class GameEntity {
             }
           }
           if (this.kind == 15 &&
-            7 == qi.level &&
+            7 == GameTickState.level &&
             null == IsaacRandom.field_j) {
             SoftwareRasterizer.drawRectangleOutline(var2 + 24 - ArchiveRequest.field_s / 2, -(ArchiveRequest.field_s / 2) + var3 + 24, 48 + ArchiveRequest.field_s, 48 + ArchiveRequest.field_s, 16711680);
-            stackIn_206_0 = qj.field_a;
+            stackIn_206_0 = GameFontResources.field_a;
             stackIn_206_1 = PendingProgressReply.field_k;
             stackIn_206_2 = 48 + var2;
             stackIn_206_3 = var3 + 24;
@@ -1217,10 +1217,10 @@ final class GameEntity {
             ((BinaryBitmapFont) (Object) stackIn_206_0).drawCentred(stackIn_206_1, stackIn_206_2, stackIn_206_3, stackIn_207_4, 0);
           }
           if (this.kind == 7 &&
-            qi.level == 8 &&
+            GameTickState.level == 8 &&
             null == IsaacRandom.field_j) {
             SoftwareRasterizer.drawRectangleOutline(-(ArchiveRequest.field_s / 2) + var2, var3 - ArchiveRequest.field_s / 2, 96 + ArchiveRequest.field_s, 96 + ArchiveRequest.field_s, 16711680);
-            stackIn_215_0 = qj.field_a;
+            stackIn_215_0 = GameFontResources.field_a;
             stackIn_215_1 = WidgetThemeAndTooltipStyle.field_h;
             stackIn_215_2 = var2 + 48;
             stackIn_215_3 = var3;
@@ -1228,10 +1228,10 @@ final class GameEntity {
             ((BinaryBitmapFont) (Object) stackIn_215_0).drawCentred(stackIn_215_1, stackIn_215_2, stackIn_215_3, stackIn_216_4, 0);
           }
           if (this.kind == 6 &&
-            qi.level == 9 &&
+            GameTickState.level == 9 &&
             IsaacRandom.field_j == null) {
             SoftwareRasterizer.drawRectangleOutline(-(ArchiveRequest.field_s / 2) + var2, var3 - ArchiveRequest.field_s / 2, 96 + ArchiveRequest.field_s, 96 + ArchiveRequest.field_s, 16711680);
-            stackIn_223_0 = qj.field_a;
+            stackIn_223_0 = GameFontResources.field_a;
             stackIn_223_1 = WidgetThemeAndTooltipStyle.field_h;
             stackIn_223_2 = var2 + 48;
             stackIn_223_3 = var3;
@@ -1239,10 +1239,10 @@ final class GameEntity {
             ((BinaryBitmapFont) (Object) stackIn_223_0).drawCentred(stackIn_223_1, stackIn_223_2, stackIn_223_3, stackIn_224_4, 0);
           }
           if (this.kind == 14 &&
-            qi.level == 10 &&
+            GameTickState.level == 10 &&
             null == IsaacRandom.field_j) {
             SoftwareRasterizer.drawRectangleOutline(-(ArchiveRequest.field_s / 2) + var2, var3 - ArchiveRequest.field_s / 2, ArchiveRequest.field_s + 96, 96 + ArchiveRequest.field_s, 16711680);
-            stackIn_230_0 = qj.field_a;
+            stackIn_230_0 = GameFontResources.field_a;
             stackIn_230_1 = AchievementNotification.field_l;
             stackIn_230_2 = 48 + var2;
             stackIn_230_3 = var3;
@@ -1252,7 +1252,7 @@ final class GameEntity {
         } else {
           if (ClientFrameRateSupport.field_c == null) {
             ClientFrameRateSupport.field_c = new MeshData[7];
-            ProjectileAndImpactEffect.field_r = new bj[7];
+            ProjectileAndImpactEffect.field_r = new PerspectiveModel[7];
             for (var4 = 0; var4 < 7; var4++) {
               ClientFrameRateSupport.field_c[var4] = new MeshData(MeshDepthBuckets.field_b, false, false, false, false);
               ClientFrameRateSupport.field_c[var4].transformVertices(new int[]{0, 0, 0, -65536, 0, 0, 0, -65536, 0, 0, 0, 65536});
@@ -1398,14 +1398,14 @@ final class GameEntity {
         if (NetworkArchiveRequest.field_D >= 2 &&
           this.kind != -1 &&
           !this.isSpecialPickup((byte) -59)) {
-          qj.field_a.drawCentred("" + this.field_g, var2 + 30, 34 + var3, 16711680, -1);
+          GameFontResources.field_a.drawCentred("" + this.field_g, var2 + 30, 34 + var3, 16711680, -1);
         }
         if (param0 <= 96) {
           return;
         }
         if (NetworkArchiveRequest.field_D >= 2 &&
           this.kind == 14) {
-          qj.field_a.drawCentred("" + this.field_i, var2 + 30, 50 + var3, 255, -1);
+          GameFontResources.field_a.drawCentred("" + this.field_i, var2 + 30, 50 + var3, 255, -1);
         }
     }
 
@@ -1968,7 +1968,7 @@ final class GameEntity {
           var7_int = RewardAndProjectileSupport.consumeCollectedRewardComponents(-118);
           if (var7_int <= -1) {
             if (SessionInputState.isSessionFlagSet(-12663, 0)) {
-              if ((qi.level < MembershipPreviewState.field_a) &&
+              if ((GameTickState.level < MembershipPreviewState.field_a) &&
                 (decompiledFrameRemainder0 = !(NetworkArchiveRequest.field_D < 2))) {
                 decompiledFrameRemainder0 = !(!WidgetStyleProperties.field_jb[52]);
               }
@@ -2143,11 +2143,11 @@ final class GameEntity {
           if (param1 <= EditableTextField.field_N.position) {
             return true;
           }
-          if (null == ob.field_b) {
+          if (null == GameSocketState.field_b) {
             return false;
           }
           try {
-            var2_int = ob.field_b.availableBytes(-111);
+            var2_int = GameSocketState.field_b.availableBytes(-111);
             if (param0 != 64) {
               var3 = (String) null;
               GameEntity.measureSelectedFontTextWidthWithIntGuard(101, (String) null, false);
@@ -2156,7 +2156,7 @@ final class GameEntity {
               if (-EditableTextField.field_N.position + param1 < var2_int) {
                 var2_int = -EditableTextField.field_N.position + param1;
               }
-              ob.field_b.readFully(EditableTextField.field_N.position, (byte) -64, EditableTextField.field_N.payload, var2_int);
+              GameSocketState.field_b.readFully(EditableTextField.field_N.position, (byte) -64, EditableTextField.field_N.payload, var2_int);
               PacketBuffer.field_o = ClientClock.correctedCurrentTimeMillis((byte) -98);
               EditableTextField.field_N.position = EditableTextField.field_N.position + var2_int;
               if (EditableTextField.field_N.position < param1) {
@@ -2207,68 +2207,68 @@ final class GameEntity {
         this.velocityY = 0.0;
         var2 = 2.0 * (3.141592653589793 * Math.random());
         var4 = 100.0 * (Math.random() * 0.5 + 0.5);
-        if (qi.level >= 2) {
+        if (GameTickState.level >= 2) {
           stackIn_3_1 = 2;
         } else {
-          stackIn_3_1 = qi.level;
+          stackIn_3_1 = GameTickState.level;
         }
         this.field_g = stackIn_3_1;
         if (param0 == -1) {
           this.field_g = 1;
         }
         if (param0 == 0) {
-          if (qi.level >= 6) {
+          if (GameTickState.level >= 6) {
             stackIn_9_1 = 6;
           } else {
-            stackIn_9_1 = qi.level;
+            stackIn_9_1 = GameTickState.level;
           }
           this.field_g = stackIn_9_1;
         }
         if (2 == param0) {
-          if (qi.level < 8) {
-            stackIn_14_1 = qi.level;
+          if (GameTickState.level < 8) {
+            stackIn_14_1 = GameTickState.level;
           } else {
             stackIn_14_1 = 8;
           }
           this.field_g = stackIn_14_1;
         }
         if (4 == param0) {
-          if (4 > qi.level) {
-            stackIn_19_1 = qi.level;
+          if (4 > GameTickState.level) {
+            stackIn_19_1 = GameTickState.level;
           } else {
             stackIn_19_1 = 4;
           }
           this.field_g = stackIn_19_1;
         }
         if (param0 == 1) {
-          if (qi.level >= 8) {
+          if (GameTickState.level >= 8) {
             stackIn_24_1 = 8;
           } else {
-            stackIn_24_1 = qi.level;
+            stackIn_24_1 = GameTickState.level;
           }
           this.field_g = stackIn_24_1;
         }
         if (param0 == 3) {
-          if (8 <= qi.level) {
+          if (8 <= GameTickState.level) {
             stackIn_29_1 = 16;
           } else {
-            stackIn_29_1 = 2 * qi.level;
+            stackIn_29_1 = 2 * GameTickState.level;
           }
           this.field_g = stackIn_29_1;
         }
         if (param0 == 5) {
-          if (6 <= qi.level) {
+          if (6 <= GameTickState.level) {
             stackIn_34_1 = 6;
           } else {
-            stackIn_34_1 = qi.level;
+            stackIn_34_1 = GameTickState.level;
           }
           this.field_g = stackIn_34_1;
         }
         if (param0 == 9) {
-          if (qi.level >= 4) {
+          if (GameTickState.level >= 4) {
             stackIn_39_1 = 4;
           } else {
-            stackIn_39_1 = qi.level;
+            stackIn_39_1 = GameTickState.level;
           }
           this.field_g = stackIn_39_1;
         }
@@ -2284,26 +2284,26 @@ final class GameEntity {
         }
         if (param0 == 12) {
           this.mass = 200;
-          this.field_g = 1 + qi.level / 6;
+          this.field_g = 1 + GameTickState.level / 6;
           this.heading = (int)(Math.random() * 256.0);
         }
         if (param0 == 13) {
           this.mass = 200;
-          this.field_g = qi.level / 6 + 1;
+          this.field_g = GameTickState.level / 6 + 1;
           this.heading = (int)(Math.random() * 256.0);
         }
         if (param0 == 15) {
-          this.field_g = qi.level / 6 + 3;
+          this.field_g = GameTickState.level / 6 + 3;
           this.mass = 100;
           this.heading = (int)(256.0 * Math.random());
         }
         if (param0 == 6) {
-          this.field_g = 10 + qi.level / 5;
+          this.field_g = 10 + GameTickState.level / 5;
           this.mass = 150;
           this.heading = (int)(256.0 * Math.random());
         }
         if (param0 == 7) {
-          this.field_g = 10 + qi.level / 5;
+          this.field_g = 10 + GameTickState.level / 5;
           this.mass = 150;
           this.heading = (int)(Math.random() * 256.0);
         }

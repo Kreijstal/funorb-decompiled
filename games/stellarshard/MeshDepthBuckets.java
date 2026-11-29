@@ -126,7 +126,7 @@ final class MeshDepthBuckets {
                         if (0 < param1.field_N &&
                           param1.field_g != null) {
                           dupTemp$0 = param1.field_g[var8];
-                          tg.field_a[dupTemp$0] = tg.field_a[dupTemp$0] + 1;
+                          AppletUrlContext.field_a[dupTemp$0] = AppletUrlContext.field_a[dupTemp$0] + 1;
                         }
                         StrongObjectCacheEntry.field_A = StrongObjectCacheEntry.field_A + 1;
                         break;
@@ -147,9 +147,9 @@ final class MeshDepthBuckets {
             param1.field_g != null) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(tg.field_a.length <= var9Lifetime1)) {
-              var10Lifetime1 = tg.field_a[var9Lifetime1];
-              tg.field_a[var9Lifetime1] = var8Lifetime1;
+            while (!(AppletUrlContext.field_a.length <= var9Lifetime1)) {
+              var10Lifetime1 = AppletUrlContext.field_a[var9Lifetime1];
+              AppletUrlContext.field_a[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

@@ -64,7 +64,7 @@ final class AccountUiStep {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            l.field_g = param2;
+            FaceNormal.field_g = param2;
             try {
               var7 = param1.getParameter("cookieprefix");
               var5 = var7;

@@ -24,7 +24,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
     final static void handleClientRecordAcknowledgement(byte param0) {
         RuntimeException var1 = null;
         int var2 = 0;
-        mk var3_ref_mk = null;
+        PendingClientRecord var3_ref_mk = null;
         int var3 = 0;
         int var4_int = 0;
         PendingByteArrayRequest var4 = null;
@@ -41,7 +41,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
             return;
           }
           if (0 == var2) {
-            var3_ref_mk = (mk) (IntrusiveNode.field_b.beginForward(-96));
+            var3_ref_mk = (PendingClientRecord) (IntrusiveNode.field_b.beginForward(-96));
             if (var3_ref_mk == null) {
               IntrusiveDeque.c(-2290);
               return;

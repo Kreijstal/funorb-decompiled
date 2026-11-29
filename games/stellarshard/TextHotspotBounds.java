@@ -225,18 +225,18 @@ final class TextHotspotBounds extends IntrusiveNode {
           var3Lifetime1 = GzipDecompressor.field_a[9] >> 8;
           var4 = GzipDecompressor.field_a[10] >> 8;
           var5Lifetime1 = GzipDecompressor.field_a[11] >> 8;
-          var6Lifetime1 = ni.field_d << 4;
+          var6Lifetime1 = StartupUiState.field_d << 4;
           if (param0 != 4) {
             return;
           }
           var7Lifetime1 = 0;
-          var8Lifetime1 = hd.sampleFixedPointSine(var6Lifetime1, 99) >> 8;
+          var8Lifetime1 = KeyCodeMap.sampleFixedPointSine(var6Lifetime1, 99) >> 8;
           var9Lifetime1 = PasswordValidator.a(var6Lifetime1, false) >> 8;
-          if (-1 != ni.field_e &&
+          if (-1 != StartupUiState.field_e &&
             -1 != KeyHandler.field_a) {
             var8Lifetime1 = -KeyHandler.field_a + 240;
             var9Lifetime1 = -128;
-            var7Lifetime1 = -320 + ni.field_e;
+            var7Lifetime1 = -320 + StartupUiState.field_e;
           }
           var10 = 256.0 / Math.sqrt((double)(var8Lifetime1 * var8Lifetime1 + var7Lifetime1 * var7Lifetime1 + var9Lifetime1 * var9Lifetime1));
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);
@@ -260,7 +260,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             var17 = RegistrationAgreementPane.field_B[var16];
             BoundedRandomAccessFile.setStartupMeshInstanceOffset(var16, param0 ^ 116);
             for (var18 = 0; var18 < 3; var18++) {
-              RichTextLayout.field_u[var18] = RichTextLayout.field_u[var18] + bi.field_s[var15][var18];
+              RichTextLayout.field_u[var18] = RichTextLayout.field_u[var18] + ClientRecordNode.field_s[var15][var18];
             }
             RasterBuffer.a(var17, (byte) -116, RichTextLayout.field_u, true, false, GzipDecompressor.field_a, false);
             IconCheckboxRenderer.drawLitStartupMeshFaces(-62, var8Lifetime1, var13Lifetime1, var7Lifetime1, var12Lifetime1, var14, var17, var9Lifetime1);

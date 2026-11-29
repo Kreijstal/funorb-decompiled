@@ -163,13 +163,13 @@ abstract class ArchiveNetworkClient {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          lb var18 = null;
+          PendingReflectionCheck var18 = null;
           byte[][] var19 = null;
           byte[][] var20 = null;
           int var13Lifetime1;
           var14 = stellarshard.field_B;
           try {
-            var18 = new lb();
+            var18 = new PendingReflectionCheck();
             var18.field_s = param0.readUnsignedByte(4);
             var18.field_l = param0.readInt(false);
             var18.field_p = new int[var18.field_s];
@@ -253,7 +253,7 @@ abstract class ArchiveNetworkClient {
                 var18.field_p[var5] = -5;
               }
             }
-            oc.field_c.addLast(param3 - 136, var18);
+            ReflectionCheckQueue.field_c.addLast(param3 - 136, var18);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;
@@ -298,9 +298,9 @@ abstract class ArchiveNetworkClient {
           if (ChatHistory.field_d == null) {
             ChatHistory.field_d = "0";
           }
-          vg.field_r = param3.getParameter("overxachievements");
-          if (null == vg.field_r) {
-            vg.field_r = "0";
+          TextFieldRenderer.field_r = param3.getParameter("overxachievements");
+          if (null == TextFieldRenderer.field_r) {
+            TextFieldRenderer.field_r = "0";
           }
           var6 = param3.getParameter("currency");
           if (var6 == null) {

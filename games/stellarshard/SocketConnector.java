@@ -16,9 +16,9 @@ abstract class SocketConnector {
         if (param0 > -110) {
           SocketConnector.clearStaticReferences((byte) 75);
         }
-        int var3 = hd.sampleFixedPointSine(param1, 49);
+        int var3 = KeyCodeMap.sampleFixedPointSine(param1, 49);
         int var4 = PasswordValidator.a(param1, false);
-        int var5 = hd.sampleFixedPointSine(param2, 116);
+        int var5 = KeyCodeMap.sampleFixedPointSine(param2, 116);
         int var6 = PasswordValidator.a(param2, false);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);

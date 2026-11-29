@@ -75,7 +75,7 @@ final class SoundCache {
           var8 = param5.getIdentifier((byte) -22);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
-          if (null == ob.field_b &&
+          if (null == GameSocketState.field_b &&
             !Base37LoginCredentials.pollGameConnectionRequest(-1, false)) {
             stackIn_8_0 = -1;
             return stackIn_8_0;
@@ -147,7 +147,7 @@ final class SoundCache {
               GzipDecompressor.field_d = stellarshard.field_E;
             } else {
               if (var9Lifetime1 == 248) {
-                aa.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -64), false);
+                AppletStartupMarker.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -64), false);
                 NodeHashTableIterator.field_a = StandardContentDialog.field_eb;
                 IntrusiveDeque.c(-2290);
                 PendingRankingListRequest.field_u = false;
@@ -197,12 +197,12 @@ final class SoundCache {
             stackIn_55_0 = TextHotspotBounds.field_t;
             return stackIn_55_0;
           }
-          if (null == ob.field_b) {
+          if (null == GameSocketState.field_b) {
             if (PendingRankingListRequest.field_u) {
               if (MembershipOfferUi.getLoginElapsedMillis(127) > 30000L) {
                 NodeHashTableIterator.field_a = AchievementRecorder.field_a;
               } else {
-                NodeHashTableIterator.field_a = wb.field_h;
+                NodeHashTableIterator.field_a = AccountValidationStatus.field_h;
               }
               PendingRankingListRequest.field_u = false;
               stackIn_63_0 = 249;

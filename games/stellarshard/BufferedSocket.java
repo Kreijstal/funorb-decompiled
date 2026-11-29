@@ -294,8 +294,8 @@ final class BufferedSocket implements Runnable {
               for (var5_int = 0; GamePacketState.field_b > var5_int; var5_int++) {
                 EditableTextField.field_N.payload[var5_int] = var4_ref_fa.field_l[var5_int];
               }
-              StrongObjectCacheEntry.field_E = t.field_e;
-              t.field_e = InteractiveWidget.field_y;
+              StrongObjectCacheEntry.field_E = ClientShutdown.field_e;
+              ClientShutdown.field_e = InteractiveWidget.field_y;
               InteractiveWidget.field_y = TextHotspotBounds.field_t;
               TextHotspotBounds.field_t = var4_ref_fa.field_o;
               return true;
@@ -318,8 +318,8 @@ final class BufferedSocket implements Runnable {
               return false;
             }
             if (PendingRankingTableRequest.field_n == 0) {
-              StrongObjectCacheEntry.field_E = t.field_e;
-              t.field_e = InteractiveWidget.field_y;
+              StrongObjectCacheEntry.field_E = ClientShutdown.field_e;
+              ClientShutdown.field_e = InteractiveWidget.field_y;
               InteractiveWidget.field_y = TextHotspotBounds.field_t;
               TextHotspotBounds.field_t = PendingRankingTableRequest.field_k;
               PendingRankingTableRequest.field_k = -1;

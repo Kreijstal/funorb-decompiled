@@ -30,7 +30,7 @@ final class DelayedInboundPacket extends IntrusiveNode {
     }
 
     final static int pollArchiveServices(int param0) {
-        mc.field_c.pollArchiveSources((byte) -123);
+        RadixParsingSupport.field_c.pollArchiveSources((byte) -123);
         if (param0 != 0) {
           field_p = (PlatformTaskDispatcher) null;
           if (!QuickChatPhrase.field_v.pollNetwork(26348)) {

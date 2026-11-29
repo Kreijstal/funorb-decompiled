@@ -67,7 +67,7 @@ final class AchievementUnlockRequest extends IntrusiveNode {
               return;
             }
             if (PlatformTaskDispatcher.field_k.startsWith("win") &&
-              li.openHttpUrlOnWindows(param2, (byte) -5)) {
+              QuickChatParameterType.openHttpUrlOnWindows(param2, (byte) -5)) {
               return;
             }
             try {

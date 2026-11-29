@@ -26,7 +26,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           }
           var4 = var3.getValidationStatus(-28036);
           if (param0 == 31142) {
-            stackIn_10_0 = (lg.field_c == var4);
+            stackIn_10_0 = (AccountTextCharacterCheck.field_c == var4);
             return stackIn_10_0;
           }
           return true;
@@ -98,7 +98,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, WidgetStyleProperties.field_V.field_N, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(l.field_d, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(FaceNormal.field_d, var1, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(AccountDialogState.field_e, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(CheckboxRenderer.field_l, (WidgetEventListener) null);
         this.field_E.field_x = IndexedSpriteLoader.field_d;
@@ -106,14 +106,14 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_H.field_E = false;
         this.field_H.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
         this.field_G.field_u = (WidgetRenderer) ((Object) new TextLinkRenderer());
-        this.field_E.field_u = (WidgetRenderer) ((Object) new vg(10000536));
+        this.field_E.field_u = (WidgetRenderer) ((Object) new TextFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         var2.setBounds(270, 20, var3, 50, 23987);
         int var5 = 200;
         var3 += 50;
         this.addChild(4, var2);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, (byte) 64, this.field_E, WidgetStyleProperties.field_I, nk.field_h, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, (byte) 64, this.field_E, WidgetStyleProperties.field_I, VertexNormal.field_h, var3));
         this.field_H.setBounds(var5, -var5 + 496 >> 1, var3, 40, 23987);
         this.field_G.setBounds(60, 3 + var4, var3 + 15, 40, 23987);
         this.field_G.field_v = (WidgetEventListener) (this);

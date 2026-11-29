@@ -82,7 +82,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          OverlayUiTheme.configureOverlayTheme(param5, HighscoreResponseHandler.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new NineSliceFrame(param4), param15, (byte) 45, param10, param9, param0, new NineSliceFrame(param8), PendingProgressSubmission.field_k, lg.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
+          OverlayUiTheme.configureOverlayTheme(param5, HighscoreResponseHandler.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new NineSliceFrame(param4), param15, (byte) 45, param10, param9, param0, new NineSliceFrame(param8), PendingProgressSubmission.field_k, AccountTextCharacterCheck.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
           NineSliceFrame.configureSessionMenu(param3, param13, 0);
           if (param12 != 260) {
             field_F = -126;
@@ -229,10 +229,10 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         if (param0 != 0) {
           DialogMessagePane.clearStaticReferences(true);
         }
-        if (null == mk.field_l) {
-          mk.field_l = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, RankingRowSorter.field_c.field_N, -1, 2147483647, true);
+        if (null == PendingClientRecord.field_l) {
+          PendingClientRecord.field_l = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, RankingRowSorter.field_c.field_N, -1, 2147483647, true);
         }
-        return mk.field_l;
+        return PendingClientRecord.field_l;
     }
 
     DialogMessagePane(ProgressMessageDialog param0, BitmapFont param1, String param2) {

@@ -64,7 +64,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_q instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_q)).getFieldValidator((byte) 54);
             if (var3 != null) {
-              if (var3.getValidationStatus(-28036) == lg.field_c &&
+              if (var3.getValidationStatus(-28036) == AccountTextCharacterCheck.field_c &&
                 !param1.equals(this.field_q.field_m)) {
                 stackIn_8_0 = PasswordValidator.field_o;
                 return stackIn_8_0;
@@ -146,8 +146,8 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_q instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_q)).getFieldValidator((byte) 30);
             if (var3 != null &&
-              var3.getValidationStatus(-28036) != lg.field_c) {
-              stackIn_5_0 = qj.field_c;
+              var3.getValidationStatus(-28036) != AccountTextCharacterCheck.field_c) {
+              stackIn_5_0 = GameFontResources.field_c;
               return stackIn_5_0;
             }
           }
@@ -155,9 +155,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
             MatchingFieldValidator.clearHighscoreSupportReferences((byte) 85);
           }
           if (param1.equals(this.field_q.field_m)) {
-            stackIn_11_0 = lg.field_c;
+            stackIn_11_0 = AccountTextCharacterCheck.field_c;
           } else {
-            stackIn_11_0 = qj.field_c;
+            stackIn_11_0 = GameFontResources.field_c;
           }
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

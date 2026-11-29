@@ -127,7 +127,7 @@ final class ChatMessage {
           if (~field_j == ~this.field_r) {
             return 1;
           }
-          if (bi.field_r == 2 &&
+          if (ClientRecordNode.field_r == 2 &&
             AchievementRecorder.hasSecondaryContactByName((byte) -19, this.field_n)) {
             return 1;
           }
@@ -165,7 +165,7 @@ final class ChatMessage {
         this.field_i = PasswordFieldRenderer.field_w;
         this.field_p = ValidationStatusIcon.field_J;
         this.field_d = HighscoreResponseHandler.field_d;
-        this.field_n = oe.field_d;
+        this.field_n = FullscreenFrameFactory.field_d;
     }
 
     static {

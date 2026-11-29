@@ -121,7 +121,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
         StartupFrameResources.field_b = null;
         DraggableWidgetContainer.field_A = null;
         var2 = TextLinkRenderer.field_b;
-        TextLinkRenderer.field_b = l.field_b;
+        TextLinkRenderer.field_b = FaceNormal.field_b;
         QuickChatPhrase.field_v.field_i = QuickChatPhrase.field_v.field_i + 1;
         if (param0 == 51) {
           QuickChatPhrase.field_v.field_g = 2;
@@ -132,7 +132,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
             QuickChatPhrase.field_v.field_g = 5;
           }
         }
-        l.field_b = var2;
+        FaceNormal.field_b = var2;
         if (QuickChatPhrase.field_v.field_i >= 2 &&
           51 == param0) {
           return 2;

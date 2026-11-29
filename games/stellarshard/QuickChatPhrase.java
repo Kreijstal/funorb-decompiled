@@ -39,7 +39,7 @@ final class QuickChatPhrase extends DualLinkNode {
         }
         int var8 = ArchiveLoadingProgress.field_k.get(12);
         int var9 = ArchiveLoadingProgress.field_k.get(13);
-        return ClientProtocolSupport.field_c[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ng.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return ClientProtocolSupport.field_c[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + CookieMonthNames.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     final static boolean isAsciiLetterOrDigit(char param0, boolean param1) {
@@ -130,7 +130,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        li var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         PacketBuffer var10 = null;
         var9 = stellarshard.field_B;
@@ -165,7 +165,7 @@ final class QuickChatPhrase extends DualLinkNode {
               }
             }
           } else {
-            this.field_u = qj.a('<', param0.readString((byte) 106), 10287);
+            this.field_u = GameFontResources.splitOnCharacter('<', param0.readString((byte) 106), 10287);
           }
           if (param1 != -11682) {
             var10 = (PacketBuffer) null;

@@ -24,7 +24,7 @@ final class NineSliceFrame {
         var5 = stellarshard.field_B;
         try {
           GzipDecompressor.field_b = GzipDecompressor.field_b + 65536;
-          while (65536 <= wi.a(GzipDecompressor.field_b, (byte) 98, Base37DisplayNameDecoder.field_d)) {
+          while (65536 <= FixedPointMath.multiplyFixedPoint16(GzipDecompressor.field_b, (byte) 98, Base37DisplayNameDecoder.field_d)) {
             ObjectCacheEntry.field_v = ObjectCacheEntry.field_v + 1;
             GzipDecompressor.field_b = GzipDecompressor.field_b - Base37DisplayNameDecoder.field_d;
           }
@@ -45,28 +45,28 @@ final class NineSliceFrame {
             if (CipheredBitPacketBuffer.field_w < Base37DisplayNameDecoder.field_a) {
               CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w + 1;
               if (Base37DisplayNameDecoder.field_c < CipheredBitPacketBuffer.field_w && (NineSliceRenderer.field_a == null ||
-                null == NineSliceRenderer.field_a[nk.field_c])) {
+                null == NineSliceRenderer.field_a[VertexNormal.field_c])) {
                 CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (CipheredBitPacketBuffer.field_w >= Base37DisplayNameDecoder.field_a &&
-                  NineSliceRenderer.field_a[(1 + nk.field_c) % var2_int] == null) {
+                  NineSliceRenderer.field_a[(1 + VertexNormal.field_c) % var2_int] == null) {
                   CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 }
               }
             }
             if (Base37DisplayNameDecoder.field_a <= CipheredBitPacketBuffer.field_w) {
-              StatefulSpriteWidgetRenderer.field_w = nk.field_c;
+              StatefulSpriteWidgetRenderer.field_w = VertexNormal.field_c;
               if (ChatMessage.field_g) {
-                nk.field_c = nk.field_c + 1;
-                if (var2_int <= nk.field_c) {
-                  nk.field_c = nk.field_c - var2_int;
+                VertexNormal.field_c = VertexNormal.field_c + 1;
+                if (var2_int <= VertexNormal.field_c) {
+                  VertexNormal.field_c = VertexNormal.field_c - var2_int;
                 }
               } else {
-                nk.field_c = nk.field_c - 1;
-                if (nk.field_c < 0) {
-                  nk.field_c = nk.field_c + var2_int;
+                VertexNormal.field_c = VertexNormal.field_c - 1;
+                if (VertexNormal.field_c < 0) {
+                  VertexNormal.field_c = VertexNormal.field_c + var2_int;
                 }
               }
               CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - Base37DisplayNameDecoder.field_a;
@@ -79,8 +79,8 @@ final class NineSliceFrame {
             var3 = -(MatchingFieldValidator.field_l.field_x / 2) + 357;
             var4 = 0;
             if (0 != ClientInputTiming.field_c &&
-              var3 < oc.field_e &&
-              oc.field_e < MatchingFieldValidator.field_l.field_y + var3) {
+              var3 < ReflectionCheckQueue.field_e &&
+              ReflectionCheckQueue.field_e < MatchingFieldValidator.field_l.field_y + var3) {
               if (-MatchingFieldValidator.field_l.field_v + 269 < FullscreenNoticeType.field_b &&
                 269 > FullscreenNoticeType.field_b) {
                 ChatMessage.field_g = false;
@@ -98,12 +98,12 @@ final class NineSliceFrame {
               CipheredBitPacketBuffer.field_w > Base37DisplayNameDecoder.field_c &&
               KeyHandler.field_a > var3 &&
               MatchingFieldValidator.field_l.field_y + var3 > KeyHandler.field_a) {
-              if (ni.field_e > 269 - MatchingFieldValidator.field_l.field_v &&
-                ni.field_e < 269) {
+              if (StartupUiState.field_e > 269 - MatchingFieldValidator.field_l.field_v &&
+                StartupUiState.field_e < 269) {
                 CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_c;
               }
-              if (ni.field_e > 586 &&
-                586 + MatchingFieldValidator.field_l.field_v > ni.field_e) {
+              if (StartupUiState.field_e > 586 &&
+                586 + MatchingFieldValidator.field_l.field_v > StartupUiState.field_e) {
                 CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_c;
               }
             }
@@ -111,7 +111,7 @@ final class NineSliceFrame {
           if (!param1) {
             return 0;
           }
-          ValidationStatusWidget.field_L.updateMenuSelection(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), PendingProgressQuery.findGameTabAt(1, FullscreenNoticeType.field_b, oc.field_e), -1);
+          ValidationStatusWidget.field_L.updateMenuSelection(PendingProgressQuery.findGameTabAt(1, StartupUiState.field_e, KeyHandler.field_a), PendingProgressQuery.findGameTabAt(1, FullscreenNoticeType.field_b, ReflectionCheckQueue.field_e), -1);
           if (ValidationStatusWidget.field_L.isSelectionActivated(-18)) {
             if (0 == ValidationStatusWidget.field_L.field_f) {
               stackIn_65_0 = 3;
@@ -414,17 +414,17 @@ final class NineSliceFrame {
           }
           HuffmanTextDecoder.field_e = DualLinkDequeIterator.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           QuickChatPhrase.field_r = -(var3_intLifetime1 >> 1) + DualLinkDequeIterator.field_b;
-          fl.field_a = LoginCredentialKind.field_i.field_i * (Base37LoginCredentials.field_h + Base37LoginCredentials.field_f << 1);
+          RepeatedCharacterCheck.field_a = LoginCredentialKind.field_i.field_i * (Base37LoginCredentials.field_h + Base37LoginCredentials.field_f << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < stellarshard.field_L.length; var4Lifetime2++) {
-            stackIn_110_0 = fl.field_a;
+            stackIn_110_0 = RepeatedCharacterCheck.field_a;
             if (RegistrationAgreementPane.field_J[var4Lifetime2] >= 0) {
               stackIn_111_1 = IsaacRandom.field_a;
             } else {
-              stackIn_111_1 = l.field_e;
+              stackIn_111_1 = FaceNormal.field_e;
             }
-            fl.field_a = stackIn_110_0 + stackIn_111_1;
+            RepeatedCharacterCheck.field_a = stackIn_110_0 + stackIn_111_1;
           }
-          RichTextWidget.field_F = -(fl.field_a >> 1) + HighscoreResponseHandler.field_g;
+          RichTextWidget.field_F = -(RepeatedCharacterCheck.field_a >> 1) + HighscoreResponseHandler.field_g;
           ProjectileAndImpactEffect.field_o = new int[stellarshard.field_L.length][];
           var4Lifetime3 = param2;
           var5Lifetime3 = RichTextWidget.field_F;
@@ -441,12 +441,12 @@ final class NineSliceFrame {
               ProjectileAndImpactEffect.field_o[var4Lifetime3][3] = IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1);
               var5Lifetime3 = var5Lifetime3 + (Base37LoginCredentials.field_f + ((Base37LoginCredentials.field_h << 1) + IsaacRandom.field_a));
             } else {
-              var5Lifetime3 = var5Lifetime3 + l.field_e;
+              var5Lifetime3 = var5Lifetime3 + FaceNormal.field_e;
             }
             var4Lifetime3++;
           }
           if (NetworkGameClient.field_s != 2) {
-            LoginCredentialKind.field_i.resetSelectionMode(KeyHandler.a(KeyHandler.field_a, ni.field_e, -112), 0, param1, false);
+            LoginCredentialKind.field_i.resetSelectionMode(KeyHandler.a(KeyHandler.field_a, StartupUiState.field_e, -112), 0, param1, false);
           } else {
             LoginCredentialKind.field_i.resetSelectionMode(-1, -1, param1, false);
           }

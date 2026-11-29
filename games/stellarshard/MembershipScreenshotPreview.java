@@ -34,16 +34,16 @@ final class MembershipScreenshotPreview {
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (NineSliceRenderer.field_a == null) {
             if (ArchiveLoadingProgress.field_f != null) {
-              ArchiveLoadingProgress.field_f.drawParagraph(fl.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              ArchiveLoadingProgress.field_f.drawParagraph(RepeatedCharacterCheck.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = NineSliceRenderer.field_a[nk.field_c];
+          var6 = NineSliceRenderer.field_a[VertexNormal.field_c];
           var7 = var6;
           var7Lifetime1 = var6;
           if (var6 == null) {
             if (ArchiveLoadingProgress.field_f != null) {
-              ArchiveLoadingProgress.field_f.drawParagraph(fl.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              ArchiveLoadingProgress.field_f.drawParagraph(RepeatedCharacterCheck.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           } else {
             var6.draw(245, 199);

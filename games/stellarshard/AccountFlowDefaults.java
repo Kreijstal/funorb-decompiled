@@ -3,7 +3,7 @@
  */
 final class AccountFlowDefaults {
     static AccountRequestState field_a;
-    static li field_c;
+    static QuickChatParameterType field_c;
     static PcmStreamMixer field_b;
 
     final static void appendUniqueChatMessage(byte param0, ChatMessage param1) {
@@ -51,14 +51,14 @@ final class AccountFlowDefaults {
         }
     }
 
-    final static wb validateEmailLocalPart(String param0, int param1) {
-        wb stackIn_3_0 = null;
-        wb stackIn_7_0 = null;
-        wb stackIn_13_0 = null;
+    final static AccountValidationStatus validateEmailLocalPart(String param0, int param1) {
+        AccountValidationStatus stackIn_3_0 = null;
+        AccountValidationStatus stackIn_7_0 = null;
+        AccountValidationStatus stackIn_13_0 = null;
         int stackIn_21_0 = 0;
-        wb stackIn_26_0 = null;
-        wb stackIn_40_0 = null;
-        wb stackIn_45_0 = null;
+        AccountValidationStatus stackIn_26_0 = null;
+        AccountValidationStatus stackIn_40_0 = null;
+        AccountValidationStatus stackIn_45_0 = null;
         Object stackIn_51_0 = null;
         RuntimeException stackIn_54_0 = null;
         StringBuilder stackIn_54_1 = null;
@@ -135,7 +135,7 @@ final class AccountFlowDefaults {
           }
           field_a = (AccountRequestState) null;
           stackIn_51_0 = null;
-          return (wb) (stackIn_51_0);
+          return (AccountValidationStatus) (stackIn_51_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -166,6 +166,6 @@ final class AccountFlowDefaults {
 
     static {
         field_a = new AccountRequestState();
-        field_c = new li(7, 0, 1, 1);
+        field_c = new QuickChatParameterType(7, 0, 1, 1);
     }
 }

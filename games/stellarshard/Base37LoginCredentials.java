@@ -21,7 +21,7 @@ class Base37LoginCredentials extends LoginCredentials {
           return false;
         }
         dupTemp$2 = ClientClock.correctedCurrentTimeMillis((byte) -98);
-        t.field_d = dupTemp$2;
+        ClientShutdown.field_d = dupTemp$2;
         PacketBuffer.field_o = dupTemp$2;
         if (LoginIdentifier.field_c.status != 1) {
         }
@@ -176,7 +176,7 @@ class Base37LoginCredentials extends LoginCredentials {
         RuntimeException var1_ref = null;
         var4 = stellarshard.field_B;
         try {
-          var5 = tg.field_a;
+          var5 = AppletUrlContext.field_a;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;

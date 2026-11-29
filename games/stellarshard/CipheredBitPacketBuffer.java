@@ -130,14 +130,14 @@ final class CipheredBitPacketBuffer extends PacketBuffer {
         while (param0 > var4) {
           incrementValue$0 = var3;
           var3++;
-          var5 = var5 + ((hd.field_d[var4] & this.payload[incrementValue$0]) << -var4 + param0);
+          var5 = var5 + ((KeyCodeMap.field_d[var4] & this.payload[incrementValue$0]) << -var4 + param0);
           param0 = param0 - var4;
           var4 = 8;
         }
         if (param0 == var4) {
-          var5 = var5 + (hd.field_d[var4] & this.payload[var3]);
+          var5 = var5 + (KeyCodeMap.field_d[var4] & this.payload[var3]);
         } else {
-          var5 = var5 + (this.payload[var3] >> var4 - param0 & hd.field_d[param0]);
+          var5 = var5 + (this.payload[var3] >> var4 - param0 & KeyCodeMap.field_d[param0]);
         }
         return var5;
     }

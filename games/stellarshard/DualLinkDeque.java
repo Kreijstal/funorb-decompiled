@@ -6,7 +6,7 @@ import java.util.*;
 final class DualLinkDeque implements Iterable {
     DualLinkNode field_b;
     static LoginHandshakeStage field_c;
-    static wb field_a;
+    static AccountValidationStatus field_a;
 
     private DualLinkDeque() throws Throwable {
         throw new Error();
@@ -51,11 +51,11 @@ final class DualLinkDeque implements Iterable {
         if (param1 < PendingRankingListRequest.field_q) {
           PendingProgressQuery.field_k = param1;
           if (param0 >= 73) {
-            if (param1 > oe.field_c) {
+            if (param1 > FullscreenFrameFactory.field_c) {
               FrameTimingHistory.field_b = param1;
             }
             PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
-            wb.field_e[BufferedSocket.field_b] = param3;
+            AccountValidationStatus.field_e[BufferedSocket.field_b] = param3;
             ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
             var6 = param4 - (-param3 - param2);
             if (var6 != 0) {
@@ -67,11 +67,11 @@ final class DualLinkDeque implements Iterable {
           } else {
             var8 = (String) null;
             DualLinkDeque.initializeArchiveServices(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
-            if (param1 > oe.field_c) {
+            if (param1 > FullscreenFrameFactory.field_c) {
               FrameTimingHistory.field_b = param1;
             }
             PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
-            wb.field_e[BufferedSocket.field_b] = param3;
+            AccountValidationStatus.field_e[BufferedSocket.field_b] = param3;
             ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
             var6 = param4 - (-param3 - param2);
             if (var6 != 0) {
@@ -92,11 +92,11 @@ final class DualLinkDeque implements Iterable {
           return;
         }
         if (param0 >= 73) {
-          if (param1 > oe.field_c) {
+          if (param1 > FullscreenFrameFactory.field_c) {
             FrameTimingHistory.field_b = param1;
           }
           PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
-          wb.field_e[BufferedSocket.field_b] = param3;
+          AccountValidationStatus.field_e[BufferedSocket.field_b] = param3;
           ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
           var6Lifetime1 = param4 - (-param3 - param2);
           if (var6Lifetime1 != 0) {
@@ -117,11 +117,11 @@ final class DualLinkDeque implements Iterable {
         }
         var8Lifetime1 = (String) null;
         DualLinkDeque.initializeArchiveServices(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
-        if (param1 > oe.field_c) {
+        if (param1 > FullscreenFrameFactory.field_c) {
           FrameTimingHistory.field_b = param1;
         }
         PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
-        wb.field_e[BufferedSocket.field_b] = param3;
+        AccountValidationStatus.field_e[BufferedSocket.field_b] = param3;
         ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
         var6Lifetime2 = param4 - (-param3 - param2);
         if (var6Lifetime2 != 0) {
@@ -148,7 +148,7 @@ final class DualLinkDeque implements Iterable {
           TextLinkRenderer.field_b = param3;
           PrimaryContactEntry.field_nb = param5;
           LoginCredentials.field_b = param7;
-          l.field_b = param8;
+          FaceNormal.field_b = param8;
           ArchiveLoadStep.field_g = param6;
           DelayedInboundPacket.field_p = param4;
           if (param0 < 39) {
@@ -157,7 +157,7 @@ final class DualLinkDeque implements Iterable {
           }
           QuickChatPhrase.field_v = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           MenuRowController.field_k = new DiskCacheWorker(param4);
-          mc.field_c = new ArchiveSourceManager(QuickChatPhrase.field_v, MenuRowController.field_k);
+          RadixParsingSupport.field_c = new ArchiveSourceManager(QuickChatPhrase.field_v, MenuRowController.field_k);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "bg.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
@@ -216,6 +216,6 @@ final class DualLinkDeque implements Iterable {
 
     static {
         field_c = new LoginHandshakeStage();
-        field_a = new wb();
+        field_a = new AccountValidationStatus();
     }
 }

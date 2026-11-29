@@ -9,7 +9,7 @@ final class LoginCredentialKind {
     static IndexedSprite[] field_c;
     static MenuSelectionState field_i;
     static int field_d;
-    static li field_a;
+    static QuickChatParameterType field_a;
     static String field_f;
 
     public static void clearStaticReferences(byte param0) {
@@ -146,7 +146,7 @@ final class LoginCredentialKind {
         field_e = new int[8192];
         field_g = "Unpacking graphics";
         field_i = new MenuSelectionState(1);
-        field_a = new li(0, 2, 2, 1);
+        field_a = new QuickChatParameterType(0, 2, 2, 1);
         field_f = "Play the game without logging in just yet";
     }
 }

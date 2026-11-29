@@ -35,7 +35,7 @@ final class HuffmanTextDecoder {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param1, (byte) 78));
-              var5 = qj.a(';', var4, 10287);
+              var5 = GameFontResources.splitOnCharacter(';', var4, 10287);
               for (var6 = param0; var6 < var5.length; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&
@@ -48,10 +48,10 @@ final class HuffmanTextDecoder {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (null == l.field_g) {
+            if (null == FaceNormal.field_g) {
               return param1.getParameter("settings");
             }
-            stackIn_14_0 = l.field_g;
+            stackIn_14_0 = FaceNormal.field_g;
             return stackIn_14_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

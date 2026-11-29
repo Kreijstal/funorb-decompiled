@@ -8,7 +8,7 @@ final class DualLinkDequeIterator implements Iterator {
     static boolean field_i;
     private DualLinkNode field_h;
     static int field_b;
-    static li field_f;
+    static QuickChatParameterType field_f;
     static BitmapFont field_c;
     static FullscreenFocusCanvas field_e;
     private DualLinkDeque field_a;
@@ -63,7 +63,7 @@ final class DualLinkDequeIterator implements Iterator {
                   }
                   if (var5 >= 2 &&
                     !param1) {
-                    stackIn_31_0 = t.field_c;
+                    stackIn_31_0 = ClientShutdown.field_c;
                     return stackIn_31_0;
                   }
                 }
@@ -192,7 +192,7 @@ final class DualLinkDequeIterator implements Iterator {
     }
 
     static {
-        field_f = new li(13, 0, 1, 0);
+        field_f = new QuickChatParameterType(13, 0, 1, 0);
         field_g = "Please check if address is correct";
     }
 }

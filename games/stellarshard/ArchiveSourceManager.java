@@ -65,7 +65,7 @@ final class ArchiveSourceManager {
             try {
               var9 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param1, (byte) 78));
-              var4 = qj.a(';', var3, 10287);
+              var4 = GameFontResources.splitOnCharacter(';', var3, 10287);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

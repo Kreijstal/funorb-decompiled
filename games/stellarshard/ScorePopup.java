@@ -12,21 +12,21 @@ final class ScorePopup {
     private int field_c;
     private double y;
 
-    final static wb validateEmailDomain(byte param0, String param1) {
+    final static AccountValidationStatus validateEmailDomain(byte param0, String param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        wb var7 = null;
+        AccountValidationStatus var7 = null;
         int var8 = 0;
         String var9 = null;
-        wb stackIn_4_0 = null;
-        wb stackIn_8_0 = null;
-        wb stackIn_11_0 = null;
-        wb stackIn_19_0 = null;
-        wb stackIn_22_0 = null;
+        AccountValidationStatus stackIn_4_0 = null;
+        AccountValidationStatus stackIn_8_0 = null;
+        AccountValidationStatus stackIn_11_0 = null;
+        AccountValidationStatus stackIn_19_0 = null;
+        AccountValidationStatus stackIn_22_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -42,7 +42,7 @@ final class ScorePopup {
             stackIn_8_0 = DualLinkDeque.field_a;
             return stackIn_8_0;
           }
-          var3 = qj.a('.', param1, 10287);
+          var3 = GameFontResources.splitOnCharacter('.', param1, 10287);
           if (var3.length < 2) {
             stackIn_11_0 = TextLineMetrics.field_d;
             return stackIn_11_0;
@@ -98,7 +98,7 @@ final class ScorePopup {
         }
         this.velocityX = this.velocityX * 0.99999;
         PendingRankingTableRequest.field_p = PendingRankingTableRequest.field_p - 1;
-        lg.field_f = lg.field_f + 1;
+        AccountTextCharacterCheck.field_f = AccountTextCharacterCheck.field_f + 1;
         if (!DualLinkDequeIterator.field_i) {
           return null;
         }
@@ -191,17 +191,17 @@ final class ScorePopup {
           if (-16 == this.value) {
             var4 = Integer.toString(AccountServiceResult.field_h);
           }
-          qj.field_a.drawCentred(var4, var2 - 1, var3, 0, -1);
-          qj.field_a.drawCentred(var4, 1 + var2, var3, 0, -1);
-          qj.field_a.drawCentred(var4, var2, var3 - 1, 0, -1);
-          qj.field_a.drawCentred(var4, var2, 1 + var3, 0, -1);
-          qj.field_a.drawCentred(var4, var2, var3, this.field_c, -1);
+          GameFontResources.field_a.drawCentred(var4, var2 - 1, var3, 0, -1);
+          GameFontResources.field_a.drawCentred(var4, 1 + var2, var3, 0, -1);
+          GameFontResources.field_a.drawCentred(var4, var2, var3 - 1, 0, -1);
+          GameFontResources.field_a.drawCentred(var4, var2, 1 + var3, 0, -1);
+          GameFontResources.field_a.drawCentred(var4, var2, var3, this.field_c, -1);
         } else {
-          qj.field_a.drawCentred("" + this.value, -1 + var2, var3, 0, -1);
-          qj.field_a.drawCentred("" + this.value, var2 + 1, var3, 0, -1);
-          qj.field_a.drawCentred("" + this.value, var2, var3 - 1, 0, -1);
-          qj.field_a.drawCentred("" + this.value, var2, var3 + 1, 0, -1);
-          qj.field_a.drawCentred("" + this.value, var2, var3, this.field_c, -1);
+          GameFontResources.field_a.drawCentred("" + this.value, -1 + var2, var3, 0, -1);
+          GameFontResources.field_a.drawCentred("" + this.value, var2 + 1, var3, 0, -1);
+          GameFontResources.field_a.drawCentred("" + this.value, var2, var3 - 1, 0, -1);
+          GameFontResources.field_a.drawCentred("" + this.value, var2, var3 + 1, 0, -1);
+          GameFontResources.field_a.drawCentred("" + this.value, var2, var3, this.field_c, -1);
         }
         if (!param0) {
           this.y = -0.5996134405584707;
@@ -210,7 +210,7 @@ final class ScorePopup {
 
     final static void configureMembershipOfferArtwork(Sprite param0, byte param1, String param2) {
         try {
-          ve.field_a = param0;
+          MembershipOfferBackdrop.field_a = param0;
           MouseHandler.field_f = param2;
           if (param1 != 60) {
             String var4 = (String) null;

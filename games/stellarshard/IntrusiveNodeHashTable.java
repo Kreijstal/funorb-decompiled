@@ -9,7 +9,7 @@ final class IntrusiveNodeHashTable {
     private IntrusiveNode[] field_b;
 
     final static void a(int param0, int param1, int param2, int param3) {
-        lg.field_b = param3;
+        AccountTextCharacterCheck.field_b = param3;
         if (param0 != 11130) {
           PrimaryContactEntry var5 = (PrimaryContactEntry) null;
           IntrusiveNodeHashTable.a((PrimaryContactEntry) null, -29, (PrimaryContactEntry) null);
@@ -50,7 +50,7 @@ final class IntrusiveNodeHashTable {
         var4 = stellarshard.field_B;
         try {
           var3_int = param2.field_ob - param0.field_ob;
-          if (param2.field_pb != uf.field_f) {
+          if (param2.field_pb != HighscorePlayerInfo.field_f) {
             if (param2.field_pb == null) {
               var3_int += 200;
             }
@@ -61,7 +61,7 @@ final class IntrusiveNodeHashTable {
             var5 = (PrimaryContactEntry) null;
             IntrusiveNodeHashTable.a((PrimaryContactEntry) null, 15, (PrimaryContactEntry) null);
           }
-          if (uf.field_f != param0.field_pb) {
+          if (HighscorePlayerInfo.field_f != param0.field_pb) {
             if (param0.field_pb == null) {
               var3_int -= 200;
             }

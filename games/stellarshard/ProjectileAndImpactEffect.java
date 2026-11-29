@@ -9,7 +9,7 @@ final class ProjectileAndImpactEffect {
     double field_j;
     static String field_i;
     private GameEntity field_g;
-    static bj[] field_r;
+    static PerspectiveModel[] field_r;
     int field_n;
     static int[][] field_o;
     double field_k;
@@ -466,7 +466,7 @@ final class ProjectileAndImpactEffect {
           if (param0 == -48) {
             return false;
           }
-          field_r = (bj[]) null;
+          field_r = (PerspectiveModel[]) null;
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

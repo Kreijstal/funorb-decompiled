@@ -42,7 +42,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.showErrorPage(1, "alreadyloaded");
                 return;
               }
-              lg.field_d = param3;
+              AccountTextCharacterCheck.field_d = param3;
               AccountDialogInput.field_d = param2;
               HuffmanTextDecoder.field_d = param2;
               ProxySocketConnector.field_j = this;
@@ -353,12 +353,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object var6 = null;
         try {
           var2_long = ClientClock.correctedCurrentTimeMillis((byte) -98);
-          var4 = FrameTimingHistory.field_c[qi.field_b];
-          FrameTimingHistory.field_c[qi.field_b] = var2_long;
+          var4 = FrameTimingHistory.field_c[GameTickState.field_b];
+          FrameTimingHistory.field_c[GameTickState.field_b] = var2_long;
           if (var4 != 0L &&
             var4 >= var2_long) {
           }
-          qi.field_b = 1 + qi.field_b & 31;
+          GameTickState.field_b = 1 + GameTickState.field_b & 31;
           var6 = this;
           synchronized (var6) {
             LoginCredentialKind.field_b = ArchiveIndex.field_f;
@@ -513,7 +513,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(GrowableIntArray.field_c > var3)) {
                       this.renderAppletFrame((byte) 56);
-                      ni.postAwtWakeupEvent(DebouncedFieldValidator.field_d, MenuSelectionState.field_j, -127);
+                      StartupUiState.postAwtWakeupEvent(DebouncedFieldValidator.field_d, MenuSelectionState.field_j, -127);
                       break;
                     }
                     this.processClientTick((byte) -128);
@@ -827,8 +827,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             return;
           }
           var2_long = ClientClock.correctedCurrentTimeMillis((byte) -98);
-          var4 = vg.field_t[KeyboardMappingSupport.field_b];
-          vg.field_t[KeyboardMappingSupport.field_b] = var2_long;
+          var4 = TextFieldRenderer.field_t[KeyboardMappingSupport.field_b];
+          TextFieldRenderer.field_t[KeyboardMappingSupport.field_b] = var2_long;
           KeyboardMappingSupport.field_b = KeyboardMappingSupport.field_b + 1 & 31;
           if (var4 != 0L &&
             var2_long > var4) {

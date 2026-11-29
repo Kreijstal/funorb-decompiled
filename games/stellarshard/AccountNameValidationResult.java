@@ -17,7 +17,7 @@ final class AccountNameValidationResult {
     final static void showLoginDialogWithCredentials(int param0, String param1, boolean param2, String param3) {
         try {
           FullscreenFocusCanvas.field_a = param3;
-          wb.field_c = param1;
+          AccountValidationStatus.field_c = param1;
           WhirlpoolHasher.a(param2, 12757, NameSuggestionsPanel.field_H);
           if (param0 != 12) {
             String var5 = (String) null;

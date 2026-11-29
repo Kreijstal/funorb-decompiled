@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DelegatingCanvas extends java.awt.Canvas {
-    static uf[] field_e;
+    static HighscorePlayerInfo[] field_e;
     private java.awt.Component field_b;
     static AccountServiceResult field_d;
     static String field_c;
@@ -105,10 +105,10 @@ final class DelegatingCanvas extends java.awt.Canvas {
 
     static {
         int var0 = 0;
-        field_e = new uf[255];
+        field_e = new HighscorePlayerInfo[255];
         field_c = "Create your own free Jagex account";
         for (var0 = 0; var0 < field_e.length; var0++) {
-          field_e[var0] = new uf();
+          field_e[var0] = new HighscorePlayerInfo();
         }
         field_a = false;
     }

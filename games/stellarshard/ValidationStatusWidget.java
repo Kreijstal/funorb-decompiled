@@ -87,9 +87,9 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           AccountUiStep.field_b[0] = ValidatedTextField.field_P.nextInt();
           AccountUiStep.field_b[1] = ValidatedTextField.field_P.nextInt();
-          AccountUiStep.field_b[3] = (int)ob.field_a;
+          AccountUiStep.field_b[3] = (int)GameSocketState.field_a;
           AccountRequestState.field_c.position = 0;
-          AccountUiStep.field_b[2] = (int)(ob.field_a >> 32);
+          AccountUiStep.field_b[2] = (int)(GameSocketState.field_a >> 32);
           AccountRequestState.field_c.writeInt(0, AccountUiStep.field_b[0]);
           AccountRequestState.field_c.writeInt(0, AccountUiStep.field_b[1]);
           AccountRequestState.field_c.writeInt(0, AccountUiStep.field_b[2]);
@@ -106,7 +106,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var6 = StandardContentDialog.field_fb.position;
-          StandardContentDialog.field_fb.writeInt(0, t.field_f);
+          StandardContentDialog.field_fb.writeInt(0, ClientShutdown.field_f);
           StandardContentDialog.field_fb.writeLong((byte) 127, QuickChatPhrase.field_z);
           var7 = 0;
           if (TextLineMetrics.field_f) {
@@ -226,12 +226,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10 = var41.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var41.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
           if (HighscoreResponseHandler.field_c != var6 &&
             var6 != TextLayout.field_d) {
-            if (var6 == qj.field_c) {
+            if (var6 == GameFontResources.field_c) {
               var21 = DualLinkNode.field_p[2];
               var21.drawAdditive(var9, -(var21.field_y >> 1) + var10, 256);
               return;
             }
-            if (var6 != lg.field_c) {
+            if (var6 != AccountTextCharacterCheck.field_c) {
               return;
             }
             var20 = DualLinkNode.field_p[1];
@@ -276,12 +276,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime1 = var42.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var42.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
           if (HighscoreResponseHandler.field_c != var6 &&
             var6 != TextLayout.field_d) {
-            if (var6 == qj.field_c) {
+            if (var6 == GameFontResources.field_c) {
               var26 = DualLinkNode.field_p[2];
               var26.drawAdditive(var9Lifetime1, -(var26.field_y >> 1) + var10Lifetime1, 256);
               return;
             }
-            if (var6 != lg.field_c) {
+            if (var6 != AccountTextCharacterCheck.field_c) {
               return;
             }
             var25 = DualLinkNode.field_p[1];
@@ -328,12 +328,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime2 = var43.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var43.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
           if (HighscoreResponseHandler.field_c != var6Lifetime1 &&
             var6Lifetime1 != TextLayout.field_d) {
-            if (var6Lifetime1 == qj.field_c) {
+            if (var6Lifetime1 == GameFontResources.field_c) {
               var31 = DualLinkNode.field_p[2];
               var31.drawAdditive(var9Lifetime2, -(var31.field_y >> 1) + var10Lifetime2, 256);
               return;
             }
-            if (var6Lifetime1 != lg.field_c) {
+            if (var6Lifetime1 != AccountTextCharacterCheck.field_c) {
               return;
             }
             var30 = DualLinkNode.field_p[1];
@@ -375,12 +375,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime3 = var44.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var44.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
           if (HighscoreResponseHandler.field_c != var6Lifetime2 &&
             var6Lifetime2 != TextLayout.field_d) {
-            if (var6Lifetime2 == qj.field_c) {
+            if (var6Lifetime2 == GameFontResources.field_c) {
               var35 = DualLinkNode.field_p[2];
               var35.drawAdditive(var9Lifetime3, -(var35.field_y >> 1) + var10Lifetime3, 256);
               return;
             }
-            if (var6Lifetime2 != lg.field_c) {
+            if (var6Lifetime2 != AccountTextCharacterCheck.field_c) {
               return;
             }
             var34 = DualLinkNode.field_p[1];
@@ -444,12 +444,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (var6Lifetime3 != TextLayout.field_d) {
-          if (var6Lifetime3 == qj.field_c) {
+          if (var6Lifetime3 == GameFontResources.field_c) {
             var40 = DualLinkNode.field_p[2];
             var40.drawAdditive(var9Lifetime4, -(var40.field_y >> 1) + var10Lifetime4, 256);
             return;
           }
-          if (var6Lifetime3 != lg.field_c) {
+          if (var6Lifetime3 != AccountTextCharacterCheck.field_c) {
             return;
           }
           var39 = DualLinkNode.field_p[1];
@@ -488,7 +488,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return IconCheckboxRenderer.field_d;
         }
         if (!TextFieldValidator.field_i.ensureIndexLoaded((byte) -36)) {
-          return lg.field_e;
+          return AccountTextCharacterCheck.field_e;
         }
         if (!TextFieldValidator.field_i.tryLoadGroupByName("commonui", (byte) -109)) {
           return LoginIdentifier.field_e + " - " + TextFieldValidator.field_i.getGroupLoadPercentByName(0, "commonui") + "%";
@@ -503,7 +503,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return PendingByteArrayRequest.field_l + " - " + ArchiveProvider.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!LoginIdentifier.field_g.ensureIndexLoaded((byte) -36)) {
-          return ve.field_b;
+          return MembershipOfferBackdrop.field_b;
         }
         if (!LoginIdentifier.field_g.tryLoadAllGroups((byte) -111)) {
           return DisplayNameSelectionPanel.field_B + " - " + LoginIdentifier.field_g.getArchiveLoadPercent((byte) 1) + "%";

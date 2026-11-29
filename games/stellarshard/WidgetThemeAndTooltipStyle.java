@@ -68,8 +68,8 @@ final class WidgetThemeAndTooltipStyle {
           var11 = 1;
           if (var8 < var9 ||
             param1.indexOf("<br>") != -1) {
-            if (null == uf.field_b) {
-              uf.field_b = new String[16];
+            if (null == HighscorePlayerInfo.field_b) {
+              HighscorePlayerInfo.field_b = new String[16];
             }
             if (var9 > var8) {
               var13 = var9 / var8;
@@ -77,11 +77,11 @@ final class WidgetThemeAndTooltipStyle {
             } else {
               var12 = var8;
             }
-            var11Lifetime1 = this.field_g.wrapText(param1, new int[]{var12}, uf.field_b);
+            var11Lifetime1 = this.field_g.wrapText(param1, new int[]{var12}, HighscorePlayerInfo.field_b);
             var9 = 0;
             var10 = var10 + (var11Lifetime1 - 1) * var7;
             for (var13Lifetime2 = 0; var13Lifetime2 < var11Lifetime1; var13Lifetime2++) {
-              var14 = this.field_g.stringWidth(uf.field_b[var13Lifetime2]);
+              var14 = this.field_g.stringWidth(HighscorePlayerInfo.field_b[var13Lifetime2]);
               if (var14 > var9) {
                 var9 = var14;
               }
@@ -218,7 +218,7 @@ final class WidgetThemeAndTooltipStyle {
         int var7_int = 0;
         StatefulSpriteWidgetRenderer var6 = null;
         StatefulSpriteWidgetRenderer var7 = null;
-        hh discarded$0 = null;
+        DialRenderer discarded$0 = null;
         SliderRenderer discarded$1 = null;
         StatefulSpriteWidgetRenderer var8 = null;
         Sprite[] var9 = null;
@@ -269,7 +269,7 @@ final class WidgetThemeAndTooltipStyle {
           var7.setFrameSpritesForAllStates(-74, PendingProgressReply.createSolidCenterFrameSprites((byte) -121, 8947848));
           var7.createStateStyle((byte) 120, 1).setFrameSprites((byte) 89, PendingProgressReply.createSolidCenterFrameSprites((byte) -120, 11184810)).setTextColor(-1, 2236962);
           this.field_j = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new hh(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new DialRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulSpriteWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -34);

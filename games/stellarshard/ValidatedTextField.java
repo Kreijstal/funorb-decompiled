@@ -39,7 +39,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param0 != 3690) {
           return (String) null;
         }
-        StripedProgressWidget.b((byte) 98, ni.field_e - this.field_O + this.field_p, KeyHandler.field_a);
+        StripedProgressWidget.b((byte) 98, StartupUiState.field_e - this.field_O + this.field_p, KeyHandler.field_a);
         return this.field_x;
     }
 
@@ -92,7 +92,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(int param0, boolean param1, int param2, UiWidget param3) {
         try {
           super.updatePointer(param0, param1, param2, param3);
-          this.field_O = -this.field_w + ni.field_e - param2;
+          this.field_O = -this.field_w + StartupUiState.field_e - param2;
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pl.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

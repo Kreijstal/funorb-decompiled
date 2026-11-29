@@ -14,7 +14,7 @@ final class CheckboxRenderer implements WidgetRenderer {
     private int field_q;
     private int field_b;
     private BitmapFont field_g;
-    static li field_m;
+    static QuickChatParameterType field_m;
     private int field_n;
     private int field_i;
     static String field_l;
@@ -102,7 +102,7 @@ final class CheckboxRenderer implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           var9 = new PendingHighscoreSubmission(param0, param6, param3, param1, param8, param2, param5);
-          wb.field_f.addLast(-113, var9);
+          AccountValidationStatus.field_f.addLast(-113, var9);
           if (param7 != 0) {
             stackIn_2_0 = (PendingHighscoreSubmission) null;
             return stackIn_2_0;
@@ -146,7 +146,7 @@ final class CheckboxRenderer implements WidgetRenderer {
     static {
         field_h = "Orb points: <%0>";
         field_l = "Cancel";
-        field_m = new li(8, 0, 4, 1);
+        field_m = new QuickChatParameterType(8, 0, 4, 1);
         field_f = "Press escape for menu";
     }
 }

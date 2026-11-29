@@ -29,14 +29,14 @@ final class PendingRankingListRequest extends IntrusiveNode {
         GzipDecompressor.field_b = 0;
         CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_c;
         ObjectCacheEntry.field_v = 0;
-        nk.field_c = 0;
+        VertexNormal.field_c = 0;
         ValidationStatusWidget.field_L = new MenuSelectionState(2);
         if (param1 == 713) {
-          ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
+          ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, StartupUiState.field_e, KeyHandler.field_a), -1, param0, false);
           return;
         }
         PendingRankingListRequest.resetGameTabSelection(false, -126);
-        ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
+        ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, StartupUiState.field_e, KeyHandler.field_a), -1, param0, false);
     }
 
     public static void clearStaticReferences(boolean param0) {

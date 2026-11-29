@@ -36,10 +36,10 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_6_0 = (null != ByteStorage.a(108, param1)) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
-            stackIn_10_0 = lg.field_c;
+            stackIn_10_0 = AccountTextCharacterCheck.field_c;
             return stackIn_10_0;
           }
-          stackIn_8_0 = qj.field_c;
+          stackIn_8_0 = GameFontResources.field_c;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -65,12 +65,12 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus((byte) 115, param1) == qj.field_c) {
+          if (this.getValidationStatus((byte) 115, param1) == GameFontResources.field_c) {
             stackIn_2_0 = DualLinkDequeIterator.field_g;
             return stackIn_2_0;
           }
           var3_int = -30 % ((20 - param0) / 40);
-          stackIn_4_0 = oe.field_b;
+          stackIn_4_0 = FullscreenFrameFactory.field_b;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -96,7 +96,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     final static boolean e(byte param0) {
         if (param0 != 58) {
           EmailFormatValidator.f(-36);
-          if (null == ob.field_b) {
+          if (null == GameSocketState.field_b) {
             return false;
           }
           if (GzipDecompressor.field_d.isAtOrPastLoginReply(48)) {
@@ -104,7 +104,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           return false;
         }
-        if (null == ob.field_b) {
+        if (null == GameSocketState.field_b) {
           return false;
         }
         if (GzipDecompressor.field_d.isAtOrPastLoginReply(48)) {

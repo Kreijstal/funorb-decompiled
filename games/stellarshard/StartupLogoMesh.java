@@ -58,17 +58,17 @@ final class StartupLogoMesh {
         int var7Lifetime1;
         var8 = stellarshard.field_B;
         try {
-          if (ni.field_d < 0) {
+          if (StartupUiState.field_d < 0) {
             return;
           }
           var3_int = -135 + param2;
           var4 = -35 + param0;
           var5 = 256;
-          if (ni.field_d < 75) {
-            var5 = (ni.field_d << 8) / 75;
+          if (StartupUiState.field_d < 75) {
+            var5 = (StartupUiState.field_d << 8) / 75;
           }
-          if (200 < ni.field_d) {
-            var5 = (250 - ni.field_d << 8) / 50;
+          if (200 < StartupUiState.field_d) {
+            var5 = (250 - StartupUiState.field_d << 8) / 50;
           }
           AchievementRecorder.pushSpriteRasterTarget(PendingRankingRequest.field_m, 1);
           TriangleRasterizer.useRasterClip();
@@ -81,7 +81,7 @@ final class StartupLogoMesh {
             return;
           }
           DefaultTextWidgetRenderer.b((byte) -58);
-          if (ni.field_d < 150) {
+          if (StartupUiState.field_d < 150) {
             PendingRankingRequest.field_m.drawHalfSize(var3_int, var4);
             if (var8 != 0) {
               MeshFaceMaterial.field_a.drawWithOpacity(var3_int + 15, var4 + 10, var5);
@@ -89,7 +89,7 @@ final class StartupLogoMesh {
           } else {
             MeshFaceMaterial.field_a.drawWithOpacity(var3_int + 15, var4 + 10, var5);
           }
-          var6 = ni.field_d - 125;
+          var6 = StartupUiState.field_d - 125;
           if (0 < var6 &&
             var6 < 50) {
             if (var6 >= 20) {
@@ -113,7 +113,7 @@ final class StartupLogoMesh {
               RichTextLayout.field_s.drawAdditive(var3_int, var4, var7);
             }
           }
-          var6Lifetime1 = ni.field_d - 140;
+          var6Lifetime1 = StartupUiState.field_d - 140;
           if (var6Lifetime1 > 0) {
             var7Lifetime1 = 256;
             if (var6Lifetime1 < 20) {
@@ -460,14 +460,14 @@ final class StartupLogoMesh {
               field_L = 19;
             }
             if (var2 == 2) {
-              if (bi.field_r == 1) {
-                bi.field_r = 2;
+              if (ClientRecordNode.field_r == 1) {
+                ClientRecordNode.field_r = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (2 == bi.field_r) {
-                bi.field_r = 1;
+              if (2 == ClientRecordNode.field_r) {
+                ClientRecordNode.field_r = 1;
               }
               return;
             }
@@ -476,9 +476,9 @@ final class StartupLogoMesh {
               IntrusiveDeque.c(-2290);
               return;
             }
-            bi.field_r = 1;
+            ClientRecordNode.field_r = 1;
             var3 = var1.readString((byte) 117);
-            uf.field_f = ((String) (var3)).intern();
+            HighscorePlayerInfo.field_f = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(4);
             ValidatedTextField.b((byte) 105, var4);
             return;

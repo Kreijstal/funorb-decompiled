@@ -210,10 +210,10 @@ final class HighscoreResponseHandler {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort((byte) 83);
             var4_long = var28.readLong(0);
-            var6_ref_nf = (PendingHighscoreSubmission) (wb.field_f.beginForward(-89));
+            var6_ref_nf = (PendingHighscoreSubmission) (AccountValidationStatus.field_f.beginForward(-89));
             while (var6_ref_nf != null) {
               if (var6_ref_nf.field_u != var3Lifetime1) {
-                var6_ref_nf = (PendingHighscoreSubmission) (wb.field_f.nextForward((byte) -22));
+                var6_ref_nf = (PendingHighscoreSubmission) (AccountValidationStatus.field_f.nextForward((byte) -22));
                 continue;
               }
               break;

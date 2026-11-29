@@ -77,10 +77,10 @@ final class AccountPasswordRules {
           if (!param0) {
             AccountPasswordRules.clearPasswordSupportReferences((byte) 49);
           }
-          if (lg.a(-117, param1)) {
+          if (AccountTextCharacterCheck.containsNonAsciiAlphanumeric(-117, param1)) {
             return false;
           }
-          if (fl.a(param1, (byte) 19)) {
+          if (RepeatedCharacterCheck.hasUniformCharacters(param1, (byte) 19)) {
             return false;
           }
           if (AccountPasswordRules.hasInvalidPasswordLength(param1, -122)) {
@@ -92,7 +92,7 @@ final class AccountPasswordRules {
           if (NetworkGameClient.containsTextOrReverse(param1, -56, param2)) {
             return false;
           }
-          if (ji.a(param1, 95, param2)) {
+          if (PasswordNameComparison.containsNameOrReverseWithoutSeparator(param1, 95, param2)) {
             return false;
           }
           if (!IndexedSpriteSheetDecoder.containsNameOrReverseWithoutUnderscores(param1, (byte) 122, param2)) {

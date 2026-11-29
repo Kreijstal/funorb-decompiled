@@ -25,7 +25,7 @@ final class LoginMethodPreference {
         String var7;
         String var8;
         var5 = stellarshard.field_B;
-        var6 = "(" + StrongObjectCacheEntry.field_E + " " + t.field_e + " " + InteractiveWidget.field_y + ") " + TextHotspotBounds.field_t;
+        var6 = "(" + StrongObjectCacheEntry.field_E + " " + ClientShutdown.field_e + " " + InteractiveWidget.field_y + ") " + TextHotspotBounds.field_t;
         var1 = var6;
         if (param0 >= -94) {
           LoginMethodPreference.isAsciiDigit(68, '￑');

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MouseHandler implements java.awt.event.MouseListener, java.awt.event.MouseMotionListener, java.awt.event.FocusListener {
-    static li field_c;
+    static QuickChatParameterType field_c;
     static String field_e;
     static String field_f;
     static int[] field_b;
@@ -53,14 +53,14 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
         try {
           if (null != AccountDialogState.field_c) {
             GameApplet.field_e = 0;
-            oc.field_b = param0.getX();
+            ReflectionCheckQueue.field_b = param0.getX();
             ContentTransitionDialog.field_R = param0.getY();
             ClientClock.correctedCurrentTimeMillis((byte) -98);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              tg.field_b = 1;
+              AppletUrlContext.field_b = 1;
               MenuRowController.field_g = 1;
             } else {
-              tg.field_b = 2;
+              AppletUrlContext.field_b = 2;
               MenuRowController.field_g = 2;
             }
             var2_int = param0.getModifiers();
@@ -205,7 +205,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           String var5Lifetime3;
           String var5Lifetime4;
           try {
-            oc.field_a = param1;
+            ReflectionCheckQueue.field_a = param1;
             var3 = param0.getParameter("cookieprefix");
             var5 = var3;
             var5Lifetime1 = var3;
@@ -245,7 +245,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
     }
 
     static {
-        field_c = new li(14, 0, 4, 1);
+        field_c = new QuickChatParameterType(14, 0, 4, 1);
         field_b = new int[8192];
         field_a = "Blow up asteroids to score points and proceed through the levels.";
         field_e = "You have <%0> unread messages!";

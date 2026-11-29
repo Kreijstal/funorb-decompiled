@@ -18,7 +18,7 @@ final class WhirlpoolHasher {
         if (param0 != 15) {
           field_a = -116L;
         }
-        oc.field_c = new IntrusiveDeque();
+        ReflectionCheckQueue.field_c = new IntrusiveDeque();
     }
 
     public static void clearStaticReferences(byte param0) {

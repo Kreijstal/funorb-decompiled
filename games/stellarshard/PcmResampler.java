@@ -189,11 +189,11 @@ final class PcmResampler {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          lb var13 = null;
+          PendingReflectionCheck var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          lb var17 = null;
+          PendingReflectionCheck var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var20 = null;
@@ -209,7 +209,7 @@ final class PcmResampler {
           var22 = null;
           var12 = stellarshard.field_B;
           try {
-            var13 = (lb) (oc.field_c.beginForward(-121));
+            var13 = (PendingReflectionCheck) (ReflectionCheckQueue.field_c.beginForward(-121));
             var17 = var13;
             if (var17 == null) {
               return;

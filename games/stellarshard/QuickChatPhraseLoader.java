@@ -28,14 +28,14 @@ final class QuickChatPhraseLoader {
 
     final static boolean isFirstReflectionCheckReady(int param0) {
         int var2 = 0;
-        lb var1 = null;
+        PendingReflectionCheck var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        lb var4 = null;
+        PendingReflectionCheck var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = stellarshard.field_B;
         try {
-          var4 = (lb) (oc.field_c.beginForward(-124));
+          var4 = (PendingReflectionCheck) (ReflectionCheckQueue.field_c.beginForward(-124));
           var1 = var4;
           if (var1 == null) {
             return false;

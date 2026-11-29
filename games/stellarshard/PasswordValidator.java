@@ -25,7 +25,7 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_l.field_m.toLowerCase();
           var4 = param1.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_3_0 = qj.field_c;
+            stackIn_3_0 = GameFontResources.field_c;
             return stackIn_3_0;
           }
           if (param0 <= 10) {
@@ -33,13 +33,13 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (!AccountPasswordRules.passesPasswordRestrictions(true, var4, var3)) {
-            stackIn_10_0 = qj.field_c;
+            stackIn_10_0 = GameFontResources.field_c;
             return stackIn_10_0;
           }
           if (!this.containsEmailComponent(-1, param1)) {
-            return lg.field_c;
+            return AccountTextCharacterCheck.field_c;
           }
-          stackIn_14_0 = qj.field_c;
+          stackIn_14_0 = GameFontResources.field_c;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -140,11 +140,11 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static li[] e(byte param0) {
+    final static QuickChatParameterType[] e(byte param0) {
         if (param0 == 33) {
-          return new li[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, PasswordFieldRenderer.field_u, WidgetContainer.field_z, WidgetContainer.field_A, AccountFlowDefaults.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, IconCheckboxRenderer.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, ResourceDataSupport.field_b};
+          return new QuickChatParameterType[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, PasswordFieldRenderer.field_u, WidgetContainer.field_z, WidgetContainer.field_A, AccountFlowDefaults.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, IconCheckboxRenderer.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, ResourceDataSupport.field_b};
         }
-        return (li[]) null;
+        return (QuickChatParameterType[]) null;
     }
 
     final static int a(int param0, boolean param1) {
@@ -215,14 +215,14 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var6 = var5;
           if (AccountPasswordRules.hasInvalidPasswordLength(var6, -121)) {
-            stackIn_5_0 = wi.field_b;
+            stackIn_5_0 = FixedPointMath.field_b;
             return stackIn_5_0;
           }
-          if (lg.a(-124, var6)) {
+          if (AccountTextCharacterCheck.containsNonAsciiAlphanumeric(-124, var6)) {
             stackIn_9_0 = SessionInputState.field_f;
             return stackIn_9_0;
           }
-          if (fl.a(var6, (byte) 19)) {
+          if (RepeatedCharacterCheck.hasUniformCharacters(var6, (byte) 19)) {
             stackIn_13_0 = LoginInterfaceSupport.field_b;
             return stackIn_13_0;
           }
@@ -238,12 +238,12 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = DialogMessagePane.field_D;
             return stackIn_23_0;
           }
-          if (ji.a(var6, 95, var4)) {
+          if (PasswordNameComparison.containsNameOrReverseWithoutSeparator(var6, 95, var4)) {
             stackIn_27_0 = AccountNameAvailabilityValidator.field_l;
             return stackIn_27_0;
           }
           if (!IndexedSpriteSheetDecoder.containsNameOrReverseWithoutUnderscores(var6, (byte) 118, var4)) {
-            stackIn_32_0 = wi.field_b;
+            stackIn_32_0 = FixedPointMath.field_b;
             return stackIn_32_0;
           }
           stackIn_30_0 = DialogMessagePane.field_D;

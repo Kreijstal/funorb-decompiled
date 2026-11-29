@@ -3,7 +3,7 @@
  */
 final class RankingRowSorter {
     static BitmapFont field_c;
-    static li field_d;
+    static QuickChatParameterType field_d;
     static LoginHandshakeStage field_a;
     static int[] field_b;
 
@@ -122,7 +122,7 @@ final class RankingRowSorter {
     }
 
     static {
-        field_d = new li(1, 2, 2, 0);
+        field_d = new QuickChatParameterType(1, 2, 2, 0);
         field_a = new LoginHandshakeStage();
         field_b = new int[4];
     }

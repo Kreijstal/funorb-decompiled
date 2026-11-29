@@ -7,7 +7,7 @@ final class DiskCacheWorker implements Runnable {
     static int field_f;
     private Thread field_g;
     int field_e;
-    static wb field_c;
+    static AccountValidationStatus field_c;
     private boolean field_a;
 
     final DiskArchiveRequest requestRead(SectorCacheStore param0, int param1, int param2) {
@@ -274,6 +274,6 @@ final class DiskCacheWorker implements Runnable {
 
     static {
         field_b = "Start Game";
-        field_c = new wb();
+        field_c = new AccountValidationStatus();
     }
 }

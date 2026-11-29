@@ -56,7 +56,7 @@ final class ClientClock {
     final static boolean isGameSessionConnected(int param0) {
         if (param0 != 12871) {
           field_a = (LoginHandshakeStage) null;
-          if (null == ob.field_b) {
+          if (null == GameSocketState.field_b) {
             return false;
           }
           if (LoginPanel.field_O == GzipDecompressor.field_d) {
@@ -64,7 +64,7 @@ final class ClientClock {
           }
           return false;
         }
-        if (null == ob.field_b) {
+        if (null == GameSocketState.field_b) {
           return false;
         }
         if (LoginPanel.field_O == GzipDecompressor.field_d) {

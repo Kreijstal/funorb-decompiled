@@ -107,7 +107,7 @@ class RichTextWidget extends InteractiveWidget {
         }
         try {
           for (var1_int = 0; 32 > var1_int; var1_int++) {
-            vg.field_t[var1_int] = 0L;
+            TextFieldRenderer.field_t[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             FrameTimingHistory.field_c[var1_intLifetime1] = 0L;
@@ -216,7 +216,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var9.getTextOriginX(param1 ^ -57, (UiWidget) (this), param3);
           var8 = var9.getTextOriginY((byte) -2, (UiWidget) (this), param2);
           do {
-            og.drawClippedDottedRectangle(-2 + var7 + var6.field_s, (byte) 105, var6.field_n + 2, 2 + var6.field_o, -2 + (var8 + var6.field_r));
+            ProxySocketConnectorFactory.drawClippedDottedRectangle(-2 + var7 + var6.field_s, (byte) 105, var6.field_n + 2, 2 + var6.field_o, -2 + (var8 + var6.field_r));
             var6 = var6.field_p;
           } while (var6 != null);
         }
@@ -303,7 +303,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1, param2, param3);
           this.field_K = null;
           if (this.field_q) {
-            var5_int = -this.field_w - param2 + ni.field_e;
+            var5_int = -this.field_w - param2 + StartupUiState.field_e;
             var6 = -param0 + KeyHandler.field_a - this.field_k;
             this.field_K = this.findHotspotAt(var5_int, -127, var6);
           }

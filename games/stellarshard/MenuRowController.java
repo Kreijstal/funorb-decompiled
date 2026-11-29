@@ -107,19 +107,19 @@ abstract class MenuRowController {
         int var3;
         var3 = stellarshard.field_B;
         if (ClientInputTiming.field_c != 0) {
-          var2 = this.findMenuRowAt((byte) 59, oc.field_e, FullscreenNoticeType.field_b);
+          var2 = this.findMenuRowAt((byte) 59, ReflectionCheckQueue.field_e, FullscreenNoticeType.field_b);
           this.field_l = var2;
           if (var2 == -1) {
             this.field_f = false;
           } else {
             this.field_f = true;
-            this.handleMenuPointerAction(ClientInputTiming.field_c, FullscreenNoticeType.field_b, (byte) 8, var2, oc.field_e - this.field_b - var2 * this.field_a, false);
+            this.handleMenuPointerAction(ClientInputTiming.field_c, FullscreenNoticeType.field_b, (byte) 8, var2, ReflectionCheckQueue.field_e - this.field_b - var2 * this.field_a, false);
           }
         } else {
           if (0 == ArchiveNetworkClient.field_n) {
             this.field_f = false;
             if (NineSliceFrame.field_a) {
-              var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, ni.field_e);
+              var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, StartupUiState.field_e);
               if (var2 != -1) {
                 this.field_l = var2;
                 this.field_n = false;
@@ -143,7 +143,7 @@ abstract class MenuRowController {
             if (!this.field_f) {
               this.field_f = false;
               if (NineSliceFrame.field_a) {
-                var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, ni.field_e);
+                var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, StartupUiState.field_e);
                 if (var2 != -1) {
                   this.field_l = var2;
                   this.field_n = false;
@@ -157,7 +157,7 @@ abstract class MenuRowController {
             } else {
               var2 = this.field_l;
               if (var2 != -1) {
-                this.handleMenuPointerAction(ArchiveNetworkClient.field_n, ni.field_e, (byte) 8, var2, -(var2 * this.field_a) + (KeyHandler.field_a - this.field_b), true);
+                this.handleMenuPointerAction(ArchiveNetworkClient.field_n, StartupUiState.field_e, (byte) 8, var2, -(var2 * this.field_a) + (KeyHandler.field_a - this.field_b), true);
               }
             }
           }

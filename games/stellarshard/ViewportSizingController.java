@@ -54,7 +54,7 @@ final class ViewportSizingController {
           if (this.field_d > BufferedSocket.field_m) {
             return false;
           }
-          if (mk.field_k > 0) {
+          if (PendingClientRecord.field_k > 0) {
             return true;
           }
           return false;
@@ -62,7 +62,7 @@ final class ViewportSizingController {
         if (this.field_d > BufferedSocket.field_m) {
           return false;
         }
-        if (mk.field_k > 0) {
+        if (PendingClientRecord.field_k > 0) {
           return true;
         }
         return false;
@@ -82,7 +82,7 @@ final class ViewportSizingController {
         }
         if (param0 != 0) {
           this.field_n = -0.40444520115852356f;
-          if (mk.field_k <= 0) {
+          if (PendingClientRecord.field_k <= 0) {
             this.field_f = false;
           }
           if (this.field_f) {
@@ -107,7 +107,7 @@ final class ViewportSizingController {
             ArchiveNetworkClient.field_f = (this.field_m - TextFieldValidator.field_j) / 2;
           }
         } else {
-          if (mk.field_k <= 0) {
+          if (PendingClientRecord.field_k <= 0) {
             this.field_f = false;
           }
           if (this.field_f) {

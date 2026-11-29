@@ -136,7 +136,7 @@ abstract class FrameTimer {
               GuestPlayConfirmationForm.field_H = ChatHistory.field_e;
             } else {
               while (GuestPlayConfirmationForm.field_H != ChatHistory.field_e) {
-                var2 = ob.field_c[ChatHistory.field_e];
+                var2 = GameSocketState.field_c[ChatHistory.field_e];
                 ChatHistory.field_e = 1 + ChatHistory.field_e & 127;
                 if (var2 < 0) {
                   WidgetStyleProperties.field_jb[~var2] = false;
@@ -145,7 +145,7 @@ abstract class FrameTimer {
                 WidgetStyleProperties.field_jb[var2] = true;
               }
             }
-            MembershipPreviewState.field_c = l.field_h;
+            MembershipPreviewState.field_c = FaceNormal.field_h;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

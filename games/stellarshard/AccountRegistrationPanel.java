@@ -410,7 +410,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_H.field_x = AchievementUnlockRequest.field_r;
         this.field_K.field_x = MenuRowController.field_m;
         this.field_G.field_x = ClientException.field_d;
-        this.field_B.field_x = bi.field_t;
+        this.field_B.field_x = ClientRecordNode.field_t;
         this.field_C.field_x = WidgetStyleProperties.field_B;
         this.field_D.field_x = FrameTimer.field_c;
         this.field_N.setFieldValidator((byte) -2, new AccountNameAvailabilityValidator(this.field_N));
@@ -422,22 +422,22 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I.field_E = false;
         this.field_I.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
         this.field_J.field_u = (WidgetRenderer) ((Object) new TextLinkRenderer());
-        this.field_N.field_u = (WidgetRenderer) ((Object) new vg(10000536));
-        vg dupTemp$0 = new vg(10000536);
+        this.field_N.field_u = (WidgetRenderer) ((Object) new TextFieldRenderer(10000536));
+        TextFieldRenderer dupTemp$0 = new TextFieldRenderer(10000536);
         this.field_K.field_u = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_H.field_u = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_C.field_u = (WidgetRenderer) ((Object) new vg(10000536));
+        this.field_C.field_u = (WidgetRenderer) ((Object) new TextFieldRenderer(10000536));
         this.field_D.field_u = (WidgetRenderer) ((Object) new IconCheckboxRenderer());
         PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_B.field_u = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.field_u = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = LoginCredentialsFactory.substituteIndexedPlaceholders(PendingRankingTableRequest.field_v, 0, new String[]{this.getLinkOpenMarkup(120), this.getLinkCloseMarkup((byte) 100)});
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(-31909, t.field_b, this.field_H, var3, 170);
+        var3 = var3 + this.addLabeledField(-31909, ClientShutdown.field_b, this.field_H, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, LocalizedTextAndPacketSupport.field_a, this.field_K, 170, 20, -2) + 5);
         var3 = var3 + this.addLabeledField(-31909, LoginHandshakeStage.field_b, this.field_G, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_B, var3, (byte) -113, PendingRankingRequest.field_l, PendingRankingListRequest.field_l) + 5);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, this.field_N, var3, (byte) -113, nk.field_h, WidgetStyleProperties.field_I));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, this.field_N, var3, (byte) -113, VertexNormal.field_h, WidgetStyleProperties.field_I));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(-17073, var3, this.field_C, ChatHistory.field_c, 170);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_D, true, this.field_p - 120, 5, RankingRowSorter.field_c, 11579568, PendingHighscoreSubmission.field_o);
         this.addChild(4, var4);
@@ -445,8 +445,8 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(WidgetStyleProperties.field_V, 0, 0, 0, 0, 16777215, -1, 0, 0, WidgetStyleProperties.field_V.field_N, -1, 2147483647, true);
         this.field_M = new RichTextWidget(var2, var5);
         this.field_M.field_x = "";
-        this.field_M.setHotspotTooltip(ni.field_b, 0, 1);
-        this.field_M.setHotspotTooltip(ni.field_b, 1, 1);
+        this.field_M.setHotspotTooltip(StartupUiState.field_b, 0, 1);
+        this.field_M.setHotspotTooltip(StartupUiState.field_b, 1, 1);
         this.field_M.field_v = (WidgetEventListener) (this);
         this.field_M.setTextBounds(this.field_p - 90, (byte) -11, 46, var3);
         var3 = var3 + (this.field_M.field_t + 15);
@@ -549,7 +549,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             return true;
           }
           var4 = var3.getValidationStatus(-28036);
-          if (qj.field_c == var4) {
+          if (GameFontResources.field_c == var4) {
             return false;
           }
           if (var4 == HighscoreResponseHandler.field_c) {

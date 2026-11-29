@@ -4,9 +4,9 @@
 import java.util.*;
 
 class WidgetContainer extends UiWidget implements WidgetContainerMarker {
-    static li field_z;
+    static QuickChatParameterType field_z;
     IntrusiveDeque field_y;
-    static li field_A;
+    static QuickChatParameterType field_A;
 
     WidgetContainer(int param0, int param1, int param2, int param3, WidgetRenderer param4) {
         super(param0, param1, param2, param3, param4, (WidgetEventListener) null);
@@ -299,7 +299,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             this.appendChildDebugTrees(param0, (byte) 126, param2, param3);
           }
           if (param1) {
-            field_A = (li) null;
+            field_A = (QuickChatParameterType) null;
           }
           stackIn_7_0 = (StringBuilder) (param2);
           return stackIn_7_0;
@@ -566,7 +566,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(105, "loginm2");
                 if (null != var2) {
-                  wb.field_h = GuestPlayConfirmationForm.a(0, var2);
+                  AccountValidationStatus.field_h = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 ^ 106, "loginm1");
                 if (var2 != null) {
@@ -1193,7 +1193,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(111, "loading");
                 if (var2 != null) {
-                  fl.field_c = GuestPlayConfirmationForm.a(0, var2);
+                  RepeatedCharacterCheck.field_c = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(123, "offline");
                 if (null != var2) {
@@ -1557,7 +1557,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(98, "playfreeversion");
                 if (var2 != null) {
-                  ra.field_a = GuestPlayConfirmationForm.a(0, var2);
+                  MouseHandlerCleanup.field_a = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(111, "reloadgame");
                 if (var2 != null) {
@@ -1811,7 +1811,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(99, "openinpopupwindow");
                 if (var2 != null) {
-                  ni.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  StartupUiState.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(98, "create");
                 if (var2 != null) {
@@ -1859,51 +1859,51 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 90, "monthnames,0");
                 if (null != var2) {
-                  hd.field_c[0] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[0] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(97, "monthnames,1");
                 if (var2 != null) {
-                  hd.field_c[1] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[1] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 106, "monthnames,2");
                 if (var2 != null) {
-                  hd.field_c[2] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[2] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(120, "monthnames,3");
                 if (null != var2) {
-                  hd.field_c[3] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[3] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(97, "monthnames,4");
                 if (null != var2) {
-                  hd.field_c[4] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[4] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(87, "monthnames,5");
                 if (null != var2) {
-                  hd.field_c[5] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[5] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 ^ 92, "monthnames,6");
                 if (null != var2) {
-                  hd.field_c[6] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[6] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(104, "monthnames,7");
                 if (var2 != null) {
-                  hd.field_c[7] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[7] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(124, "monthnames,8");
                 if (var2 != null) {
-                  hd.field_c[8] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[8] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 123, "monthnames,9");
                 if (var2 != null) {
-                  hd.field_c[9] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[9] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 ^ 107, "monthnames,10");
                 if (var2 != null) {
-                  hd.field_c[10] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[10] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(96, "monthnames,11");
                 if (var2 != null) {
-                  hd.field_c[11] = GuestPlayConfirmationForm.a(0, var2);
+                  KeyCodeMap.field_c[11] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(103, "create_welcome");
                 if (null != var2) {
@@ -1935,7 +1935,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 ^ 119, "create_email");
                 if (var2 != null) {
-                  t.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  ClientShutdown.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(99, "create_email_confirm");
                 if (null != var2) {
@@ -2031,7 +2031,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 ^ 84, "login_no_displayname");
                 if (null != var2) {
-                  l.field_d = GuestPlayConfirmationForm.a(param1 - 1, var2);
+                  FaceNormal.field_d = GuestPlayConfirmationForm.a(param1 - 1, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(106, "create_username_tooltip");
                 if (null != var2) {
@@ -2047,7 +2047,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 110, "create_displayname_hint");
                 if (null != var2) {
-                  nk.field_h = GuestPlayConfirmationForm.a(param1 ^ 1, var2);
+                  VertexNormal.field_h = GuestPlayConfirmationForm.a(param1 ^ 1, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 126, "create_password_tooltip");
                 if (var2 != null) {
@@ -2059,7 +2059,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(86, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  bi.field_t = GuestPlayConfirmationForm.a(param1 - 1, var2);
+                  ClientRecordNode.field_t = GuestPlayConfirmationForm.a(param1 - 1, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 88, "create_email_tooltip");
                 if (var2 != null) {
@@ -2115,7 +2115,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 ^ 104, "create_alert_namechars");
                 if (var2 != null) {
-                  ob.field_d = GuestPlayConfirmationForm.a(0, var2);
+                  GameSocketState.field_d = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(120, "create_alert_nameleadingspace");
                 if (var2 != null) {
@@ -2123,7 +2123,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(115, "create_alert_doublespace");
                 if (var2 != null) {
-                  t.field_c = GuestPlayConfirmationForm.a(param1 - 1, var2);
+                  ClientShutdown.field_c = GuestPlayConfirmationForm.a(param1 - 1, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 123, "create_alert_passchars");
                 if (var2 != null) {
@@ -2135,7 +2135,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 120, "create_alert_passlength");
                 if (null != var2) {
-                  wi.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  FixedPointMath.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(100, "create_alert_passcontainsname");
                 if (null != var2) {
@@ -2183,7 +2183,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(91, "create_emailvalid");
                 if (var2 != null) {
-                  oe.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  FullscreenFrameFactory.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(100, "create_account_success");
                 if (null != var2) {
@@ -2283,7 +2283,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(96, "waitingfor_graphics");
                 if (var2 != null) {
-                  lg.field_e = GuestPlayConfirmationForm.a(0, var2);
+                  AccountTextCharacterCheck.field_e = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 95, "waitingfor_models");
                 if (var2 != null) {
@@ -2311,7 +2311,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(106, "waitingfor_extradata");
                 if (var2 != null) {
-                  ve.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  MembershipOfferBackdrop.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 ^ 107, "waitingfor_languages");
                 if (null != var2) {
@@ -2491,7 +2491,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(122, "menu");
                 if (var2 != null) {
-                  li.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  QuickChatParameterType.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(125, "selectlevel");
                 if (null != var2) {
@@ -2587,7 +2587,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(96, "returntogame");
                 if (null != var2) {
-                  vg.field_q = GuestPlayConfirmationForm.a(0, var2);
+                  TextFieldRenderer.field_q = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(param1 + 111, "endgameresign");
                 if (var2 != null) {
@@ -3237,7 +3237,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(89, "mb_caption_title");
                 if (null != var2) {
-                  li.field_a = GuestPlayConfirmationForm.a(0, var2);
+                  QuickChatParameterType.field_a = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(97, "mb_including_gamename");
                 if (var2 != null) {
@@ -3365,7 +3365,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(108, "mustlogin1");
                 if (var2 != null) {
-                  qj.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  GameFontResources.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(93, "mustlogin2,1");
                 if (var2 != null) {
@@ -3686,7 +3686,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var5 = stellarshard.field_B;
         try {
           if (param0 != 3690) {
-            field_z = (li) null;
+            field_z = (QuickChatParameterType) null;
           }
           var2 = new IntrusiveDequeCursor(this.field_y);
           var3 = (UiWidget) (var2.first((byte) 122));
@@ -3816,7 +3816,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           field_A = null;
           if (param0 <= 105) {
-            field_A = (li) null;
+            field_A = (QuickChatParameterType) null;
           }
           field_z = null;
           return;
@@ -3875,7 +3875,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     static {
-        field_z = new li(4, 1, 1, 1);
-        field_A = new li(6, 0, 4, 2);
+        field_z = new QuickChatParameterType(4, 1, 1, 1);
+        field_A = new QuickChatParameterType(6, 0, 4, 2);
     }
 }

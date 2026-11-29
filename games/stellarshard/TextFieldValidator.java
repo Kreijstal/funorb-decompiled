@@ -66,17 +66,17 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           var4 = -100 % ((param2 + 13) / 56);
           var3 = null;
           var5 = null;
-          if (l.field_g != null &&
-            !l.field_g.equals(param0.getParameter("settings"))) {
-            var3 = l.field_g;
+          if (FaceNormal.field_g != null &&
+            !FaceNormal.field_g.equals(param0.getParameter("settings"))) {
+            var3 = FaceNormal.field_g;
             var5 = var3;
             var5 = var3;
           }
-          if (oc.field_a != null &&
-            !oc.field_a.equals(param0.getParameter("session"))) {
-            var5 = oc.field_a;
+          if (ReflectionCheckQueue.field_a != null &&
+            !ReflectionCheckQueue.field_a.equals(param0.getParameter("session"))) {
+            var5 = ReflectionCheckQueue.field_a;
           }
-          stackIn_8_0 = tg.rewriteAppletUrlContext(param1, -1, (String) (var3), (String) (var5), 30403);
+          stackIn_8_0 = AppletUrlContext.rewriteAppletUrlContext(param1, -1, (String) (var3), (String) (var5), 30403);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

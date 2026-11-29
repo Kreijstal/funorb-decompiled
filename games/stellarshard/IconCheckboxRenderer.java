@@ -3,7 +3,7 @@
  */
 final class IconCheckboxRenderer implements WidgetRenderer {
     static String field_c;
-    static li field_a;
+    static QuickChatParameterType field_a;
     static String field_d;
     static int[] field_b;
 
@@ -71,7 +71,7 @@ final class IconCheckboxRenderer implements WidgetRenderer {
         field_b = null;
         field_a = null;
         if (param0 <= 36) {
-          field_a = (li) null;
+          field_a = (QuickChatParameterType) null;
         }
     }
 
@@ -141,7 +141,7 @@ final class IconCheckboxRenderer implements WidgetRenderer {
           if (var45.field_g != null &&
             var45.field_N > 1) {
             var61 = var45.field_g;
-            StartupFrameResources.groupBucketedFacesByPriority(var61, 0, tg.field_a, false, 0);
+            StartupFrameResources.groupBucketedFacesByPriority(var61, 0, AppletUrlContext.field_a, false, 0);
           } else {
             IntHashTable.compactFaceDepthBuckets((byte) 124);
           }
@@ -152,7 +152,7 @@ final class IconCheckboxRenderer implements WidgetRenderer {
           var65 = new int[param6.field_D];
           var64 = WidgetThemeAndTooltipStyle.field_f;
           var63 = PendingByteArrayRequest.field_m;
-          var62 = fl.field_d;
+          var62 = RepeatedCharacterCheck.field_d;
           for (var13 = 0; param6.field_D > var13; var13++) {
             var14 = param7 * var62[var13] + (var63[var13] * param1 + var64[var13] * param3) >> 8;
             if (0 > var14) {
@@ -299,7 +299,7 @@ final class IconCheckboxRenderer implements WidgetRenderer {
             return;
           }
           if (param3.isFocused(0)) {
-            og.drawClippedDottedRectangle(2 + var6_int, (byte) 105, -4 + param3.field_p, -4 + param3.field_t, 2 + var7);
+            ProxySocketConnectorFactory.drawClippedDottedRectangle(2 + var6_int, (byte) 105, -4 + param3.field_p, -4 + param3.field_t, 2 + var7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -325,7 +325,7 @@ final class IconCheckboxRenderer implements WidgetRenderer {
 
     static {
         field_c = "Start level ";
-        field_a = new li(10, 2, 2, 0);
+        field_a = new QuickChatParameterType(10, 2, 2, 0);
         field_b = new int[8192];
     }
 }

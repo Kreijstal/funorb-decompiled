@@ -4,7 +4,7 @@
 final class MeshData extends ResourceDataSupport {
     short[] field_k;
     byte[] field_q;
-    nk[] field_s;
+    VertexNormal[] field_s;
     int field_v;
     byte[] field_J;
     short[] field_w;
@@ -14,7 +14,7 @@ final class MeshData extends ResourceDataSupport {
     short[] field_I;
     private short[] field_p;
     short[] field_D;
-    nk[] field_u;
+    VertexNormal[] field_u;
     int field_h;
     int[] field_C;
     private int[] field_n;
@@ -34,12 +34,12 @@ final class MeshData extends ResourceDataSupport {
     int field_m;
     byte[] field_j;
     private byte[] field_K;
-    l[] field_l;
+    FaceNormal[] field_l;
     int[] field_z;
     int[] field_G;
 
-    final bj createModel(int param0, int param1, int param2, int param3, int param4) {
-        return (bj) ((Object) new SoftwareModelMesh(this, param0, param1, param2, param3, param4));
+    final PerspectiveModel createModel(int param0, int param1, int param2, int param3, int param4) {
+        return (PerspectiveModel) ((Object) new SoftwareModelMesh(this, param0, param1, param2, param3, param4));
     }
 
     private final void decodeLegacyFormat(byte[] param0) {
@@ -868,7 +868,7 @@ final class MeshData extends ResourceDataSupport {
     }
 
     final void calculateNormals() {
-        l dupTemp$0 = null;
+        FaceNormal dupTemp$0 = null;
         int var1;
         int var2;
         int var3;
@@ -884,17 +884,17 @@ final class MeshData extends ResourceDataSupport {
         int var13;
         int var14;
         int var15;
-        l var16;
-        nk var17;
-        nk var18;
-        nk var19;
+        FaceNormal var16;
+        VertexNormal var17;
+        VertexNormal var18;
+        VertexNormal var19;
         int var1Lifetime1;
         if (this.field_u != null) {
           return;
         }
-        this.field_u = new nk[this.field_v];
+        this.field_u = new VertexNormal[this.field_v];
         for (var1 = 0; var1 < this.field_v; var1++) {
-          this.field_u[var1] = new nk();
+          this.field_u[var1] = new VertexNormal();
         }
         var1Lifetime1 = 0;
         while (true) {
@@ -935,9 +935,9 @@ final class MeshData extends ResourceDataSupport {
               if (var15 != 0) {
                 if (var15 == 1) {
                   if (this.field_l == null) {
-                    this.field_l = new l[this.field_h];
+                    this.field_l = new FaceNormal[this.field_h];
                   }
-                  dupTemp$0 = new l();
+                  dupTemp$0 = new FaceNormal();
                   this.field_l[var1Lifetime1] = dupTemp$0;
                   var16 = dupTemp$0;
                   var16.field_i = var11;

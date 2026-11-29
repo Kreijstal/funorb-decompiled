@@ -46,7 +46,7 @@ final class PcmOutputWorker implements Runnable {
             }
             MusicTrackDefinition.sleepMillis((byte) -117, 10L);
             Object var5 = (Object) null;
-            ni.postAwtWakeupEvent(this.field_h, (Object) null, -117);
+            StartupUiState.postAwtWakeupEvent(this.field_h, (Object) null, -117);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

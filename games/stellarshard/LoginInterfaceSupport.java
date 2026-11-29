@@ -7,7 +7,7 @@ final class LoginInterfaceSupport {
     static String field_a;
 
     final static void initializeLoginInterface(int param0) {
-        StartupLogoMesh.field_i = nk.a(-20);
+        StartupLogoMesh.field_i = VertexNormal.getDefaultWidgetTheme(-20);
         IsaacRandom.field_d = new ModalDialogHost();
         LoginHandshakeStage.showLoginPanel(true, true, param0);
     }

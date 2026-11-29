@@ -57,7 +57,7 @@ final class Base37DisplayNameDecoder {
           while (param0 != 0L) {
             var7 = param0;
             param0 = param0 / 37L;
-            var9 = wb.field_d[(int)(var7 - param0 * 37L)];
+            var9 = AccountValidationStatus.field_d[(int)(var7 - param0 * 37L)];
             if (var9 == 95) {
               var10 = -1 + var6.length();
               var6.setCharAt(var10, Character.toUpperCase(var6.charAt(var10)));

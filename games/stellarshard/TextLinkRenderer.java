@@ -77,7 +77,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           } else {
             var10 = var10 + (-var8 + param3.field_t);
           }
-          og.drawClippedDottedRectangle(var9 - 2, (byte) 105, 4 + var7, var8, var10 + 2);
+          ProxySocketConnectorFactory.drawClippedDottedRectangle(var9 - 2, (byte) 105, 4 + var7, var8, var10 + 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

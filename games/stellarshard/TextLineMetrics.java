@@ -4,7 +4,7 @@
 final class TextLineMetrics {
     int field_b;
     int field_c;
-    static wb field_d;
+    static AccountValidationStatus field_d;
     int[] field_a;
     static boolean field_f;
     static IntrusiveDeque field_e;
@@ -142,6 +142,6 @@ final class TextLineMetrics {
     }
 
     static {
-        field_d = new wb();
+        field_d = new AccountValidationStatus();
     }
 }

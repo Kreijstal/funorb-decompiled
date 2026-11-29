@@ -10,7 +10,7 @@ final class LoginHandshakeStage {
         if (param0 != 48) {
           field_b = (String) null;
         }
-        stackIn_8_0 = (this == lb.field_o) || (AccountNameAvailabilityValidator.field_m == this) || (this == LoginPanel.field_O);
+        stackIn_8_0 = (this == PendingReflectionCheck.field_o) || (AccountNameAvailabilityValidator.field_m == this) || (this == LoginPanel.field_O);
         return stackIn_8_0;
     }
 
@@ -166,7 +166,7 @@ final class LoginHandshakeStage {
           TriangleRasterizer.useRasterClip();
           int var2 = 104 / ((param0 + 41) / 39);
           SoftwareRasterizer.clearRaster();
-          ni.field_d = 0;
+          StartupUiState.field_d = 0;
           TextHotspotBounds.a(4);
           var3 = var1.copy();
           for (var4 = 0; var4 < 15; var4++) {

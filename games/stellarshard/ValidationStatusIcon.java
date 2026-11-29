@@ -95,12 +95,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
           PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
           return;
         }
-        if (var8 == qj.field_c) {
+        if (var8 == GameFontResources.field_c) {
           var12 = DualLinkNode.field_p[2];
           var12.drawAdditive(-(var12.field_v >> 1) + var5, -(var12.field_y >> 1) + var6, 256);
           return;
         }
-        if (var8 == lg.field_c) {
+        if (var8 == AccountTextCharacterCheck.field_c) {
           var21 = DualLinkNode.field_p[1];
           var21.drawAdditive(var5 - (var21.field_v >> 1), -(var21.field_y >> 1) + var6, 256);
           return;
@@ -143,14 +143,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return;
           }
           GameApplet.field_e = GameApplet.field_e + 1;
-          ni.field_e = StandardContentDialog.field_gb;
+          StartupUiState.field_e = StandardContentDialog.field_gb;
           KeyHandler.field_a = ArchiveGroupLoadingStatus.field_e;
           NineSliceFrame.field_a = DelegatingCanvas.field_a;
           DelegatingCanvas.field_a = false;
-          ClientInputTiming.field_c = tg.field_b;
-          FullscreenNoticeType.field_b = oc.field_b;
-          oc.field_e = ContentTransitionDialog.field_R;
-          tg.field_b = 0;
+          ClientInputTiming.field_c = AppletUrlContext.field_b;
+          FullscreenNoticeType.field_b = ReflectionCheckQueue.field_b;
+          ReflectionCheckQueue.field_e = ContentTransitionDialog.field_R;
+          AppletUrlContext.field_b = 0;
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetStyleProperties extends bi {
+class WidgetStyleProperties extends ClientRecordNode {
     private int field_bb;
     private int field_W;
     static String field_I;

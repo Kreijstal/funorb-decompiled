@@ -15,10 +15,10 @@ final class FullscreenNoticeType {
     final static void a(int param0) {
         if (param0 != 1) {
           field_b = 82;
-          aa.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -9), false);
+          AppletStartupMarker.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -9), false);
           return;
         }
-        aa.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -9), false);
+        AppletStartupMarker.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -9), false);
     }
 
     public final String toString() {

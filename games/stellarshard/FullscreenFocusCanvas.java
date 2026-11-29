@@ -4,7 +4,7 @@
 final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.event.FocusListener {
     volatile boolean focusLost;
     java.awt.Frame fullscreenFrame;
-    static li field_b;
+    static QuickChatParameterType field_b;
     static String field_a;
 
     public final void focusGained(java.awt.event.FocusEvent param0) {
@@ -55,6 +55,6 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     }
 
     static {
-        field_b = new li(9, 0, 4, 1);
+        field_b = new QuickChatParameterType(9, 0, 4, 1);
     }
 }
