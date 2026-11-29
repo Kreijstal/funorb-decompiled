@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class g implements WidgetRenderer {
+final class RadialSelectorRenderer implements WidgetRenderer {
     private int field_h;
     private int field_b;
     private int field_e;
@@ -82,7 +82,7 @@ final class g implements WidgetRenderer {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isGameFeatureEnabled(int param0, int param1) {
         if (param0 <= 76) {
           return true;
         }
@@ -134,7 +134,7 @@ final class g implements WidgetRenderer {
         }
     }
 
-    g(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    RadialSelectorRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_g = param1;
           this.field_f = param2;

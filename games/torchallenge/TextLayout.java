@@ -318,7 +318,7 @@ abstract class TextLayout {
         RuntimeException decompiledCaughtException = null;
         var6 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2 = g.getCookieValue("jagex-last-login-method", (byte) 75, param0);
+          var2 = RadialSelectorRenderer.getCookieValue("jagex-last-login-method", (byte) 75, param0);
           if (var2 == null) {
             stackIn_3_0 = ki.field_b;
             return stackIn_3_0;

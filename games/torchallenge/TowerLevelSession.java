@@ -15,7 +15,7 @@ final class TowerLevelSession {
     private int field_j;
     static PcmSample[][] field_c;
 
-    final void c(int param0) {
+    final void drawLevelFrame(int param0) {
         int stackIn_34_0;
         int stackIn_34_1;
         int stackIn_34_2;
@@ -53,11 +53,11 @@ final class TowerLevelSession {
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
           if (param0 != 48) {
-            this.c((byte) -13);
+            this.queueRunScoreSubmission((byte) -13);
           }
           if (!ol.field_a) {
-            BufferedSocket.field_p.a(this.field_e, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
-            BufferedSocket.field_p.a((byte) -126, RichTextWidget.field_R, this.field_e);
+            BufferedSocket.field_p.projectEntityBoundsToScreen(this.field_e, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
+            BufferedSocket.field_p.drawLevelEntity((byte) -126, RichTextWidget.field_R, this.field_e);
             WeightedCacheEntry.a(RichTextWidget.field_R, this.field_e, param0 ^ 119);
             if (RichTextWidget.field_O) {
               RegistrationAgreementPane.a(GameApplet.field_o, true);
@@ -79,7 +79,7 @@ final class TowerLevelSession {
               var5 = Runtime.getRuntime().freeMemory();
               var9 = (-var5 + var3) / 1024L + " kB / " + var3 / 1024L + " kB";
               ArchiveIndex.field_x.drawRightAligned(var9, 636, 100, 0, -1);
-              if (g.a(84, 0)) {
+              if (RadialSelectorRenderer.isGameFeatureEnabled(84, 0)) {
                 ArchiveIndex.field_x.drawRightAligned("" + RegistrationAgreementPane.field_J, 636, 120, 0, -1);
               }
             }
@@ -95,17 +95,17 @@ final class TowerLevelSession {
           }
           if (ol.field_a &&
             BufferedSocket.field_p != null) {
-            BufferedSocket.field_p.a(aa.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, BufferedSocket.field_p.type, 2657, BufferedSocket.field_p.field_u);
+            BufferedSocket.field_p.projectEntityBoundsToScreen(aa.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, BufferedSocket.field_p.type, 2657, BufferedSocket.field_p.field_u);
             BufferedSocket.field_p.b(false, false);
-            BufferedSocket.field_p.a((byte) -86, RichTextWidget.field_R, aa.field_g);
+            BufferedSocket.field_p.drawLevelEntity((byte) -86, RichTextWidget.field_R, aa.field_g);
           }
-          this.b((byte) 6);
+          this.drawAchievementNotification((byte) 6);
           return;
         }
         SoftwareRasterizer.clearRaster();
     }
 
-    final void c(byte param0) {
+    final void queueRunScoreSubmission(byte param0) {
         if (ArchiveIndex.field_o > 0 &&
           !PasswordValidator.field_p &&
           null == kf.field_a) {
@@ -114,7 +114,7 @@ final class TowerLevelSession {
         int var2 = 123 % ((param0 - 34) / 54);
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoMeshesAndMaterials(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
         vg var5 = null;
@@ -171,7 +171,7 @@ final class TowerLevelSession {
         }
     }
 
-    final void a(int param0) {
+    final void tickLevelSession(int param0) {
         int stackIn_6_0 = 0;
         int stackIn_180_0 = 0;
         boolean stackIn_182_1 = false;
@@ -218,7 +218,7 @@ final class TowerLevelSession {
             BufferedSocket.field_p.x = BufferedSocket.field_p.field_r;
             BufferedSocket.field_p.y = BufferedSocket.field_p.field_f;
             if (!GameClientBase.p(-114)) {
-              this.c((byte) -39);
+              this.queueRunScoreSubmission((byte) -39);
             }
             DirectByteStorage.a(true, true, true);
             rc.c((byte) -82);
@@ -450,7 +450,7 @@ final class TowerLevelSession {
         stackIn_180_0 = -73;
         stackIn_182_1 = (DebouncedFieldValidator.field_b) || (ij.field_z);
         hf.updateTooltipTransitionWithIntGuard(stackIn_180_0, stackIn_182_1, InteractiveWidget.field_I, pi.field_c, rj.field_d, true);
-        this.a((byte) -71);
+        this.tickAchievementNotifications((byte) -71);
         rc.c((byte) -82);
         if (gh.field_x &&
           bi.field_f) {
@@ -459,11 +459,11 @@ final class TowerLevelSession {
           rc.c((byte) -82);
           if (var2 != 0 &&
             !GameClientBase.p(-95)) {
-            this.c((byte) 110);
+            this.queueRunScoreSubmission((byte) 110);
           } else {
             if (!GameClientBase.p(-89) &&
               ea.field_e == 8) {
-              this.c((byte) -62);
+              this.queueRunScoreSubmission((byte) -62);
             }
           }
           RegistrationAgreementPane.d(true);
@@ -478,7 +478,7 @@ final class TowerLevelSession {
         }
     }
 
-    final static void a(String param0, int param1) {
+    final static void setPendingDisplayName(String param0, int param1) {
         if (param1 != 10) {
           return;
         }
@@ -489,7 +489,7 @@ final class TowerLevelSession {
         }
     }
 
-    final void b(byte param0) {
+    final void drawAchievementNotification(byte param0) {
         int var18 = 0;
         int var7 = 0;
         int var5 = 0;
@@ -544,7 +544,7 @@ final class TowerLevelSession {
         }
     }
 
-    final void a(byte param0) {
+    final void tickAchievementNotifications(byte param0) {
         int fieldTemp$0 = 0;
         int var2 = -62 % ((-15 - param0) / 35);
         if (null != NetworkArchiveRequest.field_D.first((byte) 124)) {
@@ -558,7 +558,7 @@ final class TowerLevelSession {
         }
     }
 
-    final static void d(int param0) {
+    final static void advanceLevelSelectionTransition(int param0) {
         if (!vc.field_e) {
           cj.field_g = 20;
           ViewportSizingController.field_b = 0;
@@ -588,14 +588,14 @@ final class TowerLevelSession {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearLevelSessionStatics(int param0) {
         field_d = null;
         field_b = null;
         field_c = (PcmSample[][]) null;
         field_l = null;
         if (param0 != 10) {
           ResourceArchive var2 = (ResourceArchive) null;
-          TowerLevelSession.a(88, (ResourceArchive) null);
+          TowerLevelSession.loadStartupLogoMeshesAndMaterials(88, (ResourceArchive) null);
         }
     }
 

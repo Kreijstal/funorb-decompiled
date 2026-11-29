@@ -377,7 +377,7 @@ final class GameScreen {
           if (vc.field_e) {
             if (this.screenId != 9 &&
               this.screenId != 11) {
-              TowerLevelSession.d(param0 - 9169);
+              TowerLevelSession.advanceLevelSelectionTransition(param0 - 9169);
               return;
             }
             return;
@@ -824,7 +824,7 @@ final class GameScreen {
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
           if (ji.field_m != null) {
-            ji.field_m.a((byte) 88);
+            ji.field_m.tickAchievementNotifications((byte) 88);
           }
           if (!GameClientBase.p(-94) &&
             UiComponent.field_o > 0) {
@@ -1831,7 +1831,7 @@ final class GameScreen {
         int var14Lifetime2;
         var28 = TorChallenge.field_F ? 1 : 0;
         try {
-          var3_int = g.a(104, 0) ? 1 : 0;
+          var3_int = RadialSelectorRenderer.isGameFeatureEnabled(104, 0) ? 1 : 0;
           var4 = BufferedSocket.field_n.length;
           if (var3_int == 0) {
             var4 = var4 - AgeValidator.g(25);
@@ -2733,7 +2733,7 @@ final class GameScreen {
                                   this.drawCutscene((byte) -119);
                                   decompiledFrameRemainder1 = (ji.field_m != null);
                                   if (decompiledFrameRemainder1) {
-                                    ji.field_m.b((byte) -118);
+                                    ji.field_m.drawAchievementNotification((byte) -118);
                                     decompiledFrameRemainder1 = (var11 != 0);
                                   }
                                 }
@@ -3918,7 +3918,7 @@ final class GameScreen {
                                               if (decompiledFrameRemainder0) {
                                                 if (!GameClientBase.p(-105) &&
                                                   null != ji.field_m) {
-                                                  ji.field_m.c((byte) 107);
+                                                  ji.field_m.queueRunScoreSubmission((byte) 107);
                                                 }
                                                 DirectByteStorage.a(true, true, true);
                                                 rc.c((byte) -82);
@@ -4189,7 +4189,7 @@ final class GameScreen {
                                 if (this.field_k.isActivationRequested((byte) 42)) {
                                   cf.field_b = 10;
                                   ok.field_b = 0;
-                                  TowerLevelSession.d(335);
+                                  TowerLevelSession.advanceLevelSelectionTransition(335);
                                   GameApplet.screens[10].updateMenuSelectionFromInput(param2 + 0, param0);
                                   GameApplet.screens[11].updateMenuSelectionFromInput(param2 ^ 0, param0);
                                   stackIn_589_0 = (UiComponent.field_o > 0) ? 0 : 7;
@@ -4203,7 +4203,7 @@ final class GameScreen {
                                 }
                                 ok.field_b = 0;
                                 cf.field_b = 10;
-                                TowerLevelSession.d(335);
+                                TowerLevelSession.advanceLevelSelectionTransition(335);
                                 GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
                                 GameApplet.screens[11].updateMenuSelectionFromInput(param2 + 0, param0);
                                 stackIn_600_0 = (UiComponent.field_o <= 0) ? 7 : 0;
@@ -4216,7 +4216,7 @@ final class GameScreen {
                               if (this.field_k.isActivationRequested((byte) 84)) {
                                 cf.field_b = 10;
                                 ok.field_b = 1;
-                                TowerLevelSession.d(param2 + 332);
+                                TowerLevelSession.advanceLevelSelectionTransition(param2 + 332);
                                 GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
                                 GameApplet.screens[11].updateMenuSelectionFromInput(param2 + 0, param0);
                                 stackIn_610_0 = (0 >= UiComponent.field_o) ? 7 : 0;
@@ -4230,7 +4230,7 @@ final class GameScreen {
                               }
                               cf.field_b = 10;
                               ok.field_b = 1;
-                              TowerLevelSession.d(335);
+                              TowerLevelSession.advanceLevelSelectionTransition(335);
                               GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
                               GameApplet.screens[11].updateMenuSelectionFromInput(3, param0);
                               stackIn_621_0 = (UiComponent.field_o > 0) ? 0 : 7;
@@ -4243,7 +4243,7 @@ final class GameScreen {
                             if (this.field_k.isActivationRequested((byte) 73)) {
                               ok.field_b = 2;
                               cf.field_b = 10;
-                              TowerLevelSession.d(335);
+                              TowerLevelSession.advanceLevelSelectionTransition(335);
                               GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
                               GameApplet.screens[11].updateMenuSelectionFromInput(3, param0);
                               stackIn_631_0 = (0 >= UiComponent.field_o) ? 7 : 0;
@@ -4257,7 +4257,7 @@ final class GameScreen {
                             }
                             ok.field_b = 2;
                             cf.field_b = 10;
-                            TowerLevelSession.d(335);
+                            TowerLevelSession.advanceLevelSelectionTransition(335);
                             GameApplet.screens[10].updateMenuSelectionFromInput(3, param0);
                             GameApplet.screens[11].updateMenuSelectionFromInput(3, param0);
                             ec.field_d = -1;

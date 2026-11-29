@@ -140,7 +140,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static void a(LevelEntity param0, int param1) {
-        if (!g.a(105, param1)) {
+        if (!RadialSelectorRenderer.isGameFeatureEnabled(105, param1)) {
           return;
         }
         if (param0.type != 1) {

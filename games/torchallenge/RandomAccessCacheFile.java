@@ -141,7 +141,7 @@ final class RandomAccessCacheFile {
 
     final static void a(boolean param0, String param1) {
         try {
-          TowerLevelSession.a(param1, 10);
+          TowerLevelSession.setPendingDisplayName(param1, 10);
           if (!param0) {
             field_a = (String) null;
           }

@@ -585,7 +585,7 @@ class rc extends DualLinkNode {
             hf.a(240, 100, 15);
           }
           if (!LoginCredentials.isBitSet(16, var4, 116) &&
-            g.a(125, 0) &&
+            RadialSelectorRenderer.isGameFeatureEnabled(125, 0) &&
             RegistrationAgreementPane.field_J >= 150) {
             var5Lifetime6 = 16;
             var6Lifetime1 = 255 - var5Lifetime6;

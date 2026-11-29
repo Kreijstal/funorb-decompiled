@@ -170,7 +170,7 @@ final class dk {
         int var7_int = 0;
         StatefulWidgetStyle var6 = null;
         StatefulWidgetStyle var7 = null;
-        g discarded$0 = null;
+        RadialSelectorRenderer discarded$0 = null;
         ph discarded$1 = null;
         StatefulWidgetStyle var8 = null;
         Sprite[] var9 = null;
@@ -225,7 +225,7 @@ final class dk {
           var7.setFrameSpritesForAllStates((byte) 107, rj.a(39, 8947848));
           var7.createAppearanceForState(1, -27140).setFrameSprites((byte) -76, rj.a(54, 11184810)).setTextColor(-764, 2236962);
           this.field_l = (WidgetRenderer) ((Object) new mc(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new g(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new RadialSelectorRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new ph(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();
           var18.copyStyleTo(param1 + 22245, var8);

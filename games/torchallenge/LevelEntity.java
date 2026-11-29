@@ -101,7 +101,7 @@ final class LevelEntity {
         }
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int getShortestDirectionTowardBounds(int param0, int param1, int param2) {
         int stackIn_31_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
@@ -293,9 +293,9 @@ final class LevelEntity {
               MidiNoteMask.field_m = false;
             }
           }
-          this.g((byte) -85);
+          this.enterDefeatStateIfHealthDepleted((byte) -85);
           if (13 == this.field_L) {
-            this.F(115);
+            this.advanceDefeatedBossMotion(115);
             return;
           }
           if (this.field_G > 0) {
@@ -331,7 +331,7 @@ final class LevelEntity {
                 if (var6 != 2) {
                   return;
                 }
-                var8 = this.a(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+                var8 = this.getShortestDirectionTowardBounds(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
                 if (0 < this.field_G) {
                   var9 = -var8;
                   this.field_h = -(this.field_M >> 2);
@@ -348,7 +348,7 @@ final class LevelEntity {
               if (!this.f(8) &&
                 this.field_lb == 0 &&
                 !this.field_ib) {
-                var8Lifetime4 = this.a(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+                var8Lifetime4 = this.getShortestDirectionTowardBounds(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
                 if (var8Lifetime4 != 0 &&
                   this.field_a != var8Lifetime4) {
                   this.field_lb = 25;
@@ -393,14 +393,14 @@ final class LevelEntity {
                   this.field_ib = false;
                 }
               }
-              var8Lifetime5 = this.a(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+              var8Lifetime5 = this.getShortestDirectionTowardBounds(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
               if (this.field_G > 0) {
                 var9Lifetime4 = -var8Lifetime5;
                 this.field_Q = var9Lifetime4 * this.field_K;
                 this.field_lb = 0;
                 this.field_L = 1;
                 this.field_h = -(this.field_M >> 2);
-                this.j(-123);
+                this.applyVerticalPhysicsWithLanding(-123);
               }
               if (var11 == 0) {
                 return;
@@ -417,7 +417,7 @@ final class LevelEntity {
                 if (this.field_lb <= 0) {
                   var8Lifetime1 = this.m(true);
                   if (0 <= var8Lifetime1) {
-                    var9Lifetime1 = this.a(var4, -21293, var3, var8Lifetime1);
+                    var9Lifetime1 = this.getDirectionTowardNearestLane(var4, -21293, var3, var8Lifetime1);
                     this.field_Q = var9Lifetime1 * this.field_K;
                     this.field_L = 1;
                     this.field_h = this.field_h - this.field_M;
@@ -437,7 +437,7 @@ final class LevelEntity {
                   }
                 }
               }
-              var8Lifetime1Lifetime1 = this.a(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+              var8Lifetime1Lifetime1 = this.getShortestDirectionTowardBounds(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
               if (0 < this.field_G) {
                 var9Lifetime1Lifetime1 = -var8Lifetime1Lifetime1;
                 this.field_lb = 0;
@@ -446,7 +446,7 @@ final class LevelEntity {
                 this.field_h = -(this.field_M >> 2);
               }
               this.a(true, this.field_C, true, true, true);
-              this.j(-123);
+              this.applyVerticalPhysicsWithLanding(-123);
               if (var11 == 0) {
                 return;
               }
@@ -473,7 +473,7 @@ final class LevelEntity {
                   this.field_a = -this.field_a;
                   this.field_Q = 0;
                   if (var11 != 0) {
-                    var8Lifetime2 = this.a(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+                    var8Lifetime2 = this.getShortestDirectionTowardBounds(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
                     if (var8Lifetime2 != 0 &&
                       ~this.field_a != ~var8Lifetime2) {
                       this.field_lb = 25;
@@ -482,7 +482,7 @@ final class LevelEntity {
                 }
               }
             } else {
-              var8Lifetime2 = this.a(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+              var8Lifetime2 = this.getShortestDirectionTowardBounds(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
               if (var8Lifetime2 != 0 &&
                 ~this.field_a != ~var8Lifetime2) {
                 this.field_lb = 25;
@@ -499,7 +499,7 @@ final class LevelEntity {
                 this.k((byte) -115);
               }
             }
-            var9Lifetime3 = this.a(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+            var9Lifetime3 = this.getShortestDirectionTowardBounds(64, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
             if (ni.field_b) {
               ni.field_b = false;
               var10 = -var9Lifetime3;
@@ -522,7 +522,7 @@ final class LevelEntity {
             this.field_L = 2;
           }
           this.a(true, 0, false, true, false);
-          this.j(-125);
+          this.applyVerticalPhysicsWithLanding(-125);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -531,7 +531,7 @@ final class LevelEntity {
         }
     }
 
-    private final void a(Sprite param0, int param1, int param2, int param3) {
+    private final void drawRotatingDefeatedSprite(Sprite param0, int param1, int param2, int param3) {
         RuntimeException runtimeException = null;
         int var5_int = 0;
         RuntimeException stackIn_15_0 = null;
@@ -651,7 +651,7 @@ final class LevelEntity {
           this.field_B = 256 * (this.field_e % 32) / 32;
           this.x = this.field_e / 32;
           this.y = this.field_z / 64;
-          var9 = this.a((byte) -50, vc.field_b) ? 1 : 0;
+          var9 = this.isWithinTileRegion((byte) -50, vc.field_b) ? 1 : 0;
           if (var9 == 0) {
             stackIn_23_0 = null;
             return (LevelEntity) (stackIn_23_0);
@@ -697,7 +697,7 @@ final class LevelEntity {
         }
     }
 
-    private final int a(int param0, int param1, int param2, int param3) {
+    private final int getDirectionTowardNearestLane(int param0, int param1, int param2, int param3) {
         int stackIn_49_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int[][] var5 = null;
@@ -841,7 +841,7 @@ final class LevelEntity {
         int var18Lifetime2;
         var21 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2_int = this.a((byte) -50, fk.field_s) ? 1 : 0;
+          var2_int = this.isWithinTileRegion((byte) -50, fk.field_s) ? 1 : 0;
           if (var2_int == 0) {
             var3_int = fk.field_s[0][0] * 32;
             var4_int = 32 * fk.field_s[0][1] + 32;
@@ -887,18 +887,18 @@ final class LevelEntity {
             if (var11 != 0) {
               var14 = 0;
               var15 = 0;
-              discarded$0 = this.a(var14 != 0, (byte) -127, var15 != 0);
+              discarded$0 = this.moveHorizontallyWithCollision(var14 != 0, (byte) -127, var15 != 0);
             }
             if (var12 != 0) {
               var14Lifetime2 = 1;
-              this.a(true, var14Lifetime2 != 0);
+              this.applyGravityAndResolveVerticalCollision(true, var14Lifetime2 != 0);
             }
             return;
           }
           var3 = ae.field_j;
           var4 = MusicPatchPcmStream.field_n;
           if (param0 < 106) {
-            this.C(92);
+            this.spawnRockProjectile(92);
           }
           var5Lifetime1 = (1 + var3[0][1]) * 32;
           var6Lifetime1 = var3[1][0] * 32;
@@ -954,12 +954,12 @@ final class LevelEntity {
               }
               this.field_h = TextFieldValidator.field_k * var16;
               var18Lifetime2 = 1;
-              this.a(true, var18Lifetime2 != 0);
+              this.applyGravityAndResolveVerticalCollision(true, var18Lifetime2 != 0);
               return;
             }
           }
           if (decompiledFrameCompleted0) {
-            var18Lifetime1 = this.b(false, -1);
+            var18Lifetime1 = this.findContainingVerticalLane(false, -1);
             stackIn_81_0 = -1;
             stackIn_81_1 = ~var18Lifetime1;
           }
@@ -971,12 +971,12 @@ final class LevelEntity {
             }
             return;
           }
-          var19 = this.b((byte) 109, false);
+          var19 = this.findContainingHorizontalLane((byte) 109, false);
           if (var19 < 0) {
             TextFieldValidator.field_k = 1;
             this.field_h = TextFieldValidator.field_k * var16;
             var20 = 1;
-            this.a(true, var20 != 0);
+            this.applyGravityAndResolveVerticalCollision(true, var20 != 0);
             return;
           }
           kf.field_d = 0;
@@ -1137,7 +1137,7 @@ final class LevelEntity {
         }
     }
 
-    private final void b(byte param0) {
+    private final void resetEntityFlagsBeforeTick(byte param0) {
         try {
           int var2_int = -5 / ((17 - param0) / 63);
           this.resetEntityFrameFlags(96);
@@ -1288,7 +1288,7 @@ final class LevelEntity {
         }
     }
 
-    private final void a(boolean param0, boolean param1) {
+    private final void applyGravityAndResolveVerticalCollision(boolean param0, boolean param1) {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -1656,12 +1656,12 @@ final class LevelEntity {
           var2_int = r.field_a[fh.field_e];
           stackIn_4_0 = (ProxySocketConnector.field_o < var2_int) ? 0 : 1;
           var3 = stackIn_4_0;
-          this.g((byte) -69);
+          this.enterDefeatStateIfHealthDepleted((byte) -69);
           if (param0 < 69) {
-            this.a(41, 60, 113, (byte) -4, 97);
+            this.drawBossAnimationFrame(41, 60, 113, (byte) -4, 97);
           }
           if (13 == this.field_L) {
-            this.F(59);
+            this.advanceDefeatedBossMotion(59);
             return;
           }
           if (this.field_G > 0) {
@@ -1831,7 +1831,7 @@ final class LevelEntity {
         }
     }
 
-    private final void u(int param0) {
+    private final void updatePlayerFacingAndComboTimer(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -1897,7 +1897,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean d(int param0, int param1) {
+    private final boolean moveVerticallyWithRockCollision(int param0, int param1) {
         int stackIn_34_0 = 0;
         boolean stackIn_59_0 = false;
         int stackIn_80_0 = 0;
@@ -2033,7 +2033,7 @@ final class LevelEntity {
             return stackIn_12_0;
           }
           if (this.type == 24) {
-            var3Lifetime1 = this.g(param0 + 11198);
+            var3Lifetime1 = this.tickHorizontalProjectile(param0 + 11198);
             stackIn_10_0 = var3Lifetime1;
             return stackIn_10_0;
           }
@@ -2057,7 +2057,7 @@ final class LevelEntity {
           }
           this.K(param0 ^ -30);
           this.e((byte) -70);
-          this.g((byte) -113);
+          this.enterDefeatStateIfHealthDepleted((byte) -113);
           if (this.h(param1, 0) == null) {
             stackIn_39_0 = null;
             return (LevelEntity) (stackIn_39_0);
@@ -2066,7 +2066,7 @@ final class LevelEntity {
             this.field_fb = true;
           }
           if (0 == this.type) {
-            this.u(-91);
+            this.updatePlayerFacingAndComboTimer(-91);
           }
           if (vg.a(this.type, -1)) {
             this.loadEntityMovementFlags((byte) -121, this.type);
@@ -2074,7 +2074,7 @@ final class LevelEntity {
           }
           if (this.type == 28) {
             this.a((byte) -35);
-            this.b((byte) -66);
+            this.resetEntityFlagsBeforeTick((byte) -66);
           }
           this.d(-15777);
           if (28 == this.type) {
@@ -2090,7 +2090,7 @@ final class LevelEntity {
           }
           this.field_O = this.i((byte) 116);
           if (this.field_O) {
-            this.j(false);
+            this.markEntityDefeatedAndStop(false);
           }
           if (this.field_lb > 0) {
             this.field_lb = this.field_lb - 1;
@@ -2181,20 +2181,20 @@ final class LevelEntity {
                     this.field_O = this.g(false);
                   }
                 } else {
-                  this.field_O = this.d(-119, 1);
-                  if (this.k(false) == null) {
+                  this.field_O = this.moveVerticallyWithRockCollision(-119, 1);
+                  if (this.advanceDefeatedEntityHorizontalMotion(false) == null) {
                     stackIn_277_0 = null;
                     return (LevelEntity) (stackIn_277_0);
                   }
                 }
                 kf.a(this, this.field_y, param0 - 21);
                 if (this.field_O) {
-                  this.j(false);
+                  this.markEntityDefeatedAndStop(false);
                 } else {
                   if (this.type == 7 &&
                     0 >= this.field_D) {
                     this.field_O = true;
-                    this.j(false);
+                    this.markEntityDefeatedAndStop(false);
                   } else {
                     if (this.field_ab &&
                       this.field_L != 2 &&
@@ -2220,7 +2220,7 @@ final class LevelEntity {
                     }
                     if (this.field_ib &&
                       this.type == 3) {
-                      this.C(-126);
+                      this.spawnRockProjectile(-126);
                     }
                     if ((0 == this.type)) {
                       this.l(false);
@@ -2266,7 +2266,7 @@ final class LevelEntity {
               (decompiledFrameRemainder1) &&
               (decompiledFrameRemainder0)) {
               aj.a((byte) -94, this, this.field_y);
-              this.a(true, false);
+              this.applyGravityAndResolveVerticalCollision(true, false);
               if (0 == this.type) {
                 this.v(12);
                 if (var5 != 0) {
@@ -2277,7 +2277,7 @@ final class LevelEntity {
               }
               kf.a(this, this.field_y, param0 - 21);
               if (this.field_O) {
-                this.j(false);
+                this.markEntityDefeatedAndStop(false);
                 decompiledFrameRemainder10 = (var5 != 0);
               }
               if (decompiledFrameRemainder10) {
@@ -2317,7 +2317,7 @@ final class LevelEntity {
                 this.field_h < MenuFontResources.field_f) {
                 this.field_h = this.field_h + 1;
               }
-              this.a(true, false);
+              this.applyGravityAndResolveVerticalCollision(true, false);
               if (0 < this.field_h) {
                 this.field_L = 2;
                 if (vg.a(this.type, -1)) {
@@ -2334,7 +2334,7 @@ final class LevelEntity {
               }
               kf.a(this, this.field_y, 8);
               if (this.field_O) {
-                this.j(false);
+                this.markEntityDefeatedAndStop(false);
                 decompiledFrameRemainder10 = (var5 != 0);
               }
               if ((decompiledFrameRemainder10) &&
@@ -2387,7 +2387,7 @@ final class LevelEntity {
                 aj.a((byte) -123, this, this.field_y);
               }
               var3_int = this.field_D;
-              this.a(true, false);
+              this.applyGravityAndResolveVerticalCollision(true, false);
               this.field_D = var3_int;
               if (this.field_L == 0 &&
                 24 >= this.field_D) {
@@ -2397,7 +2397,7 @@ final class LevelEntity {
                 this.v(param0 ^ 17);
                 if (var5 != 0) {
                   if (this.type == 28) {
-                    this.e(false);
+                    this.advanceHorizontalMovementAndStopOnCollision(false);
                     this.field_O = this.g(false);
                   } else {
                     this.field_O = this.g(false);
@@ -2405,7 +2405,7 @@ final class LevelEntity {
                 }
               } else {
                 if (this.type == 28) {
-                  this.e(false);
+                  this.advanceHorizontalMovementAndStopOnCollision(false);
                   if (var5 != 0) {
                     this.field_O = this.g(false);
                   }
@@ -2416,7 +2416,7 @@ final class LevelEntity {
               if (vg.a(this.type, -1)) {
                 kf.a(this, this.field_y, 8);
                 if (this.field_O) {
-                  this.j(false);
+                  this.markEntityDefeatedAndStop(false);
                   decompiledFrameRemainder10 = (var5 != 0);
                 }
               }
@@ -2481,15 +2481,15 @@ final class LevelEntity {
           }
           if ((decompiledFrameRemainder10) &&
             (decompiledFrameRemainder7)) {
-            discarded$1 = this.d(param0 - 102, -1);
+            discarded$1 = this.moveVerticallyWithRockCollision(param0 - 102, -1);
             decompiledFrameRemainder10 = (var5 != 0);
           }
           if (decompiledFrameRemainder10) {
             if (!this.field_cb ||
               !this.field_q) {
               aj.a((byte) -102, this, this.field_y);
-              discarded$2 = this.d(120, 1);
-              discarded$3 = this.k(false);
+              discarded$2 = this.moveVerticallyWithRockCollision(120, 1);
+              discarded$3 = this.advanceDefeatedEntityHorizontalMotion(false);
               kf.a(this, this.field_y, 8);
               decompiledFrameRemainder10 = (var5 != 0);
             }
@@ -2546,7 +2546,7 @@ final class LevelEntity {
             FullscreenFocusCanvas.field_a = true;
           }
           if (kf.field_d == 0) {
-            var5 = this.b((byte) 109, false);
+            var5 = this.findContainingHorizontalLane((byte) 109, false);
             var6 = this.c((byte) -74);
             var7 = StrongCacheEntry.a(-1, var6, var5, -1) ? 1 : 0;
             if (var3 == 0 &&
@@ -2554,8 +2554,8 @@ final class LevelEntity {
               return;
             }
           }
-          var5Lifetime1 = this.b(false, -1);
-          var6Lifetime1 = BufferedSocket.field_p.b(false, -1);
+          var5Lifetime1 = this.findContainingVerticalLane(false, -1);
+          var6Lifetime1 = BufferedSocket.field_p.findContainingVerticalLane(false, -1);
           if (var3 == 0 &&
             var4 == 0 &&
             var5Lifetime1 != var6Lifetime1) {
@@ -2640,7 +2640,7 @@ final class LevelEntity {
         int var6 = 0;
         try {
           if (param0 != 12) {
-            discarded$0 = this.d(-114, -51);
+            discarded$0 = this.moveVerticallyWithRockCollision(-114, -51);
           }
           var2_int = vj.field_c;
           if (this.field_n &&
@@ -2679,7 +2679,7 @@ final class LevelEntity {
               stackIn_53_0 = 0;
             }
             var5 = stackIn_53_0;
-            var6 = this.a(var4 != 0, (byte) -127, var5 != 0) ? 1 : 0;
+            var6 = this.moveHorizontallyWithCollision(var4 != 0, (byte) -127, var5 != 0) ? 1 : 0;
             if (var6 != 0) {
               this.field_Q = 0;
             }
@@ -2745,7 +2745,7 @@ final class LevelEntity {
         }
     }
 
-    private final void g(byte param0) {
+    private final void enterDefeatStateIfHealthDepleted(byte param0) {
         RuntimeException decompiledCaughtException = null;
         LevelEntity var2 = null;
         int var2_int = 0;
@@ -2811,7 +2811,7 @@ final class LevelEntity {
         }
     }
 
-    private final int b(boolean param0, int param1) {
+    private final int findContainingVerticalLane(boolean param0, int param1) {
         int[][] var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -2896,7 +2896,7 @@ final class LevelEntity {
         int var4Lifetime1;
         try {
           var4 = 0;
-          var5 = this.a((byte) -50, fk.field_s) ? 1 : 0;
+          var5 = this.isWithinTileRegion((byte) -50, fk.field_s) ? 1 : 0;
           if (var5 == 0) {
             if (!BufferedCacheFile.field_e) {
               stackIn_10_0 = !(BufferedCacheFile.field_e);
@@ -2907,7 +2907,7 @@ final class LevelEntity {
             this.field_h = 0;
             return;
           }
-          var6 = this.b(false, -1);
+          var6 = this.findContainingVerticalLane(false, -1);
           if (var6 < 0) {
             kf.field_d = 2;
             this.field_Q = 0;
@@ -2924,7 +2924,7 @@ final class LevelEntity {
           var8 = this.c((byte) -74);
           var4Lifetime1 = StrongCacheEntry.a(-1, var8, var7, var6) ? 1 : 0;
           if (var4Lifetime1 != 0) {
-            this.d((byte) 120, var6);
+            this.moveTowardLaneTopEdge((byte) 120, var6);
           }
           if (IntrusiveDeque.a(var6, var7, var8, -22981)) {
             stackIn_40_0 = !(ql.field_j);
@@ -2939,8 +2939,8 @@ final class LevelEntity {
           if (param0 != 29647) {
             this.variant = 96;
           }
-          discarded$0 = this.a(var2_int != 0, (byte) -127, var3 != 0);
-          var9 = this.b((byte) 109, var4Lifetime1 != 0);
+          discarded$0 = this.moveHorizontallyWithCollision(var2_int != 0, (byte) -127, var3 != 0);
+          var9 = this.findContainingHorizontalLane((byte) 109, var4Lifetime1 != 0);
           if (var7 == var9) {
             this.field_Q = 0;
             kf.field_d = 0;
@@ -3270,7 +3270,7 @@ final class LevelEntity {
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param0 != 359) {
-            this.e(false);
+            this.advanceHorizontalMovementAndStopOnCollision(false);
           }
           if (param1 == 1) {
             this.resetEntityFrameFlags(96);
@@ -3293,7 +3293,7 @@ final class LevelEntity {
             if (this.variant <= 1) {
               return;
             }
-            this.b(true);
+            this.faceTowardPlayer(true);
             this.field_k = true;
             if (var4 == 0) {
               return;
@@ -3335,7 +3335,7 @@ final class LevelEntity {
               if (this.variant <= 1) {
                 return;
               }
-              this.b(true);
+              this.faceTowardPlayer(true);
               this.field_k = true;
               if (var4 == 0) {
                 return;
@@ -3349,7 +3349,7 @@ final class LevelEntity {
             if (this.variant <= 1) {
               return;
             }
-            this.b(true);
+            this.faceTowardPlayer(true);
             this.field_k = true;
             if (var4 == 0) {
               return;
@@ -3379,7 +3379,7 @@ final class LevelEntity {
               }
               if (this.field_T ||
                 2 != this.variant ||
-                !this.a((byte) -25, this.field_a) &&
+                !this.canTraverseAdjacentTowerSurface((byte) -25, this.field_a) &&
                 !this.field_k) {
                 if (this.variant > 0) {
                   this.field_D = this.field_D + 1;
@@ -3389,7 +3389,7 @@ final class LevelEntity {
                   if (this.field_D > 112 &&
                     BufferedSocket.field_p.y > this.y) {
                     if (this.variant > 1) {
-                      this.b(true);
+                      this.faceTowardPlayer(true);
                     }
                     this.field_t = true;
                     this.field_j = true;
@@ -3412,7 +3412,7 @@ final class LevelEntity {
                   return;
                 }
               }
-              this.b(true);
+              this.faceTowardPlayer(true);
               this.field_k = true;
               this.field_D = 0;
               if (var4 == 0) {
@@ -3461,7 +3461,7 @@ final class LevelEntity {
                 }
               }
               if (2 == this.variant) {
-                this.b(true);
+                this.faceTowardPlayer(true);
                 this.field_k = true;
               }
               this.field_fb = true;
@@ -3480,7 +3480,7 @@ final class LevelEntity {
             this.resetEntityFrameFlags(96);
             if (this.variant > 0 &&
               this.field_L == 2) {
-              this.b(true);
+              this.faceTowardPlayer(true);
               this.field_k = true;
             }
             if (this.variant > 1) {
@@ -3489,7 +3489,7 @@ final class LevelEntity {
             if (this.field_D > 200) {
               this.field_D = 0;
               this.field_ab = true;
-              this.b(true);
+              this.faceTowardPlayer(true);
               this.field_k = true;
             }
             if (this.field_a > 0) {
@@ -3924,7 +3924,7 @@ final class LevelEntity {
         }
     }
 
-    private final int b(byte param0, boolean param1) {
+    private final int findContainingHorizontalLane(byte param0, boolean param1) {
         int[][] var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -3942,7 +3942,7 @@ final class LevelEntity {
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param0 != 109) {
-            this.j(false);
+            this.markEntityDefeatedAndStop(false);
           }
           var3 = SocketConnector.field_c;
           var7 = this.field_e;
@@ -4036,9 +4036,9 @@ final class LevelEntity {
           var9 = r.field_a[fh.field_e];
           stackIn_5_0 = (var9 > ProxySocketConnector.field_o) ? 0 : 1;
           var10 = stackIn_5_0;
-          this.g((byte) 104);
+          this.enterDefeatStateIfHealthDepleted((byte) 104);
           if (this.field_L == 13) {
-            this.F(87);
+            this.advanceDefeatedBossMotion(87);
             return;
           }
           if (this.field_G > 0) {
@@ -4063,7 +4063,7 @@ final class LevelEntity {
           if (kf.field_d == 0) {
             this.field_ib = false;
             this.a(true);
-            if (this.j((byte) 58)) {
+            if (this.hasBossReachedDamageThreshold((byte) 58)) {
               this.m(-30719);
             }
             if (this.field_a == 0) {
@@ -4071,8 +4071,8 @@ final class LevelEntity {
             }
             var4 = 1;
             var5 = 0;
-            this.g(this.field_a, 85);
-            var6 = this.a(var4 != 0, (byte) -127, var5 != 0) ? 1 : 0;
+            this.accelerateInFacingDirection(this.field_a, 85);
+            var6 = this.moveHorizontallyWithCollision(var4 != 0, (byte) -127, var5 != 0) ? 1 : 0;
             if (var6 != 0) {
               this.field_a = -this.field_a;
               this.field_Q = 0;
@@ -4087,7 +4087,7 @@ final class LevelEntity {
             this.field_L = 2;
             this.field_ib = false;
             var7 = 0;
-            this.a(true, var7 != 0);
+            this.applyGravityAndResolveVerticalCollision(true, var7 != 0);
             if (this.field_L == 0) {
               this.field_ib = false;
               kf.field_d = 2;
@@ -4109,16 +4109,16 @@ final class LevelEntity {
               kf.field_d = 1;
             }
             var4Lifetime1 = 0;
-            this.g(this.field_a, 76);
+            this.accelerateInFacingDirection(this.field_a, 76);
             var5Lifetime1 = 0;
-            var6Lifetime1 = this.a(var4Lifetime1 != 0, (byte) -127, var5Lifetime1 != 0) ? 1 : 0;
+            var6Lifetime1 = this.moveHorizontallyWithCollision(var4Lifetime1 != 0, (byte) -127, var5Lifetime1 != 0) ? 1 : 0;
             if (var6Lifetime1 != 0) {
               kf.field_d = 3;
               this.field_h = -this.field_M;
               this.field_Q = 0;
             }
             var11Lifetime1 = TextLayout.b((byte) 84, BufferedSocket.field_p.y);
-            if (this.j((byte) 112) ||
+            if (this.hasBossReachedDamageThreshold((byte) 112) ||
               var11Lifetime1 < 0 ||
               var11Lifetime1 == 2) {
               this.m(-30719);
@@ -4132,11 +4132,11 @@ final class LevelEntity {
             this.a(true);
             this.field_ib = false;
             if (!wh.field_b) {
-              this.g(this.field_a, param0 ^ 24905);
+              this.accelerateInFacingDirection(this.field_a, param0 ^ 24905);
             }
             var7Lifetime1 = 0;
             this.field_L = 2;
-            this.a(true, var7Lifetime1 != 0);
+            this.applyGravityAndResolveVerticalCollision(true, var7Lifetime1 != 0);
             if (0 == this.field_L) {
               wh.field_b = false;
               this.field_ib = false;
@@ -4148,7 +4148,7 @@ final class LevelEntity {
             }
             var4Lifetime2 = 1;
             var5Lifetime2 = 0;
-            var6Lifetime2 = this.a(var4Lifetime2 != 0, (byte) -127, var5Lifetime2 != 0) ? 1 : 0;
+            var6Lifetime2 = this.moveHorizontallyWithCollision(var4Lifetime2 != 0, (byte) -127, var5Lifetime2 != 0) ? 1 : 0;
             if (var6Lifetime2 != 0 &&
               !wh.field_b) {
               this.field_Q = 0;
@@ -4157,14 +4157,14 @@ final class LevelEntity {
           }
           if (kf.field_d != 4) {
             if (param0 != 24888) {
-              this.u(123);
+              this.updatePlayerFacingAndComboTimer(123);
             }
             if (kf.field_d == 5) {
               this.a(true);
               var5Lifetime3 = 0;
               var4Lifetime3 = 1;
-              this.g(this.field_a, param0 - 24809);
-              var6Lifetime3 = this.a(var4Lifetime3 != 0, (byte) -127, var5Lifetime3 != 0) ? 1 : 0;
+              this.accelerateInFacingDirection(this.field_a, param0 - 24809);
+              var6Lifetime3 = this.moveHorizontallyWithCollision(var4Lifetime3 != 0, (byte) -127, var5Lifetime3 != 0) ? 1 : 0;
               if (var6Lifetime3 != 0 &&
                 var10 == 0) {
                 kf.field_d = 1;
@@ -4175,9 +4175,9 @@ final class LevelEntity {
               }
               this.field_L = 2;
               var7Lifetime2 = 0;
-              this.a(true, var7Lifetime2 != 0);
+              this.applyGravityAndResolveVerticalCollision(true, var7Lifetime2 != 0);
               if (this.field_L == 0) {
-                var11Lifetime2 = this.h(-26698);
+                var11Lifetime2 = this.findOverlappingHorizontalBand(-26698);
                 if (var11Lifetime2 < 0) {
                   kf.field_d = TextLayout.b((byte) 84, this.y);
                   if (kf.field_d < 0) {
@@ -4191,7 +4191,7 @@ final class LevelEntity {
                 this.field_ib = false;
                 if (var10 != 0 &&
                   this.isOnSameSideOfBoundaryAsPlayer(-16517) &&
-                  this.isAtOrAbovePlayerHeight(32)) {
+                  this.isAtOrBelowPlayer(32)) {
                   this.field_h = -this.field_M;
                   kf.field_d = 5;
                   this.field_Q = this.field_K * this.field_a;
@@ -4223,12 +4223,12 @@ final class LevelEntity {
             return;
           }
           boolean decompiledFrameRemainder0 = true;
-          this.g(this.field_a, 98);
+          this.accelerateInFacingDirection(this.field_a, 98);
           var5Lifetime4 = 0;
           var4Lifetime4 = 0;
-          var6Lifetime4 = this.a(var4Lifetime4 != 0, (byte) -127, var5Lifetime4 != 0) ? 1 : 0;
+          var6Lifetime4 = this.moveHorizontallyWithCollision(var4Lifetime4 != 0, (byte) -127, var5Lifetime4 != 0) ? 1 : 0;
           if (var6Lifetime4 != 0) {
-            var11Lifetime3 = this.h(param0 - 51586);
+            var11Lifetime3 = this.findOverlappingHorizontalBand(param0 - 51586);
             if (var11Lifetime3 < 0) {
               if (this.w(param0 ^ 24873)) {
                 WhirlpoolHasher.field_e = 0;
@@ -4295,7 +4295,7 @@ final class LevelEntity {
               if (var10 != 0 ||
                 var18 != 0) {
                 boolean decompiledSharedTail0 = (this.isOnSameSideOfBoundaryAsPlayer(-16517) &&
-                  this.isAtOrAbovePlayerHeight(param0 - 24856));
+                  this.isAtOrBelowPlayer(param0 - 24856));
                 if (!decompiledSharedTail0) {
                   kf.field_d = 3;
                   decompiledSharedTail0 = (var18 != 0);
@@ -4346,10 +4346,10 @@ final class LevelEntity {
         var6 = TorChallenge.field_F ? 1 : 0;
         try {
           if (1 == fh.field_e) {
-            var2_int = this.b((byte) 109, false);
-            discarded$0 = this.b(false, -1);
+            var2_int = this.findContainingHorizontalLane((byte) 109, false);
+            discarded$0 = this.findContainingVerticalLane(false, -1);
             var3 = -1;
-            var4 = this.c(1) ? 1 : 0;
+            var4 = this.isCenterAtOrAboveRegionMidpoint(1) ? 1 : 0;
             var5 = 0;
             if (var2_int >= 0) {
               stackIn_9_1 = !(param0);
@@ -4421,12 +4421,12 @@ final class LevelEntity {
             this.field_mb = true;
             var3Lifetime1 = 1;
           }
-          var4Lifetime1 = this.a(var2_intLifetime1 != 0, (byte) -127, var3Lifetime1 != 0) ? 1 : 0;
+          var4Lifetime1 = this.moveHorizontallyWithCollision(var2_intLifetime1 != 0, (byte) -127, var3Lifetime1 != 0) ? 1 : 0;
           if (var4Lifetime1 != 0) {
             this.field_Q = 0;
           }
           var5Lifetime1 = param0 ? 1 : 0;
-          this.a(true, var5Lifetime1 != 0);
+          this.applyGravityAndResolveVerticalCollision(true, var5Lifetime1 != 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -4599,7 +4599,7 @@ final class LevelEntity {
             }
           }
           if (param0 > -89) {
-            discarded$1 = this.g(-27);
+            discarded$1 = this.tickHorizontalProjectile(-27);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -4940,7 +4940,7 @@ final class LevelEntity {
         }
     }
 
-    private final void e(boolean param0) {
+    private final void advanceHorizontalMovementAndStopOnCollision(boolean param0) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -4966,7 +4966,7 @@ final class LevelEntity {
               this.field_K < (this.field_a * this.field_Q)) {
               var2_int = 0;
             }
-            var4 = this.a(var2_int != 0, (byte) -127, var3 != 0) ? 1 : 0;
+            var4 = this.moveHorizontallyWithCollision(var2_int != 0, (byte) -127, var3 != 0) ? 1 : 0;
             if (var4 != 0) {
               this.field_Q = 0;
             }
@@ -5053,7 +5053,7 @@ final class LevelEntity {
         }
     }
 
-    private final void d(byte param0, int param1) {
+    private final void moveTowardLaneTopEdge(byte param0, int param1) {
         int[] var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -5088,7 +5088,7 @@ final class LevelEntity {
             this.field_h = 0;
           }
           var10 = 1;
-          this.a(true, var10 != 0);
+          this.applyGravityAndResolveVerticalCollision(true, var10 != 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -5315,7 +5315,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean isAtOrAbovePlayerHeight(int param0) {
+    private final boolean isAtOrBelowPlayer(int param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -5323,7 +5323,7 @@ final class LevelEntity {
         try {
           var2_int = BufferedSocket.field_p.field_z;
           if (param0 != 32) {
-            this.e(false);
+            this.advanceHorizontalMovementAndStopOnCollision(false);
           }
           var3 = this.field_z;
           return !(var2_int > var3);
@@ -5375,7 +5375,7 @@ final class LevelEntity {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void projectEntityBoundsToScreen(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         RuntimeException decompiledCaughtException = null;
         int var9_int = 0;
         RuntimeException var9 = null;
@@ -5435,7 +5435,7 @@ final class LevelEntity {
             }
           }
           if (param6 != 2657) {
-            this.j(false);
+            this.markEntityDefeatedAndStop(false);
           }
           var19 = (0 > var17) && (var21 == 0) ? (-1) : (1);
           var17 = var17 * var19;
@@ -5548,7 +5548,7 @@ final class LevelEntity {
         }
     }
 
-    private final void b(boolean param0) {
+    private final void faceTowardPlayer(boolean param0) {
         int stackIn_14_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -5868,7 +5868,7 @@ final class LevelEntity {
         }
     }
 
-    private final LevelEntity g(int param0) {
+    private final LevelEntity tickHorizontalProjectile(int param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -5921,7 +5921,7 @@ final class LevelEntity {
         int stackIn_36_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3_int = this.c(1) ? 1 : 0;
+          var3_int = this.isCenterAtOrAboveRegionMidpoint(1) ? 1 : 0;
           if (param0) {
             stackIn_2_0 = -5;
             return stackIn_2_0;
@@ -6077,7 +6077,7 @@ final class LevelEntity {
               var7Lifetime1--;
               this.field_Q = var7Lifetime1 * var6_intLifetime1;
             }
-            var8 = this.a(param2, (byte) -127, param4) ? 1 : 0;
+            var8 = this.moveHorizontallyWithCollision(param2, (byte) -127, param4) ? 1 : 0;
             if (var8 != 0 &&
               !param0) {
               this.field_Q = 0;
@@ -6180,7 +6180,7 @@ final class LevelEntity {
           this.field_C = FullscreenNoticeType.field_k[var3_int][this.variant];
           this.field_L = 0;
           if (param1 <= 41) {
-            this.a(-49, 35, 18, 17, 35, 117, -19, 68);
+            this.projectEntityBoundsToScreen(-49, 35, 18, 17, 35, 117, -19, 68);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -6190,7 +6190,7 @@ final class LevelEntity {
         }
     }
 
-    private final void g(int param0, int param1) {
+    private final void accelerateInFacingDirection(int param0, int param1) {
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
@@ -6615,7 +6615,7 @@ final class LevelEntity {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    private final void drawEnemyOrProjectileFrame(int param0, int param1, int param2, int param3, int param4, int param5) {
         int stackIn_7_0 = 0;
         int stackIn_11_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -6711,30 +6711,30 @@ final class LevelEntity {
                     if (0 == this.field_P &&
                       !this.field_T) {
                       if (var9 == 0) {
-                        this.a(param1, param0, -128 + this.field_B, this.y, this.x, 22, 2657, -128 + this.field_u);
+                        this.projectEntityBoundsToScreen(param1, param0, -128 + this.field_B, this.y, this.x, 22, 2657, -128 + this.field_u);
                       }
                       if (var9 != 0 ||
                         var15 != 0) {
-                        this.a(param1, param0, 256 * (16 + (this.field_I - pl.field_b[AccountRegistrationPanel.field_T[22]])) / 32 + this.field_B, this.y, this.x, 22, 2657, -128 + this.field_u);
+                        this.projectEntityBoundsToScreen(param1, param0, 256 * (16 + (this.field_I - pl.field_b[AccountRegistrationPanel.field_T[22]])) / 32 + this.field_B, this.y, this.x, 22, 2657, -128 + this.field_u);
                       }
                       ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], MusicPatchNode.field_n[1] - MusicPatchNode.field_n[0], ae.field_s[AccountRegistrationPanel.field_T[22]]);
                       if ((var15 != 0) && (this.field_P == 1 &&
                         !this.field_T)) {
                         if (var9 != 0) {
-                          this.a(param1, param0, this.field_B + (-32 + (-pl.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
+                          this.projectEntityBoundsToScreen(param1, param0, this.field_B + (-32 + (-pl.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
                         }
-                        this.a(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
+                        this.projectEntityBoundsToScreen(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
                         ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], ae.field_s[AccountRegistrationPanel.field_T[22]]);
                       }
                     } else {
                       if (this.field_P == 1 &&
                         !this.field_T) {
                         if (var9 != 0) {
-                          this.a(param1, param0, this.field_B + (-32 + (-pl.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
+                          this.projectEntityBoundsToScreen(param1, param0, this.field_B + (-32 + (-pl.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
                         }
                         if (var9 == 0 ||
                           var15 != 0) {
-                          this.a(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
+                          this.projectEntityBoundsToScreen(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
                         }
                         ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], ae.field_s[AccountRegistrationPanel.field_T[22]]);
                       }
@@ -6775,7 +6775,7 @@ final class LevelEntity {
                             var7_intLifetime1 = param2;
                             if (4 == this.field_g &&
                               var12 == 0) {
-                              this.a(IndexedSpriteState.field_i, var8Lifetime1, var7_intLifetime1, 102);
+                              this.drawRotatingDefeatedSprite(IndexedSpriteState.field_i, var8Lifetime1, var7_intLifetime1, 102);
                               if (var15 == 0) {
                                 break regionExit1;
                               }
@@ -6807,7 +6807,7 @@ final class LevelEntity {
                           ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, -param2 + param5, var10);
                           SectorCacheStore.field_f.bindAsTarget(100);
                           SoftwareRasterizer.restoreClip(bf.field_l);
-                          this.a(mb.field_e, var8Lifetime1, var7_intLifetime1, 34);
+                          this.drawRotatingDefeatedSprite(mb.field_e, var8Lifetime1, var7_intLifetime1, 34);
                           if (var15 == 0) {
                             break regionExit1;
                           }
@@ -6820,7 +6820,7 @@ final class LevelEntity {
                             var7_intLifetime1 = -96 + param5 + (-param2 + param2);
                             if (4 == this.field_g &&
                               var12 == 0) {
-                              this.a(jj.field_e, var8Lifetime1, var7_intLifetime1, 103);
+                              this.drawRotatingDefeatedSprite(jj.field_e, var8Lifetime1, var7_intLifetime1, 103);
                               if (var15 == 0) {
                                 break regionExit1;
                               }
@@ -6839,7 +6839,7 @@ final class LevelEntity {
                         var7_intLifetime1 = param5 + (-param2 - 96) + param2;
                         if (4 == this.field_g &&
                           var12 == 0) {
-                          this.a(jj.field_e, var8Lifetime1, var7_intLifetime1, 74);
+                          this.drawRotatingDefeatedSprite(jj.field_e, var8Lifetime1, var7_intLifetime1, 74);
                           if (var15 == 0) {
                             break regionExit1;
                           }
@@ -6980,7 +6980,7 @@ final class LevelEntity {
         }
     }
 
-    private final void j(boolean param0) {
+    private final void markEntityDefeatedAndStop(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -7003,7 +7003,7 @@ final class LevelEntity {
         }
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawLevelEntity(byte param0, int param1, int param2) {
         int[][] stackIn_132_0;
         int stackIn_132_1;
         int stackIn_132_2;
@@ -7060,7 +7060,7 @@ final class LevelEntity {
           if (var5 > var4_int) {
             var11 = null;
             if (vg.a(this.type, -1)) {
-              this.a(param1, param2, var4_int, var6, 47, var5);
+              this.drawEnemyOrProjectileFrame(param1, param2, var4_int, var6, 47, var5);
             }
             var13 = 0;
             if (this.type >= 8 &&
@@ -7296,7 +7296,7 @@ final class LevelEntity {
                 BufferedSocket.field_p.field_L != 19 &&
                 20 != BufferedSocket.field_p.field_L &&
                 18 != BufferedSocket.field_p.field_L) {
-                this.a(var12, param2, var6, var4_int, var5, (byte) -119);
+                this.drawPlayerAfterimageTrail(var12, param2, var6, var4_int, var5, (byte) -119);
                 if (var19 == 0) {
                   return;
                 }
@@ -7311,7 +7311,7 @@ final class LevelEntity {
               if (this.type != 28) {
                 return;
               }
-              this.a(var12, var6, var5, (byte) -66, var4_int);
+              this.drawBossAnimationFrame(var12, var6, var5, (byte) -66, var4_int);
               if (var19 == 0) {
                 return;
               }
@@ -7513,7 +7513,7 @@ final class LevelEntity {
               if (2 == fh.field_e &&
                 this.field_L == 8 &&
                 !FullscreenFocusCanvas.field_a) {
-                this.d((byte) 62);
+                this.spawnHorizontalProjectile((byte) 62);
                 FullscreenFocusCanvas.field_a = true;
               }
               this.field_L = 0;
@@ -7532,7 +7532,7 @@ final class LevelEntity {
             if (2 == fh.field_e &&
               this.field_L == 8 &&
               !FullscreenFocusCanvas.field_a) {
-              this.d((byte) -117);
+              this.spawnHorizontalProjectile((byte) -117);
               FullscreenFocusCanvas.field_a = true;
             }
             lc.field_r = false;
@@ -7582,7 +7582,7 @@ final class LevelEntity {
             } else {
               stackIn_15_3 = false;
             }
-            var2_int = this.a(stackIn_11_1, (byte) stackIn_14_2, stackIn_15_3) ? 1 : 0;
+            var2_int = this.moveHorizontallyWithCollision(stackIn_11_1, (byte) stackIn_14_2, stackIn_15_3) ? 1 : 0;
             if (var2_int != 0) {
               if (this.type == 6) {
                 AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 4, BufferedSocket.field_p.x, 25, this.variant);
@@ -7715,7 +7715,7 @@ final class LevelEntity {
         }
     }
 
-    private final int h(int param0) {
+    private final int findOverlappingHorizontalBand(int param0) {
         int[][] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -7768,7 +7768,7 @@ final class LevelEntity {
         boolean stackIn_38_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = this.a((byte) -50, fk.field_s) ? 1 : 0;
+          var2_int = this.isWithinTileRegion((byte) -50, fk.field_s) ? 1 : 0;
           if (var2_int == 0) {
             kf.field_d = 2;
             this.field_h = 0;
@@ -7779,7 +7779,7 @@ final class LevelEntity {
             this.field_Q = 0;
             return;
           }
-          var3 = this.b((byte) 109, false);
+          var3 = this.findContainingHorizontalLane((byte) 109, false);
           if (var3 < 0) {
             kf.field_d = 2;
             if (!BufferedCacheFile.field_e) {
@@ -7797,8 +7797,8 @@ final class LevelEntity {
           TextFieldValidator.field_k = this.f(-16452, var3);
           this.adjustVerticalVelocityTowardTarget(-1);
           var5 = 1;
-          this.a(true, var5 != 0);
-          var6 = this.b(true, -1);
+          this.applyGravityAndResolveVerticalCollision(true, var5 != 0);
+          var6 = this.findContainingVerticalLane(true, -1);
           if (~var4 == ~var6) {
             kf.field_d = 1;
             if (!BufferedCacheFile.field_e) {
@@ -7815,7 +7815,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean a(byte param0, int[][] param1) {
+    private final boolean isWithinTileRegion(byte param0, int[][] param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -7833,7 +7833,7 @@ final class LevelEntity {
           var3_int = 32 * param1[0][0];
           var4 = 32 * (1 + param1[0][1]);
           if (param0 != -50) {
-            this.b((byte) -32);
+            this.resetEntityFlagsBeforeTick((byte) -32);
           }
           var5 = 64 * param1[1][0];
           var6 = 64 * (1 + param1[1][1]);
@@ -7893,7 +7893,7 @@ final class LevelEntity {
             stackIn_13_0 = 256 - (param1 - var6) * 256 / (h.field_b[7][AccountRegistrationPanel.field_T[3]][0] * 2 - 2);
             if (var8 == 0) {
               var5_int = stackIn_13_0;
-              this.a(param2, param0, SecondaryNodeDeque.field_j[var6][1], SecondaryNodeDeque.field_j[var6][2], SecondaryNodeDeque.field_j[var6][0], this.type, 2657, SecondaryNodeDeque.field_j[var6][3]);
+              this.projectEntityBoundsToScreen(param2, param0, SecondaryNodeDeque.field_j[var6][1], SecondaryNodeDeque.field_j[var6][2], SecondaryNodeDeque.field_j[var6][0], this.type, 2657, SecondaryNodeDeque.field_j[var6][3]);
               wh.field_f[var6].drawScaledAlpha(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], MusicPatchNode.field_n[1] - MusicPatchNode.field_n[0], this.field_w, var5_int);
               var6++;
               continue;
@@ -7912,7 +7912,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean c(int param0) {
+    private final boolean isCenterAtOrAboveRegionMidpoint(int param0) {
         int[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -8095,12 +8095,12 @@ final class LevelEntity {
           }
           stackIn_107_1 = true;
           stackIn_108_2 = (this.field_L != 10);
-          this.a(stackIn_107_1, stackIn_108_2);
+          this.applyGravityAndResolveVerticalCollision(stackIn_107_1, stackIn_108_2);
           if (this.field_Q != 0) {
             stackIn_115_1 = (9 != this.field_L);
             stackIn_118_2 = -127;
             stackIn_119_3 = (this.field_L != 10);
-            var11 = this.a(stackIn_115_1, (byte) stackIn_118_2, stackIn_119_3) ? 1 : 0;
+            var11 = this.moveHorizontallyWithCollision(stackIn_115_1, (byte) stackIn_118_2, stackIn_119_3) ? 1 : 0;
             if (var11 != 0) {
               this.field_Q = 0;
             }
@@ -8113,7 +8113,7 @@ final class LevelEntity {
         }
     }
 
-    private final void C(int param0) {
+    private final void spawnRockProjectile(int param0) {
         RuntimeException decompiledCaughtException = null;
         LevelEntity var2 = null;
         RuntimeException var2_ref = null;
@@ -8150,7 +8150,7 @@ final class LevelEntity {
         }
     }
 
-    private final void d(byte param0) {
+    private final void spawnHorizontalProjectile(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -8239,7 +8239,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean a(LevelEntity param0, int param1, boolean param2) {
+    private final boolean playerAttackBoundsOverlapEntity(LevelEntity param0, int param1, boolean param2) {
         RuntimeException stackIn_33_0 = null;
         StringBuilder stackIn_33_1 = null;
         String stackIn_34_2 = null;
@@ -8311,7 +8311,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean a(boolean param0, byte param1, boolean param2) {
+    private final boolean moveHorizontallyWithCollision(boolean param0, byte param1, boolean param2) {
         int stackIn_65_0 = 0;
         TowerSceneRenderer stackIn_71_0;
         int stackIn_71_1;
@@ -8330,7 +8330,7 @@ final class LevelEntity {
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param1 != -127) {
-            this.a(83, -26, -56, 4, -8, -73, -64, -26);
+            this.projectEntityBoundsToScreen(83, -26, -56, 4, -8, -73, -64, -26);
           }
           var4_int = this.field_B;
           this.field_B = this.field_B + this.field_Q;
@@ -8426,7 +8426,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean a(byte param0, int param1) {
+    private final boolean canTraverseAdjacentTowerSurface(byte param0, int param1) {
         boolean discarded$0 = false;
         int stackIn_80_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -8445,7 +8445,7 @@ final class LevelEntity {
         var11 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param0 != -25) {
-            discarded$0 = this.a((LevelEntity) null, 57, false);
+            discarded$0 = this.playerAttackBoundsOverlapEntity((LevelEntity) null, 57, false);
           }
           var3_int = this.field_e;
           var4 = this.field_z - this.field_w;
@@ -8531,7 +8531,7 @@ final class LevelEntity {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, byte param5) {
+    private final void drawPlayerAfterimageTrail(int param0, int param1, int param2, int param3, int param4, byte param5) {
         int stackIn_24_0 = 0;
         int stackIn_24_1 = 0;
         int stackIn_63_0 = 0;
@@ -8671,7 +8671,7 @@ final class LevelEntity {
           }
           var17 = stackIn_63_0;
           while (var16 > var17) {
-            this.a(param1, RichTextWidget.field_R, id.field_d[var17][1], id.field_d[var17][2], id.field_d[var17][0], this.type, 2657, id.field_d[var17][3]);
+            this.projectEntityBoundsToScreen(param1, RichTextWidget.field_R, id.field_d[var17][1], id.field_d[var17][2], id.field_d[var17][0], this.type, 2657, id.field_d[var17][3]);
             var9 = MusicPatchNode.field_n[2];
             var7_int = MusicPatchNode.field_n[0];
             var8 = MusicPatchNode.field_n[1];
@@ -8763,7 +8763,7 @@ final class LevelEntity {
         }
     }
 
-    private final void F(int param0) {
+    private final void advanceDefeatedBossMotion(int param0) {
         boolean discarded$2 = false;
         LevelEntity discarded$3 = null;
         RuntimeException var2 = null;
@@ -8785,12 +8785,12 @@ final class LevelEntity {
             bi.field_f = true;
           }
           aj.a((byte) -105, this, this.field_y);
-          discarded$2 = this.d(-125, 1);
+          discarded$2 = this.moveVerticallyWithRockCollision(-125, 1);
           if (this.field_a == 0) {
             this.field_a = 1;
           }
           this.field_Q = this.field_Q + this.field_a;
-          discarded$3 = this.k(false);
+          discarded$3 = this.advanceDefeatedEntityHorizontalMotion(false);
           kf.a(this, this.field_y, 8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -9000,7 +9000,7 @@ final class LevelEntity {
         }
     }
 
-    private final LevelEntity k(boolean param0) {
+    private final LevelEntity advanceDefeatedEntityHorizontalMotion(boolean param0) {
         Object stackIn_51_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -9012,7 +9012,7 @@ final class LevelEntity {
         try {
           var2_int = 0;
           if (param0) {
-            this.b((byte) -1);
+            this.resetEntityFlagsBeforeTick((byte) -1);
           }
           if (this.field_Q < 0) {
             var2_int = -1;
@@ -9422,7 +9422,7 @@ final class LevelEntity {
         }
     }
 
-    private final void j(int param0) {
+    private final void applyVerticalPhysicsWithLanding(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -9430,7 +9430,7 @@ final class LevelEntity {
         try {
           var2_int = -124 / ((-86 - param0) / 35);
           var3 = 0;
-          this.a(true, var3 != 0);
+          this.applyGravityAndResolveVerticalCollision(true, var3 != 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -9439,7 +9439,7 @@ final class LevelEntity {
         }
     }
 
-    private final boolean j(byte param0) {
+    private final boolean hasBossReachedDamageThreshold(byte param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -9448,7 +9448,7 @@ final class LevelEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 31) {
-            this.g((byte) 80);
+            this.enterDefeatStateIfHealthDepleted((byte) 80);
           }
           var2_int = r.field_a[fh.field_e];
           stackIn_7_0 = (ProxySocketConnector.field_o < var2_int) ? 0 : 1;
@@ -9609,7 +9609,7 @@ final class LevelEntity {
           }
           if (var10 != 0 ||
             var9 != 0 || var12 != 0) {
-            if (this.a(param0, 2, param2) &&
+            if (this.playerAttackBoundsOverlapEntity(param0, 2, param2) &&
               param0.field_db > 0) {
               stackIn_68_0 = 1;
             } else {
@@ -9736,7 +9736,7 @@ final class LevelEntity {
             discarded$0 = this.setCameraRelativeEntityColumn((byte) -31, param0);
             if (param0.field_cb) {
               param0.field_O = true;
-              param0.j(false);
+              param0.markEntityDefeatedAndStop(false);
             }
           }
           if (this.field_L != 9) {
@@ -10023,12 +10023,12 @@ final class LevelEntity {
           }
           stackIn_139_1 = true;
           stackIn_140_2 = (10 != this.field_L);
-          this.a(stackIn_139_1, stackIn_140_2);
+          this.applyGravityAndResolveVerticalCollision(stackIn_139_1, stackIn_140_2);
           if (this.field_Q != 0) {
             stackIn_147_1 = (this.field_L != 9);
             stackIn_150_2 = -127;
             stackIn_151_3 = (this.field_L != 10);
-            var12 = this.a(stackIn_147_1, (byte) stackIn_150_2, stackIn_151_3) ? 1 : 0;
+            var12 = this.moveHorizontallyWithCollision(stackIn_147_1, (byte) stackIn_150_2, stackIn_151_3) ? 1 : 0;
             if (var12 != 0) {
               this.field_Q = 0;
             }
@@ -10052,7 +10052,7 @@ final class LevelEntity {
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param0) {
-            discarded$0 = this.c(12);
+            discarded$0 = this.isCenterAtOrAboveRegionMidpoint(12);
           }
           var2_int = vj.field_c;
           if (!this.field_ib) {
@@ -10153,7 +10153,7 @@ final class LevelEntity {
         }
     }
 
-    private final void a(int param0, int param1, int param2, byte param3, int param4) {
+    private final void drawBossAnimationFrame(int param0, int param1, int param2, byte param3, int param4) {
         int stackIn_5_0 = 0;
         int stackIn_33_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -10237,7 +10237,7 @@ final class LevelEntity {
             SoftwareRasterizer.saveClip(bf.field_l);
             vd.field_d[fh.field_e].bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
-            g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawFlippedHorizontal(0, 0);
+            RadialSelectorRenderer.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawFlippedHorizontal(0, 0);
             SectorCacheStore.field_f.bindAsTarget(123);
             SoftwareRasterizer.restoreClip(bf.field_l);
           }
@@ -10252,10 +10252,10 @@ final class LevelEntity {
               }
               if (var6_int == 0 ||
                 var17 != 0) {
-                g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
+                RadialSelectorRenderer.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
               }
               SectorCacheStore.field_f.bindAsTarget(124);
-              this.a(FrameTimer.field_a[fh.field_e], param1, param0 + param4, 89);
+              this.drawRotatingDefeatedSprite(FrameTimer.field_a[fh.field_e], param1, param0 + param4, 89);
               decompiledFrameRemainder0 = (var17 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -10264,7 +10264,7 @@ final class LevelEntity {
                 decompiledFrameRemainder0 = (var17 != 0);
               }
               if (decompiledFrameRemainder0) {
-                g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(param0 + param4, param1, var8, var7);
+                RadialSelectorRenderer.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(param0 + param4, param1, var8, var7);
                 decompiledFrameRemainder0 = (var17 != 0);
               }
             }
@@ -10294,7 +10294,7 @@ final class LevelEntity {
             FrameTimer.field_a[fh.field_e].bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             if (var6_int == 0) {
-              g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
+              RadialSelectorRenderer.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
             }
             if (var6_int != 0 ||
               var17 != 0) {

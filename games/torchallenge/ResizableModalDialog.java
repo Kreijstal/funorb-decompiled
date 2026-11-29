@@ -419,7 +419,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         try {
           vk.field_h = param2 * ol.b(-128) / 1000;
           GameApplet.a(0, param3);
-          TowerLevelSession.a(-2681, param3);
+          TowerLevelSession.loadStartupLogoMeshesAndMaterials(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);
           AccountRegistrationPanel.k(-50);
           WhirlpoolHasher.b((byte) 112);

@@ -326,8 +326,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var10 != 0 ||
             param3 == 2 &&
             var11 != 0) {
-            var14.a(param0, param2, var14.field_B, var14.y, var14.x, var14.type, 2657, var14.field_u);
-            var14.a((byte) -117, param2, param0);
+            var14.projectEntityBoundsToScreen(param0, param2, var14.field_B, var14.y, var14.x, var14.type, 2657, var14.field_u);
+            var14.drawLevelEntity((byte) -117, param2, param0);
             var7 = var6_ref;
           }
           var12++;

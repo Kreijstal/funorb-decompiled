@@ -22,7 +22,7 @@ final class TowerWallArtwork {
         var2.writeByte(2, (byte) 122);
     }
 
-    public static void a(int param0) {
+    public static void clearTowerWallArtworkStatics(int param0) {
         field_b = null;
         field_c = null;
         field_f = null;
