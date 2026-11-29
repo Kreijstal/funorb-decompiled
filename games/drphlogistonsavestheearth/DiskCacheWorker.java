@@ -5,7 +5,7 @@ final class DiskCacheWorker implements Runnable {
     static PlatformTaskDispatcher field_h;
     static String field_f;
     static java.awt.Canvas field_g;
-    private hl field_b;
+    private CursorBackedSecondaryDeque field_b;
     static int field_c;
     static long field_i;
     private Thread field_d;
@@ -28,7 +28,7 @@ final class DiskCacheWorker implements Runnable {
               var2_ref = this.field_b;
               synchronized (var2_ref) {
                 regionExit1: {
-                  var6 = (DiskArchiveRequest) (this.field_b.d(5518));
+                  var6 = (DiskArchiveRequest) (this.field_b.removeFirst(5518));
                   if (var5 != 0) {
                     decompiledRegionSelector0 = 0;
                   } else {
@@ -237,7 +237,7 @@ final class DiskCacheWorker implements Runnable {
             if (param1 >= -112) {
               this.readNow(62, 59, (SectorCacheStore) null);
             }
-            this.field_b.a(param0, 0);
+            this.field_b.addLast(param0, 0);
             this.field_e = this.field_e + 1;
             this.field_b.notifyAll();
           }
@@ -329,7 +329,7 @@ final class DiskCacheWorker implements Runnable {
           var5 = this.field_b;
           synchronized (var5) {
             boolean decompiledFrameCompleted0 = true;
-            var6 = (DiskArchiveRequest) (this.field_b.a(true));
+            var6 = (DiskArchiveRequest) (this.field_b.beginForward(true));
             while (var6 != null) {
               stackIn_17_0 = compareLongs(~var6.secondaryKey, ~(long)param1);
               if (var8 != 0) {
@@ -345,7 +345,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_10_0 = var4;
                 return stackIn_10_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_b.c(97));
+              var6 = (DiskArchiveRequest) (this.field_b.nextForward(97));
             }
             if (decompiledFrameCompleted0) {
               decompiledRegionSelector0 = 1;
@@ -488,7 +488,7 @@ final class DiskCacheWorker implements Runnable {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        this.field_b = new hl();
+        this.field_b = new CursorBackedSecondaryDeque();
         this.field_a = false;
         this.field_e = 0;
         try {

@@ -55,11 +55,11 @@ final class LevelSession {
     private int field_b;
     private int[] field_cb;
     private int field_f;
-    private ck[] field_k;
+    private ParticleTrail[] field_k;
     private int field_C;
     private int field_i;
     int field_X;
-    private ck[] field_h;
+    private ParticleTrail[] field_h;
     private boolean field_eb;
     private PcmSampleStream field_z;
     int field_fb;
@@ -163,7 +163,7 @@ final class LevelSession {
                   SingleChildWidgetContainer.field_F.drawAdditive(var10 + 300, 200, 256);
                   break;
                 }
-                var11 = wi.field_f[var2];
+                var11 = AccountAndArchiveServices.field_f[var2];
                 var12 = LoginPanel.field_Q[var2] - var9 / md.field_c[var2];
                 var13 = we.field_e[var2];
                 var14 = ContentTransitionDialog.field_ib[var2];
@@ -520,7 +520,7 @@ final class LevelSession {
         this.field_u = 0;
         IntrusiveNode.field_f = 0;
         this.field_S = 0;
-        hl.field_d = false;
+        CursorBackedSecondaryDeque.field_d = false;
         cj.field_b = 0;
         return;
     }
@@ -587,12 +587,12 @@ final class LevelSession {
         var3 = 68 % ((16 - param0) / 58);
         if (null != cj.field_e) {
           var2Lifetime1 = 0;
-          while (!(ck.field_j.length <= var2Lifetime1)) {
+          while (!(ParticleTrail.field_j.length <= var2Lifetime1)) {
             if (var4 != 0) {
               break;
             }
-            if (null != ck.field_j[var2Lifetime1]) {
-              ck.field_j[var2Lifetime1].a(true);
+            if (null != ParticleTrail.field_j[var2Lifetime1]) {
+              ParticleTrail.field_j[var2Lifetime1].a(true);
             }
             var2Lifetime1++;
           }
@@ -1015,12 +1015,12 @@ final class LevelSession {
         var3 = 0;
         scanLoop1: while (true) {
           if (var3 < this.field_h.length) {
-            this.field_h[var3].c(param0 + 5650);
+            this.field_h[var3].drawParticleTrail(param0 + 5650);
             stackIn_36_0 = ~this.field_u;
             stackIn_36_1 = -1;
             if (var4 != 0) {
               if (stackIn_36_0 > stackIn_36_1) {
-                this.field_k[var3].c(-1);
+                this.field_k[var3].drawParticleTrail(-1);
                 var3++;
                 return;
               }
@@ -1055,7 +1055,7 @@ final class LevelSession {
           }
           var3 = 0;
           while (var3 < this.field_k.length) {
-            this.field_k[var3].c(-1);
+            this.field_k[var3].drawParticleTrail(-1);
             var3++;
             if (var4 != 0) {
               return;
@@ -1193,13 +1193,13 @@ final class LevelSession {
               if (di.field_c != 13) {
                 continue;
               }
-              if (null != rh.field_b) {
-                var6 = rh.field_b;
+              if (null != DequeCursor.field_b) {
+                var6 = DequeCursor.field_b;
                 ArrayBlockSupport.copyIntRange(SoftwareRasterizer.field_l, 0, var6.field_B, 0, var6.field_B.length);
               } else {
-                rh.field_b = SpriteAndRasterEffects.copyRasterToRgbSprite();
+                DequeCursor.field_b = SpriteAndRasterEffects.copyRasterToRgbSprite();
               }
-              rh.field_b.bindAsRenderTarget();
+              DequeCursor.field_b.bindAsRenderTarget();
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, 255);
               ArchiveRequest.field_C.setAsRasterTarget(117);
               ek.a(-78, false, 1);
@@ -1253,7 +1253,7 @@ final class LevelSession {
                     boolean decompiledFrameRemainder0 = true;
                     if (var7 != null) {
                       if (var7.a(false) ||
-                        wh.field_v[var5.field_Q] ||
+                        WeightedCacheEntry.field_v[var5.field_Q] ||
                         !(0 < var7.field_H)) {
                         if (!(!cj.field_c[var5.field_Q])) {
                           var7.field_o = var7.field_o + 1.0;
@@ -1325,7 +1325,7 @@ final class LevelSession {
         var2 = -((double)BufferedSocket.field_a / -150.0) + 1.0;
         BufferedSocket.field_a = BufferedSocket.field_a + 1;
         this.field_N = (double)(-MusicPatchPcmStream.field_l) + (double)(275 + MusicPatchPcmStream.field_l) * var2;
-        if (ck.field_f[83]) {
+        if (ParticleTrail.field_f[83]) {
           BufferedSocket.field_a = BufferedSocket.field_a + 10;
           return;
         }
@@ -1360,7 +1360,7 @@ final class LevelSession {
             var4 = stackIn_12_0;
             if (var3.field_Q != 6 &&
               var3.field_Q != 37) {
-              if (!wh.field_v[var3.field_Q]) {
+              if (!WeightedCacheEntry.field_v[var3.field_Q]) {
                 stackIn_18_0 = (!var3.field_s) ? 16 : 1;
                 var5 = stackIn_18_0;
                 this.a(-var5 + this.field_gb, 0);
@@ -1375,7 +1375,7 @@ final class LevelSession {
               this.c(var3, -128);
             } else {
               this.b(var3, 122);
-              this.d((byte) -82, wh.field_x[var3.field_Q]);
+              this.d((byte) -82, WeightedCacheEntry.field_x[var3.field_Q]);
               if (var3.a(false)) {
               }
               this.a(114, (gf) null, var3);
@@ -1522,10 +1522,10 @@ final class LevelSession {
             this.field_c = this.field_c + (-0.5 + Math.random());
             this.field_j = this.field_j + (-0.4 + Math.random());
             if (this.field_k == null) {
-              this.field_k = new ck[10];
+              this.field_k = new ParticleTrail[10];
               var3 = 0;
               while (this.field_k.length > var3) {
-                this.field_k[var3] = new ck();
+                this.field_k[var3] = new ParticleTrail();
                 var3++;
                 if (var4 != 0) {
                   decompiledFrameCompleted1 = false;
@@ -1537,7 +1537,7 @@ final class LevelSession {
               var3 = 0;
             }
             while (var3 < this.field_k.length) {
-              this.field_k[var3].a((int)this.field_D + hi.a(MusicPatchEnvelope.field_e, 4, this.field_l), var2 / 4, 1049600, -104, 1, (int)this.field_N + hi.a(MusicPatchPcmStream.field_l, 4, this.field_l));
+              this.field_k[var3].advanceAndEmitTrailParticle((int)this.field_D + hi.a(MusicPatchEnvelope.field_e, 4, this.field_l), var2 / 4, 1049600, -104, 1, (int)this.field_N + hi.a(MusicPatchPcmStream.field_l, 4, this.field_l));
               var3++;
               if (var4 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -1604,23 +1604,23 @@ final class LevelSession {
         int var3;
         int var2Lifetime1;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        if (ck.field_f[98]) {
+        if (ParticleTrail.field_f[98]) {
           SingleChildWidgetContainer.field_C[0] = true;
           this.field_j = this.field_j - 0.5;
         }
-        if (ck.field_f[99]) {
+        if (ParticleTrail.field_f[99]) {
           this.field_j = this.field_j + 0.5;
           SingleChildWidgetContainer.field_C[1] = true;
         }
-        if (ck.field_f[96]) {
+        if (ParticleTrail.field_f[96]) {
           this.field_c = this.field_c - 0.5;
           SingleChildWidgetContainer.field_C[2] = true;
         }
-        if (ck.field_f[97]) {
+        if (ParticleTrail.field_f[97]) {
           this.field_c = this.field_c + 0.5;
           SingleChildWidgetContainer.field_C[3] = true;
         }
-        if (ck.field_f[81] &&
+        if (ParticleTrail.field_f[81] &&
           this.field_O) {
           pa.field_c = this.field_J;
           DisplayNameSelectionPanel.field_J = ib.field_t;
@@ -1637,13 +1637,13 @@ final class LevelSession {
           }
           s.field_e = stackIn_15_0;
         }
-        stackIn_21_1 = !(ck.field_f[81]);
+        stackIn_21_1 = !(ParticleTrail.field_f[81]);
         this.field_O = stackIn_21_1;
         if (param0 != 215) {
           return;
         }
         boolean decompiledFrameRemainder3 = true;
-        if (ck.field_f[TextLayout.field_e] &&
+        if (ParticleTrail.field_f[TextLayout.field_e] &&
           0 != ib.field_t) {
           if (!nc.field_J[this.levelNumber][0]) {
             this.field_Z = 50;
@@ -1661,11 +1661,11 @@ final class LevelSession {
           decompiledFrameRemainder3 = (var3 != 0);
         }
         if (decompiledFrameRemainder3) {
-          if (!ck.field_f[ArchiveRequest.field_A] ||
+          if (!ParticleTrail.field_f[ArchiveRequest.field_A] ||
             ib.field_t == 1) {
-            if ((!ck.field_f[IntrusiveDeque.field_f] ||
+            if ((!ParticleTrail.field_f[IntrusiveDeque.field_f] ||
               2 == ib.field_t) &&
-              (decompiledFrameRemainder3 = !(!ck.field_f[lf.field_c])) &&
+              (decompiledFrameRemainder3 = !(!ParticleTrail.field_f[lf.field_c])) &&
               (decompiledFrameRemainder3 = (ib.field_t != 3))) {
               if (nc.field_J[this.levelNumber][3]) {
                 pa.field_c = this.field_J;
@@ -1720,20 +1720,20 @@ final class LevelSession {
             s.field_e = true;
           }
         }
-        if ((ck.field_f[83] ||
-          ck.field_f[84]) &&
+        if ((ParticleTrail.field_f[83] ||
+          ParticleTrail.field_f[84]) &&
           (this.field_S == 0 &&
           this.field_J >= this.field_b &&
           0 >= ValidationStatusIcon.field_J)) {
           if (ib.field_t == 3) {
-            ol.field_d = true;
+            WeightedReferenceCache.field_d = true;
           }
           this.field_S = this.field_A;
           lg.field_g = true;
         }
         boolean decompiledFrameRemainder2 = true;
-        if (!ck.field_f[82] &&
-          !ck.field_f[WhirlpoolHasher.field_a] ||
+        if (!ParticleTrail.field_f[82] &&
+          !ParticleTrail.field_f[WhirlpoolHasher.field_a] ||
           !this.n(param0 ^ 176)) {
           if (this.field_u > 50) {
             this.a(23, (byte) 113);
@@ -1771,51 +1771,51 @@ final class LevelSession {
         boolean decompiledFrameRemainder1 = true;
         if (WhirlpoolHasher.field_j >= 2) {
           if (!this.field_W) {
-            this.field_W = ck.field_f[12];
+            this.field_W = ParticleTrail.field_f[12];
             decompiledFrameRemainder1 = (var3 != 0);
           }
           if (decompiledFrameRemainder1) {
-            if (ck.field_f[11]) {
-              if (ck.field_f[25]) {
+            if (ParticleTrail.field_f[11]) {
+              if (ParticleTrail.field_f[25]) {
                 ModalDialogHost.setTargetFrameRate(0, 1);
               }
-              if (ck.field_f[16]) {
+              if (ParticleTrail.field_f[16]) {
                 ModalDialogHost.setTargetFrameRate(0, 2);
               }
-              if (ck.field_f[17]) {
+              if (ParticleTrail.field_f[17]) {
                 ModalDialogHost.setTargetFrameRate(param0 ^ 215, 4);
               }
-              if (ck.field_f[18]) {
+              if (ParticleTrail.field_f[18]) {
                 ModalDialogHost.setTargetFrameRate(0, 8);
               }
-              if (ck.field_f[19]) {
+              if (ParticleTrail.field_f[19]) {
                 ModalDialogHost.setTargetFrameRate(0, 16);
               }
-              if (ck.field_f[20]) {
+              if (ParticleTrail.field_f[20]) {
                 ModalDialogHost.setTargetFrameRate(param0 - 215, 32);
               }
-              if (ck.field_f[21]) {
+              if (ParticleTrail.field_f[21]) {
                 ModalDialogHost.setTargetFrameRate(param0 - 215, 50);
               }
-              if (ck.field_f[22]) {
+              if (ParticleTrail.field_f[22]) {
                 ModalDialogHost.setTargetFrameRate(0, 100);
               }
             }
-            if (ck.field_f[10]) {
+            if (ParticleTrail.field_f[10]) {
               this.field_W = true;
               this.d((byte) -53, 1234567);
             }
-            if (ck.field_f[88]) {
+            if (ParticleTrail.field_f[88]) {
               this.field_W = true;
               this.d((byte) -87, -this.field_H);
             }
-            if (ck.field_f[103]) {
+            if (ParticleTrail.field_f[103]) {
               this.field_W = true;
               this.field_w = 0;
               this.d(-6111);
             }
             boolean decompiledFrameCompleted0 = true;
-            if (ck.field_f[85]) {
+            if (ParticleTrail.field_f[85]) {
               this.field_W = true;
               var2Lifetime1 = 0;
               while (var2Lifetime1 < this.field_n.length) {
@@ -1831,387 +1831,387 @@ final class LevelSession {
               }
             }
             if ((decompiledFrameCompleted0) &&
-              (ck.field_f[27])) {
+              (ParticleTrail.field_f[27])) {
               this.field_F = true;
               this.field_W = true;
             }
             boolean decompiledFrameRemainder0 = true;
             if (0 == (this.field_J & 15)) {
-              if (ck.field_f[90]) {
+              if (ParticleTrail.field_f[90]) {
                 this.field_W = true;
                 this.a(119, (double)hi.a(430, 4, this.field_l), 640.0, false, false);
               }
-              if (ck.field_f[89]) {
+              if (ParticleTrail.field_f[89]) {
                 this.field_W = true;
                 this.a(hi.a(430, 4, this.field_l), false, hi.a(77, 4, this.field_l), 640, 0, true);
               }
-              if (ck.field_f[80] &&
-                ck.field_f[86]) {
+              if (ParticleTrail.field_f[80] &&
+                ParticleTrail.field_f[86]) {
                 this.field_W = true;
-                if (ck.field_f[16]) {
+                if (ParticleTrail.field_f[16]) {
                   this.a(0, 255, (byte) -105);
                 }
-                if (ck.field_f[17]) {
+                if (ParticleTrail.field_f[17]) {
                   this.a(1, 254, (byte) -118);
                 }
-                if (ck.field_f[18]) {
+                if (ParticleTrail.field_f[18]) {
                   this.a(2, 253, (byte) -81);
                 }
-                if (ck.field_f[19]) {
+                if (ParticleTrail.field_f[19]) {
                   this.a(3, 252, (byte) -77);
                 }
-                if (ck.field_f[20]) {
+                if (ParticleTrail.field_f[20]) {
                   this.a(4, 251, (byte) -83);
                 }
-                if (ck.field_f[21]) {
+                if (ParticleTrail.field_f[21]) {
                   this.a(5, 250, (byte) -107);
                 }
-                if (ck.field_f[22]) {
+                if (ParticleTrail.field_f[22]) {
                   this.a(6, 249, (byte) -121);
                 }
-                if (ck.field_f[23]) {
+                if (ParticleTrail.field_f[23]) {
                   this.a(7, 248, (byte) -105);
                 }
-                if (ck.field_f[24]) {
+                if (ParticleTrail.field_f[24]) {
                   this.a(8, 247, (byte) -90);
                 }
-                if (ck.field_f[25]) {
+                if (ParticleTrail.field_f[25]) {
                   this.a(9, 246, (byte) -92);
                 }
-                if (ck.field_f[32]) {
+                if (ParticleTrail.field_f[32]) {
                   this.a(10, 245, (byte) -105);
                 }
-                if (ck.field_f[33]) {
+                if (ParticleTrail.field_f[33]) {
                   this.a(11, 244, (byte) -80);
                 }
-                if (ck.field_f[34]) {
+                if (ParticleTrail.field_f[34]) {
                   this.a(12, 243, (byte) -107);
                 }
-                decompiledFrameRemainder0 = !(!ck.field_f[35]);
+                decompiledFrameRemainder0 = !(!ParticleTrail.field_f[35]);
                 if (decompiledFrameRemainder0) {
                   this.a(13, 242, (byte) -96);
                   decompiledFrameRemainder0 = (var3 != 0);
                 }
               }
               if (decompiledFrameRemainder0) {
-                if (ck.field_f[80] &&
-                  !ck.field_f[86]) {
+                if (ParticleTrail.field_f[80] &&
+                  !ParticleTrail.field_f[86]) {
                   this.field_W = true;
-                  if (ck.field_f[16]) {
+                  if (ParticleTrail.field_f[16]) {
                     this.field_d[this.f(0)] = new ib(640.0, 215.0, 1, false, false);
                   }
-                  if (ck.field_f[17]) {
+                  if (ParticleTrail.field_f[17]) {
                     this.field_d[this.f(0)] = new ib(640.0, 215.0, 2, false, false);
                   }
-                  if (ck.field_f[18]) {
+                  if (ParticleTrail.field_f[18]) {
                     this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, 215))] = new ib(640.0, 215.0, 3, false, false);
                   }
-                  if (ck.field_f[19]) {
+                  if (ParticleTrail.field_f[19]) {
                     this.field_d[this.f(0)] = new ib(640.0, 215.0, 4, false, false);
                   }
-                  if (ck.field_f[20]) {
+                  if (ParticleTrail.field_f[20]) {
                     this.field_d[this.f(0)] = new ib(640.0, 215.0, 5, false, false);
                   }
-                  if (ck.field_f[21]) {
+                  if (ParticleTrail.field_f[21]) {
                     this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, 215))] = new ib(640.0, 215.0, 6, false, false);
                   }
-                  decompiledFrameRemainder0 = !(!ck.field_f[22]);
+                  decompiledFrameRemainder0 = !(!ParticleTrail.field_f[22]);
                   if (decompiledFrameRemainder0) {
                     this.field_d[this.f(0)] = new ib(640.0, 215.0, 7, false, false);
                     decompiledFrameRemainder0 = (var3 != 0);
                   }
                 }
-                if ((decompiledFrameRemainder0) && (ck.field_f[86] &&
-                  !ck.field_f[80])) {
+                if ((decompiledFrameRemainder0) && (ParticleTrail.field_f[86] &&
+                  !ParticleTrail.field_f[80])) {
                   this.field_W = true;
-                  if (!ck.field_f[102]) {
-                    if (ck.field_f[16]) {
+                  if (!ParticleTrail.field_f[102]) {
+                    if (ParticleTrail.field_f[16]) {
                       this.a(250, true, 0, 640, 0, true);
                     }
-                    if (ck.field_f[17]) {
+                    if (ParticleTrail.field_f[17]) {
                       this.a(215, true, 1, 640, 0, true);
                     }
-                    if (ck.field_f[18]) {
+                    if (ParticleTrail.field_f[18]) {
                       this.a(215, true, 2, 640, 0, true);
                     }
-                    if (ck.field_f[19]) {
+                    if (ParticleTrail.field_f[19]) {
                       this.a(215, true, 3, 640, 0, true);
                     }
-                    if (ck.field_f[20]) {
+                    if (ParticleTrail.field_f[20]) {
                       this.a(215, true, 4, 640, 0, true);
                     }
-                    if (ck.field_f[21]) {
+                    if (ParticleTrail.field_f[21]) {
                       this.a(215, true, 5, 640, 0, true);
                     }
-                    if (ck.field_f[22]) {
+                    if (ParticleTrail.field_f[22]) {
                       this.a(215, true, 6, 640, 0, true);
                     }
-                    if (ck.field_f[23]) {
+                    if (ParticleTrail.field_f[23]) {
                       this.a(215, true, 7, 640, 0, true);
                     }
-                    if (ck.field_f[24]) {
+                    if (ParticleTrail.field_f[24]) {
                       this.a(215, true, 8, 640, 0, true);
                     }
-                    if (ck.field_f[25]) {
+                    if (ParticleTrail.field_f[25]) {
                       this.a(215, true, 9, 640, 0, true);
                     }
-                    if (ck.field_f[26]) {
+                    if (ParticleTrail.field_f[26]) {
                       this.a(215, true, 10, 640, 0, true);
                     }
-                    if (ck.field_f[27]) {
+                    if (ParticleTrail.field_f[27]) {
                       this.a(215, true, 11, 640, 0, true);
                     }
-                    if (ck.field_f[32]) {
+                    if (ParticleTrail.field_f[32]) {
                       this.a(215, true, 12, 640, 0, true);
                     }
-                    if (ck.field_f[33]) {
+                    if (ParticleTrail.field_f[33]) {
                       this.a(215, true, 13, 640, 0, true);
                     }
-                    if (ck.field_f[34]) {
+                    if (ParticleTrail.field_f[34]) {
                       this.a(215, true, 14, 640, 0, true);
                     }
-                    if (ck.field_f[35]) {
+                    if (ParticleTrail.field_f[35]) {
                       this.a(215, true, 15, 640, 0, true);
                     }
-                    if (ck.field_f[36]) {
+                    if (ParticleTrail.field_f[36]) {
                       this.a(215, true, 16, 640, 0, true);
                     }
-                    if (ck.field_f[37]) {
+                    if (ParticleTrail.field_f[37]) {
                       this.a(215, true, 17, 640, 0, true);
                     }
-                    if (ck.field_f[38]) {
+                    if (ParticleTrail.field_f[38]) {
                       this.a(215, true, 18, 640, 0, true);
                     }
-                    if (ck.field_f[39]) {
+                    if (ParticleTrail.field_f[39]) {
                       this.a(215, true, 19, 640, 0, true);
                     }
-                    if (ck.field_f[40]) {
+                    if (ParticleTrail.field_f[40]) {
                       this.a(215, true, 20, 640, 0, true);
                     }
-                    if (ck.field_f[41]) {
+                    if (ParticleTrail.field_f[41]) {
                       this.a(215, true, 21, 640, 0, true);
                     }
-                    if (ck.field_f[42]) {
+                    if (ParticleTrail.field_f[42]) {
                       this.a(215, true, 22, 640, 0, true);
                     }
-                    if (ck.field_f[43]) {
+                    if (ParticleTrail.field_f[43]) {
                       this.a(215, true, 23, 640, 0, true);
                     }
-                    if (ck.field_f[48]) {
+                    if (ParticleTrail.field_f[48]) {
                       this.a(215, true, 24, 640, 0, true);
                     }
-                    if (ck.field_f[49]) {
+                    if (ParticleTrail.field_f[49]) {
                       this.a(215, true, 25, 640, 0, true);
                     }
-                    if (ck.field_f[50]) {
+                    if (ParticleTrail.field_f[50]) {
                       this.a(215, true, 26, 640, 0, true);
                     }
-                    if (ck.field_f[51]) {
+                    if (ParticleTrail.field_f[51]) {
                       this.a(215, true, 27, 640, 0, true);
                     }
-                    if (ck.field_f[52]) {
+                    if (ParticleTrail.field_f[52]) {
                       this.a(215, true, 28, 640, 0, true);
                     }
-                    if (ck.field_f[53]) {
+                    if (ParticleTrail.field_f[53]) {
                       this.a(215, true, 29, 640, 0, true);
                     }
-                    if (ck.field_f[54]) {
+                    if (ParticleTrail.field_f[54]) {
                       this.a(215, true, 30, 640, 0, true);
                     }
-                    if (ck.field_f[55]) {
+                    if (ParticleTrail.field_f[55]) {
                       this.a(215, true, 31, 640, 0, true);
                     }
-                    if (ck.field_f[56]) {
+                    if (ParticleTrail.field_f[56]) {
                       this.a(215, true, 32, 640, 0, true);
                     }
-                    if (ck.field_f[57]) {
+                    if (ParticleTrail.field_f[57]) {
                       this.a(215, true, 33, 640, 0, true);
                     }
-                    if (ck.field_f[58]) {
+                    if (ParticleTrail.field_f[58]) {
                       this.a(215, true, 34, 640, 0, true);
                     }
-                    if (ck.field_f[59]) {
+                    if (ParticleTrail.field_f[59]) {
                       this.a(215, true, 35, 640, 0, true);
                     }
-                    if (ck.field_f[74]) {
+                    if (ParticleTrail.field_f[74]) {
                       this.a(215, true, 36, 640, 0, true);
                     }
-                    if (ck.field_f[64]) {
+                    if (ParticleTrail.field_f[64]) {
                       this.a(215, true, 37, 640, 0, true);
                     }
-                    if (ck.field_f[65]) {
+                    if (ParticleTrail.field_f[65]) {
                       this.a(215, true, 38, 640, 0, true);
                     }
-                    if (ck.field_f[66]) {
+                    if (ParticleTrail.field_f[66]) {
                       this.a(215, true, 39, 640, 0, true);
                     }
-                    if (ck.field_f[67]) {
+                    if (ParticleTrail.field_f[67]) {
                       this.a(215, true, 40, 640, 0, true);
                     }
-                    if (ck.field_f[68]) {
+                    if (ParticleTrail.field_f[68]) {
                       this.a(215, true, 41, 640, 0, true);
                     }
-                    if (ck.field_f[69]) {
+                    if (ParticleTrail.field_f[69]) {
                       this.a(215, true, 42, 640, 0, true);
                     }
-                    if (ck.field_f[70]) {
+                    if (ParticleTrail.field_f[70]) {
                       this.a(250, true, 43, 640, 0, true);
                     }
-                    if (ck.field_f[71]) {
+                    if (ParticleTrail.field_f[71]) {
                       this.a(250, true, 44, 640, 0, true);
                     }
-                    if (ck.field_f[72]) {
+                    if (ParticleTrail.field_f[72]) {
                       this.a(250, true, 45, 640, 0, true);
                     }
-                    decompiledFrameRemainder0 = !(!ck.field_f[73]);
+                    decompiledFrameRemainder0 = !(!ParticleTrail.field_f[73]);
                     if (decompiledFrameRemainder0) {
                       this.a(250, true, 46, 640, 0, true);
                       decompiledFrameRemainder0 = (var3 != 0);
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    if (ck.field_f[16]) {
+                    if (ParticleTrail.field_f[16]) {
                       this.a(250, true, 47, -90, 0, true);
                     }
-                    if (ck.field_f[17]) {
+                    if (ParticleTrail.field_f[17]) {
                       this.a(215, true, 48, 640, 0, true);
                     }
-                    if (ck.field_f[18]) {
+                    if (ParticleTrail.field_f[18]) {
                       this.a(215, true, 49, 640, 0, true);
                     }
-                    if (ck.field_f[19]) {
+                    if (ParticleTrail.field_f[19]) {
                       this.a(215, true, 50, 640, 0, true);
                     }
-                    if (ck.field_f[20]) {
+                    if (ParticleTrail.field_f[20]) {
                       this.a(215, true, 51, 640, 0, true);
                     }
-                    if (ck.field_f[21]) {
+                    if (ParticleTrail.field_f[21]) {
                       this.a(215, true, 52, 640, 0, true);
                     }
-                    if (ck.field_f[22]) {
+                    if (ParticleTrail.field_f[22]) {
                       this.a(215, true, 53, 640, 0, true);
                     }
-                    if (ck.field_f[23]) {
+                    if (ParticleTrail.field_f[23]) {
                       this.a(215, true, 54, 640, 0, true);
                     }
-                    if (ck.field_f[24]) {
+                    if (ParticleTrail.field_f[24]) {
                       this.a(215, true, 55, 640, 0, true);
                     }
-                    if (ck.field_f[25]) {
+                    if (ParticleTrail.field_f[25]) {
                       this.a(215, true, 56, 640, 0, true);
                     }
-                    if (ck.field_f[26]) {
+                    if (ParticleTrail.field_f[26]) {
                       this.a(215, true, 57, 640, 0, true);
                     }
-                    if (ck.field_f[27]) {
+                    if (ParticleTrail.field_f[27]) {
                       this.a(215, true, 58, 640, 0, true);
                     }
-                    if (ck.field_f[32]) {
+                    if (ParticleTrail.field_f[32]) {
                       this.a(215, true, 59, 640, 0, true);
                     }
-                    if (ck.field_f[33]) {
+                    if (ParticleTrail.field_f[33]) {
                       this.a(215, true, 60, 640, 0, true);
                     }
-                    if (ck.field_f[34]) {
+                    if (ParticleTrail.field_f[34]) {
                       this.a(215, true, 61, 640, 0, true);
                     }
-                    if (ck.field_f[35]) {
+                    if (ParticleTrail.field_f[35]) {
                       this.a(215, true, 62, 640, 0, true);
                     }
-                    if (ck.field_f[36]) {
+                    if (ParticleTrail.field_f[36]) {
                       this.a(215, true, 63, 640, 0, true);
                     }
-                    if (ck.field_f[37]) {
+                    if (ParticleTrail.field_f[37]) {
                       this.a(215, true, 64, 640, 0, true);
                     }
-                    if (ck.field_f[38]) {
+                    if (ParticleTrail.field_f[38]) {
                       this.a(215, true, 65, 640, 0, true);
                     }
-                    if (ck.field_f[39]) {
+                    if (ParticleTrail.field_f[39]) {
                       this.a(215, true, 66, 640, 0, true);
                     }
-                    if (ck.field_f[40]) {
+                    if (ParticleTrail.field_f[40]) {
                       this.a(215, true, 67, 640, 0, true);
                     }
-                    if (ck.field_f[41]) {
+                    if (ParticleTrail.field_f[41]) {
                       this.a(215, true, 68, 640, 0, true);
                     }
-                    if (ck.field_f[42]) {
+                    if (ParticleTrail.field_f[42]) {
                       this.a(215, true, 69, 640, 0, true);
                     }
-                    if (ck.field_f[43]) {
+                    if (ParticleTrail.field_f[43]) {
                       this.a(215, true, 70, 640, 0, true);
                     }
-                    if (ck.field_f[48]) {
+                    if (ParticleTrail.field_f[48]) {
                       this.a(215, true, 71, 640, 0, true);
                     }
-                    if (ck.field_f[49]) {
+                    if (ParticleTrail.field_f[49]) {
                       this.a(215, true, 72, 640, 0, true);
                     }
-                    if (ck.field_f[50]) {
+                    if (ParticleTrail.field_f[50]) {
                       this.a(215, true, 73, 640, 0, true);
                     }
-                    if (ck.field_f[51]) {
+                    if (ParticleTrail.field_f[51]) {
                       this.a(215, true, 74, 640, 0, true);
                     }
-                    if (ck.field_f[52]) {
+                    if (ParticleTrail.field_f[52]) {
                       this.a(215, true, 75, 640, 0, true);
                     }
-                    if (ck.field_f[53]) {
+                    if (ParticleTrail.field_f[53]) {
                       this.a(215, true, 76, 640, 0, true);
                     }
                   }
                 }
               }
             }
-            if (ck.field_f[87]) {
+            if (ParticleTrail.field_f[87]) {
               this.field_ab = true;
               this.field_W = true;
               this.H(1);
             }
-            if (ck.field_f[2]) {
+            if (ParticleTrail.field_f[2]) {
               this.field_ab = true;
               this.levelNumber = 0;
               this.field_W = true;
               this.H(1);
             }
-            if (ck.field_f[3]) {
+            if (ParticleTrail.field_f[3]) {
               this.field_W = true;
               this.levelNumber = 1;
               this.field_ab = true;
               this.H(1);
             }
-            if (ck.field_f[4]) {
+            if (ParticleTrail.field_f[4]) {
               this.field_ab = true;
               this.field_W = true;
               this.levelNumber = 2;
               this.H(1);
             }
-            if (ck.field_f[5]) {
+            if (ParticleTrail.field_f[5]) {
               this.levelNumber = 3;
               this.field_ab = true;
               this.field_W = true;
               this.H(1);
             }
-            if (ck.field_f[6]) {
+            if (ParticleTrail.field_f[6]) {
               this.field_ab = true;
               this.levelNumber = 4;
               this.field_W = true;
               this.H(param0 ^ 214);
             }
-            if (ck.field_f[7]) {
+            if (ParticleTrail.field_f[7]) {
               this.field_ab = true;
               this.field_W = true;
               this.levelNumber = 5;
               this.H(1);
             }
-            if (ck.field_f[8]) {
+            if (ParticleTrail.field_f[8]) {
               this.field_ab = true;
               this.levelNumber = 6;
               this.field_W = true;
               this.H(param0 ^ 214);
             }
-            if (ck.field_f[9]) {
+            if (ParticleTrail.field_f[9]) {
               this.field_W = true;
               this.levelNumber = 7;
               this.field_ab = true;
@@ -2270,7 +2270,7 @@ final class LevelSession {
               StandardContentDialog.field_tb = StandardContentDialog.field_tb + 1;
             }
             if (5 == StandardContentDialog.field_tb &&
-              ol.field_d) {
+              WeightedReferenceCache.field_d) {
               StandardContentDialog.field_tb = StandardContentDialog.field_tb + 1;
             }
             if (5 == StandardContentDialog.field_tb &&
@@ -2400,7 +2400,7 @@ final class LevelSession {
             } else {
               var4Lifetime1 = 65793 * (this.field_u >> 4);
             }
-            this.field_h[var3].a((int)(this.field_D + (double)hi.a((int)(1.5 * (double)MusicPatchEnvelope.field_e), 4, this.field_l) - (double)(MusicPatchEnvelope.field_e / 3)), 15, var4Lifetime1, -5, 1, (int)(this.field_N + (double)hi.a((int)((double)MusicPatchPcmStream.field_l * 1.5), 4, this.field_l) - (double)(MusicPatchPcmStream.field_l / 3)));
+            this.field_h[var3].advanceAndEmitTrailParticle((int)(this.field_D + (double)hi.a((int)(1.5 * (double)MusicPatchEnvelope.field_e), 4, this.field_l) - (double)(MusicPatchEnvelope.field_e / 3)), 15, var4Lifetime1, -5, 1, (int)(this.field_N + (double)hi.a((int)((double)MusicPatchPcmStream.field_l * 1.5), 4, this.field_l) - (double)(MusicPatchPcmStream.field_l / 3)));
             var3++;
             continue;
           }
@@ -3061,7 +3061,7 @@ final class LevelSession {
                     if (var41 != null &&
                       !var41.a(false) &&
                       !var41.field_s &&
-                      !wh.field_v[var39.field_Q] && (0 == var20 ||
+                      !WeightedCacheEntry.field_v[var39.field_Q] && (0 == var20 ||
                       var41.h(63))) {
                       var24 = AlphaWidgetContainer.a(true, -var41.field_o - (double)var41.field_I - (double)var20 + (double)var18, -var41.field_N - (double)var41.field_t + (double)var19);
                       stackIn_99_0 = var24;
@@ -3109,7 +3109,7 @@ final class LevelSession {
                   this.field_m[this.g((byte) 119)] = var32_ref_gf;
                   if (var42.a(var32_ref_gf.field_t, 10)) {
                     this.b(var42, 57);
-                    this.d((byte) -63, wh.field_x[var40.field_Q]);
+                    this.d((byte) -63, WeightedCacheEntry.field_x[var40.field_Q]);
                     if (!var42.a(false) &&
                       RichTextWidget.field_I[var40.field_Q] != 0) {
                       this.field_o = this.field_o - 1;
@@ -3339,7 +3339,7 @@ final class LevelSession {
           if (var4 == 0) {
             var3_int = stackIn_24_0;
             while (var3_int < 20) {
-              vi.field_h[var2][var3_int].a((int)ResourceArchive.field_f[var2], 3, BitPacketBuffer.field_n[var2], -21, 1, (int)IterableNodeHashTable.field_f[var2]);
+              vi.field_h[var2][var3_int].advanceAndEmitTrailParticle((int)ResourceArchive.field_f[var2], 3, BitPacketBuffer.field_n[var2], -21, 1, (int)IterableNodeHashTable.field_f[var2]);
               IterableNodeHashTable.field_f[var2] = IterableNodeHashTable.field_f[var2] + 0.3;
               ResourceArchive.field_f[var2] = ResourceArchive.field_f[var2] + 0.6;
               stackIn_8_0 = compareDoublesNaNResultNegative(ResourceArchive.field_f[var2], 305.0);
@@ -3401,11 +3401,11 @@ final class LevelSession {
           lc.field_m = (int)param0.field_o;
           var3_int = 0;
           do {
-            if (!(ck.field_j.length > var3_int)) {
+            if (!(ParticleTrail.field_j.length > var3_int)) {
               this.field_U = false;
               break;
             }
-            ck.field_j[var3_int] = new td(hi.a(6, param1 + 4, this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, 4, this.field_l), -1);
+            ParticleTrail.field_j[var3_int] = new td(hi.a(6, param1 + 4, this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, 4, this.field_l), -1);
             var3_int++;
           } while (var4 == 0);
           var3_int = param1;
@@ -3624,7 +3624,7 @@ final class LevelSession {
                     }
                     if (var4.a(var6_int, 10)) {
                       this.b(var4, 64);
-                      this.d((byte) -126, wh.field_x[var4.field_Q]);
+                      this.d((byte) -126, WeightedCacheEntry.field_x[var4.field_Q]);
                       if (!var4.a(false) &&
                         0 != RichTextWidget.field_I[var4.field_Q]) {
                         this.field_o = this.field_o - 1;
@@ -3716,7 +3716,7 @@ final class LevelSession {
                 var6Lifetime2 = this.field_n[var5Lifetime2];
                 boolean decompiledFrameRemainder1 = true;
                 if (var6Lifetime2 != null) {
-                  if (!wh.field_v[var6Lifetime2.field_Q]) {
+                  if (!WeightedCacheEntry.field_v[var6Lifetime2.field_Q]) {
                     if ((!(!var6Lifetime2.a(false))) &&
                       (!(var6Lifetime2.field_s)) &&
                       (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.b((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)))) {
@@ -3760,7 +3760,7 @@ final class LevelSession {
               }
               boolean decompiledFrameRemainder0 = true;
               if (var6Lifetime1 != null) {
-                if (!wh.field_v[var6Lifetime1.field_Q]) {
+                if (!WeightedCacheEntry.field_v[var6Lifetime1.field_Q]) {
                   if ((!(!var6Lifetime1.a(false))) &&
                     (!(var6Lifetime1.field_s)) &&
                     (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.b((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)))) {
@@ -3842,11 +3842,11 @@ final class LevelSession {
             while (true) {
               if (stackIn_37_0 != null &&
                 null != IndexedSpriteState.field_e &&
-                ck.field_j[var2].a((byte) -125)) {
+                ParticleTrail.field_j[var2].a((byte) -125)) {
                 if (IndexedSpriteState.field_e.field_j) {
-                  ck.field_j[var2] = null;
+                  ParticleTrail.field_j[var2] = null;
                 }
-                ck.field_j[var2] = new td(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
+                ParticleTrail.field_j[var2] = new td(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
               }
               var2++;
               return;
@@ -3867,20 +3867,20 @@ final class LevelSession {
         }
         var2Lifetime1 = 0;
         while (true) {
-          if (ck.field_j.length <= var2Lifetime1) {
+          if (ParticleTrail.field_j.length <= var2Lifetime1) {
             return;
           }
           if (var4 != 0) {
             return;
           }
-          stackIn_15_0 = ck.field_j[var2Lifetime1];
+          stackIn_15_0 = ParticleTrail.field_j[var2Lifetime1];
           if (stackIn_15_0 != null &&
             null != IndexedSpriteState.field_e &&
-            ck.field_j[var2Lifetime1].a((byte) -125)) {
+            ParticleTrail.field_j[var2Lifetime1].a((byte) -125)) {
             if (IndexedSpriteState.field_e.field_j) {
-              ck.field_j[var2Lifetime1] = null;
+              ParticleTrail.field_j[var2Lifetime1] = null;
             } else {
-              ck.field_j[var2Lifetime1] = new td(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
+              ParticleTrail.field_j[var2Lifetime1] = new td(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
             }
           }
           var2Lifetime1++;
@@ -4001,9 +4001,9 @@ final class LevelSession {
                 cj.field_b = cj.field_b | 1 << this.levelNumber;
               }
               var4 = var3.field_Q;
-              if (wh.field_x[var4] < 0) {
+              if (WeightedCacheEntry.field_x[var4] < 0) {
                 if (0 < var3.field_H) {
-                  this.c((byte) -61, -wh.field_x[var4]);
+                  this.c((byte) -61, -WeightedCacheEntry.field_x[var4]);
                   this.field_T = this.field_T + 1;
                 }
                 this.field_X = this.field_X + 1;
@@ -4118,18 +4118,18 @@ final class LevelSession {
         if (this.levelNumber != 0) {
           if ((3 == this.levelNumber) &&
             (!(ValidationStatusIcon.field_J > 0)) &&
-            (!(ol.field_i.length <= StandardContentDialog.field_tb))) {
-            cb.field_b.drawParagraph(ol.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
+            (!(WeightedReferenceCache.field_i.length <= StandardContentDialog.field_tb))) {
+            cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
             al.field_a[1].draw(-al.field_a[1].field_h + var2 + 640, 430 - al.field_a[1].field_c);
             if ((DrPhlogistonSavesTheEarth.field_D) &&
-              ((-1 + ol.field_i.length) > StandardContentDialog.field_tb)) {
-              cb.field_b.drawParagraph(ol.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
+              ((-1 + WeightedReferenceCache.field_i.length) > StandardContentDialog.field_tb)) {
+              cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
               al.field_a[0].draw(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
             }
           }
         } else {
-          if ((-1 + ol.field_i.length) > StandardContentDialog.field_tb) {
-            cb.field_b.drawParagraph(ol.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
+          if ((-1 + WeightedReferenceCache.field_i.length) > StandardContentDialog.field_tb) {
+            cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
             al.field_a[0].draw(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
           }
         }
@@ -4171,7 +4171,7 @@ final class LevelSession {
             }
             var3 = stackIn_12_0;
             while (var3 < 20) {
-              vi.field_h[var2][var3].c(-1);
+              vi.field_h[var2][var3].drawParticleTrail(-1);
               var3++;
             }
             var2++;
@@ -4232,7 +4232,7 @@ final class LevelSession {
         this.field_R = 0;
         this.field_X = 0;
         this.field_b = 0;
-        this.field_h = new ck[3];
+        this.field_h = new ParticleTrail[3];
         this.field_j = 0.0;
         this.field_v = new gf[800];
         this.field_H = 0;
@@ -4269,7 +4269,7 @@ final class LevelSession {
             var3 = stackIn_16_0;
             while (true) {
               if (20 > var3) {
-                vi.field_h[var2][var3] = new ck();
+                vi.field_h[var2][var3] = new ParticleTrail();
                 var3++;
                 continue;
               }
@@ -4305,13 +4305,13 @@ final class LevelSession {
           we.field_e[var2] = 107 + hi.a(215, 4, this.field_l);
           ContentTransitionDialog.field_ib[var2] = hi.a(65535, 4, this.field_l);
           hh.field_a[var2] = hi.a(4096, 4, this.field_l) * hi.a(2048, 4, this.field_l) >> 12;
-          wi.field_f[var2] = hi.a(5, 4, this.field_l);
+          AccountAndArchiveServices.field_f[var2] = hi.a(5, 4, this.field_l);
           md.field_c[var2] = 15 + hi.a(10, 4, this.field_l);
           var2++;
         } while (var4 == 0);
         var2 = 0;
         while (var2 < this.field_h.length) {
-          this.field_h[var2] = new ck();
+          this.field_h[var2] = new ParticleTrail();
           var2++;
           if (var4 != 0) {
             return;

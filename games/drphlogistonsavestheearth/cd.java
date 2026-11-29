@@ -24,8 +24,8 @@ final class cd {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ol.field_a) {
-            ol.field_a.closeDialog(true);
+          if (null != WeightedReferenceCache.field_a) {
+            WeightedReferenceCache.field_a.closeDialog(true);
           }
           DraggableWidgetContainer.field_O = new LoginPanel(param0, param2, false, true, true);
           PcmOutputWorker.field_e.replaceContent(33, DraggableWidgetContainer.field_O);

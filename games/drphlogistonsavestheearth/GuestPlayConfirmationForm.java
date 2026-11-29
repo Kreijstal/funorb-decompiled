@@ -14,7 +14,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
-        this.field_L = new InteractiveWidget(ai.field_v, (WidgetEventListener) null);
+        this.field_L = new InteractiveWidget(QuickChatPhrase.field_v, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(ml.field_m, (WidgetEventListener) null);
         ie var1 = new ie();
@@ -29,7 +29,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_L.setBounds(-(2 * var2) + (-78 + this.field_k), 30, -var3 + this.field_w >> 1, 16535, var3);
         this.field_M.field_u = (WidgetEventListener) (this);
         this.field_L.field_u = (WidgetEventListener) (this);
-        this.field_L.field_v = ai.field_w;
+        this.field_L.field_v = QuickChatPhrase.field_w;
         this.field_J.field_u = (WidgetEventListener) (this);
         this.field_J.field_v = AccountRegistrationPanel.field_X;
         this.addChild(this.field_M, (byte) 101);

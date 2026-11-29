@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hm {
+final class SecondaryNodeHashTable {
     private DualLinkNode field_b;
     private long field_c;
     private int field_a;
@@ -9,7 +9,7 @@ final class hm {
     static boolean field_f;
     static PacketBuffer field_e;
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var3 = null;
         int var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (this.field_b == null) {
@@ -28,14 +28,14 @@ final class hm {
         return null;
     }
 
-    final static String a(int param0) {
+    final static String getPendingAccountPagePath(int param0) {
         if (param0 != 22812) {
           return (String) null;
         }
         return DraggableWidgetContainer.field_J;
     }
 
-    final static void a(int param0, int param1, gk param2, int param3, int param4, BitmapFont param5, int param6, int param7, int param8, gk param9, int param10, gk param11, BitmapFont param12, int param13, boolean param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureInterfaceTheme(int param0, int param1, NineSliceFrame param2, int param3, int param4, BitmapFont param5, int param6, int param7, int param8, NineSliceFrame param9, int param10, NineSliceFrame param11, BitmapFont param12, int param13, boolean param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -95,7 +95,7 @@ final class hm {
         }
     }
 
-    hm(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;
@@ -110,7 +110,7 @@ final class hm {
         }
     }
 
-    final void a(long param0, int param1, DualLinkNode param2) {
+    final void put(long param0, int param1, DualLinkNode param2) {
         DualLinkNode var5 = null;
         try {
           if (param2.secondaryPrevious != null) {
@@ -128,14 +128,14 @@ final class hm {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearHashTableSharedReference(int param0) {
         field_e = null;
         if (param0 > -16) {
-          hm.a(104);
+          SecondaryNodeHashTable.getPendingAccountPagePath(104);
         }
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode get(long param0, int param1) {
         DualLinkNode var6 = null;
         int var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         this.field_c = param0;

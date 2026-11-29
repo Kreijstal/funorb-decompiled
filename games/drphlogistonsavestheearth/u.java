@@ -51,7 +51,7 @@ abstract class u {
           if (GrowableIntArray.a(param2, param0, -1)) {
             return false;
           }
-          if (gk.a(-1, param2, param0)) {
+          if (NineSliceFrame.containsTextOrReverseIgnoringUnderscores(-1, param2, param0)) {
             return false;
           }
           if (!pc.a((byte) -123, param2, param0)) {

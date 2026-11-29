@@ -35,11 +35,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void closeAllDialogs(int param0) {
         int var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        rh var2 = new rh(this.field_K);
-        ModalDialog var3 = (ModalDialog) (var2.c(-1));
+        DequeCursor var2 = new DequeCursor(this.field_K);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(-1));
         while (var3 != null) {
           var3.field_Q = false;
-          var3 = (ModalDialog) (var2.a((byte) -82));
+          var3 = (ModalDialog) (var2.nextForward((byte) -82));
         }
         this.field_z = null;
         if (param0 != 300) {
@@ -52,21 +52,21 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (this.field_l != null) {
           this.field_l.paintWidget(true, 119, (UiWidget) (this), param3, param0);
         }
-        rh var5 = new rh(this.field_K);
+        DequeCursor var5 = new DequeCursor(this.field_K);
         if (param2 != -21) {
           field_H = (BitmapFont) null;
         }
-        UiWidget var6 = (UiWidget) (var5.a(-119));
+        UiWidget var6 = (UiWidget) (var5.beginBackward(-119));
         while (var6 != null) {
           var6.drawWidget(this.field_o + param0, param1, (byte) -21, this.field_m + param3);
-          var6 = (UiWidget) (var5.b((byte) 87));
+          var6 = (UiWidget) (var5.nextBackward((byte) 87));
         }
     }
 
     final void advanceDialogs(boolean param0) {
         int var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        rh var2 = new rh(this.field_K);
-        ModalDialog var3 = (ModalDialog) (var2.c(-1));
+        DequeCursor var2 = new DequeCursor(this.field_K);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(-1));
         if (param0) {
           this.closeAllDialogs(-61);
         }
@@ -74,7 +74,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.advanceDialogAnimation(2968)) {
             var3.unlink(-16175);
           }
-          var3 = (ModalDialog) (var2.a((byte) -103));
+          var3 = (ModalDialog) (var2.nextForward((byte) -103));
         }
         this.field_z = (UiWidget) ((Object) this.getTopOpenDialog(-29));
     }
@@ -84,30 +84,30 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 >= -6) {
           return;
         }
-        rh var2 = new rh(this.field_K);
-        ModalDialog var3 = (ModalDialog) (var2.c(-1));
+        DequeCursor var2 = new DequeCursor(this.field_K);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(-1));
         while (var3 != null) {
           if (var3.snapDialogAnimation(0)) {
             var3.unlink(-16175);
           }
-          var3 = (ModalDialog) (var2.a((byte) -100));
+          var3 = (ModalDialog) (var2.nextForward((byte) -100));
         }
     }
 
     final ModalDialog getTopOpenDialog(int param0) {
-        rh var2;
+        DequeCursor var2;
         int var3;
         ModalDialog var4;
         int var5;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var3 = 87 % ((param0 - 56) / 53);
-        var2 = new rh(this.field_K);
-        var4 = (ModalDialog) (var2.c(-1));
+        var2 = new DequeCursor(this.field_K);
+        var4 = (ModalDialog) (var2.beginForward(-1));
         while (var4 != null) {
           if (var4.field_Q) {
             return var4;
           }
-          var4 = (ModalDialog) (var2.a((byte) -81));
+          var4 = (ModalDialog) (var2.nextForward((byte) -81));
         }
         return null;
     }
@@ -136,19 +136,19 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final UiWidget getFocusedChild(int param0) {
-        rh var2;
+        DequeCursor var2;
         int var3;
         ModalDialog var4;
         int var5;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var3 = -123 / ((param0 + 28) / 57);
-        var2 = new rh(this.field_K);
-        var4 = (ModalDialog) (var2.c(-1));
+        var2 = new DequeCursor(this.field_K);
+        var4 = (ModalDialog) (var2.beginForward(-1));
         while (var4 != null) {
           if (var4.field_Q) {
             return var4.getFocusedChild(-22426);
           }
-          var4 = (ModalDialog) (var2.a((byte) -108));
+          var4 = (ModalDialog) (var2.nextForward((byte) -108));
         }
         return null;
     }

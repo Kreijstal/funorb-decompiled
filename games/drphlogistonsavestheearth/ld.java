@@ -33,7 +33,7 @@ final class ld {
             var7 = 3 * var3 + var4;
             if (var7 >= 3 &&
               hb.field_g <= 0) {
-              wi.field_a.drawOpaque(var5, var6);
+              AccountAndArchiveServices.field_a.drawOpaque(var5, var6);
             } else {
               if (var7 > gf.field_D) {
                 md.field_f.drawOpaque(var5, var6);
@@ -316,7 +316,7 @@ final class ld {
         } else {
           if (var3Lifetime1 == 2 &&
             sd.field_e == 2) {
-            SpriteAndRasterEffects.drawRippledSpriteReflection(rh.field_h, 360, (double)lf.field_b / 6.0);
+            SpriteAndRasterEffects.drawRippledSpriteReflection(DequeCursor.field_h, 360, (double)lf.field_b / 6.0);
             var4 = (int)(Math.exp((double)(-lf.field_b) / 25.0) * -200.0);
             this.a(cj.field_g, 0, var4, -50);
           } else {
@@ -449,7 +449,7 @@ final class ld {
             DialogMessagePane.a(NodeHashTableIterator.field_e + 20, 80, lf.field_b, false, 375);
             break;
           case 1:
-            rh.field_b.draw(0, 0);
+            DequeCursor.field_b.draw(0, 0);
             var2 = 241;
             ph.field_h.draw(0, 0);
             if (oh.a(param0 + 8448) ||
@@ -473,7 +473,7 @@ final class ld {
           IndexedSprite var3 = (IndexedSprite) null;
           this.a((IndexedSprite) null, 32, 19, -17);
         }
-        if (hl.field_d ||
+        if (CursorBackedSecondaryDeque.field_d ||
           td.field_g[sd.field_a.levelNumber] < ul.field_d) {
           ek.a(-80, false, -1);
           ul.field_d = 0;
@@ -814,13 +814,13 @@ final class ld {
         }
         if (this.field_c == 1 &&
           this.field_e.field_f != -1 &&
-          hl.field_f != -1) {
+          CursorBackedSecondaryDeque.field_f != -1) {
           var3 = this.field_e.field_f;
         }
         if (this.field_c == 3) {
           var3 = 1;
         }
-        this.field_e.initializeSelection(var3, this.a(ob.field_g, false, ck.field_c), param0, 113);
+        this.field_e.initializeSelection(var3, this.a(ob.field_g, false, ParticleTrail.field_c), param0, 113);
         if (param1 < 83) {
           field_b = -113L;
         }
@@ -942,7 +942,7 @@ final class ld {
     }
 
     private final void a(boolean param0, int param1) {
-        this.field_e.resetPointerSelection(this.a(ob.field_g, false, ck.field_c), (byte) 3, param0);
+        this.field_e.resetPointerSelection(this.a(ob.field_g, false, ParticleTrail.field_c), (byte) 3, param0);
         if (param1 != 0) {
           this.field_c = 106;
         }
@@ -952,7 +952,7 @@ final class ld {
         if (!param0) {
           field_f = (IndexedSprite[]) null;
         }
-        if (0 == (!hl.field_d ? 1 : 0) ||
+        if (0 == (!CursorBackedSecondaryDeque.field_d ? 1 : 0) ||
           td.field_g[sd.field_a.levelNumber] < ul.field_d) {
           ek.a(-63, false, -1);
           ul.field_d = 0;
@@ -1081,8 +1081,8 @@ final class ld {
             var16 = var7.stringWidth(var15_ref_String__[1]) / 2 + 15;
             for (var18_int = 0; 3 > var18_int; var18_int++) {
               if (DequeWidgetContainer.field_H) {
-                if (ck.field_c >= -var16 + 320) {
-                  var17 = (ck.field_c <= 320 + var16) ? 1 : 2;
+                if (ParticleTrail.field_c >= -var16 + 320) {
+                  var17 = (ParticleTrail.field_c <= 320 + var16) ? 1 : 2;
                 } else {
                   var17 = 0;
                 }
@@ -1152,7 +1152,7 @@ final class ld {
           if (var14Lifetime1 >= 0) {
             if (var14Lifetime1 >= 3 &&
               hb.field_g <= 0) {
-              var18 = wi.field_a;
+              var18 = AccountAndArchiveServices.field_a;
             } else {
               if (var14Lifetime1 <= gf.field_D) {
                 var18 = eb.field_e[var14Lifetime1];
@@ -1284,12 +1284,12 @@ final class ld {
           }
           r.field_d = IterableNodeHashTable.field_d;
         }
-        this.field_e.updatePointerSelection(0, this.a(ob.field_g, false, ck.field_c), this.a(RegistrationAgreementPane.field_R, false, FullscreenStatusDialog.field_gb));
+        this.field_e.updatePointerSelection(0, this.a(ob.field_g, false, ParticleTrail.field_c), this.a(RegistrationAgreementPane.field_R, false, FullscreenStatusDialog.field_gb));
         if (-1 != this.field_e.field_f) {
           this.a(this.field_e.field_f, 80, true);
         }
         DropTargetWidgetContainer.field_J = ob.field_g;
-        pa.field_b = ck.field_c;
+        pa.field_b = ParticleTrail.field_c;
     }
 
     private final int a(int param0, boolean param1, int param2) {
@@ -1329,7 +1329,7 @@ final class ld {
         if (param0 > -93) {
           return;
         }
-        stackIn_5_0 = !(hl.field_d);
+        stackIn_5_0 = !(CursorBackedSecondaryDeque.field_d);
         if (!stackIn_5_0 ||
           !(ul.field_d <= td.field_g[sd.field_a.levelNumber])) {
           ek.a(-125, true, -1);
@@ -1341,7 +1341,7 @@ final class ld {
         if (param0 != -9180) {
           this.field_g = -103;
         }
-        if (hl.field_d ||
+        if (CursorBackedSecondaryDeque.field_d ||
           ul.field_d > td.field_g[sd.field_a.levelNumber]) {
           ek.a(-79, false, -1);
           ul.field_d = 0;
@@ -1378,7 +1378,7 @@ final class ld {
         if (var7 == 0) {
           if (this.field_e.isActivationRequested(-748)) {
             if (WhirlpoolHasher.field_j >= 2 &&
-              ck.field_f[82]) {
+              ParticleTrail.field_f[82]) {
               if (null == nb.field_a) {
                 nb.field_a = ResourceArchive.createTerrainProfileBuffer((byte) 74);
               }
@@ -1457,7 +1457,7 @@ final class ld {
                                                     var13++;
                                                   }
                                                 } else {
-                                                  hl.field_d = true;
+                                                  CursorBackedSecondaryDeque.field_d = true;
                                                 }
                                               }
                                             }
@@ -1497,7 +1497,7 @@ final class ld {
                                                           var6 = 1;
                                                         }
                                                         if (this.field_e.isPointerHeld(-14164)) {
-                                                          var7 = ck.field_c - 284;
+                                                          var7 = ParticleTrail.field_c - 284;
                                                           if (var7 <= 0) {
                                                             lc.a(0, (byte) 24);
                                                           } else {
@@ -1511,7 +1511,7 @@ final class ld {
                                                         }
                                                         if (this.field_e.isLeftPressed(-62)) {
                                                           var7 = SecondaryNodeDeque.field_e;
-                                                          rd.h(param1 + 220);
+                                                          StrongCacheEntry.decreaseMenuSettingByTen(param1 + 220);
                                                           stackIn_212_0 = (!this.b(var7, -90)) ? 0 : 1;
                                                           var6 = stackIn_212_0;
                                                         }
@@ -1630,7 +1630,7 @@ final class ld {
                                                             wk.a(80, 80);
                                                           }
                                                           if (this.field_e.isPointerHeld(param1 ^ -14084)) {
-                                                            var7 = -284 + ck.field_c;
+                                                            var7 = -284 + ParticleTrail.field_c;
                                                             if (var7 <= 0) {
                                                               wk.a(param1 + 0, 0);
                                                             } else {
@@ -1674,7 +1674,7 @@ final class ld {
                                               }
                                             } else {
                                               if (this.field_e.isActivationRequested(-748)) {
-                                                hl.field_d = true;
+                                                CursorBackedSecondaryDeque.field_d = true;
                                               }
                                             }
                                           }
@@ -1723,10 +1723,10 @@ final class ld {
                                 var9 = var7_ref_jb.stringWidth(var8_ref_String__[1]);
                                 var10 = -1;
                                 for (var11 = 0; var11 < 3; var11++) {
-                                  if ((320 - var9) > ck.field_c) {
+                                  if ((320 - var9) > ParticleTrail.field_c) {
                                     var10 = 0;
                                   } else {
-                                    var10 = (ck.field_c > var9 + 320) ? 2 : 1;
+                                    var10 = (ParticleTrail.field_c > var9 + 320) ? 2 : 1;
                                   }
                                 }
                                 if (param2 &&
@@ -1735,7 +1735,7 @@ final class ld {
                                   DequeWidgetContainer.field_H = true;
                                 }
                               }
-                              if (pa.field_b != ck.field_c ||
+                              if (pa.field_b != ParticleTrail.field_c ||
                                 ob.field_g != DropTargetWidgetContainer.field_J) {
                                 DequeWidgetContainer.field_H = true;
                               }
@@ -1915,8 +1915,8 @@ final class ld {
                 MarkerSliderWidget.field_P.drawQuarterSizeAveraged(var9, var10);
               }
             }
-            if (ck.field_c >= var9 &&
-              40 + var9 > ck.field_c &&
+            if (ParticleTrail.field_c >= var9 &&
+              40 + var9 > ParticleTrail.field_c &&
               ob.field_g >= var10 &&
               ob.field_g < var10 + 40) {
               var13 = var14;
@@ -1978,7 +1978,7 @@ final class ld {
             var16_ref = vc.field_d;
           }
           var25.drawString(var16_ref, 166, 150 + var4 + var25.field_E, 0, -1);
-          var25.drawString(rc.field_f + rd.field_J[var14Lifetime1], 390, 150 + var4 + var25.field_E, 0, -1);
+          var25.drawString(rc.field_f + StrongCacheEntry.field_J[var14Lifetime1], 390, 150 + var4 + var25.field_E, 0, -1);
           var25.drawString(bj.field_d, 390, var25.field_x + var4 - (-150 - var25.field_E), 0, -1);
           var17 = 7 + (-(ce.field_b.field_c / 4) + var25.field_x + (var25.field_E + var4) + 150);
           var18 = var25.stringWidth(bj.field_d) + 390;

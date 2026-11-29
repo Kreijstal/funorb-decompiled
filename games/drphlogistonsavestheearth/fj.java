@@ -25,7 +25,7 @@ final class fj extends IntrusiveNode {
 
     final static void a(int param0, BitmapFont param1, byte param2, BitmapFont param3) {
         try {
-          ol.field_h = param0;
+          WeightedReferenceCache.field_h = param0;
           uj.field_i = param3;
           cj.field_a = param1;
           if (param2 <= 104) {

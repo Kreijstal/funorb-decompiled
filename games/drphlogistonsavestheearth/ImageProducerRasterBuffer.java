@@ -106,7 +106,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         if (!param0) {
           return false;
         }
-        return rh.field_i;
+        return DequeCursor.field_i;
     }
 
     public final synchronized void addConsumer(java.awt.image.ImageConsumer param0) {

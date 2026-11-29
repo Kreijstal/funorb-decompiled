@@ -117,7 +117,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_15_0;
           }
           if (this.containsEmailComponent(-113, param1)) {
-            stackIn_18_0 = rd.field_E;
+            stackIn_18_0 = StrongCacheEntry.field_E;
             return stackIn_18_0;
           }
           if (var6.length() <= 0) {
@@ -128,7 +128,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_22_0 = WhirlpoolHasher.field_c;
             return stackIn_22_0;
           }
-          if (gk.a(-1, var6, var5)) {
+          if (NineSliceFrame.containsTextOrReverseIgnoringUnderscores(-1, var6, var5)) {
             stackIn_26_0 = UiWidget.field_x;
             return stackIn_26_0;
           }
@@ -173,11 +173,11 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = rh.a(-115, var6);
+          var2 = DequeCursor.normalizeDisplayName(-115, var6);
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (hg) (UiWidget.field_j.a((long)var2.hashCode(), -122));
+          var3 = (hg) (UiWidget.field_j.get((long)var2.hashCode(), -122));
           while (true) {
             if (var3 == null) {
               var4 = -26 / ((25 - param1) / 55);
@@ -185,12 +185,12 @@ final class PasswordValidator extends TextFieldValidator {
               return (hg) (stackIn_15_0);
             }
             var7 = (CharSequence) ((Object) var3.field_V);
-            var4_ref_String = rh.a(125, var7);
+            var4_ref_String = DequeCursor.normalizeDisplayName(125, var7);
             if (var4_ref_String == null) {
               var4_ref_String = var3.field_V;
             }
             if (!var4_ref_String.equals(var2)) {
-              var3 = (hg) (UiWidget.field_j.b(-1));
+              var3 = (hg) (UiWidget.field_j.findNextByKey(-1));
               continue;
             }
             break;

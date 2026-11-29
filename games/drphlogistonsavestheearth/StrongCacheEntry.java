@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rd extends wh {
+final class StrongCacheEntry extends WeightedCacheEntry {
     private Object field_I;
     static int[] field_J;
     static int field_G;
@@ -14,23 +14,23 @@ final class rd extends wh {
     static IntrusiveDeque field_C;
     static int field_B;
 
-    final boolean a(byte param0) {
+    final boolean isSoftReference(byte param0) {
         if (param0 != 28) {
           return false;
         }
         return false;
     }
 
-    final Object b(byte param0) {
+    final Object getReferent(byte param0) {
         if (param0 <= 57) {
           ResourceArchive var3 = (ResourceArchive) null;
-          rd.a(-9, true, -89, (ResourceArchive) null);
+          StrongCacheEntry.loadIndexedSpriteFramesById(-9, true, -89, (ResourceArchive) null);
           return this.field_I;
         }
         return this.field_I;
     }
 
-    final static IndexedSprite[] a(int param0, boolean param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, boolean param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         IndexedSprite[] stackIn_2_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -60,20 +60,20 @@ final class rd extends wh {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearRasterAndCacheEntryStatics(int param0) {
         field_y = null;
         field_C = null;
         field_J = null;
         field_E = null;
         field_A = null;
         if (param0 > -102) {
-          rd.h(-77);
+          StrongCacheEntry.decreaseMenuSettingByTen(-77);
         }
     }
 
-    final static void h(int param0) {
+    final static void decreaseMenuSettingByTen(int param0) {
         if (param0 != 300) {
-          rd.g(37);
+          StrongCacheEntry.clearRasterAndCacheEntryStatics(37);
           if (SecondaryNodeDeque.field_e <= 10) {
             lc.a(0, (byte) 24);
             return;
@@ -88,7 +88,7 @@ final class rd extends wh {
         lc.a(SecondaryNodeDeque.field_e - 10, (byte) 24);
     }
 
-    rd(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_I = param0;

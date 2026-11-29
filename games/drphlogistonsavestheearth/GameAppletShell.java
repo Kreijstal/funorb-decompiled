@@ -31,7 +31,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final void start() {
         if (hh.field_e != this ||
-          ai.field_B) {
+          QuickChatPhrase.field_B) {
           return;
         }
         try {
@@ -192,8 +192,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               if (decompiledFrameRemainder3) {
                 var1 = hh.field_e;
-                if (null != wi.field_d) {
-                  var1 = wi.field_d;
+                if (null != AccountAndArchiveServices.field_d) {
+                  var1 = AccountAndArchiveServices.field_d;
                 }
                 var2_ref = PlatformTaskDispatcher.field_g;
                 if (var2_ref != null) {
@@ -261,7 +261,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     final static void b(int param0) {
         try {
           int var1_int = 127 % ((param0 + 31) / 32);
-          ck.a(0, 5, 1, true);
+          ParticleTrail.a(0, 5, 1, true);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "li.DA(" + param0 + ')');
         }
@@ -304,9 +304,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (null != wi.field_d &&
-            wi.field_d != this) {
-            stackIn_8_0 = wi.field_d.getDocumentBase();
+          if (null != AccountAndArchiveServices.field_d &&
+            AccountAndArchiveServices.field_d != this) {
+            stackIn_8_0 = AccountAndArchiveServices.field_d.getDocumentBase();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getDocumentBase();
@@ -325,7 +325,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          wi.field_d = param0;
+          AccountAndArchiveServices.field_d = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -381,7 +381,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException var2_ref = null;
         try {
           if (hh.field_e == this &&
-            !ai.field_B) {
+            !QuickChatPhrase.field_B) {
             eh.field_a = true;
             if (MidiPcmStream.field_x &&
               -DebouncedFieldValidator.field_c + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) > 1000L) {
@@ -418,7 +418,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           if (hh.field_e == this &&
-            !ai.field_B) {
+            !QuickChatPhrase.field_B) {
             TooltipAndWidgetTheme.field_j = 4000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             return;
           }
@@ -524,7 +524,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               var2 = 0;
               while (true) {
                 if (var2 < 112) {
-                  ck.field_f[var2] = false;
+                  ParticleTrail.field_f[var2] = false;
                   var2++;
                   if (var4 == 0) {
                     continue;
@@ -549,9 +549,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   break;
                 }
                 if (stackIn_28_0 < ~var2Lifetime1) {
-                  ck.field_f[~var2Lifetime1] = false;
+                  ParticleTrail.field_f[~var2Lifetime1] = false;
                 } else {
-                  ck.field_f[var2Lifetime1] = true;
+                  ParticleTrail.field_f[var2Lifetime1] = true;
                 }
               }
             }
@@ -607,13 +607,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           var3_ref = this;
           synchronized (var3_ref) {
-            if (ai.field_B) {
+            if (QuickChatPhrase.field_B) {
               return;
             }
-            ai.field_B = true;
+            QuickChatPhrase.field_B = true;
           }
-          if (wi.field_d != null) {
-            wi.field_d.destroy();
+          if (AccountAndArchiveServices.field_d != null) {
+            AccountAndArchiveServices.field_d.destroy();
           }
           if (param0 != 0) {
             this.startApplet(-127, -17, -46, -55, -40, (String) null, 12);
@@ -678,8 +678,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (wi.field_d != null) {
-                var2 = wi.field_d;
+              if (AccountAndArchiveServices.field_d != null) {
+                var2 = AccountAndArchiveServices.field_d;
                 if (var4 != 0) {
                   var2 = hh.field_e;
                   var2 = AccountCreationResultPanel.field_Gb;
@@ -832,8 +832,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
-          var4 = wi.field_b[BufferedRandomAccessFile.field_f];
-          wi.field_b[BufferedRandomAccessFile.field_f] = var2_long;
+          var4 = AccountAndArchiveServices.field_b[BufferedRandomAccessFile.field_f];
+          AccountAndArchiveServices.field_b[BufferedRandomAccessFile.field_f] = var2_long;
           if (0L != var4 &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
@@ -858,7 +858,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final void destroy() {
         if (this != hh.field_e ||
-          ai.field_B) {
+          QuickChatPhrase.field_B) {
           return;
         }
         try {
@@ -960,9 +960,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (null != wi.field_d &&
-            wi.field_d != this) {
-            stackIn_12_0 = wi.field_d.getAppletContext();
+          if (null != AccountAndArchiveServices.field_d &&
+            AccountAndArchiveServices.field_d != this) {
+            stackIn_12_0 = AccountAndArchiveServices.field_d.getAppletContext();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getAppletContext();
@@ -979,9 +979,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         if (null != bb.field_a) {
           return null;
         }
-        if (wi.field_d != null &&
-          wi.field_d != this) {
-          return wi.field_d.getCodeBase();
+        if (AccountAndArchiveServices.field_d != null &&
+          AccountAndArchiveServices.field_d != this) {
+          return AccountAndArchiveServices.field_d.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -1030,9 +1030,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
-          if (null != wi.field_d &&
-            this != wi.field_d) {
-            stackIn_10_0 = wi.field_d.getParameter(param0);
+          if (null != AccountAndArchiveServices.field_d &&
+            this != AccountAndArchiveServices.field_d) {
+            stackIn_10_0 = AccountAndArchiveServices.field_d.getParameter(param0);
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getParameter(param0);

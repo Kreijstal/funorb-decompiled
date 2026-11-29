@@ -113,7 +113,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_k;
         var4 = param0.field_F;
         var5 = param0.field_y;
-        var15 = ol.field_f;
+        var15 = WeightedReferenceCache.field_f;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_h;
@@ -215,7 +215,7 @@ final class Bzip2Decompressor {
         param0.field_k = var3;
         param0.field_F = var4;
         param0.field_y = var5;
-        ol.field_f = var6;
+        WeightedReferenceCache.field_f = var6;
         param0.field_h = var7;
         param0.field_s = var8;
         param0.field_f = var9;
@@ -287,8 +287,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_m = 1;
-        if (ol.field_f == null) {
-          ol.field_f = new int[param0.field_m * 100000];
+        if (WeightedReferenceCache.field_f == null) {
+          WeightedReferenceCache.field_f = new int[param0.field_m * 100000];
         }
         var26 = 1;
         while (true) {
@@ -459,14 +459,14 @@ final class Bzip2Decompressor {
                 param0.field_o[var4] = param0.field_o[var4] + param0.field_o[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(ol.field_f[var4] & 255);
+                var1 = (byte)(WeightedReferenceCache.field_f[var4] & 255);
                 dupTemp$1 = param0.field_o[var1 & 255];
-                ol.field_f[dupTemp$1] = ol.field_f[dupTemp$1] | var4 << 8;
+                WeightedReferenceCache.field_f[dupTemp$1] = WeightedReferenceCache.field_f[dupTemp$1] | var4 << 8;
                 param0.field_o[var1 & 255] = param0.field_o[var1 & 255] + 1;
               }
-              param0.field_h = ol.field_f[param0.field_x] >> 8;
+              param0.field_h = WeightedReferenceCache.field_f[param0.field_x] >> 8;
               param0.field_F = 0;
-              param0.field_h = ol.field_f[param0.field_h];
+              param0.field_h = WeightedReferenceCache.field_f[param0.field_h];
               param0.field_y = (byte)(param0.field_h & 255);
               param0.field_h = param0.field_h >> 8;
               param0.field_F = param0.field_F + 1;
@@ -530,7 +530,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_g[var1 & 255] & 255;
               param0.field_D[dupTemp$0] = param0.field_D[dupTemp$0] + 1;
-              ol.field_f[var14] = param0.field_g[var1 & 255] & 255;
+              WeightedReferenceCache.field_f[var14] = param0.field_g[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -587,7 +587,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_g[param0.field_E[param0.field_r[0]] & 255];
             param0.field_D[var1 & 255] = param0.field_D[var1 & 255] + var15;
             while (var15 > 0) {
-              ol.field_f[var14] = var1 & 255;
+              WeightedReferenceCache.field_f[var14] = var1 & 255;
               var14++;
               var15--;
             }

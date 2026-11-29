@@ -5,10 +5,10 @@ import java.io.*;
 
 abstract class ArchiveNetworkClient {
     static IndexedSprite field_e;
-    hl field_i;
-    hl field_m;
-    hl field_f;
-    hl field_b;
+    CursorBackedSecondaryDeque field_i;
+    CursorBackedSecondaryDeque field_m;
+    CursorBackedSecondaryDeque field_f;
+    CursorBackedSecondaryDeque field_b;
     int field_j;
     long field_k;
     PacketBuffer field_l;
@@ -28,10 +28,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(byte param0) {
         if (param0 < -64) {
-          return this.field_i.b(1423132065) + this.field_m.b(1423132065);
+          return this.field_i.size(1423132065) + this.field_m.size(1423132065);
         }
         this.getPriorityRequestCount((byte) -91);
-        return this.field_i.b(1423132065) + this.field_m.b(1423132065);
+        return this.field_i.size(1423132065) + this.field_m.size(1423132065);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -73,12 +73,12 @@ abstract class ArchiveNetworkClient {
           if (!(this.getPriorityRequestCount((byte) -115) < 20)) {
             throw new RuntimeException();
           }
-          this.field_i.a(var8, 0);
+          this.field_i.addLast(var8, 0);
         } else {
           if (!(20 > this.getPrefetchRequestCount(100))) {
             throw new RuntimeException();
           }
-          this.field_f.a(var8, 0);
+          this.field_f.addLast(var8, 0);
         }
         return var8;
     }
@@ -169,14 +169,14 @@ abstract class ArchiveNetworkClient {
         if (param0 <= 63) {
           return 54;
         }
-        return this.field_f.b(1423132065) + this.field_b.b(1423132065);
+        return this.field_f.size(1423132065) + this.field_b.size(1423132065);
     }
 
     ArchiveNetworkClient() {
-        this.field_i = new hl();
-        this.field_m = new hl();
-        this.field_f = new hl();
-        this.field_b = new hl();
+        this.field_i = new CursorBackedSecondaryDeque();
+        this.field_m = new CursorBackedSecondaryDeque();
+        this.field_f = new CursorBackedSecondaryDeque();
+        this.field_b = new CursorBackedSecondaryDeque();
         this.field_l = new PacketBuffer(6);
         this.field_c = 0;
         this.field_a = (byte) 0;

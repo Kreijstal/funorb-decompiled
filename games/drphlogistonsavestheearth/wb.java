@@ -38,7 +38,7 @@ final class wb {
             gd.field_a = 2;
           }
           TextLayout.field_d = param3;
-          rh.field_e = param5;
+          DequeCursor.field_e = param5;
           IntHashTable.field_d = param2;
           ByteStorage.field_c = new RgbSprite[param4.length];
           for (var7 = 0; var7 < param4.length; var7++) {
@@ -70,7 +70,7 @@ final class wb {
         if (param0 != 34) {
           return;
         }
-        hl.field_d = false;
+        CursorBackedSecondaryDeque.field_d = false;
         r.field_d = 8;
     }
 
@@ -89,7 +89,7 @@ final class wb {
           return;
         }
         try {
-          hl.a(param2, 126, param1);
+          CursorBackedSecondaryDeque.writeScoreSubmissionPacket(param2, 126, param1);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wb.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

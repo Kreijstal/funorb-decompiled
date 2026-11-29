@@ -198,7 +198,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (u.field_b == var4) {
             return false;
           }
-          if (var4 == ai.field_A) {
+          if (var4 == QuickChatPhrase.field_A) {
             return false;
           }
           if (DraggableWidgetContainer.field_P != var4) {

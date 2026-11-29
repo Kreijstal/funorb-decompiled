@@ -56,7 +56,7 @@ final class ek extends IntrusiveNode {
             return false;
           }
           dupTemp$0 = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
-          ck.field_e = dupTemp$0;
+          ParticleTrail.field_e = dupTemp$0;
           StandardContentDialog.field_rb = dupTemp$0;
           if (CachedArchiveSource.field_q.status != 1) {
             MarkerSliderWidget.field_O = sg.field_b;

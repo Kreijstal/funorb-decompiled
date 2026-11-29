@@ -62,7 +62,7 @@ final class ProgressDialog extends ResizableModalDialog {
         String stackIn_35_0 = null;
         String stackIn_41_0 = null;
         boolean stackIn_42_1 = false;
-        gk stackIn_47_0 = null;
+        NineSliceFrame stackIn_47_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -73,7 +73,7 @@ final class ProgressDialog extends ResizableModalDialog {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        gk var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -152,7 +152,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var9 = stackIn_47_0;
               var1_int = var1_int + MusicPatch.field_h;
               if (var9 != null) {
-                var9.a(EmailFormatValidator.field_p + (LoginPanel.field_N << 1), var8Lifetime1 - SecondaryNodeDeque.field_d, var7Lifetime1 + (SecondaryNodeDeque.field_d << 1), var1_int, 7453);
+                var9.drawFrame(EmailFormatValidator.field_p + (LoginPanel.field_N << 1), var8Lifetime1 - SecondaryNodeDeque.field_d, var7Lifetime1 + (SecondaryNodeDeque.field_d << 1), var1_int, 7453);
               }
               var1_int = var1_int + LoginPanel.field_N;
             }
@@ -178,7 +178,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_ob = param1;
           if (null != this.field_ob) {
-            var3_int = wi.field_e.textHeight(this.field_ob, 260, wi.field_e.field_x);
+            var3_int = AccountAndArchiveServices.field_e.textHeight(this.field_ob, 260, AccountAndArchiveServices.field_e.field_x);
             this.setCenteredSize(300, 1688990433, var3_int + 150);
           }
           this.field_fb = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -221,10 +221,10 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final void drawDialogBackground(int param0, int param1, int param2) {
         super.drawDialogBackground(param0, 59, param2);
-        wi.field_e.drawCentred(this.field_lb, param2 + (this.field_w >> 1), 103 + param0, 16777215, -1);
+        AccountAndArchiveServices.field_e.drawCentred(this.field_lb, param2 + (this.field_w >> 1), 103 + param0, 16777215, -1);
         if (this.field_ob != null) {
           SoftwareRasterizer.drawHorizontalLine(20 + param2, 120 + (param0 - 7), 260, 8421504);
-          wi.field_e.drawParagraph(this.field_ob, param2 + 20, 8 + (param0 + 120), 260, 100, 16777215, -1, 1, 0, wi.field_e.field_x);
+          AccountAndArchiveServices.field_e.drawParagraph(this.field_ob, param2 + 20, 8 + (param0 + 120), 260, 100, 16777215, -1, 1, 0, AccountAndArchiveServices.field_e.field_x);
         }
         if (param1 >= 26) {
           return;

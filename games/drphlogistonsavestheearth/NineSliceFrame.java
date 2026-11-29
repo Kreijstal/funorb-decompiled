@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gk {
+final class NineSliceFrame {
     private RgbSprite[] field_c;
     static String field_b;
     static String field_a;
 
-    public static void a(boolean param0) {
+    public static void clearFrameSharedReferences(boolean param0) {
         field_a = null;
         if (param0) {
           fg var2 = (fg) null;
-          gk.a((fg) null, 112);
+          NineSliceFrame.appendUniqueChatMessage((fg) null, 112);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static void a(fg param0, int param1) {
+    final static void appendUniqueChatMessage(fg param0, int param1) {
         int var2_int = 0;
         fg var3 = null;
         int var4 = 0;
@@ -63,7 +63,7 @@ final class gk {
         }
     }
 
-    gk(RgbSprite[] param0) {
+    NineSliceFrame(RgbSprite[] param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -71,7 +71,7 @@ final class gk {
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -109,17 +109,17 @@ final class gk {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param4 == 7453) {
           MusicPatchPcmStream.a(param3, param0, param2, this.field_c, 14673, param1);
           return;
         }
         fg var7 = (fg) null;
-        gk.a((fg) null, -125);
+        NineSliceFrame.appendUniqueChatMessage((fg) null, -125);
         MusicPatchPcmStream.a(param3, param0, param2, this.field_c, 14673, param1);
     }
 
-    final static String a(int param0) {
+    final static String getLoginFormIdentifier(int param0) {
         String var1 = "";
         if (DraggableWidgetContainer.field_O != null) {
           var1 = DraggableWidgetContainer.field_O.getAccountIdentifier(false);

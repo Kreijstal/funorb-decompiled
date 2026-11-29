@@ -80,11 +80,11 @@ class InteractiveWidget extends UiWidget {
           super.updatePointer(param0, param1, param2, (byte) -128);
           if (this.field_y != 0 &&
             db.field_a != this.field_y) {
-            if (this.containsPointer(param2, param1, false, ck.field_c, ob.field_g) &&
+            if (this.containsPointer(param2, param1, false, ParticleTrail.field_c, ob.field_g) &&
               db.field_a == 0) {
-              this.activateFromInput(this.field_y, 26982, -param2 + ob.field_g, ck.field_c - param1);
+              this.activateFromInput(this.field_y, 26982, -param2 + ob.field_g, ParticleTrail.field_c - param1);
             }
-            this.pointerReleased(param1, param2, ob.field_g, param0, ck.field_c, false);
+            this.pointerReleased(param1, param2, ob.field_g, param0, ParticleTrail.field_c, false);
           }
           if (param3 < -127) {
             return;

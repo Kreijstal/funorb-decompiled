@@ -94,7 +94,7 @@ final class bg extends IntrusiveNode {
             SoftwareRasterizer.saveClip(ha.field_d);
             var11 = new RgbSprite(ByteArrayPoolSupport.field_c.field_y + 4, 4 + ByteArrayPoolSupport.field_c.field_w);
             var11.bindAsRenderTarget();
-            ByteArrayPoolSupport.field_c.drawGrayModulated(2, 2, rh.field_e);
+            ByteArrayPoolSupport.field_c.drawGrayModulated(2, 2, DequeCursor.field_e);
             p.a(var11.field_y, 2, 0, var11.field_w, 1, 0, 0, var11);
             ByteArrayPoolSupport.field_c = var11;
             ArchiveRequest.field_x = ByteArrayPoolSupport.field_c.copyMirroredHorizontally();
@@ -103,7 +103,7 @@ final class bg extends IntrusiveNode {
             var12.bindAsRenderTarget();
             md.field_a.drawCentred(a.substituteIndexedPlaceholders(5044, MutableModelMesh.field_g, new String[]{DebouncedFieldValidator.field_f}), var6, 40, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(a.substituteIndexedPlaceholders(5044, ek.field_p, new String[]{DebouncedFieldValidator.field_f}), var6, 60, 16777215, -1);
-            md.field_a.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, gk.field_a, new String[]{DisplayMode.field_d}), var6, 110, 16777215, -1);
+            md.field_a.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, NineSliceFrame.field_a, new String[]{DisplayMode.field_d}), var6, 110, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, IsaacRandom.field_g, new String[]{DisplayMode.field_d}), var6, 130, 16777215, -1);
             md.field_a.drawCentred(lc.field_k, var6, 180, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(nb.field_c, var6, 200, 16777215, -1);
@@ -112,7 +112,7 @@ final class bg extends IntrusiveNode {
             var12.draw(18 - t.field_d.field_D, -t.field_d.field_v + 241);
             for (var7 = 0; var7 < bc.field_b.length; var7++) {
               ByteStorage.field_c[var7].bindAsRenderTarget();
-              ByteArrayPoolSupport.field_f.drawParagraph(bc.field_b[var7], 3, 3, -6 + ByteStorage.field_c[var7].field_y, ByteStorage.field_c[var7].field_w - 6, rh.field_e, -1, 1, 1, ByteArrayPoolSupport.field_f.field_x + ByteArrayPoolSupport.field_f.field_S);
+              ByteArrayPoolSupport.field_f.drawParagraph(bc.field_b[var7], 3, 3, -6 + ByteStorage.field_c[var7].field_y, ByteStorage.field_c[var7].field_w - 6, DequeCursor.field_e, -1, 1, 1, ByteArrayPoolSupport.field_f.field_x + ByteArrayPoolSupport.field_f.field_S);
               p.a(ByteStorage.field_c[var7].field_y, 3, 0, ByteStorage.field_c[var7].field_w, 1, 0, 0, ByteStorage.field_c[var7]);
             }
             bc.field_b = null;
@@ -300,15 +300,15 @@ final class bg extends IntrusiveNode {
                 ByteStorage.field_c[MusicPatch.field_k].draw(269, 340);
                 return;
               }
-              if (ck.field_c > -ByteArrayPoolSupport.field_c.field_y + 269 &&
-                ck.field_c < 269) {
+              if (ParticleTrail.field_c > -ByteArrayPoolSupport.field_c.field_y + 269 &&
+                ParticleTrail.field_c < 269) {
                 ByteArrayPoolSupport.field_c.drawAdditive(-1 + (269 - ByteArrayPoolSupport.field_c.field_z), -1 + var1_int, var2Lifetime5);
                 ByteArrayPoolSupport.field_c.drawAdditive(270 - ByteArrayPoolSupport.field_c.field_z, var1_int - 1, var2Lifetime5);
                 ByteArrayPoolSupport.field_c.drawAdditive(-1 + (269 - ByteArrayPoolSupport.field_c.field_z), var1_int + 1, var2Lifetime5);
                 ByteArrayPoolSupport.field_c.drawAdditive(-ByteArrayPoolSupport.field_c.field_z + 270, 1 + var1_int, var2Lifetime5);
               } else {
-                if (ck.field_c > 586 &&
-                  ByteArrayPoolSupport.field_c.field_y + 586 > ck.field_c) {
+                if (ParticleTrail.field_c > 586 &&
+                  ByteArrayPoolSupport.field_c.field_y + 586 > ParticleTrail.field_c) {
                   ArchiveRequest.field_x.drawAdditive(585, -1 + var1_int, var2Lifetime5);
                   ArchiveRequest.field_x.drawAdditive(587, var1_int - 1, var2Lifetime5);
                   ArchiveRequest.field_x.drawAdditive(585, 1 + var1_int, var2Lifetime5);

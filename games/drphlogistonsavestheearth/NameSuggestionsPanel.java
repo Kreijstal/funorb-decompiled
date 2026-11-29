@@ -1393,7 +1393,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_createanaccount", 0);
                 if (null != var2) {
-                  ai.field_v = mj.a((byte) -97, var2);
+                  QuickChatPhrase.field_v = mj.a((byte) -97, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_username", 0);
                 if (null != var2) {
@@ -1477,7 +1477,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_username", param0 ^ 7);
                 if (null != var2) {
-                  gk.field_b = mj.a((byte) 117, var2);
+                  NineSliceFrame.field_b = mj.a((byte) 117, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_email", param0 ^ 7);
                 if (null != var2) {
@@ -1497,7 +1497,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_create_tooltip", 0);
                 if (var2 != null) {
-                  ai.field_w = mj.a((byte) -109, var2);
+                  QuickChatPhrase.field_w = mj.a((byte) -109, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_justplay_tooltip", 0);
                 if (var2 != null) {
@@ -1621,7 +1621,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_passcontainsemail", 0);
                 if (null != var2) {
-                  rd.field_E = mj.a((byte) -127, var2);
+                  StrongCacheEntry.field_E = mj.a((byte) -127, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_passcontainsname_partial", 0);
                 if (null != var2) {
@@ -1773,7 +1773,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("waitingfor_soundeffects", 0);
                 if (var2 != null) {
-                  wi.field_h = mj.a((byte) 28, var2);
+                  AccountAndArchiveServices.field_h = mj.a((byte) 28, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("waitingfor_music", 0);
                 if (var2 != null) {
@@ -1829,7 +1829,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("loading_levels", 0);
                 if (null != var2) {
-                  hl.field_e = mj.a((byte) 111, var2);
+                  CursorBackedSecondaryDeque.field_e = mj.a((byte) 111, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("loading_extradata", param0 - 7);
                 if (null != var2) {
@@ -1861,7 +1861,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("unpacking_music", 0);
                 if (var2 != null) {
-                  ai.field_x = mj.a((byte) -106, var2);
+                  QuickChatPhrase.field_x = mj.a((byte) -106, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("unpacking_levels", param0 - 7);
                 if (var2 != null) {
@@ -1933,7 +1933,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("quit", 0);
                 if (var2 != null) {
-                  rh.field_k = mj.a((byte) 72, var2);
+                  DequeCursor.field_k = mj.a((byte) 72, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_createaccount", param0 - 7);
                 if (var2 != null) {
@@ -2731,7 +2731,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_achievement_count_1", 0);
                 if (var2 != null) {
-                  gk.field_a = mj.a((byte) -118, var2);
+                  NineSliceFrame.field_a = mj.a((byte) -118, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_achievement_count_2", 0);
                 if (var2 != null) {

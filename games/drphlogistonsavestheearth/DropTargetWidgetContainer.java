@@ -172,7 +172,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           NodeHashTableIterator.field_g = param2;
           sh.field_e = true;
           if (NodeHashTableIterator.field_g == 0) {
-            var3_int = ab.a(ol.field_h, kc.field_j, DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
+            var3_int = ab.a(WeightedReferenceCache.field_h, kc.field_j, DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
             var4 = 3 + var3_int;
             lg.field_a = new int[var4];
             sg.field_f = new String[var4];
@@ -191,7 +191,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             lg.field_a[-1 + var4] = 1;
             TextLineMetrics.field_g[1] = 5;
           } else if (NodeHashTableIterator.field_g == 1) {
-            var3_int = ab.a(ol.field_h, kc.field_j, DequeWidgetContainer.field_A, uj.field_i, param0 ^ 14027);
+            var3_int = ab.a(WeightedReferenceCache.field_h, kc.field_j, DequeWidgetContainer.field_A, uj.field_i, param0 ^ 14027);
             var4 = var3_int + 2;
             lg.field_a = new int[var4];
             sg.field_f = new String[var4];
@@ -209,9 +209,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else if (2 != NodeHashTableIterator.field_g) {
             if (NodeHashTableIterator.field_g == 3) {
               if (sb.field_d.privilegedTasksEnabled) {
-                var3_int = ab.a(ol.field_h, rc.field_h, DequeWidgetContainer.field_A, uj.field_i, 14074);
+                var3_int = ab.a(WeightedReferenceCache.field_h, rc.field_h, DequeWidgetContainer.field_A, uj.field_i, 14074);
               } else {
-                var3_int = ab.a(ol.field_h, of.field_u, DequeWidgetContainer.field_A, uj.field_i, 14074);
+                var3_int = ab.a(WeightedReferenceCache.field_h, of.field_u, DequeWidgetContainer.field_A, uj.field_i, 14074);
               }
               var4 = var3_int + 2;
               sg.field_f = new String[var4];
@@ -228,7 +228,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               lg.field_a[-1 + var4] = 0;
               TextLineMetrics.field_g[0] = 5;
             } else if (4 == NodeHashTableIterator.field_g) {
-              var3_int = ab.a(ol.field_h, RichTextLayout.field_f, DequeWidgetContainer.field_A, uj.field_i, 14074);
+              var3_int = ab.a(WeightedReferenceCache.field_h, RichTextLayout.field_f, DequeWidgetContainer.field_A, uj.field_i, 14074);
               var4 = var3_int + 2;
               sg.field_f = new String[var4];
               lg.field_a = new int[var4];
@@ -247,7 +247,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               if (NodeHashTableIterator.field_g != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = ab.a(ol.field_h, CachedArchiveSource.field_z, DequeWidgetContainer.field_A, uj.field_i, 14074);
+              var3_int = ab.a(WeightedReferenceCache.field_h, CachedArchiveSource.field_z, DequeWidgetContainer.field_A, uj.field_i, 14074);
               var4 = var3_int + 3;
               lg.field_a = new int[var4];
               sg.field_f = new String[var4];
@@ -267,7 +267,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               TextLineMetrics.field_g[1] = 5;
             }
           } else {
-            var3_int = ab.a(ol.field_h, a.substituteIndexedPlaceholders(5044, mk.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
+            var3_int = ab.a(WeightedReferenceCache.field_h, a.substituteIndexedPlaceholders(5044, mk.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
@@ -284,7 +284,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             ViewportSizingController.field_h = new String[var3_int + (-var4 - 1)];
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, ViewportSizingController.field_h, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = ab.a(ol.field_h, a.substituteIndexedPlaceholders(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
+            var3_int = ab.a(WeightedReferenceCache.field_h, a.substituteIndexedPlaceholders(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
                 continue;
@@ -422,7 +422,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           if (NodeHashTableIterator.field_g == 2) {
             ViewportSizingController.field_k.initializeSelection(-1, -1, param1, 49);
           } else {
-            ViewportSizingController.field_k.initializeSelection(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), param1, 63);
+            ViewportSizingController.field_k.initializeSelection(0, ValidatedTextField.findOverlayActionAtPointer(ob.field_g, (byte) -112, ParticleTrail.field_c), param1, 63);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

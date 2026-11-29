@@ -23,7 +23,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, wi.field_e, mk.field_d, false, false);
+        super(param0, AccountAndArchiveServices.field_e, mk.field_d, false, false);
         try {
           this.field_Ib = param1;
         } catch (RuntimeException runtimeException) {
@@ -106,7 +106,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param0 != -92) {
             this.advanceDialogAnimation(33);
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), wi.field_e, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), AccountAndArchiveServices.field_e, var4);
           if (!param1.success) {
             if (this.field_Hb) {
               var5.addListenerButton(cd.field_a, false, (WidgetEventListener) (this));

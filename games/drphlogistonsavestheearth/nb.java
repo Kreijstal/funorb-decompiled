@@ -8,8 +8,8 @@ final class nb {
     static RgbSprite field_b;
 
     final static java.applet.Applet a(int param0) {
-        if (null != wi.field_d) {
-          return wi.field_d;
+        if (null != AccountAndArchiveServices.field_d) {
+          return AccountAndArchiveServices.field_d;
         }
         int var1 = 37 / ((3 - param0) / 62);
         return (java.applet.Applet) ((Object) hh.field_e);

@@ -3,13 +3,13 @@
  */
 final class cb {
     static BinaryBitmapFont field_b;
-    static gk field_a;
+    static NineSliceFrame field_a;
     static boolean[] field_c;
 
     final static void a(String param0, boolean param1) {
         try {
           if (!param1) {
-            field_a = (gk) null;
+            field_a = (NineSliceFrame) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "cb.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

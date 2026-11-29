@@ -33,8 +33,8 @@ class lk extends u {
     }
 
     final static void b(int param0) {
-        ValidatedTextField.a(true, bg.field_q, ol.field_j, (byte) -11);
-        hl.field_b = true;
+        ValidatedTextField.a(true, bg.field_q, WeightedReferenceCache.field_j, (byte) -11);
+        CursorBackedSecondaryDeque.field_b = true;
         if (param0 != 1) {
           lk.c((byte) -37);
         }

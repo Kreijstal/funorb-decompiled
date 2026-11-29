@@ -7,10 +7,10 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     static IndexedSprite[] field_W;
     static IndexedSprite[] field_U;
 
-    public static void n(int param0) {
+    public static void clearTextFieldSpriteStatics(int param0) {
         field_U = null;
         if (param0 != -1) {
-          ValidatedTextField.n((byte) 59);
+          ValidatedTextField.pollClientNoticeAction((byte) 59);
         }
         field_W = null;
     }
@@ -35,7 +35,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static int n(byte param0) {
+    final static int pollClientNoticeAction(byte param0) {
         int stackIn_28_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -59,7 +59,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             }
             var2 = 1;
           }
-          ViewportSizingController.field_k.updatePointerSelection(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), ValidatedTextField.a(RegistrationAgreementPane.field_R, (byte) -112, FullscreenStatusDialog.field_gb));
+          ViewportSizingController.field_k.updatePointerSelection(0, ValidatedTextField.findOverlayActionAtPointer(ob.field_g, (byte) -112, ParticleTrail.field_c), ValidatedTextField.findOverlayActionAtPointer(RegistrationAgreementPane.field_R, (byte) -112, FullscreenStatusDialog.field_gb));
           if (ViewportSizingController.field_k.isClickOrConfirmRequested((byte) -82)) {
             var1_int = 1;
           }
@@ -98,7 +98,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, String param1, String param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadNamedBitmapFont(ResourceArchive param0, String param1, String param2, ResourceArchive param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -158,7 +158,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           RadialSelectorWidget.field_K = param2;
           if (param3 != -11) {
             ResourceArchive var5 = (ResourceArchive) null;
-            ValidatedTextField.a((String) null, (String) null, 112, (String) null, (ResourceArchive) null);
+            ValidatedTextField.formatArchiveGroupLoadingProgress((String) null, (String) null, 112, (String) null, (ResourceArchive) null);
           }
           nc.a(LevelSession.field_Y, param0, (byte) 77);
         } catch (RuntimeException runtimeException) {
@@ -166,7 +166,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int findOverlayActionAtPointer(int param0, byte param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -223,7 +223,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         return jj.field_d;
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void readPackedRankingRow(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;
@@ -252,7 +252,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(UiWidget param0, int param1, int param2, byte param3) {
         try {
           super.updatePointer(param0, param1, param2, (byte) -128);
-          this.field_I = -param1 - this.field_o + ck.field_c;
+          this.field_I = -param1 - this.field_o + ParticleTrail.field_c;
           if (param3 > -127) {
             FieldValidator var6 = (FieldValidator) null;
             this.setFieldValidator((FieldValidator) null, (byte) -8);
@@ -262,7 +262,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static String a(String param0, String param1, int param2, String param3, ResourceArchive param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, String param1, int param2, String param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         String stackIn_2_0 = null;
         String stackIn_5_0 = null;
@@ -320,7 +320,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static vi b(byte param0, String param1) {
+    final static vi validateEmailLocalPart(byte param0, String param1) {
         vi stackIn_6_0 = null;
         vi stackIn_10_0 = null;
         vi stackIn_16_0 = null;
@@ -438,7 +438,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_v == null) {
           return null;
         }
-        oh.a(26500, ob.field_g, this.field_w - this.field_I + ck.field_c);
+        oh.a(26500, ob.field_g, this.field_w - this.field_I + ParticleTrail.field_c);
         if (param0 >= -39) {
           String var3 = (String) null;
           ValidatedTextField.a(false, (String) null, (String) null, (byte) 23);

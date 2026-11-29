@@ -4,7 +4,7 @@
 final class pa {
     static int field_a;
     static int field_f;
-    static wi field_e;
+    static AccountAndArchiveServices field_e;
     static int field_d;
     static int field_b;
     static int field_c;
@@ -41,19 +41,19 @@ final class pa {
             return stackIn_10_0;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = rh.a(-8, var6);
+          var2 = DequeCursor.normalizeDisplayName(-8, var6);
           if (var2 == null) {
             return null;
           }
-          var3 = (hg) (gf.field_r.a((long)var2.hashCode(), param1 ^ 24));
+          var3 = (hg) (gf.field_r.get((long)var2.hashCode(), param1 ^ 24));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_V);
-            var4 = rh.a(6, var7);
+            var4 = DequeCursor.normalizeDisplayName(6, var7);
             if (var4.equals(var2)) {
               stackIn_20_0 = var3;
               return stackIn_20_0;
             }
-            var3 = (hg) (gf.field_r.b(-1));
+            var3 = (hg) (gf.field_r.findNextByKey(-1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

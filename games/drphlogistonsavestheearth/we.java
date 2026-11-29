@@ -44,7 +44,7 @@ final class we {
             field_b = (IndexedSprite[]) null;
           }
           oe.field_d = param2;
-          rh.field_d = param0;
+          DequeCursor.field_d = param0;
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "we.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl {
+final class CursorBackedSecondaryDeque {
     static boolean field_d;
     private DualLinkNode field_g;
     private DualLinkNode field_a;
@@ -10,7 +10,7 @@ final class hl {
     static String field_e;
     static boolean field_b;
 
-    final DualLinkNode d(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         if (param0 != 5518) {
           return (DualLinkNode) null;
         }
@@ -22,11 +22,11 @@ final class hl {
         return var2;
     }
 
-    final static void a(int param0) {
+    final static void drawOverlayMenuRows(int param0) {
         int var3 = 0;
         int stackIn_10_0 = 0;
         boolean stackIn_11_1 = false;
-        gk stackIn_15_0 = null;
+        NineSliceFrame stackIn_15_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -36,13 +36,13 @@ final class hl {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        gk var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         var10 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           var1_int = uk.field_e - hg.field_rb;
           hg.field_rb = ProgressMessageDialog.field_wb - (var1_int >> 1);
-          DirectByteStorage.field_i = -(hi.field_a >> 1) + rd.field_B;
+          DirectByteStorage.field_i = -(hi.field_a >> 1) + StrongCacheEntry.field_B;
           uk.field_e = var1_int + hg.field_rb;
           var2 = DirectByteStorage.field_i;
           for (var3 = param0; var3 < bc.field_e.length; var3++) {
@@ -70,7 +70,7 @@ final class hl {
               var9 = stackIn_15_0;
               var2 = var2 + SpriteGeometry.field_F;
               if (var9 != null) {
-                var9.a((pd.field_b << 1) + pa.field_a, var8 - gd.field_c, var7 + (gd.field_c << 1), var2, param0 + 7453);
+                var9.drawFrame((pd.field_b << 1) + pa.field_a, var8 - gd.field_c, var7 + (gd.field_c << 1), var2, param0 + 7453);
               }
               var2 = var2 + pd.field_b;
             }
@@ -90,7 +90,7 @@ final class hl {
         }
     }
 
-    final static void a(je param0, int param1, int param2) {
+    final static void writeScoreSubmissionPacket(je param0, int param1, int param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -113,7 +113,7 @@ final class hl {
         }
     }
 
-    final int b(int param0) {
+    final int size(int param0) {
         int var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         int var2 = 0;
         DualLinkNode var3 = this.field_g.secondaryNext;
@@ -122,12 +122,12 @@ final class hl {
           var3 = var3.secondaryNext;
         }
         if (param0 != 1423132065) {
-          this.b(-11);
+          this.size(-11);
         }
         return var2;
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = this.field_a;
         if (var2 == this.field_g) {
           this.field_a = null;
@@ -138,7 +138,7 @@ final class hl {
         return var2;
     }
 
-    final void a(DualLinkNode param0, int param1) {
+    final void addLast(DualLinkNode param0, int param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -170,21 +170,21 @@ final class hl {
         }
     }
 
-    public hl() {
+    public CursorBackedSecondaryDeque() {
         this.field_g = new DualLinkNode();
         this.field_g.secondaryNext = this.field_g;
         this.field_g.secondaryPrevious = this.field_g;
     }
 
-    public static void e(int param0) {
+    public static void clearDequeSharedReferences(int param0) {
         field_c = null;
         if (param0 < 90) {
-          hl.a(-21);
+          CursorBackedSecondaryDeque.drawOverlayMenuRows(-21);
         }
         field_e = null;
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode beginForward(boolean param0) {
         DualLinkNode var2 = this.field_g.secondaryNext;
         if (!param0) {
           field_c = (IntrusiveDeque) null;
@@ -197,11 +197,11 @@ final class hl {
         return var2;
     }
 
-    final static int a(int param0, boolean param1, int param2, int param3) {
+    final static int pollAccountDialogAction(int param0, boolean param1, int param2, int param3) {
         if (param2 != -1980693983) {
           return 114;
         }
-        return wi.b(-1);
+        return AccountAndArchiveServices.pollAccountDialogAction(-1);
     }
 
     static {

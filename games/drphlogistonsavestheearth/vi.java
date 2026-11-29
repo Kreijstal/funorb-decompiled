@@ -3,7 +3,7 @@
  */
 final class vi {
     static h field_c;
-    static ck[][] field_h;
+    static ParticleTrail[][] field_h;
     static String field_f;
     static int field_e;
     static int[] field_a;
@@ -14,7 +14,7 @@ final class vi {
     public static void clearStaticReferences(int param0) {
         field_d = null;
         field_b = null;
-        field_h = (ck[][]) null;
+        field_h = (ParticleTrail[][]) null;
         field_f = null;
         if (param0 == 2823) {
           field_c = null;
@@ -33,7 +33,7 @@ final class vi {
     }
 
     static {
-        field_h = new ck[2][20];
+        field_h = new ParticleTrail[2][20];
         field_a = new int[256];
         field_f = "Cancel";
         field_d = "Difficulty: ";

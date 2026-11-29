@@ -119,7 +119,7 @@ final class IterableNodeHashTable implements Iterable {
             ph.field_g[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            wi.field_b[var1_intLifetime1] = 0L;
+            AccountAndArchiveServices.field_b[var1_intLifetime1] = 0L;
           }
           if (param0 != 86) {
             IterableNodeHashTable.clearStaticReferences(-82);

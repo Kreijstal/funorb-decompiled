@@ -66,13 +66,13 @@ final class qj {
               field_b = (sa) null;
             }
             if (WhirlpoolHasher.field_p.position == 0 &&
-              InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) > 10000L + ck.field_e) {
+              InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) > 10000L + ParticleTrail.field_e) {
               WhirlpoolHasher.field_p.writeCipheredByte(param0, param1 ^ -32408);
             }
             if (WhirlpoolHasher.field_p.position > 0) {
               try {
                 uj.field_j.queueWrite(WhirlpoolHasher.field_p.position, -30537, WhirlpoolHasher.field_p.payload, 0);
-                ck.field_e = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
+                ParticleTrail.field_e = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

@@ -5,7 +5,7 @@ final class ui {
     static ResourceArchive field_a;
 
     final static void a(int param0, int param1) {
-        wi.b(-1);
+        AccountAndArchiveServices.pollAccountDialogAction(-1);
         if (param1 != 1) {
           ResourceArchive var3 = (ResourceArchive) null;
           ui.a((PcmStreamMixer) null, (byte) 78, 8, (ResourceArchive) null);
@@ -49,7 +49,7 @@ final class ui {
           var3_int = param1.length();
           if (1 <= var3_int &&
             var3_int <= 12) {
-            var4 = rh.a(param2 - 111, param1);
+            var4 = DequeCursor.normalizeDisplayName(param2 - 111, param1);
             if (var4 != null &&
               1 <= var4.length()) {
               if (!je.isAccountNameSeparator(var4.charAt(0), param2 + 116) &&

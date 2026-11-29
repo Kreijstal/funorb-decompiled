@@ -5,7 +5,7 @@ abstract class ArchiveProvider {
     static sa field_d;
     static int[] field_e;
     static int[] field_b;
-    static gk field_c;
+    static NineSliceFrame field_c;
     static IndexedSprite[] field_f;
     static IndexedSprite[] field_a;
 
@@ -62,10 +62,10 @@ abstract class ArchiveProvider {
               ByteArrayPoolSupport.field_f.drawParagraph(ha.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
-          if (InterfaceThemeAndRosterSupport.field_b < rd.field_F) {
+          if (InterfaceThemeAndRosterSupport.field_b < StrongCacheEntry.field_F) {
             var7 = ClientException.field_e[ModalDialog.field_L];
             if (var7 != null) {
-              var2_int = InterfaceThemeAndRosterSupport.field_b * (60 + var7.field_z) / rd.field_F;
+              var2_int = InterfaceThemeAndRosterSupport.field_b * (60 + var7.field_z) / StrongCacheEntry.field_F;
               var3 = var2_int - 30;
               if (!ie.field_B) {
                 DirectByteStorage.a(var7, 256 * (-var3 + var7.field_z) / 30, var3 * -256 / 30, (byte) 110, 199, 245);

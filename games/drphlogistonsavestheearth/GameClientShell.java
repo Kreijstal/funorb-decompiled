@@ -75,7 +75,7 @@ abstract class GameClientShell extends GameAppletShell {
             0 == mh.field_d &&
             11 == af.field_b &&
             !sb.b(-11)) {
-            wh.b(true);
+            WeightedCacheEntry.handleConnectionProgressNotice(true);
           }
           if (mh.field_d != -1 &&
             mh.field_d != 0) {
@@ -178,9 +178,9 @@ abstract class GameClientShell extends GameAppletShell {
           pa.a((byte) 64, MusicPatch.field_t)) {
           dm.c((byte) 94);
           ue.a(false);
-          rh.field_d = ha.field_e;
+          DequeCursor.field_d = ha.field_e;
           ValidationStatusIcon.field_M = false;
-          wh.a(-80, sb.field_i, MusicPatch.field_t, AccountCreationResultPanel.field_Jb, ModalDialog.field_N);
+          WeightedCacheEntry.initializeAccountFormResources(-80, sb.field_i, MusicPatch.field_t, AccountCreationResultPanel.field_Jb, ModalDialog.field_N);
           if (fm.field_l ||
             null != hb.field_b) {
             stackIn_101_0 = hb.field_b;
@@ -192,7 +192,7 @@ abstract class GameClientShell extends GameAppletShell {
             ProxySocketConnector.a((byte) -87);
           }
           if (ac.field_b == null) {
-            ac.field_b = ai.g(-29132);
+            ac.field_b = QuickChatPhrase.getSharedAudioMixer(-29132);
             IndexedSpriteState.field_j = ac.a(-1);
           }
           ui.a(ac.field_b, (byte) -88, IndexedSpriteState.field_j, MusicPatch.field_t);
@@ -255,7 +255,7 @@ abstract class GameClientShell extends GameAppletShell {
         ob.field_c = this.field_n;
         NameSuggestionsPanel.a((byte) 119, ob.field_c);
         DelegatingCanvas.a(this.field_t, this.field_A, (byte) 34, this.field_v, 5000, sb.field_d, ob.field_c, 5000, this.field_z, this.field_m, this.field_p, param2, this.field_w, param1);
-        wi.a(this.field_v, param1, ob.field_c, this.field_m, this.field_z, this.field_p, sb.field_d, this.field_A, 111);
+        AccountAndArchiveServices.initializeArchiveServices(this.field_v, param1, ob.field_c, this.field_m, this.field_z, this.field_p, sb.field_d, this.field_A, 111);
         rg.initializePunctuationKeyMappings(param3 ^ -11603);
         ByteArrayPoolSupport.field_e = vb.createMouseWheelInput((byte) 65);
         ej.a(DiskCacheWorker.field_g, (byte) 71);
@@ -318,7 +318,7 @@ abstract class GameClientShell extends GameAppletShell {
         if (mh.field_d != 0) {
           return var2;
         }
-        wh.b(true);
+        WeightedCacheEntry.handleConnectionProgressNotice(true);
         return var2;
     }
 
@@ -440,7 +440,7 @@ abstract class GameClientShell extends GameAppletShell {
                             }
                             stackIn_29_0 = (var2 == 12);
                             var3 = AlphaWidgetContainer.a(stackIn_29_0, -120);
-                            gk.a(var3, -15980);
+                            NineSliceFrame.appendUniqueChatMessage(var3, -15980);
                           }
                         } else {
                           StripedProgressWidget.a((byte) 109, LabeledWidgetContainer.field_N, sb.field_d, gf.field_C);
@@ -653,7 +653,7 @@ abstract class GameClientShell extends GameAppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-          var4 = hl.a(ob.field_c, param0, -1980693983, ProgressMessageDialog.field_sb);
+          var4 = CursorBackedSecondaryDeque.pollAccountDialogAction(ob.field_c, param0, -1980693983, ProgressMessageDialog.field_sb);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -672,7 +672,7 @@ abstract class GameClientShell extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = hb.a(-60, DisplayMode.a(false), this.field_u, MatchingFieldValidator.e((byte) 127), MidiPcmStream.f(109), IntrusiveDeque.f(-51), ImageProducerRasterBuffer.a(true));
             if (var5_intLifetime1 != -1) {
-              wh.a(var5_intLifetime1, MusicPatchNode.field_p, (byte) 117, td.field_m);
+              WeightedCacheEntry.completeAccountCreationRequest(var5_intLifetime1, MusicPatchNode.field_p, (byte) 117, td.field_m);
               MusicPatchNode.field_p = null;
               td.field_m = null;
             }
@@ -693,7 +693,7 @@ abstract class GameClientShell extends GameAppletShell {
                   MusicPatchNode.field_p = null;
                 } else {
                   TooltipAndWidgetTheme.field_l = ld.field_b;
-                  wh.b(true);
+                  WeightedCacheEntry.handleConnectionProgressNotice(true);
                   gf.field_G = false;
                   af.field_b = 10;
                 }
@@ -731,7 +731,7 @@ abstract class GameClientShell extends GameAppletShell {
             bf.reloadAppletPage(63, nb.a(param2 - 75));
           }
           if (var4 == 12) {
-            GuestPlayConfirmationForm.a(-76, hm.a(22812), nb.a(param2 ^ 110));
+            GuestPlayConfirmationForm.a(-76, SecondaryNodeHashTable.getPendingAccountPagePath(22812), nb.a(param2 ^ 110));
           }
           if (13 == var4) {
             try {

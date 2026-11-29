@@ -61,7 +61,7 @@ final class f extends IntrusiveNode {
                 var11 = (String) null;
                 AlphaWidgetContainer.field_H = IterableNodeHashTable.a(ld.field_b, param3, (String) null, 0, false);
               } else {
-                AlphaWidgetContainer.field_H = wi.a(param4, 7957, false, param3);
+                AlphaWidgetContainer.field_H = AccountAndArchiveServices.createLoginCredentialsFromText(param4, 7957, false, param3);
               }
               WhirlpoolHasher.field_p.position = 0;
               WhirlpoolHasher.field_p.writeByte(14, (byte) -107);
@@ -145,8 +145,8 @@ final class f extends IntrusiveNode {
               }
               SecondaryNodeDequeIterator.field_d = LabeledWidgetContainer.field_N.readString((byte) -64);
               var12 = (CharSequence) ((Object) SecondaryNodeDequeIterator.field_d);
-              ProgressDialog.field_pb = rh.a(117, var12);
-              rh.field_a = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
+              ProgressDialog.field_pb = DequeCursor.normalizeDisplayName(117, var12);
+              DequeCursor.field_a = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               MarkerSliderWidget.field_O = SectorCacheStore.field_d;
               if (AlphaWidgetContainer.field_H.b((byte) -98) == ll.field_p) {
                 p.field_d.rememberLoginMethod(nb.a(108), (byte) -50);

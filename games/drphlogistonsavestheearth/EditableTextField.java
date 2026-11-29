@@ -227,7 +227,7 @@ class EditableTextField extends InteractiveWidget {
               }
               if (param0 == 96) {
                 if (this.field_L > 0) {
-                  if (ck.field_f[82]) {
+                  if (ParticleTrail.field_f[82]) {
                     stackIn_73_1 = this.findPreviousWordBoundary((byte) 75);
                   } else {
                     stackIn_73_1 = -1 + this.field_L;
@@ -238,7 +238,7 @@ class EditableTextField extends InteractiveWidget {
               } else {
                 if (param0 == 97) {
                   if (this.field_L < this.field_p.length()) {
-                    if (ck.field_f[82]) {
+                    if (ParticleTrail.field_f[82]) {
                       stackIn_67_1 = this.findNextWordBoundary(-125);
                     } else {
                       stackIn_67_1 = this.field_L + 1;
@@ -259,17 +259,17 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(0);
                     return true;
                   }
-                  if (ck.field_f[82] &&
+                  if (ParticleTrail.field_f[82] &&
                     param0 == 65) {
                     this.cutSelection(-1);
                     return true;
                   }
-                  if (ck.field_f[82] &&
+                  if (ParticleTrail.field_f[82] &&
                     param0 == 66) {
                     this.copySelection((byte) 124);
                     return true;
                   }
-                  if (ck.field_f[82] &&
+                  if (ParticleTrail.field_f[82] &&
                     param0 == 67) {
                     this.pasteClipboardText((byte) -53);
                     return true;
@@ -376,7 +376,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_y == 1) {
             if (this.field_l instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_l);
-              var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param1, param2, ob.field_g, 3, ck.field_c);
+              var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param1, param2, ob.field_g, 3, ParticleTrail.field_c);
               if (var6 != -1) {
                 if (this.field_M &&
                   this.field_T > var6 &&
@@ -409,7 +409,7 @@ class EditableTextField extends InteractiveWidget {
 
     private final void moveCaret(int param0, byte param1) {
         this.field_L = param0;
-        if (!ck.field_f[81]) {
+        if (!ParticleTrail.field_f[81]) {
           this.field_Q = this.field_L;
         }
         if (param1 == -59) {
@@ -431,7 +431,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, (byte) 115, param4, param5, param6) &&
             this.field_l instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.field_l)).findTextOffsetAtScreenPosition((UiWidget) (this), param5, param6, ob.field_g, 3, ck.field_c);
+            var8_int = ((TextWidgetRenderer) ((Object) this.field_l)).findTextOffsetAtScreenPosition((UiWidget) (this), param5, param6, ob.field_g, 3, ParticleTrail.field_c);
             if (var8_int != -1) {
               stackIn_5_1 = var8_int;
             } else {

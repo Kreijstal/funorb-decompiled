@@ -65,7 +65,7 @@ final class InterfaceThemeAndRosterSupport {
         }
     }
 
-    final static void configureOverlayLayout(int param0, int param1, gk param2, int param3, gk param4, int param5) {
+    final static void configureOverlayLayout(int param0, int param1, NineSliceFrame param2, int param3, NineSliceFrame param4, int param5) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -116,7 +116,7 @@ final class InterfaceThemeAndRosterSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          hm.a(param3, param10, cb.field_a, a.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new gk(param9), di.field_d, new gk(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, b.field_h, param1);
+          SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, cb.field_a, a.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), di.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, b.field_h, param1);
           DropTargetWidgetContainer.a((byte) 49, param2, param8);
           if (param4 >= -36) {
             InterfaceThemeAndRosterSupport.handleContactRosterPacket(-76);
@@ -207,7 +207,7 @@ final class InterfaceThemeAndRosterSupport {
           var2 = var1.readUnsignedByte(31760);
           if (var2 == 0) {
             if (UiWidget.field_j == null) {
-              UiWidget.field_j = new hm(128);
+              UiWidget.field_j = new SecondaryNodeHashTable(128);
               fg.field_j = 0;
             }
             stackIn_12_0 = (var1.readUnsignedByte(31760) != 1) ? 0 : 1;
@@ -218,19 +218,19 @@ final class InterfaceThemeAndRosterSupport {
             }
             var5 = PasswordValidator.a(var4_ref_String, -122);
             var6 = var1.readString((byte) -79);
-            var7 = rh.a(-77, (CharSequence) ((Object) var4_ref_String));
+            var7 = DequeCursor.normalizeDisplayName(-77, (CharSequence) ((Object) var4_ref_String));
             if (null == var7) {
               var7 = var4_ref_String;
             }
             if (null == var5) {
               var5 = PasswordValidator.a(var6, param0 - 115);
               if (var5 != null) {
-                UiWidget.field_j.a((long)var7.hashCode(), param0 ^ -13, var5);
+                UiWidget.field_j.put((long)var7.hashCode(), param0 ^ -13, var5);
               }
             }
             if (var5 == null) {
               var5 = new hg();
-              UiWidget.field_j.a((long)var7.hashCode(), -25, var5);
+              UiWidget.field_j.put((long)var7.hashCode(), -25, var5);
               fieldTemp$0 = fg.field_j;
               fg.field_j = fg.field_j + 1;
               var5.field_tb = fieldTemp$0;
@@ -265,7 +265,7 @@ final class InterfaceThemeAndRosterSupport {
             return;
           }
           if (gf.field_r == null) {
-            gf.field_r = new hm(128);
+            gf.field_r = new SecondaryNodeHashTable(128);
             al.field_f = 0;
           }
           var3Lifetime1 = var1.readString((byte) -34);
@@ -278,12 +278,12 @@ final class InterfaceThemeAndRosterSupport {
           if (var6_ref == null) {
             var6_ref = pa.a(var5_ref, (byte) 67);
             if (var6_ref != null) {
-              gf.field_r.a((long)rh.a(param0 + 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 126, var6_ref);
+              gf.field_r.put((long)DequeCursor.normalizeDisplayName(param0 + 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 126, var6_ref);
             }
           }
           if (null == var6_ref) {
             var6_ref = new hg();
-            gf.field_r.a((long)rh.a(-30, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 124, var6_ref);
+            gf.field_r.put((long)DequeCursor.normalizeDisplayName(-30, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 124, var6_ref);
             fieldTemp$1 = al.field_f;
             al.field_f = al.field_f + 1;
             var6_ref.field_tb = fieldTemp$1;

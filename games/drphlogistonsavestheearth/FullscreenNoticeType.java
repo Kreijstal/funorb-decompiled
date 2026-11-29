@@ -3,7 +3,7 @@
  */
 final class FullscreenNoticeType {
     static int field_c;
-    static gk field_a;
+    static NineSliceFrame field_a;
     static String field_b;
 
     final static void a(byte param0) {
@@ -51,7 +51,7 @@ final class FullscreenNoticeType {
         synchronized (var1) {
           db.field_a = ProgressDialog.field_mb;
           th.field_e = th.field_e + 1;
-          ck.field_c = ConfirmedEmailAvailabilityValidator.field_q;
+          ParticleTrail.field_c = ConfirmedEmailAvailabilityValidator.field_q;
           ob.field_g = mj.field_u;
           var2 = -96 / ((27 - param0) / 56);
           ArchiveSourceManager.field_o = lk.field_j;
@@ -63,7 +63,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static void a(gk param0, int param1, int param2, int param3) {
+    final static void a(NineSliceFrame param0, int param1, int param2, int param3) {
         ArchiveSourceManager.field_h = param2;
         cb.field_a = param0;
         if (param1 != 0) {

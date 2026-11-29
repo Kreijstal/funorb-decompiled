@@ -144,7 +144,7 @@ final class ie extends DefaultTextWidgetRenderer {
 
     private ie(int param0, int param1, int param2) {
         this.field_w = param2;
-        this.field_g = wi.field_e;
+        this.field_g = AccountAndArchiveServices.field_e;
         this.field_z = param1;
         this.field_A = param0;
         this.field_t = rk.field_d;

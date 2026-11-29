@@ -203,7 +203,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           var1 = new ek();
         }
         var1.a(SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_c, (byte) 69, SoftwareRasterizer.field_k, SoftwareRasterizer.field_g, SoftwareRasterizer.field_e);
-        hl.field_c.addLast(var1, 255);
+        CursorBackedSecondaryDeque.field_c.addLast(var1, 255);
         if (!param0) {
           field_f = (String) null;
           return;

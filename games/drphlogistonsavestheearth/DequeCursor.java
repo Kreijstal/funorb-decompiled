@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class DequeCursor {
     static String field_j;
     static IndexedSprite[] field_l;
     static String field_k;
@@ -15,7 +15,7 @@ final class rh {
     private IntrusiveDeque field_c;
     static String field_d;
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode nextForward(byte param0) {
         IntrusiveNode var2 = this.field_g;
         if (var2 == this.field_c.sentinel) {
           this.field_g = null;
@@ -23,13 +23,13 @@ final class rh {
         }
         if (param0 >= -66) {
           kc var3 = (kc) null;
-          rh.a(58, (kc) null, -74);
+          DequeCursor.writeProgressQueryPacket(58, (kc) null, -74);
         }
         this.field_g = var2.next;
         return var2;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, byte param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, byte param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -69,7 +69,7 @@ final class rh {
         }
     }
 
-    final static void a(int param0, kc param1, int param2) {
+    final static void writeProgressQueryPacket(int param0, kc param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = WhirlpoolHasher.field_p;
@@ -84,7 +84,7 @@ final class rh {
         }
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginBackwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode stackIn_2_0 = null;
@@ -126,7 +126,7 @@ final class rh {
         }
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeDisplayName(int param0, CharSequence param1) {
         int var7 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
@@ -207,7 +207,7 @@ final class rh {
         }
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = this.field_c.sentinel.previous;
         if (this.field_c.sentinel == var2) {
           this.field_g = null;
@@ -220,7 +220,7 @@ final class rh {
         return var2;
     }
 
-    rh(IntrusiveDeque param0) {
+    DequeCursor(IntrusiveDeque param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -228,7 +228,7 @@ final class rh {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_c.sentinel.next;
         if (var2 == this.field_c.sentinel) {
           this.field_g = null;
@@ -236,7 +236,7 @@ final class rh {
         }
         if (param0 != -1) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          this.a((IntrusiveNode) null, -101);
+          this.beginBackwardAt((IntrusiveNode) null, -101);
         }
         this.field_g = var2.next;
         return var2;
@@ -250,12 +250,12 @@ final class rh {
         field_h = null;
         field_b = null;
         if (param0 != -2) {
-          rh.clearStaticReferences(-8);
+          DequeCursor.clearStaticReferences(-8);
         }
         field_j = null;
     }
 
-    final IntrusiveNode b(byte param0) {
+    final IntrusiveNode nextBackward(byte param0) {
         IntrusiveNode var2 = this.field_g;
         if (var2 == this.field_c.sentinel) {
           this.field_g = null;

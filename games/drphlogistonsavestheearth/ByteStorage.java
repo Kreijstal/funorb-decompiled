@@ -9,8 +9,8 @@ abstract class ByteStorage {
     static IndexedSprite[] field_e;
 
     final static void a(byte param0) {
-        if (null != ol.field_a) {
-          ol.field_a.closeDialog(true);
+        if (null != WeightedReferenceCache.field_a) {
+          WeightedReferenceCache.field_a.closeDialog(true);
         }
         dd.field_g = new DisplayNameSelectionPanel();
         PcmOutputWorker.field_e.replaceContent(33, dd.field_g);

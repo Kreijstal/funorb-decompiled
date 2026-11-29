@@ -61,7 +61,7 @@ final class BoundedRandomAccessFile {
           if (var3_int > 12) {
             return false;
           }
-          var4 = rh.a(-72, param2);
+          var4 = DequeCursor.normalizeDisplayName(-72, param2);
           if (var4 != null &&
             1 <= var4.length()) {
             if (!je.isAccountNameSeparator(var4.charAt(0), 89) &&

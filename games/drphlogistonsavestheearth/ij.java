@@ -39,7 +39,7 @@ final class ij {
             ij.a(-72);
           }
           var5 = param2.getFileIdByName((byte) -86, param0, var4_int);
-          stackIn_3_0 = rd.a(var5, true, var4_int, param2);
+          stackIn_3_0 = StrongCacheEntry.loadIndexedSpriteFramesById(var5, true, var4_int, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

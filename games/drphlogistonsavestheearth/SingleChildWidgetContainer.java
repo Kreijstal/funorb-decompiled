@@ -47,7 +47,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var5_int != 80) {
             return false;
           }
-          if (ck.field_f[81]) {
+          if (ParticleTrail.field_f[81]) {
             stackIn_13_0 = this.focusPreviousChild(0, param2);
           } else {
             stackIn_13_0 = this.focusNextChild(param2, 6);

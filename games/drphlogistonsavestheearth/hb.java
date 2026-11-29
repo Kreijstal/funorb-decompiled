@@ -130,21 +130,21 @@ final class hb implements WidgetRenderer {
             hb.a(120, (java.awt.Canvas) null);
           }
           GameAppletShell.field_h.encryptXtea(var14, 7221);
-          if (null == hm.field_e ||
-            !(hm.field_e.payload.length >= 100)) {
-            hm.field_e = new PacketBuffer(100);
+          if (null == SecondaryNodeHashTable.field_e ||
+            !(SecondaryNodeHashTable.field_e.payload.length >= 100)) {
+            SecondaryNodeHashTable.field_e = new PacketBuffer(100);
           }
-          hm.field_e.position = 0;
-          hm.field_e.writeByte(10, (byte) -86);
+          SecondaryNodeHashTable.field_e.position = 0;
+          SecondaryNodeHashTable.field_e.writeByte(10, (byte) -86);
           var12 = 0;
           var9Lifetime1 = var12;
           while (var12 < 4) {
-            hm.field_e.writeInt(var14[var12], (byte) -8);
+            SecondaryNodeHashTable.field_e.writeInt(var14[var12], (byte) -8);
             var12++;
           }
-          hm.field_e.writeShort(param4, -17402);
-          hm.field_e.applyRsa(param2, param1, 0);
-          param6.writeBytes(hm.field_e.position, 0, 29211, hm.field_e.payload);
+          SecondaryNodeHashTable.field_e.writeShort(param4, -17402);
+          SecondaryNodeHashTable.field_e.applyRsa(param2, param1, 0);
+          param6.writeBytes(SecondaryNodeHashTable.field_e.position, 0, 29211, SecondaryNodeHashTable.field_e.payload);
           param6.writeBytes(GameAppletShell.field_h.position, 0, 29211, GameAppletShell.field_h.payload);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -265,14 +265,14 @@ final class s {
                   var25Lifetime1Lifetime1 = param5.field_y[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_x[var23Lifetime2];
                   IsaacRandom.field_i[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15 + var12 * var24Lifetime1Lifetime1 >> 16);
-                  rd.field_y[var23Lifetime2] = (var16 * var25Lifetime1Lifetime1 + (var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
+                  StrongCacheEntry.field_y[var23Lifetime2] = (var16 * var25Lifetime1Lifetime1 + (var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
                   TextFieldValidator.field_m[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var14 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var17 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param5.field_p[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param5.field_c[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_i[var23Lifetime2];
                   ji.field_e[var23Lifetime2] = (var26Lifetime1Lifetime1 * var18 + var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 >> 16) + var9;
                   je.field_k[var23Lifetime2] = (var13 * var24Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
-                  ck.field_b[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
+                  ParticleTrail.field_b[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
                   var23Lifetime2++;
                   if (var31 != 0) {
                     decompiledFrameCompleted0 = false;
@@ -322,7 +322,7 @@ final class s {
             stackIn_72_1 = param4 ? 1 : 0;
             break;
           }
-          wh.a(stackIn_72_0, stackIn_72_1 != 0, (byte) 75, param5, var8);
+          WeightedCacheEntry.bucketAndDrawVisibleMeshFaces(stackIn_72_0, stackIn_72_1 != 0, (byte) 75, param5, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -382,7 +382,7 @@ final class s {
         hg.field_ob[2] = bg.field_p;
         hg.field_ob[0] = gf.field_s;
         hg.field_ob[4] = ij.field_c;
-        hg.field_ob[9] = rh.field_k;
+        hg.field_ob[9] = DequeCursor.field_k;
         hg.field_ob[14] = RegistrationAgreementPane.field_P;
         hg.field_ob[5] = rk.field_c;
         hg.field_ob[12] = DraggableWidgetContainer.field_W;

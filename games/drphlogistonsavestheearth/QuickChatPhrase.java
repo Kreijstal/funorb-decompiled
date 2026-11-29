@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     static String field_v;
     int[] field_D;
     private int[] field_E;
@@ -13,7 +13,7 @@ final class ai extends DualLinkNode {
     static boolean field_B;
     static String field_x;
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingSample(int param0, byte param1, int param2, int param3, int param4, int param5) {
         MutableModelMesh.field_t[gg.field_b] = param3;
         bj.field_a[gg.field_b] = gg.field_b;
         rc.field_i[gg.field_b] = param2;
@@ -28,7 +28,7 @@ final class ai extends DualLinkNode {
         qj.field_d[gg.field_b] = param5;
         int var6 = param4 + param0 + param5;
         if (param1 > -60) {
-          ai.g(-61);
+          QuickChatPhrase.getSharedAudioMixer(-61);
         }
         int var7 = 0 == var6 ? 0 : 1000 * param0 / var6;
         kf.field_c[gg.field_b] = var7;
@@ -41,7 +41,7 @@ final class ai extends DualLinkNode {
         }
     }
 
-    final String i(int param0) {
+    final String getPhrasePreviewText(int param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -57,12 +57,12 @@ final class ai extends DualLinkNode {
           discarded$2 = var5.append(this.field_z[var3]);
         }
         if (param0 < 120) {
-          this.a((byte) 20);
+          this.markResponseIdsAsGlobal((byte) 20);
         }
         return var2.toString();
     }
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodePhraseField(PacketBuffer param0, int param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -112,7 +112,7 @@ final class ai extends DualLinkNode {
           }
           if (param1 >= -6) {
             var10 = (PacketBuffer) null;
-            this.a((PacketBuffer) null, 90);
+            this.decodeQuickChatPhrase((PacketBuffer) null, 90);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -129,14 +129,14 @@ final class ai extends DualLinkNode {
         }
     }
 
-    final static PcmStreamMixer g(int param0) {
+    final static PcmStreamMixer getSharedAudioMixer(int param0) {
         if (param0 != -29132) {
-          ai.g(-85);
+          QuickChatPhrase.getSharedAudioMixer(-85);
         }
         return ie.field_v;
     }
 
-    final void a(byte param0) {
+    final void markResponseIdsAsGlobal(byte param0) {
         int var3 = 0;
         int var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         int var2 = 83 % ((-66 - param0) / 46);
@@ -147,21 +147,21 @@ final class ai extends DualLinkNode {
         }
     }
 
-    public static void h(int param0) {
+    public static void clearQuickChatPhraseStatics(int param0) {
         field_x = null;
         field_A = null;
         if (param0 != -30463) {
-          ai.a(0, (byte) -77, 16, -100, 52, 101);
+          QuickChatPhrase.appendRankingSample(0, (byte) -77, 16, -100, 52, 101);
         }
         field_w = null;
         field_v = null;
         field_y = null;
     }
 
-    ai() {
+    QuickChatPhrase() {
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decodeQuickChatPhrase(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -174,13 +174,13 @@ final class ai extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte(31760);
             if (0 != var3_int) {
-              this.a(param0, param1 ^ -61, var3_int);
+              this.decodePhraseField(param0, param1 ^ -61, var3_int);
               continue;
             }
             break;
           }
           if (param1 != 0) {
-            this.a((byte) 112);
+            this.markResponseIdsAsGlobal((byte) 112);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

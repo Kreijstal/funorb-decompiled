@@ -33,8 +33,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (param2 < 57) {
             AlphaWidgetContainer.a(false, -65);
           }
-          if (ol.field_a != null) {
-            if (!ol.field_a.field_Q) {
+          if (WeightedReferenceCache.field_a != null) {
+            if (!WeightedReferenceCache.field_a.field_Q) {
               return;
             }
             var3_int = 1;
@@ -56,10 +56,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               if (DequeWidgetContainer.field_F) {
                 param0 = a.substituteIndexedPlaceholders(5044, field_J, new String[]{param0});
               }
-              if (hl.field_b) {
+              if (CursorBackedSecondaryDeque.field_b) {
                 param0 = eg.field_b;
               }
-              ol.field_a.showResult(param1, param0, -5485);
+              WeightedReferenceCache.field_a.showResult(param1, param0, -5485);
             }
             if (param1 != 256) {
               if (param1 == 10) {
@@ -89,7 +89,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Exception var7 = null;
         int var8 = 0;
         BitPacketBuffer var9 = null;
-        ai var10 = null;
+        QuickChatPhrase var10 = null;
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var9 = LabeledWidgetContainer.field_N;
         var2 = var9;
@@ -109,11 +109,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         stackIn_9_0 = (var9.readUnsignedByte(31760) != 1) ? 0 : 1;
         var5 = stackIn_9_0;
-        rh.field_j = var9.readString((byte) -93);
+        DequeCursor.field_j = var9.readString((byte) -93);
         if (var5 != 0) {
           ProgressDialog.field_kb = var9.readString((byte) -64);
         } else {
-          ProgressDialog.field_kb = rh.field_j;
+          ProgressDialog.field_kb = DequeCursor.field_j;
         }
         if (1 == EditableTextField.field_J) {
           var9.readUnsignedShort(-788751192);
@@ -132,7 +132,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var6 = var9.readUnsignedShort(-788751192);
         try {
           var10 = nc.field_O.a(var6, (byte) -74);
-          MusicPatchPcmStream.field_m = var10.i(121);
+          MusicPatchPcmStream.field_m = var10.getPhrasePreviewText(121);
           if (ProgressDialog.field_kb.equals(SecondaryNodeDequeIterator.field_d)) {
             stackIn_22_0 = null;
           } else {

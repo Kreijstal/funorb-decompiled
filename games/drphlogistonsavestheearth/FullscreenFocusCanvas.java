@@ -337,27 +337,27 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime37 = NodeHashTableIterator.a("SHORT_TUTORIAL_TEXT,0", 126);
           if (var2Lifetime37 != null) {
-            ol.field_i[0] = mj.a((byte) -126, var2Lifetime37);
+            WeightedReferenceCache.field_i[0] = mj.a((byte) -126, var2Lifetime37);
           }
           var2Lifetime38 = NodeHashTableIterator.a("SHORT_TUTORIAL_TEXT,1", param1 ^ 128);
           if (null != var2Lifetime38) {
-            ol.field_i[1] = mj.a((byte) -98, var2Lifetime38);
+            WeightedReferenceCache.field_i[1] = mj.a((byte) -98, var2Lifetime38);
           }
           var2Lifetime39 = NodeHashTableIterator.a("SHORT_TUTORIAL_TEXT,2", 127);
           if (null != var2Lifetime39) {
-            ol.field_i[2] = mj.a((byte) -114, var2Lifetime39);
+            WeightedReferenceCache.field_i[2] = mj.a((byte) -114, var2Lifetime39);
           }
           var2Lifetime40 = NodeHashTableIterator.a("SHORT_TUTORIAL_TEXT,3", 125);
           if (var2Lifetime40 != null) {
-            ol.field_i[3] = mj.a((byte) -127, var2Lifetime40);
+            WeightedReferenceCache.field_i[3] = mj.a((byte) -127, var2Lifetime40);
           }
           var2Lifetime41 = NodeHashTableIterator.a("SHORT_TUTORIAL_TEXT,4", 123);
           if (var2Lifetime41 != null) {
-            ol.field_i[4] = mj.a((byte) 75, var2Lifetime41);
+            WeightedReferenceCache.field_i[4] = mj.a((byte) 75, var2Lifetime41);
           }
           var2Lifetime42 = NodeHashTableIterator.a("SHORT_TUTORIAL_TEXT,5", param1 - 132);
           if (null != var2Lifetime42) {
-            ol.field_i[5] = mj.a((byte) -112, var2Lifetime42);
+            WeightedReferenceCache.field_i[5] = mj.a((byte) -112, var2Lifetime42);
           }
           var2Lifetime43 = NodeHashTableIterator.a("INTRO_SEQUENCE_TEXT,0,0", 123);
           if (var2Lifetime43 != null) {

@@ -497,7 +497,7 @@ final class ResourceArchive {
           this.getFileIdByName((byte) 17, (String) null, ((int[]) (this.field_h[2]))[19]);
           return true;
         }
-        if (!hm.field_f) {
+        if (!SecondaryNodeHashTable.field_f) {
           return false;
         }
         throw new IllegalArgumentException(Integer.toString(param0));
@@ -619,7 +619,7 @@ final class ResourceArchive {
           param1 < 0 ||
           this.field_b.field_d.length <= param0 ||
           this.field_b.field_d[param0] <= param1) {
-          if (hm.field_f) {
+          if (SecondaryNodeHashTable.field_f) {
             throw new IllegalArgumentException(param0 + " " + param1);
           }
           return false;

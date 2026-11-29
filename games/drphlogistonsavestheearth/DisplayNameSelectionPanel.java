@@ -132,9 +132,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var7Lifetime1 = 0;
           var8Lifetime1 = SecondaryNodeDeque.sampleFixedPointSine(-20870, var6Lifetime1) >> 8;
           var9Lifetime1 = u.a(var6Lifetime1, (byte) 74) >> 8;
-          if (ck.field_c != -1 &&
+          if (ParticleTrail.field_c != -1 &&
             ob.field_g != -1) {
-            var7Lifetime1 = ck.field_c - 320;
+            var7Lifetime1 = ParticleTrail.field_c - 320;
             var9Lifetime1 = -128;
             var8Lifetime1 = 240 - ob.field_g;
           }
@@ -449,9 +449,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (param0 <= 108) {
           DisplayNameSelectionPanel.resetStaticState(110);
         }
-        rd.field_D = param1 * 400 / 150;
-        rd.field_F = 100 * param1 / 150;
-        rd.field_G = (param1 << 16) / 150;
+        StrongCacheEntry.field_D = param1 * 400 / 150;
+        StrongCacheEntry.field_F = 100 * param1 / 150;
+        StrongCacheEntry.field_G = (param1 << 16) / 150;
     }
 
     static {

@@ -59,7 +59,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         cj.field_e = null;
         ValidationStatusIcon.field_J = 0;
         ul.field_d = 0;
-        ck.field_j = new td[3];
+        ParticleTrail.field_j = new td[3];
         if (param0 == -8372) {
           pa.field_c = -100;
           sd.field_a.a(255, 0);

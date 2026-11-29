@@ -30,13 +30,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
         RuntimeException var2 = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var4 = (kc) (rd.field_C.beginForward(-11151));
+          var4 = (kc) (StrongCacheEntry.field_C.beginForward(-11151));
           if (param0) {
             return;
           }
           while (var4 != null) {
-            rh.a(125, var4, param1);
-            var4 = (kc) (rd.field_C.nextForward(0));
+            DequeCursor.writeProgressQueryPacket(125, var4, param1);
+            var4 = (kc) (StrongCacheEntry.field_C.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

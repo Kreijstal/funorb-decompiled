@@ -57,10 +57,10 @@ final class ti {
     final static void a(boolean param0, int param1) {
         MatchingFieldValidator.field_w = 0;
         MusicPatch.field_k = param1;
-        InterfaceThemeAndRosterSupport.field_b = rd.field_F;
+        InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
         ModalDialogHost.field_L = 0;
         ArchiveRequest.field_w = new MenuSelectionInput(2);
-        ArchiveRequest.field_w.initializeSelection(-1, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), param0, -76);
+        ArchiveRequest.field_w.initializeSelection(-1, DelegatingCanvas.a(ob.field_g, -13412, ParticleTrail.field_c), param0, -76);
     }
 
     final static boolean a(BitPacketBuffer param0, boolean param1) {

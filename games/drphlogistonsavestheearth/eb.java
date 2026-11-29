@@ -51,7 +51,7 @@ final class eb {
             rc.a(5, var3, -11659);
             var3 = (nl) (AlphaWidgetContainer.field_M.nextForward(0));
           }
-          vi.field_c = ck.a(0, 5, 1, true);
+          vi.field_c = ParticleTrail.a(0, 5, 1, true);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "eb.B(" + param0 + ')');
         }

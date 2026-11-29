@@ -14,15 +14,15 @@ final class h extends IntrusiveNode {
         if (param0) {
           var1 = jj.c(32059);
           var2 = kf.a(false);
-          FullscreenNoticeType.field_a.a(var2 + (StatefulWidgetStyle.field_B << 1), hg.field_rb - lg.field_i, var1 + (lg.field_i << 1), -StatefulWidgetStyle.field_B + DirectByteStorage.field_i, 7453);
-          hl.a(0);
+          FullscreenNoticeType.field_a.drawFrame(var2 + (StatefulWidgetStyle.field_B << 1), hg.field_rb - lg.field_i, var1 + (lg.field_i << 1), -StatefulWidgetStyle.field_B + DirectByteStorage.field_i, 7453);
+          CursorBackedSecondaryDeque.drawOverlayMenuRows(0);
           return;
         }
         h.d(-114);
         var1Lifetime1 = jj.c(32059);
         var2Lifetime1 = kf.a(false);
-        FullscreenNoticeType.field_a.a(var2Lifetime1 + (StatefulWidgetStyle.field_B << 1), hg.field_rb - lg.field_i, var1Lifetime1 + (lg.field_i << 1), -StatefulWidgetStyle.field_B + DirectByteStorage.field_i, 7453);
-        hl.a(0);
+        FullscreenNoticeType.field_a.drawFrame(var2Lifetime1 + (StatefulWidgetStyle.field_B << 1), hg.field_rb - lg.field_i, var1Lifetime1 + (lg.field_i << 1), -StatefulWidgetStyle.field_B + DirectByteStorage.field_i, 7453);
+        CursorBackedSecondaryDeque.drawOverlayMenuRows(0);
     }
 
     final static void d(int param0) {

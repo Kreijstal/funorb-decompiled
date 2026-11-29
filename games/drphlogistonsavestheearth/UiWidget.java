@@ -19,7 +19,7 @@ class UiWidget extends IntrusiveNode {
     static int[] field_r;
     WidgetRenderer field_l;
     String field_p;
-    static hm field_j;
+    static SecondaryNodeHashTable field_j;
     static IndexedSprite[] field_h;
     boolean field_n;
 
@@ -293,7 +293,7 @@ class UiWidget extends IntrusiveNode {
           if (0 == mh.field_f) {
             if (db.field_a == 0 &&
               i.field_a != 0) {
-              this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+              this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
               var8 = oh.field_b;
               if (var8 != null) {
                 if (var8.field_u instanceof WidgetDropListener) {
@@ -322,7 +322,7 @@ class UiWidget extends IntrusiveNode {
               this.blur((byte) 117);
               if (db.field_a == 0 &&
                 i.field_a != 0) {
-                this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+                this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
                 var9 = oh.field_b;
                 if (var9 != null) {
                   if (var9.field_u instanceof WidgetDropListener) {
@@ -350,7 +350,7 @@ class UiWidget extends IntrusiveNode {
             AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
-          this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+          this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
           var10 = oh.field_b;
           if (var10 != null) {
             if (var10.field_u instanceof WidgetDropListener) {
@@ -368,11 +368,11 @@ class UiWidget extends IntrusiveNode {
           return param2;
         }
         if (var5 != 0) {
-          this.handleWheel(ck.field_c, ob.field_g, (byte) 89, ProgressMessageDialog.field_sb, this, param1, param0);
+          this.handleWheel(ParticleTrail.field_c, ob.field_g, (byte) 89, ProgressMessageDialog.field_sb, this, param1, param0);
           if (0 == mh.field_f) {
             if (db.field_a == 0 &&
               i.field_a != 0) {
-              this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+              this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
               var15 = oh.field_b;
               var6 = var15;
               if (var15 != null) {
@@ -400,7 +400,7 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) 117);
             if (db.field_a == 0 &&
               i.field_a != 0) {
-              this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+              this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
               var16 = oh.field_b;
               var6Lifetime1 = var16;
               if (var16 != null) {
@@ -428,7 +428,7 @@ class UiWidget extends IntrusiveNode {
             AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
-          this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+          this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
           var17 = oh.field_b;
           var6Lifetime2 = var17;
           if (var17 != null) {
@@ -448,7 +448,7 @@ class UiWidget extends IntrusiveNode {
         if (0 == mh.field_f) {
           if (db.field_a == 0 &&
             i.field_a != 0) {
-            this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+            this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
             var11 = oh.field_b;
             if (var11 != null) {
               if (var11.field_u instanceof WidgetDropListener) {
@@ -479,7 +479,7 @@ class UiWidget extends IntrusiveNode {
               AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
               return param2;
             }
-            this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+            this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
             var14 = oh.field_b;
             if (var14 != null) {
               if (var14.field_u instanceof WidgetDropListener) {
@@ -507,7 +507,7 @@ class UiWidget extends IntrusiveNode {
           AgeValidator.a(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
-        this.pointerReleased(param0, param1, ob.field_g, this, ck.field_c, false);
+        this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
         var12 = oh.field_b;
         if (var12 != null) {
           if (var12.field_u instanceof WidgetDropListener) {
@@ -609,7 +609,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            field_j = (hm) null;
+            field_j = (SecondaryNodeHashTable) null;
           }
           var9 = new bg(param8, param5, param2, param6, param1, param4, param7);
           gf.field_h.addLast(var9, 255);
@@ -675,7 +675,7 @@ class UiWidget extends IntrusiveNode {
             return;
           }
           stackIn_5_0 = 99;
-          while (ck.b(stackIn_5_0)) {
+          while (ParticleTrail.hasReadyReflectionCheck(stackIn_5_0)) {
             var1.writeCipheredByte(8, -18392);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -857,7 +857,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(param2, param1, false, ck.field_c, ob.field_g) ? 1 : 0;
+          var5_int = this.containsPointer(param2, param1, false, ParticleTrail.field_c, ob.field_g) ? 1 : 0;
           if (param3 > -127) {
             var6 = (String) null;
             UiWidget.a((byte) -123, (String) null);

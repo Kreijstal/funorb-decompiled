@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class wh extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static int[] field_x;
     static boolean[] field_v;
     static IndexedSprite[] field_u;
     int field_w;
 
-    final static boolean a(boolean param0) {
+    final static boolean shouldSkipAccountForm(boolean param0) {
         RuntimeException var1 = null;
         boolean stackIn_4_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -24,7 +24,7 @@ abstract class wh extends DualLinkNode {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void handleConnectionProgressNotice(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -35,11 +35,11 @@ abstract class wh extends DualLinkNode {
           MouseWheelInput.field_c = false;
           boolean decompiledSharedTail0 = !(sg.field_a);
           if (!decompiledSharedTail0) {
-            ol.field_a.showConnectionFailure(false);
+            WeightedReferenceCache.field_a.showConnectionFailure(false);
             decompiledSharedTail0 = (var2 != 0);
           }
           if (decompiledSharedTail0) {
-            var1_int = rh.field_a;
+            var1_int = DequeCursor.field_a;
             if (var1_int > 0) {
               if (var1_int != 1) {
                 SpriteGeometry.field_u = a.substituteIndexedPlaceholders(5044, hi.field_i, new String[]{Integer.toString(var1_int)});
@@ -50,7 +50,7 @@ abstract class wh extends DualLinkNode {
               }
               SpriteGeometry.field_u = dm.a(0, new CharSequence[]{(CharSequence) ((Object) SpriteGeometry.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) fm.field_b)});
             }
-            ol.field_a.closeDialog(true);
+            WeightedReferenceCache.field_a.closeDialog(true);
             sd.a((byte) -124);
           }
           if (!param0) {
@@ -64,7 +64,7 @@ abstract class wh extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, boolean param1, byte param2, MutableModelMesh param3, int param4) {
+    final static void bucketAndDrawVisibleMeshFaces(int param0, boolean param1, byte param2, MutableModelMesh param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_11_0 = false;
         int stackIn_32_0 = 0;
@@ -182,7 +182,7 @@ abstract class wh extends DualLinkNode {
             stackIn_53_0 = param2;
           }
           if (stackIn_53_0 <= 71) {
-            wh.b(true);
+            WeightedCacheEntry.handleConnectionProgressNotice(true);
           }
           if (param3.field_G > 0 &&
             null != param3.field_O) {
@@ -213,7 +213,7 @@ abstract class wh extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, String param1, byte param2, String[] param3) {
+    final static void completeAccountCreationRequest(int param0, String param1, byte param2, String[] param3) {
         int var5 = 0;
         boolean stackIn_23_0 = false;
         RuntimeException stackIn_28_0 = null;
@@ -242,7 +242,7 @@ abstract class wh extends DualLinkNode {
               return;
             }
           }
-          stackIn_23_0 = !(13 <= rd.field_z);
+          stackIn_23_0 = !(13 <= StrongCacheEntry.field_z);
           jj.field_d = b.createAccountSuccessResult(stackIn_23_0, 77);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -265,9 +265,9 @@ abstract class wh extends DualLinkNode {
         }
     }
 
-    abstract boolean a(byte param0);
+    abstract boolean isSoftReference(byte param0);
 
-    public static void c(byte param0) {
+    public static void clearCacheEntrySharedReferences(byte param0) {
         try {
           field_v = null;
           field_u = null;
@@ -280,9 +280,9 @@ abstract class wh extends DualLinkNode {
         }
     }
 
-    abstract Object b(byte param0);
+    abstract Object getReferent(byte param0);
 
-    wh(int param0) {
+    WeightedCacheEntry(int param0) {
         try {
           this.field_w = param0;
         } catch (RuntimeException runtimeException) {
@@ -290,7 +290,7 @@ abstract class wh extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3, boolean param4) {
+    final static void initializeAccountFormResources(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3, boolean param4) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;

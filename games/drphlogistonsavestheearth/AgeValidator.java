@@ -64,7 +64,7 @@ final class AgeValidator extends TextFieldValidator {
           if (ClientException.field_c == -1 &&
             Bzip2State.field_B == -1) {
             Bzip2State.field_B = ob.field_g;
-            ClientException.field_c = ck.field_c;
+            ClientException.field_c = ParticleTrail.field_c;
           }
           boolean decompiledFrameRemainder0 = true;
           dd.field_l = dd.field_l + 1;

@@ -209,7 +209,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_P = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_V) {
-              this.field_K = new InteractiveWidget(ai.field_v, (WidgetEventListener) (this));
+              this.field_K = new InteractiveWidget(QuickChatPhrase.field_v, (WidgetEventListener) (this));
             }
           } else {
             this.field_S = new InteractiveWidget(DrPhlogistonSavesTheEarth.field_E, (WidgetEventListener) null);
@@ -228,7 +228,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_K.field_l = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_K) {
-            this.field_K.field_v = ai.field_w;
+            this.field_K.field_v = QuickChatPhrase.field_w;
           }
           if (!this.field_T) {
             if (!this.field_U) {
@@ -251,7 +251,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var8 = rc.field_c;
           } else {
             if (var9 == ProxySocketConnector.field_q) {
-              var8 = gk.field_b;
+              var8 = NineSliceFrame.field_b;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_m, this.field_w - 20, 25, this.field_L, false, 80, 3, var7, 16777215, var8);
@@ -428,9 +428,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           MatchingFieldValidator.field_w = MatchingFieldValidator.field_w + 65536;
-          while (65536 <= bj.a(false, MatchingFieldValidator.field_w, rd.field_G)) {
+          while (65536 <= bj.a(false, MatchingFieldValidator.field_w, StrongCacheEntry.field_G)) {
             ModalDialogHost.field_L = ModalDialogHost.field_L + 1;
-            MatchingFieldValidator.field_w = MatchingFieldValidator.field_w - rd.field_G;
+            MatchingFieldValidator.field_w = MatchingFieldValidator.field_w - StrongCacheEntry.field_G;
           }
           var2_int = -1;
           if (null != ClientException.field_e) {
@@ -443,21 +443,21 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3 = -10 / ((param0 + 62) / 33);
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (rd.field_D > InterfaceThemeAndRosterSupport.field_b) {
+            if (StrongCacheEntry.field_D > InterfaceThemeAndRosterSupport.field_b) {
               InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b + 1;
-              if (rd.field_F < InterfaceThemeAndRosterSupport.field_b && (null == ClientException.field_e ||
+              if (StrongCacheEntry.field_F < InterfaceThemeAndRosterSupport.field_b && (null == ClientException.field_e ||
                 null == ClientException.field_e[MusicPatch.field_k])) {
                 InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b &&
+                if (StrongCacheEntry.field_D <= InterfaceThemeAndRosterSupport.field_b &&
                   ClientException.field_e[(1 + MusicPatch.field_k) % var2_int] == null) {
                   InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 }
               }
             }
-            if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b) {
+            if (StrongCacheEntry.field_D <= InterfaceThemeAndRosterSupport.field_b) {
               ModalDialog.field_L = MusicPatch.field_k;
               if (!ie.field_B) {
                 MusicPatch.field_k = MusicPatch.field_k - 1;
@@ -470,9 +470,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   MusicPatch.field_k = MusicPatch.field_k - var2_int;
                 }
               }
-              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - rd.field_D;
+              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - StrongCacheEntry.field_D;
             }
-            if (InterfaceThemeAndRosterSupport.field_b > rd.field_F) {
+            if (InterfaceThemeAndRosterSupport.field_b > StrongCacheEntry.field_F) {
               ie.field_B = true;
             }
           }
@@ -486,31 +486,31 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 FullscreenStatusDialog.field_gb < 269) {
                 ie.field_B = false;
                 var5 = 1;
-                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
               }
               if (FullscreenStatusDialog.field_gb > 586 &&
                 FullscreenStatusDialog.field_gb < ByteArrayPoolSupport.field_c.field_y + 586) {
                 var5 = 1;
-                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
                 ie.field_B = true;
               }
             }
             if (var5 == 0 &&
-              rd.field_F < InterfaceThemeAndRosterSupport.field_b &&
+              StrongCacheEntry.field_F < InterfaceThemeAndRosterSupport.field_b &&
               ob.field_g > var4 &&
               ob.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
-              if (-ByteArrayPoolSupport.field_c.field_y + 269 < ck.field_c &&
-                ck.field_c < 269) {
-                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
+              if (-ByteArrayPoolSupport.field_c.field_y + 269 < ParticleTrail.field_c &&
+                ParticleTrail.field_c < 269) {
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
               }
-              if (ck.field_c > 586 &&
-                ByteArrayPoolSupport.field_c.field_y + 586 > ck.field_c) {
-                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
+              if (ParticleTrail.field_c > 586 &&
+                ByteArrayPoolSupport.field_c.field_y + 586 > ParticleTrail.field_c) {
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
               }
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
             if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;
@@ -587,9 +587,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           MatchingFieldValidator.field_w = MatchingFieldValidator.field_w + 65536;
-          while (65536 <= bj.a(false, MatchingFieldValidator.field_w, rd.field_G)) {
+          while (65536 <= bj.a(false, MatchingFieldValidator.field_w, StrongCacheEntry.field_G)) {
             ModalDialogHost.field_L = ModalDialogHost.field_L + 1;
-            MatchingFieldValidator.field_w = MatchingFieldValidator.field_w - rd.field_G;
+            MatchingFieldValidator.field_w = MatchingFieldValidator.field_w - StrongCacheEntry.field_G;
           }
           var2_int = -1;
           if (null != ClientException.field_e) {
@@ -602,21 +602,21 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3 = -10 / ((param0 + 62) / 33);
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (rd.field_D > InterfaceThemeAndRosterSupport.field_b) {
+            if (StrongCacheEntry.field_D > InterfaceThemeAndRosterSupport.field_b) {
               InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b + 1;
-              if (rd.field_F < InterfaceThemeAndRosterSupport.field_b && (null == ClientException.field_e ||
+              if (StrongCacheEntry.field_F < InterfaceThemeAndRosterSupport.field_b && (null == ClientException.field_e ||
                 null == ClientException.field_e[MusicPatch.field_k])) {
                 InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b &&
+                if (StrongCacheEntry.field_D <= InterfaceThemeAndRosterSupport.field_b &&
                   ClientException.field_e[(1 + MusicPatch.field_k) % var2_int] == null) {
                   InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - 1;
                 }
               }
             }
-            if (rd.field_D <= InterfaceThemeAndRosterSupport.field_b) {
+            if (StrongCacheEntry.field_D <= InterfaceThemeAndRosterSupport.field_b) {
               ModalDialog.field_L = MusicPatch.field_k;
               if (!ie.field_B) {
                 MusicPatch.field_k = MusicPatch.field_k - 1;
@@ -629,9 +629,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   MusicPatch.field_k = MusicPatch.field_k - var2_int;
                 }
               }
-              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - rd.field_D;
+              InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - StrongCacheEntry.field_D;
             }
-            if (InterfaceThemeAndRosterSupport.field_b > rd.field_F) {
+            if (InterfaceThemeAndRosterSupport.field_b > StrongCacheEntry.field_F) {
               ie.field_B = true;
             }
           }
@@ -645,31 +645,31 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 FullscreenStatusDialog.field_gb < 269) {
                 ie.field_B = false;
                 var5 = 1;
-                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
               }
               if (FullscreenStatusDialog.field_gb > 586 &&
                 FullscreenStatusDialog.field_gb < ByteArrayPoolSupport.field_c.field_y + 586) {
                 var5 = 1;
-                InterfaceThemeAndRosterSupport.field_b = rd.field_D;
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
                 ie.field_B = true;
               }
             }
             if (var5 == 0 &&
-              rd.field_F < InterfaceThemeAndRosterSupport.field_b &&
+              StrongCacheEntry.field_F < InterfaceThemeAndRosterSupport.field_b &&
               ob.field_g > var4 &&
               ob.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
-              if (-ByteArrayPoolSupport.field_c.field_y + 269 < ck.field_c &&
-                ck.field_c < 269) {
-                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
+              if (-ByteArrayPoolSupport.field_c.field_y + 269 < ParticleTrail.field_c &&
+                ParticleTrail.field_c < 269) {
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
               }
-              if (ck.field_c > 586 &&
-                ByteArrayPoolSupport.field_c.field_y + 586 > ck.field_c) {
-                InterfaceThemeAndRosterSupport.field_b = rd.field_F;
+              if (ParticleTrail.field_c > 586 &&
+                ByteArrayPoolSupport.field_c.field_y + 586 > ParticleTrail.field_c) {
+                InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
               }
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
             if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;

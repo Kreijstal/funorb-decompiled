@@ -13,7 +13,7 @@ final class gf {
     int field_q;
     int field_I;
     static IntrusiveDeque field_h;
-    private ck[] field_j;
+    private ParticleTrail[] field_j;
     private int field_f;
     private int field_E;
     private double field_z;
@@ -35,7 +35,7 @@ final class gf {
     static int field_C;
     static int field_D;
     static int[] field_k;
-    static hm field_r;
+    static SecondaryNodeHashTable field_r;
     static int[] field_p;
     static String field_s;
     static boolean field_G;
@@ -73,16 +73,16 @@ final class gf {
           var12 = param1 - this.field_m;
           var20 = this.field_I;
           if (var20 == 2) {
-            this.field_j[0].a((int)this.field_m + this.field_u, 7, 24576, -117, 1, this.field_q + (int)this.field_i);
-            this.field_j[1].a(2 + (this.field_u + (int)this.field_m), 7, 48, param0 ^ 16390, 1, (int)this.field_i + this.field_q);
-            this.field_j[2].a(this.field_u + (int)this.field_m, 7, 24576, param0 - 16533, 1, this.field_q + (int)this.field_i + 2);
-            this.field_j[3].a(this.field_u + (int)this.field_m - 2, 7, 48, -102, 1, this.field_q + ((int)this.field_i + 2));
+            this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 7, 24576, -117, 1, this.field_q + (int)this.field_i);
+            this.field_j[1].advanceAndEmitTrailParticle(2 + (this.field_u + (int)this.field_m), 7, 48, param0 ^ 16390, 1, (int)this.field_i + this.field_q);
+            this.field_j[2].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 7, 24576, param0 - 16533, 1, this.field_q + (int)this.field_i + 2);
+            this.field_j[3].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m - 2, 7, 48, -102, 1, this.field_q + ((int)this.field_i + 2));
           } else {
             if (4 == var20) {
-              this.field_j[0].a((int)this.field_m + this.field_u, 4, 5263440, 114, 1, (int)this.field_i + this.field_q);
-              this.field_j[1].a(this.field_u + (int)this.field_m + 2, 4, 5263440, -114, 1, (int)this.field_i + this.field_q);
-              this.field_j[2].a((int)this.field_m + this.field_u, 4, 5263440, 122, 1, 2 + (this.field_q + (int)this.field_i));
-              this.field_j[3].a(-2 + (int)this.field_m + this.field_u, 4, 5263440, param0 - 16596, 1, 2 + this.field_q + (int)this.field_i);
+              this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 4, 5263440, 114, 1, (int)this.field_i + this.field_q);
+              this.field_j[1].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m + 2, 4, 5263440, -114, 1, (int)this.field_i + this.field_q);
+              this.field_j[2].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 4, 5263440, 122, 1, 2 + (this.field_q + (int)this.field_i));
+              this.field_j[3].advanceAndEmitTrailParticle(-2 + (int)this.field_m + this.field_u, 4, 5263440, param0 - 16596, 1, 2 + this.field_q + (int)this.field_i);
             } else {
               if (var20 == 6) {
                 this.field_a = this.field_a - 32;
@@ -102,8 +102,8 @@ final class gf {
                   } else {
                     if (var20 != 14) {
                       if (0 == var20) {
-                        this.field_j[0].a((int)this.field_m + this.field_u, 20, 2097152, -113, 1, this.field_q + (int)this.field_i);
-                        this.field_j[1].a((int)this.field_m + hi.a(this.field_y, param0 ^ 16506, MidiPcmStream.field_m), 10, 8192, 112, 1, (int)this.field_i + hi.a(this.field_J, param0 - 16506, MidiPcmStream.field_m));
+                        this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 20, 2097152, -113, 1, this.field_q + (int)this.field_i);
+                        this.field_j[1].advanceAndEmitTrailParticle((int)this.field_m + hi.a(this.field_y, param0 ^ 16506, MidiPcmStream.field_m), 10, 8192, 112, 1, (int)this.field_i + hi.a(this.field_J, param0 - 16506, MidiPcmStream.field_m));
                       } else {
                         if (var20 != 5 &&
                           var20 != 10 &&
@@ -118,36 +118,36 @@ final class gf {
                             this.field_z = this.field_z + var12 / 30.0;
                             this.field_z = this.field_z * 0.95;
                             for (var20 = 0; var20 < this.field_j.length - 1; var20 += 2) {
-                              this.field_j[var20].a((int)((double)this.field_u + this.field_m - 3.0 * (Math.random() + var10 * (double)var20)), 8, 48, 119, 1, (int)((double)this.field_q + this.field_i - 3.0 * (Math.random() + (double)var20 * var8)));
-                              this.field_j[var20 + 1].a((int)(this.field_m + (double)this.field_u - (Math.random() + (double)(1 + var20) * var10) * 3.0), 8, 24576, 116, 1, (int)((double)this.field_q + this.field_i - (Math.random() + var8 * (double)(var20 + 1)) * 3.0));
+                              this.field_j[var20].advanceAndEmitTrailParticle((int)((double)this.field_u + this.field_m - 3.0 * (Math.random() + var10 * (double)var20)), 8, 48, 119, 1, (int)((double)this.field_q + this.field_i - 3.0 * (Math.random() + (double)var20 * var8)));
+                              this.field_j[var20 + 1].advanceAndEmitTrailParticle((int)(this.field_m + (double)this.field_u - (Math.random() + (double)(1 + var20) * var10) * 3.0), 8, 24576, 116, 1, (int)((double)this.field_q + this.field_i - (Math.random() + var8 * (double)(var20 + 1)) * 3.0));
                             }
                           } else {
                             if (var20 == 18) {
                               for (var20 = 0; this.field_j.length > var20; var20++) {
-                                this.field_j[var20].a((int)((double)this.field_u + this.field_m - (double)var20 * var10), 2, 24624, 2, 1, (int)(-(var8 * (double)var20) + ((double)this.field_q + this.field_i)));
+                                this.field_j[var20].advanceAndEmitTrailParticle((int)((double)this.field_u + this.field_m - (double)var20 * var10), 2, 24624, 2, 1, (int)(-(var8 * (double)var20) + ((double)this.field_q + this.field_i)));
                               }
                             } else {
                               if (var20 == 22) {
                                 this.field_z = this.field_z + var12 / 30.0;
                                 this.field_z = this.field_z * 0.95;
-                                this.field_j[0].a((int)this.field_m + this.field_u, 5, 5242880, 116, 1, this.field_q + (int)this.field_i + 3);
-                                this.field_j[1].a((int)this.field_m + (this.field_u + 1), 3, 12288, -93, 1, 2 + this.field_q + (int)this.field_i);
-                                this.field_j[2].a(this.field_u + (int)this.field_m, 5, 5242880, 105, 1, 1 + this.field_q + (int)this.field_i);
-                                this.field_j[3].a(this.field_u + ((int)this.field_m - 1), 3, 12288, param0 ^ 16400, 1, 0 + ((int)this.field_i + this.field_q));
-                                this.field_j[4].a(this.field_u + (int)this.field_m, 5, 5242880, 119, 1, this.field_q + (int)this.field_i - 1);
-                                this.field_j[5].a(1 + (int)this.field_m + this.field_u, 3, 12288, param0 - 16527, 1, -2 + (int)this.field_i + this.field_q);
-                                this.field_j[6].a((int)this.field_m + this.field_u, 5, 5251072, -119, 1, (int)this.field_i + this.field_q - 3);
-                                this.field_j[7].a(this.field_u + (int)this.field_m - 1, 3, 12288, -85, 1, this.field_q + (int)this.field_i - 4);
-                                this.field_j[8].a(this.field_u + (int)this.field_m, 5, 5242880, -109, 1, -5 + ((int)this.field_i + this.field_q));
-                                this.field_j[9].a((int)this.field_m + (this.field_u + 1), 3, 12288, param0 - 16623, 1, this.field_q + ((int)this.field_i - 6));
+                                this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 5, 5242880, 116, 1, this.field_q + (int)this.field_i + 3);
+                                this.field_j[1].advanceAndEmitTrailParticle((int)this.field_m + (this.field_u + 1), 3, 12288, -93, 1, 2 + this.field_q + (int)this.field_i);
+                                this.field_j[2].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 5, 5242880, 105, 1, 1 + this.field_q + (int)this.field_i);
+                                this.field_j[3].advanceAndEmitTrailParticle(this.field_u + ((int)this.field_m - 1), 3, 12288, param0 ^ 16400, 1, 0 + ((int)this.field_i + this.field_q));
+                                this.field_j[4].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 5, 5242880, 119, 1, this.field_q + (int)this.field_i - 1);
+                                this.field_j[5].advanceAndEmitTrailParticle(1 + (int)this.field_m + this.field_u, 3, 12288, param0 - 16527, 1, -2 + (int)this.field_i + this.field_q);
+                                this.field_j[6].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 5, 5251072, -119, 1, (int)this.field_i + this.field_q - 3);
+                                this.field_j[7].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m - 1, 3, 12288, -85, 1, this.field_q + (int)this.field_i - 4);
+                                this.field_j[8].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 5, 5242880, -109, 1, -5 + ((int)this.field_i + this.field_q));
+                                this.field_j[9].advanceAndEmitTrailParticle((int)this.field_m + (this.field_u + 1), 3, 12288, param0 - 16623, 1, this.field_q + ((int)this.field_i - 6));
                                 break regionExit1;
                               }
                               if (var20 == 20) {
-                                this.field_j[0].a((int)this.field_m, 5, 8947848, param0 - 16408, 0, this.field_q + (int)this.field_i);
+                                this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m, 5, 8947848, param0 - 16408, 0, this.field_q + (int)this.field_i);
                               } else {
                                 if (var20 == 19) {
                                   for (var20 = 0; this.field_j.length > var20; var20++) {
-                                    this.field_j[var20].a(this.field_u + (int)this.field_m, 1, 16776960, -114, 0, (int)(-((double)var20 * this.field_c / (double)this.field_j.length) + this.field_i));
+                                    this.field_j[var20].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 1, 16776960, -114, 0, (int)(-((double)var20 * this.field_c / (double)this.field_j.length) + this.field_i));
                                   }
                                 } else {
                                   if (23 != var20) {
@@ -173,10 +173,10 @@ final class gf {
                                   }
                                   this.field_g = f.field_i[this.field_B];
                                   for (var20 = -2; 2 >= var20; var20++) {
-                                    this.field_j[var20 + 2].a((int)this.field_m + (this.field_u - 5 * var20), 20, var18, -9, 1, this.field_q + (int)this.field_i);
+                                    this.field_j[var20 + 2].advanceAndEmitTrailParticle((int)this.field_m + (this.field_u - 5 * var20), 20, var18, -9, 1, this.field_q + (int)this.field_i);
                                   }
                                   for (var20 = -1; var20 <= 1; var20++) {
-                                    this.field_j[6 + var20].a(-(var20 * 5) + (int)this.field_m + this.field_u, 10, var19, param0 ^ 16411, 1, (int)this.field_i + this.field_q);
+                                    this.field_j[6 + var20].advanceAndEmitTrailParticle(-(var20 * 5) + (int)this.field_m + this.field_u, 10, var19, param0 ^ 16411, 1, (int)this.field_i + this.field_q);
                                   }
                                 }
                               }
@@ -194,10 +194,10 @@ final class gf {
                       return stackIn_57_0;
                     }
                   }
-                  this.field_j[0].a(this.field_u + (int)this.field_m, 7, 6291456, -53, 1, this.field_q + (int)this.field_i);
-                  this.field_j[1].a(2 + (this.field_u + (int)this.field_m), 7, 12288, -48, 1, this.field_q + (int)this.field_i);
-                  this.field_j[2].a((int)this.field_m + this.field_u, 7, 6291456, param0 ^ -16455, 1, this.field_q + (int)this.field_i + 2);
-                  this.field_j[3].a(-2 + (this.field_u + (int)this.field_m), 7, 12288, 122, 1, 2 + this.field_q + (int)this.field_i);
+                  this.field_j[0].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 7, 6291456, -53, 1, this.field_q + (int)this.field_i);
+                  this.field_j[1].advanceAndEmitTrailParticle(2 + (this.field_u + (int)this.field_m), 7, 12288, -48, 1, this.field_q + (int)this.field_i);
+                  this.field_j[2].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 7, 6291456, param0 ^ -16455, 1, this.field_q + (int)this.field_i + 2);
+                  this.field_j[3].advanceAndEmitTrailParticle(-2 + (this.field_u + (int)this.field_m), 7, 12288, 122, 1, 2 + this.field_q + (int)this.field_i);
                   break regionExit1;
                 }
                 var14 = Math.atan2(this.field_c, this.field_z);
@@ -209,15 +209,15 @@ final class gf {
                 }
                 this.field_c = var6 * ji.a(65535, var14);
                 this.field_z = DequeWidgetContainer.a(var14, 32768) * var6;
-                this.field_j[0].a((int)this.field_m + this.field_u, 7, 6291456, 120, 1, (int)this.field_i + this.field_q);
-                this.field_j[1].a(this.field_u + (int)this.field_m + 2, 7, 48, -120, 1, (int)this.field_i + this.field_q);
-                this.field_j[2].a(this.field_u + (int)this.field_m, 7, 6291456, param0 - 16395, 1, this.field_q + ((int)this.field_i + 2));
-                this.field_j[3].a(-2 + ((int)this.field_m + this.field_u), 7, 48, 118, 1, 2 + (this.field_q + (int)this.field_i));
+                this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 7, 6291456, 120, 1, (int)this.field_i + this.field_q);
+                this.field_j[1].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m + 2, 7, 48, -120, 1, (int)this.field_i + this.field_q);
+                this.field_j[2].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 7, 6291456, param0 - 16395, 1, this.field_q + ((int)this.field_i + 2));
+                this.field_j[3].advanceAndEmitTrailParticle(-2 + ((int)this.field_m + this.field_u), 7, 48, 118, 1, 2 + (this.field_q + (int)this.field_i));
               } else {
-                this.field_j[0].a((int)this.field_m + this.field_u, 9, 24576, 114, 1, this.field_q + (int)this.field_i);
-                this.field_j[1].a(2 + (int)this.field_m + this.field_u, 9, 48, param0 ^ -16430, 1, (int)this.field_i + this.field_q);
-                this.field_j[2].a(this.field_u + (int)this.field_m, 9, 24576, -117, 1, this.field_q + (int)this.field_i + 2);
-                this.field_j[3].a(this.field_u + ((int)this.field_m - 2), 9, 48, -20, 1, 2 + ((int)this.field_i + this.field_q));
+                this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 9, 24576, 114, 1, this.field_q + (int)this.field_i);
+                this.field_j[1].advanceAndEmitTrailParticle(2 + (int)this.field_m + this.field_u, 9, 48, param0 ^ -16430, 1, (int)this.field_i + this.field_q);
+                this.field_j[2].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 9, 24576, -117, 1, this.field_q + (int)this.field_i + 2);
+                this.field_j[3].advanceAndEmitTrailParticle(this.field_u + ((int)this.field_m - 2), 9, 48, -20, 1, 2 + ((int)this.field_i + this.field_q));
               }
             }
           }
@@ -339,7 +339,7 @@ final class gf {
         }
         if (2 == sd.field_e) {
           for (var5_int = 0; this.field_j.length > var5_int; var5_int++) {
-            this.field_j[var5_int].c(-1);
+            this.field_j[var5_int].drawParticleTrail(-1);
           }
         }
         var17 = this.field_I;
@@ -423,7 +423,7 @@ final class gf {
         this.field_t = param7;
         this.field_c = param3;
         this.field_m = this.field_H;
-        this.field_j = new ck[this.field_x[this.field_I]];
+        this.field_j = new ParticleTrail[this.field_x[this.field_I]];
         this.field_g = FullscreenStatusDialog.field_hb[this.field_I];
         this.field_a = this.field_v[this.field_I];
         this.field_d = param5;
@@ -474,7 +474,7 @@ final class gf {
           this.field_e = 0;
         }
         for (var15Lifetime3 = 0; var15Lifetime3 < this.field_j.length; var15Lifetime3++) {
-          this.field_j[var15Lifetime3] = new ck();
+          this.field_j[var15Lifetime3] = new ParticleTrail();
         }
         if (null != this.field_g) {
           this.field_q = this.field_g.field_y / 2 + this.field_g.field_D;

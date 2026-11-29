@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ac {
-    private ol field_i;
+    private WeightedReferenceCache field_i;
     private ResourceArchive field_e;
     static int[] field_f;
     static java.awt.Image field_h;
@@ -28,9 +28,9 @@ final class ac {
         field_f = null;
     }
 
-    final ai a(int param0, byte param1) {
+    final QuickChatPhrase a(int param0, byte param1) {
         byte[] var4 = null;
-        ai var3 = (ai) (this.field_i.a(true, (long)param0));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_i.getAndTouchEntry(true, (long)param0));
         if (var3 != null) {
           return var3;
         }
@@ -39,36 +39,36 @@ final class ac {
         } else {
           var4 = this.field_e.getFile(1, 32767 & param0, (byte) 35);
         }
-        ai var5 = new ai();
+        QuickChatPhrase var5 = new QuickChatPhrase();
         if (var4 != null) {
-          var5.a(new PacketBuffer(var4), param1 + 74);
+          var5.decodeQuickChatPhrase(new PacketBuffer(var4), param1 + 74);
           if (32768 > param0) {
             if (param1 == -74) {
-              this.field_i.a(var5, (long)param0, 117);
+              this.field_i.putUnitWeight(var5, (long)param0, 117);
               return var5;
             }
-            return (ai) null;
+            return (QuickChatPhrase) null;
           }
-          var5.a((byte) 5);
+          var5.markResponseIdsAsGlobal((byte) 5);
           if (param1 == -74) {
-            this.field_i.a(var5, (long)param0, 117);
+            this.field_i.putUnitWeight(var5, (long)param0, 117);
             return var5;
           }
-          return (ai) null;
+          return (QuickChatPhrase) null;
         }
         if (32768 <= param0) {
-          var5.a((byte) 5);
+          var5.markResponseIdsAsGlobal((byte) 5);
           if (param1 == -74) {
-            this.field_i.a(var5, (long)param0, 117);
+            this.field_i.putUnitWeight(var5, (long)param0, 117);
             return var5;
           }
-          return (ai) null;
+          return (QuickChatPhrase) null;
         }
         if (param1 == -74) {
-          this.field_i.a(var5, (long)param0, 117);
+          this.field_i.putUnitWeight(var5, (long)param0, 117);
           return var5;
         }
-        return (ai) null;
+        return (QuickChatPhrase) null;
     }
 
     final static int a(int param0) {

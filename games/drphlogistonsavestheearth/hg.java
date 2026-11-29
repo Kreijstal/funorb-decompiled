@@ -36,16 +36,16 @@ final class hg extends hc {
           var8 = new AccountCreationResultPanel(PcmResampler.field_c, param6);
           var7 = var8;
           PcmResampler.field_c.showDialog((byte) -109, (UiWidget) (var8));
-          if (wh.a(false)) {
+          if (WeightedCacheEntry.shouldSkipAccountForm(false)) {
             var8.showAccountCreationConnectionFailure(248);
             return true;
           }
-          ol.field_j = param0;
+          WeightedReferenceCache.field_j = param0;
           jj.field_d = null;
           bg.field_q = param4;
-          rh.field_i = param1;
+          DequeCursor.field_i = param1;
           ue.field_d = param5;
-          rd.field_z = param2;
+          StrongCacheEntry.field_z = param2;
           TextHotspotBounds.field_q = field_ub;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

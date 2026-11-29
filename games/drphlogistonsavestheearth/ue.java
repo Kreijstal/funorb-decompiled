@@ -4,7 +4,7 @@
 final class ue implements WidgetRenderer {
     static String field_d;
     static int field_b;
-    static gk field_a;
+    static NineSliceFrame field_a;
     static String field_c;
 
     final static boolean a(char param0, byte param1) {

@@ -112,7 +112,7 @@ class RichTextWidget extends InteractiveWidget {
             this.field_Q = (IntrusiveDeque) null;
           }
           if (this.field_n) {
-            var5_int = ck.field_c - param1 - this.field_o;
+            var5_int = ParticleTrail.field_c - param1 - this.field_o;
             var6 = -this.field_m + (ob.field_g - param2);
             this.field_P = this.findHotspotAt(var6, var5_int, (byte) 122);
           }

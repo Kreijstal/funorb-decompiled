@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ck {
+final class ParticleTrail {
     private double[] field_m;
     static long field_e;
     static int[] field_b;
@@ -16,14 +16,14 @@ final class ck {
     private int[] field_i;
     static IndexedSprite[] field_d;
 
-    final static void d(int param0) {
+    final static void showLoginFormAfterNotice(int param0) {
         if (!sg.field_a) {
           throw new IllegalStateException();
         }
-        if (ol.field_a != null) {
-          ol.field_a.closeDialog(true);
+        if (WeightedReferenceCache.field_a != null) {
+          WeightedReferenceCache.field_a.closeDialog(true);
         }
-        String var1 = gk.a(0);
+        String var1 = NineSliceFrame.getLoginFormIdentifier(0);
         DraggableWidgetContainer.field_O = new LoginPanel(var1, (String) null, true, false, false);
         if (param0 <= 71) {
           field_d = (IndexedSprite[]) null;
@@ -33,7 +33,7 @@ final class ck {
         PcmOutputWorker.field_e.finishResize((byte) -125);
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasReadyReflectionCheck(int param0) {
         int var2 = 0;
         lc var1 = null;
         RuntimeException var1_ref = null;
@@ -68,7 +68,7 @@ final class ck {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void advanceAndEmitTrailParticle(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         int var7;
         int var9;
@@ -114,7 +114,7 @@ final class ck {
         field_d = null;
     }
 
-    final void c(int param0) {
+    final void drawParticleTrail(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4;
@@ -122,7 +122,7 @@ final class ck {
         int var5;
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != -1) {
-          ck.d(-119);
+          ParticleTrail.showLoginFormAfterNotice(-119);
         }
         for (var2 = 0; var2 < 10; var2++) {
           var4 = this.field_i[var2];
@@ -142,7 +142,7 @@ final class ck {
         }
     }
 
-    ck() {
+    ParticleTrail() {
         int var1 = 0;
         this.field_m = new double[10];
         this.field_g = new double[10];

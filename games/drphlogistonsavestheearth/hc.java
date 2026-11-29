@@ -214,7 +214,7 @@ class hc extends of {
           }
           if (null != vi.field_c) {
             if (vi.field_c == null) {
-              vi.field_c = ck.a(0, 5, 1, true);
+              vi.field_c = ParticleTrail.a(0, 5, 1, true);
             }
             var1 = 0;
             if (null != vi.field_c &&

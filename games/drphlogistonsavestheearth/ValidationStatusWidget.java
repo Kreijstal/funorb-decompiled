@@ -100,7 +100,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var33 = null;
         var13 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var6 = this.field_V.getValidationStatus(-12317);
-        if (var6 == ai.field_A) {
+        if (var6 == QuickChatPhrase.field_A) {
           var17 = MidiPcmStream.field_T;
           if (!var17.equals(this.field_p)) {
             this.field_p = var17;
@@ -111,7 +111,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var38 = (TextWidgetRenderer) ((Object) this.field_l);
           var9 = param0 + this.field_o;
           var10 = var38.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var38.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
-          if (ai.field_A != var6 &&
+          if (QuickChatPhrase.field_A != var6 &&
             var6 != RadialSelectorWidget.field_P) {
             if (var6 == u.field_b) {
               var20 = MutableModelMesh.field_n[2];
@@ -161,7 +161,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var39 = (TextWidgetRenderer) ((Object) this.field_l);
           var9Lifetime1 = param0 + this.field_o;
           var10Lifetime1 = var39.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var39.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
-          if (ai.field_A != var6 &&
+          if (QuickChatPhrase.field_A != var6 &&
             var6 != RadialSelectorWidget.field_P) {
             if (var6 == u.field_b) {
               var25 = MutableModelMesh.field_n[2];
@@ -212,7 +212,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var41 = (TextWidgetRenderer) ((Object) this.field_l);
           var9Lifetime2 = param0 + this.field_o;
           var10Lifetime2 = var41.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var41.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
-          if (ai.field_A != var6Lifetime1 &&
+          if (QuickChatPhrase.field_A != var6Lifetime1 &&
             var6Lifetime1 != RadialSelectorWidget.field_P) {
             if (var6Lifetime1 == u.field_b) {
               var35 = MutableModelMesh.field_n[2];
@@ -257,7 +257,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var40 = (TextWidgetRenderer) ((Object) this.field_l);
         var9Lifetime3 = param0 + this.field_o;
         var10Lifetime3 = var40.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var40.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
-        if (ai.field_A != var6Lifetime2 &&
+        if (QuickChatPhrase.field_A != var6Lifetime2 &&
           var6Lifetime2 != RadialSelectorWidget.field_P) {
           if (var6Lifetime2 == u.field_b) {
             var30 = MutableModelMesh.field_n[2];

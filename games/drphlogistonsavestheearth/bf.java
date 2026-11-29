@@ -10,7 +10,7 @@ final class bf {
     private RgbSprite field_f;
     private int field_G;
     int field_m;
-    private ck[] field_L;
+    private ParticleTrail[] field_L;
     private boolean field_C;
     private int field_E;
     private static int[] field_S;
@@ -305,7 +305,7 @@ final class bf {
               var5 = 0;
               while (this.field_L.length > var5) {
                 var4 += 256;
-                this.field_L[var5].a(-var3 + (int)this.field_N + this.field_t + hi.a(var3 * 2, 4, this.field_T), var3 / 2, var4, 112, 1, (int)this.field_o + hi.a(2 * var3, 4, this.field_T) - var3);
+                this.field_L[var5].advanceAndEmitTrailParticle(-var3 + (int)this.field_N + this.field_t + hi.a(var3 * 2, 4, this.field_T), var3 / 2, var4, 112, 1, (int)this.field_o + hi.a(2 * var3, 4, this.field_T) - var3);
                 var5++;
                 if (var6 != 0) {
                   break regionExit1;
@@ -1148,7 +1148,7 @@ final class bf {
               (decompiledFrameRemainder0)) {
               var6_intLifetime1Lifetime1 = 0;
               while (var6_intLifetime1Lifetime1 < this.field_L.length) {
-                this.field_L[var6_intLifetime1Lifetime1].c(-1);
+                this.field_L[var6_intLifetime1Lifetime1].drawParticleTrail(-1);
                 var6_intLifetime1Lifetime1++;
                 if (var13 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -1894,7 +1894,7 @@ final class bf {
         int var3_intLifetime1Lifetime1;
         var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          if (wh.field_v[this.field_Q]) {
+          if (WeightedCacheEntry.field_v[this.field_Q]) {
             return false;
           }
           if (param1 != 10) {
@@ -2323,7 +2323,7 @@ final class bf {
         int var11 = 0;
         var11 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         this.field_s = false;
-        this.field_L = new ck[4];
+        this.field_L = new ParticleTrail[4];
         this.field_a = 200;
         this.field_A = false;
         this.field_u = -1;
@@ -2460,7 +2460,7 @@ final class bf {
               this.field_y = ib.field_r;
               var10 = 0;
               while (this.field_L.length > var10) {
-                this.field_L[var10] = new ck();
+                this.field_L[var10] = new ParticleTrail();
                 var10++;
                 if (var11 != 0) {
                   break regionExit1;
@@ -2509,7 +2509,7 @@ final class bf {
             case 18:
               var10 = 0;
               while (var10 < this.field_L.length) {
-                this.field_L[var10] = new ck();
+                this.field_L[var10] = new ParticleTrail();
                 var10++;
                 if (var11 != 0) {
                   return;

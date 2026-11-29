@@ -37,12 +37,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != -12317) {
           field_e = -119;
           if (!(this.field_d + 350L <= InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false))) {
-            return ai.field_A;
+            return QuickChatPhrase.field_A;
           }
           return this.evaluateValidationStatus((byte) -98);
         }
         if (!(this.field_d + 350L <= InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false))) {
-          return ai.field_A;
+          return QuickChatPhrase.field_A;
         }
         return this.evaluateValidationStatus((byte) -98);
     }

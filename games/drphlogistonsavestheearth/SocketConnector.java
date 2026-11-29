@@ -11,7 +11,7 @@ abstract class SocketConnector {
     String field_b;
     static String field_a;
     static RgbSprite field_e;
-    static gk field_i;
+    static NineSliceFrame field_i;
     static String field_c;
 
     public static void clearStaticReferences(int param0) {

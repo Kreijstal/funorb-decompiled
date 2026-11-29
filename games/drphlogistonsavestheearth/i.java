@@ -36,7 +36,7 @@ final class i {
             field_c = (int[]) null;
           }
           while (var4 != null) {
-            hl.a(var4, 122, param0);
+            CursorBackedSecondaryDeque.writeScoreSubmissionPacket(var4, 122, param0);
             var4 = (je) (aa.field_e.nextForward(param1 ^ 0));
           }
           var2 = MenuSelectionInput.field_i.beginForward(-11151);

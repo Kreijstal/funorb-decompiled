@@ -193,7 +193,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_Q = false;
         if (this.field_rb) {
-          ck.d(121);
+          ParticleTrail.showLoginFormAfterNotice(121);
         } else {
           if (this.field_ub) {
             hg.e((byte) 47);

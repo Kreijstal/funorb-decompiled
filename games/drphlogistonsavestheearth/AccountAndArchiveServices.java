@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi {
+final class AccountAndArchiveServices {
     static RgbSprite field_a;
     static BitmapFont field_e;
     static IndexedSprite[] field_c;
@@ -11,7 +11,7 @@ final class wi {
     static long[] field_b;
     static String field_h;
 
-    final static int b(int param0) {
+    final static int pollAccountDialogAction(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -60,7 +60,7 @@ final class wi {
         }
     }
 
-    final static u a(String param0, int param1, boolean param2, String param3) {
+    final static u createLoginCredentialsFromText(String param0, int param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -106,7 +106,7 @@ final class wi {
         }
     }
 
-    final static PcmSample a(int param0, int param1, int param2) {
+    final static PcmSample generateSineWaveSample(int param0, int param1, int param2) {
         byte[] var4 = null;
         double var5 = 0.0;
         int var7 = 0;
@@ -123,7 +123,7 @@ final class wi {
           }
           return var3;
         }
-        wi.b(-9);
+        AccountAndArchiveServices.pollAccountDialogAction(-9);
         var4Lifetime1 = var3.field_i;
         var5Lifetime1 = (double)param1 * 6.283185307179586 / 22050.0;
         for (var7Lifetime1 = -1 + param0; var7Lifetime1 >= 0; var7Lifetime1--) {
@@ -148,7 +148,7 @@ final class wi {
         field_e = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, String param4, int param5, PlatformTaskDispatcher param6, int param7, int param8) {
+    final static void initializeArchiveServices(int param0, int param1, int param2, int param3, String param4, int param5, PlatformTaskDispatcher param6, int param7, int param8) {
         try {
           MouseWheelInput.field_e = param6;
           LevelSession.field_ib = param0;
@@ -159,7 +159,7 @@ final class wi {
           vc.field_e = param5;
           AccountNameAvailabilityValidator.field_q = param2;
           if (param8 < 48) {
-            wi.a(88, 114, -72);
+            AccountAndArchiveServices.generateSineWaveSample(88, 114, -72);
           }
           p.field_a = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           pd.field_d = new DiskCacheWorker(param6);
@@ -372,7 +372,7 @@ final class wi {
         }
     }
 
-    private wi() throws Throwable {
+    private AccountAndArchiveServices() throws Throwable {
         throw new Error();
     }
 

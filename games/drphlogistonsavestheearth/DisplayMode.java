@@ -14,7 +14,7 @@ final class DisplayMode {
 
     final static String a(boolean param0) {
         if (TextHotspotBounds.field_q == hg.field_ub) {
-          return ol.field_j;
+          return WeightedReferenceCache.field_j;
         }
         if (param0) {
           return (String) null;
