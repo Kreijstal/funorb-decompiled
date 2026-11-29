@@ -47,7 +47,7 @@ final class ConnectionStageAndAccountUiSupport {
         field_b = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean useDefaultAccountProgressFlow(byte param0) {
         int var1 = 11 % ((param0 - 1) / 44);
         return true;
     }

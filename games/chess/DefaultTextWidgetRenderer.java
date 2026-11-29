@@ -313,7 +313,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyPanelBackdrop(int param0, boolean param1) {
         LobbyWidget stackIn_9_0 = null;
         boolean stackIn_9_1 = false;
         boolean stackIn_10_2 = false;
@@ -333,7 +333,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         boolean stackIn_40_1 = false;
         boolean stackIn_41_2 = false;
         if (param0 != -416228287) {
-          DefaultTextWidgetRenderer.a(60, false);
+          DefaultTextWidgetRenderer.drawLobbyPanelBackdrop(60, false);
         }
         LobbyContextMenu.pushAndIntersectClip(SoftwareRasterizer.field_c, SoftwareRasterizer.field_h + 640 >> 1, 0, param0 ^ -416228335, -640 + SoftwareRasterizer.field_h >> 1);
         if (MusicVolumeAndChatState.field_e > 0) {

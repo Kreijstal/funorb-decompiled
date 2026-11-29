@@ -144,13 +144,13 @@ final class LogoMeshData {
           AccountRequestText.updateLobbyTabsAndTableActions(param2, param7, (byte) -84, param5);
         }
         if (0 < AccountRequestState.field_c) {
-          ReportPlayerPanel.a(param5, -91, param6, param2, param7);
+          ReportPlayerPanel.updateSelectedLobbyTablePanel(param5, -91, param6, param2, param7);
         }
         if (LobbyOverlayState.field_a &&
           LobbyScrollbar.field_Rb.field_hc <= LobbyScrollbar.field_Rb.field_Xb) {
           ArrayWidgetContainer.field_G.field_tb = false;
           LobbySelectionState.field_c.field_Jb.field_db = ChessMoveRecord.field_b;
-          ModalDialogHost.a(LobbySelectionState.field_c.field_Kb, -128);
+          ModalDialogHost.collapseChildWidgetHeights(LobbySelectionState.field_c.field_Kb, -128);
         } else {
           LobbySelectionState.field_c.field_Jb.field_db = null;
           ArrayWidgetContainer.field_G.field_tb = true;

@@ -39,15 +39,15 @@ final class Bzip2State {
     byte[] field_z;
     byte[] field_C;
 
-    final static void b(byte param0) {
+    final static void beforeStartupProgressDraw(byte param0) {
         if (param0 != -72) {
-          Bzip2State.b((byte) 83);
+          Bzip2State.beforeStartupProgressDraw((byte) 83);
         }
     }
 
-    final static void a(byte param0) {
+    final static void onLoginConnectionLost(byte param0) {
         if (param0 > -111) {
-          Bzip2State.b((byte) -119);
+          Bzip2State.beforeStartupProgressDraw((byte) -119);
         }
     }
 

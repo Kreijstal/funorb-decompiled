@@ -23,7 +23,7 @@ final class PendingProgressQuery extends IntrusiveNode {
         field_o = null;
     }
 
-    final static void a(int param0, boolean param1, PacketBuffer param2, PlatformTaskDispatcher param3) {
+    final static void readAndQueueReflectionCheckRequest(int param0, boolean param1, PacketBuffer param2, PlatformTaskDispatcher param3) {
         try {
           int var5 = 0;
           int var11_int = 0;

@@ -62,13 +62,13 @@ final class LobbyMenuAndLeaderboardState {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               StatefulWidgetRenderer.readPackedScoreRow((byte) 20, var15);
               if (var6_intLifetime1 != 0) {
-                AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, LobbyActionAndBoardResources.field_e);
+                AlphaWidgetContainer.appendRankingWorkspaceRow(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, LobbyActionAndBoardResources.field_e);
               } else {
                 var3.field_r = DualLinkNode.field_o;
                 var3.field_k = LobbyActionAndBoardResources.field_e;
                 var3.field_p = FrameTimer.field_c;
                 var3.field_m = DebouncedFieldValidator.field_b;
-                AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, LobbyActionAndBoardResources.field_e);
+                AlphaWidgetContainer.appendRankingWorkspaceRow(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, LobbyActionAndBoardResources.field_e);
               }
             }
             LobbyScrollbar.sortAndLimitRankingRows(var5, -109);
@@ -125,7 +125,7 @@ final class LobbyMenuAndLeaderboardState {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawHalfBlendedRgbGradientSpan(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int[] var17 = null;
         int[] var10 = null;
         int var11 = 0;

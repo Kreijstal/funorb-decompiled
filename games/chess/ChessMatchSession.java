@@ -654,7 +654,7 @@ final class ChessMatchSession {
     }
 
     final void handleOnlineMatchResult(int param0) {
-        if (!PcmOutputWorker.a(-3)) {
+        if (!PcmOutputWorker.isSignedOutLobbyMode(-3)) {
           this.queueMatchStatsSubmission(125);
         }
         int var3 = 16 % ((-38 - param0) / 55);
@@ -694,7 +694,7 @@ final class ChessMatchSession {
         if (null == VertexNormalAccumulator.field_e &&
           this.field_f > 0) {
           VertexNormalAccumulator.field_e = new ChessMatchStatsSubmission(36, 65499, this.field_o, this.field_x, this.field_z, this.field_s, new int[]{this.field_f});
-          if (!PcmOutputWorker.a(-3)) {
+          if (!PcmOutputWorker.isSignedOutLobbyMode(-3)) {
             RegistrationAgreementPane.queueHighscoreSubmission(VertexNormalAccumulator.field_e, -124, 3);
           }
         }

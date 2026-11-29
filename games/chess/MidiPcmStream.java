@@ -1256,7 +1256,7 @@ final class MidiPcmStream extends PcmStream {
         this.field_t[param2] = param0;
     }
 
-    final static void a(PacketBuffer param0, LobbyTableRow param1, boolean param2, int param3) {
+    final static void readLobbyGameDetails(PacketBuffer param0, LobbyTableRow param1, boolean param2, int param3) {
         int var8 = 0;
         LobbyTableRow stackIn_8_0 = null;
         boolean stackIn_9_1 = false;

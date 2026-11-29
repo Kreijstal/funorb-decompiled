@@ -176,7 +176,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static void a(int param0) {
+    final static void updateMainScreenViewFlag(int param0) {
         int var2 = Chess.field_G;
         if (param0 != -7125) {
           String var3 = (String) null;

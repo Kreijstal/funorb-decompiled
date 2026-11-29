@@ -12,7 +12,7 @@ final class HighscoreAndSpriteSupport extends IntrusiveNode {
           return;
         }
         int var1 = 79 / ((-32 - param0) / 61);
-        IntHashTable.a(false, false, 4);
+        IntHashTable.configureClientNoticeScreen(false, false, 4);
     }
 
     final static IndexedSprite[] loadIndexedSpriteFramesById(ResourceArchive param0, int param1, boolean param2, int param3) {

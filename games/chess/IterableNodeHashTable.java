@@ -136,7 +136,7 @@ final class IterableNodeHashTable implements Iterable {
         try {
           LobbyInterfaceSupport.loadLobbyInterfaceSprites(param16, param10, param18, (byte) -105, param4);
           DirectByteStorage.initializeLobbyContactWidgets(param16, 1);
-          ArchiveNetworkClient.a(args, param11, 0, param6, param17, param16, param3, param14, param15, param19, param12, param1, param7, param8, param13);
+          ArchiveNetworkClient.initializeLobbyGamePanels(args, param11, 0, param6, param17, param16, param3, param14, param15, param19, param12, param1, param7, param8, param13);
           FullscreenNoticeType.initializeLobbyChatResources(param5, param9, param16, (byte) 91);
           if (param2 != 31) {
             return;

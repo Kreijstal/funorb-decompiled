@@ -9,9 +9,9 @@ final class PcmOutputWorker implements Runnable {
     static int field_d;
     static String field_a;
 
-    final static boolean a(int param0) {
+    final static boolean isSignedOutLobbyMode(int param0) {
         if (param0 != -3) {
-          PcmOutputWorker.a(68);
+          PcmOutputWorker.isSignedOutLobbyMode(68);
           return DualLinkDeque.field_b;
         }
         return DualLinkDeque.field_b;

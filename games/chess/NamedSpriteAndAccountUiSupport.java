@@ -20,7 +20,7 @@ final class NamedSpriteAndAccountUiSupport {
         field_c = null;
         field_h = null;
         if (param0 != -26815) {
-          NamedSpriteAndAccountUiSupport.a((byte) 122);
+          NamedSpriteAndAccountUiSupport.hasAlternateChatPrefixWidget((byte) 122);
         }
     }
 
@@ -73,7 +73,7 @@ final class NamedSpriteAndAccountUiSupport {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasAlternateChatPrefixWidget(byte param0) {
         if (param0 >= 116) {
           return null != ClientOverlayAndReplySupport.field_f ? true : false;
         }

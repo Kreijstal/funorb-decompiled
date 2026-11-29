@@ -106,7 +106,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         return null;
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverseAfterRemovingUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         int var4 = 0;
         boolean stackIn_5_0 = false;
@@ -340,7 +340,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           if (param3 != 1) {
             var6 = (String) null;
-            DequeWidgetContainer.a((String) null, -112, (String) null);
+            DequeWidgetContainer.containsTextOrReverseAfterRemovingUnderscores((String) null, -112, (String) null);
           }
           if (this.beginDebugTreeEntry(param1, param0, param2, -35)) {
             this.appendDebugProperties(param0, param2, param1, false);

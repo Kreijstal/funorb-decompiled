@@ -199,7 +199,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             LobbyChatMessage.field_g != 1) {
             ClientErrorAndIgnoreListSupport.field_d.field_Kb.field_Jb.field_db = LobbyRosterAndInterfaceSupport.field_c;
             ClientErrorAndIgnoreListSupport.field_d.field_tb = false;
-            ModalDialogHost.a(ClientErrorAndIgnoreListSupport.field_d.field_Fb, -120);
+            ModalDialogHost.collapseChildWidgetHeights(ClientErrorAndIgnoreListSupport.field_d.field_Fb, -120);
             return;
           }
           ClientErrorAndIgnoreListSupport.field_d.field_Kb.field_Jb.field_db = null;

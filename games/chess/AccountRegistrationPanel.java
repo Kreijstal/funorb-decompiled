@@ -287,7 +287,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           return;
         }
         QuickChatMenu.drawLobbyPanelsAndChat(param0 ^ 13, param1);
-        LogoMaterialRecord.a((byte) -119, param1);
+        LogoMaterialRecord.drawLobbyTransitionOverlays((byte) -119, param1);
     }
 
     private final boolean submitRegistration(int param0) {

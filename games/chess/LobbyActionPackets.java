@@ -39,7 +39,7 @@ final class LobbyActionPackets {
         }
     }
 
-    final static void a(long param0, int param1, int param2) {
+    final static void writeInviteOrAcceptPlayer(long param0, int param1, int param2) {
         BitPacketBuffer var4 = EditableTextField.field_U;
         var4.writeCipheredByte(param2, -75);
         var4.position = var4.position + 1;

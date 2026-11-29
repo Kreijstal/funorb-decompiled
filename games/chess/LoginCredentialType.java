@@ -19,7 +19,7 @@ final class LoginCredentialType {
         throw new IllegalStateException();
     }
 
-    final static void b(boolean param0) {
+    final static void runStartupMusicHook(boolean param0) {
         if (param0) {
           LoginCredentialType.selectRandomBackgroundTrack(-48);
         }
@@ -29,7 +29,7 @@ final class LoginCredentialType {
         this.field_c = param0;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isNoticeMenuConfigured(boolean param0) {
         if (!param0) {
           return true;
         }

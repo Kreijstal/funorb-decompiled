@@ -161,7 +161,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             ContentTransitionDialog.field_jb = new LobbyWidget(0L, param7);
             ContentTransitionDialog.field_jb.field_db = FramedTextWidgetRenderer.field_b;
             AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 127, ContentTransitionDialog.field_jb);
-            stackIn_31_0 = TextLayout.a(21549) ? 1 : 0;
+            stackIn_31_0 = TextLayout.isLobbySocketAuthenticated(21549) ? 1 : 0;
           }
           if (stackIn_31_0 != 0 &&
             !LobbyChatMenuState.field_b) {

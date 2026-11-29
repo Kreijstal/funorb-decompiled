@@ -120,7 +120,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
 
     private final synchronized void publishPixelsToConsumer(int param0) {
         if (param0 < 97) {
-          ImageProducerRasterBuffer.a((byte) 127);
+          ImageProducerRasterBuffer.readChatAvailabilityReply((byte) 127);
           if (null != this.field_m) {
             this.field_m.setPixels(0, 0, this.field_e, this.field_i, this.field_k, this.field_b, 0, this.field_e);
             this.field_m.imageComplete(2);
@@ -161,7 +161,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         return param0 == this.field_m;
     }
 
-    final static void a(byte param0) {
+    final static void readChatAvailabilityReply(byte param0) {
         if (param0 < -52) {
           LobbyChatMenuState.field_b = false;
           NanoFrameTimer.field_o = GameConnectionStage.field_h.readUnsignedByte(-122) == 0 ? true : false;

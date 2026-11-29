@@ -63,7 +63,7 @@ final class AccountRequestText {
         int var10Lifetime1;
         var12 = Chess.field_G;
         try {
-          ByteStorage.a(AccountServiceResult.field_c, true);
+          ByteStorage.layoutSlidingLobbyTabs(AccountServiceResult.field_c, true);
           if (LobbySelectionState.field_d != null) {
             var15 = ProgressReplyAndPointerSupport.field_j;
             var17 = var15;
@@ -215,13 +215,13 @@ final class AccountRequestText {
           LobbySessionSupport.field_f.field_a.processTabSelection((byte) 109);
           if (null != LobbySelectionState.field_d) {
             if (LobbyAssetsAndRequests.field_d.field_L != 0) {
-              SecondaryNodeDequeIterator.a(param1, (byte) -128);
+              SecondaryNodeDequeIterator.writeReturnToLobbyRequest(param1, (byte) -128);
             }
             if (ChessScreenController.field_g.field_L != 0) {
               if (!ClientClockAndDisplaySupport.field_b) {
                 NetworkArchiveRequest.writeLobbyMatchFilters((byte) 81, param1);
               } else {
-                QuickChatMenuSupport.a((byte) 72, param1);
+                QuickChatMenuSupport.writeCancelLobbyMatchSearch((byte) 72, param1);
               }
             }
             NameSuggestionsPanel.updateLobbyGameOptionControls(LobbySelectionState.field_d, true, param1, true);

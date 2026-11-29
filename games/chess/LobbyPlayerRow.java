@@ -104,7 +104,7 @@ final class LobbyPlayerRow extends LobbyWidget {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, NineSlicePanelSprites param3) {
+    final static void setContextMenuFrameAndInsets(int param0, byte param1, int param2, NineSlicePanelSprites param3) {
         try {
           IntrusiveNode.field_f = param2;
           ChessScreenTransitionSupport.field_c = param3;

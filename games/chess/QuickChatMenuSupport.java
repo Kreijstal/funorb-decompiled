@@ -170,7 +170,7 @@ final class QuickChatMenuSupport {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void writeCancelLobbyMatchSearch(byte param0, int param1) {
         BitPacketBuffer var2 = EditableTextField.field_U;
         var2.writeCipheredByte(param1, -85);
         var2.writeByte(1, (byte) -73);

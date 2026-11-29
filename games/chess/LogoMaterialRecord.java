@@ -10,7 +10,7 @@ final class LogoMaterialRecord {
     static String field_f;
     static int field_c;
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawLobbyTransitionOverlays(byte param0, boolean param1) {
         if (AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 114)) {
           param1 = false;
         }

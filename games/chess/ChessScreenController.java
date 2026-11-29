@@ -14,7 +14,7 @@ final class ChessScreenController {
 
     private final int getMenuItemRightEdge(int param0, int param1) {
         if (this.field_c == 4 &&
-          !PcmOutputWorker.a(-3)) {
+          !PcmOutputWorker.isSignedOutLobbyMode(-3)) {
           return param1 >= 2 ? 380 : 300 + 240 * param1;
         }
         if (this.field_c != 5) {
@@ -112,7 +112,7 @@ final class ChessScreenController {
         var6 = SoftwareRasterizer.field_h;
         var7 = SoftwareRasterizer.field_c;
         if (var3 == 0) {
-          EncodedNameLoginCredentials.a(-7125);
+          EncodedNameLoginCredentials.updateMainScreenViewFlag(-7125);
         }
         if (AccountOverlayLayout.field_b == 2 && (AccountNameAvailabilityValidator.getDisplayedChessMatch(23156) == null ||
           AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_g &&
@@ -391,7 +391,7 @@ final class ChessScreenController {
           this.drawAchievementList(124, false, -22);
         }
         if (this.field_c == 4 &&
-          !PcmOutputWorker.a(-3)) {
+          !PcmOutputWorker.isSignedOutLobbyMode(-3)) {
           if (param0 < 2) {
             return ChessMatchStatsSubmission.field_m[this.field_c];
           }
@@ -1031,7 +1031,7 @@ final class ChessScreenController {
                             break regionExit1;
                           }
                           AsyncUrlDownload.field_h = -3;
-                          EncodedNameLoginCredentials.a(-7125);
+                          EncodedNameLoginCredentials.updateMainScreenViewFlag(-7125);
                           if (var11 == 0) {
                             break regionExit2;
                           }
@@ -1058,7 +1058,7 @@ final class ChessScreenController {
                           if (!this.field_e.isClickOrConfirmRequested((byte) 34)) {
                             break regionExit2;
                           }
-                          if (!PcmOutputWorker.a(-3)) {
+                          if (!PcmOutputWorker.isSignedOutLobbyMode(-3)) {
                             var9 = param0 ? 1 : 0;
                             ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9 != 0, 28333, -4);
                             if (var11 == 0) {
@@ -1437,7 +1437,7 @@ final class ChessScreenController {
                   if (AccountOverlayLayout.field_b == var6) {
                     break regionExit2;
                   }
-                  EncodedNameLoginCredentials.a(-7125);
+                  EncodedNameLoginCredentials.updateMainScreenViewFlag(-7125);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1946,7 +1946,7 @@ final class ChessScreenController {
           var13Lifetime1 = stackIn_66_0;
           if (-1 != var13Lifetime1) {
             var21.drawCentred("<u=000001>" + CachedArchiveSource.field_m[var13Lifetime1] + "</u>", param2 + 320, 210, 1, -1);
-            if (PcmOutputWorker.a(param0 + 18207)) {
+            if (PcmOutputWorker.isSignedOutLobbyMode(param0 + 18207)) {
               ClientOverlayAndReplySupport.field_b.drawCentred(DateInputWidget.field_N, 320 + param2, var11, 1, -1);
             }
             stackIn_72_0 = ((1 << var13Lifetime1 & var9) == 0) ? 0 : 1;
@@ -2119,7 +2119,7 @@ final class ChessScreenController {
             stackIn_17_0 = 550 + param1;
           }
           var9Lifetime1 = stackIn_17_0;
-          if (!PcmOutputWorker.a(-3)) {
+          if (!PcmOutputWorker.isSignedOutLobbyMode(-3)) {
             if (ChatContextAndLeaderboardSupport.field_b == null) {
               ChatContextAndLeaderboardSupport.field_b = FullscreenStatusDialog.getOrRequestLeaderboard(true, 7, 0, 10);
             }
@@ -2266,7 +2266,7 @@ final class ChessScreenController {
           this.field_h = -33;
         }
         if (4 == this.field_c &&
-          !PcmOutputWorker.a(-3)) {
+          !PcmOutputWorker.isSignedOutLobbyMode(-3)) {
           return 2 > param1 ? 100 + 240 * param1 : 260;
         }
         if (this.field_c == 5) {

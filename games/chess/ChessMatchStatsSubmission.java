@@ -279,7 +279,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         if (!param0) {
           Object var2 = (Object) null;
           ChessMatchStatsSubmission.postAwtWakeupEvent((PlatformTaskDispatcher) null, (byte) 23, (Object) null);
-          if (!EmailFormatValidator.h(105)) {
+          if (!EmailFormatValidator.canDrawClientSurface(105)) {
             return false;
           }
           if ((8 & LobbyPlayerRow.field_Eb) == 0) {
@@ -287,7 +287,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
           }
           return false;
         }
-        if (!EmailFormatValidator.h(105)) {
+        if (!EmailFormatValidator.canDrawClientSurface(105)) {
           return false;
         }
         if ((8 & LobbyPlayerRow.field_Eb) == 0) {

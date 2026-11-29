@@ -20,7 +20,7 @@ final class IntHashTable {
         field_d = null;
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void configureClientNoticeScreen(boolean param0, boolean param1, int param2) {
         int stackIn_66_0 = 0;
         int stackIn_69_0 = 0;
         String[] stackIn_76_0 = null;
@@ -333,7 +333,7 @@ final class IntHashTable {
         int var5;
         var3 = (this.field_f.length >> 1) - 1;
         if (param1 != 17) {
-          IntHashTable.a(true, false, 96);
+          IntHashTable.configureClientNoticeScreen(true, false, 96);
         }
         var4 = param0 & var3;
         while (true) {

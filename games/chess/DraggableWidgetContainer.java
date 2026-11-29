@@ -134,7 +134,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int getPackedIntegerBitLength(int param0, int param1) {
         int var2 = 0;
         int var2Lifetime1;
         if (param0 == 0) {

@@ -79,7 +79,7 @@ final class LobbyContextMenu extends LobbyWidget {
           } else {
             stackIn_4_0 = AccountRequestState.field_c;
           }
-          ByteStorage.a(stackIn_4_0, true);
+          ByteStorage.layoutSlidingLobbyTabs(stackIn_4_0, true);
           LobbySessionSupport.field_f.layoutLobbyTabContents(ModalDialogHost.field_T.field_M, 0, 0, -2 + (-40 + ModalDialogHost.field_T.field_pb), true);
           PasswordLoginCredentials.field_j.setWidgetBounds(0, ChessScreenTransitionSupport.field_d.field_M, -2147483648, SoundCache.field_g, 0);
           stackIn_6_0 = LobbyTableRow.field_vc;

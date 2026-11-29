@@ -144,7 +144,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         field_O = null;
     }
 
-    final static void b(boolean param0) {
+    final static void showSignedOutLobbyTransition(boolean param0) {
         BirthDateValidator.showConnectionProgressDialog(124);
         if (!param0) {
           field_M = 3L;

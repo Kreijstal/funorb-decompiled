@@ -44,7 +44,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void writeReturnToLobbyRequest(int param0, byte param1) {
         BitPacketBuffer var2 = EditableTextField.field_U;
         var2.writeCipheredByte(param0, -95);
         int var3 = 60 / ((-20 - param1) / 47);

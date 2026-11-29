@@ -131,7 +131,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_M = (UiWidget) ((Object) this.getTopOpenDialog(-122));
     }
 
-    final static void a(LobbyWidget param0, int param1) {
+    final static void collapseChildWidgetHeights(LobbyWidget param0, int param1) {
         LobbyWidget var4 = null;
         LobbyWidget var2 = null;
         int var3 = Chess.field_G;

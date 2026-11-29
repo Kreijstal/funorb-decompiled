@@ -121,7 +121,7 @@ abstract class TextLayout {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isLobbySocketAuthenticated(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 21549) {
           return true;

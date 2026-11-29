@@ -34,7 +34,7 @@ abstract class ArchiveNetworkClient {
         return this.field_f.size(-19099) + this.field_p.size(-19099);
     }
 
-    final static void a(String[] args, int param1, int param2, byte[] param3, String[] param4, ResourceArchive param5, int param6, String[][] param7, String[] param8, byte[] param9, String[][] param10, int param11, RgbSprite[][] param12, int[] param13, RgbSprite[][] param14) {
+    final static void initializeLobbyGamePanels(String[] args, int param1, int param2, byte[] param3, String[] param4, ResourceArchive param5, int param6, String[][] param7, String[] param8, byte[] param9, String[][] param10, int param11, RgbSprite[][] param12, int[] param13, RgbSprite[][] param14) {
         LobbyTextIconWidget[] array$0 = null;
         LobbyTextIconWidget[] array$1 = null;
         LobbyTextIconWidget[] array$2 = null;

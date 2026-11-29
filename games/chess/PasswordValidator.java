@@ -59,7 +59,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_27_0 = ArchiveRequest.field_t;
             return stackIn_27_0;
           }
-          if (DequeWidgetContainer.a(var6, param1 ^ -9279, var5)) {
+          if (DequeWidgetContainer.containsTextOrReverseAfterRemovingUnderscores(var6, param1 ^ -9279, var5)) {
             stackIn_30_0 = StartupArchiveAndPanelStyle.field_e;
             return stackIn_30_0;
           }
@@ -190,7 +190,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean h(int param0) {
+    final static boolean shouldRunAccountStartupTick(int param0) {
         if (param0 != 30065) {
           return false;
         }
@@ -203,7 +203,7 @@ final class PasswordValidator extends TextFieldValidator {
         if (FrameTimer.field_d <= 0) {
           return false;
         }
-        if (!ConnectionStageAndAccountUiSupport.a((byte) 61)) {
+        if (!ConnectionStageAndAccountUiSupport.useDefaultAccountProgressFlow((byte) 61)) {
           return true;
         }
         return false;

@@ -563,7 +563,7 @@ final class LobbyContextMenuController {
           return false;
         }
         if (param1 == 0) {
-          LobbyActionPackets.a(this.field_j, 16581, param2);
+          LobbyActionPackets.writeInviteOrAcceptPlayer(this.field_j, 16581, param2);
         } else {
           if (param1 == 1) {
             HighscoreQuery.writeRemovePlayerTableAction(param2, -125, this.field_j);
@@ -682,7 +682,7 @@ final class LobbyContextMenuController {
           AccountAndArchiveBootstrapSupport.openAccountProgressDialog((byte) -59);
           StripedProgressWidget.field_Q = 11;
         } else {
-          if (!ConnectionStageAndAccountUiSupport.a((byte) 87)) {
+          if (!ConnectionStageAndAccountUiSupport.useDefaultAccountProgressFlow((byte) 87)) {
             AccountAndArchiveBootstrapSupport.openAccountProgressDialog((byte) -59);
             StripedProgressWidget.field_Q = 11;
           }

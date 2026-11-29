@@ -114,7 +114,7 @@ final class LobbyContactSupport {
         }
     }
 
-    final static int a(int param0, int param1, byte param2) {
+    final static int positiveRemainder(int param0, int param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;

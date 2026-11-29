@@ -9,9 +9,9 @@ final class QuickChatParameterType {
     int field_c;
     int field_e;
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int getChatAccountBadgeType(int param0, boolean param1, int param2) {
         if (param1) {
-          QuickChatParameterType.a(-93, false, -114);
+          QuickChatParameterType.getChatAccountBadgeType(-93, false, -114);
           if (param2 >= 2) {
             return 2;
           }

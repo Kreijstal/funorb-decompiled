@@ -513,7 +513,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   HighscoreQuery.writeRemovePlayerTableAction(param3, -109, var12.field_Yb);
                 }
               } else {
-                LobbyActionPackets.a(var12.field_Yb, 16581, param3);
+                LobbyActionPackets.writeInviteOrAcceptPlayer(var12.field_Yb, 16581, param3);
               }
             }
             if (var12.field_Db) {

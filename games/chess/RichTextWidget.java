@@ -22,7 +22,7 @@ class RichTextWidget extends InteractiveWidget {
         try {
           if (param1 >= -6) {
             int[] var7 = (int[]) null;
-            RichTextWidget.a(39, (int[]) null, -35, (byte) 95, 6, 9, 86);
+            RichTextWidget.transformPolylineBetweenPoints(39, (int[]) null, -35, (byte) 95, 6, 9, 86);
           }
           super.updatePointer(param0, -8, param2, param3);
           this.field_R = null;
@@ -273,7 +273,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int[] param1, int param2, byte param3, int param4, int param5, int param6) {
+    final static void transformPolylineBetweenPoints(int param0, int[] param1, int param2, byte param3, int param4, int param5, int param6) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

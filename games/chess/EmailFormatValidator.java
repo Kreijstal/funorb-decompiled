@@ -97,7 +97,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean h(int param0) {
+    final static boolean canDrawClientSurface(int param0) {
         if (param0 < 53) {
           int[] var2 = (int[]) null;
           EmailFormatValidator.pollIncomingGamePacket((byte) -38, (int[]) null);

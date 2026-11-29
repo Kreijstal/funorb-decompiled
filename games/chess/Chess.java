@@ -266,9 +266,9 @@ public final class Chess extends NetworkGameClient {
         }
         TriangleRasterizer.useRasterClip();
         TriangleRasterizer.setProjectionCenter(370, PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) + 240);
-        if (PasswordValidator.h(30065)) {
+        if (PasswordValidator.shouldRunAccountStartupTick(30065)) {
           this.updateLoginFlow(-122);
-          if (PasswordValidator.h(30065)) {
+          if (PasswordValidator.shouldRunAccountStartupTick(30065)) {
             if (AccountCreationResultPanel.isAccountMenuAvailable(-77)) {
               discarded$2 = this.advanceChessAssetLoading(19763, false);
             }
@@ -279,7 +279,7 @@ public final class Chess extends NetworkGameClient {
           if (ArrayWidgetContainer.isClientScreenReady((byte) 55)) {
             if (!ClientDisplaySupport.isNoticeDisplayActive(true)) {
               if (!LobbyTabbedPanel.resetLoginRetryDeadline(true)) {
-                if (!LoginCredentialType.a(true)) {
+                if (!LoginCredentialType.isNoticeMenuConfigured(true)) {
                   this.updateScreensAndMatchInput(false, 83);
                 } else {
                   if (LoginBootstrapSupport.field_e == LoginBootstrapSupport.field_f) {
@@ -339,7 +339,7 @@ public final class Chess extends NetworkGameClient {
             AgeValidator.field_l = true;
           }
         }
-        if (!PcmOutputWorker.a(-3)) {
+        if (!PcmOutputWorker.isSignedOutLobbyMode(-3)) {
           while (true) {
             var12 = (ChessAchievementSubmission) (WidgetThemeAndTooltipStyle.field_e.removeLast(1184188328));
             if (var12 == null) {
@@ -585,7 +585,7 @@ public final class Chess extends NetworkGameClient {
             LobbyScrollbar.field_Lb = null;
             ClientAudioAndRenderSupport.applyMatchButtonStyle(-111);
             ConfirmedEmailAvailabilityValidator.updateRematchMenuLabel(-39);
-            EncodedNameLoginCredentials.a(-7125);
+            EncodedNameLoginCredentials.updateMainScreenViewFlag(-7125);
             AsyncUrlDownload.field_h = -1;
             DequeWidgetContainer.field_D = true;
           } else {
@@ -672,8 +672,8 @@ public final class Chess extends NetworkGameClient {
         }
         var6 = stackIn_3_0;
         var2 = var6;
-        if (PasswordValidator.h(30065)) {
-          EncodedNameLoginCredentials.drawClientLoadingOrMenu((java.awt.Canvas) (var6), param0, EmailFormatValidator.h(103));
+        if (PasswordValidator.shouldRunAccountStartupTick(30065)) {
+          EncodedNameLoginCredentials.drawClientLoadingOrMenu((java.awt.Canvas) (var6), param0, EmailFormatValidator.canDrawClientSurface(103));
           return;
         }
         if (!AgeValidator.field_l) {
@@ -712,7 +712,7 @@ public final class Chess extends NetworkGameClient {
           }
           MenuSelectionInput.drawMenuOverlay(stackIn_26_0, -122);
         } else {
-          if (LoginCredentialType.a(param0) &&
+          if (LoginCredentialType.isNoticeMenuConfigured(param0) &&
             !ClientDisplaySupport.isNoticeDisplayActive(true)) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
             ChessScreenAndThemeSupport.configureLobbyMenuFrame(LogoMeshData.field_r, -105, LogoMeshData.field_r[0].field_t, LogoMeshData.field_r[0].field_w);
@@ -1325,7 +1325,7 @@ public final class Chess extends NetworkGameClient {
         if (LoginBootstrapSupport.field_e != LoginBootstrapSupport.field_f) {
           if (LoginBootstrapSupport.field_e != FramedTextWidgetRenderer.field_h) {
             if (LoginBootstrapSupport.field_e == DiskCacheWorker.field_d) {
-              if (PcmOutputWorker.a(-3)) {
+              if (PcmOutputWorker.isSignedOutLobbyMode(-3)) {
                 IntrusiveDeque.field_f = NetworkArchiveRequest.field_z;
               } else {
                 ModelResourceBase.field_d = KeyboardInputHandler.requestAccountFlags(-127, 4);
@@ -1901,7 +1901,7 @@ public final class Chess extends NetworkGameClient {
             AsyncUrlDownload.field_h = 0;
             IntrusiveDeque.field_f = 0;
             DateInputWidget.setTargetFrameRate(true, 50);
-            if (PcmOutputWorker.a(-3)) {
+            if (PcmOutputWorker.isSignedOutLobbyMode(-3)) {
               return true;
             }
             ModelResourceBase.field_d = KeyboardInputHandler.requestAccountFlags(param0 - 19841, 4);

@@ -57,7 +57,7 @@ final class GzipInflater {
           ProxySocketConnector.field_h.writeInt(AccountRegistrationPanel.field_S[1], (byte) -81);
           ProxySocketConnector.field_h.writeInt(AccountRegistrationPanel.field_S[2], (byte) -81);
           ProxySocketConnector.field_h.writeInt(AccountRegistrationPanel.field_S[3], (byte) -81);
-          EmailSyntaxResult.a(ProxySocketConnector.field_h, 109);
+          EmailSyntaxResult.writeClientRandomSeed(ProxySocketConnector.field_h, 109);
           ProxySocketConnector.field_h.writeShort(param3, param1 + 27463);
           param4.writeCredentials(ProxySocketConnector.field_h, (byte) 123);
           EditableTextField.field_U.position = 0;

@@ -89,7 +89,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                         this.readSessionCookieUpdate((byte) -109);
                       } else {
                         if (var2 == 8) {
-                          PendingProgressQuery.a(StandardContentDialog.field_sb, true, GameConnectionStage.field_h, MatchingFieldValidator.field_l);
+                          PendingProgressQuery.readAndQueueReflectionCheckRequest(StandardContentDialog.field_sb, true, GameConnectionStage.field_h, MatchingFieldValidator.field_l);
                         } else {
                           if (16 == var2) {
                             AccountServiceResult.readAccountDisplayName((byte) 49);
@@ -105,7 +105,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (var2 == 18) {
-                                ImageProducerRasterBuffer.a((byte) -121);
+                                ImageProducerRasterBuffer.readChatAvailabilityReply((byte) -121);
                                 return;
                               }
                               ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "MGS1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -124));
@@ -413,14 +413,14 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         VertexNormalAccumulator.applyQueuedKeyboardChanges((byte) 12);
         ReflectionCheckRequest.snapshotPointerInput(true);
-        if (!PasswordValidator.h(30065) &&
+        if (!PasswordValidator.shouldRunAccountStartupTick(30065) &&
           11 != StripedProgressWidget.field_Q) {
           DialogMessagePane.processFullscreenDialogInput((byte) 114);
         }
         if (GuestPlayConfirmationForm.field_L != null) {
           ReflectionCheckRequest.field_p = GuestPlayConfirmationForm.field_L.pollRotation((byte) -91);
         }
-        if (TextLayout.a(21549)) {
+        if (TextLayout.isLobbySocketAuthenticated(21549)) {
           var3 = MusicPatchNode.getClientTicksPerSecond(-31137) * 1200;
           if (this.field_n ||
             !(ValidationStatusWidget.getKeyboardIdleTicks((byte) -16) <= var3) &&
@@ -429,7 +429,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ImageProducerRasterBuffer.closeLobbySocket(65280);
             LobbyContextMenuController.enterAccountProgressStage(12);
             IntrusiveDeque.handleGameLoginResult(2, SoundCache.field_e, (byte) 97);
-            Bzip2State.a((byte) -121);
+            Bzip2State.onLoginConnectionLost((byte) -121);
             ValidatedTextField.field_ab = true;
             DequeWidgetContainer.field_E = 15000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           }
@@ -546,7 +546,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           PcmOutputWorker.areCommonUiAssetsReady(ReflectionCheckRequest.field_m, 99, Chess.field_B, StartupArchiveAndPanelStyle.field_a) &&
           GrowableIntArray.tryLoadAllArchiveGroups(0, StartupArchiveAndPanelStyle.field_a)) {
           NetworkGameClient.clearStartupFontAndImageReferences(-5);
-          StartupProgressSupport.a((byte) -119);
+          StartupProgressSupport.runStartupProgressHook((byte) -119);
           LobbyOutputAndQuickChatSupport.field_e = false;
           NumericDateInputWidget.field_T = LobbyRosterAndInterfaceSupport.field_c;
           LoginBootstrapSupport.initializeLoginInterface(ReflectionCheckRequest.field_m, StartupArchiveAndPanelStyle.field_a, LobbyTableRow.field_Kb, 0, Chess.field_B);
@@ -559,7 +559,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             StatefulWidgetRenderer.showLoginDialog(stackIn_101_0, stackIn_103_1, stackIn_103_2, stackIn_104_3);
           }
           if (RichTextWidget.field_X) {
-            BirthDateChatEnableForm.b(true);
+            BirthDateChatEnableForm.showSignedOutLobbyTransition(true);
           }
           if (LobbyAndAccountResources.field_f == null) {
             LobbyAndAccountResources.field_f = IsaacCipher.getSharedPcmMixer(-27212);
@@ -646,7 +646,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ChessBoardAndScoreSupport.field_b = param7;
         StripedProgressWidget.field_U = param1;
         this.initializePacketLengths(false);
-        LoginCredentialType.b(false);
+        LoginCredentialType.runStartupMusicHook(false);
     }
 
     private final void enablePacketOne(int param0) {
@@ -681,7 +681,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 1) {
             var5_int = AccountAndMenuSupport.pollAccountDetailsValidation(LeaderboardQuery.getAccountIdentifierRequestText(-12316), LoginBootstrapSupport.getLoginNameRequestText((byte) 117), true);
             if (var5_int != -1) {
-              WeightedLruCache.a(31689, var5_int, LoginBootstrapSupport.field_c, EmailSyntaxResult.field_b);
+              WeightedLruCache.handleAccountValidationReply(31689, var5_int, LoginBootstrapSupport.field_c, EmailSyntaxResult.field_b);
               EmailSyntaxResult.field_b = null;
               LoginBootstrapSupport.field_c = null;
             }
@@ -691,7 +691,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = StatefulWidgetRenderer.pollAccountCreation(true, SocketArchiveNetworkClient.getLoginTextForState((byte) -126), this.field_y, WhirlpoolAndBrowserSupport.a(-5), DebouncedFieldValidator.getActiveAccountIdentifier(-127), Chess.getRegistrationAge(0), ImageProducerRasterBuffer.getLoginPasswordText(1633075718));
+            var5_intLifetime1 = StatefulWidgetRenderer.pollAccountCreation(true, SocketArchiveNetworkClient.getLoginTextForState((byte) -126), this.field_y, WhirlpoolAndBrowserSupport.shouldSendAccountEmailUpdates(-5), DebouncedFieldValidator.getActiveAccountIdentifier(-127), Chess.getRegistrationAge(0), ImageProducerRasterBuffer.getLoginPasswordText(1633075718));
             if (var5_intLifetime1 != -1) {
               AccountAndLobbyOverlaySupport.completeAccountCreationRequest(EmailSyntaxResult.field_b, 255, var5_intLifetime1, LoginBootstrapSupport.field_c);
               LoginBootstrapSupport.field_c = null;

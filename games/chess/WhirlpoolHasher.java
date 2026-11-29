@@ -203,7 +203,7 @@ final class WhirlpoolHasher {
         ClientContextException.field_e[6] = new ChessScreenController(6);
         EmailSyntaxResult.setChessScreenMenuLayout(new int[]{12, 6}, 440, 27, 410, 4, 200, 27690);
         ClientContextException.field_e[4] = new ChessScreenController(4);
-        if (!PcmOutputWorker.a(-3)) {
+        if (!PcmOutputWorker.isSignedOutLobbyMode(-3)) {
           EmailSyntaxResult.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 8}, 455, 27, 190, 1, 185, 27690);
           ClientContextException.field_e[1] = new ChessScreenController(1);
           EmailSyntaxResult.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 9, 10, 11}, 455, 27, 190, 2, 185, 27690);

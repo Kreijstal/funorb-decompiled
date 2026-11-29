@@ -177,7 +177,7 @@ final class LobbyScrollbar extends LobbyWidget {
             var3 != 0) {
             return false;
           }
-          if (SecondaryNodeHashTable.c(false)) {
+          if (SecondaryNodeHashTable.checkChatRateLimit(false)) {
             IsaacCipher.writeLobbyChatPacket(param0 ^ -17303, AccountRequestText.field_f, IndexedSpriteState.field_e, param1, DirectByteStorage.field_i, (String) null);
           }
           return true;

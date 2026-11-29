@@ -118,7 +118,7 @@ final class MultiMarkerSliderWidget extends InteractiveWidget {
             return false;
           }
           if (!DualLinkDeque.field_b) {
-            return !TextLayout.a(21549) ? true : false;
+            return !TextLayout.isLobbySocketAuthenticated(21549) ? true : false;
           }
           return false;
         }
@@ -126,7 +126,7 @@ final class MultiMarkerSliderWidget extends InteractiveWidget {
           return false;
         }
         if (!DualLinkDeque.field_b) {
-          return !TextLayout.a(21549) ? true : false;
+          return !TextLayout.isLobbySocketAuthenticated(21549) ? true : false;
         }
         return false;
     }

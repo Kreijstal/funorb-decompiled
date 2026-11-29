@@ -149,7 +149,7 @@ final class LobbyRosterAndInterfaceSupport {
             } else {
               ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = field_c;
             }
-            ModalDialogHost.a(ValidationStatusWidget.field_bb.field_Fb, -123);
+            ModalDialogHost.collapseChildWidgetHeights(ValidationStatusWidget.field_bb.field_Fb, -123);
             decompiledFrameRemainder1 = (var19 != 0);
           }
           if (decompiledFrameRemainder1) {

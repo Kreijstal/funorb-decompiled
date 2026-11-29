@@ -493,7 +493,7 @@ final class QuickChatMenu extends LobbyWidget {
         if (AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 81)) {
           param1 = false;
         }
-        DefaultTextWidgetRenderer.a(-416228287, param1);
+        DefaultTextWidgetRenderer.drawLobbyPanelBackdrop(-416228287, param1);
         if (LogoMaterialRecord.field_a) {
           SoftwareRasterizer.darkenRectangleHalf(LobbySessionSupport.field_f.field_a.field_mb, LobbySessionSupport.field_f.field_a.field_V, LobbySessionSupport.field_f.field_a.field_M, LobbySessionSupport.field_f.field_a.field_pb);
           LobbySessionSupport.field_f.field_a.drawWidgetFromRoot(false, param1);

@@ -153,7 +153,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         discarded$0 = ChatTextAndNavigationSupport.field_c.append((char) var5);
         var6Lifetime1 = 485;
         var18 = LobbyWidget.field_J;
-        var17 = DiskCacheWorker.a(-11307, var18);
+        var17 = DiskCacheWorker.prependAccountBadge(-11307, var18);
         var19 = var17;
         if (2 == ChatAndSpriteState.field_g) {
           var33 = (CharSequence) ((Object) FullscreenNoticeType.field_c);

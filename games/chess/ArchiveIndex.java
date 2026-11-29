@@ -41,10 +41,10 @@ final class ArchiveIndex {
           DelayedGamePacket.layoutAccountOverlayPanels(90);
         }
         if (AccountServiceResult.field_c > 0) {
-          ByteStorage.a(AccountServiceResult.field_c, true);
+          ByteStorage.layoutSlidingLobbyTabs(AccountServiceResult.field_c, true);
         }
         if (AccountRequestState.field_c > 0) {
-          ByteStorage.a(AccountRequestState.field_c, true);
+          ByteStorage.layoutSlidingLobbyTabs(AccountRequestState.field_c, true);
         }
         if (param0 != 19) {
           ArchiveIndex.advanceAccountPanelAnimation((byte) -39);

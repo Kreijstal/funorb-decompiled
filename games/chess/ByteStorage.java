@@ -17,7 +17,7 @@ abstract class ByteStorage {
         field_a = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void layoutSlidingLobbyTabs(int param0, boolean param1) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;

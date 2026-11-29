@@ -115,7 +115,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           if (GrowableIntArray.containsTextOrReverse(param1, param2, 0)) {
             return false;
           }
-          if (DequeWidgetContainer.a(param1, -123, param2)) {
+          if (DequeWidgetContainer.containsTextOrReverseAfterRemovingUnderscores(param1, -123, param2)) {
             return false;
           }
           if (!MatchingFieldValidator.containsNameOrReverseWithoutUnderscores(param2, -122, param1)) {

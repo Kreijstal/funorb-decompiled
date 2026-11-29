@@ -11,7 +11,7 @@ final class AccountNameCheck {
     static String field_g;
     static SoftwareModelMesh field_f;
 
-    final static void b(int param0) {
+    final static void clearAccountNoticeAndRankingText(int param0) {
         if (param0 == 13) {
           EmailFormatValidator.field_p = null;
           LogoMeshData.field_m = null;
@@ -20,7 +20,7 @@ final class AccountNameCheck {
           DraggableWidgetContainer.field_S = false;
           return;
         }
-        AccountNameCheck.b(22);
+        AccountNameCheck.clearAccountNoticeAndRankingText(22);
         EmailFormatValidator.field_p = null;
         LogoMeshData.field_m = null;
         NodeHashTableIterator.field_a = null;
@@ -67,7 +67,7 @@ final class AccountNameCheck {
           this.field_c = true;
           return;
         }
-        AccountNameCheck.b(-93);
+        AccountNameCheck.clearAccountNoticeAndRankingText(-93);
         this.field_h = param0 ? true : false;
         this.field_c = true;
     }

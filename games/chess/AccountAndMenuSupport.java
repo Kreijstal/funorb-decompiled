@@ -189,7 +189,7 @@ final class AccountAndMenuSupport {
     final static void drawStartupProgressToCanvas(int param0, java.awt.Canvas param1) {
         try {
           if (~StripedProgressWidget.field_Q == param0) {
-            Bzip2State.b((byte) -72);
+            Bzip2State.beforeStartupProgressDraw((byte) -72);
           }
           StartupProgressSupport.drawStartupProgressFrame(param0 + 11831, ViewportSizingController.field_n, FramedTextWidgetRenderer.field_o, NumericDateInputWidget.field_T);
           MusicPatch.drawRasterToCanvas(0, (byte) 98, param1, 0);

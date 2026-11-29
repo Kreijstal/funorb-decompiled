@@ -273,10 +273,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_L != param0) {
               if (this.field_O == param0) {
                 if (this.field_T) {
-                  ProxyAuthenticationRequiredException.b(-16586);
+                  ProxyAuthenticationRequiredException.queueExitToWebsite(-16586);
                 } else {
                   if (!this.field_K) {
-                    StrongCacheEntry.h(-117);
+                    StrongCacheEntry.queueReturnToSignedOutLobby(-117);
                   } else {
                     LobbyChatMenuState.showAccountCreationIntroduction(108);
                   }
@@ -434,12 +434,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var3 = ContextMenuOverlayState.field_c[AccountRegistrationPanel.field_R.field_h];
             if (var3 == 2 ||
               var3 == 5) {
-              AccountNameCheck.b(13);
+              AccountNameCheck.clearAccountNoticeAndRankingText(13);
             }
           } else {
             if (var2 != 0 &&
               FrameTimer.field_f != 2) {
-              AccountNameCheck.b(13);
+              AccountNameCheck.clearAccountNoticeAndRankingText(13);
             }
           }
           if (0 == var3 &&
@@ -447,7 +447,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var4 = -BirthDateChatEnableForm.field_M + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             var6 = (int)((10999L - var4) / 1000L);
             if (0 >= var6) {
-              IntHashTable.a(false, true, 5);
+              IntHashTable.configureClientNoticeScreen(false, true, 5);
               var3 = 2;
             }
           }

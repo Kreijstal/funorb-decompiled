@@ -10,7 +10,7 @@ final class StartupProgressSupport {
     static String[] field_d;
     static int[] field_a;
 
-    final static void a(byte param0) {
+    final static void runStartupProgressHook(byte param0) {
         if (param0 >= -116) {
           String var2 = (String) null;
           StartupProgressSupport.drawStartupProgressFrame(111, true, -0.42625245451927185f, (String) null);

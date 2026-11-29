@@ -13,11 +13,11 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_b = null;
         field_a = null;
         if (param0 != 17) {
-          ProxyAuthenticationRequiredException.b(76);
+          ProxyAuthenticationRequiredException.queueExitToWebsite(76);
         }
     }
 
-    final static void b(int param0) {
+    final static void queueExitToWebsite(int param0) {
         if (param0 != -16586) {
           return;
         }

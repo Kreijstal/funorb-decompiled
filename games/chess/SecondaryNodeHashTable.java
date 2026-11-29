@@ -49,7 +49,7 @@ final class SecondaryNodeHashTable {
           this.nextBucketIndex = 0;
           return this.next(0);
         }
-        SecondaryNodeHashTable.c(false);
+        SecondaryNodeHashTable.checkChatRateLimit(false);
         this.nextBucketIndex = 0;
         return this.next(0);
     }
@@ -167,14 +167,14 @@ final class SecondaryNodeHashTable {
         return var9;
     }
 
-    final static boolean c(boolean param0) {
+    final static boolean checkChatRateLimit(boolean param0) {
         long var1;
         long var3;
         int var5;
         int var6;
         var6 = Chess.field_G;
         if (param0) {
-          SecondaryNodeHashTable.c(false);
+          SecondaryNodeHashTable.checkChatRateLimit(false);
         }
         var1 = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
         var3 = -LobbyContextMenu.field_Jb + var1;

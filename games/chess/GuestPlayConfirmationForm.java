@@ -134,7 +134,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param0 != this.field_U) {
             return;
           }
-          BirthDateChatEnableForm.b(true);
+          BirthDateChatEnableForm.showSignedOutLobbyTransition(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

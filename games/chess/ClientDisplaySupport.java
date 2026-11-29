@@ -51,11 +51,11 @@ final class ClientDisplaySupport {
             var2 = 3;
           }
         } else {
-          var2 = (PcmOutputWorker.a(-3)) ? 0 : 1;
+          var2 = (PcmOutputWorker.isSignedOutLobbyMode(-3)) ? 0 : 1;
         }
         if (null == ProgressDialog.field_gb &&
           TextHotspotBounds.field_r) {
-          IntHashTable.a(false, param0, var2);
+          IntHashTable.configureClientNoticeScreen(false, param0, var2);
         }
     }
 

@@ -56,7 +56,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static String a(int param0, String param1) {
+    final static String prependAccountBadge(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_8_0 = null;
@@ -68,7 +68,7 @@ final class DiskCacheWorker implements Runnable {
           if (param0 != -11307) {
             field_d = -9;
           }
-          var2_int = QuickChatParameterType.a(StandardContentDialog.field_rb, false, TypeZeroEncodedNameCredentials.field_t);
+          var2_int = QuickChatParameterType.getChatAccountBadgeType(StandardContentDialog.field_rb, false, TypeZeroEncodedNameCredentials.field_t);
           if (var2_int == 1) {
             param1 = "<img=0>" + param1;
           }

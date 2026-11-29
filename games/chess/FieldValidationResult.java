@@ -8,7 +8,7 @@ final class FieldValidationResult {
     static int field_a;
     static int[] field_d;
 
-    final static boolean b(int param0) {
+    final static boolean hasActiveFullscreenDialog(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 <= 107) {
           FieldValidationResult.clearStaticReferences((byte) -116);

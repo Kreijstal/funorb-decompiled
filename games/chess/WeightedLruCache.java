@@ -157,7 +157,7 @@ final class WeightedLruCache {
         this.unlinkEntryAndRestoreWeight(1, var6Lifetime1);
     }
 
-    final static void a(int param0, int param1, String param2, String[] param3) {
+    final static void handleAccountValidationReply(int param0, int param1, String param2, String[] param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         String[] var6 = null;

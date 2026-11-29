@@ -52,7 +52,7 @@ final class StrongCacheEntry extends CacheEntry {
         return this.field_A;
     }
 
-    final static void h(int param0) {
+    final static void queueReturnToSignedOutLobby(int param0) {
         ChessBoardState.setAccountDialogAction(false, 4);
         int var1 = 73 % ((-38 - param0) / 61);
     }

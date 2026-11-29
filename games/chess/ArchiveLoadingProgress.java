@@ -214,7 +214,7 @@ final class ArchiveLoadingProgress {
           MidiPcmStream.field_M = param15;
           MarkerSliderRenderer.field_d = param2;
           ByteArrayPoolSupport.setSharedMenuLineMetrics(param13, param3, param5, param9, (byte) 66);
-          LobbyPlayerRow.a(param19, (byte) -87, param7, param10);
+          LobbyPlayerRow.setContextMenuFrameAndInsets(param19, (byte) -87, param7, param10);
           BoundedRandomAccessFile.configureNoticeChoiceFrames(param4, param12, param1, param8, param11, 4);
           AccountRequestState.setNoticeMenuCenter(param6, param18, (byte) -79);
           LobbyRosterAndInterfaceSupport.setOverlayCenter(param16, (byte) 107, param14, param0);

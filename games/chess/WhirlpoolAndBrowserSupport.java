@@ -116,7 +116,7 @@ final class WhirlpoolAndBrowserSupport extends InteractiveWidget {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldSendAccountEmailUpdates(int param0) {
         if (param0 != -5) {
           return false;
         }

@@ -220,7 +220,7 @@ final class NanoFrameTimer extends FrameTimer {
                 var4_ref_ln = new LobbyTableRow(LobbySessionSupport.field_e);
                 ClientContextException.field_f.put(true, var4_ref_ln, (long)var3);
               }
-              MidiPcmStream.a(var1, var4_ref_ln, true, param0 ^ 101);
+              MidiPcmStream.readLobbyGameDetails(var1, var4_ref_ln, true, param0 ^ 101);
               FaceNormal.insertSortedLobbyTable((byte) -119, var4_ref_ln);
               return;
             }
@@ -313,7 +313,7 @@ final class NanoFrameTimer extends FrameTimer {
                     return;
                   }
                   if (var2 == 20) {
-                    MidiPcmStream.a(var1, LobbyScrollbar.field_Rb, false, param0 ^ 127);
+                    MidiPcmStream.readLobbyGameDetails(var1, LobbyScrollbar.field_Rb, false, param0 ^ 127);
                     return;
                   }
                   if (var2 == 21) {
@@ -416,7 +416,7 @@ final class NanoFrameTimer extends FrameTimer {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
             LobbyScrollbar.field_Rb = new LobbyTableRow(LobbySessionSupport.field_e);
             LobbyScrollbar.field_Rb.setSecondaryKey((long)var3Lifetime1, (byte) 71);
-            MidiPcmStream.a(var1, LobbyScrollbar.field_Rb, false, 120);
+            MidiPcmStream.readLobbyGameDetails(var1, LobbyScrollbar.field_Rb, false, 120);
             BoundedRandomAccessFile.field_e = 0L;
           }
           if (var2 != 2 &&

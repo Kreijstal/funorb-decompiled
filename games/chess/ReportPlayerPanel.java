@@ -510,13 +510,13 @@ final class ReportPlayerPanel extends LobbyWidget {
     final boolean isReportMuteSelected(boolean param0) {
         boolean stackIn_6_0 = false;
         if (param0) {
-          ReportPlayerPanel.a(false, 126, false, false, 82);
+          ReportPlayerPanel.updateSelectedLobbyTablePanel(false, 126, false, false, 82);
         }
         stackIn_6_0 = (null != this.field_Kb) && (this.field_Kb.field_gb);
         return stackIn_6_0;
     }
 
-    final static void a(boolean param0, int param1, boolean param2, boolean param3, int param4) {
+    final static void updateSelectedLobbyTablePanel(boolean param0, int param1, boolean param2, boolean param3, int param4) {
         LobbyWidget stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
         int stackIn_35_0 = 0;
@@ -581,7 +581,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         var18 = null;
         var19 = Chess.field_G;
         try {
-          ByteStorage.a(AccountRequestState.field_c, true);
+          ByteStorage.layoutSlidingLobbyTabs(AccountRequestState.field_c, true);
           if (null != LobbyScrollbar.field_Rb) {
             LobbyAssetsAndRequests.field_d.field_tb = true;
             ProgressReplyAndPointerSupport.field_j.field_pb = 0;

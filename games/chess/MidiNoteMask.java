@@ -25,7 +25,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1) {
+    final static RgbSprite[] createCenterFillFrame(int param0, int param1) {
         RgbSprite[] var4 = new RgbSprite[9];
         RgbSprite[] var2 = var4;
         if (param0 == -31056) {

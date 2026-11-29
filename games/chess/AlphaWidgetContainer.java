@@ -16,11 +16,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         field_P = null;
         field_Q = null;
         if (param0 != 1839839976) {
-          AlphaWidgetContainer.a(77, (byte) -29, 121, -13, -95, 88);
+          AlphaWidgetContainer.appendRankingWorkspaceRow(77, (byte) -29, 121, -13, -95, 88);
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingWorkspaceRow(int param0, byte param1, int param2, int param3, int param4, int param5) {
         NetworkGameClient.field_A[AccountRequestState.field_b] = param3;
         ProgressMessageDialog.field_Ab[AccountRequestState.field_b] = AccountRequestState.field_b;
         QuickChatParameterType.field_d[AccountRequestState.field_b] = param5;
@@ -40,7 +40,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           ArrayWidgetContainer.field_F = var7;
         }
         if (param1 != 117) {
-          AlphaWidgetContainer.a(-126, (byte) -125, 10, 121, 120, 92);
+          AlphaWidgetContainer.appendRankingWorkspaceRow(-126, (byte) -125, 10, 121, 120, 92);
         }
         AccountRequestState.field_b = AccountRequestState.field_b + 1;
         if (RoundedTextButton.field_y < var7) {
@@ -229,7 +229,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               var38 = var38 + var32 * 65793;
               var39 = (16711928 & var36 * var30) >>> 8 | -1929445121 & var30 * var35 >>> 8;
               var39 = var39 + var33 * 65793;
-              EditableTextField.a(var26, var37 >> 8 & 255, 255 & var37, param4 ^ 29521, var27, var37 >> 16, var23, var25, var38 >> 16, 255 & var38 >> 8, var24, 255 & var38, 255 & var39, var22, var39 >> 16, (var39 & 65501) >> 8);
+              EditableTextField.drawHalfBlendedRgbTriangle(var26, var37 >> 8 & 255, 255 & var37, param4 ^ 29521, var27, var37 >> 16, var23, var25, var38 >> 16, 255 & var38 >> 8, var24, 255 & var38, 255 & var39, var22, var39 >> 16, (var39 & 65501) >> 8);
             }
           }
           return;

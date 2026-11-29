@@ -199,7 +199,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException var1 = null;
         var2 = Chess.field_G;
         try {
-          if (!FieldValidationResult.b(110)) {
+          if (!FieldValidationResult.hasActiveFullscreenDialog(110)) {
             if (StripedProgressWidget.field_R != null &&
               StripedProgressWidget.field_R.focusLost) {
               SpriteDecodeAndDisplaySupport.exitFullscreen(true);

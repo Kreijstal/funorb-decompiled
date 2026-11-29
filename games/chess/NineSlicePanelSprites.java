@@ -114,7 +114,7 @@ final class NineSlicePanelSprites {
             TextLineMetrics.setChatHeaderText((String) (var2), 0, -1, (String) null, AccountNameAvailabilityValidator.field_l);
           } else {
             var3 = LobbyWidget.field_J;
-            var3 = DiskCacheWorker.a(-11307, var3);
+            var3 = DiskCacheWorker.prependAccountBadge(-11307, var3);
             var4 = "";
             var5 = "|";
             var6 = ChatAndSpriteState.field_g;
@@ -147,7 +147,7 @@ final class NineSlicePanelSprites {
                   var6 = 1;
                 }
               }
-              if (!NamedSpriteAndAccountUiSupport.a((byte) 119)) {
+              if (!NamedSpriteAndAccountUiSupport.hasAlternateChatPrefixWidget((byte) 119)) {
                 stackIn_65_0 = "<img=3>: ";
               } else {
                 stackIn_65_0 = ": ";
@@ -168,7 +168,7 @@ final class NineSlicePanelSprites {
                 var5 = "";
               }
               var9 = LobbyAssetsAndRequests.field_a.stringWidth(var4);
-              if (!NamedSpriteAndAccountUiSupport.a((byte) 118)) {
+              if (!NamedSpriteAndAccountUiSupport.hasAlternateChatPrefixWidget((byte) 118)) {
                 if (BoundedRandomAccessFile.field_f.field_F &&
                   var9 > (-BoundedRandomAccessFile.field_f.field_U + BufferedSocket.field_k)) {
                   if (LobbyChatMenuState.field_b) {
