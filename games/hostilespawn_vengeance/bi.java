@@ -51,7 +51,7 @@ final class bi {
                             var9 = StandardContentDialog.field_jb;
                           }
                         } else {
-                          var9 = tb.field_I;
+                          var9 = TickedSliderWidget.field_I;
                         }
                       } else {
                         var9 = DiskArchiveRequest.field_x;

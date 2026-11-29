@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class cf extends DualLinkNode {
+class MenuWidgetNode extends DualLinkNode {
     static RgbSprite[] field_u;
     static String field_r;
     static RgbSprite field_t;
     static RgbSprite[] field_q;
     static int field_s;
 
-    final static void a(boolean param0, boolean param1, byte param2) {
+    final static void drawOverlayScene(boolean param0, boolean param1, byte param2) {
         if (param0) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, 192);
           if (param2 <= 5) {
@@ -28,18 +28,18 @@ class cf extends DualLinkNode {
         AmbientSoundLoop.a((byte) 84, param0);
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedGraphicsAndText(boolean param0) {
         field_r = null;
         field_q = null;
         field_t = null;
         field_u = null;
         if (param0) {
           GridPoint var2 = (GridPoint) null;
-          cf.a((GridPoint) null, (byte) 67, -84, (GridPoint) null);
+          MenuWidgetNode.advanceStationaryEntityAnimation((GridPoint) null, (byte) 67, -84, (GridPoint) null);
         }
     }
 
-    final static void d(int param0) {
+    final static void initializeGameResourceArchives(int param0) {
         int var1;
         int var1Lifetime1;
         if (EncodedNameCredentials.field_m == null) {
@@ -82,10 +82,10 @@ class cf extends DualLinkNode {
         }
     }
 
-    cf() {
+    MenuWidgetNode() {
     }
 
-    final static void b(boolean param0) {
+    final static void updateAccountProgressScreen(boolean param0) {
         if (fa.field_c == 10) {
           LogoMesh.showAccountModeLoginDialog((byte) -64);
           fa.field_c = 11;
@@ -101,7 +101,7 @@ class cf extends DualLinkNode {
         LogoMeshDecoder.field_d = param0;
     }
 
-    final static void a(GridPoint param0, byte param1, int param2, GridPoint param3) {
+    final static void advanceStationaryEntityAnimation(GridPoint param0, byte param1, int param2, GridPoint param3) {
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;

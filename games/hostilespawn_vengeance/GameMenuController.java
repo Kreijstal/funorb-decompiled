@@ -14,17 +14,17 @@ final class GameMenuController {
     private MenuWidget[] field_b;
     private int field_s;
     private int field_e;
-    private pb field_z;
+    private AxisScrollbar field_z;
     private MenuWidget[][] field_w;
     private int field_j;
     static RgbSprite[][] field_D;
     private boolean field_c;
     private int field_x;
-    private th field_F;
+    private ScrollableMenuPane field_F;
     static boolean field_k;
     int field_p;
     private VerticalScrollbar field_h;
-    th field_E;
+    ScrollableMenuPane field_E;
     private int field_y;
     private int field_v;
     static String field_B;
@@ -34,7 +34,7 @@ final class GameMenuController {
     private int field_a;
     static WorldEntity[] field_n;
     boolean field_K;
-    private th field_G;
+    private ScrollableMenuPane field_G;
     private int field_g;
     static java.awt.Color field_A;
     static bl field_i;
@@ -732,7 +732,7 @@ final class GameMenuController {
         var3.field_pb.flipVertically();
         var5.field_nb = oa.field_m;
         var9.field_pb = var9.field_pb.copy();
-        this.field_z = new pb(0L, var9, var3, var4, var5, false);
+        this.field_z = new AxisScrollbar(0L, var9, var3, var4, var5, false);
         return;
     }
 
@@ -783,7 +783,7 @@ final class GameMenuController {
         var5 = -10 + (-99 + var4);
         if (~var5 != ~this.field_E.field_sb) {
           this.field_E.field_sb = var5;
-          this.field_E.a(16, 0, (byte) -101);
+          this.field_E.layoutViewportAndScrollbars(16, 0, (byte) -101);
         }
         if (ib.a((byte) -72)) {
           this.drawShadedMenuPanel(288, (byte) -55, 74, 57, 228);
@@ -957,7 +957,7 @@ final class GameMenuController {
         int var30 = 0;
         int[] var31 = null;
         int[] var32 = null;
-        pb var33 = null;
+        AxisScrollbar var33 = null;
         int[] var34 = null;
         int[] var35 = null;
         int[] var36 = null;
@@ -984,10 +984,10 @@ final class GameMenuController {
         var6 = new MenuWidget(0L, (MenuWidget) null);
         var7 = new MenuWidget(0L, (MenuWidget) null);
         var8 = new MenuWidget(0L, (MenuWidget) null);
-        var33 = new pb(0L, var5, var6, var7, var8, false);
+        var33 = new AxisScrollbar(0L, var5, var6, var7, var8, false);
         var3 = new MenuWidget(0L, (MenuWidget) null);
         var4 = new MenuWidget(0L, (MenuWidget) null);
-        this.field_F = new th(0L, var3, var4, var33);
+        this.field_F = new ScrollableMenuPane(0L, var3, var4, var33);
         this.field_F.field_zb = 299;
         this.field_F.field_sb = 115;
         this.field_F.field_qb = 568;
@@ -1155,7 +1155,7 @@ final class GameMenuController {
             }
           }
           TormentMissionScript.field_n.setAsRasterTarget((byte) 123);
-          this.field_F.a(16, 0, (byte) -105);
+          this.field_F.layoutViewportAndScrollbars(16, 0, (byte) -105);
           this.field_F.updateRootWidget(true, true);
           return;
         }
@@ -1820,7 +1820,7 @@ final class GameMenuController {
                   (decompiledFrameRemainder14) &&
                   (decompiledFrameRemainder13)) {
                   if (ImageProducerRasterBuffer.field_q != null) {
-                    tb.f((byte) -119);
+                    TickedSliderWidget.closeSecondaryCanvas((byte) -119);
                   }
                   StartupLogoAndProgressDisplay.openQuitPage(76, BufferedRandomAccessFile.c(-1));
                   if (var7 == 0) {
@@ -1984,7 +1984,7 @@ final class GameMenuController {
                 (this.field_d == 10)) {
                 if (0 < MidiPcmStream.field_r) {
                   ib.a(bm.field_c, MidiPcmStream.field_r, MissionSelectionAndResourceAccess.field_c, 109);
-                  cf.field_s = 0;
+                  MenuWidgetNode.field_s = 0;
                 }
                 IntHashTable.a((byte) -21);
                 StandardContentDialog.a((byte) -117, MissionSelectionAndResourceAccess.field_c);
@@ -2060,7 +2060,7 @@ final class GameMenuController {
             VolumeRampingMidiPcmStream.field_ab.a(0);
             LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - DelayedPacket.field_l;
             ja.field_d = ja.field_d + 1;
-            cf.field_s = 0;
+            MenuWidgetNode.field_s = 0;
             qb.field_k = qb.field_k + MidiPcmStream.field_r;
             MidiPcmStream.field_r = 0;
             MissionSelectionAndResourceAccess.field_c = -1;
@@ -2303,7 +2303,7 @@ final class GameMenuController {
           boolean decompiledFrameCompleted0 = true;
           var9 = HostileSpawn.field_I ? 1 : 0;
           this.field_E.updateRootWidget(true, true);
-          this.field_E.a((byte) -121, AccountValidationError.field_c * 50, 30, true);
+          this.field_E.updateScrollPosition((byte) -121, AccountValidationError.field_c * 50, 30, true);
           if (LogoMesh.field_o != 1 ||
             !this.field_E.field_S ||
             !(j.field_c < -30 + this.field_E.field_qb + this.field_E.field_K)) {
@@ -2429,7 +2429,7 @@ final class GameMenuController {
         }
         if (0 <= MissionSelectionAndResourceAccess.field_c) {
           this.field_G.updateRootWidget(true, true);
-          this.field_G.a((byte) -115, AccountValidationError.field_c * 50, 30, true);
+          this.field_G.updateScrollPosition((byte) -115, AccountValidationError.field_c * 50, 30, true);
         }
         if (param1 != -10099) {
           field_B = (String) null;
@@ -2787,7 +2787,7 @@ final class GameMenuController {
         }
         var15 = new MenuWidget(0L, (MenuWidget) null);
         var3 = new MenuWidget(0L, (MenuWidget) null);
-        this.field_E = new th(0L, var15, var3, this.field_z);
+        this.field_E = new ScrollableMenuPane(0L, var15, var3, this.field_z);
         var4 = this.field_E.field_Kb;
         var4.field_qb = 234;
         var4.field_sb = 270;
@@ -2893,8 +2893,8 @@ final class GameMenuController {
         this.field_E.field_qb = var4.field_qb + 10;
         this.field_E.field_zb = 80;
         this.field_E.field_sb = 290;
-        this.field_E.a(16, 0, param0);
-        this.field_E.a((byte) -124, 0, 30, true);
+        this.field_E.layoutViewportAndScrollbars(16, 0, param0);
+        this.field_E.updateScrollPosition((byte) -124, 0, 30, true);
         this.field_E.updateRootWidget(true, true);
         return;
     }
@@ -2993,9 +2993,9 @@ final class GameMenuController {
         var3 = this.drawInstructionSectionHeading(RichTextLayout.field_k, param0 ^ 58, var3);
         var3 = this.drawInstructionRow((RgbSprite) null, MidiPcmStream.field_A, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 0));
         var3 = this.drawInstructionRow((RgbSprite) null, uj.field_q, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 1));
-        var3 = this.drawInstructionRow((RgbSprite) null, h.field_f, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 2));
+        var3 = this.drawInstructionRow((RgbSprite) null, TickedSliderRenderer.field_f, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 2));
         var3 = this.drawInstructionRow((RgbSprite) null, StartupAudioAndSamplePlayback.field_b, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 3));
-        var3 = this.drawInstructionRow((RgbSprite) null, vb.field_Hb, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 4));
+        var3 = this.drawInstructionRow((RgbSprite) null, ContactListEntry.field_Hb, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 4));
         var3 = this.drawInstructionRow((RgbSprite) null, ShadedMeshRenderer.field_c, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 5));
         var3 = this.drawInstructionRow((RgbSprite) null, m.field_r, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 6));
         var3 = this.drawInstructionRow((RgbSprite) null, DropTargetWidgetContainer.field_C, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 7));
@@ -4505,7 +4505,7 @@ final class GameMenuController {
         MenuWidget var3 = new MenuWidget(-1L, (MenuWidget) null);
         var3.field_qb = 41 + var2_ref.field_qb;
         var3.field_sb = 140;
-        this.field_G = new th(-1L, var2_ref, var3, this.field_z);
+        this.field_G = new ScrollableMenuPane(-1L, var2_ref, var3, this.field_z);
         this.field_G.field_qb = var3.field_qb;
         if (param0 <= 100) {
           field_D = (RgbSprite[][]) null;
@@ -4513,7 +4513,7 @@ final class GameMenuController {
         this.field_G.field_sb = 140;
         this.field_G.field_zb = 216;
         this.field_G.field_tb = 324;
-        this.field_G.a(16, 16, (byte) -123);
+        this.field_G.layoutViewportAndScrollbars(16, 16, (byte) -123);
         this.field_G.updateRootWidget(true, true);
     }
 
@@ -4597,7 +4597,7 @@ final class GameMenuController {
           }
         }
         UiWidget.field_w = 30.0f;
-        vb.field_Jb = 0.8999999761581421f;
+        ContactListEntry.field_Jb = 0.8999999761581421f;
         SceneryObject.field_O = 0.5f;
         ea.field_d = 0.5f;
         GameCanvas.field_a = 0.30000001192092896f;
@@ -4626,8 +4626,8 @@ final class GameMenuController {
           CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -108, BreachMissionScript.field_n, var5Lifetime4, 0.009999999776482582f));
         }
         var5Lifetime5 = CrossfadingMidiPcmStream.field_v.getDryGain();
-        if (vb.field_Jb != var5Lifetime5) {
-          CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -114, vb.field_Jb, var5Lifetime5, 0.009999999776482582f));
+        if (ContactListEntry.field_Jb != var5Lifetime5) {
+          CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -114, ContactListEntry.field_Jb, var5Lifetime5, 0.009999999776482582f));
         }
         fieldTemp$0 = AudioPresetFader.field_q + 1;
         AudioPresetFader.field_q = AudioPresetFader.field_q + 1;

@@ -111,7 +111,7 @@ final class NanoFrameTimer extends FrameTimer {
                   if (246 == var13.field_i) {
                     boolean decompiledFrameRemainder1 = true;
                     var8_double = var13.field_c % 256.0;
-                    if (var13.field_u == vb.field_Kb[13]) {
+                    if (var13.field_u == ContactListEntry.field_Kb[13]) {
                       if (64.0 != var8_double &&
                         192.0 != var8_double) {
                         if (var8_double == 0.0) {

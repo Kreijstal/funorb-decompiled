@@ -183,18 +183,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
               m.field_n != var6) {
               if (bi.field_d == var6) {
-                var20 = cf.field_u[2];
+                var20 = MenuWidgetNode.field_u[2];
                 var20.drawAdditive(var9, -(var20.field_A >> 1) + var10, 256);
                 return;
               }
               if (var6 != nd.field_d) {
                 return;
               }
-              var19 = cf.field_u[1];
+              var19 = MenuWidgetNode.field_u[1];
               var19.drawAdditive(var9, var10 - (var19.field_A >> 1), 256);
               return;
             }
-            var21 = cf.field_u[0];
+            var21 = MenuWidgetNode.field_u[0];
             var11 = var21.field_u << 1;
             var12 = var21.field_r << 1;
             if (this.field_P != null &&
@@ -217,18 +217,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6) {
             if (bi.field_d == var6) {
-              var24 = cf.field_u[2];
+              var24 = MenuWidgetNode.field_u[2];
               var24.drawAdditive(var9Lifetime5, -(var24.field_A >> 1) + var10Lifetime5, 256);
               return;
             }
             if (var6 != nd.field_d) {
               return;
             }
-            var23 = cf.field_u[1];
+            var23 = MenuWidgetNode.field_u[1];
             var23.drawAdditive(var9Lifetime5, var10Lifetime5 - (var23.field_A >> 1), 256);
             return;
           }
-          var25 = cf.field_u[0];
+          var25 = MenuWidgetNode.field_u[0];
           var11Lifetime5 = var25.field_u << 1;
           var12Lifetime5 = var25.field_r << 1;
           if (this.field_P == null) {
@@ -269,18 +269,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
               m.field_n != var6) {
               if (bi.field_d == var6) {
-                var29 = cf.field_u[2];
+                var29 = MenuWidgetNode.field_u[2];
                 var29.drawAdditive(var9Lifetime1, -(var29.field_A >> 1) + var10Lifetime1, 256);
                 return;
               }
               if (var6 != nd.field_d) {
                 return;
               }
-              var28 = cf.field_u[1];
+              var28 = MenuWidgetNode.field_u[1];
               var28.drawAdditive(var9Lifetime1, var10Lifetime1 - (var28.field_A >> 1), 256);
               return;
             }
-            var30 = cf.field_u[0];
+            var30 = MenuWidgetNode.field_u[0];
             var11Lifetime1 = var30.field_u << 1;
             var12Lifetime1 = var30.field_r << 1;
             if (this.field_P != null &&
@@ -303,18 +303,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6) {
             if (bi.field_d == var6) {
-              var33 = cf.field_u[2];
+              var33 = MenuWidgetNode.field_u[2];
               var33.drawAdditive(var9Lifetime1Lifetime1, -(var33.field_A >> 1) + var10Lifetime1Lifetime1, 256);
               return;
             }
             if (var6 != nd.field_d) {
               return;
             }
-            var32 = cf.field_u[1];
+            var32 = MenuWidgetNode.field_u[1];
             var32.drawAdditive(var9Lifetime1Lifetime1, var10Lifetime1Lifetime1 - (var32.field_A >> 1), 256);
             return;
           }
-          var34 = cf.field_u[0];
+          var34 = MenuWidgetNode.field_u[0];
           var11Lifetime1Lifetime1 = var34.field_u << 1;
           var12Lifetime1Lifetime1 = var34.field_r << 1;
           if (this.field_P == null) {
@@ -358,18 +358,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6Lifetime1 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6Lifetime1) {
             if (bi.field_d == var6Lifetime1) {
-              var38 = cf.field_u[2];
+              var38 = MenuWidgetNode.field_u[2];
               var38.drawAdditive(var9Lifetime2, -(var38.field_A >> 1) + var10Lifetime2, 256);
             } else {
               if (var6Lifetime1 != nd.field_d) {
                 return;
               }
-              var37 = cf.field_u[1];
+              var37 = MenuWidgetNode.field_u[1];
               var37.drawAdditive(var9Lifetime2, var10Lifetime2 - (var37.field_A >> 1), 256);
             }
             return;
           }
-          var39 = cf.field_u[0];
+          var39 = MenuWidgetNode.field_u[0];
           var16 = var39;
           var11Lifetime2 = var39.field_u << 1;
           var12Lifetime2 = var39.field_r << 1;
@@ -408,18 +408,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6Lifetime2 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6Lifetime2) {
             if (bi.field_d == var6Lifetime2) {
-              var48 = cf.field_u[2];
+              var48 = MenuWidgetNode.field_u[2];
               var48.drawAdditive(var9Lifetime3, -(var48.field_A >> 1) + var10Lifetime3, 256);
               return;
             }
             if (var6Lifetime2 != nd.field_d) {
               return;
             }
-            var47 = cf.field_u[1];
+            var47 = MenuWidgetNode.field_u[1];
             var47.drawAdditive(var9Lifetime3, var10Lifetime3 - (var47.field_A >> 1), 256);
             return;
           }
-          var49 = cf.field_u[0];
+          var49 = MenuWidgetNode.field_u[0];
           var11Lifetime3 = var49.field_u << 1;
           var12Lifetime3 = var49.field_r << 1;
           if (this.field_P != null &&
@@ -443,18 +443,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (var6Lifetime2 != MissionStatisticsAndMenuDefaults.field_c &&
           m.field_n != var6Lifetime2) {
           if (bi.field_d == var6Lifetime2) {
-            var44 = cf.field_u[2];
+            var44 = MenuWidgetNode.field_u[2];
             var44.drawAdditive(var9Lifetime4, -(var44.field_A >> 1) + var10Lifetime4, 256);
             return;
           }
           if (var6Lifetime2 != nd.field_d) {
             return;
           }
-          var43 = cf.field_u[1];
+          var43 = MenuWidgetNode.field_u[1];
           var43.drawAdditive(var9Lifetime4, var10Lifetime4 - (var43.field_A >> 1), 256);
           return;
         }
-        var45 = cf.field_u[0];
+        var45 = MenuWidgetNode.field_u[0];
         var11Lifetime4 = var45.field_u << 1;
         var12Lifetime4 = var45.field_r << 1;
         if (this.field_P != null &&

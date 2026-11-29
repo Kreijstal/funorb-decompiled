@@ -196,7 +196,7 @@ final class AgeValidator extends TextFieldValidator {
             }
           }
           if (0 == param1) {
-            LabeledWidgetContainer.field_M = th.field_Fb[0];
+            LabeledWidgetContainer.field_M = ScrollableMenuPane.field_Fb[0];
             WeightedObjectCache.field_j = WeightedObjectCache.field_j + 1;
           }
           if (uj.field_l == 1) {
@@ -335,7 +335,7 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_97_0 = 8;
             return stackIn_97_0;
           }
-          stackIn_99_0 = th.field_Fb[param1];
+          stackIn_99_0 = ScrollableMenuPane.field_Fb[param1];
           return stackIn_99_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

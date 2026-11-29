@@ -405,7 +405,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         } else {
           if (null != ie.field_c) {
             ImageProducerRasterBuffer.field_q = ie.field_c.enterFullscreen(16776960);
-            sd.a(2, 0);
+            PanelTextWidgetRenderer.notifyBrowserResize(2, 0);
           } else {
             ImageProducerRasterBuffer.field_q = KeyboardInput.createFullscreenCanvas(640, (byte) -114, GamePacketDiagnostics.field_b, 0, 480, 0);
           }

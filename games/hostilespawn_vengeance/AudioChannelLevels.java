@@ -10,11 +10,11 @@ final class AudioChannelLevels {
 
     final static void showGuestPlayConfirmation(byte param0) {
         if (param0 == -126) {
-          ke.field_s.replaceContent(new GuestPlayConfirmationForm(), (byte) 110);
+          ThemedButtonRenderer.field_s.replaceContent(new GuestPlayConfirmationForm(), (byte) 110);
           return;
         }
         AudioChannelLevels.initializeStandaloneLoginFlow((byte) -27);
-        ke.field_s.replaceContent(new GuestPlayConfirmationForm(), (byte) 110);
+        ThemedButtonRenderer.field_s.replaceContent(new GuestPlayConfirmationForm(), (byte) 110);
     }
 
     final static void initializeStandaloneLoginFlow(byte param0) {

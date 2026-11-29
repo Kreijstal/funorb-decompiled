@@ -57,18 +57,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (var8 != MissionStatisticsAndMenuDefaults.field_c &&
           m.field_n != var8) {
           if (var8 == bi.field_d) {
-            var12 = cf.field_u[2];
+            var12 = MenuWidgetNode.field_u[2];
             var12.drawAdditive(var5 - (var12.field_z >> 1), -(var12.field_A >> 1) + var6, 256);
             return;
           }
           if (var8 != nd.field_d) {
             return;
           }
-          var13 = cf.field_u[1];
+          var13 = MenuWidgetNode.field_u[1];
           var13.drawAdditive(-(var13.field_z >> 1) + var5, -(var13.field_A >> 1) + var6, 256);
           return;
         }
-        var14 = cf.field_u[0];
+        var14 = MenuWidgetNode.field_u[0];
         var9 = var14.field_u << 1;
         var10 = var14.field_r << 1;
         if (null != ng.field_s &&
@@ -300,8 +300,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
             CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -112, BreachMissionScript.field_n, var1_floatLifetime4, 0.009999999776482582f));
           }
           var1_floatLifetime5 = CrossfadingMidiPcmStream.field_v.getDryGain();
-          if (var1_floatLifetime5 != vb.field_Jb) {
-            CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -56, vb.field_Jb, var1_floatLifetime5, 0.009999999776482582f));
+          if (var1_floatLifetime5 != ContactListEntry.field_Jb) {
+            CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -56, ContactListEntry.field_Jb, var1_floatLifetime5, 0.009999999776482582f));
           }
           eb.field_e.setRootStream(CrossfadingMidiPcmStream.field_v);
           ik.field_b = false;
@@ -367,13 +367,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
               SceneryObject.field_O = 0.5f;
               GameCanvas.field_a = 1.0f;
               ea.field_d = 0.6000000238418579f;
-              vb.field_Jb = 0.800000011920929f;
+              ContactListEntry.field_Jb = 0.800000011920929f;
               UiWidget.field_w = 10.0f;
               BreachMissionScript.field_n = 0.30000001192092896f;
             } else {
               ea.field_d = 0.5f;
               UiWidget.field_w = 30.0f;
-              vb.field_Jb = 0.8999999761581421f;
+              ContactListEntry.field_Jb = 0.8999999761581421f;
               BreachMissionScript.field_n = 0.20000000298023224f;
               GameCanvas.field_a = 0.30000001192092896f;
               SceneryObject.field_O = 0.5f;
@@ -593,14 +593,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
           stackIn_205_1Lifetime1 = -1;
           if (stackIn_205_0Lifetime1 == stackIn_205_1Lifetime1 ||
             !(NameSuggestionsPanel.field_I < 4)) {
-            if (MidiPcmStream.field_r > cf.field_s) {
-              cf.field_s = cf.field_s + 1;
+            if (MidiPcmStream.field_r > MenuWidgetNode.field_s) {
+              MenuWidgetNode.field_s = MenuWidgetNode.field_s + 1;
             }
-            if (-10 + MidiPcmStream.field_r > cf.field_s) {
-              cf.field_s = cf.field_s + 1;
+            if (-10 + MidiPcmStream.field_r > MenuWidgetNode.field_s) {
+              MenuWidgetNode.field_s = MenuWidgetNode.field_s + 1;
             }
-            if (cf.field_s < (-50 + MidiPcmStream.field_r)) {
-              cf.field_s = cf.field_s + 1;
+            if (MenuWidgetNode.field_s < (-50 + MidiPcmStream.field_r)) {
+              MenuWidgetNode.field_s = MenuWidgetNode.field_s + 1;
             }
             if (hg.field_e == 1) {
               var17Lifetime2 = 0;

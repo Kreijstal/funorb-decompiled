@@ -23,7 +23,7 @@ final class AchievementNotification extends IntrusiveNode {
           RasterAndMixerState.field_c.playSample(TextInputField.field_V[36], 100, EncodedNameCredentials.field_i);
         }
         if (NetworkGameClient.field_u > 0) {
-          MouseInput.field_a[param1] = th.field_Fb[param2];
+          MouseInput.field_a[param1] = ScrollableMenuPane.field_Fb[param2];
         }
         var4 = -param1 + 1;
         if (param2 != 0 &&

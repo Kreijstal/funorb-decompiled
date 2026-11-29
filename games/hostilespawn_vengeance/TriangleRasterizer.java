@@ -412,7 +412,7 @@ final class TriangleRasterizer {
 
     final static void shutdownInputAndConnection(byte param0) {
         if (param0 == 75) {
-          tb.f((byte) -85);
+          TickedSliderWidget.closeSecondaryCanvas((byte) -85);
           if (null != GameAppletShell.field_h) {
             MissionTextPrompt.attachCanvasInputListeners(67, GameAppletShell.field_h);
           }

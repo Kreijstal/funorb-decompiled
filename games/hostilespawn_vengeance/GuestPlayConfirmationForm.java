@@ -13,7 +13,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     final static int j(int param0) {
         if (param0 > 13) {
-          if (pb.field_Kb < 2) {
+          if (AxisScrollbar.field_Kb < 2) {
             return 0;
           }
           if (nl.field_c == 0) {
@@ -50,7 +50,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           }
         } else {
           field_F = (ModalDialogHost) null;
-          if (pb.field_Kb < 2) {
+          if (AxisScrollbar.field_Kb < 2) {
             return 0;
           }
           if (nl.field_c == 0) {
@@ -178,7 +178,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_G = new InteractiveWidget(kc.field_f, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(DualLinkNode.field_l, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(ArchiveNetworkClient.field_n, (WidgetEventListener) null);
-        ke var1 = new ke();
+        ThemedButtonRenderer var1 = new ThemedButtonRenderer();
         this.field_G.field_h = (WidgetRenderer) ((Object) var1);
         this.field_H.field_h = (WidgetRenderer) ((Object) var1);
         this.field_K.field_h = (WidgetRenderer) ((Object) var1);

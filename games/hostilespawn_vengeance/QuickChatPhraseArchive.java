@@ -245,8 +245,8 @@ final class QuickChatPhraseArchive {
           PendingScoreLookup.resetAccountFlowState(param2 ^ 0);
           im.field_e.closeAllDialogs((byte) 32);
           ib.field_e = new LoginPanel(rf.field_e, (String) null, MatchingFieldValidator.field_o, param1, param0);
-          ke.field_s = new StandardContentDialog(im.field_e, ib.field_e);
-          im.field_e.showDialog(ke.field_s, param2 ^ -116);
+          ThemedButtonRenderer.field_s = new StandardContentDialog(im.field_e, ib.field_e);
+          im.field_e.showDialog(ThemedButtonRenderer.field_s, param2 ^ -116);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ac.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

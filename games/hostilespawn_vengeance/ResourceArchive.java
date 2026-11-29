@@ -242,7 +242,7 @@ final class ResourceArchive {
           return;
         }
         ik.field_d = new AccountRegistrationPanel();
-        ke.field_s.replaceContent(ik.field_d, (byte) 110);
+        ThemedButtonRenderer.field_s.replaceContent(ik.field_d, (byte) 110);
     }
 
     final static void drawRotatedEntityEffect(int param0, byte param1, WorldObject param2, int param3) {
@@ -306,7 +306,7 @@ final class ResourceArchive {
         String var5 = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (pb.field_Kb < 10) {
+          if (AxisScrollbar.field_Kb < 10) {
             var3_int = 0;
             if (RoutefindingAndMeshBuckets.field_a) {
               var3_int = 1;
@@ -316,7 +316,7 @@ final class ResourceArchive {
           } else {
             if (ArchiveProvider.a(27301)) {
               if (fa.field_c == 0) {
-                cf.a(false, param2, (byte) 28);
+                MenuWidgetNode.drawOverlayScene(false, param2, (byte) 28);
                 DualLinkDeque.drawRasterToCanvas(0, param1, (byte) -78, 0);
               } else {
                 StartupCanvasAndEntityShadows.drawStartupProgressToCanvas(param1, param0);

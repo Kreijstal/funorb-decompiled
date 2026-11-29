@@ -255,7 +255,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       cg.field_b = cg.field_b + 1;
                       var39Lifetime2.field_z = var39Lifetime2.field_z + 1;
                       var39Lifetime2.field_p = 0;
-                      if (cf.field_q.length <= var39Lifetime2.field_z) {
+                      if (MenuWidgetNode.field_q.length <= var39Lifetime2.field_z) {
                         var39Lifetime2.field_z = 0;
                       }
                       if (ng.field_p[LabeledWidgetContainer.field_H] != null &&
@@ -292,7 +292,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                           }
                         }
                         if (!var39Lifetime2.field_n) {
-                          cf.a(param1, (byte) 44, var13Lifetime1, var40);
+                          MenuWidgetNode.advanceStationaryEntityAnimation(param1, (byte) 44, var13Lifetime1, var40);
                         } else {
                           EntityMovementAndScoreRequests.updateMissionEntityMovement(-90, var13Lifetime1, param1, var40);
                         }
@@ -319,7 +319,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                 AccountSessionSnapshot.field_a.field_i[var16] <= 0 &&
                                 AccountSessionSnapshot.field_a.field_i[var16 - 1] <= 0 &&
                                 AccountSessionSnapshot.field_a.field_i[-1 + (-AccountSessionSnapshot.field_a.field_d + var16)] <= 0) {
-                                cf.a(param1, (byte) 124, var13Lifetime1, var40);
+                                MenuWidgetNode.advanceStationaryEntityAnimation(param1, (byte) 124, var13Lifetime1, var40);
                                 var44[var16] = 4;
                               } else {
                                 var44[var16] = 0;
@@ -709,7 +709,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 q.field_i = null;
               }
             }
-            if (tb.field_N > 0) {
+            if (TickedSliderWidget.field_N > 0) {
               if (MembershipExpansionPanel.field_l == null) {
                 MembershipExpansionPanel.field_l = RawPcmStream.createForPlaybackRate(fg.field_b[26], 100, 10);
                 MembershipExpansionPanel.field_l.setLoopCount(-1);
@@ -1373,7 +1373,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var7 = km.field_A;
           if (LabeledWidgetContainer.field_H != 0) {
-            var7 = cf.field_q;
+            var7 = MenuWidgetNode.field_q;
           }
           if (0 <= ByteArrayPoolSupport.field_i) {
             var7 = DropTargetWidgetContainer.field_G;

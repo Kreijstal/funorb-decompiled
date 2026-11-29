@@ -70,7 +70,7 @@ final class ShadedMeshRenderer {
           if (null != var44.field_x &&
             var44.field_f > 1) {
             var60 = var44.field_x;
-            MeshFaceBucketsAndSoundEffects.groupFacesByPriority(ke.field_z, 0, 0, var60, 8965);
+            MeshFaceBucketsAndSoundEffects.groupFacesByPriority(ThemedButtonRenderer.field_z, 0, 0, var60, 8965);
           } else {
             MeshFaceBucketsAndSoundEffects.compactFaceDepthBuckets(-122);
           }
@@ -112,7 +112,7 @@ final class ShadedMeshRenderer {
             var54[var13] = var14Lifetime2;
             var64[var13] = var15Lifetime2;
           }
-          for (var13Lifetime1 = 0; var13Lifetime1 < th.field_Lb; var13Lifetime1++) {
+          for (var13Lifetime1 = 0; var13Lifetime1 < ScrollableMenuPane.field_Lb; var13Lifetime1++) {
             var14Lifetime1 = lh.field_d[var13Lifetime1];
             var15Lifetime1 = param2.field_i[var14Lifetime1];
             var16 = param2.field_P[var14Lifetime1];
@@ -145,11 +145,11 @@ final class ShadedMeshRenderer {
               stackIn_39_0 = null;
             }
             var21 = stackIn_39_0;
-            var22 = tb.field_K[var15Lifetime1];
+            var22 = TickedSliderWidget.field_K[var15Lifetime1];
             var23 = lc.field_c[var15Lifetime1];
-            var24 = tb.field_K[var16];
+            var24 = TickedSliderWidget.field_K[var16];
             var25 = lc.field_c[var16];
-            var26 = tb.field_K[var17];
+            var26 = TickedSliderWidget.field_K[var17];
             var27 = lc.field_c[var17];
             if (var18 == var19 &&
               var20 == var19) {

@@ -1730,7 +1730,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_password_confirm_tooltip", 24);
                 if (null != var2) {
-                  ke.field_x = PcmResampler.a(122, var2);
+                  ThemedButtonRenderer.field_x = PcmResampler.a(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_email_tooltip", 24);
                 if (null != var2) {
@@ -1962,7 +1962,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("waitingfor_fonts", 24);
                 if (null != var2) {
-                  cf.field_r = PcmResampler.a(122, var2);
+                  MenuWidgetNode.field_r = PcmResampler.a(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("waitingfor_soundeffects", 24);
                 if (var2 != null) {
@@ -2010,7 +2010,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("loading_soundeffects", 24);
                 if (null != var2) {
-                  sd.field_v = PcmResampler.a(125, var2);
+                  PanelTextWidgetRenderer.field_v = PcmResampler.a(125, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("loading_music", 24);
                 if (null != var2) {

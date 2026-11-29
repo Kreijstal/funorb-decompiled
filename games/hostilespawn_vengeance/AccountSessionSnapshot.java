@@ -63,7 +63,7 @@ final class AccountSessionSnapshot {
           if (ArchiveIndex.field_g) {
             var6 = var6 | 1;
           }
-          if (sd.field_u) {
+          if (PanelTextWidgetRenderer.field_u) {
             var6 = var6 | 4;
           }
           if (param4) {

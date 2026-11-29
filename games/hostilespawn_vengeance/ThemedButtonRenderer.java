@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke extends DefaultTextWidgetRenderer {
+final class ThemedButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_t;
     static StandardContentDialog field_s;
     static String field_w;
@@ -13,7 +13,7 @@ final class ke extends DefaultTextWidgetRenderer {
     static int[] field_v;
     static String field_x;
 
-    public ke() {
+    public ThemedButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
@@ -71,7 +71,7 @@ final class ke extends DefaultTextWidgetRenderer {
         }
     }
 
-    private ke(int param0, int param1, int param2) {
+    private ThemedButtonRenderer(int param0, int param1, int param2) {
         this.field_t = param2;
         this.field_u = km.field_y;
         this.field_A = param1;
@@ -89,7 +89,7 @@ final class ke extends DefaultTextWidgetRenderer {
           field_z = null;
           return;
         }
-        ke.clearStaticReferences(true);
+        ThemedButtonRenderer.clearStaticReferences(true);
         field_s = null;
         field_v = null;
         field_x = null;

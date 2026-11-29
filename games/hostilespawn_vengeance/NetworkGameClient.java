@@ -83,11 +83,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           m.a(param3, param1, GamePacketDiagnostics.field_b, this.field_v, 5000, this.field_q, nl.field_c, 5000, this.field_m, this.field_x, this.field_o, -40, this.field_p, this.field_z);
           hh.a(nl.field_c, this.field_v, GamePacketDiagnostics.field_b, this.field_p, this.field_o, this.field_q, this.field_m, param3, -1);
           CachedArchiveSource.initializePunctuationKeyMappings(-2);
-          h.field_b = ti.createMouseWheelInput((byte) -55);
+          TickedSliderRenderer.field_b = ti.createMouseWheelInput((byte) -55);
           ea.a(GameAppletShell.field_h, 0);
           PcmResampler.field_i = param6;
           Bzip2State.field_e = param4;
-          tb.field_P = param7;
+          TickedSliderWidget.field_P = param7;
           AccountValidationError.field_d = param2;
           EncodedNameCredentials.field_k = param0;
           this.initializePacketLengths(12);
@@ -132,7 +132,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -75) {
           this.field_t = 120;
         }
-        cf.b(true);
+        MenuWidgetNode.updateAccountProgressScreen(true);
         TextIdentifierCredentials.a(var2, km.field_x, (byte) 65);
         i.field_d = true;
         DiskCacheWorker.field_c = 15000L + hn.correctedCurrentTimeMillis((byte) 80);
@@ -282,7 +282,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = HostileSpawn.field_I ? 1 : 0;
-          var4 = vb.a(AccountValidationError.field_c, 118, nl.field_c, param2);
+          var4 = ContactListEntry.pollAccountScreen(AccountValidationError.field_c, 118, nl.field_c, param2);
           if (param1 == ~var4) {
             throw new IllegalStateException();
           }
@@ -410,7 +410,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (MidiNoteMask.isStartupPastInitialLoading(-95)) {
           discarded$1 = this.processAccountUiActions(false, param0 ^ 12751, ImageProducerRasterBuffer.field_q != null ? true : false);
         } else {
-          if (pb.field_Kb < 10) {
+          if (AxisScrollbar.field_Kb < 10) {
           } else {
             if (!ArchiveProvider.a(27301)) {
               TileLightingAndSpriteDecoding.advanceStartupLogoTimer(true);
@@ -552,8 +552,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           11 != fa.field_c) {
           vf.j(param1 - 9769);
         }
-        if (null != h.field_b) {
-          AccountValidationError.field_c = h.field_b.pollRotation((byte) 60);
+        if (null != TickedSliderRenderer.field_b) {
+          AccountValidationError.field_c = TickedSliderRenderer.field_b.pollRotation((byte) 60);
         }
         if (ConnectionAndRoutefindingState.isGameConnectionEstablished(50)) {
           var3 = 1200 * RasterAndMixerState.getConfiguredTickRate((byte) -63);
@@ -562,7 +562,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(mf.a(36) <= var3)) {
             this.field_w = false;
             MenuWidget.closeGameConnection((byte) 68);
-            cf.b(true);
+            MenuWidgetNode.updateAccountProgressScreen(true);
             TextIdentifierCredentials.a(2, vf.field_G, (byte) 110);
             PositionalAmbientSoundLoop.b((byte) 111);
             i.field_d = true;
@@ -587,9 +587,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (DraggableWidgetContainer.field_H != -1 &&
           0 != DraggableWidgetContainer.field_H) {
-          if (pb.field_Kb >= 10) {
+          if (AxisScrollbar.field_Kb >= 10) {
             if (fa.field_c >= 10) {
-              cf.b(true);
+              MenuWidgetNode.updateAccountProgressScreen(true);
               if (3 != DraggableWidgetContainer.field_H) {
                 if (4 != DraggableWidgetContainer.field_H) {
                   if (2 != DraggableWidgetContainer.field_H) {
@@ -647,22 +647,22 @@ abstract class NetworkGameClient extends GameAppletShell {
           !EditableTextField.c(false)) {
           LogoMeshDecoder.field_d = false;
         }
-        if (pb.field_Kb == 0 &&
+        if (AxisScrollbar.field_Kb == 0 &&
           fg.a(32)) {
-          pb.field_Kb = 1;
+          AxisScrollbar.field_Kb = 1;
         }
-        if (pb.field_Kb == 1) {
+        if (AxisScrollbar.field_Kb == 1) {
           if (nl.field_c != 0) {
-            GameCanvas.field_d = SceneryObject.b(1, tb.field_P);
+            GameCanvas.field_d = SceneryObject.b(1, TickedSliderWidget.field_P);
           }
           im.field_c = ByteStorage.a(param1 ^ 9811, Bzip2State.field_e, true, false, 1);
           RichTextLayout.field_m = ByteStorage.a(96, EncodedNameCredentials.field_k, true, false, 1);
           AccountValidationError.field_b = ByteStorage.a(114, PcmResampler.field_i, true, false, 1);
           wd.field_a = im.field_c;
           ResourceArchive.field_a = RichTextLayout.field_m;
-          pb.field_Kb = 2;
+          AxisScrollbar.field_Kb = 2;
         }
-        if (pb.field_Kb == 2) {
+        if (AxisScrollbar.field_Kb == 2) {
           if (GameCanvas.field_d != null &&
             GameCanvas.field_d.ensureIndexLoaded(-15879)) {
             if (GameCanvas.field_d.hasGroupName("", (byte) 124)) {
@@ -676,10 +676,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (GameCanvas.field_d == null) {
-            pb.field_Kb = 3;
+            AxisScrollbar.field_Kb = 3;
           }
         }
-        if (pb.field_Kb == 3 &&
+        if (AxisScrollbar.field_Kb == 3 &&
           LoginCredentials.areStartupUiAssetsReady(AccountValidationError.field_b, RichTextLayout.field_m, im.field_c, param1 - 9768) &&
           FullscreenStatusDialog.a(-95, AccountValidationError.field_b)) {
           GzipDecompressor.a(1);
@@ -706,31 +706,31 @@ abstract class NetworkGameClient extends GameAppletShell {
           AccountValidationError.field_b = null;
           bm.a((byte) -113, (java.applet.Applet) (this));
           MissionScript.resetGameTiming(8036);
-          pb.field_Kb = 10;
+          AxisScrollbar.field_Kb = 10;
         }
-        if (pb.field_Kb == 10) {
+        if (AxisScrollbar.field_Kb == 10) {
           if (0 != nl.field_c) {
             EncodedNameCredentials.field_m = SceneryObject.b(param1 ^ 9769, AccountValidationError.field_d);
           }
-          pb.field_Kb = 11;
+          AxisScrollbar.field_Kb = 11;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (11 == pb.field_Kb) {
+        if (11 == AxisScrollbar.field_Kb) {
           if (EncodedNameCredentials.field_m != null && (!EncodedNameCredentials.field_m.ensureIndexLoaded(-15879) ||
             !EncodedNameCredentials.field_m.tryLoadAllGroups(param1 - 9768))) {
             StartupProgressAndMeshMaterials.setStartupProgress(param1 ^ 9788, DirectByteStorage.a(StartupCanvasAndEntityShadows.field_b, EncodedNameCredentials.field_m, LogoMeshMaterial.field_j, (byte) -69), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
-            pb.field_Kb = 12;
+            AxisScrollbar.field_Kb = 12;
             PendingIntegerArrayRequest.field_m = true;
           }
         }
-        if (pb.field_Kb == 12 &&
+        if (AxisScrollbar.field_Kb == 12 &&
           !PendingIntegerArrayRequest.field_m) {
-          pb.field_Kb = 13;
+          AxisScrollbar.field_Kb = 13;
         }
-        if (pb.field_Kb == 13) {
+        if (AxisScrollbar.field_Kb == 13) {
           var3Lifetime2 = 1;
           if (BridgeMissionScript.field_i != null) {
             stackIn_136_0 = (!BridgeMissionScript.field_i.a((byte) -52)) ? 0 : 1;
@@ -738,7 +738,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             StartupProgressAndMeshMaterials.setStartupProgress(20, BridgeMissionScript.field_i.field_b, BridgeMissionScript.field_i.field_f);
           }
           if (var3Lifetime2 != 0) {
-            pb.field_Kb = 20;
+            AxisScrollbar.field_Kb = 20;
           }
         }
         if (!param0 &&

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class MenuWidget extends cf {
+class MenuWidget extends MenuWidgetNode {
     private boolean field_C;
     String field_fb;
     int field_W;

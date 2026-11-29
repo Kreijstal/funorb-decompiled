@@ -45,7 +45,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_9_0 = RadialSelectorWidget.field_R;
             return stackIn_9_0;
           }
-          if (pb.a(17032, var6)) {
+          if (AxisScrollbar.hasUniformCharacters(17032, var6)) {
             stackIn_13_0 = uj.field_i;
             return stackIn_13_0;
           }

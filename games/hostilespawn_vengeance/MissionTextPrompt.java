@@ -53,10 +53,10 @@ final class MissionTextPrompt {
           ea.detachKeyboardListeners(1, (java.awt.Component) ((Object) param1));
           var2_int = 111 / ((param0 + 52) / 39);
           RegistrationAgreementPane.detachMouseListeners((java.awt.Component) ((Object) param1), -100);
-          if (null == h.field_b) {
+          if (null == TickedSliderRenderer.field_b) {
             return;
           }
-          h.field_b.detach(0, (java.awt.Component) ((Object) param1));
+          TickedSliderRenderer.field_b.detach(0, (java.awt.Component) ((Object) param1));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb extends MenuWidget {
+final class AxisScrollbar extends MenuWidget {
     private MenuWidget field_Pb;
     private MenuWidget field_Mb;
     private boolean field_Gb;
@@ -14,7 +14,7 @@ final class pb extends MenuWidget {
     private MenuWidget field_Jb;
     static int field_Hb;
 
-    final boolean h(int param0) {
+    final boolean pollPageTowardStart(int param0) {
         if (this.field_Pb.field_Q != 0) {
           this.field_Ib = 20;
           return true;
@@ -43,18 +43,18 @@ final class pb extends MenuWidget {
         return false;
     }
 
-    final boolean d(byte param0) {
+    final boolean isThumbHeld(byte param0) {
         if (param0 >= -122) {
           return true;
         }
         return this.field_Mb.field_W != 0 ? true : false;
     }
 
-    pb(long param0, pb param1, boolean param2) {
+    AxisScrollbar(long param0, AxisScrollbar param1, boolean param2) {
         this(param0, param1.field_Jb, param1.field_Fb, param1.field_Pb, param1.field_Mb, param2);
     }
 
-    final boolean g(int param0) {
+    final boolean pollLineTowardEnd(int param0) {
         if (0 != this.field_Fb.field_Q) {
           this.field_Ib = 20;
           return true;
@@ -80,7 +80,7 @@ final class pb extends MenuWidget {
         return false;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasUniformCharacters(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -115,16 +115,16 @@ final class pb extends MenuWidget {
         }
     }
 
-    final void b(int param0, int param1, int param2, boolean param3) {
+    final void layoutScrollbar(int param0, int param1, int param2, boolean param3) {
         if (!this.field_Gb) {
-          this.a(param2, param0, param1, true);
+          this.layoutHorizontalControls(param2, param0, param1, true);
           if (param3) {
             this.field_Nb = (MenuWidget) null;
             return;
           }
           return;
         }
-        this.a(param2, param1, (byte) -87, param0);
+        this.layoutVerticalControls(param2, param1, (byte) -87, param0);
         if (param3) {
           this.field_Nb = (MenuWidget) null;
           return;
@@ -140,7 +140,7 @@ final class pb extends MenuWidget {
         field_Ob = null;
     }
 
-    final boolean e(byte param0) {
+    final boolean pollPageTowardEnd(byte param0) {
         if (0 != this.field_Nb.field_Q) {
           this.field_Ib = 20;
           return true;
@@ -172,9 +172,9 @@ final class pb extends MenuWidget {
         return false;
     }
 
-    final boolean i(int param0) {
+    final boolean pollLineTowardStart(int param0) {
         if (param0 != 4308) {
-          this.h(-127);
+          this.pollPageTowardStart(-127);
           if (0 != this.field_Jb.field_Q) {
             this.field_Ib = 20;
             return true;
@@ -208,14 +208,14 @@ final class pb extends MenuWidget {
         return false;
     }
 
-    final static vb b(String param0, byte param1) {
+    final static ContactListEntry findSecondaryContactByName(String param0, byte param1) {
         String var2 = null;
-        vb var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        vb stackIn_18_0 = null;
+        ContactListEntry stackIn_18_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -240,7 +240,7 @@ final class pb extends MenuWidget {
           if (var2 == null) {
             return null;
           }
-          var3 = (vb) (SecondaryNodeDequeIterator.field_g.findFirstWithKey((long)var2.hashCode(), -30828));
+          var3 = (ContactListEntry) (SecondaryNodeDequeIterator.field_g.findFirstWithKey((long)var2.hashCode(), -30828));
           while (true) {
             if (var3 == null) {
               return null;
@@ -248,7 +248,7 @@ final class pb extends MenuWidget {
             var7 = (CharSequence) ((Object) var3.field_Ib);
             var4 = mf.a(false, var7);
             if (!var4.equals(var2)) {
-              var3 = (vb) (SecondaryNodeDequeIterator.field_g.findNextWithKey(-118));
+              var3 = (ContactListEntry) (SecondaryNodeDequeIterator.field_g.findNextWithKey(-118));
               continue;
             }
             break;
@@ -269,7 +269,7 @@ final class pb extends MenuWidget {
         }
     }
 
-    private final void a(int param0, int param1, int param2, boolean param3) {
+    private final void layoutHorizontalControls(int param0, int param1, int param2, boolean param3) {
         int var5 = 0;
         int var6 = 0;
         int var9 = 0;
@@ -455,7 +455,7 @@ final class pb extends MenuWidget {
         var20Lifetime2.field_sb = this.field_sb;
     }
 
-    final int a(int param0, boolean param1, int param2, int param3) {
+    final int getVerticalScrollOffset(int param0, boolean param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -485,11 +485,11 @@ final class pb extends MenuWidget {
         if (param3 > 18) {
           return var5;
         }
-        this.g(108);
+        this.pollLineTowardEnd(108);
         return var5;
     }
 
-    pb(long param0, MenuWidget param1, MenuWidget param2, MenuWidget param3, MenuWidget param4, boolean param5) {
+    AxisScrollbar(long param0, MenuWidget param1, MenuWidget param2, MenuWidget param3, MenuWidget param4, boolean param5) {
         super(param0, (MenuWidget) null);
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_8_0 = null;
@@ -558,7 +558,7 @@ final class pb extends MenuWidget {
         }
     }
 
-    final int b(int param0, boolean param1, int param2, int param3) {
+    final int getHorizontalScrollOffset(int param0, boolean param1, int param2, int param3) {
         int var8 = 0;
         int var9 = 0;
         int var5 = 0;
@@ -589,7 +589,7 @@ final class pb extends MenuWidget {
         return var5;
     }
 
-    private final void a(int param0, int param1, byte param2, int param3) {
+    private final void layoutVerticalControls(int param0, int param1, byte param2, int param3) {
         int var5;
         int var6;
         int var7;

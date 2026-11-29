@@ -64,7 +64,7 @@ final class m extends IntrusiveNode {
             MissionSelectionAndResourceAccess.field_b = param5;
             ea.field_c = param6;
             ArchiveIndex.field_g = param13;
-            sd.field_u = param1;
+            PanelTextWidgetRenderer.field_u = param1;
             if (uj.field_k.field_q != null) {
               try {
                 q.field_b = new BufferedRandomAccessFile(uj.field_k.field_q, 64, 0);

@@ -175,11 +175,11 @@ final class NightmareMissionScript extends MissionScript {
           if (this.field_f == 0) {
             r.field_a = 0;
             MenuWidget.field_D = 500;
-            tb.field_N = MenuWidget.field_D;
+            TickedSliderWidget.field_N = MenuWidget.field_D;
           } else {
             r.field_a = 1;
             TextLineMetrics.field_d = TextLineMetrics.field_d - 7;
-            tb.field_N = 150;
+            TickedSliderWidget.field_N = 150;
           }
           var3_int = -76 % ((23 - param0) / 32);
           return;

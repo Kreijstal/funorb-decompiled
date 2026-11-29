@@ -379,7 +379,7 @@ final class WidgetStyleLayer {
         RuntimeException var3_ref = null;
         var5 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var3 = tb.a(param0, -24224, param2);
+          var3 = TickedSliderWidget.getDisplayNameFormatError(param0, -24224, param2);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

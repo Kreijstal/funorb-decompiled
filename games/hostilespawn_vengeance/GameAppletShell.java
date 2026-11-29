@@ -296,8 +296,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           try {
             try {
               if (RegistrationAgreementPane.field_E != null) {
-                pb.field_Hb = pb.field_Hb + 1;
-                if (pb.field_Hb < 3) {
+                AxisScrollbar.field_Hb = AxisScrollbar.field_Hb + 1;
+                if (AxisScrollbar.field_Hb < 3) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                   return;
                 }

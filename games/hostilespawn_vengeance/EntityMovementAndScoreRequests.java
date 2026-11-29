@@ -175,7 +175,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
             EntityMovementAndScoreRequests.readRememberedLoginMethod((java.applet.Applet) null, (byte) 22);
           }
           if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param1, param4, param3)) {
-            stackIn_6_0 = th.a(-5427, param0.getFile(false, param3, param4));
+            stackIn_6_0 = ScrollableMenuPane.buildBitmapFontFromDecodedSprites(-5427, param0.getFile(false, param3, param4));
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

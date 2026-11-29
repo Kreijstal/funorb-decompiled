@@ -1124,7 +1124,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("oV1_findlift", (byte) -120);
                 if (var2 != null) {
-                  vb.field_Fb = PcmResampler.a(125, var2);
+                  ContactListEntry.field_Fb = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("oV1_reachconsole", (byte) -121);
                 if (null != var2) {
@@ -1308,7 +1308,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V9_dark", (byte) -121);
                 if (var2 != null) {
-                  ke.field_w = PcmResampler.a(124, var2);
+                  ThemedButtonRenderer.field_w = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("oV9_reachlift", (byte) -127);
                 if (null != var2) {
@@ -1360,7 +1360,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("desc_railgun", (byte) -122);
                 if (var2 != null) {
-                  vb.field_Hb = PcmResampler.a(123, var2);
+                  ContactListEntry.field_Hb = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("desc_rocket_launcher", (byte) -123);
                 if (var2 != null) {
@@ -1372,7 +1372,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("desc_cragcannon", (byte) -127);
                 if (null != var2) {
-                  h.field_f = PcmResampler.a(127, var2);
+                  TickedSliderRenderer.field_f = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("desc_autogun", (byte) -127);
                 if (null != var2) {

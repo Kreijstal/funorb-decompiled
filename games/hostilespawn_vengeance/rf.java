@@ -145,7 +145,7 @@ final class rf implements WidgetRenderer {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
             var3[var4_int] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var7[var4_int], 255)];
           }
-          var4 = new RgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
+          var4 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
           uj.d(92);
           return var4;
         }
@@ -153,7 +153,7 @@ final class rf implements WidgetRenderer {
         for (var4_intLifetime1 = 0; var1 > var4_intLifetime1; var4_intLifetime1++) {
           var3[var4_intLifetime1] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var7[var4_intLifetime1], 255)];
         }
-        var4Lifetime1 = new RgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
+        var4Lifetime1 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
         uj.d(92);
         return var4Lifetime1;
     }

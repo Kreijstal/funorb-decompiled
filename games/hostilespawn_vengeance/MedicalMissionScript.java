@@ -160,7 +160,7 @@ final class MedicalMissionScript extends MissionScript {
             }
             return null;
           }
-          return vb.field_Fb;
+          return ContactListEntry.field_Fb;
         }
         var2Lifetime1 = StatefulWidgetRenderer.field_t;
         if (var2Lifetime1 != 6) {
@@ -172,7 +172,7 @@ final class MedicalMissionScript extends MissionScript {
           }
           return null;
         }
-        return vb.field_Fb;
+        return ContactListEntry.field_Fb;
     }
 
     public MedicalMissionScript() {

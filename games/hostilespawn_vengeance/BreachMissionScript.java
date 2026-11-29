@@ -27,7 +27,7 @@ final class BreachMissionScript extends MissionScript {
           this.field_k[1].a((byte) -46);
           return false;
         }
-        stackIn_7_0 = (tb.field_N == 0) && (!this.field_o);
+        stackIn_7_0 = (TickedSliderWidget.field_N == 0) && (!this.field_o);
         return stackIn_7_0;
     }
 
@@ -50,7 +50,7 @@ final class BreachMissionScript extends MissionScript {
             }
           }
           if (0 < this.field_i[var2].field_l &&
-            tb.field_N == 0 &&
+            TickedSliderWidget.field_N == 0 &&
             !this.field_o &&
             !this.field_i[var2].drawIfVisible((byte) -54)) {
             this.field_i[var2].field_l = -1;
@@ -165,7 +165,7 @@ final class BreachMissionScript extends MissionScript {
         if (this.field_o &&
           WeightedObjectCache.field_i != ClientLookupTables.field_d) {
           this.field_o = false;
-          tb.field_N = 150;
+          TickedSliderWidget.field_N = 150;
         }
         if (0 == StatefulWidgetRenderer.field_t) {
           super.updateMission(-1);

@@ -80,8 +80,8 @@ final class lc {
               }
               stackIn_45_0 = 100;
             }
-            if (stackIn_45_0 > tb.field_N) {
-              tb.field_N = 100;
+            if (stackIn_45_0 > TickedSliderWidget.field_N) {
+              TickedSliderWidget.field_N = 100;
             }
           }
           return;

@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th extends MenuWidget {
+final class ScrollableMenuPane extends MenuWidget {
     MenuWidget field_Ib;
     static int[] field_Fb;
     static int[] field_Jb;
     static int field_Lb;
     static RgbSprite[] field_Hb;
     MenuWidget field_Kb;
-    private pb field_Gb;
-    private pb field_Mb;
+    private AxisScrollbar field_Gb;
+    private AxisScrollbar field_Mb;
 
-    final static int a(byte param0, int param1) {
+    final static int handleAccountConnectionFailure(byte param0, int param1) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -48,14 +48,14 @@ final class th extends MenuWidget {
         return -1;
     }
 
-    final void a(byte param0, int param1, int param2, boolean param3) {
+    final void updateScrollPosition(byte param0, int param1, int param2, boolean param3) {
         if (param0 >= -110) {
           return;
         }
-        this.a(this.field_Kb.field_sb, this.field_Kb.field_qb, param1, (byte) 58, param2, param3);
+        this.applyScrollbarInput(this.field_Kb.field_sb, this.field_Kb.field_qb, param1, (byte) 58, param2, param3);
     }
 
-    final static BinaryBitmapFont a(int param0, byte[] param1) {
+    final static BinaryBitmapFont buildBitmapFontFromDecodedSprites(int param0, byte[] param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         String var3 = null;
@@ -74,7 +74,7 @@ final class th extends MenuWidget {
           uj.d(-63);
           if (param0 != -5427) {
             var3 = (String) null;
-            th.a((ResourceArchive) null, 13, (String) null, (ResourceArchive) null, (String) null);
+            ScrollableMenuPane.loadNamedColorBitmapFont((ResourceArchive) null, 13, (String) null, (ResourceArchive) null, (String) null);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -97,11 +97,11 @@ final class th extends MenuWidget {
         field_Fb = null;
         field_Hb = null;
         if (param0 != 16) {
-          th.releaseDeclaredStaticReferences((byte) -46);
+          ScrollableMenuPane.releaseDeclaredStaticReferences((byte) -46);
         }
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void layoutViewportAndScrollbars(int param0, int param1, byte param2) {
         int var4;
         int var5;
         int var6;
@@ -127,32 +127,32 @@ final class th extends MenuWidget {
           this.field_Kb.field_qb = this.field_Kb.field_qb - (param1 + param0);
           this.field_Kb.field_sb = this.field_Kb.field_sb - (param1 + param0);
           this.field_Mb.setBoundsImmediately(this.field_sb - param0, this.field_qb - param0, param0, 99, 0);
-          this.field_Mb.b(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
+          this.field_Mb.layoutScrollbar(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
           this.field_Gb.setBoundsImmediately(0, param0, -param0 + this.field_sb, -13, this.field_qb - param0);
-          this.field_Gb.b(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
+          this.field_Gb.layoutScrollbar(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
         } else {
           if (var4 != 0) {
             this.addChild(false, this.field_Mb);
             this.field_Kb.field_sb = this.field_Kb.field_sb - (param0 + param1);
             this.field_Mb.setBoundsImmediately(-param0 + this.field_sb, this.field_qb, param0, 104, 0);
-            this.field_Mb.b(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
+            this.field_Mb.layoutScrollbar(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
           } else {
             if (var6 != 0) {
               this.addChild(false, this.field_Gb);
               this.field_Kb.field_qb = this.field_Kb.field_qb - (param0 + param1);
               this.field_Gb.setBoundsImmediately(0, param0, this.field_sb, 127, -param0 + this.field_qb);
-              this.field_Gb.b(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
+              this.field_Gb.layoutScrollbar(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
             }
           }
         }
     }
 
-    th(long param0, MenuWidget param1, MenuWidget param2, pb param3) {
+    ScrollableMenuPane(long param0, MenuWidget param1, MenuWidget param2, AxisScrollbar param3) {
         super(param0, (MenuWidget) null);
         try {
           this.field_Kb = new MenuWidget(0L, param2);
-          this.field_Gb = new pb(0L, param3, true);
-          this.field_Mb = new pb(0L, param3, false);
+          this.field_Gb = new AxisScrollbar(0L, param3, true);
+          this.field_Mb = new AxisScrollbar(0L, param3, false);
           this.addChild(false, this.field_Kb);
           this.addChild(false, this.field_Gb);
           this.addChild(false, this.field_Mb);
@@ -163,7 +163,7 @@ final class th extends MenuWidget {
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, int param1, String param2, ResourceArchive param3, String param4) {
+    final static CoverageBitmapFont loadNamedColorBitmapFont(ResourceArchive param0, int param1, String param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -217,34 +217,34 @@ final class th extends MenuWidget {
         }
     }
 
-    private final void a(int param0, int param1, int param2, byte param3, int param4, boolean param5) {
+    private final void applyScrollbarInput(int param0, int param1, int param2, byte param3, int param4, boolean param5) {
         int var8;
         var8 = HostileSpawn.field_I ? 1 : 0;
-        if (this.field_Gb.i(4308)) {
+        if (this.field_Gb.pollLineTowardStart(4308)) {
           this.field_Ib.field_z = this.field_Ib.field_z + param4;
         }
         if (param3 <= 10) {
           field_Lb = 108;
         }
-        if (this.field_Gb.g(122)) {
+        if (this.field_Gb.pollLineTowardEnd(122)) {
           this.field_Ib.field_z = this.field_Ib.field_z - param4;
         }
-        if (this.field_Gb.h(-1)) {
+        if (this.field_Gb.pollPageTowardStart(-1)) {
           this.field_Ib.field_z = this.field_Ib.field_z + param1;
         }
-        if (this.field_Gb.e((byte) 112)) {
+        if (this.field_Gb.pollPageTowardEnd((byte) 112)) {
           this.field_Ib.field_z = this.field_Ib.field_z - param1;
         }
-        if (this.field_Mb.i(4308)) {
+        if (this.field_Mb.pollLineTowardStart(4308)) {
           this.field_Ib.field_ib = this.field_Ib.field_ib + param4;
         }
-        if (this.field_Mb.g(126)) {
+        if (this.field_Mb.pollLineTowardEnd(126)) {
           this.field_Ib.field_ib = this.field_Ib.field_ib - param4;
         }
-        if (this.field_Mb.h(-1)) {
+        if (this.field_Mb.pollPageTowardStart(-1)) {
           this.field_Ib.field_ib = this.field_Ib.field_ib + param0;
         }
-        if (this.field_Mb.e((byte) 63)) {
+        if (this.field_Mb.pollPageTowardEnd((byte) 63)) {
           this.field_Ib.field_ib = this.field_Ib.field_ib - param0;
         }
         if (this.field_S) {
@@ -281,16 +281,16 @@ final class th extends MenuWidget {
             this.field_Ib.field_ib = -this.field_Ib.field_tb;
           }
         }
-        if (this.field_Gb.d((byte) -124)) {
-          this.field_Ib.field_zb = -this.field_Gb.a(this.field_Ib.field_sb, param5, this.field_Kb.field_sb, 101);
+        if (this.field_Gb.isThumbHeld((byte) -124)) {
+          this.field_Ib.field_zb = -this.field_Gb.getVerticalScrollOffset(this.field_Ib.field_sb, param5, this.field_Kb.field_sb, 101);
           this.field_Ib.field_z = 0;
         }
-        if (this.field_Mb.d((byte) -128)) {
-          this.field_Ib.field_tb = -this.field_Mb.b(this.field_Ib.field_qb, param5, 121, this.field_Kb.field_qb);
+        if (this.field_Mb.isThumbHeld((byte) -128)) {
+          this.field_Ib.field_tb = -this.field_Mb.getHorizontalScrollOffset(this.field_Ib.field_qb, param5, 121, this.field_Kb.field_qb);
           this.field_Ib.field_ib = 0;
         }
-        this.field_Gb.b(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
-        this.field_Mb.b(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
+        this.field_Gb.layoutScrollbar(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
+        this.field_Mb.layoutScrollbar(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
     }
 
     static {

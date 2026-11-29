@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class h implements WidgetRenderer {
+final class TickedSliderRenderer implements WidgetRenderer {
     static String field_f;
     private int field_g;
     private int field_a;
@@ -32,15 +32,15 @@ final class h implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        tb var12 = null;
+        TickedSliderWidget var12 = null;
         var11 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (!(param3 instanceof tb)) {
+          if (!(param3 instanceof TickedSliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param3);
           }
-          var12 = (tb) (stackIn_4_0);
+          var12 = (TickedSliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param1 + param3.field_v, param3.field_m + param0, param3.field_s, param3.field_x, this.field_g);
           if (var12 != null) {
           }
@@ -51,8 +51,8 @@ final class h implements WidgetRenderer {
           if (param2 != 15430) {
             field_f = (String) null;
           }
-          for (var10 = var12.a((byte) 65) - 1; var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var12.a(var10, -24584) * var7 / var12.j(11884), var9, this.field_h, this.field_e);
+          for (var10 = var12.getTickCount((byte) 65) - 1; var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var12.getTickValue(var10, -24584) * var7 / var12.getMaximumValue(11884), var9, this.field_h, this.field_e);
           }
           if (null == this.field_d) {
             return;
@@ -73,7 +73,7 @@ final class h implements WidgetRenderer {
         }
     }
 
-    h(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    TickedSliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_h = param5;
           this.field_g = param4;

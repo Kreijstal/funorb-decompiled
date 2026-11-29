@@ -292,7 +292,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_M.field_i = ModalDialog.field_M;
         this.field_N.field_i = PasswordValidator.field_u;
         this.field_E.field_i = EntityMovementAndScoreRequests.field_m;
-        this.field_U.field_i = ke.field_x;
+        this.field_U.field_i = ThemedButtonRenderer.field_x;
         this.field_F.field_i = s.field_h;
         this.field_G.field_i = MissionScript.field_b;
         this.field_P.setInputHandler(new AccountNameAvailabilityValidator(this.field_P), (byte) -77);
@@ -302,13 +302,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_U.setInputHandler(new MatchingFieldValidator(this.field_U, this.field_E), (byte) -75);
         this.field_F.setInputHandler(new AgeValidator(this.field_F), (byte) -91);
         this.field_S.field_D = false;
-        this.field_S.field_h = (WidgetRenderer) ((Object) new ke());
+        this.field_S.field_h = (WidgetRenderer) ((Object) new ThemedButtonRenderer());
         this.field_R.field_h = (WidgetRenderer) ((Object) new ti());
-        this.field_P.field_h = (WidgetRenderer) ((Object) new sd(10000536));
-        sd dupTemp$0 = new sd(10000536);
+        this.field_P.field_h = (WidgetRenderer) ((Object) new PanelTextWidgetRenderer(10000536));
+        PanelTextWidgetRenderer dupTemp$0 = new PanelTextWidgetRenderer(10000536);
         this.field_N.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_M.field_h = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_F.field_h = (WidgetRenderer) ((Object) new sd(10000536));
+        this.field_F.field_h = (WidgetRenderer) ((Object) new PanelTextWidgetRenderer(10000536));
         this.field_G.field_h = (WidgetRenderer) ((Object) new CheckboxWidgetRenderer());
         km dupTemp$1 = new km(10000536);
         this.field_U.field_h = (WidgetRenderer) ((Object) dupTemp$1);

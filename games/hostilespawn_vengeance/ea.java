@@ -29,8 +29,8 @@ final class ea {
         try {
           ContentTransitionDialog.attachKeyboardListeners((java.awt.Component) ((Object) param0), 118);
           StartupLogoAndProgressDisplay.attachMouseListeners((java.awt.Component) ((Object) param0), (byte) 48);
-          if (null != h.field_b) {
-            h.field_b.attach((java.awt.Component) ((Object) param0), (byte) 86);
+          if (null != TickedSliderRenderer.field_b) {
+            TickedSliderRenderer.field_b.attach((java.awt.Component) ((Object) param0), (byte) 86);
           }
           if (param1 == 0) {
             return;

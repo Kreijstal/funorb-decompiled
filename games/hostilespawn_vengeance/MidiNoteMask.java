@@ -12,7 +12,7 @@ final class MidiNoteMask extends IntrusiveNode {
         if (param0 >= -44) {
           field_k = (String) null;
         }
-        stackIn_6_0 = (fa.field_c >= 10) && (pb.field_Kb >= 13);
+        stackIn_6_0 = (fa.field_c >= 10) && (AxisScrollbar.field_Kb >= 13);
         return stackIn_6_0;
     }
 
@@ -81,8 +81,8 @@ final class MidiNoteMask extends IntrusiveNode {
           uj.field_p.field_e = (9 * uj.field_p.field_e + var14_intLifetime1) / 10;
           var15 = var15 + (int)(0.5 * (double)(CachedArchiveSource.field_m - 240));
           uj.field_p.field_g = (var15 + uj.field_p.field_g * 9) / 10;
-          if (0 < tb.field_N) {
-            tb.field_N = tb.field_N - 1;
+          if (0 < TickedSliderWidget.field_N) {
+            TickedSliderWidget.field_N = TickedSliderWidget.field_N - 1;
             uj.field_p.field_e = uj.field_p.field_e + (int)((-0.5 + Math.random()) * 8.0);
             uj.field_p.field_g = uj.field_p.field_g + (int)(8.0 * (Math.random() - 0.5));
           }

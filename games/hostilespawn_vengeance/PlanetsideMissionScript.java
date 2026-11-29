@@ -39,7 +39,7 @@ final class PlanetsideMissionScript extends MissionScript {
 
     final void initializeMission(int param0) {
         this.field_f = new GridPoint(AccountSessionSnapshot.field_a.field_v[2], AccountSessionSnapshot.field_a.field_v[3]);
-        this.field_h = new MissionTextPrompt(ke.field_w, 0, param0);
+        this.field_h = new MissionTextPrompt(ThemedButtonRenderer.field_w, 0, param0);
         this.field_h.field_m = Math.min(this.field_h.field_m, this.field_h.field_i.stringWidth(this.field_h.field_k));
         this.field_h.field_l = -24 + 24 * this.field_f.field_e;
         this.field_h.field_a = 1;

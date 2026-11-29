@@ -59,7 +59,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 break;
               }
-              var3 = new ArgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
+              var3 = new ArgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
               if (var7 == 0) {
                 break regionExit1;
               }
@@ -74,7 +74,7 @@ class UiWidget extends IntrusiveNode {
               }
               break;
             }
-            var3 = new RgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
+            var3 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
           }
         } else {
           regionExit2: {
@@ -92,7 +92,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 break;
               }
-              var3 = new ArgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
+              var3 = new ArgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
               if (var7 == 0) {
                 break regionExit2;
               }
@@ -107,7 +107,7 @@ class UiWidget extends IntrusiveNode {
               }
               break;
             }
-            var3 = new RgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
+            var3 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
           }
         }
         uj.d(121);

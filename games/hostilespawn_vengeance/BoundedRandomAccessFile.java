@@ -228,7 +228,7 @@ final class BoundedRandomAccessFile {
                 if (!DelayedPacket.field_t) {
                 }
               }
-              if (sd.field_u) {
+              if (PanelTextWidgetRenderer.field_u) {
                 AsyncUrlDownload.field_g.readUnsignedByte(32270);
                 AsyncUrlDownload.field_g.readUnsignedByte(32270);
                 AsyncUrlDownload.field_g.readInt(8195);

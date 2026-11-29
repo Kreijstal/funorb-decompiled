@@ -213,7 +213,7 @@ final class RichTextLayout extends TextLayout {
             RichTextLayout.c(-95);
           }
           if (var2 == 0) {
-            var4 = (PendingScoreLookup) (ke.field_B.beginForward(-76));
+            var4 = (PendingScoreLookup) (ThemedButtonRenderer.field_B.beginForward(-76));
             if (var4 == null) {
               MenuWidget.closeGameConnection((byte) 122);
               return;

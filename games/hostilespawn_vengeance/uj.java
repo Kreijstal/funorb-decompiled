@@ -37,7 +37,7 @@ final class uj extends IntrusiveNode {
         ConfirmedEmailAvailabilityValidator.field_r = null;
         ja.field_e = (byte[][]) null;
         LabeledWidgetContainer.field_O = null;
-        th.field_Jb = null;
+        ScrollableMenuPane.field_Jb = null;
     }
 
     uj() {

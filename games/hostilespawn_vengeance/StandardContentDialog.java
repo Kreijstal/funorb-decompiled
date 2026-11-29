@@ -69,7 +69,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           om.field_a = false;
           LabeledWidgetContainer.field_H = 0;
           wk.field_h = false;
-          tb.field_N = 0;
+          TickedSliderWidget.field_N = 0;
           ec.setAlternateMovementKeysWithIntGuard(-123, SavedRasterState.field_q);
           ib.a((byte) -72);
           MissionSelectionAndResourceAccess.field_c = param1;

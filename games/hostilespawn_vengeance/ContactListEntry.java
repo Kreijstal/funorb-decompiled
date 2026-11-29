@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb extends MenuWidget {
+final class ContactListEntry extends MenuWidget {
     String field_Mb;
     static String field_Fb;
     String field_Ib;
@@ -21,11 +21,11 @@ final class vb extends MenuWidget {
         field_Kb = null;
     }
 
-    vb() {
+    ContactListEntry() {
         super(0L, (MenuWidget) null);
     }
 
-    final static int a(int param0, int param1, int param2, boolean param3) {
+    final static int pollAccountScreen(int param0, int param1, int param2, boolean param3) {
         int var4 = -25 / ((param1 - 1) / 62);
         return KeyboardInput.a(-84);
     }

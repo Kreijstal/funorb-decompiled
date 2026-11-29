@@ -38,7 +38,7 @@ final class TileLightingAndSpriteDecoding {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new RgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var22);
+            var1[var2] = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var22);
           } else {
             var15 = vh.field_a[var2];
             var11 = var15;
@@ -50,7 +50,7 @@ final class TileLightingAndSpriteDecoding {
             for (var7 = 0; var7 < var3; var7++) {
               var6_ref_int__[var7] = AccountValidationError.bitwiseOr(PcmOutputWorker.bitwiseAnd(-16777216, var15[var7] << 24), WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var21[var7], 255)]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var17));
           }
         }
         if (param0 != 26627) {

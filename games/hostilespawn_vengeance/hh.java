@@ -303,7 +303,7 @@ final class hh {
           if (2 == MenuSelectionInput.field_e) {
             NameSuggestionsPanel.field_F.initializeSelection(param2, 0, -1, -1);
           } else {
-            NameSuggestionsPanel.field_F.initializeSelection(param2, 0, sd.a(2, j.field_c, CachedArchiveSource.field_m), 0);
+            NameSuggestionsPanel.field_F.initializeSelection(param2, 0, PanelTextWidgetRenderer.findSessionOptionAtPoint(2, j.field_c, CachedArchiveSource.field_m), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1073,14 +1073,14 @@ class WorldEntity extends WorldObject {
                 } else {
                   if (this.field_i == 132) {
                     this.field_u = TileLightingAndSpriteDecoding.field_c;
-                    this.field_H = th.field_Hb;
+                    this.field_H = ScrollableMenuPane.field_Hb;
                   } else {
                     if (133 != this.field_i) {
                       if (this.field_i != 30) {
                         if ((this.field_i >= 233) &&
                           (this.field_i < 339)) {
                           if (param0) {
-                            this.field_u = vb.field_Kb[-233 + this.field_i];
+                            this.field_u = ContactListEntry.field_Kb[-233 + this.field_i];
                           } else {
                             this.field_u = PositionalAmbientSoundLoop.field_g[-233 + this.field_i];
                           }
@@ -1089,7 +1089,7 @@ class WorldEntity extends WorldObject {
                         this.field_H = KerrusDebriefAndSceneryResources.field_f;
                       }
                     } else {
-                      this.field_H = th.field_Hb;
+                      this.field_H = ScrollableMenuPane.field_Hb;
                       this.field_u = IsaacGenerator.field_d;
                     }
                   }

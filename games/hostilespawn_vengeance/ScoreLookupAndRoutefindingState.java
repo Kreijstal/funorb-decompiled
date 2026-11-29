@@ -13,7 +13,7 @@ final class ScoreLookupAndRoutefindingState {
         }
         var4.field_l = param2;
         var4.field_h = new int[param3];
-        ke.field_B.addLast(var4, 103);
+        ThemedButtonRenderer.field_B.addLast(var4, 103);
         km.a(var4, param0 - 19874, param1);
         return var4;
     }
@@ -24,7 +24,7 @@ final class ScoreLookupAndRoutefindingState {
           return true;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (pb.field_Kb >= 20 &&
+        if (AxisScrollbar.field_Kb >= 20 &&
           MidiNoteMask.isStartupPastInitialLoading(-74) && (!(LoginCredentials.field_a > 0) ||
           ImageProducerRasterBuffer.b(0))) {
           stackIn_9_0 = false;

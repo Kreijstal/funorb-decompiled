@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class sd extends DefaultTextWidgetRenderer {
+class PanelTextWidgetRenderer extends DefaultTextWidgetRenderer {
     static String field_v;
     static int field_s;
     static RgbSprite field_w;
     static RgbSprite field_t;
     static boolean field_u;
 
-    final static void a(int param0, int param1) {
+    final static void notifyBrowserResize(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
@@ -28,17 +28,17 @@ class sd extends DefaultTextWidgetRenderer {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearSharedPanelAssets(int param0) {
         field_v = null;
         if (param0 != -822203935) {
           java.awt.Frame var2 = (java.awt.Frame) null;
-          sd.exitFullscreenFrame((PlatformTaskDispatcher) null, -34, (java.awt.Frame) null);
+          PanelTextWidgetRenderer.exitFullscreenFrame((PlatformTaskDispatcher) null, -34, (java.awt.Frame) null);
         }
         field_t = null;
         field_w = null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findSessionOptionAtPoint(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -81,7 +81,7 @@ class sd extends DefaultTextWidgetRenderer {
         }
     }
 
-    sd(int param0) {
+    PanelTextWidgetRenderer(int param0) {
         this(PendingScoreSubmission.field_s, param0);
     }
 
@@ -96,7 +96,7 @@ class sd extends DefaultTextWidgetRenderer {
         }
     }
 
-    sd(BitmapFont param0, int param1) {
+    PanelTextWidgetRenderer(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_y, -1, 2147483647, false);
     }
 
@@ -128,7 +128,7 @@ class sd extends DefaultTextWidgetRenderer {
           param2.dispose();
           if (param1 >= -98) {
             var5 = (java.awt.Frame) null;
-            sd.exitFullscreenFrame((PlatformTaskDispatcher) null, 120, (java.awt.Frame) null);
+            PanelTextWidgetRenderer.exitFullscreenFrame((PlatformTaskDispatcher) null, 120, (java.awt.Frame) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

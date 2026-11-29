@@ -262,7 +262,7 @@ final class DiskCacheWorker implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 111) {
-            stackIn_6_0 = (null != pb.b(param0, (byte) -120));
+            stackIn_6_0 = (null != AxisScrollbar.findSecondaryContactByName(param0, (byte) -120));
             return stackIn_6_0;
           }
           return false;

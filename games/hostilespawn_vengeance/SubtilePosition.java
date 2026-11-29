@@ -122,10 +122,10 @@ final class SubtilePosition {
           if (param0 != -22248) {
             SubtilePosition.resendAchievementAndScoreQueries(-73, 61);
           }
-          var5 = (PendingScoreLookup) (ke.field_B.beginForward(-47));
+          var5 = (PendingScoreLookup) (ThemedButtonRenderer.field_B.beginForward(-47));
           while (var5 != null) {
             km.a(var5, -19746, param1);
-            var5 = (PendingScoreLookup) (ke.field_B.nextForward(12684));
+            var5 = (PendingScoreLookup) (ThemedButtonRenderer.field_B.nextForward(12684));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -85,7 +85,7 @@ final class ja {
           if (MusicPatch.a(param0, param2 ^ -29205)) {
             return false;
           }
-          if (pb.a(param2 ^ 17032, param0)) {
+          if (AxisScrollbar.hasUniformCharacters(param2 ^ 17032, param0)) {
             return false;
           }
           if (vg.a(true, param0)) {

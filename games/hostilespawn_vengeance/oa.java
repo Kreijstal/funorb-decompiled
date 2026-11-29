@@ -110,15 +110,15 @@ final class oa {
         }
     }
 
-    final static vb a(byte param0, String param1) {
+    final static ContactListEntry a(byte param0, String param1) {
         String var2 = null;
         int var3 = 0;
-        vb var4 = null;
+        ContactListEntry var4 = null;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
-        vb stackIn_15_0 = null;
+        ContactListEntry stackIn_15_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -135,7 +135,7 @@ final class oa {
           if (var2 == null) {
             var2 = param1;
           }
-          var4 = (vb) (AccountNameAvailabilityValidator.field_t.findFirstWithKey((long)var2.hashCode(), -30828));
+          var4 = (ContactListEntry) (AccountNameAvailabilityValidator.field_t.findFirstWithKey((long)var2.hashCode(), -30828));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_Ib);
             var5 = mf.a(false, var8);
@@ -146,7 +146,7 @@ final class oa {
               stackIn_15_0 = var4;
               return stackIn_15_0;
             }
-            var4 = (vb) (AccountNameAvailabilityValidator.field_t.findNextWithKey(83));
+            var4 = (ContactListEntry) (AccountNameAvailabilityValidator.field_t.findNextWithKey(83));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

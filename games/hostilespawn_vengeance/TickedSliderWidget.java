@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb extends InteractiveWidget {
+final class TickedSliderWidget extends InteractiveWidget {
     private GrowableIntArray field_O;
     int field_G;
     static int field_N;
@@ -13,14 +13,14 @@ final class tb extends InteractiveWidget {
     private int field_J;
     static int field_P;
 
-    final int a(byte param0) {
+    final int getTickCount(byte param0) {
         if (param0 != 65) {
           return 117;
         }
         return this.field_O.size(-25);
     }
 
-    final int j(int param0) {
+    final int getMaximumValue(int param0) {
         if (param0 != 11884) {
           field_I = (RgbSprite) null;
           return this.field_J;
@@ -28,7 +28,7 @@ final class tb extends InteractiveWidget {
         return this.field_J;
     }
 
-    final static String a(CharSequence param0, int param1, boolean param2) {
+    final static String getDisplayNameFormatError(CharSequence param0, int param1, boolean param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;
@@ -107,11 +107,11 @@ final class tb extends InteractiveWidget {
         }
     }
 
-    private tb() throws Throwable {
+    private TickedSliderWidget() throws Throwable {
         throw new Error();
     }
 
-    final static void f(byte param0) {
+    final static void closeSecondaryCanvas(byte param0) {
         if (null == ImageProducerRasterBuffer.field_q) {
           return;
         }
@@ -125,7 +125,7 @@ final class tb extends InteractiveWidget {
           GameAppletShell.field_h.requestFocus();
           return;
         }
-        tb.clearDeclaredStaticReferences((byte) -36);
+        TickedSliderWidget.clearDeclaredStaticReferences((byte) -36);
         ImageProducerRasterBuffer.field_q = null;
         if (ie.field_c != null) {
           ie.field_c.restoreWindowedSize(73);
@@ -204,7 +204,7 @@ final class tb extends InteractiveWidget {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getTickValue(int param0, int param1) {
         if (0 > param0) {
           return -1;
         }

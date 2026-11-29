@@ -280,7 +280,7 @@ final class ProxySocketFactory extends SocketFactory {
               stackIn_69_1 = 50;
               if (var30 == 0) {
                 if (stackIn_69_0 >= stackIn_69_1) {
-                  tb.field_K[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
+                  TickedSliderWidget.field_K[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
                   lc.field_c[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;
@@ -316,7 +316,7 @@ final class ProxySocketFactory extends SocketFactory {
                   var25Lifetime1 = param4.field_p[var23Lifetime2];
                   var26Lifetime1 = param4.field_e[var23Lifetime2];
                   QuickChatPhraseArchive.field_j[var23Lifetime2] = var9 + (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16);
-                  ke.field_v[var23Lifetime2] = (var16 * var25Lifetime1 + var24Lifetime1 * var13 + var26Lifetime1 * var19 >> 16) + var10;
+                  ThemedButtonRenderer.field_v[var23Lifetime2] = (var16 * var25Lifetime1 + var24Lifetime1 * var13 + var26Lifetime1 * var19 >> 16) + var10;
                   PacketBuffer.field_m[var23Lifetime2] = var11 + (var26Lifetime1 * var20 + var25Lifetime1 * var17 + var14 * var24Lifetime1 >> 16);
                   var24Lifetime1 = param4.field_Q[var23Lifetime2];
                   var25Lifetime1 = param4.field_B[var23Lifetime2];

@@ -104,9 +104,9 @@ final class IntrusiveNodeHashTable implements Iterable {
         }
         String var1 = BufferedRandomAccessFile.b(-104);
         ib.field_e = new LoginPanel(var1, (String) null, true, false, false);
-        im.field_e.showDialog(ke.field_s, 86);
-        ke.field_s.replaceContent(ib.field_e, (byte) 110);
-        ke.field_s.finishResize(param0 ^ -108);
+        im.field_e.showDialog(ThemedButtonRenderer.field_s, 86);
+        ThemedButtonRenderer.field_s.replaceContent(ib.field_e, (byte) 110);
+        ThemedButtonRenderer.field_s.finishResize(param0 ^ -108);
     }
 
     final IntrusiveNode get(long param0, int param1) {

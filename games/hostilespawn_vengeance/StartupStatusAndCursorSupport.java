@@ -14,7 +14,7 @@ final class StartupStatusAndCursorSupport {
         if (param0 <= 29) {
           return (String) null;
         }
-        if (!(pb.field_Kb >= 2)) {
+        if (!(AxisScrollbar.field_Kb >= 2)) {
           return MouseWheelInput.field_b;
         }
         if (GameCanvas.field_d != null) {
@@ -30,7 +30,7 @@ final class StartupStatusAndCursorSupport {
           return WeightedCacheEntry.field_r + " - " + im.field_c.getGroupLoadPercentByName(123, "commonui") + "%";
         }
         if (!RichTextLayout.field_m.ensureIndexLoaded(-15879)) {
-          return cf.field_r;
+          return MenuWidgetNode.field_r;
         }
         if (!RichTextLayout.field_m.tryLoadGroupByName(-8088, "commonui")) {
           return FrameTimer.field_a + " - " + RichTextLayout.field_m.getGroupLoadPercentByName(119, "commonui") + "%";

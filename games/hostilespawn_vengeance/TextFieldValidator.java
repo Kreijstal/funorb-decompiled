@@ -11,7 +11,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         if (param1 <= 55) {
           field_k = (java.security.SecureRandom) null;
         }
-        cf.a(true, param0, (byte) 111);
+        MenuWidgetNode.drawOverlayScene(true, param0, (byte) 111);
     }
 
     abstract String getValidationMessage(byte param0, String param1);

@@ -543,7 +543,7 @@ final class MembershipExpansionPanel {
           im.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", jk.field_c);
           CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
           AudioChannelLevels.field_e = ArchiveIndex.a("arialish12", cl.field_i, 84, jk.field_c, "");
-          ra.field_e = th.a(jk.field_c, 126, "", cl.field_i, "pump32");
+          ra.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(jk.field_c, 126, "", cl.field_i, "pump32");
           FullscreenFocusCanvas.field_j = fg.a("members_expansion_screen", "benefit_orbs", jk.field_c, false);
           DropTargetWidgetContainer.field_D = fg.a("members_expansion_screen", "button_text", jk.field_c, false);
           InvasionMissionScript.field_h = DelayedPacket.loadNamedRgbSprites(jk.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");

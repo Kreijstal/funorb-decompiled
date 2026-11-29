@@ -16,7 +16,7 @@ final class AccountRequestState {
         RuntimeException var1_ref = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = ke.field_z;
+          var5 = ThemedButtonRenderer.field_z;
           var1 = var5;
           if (param0 > -72) {
             return;

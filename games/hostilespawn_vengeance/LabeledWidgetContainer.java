@@ -78,14 +78,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         if (param1 > -63) {
           field_M = 78;
           if (ImageProducerRasterBuffer.field_q != null) {
-            tb.f((byte) -122);
+            TickedSliderWidget.closeSecondaryCanvas((byte) -122);
             return;
           }
           DefaultTextWidgetRenderer.a(param0, (byte) 91);
           return;
         }
         if (ImageProducerRasterBuffer.field_q != null) {
-          tb.f((byte) -122);
+          TickedSliderWidget.closeSecondaryCanvas((byte) -122);
           return;
         }
         DefaultTextWidgetRenderer.a(param0, (byte) 91);

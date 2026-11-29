@@ -16,12 +16,12 @@ abstract class SocketFactory {
         }
         if (param0) {
           RegistrationAgreementPane.field_M = new DisplayNameSelectionPanel();
-          ke.field_s.replaceContent(RegistrationAgreementPane.field_M, (byte) 110);
+          ThemedButtonRenderer.field_s.replaceContent(RegistrationAgreementPane.field_M, (byte) 110);
           return;
         }
         SocketFactory.clearStaticReferences((byte) -109);
         RegistrationAgreementPane.field_M = new DisplayNameSelectionPanel();
-        ke.field_s.replaceContent(RegistrationAgreementPane.field_M, (byte) 110);
+        ThemedButtonRenderer.field_s.replaceContent(RegistrationAgreementPane.field_M, (byte) 110);
     }
 
     final java.net.Socket openDirectSocket(int param0) throws IOException {

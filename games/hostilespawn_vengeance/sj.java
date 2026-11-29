@@ -65,7 +65,7 @@ final class sj {
             }
             if (TextLayout.field_e == 1) {
               if (PasswordValidator.field_o.status == 2) {
-                stackIn_17_0 = th.a((byte) 125, -1);
+                stackIn_17_0 = ScrollableMenuPane.handleAccountConnectionFailure((byte) 125, -1);
                 return stackIn_17_0;
               }
               if (PasswordValidator.field_o.status == 1) {
@@ -85,13 +85,13 @@ final class sj {
             if (3 == TextLayout.field_e) {
               if (MenuSelectionInput.field_g.availableBytes((byte) 53) <= 0) {
                 if (hn.correctedCurrentTimeMillis((byte) 80) > DualLinkNodeHashTable.field_e) {
-                  stackIn_32_0 = th.a((byte) 127, -2);
+                  stackIn_32_0 = ScrollableMenuPane.handleAccountConnectionFailure((byte) 127, -2);
                   return stackIn_32_0;
                 }
               } else {
                 var1_int = MenuSelectionInput.field_g.readSingleByte((byte) 97);
                 if (var1_int != 0) {
-                  stackIn_27_0 = th.a((byte) 122, var1_int);
+                  stackIn_27_0 = ScrollableMenuPane.handleAccountConnectionFailure((byte) 122, var1_int);
                   return stackIn_27_0;
                 }
                 TextLayout.field_e = TextLayout.field_e + 1;
@@ -109,7 +109,7 @@ final class sj {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return th.a((byte) 127, -3);
+            return ScrollableMenuPane.handleAccountConnectionFailure((byte) 127, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

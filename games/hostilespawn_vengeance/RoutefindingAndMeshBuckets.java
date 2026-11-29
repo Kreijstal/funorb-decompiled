@@ -2733,7 +2733,7 @@ final class RoutefindingAndMeshBuckets {
             null != param3.field_x) {
             AccountRequestState.a((byte) -74);
           }
-          th.field_Lb = 0;
+          ScrollableMenuPane.field_Lb = 0;
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var8 < param3.field_k)))) {
@@ -2745,10 +2745,10 @@ final class RoutefindingAndMeshBuckets {
             stackIn_13_0 = stackOut_12_0;
             if (var19 == 0) {
               if (stackIn_13_0) {
-                var12 = tb.field_K[var9];
+                var12 = TickedSliderWidget.field_K[var9];
                 var13 = lc.field_c[var9];
-                var14 = tb.field_K[var10] - var12;
-                var15 = -var12 + tb.field_K[var11];
+                var14 = TickedSliderWidget.field_K[var10] - var12;
+                var15 = -var12 + TickedSliderWidget.field_K[var11];
                 var16 = lc.field_c[var10] - var13;
                 var17 = -var13 + lc.field_c[var11];
               }
@@ -2787,9 +2787,9 @@ final class RoutefindingAndMeshBuckets {
                         if (param3.field_f > 0 &&
                           null != param3.field_x) {
                           dupTemp$0 = param3.field_x[var8];
-                          ke.field_z[dupTemp$0] = ke.field_z[dupTemp$0] + 1;
+                          ThemedButtonRenderer.field_z[dupTemp$0] = ThemedButtonRenderer.field_z[dupTemp$0] + 1;
                         }
-                        th.field_Lb = th.field_Lb + 1;
+                        ScrollableMenuPane.field_Lb = ScrollableMenuPane.field_Lb + 1;
                         break;
                       }
                     }
@@ -2808,9 +2808,9 @@ final class RoutefindingAndMeshBuckets {
             null != param3.field_x) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(var9Lifetime1 >= ke.field_z.length)) {
-              var10Lifetime1 = ke.field_z[var9Lifetime1];
-              ke.field_z[var9Lifetime1] = var8Lifetime1;
+            while (!(var9Lifetime1 >= ThemedButtonRenderer.field_z.length)) {
+              var10Lifetime1 = ThemedButtonRenderer.field_z[var9Lifetime1];
+              ThemedButtonRenderer.field_z[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

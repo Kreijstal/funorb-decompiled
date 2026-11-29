@@ -136,7 +136,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           AsyncUrlDownload.field_c = var18.readUnsignedShort(8);
           vh.field_a = new byte[AsyncUrlDownload.field_c][];
           ja.field_e = new byte[AsyncUrlDownload.field_c][];
-          th.field_Jb = new int[AsyncUrlDownload.field_c];
+          ScrollableMenuPane.field_Jb = new int[AsyncUrlDownload.field_c];
           ConfirmedEmailAvailabilityValidator.field_r = new int[AsyncUrlDownload.field_c];
           TextInputField.field_X = new int[AsyncUrlDownload.field_c];
           if (param0 != -26869) {
@@ -150,7 +150,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           GameCanvas.field_e = var18.readUnsignedShort(8);
           var3 = 1 + (255 & var18.readUnsignedByte(32270));
           for (var4 = 0; AsyncUrlDownload.field_c > var4; var4++) {
-            th.field_Jb[var4] = var17.readUnsignedShort(bm.bitwiseXor(param0, -26877));
+            ScrollableMenuPane.field_Jb[var4] = var17.readUnsignedShort(bm.bitwiseXor(param0, -26877));
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < AsyncUrlDownload.field_c; var4Lifetime1++) {
             LabeledWidgetContainer.field_O[var4Lifetime1] = var18.readUnsignedShort(8);
@@ -302,7 +302,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param0);
-          var4.field_h = (WidgetRenderer) ((Object) new ke());
+          var4.field_h = (WidgetRenderer) ((Object) new ThemedButtonRenderer());
           var5 = this.field_x - 6;
           this.field_x = this.field_x + 38;
           var4.setBounds(-30 + this.field_s, var5, 0, 15, 30);

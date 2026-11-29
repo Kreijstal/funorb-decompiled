@@ -104,7 +104,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             fieldTemp$0 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
             InvasionMissionScript.field_w[fieldTemp$0] = new SceneryObject(AccountSessionSnapshot.field_a, this.field_k, 145, MissionSelectionAndResourceAccess.field_c, 0, false);
-            tb.field_N = 150;
+            TickedSliderWidget.field_N = 150;
             StartupAudioAndSamplePlayback.playSoundEffect(1, MeshFaceBucketsAndSoundEffects.field_c, 31, true);
           } else {
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_i.field_j);
@@ -139,7 +139,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             }
             MenuWidget.field_D = 9000;
             this.field_h = 500;
-            tb.field_N = MenuWidget.field_D;
+            TickedSliderWidget.field_N = MenuWidget.field_D;
             ti.a(235, (byte) 86, 20);
             this.field_s = false;
             if (TextLineMetrics.field_h &&

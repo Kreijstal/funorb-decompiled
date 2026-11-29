@@ -74,7 +74,7 @@ final class GridPoint {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_14_0 = 0;
-        vb stackIn_65_0 = null;
+        ContactListEntry stackIn_65_0 = null;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
@@ -83,12 +83,12 @@ final class GridPoint {
         Object var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
-        vb var5 = null;
+        ContactListEntry var5 = null;
         String var5_ref = null;
         String var6 = null;
-        vb var6_ref = null;
+        ContactListEntry var6_ref = null;
         String var7 = null;
-        vb var7_ref = null;
+        ContactListEntry var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
@@ -123,7 +123,7 @@ final class GridPoint {
               }
             }
             if (var5 == null) {
-              var5 = new vb();
+              var5 = new ContactListEntry();
               AccountNameAvailabilityValidator.field_t.put((long)var7.hashCode(), var5, 320);
               fieldTemp$0 = DequeWidgetContainer.field_A;
               DequeWidgetContainer.field_A = DequeWidgetContainer.field_A + 1;
@@ -168,15 +168,15 @@ final class GridPoint {
           }
           var4_ref_StringLifetime1 = var1.readString(32);
           var5_ref = var1.readString(32);
-          var6_ref = pb.b(var4_ref_StringLifetime1, (byte) -122);
+          var6_ref = AxisScrollbar.findSecondaryContactByName(var4_ref_StringLifetime1, (byte) -122);
           if (var6_ref == null) {
-            var6_ref = pb.b(var5_ref, (byte) -120);
+            var6_ref = AxisScrollbar.findSecondaryContactByName(var5_ref, (byte) -120);
             if (var6_ref != null) {
               SecondaryNodeDequeIterator.field_g.put((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
             }
           }
           if (null == var6_ref) {
-            var6_ref = new vb();
+            var6_ref = new ContactListEntry();
             SecondaryNodeDequeIterator.field_g.put((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
             fieldTemp$1 = rc.field_d;
             rc.field_d = rc.field_d + 1;
@@ -189,7 +189,7 @@ final class GridPoint {
           var6_ref.field_Ib = var4_ref_StringLifetime1;
           var6_ref.field_Mb = (String) (var3Lifetime1);
           var6_ref.unlink(-23);
-          var7_ref = (vb) (WidgetStyleLayer.field_d.beginForward(-97));
+          var7_ref = (ContactListEntry) (WidgetStyleLayer.field_d.beginForward(-97));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7_ref != null) {
@@ -197,7 +197,7 @@ final class GridPoint {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (BufferedSocket.a(stackIn_65_0, true, var6_ref))) {
-                var7_ref = (vb) (WidgetStyleLayer.field_d.nextForward(12684));
+                var7_ref = (ContactListEntry) (WidgetStyleLayer.field_d.nextForward(12684));
                 continue;
               }
             }

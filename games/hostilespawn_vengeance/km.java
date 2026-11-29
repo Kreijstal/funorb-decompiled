@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class km extends sd {
+final class km extends PanelTextWidgetRenderer {
     static RgbSprite[] field_y;
     static RgbSprite field_z;
     static RgbSprite[] field_A;
