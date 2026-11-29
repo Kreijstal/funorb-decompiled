@@ -359,10 +359,10 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var6 = vg.field_z << 4;
           var7 = 0;
           var8 = jc.sampleFixedPointSine(var6, 125) >> 8;
-          var9 = we.a((byte) -87, var6) >> 8;
-          if (ag.field_f != -1 &&
+          var9 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) -87, var6) >> 8;
+          if (WeightedLruCache.field_f != -1 &&
             -1 != kc.field_b) {
-            var7 = -320 + ag.field_f;
+            var7 = -320 + WeightedLruCache.field_f;
             var9 = -128;
             var8 = -kc.field_b + 240;
           }

@@ -52,17 +52,17 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_p = null;
             this.field_f.position = 0;
             while (true) {
-              var4_ref = (NetworkArchiveRequest) (this.field_q.a(param2 ^ -30));
+              var4_ref = (NetworkArchiveRequest) (this.field_q.removeFirst(param2 ^ -30));
               if (var4_ref != null) {
-                this.field_o.a(var4_ref, -1089421886);
+                this.field_o.addLast(var4_ref, -1089421886);
                 continue;
               }
               break;
             }
             while (true) {
-              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_h.a(-122));
+              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_h.removeFirst(-122));
               if (var4_refLifetime1 != null) {
-                this.field_n.a(var4_refLifetime1, param2 ^ -1089421909);
+                this.field_n.addLast(var4_refLifetime1, param2 ^ -1089421909);
                 continue;
               }
               break;
@@ -179,10 +179,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
 
     final static int[] a(byte param0, int param1, int param2) {
         int var3 = jc.sampleFixedPointSine(param2, 116);
-        int var4 = we.a((byte) 75, param2);
+        int var4 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) 75, param2);
         int var5 = jc.sampleFixedPointSine(param1, 117);
         int var6 = 104 % ((53 - param0) / 58);
-        int var7 = we.a((byte) 101, param1);
+        int var7 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) 101, param1);
         int var8 = (int)((long)var5 * (long)var3 >> 16);
         int var9 = (int)((long)var7 * (long)var3 >> 16);
         int var10 = (int)((long)var4 * (long)var5 >> 16);
@@ -283,26 +283,26 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           try {
             this.field_v.checkWriteError(0);
-            var2 = (NetworkArchiveRequest) (this.field_o.b((byte) 113));
+            var2 = (NetworkArchiveRequest) (this.field_o.beginForward((byte) 113));
             while (var2 != null) {
               this.field_d.position = 0;
               this.field_d.writeByte(-11, 1);
               this.field_d.writeLong40(var2.field_j, (byte) -39);
               this.field_v.enqueueWrite((byte) -122, this.field_d.payload.length, 0, this.field_d.payload);
-              this.field_q.a(var2, -1089421886);
-              var2 = (NetworkArchiveRequest) (this.field_o.c((byte) 67));
+              this.field_q.addLast(var2, -1089421886);
+              var2 = (NetworkArchiveRequest) (this.field_o.nextForward((byte) 67));
             }
             if (param0 != 66) {
               this.sendProtocolSetup(-76);
             }
-            var2Lifetime1 = (NetworkArchiveRequest) (this.field_n.b((byte) 120));
+            var2Lifetime1 = (NetworkArchiveRequest) (this.field_n.beginForward((byte) 120));
             while (var2Lifetime1 != null) {
               this.field_d.position = 0;
               this.field_d.writeByte(-11, 0);
               this.field_d.writeLong40(var2Lifetime1.field_j, (byte) -39);
               this.field_v.enqueueWrite((byte) -103, this.field_d.payload.length, 0, this.field_d.payload);
-              this.field_h.a(var2Lifetime1, -1089421886);
-              var2Lifetime1 = (NetworkArchiveRequest) (this.field_n.c((byte) 117));
+              this.field_h.addLast(var2Lifetime1, -1089421886);
+              var2Lifetime1 = (NetworkArchiveRequest) (this.field_n.nextForward((byte) 117));
             }
             for (var2_int = 0; var2_int < 100; var2_int++) {
               var3_int = this.field_v.availableBytes(-120);
@@ -382,24 +382,24 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                       var12 = (long)var7 + ((long)var6 << 32);
                       var14 = null;
                       if (var11 != 0) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_h.b((byte) 120));
+                        var14_ref = (NetworkArchiveRequest) (this.field_h.beginForward((byte) 120));
                         while (var14_ref != null) {
                           if (~var14_ref.field_j == ~var12) {
                             decompiledFrameCompleted0 = false;
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_h.c((byte) 97));
+                          var14_ref = (NetworkArchiveRequest) (this.field_h.nextForward((byte) 97));
                         }
                         decompiledFrameRemainder0 = !(decompiledFrameCompleted0);
                       }
                       if ((decompiledFrameRemainder0) &&
                         (decompiledFrameCompleted0)) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_q.b((byte) 117));
+                        var14_ref = (NetworkArchiveRequest) (this.field_q.beginForward((byte) 117));
                         while (var14_ref != null) {
                           if (var12 == var14_ref.field_j) {
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_q.c((byte) 71));
+                          var14_ref = (NetworkArchiveRequest) (this.field_q.nextForward((byte) 71));
                         }
                       }
                       if (var14_ref == null) {

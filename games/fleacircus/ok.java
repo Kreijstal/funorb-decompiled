@@ -31,13 +31,13 @@ final class ok extends wi {
     final boolean a(byte param0) {
         if (param0 < 67) {
           this.c(-58);
-          if (this.field_C > ag.field_f) {
+          if (this.field_C > WeightedLruCache.field_f) {
             return false;
           }
           if (this.field_H > kc.field_b) {
             return false;
           }
-          if (ag.field_f > this.field_C + this.field_G) {
+          if (WeightedLruCache.field_f > this.field_C + this.field_G) {
             return false;
           }
           if (this.field_H + this.field_z >= kc.field_b) {
@@ -45,13 +45,13 @@ final class ok extends wi {
           }
           return false;
         }
-        if (this.field_C > ag.field_f) {
+        if (this.field_C > WeightedLruCache.field_f) {
           return false;
         }
         if (this.field_H > kc.field_b) {
           return false;
         }
-        if (ag.field_f > this.field_C + this.field_G) {
+        if (WeightedLruCache.field_f > this.field_C + this.field_G) {
           return false;
         }
         if (this.field_H + this.field_z >= kc.field_b) {

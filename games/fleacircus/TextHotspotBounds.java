@@ -14,7 +14,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static RgbSprite field_o;
 
     final static void a(byte param0, int param1, int param2, int param3, int param4) {
-        we.a(param0 - 7);
+        IntrusiveDequeCursor.saveCurrentRasterState(param0 - 7);
         SoftwareRasterizer.intersectClip(param2, param4, param1, param3);
         if (param0 != -52) {
           TextHotspotBounds.a((byte) -106);
@@ -41,10 +41,10 @@ final class TextHotspotBounds extends IntrusiveNode {
         this.field_n = param3;
     }
 
-    final static jd c(byte param0) {
+    final static WidgetTheme c(byte param0) {
         if (null == ll.field_n) {
-          ll.field_n = new jd();
-          ll.field_n.a(ug.field_e, true);
+          ll.field_n = new WidgetTheme();
+          ll.field_n.initializeWidgetStyles(ug.field_e, true);
           ll.field_n.field_a = nb.field_c;
           ll.field_n.field_b = 7697781;
           ll.field_n.field_k = 14;
@@ -74,7 +74,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             TextHotspotBounds.a((byte) 55, -95, -74, 14, 24);
           }
           if (null != hh.field_b) {
-            jd.a(param2, 1048576, (byte) 102, param3, param1);
+            WidgetTheme.switchMusicTrack(param2, 1048576, (byte) 102, param3, param1);
           }
           if (DebouncedFieldValidator.field_h == null) {
             return;

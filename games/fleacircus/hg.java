@@ -65,8 +65,8 @@ final class hg extends IntrusiveNode {
         if (param0 > -74) {
           hg.a(15);
         }
-        dh.field_d = dh.field_d - ag.field_f;
-        se.field_b = se.field_b + ag.field_f;
+        dh.field_d = dh.field_d - WeightedLruCache.field_f;
+        se.field_b = se.field_b + WeightedLruCache.field_f;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -101,7 +101,7 @@ final class hg extends IntrusiveNode {
         if (param0 != 0) {
           hg.a(127);
         }
-        hb.field_t = param1;
+        StatefulWidgetPainter.field_t = param1;
         IndexedSpriteState.field_f = param3;
         SpriteGeometry.field_y = param2;
     }

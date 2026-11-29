@@ -44,7 +44,7 @@ final class fg extends IntrusiveNode {
           MenuSelectionInput.field_g = 0;
           ModalDialog.field_H = 0;
           ue.field_d = 4;
-          we.field_c = 0;
+          IntrusiveDequeCursor.field_c = 0;
           oe.field_a = 0;
           for (var2 = 0; var2 < 40; var2++) {
             for (var3 = 0; var3 < 21; var3++) {

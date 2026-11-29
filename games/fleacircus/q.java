@@ -38,7 +38,7 @@ final class q {
         if (param0 != 8192) {
           return (ResourceArchive) null;
         }
-        return ag.a(false, param1, false, 1, true, param0 - 8191);
+        return WeightedLruCache.openCachedResourceArchive(false, param1, false, 1, true, param0 - 8191);
     }
 
     final static void a(boolean param0) {

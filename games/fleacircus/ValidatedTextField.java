@@ -15,11 +15,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 4) {
-          GameAppletShell.a(-25343, kc.field_b, ag.field_f + (-this.field_X + this.field_u));
+          GameAppletShell.a(-25343, kc.field_b, WeightedLruCache.field_f + (-this.field_X + this.field_u));
           return this.field_m;
         }
         this.field_X = 39;
-        GameAppletShell.a(-25343, kc.field_b, ag.field_f + (-this.field_X + this.field_u));
+        GameAppletShell.a(-25343, kc.field_b, WeightedLruCache.field_f + (-this.field_X + this.field_u));
         return this.field_m;
     }
 
@@ -104,7 +104,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(int param0, int param1, UiComponent param2, byte param3) {
         try {
           super.updatePointer(param0, param1, param2, (byte) -93);
-          this.field_X = ag.field_f - this.field_y - param1;
+          this.field_X = WeightedLruCache.field_f - this.field_y - param1;
           if (param3 >= -85) {
             UiComponent var6 = (UiComponent) null;
             this.updatePointer(-113, 27, (UiComponent) null, (byte) 36);

@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class we {
+final class IntrusiveDequeCursor {
     static int field_c;
     private IntrusiveNode field_a;
     private IntrusiveDeque field_b;
 
-    final static void a(int param0, int param1) {
+    final static void setSlideshowTiming(int param0, int param1) {
         ByteStorage.field_c = param0 * 100 / 150;
         ByteStorage.field_g = param0 * 400 / 150;
         int var2 = 115 % ((-69 - param1) / 53);
         ByteStorage.field_b = (param0 << 16) / 150;
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_b.sentinel.field_h;
         int var3 = -111 / ((-1 - param0) / 58);
         if (this.field_b.sentinel == var2) {
@@ -24,7 +24,7 @@ final class we {
         return var2;
     }
 
-    final IntrusiveNode a(byte param0, IntrusiveNode param1) {
+    final IntrusiveNode beginForwardAt(byte param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -63,7 +63,7 @@ final class we {
         }
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode beginBackward(byte param0) {
         IntrusiveNode var2 = this.field_b.sentinel.field_a;
         if (this.field_b.sentinel == var2) {
           this.field_a = null;
@@ -73,11 +73,11 @@ final class we {
         if (param0 == 106) {
           return var2;
         }
-        this.a(true);
+        this.nextBackward(true);
         return var2;
     }
 
-    final static void a(int param0) {
+    final static void saveCurrentRasterState(int param0) {
         uh var1 = (uh) (NetworkArchiveRequest.field_z.removeLast((byte) -60));
         if (var1 == null) {
           var1 = new uh();
@@ -90,7 +90,7 @@ final class we {
         field_c = 106;
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = this.field_a;
         if (this.field_b.sentinel == var2) {
           this.field_a = null;
@@ -105,7 +105,7 @@ final class we {
         return var2;
     }
 
-    final IntrusiveNode b(byte param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(byte param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -145,7 +145,7 @@ final class we {
         }
     }
 
-    final IntrusiveNode a(boolean param0) {
+    final IntrusiveNode nextBackward(boolean param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (!param0) {
@@ -167,7 +167,7 @@ final class we {
         return var2Lifetime1;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int lookupFixedPointCosine8192(byte param0, int param1) {
         int var2 = 71 / ((param0 - 0) / 55);
         param1 = param1 & 8191;
         if (4096 > param1) {
@@ -176,7 +176,7 @@ final class we {
         return param1 < 6144 ? -SingleChildWidgetContainer.field_D[-param1 + 6144] : SingleChildWidgetContainer.field_D[param1 - 6144];
     }
 
-    we(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {

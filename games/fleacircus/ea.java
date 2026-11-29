@@ -41,7 +41,7 @@ final class ea {
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", -28924, param1);
             } catch (Throwable throwable) {
             }
-            bf.a(32010, param1);
+            SecondaryNodeQueue.updateBrowserNavigationLinks(32010, param1);
           } catch (RuntimeException runtimeException) {
             throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ea.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

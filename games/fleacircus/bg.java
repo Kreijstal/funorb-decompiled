@@ -33,11 +33,11 @@ final class bg {
               var6 = se.a(3, fb.field_d[var3_int], true);
               var7 = DiskCacheWorker.field_b - (var6 >> 1);
               var4 = var4 + GrowableIntArray.field_c;
-              if (IntrusiveNode.a(var4, hb.field_t + (ge.field_h << 1), var6 + (AccountRequestState.field_c << 1), true, var7 - AccountRequestState.field_c, param0, param1)) {
+              if (IntrusiveNode.a(var4, StatefulWidgetPainter.field_t + (ge.field_h << 1), var6 + (AccountRequestState.field_c << 1), true, var7 - AccountRequestState.field_c, param0, param1)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + ((ge.field_h << 1) - (-GrowableIntArray.field_c - hb.field_t));
+              var4 = var4 + ((ge.field_h << 1) - (-GrowableIntArray.field_c - StatefulWidgetPainter.field_t));
             }
             var3_int++;
           }
@@ -140,11 +140,11 @@ final class bg {
     }
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (cb.field_v == ql.field_l) {
+        if (WeightedCacheEntry.field_v == ql.field_l) {
           throw new IllegalStateException();
         }
-        if (StandardContentDialog.field_ob == cb.field_v) {
-          cb.field_v = ql.field_l;
+        if (StandardContentDialog.field_ob == WeightedCacheEntry.field_v) {
+          WeightedCacheEntry.field_v = ql.field_l;
           return BoundedRandomAccessFile.field_b;
         }
         if (param0 == 56) {
@@ -156,7 +156,7 @@ final class bg {
     }
 
     final static void a(hi param0, int param1, int param2) {
-        bf.field_e.addLast(false, param0);
+        SecondaryNodeQueue.field_e.addLast(false, param0);
         if (param2 > -37) {
           return;
         }

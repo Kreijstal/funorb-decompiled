@@ -38,13 +38,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (!param0) {
           this.field_I = (IntrusiveDeque) null;
         }
-        we var2 = new we(this.field_I);
-        ModalDialog var3 = (ModalDialog) (var2.b(78));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(78));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(-71)) {
             var3.unlink(-1);
           }
-          var3 = (ModalDialog) (var2.c(-6144));
+          var3 = (ModalDialog) (var2.nextForward(-6144));
         }
         this.field_A = (UiComponent) ((Object) this.getTopOpenDialog(-75));
     }
@@ -54,11 +54,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 >= -55) {
           field_G = (el) null;
         }
-        we var2 = new we(this.field_I);
-        ModalDialog var3 = (ModalDialog) (var2.b(84));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(84));
         while (var3 != null) {
           var3.field_G = false;
-          var3 = (ModalDialog) (var2.c(-6144));
+          var3 = (ModalDialog) (var2.nextForward(-6144));
         }
         this.field_A = null;
     }
@@ -68,30 +68,30 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 >= -54) {
           this.advanceDialogs(false);
         }
-        we var2 = new we(this.field_I);
-        ModalDialog var3 = (ModalDialog) (var2.b(120));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(120));
         while (var3 != null) {
           if (var3.snapDialogAnimation(112)) {
             var3.unlink(-1);
           }
-          var3 = (ModalDialog) (var2.c(-6144));
+          var3 = (ModalDialog) (var2.nextForward(-6144));
         }
     }
 
     final ModalDialog getTopOpenDialog(int param0) {
         int var2;
-        we var3;
+        IntrusiveDequeCursor var3;
         ModalDialog var4;
         int var5;
         var5 = fleas.field_A ? 1 : 0;
         var2 = 112 % ((-10 - param0) / 51);
-        var3 = new we(this.field_I);
-        var4 = (ModalDialog) (var3.b(127));
+        var3 = new IntrusiveDequeCursor(this.field_I);
+        var4 = (ModalDialog) (var3.beginForward(127));
         while (var4 != null) {
           if (var4.field_G) {
             return var4;
           }
-          var4 = (ModalDialog) (var3.c(-6144));
+          var4 = (ModalDialog) (var3.nextForward(-6144));
         }
         return null;
     }
@@ -125,12 +125,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final UiComponent getFocusedChild(int param0) {
-        we var2;
+        IntrusiveDequeCursor var2;
         ModalDialog var3;
         int var4;
         var4 = fleas.field_A ? 1 : 0;
-        var2 = new we(this.field_I);
-        var3 = (ModalDialog) (var2.b(-59));
+        var2 = new IntrusiveDequeCursor(this.field_I);
+        var3 = (ModalDialog) (var2.beginForward(-59));
         if (param0 != 0) {
           field_E = (RgbSprite) null;
         }
@@ -138,7 +138,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.field_G) {
             return var3.getFocusedChild(-257);
           }
-          var3 = (ModalDialog) (var2.c(-6144));
+          var3 = (ModalDialog) (var2.nextForward(-6144));
         }
         return null;
     }
@@ -148,11 +148,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (null != this.field_p) {
           this.field_p.paintWidget(-117, param1, true, (UiComponent) (this), param0);
         }
-        we var5 = new we(this.field_I);
-        UiComponent var6 = (UiComponent) (var5.a((byte) 106));
+        IntrusiveDequeCursor var5 = new IntrusiveDequeCursor(this.field_I);
+        UiComponent var6 = (UiComponent) (var5.beginBackward((byte) 106));
         while (var6 != null) {
           var6.drawWidget(this.field_z + param0, this.field_y + param1, true, param3);
-          var6 = (UiComponent) (var5.a(true));
+          var6 = (UiComponent) (var5.nextBackward(true));
         }
         if (!param2) {
           ModalDialogHost.releaseDeclaredStaticReferences(69);

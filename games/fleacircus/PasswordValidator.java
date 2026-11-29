@@ -23,7 +23,7 @@ final class PasswordValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var7_int = -71 / ((48 - param5) / 49);
-          if (ql.field_l != cb.field_v) {
+          if (ql.field_l != WeightedCacheEntry.field_v) {
             return false;
           }
           var8 = new AccountCreationResultPanel(nb.field_a, param4);
@@ -32,10 +32,10 @@ final class PasswordValidator extends TextFieldValidator {
             var8.showAccountCreationConnectionFailure((byte) -114);
             return true;
           }
-          cb.field_v = wi.field_f;
+          WeightedCacheEntry.field_v = wi.field_f;
           ed.field_b = param3;
           ug.field_c = param1;
-          ag.field_e = param0;
+          WeightedLruCache.field_e = param0;
           ef.field_j = param2;
           BoundedRandomAccessFile.field_b = null;
           oa.field_o = param6;
@@ -120,7 +120,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_32_0;
           }
           if (hj.a(var6, var7, 0)) {
-            stackIn_21_0 = te.field_i;
+            stackIn_21_0 = WidgetStyleLayer.field_i;
             return stackIn_21_0;
           }
           if (DisplayMode.a((byte) -67, var6, var7)) {
@@ -131,7 +131,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_30_0 = vh.field_k;
             return stackIn_30_0;
           }
-          stackIn_28_0 = te.field_i;
+          stackIn_28_0 = WidgetStyleLayer.field_i;
           return stackIn_28_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -256,13 +256,13 @@ final class PasswordValidator extends TextFieldValidator {
               }
               var10 = stackIn_44_0;
               if (var10 != null) {
-                var10.a(-AccountRequestState.field_c + var9Lifetime1, 0, var8Lifetime1 + (AccountRequestState.field_c << 1), hb.field_t + (ge.field_h << 1), var1_int);
+                var10.a(-AccountRequestState.field_c + var9Lifetime1, 0, var8Lifetime1 + (AccountRequestState.field_c << 1), StatefulWidgetPainter.field_t + (ge.field_h << 1), var1_int);
               }
               var1_int = var1_int + ge.field_h;
             }
             if (var5 >= 0) {
               lj.field_a.drawString(var7, var9Lifetime1, SpriteGeometry.field_y + var1_int, var6, -1);
-              var1_int = var1_int + (ge.field_h + GrowableIntArray.field_c + hb.field_t);
+              var1_int = var1_int + (ge.field_h + GrowableIntArray.field_c + StatefulWidgetPainter.field_t);
             } else {
               pb.field_e.drawString(var7, var9Lifetime1, var1_int + kh.field_g, var6, -1);
               var1_int = var1_int + IndexedSpriteState.field_f;

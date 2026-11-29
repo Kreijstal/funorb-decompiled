@@ -1085,7 +1085,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("tocustomersupport", 0);
                 if (null != var2) {
-                  cb.field_s = ab.a(0, var2);
+                  WeightedCacheEntry.field_s = ab.a(0, var2);
                 }
                 var2 = ad.a("changedisplayname", 0);
                 if (null != var2) {
@@ -1655,7 +1655,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_alert_passcontainsname", 0);
                 if (null != var2) {
-                  te.field_i = ab.a(0, var2);
+                  WidgetStyleLayer.field_i = ab.a(0, var2);
                 }
                 var2 = ad.a("create_alert_passcontainsemail", 0);
                 if (var2 != null) {
@@ -1799,7 +1799,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("waitingfor_graphics", 0);
                 if (var2 != null) {
-                  bf.field_f = ab.a(0, var2);
+                  SecondaryNodeQueue.field_f = ab.a(0, var2);
                 }
                 var2 = ad.a("waitingfor_models", 0);
                 if (null != var2) {
@@ -1899,7 +1899,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("unpacking_music", 0);
                 if (var2 != null) {
-                  cb.field_q = ab.a(0, var2);
+                  WeightedCacheEntry.field_q = ab.a(0, var2);
                 }
                 var2 = ad.a("unpacking_levels", 0);
                 if (null != var2) {
@@ -1931,7 +1931,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("sound_colon", 0);
                 if (var2 != null) {
-                  pj.field_z = ab.a(0, var2);
+                  StrongCacheEntry.field_z = ab.a(0, var2);
                 }
                 var2 = ad.a("music_colon", 0);
                 if (var2 != null) {
@@ -2597,7 +2597,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("benefits_price", 0);
                 if (null != var2) {
-                  hb.field_q = ab.a(0, var2);
+                  StatefulWidgetPainter.field_q = ab.a(0, var2);
                 }
                 var2 = ad.a("members_expansion_benefits,0", 0);
                 if (var2 != null) {
@@ -2942,7 +2942,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("discard", 0);
                 if (var2 != null) {
-                  pj.field_y = ab.a(0, var2);
+                  StrongCacheEntry.field_y = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin4,1", 0);
                 if (null != var2) {

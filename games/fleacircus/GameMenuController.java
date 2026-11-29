@@ -81,7 +81,7 @@ final class GameMenuController {
         if (this.field_i == 3) {
           var3 = 2;
         }
-        this.field_b.initializeSelection(this.findMenuOptionAt(ag.field_f, kc.field_b, (byte) -57), var3, param0, -60);
+        this.field_b.initializeSelection(this.findMenuOptionAt(WeightedLruCache.field_f, kc.field_b, (byte) -57), var3, param0, -60);
         this.field_f = -1;
         if (this.field_i == 7) {
           DiskArchiveRequest.a(param0, false);
@@ -356,12 +356,12 @@ final class GameMenuController {
                 ResourceArchive.field_j[var9]) {
                 stackIn_16_0 = mf.field_g;
               } else {
-                stackIn_16_0 = cb.field_u;
+                stackIn_16_0 = WeightedCacheEntry.field_u;
               }
               ((RgbSprite) (Object) stackIn_16_0).drawQuarterSizeAveraged(var4, var5);
             }
-            if (ag.field_f >= var4 &&
-              32 + var4 >= ag.field_f &&
+            if (WeightedLruCache.field_f >= var4 &&
+              32 + var4 >= WeightedLruCache.field_f &&
               kc.field_b >= var5 &&
               32 + var5 >= kc.field_b) {
               SoftwareRasterizer.drawRoundedRectangleOutline(-3 + var4, var5 - 3, 37, 37, 6, 8421504);
@@ -433,10 +433,10 @@ final class GameMenuController {
           if (var10 != 0) {
             il.field_d[var8].draw(420, 252);
           } else if (0 < MusicPatch.field_q) {
-            cb.field_u.draw(420, 252);
+            WeightedCacheEntry.field_u.draw(420, 252);
           } else {
             if (!ResourceArchive.field_j[var8]) {
-              stackIn_70_0 = cb.field_u;
+              stackIn_70_0 = WeightedCacheEntry.field_u;
             } else {
               stackIn_70_0 = mf.field_g;
             }
@@ -645,7 +645,7 @@ final class GameMenuController {
             SoftwareRasterizer.fillRectangle(var4 + 13, var5 + 14, var6, var7, 1);
             MatchingFieldValidator.field_p.drawCentred(FullscreenNoticeType.field_b, 25 + var4 + 13, 30 + var5 + 14, 0, -1);
             MatchingFieldValidator.field_p.drawCentred(FullscreenNoticeType.field_b, var6 + var4 - 12, -15 + (var5 - (-var7 - 14)), 0, -1);
-            cb.field_u.drawHalfSize(var8_int, var9_int);
+            WeightedCacheEntry.field_u.drawHalfSize(var8_int, var9_int);
           } else {
             IntHashTable.field_b.drawQuarterSizeAveraged(var4 + 13, var5 + 14);
           }
@@ -776,10 +776,10 @@ final class GameMenuController {
           var18.drawRightAligned(var8, ModalDialogHost.field_G.field_l, var15, var12, -1);
         } else {
           if (13 == var7) {
-            cb.field_w.field_l = (-ia.field_t[this.field_i] + ia.field_l[this.field_i]) / 2 + ia.field_t[this.field_i] - 20;
-            cb.field_w.field_a = var15 - 13;
-            cb.field_w.c((byte) 72);
-            var18.drawRightAligned(var8, cb.field_w.field_l, var15, var12, -1);
+            WeightedCacheEntry.field_w.field_l = (-ia.field_t[this.field_i] + ia.field_l[this.field_i]) / 2 + ia.field_t[this.field_i] - 20;
+            WeightedCacheEntry.field_w.field_a = var15 - 13;
+            WeightedCacheEntry.field_w.c((byte) 72);
+            var18.drawRightAligned(var8, WeightedCacheEntry.field_w.field_l, var15, var12, -1);
           } else {
             var18.drawCentred(var8, var6 + (var9 >> 1), var15, var12, -1);
           }
@@ -880,11 +880,11 @@ final class GameMenuController {
                               DualLinkNode.a((byte) 93);
                             }
                             if (this.field_b.isPointerHeld(false)) {
-                              cb.field_w.c(94);
-                              if (cb.field_w.field_g) {
-                                lg.a(-119, cb.field_w.field_A);
+                              WeightedCacheEntry.field_w.c(94);
+                              if (WeightedCacheEntry.field_w.field_g) {
+                                lg.a(-119, WeightedCacheEntry.field_w.field_A);
                               } else {
-                                if (cb.field_w.field_l <= ag.field_f) {
+                                if (WeightedCacheEntry.field_w.field_l <= WeightedLruCache.field_f) {
                                   lg.a(-107, 256);
                                 } else {
                                   lg.a(-118, 0);
@@ -892,7 +892,7 @@ final class GameMenuController {
                               }
                             }
                             if (var4 != CrossfadingMidiPcmStream.field_D) {
-                              cb.field_w.field_A = CrossfadingMidiPcmStream.field_D;
+                              WeightedCacheEntry.field_w.field_A = CrossfadingMidiPcmStream.field_D;
                               ik.a(FrameTimer.field_b[1], (byte) -84);
                               break regionExit1;
                             }
@@ -1097,7 +1097,7 @@ final class GameMenuController {
                             if (ModalDialogHost.field_G.field_g) {
                               ia.a(true, ModalDialogHost.field_G.field_A);
                             } else {
-                              if (ModalDialogHost.field_G.field_l <= ag.field_f) {
+                              if (ModalDialogHost.field_G.field_l <= WeightedLruCache.field_f) {
                                 ia.a(true, 256);
                               } else {
                                 ia.a(true, 0);
@@ -1226,7 +1226,7 @@ final class GameMenuController {
           }
           oa.a(ImageProducerRasterBuffer.field_m, false, 126);
         }
-        this.field_b.updatePointerSelection(112, this.findMenuOptionAt(pb.field_d, ob.field_e, (byte) 41), this.findMenuOptionAt(ag.field_f, kc.field_b, (byte) 103));
+        this.field_b.updatePointerSelection(112, this.findMenuOptionAt(pb.field_d, ob.field_e, (byte) 41), this.findMenuOptionAt(WeightedLruCache.field_f, kc.field_b, (byte) 103));
         if (param0 != 26) {
           this.drawMenuPreviewSprite(-77, 70);
         }

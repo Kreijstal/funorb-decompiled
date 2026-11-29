@@ -125,7 +125,7 @@ final class ed {
             var2Lifetime1 = SoftwareRasterizer.field_d;
             var3Lifetime1 = SoftwareRasterizer.field_k;
             SoftwareRasterizer.saveClip(ab.field_c);
-            var14 = ModalDialog.substituteIndexedPlaceholders(hb.field_q, new String[]{SoundCache.field_g[di.field_d]}, true);
+            var14 = ModalDialog.substituteIndexedPlaceholders(StatefulWidgetPainter.field_q, new String[]{SoundCache.field_g[di.field_d]}, true);
             var5 = ql.field_k.maxLineWidth(var14, WhirlpoolHasher.field_m);
             var6Lifetime1 = ql.field_k.textHeight(var14, WhirlpoolHasher.field_m, ql.field_k.field_K + ql.field_k.field_H);
             var7Lifetime1 = MidiPcmStream.field_V + (WhirlpoolHasher.field_m - var5) / 2;
@@ -245,13 +245,13 @@ final class ed {
             stackIn_46_0 = 40;
             stackIn_46_1 = 40;
             stackIn_46_2 = false;
-            stackIn_46_3 = bf.field_b;
+            stackIn_46_3 = SecondaryNodeQueue.field_b;
             if (LoginPanel.field_G.field_k != 0) {
               stackIn_47_4 = 3;
             } else {
               stackIn_47_4 = 4;
             }
-            var2Lifetime4 = stackIn_46_0 + (stackIn_46_1 * jd.a(stackIn_46_2, stackIn_46_3 << stackIn_47_4) >> 16);
+            var2Lifetime4 = stackIn_46_0 + (stackIn_46_1 * WidgetTheme.lookupFixedPointSine(stackIn_46_2, stackIn_46_3 << stackIn_47_4) >> 16);
             if (var2Lifetime4 > 0) {
               vj.field_c.drawAdditive(230, 389, var2Lifetime4);
               vj.field_c.drawAdditive(232, 389, var2Lifetime4);
@@ -287,17 +287,17 @@ final class ed {
             TextHotspotBounds.field_o.draw(586, var1_int);
             if (kc.field_b > var1_int &&
               kc.field_b < MouseWheelInput.field_f.field_t + var1_int) {
-              var2Lifetime5 = (40 * jd.a(false, bf.field_b << 4) >> 16) + 40;
+              var2Lifetime5 = (40 * WidgetTheme.lookupFixedPointSine(false, SecondaryNodeQueue.field_b << 4) >> 16) + 40;
               if (var2Lifetime5 > 0) {
-                if (269 - MouseWheelInput.field_f.field_w < ag.field_f &&
-                  ag.field_f < 269) {
+                if (269 - MouseWheelInput.field_f.field_w < WeightedLruCache.field_f &&
+                  WeightedLruCache.field_f < 269) {
                   MouseWheelInput.field_f.drawAdditive(269 - (MouseWheelInput.field_f.field_x + 1), var1_int - 1, var2Lifetime5);
                   MouseWheelInput.field_f.drawAdditive(1 + (-MouseWheelInput.field_f.field_x + 269), -1 + var1_int, var2Lifetime5);
                   MouseWheelInput.field_f.drawAdditive(-MouseWheelInput.field_f.field_x + 268, 1 + var1_int, var2Lifetime5);
                   MouseWheelInput.field_f.drawAdditive(1 + (-MouseWheelInput.field_f.field_x + 269), var1_int + 1, var2Lifetime5);
                 } else {
-                  if (ag.field_f > 586 &&
-                    ag.field_f < 586 + MouseWheelInput.field_f.field_w) {
+                  if (WeightedLruCache.field_f > 586 &&
+                    WeightedLruCache.field_f < 586 + MouseWheelInput.field_f.field_w) {
                     TextHotspotBounds.field_o.drawAdditive(585, var1_int - 1, var2Lifetime5);
                     TextHotspotBounds.field_o.drawAdditive(587, var1_int - 1, var2Lifetime5);
                     TextHotspotBounds.field_o.drawAdditive(585, 1 + var1_int, var2Lifetime5);
@@ -358,7 +358,7 @@ final class ed {
           var2 = new RgbSprite(param0.getFileByName(0, "", "final_frame.jpg"), (java.awt.Component) ((Object) ol.field_e));
           var3 = var2.field_w;
           var4 = var2.field_t;
-          we.a(-66);
+          IntrusiveDequeCursor.saveCurrentRasterState(-66);
           MenuSelectionInput.field_e = new RgbSprite(var3, 3 * var4 / 4);
           MenuSelectionInput.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

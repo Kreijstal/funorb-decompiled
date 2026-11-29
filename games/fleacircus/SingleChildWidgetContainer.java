@@ -90,12 +90,12 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             if (0 <= param1) {
               decompiledFrameRemainder0 = (ResourceArchive.field_k == fh.field_b);
               if ((decompiledFrameRemainder0) && (ud.field_b.position == 0 &&
-                lj.correctedCurrentTimeMillis((byte) -116) > jd.field_n + 10000L)) {
+                lj.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L)) {
                 ud.field_b.e(8, param1);
               }
             } else {
               if (ud.field_b.position == 0 &&
-                lj.correctedCurrentTimeMillis((byte) -116) > jd.field_n + 10000L) {
+                lj.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L) {
                 ud.field_b.e(8, param1);
               }
             }
@@ -103,7 +103,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
               if (ud.field_b.position > 0) {
                 try {
                   sg.field_h.enqueueWrite((byte) -97, ud.field_b.position, 0, ud.field_b.payload);
-                  jd.field_n = lj.correctedCurrentTimeMillis((byte) -82);
+                  WidgetTheme.field_n = lj.correctedCurrentTimeMillis((byte) -82);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;

@@ -20,7 +20,7 @@ final class df {
           EditableTextField.field_S = EditableTextField.field_S + 1;
           if (~kb.field_r == param0 &&
             ArchiveIndex.field_a == -1) {
-            kb.field_r = ag.field_f;
+            kb.field_r = WeightedLruCache.field_f;
             ArchiveIndex.field_a = kc.field_b;
           }
           boolean decompiledFrameRemainder0 = true;

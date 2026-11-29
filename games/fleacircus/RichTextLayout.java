@@ -158,7 +158,7 @@ final class RichTextLayout extends TextLayout {
             }
           }
           var9Lifetime1 = var17.field_t;
-          we.a(-111);
+          IntrusiveDequeCursor.saveCurrentRasterState(-111);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k);
           var15 = new RgbSprite(var9Lifetime1, var9Lifetime1);

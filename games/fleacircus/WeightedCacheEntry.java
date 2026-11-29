@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class cb extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     int field_r;
     static java.awt.Frame field_t;
     static String field_q;
@@ -10,11 +10,11 @@ abstract class cb extends DualLinkNode {
     static el field_w;
     static String field_s;
 
-    abstract Object g(int param0);
+    abstract Object getValue(int param0);
 
-    abstract boolean c(byte param0);
+    abstract boolean isSoftReference(byte param0);
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] buildSolidNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
         RgbSprite dupTemp$0 = ContentTransitionDialog.c(102, param3, param0);
@@ -59,7 +59,7 @@ abstract class cb extends DualLinkNode {
               int var6 = -73 / ((-61 - param0) / 43);
             } catch (Throwable throwable) {
             }
-            bf.a(32010, param2);
+            SecondaryNodeQueue.updateBrowserNavigationLinks(32010, param2);
           } catch (RuntimeException runtimeException) {
             throw pf.wrapClientException((Throwable) ((Object) runtimeException), "cb.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -70,11 +70,11 @@ abstract class cb extends DualLinkNode {
         }
     }
 
-    cb(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_r = param0;
     }
 
-    final static String a(String param0, String param1, ResourceArchive param2, byte param3) {
+    final static String formatArchiveLoadingProgress(String param0, String param1, ResourceArchive param2, byte param3) {
         RuntimeException var4 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -88,7 +88,7 @@ abstract class cb extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 13) {
-            cb.a(-76, -116, -108, 42, -102);
+            WeightedCacheEntry.buildSolidNineSliceFrame(-76, -116, -108, 42, -102);
           }
           if (!param2.ensureIndexLoaded((byte) -120)) {
             stackIn_5_0 = (String) (param0);

@@ -179,18 +179,18 @@ final class el extends wi {
           var4 = var4 + this.field_u.field_e;
         }
         if (null != this.field_v) {
-          var2 = var2 != 0 | this.field_v.containsOpaquePixel(var3, this.field_a, ag.field_f, kc.field_b) ? 1 : 0;
+          var2 = var2 != 0 | this.field_v.containsOpaquePixel(var3, this.field_a, WeightedLruCache.field_f, kc.field_b) ? 1 : 0;
           var3 = var3 + this.field_v.field_c;
         }
         if (param0 > 67) {
           stackIn_40_0 = var2;
-          if (ag.field_f >= var3) {
+          if (WeightedLruCache.field_f >= var3) {
             var2 = stackIn_40_0 | 1;
           } else {
             if (kc.field_b >= this.field_a) {
               var2 = stackIn_40_0 | 1;
             } else {
-              if (-var4 + this.field_n >= ag.field_f) {
+              if (-var4 + this.field_n >= WeightedLruCache.field_f) {
                 stackIn_48_0 = stackIn_40_0;
                 stackIn_48_1 = 1;
                 var2 = stackIn_48_0 | stackIn_48_1;
@@ -206,13 +206,13 @@ final class el extends wi {
         } else {
           this.field_z = (IndexedSprite) null;
           stackIn_13_0 = var2;
-          if (ag.field_f >= var3) {
+          if (WeightedLruCache.field_f >= var3) {
             var2 = stackIn_13_0 | 1;
           } else {
             if (kc.field_b >= this.field_a) {
               var2 = stackIn_13_0 | 1;
             } else {
-              if (-var4 + this.field_n >= ag.field_f) {
+              if (-var4 + this.field_n >= WeightedLruCache.field_f) {
                 stackIn_21_0 = stackIn_13_0;
                 stackIn_21_1 = 1;
                 var2 = stackIn_21_0 | stackIn_21_1;
@@ -228,7 +228,7 @@ final class el extends wi {
         }
         var3 = var3 + (this.field_n - var4);
         if (null != this.field_u) {
-          var2 = var2 != 0 | this.field_u.containsOpaquePixel(var3, this.field_a, ag.field_f, kc.field_b) ? 1 : 0;
+          var2 = var2 != 0 | this.field_u.containsOpaquePixel(var3, this.field_a, WeightedLruCache.field_f, kc.field_b) ? 1 : 0;
         }
         return var2 != 0;
     }
@@ -290,7 +290,7 @@ final class el extends wi {
             }
             return;
           }
-          var3 = ag.field_f - this.field_l;
+          var3 = WeightedLruCache.field_f - this.field_l;
           if (this.field_x) {
             var3 = var3 + (this.field_n / (-this.field_q + this.field_t) >> 1);
             this.field_x = true;
@@ -366,7 +366,7 @@ final class el extends wi {
             }
             return;
           }
-          var3Lifetime1 = ag.field_f - this.field_l;
+          var3Lifetime1 = WeightedLruCache.field_f - this.field_l;
           if (this.field_x) {
             var3Lifetime1 = var3Lifetime1 + (this.field_n / (-this.field_q + this.field_t) >> 1);
             this.field_x = true;
@@ -441,7 +441,7 @@ final class el extends wi {
             }
             return;
           }
-          var3Lifetime2 = ag.field_f - this.field_l;
+          var3Lifetime2 = WeightedLruCache.field_f - this.field_l;
           if (this.field_x) {
             var3Lifetime2 = var3Lifetime2 + (this.field_n / (-this.field_q + this.field_t) >> 1);
             this.field_x = true;
@@ -476,7 +476,7 @@ final class el extends wi {
           return;
         }
         if (this.field_x) {
-          var3Lifetime3 = ag.field_f - this.field_l;
+          var3Lifetime3 = WeightedLruCache.field_f - this.field_l;
           if (!this.field_x) {
             if (0 > var3Lifetime3) {
               this.field_g = false;
@@ -511,7 +511,7 @@ final class el extends wi {
           this.field_A = this.field_t;
           return;
         }
-        var3Lifetime4 = ag.field_f - this.field_l;
+        var3Lifetime4 = WeightedLruCache.field_f - this.field_l;
         if (!this.field_x) {
           if (0 > var3Lifetime4) {
             this.field_g = false;

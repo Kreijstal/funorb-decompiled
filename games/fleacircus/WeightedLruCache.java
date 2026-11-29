@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ag {
+final class WeightedLruCache {
     private IterableNodeHashTable field_b;
     private int field_g;
     private SecondaryNodeDeque field_c;
@@ -12,9 +12,9 @@ final class ag {
     static int field_f;
     static volatile boolean field_a;
 
-    final void a(Object param0, byte param1, long param2) {
+    final void put(Object param0, byte param1, long param2) {
         try {
-          this.a(1, param2, param0, -127);
+          this.putWeighted(1, param2, param0, -127);
           if (param1 != -122) {
             field_a = true;
           }
@@ -23,43 +23,43 @@ final class ag {
         }
     }
 
-    private final void a(int param0, long param1, Object param2, int param3) {
-        cb var6 = null;
-        pj var7 = null;
+    private final void putWeighted(int param0, long param1, Object param2, int param3) {
+        WeightedCacheEntry var6 = null;
+        StrongCacheEntry var7 = null;
         int var8 = fleas.field_A ? 1 : 0;
         try {
           if (param0 > this.field_g) {
             throw new IllegalStateException();
           }
-          this.a(param1, (byte) 94);
+          this.removeByKey(param1, (byte) 94);
           this.field_d = this.field_d - param0;
           while (this.field_d < 0) {
-            var6 = (cb) (this.field_c.removeFirst(-27593));
-            this.a(var6, 28);
+            var6 = (WeightedCacheEntry) (this.field_c.removeFirst(-27593));
+            this.removeEntry(var6, 28);
           }
           int var6_int = -125 % ((48 - param3) / 46);
-          var7 = new pj(param2, param0);
+          var7 = new StrongCacheEntry(param2, param0);
           this.field_b.put(param1, var7, (byte) 43);
           this.field_c.addLast(-99, var7);
-          ((cb) ((Object) var7)).field_j = 0L;
+          ((WeightedCacheEntry) ((Object) var7)).field_j = 0L;
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ag.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    private final void a(long param0, byte param1) {
+    private final void removeByKey(long param0, byte param1) {
         if (param1 != 94) {
           return;
         }
-        cb var4 = (cb) (this.field_b.get(true, param0));
-        this.a(var4, 13);
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_b.get(true, param0));
+        this.removeEntry(var4, 13);
     }
 
-    private ag() throws Throwable {
+    private WeightedLruCache() throws Throwable {
         throw new Error();
     }
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, int param3, boolean param4, int param5) {
+    final static ResourceArchive openCachedResourceArchive(boolean param0, int param1, boolean param2, int param3, boolean param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -85,7 +85,7 @@ final class ag {
               var7 = new SectorCacheStore(param1, MouseInputHandler.field_c, mc.field_c[param1], 2097152);
             }
             if (param5 != 1) {
-              ag.resetStaticState(7);
+              WeightedLruCache.resetStaticState(7);
             }
             var8 = ByteArrayPoolSupport.field_e.getOrCreateArchiveSource(28742, param2, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param1);
             if (param0) {
@@ -105,23 +105,23 @@ final class ag {
         }
     }
 
-    final Object a(byte param0, long param1) {
-        pj var7 = null;
-        cb var8 = (cb) (this.field_b.get(true, param1));
+    final Object get(byte param0, long param1) {
+        StrongCacheEntry var7 = null;
+        WeightedCacheEntry var8 = (WeightedCacheEntry) (this.field_b.get(true, param1));
         int var5 = 60 / ((-15 - param0) / 34);
         if (var8 == null) {
           return null;
         }
-        Object var6 = var8.g(5);
+        Object var6 = var8.getValue(5);
         if (var6 != null) {
-          if (!var8.c((byte) -52)) {
+          if (!var8.isSoftReference((byte) -52)) {
             this.field_c.addLast(-123, var8);
             var8.field_j = 0L;
           } else {
-            var7 = new pj(var6, var8.field_r);
+            var7 = new StrongCacheEntry(var6, var8.field_r);
             this.field_b.put(var8.field_c, var7, (byte) 43);
             this.field_c.addLast(-36, var7);
-            ((cb) ((Object) var7)).field_j = 0L;
+            ((WeightedCacheEntry) ((Object) var7)).field_j = 0L;
             var8.unlink(-1);
             var8.unlinkSecondary(90);
           }
@@ -142,7 +142,7 @@ final class ag {
         field_e = null;
     }
 
-    private final void a(cb param0, int param1) {
+    private final void removeEntry(WeightedCacheEntry param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

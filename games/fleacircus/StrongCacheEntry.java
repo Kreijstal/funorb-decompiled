@@ -3,20 +3,20 @@
  */
 import java.io.*;
 
-final class pj extends cb {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_y;
     static String field_z;
     private Object field_A;
     static int[] field_x;
 
-    final boolean c(byte param0) {
+    final boolean isSoftReference(byte param0) {
         if (param0 >= -11) {
           return true;
         }
         return false;
     }
 
-    final static void e(byte param0) {
+    final static void handleRankingResponsePacket(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -125,7 +125,7 @@ final class pj extends cb {
         }
     }
 
-    pj(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_A = param0;
@@ -141,7 +141,7 @@ final class pj extends cb {
         int var1 = 88 / ((-41 - param0) / 58);
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void drawGradientRectangleOutline(byte param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -169,7 +169,7 @@ final class pj extends cb {
             SoftwareRasterizer.field_a[param1 + ((param2 + var7) * SoftwareRasterizer.field_d + param3)] = var9;
           }
           if (param0 != 127) {
-            pj.discardDeclaredStaticReferences(100);
+            StrongCacheEntry.discardDeclaredStaticReferences(100);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -179,7 +179,7 @@ final class pj extends cb {
         }
     }
 
-    final static void d(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var1_int = 0;
           IOException iOException = null;
@@ -232,7 +232,7 @@ final class pj extends cb {
         }
     }
 
-    final Object g(int param0) {
+    final Object getValue(int param0) {
         if (param0 != 5) {
           return (Object) null;
         }

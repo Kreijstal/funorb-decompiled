@@ -43,10 +43,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
     final static void a(boolean param0, boolean param1) {
         ib.field_g = 0;
         ql.field_o = 0;
-        bf.field_b = 0;
+        SecondaryNodeQueue.field_b = 0;
         BufferedSocket.field_i = ByteStorage.field_c;
         LoginPanel.field_G = new MenuSelectionInput(2);
-        LoginPanel.field_G.initializeSelection(ProxyAuthenticationRequiredException.a(kc.field_b, param1, ag.field_f), -1, param0, -81);
+        LoginPanel.field_G.initializeSelection(ProxyAuthenticationRequiredException.a(kc.field_b, param1, WeightedLruCache.field_f), -1, param0, -81);
     }
 
     final static int a(int param0, int param1) {

@@ -34,7 +34,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var4_ref_mk = jd.pollAccountNameCheck(param1, 8947848);
+            var4_ref_mk = WidgetTheme.pollAccountNameCheck(param1, 8947848);
             if (var4_ref_mk == null) {
               return null;
             }
@@ -167,7 +167,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var3 = jd.pollAccountNameCheck(param1, 8947848);
+            var3 = WidgetTheme.pollAccountNameCheck(param1, 8947848);
             if (var3 != null &&
               null == var3.message) {
               this.nameAvailable = var3.success;

@@ -19,7 +19,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     final static void a(RgbSprite param0, int param1) {
         try {
-          we.a(-68);
+          IntrusiveDequeCursor.saveCurrentRasterState(-68);
           if (param1 != 45) {
             field_l = 45;
           }

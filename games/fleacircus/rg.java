@@ -92,7 +92,7 @@ final class rg extends ef {
             dh.field_b[var1_int] = ConfirmedEmailAvailabilityValidator.field_o;
             ge.field_a[var1_int] = -4;
             cl.field_d[var1_int] = 0;
-            jd.field_o[var1_int] = 0;
+            WidgetTheme.field_o[var1_int] = 0;
             nb.field_b = 0;
             qg.field_c = 149;
             ViewportSizingController.field_t[var1_int] = 0;

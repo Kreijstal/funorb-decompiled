@@ -74,7 +74,7 @@ class ef extends kc {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_j == vg.field_H[var3].field_j) {
               var4 = vg.field_H[var3].b(0);
-              if (bf.field_h < ProgressMessageDialog.field_ob[var4]) {
+              if (SecondaryNodeQueue.field_h < ProgressMessageDialog.field_ob[var4]) {
                 ProgressMessageDialog.field_ob[var4] = ProgressMessageDialog.field_ob[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }

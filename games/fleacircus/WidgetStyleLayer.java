@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class te {
+final class WidgetStyleLayer {
     private boolean field_b;
     RgbSprite field_c;
     static String field_i;
@@ -12,7 +12,7 @@ final class te {
     RgbSprite[] field_g;
     private int field_d;
 
-    final void a(int param0) {
+    final void resetStyle(int param0) {
         this.field_e = -1;
         this.field_d = 0;
         this.field_a = 0;
@@ -22,7 +22,7 @@ final class te {
         this.field_g = null;
     }
 
-    final te c(int param0, int param1) {
+    final WidgetStyleLayer setVerticalContentOffset(int param0, int param1) {
         this.field_a = param1;
         if (param0 < 103) {
           this.field_c = (RgbSprite) null;
@@ -31,7 +31,7 @@ final class te {
         return this;
     }
 
-    final te a(int param0, int param1) {
+    final WidgetStyleLayer setTextShadowColor(int param0, int param1) {
         this.field_e = param0;
         if (param1 < 111) {
           field_i = (String) null;
@@ -40,15 +40,15 @@ final class te {
         return this;
     }
 
-    final te a(int param0, byte param1) {
+    final WidgetStyleLayer setTextColor(int param0, byte param1) {
         if (param1 != -75) {
-          return (te) null;
+          return (WidgetStyleLayer) null;
         }
         this.field_d = param0;
         return this;
     }
 
-    final void a(hb param0, UiComponent param1, int param2, int param3, int param4) {
+    final void drawWidgetAppearance(StatefulWidgetPainter param0, UiComponent param1, int param2, int param3, int param4) {
         BitmapFont stackIn_21_0 = null;
         String stackIn_21_1 = null;
         int stackIn_22_2 = 0;
@@ -148,17 +148,17 @@ final class te {
         }
     }
 
-    final te a(boolean param0, RgbSprite[] param1) {
+    final WidgetStyleLayer setFrameSprites(boolean param0, RgbSprite[] param1) {
         RuntimeException var3 = null;
-        te var4 = null;
+        WidgetStyleLayer var4 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            var4 = (te) null;
-            this.a((te) null, 57);
+            var4 = (WidgetStyleLayer) null;
+            this.copyStyleTo((WidgetStyleLayer) null, 57);
           }
           this.field_g = param1;
           return this;
@@ -179,11 +179,11 @@ final class te {
     public static void clearStaticReferences(boolean param0) {
         field_i = null;
         if (param0) {
-          te.clearStaticReferences(false);
+          WidgetStyleLayer.clearStaticReferences(false);
         }
     }
 
-    final void a(te param0, int param1, UiComponent param2, hb param3, int param4, int param5) {
+    final void applyStyleOverrides(WidgetStyleLayer param0, int param1, UiComponent param2, StatefulWidgetPainter param3, int param4, int param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -195,8 +195,8 @@ final class te {
         RuntimeException var7 = null;
         try {
           if (this.field_b) {
-            param0.a(param3, param2, param5 + 2, param1, param4);
-            param0.a(0);
+            param0.drawWidgetAppearance(param3, param2, param5 + 2, param1, param4);
+            param0.resetStyle(0);
           }
           if (null != this.field_c) {
             param0.field_c = this.field_c;
@@ -250,7 +250,7 @@ final class te {
         }
     }
 
-    final te a(boolean param0, byte param1) {
+    final WidgetStyleLayer setDrawPreviousLayer(boolean param0, byte param1) {
         this.field_b = param0 ? true : false;
         if (param1 > -101) {
           this.field_d = 76;
@@ -259,14 +259,14 @@ final class te {
         return this;
     }
 
-    final static void b(int param0, int param1) {
+    final static void pollAccountInterface(int param0, int param1) {
         fb.b(param0 ^ -92);
         if (param0 != 0) {
           field_i = (String) null;
         }
     }
 
-    final te a(boolean param0, int param1) {
+    final WidgetStyleLayer setHorizontalContentOffset(boolean param0, int param1) {
         if (!param0) {
           this.field_e = 73;
           this.field_h = param1;
@@ -276,7 +276,7 @@ final class te {
         return this;
     }
 
-    final void a(te param0, int param1) {
+    final void copyStyleTo(WidgetStyleLayer param0, int param1) {
         try {
           param0.field_e = this.field_e;
           param0.field_h = this.field_h;
@@ -284,7 +284,7 @@ final class te {
           param0.field_b = this.field_b;
           param0.field_f = this.field_f;
           if (param1 <= 22) {
-            this.a(-120);
+            this.resetStyle(-120);
           }
           param0.field_g = this.field_g;
           param0.field_c = this.field_c;
@@ -294,7 +294,7 @@ final class te {
         }
     }
 
-    te() {
+    WidgetStyleLayer() {
         this.field_c = null;
         this.field_f = -2147483648;
         this.field_e = -2;

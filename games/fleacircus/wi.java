@@ -23,13 +23,13 @@ abstract class wi {
         if (param0 < 67) {
           return false;
         }
-        if (this.field_l > ag.field_f) {
+        if (this.field_l > WeightedLruCache.field_f) {
           return false;
         }
         if (this.field_a > kc.field_b) {
           return false;
         }
-        if (this.field_l + this.field_n < ag.field_f) {
+        if (this.field_l + this.field_n < WeightedLruCache.field_f) {
           return false;
         }
         if (this.field_d + this.field_a >= kc.field_b) {
@@ -43,12 +43,12 @@ abstract class wi {
         PcmResampler var1Lifetime1;
         if (param0 == -14277) {
           var1 = new PcmResampler(22050, AudioOutput.field_a);
-          jd.field_q = VorbisSample.loadByName(ib.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1);
+          WidgetTheme.field_q = VorbisSample.loadByName(ib.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1);
           return;
         }
         wi.clearStaticReferences(true);
         var1Lifetime1 = new PcmResampler(22050, AudioOutput.field_a);
-        jd.field_q = VorbisSample.loadByName(ib.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1Lifetime1);
+        WidgetTheme.field_q = VorbisSample.loadByName(ib.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1Lifetime1);
     }
 
     final static DefaultTextWidgetRenderer a(int param0) {

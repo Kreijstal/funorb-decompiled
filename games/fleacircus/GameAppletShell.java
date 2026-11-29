@@ -15,7 +15,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (null != cb.field_t) {
+        if (null != WeightedCacheEntry.field_t) {
           return null;
         }
         if (sd.field_j != null &&
@@ -34,7 +34,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.applet.AppletContext stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (cb.field_t != null) {
+          if (WeightedCacheEntry.field_t != null) {
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
@@ -97,7 +97,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param1 < 71) {
             this.run();
           }
-          if (null != cb.field_t) {
+          if (null != WeightedCacheEntry.field_t) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -257,8 +257,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             decompiledFrameRemainder0 = (var5 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (cb.field_t != null) {
-              var2 = cb.field_t;
+            if (WeightedCacheEntry.field_t != null) {
+              var2 = WeightedCacheEntry.field_t;
               if (var5 != 0) {
                 if (sd.field_j != null) {
                   var2 = sd.field_j;
@@ -284,8 +284,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ol.field_e.setSize(ki.field_a, gm.field_nb);
           var3 = 81 % ((param0 - 53) / 56);
           ol.field_e.setVisible(true);
-          if (var2 == cb.field_t) {
-            var4 = cb.field_t.getInsets();
+          if (var2 == WeightedCacheEntry.field_t) {
+            var4 = WeightedCacheEntry.field_t.getInsets();
             ol.field_e.setLocation(ViewportSizingController.field_u + var4.left, rg.field_p + var4.top);
             if (var5 != 0) {
               ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
@@ -503,9 +503,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             RichTextLayout.field_e = true;
             ol.field_e.setSize(ki.field_a, gm.field_nb);
             ol.field_e.setVisible(true);
-            if (cb.field_t != null &&
+            if (WeightedCacheEntry.field_t != null &&
               null == ug.field_b) {
-              var6 = cb.field_t.getInsets();
+              var6 = WeightedCacheEntry.field_t.getInsets();
               ol.field_e.setLocation(ViewportSizingController.field_u + var6.left, rg.field_p + var6.top);
               if (fleas.field_A) {
                 ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
@@ -757,7 +757,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (cb.field_t != null) {
+          if (WeightedCacheEntry.field_t != null) {
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
@@ -789,7 +789,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.net.URL stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != cb.field_t) {
+          if (null != WeightedCacheEntry.field_t) {
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }

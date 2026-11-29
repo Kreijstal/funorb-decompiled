@@ -47,7 +47,7 @@ final class fb {
             return stackIn_18_0;
           }
           var1_intLifetime1 = -26 / ((75 - param0) / 48);
-          if (wi.field_f != cb.field_v) {
+          if (wi.field_f != WeightedCacheEntry.field_v) {
             return -1;
           }
           stackIn_22_0 = 2;

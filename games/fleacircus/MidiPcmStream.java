@@ -448,9 +448,9 @@ final class MidiPcmStream extends PcmStream {
         DualLinkNode.field_i[11] = bk.field_c;
         DualLinkNode.field_i[13] = ByteStorage.field_e;
         DualLinkNode.field_i[2] = uh.field_t;
-        DualLinkNode.field_i[12] = pj.field_z;
+        DualLinkNode.field_i[12] = StrongCacheEntry.field_z;
         DualLinkNode.field_i[3] = ji.field_b;
-        DualLinkNode.field_i[16] = pj.field_y;
+        DualLinkNode.field_i[16] = StrongCacheEntry.field_y;
         DualLinkNode.field_i[1] = uj.field_f;
         DualLinkNode.field_i[15] = DiskArchiveRequest.field_C;
         DualLinkNode.field_i[0] = PcmOutputWorker.field_a;

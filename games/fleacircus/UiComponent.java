@@ -167,7 +167,7 @@ class UiComponent extends IntrusiveNode {
           if (param3 >= -85) {
             return;
           }
-          var5_int = this.containsPointer(param0, param1, 0, ag.field_f, kc.field_b) ? 1 : 0;
+          var5_int = this.containsPointer(param0, param1, 0, WeightedLruCache.field_f, kc.field_b) ? 1 : 0;
           stackIn_5_0 = (var5_int != 0) ? 0 : 1;
           if (this.field_x) {
             stackIn_8_1 = 0;
@@ -273,7 +273,7 @@ class UiComponent extends IntrusiveNode {
                       param2 = false;
                       if (0 == kc.field_f &&
                         SpriteGeometry.field_u != 0) {
-                        this.pointerReleased((byte) 5, this, param3, ag.field_f, kc.field_b, param0);
+                        this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
                         var8 = wi.field_e;
                         if (var8 != null) {
                           if (var8.field_s instanceof WidgetDropListener) {
@@ -292,7 +292,7 @@ class UiComponent extends IntrusiveNode {
               }
               if (0 == kc.field_f &&
                 SpriteGeometry.field_u != 0) {
-                this.pointerReleased((byte) 5, this, param3, ag.field_f, kc.field_b, param0);
+                this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
                 var9 = wi.field_e;
                 var6 = var9;
                 if (var9 != null) {
@@ -316,7 +316,7 @@ class UiComponent extends IntrusiveNode {
             }
           } else {
             if (var5 != 0) {
-              this.handleWheel(param0, this, kc.field_b, -31628, ag.field_f, param3, al.field_f);
+              this.handleWheel(param0, this, kc.field_b, -31628, WeightedLruCache.field_f, param3, al.field_f);
               if (ProxySocketConnector.field_r != 0) {
                 if (this.pointerPressed(param0, true, ob.field_e, this, pb.field_d, ProxySocketConnector.field_r, param3)) {
                   param2 = false;
@@ -326,7 +326,7 @@ class UiComponent extends IntrusiveNode {
                     param2 = false;
                     if (0 == kc.field_f &&
                       SpriteGeometry.field_u != 0) {
-                      this.pointerReleased((byte) 5, this, param3, ag.field_f, kc.field_b, param0);
+                      this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
                       var12 = wi.field_e;
                       var6 = var12;
                       if (var12 != null) {
@@ -364,7 +364,7 @@ class UiComponent extends IntrusiveNode {
                 df.a(0, this.getTooltipText(4));
                 return param2;
               }
-              this.pointerReleased((byte) 5, this, param3, ag.field_f, kc.field_b, param0);
+              this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
               var13 = wi.field_e;
               var6 = var13;
               if (var13 != null) {
@@ -399,7 +399,7 @@ class UiComponent extends IntrusiveNode {
                 df.a(0, this.getTooltipText(4));
                 return param2;
               }
-              this.pointerReleased((byte) 5, this, param3, ag.field_f, kc.field_b, param0);
+              this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
               var11 = wi.field_e;
               if (var11 != null) {
                 if (var11.field_s instanceof WidgetDropListener) {
@@ -609,7 +609,7 @@ class UiComponent extends IntrusiveNode {
         }
         var5 = oe.a(param0 ^ 19007);
         if (var5 != null) {
-          DisplayNameSelectionPanel.field_M.a(param0 + 13421772, aa.field_t, var5, DebouncedFieldValidator.field_f);
+          DisplayNameSelectionPanel.field_M.drawTooltip(param0 + 13421772, aa.field_t, var5, DebouncedFieldValidator.field_f);
         }
     }
 

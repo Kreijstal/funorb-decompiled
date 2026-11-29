@@ -23,7 +23,7 @@ final class uh extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 26) {
-            stackIn_4_0 = ag.a(param2, param4, false, param0, param3, 1);
+            stackIn_4_0 = WeightedLruCache.openCachedResourceArchive(param2, param4, false, param0, param3, 1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (ResourceArchive) null;
@@ -1171,19 +1171,19 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime214 = AlphaWidgetContainer.a(0, "members_benefits_captions,0");
           if (null != var2Lifetime214) {
-            jd.field_g[0] = ab.a(0, var2Lifetime214);
+            WidgetTheme.field_g[0] = ab.a(0, var2Lifetime214);
           }
           var2Lifetime215 = AlphaWidgetContainer.a(0, "members_benefits_captions,1");
           if (null != var2Lifetime215) {
-            jd.field_g[1] = ab.a(0, var2Lifetime215);
+            WidgetTheme.field_g[1] = ab.a(0, var2Lifetime215);
           }
           var2Lifetime216 = AlphaWidgetContainer.a(0, "members_benefits_captions,2");
           if (null != var2Lifetime216) {
-            jd.field_g[2] = ab.a(0, var2Lifetime216);
+            WidgetTheme.field_g[2] = ab.a(0, var2Lifetime216);
           }
           var2Lifetime217 = AlphaWidgetContainer.a(0, "members_benefits_captions,3");
           if (var2Lifetime217 != null) {
-            jd.field_g[3] = ab.a(0, var2Lifetime217);
+            WidgetTheme.field_g[3] = ab.a(0, var2Lifetime217);
           }
           ProxyAuthenticationRequiredException.field_c = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

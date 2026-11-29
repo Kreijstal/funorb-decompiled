@@ -102,14 +102,14 @@ abstract class ByteStorage {
             ByteStorage.a(98, (MidiPcmStream) null, -46, 17, -94, (PlatformTaskDispatcher) null, (java.awt.Component) null, true);
           }
           if (var2 == null) {
-            stackIn_6_0 = bf.field_a;
+            stackIn_6_0 = SecondaryNodeQueue.field_a;
             return stackIn_6_0;
           }
           var3 = IntrusiveNodeHashTable.a((byte) -116);
           var4 = 0;
           while (true) {
             if (var3.length <= var4) {
-              stackIn_14_0 = bf.field_a;
+              stackIn_14_0 = SecondaryNodeQueue.field_a;
               return stackIn_14_0;
             }
             var5 = var3[var4];
@@ -202,7 +202,7 @@ abstract class ByteStorage {
     }
 
     static {
-        we.a(50, -128);
+        IntrusiveDequeCursor.setSlideshowTiming(50, -128);
         field_h = new int[2];
         field_e = "Music: ";
         field_f = "Passwords must be between 5 and 20 letters and numbers";

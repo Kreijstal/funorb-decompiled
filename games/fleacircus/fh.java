@@ -15,12 +15,12 @@ final class fh {
         MouseWheelInput.field_d = false;
         CachedArchiveSource.a((byte) -105, -1);
         if (param0 == -55) {
-          cb.field_v = ql.field_l;
+          WeightedCacheEntry.field_v = ql.field_l;
           StandardContentDialog.field_kb = ql.field_l;
           return;
         }
         field_b = (ed) null;
-        cb.field_v = ql.field_l;
+        WeightedCacheEntry.field_v = ql.field_l;
         StandardContentDialog.field_kb = ql.field_l;
     }
 

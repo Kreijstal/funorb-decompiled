@@ -205,7 +205,7 @@ final class FullscreenNoticeType {
             }
           }
           for (var9 = 0; nb.field_b > var9; var9++) {
-            if (1 != jd.field_o[var9] &&
+            if (1 != WidgetTheme.field_o[var9] &&
               cl.field_d[var9] == 0) {
               if (ModalDialog.field_H == 0) {
                 el.field_s[ViewportSizingController.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + dh.field_b[var9]);
@@ -251,13 +251,13 @@ final class FullscreenNoticeType {
             }
           }
           for (var9Lifetime3 = 0; var9Lifetime3 < nb.field_b; var9Lifetime3++) {
-            if (1 == jd.field_o[var9Lifetime3]) {
+            if (1 == WidgetTheme.field_o[var9Lifetime3]) {
               aj.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, dh.field_b[var9Lifetime3] - 18);
               el.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, dh.field_b[var9Lifetime3] - 2);
             }
           }
           if (ab.field_b == -1) {
-            var9Lifetime4 = ag.field_f / 16;
+            var9Lifetime4 = WeightedLruCache.field_f / 16;
             var10_int = kc.field_b / 16;
             if (var9Lifetime4 >= 0 &&
               40 > var9Lifetime4 &&

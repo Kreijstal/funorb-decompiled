@@ -189,7 +189,7 @@ final class StripedProgressWidget extends UiComponent {
             }
             var2 = 1;
           }
-          bk.field_a.updatePointerSelection(105, bg.a(pb.field_d, ob.field_e, 96), bg.a(ag.field_f, kc.field_b, 115));
+          bk.field_a.updatePointerSelection(105, bg.a(pb.field_d, ob.field_e, 96), bg.a(WeightedLruCache.field_f, kc.field_b, 115));
           if (bk.field_a.isActivationRequested(-46)) {
             var1_int = 1;
           }

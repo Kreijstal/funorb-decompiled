@@ -45,12 +45,12 @@ final class ByteArrayPoolSupport {
             if (null != IsaacRandom.field_h) {
               for (var2 = 0; a.field_g.length > var2; var2++) {
                 if (param1 == a.field_g[var2] &&
-                  pj.field_x[var2] > 0) {
-                  dupTemp$3 = pj.field_x[var2] - 1;
+                  StrongCacheEntry.field_x[var2] > 0) {
+                  dupTemp$3 = StrongCacheEntry.field_x[var2] - 1;
                   arrayValue$4 = IsaacRandom.field_h[var2];
-                  pj.field_x[var2] = dupTemp$3;
+                  StrongCacheEntry.field_x[var2] = dupTemp$3;
                   var3 = arrayValue$4[dupTemp$3];
-                  IsaacRandom.field_h[var2][pj.field_x[var2]] = null;
+                  IsaacRandom.field_h[var2][StrongCacheEntry.field_x[var2]] = null;
                   return var3;
                 }
               }
@@ -74,12 +74,12 @@ final class ByteArrayPoolSupport {
             if (null != IsaacRandom.field_h) {
               for (var2 = 0; a.field_g.length > var2; var2++) {
                 if (param1 == a.field_g[var2] &&
-                  pj.field_x[var2] > 0) {
-                  dupTemp$7 = pj.field_x[var2] - 1;
+                  StrongCacheEntry.field_x[var2] > 0) {
+                  dupTemp$7 = StrongCacheEntry.field_x[var2] - 1;
                   arrayValue$8 = IsaacRandom.field_h[var2];
-                  pj.field_x[var2] = dupTemp$7;
+                  StrongCacheEntry.field_x[var2] = dupTemp$7;
                   var3 = arrayValue$8[dupTemp$7];
-                  IsaacRandom.field_h[var2][pj.field_x[var2]] = null;
+                  IsaacRandom.field_h[var2][StrongCacheEntry.field_x[var2]] = null;
                   return var3;
                 }
               }
@@ -105,12 +105,12 @@ final class ByteArrayPoolSupport {
             if (null != IsaacRandom.field_h) {
               for (var2 = 0; a.field_g.length > var2; var2++) {
                 if (param1 == a.field_g[var2] &&
-                  pj.field_x[var2] > 0) {
-                  dupTemp$16 = pj.field_x[var2] - 1;
+                  StrongCacheEntry.field_x[var2] > 0) {
+                  dupTemp$16 = StrongCacheEntry.field_x[var2] - 1;
                   arrayValue$17 = IsaacRandom.field_h[var2];
-                  pj.field_x[var2] = dupTemp$16;
+                  StrongCacheEntry.field_x[var2] = dupTemp$16;
                   var3 = arrayValue$17[dupTemp$16];
-                  IsaacRandom.field_h[var2][pj.field_x[var2]] = null;
+                  IsaacRandom.field_h[var2][StrongCacheEntry.field_x[var2]] = null;
                   return var3;
                 }
               }
@@ -127,12 +127,12 @@ final class ByteArrayPoolSupport {
               if (null != IsaacRandom.field_h) {
                 for (var2 = 0; a.field_g.length > var2; var2++) {
                   if (param1 == a.field_g[var2] &&
-                    pj.field_x[var2] > 0) {
-                    dupTemp$13 = pj.field_x[var2] - 1;
+                    StrongCacheEntry.field_x[var2] > 0) {
+                    dupTemp$13 = StrongCacheEntry.field_x[var2] - 1;
                     arrayValue$14 = IsaacRandom.field_h[var2];
-                    pj.field_x[var2] = dupTemp$13;
+                    StrongCacheEntry.field_x[var2] = dupTemp$13;
                     var3 = arrayValue$14[dupTemp$13];
-                    IsaacRandom.field_h[var2][pj.field_x[var2]] = null;
+                    IsaacRandom.field_h[var2][StrongCacheEntry.field_x[var2]] = null;
                     return var3;
                   }
                 }
@@ -148,12 +148,12 @@ final class ByteArrayPoolSupport {
               if (null != IsaacRandom.field_h) {
                 for (var2 = 0; a.field_g.length > var2; var2++) {
                   if (param1 == a.field_g[var2] &&
-                    pj.field_x[var2] > 0) {
-                    dupTemp$10 = pj.field_x[var2] - 1;
+                    StrongCacheEntry.field_x[var2] > 0) {
+                    dupTemp$10 = StrongCacheEntry.field_x[var2] - 1;
                     arrayValue$11 = IsaacRandom.field_h[var2];
-                    pj.field_x[var2] = dupTemp$10;
+                    StrongCacheEntry.field_x[var2] = dupTemp$10;
                     var3 = arrayValue$11[dupTemp$10];
-                    IsaacRandom.field_h[var2][pj.field_x[var2]] = null;
+                    IsaacRandom.field_h[var2][StrongCacheEntry.field_x[var2]] = null;
                     return var3;
                   }
                 }

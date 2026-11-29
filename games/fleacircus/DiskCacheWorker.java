@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DiskCacheWorker implements Runnable {
-    private bf field_e;
+    private SecondaryNodeQueue field_e;
     static PlatformTaskDispatcher field_f;
     static String field_a;
     static int field_b;
@@ -108,7 +108,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_c) {
             var2 = this.field_e;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_e.a(-123));
+              var7 = (DiskArchiveRequest) (this.field_e.removeFirst(-123));
               if (var7 != null) {
                 this.field_d = this.field_d - 1;
                 decompiledRegionSelector0 = 1;
@@ -182,7 +182,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_B = 1;
           var5 = this.field_e;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_e.b((byte) 105));
+            var6 = (DiskArchiveRequest) (this.field_e.beginForward((byte) 105));
             while (var6 != null) {
               if (var6.field_j == (long)param0 &&
                 param1 == var6.field_A &&
@@ -192,7 +192,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_8_0 = var4;
                 return stackIn_8_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_e.c((byte) 88));
+              var6 = (DiskArchiveRequest) (this.field_e.nextForward((byte) 88));
             }
           }
           var4.field_x = param1.read((byte) -90, param0);
@@ -226,7 +226,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_e;
           synchronized (var3) {
-            this.field_e.a(param1, param0 ^ -1089421913);
+            this.field_e.addLast(param1, param0 ^ -1089421913);
             if (param0 != 101) {
               field_g = -128;
             }
@@ -506,7 +506,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_e = new bf();
+        this.field_e = new SecondaryNodeQueue();
         this.field_c = false;
         this.field_d = 0;
         try {

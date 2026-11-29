@@ -202,8 +202,8 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     final static java.awt.Container a(byte param0) {
-        if (cb.field_t != null) {
-          return (java.awt.Container) ((Object) cb.field_t);
+        if (WeightedCacheEntry.field_t != null) {
+          return (java.awt.Container) ((Object) WeightedCacheEntry.field_t);
         }
         if (param0 <= 19) {
           return (java.awt.Container) null;

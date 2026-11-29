@@ -4,7 +4,7 @@
 final class ej {
     static String field_b;
     static ok[] field_a;
-    private ag field_e;
+    private WeightedLruCache field_e;
     private ResourceArchive field_f;
     static int[] field_c;
     private ResourceArchive field_d;
@@ -21,7 +21,7 @@ final class ej {
 
     final aj a(int param0, int param1) {
         byte[] var4 = null;
-        aj var3 = (aj) (this.field_e.a((byte) -92, (long)param1));
+        aj var3 = (aj) (this.field_e.get((byte) -92, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -35,18 +35,18 @@ final class ej {
           var3.a(new PacketBuffer(var4), 4);
           if (param1 >= param0) {
             var3.h(0);
-            this.field_e.a(var3, (byte) -122, (long)param1);
+            this.field_e.put(var3, (byte) -122, (long)param1);
             return var3;
           }
-          this.field_e.a(var3, (byte) -122, (long)param1);
+          this.field_e.put(var3, (byte) -122, (long)param1);
           return var3;
         }
         if (param1 < param0) {
-          this.field_e.a(var3, (byte) -122, (long)param1);
+          this.field_e.put(var3, (byte) -122, (long)param1);
           return var3;
         }
         var3.h(0);
-        this.field_e.a(var3, (byte) -122, (long)param1);
+        this.field_e.put(var3, (byte) -122, (long)param1);
         return var3;
     }
 

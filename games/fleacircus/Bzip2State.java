@@ -81,7 +81,7 @@ final class Bzip2State {
           return AccountServiceResult.field_a;
         }
         if (!BoundedRandomAccessFile.field_d.ensureIndexLoaded((byte) -117)) {
-          return bf.field_f;
+          return SecondaryNodeQueue.field_f;
         }
         if (!BoundedRandomAccessFile.field_d.tryLoadGroupByName("commonui", -114)) {
           return IterableNodeHashTable.field_e + " - " + BoundedRandomAccessFile.field_d.getGroupLoadPercentByName(param0 + 1851, "commonui") + "%";

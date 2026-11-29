@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf {
+final class SecondaryNodeQueue {
     static IntrusiveDeque field_e;
     private DualLinkNode field_c;
     static wh field_a;
@@ -11,7 +11,7 @@ final class bf {
     static int field_h;
     static String field_f;
 
-    final void a(DualLinkNode param0, int param1) {
+    final void addLast(DualLinkNode param0, int param1) {
         if (param0.field_m != null) {
           param0.unlinkSecondary(67);
         }
@@ -28,7 +28,7 @@ final class bf {
         }
     }
 
-    final int a(byte param0) {
+    final int size(byte param0) {
         int var4 = fleas.field_A ? 1 : 0;
         if (param0 < 4) {
           return 77;
@@ -42,17 +42,17 @@ final class bf {
         return var2;
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_d = null;
         field_e = null;
         field_a = null;
         field_f = null;
         if (param0) {
-          bf.roundUpPowerOfTwo(false, 51);
+          SecondaryNodeQueue.roundUpPowerOfTwo(false, 51);
         }
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode beginForward(byte param0) {
         DualLinkNode var2 = this.field_c.field_p;
         if (var2 == this.field_c) {
           this.field_g = null;
@@ -65,7 +65,7 @@ final class bf {
         return var2;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(int param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -112,7 +112,7 @@ final class bf {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1) {
+    final static RgbSprite[] createSolidFrameCenter(int param0, int param1) {
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
         var3[4] = ContentTransitionDialog.c(-81, param1, 64);
@@ -135,7 +135,7 @@ final class bf {
         return param1 + 1;
     }
 
-    final DualLinkNode c(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         DualLinkNode var2 = this.field_g;
         if (param0 <= 65) {
           return (DualLinkNode) null;
@@ -148,7 +148,7 @@ final class bf {
         return var2;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_c.field_p;
         if (var2 == this.field_c) {
           return null;
@@ -160,7 +160,7 @@ final class bf {
         return var2;
     }
 
-    final static byte[] a(ih param0, int param1, byte[] param2, int param3) {
+    final static byte[] readPackedByteArray(ih param0, int param1, byte[] param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -217,7 +217,7 @@ final class bf {
         }
     }
 
-    public bf() {
+    public SecondaryNodeQueue() {
         this.field_c = new DualLinkNode();
         this.field_c.field_m = this.field_c;
         this.field_c.field_p = this.field_c;

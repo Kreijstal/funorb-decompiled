@@ -59,7 +59,7 @@ final class cl {
             return;
           }
           if (var2 == 1) {
-            var12 = (hi) (bf.field_e.beginForward((byte) 47));
+            var12 = (hi) (SecondaryNodeQueue.field_e.beginForward((byte) 47));
             if (var12 != null) {
               var12.unlink(-1);
               return;

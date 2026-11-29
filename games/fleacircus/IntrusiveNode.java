@@ -70,7 +70,7 @@ class IntrusiveNode {
 
     final static RgbSprite[] a(int param0, int param1, byte param2, int param3) {
         int var4 = 22 % ((-22 - param2) / 59);
-        return cb.a(1, param0, 0, param3, param1);
+        return WeightedCacheEntry.buildSolidNineSliceFrame(1, param0, 0, param3, param1);
     }
 
     final static void a(byte param0, java.awt.Canvas param1) {

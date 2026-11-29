@@ -6,7 +6,7 @@ final class ti {
     static String field_b;
 
     final static String a(byte param0) {
-        if (cb.field_v == wi.field_f) {
+        if (WeightedCacheEntry.field_v == wi.field_f) {
           return oa.field_o;
         }
         if (!AwtRasterBuffer.field_c.a(-117)) {

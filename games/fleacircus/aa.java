@@ -13,7 +13,7 @@ class aa extends DefaultTextWidgetRenderer {
             field_s = (String) null;
           }
           if (param2) {
-            pj.a((byte) 127, param3.field_u, param3.field_z + param4, param3.field_y + param1, param3.field_j);
+            StrongCacheEntry.drawGradientRectangleOutline((byte) 127, param3.field_u, param3.field_z + param4, param3.field_y + param1, param3.field_j);
           }
           super.paintWidget(-59, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {

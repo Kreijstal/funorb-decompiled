@@ -3,7 +3,7 @@
  */
 final class DisplayNameSelectionPanel extends DequeWidgetContainer implements NameSuggestionListener, WidgetActivationListener {
     static int field_K;
-    static jd field_M;
+    static WidgetTheme field_M;
     private ValidatedTextField field_I;
     NameSuggestionsPanel field_H;
     static byte[] field_G;

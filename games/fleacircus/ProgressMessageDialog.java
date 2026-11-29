@@ -71,7 +71,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var7.addActionButton(uj.field_e, -23493, 8);
             } else {
               if (param1 == 6) {
-                var7.addActionButton(cb.field_s, -23493, 9);
+                var7.addActionButton(WeightedCacheEntry.field_s, -23493, 9);
               } else {
                 if (9 == param1) {
                   var7.addListenerButton((WidgetEventListener) (this), true, FullscreenNoticeType.field_d);

@@ -3,15 +3,15 @@
  */
 abstract class ArchiveNetworkClient {
     static wd field_e;
-    bf field_o;
+    SecondaryNodeQueue field_o;
     static String field_i;
     static int field_a;
     static int field_l;
     static String field_j;
     static int field_r;
-    bf field_q;
-    bf field_n;
-    bf field_h;
+    SecondaryNodeQueue field_q;
+    SecondaryNodeQueue field_n;
+    SecondaryNodeQueue field_h;
     int field_k;
     long field_m;
     PacketBuffer field_d;
@@ -102,22 +102,22 @@ abstract class ArchiveNetworkClient {
           if (this.getPrefetchRequestCount(-83) >= 20) {
             throw new RuntimeException();
           }
-          this.field_n.a(var8, -1089421886);
+          this.field_n.addLast(var8, -1089421886);
           return var8;
         }
         if (this.getPriorityRequestCount(1) >= 20) {
           throw new RuntimeException();
         }
-        this.field_o.a(var8, -1089421886);
+        this.field_o.addLast(var8, -1089421886);
         return var8;
     }
 
     final int getPrefetchRequestCount(int param0) {
         if (param0 <= -52) {
-          return this.field_n.a((byte) 67) + this.field_h.a((byte) 20);
+          return this.field_n.size((byte) 67) + this.field_h.size((byte) 20);
         }
         this.field_d = (PacketBuffer) null;
-        return this.field_n.a((byte) 67) + this.field_h.a((byte) 20);
+        return this.field_n.size((byte) 67) + this.field_h.size((byte) 20);
     }
 
     final boolean isPrefetchQueueFull(int param0) {
@@ -189,17 +189,17 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(int param0) {
         if (param0 == 1) {
-          return this.field_o.a((byte) 5) + this.field_q.a((byte) 9);
+          return this.field_o.size((byte) 5) + this.field_q.size((byte) 9);
         }
         this.field_g = (byte) 23;
-        return this.field_o.a((byte) 5) + this.field_q.a((byte) 9);
+        return this.field_o.size((byte) 5) + this.field_q.size((byte) 9);
     }
 
     ArchiveNetworkClient() {
-        this.field_o = new bf();
-        this.field_q = new bf();
-        this.field_n = new bf();
-        this.field_h = new bf();
+        this.field_o = new SecondaryNodeQueue();
+        this.field_q = new SecondaryNodeQueue();
+        this.field_n = new SecondaryNodeQueue();
+        this.field_h = new SecondaryNodeQueue();
         this.field_d = new PacketBuffer(6);
         this.field_c = 0;
         this.field_g = (byte) 0;

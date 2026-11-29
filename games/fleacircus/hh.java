@@ -30,7 +30,7 @@ final class hh {
           field_c = (Calendar) null;
           fm.a(0);
           gm.e((byte) -82);
-          pj.d((byte) 60);
+          StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
           if (el.b((byte) 127)) {
             ud.field_b.e(8, 1);
             SingleChildWidgetContainer.b((byte) 41, 0);
@@ -42,7 +42,7 @@ final class hh {
         }
         fm.a(0);
         gm.e((byte) -82);
-        pj.d((byte) 60);
+        StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
         if (!el.b((byte) 127)) {
           BufferedRandomAccessFile.c(-28354);
           return;

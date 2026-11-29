@@ -164,7 +164,7 @@ final class si {
           ib.field_g = ib.field_g + 65536;
           while (a.a(ByteStorage.field_b, ib.field_g, (byte) -17) >= 65536) {
             ib.field_g = ib.field_g - ByteStorage.field_b;
-            bf.field_b = bf.field_b + 1;
+            SecondaryNodeQueue.field_b = SecondaryNodeQueue.field_b + 1;
           }
           var2_int = -1;
           if (WhirlpoolHasher.field_k == null) {
@@ -232,12 +232,12 @@ final class si {
               ByteStorage.field_c < BufferedSocket.field_i &&
               var3 < kc.field_b &&
               kc.field_b < MouseWheelInput.field_f.field_t + var3) {
-              if (ag.field_f > 269 - MouseWheelInput.field_f.field_w &&
-                ag.field_f < 269) {
+              if (WeightedLruCache.field_f > 269 - MouseWheelInput.field_f.field_w &&
+                WeightedLruCache.field_f < 269) {
                 BufferedSocket.field_i = ByteStorage.field_c;
               }
-              if (ag.field_f > 586 &&
-                ag.field_f < MouseWheelInput.field_f.field_w + 586) {
+              if (WeightedLruCache.field_f > 586 &&
+                WeightedLruCache.field_f < MouseWheelInput.field_f.field_w + 586) {
                 BufferedSocket.field_i = ByteStorage.field_c;
               }
             }
@@ -247,7 +247,7 @@ final class si {
             return stackIn_59_0;
           }
           if (param1) {
-            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.a(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.a(kc.field_b, false, ag.field_f));
+            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.a(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.a(kc.field_b, false, WeightedLruCache.field_f));
             if (LoginPanel.field_G.isActivationRequested(-78)) {
               if (LoginPanel.field_G.field_k == 0) {
                 stackIn_64_0 = 3;

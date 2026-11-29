@@ -378,7 +378,7 @@ final class pf {
             if (0 > m.field_c[var4Lifetime2]) {
               stackIn_116_1 = IndexedSpriteState.field_f;
             } else {
-              stackIn_116_1 = hb.field_t;
+              stackIn_116_1 = StatefulWidgetPainter.field_t;
             }
             ProxyAuthenticationRequiredException.field_d = stackIn_115_0 + stackIn_116_1;
           }
@@ -396,8 +396,8 @@ final class pf {
               vh.field_j[var4Lifetime3][0] = -AccountRequestState.field_c + var8Lifetime1;
               vh.field_j[var4Lifetime3][1] = var5Lifetime3;
               vh.field_j[var4Lifetime3][2] = (AccountRequestState.field_c << 1) + var7Lifetime2;
-              var5Lifetime3 = var5Lifetime3 + ((ge.field_h << 1) + (GrowableIntArray.field_c + hb.field_t));
-              vh.field_j[var4Lifetime3][3] = hb.field_t + (ge.field_h << 1);
+              var5Lifetime3 = var5Lifetime3 + ((ge.field_h << 1) + (GrowableIntArray.field_c + StatefulWidgetPainter.field_t));
+              vh.field_j[var4Lifetime3][3] = StatefulWidgetPainter.field_t + (ge.field_h << 1);
             } else {
               var5Lifetime3 = var5Lifetime3 + IndexedSpriteState.field_f;
             }
@@ -406,7 +406,7 @@ final class pf {
           if (IntrusiveDeque.field_a == 2) {
             bk.field_a.initializeSelection(-1, -1, param2, -101);
           } else {
-            bk.field_a.initializeSelection(bg.a(ag.field_f, kc.field_b, 112), 0, param2, param1 - 85);
+            bk.field_a.initializeSelection(bg.a(WeightedLruCache.field_f, kc.field_b, 112), 0, param2, param1 - 85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

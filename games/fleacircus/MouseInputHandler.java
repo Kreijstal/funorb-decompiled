@@ -79,7 +79,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               StripedProgressWidget.field_J = 2;
             }
             var2_int = param0.getModifiers();
-            ag.field_a = true;
+            WeightedLruCache.field_a = true;
             if ((var2_int & 4) != 0) {
             }
             if ((var2_int & 16) == 0) {
@@ -112,7 +112,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             m.field_a = 0;
             gd.field_a = param0.getX();
             AccountNameAvailabilityValidator.field_p = param0.getY();
-            ag.field_a = true;
+            WeightedLruCache.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "rd.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -158,7 +158,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           m.field_a = 0;
           gd.field_a = param0.getX();
           AccountNameAvailabilityValidator.field_p = param0.getY();
-          ag.field_a = true;
+          WeightedLruCache.field_a = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -187,7 +187,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           m.field_a = 0;
           gd.field_a = -1;
           AccountNameAvailabilityValidator.field_p = -1;
-          ag.field_a = true;
+          WeightedLruCache.field_a = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -209,7 +209,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             m.field_a = 0;
             gd.field_a = param0.getX();
             AccountNameAvailabilityValidator.field_p = param0.getY();
-            ag.field_a = true;
+            WeightedLruCache.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "rd.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
@@ -227,7 +227,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (sg.field_i != null) {
             m.field_a = 0;
             StripedProgressWidget.field_J = 0;
-            ag.field_a = true;
+            WeightedLruCache.field_a = true;
             var2_int = param0.getModifiers();
             if (0 != (4 & var2_int)) {
             }

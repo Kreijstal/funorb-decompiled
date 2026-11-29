@@ -4,7 +4,7 @@
 final class ll extends IntrusiveNode {
     boolean field_l;
     static boolean field_j;
-    static jd field_n;
+    static WidgetTheme field_n;
     int[][] field_p;
     int field_k;
     int field_t;

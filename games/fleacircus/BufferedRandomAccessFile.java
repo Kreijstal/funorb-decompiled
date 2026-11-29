@@ -182,7 +182,7 @@ final class BufferedRandomAccessFile {
         df.field_b.draw(param2, param1);
         if (!param3) {
         } else {
-          var4 = 2 * (bf.field_b % df.field_b.field_w);
+          var4 = 2 * (SecondaryNodeQueue.field_b % df.field_b.field_w);
           if (df.field_b.field_w <= var4) {
             var4 = -var4 - (-df.field_b.field_w - df.field_b.field_w);
           }

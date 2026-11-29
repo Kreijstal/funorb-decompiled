@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb extends DefaultTextWidgetRenderer {
-    private te[] field_s;
+final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
+    private WidgetStyleLayer[] field_s;
     static int field_t;
     static String field_q;
-    private te field_r;
+    private WidgetStyleLayer field_r;
 
-    private final void a(boolean param0, hb param1, byte param2) {
+    private final void copyStateStylesTo(boolean param0, StatefulWidgetPainter param1, byte param2) {
         int var4_int = 0;
-        te dupTemp$0 = null;
-        te stackIn_10_0 = null;
-        te stackIn_11_1 = null;
+        WidgetStyleLayer dupTemp$0 = null;
+        WidgetStyleLayer stackIn_10_0 = null;
+        WidgetStyleLayer stackIn_11_1 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        te var5 = null;
-        te var6 = null;
+        WidgetStyleLayer var5 = null;
+        WidgetStyleLayer var6 = null;
         int var7 = 0;
         var7 = fleas.field_A ? 1 : 0;
         try {
@@ -35,13 +35,13 @@ final class hb extends DefaultTextWidgetRenderer {
                 var6 = param1.field_s[var4_int];
                 stackIn_10_0 = var5;
                 if (var6 == null) {
-                  dupTemp$0 = new te();
+                  dupTemp$0 = new WidgetStyleLayer();
                   param1.field_s[var4_int] = dupTemp$0;
                   stackIn_11_1 = dupTemp$0;
                 } else {
                   stackIn_11_1 = var6;
                 }
-                ((te) (Object) stackIn_10_0).a(stackIn_11_1, 33);
+                ((WidgetStyleLayer) (Object) stackIn_10_0).copyStyleTo(stackIn_11_1, 33);
               }
             }
             return;
@@ -69,13 +69,13 @@ final class hb extends DefaultTextWidgetRenderer {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        te var7 = null;
-        te var9 = null;
+        WidgetStyleLayer var7 = null;
+        WidgetStyleLayer var9 = null;
         InteractiveWidget var10 = null;
-        te var11 = null;
-        te var12 = null;
-        te var13 = null;
-        te var14 = null;
+        WidgetStyleLayer var11 = null;
+        WidgetStyleLayer var12 = null;
+        WidgetStyleLayer var13 = null;
+        WidgetStyleLayer var14 = null;
         try {
           if (param3 instanceof InteractiveWidget) {
             stackIn_3_0 = (UiComponent) (param3);
@@ -88,27 +88,27 @@ final class hb extends DefaultTextWidgetRenderer {
             param2 = param2 & var10.field_D;
           }
           if (param0 > -36) {
-            this.a(3, 55);
+            this.createStateStyle(3, 55);
           }
           var7 = this.field_s[0];
-          this.field_r.a(0);
-          var7.a(this.field_r, param4, param3, this, param1, -2);
+          this.field_r.resetStyle(0);
+          var7.applyStyleOverrides(this.field_r, param4, param3, this, param1, -2);
           if (var10 != null) {
             if (var10.field_G) {
               var11 = this.field_s[1];
               if (var11 != null) {
-                var11.a(this.field_r, param4, param3, this, param1, -2);
+                var11.applyStyleOverrides(this.field_r, param4, param3, this, param1, -2);
               }
             }
             if (var10.field_x) {
               var12 = this.field_s[3];
               if (0 != var10.field_v &&
                 var12 != null) {
-                var12.a(this.field_r, param4, param3, this, param1, -2);
+                var12.applyStyleOverrides(this.field_r, param4, param3, this, param1, -2);
               } else {
                 var9 = this.field_s[2];
                 if (var9 != null) {
-                  var9.a(this.field_r, param4, param3, this, param1, -2);
+                  var9.applyStyleOverrides(this.field_r, param4, param3, this, param1, -2);
                 }
               }
             }
@@ -116,16 +116,16 @@ final class hb extends DefaultTextWidgetRenderer {
           if (param3.isFocused(1)) {
             var13 = this.field_s[5];
             if (var13 != null) {
-              var13.a(this.field_r, param4, param3, this, param1, -2);
+              var13.applyStyleOverrides(this.field_r, param4, param3, this, param1, -2);
             }
           }
           if (!param2) {
             var14 = this.field_s[4];
             if (var14 != null) {
-              var14.a(this.field_r, param4, param3, this, param1, -2);
+              var14.applyStyleOverrides(this.field_r, param4, param3, this, param1, -2);
             }
           }
-          this.field_r.a(this, param3, 0, param4, param1);
+          this.field_r.drawWidgetAppearance(this, param3, 0, param4, param1);
           ia.a(-85);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -142,7 +142,7 @@ final class hb extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(RgbSprite[] param0, int param1, int param2) {
+    final void setFrameSpritesForState(RgbSprite[] param0, int param1, int param2) {
         int var4_int = 0;
         try {
           if (param1 > -27) {
@@ -150,7 +150,7 @@ final class hb extends DefaultTextWidgetRenderer {
           }
           var4_int = param2;
           if (this.field_s[var4_int] == null) {
-            this.field_s[var4_int] = new te();
+            this.field_s[var4_int] = new WidgetStyleLayer();
           }
           this.field_s[param2].field_g = param0;
         } catch (RuntimeException runtimeException) {
@@ -158,39 +158,39 @@ final class hb extends DefaultTextWidgetRenderer {
         }
     }
 
-    public hb() {
-        this.field_s = new te[6];
-        this.field_r = new te();
-        te dupTemp$0 = new te();
+    public StatefulWidgetPainter() {
+        this.field_s = new WidgetStyleLayer[6];
+        this.field_r = new WidgetStyleLayer();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_s[0] = dupTemp$0;
-        te var1 = dupTemp$0;
-        var1.a(0);
+        WidgetStyleLayer var1 = dupTemp$0;
+        var1.resetStyle(0);
     }
 
-    final te a(int param0, int param1) {
+    final WidgetStyleLayer createStateStyle(int param0, int param1) {
         if (param1 != -17562) {
-          return (te) null;
+          return (WidgetStyleLayer) null;
         }
-        te dupTemp$0 = new te();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_s[param0] = dupTemp$0;
         return dupTemp$0;
     }
 
-    hb(hb param0, boolean param1) {
+    StatefulWidgetPainter(StatefulWidgetPainter param0, boolean param1) {
         this();
         try {
-          param0.a(param1, this, (byte) 70);
+          param0.copyStateStylesTo(param1, this, (byte) 70);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "hb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(RgbSprite param0, int param1) {
+    final void setContentSpriteForStates(RgbSprite param0, int param1) {
         int var4 = 0;
-        te[] var3 = null;
-        te var5 = null;
+        WidgetStyleLayer[] var3 = null;
+        WidgetStyleLayer var5 = null;
         int var6 = 0;
-        te[] var7 = null;
+        WidgetStyleLayer[] var7 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -226,12 +226,12 @@ final class hb extends DefaultTextWidgetRenderer {
         int var1 = -65 / ((param0 + 36) / 56);
     }
 
-    final void a(byte param0, RgbSprite[] param1) {
+    final void setFrameSpritesForAllStates(byte param0, RgbSprite[] param1) {
         int var4 = 0;
-        te[] var3 = null;
-        te var5 = null;
+        WidgetStyleLayer[] var3 = null;
+        WidgetStyleLayer var5 = null;
         int var6 = 0;
-        te[] var7 = null;
+        WidgetStyleLayer[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -248,7 +248,7 @@ final class hb extends DefaultTextWidgetRenderer {
             }
           }
           if (param0 != 61) {
-            this.a(77, -61);
+            this.createStateStyle(77, -61);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

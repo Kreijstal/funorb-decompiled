@@ -199,8 +199,8 @@ final class vi {
     }
 
     final static String b(byte param0) {
-        if (cb.field_v == wi.field_f) {
-          return ag.field_e;
+        if (WeightedCacheEntry.field_v == wi.field_f) {
+          return WeightedLruCache.field_e;
         }
         if (StandardContentDialog.field_kb == wi.field_f) {
           return IterableNodeHashTable.field_d;

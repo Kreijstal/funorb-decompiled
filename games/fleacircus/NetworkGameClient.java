@@ -258,7 +258,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ib.field_k == 11) {
           if (null != TextLayout.field_a && (!TextLayout.field_a.ensureIndexLoaded((byte) -113) ||
             !TextLayout.field_a.tryLoadAllGroups(-18))) {
-            ResizableModalDialog.a(0.0f, cb.a(sg.field_a, AccountServiceResult.field_a, TextLayout.field_a, (byte) 13), true);
+            ResizableModalDialog.a(0.0f, WeightedCacheEntry.formatArchiveLoadingProgress(sg.field_a, AccountServiceResult.field_a, TextLayout.field_a, (byte) 13), true);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -381,7 +381,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     q.a(true);
                   } else {
                     if (var2 == 6) {
-                      pj.e((byte) 117);
+                      StrongCacheEntry.handleRankingResponsePacket((byte) 117);
                     } else {
                       if (var2 == 7) {
                         this.readSessionCookieUpdate(924);
@@ -445,7 +445,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (0 == bh.field_t) {
                 discarded$6 = this.processAccountUiActions(false, 0, false);
               } else {
-                te.b(0, al.field_f);
+                WidgetStyleLayer.pollAccountInterface(0, al.field_f);
               }
             }
           }
@@ -461,7 +461,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           field_w = (String) null;
         }
         String var2 = SpriteGeometry.f(-15040);
-        cb.writeAppletSessionCookie(50, var2, BoundedRandomAccessFile.getApplet((byte) -99));
+        WeightedCacheEntry.writeAppletSessionCookie(50, var2, BoundedRandomAccessFile.getApplet((byte) -99));
     }
 
     private final void e(byte param0) {

@@ -177,7 +177,7 @@ final class d extends InteractiveWidget {
             var5.field_s = qg.a((byte) 125, var5.field_s, 16, param1);
           }
           if (fb.a((byte) 98, param1)) {
-            var5.field_J = bf.a(param1, 8, var5.field_J, 16);
+            var5.field_J = SecondaryNodeQueue.readPackedByteArray(param1, 8, var5.field_J, 16);
             var6 = 0;
             for (var7 = 0; var5.field_J.length > var7; var7++) {
               if ((var5.field_J[var7] & 255) > var6) {

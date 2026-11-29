@@ -45,7 +45,7 @@ final class jc implements ComponentLayout {
             return;
           }
           var7 = param3.field_z + param4;
-          pj.a((byte) 127, param3.field_u, var7, var6_int, param3.field_j);
+          StrongCacheEntry.drawGradientRectangleOutline((byte) 127, param3.field_u, var7, var6_int, param3.field_j);
           var8 = GameMenuController.field_h[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_G) {

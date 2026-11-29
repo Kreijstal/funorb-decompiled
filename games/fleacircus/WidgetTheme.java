@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd {
+final class WidgetTheme {
     static int[] field_o;
     ComponentLayout field_d;
     static String[] field_g;
@@ -23,22 +23,22 @@ final class jd {
     int field_b;
     ComponentLayout field_p;
 
-    final static int a(boolean param0, int param1) {
+    final static int lookupFixedPointSine(boolean param0, int param1) {
         if (param0) {
           field_o = (int[]) null;
         }
         return bl.field_g[param1 & 2047];
     }
 
-    final void a(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
+    final void fillTranslucentRectangle(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
         SoftwareRasterizer.fillRectangleAlpha(param6, param5, param1, param4, param3, param0);
         if (param2) {
           String var9 = (String) null;
-          this.a((byte) 19, -104, (String) null, -15);
+          this.drawSingleLineTooltip((byte) 19, -104, (String) null, -15);
         }
     }
 
-    private final void a(byte param0, int param1, String param2, int param3) {
+    private final void drawSingleLineTooltip(byte param0, int param1, String param2, int param3) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -52,7 +52,7 @@ final class jd {
           var5_int = this.field_a.stringWidth(param2);
           var6 = this.field_a.field_y + this.field_a.field_K;
           if (param0 <= 116) {
-            jd.a(true, 96);
+            WidgetTheme.lookupFixedPointSine(true, 96);
           }
           var7 = param1;
           if (SoftwareRasterizer.field_d < var5_int + var7 + 6) {
@@ -80,7 +80,7 @@ final class jd {
         }
     }
 
-    final void a(int param0, int param1, String param2, int param3) {
+    final void drawTooltip(int param0, int param1, String param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -91,9 +91,9 @@ final class jd {
             return;
           }
           if (this.field_s) {
-            this.a(true, param1, param2, param3);
+            this.drawWrappedTooltip(true, param1, param2, param3);
           } else {
-            this.a((byte) 120, param1, param2, param3);
+            this.drawSingleLineTooltip((byte) 120, param1, param2, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -110,7 +110,7 @@ final class jd {
         }
     }
 
-    private final void a(boolean param0, int param1, String param2, int param3) {
+    private final void drawWrappedTooltip(boolean param0, int param1, String param2, int param3) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -192,43 +192,43 @@ final class jd {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearWidgetThemeStaticReferences(byte param0) {
         field_q = null;
         field_g = null;
         field_o = null;
         if (param0 <= 25) {
-          jd.a(true, 122);
+          WidgetTheme.lookupFixedPointSine(true, 122);
         }
     }
 
-    final void a(BitmapFont param0, boolean param1) {
+    final void initializeWidgetStyles(BitmapFont param0, boolean param1) {
         DefaultTextWidgetRenderer var17 = null;
-        hb var4 = null;
+        StatefulWidgetPainter var4 = null;
         RgbSprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        hb var6 = null;
-        hb var7 = null;
+        StatefulWidgetPainter var6 = null;
+        StatefulWidgetPainter var7 = null;
         ee discarded$0 = null;
         ib discarded$1 = null;
-        hb var8 = null;
+        StatefulWidgetPainter var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
         RgbSprite dupTemp$2 = null;
-        hb var11 = null;
-        hb var12 = null;
+        StatefulWidgetPainter var11 = null;
+        StatefulWidgetPainter var12 = null;
         RgbSprite var13 = null;
-        hb var14 = null;
-        hb var19 = null;
+        StatefulWidgetPainter var14 = null;
+        StatefulWidgetPainter var19 = null;
         int var15 = fleas.field_A ? 1 : 0;
-        hb var14Lifetime1;
-        hb var14Lifetime2;
+        StatefulWidgetPainter var14Lifetime1;
+        StatefulWidgetPainter var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, param0.field_K + param0.field_H + 2);
           var17.field_f = 16777215;
           this.field_i = (ComponentLayout) ((Object) var17);
-          var4 = new hb();
+          var4 = new StatefulWidgetPainter();
           var17.copyStyleTo(2, var4);
           this.field_r = 3;
           this.field_k = -1;
@@ -241,9 +241,9 @@ final class jd {
           this.field_b = 15658734;
           var4.field_c = 15658734;
           this.field_m = 15658734;
-          var4.a(0, -17562).a(15658734, (byte) -75).a(true, IntrusiveNode.a(7829367, 8947848, (byte) -90, 10066329));
-          var4.a(1, -17562).a(true, IntrusiveNode.a(13421772, 11184810, (byte) 66, 10066329));
-          var4.a(3, -17562).a(param1, IntrusiveNode.a(10066329, 8947848, (byte) -99, 7829367)).a(param1, 1).c(124, 1);
+          var4.createStateStyle(0, -17562).setTextColor(15658734, (byte) -75).setFrameSprites(true, IntrusiveNode.a(7829367, 8947848, (byte) -90, 10066329));
+          var4.createStateStyle(1, -17562).setFrameSprites(true, IntrusiveNode.a(13421772, 11184810, (byte) 66, 10066329));
+          var4.createStateStyle(3, -17562).setFrameSprites(param1, IntrusiveNode.a(10066329, 8947848, (byte) -99, 7829367)).setHorizontalContentOffset(param1, 1).setVerticalContentOffset(124, 1);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -251,22 +251,22 @@ final class jd {
             var16.field_B[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var18);
-          var4.a(4, -17562).a(true, (byte) -121).a(true, var5);
-          var4.a(5, -17562).a(true, SpriteGeometry.a(0, 65793, -2843, 0, 0)).a(true, (byte) -107).a(-1, (byte) -75);
+          var4.createStateStyle(4, -17562).setDrawPreviousLayer(true, (byte) -121).setFrameSprites(true, var5);
+          var4.createStateStyle(5, -17562).setFrameSprites(true, SpriteGeometry.a(0, 65793, -2843, 0, 0)).setDrawPreviousLayer(true, (byte) -107).setTextColor(-1, (byte) -75);
           this.field_p = (ComponentLayout) ((Object) var4);
-          var6 = new hb(var4, true);
+          var6 = new StatefulWidgetPainter(var4, true);
           var6.field_i = 0;
-          var7 = new hb(var4, true);
+          var7 = new StatefulWidgetPainter(var4, true);
           var7.field_i = 0;
-          var7.a((byte) 61, bf.a(2885, 8947848));
-          var7.a(1, -17562).a(true, bf.a(2885, 11184810)).a(2236962, (byte) -75);
+          var7.setFrameSpritesForAllStates((byte) 61, SecondaryNodeQueue.createSolidFrameCenter(2885, 8947848));
+          var7.createStateStyle(1, -17562).setFrameSprites(true, SecondaryNodeQueue.createSolidFrameCenter(2885, 11184810)).setTextColor(2236962, (byte) -75);
           this.field_d = (ComponentLayout) ((Object) new lb(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ee(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new ib(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new hb();
+          var8 = new StatefulWidgetPainter();
           var17.copyStyleTo(2, var8);
-          var8.a(0, -17562).a(param1, IntrusiveNode.a(10066329, 15658734, (byte) -107, 7829367)).a(1118481, (byte) -75).a(-1, 127);
-          var8.a(4, -17562).a(true, (byte) -115).a(true, var5);
+          var8.createStateStyle(0, -17562).setFrameSprites(param1, IntrusiveNode.a(10066329, 15658734, (byte) -107, 7829367)).setTextColor(1118481, (byte) -75).setTextShadowColor(-1, 127);
+          var8.createStateStyle(4, -17562).setDrawPreviousLayer(true, (byte) -115).setFrameSprites(true, var5);
           this.field_l = (ComponentLayout) ((Object) var8);
           var9 = new RgbSprite[9];
           var10 = new RgbSprite[9];
@@ -275,29 +275,29 @@ final class jd {
           dupTemp$2 = var9[4];
           dupTemp$2.field_B = new int[]{6710886, 7829367};
           var10[4].field_B = new int[]{6710886, 7829367};
-          var11 = new hb();
-          var12 = new hb();
-          var11.a(var9, -44, 0);
-          var12.a(var10, -82, 0);
+          var11 = new StatefulWidgetPainter();
+          var12 = new StatefulWidgetPainter();
+          var11.setFrameSpritesForState(var9, -44, 0);
+          var12.setFrameSpritesForState(var10, -82, 0);
           var13 = new RgbSprite(7, 4);
           var13.field_B = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new hb(var4, param1);
-          var14.a(var13.copy(), 0);
+          var14 = new StatefulWidgetPainter(var4, param1);
+          var14.setContentSpriteForStates(var13.copy(), 0);
           var13.rotateClockwise();
-          var14Lifetime1 = new hb(var4, true);
-          var14Lifetime1.a(var13.copy(), 0);
+          var14Lifetime1 = new StatefulWidgetPainter(var4, true);
+          var14Lifetime1.setContentSpriteForStates(var13.copy(), 0);
           var13.rotateClockwise();
-          var14Lifetime2 = new hb(var4, true);
-          var14Lifetime2.a(var13.copy(), 0);
+          var14Lifetime2 = new StatefulWidgetPainter(var4, true);
+          var14Lifetime2.setContentSpriteForStates(var13.copy(), 0);
           var13.rotateClockwise();
-          var19 = new hb(var4, true);
-          var19.a(var13, 0);
+          var19 = new StatefulWidgetPainter(var4, true);
+          var19.setContentSpriteForStates(var13, 0);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "jd.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static void a(boolean param0, int param1, byte param2, MusicTrack param3, int param4) {
+    final static void switchMusicTrack(boolean param0, int param1, byte param2, MusicTrack param3, int param4) {
         try {
           hh.field_b.switchTrack(param3, 1000000, -524289, !param0 ? true : false, param1, param4);
           int var5_int = -72 % ((param2 - 58) / 33);
@@ -306,7 +306,7 @@ final class jd {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawRasterLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param0 != 4) {
           field_g = (String[]) null;
         }
@@ -330,7 +330,7 @@ final class jd {
           }
           if (param1 != 8947848) {
             var3 = (String) null;
-            jd.pollAccountNameCheck((String) null, -64);
+            WidgetTheme.pollAccountNameCheck((String) null, -64);
           }
           if (StandardContentDialog.field_kb == StandardContentDialog.field_ob &&
             param0.equals(IterableNodeHashTable.field_d)) {
@@ -357,7 +357,7 @@ final class jd {
         }
     }
 
-    public jd() {
+    public WidgetTheme() {
         this.field_s = true;
     }
 

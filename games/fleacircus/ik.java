@@ -305,7 +305,7 @@ final class ik extends wi {
         if (this.field_a + this.field_D.field_N >= kc.field_b) {
           return;
         }
-        if (ag.field_f < this.field_l - (-this.field_n + this.field_P)) {
+        if (WeightedLruCache.field_f < this.field_l - (-this.field_n + this.field_P)) {
           if (ProxySocketConnector.field_r != 0) {
             var5Lifetime1 = this.field_S + (-this.field_a - (this.field_D.field_N - kc.field_b));
             this.field_x = var5Lifetime1 / this.field_D.field_N;
