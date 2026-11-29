@@ -111,7 +111,7 @@ final class RenderingSupport002 {
             mixedSupport099Local20.sceneWidgetPart002State0002.addIconAction(integerArgument1 ^ 4192, 12, rgbSpriteLocal21, stringLocal22);
             mixedSupport099Local23 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal24 = AlphaWidgetContainer.rgbSpriteArrayState0010[2];
-            stringLocal25 = MixedSupport018.stringState0088;
+            stringLocal25 = ChatAndSpriteSupport.stringState0088;
             mixedSupport099Local23.sceneWidgetPart002State0002.addIconAction(4193, 13, rgbSpriteLocal24, stringLocal25);
           }
           mixedSupport099Local26 = SceneWidget.mixedSupport099State0001;
@@ -184,7 +184,7 @@ final class RenderingSupport002 {
         ArchiveIndex.rgbSpriteState0003.draw(integerArgument4, integerArgument5);
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0239(byte byteArgument1, RgbSprite[] rgbSpriteArrayArgument2) {
+    final static RgbSprite[] useFullSpriteBounds(byte byteArgument1, RgbSprite[] rgbSpriteArrayArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         RgbSprite rgbSpriteLocal3 = null;

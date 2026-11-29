@@ -207,7 +207,7 @@ final class DualNodeDeque {
         if (integerArgument1 != 48) {
           DualNodeDeque.computeBoolean0027(45);
         }
-        stackBooleanLocal1 = (null != MixedSupport067.sceneWidgetPart001State0001) || (GameDomainSupport004.booleanState0087);
+        stackBooleanLocal1 = (null != GameTextResources.sceneWidgetPart001State0001) || (GameDomainSupport004.booleanState0087);
         return stackBooleanLocal1;
     }
 

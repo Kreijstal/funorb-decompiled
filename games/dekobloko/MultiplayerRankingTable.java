@@ -355,7 +355,7 @@ final class MultiplayerRankingTable extends HashNode {
                     if (sceneWidgetPart012Local26.integerState0781 >= integerLocal18) {
                       if (0 != (~sceneWidgetPart012Local26.integerState0782 & integerLocal20)) {
                         integerLocal41 = SceneWidgetPart014.computeInteger1784((byte) -120, integerLocal20 & ~sceneWidgetPart012Local26.integerState0782);
-                        objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(91, MixedSupport018.stringState0089, new String[]{stringLocal34});
+                        objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(91, ChatAndSpriteSupport.stringState0089, new String[]{stringLocal34});
                         if (integerLocal41 > 0 &&
                           Sprite.stringArrayArrayState0005 != null &&
                           Sprite.stringArrayArrayState0005.length >= integerLocal41 &&
@@ -442,7 +442,7 @@ final class MultiplayerRankingTable extends HashNode {
                   if (integerLocal61 != 0) {
                     objectLocal55 = stringLocal53 + "<br>" + StartupArchiveLoadStep.stringState0405 + (String) (objectLocal42);
                   } else {
-                    objectLocal55 = stringLocal53 + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(111, MixedSupport018.stringState0091, new String[]{(String) (objectLocal42)});
+                    objectLocal55 = stringLocal53 + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(111, ChatAndSpriteSupport.stringState0091, new String[]{(String) (objectLocal42)});
                   }
                 } else {
                   if (integerLocal61 != 0) {

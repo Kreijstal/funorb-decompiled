@@ -29,7 +29,7 @@ final class MixedSupport027 {
         }
     }
 
-    final static CoverageBitmapFont computeRenderingSupport0110388(ResourceArchive resourceArchiveArgument1, int integerArgument2, int integerArgument3, byte byteArgument4, ResourceArchive resourceArchiveArgument5) {
+    final static CoverageBitmapFont loadCoverageBitmapFontById(ResourceArchive resourceArchiveArgument1, int integerArgument2, int integerArgument3, byte byteArgument4, ResourceArchive resourceArchiveArgument5) {
         RuntimeException runtimeExceptionLocal1 = null;
         CoverageBitmapFont stackRenderingSupport011Local2 = null;
         CoverageBitmapFont stackRenderingSupport011Local3 = null;
@@ -40,11 +40,11 @@ final class MixedSupport027 {
         String stackStringLocal8 = null;
         RuntimeException caughtExceptionLocal9 = null;
         try {
-          if (!PopupActionMenu.computeBoolean0558(integerArgument2, resourceArchiveArgument5, integerArgument3, 102)) {
+          if (!PopupActionMenu.decodeArchivedSpriteSheet(integerArgument2, resourceArchiveArgument5, integerArgument3, 102)) {
             return null;
           }
           if (byteArgument4 == -75) {
-            stackRenderingSupport011Local3 = LinkWidgetPainter.computeRenderingSupport0111201(resourceArchiveArgument1.getFile(integerArgument3, 75, integerArgument2), (byte) 25);
+            stackRenderingSupport011Local3 = LinkWidgetPainter.buildDecodedCoverageBitmapFont(resourceArchiveArgument1.getFile(integerArgument3, 75, integerArgument2), (byte) 25);
             return stackRenderingSupport011Local3;
           }
           stackRenderingSupport011Local2 = (CoverageBitmapFont) null;

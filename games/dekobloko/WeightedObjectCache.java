@@ -108,7 +108,7 @@ final class WeightedObjectCache {
         SceneWidget sceneWidgetLocal2 = null;
         SceneWidget sceneWidgetLocal3 = null;
         try {
-          DefaultTextWidgetRenderer.rgbSpriteState0001 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument1, "display_name_changed", "basic", integerArgument2 ^ 24181);
+          DefaultTextWidgetRenderer.rgbSpriteState0001 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument1, "display_name_changed", "basic", integerArgument2 ^ 24181);
           MixedSupport066.sceneWidgetPart010State0003 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, MixedSupport088.stringState0370, MixedSupport042.stringState0184);
           RenderingSupport003.sceneWidgetPart010State0001 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, BirthDateChatEnableForm.stringState0349, UsernameLoginCredentials.stringState0630);
           ValidationStatus.sceneWidgetState0112 = new SceneWidget(0L, (SceneWidget) null);

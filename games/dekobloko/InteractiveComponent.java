@@ -155,7 +155,7 @@ class InteractiveComponent extends UiComponent {
         String stackStringLocal12 = null;
         RuntimeException caughtExceptionLocal13 = null;
         try {
-          rgbSpriteArrayLocal4 = GameDomainSupport001.computeRgbSpriteArray0094(18064, stringArgument2, resourceArchiveArgument4, stringArgument1);
+          rgbSpriteArrayLocal4 = GameDomainSupport001.loadNineSliceSpritesByName(18064, stringArgument2, resourceArchiveArgument4, stringArgument1);
           rgbSpriteArrayLocal1 = rgbSpriteArrayLocal4;
           if (integerArgument3 > -43) {
             resourceArchiveLocal3 = (ResourceArchive) null;

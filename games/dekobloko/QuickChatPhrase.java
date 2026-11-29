@@ -213,7 +213,7 @@ final class QuickChatPhrase extends DualNode {
     QuickChatPhrase() {
     }
 
-    final static RgbSprite computeRgbSprite1040(RgbSprite rgbSpriteArgument1, boolean booleanArgument2, byte byteArgument3, boolean booleanArgument4) {
+    final static RgbSprite doubleSpriteWithInterpolation(RgbSprite rgbSpriteArgument1, boolean booleanArgument2, byte byteArgument3, boolean booleanArgument4) {
         RgbSprite stackRgbSpriteLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

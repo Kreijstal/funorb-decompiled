@@ -257,7 +257,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           }
           ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[2], false);
           ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[3], false);
-          MixedSupport057.performAction0684(ObjectCacheEntry.packetBufferState0008, 0);
+          ArchiveContainerDecoder.writeClientRandomSeed(ObjectCacheEntry.packetBufferState0008, 0);
           ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument3);
           mixedSupport043Argument2.writeLoginCredentials(ObjectCacheEntry.packetBufferState0008, (byte) 124);
           SocketFactory.cipherPacketBufferState0002.position = 0;
@@ -274,7 +274,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           if (UiComponent.booleanState0017) {
             integerLocal7 = integerLocal7 | 1;
           }
-          if (MixedSupport018.booleanState0021) {
+          if (ChatAndSpriteSupport.booleanState0021) {
             integerLocal7 = integerLocal7 | 4;
           }
           if (booleanArgument5) {

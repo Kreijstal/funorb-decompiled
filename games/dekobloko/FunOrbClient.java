@@ -352,7 +352,7 @@ abstract class FunOrbClient extends GameApplet {
                     ArchiveNetworkClient.performAction0345(MixedSupport126.stringState0549, integerArgument2 + 11, 256);
                   } else {
                     if (2 == LobbyListPane.integerState0722) {
-                      ArchiveNetworkClient.performAction0345(MixedSupport067.stringState0298, 0, 256);
+                      ArchiveNetworkClient.performAction0345(GameTextResources.stringState0298, 0, 256);
                     } else {
                       if (LobbyListPane.integerState0722 != 5) {
                         ArchiveNetworkClient.performAction0345(ComponentContainer.stringState0307, 0, 256);
@@ -415,7 +415,7 @@ abstract class FunOrbClient extends GameApplet {
           }
           if (3 == ContentTransitionDialog.integerState0091 &&
             AccountValidationRequest.areStartupUiAssetsReady(MenuSelectionInput.resourceArchiveState0021, PcmPlayerService.resourceArchiveState0020, -21, StandardContentDialog.resourceArchiveState0016) &&
-            DebouncedFieldValidator.computeBoolean0087(StandardContentDialog.resourceArchiveState0016, -2147483648)) {
+            DebouncedFieldValidator.tryLoadAllArchiveGroups(StandardContentDialog.resourceArchiveState0016, -2147483648)) {
             MixedSupport027.performAction0389(-8621);
             VerticalScrollPane.performAction1132((byte) 112);
             RichTextWidget.booleanState0152 = false;
@@ -441,7 +441,7 @@ abstract class FunOrbClient extends GameApplet {
             }
             if (null == MouseWheelInput.pcmStreamMixerState0002) {
               MouseWheelInput.pcmStreamMixerState0002 = TextHotspotBounds.getSharedPcmMixer(15000);
-              RichTextLayout.integerState0161 = MixedSupport057.computeInteger0683(1);
+              RichTextLayout.integerState0161 = ArchiveContainerDecoder.computeInteger0683(1);
             }
             MixedSupport029.performAction0409(StandardContentDialog.resourceArchiveState0016, RichTextLayout.integerState0161, MouseWheelInput.pcmStreamMixerState0002, 20350);
             MenuSelectionInput.resourceArchiveState0021 = null;
@@ -461,7 +461,7 @@ abstract class FunOrbClient extends GameApplet {
           if (ContentTransitionDialog.integerState0091 == 11) {
             if (null != UsernameLoginCredentials.resourceArchiveState0027 && (!UsernameLoginCredentials.resourceArchiveState0027.ensureIndexLoaded((byte) 121) ||
               !UsernameLoginCredentials.resourceArchiveState0027.tryLoadAllGroups(false))) {
-              RichTextWidget.performAction1359(0.0f, -78, ArchiveIndex.computeString0045(UsernameLoginCredentials.resourceArchiveState0027, MixedSupport037.stringState0174, true, GameBoardSet.stringState0137));
+              RichTextWidget.performAction1359(0.0f, -78, ArchiveIndex.formatArchiveLoadingProgress(UsernameLoginCredentials.resourceArchiveState0027, MixedSupport037.stringState0174, true, GameBoardSet.stringState0137));
               frameRemainderLocal17 = false;
             }
             else {

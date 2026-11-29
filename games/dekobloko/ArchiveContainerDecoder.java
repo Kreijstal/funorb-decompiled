@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class MixedSupport057 {
+final class ArchiveContainerDecoder {
     static String stringState0245;
     static NodeDeque nodeDequeState0010;
     static String stringState0246;
@@ -30,7 +30,7 @@ final class MixedSupport057 {
         stringState0247 = null;
     }
 
-    final static void performAction0684(PacketBuffer packetBufferArgument1, int integerArgument2) {
+    final static void writeClientRandomSeed(PacketBuffer packetBufferArgument1, int integerArgument2) {
         try {
           int integerLocal1 = 0;
           byte[] byteArrayLocal2 = null;

@@ -61,7 +61,7 @@ final class QuickChatParameterKind {
                 DelayedInboundPacket.performAction0138(-20861, integerArgument2);
               } else {
                 if (2 <= PasswordValidator.integerState0776 &&
-                  MixedSupport011.booleanArrayState0002[12]) {
+                  InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                   DelayedInboundPacket.performAction0138(-20861, integerArgument2);
                 } else {
                   WidgetStateStyle.booleanState0181 = true;
@@ -98,7 +98,7 @@ final class QuickChatParameterKind {
                 DelayedInboundPacket.performAction0138(-20861, integerArgument2);
               } else {
                 if (2 <= PasswordValidator.integerState0776) {
-                  if (MixedSupport011.booleanArrayState0002[12]) {
+                  if (InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                     DelayedInboundPacket.performAction0138(-20861, integerArgument2);
                   } else {
                     WidgetStateStyle.booleanState0181 = true;
@@ -202,7 +202,7 @@ final class QuickChatParameterKind {
         MixedSupport053.integerState0271 = integerArgument3;
         int integerLocal1 = 22 % ((-8 - integerArgument2) / 37);
         FrameTimer.integerState0320 = integerArgument4;
-        MixedSupport057.integerState0296 = integerArgument1;
+        ArchiveContainerDecoder.integerState0296 = integerArgument1;
     }
 
     QuickChatParameterKind(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {

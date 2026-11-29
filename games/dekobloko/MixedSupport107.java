@@ -11,7 +11,7 @@ final class MixedSupport107 {
     static int integerState0683;
     static String stringState0464;
     static int[] integerArrayState0199;
-    static MixedSupport057 mixedSupport057State0004;
+    static ArchiveContainerDecoder mixedSupport057State0004;
     static RgbSprite[][] rgbSpriteArrayArrayState0009;
     static int integerState0684;
     static String stringState0465;
@@ -263,7 +263,7 @@ final class MixedSupport107 {
             FullscreenCanvas.integerArrayState0198[integerLocal10] = 0;
           }
           if (integerArgument2 != -3) {
-            mixedSupport057State0004 = (MixedSupport057) null;
+            mixedSupport057State0004 = (ArchiveContainerDecoder) null;
           }
           for (integerLocal14 = 0; MixedSupport058.integerState0317 > integerLocal14; integerLocal14++) {
             if (MixedSupport097.mixedSupport056ArrayState0001[integerLocal14].integerState0290 == mixedSupport056Argument1.integerState0290) {
@@ -318,7 +318,7 @@ final class MixedSupport107 {
         integerState0682 = 0;
         rgbSpriteArrayArrayState0010 = new RgbSprite[8][];
         rgbSpriteArrayArrayState0009 = new RgbSprite[8][];
-        mixedSupport057State0004 = new MixedSupport057();
+        mixedSupport057State0004 = new ArchiveContainerDecoder();
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */

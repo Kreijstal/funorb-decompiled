@@ -524,7 +524,7 @@ final class GameSession {
                     bucketBoardLocal57 = stackBucketBoardLocal7;
                     bucketBoardLocal32 = bucketBoardLocal57;
                     bucketBoardLocal30.performAction0974(this.returnedShapeCache, 125, false, bucketBoardLocal57);
-                    if (MixedSupport011.booleanState0010 &&
+                    if (InterfaceSpriteThemeBuilder.booleanState0010 &&
                       NanoFrameTimer.booleanState0029) {
                       this.queueAchievementNotification(0, -81, 255);
                     }
@@ -627,21 +627,21 @@ final class GameSession {
                     this.integerState0609 == 0) {
                     integerLocal31 = 0;
                     if (booleanArgument2) {
-                      if (MixedSupport011.booleanArrayState0002[96]) {
+                      if (InterfaceSpriteThemeBuilder.booleanArrayState0002[96]) {
                         integerLocal31++;
                       }
-                      if (MixedSupport011.booleanArrayState0002[97]) {
+                      if (InterfaceSpriteThemeBuilder.booleanArrayState0002[97]) {
                         integerLocal31 += 2;
                       }
-                      if (MixedSupport011.booleanArrayState0002[AsyncUrlDownload.integerState0558]) {
+                      if (InterfaceSpriteThemeBuilder.booleanArrayState0002[AsyncUrlDownload.integerState0558]) {
                         integerLocal31 += 4;
                       }
-                      if (MixedSupport011.booleanArrayState0002[MixedSupport132.integerState0821] ||
-                        MixedSupport011.booleanArrayState0002[98] ||
-                        MixedSupport011.booleanArrayState0002[83]) {
+                      if (InterfaceSpriteThemeBuilder.booleanArrayState0002[MixedSupport132.integerState0821] ||
+                        InterfaceSpriteThemeBuilder.booleanArrayState0002[98] ||
+                        InterfaceSpriteThemeBuilder.booleanArrayState0002[83]) {
                         integerLocal31 += 8;
                       }
-                      if (MixedSupport011.booleanArrayState0002[99]) {
+                      if (InterfaceSpriteThemeBuilder.booleanArrayState0002[99]) {
                         integerLocal31 += 16;
                       }
                     }
@@ -1786,7 +1786,7 @@ final class GameSession {
         boolean frameRemainderLocal2 = true;
         if (this.booleanState0140 &&
           this.integerState0609 == 0 && (!this.mixedSupport028State0001.booleanState0031 &&
-          MixedSupport011.booleanArrayState0002[1] ||
+          InterfaceSpriteThemeBuilder.booleanArrayState0002[1] ||
           this.integerState0630 == 60)) {
           stackBooleanLocal1 = true;
           frameRemainderLocal2 = false;

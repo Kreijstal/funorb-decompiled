@@ -21,7 +21,7 @@ final class QuickChatCategory extends DualNode {
         RenderingSupport002.performAction0247(true);
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0039(int integerArgument1, String stringArgument2, String stringArgument3, ResourceArchive resourceArchiveArgument4) {
+    final static RgbSprite[] loadSpriteFramesByName(int integerArgument1, String stringArgument2, String stringArgument3, ResourceArchive resourceArchiveArgument4) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -40,7 +40,7 @@ final class QuickChatCategory extends DualNode {
           if (integerArgument1 != 0) {
             QuickChatCategory.clearStaticReferences((byte) 24);
           }
-          stackRgbSpriteArrayLocal4 = NodeHashTable.computeRgbSpriteArray1499(integerLocal3, integerLocal1, resourceArchiveArgument4, (byte) -46);
+          stackRgbSpriteArrayLocal4 = NodeHashTable.loadSpriteFramesById(integerLocal3, integerLocal1, resourceArchiveArgument4, (byte) -46);
           return stackRgbSpriteArrayLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal12 = caughtParameterLocal13;

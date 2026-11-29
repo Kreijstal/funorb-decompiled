@@ -22,7 +22,7 @@ abstract class Framebuffer {
 
     abstract void initializeFramebuffer(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4);
 
-    final static void performAction0422(byte byteArgument1, byte[] byteArrayArgument2) {
+    final static void decodeIndexedSpriteSheet(byte byteArgument1, byte[] byteArrayArgument2) {
         byte cachedByteLocal1 = 0;
         byte cachedByteLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -76,7 +76,7 @@ abstract class Framebuffer {
           TabbedPane.byteArrayArrayState0008 = new byte[GameMenuOption.integerState0177][];
           packetBufferLocal26.position = -(GameMenuOption.integerState0177 * 8) + (byteArrayArgument2.length - 7);
           MixedSupport029.integerState0181 = packetBufferLocal26.readUnsignedShort(3);
-          MixedSupport057.integerState0297 = packetBufferLocal26.readUnsignedShort(3);
+          ArchiveContainerDecoder.integerState0297 = packetBufferLocal26.readUnsignedShort(3);
           integerLocal12 = 1 + (packetBufferLocal26.readUnsignedByte((byte) -104) & 255);
           for (integerLocal13 = 0; integerLocal13 < GameMenuOption.integerState0177; integerLocal13++) {
             HighscorePlayerNameEntry.integerArrayState0206[integerLocal13] = packetBufferLocal25.readUnsignedShort(QuickChatParameterKind.bitwiseXor((int) byteArgument1, -69));

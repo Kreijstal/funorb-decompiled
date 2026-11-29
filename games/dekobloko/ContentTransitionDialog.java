@@ -9,7 +9,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static GameMenuPanel renderingSupport007State0002;
     private int integerState0092;
     private UiComponent uiComponentState0001;
-    private MixedSupport057 mixedSupport057State0001;
+    private ArchiveContainerDecoder mixedSupport057State0001;
     private int integerState0093;
     private int integerState0094;
     static RgbSprite rgbSpriteState0009;
@@ -258,7 +258,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0189(int integerArgument1) {
+    final static RgbSprite[] buildDecodedSpriteFrames(int integerArgument1) {
         boolean stackBooleanLocal1 = false;
         int stackIntegerLocal2 = 0;
         boolean stackOut_2_0;
@@ -293,7 +293,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 integerArrayLocal11[integerLocal7] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd(255, (int) byteArrayLocal14[integerLocal7])];
                 integerLocal7++;
               }
-              rgbSpriteArrayLocal4[integerLocal5] = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MixedSupport039.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal11);
+              rgbSpriteArrayLocal4[integerLocal5] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MixedSupport039.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal11);
               frameRemainderLocal17 = false;
             }
             else {
@@ -306,7 +306,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 integerArrayLocal8[integerLocal9] = LabeledWidgetContainer.bitwiseOr(PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal15[integerLocal9], 255) << 24, GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal14[integerLocal9], 255)]);
                 integerLocal9++;
               }
-              rgbSpriteArrayLocal4[integerLocal5] = (RgbSprite) ((Object) new ArgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MixedSupport039.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal13));
+              rgbSpriteArrayLocal4[integerLocal5] = (RgbSprite) ((Object) new ArgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MixedSupport039.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal13));
             }
             integerLocal5++;
             continue;
@@ -439,7 +439,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final boolean snapDialogAnimation(byte byteArgument1) {
         if (byteArgument1 <= 77) {
-          this.mixedSupport057State0001 = (MixedSupport057) null;
+          this.mixedSupport057State0001 = (ArchiveContainerDecoder) null;
         }
         this.finishResize(-109);
         return super.snapDialogAnimation((byte) 116);

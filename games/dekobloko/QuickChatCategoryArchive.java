@@ -143,7 +143,7 @@ final class QuickChatCategoryArchive {
           NodeDequeCursor.performAction1422(0);
           if (0 < mixedSupport138Argument1.byteState0004 &&
             null != mixedSupport138Argument1.byteArrayState0033) {
-            MixedSupport018.performAction0251((byte) 127);
+            ChatAndSpriteSupport.clearChatCategoryCounts((byte) 127);
           }
           AccountValidationRequest.integerState0771 = 0;
           integerLocal16 = 0;

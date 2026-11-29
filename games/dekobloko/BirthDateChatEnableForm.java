@@ -168,10 +168,10 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           DualNode.rgbSpriteArrayArrayState0003 = rgbSpriteArrayArrayArgument12;
           Js5ArchiveManager.byteArrayState0017 = byteArrayArgument3;
           MarkerSliderWidget.integerArrayState0014 = integerArrayArgument15;
-          MixedSupport040.rgbSpriteArrayState0011 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument4, "lobby", "gameprivacy");
-          NodeHashTable.rgbSpriteArrayState0026 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument4, "lobby", "ratedgame");
-          DekoBlokoClient.rgbSpriteArrayState0006 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument4, "lobby", "opentome");
-          GameDomainSupport001.rgbSpriteArrayState0002 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument4, "lobby", "allowspectators");
+          MixedSupport040.rgbSpriteArrayState0011 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument4, "lobby", "gameprivacy");
+          NodeHashTable.rgbSpriteArrayState0026 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument4, "lobby", "ratedgame");
+          DekoBlokoClient.rgbSpriteArrayState0006 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument4, "lobby", "opentome");
+          GameDomainSupport001.rgbSpriteArrayState0002 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument4, "lobby", "allowspectators");
           MixedSupport029.stringArrayState0011 = new String[5];
           MixedSupport029.stringArrayState0011[2] = MixedSupport093.stringState0390;
           MixedSupport029.stringArrayState0011[3] = MixedSupport053.stringState0223;
@@ -266,7 +266,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           ComponentDecorator.sceneWidgetState0078 = new SceneWidget(0L, MixedSupport053.sceneWidgetState0047, MixedSupport093.stringState0389.toUpperCase());
           MixedSupport042.sceneWidgetState0033 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086);
           QuickChatParameterKind.sceneWidgetState0102 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
-          MixedSupport077.sceneWidgetState0075 = new SceneWidget(0L, MixedSupport057.sceneWidgetState0051, SceneWidgetPart001.stringState0056.toUpperCase());
+          MixedSupport077.sceneWidgetState0075 = new SceneWidget(0L, ArchiveContainerDecoder.sceneWidgetState0051, SceneWidgetPart001.stringState0056.toUpperCase());
           MixedSupport132.sceneWidgetArrayState0008 = new SceneWidget[4 + integerArgument13];
           AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001 = new IconLabelWidget[integerArgument13 + 4][];
           MixedSupport132.sceneWidgetArrayState0008[0] = new SceneWidget(0L, HighscorePlayerNameEntry.sceneWidgetState0110, GameSession.stringState0439);
@@ -361,7 +361,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           AsyncUrlDownload.sceneWidgetState0093.performAction1768(MixedSupport087.sceneWidgetState0091, integerArgument5 - 7940);
           AsyncUrlDownload.sceneWidgetState0093.performAction1768(MixedSupport121.sceneWidgetState0117, -16834);
           FrameTimer.sceneWidgetState0054 = new SceneWidget(0L, MixedSupport121.sceneWidgetState0119, RichTextLayout.stringState0133.toUpperCase());
-          GameSession.sceneWidgetState0099 = new SceneWidget(0L, HighscoreSubmission.sceneWidgetState0072, MixedSupport067.stringState0299.toUpperCase());
+          GameSession.sceneWidgetState0099 = new SceneWidget(0L, HighscoreSubmission.sceneWidgetState0072, GameTextResources.stringState0299.toUpperCase());
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal52) {
           caughtExceptionLocal35 = caughtParameterLocal52;
@@ -467,7 +467,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
 
     final void drawWidget(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         super.drawWidget(integerArgument1, -106, integerArgument3, integerArgument4);
-        MixedSupport011.bitmapFontState0006.drawString(MixedSupport137.stringState0589, 4 + integerArgument1 + this.integerState0110, 4 + MixedSupport011.bitmapFontState0006.integerState0518 + integerArgument4 + this.integerState0104, 16777215, -1);
+        InterfaceSpriteThemeBuilder.bitmapFontState0006.drawString(MixedSupport137.stringState0589, 4 + integerArgument1 + this.integerState0110, 4 + InterfaceSpriteThemeBuilder.bitmapFontState0006.integerState0518 + integerArgument4 + this.integerState0104, 16777215, -1);
         if (integerArgument2 >= -103) {
           InteractiveComponent interactiveComponentLocal1 = (InteractiveComponent) null;
           this.onWidgetActivated((byte) -51, -52, (InteractiveComponent) null, -94, 59);

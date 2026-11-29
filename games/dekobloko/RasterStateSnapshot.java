@@ -60,7 +60,7 @@ final class RasterStateSnapshot extends HashNode {
             return stackStringLocal4;
           }
           for (integerLocal1 = integerArgument3; charSequenceArgument2.length() > integerLocal1; integerLocal1++) {
-            if (!MixedSupport018.computeBoolean0252(charSequenceArgument2.charAt(integerLocal1), (byte) 90)) {
+            if (!ChatAndSpriteSupport.computeBoolean0252(charSequenceArgument2.charAt(integerLocal1), (byte) 90)) {
               stackStringLocal5 = HuffmanCodec.stringState0289;
               return stackStringLocal5;
             }

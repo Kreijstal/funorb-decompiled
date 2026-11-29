@@ -247,7 +247,7 @@ final class MixedSupport129 extends HashNode {
             return false;
           }
           for (integerLocal1 = 0; integerLocal1 < charSequenceArgument1.length(); integerLocal1++) {
-            if (!MixedSupport018.computeBoolean0252(charSequenceArgument1.charAt(integerLocal1), (byte) 82)) {
+            if (!ChatAndSpriteSupport.computeBoolean0252(charSequenceArgument1.charAt(integerLocal1), (byte) 82)) {
               return false;
             }
           }

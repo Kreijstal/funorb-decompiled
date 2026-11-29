@@ -1260,11 +1260,11 @@ final class GameMenuPanel {
               return;
             }
             if (integerLocal9 == 7) {
-              sceneWidgetPart012Local46 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.beginBackward((byte) 43));
+              sceneWidgetPart012Local46 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.beginBackward((byte) 43));
               while (sceneWidgetPart012Local46 != null) {
                 sceneWidgetPart012Local46.unlink((byte) 108);
                 sceneWidgetPart012Local46.unlinkSecondary((byte) 112);
-                sceneWidgetPart012Local46 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.nextBackward(true));
+                sceneWidgetPart012Local46 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.nextBackward(true));
               }
               MixedSupport019.integerState0113 = 0;
               return;
@@ -1332,7 +1332,7 @@ final class GameMenuPanel {
                     longLocal49 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readLong((byte) -108);
                     stringLocal37 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readNullTerminatedString((byte) -38);
                     stringLocal38 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readNullTerminatedString((byte) -38);
-                    sceneWidgetPart012Local18 = MixedSupport011.computeSceneWidgetPart0120156(longLocal49, (byte) 63);
+                    sceneWidgetPart012Local18 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(longLocal49, (byte) 63);
                     if (sceneWidgetPart012Local18 == null) {
                       sceneWidgetPart012Local18 = new LobbyPlayerRow(stringLocal37, stringLocal38, longLocal49);
                       GameApplet.secondaryNodeHashTableState0002.put(sceneWidgetPart012Local18, -1, longLocal49);
@@ -1352,7 +1352,7 @@ final class GameMenuPanel {
                   if (19 == integerLocal9) {
                     longLocal49 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readLong((byte) -108);
                     integerLocal54 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -41);
-                    sceneWidgetPart012Local32 = MixedSupport011.computeSceneWidgetPart0120156(longLocal49, (byte) 79);
+                    sceneWidgetPart012Local32 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(longLocal49, (byte) 79);
                     sceneWidgetPart012Local36 = sceneWidgetPart012Local32;
                     if (sceneWidgetPart012Local36 == null) {
                       return;

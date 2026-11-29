@@ -190,7 +190,7 @@ final class HighscoreTableRequest extends HashNode {
         return;
     }
 
-    final static ResourceArchive computeResourceArchive0841(boolean booleanArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4, boolean booleanArgument5, boolean booleanArgument6) {
+    final static ResourceArchive openIndexedResourceArchive(boolean booleanArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4, boolean booleanArgument5, boolean booleanArgument6) {
         try {
           Object objectLocal1 = null;
           Object objectLocal2 = null;

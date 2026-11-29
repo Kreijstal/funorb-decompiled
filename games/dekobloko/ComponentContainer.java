@@ -108,7 +108,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           if (integerLocal3 != 80) {
             return false;
           }
-          if (!MixedSupport011.booleanArrayState0002[81]) {
+          if (!InterfaceSpriteThemeBuilder.booleanArrayState0002[81]) {
             stackBooleanLocal7 = this.focusNextChild(32, uiComponentArgument3);
           } else {
             stackBooleanLocal7 = this.focusPreviousChild(uiComponentArgument3, (byte) -120);

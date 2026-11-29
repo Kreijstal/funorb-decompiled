@@ -18,15 +18,15 @@ final class LevelProgressUpdate extends HashNode {
     }
 
     final static void performAction0520(boolean booleanArgument1, int integerArgument2) {
-        if (null != MixedSupport067.sceneWidgetPart001State0001) {
-          if (!MixedSupport067.sceneWidgetPart001State0001.computeBoolean0158(-1, booleanArgument1)) {
+        if (null != GameTextResources.sceneWidgetPart001State0001) {
+          if (!GameTextResources.sceneWidgetPart001State0001.computeBoolean0158(-1, booleanArgument1)) {
             if (integerArgument2 != 10891) {
               bitmapFontState0013 = (BitmapFont) null;
               return;
             }
             return;
           }
-          MixedSupport067.sceneWidgetPart001State0001 = null;
+          GameTextResources.sceneWidgetPart001State0001 = null;
         }
         if (integerArgument2 == 10891) {
           return;

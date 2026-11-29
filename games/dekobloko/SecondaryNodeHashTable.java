@@ -155,8 +155,8 @@ final class SecondaryNodeHashTable {
           if (null == sceneWidgetArgument2.nodeDequeState0034) {
             sceneWidgetArgument2.nodeDequeState0034 = new NodeDeque();
           }
-          MixedSupport057.nodeDequeState0010 = sceneWidgetArgument2.nodeDequeState0034;
-          MixedSupport057.nodeDequeState0010.clear(118);
+          ArchiveContainerDecoder.nodeDequeState0010 = sceneWidgetArgument2.nodeDequeState0034;
+          ArchiveContainerDecoder.nodeDequeState0010.clear(118);
           EmailLoginCredentials.secondaryNodeHashTableState0004 = new SecondaryNodeHashTable(integerArgument5);
           ReturnedShape.integerState0693 = -1;
           LabeledWidgetContainer.integerState0137 = -1;

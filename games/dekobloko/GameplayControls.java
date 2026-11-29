@@ -366,7 +366,7 @@ final class GameplayControls {
             return stackStringLocal6;
           }
           if (integerArgument2 == 10) {
-            stackStringLocal7 = MixedSupport067.stringState0300;
+            stackStringLocal7 = GameTextResources.stringState0300;
             return stackStringLocal7;
           }
           if (integerArgument2 == 11) {
@@ -398,7 +398,7 @@ final class GameplayControls {
         String stringLocal3;
         boolean frameRemainderLocal4 = true;
         if (DropTargetWidgetContainer.integerState0319 < 3 && (!(PasswordValidator.integerState0776 >= 2) ||
-          !MixedSupport011.booleanArrayState0002[12])) {
+          !InterfaceSpriteThemeBuilder.booleanArrayState0002[12])) {
           stackIntegerLocal1 = (StandardContentDialog.computeBoolean1242(-30146)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal1;
           stringLocal3 = MixedSupport109.stringState0478;

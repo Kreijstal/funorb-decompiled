@@ -103,7 +103,7 @@ abstract class ArchiveRequest extends DualNode {
               if (!RasterStateSnapshot.booleanState0221) {
                 if (PacketBuffer.booleanState0228) {
                   stringLocal9 = "";
-                  stringLocal8 = "<col=999999>" + stringLocal8 + MixedSupport018.stringState0092 + "</col>";
+                  stringLocal8 = "<col=999999>" + stringLocal8 + ChatAndSpriteSupport.stringState0092 + "</col>";
                   if (integerLocal14 != 0) {
                     stringLocal9 = "";
                     stringLocal8 = "<col=999999>" + stringLocal8 + VertexMesh.stringState0591 + "</col>";
@@ -120,7 +120,7 @@ abstract class ArchiveRequest extends DualNode {
                   if (RasterStateSnapshot.booleanState0221) {
                     objectLocal4 = "Broken!";
                   } else {
-                    objectLocal4 = MixedSupport018.stringState0092;
+                    objectLocal4 = ChatAndSpriteSupport.stringState0092;
                   }
                 }
                 if (AccountCreationResultPanel.sceneWidgetState0150.integerState0891 != 0 &&

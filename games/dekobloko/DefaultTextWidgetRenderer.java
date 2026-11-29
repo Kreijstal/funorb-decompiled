@@ -813,8 +813,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static IndexedSprite computeIndexedSprite0019(int integerArgument1) {
-        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], TabbedPane.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
+    final static IndexedSprite takeFirstDecodedIndexedSprite(int integerArgument1) {
+        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], TabbedPane.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
         AppletSessionCookie.clearSpriteDecodeBuffers(127);
         return indexedSpriteLocal1;
     }

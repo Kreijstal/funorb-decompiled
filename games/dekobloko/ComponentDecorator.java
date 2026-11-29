@@ -484,7 +484,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         }
     }
 
-    final static IndexedSprite computeIndexedSprite1015(ResourceArchive resourceArchiveArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static IndexedSprite loadFirstIndexedSpriteById(ResourceArchive resourceArchiveArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         Object stackObjectLocal2 = null;
         IndexedSprite stackIndexedSpriteLocal3 = null;
@@ -496,8 +496,8 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
           if (integerArgument4 != 21828) {
             ComponentDecorator.computeSceneWidgetPart0141013(-121, true, (byte) -35);
           }
-          if (PopupActionMenu.computeBoolean0558(integerArgument2, resourceArchiveArgument1, integerArgument3, 78)) {
-            stackIndexedSpriteLocal3 = DefaultTextWidgetRenderer.computeIndexedSprite0019(0);
+          if (PopupActionMenu.decodeArchivedSpriteSheet(integerArgument2, resourceArchiveArgument1, integerArgument3, 78)) {
+            stackIndexedSpriteLocal3 = DefaultTextWidgetRenderer.takeFirstDecodedIndexedSprite(0);
             return stackIndexedSpriteLocal3;
           }
           stackObjectLocal2 = null;
@@ -535,7 +535,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
             integerLocal1 = 24 / ((integerArgument1 + 22) / 49);
             return false;
           }
-          if (MixedSupport011.booleanArrayState0002[81]) {
+          if (InterfaceSpriteThemeBuilder.booleanArrayState0002[81]) {
             stackBooleanLocal3 = this.focusPreviousChild(uiComponentArgument3, (byte) -112);
           } else {
             stackBooleanLocal3 = this.focusNextChild(false, uiComponentArgument3);

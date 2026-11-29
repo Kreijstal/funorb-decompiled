@@ -50,7 +50,7 @@ final class MixedSupport139 {
     final static DefaultTextWidgetRenderer computeMixedSupport0011725(int integerArgument1) {
         if (integerArgument1 == 1424) {
           if (null == QuickChatPhraseArchive.mixedSupport001State0001) {
-            QuickChatPhraseArchive.mixedSupport001State0001 = new DefaultTextWidgetRenderer(MixedSupport011.bitmapFontState0006, 20, 0, 0, 0, 11579568, -1, 0, 0, MixedSupport011.bitmapFontState0006.integerState0518, -1, 2147483647, true);
+            QuickChatPhraseArchive.mixedSupport001State0001 = new DefaultTextWidgetRenderer(InterfaceSpriteThemeBuilder.bitmapFontState0006, 20, 0, 0, 0, 11579568, -1, 0, 0, InterfaceSpriteThemeBuilder.bitmapFontState0006.integerState0518, -1, 2147483647, true);
           }
           return QuickChatPhraseArchive.mixedSupport001State0001;
         }

@@ -1084,7 +1084,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           if (integerLocal1 != 80) {
             return false;
           }
-          if (!MixedSupport011.booleanArrayState0002[81]) {
+          if (!InterfaceSpriteThemeBuilder.booleanArrayState0002[81]) {
             stackBooleanLocal7 = this.focusNextChild(uiComponentArgument3, 0);
           } else {
             stackBooleanLocal7 = this.focusPreviousChild(uiComponentArgument3, 113);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport067 {
+final class GameTextResources {
     static String stringState0298;
     static MixedSupport132 mixedSupport132State0003;
     static int integerState0356;
@@ -12,7 +12,7 @@ final class MixedSupport067 {
     static int[] integerArrayState0120;
     static java.applet.Applet appletState0001;
 
-    final static byte[] computeByteArray0840(int integerArgument1, String stringArgument2) {
+    final static byte[] readNamedGameText(int integerArgument1, String stringArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         byte[] stackByteArrayLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -21,7 +21,7 @@ final class MixedSupport067 {
         RuntimeException caughtExceptionLocal6 = null;
         try {
           if (integerArgument1 >= -14) {
-            MixedSupport067.resetStaticState(95);
+            GameTextResources.resetStaticState(95);
           }
           stackByteArrayLocal2 = MixedSupport096.resourceArchiveState0014.getFileByName(0, stringArgument2, "");
           return stackByteArrayLocal2;

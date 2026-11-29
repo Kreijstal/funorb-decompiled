@@ -3,7 +3,7 @@
  */
 final class MixedSupport022 {
     static byte[] byteArrayState0005;
-    static MixedSupport057 mixedSupport057State0002;
+    static ArchiveContainerDecoder mixedSupport057State0002;
     static NineSliceSprite mixedSupport015State0001;
     static boolean[] booleanArrayState0004;
     static AccountRegistrationPanel uiComponentPart031State0001;
@@ -283,6 +283,6 @@ final class MixedSupport022 {
     }
 
     static {
-        mixedSupport057State0002 = new MixedSupport057();
+        mixedSupport057State0002 = new ArchiveContainerDecoder();
     }
 }

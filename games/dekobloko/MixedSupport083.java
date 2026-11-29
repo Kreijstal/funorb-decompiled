@@ -220,7 +220,7 @@ final class MixedSupport083 {
                   break;
                 }
                 if (stackIntegerLocal9 >= 2 &&
-                  MixedSupport011.booleanArrayState0002[12]) {
+                  InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                   integerLocal33 = 2;
                 }
               }
@@ -268,7 +268,7 @@ final class MixedSupport083 {
                   } else {
                     stringLocal39 = GameDomainSupport003.stringState0235;
                     if (integerLocal36 == 0) {
-                      stringLocal41 = NodeHashTableIterator.substituteIndexedPlaceholders(82, MixedSupport018.stringState0090, new String[]{(String) (objectLocal35)});
+                      stringLocal41 = NodeHashTableIterator.substituteIndexedPlaceholders(82, ChatAndSpriteSupport.stringState0090, new String[]{(String) (objectLocal35)});
                       if (integerLocal49 != 0) {
                         stringLocal41 = BirthDateChatEnableForm.stringState0348 + (String) (objectLocal35);
                       }
@@ -384,7 +384,7 @@ final class MixedSupport083 {
                   break;
                 }
                 if (stackIntegerLocal13 >= 2 &&
-                  MixedSupport011.booleanArrayState0002[12]) {
+                  InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                   integerLocal43 = 0;
                 }
                 if (integerLocal43 != 0) {

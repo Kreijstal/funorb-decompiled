@@ -439,1050 +439,1050 @@ final class GameAssets {
         byte[] byteArrayLocal266;
         try {
           MixedSupport096.resourceArchiveState0014 = resourceArchiveArgument2;
-          byteArrayLocal5 = MixedSupport067.computeByteArray0840(-24, "gamename");
+          byteArrayLocal5 = GameTextResources.readNamedGameText(-24, "gamename");
           if (byteArrayLocal5 != null) {
             StandardContentDialog.stringState0425 = MarkerSliderPainter.computeString1370(byteArrayLocal5, 2);
           }
-          byteArrayLocal7 = MixedSupport067.computeByteArray0840(-18, "benefits,0");
+          byteArrayLocal7 = GameTextResources.readNamedGameText(-18, "benefits,0");
           if (null != byteArrayLocal7) {
             QuickChatCategory.stringArrayState0001[0] = MarkerSliderPainter.computeString1370(byteArrayLocal7, 2);
           }
-          byteArrayLocal8 = MixedSupport067.computeByteArray0840(-116, "benefits,1");
+          byteArrayLocal8 = GameTextResources.readNamedGameText(-116, "benefits,1");
           if (null != byteArrayLocal8) {
             QuickChatCategory.stringArrayState0001[1] = MarkerSliderPainter.computeString1370(byteArrayLocal8, 2);
           }
-          byteArrayLocal9 = MixedSupport067.computeByteArray0840(-72, "benefits,2");
+          byteArrayLocal9 = GameTextResources.readNamedGameText(-72, "benefits,2");
           if (null != byteArrayLocal9) {
             QuickChatCategory.stringArrayState0001[2] = MarkerSliderPainter.computeString1370(byteArrayLocal9, 2);
           }
-          byteArrayLocal10 = MixedSupport067.computeByteArray0840(-52, "benefits,3");
+          byteArrayLocal10 = GameTextResources.readNamedGameText(-52, "benefits,3");
           if (byteArrayLocal10 != null) {
             QuickChatCategory.stringArrayState0001[3] = MarkerSliderPainter.computeString1370(byteArrayLocal10, 2);
           }
-          byteArrayLocal11 = MixedSupport067.computeByteArray0840(-30, "benefits,4");
+          byteArrayLocal11 = GameTextResources.readNamedGameText(-30, "benefits,4");
           if (byteArrayLocal11 != null) {
             QuickChatCategory.stringArrayState0001[4] = MarkerSliderPainter.computeString1370(byteArrayLocal11, 2);
           }
-          byteArrayLocal12 = MixedSupport067.computeByteArray0840(-29, "benefits,5");
+          byteArrayLocal12 = GameTextResources.readNamedGameText(-29, "benefits,5");
           if (null != byteArrayLocal12) {
             QuickChatCategory.stringArrayState0001[5] = MarkerSliderPainter.computeString1370(byteArrayLocal12, 2);
           }
-          byteArrayLocal13 = MixedSupport067.computeByteArray0840(-58, "waitingfor_backgrounds");
+          byteArrayLocal13 = GameTextResources.readNamedGameText(-58, "waitingfor_backgrounds");
           if (null != byteArrayLocal13) {
             AlternateUsernameLoginCredentials.stringState0436 = MarkerSliderPainter.computeString1370(byteArrayLocal13, 2);
           }
-          byteArrayLocal14 = MixedSupport067.computeByteArray0840(-68, "loading_backgrounds");
+          byteArrayLocal14 = GameTextResources.readNamedGameText(-68, "loading_backgrounds");
           if (null != byteArrayLocal14) {
             MixedSupport045.stringState0192 = MarkerSliderPainter.computeString1370(byteArrayLocal14, 2);
           }
-          byteArrayLocal15 = MixedSupport067.computeByteArray0840(-75, "mp_x_players_wanttodraw");
+          byteArrayLocal15 = GameTextResources.readNamedGameText(-75, "mp_x_players_wanttodraw");
           if (byteArrayLocal15 != null) {
             SocketFactory.stringState0613 = MarkerSliderPainter.computeString1370(byteArrayLocal15, 2);
           }
-          byteArrayLocal16 = MixedSupport067.computeByteArray0840(-77, "press_esc_to_accept");
+          byteArrayLocal16 = GameTextResources.readNamedGameText(-77, "press_esc_to_accept");
           if (byteArrayLocal16 != null) {
             RenderingSupport002.stringState0086 = MarkerSliderPainter.computeString1370(byteArrayLocal16, 2);
           }
-          byteArrayLocal17 = MixedSupport067.computeByteArray0840(-112, "keycode_rotateleft");
+          byteArrayLocal17 = GameTextResources.readNamedGameText(-112, "keycode_rotateleft");
           if (null != byteArrayLocal17) {
             AsyncUrlDownload.integerState0558 = byteArrayLocal17[0] & 255;
           }
-          byteArrayLocal18 = MixedSupport067.computeByteArray0840(-90, "keycode_rotateright");
+          byteArrayLocal18 = GameTextResources.readNamedGameText(-90, "keycode_rotateright");
           if (null != byteArrayLocal18) {
             MixedSupport132.integerState0821 = byteArrayLocal18[0] & 255;
           }
-          byteArrayLocal19 = MixedSupport067.computeByteArray0840(-76, "rated_membersonly");
+          byteArrayLocal19 = GameTextResources.readNamedGameText(-76, "rated_membersonly");
           if (byteArrayLocal19 != null) {
             ByteArrayPoolSupport.stringState0562 = MarkerSliderPainter.computeString1370(byteArrayLocal19, 2);
           }
-          byteArrayLocal20 = MixedSupport067.computeByteArray0840(-97, "staminamode");
+          byteArrayLocal20 = GameTextResources.readNamedGameText(-97, "staminamode");
           if (null != byteArrayLocal20) {
             AppletNavigationContext.stringState0209 = MarkerSliderPainter.computeString1370(byteArrayLocal20, 2);
           }
-          byteArrayLocal21 = MixedSupport067.computeByteArray0840(-63, "masterchallenge");
+          byteArrayLocal21 = GameTextResources.readNamedGameText(-63, "masterchallenge");
           if (byteArrayLocal21 != null) {
             MarkerSliderWidget.stringState0037 = MarkerSliderPainter.computeString1370(byteArrayLocal21, 2);
           }
-          byteArrayLocal22 = MixedSupport067.computeByteArray0840(-54, "challenge_highscores");
+          byteArrayLocal22 = GameTextResources.readNamedGameText(-54, "challenge_highscores");
           if (null != byteArrayLocal22) {
             MixedSupport131.stringState0567 = MarkerSliderPainter.computeString1370(byteArrayLocal22, 2);
           }
-          byteArrayLocal23 = MixedSupport067.computeByteArray0840(-103, "stamina_highscores");
+          byteArrayLocal23 = GameTextResources.readNamedGameText(-103, "stamina_highscores");
           if (null != byteArrayLocal23) {
             MixedSupport006.stringState0028 = MarkerSliderPainter.computeString1370(byteArrayLocal23, 2);
           }
-          byteArrayLocal24 = MixedSupport067.computeByteArray0840(-125, "multiplayer_rankings");
+          byteArrayLocal24 = GameTextResources.readNamedGameText(-125, "multiplayer_rankings");
           if (null != byteArrayLocal24) {
             SessionAndPrivateChatState.stringState0542 = MarkerSliderPainter.computeString1370(byteArrayLocal24, 2);
           }
-          byteArrayLocal25 = MixedSupport067.computeByteArray0840(-113, "player");
+          byteArrayLocal25 = GameTextResources.readNamedGameText(-113, "player");
           if (null != byteArrayLocal25) {
             MixedSupport126.stringState0550 = MarkerSliderPainter.computeString1370(byteArrayLocal25, 2);
           }
-          byteArrayLocal26 = MixedSupport067.computeByteArray0840(-106, "status");
+          byteArrayLocal26 = GameTextResources.readNamedGameText(-106, "status");
           if (null != byteArrayLocal26) {
             AccountRegistrationPanel.stringState0529 = MarkerSliderPainter.computeString1370(byteArrayLocal26, 2);
           }
-          byteArrayLocal27 = MixedSupport067.computeByteArray0840(-46, "position");
+          byteArrayLocal27 = GameTextResources.readNamedGameText(-46, "position");
           if (byteArrayLocal27 != null) {
             MixedSupport095.stringState0399 = MarkerSliderPainter.computeString1370(byteArrayLocal27, 2);
           }
-          byteArrayLocal28 = MixedSupport067.computeByteArray0840(-126, "winner");
+          byteArrayLocal28 = GameTextResources.readNamedGameText(-126, "winner");
           if (null != byteArrayLocal28) {
             ReturnedShapeCache.stringState0385 = MarkerSliderPainter.computeString1370(byteArrayLocal28, 2);
           }
-          byteArrayLocal29 = MixedSupport067.computeByteArray0840(-111, "drawn");
+          byteArrayLocal29 = GameTextResources.readNamedGameText(-111, "drawn");
           if (byteArrayLocal29 != null) {
             ReturnedShapeCache.stringState0386 = MarkerSliderPainter.computeString1370(byteArrayLocal29, 2);
           }
-          byteArrayLocal30 = MixedSupport067.computeByteArray0840(-78, "playing");
+          byteArrayLocal30 = GameTextResources.readNamedGameText(-78, "playing");
           if (null != byteArrayLocal30) {
             MixedSupport031.stringState0151 = MarkerSliderPainter.computeString1370(byteArrayLocal30, 2);
           }
-          byteArrayLocal31 = MixedSupport067.computeByteArray0840(-116, "resigned");
+          byteArrayLocal31 = GameTextResources.readNamedGameText(-116, "resigned");
           if (null != byteArrayLocal31) {
             MixedSupport134.stringState0578 = MarkerSliderPainter.computeString1370(byteArrayLocal31, 2);
           }
-          byteArrayLocal32 = MixedSupport067.computeByteArray0840(-119, "left");
+          byteArrayLocal32 = GameTextResources.readNamedGameText(-119, "left");
           if (null != byteArrayLocal32) {
             PcmPlayerService.stringState0466 = MarkerSliderPainter.computeString1370(byteArrayLocal32, 2);
           }
-          byteArrayLocal33 = MixedSupport067.computeByteArray0840(-108, "defeated");
+          byteArrayLocal33 = GameTextResources.readNamedGameText(-108, "defeated");
           if (byteArrayLocal33 != null) {
             PacketBuffer.stringState0631 = MarkerSliderPainter.computeString1370(byteArrayLocal33, 2);
           }
-          byteArrayLocal34 = MixedSupport067.computeByteArray0840(-58, "rematch_request");
+          byteArrayLocal34 = GameTextResources.readNamedGameText(-58, "rematch_request");
           if (byteArrayLocal34 != null) {
             SocketFactory.stringState0612 = MarkerSliderPainter.computeString1370(byteArrayLocal34, 2);
           }
-          byteArrayLocal35 = MixedSupport067.computeByteArray0840(-95, "draw_request");
+          byteArrayLocal35 = GameTextResources.readNamedGameText(-95, "draw_request");
           if (byteArrayLocal35 != null) {
             MenuSelectionInput.stringState0513 = MarkerSliderPainter.computeString1370(byteArrayLocal35, 2);
           }
-          byteArrayLocal36 = MixedSupport067.computeByteArray0840(-21, "ready");
+          byteArrayLocal36 = GameTextResources.readNamedGameText(-21, "ready");
           if (null != byteArrayLocal36) {
             MixedSupport126.stringState0551 = MarkerSliderPainter.computeString1370(byteArrayLocal36, 2);
           }
-          byteArrayLocal37 = MixedSupport067.computeByteArray0840(-82, "steady");
+          byteArrayLocal37 = GameTextResources.readNamedGameText(-82, "steady");
           if (null != byteArrayLocal37) {
             MusicTrack.stringState0560 = MarkerSliderPainter.computeString1370(byteArrayLocal37, 2);
           }
-          byteArrayLocal38 = MixedSupport067.computeByteArray0840(-80, "total");
+          byteArrayLocal38 = GameTextResources.readNamedGameText(-80, "total");
           if (byteArrayLocal38 != null) {
             KeyboardInputHandler.stringState0357 = MarkerSliderPainter.computeString1370(byteArrayLocal38, 2);
           }
-          byteArrayLocal39 = MixedSupport067.computeByteArray0840(-31, "settling_score");
+          byteArrayLocal39 = GameTextResources.readNamedGameText(-31, "settling_score");
           if (byteArrayLocal39 != null) {
             MixedSupport122.stringState0530 = MarkerSliderPainter.computeString1370(byteArrayLocal39, 2);
           }
-          byteArrayLocal40 = MixedSupport067.computeByteArray0840(-44, "matching_score");
+          byteArrayLocal40 = GameTextResources.readNamedGameText(-44, "matching_score");
           if (byteArrayLocal40 != null) {
             ResizableModalDialog.stringState0519 = MarkerSliderPainter.computeString1370(byteArrayLocal40, 2);
           }
           if (booleanArgument1) {
             return;
           }
-          byteArrayLocal41 = MixedSupport067.computeByteArray0840(-42, "eliminate_score");
+          byteArrayLocal41 = GameTextResources.readNamedGameText(-42, "eliminate_score");
           if (null != byteArrayLocal41) {
             EmailFormatValidator.stringState0256 = MarkerSliderPainter.computeString1370(byteArrayLocal41, 2);
           }
-          byteArrayLocal42 = MixedSupport067.computeByteArray0840(-51, "simultaneous_bonus");
+          byteArrayLocal42 = GameTextResources.readNamedGameText(-51, "simultaneous_bonus");
           if (null != byteArrayLocal42) {
             EmailValidationError.stringState0272 = MarkerSliderPainter.computeString1370(byteArrayLocal42, 2);
           }
-          byteArrayLocal43 = MixedSupport067.computeByteArray0840(-117, "chain_bonus");
+          byteArrayLocal43 = GameTextResources.readNamedGameText(-117, "chain_bonus");
           if (byteArrayLocal43 != null) {
             TextFieldValidator.stringState0635 = MarkerSliderPainter.computeString1370(byteArrayLocal43, 2);
           }
-          byteArrayLocal44 = MixedSupport067.computeByteArray0840(-105, "special_item_bonus");
+          byteArrayLocal44 = GameTextResources.readNamedGameText(-105, "special_item_bonus");
           if (byteArrayLocal44 != null) {
             LinkWidgetPainter.stringState0397 = MarkerSliderPainter.computeString1370(byteArrayLocal44, 2);
           }
-          byteArrayLocal45 = MixedSupport067.computeByteArray0840(-23, "fast_drop_bonus");
+          byteArrayLocal45 = GameTextResources.readNamedGameText(-23, "fast_drop_bonus");
           if (null != byteArrayLocal45) {
             RichTextWidget.stringState0449 = MarkerSliderPainter.computeString1370(byteArrayLocal45, 2);
           }
-          byteArrayLocal46 = MixedSupport067.computeByteArray0840(-21, "press_space_or_enter");
+          byteArrayLocal46 = GameTextResources.readNamedGameText(-21, "press_space_or_enter");
           if (byteArrayLocal46 != null) {
             MixedSupport006.stringState0029 = MarkerSliderPainter.computeString1370(byteArrayLocal46, 2);
           }
-          byteArrayLocal47 = MixedSupport067.computeByteArray0840(-102, "shape_feedback");
+          byteArrayLocal47 = GameTextResources.readNamedGameText(-102, "shape_feedback");
           if (null != byteArrayLocal47) {
             Framebuffer.stringState0154 = MarkerSliderPainter.computeString1370(byteArrayLocal47, 2);
           }
-          byteArrayLocal48 = MixedSupport067.computeByteArray0840(-126, "colours_in_play");
+          byteArrayLocal48 = GameTextResources.readNamedGameText(-126, "colours_in_play");
           if (null != byteArrayLocal48) {
             stringState0503 = MarkerSliderPainter.computeString1370(byteArrayLocal48, 2);
           }
-          byteArrayLocal49 = MixedSupport067.computeByteArray0840(-17, "specials_enabled");
+          byteArrayLocal49 = GameTextResources.readNamedGameText(-17, "specials_enabled");
           if (byteArrayLocal49 != null) {
             RegistrationAgreementPane.stringState0344 = MarkerSliderPainter.computeString1370(byteArrayLocal49, 2);
           }
-          byteArrayLocal50 = MixedSupport067.computeByteArray0840(-86, "stage_colon");
+          byteArrayLocal50 = GameTextResources.readNamedGameText(-86, "stage_colon");
           if (null != byteArrayLocal50) {
             AlternateUsernameLoginCredentials.stringState0437 = MarkerSliderPainter.computeString1370(byteArrayLocal50, 2);
           }
-          byteArrayLocal51 = MixedSupport067.computeByteArray0840(-127, "theme_colon");
+          byteArrayLocal51 = GameTextResources.readNamedGameText(-127, "theme_colon");
           if (byteArrayLocal51 != null) {
             MatchingFieldValidator.stringState0469 = MarkerSliderPainter.computeString1370(byteArrayLocal51, 2);
           }
-          byteArrayLocal52 = MixedSupport067.computeByteArray0840(-29, "theme_x_strategy");
+          byteArrayLocal52 = GameTextResources.readNamedGameText(-29, "theme_x_strategy");
           if (null != byteArrayLocal52) {
             DekoBlokoClient.stringState0095 = MarkerSliderPainter.computeString1370(byteArrayLocal52, 2);
           }
-          byteArrayLocal53 = MixedSupport067.computeByteArray0840(-65, "hs_theme");
+          byteArrayLocal53 = GameTextResources.readNamedGameText(-65, "hs_theme");
           if (byteArrayLocal53 != null) {
             DefaultTextWidgetRenderer.stringState0002 = MarkerSliderPainter.computeString1370(byteArrayLocal53, 2);
           }
-          byteArrayLocal54 = MixedSupport067.computeByteArray0840(-33, "fruit");
+          byteArrayLocal54 = GameTextResources.readNamedGameText(-33, "fruit");
           if (null != byteArrayLocal54) {
             MixedSupport137.stringState0588 = MarkerSliderPainter.computeString1370(byteArrayLocal54, 2);
           }
-          byteArrayLocal55 = MixedSupport067.computeByteArray0840(-90, "animals");
+          byteArrayLocal55 = GameTextResources.readNamedGameText(-90, "animals");
           if (null != byteArrayLocal55) {
             ResizableModalDialog.stringState0520 = MarkerSliderPainter.computeString1370(byteArrayLocal55, 2);
           }
-          byteArrayLocal56 = MixedSupport067.computeByteArray0840(-80, "breakfast");
+          byteArrayLocal56 = GameTextResources.readNamedGameText(-80, "breakfast");
           if (null != byteArrayLocal56) {
             SessionAndPrivateChatState.stringState0545 = MarkerSliderPainter.computeString1370(byteArrayLocal56, 2);
           }
-          byteArrayLocal57 = MixedSupport067.computeByteArray0840(-111, "bugs");
+          byteArrayLocal57 = GameTextResources.readNamedGameText(-111, "bugs");
           if (byteArrayLocal57 != null) {
             ReflectionCheckRequest.stringState0317 = MarkerSliderPainter.computeString1370(byteArrayLocal57, 2);
           }
-          byteArrayLocal58 = MixedSupport067.computeByteArray0840(-24, "flowers");
+          byteArrayLocal58 = GameTextResources.readNamedGameText(-24, "flowers");
           if (byteArrayLocal58 != null) {
             NanoFrameTimer.stringState0128 = MarkerSliderPainter.computeString1370(byteArrayLocal58, 2);
           }
-          byteArrayLocal59 = MixedSupport067.computeByteArray0840(-16, "undersea");
+          byteArrayLocal59 = GameTextResources.readNamedGameText(-16, "undersea");
           if (byteArrayLocal59 != null) {
             RichTextLayout.stringState0135 = MarkerSliderPainter.computeString1370(byteArrayLocal59, 2);
           }
-          byteArrayLocal60 = MixedSupport067.computeByteArray0840(-21, "city");
+          byteArrayLocal60 = GameTextResources.readNamedGameText(-21, "city");
           if (byteArrayLocal60 != null) {
             MixedSupport073.stringState0321 = MarkerSliderPainter.computeString1370(byteArrayLocal60, 2);
           }
-          byteArrayLocal61 = MixedSupport067.computeByteArray0840(-47, "eightbit");
+          byteArrayLocal61 = GameTextResources.readNamedGameText(-47, "eightbit");
           if (byteArrayLocal61 != null) {
             AccountFieldStatusIndicator.stringState0401 = MarkerSliderPainter.computeString1370(byteArrayLocal61, 2);
           }
-          byteArrayLocal62 = MixedSupport067.computeByteArray0840(-29, "hs_stage");
+          byteArrayLocal62 = GameTextResources.readNamedGameText(-29, "hs_stage");
           if (null != byteArrayLocal62) {
             IntrusiveNodeHashTable.stringState0362 = MarkerSliderPainter.computeString1370(byteArrayLocal62, 2);
           }
-          byteArrayLocal63 = MixedSupport067.computeByteArray0840(-38, "stage_x");
+          byteArrayLocal63 = GameTextResources.readNamedGameText(-38, "stage_x");
           if (byteArrayLocal63 != null) {
             CheckboxWidget.stringState0126 = MarkerSliderPainter.computeString1370(byteArrayLocal63, 2);
           }
-          byteArrayLocal64 = MixedSupport067.computeByteArray0840(-125, "number_colon_name");
+          byteArrayLocal64 = GameTextResources.readNamedGameText(-125, "number_colon_name");
           if (null != byteArrayLocal64) {
             DropTargetWidgetContainer.stringState0252 = MarkerSliderPainter.computeString1370(byteArrayLocal64, 2);
           }
-          byteArrayLocal65 = MixedSupport067.computeByteArray0840(-61, "number_colon");
+          byteArrayLocal65 = GameTextResources.readNamedGameText(-61, "number_colon");
           if (byteArrayLocal65 != null) {
             MixedSupport070.stringState0315 = MarkerSliderPainter.computeString1370(byteArrayLocal65, 2);
           }
-          byteArrayLocal66 = MixedSupport067.computeByteArray0840(-115, "unlock_masterchallenge_free");
+          byteArrayLocal66 = GameTextResources.readNamedGameText(-115, "unlock_masterchallenge_free");
           if (byteArrayLocal66 != null) {
             MarkerSliderPainter.computeString1370(byteArrayLocal66, 2);
           }
-          byteArrayLocal67 = MixedSupport067.computeByteArray0840(-18, "unlock_masterchallenge_members");
+          byteArrayLocal67 = GameTextResources.readNamedGameText(-18, "unlock_masterchallenge_members");
           if (null != byteArrayLocal67) {
             MixedSupport109.stringState0478 = MarkerSliderPainter.computeString1370(byteArrayLocal67, 2);
           }
-          byteArrayLocal68 = MixedSupport067.computeByteArray0840(-21, "achievement_names,0");
+          byteArrayLocal68 = GameTextResources.readNamedGameText(-21, "achievement_names,0");
           if (byteArrayLocal68 != null) {
             BufferedSocket.stringArrayState0035[0] = MarkerSliderPainter.computeString1370(byteArrayLocal68, 2);
           }
-          byteArrayLocal69 = MixedSupport067.computeByteArray0840(-30, "achievement_names,1");
+          byteArrayLocal69 = GameTextResources.readNamedGameText(-30, "achievement_names,1");
           if (byteArrayLocal69 != null) {
             BufferedSocket.stringArrayState0035[1] = MarkerSliderPainter.computeString1370(byteArrayLocal69, 2);
           }
-          byteArrayLocal70 = MixedSupport067.computeByteArray0840(-34, "achievement_names,2");
+          byteArrayLocal70 = GameTextResources.readNamedGameText(-34, "achievement_names,2");
           if (null != byteArrayLocal70) {
             BufferedSocket.stringArrayState0035[2] = MarkerSliderPainter.computeString1370(byteArrayLocal70, 2);
           }
-          byteArrayLocal71 = MixedSupport067.computeByteArray0840(-59, "achievement_names,3");
+          byteArrayLocal71 = GameTextResources.readNamedGameText(-59, "achievement_names,3");
           if (null != byteArrayLocal71) {
             BufferedSocket.stringArrayState0035[3] = MarkerSliderPainter.computeString1370(byteArrayLocal71, 2);
           }
-          byteArrayLocal72 = MixedSupport067.computeByteArray0840(-39, "achievement_names,4");
+          byteArrayLocal72 = GameTextResources.readNamedGameText(-39, "achievement_names,4");
           if (byteArrayLocal72 != null) {
             BufferedSocket.stringArrayState0035[4] = MarkerSliderPainter.computeString1370(byteArrayLocal72, 2);
           }
-          byteArrayLocal73 = MixedSupport067.computeByteArray0840(-123, "achievement_names,5");
+          byteArrayLocal73 = GameTextResources.readNamedGameText(-123, "achievement_names,5");
           if (byteArrayLocal73 != null) {
             BufferedSocket.stringArrayState0035[5] = MarkerSliderPainter.computeString1370(byteArrayLocal73, 2);
           }
-          byteArrayLocal74 = MixedSupport067.computeByteArray0840(-105, "achievement_names,6");
+          byteArrayLocal74 = GameTextResources.readNamedGameText(-105, "achievement_names,6");
           if (null != byteArrayLocal74) {
             BufferedSocket.stringArrayState0035[6] = MarkerSliderPainter.computeString1370(byteArrayLocal74, 2);
           }
-          byteArrayLocal75 = MixedSupport067.computeByteArray0840(-119, "achievement_names,7");
+          byteArrayLocal75 = GameTextResources.readNamedGameText(-119, "achievement_names,7");
           if (null != byteArrayLocal75) {
             BufferedSocket.stringArrayState0035[7] = MarkerSliderPainter.computeString1370(byteArrayLocal75, 2);
           }
-          byteArrayLocal76 = MixedSupport067.computeByteArray0840(-68, "achievement_names,8");
+          byteArrayLocal76 = GameTextResources.readNamedGameText(-68, "achievement_names,8");
           if (byteArrayLocal76 != null) {
             BufferedSocket.stringArrayState0035[8] = MarkerSliderPainter.computeString1370(byteArrayLocal76, 2);
           }
-          byteArrayLocal77 = MixedSupport067.computeByteArray0840(-51, "achievement_names,9");
+          byteArrayLocal77 = GameTextResources.readNamedGameText(-51, "achievement_names,9");
           if (byteArrayLocal77 != null) {
             BufferedSocket.stringArrayState0035[9] = MarkerSliderPainter.computeString1370(byteArrayLocal77, 2);
           }
-          byteArrayLocal78 = MixedSupport067.computeByteArray0840(-18, "achievement_names,10");
+          byteArrayLocal78 = GameTextResources.readNamedGameText(-18, "achievement_names,10");
           if (byteArrayLocal78 != null) {
             BufferedSocket.stringArrayState0035[10] = MarkerSliderPainter.computeString1370(byteArrayLocal78, 2);
           }
-          byteArrayLocal79 = MixedSupport067.computeByteArray0840(-25, "achievement_names,11");
+          byteArrayLocal79 = GameTextResources.readNamedGameText(-25, "achievement_names,11");
           if (null != byteArrayLocal79) {
             BufferedSocket.stringArrayState0035[11] = MarkerSliderPainter.computeString1370(byteArrayLocal79, 2);
           }
-          byteArrayLocal80 = MixedSupport067.computeByteArray0840(-60, "achievement_names,12");
+          byteArrayLocal80 = GameTextResources.readNamedGameText(-60, "achievement_names,12");
           if (null != byteArrayLocal80) {
             BufferedSocket.stringArrayState0035[12] = MarkerSliderPainter.computeString1370(byteArrayLocal80, 2);
           }
-          byteArrayLocal81 = MixedSupport067.computeByteArray0840(-105, "achievement_names,13");
+          byteArrayLocal81 = GameTextResources.readNamedGameText(-105, "achievement_names,13");
           if (null != byteArrayLocal81) {
             BufferedSocket.stringArrayState0035[13] = MarkerSliderPainter.computeString1370(byteArrayLocal81, 2);
           }
-          byteArrayLocal82 = MixedSupport067.computeByteArray0840(-21, "achievement_names,14");
+          byteArrayLocal82 = GameTextResources.readNamedGameText(-21, "achievement_names,14");
           if (byteArrayLocal82 != null) {
             BufferedSocket.stringArrayState0035[14] = MarkerSliderPainter.computeString1370(byteArrayLocal82, 2);
           }
-          byteArrayLocal83 = MixedSupport067.computeByteArray0840(-119, "achievement_names,15");
+          byteArrayLocal83 = GameTextResources.readNamedGameText(-119, "achievement_names,15");
           if (null != byteArrayLocal83) {
             BufferedSocket.stringArrayState0035[15] = MarkerSliderPainter.computeString1370(byteArrayLocal83, 2);
           }
-          byteArrayLocal84 = MixedSupport067.computeByteArray0840(-26, "achievement_names,16");
+          byteArrayLocal84 = GameTextResources.readNamedGameText(-26, "achievement_names,16");
           if (null != byteArrayLocal84) {
             BufferedSocket.stringArrayState0035[16] = MarkerSliderPainter.computeString1370(byteArrayLocal84, 2);
           }
-          byteArrayLocal85 = MixedSupport067.computeByteArray0840(-110, "achievement_names,17");
+          byteArrayLocal85 = GameTextResources.readNamedGameText(-110, "achievement_names,17");
           if (byteArrayLocal85 != null) {
             BufferedSocket.stringArrayState0035[17] = MarkerSliderPainter.computeString1370(byteArrayLocal85, 2);
           }
-          byteArrayLocal86 = MixedSupport067.computeByteArray0840(-91, "achievement_names,18");
+          byteArrayLocal86 = GameTextResources.readNamedGameText(-91, "achievement_names,18");
           if (byteArrayLocal86 != null) {
             BufferedSocket.stringArrayState0035[18] = MarkerSliderPainter.computeString1370(byteArrayLocal86, 2);
           }
-          byteArrayLocal87 = MixedSupport067.computeByteArray0840(-30, "achievement_names,19");
+          byteArrayLocal87 = GameTextResources.readNamedGameText(-30, "achievement_names,19");
           if (null != byteArrayLocal87) {
             BufferedSocket.stringArrayState0035[19] = MarkerSliderPainter.computeString1370(byteArrayLocal87, 2);
           }
-          byteArrayLocal88 = MixedSupport067.computeByteArray0840(-49, "achievement_names,20");
+          byteArrayLocal88 = GameTextResources.readNamedGameText(-49, "achievement_names,20");
           if (byteArrayLocal88 != null) {
             BufferedSocket.stringArrayState0035[20] = MarkerSliderPainter.computeString1370(byteArrayLocal88, 2);
           }
-          byteArrayLocal89 = MixedSupport067.computeByteArray0840(-79, "achievement_names,21");
+          byteArrayLocal89 = GameTextResources.readNamedGameText(-79, "achievement_names,21");
           if (null != byteArrayLocal89) {
             BufferedSocket.stringArrayState0035[21] = MarkerSliderPainter.computeString1370(byteArrayLocal89, 2);
           }
-          byteArrayLocal90 = MixedSupport067.computeByteArray0840(-40, "achievement_names,22");
+          byteArrayLocal90 = GameTextResources.readNamedGameText(-40, "achievement_names,22");
           if (null != byteArrayLocal90) {
             BufferedSocket.stringArrayState0035[22] = MarkerSliderPainter.computeString1370(byteArrayLocal90, 2);
           }
-          byteArrayLocal91 = MixedSupport067.computeByteArray0840(-108, "achievement_names,23");
+          byteArrayLocal91 = GameTextResources.readNamedGameText(-108, "achievement_names,23");
           if (byteArrayLocal91 != null) {
             BufferedSocket.stringArrayState0035[23] = MarkerSliderPainter.computeString1370(byteArrayLocal91, 2);
           }
-          byteArrayLocal92 = MixedSupport067.computeByteArray0840(-78, "achievement_names,24");
+          byteArrayLocal92 = GameTextResources.readNamedGameText(-78, "achievement_names,24");
           if (null != byteArrayLocal92) {
             BufferedSocket.stringArrayState0035[24] = MarkerSliderPainter.computeString1370(byteArrayLocal92, 2);
           }
-          byteArrayLocal93 = MixedSupport067.computeByteArray0840(-118, "achievement_names,25");
+          byteArrayLocal93 = GameTextResources.readNamedGameText(-118, "achievement_names,25");
           if (byteArrayLocal93 != null) {
             BufferedSocket.stringArrayState0035[25] = MarkerSliderPainter.computeString1370(byteArrayLocal93, 2);
           }
-          byteArrayLocal94 = MixedSupport067.computeByteArray0840(-76, "achievement_names,26");
+          byteArrayLocal94 = GameTextResources.readNamedGameText(-76, "achievement_names,26");
           if (null != byteArrayLocal94) {
             BufferedSocket.stringArrayState0035[26] = MarkerSliderPainter.computeString1370(byteArrayLocal94, 2);
           }
-          byteArrayLocal95 = MixedSupport067.computeByteArray0840(-57, "achievement_names,27");
+          byteArrayLocal95 = GameTextResources.readNamedGameText(-57, "achievement_names,27");
           if (null != byteArrayLocal95) {
             BufferedSocket.stringArrayState0035[27] = MarkerSliderPainter.computeString1370(byteArrayLocal95, 2);
           }
-          byteArrayLocal96 = MixedSupport067.computeByteArray0840(-118, "achievement_names,28");
+          byteArrayLocal96 = GameTextResources.readNamedGameText(-118, "achievement_names,28");
           if (byteArrayLocal96 != null) {
             BufferedSocket.stringArrayState0035[28] = MarkerSliderPainter.computeString1370(byteArrayLocal96, 2);
           }
-          byteArrayLocal97 = MixedSupport067.computeByteArray0840(-42, "achievement_names,29");
+          byteArrayLocal97 = GameTextResources.readNamedGameText(-42, "achievement_names,29");
           if (byteArrayLocal97 != null) {
             BufferedSocket.stringArrayState0035[29] = MarkerSliderPainter.computeString1370(byteArrayLocal97, 2);
           }
-          byteArrayLocal98 = MixedSupport067.computeByteArray0840(-39, "achievement_names,30");
+          byteArrayLocal98 = GameTextResources.readNamedGameText(-39, "achievement_names,30");
           if (null != byteArrayLocal98) {
             BufferedSocket.stringArrayState0035[30] = MarkerSliderPainter.computeString1370(byteArrayLocal98, 2);
           }
-          byteArrayLocal99 = MixedSupport067.computeByteArray0840(-96, "achievement_criteria,0");
+          byteArrayLocal99 = GameTextResources.readNamedGameText(-96, "achievement_criteria,0");
           if (byteArrayLocal99 != null) {
             GameDomainSupport004.stringArrayState0016[0] = MarkerSliderPainter.computeString1370(byteArrayLocal99, 2);
           }
-          byteArrayLocal100 = MixedSupport067.computeByteArray0840(-40, "achievement_criteria,1");
+          byteArrayLocal100 = GameTextResources.readNamedGameText(-40, "achievement_criteria,1");
           if (byteArrayLocal100 != null) {
             GameDomainSupport004.stringArrayState0016[1] = MarkerSliderPainter.computeString1370(byteArrayLocal100, 2);
           }
-          byteArrayLocal101 = MixedSupport067.computeByteArray0840(-18, "achievement_criteria,2");
+          byteArrayLocal101 = GameTextResources.readNamedGameText(-18, "achievement_criteria,2");
           if (byteArrayLocal101 != null) {
             GameDomainSupport004.stringArrayState0016[2] = MarkerSliderPainter.computeString1370(byteArrayLocal101, 2);
           }
-          byteArrayLocal102 = MixedSupport067.computeByteArray0840(-54, "achievement_criteria,3");
+          byteArrayLocal102 = GameTextResources.readNamedGameText(-54, "achievement_criteria,3");
           if (null != byteArrayLocal102) {
             GameDomainSupport004.stringArrayState0016[3] = MarkerSliderPainter.computeString1370(byteArrayLocal102, 2);
           }
-          byteArrayLocal103 = MixedSupport067.computeByteArray0840(-85, "achievement_criteria,4");
+          byteArrayLocal103 = GameTextResources.readNamedGameText(-85, "achievement_criteria,4");
           if (null != byteArrayLocal103) {
             GameDomainSupport004.stringArrayState0016[4] = MarkerSliderPainter.computeString1370(byteArrayLocal103, 2);
           }
-          byteArrayLocal104 = MixedSupport067.computeByteArray0840(-72, "achievement_criteria,5");
+          byteArrayLocal104 = GameTextResources.readNamedGameText(-72, "achievement_criteria,5");
           if (null != byteArrayLocal104) {
             GameDomainSupport004.stringArrayState0016[5] = MarkerSliderPainter.computeString1370(byteArrayLocal104, 2);
           }
-          byteArrayLocal105 = MixedSupport067.computeByteArray0840(-93, "achievement_criteria,6");
+          byteArrayLocal105 = GameTextResources.readNamedGameText(-93, "achievement_criteria,6");
           if (byteArrayLocal105 != null) {
             GameDomainSupport004.stringArrayState0016[6] = MarkerSliderPainter.computeString1370(byteArrayLocal105, 2);
           }
-          byteArrayLocal106 = MixedSupport067.computeByteArray0840(-88, "achievement_criteria,7");
+          byteArrayLocal106 = GameTextResources.readNamedGameText(-88, "achievement_criteria,7");
           if (null != byteArrayLocal106) {
             GameDomainSupport004.stringArrayState0016[7] = MarkerSliderPainter.computeString1370(byteArrayLocal106, 2);
           }
-          byteArrayLocal107 = MixedSupport067.computeByteArray0840(-128, "achievement_criteria,8");
+          byteArrayLocal107 = GameTextResources.readNamedGameText(-128, "achievement_criteria,8");
           if (null != byteArrayLocal107) {
             GameDomainSupport004.stringArrayState0016[8] = MarkerSliderPainter.computeString1370(byteArrayLocal107, 2);
           }
-          byteArrayLocal108 = MixedSupport067.computeByteArray0840(-117, "achievement_criteria,9");
+          byteArrayLocal108 = GameTextResources.readNamedGameText(-117, "achievement_criteria,9");
           if (null != byteArrayLocal108) {
             GameDomainSupport004.stringArrayState0016[9] = MarkerSliderPainter.computeString1370(byteArrayLocal108, 2);
           }
-          byteArrayLocal109 = MixedSupport067.computeByteArray0840(-75, "achievement_criteria,10");
+          byteArrayLocal109 = GameTextResources.readNamedGameText(-75, "achievement_criteria,10");
           if (null != byteArrayLocal109) {
             GameDomainSupport004.stringArrayState0016[10] = MarkerSliderPainter.computeString1370(byteArrayLocal109, 2);
           }
-          byteArrayLocal110 = MixedSupport067.computeByteArray0840(-86, "achievement_criteria,11");
+          byteArrayLocal110 = GameTextResources.readNamedGameText(-86, "achievement_criteria,11");
           if (null != byteArrayLocal110) {
             GameDomainSupport004.stringArrayState0016[11] = MarkerSliderPainter.computeString1370(byteArrayLocal110, 2);
           }
-          byteArrayLocal111 = MixedSupport067.computeByteArray0840(-94, "achievement_criteria,12");
+          byteArrayLocal111 = GameTextResources.readNamedGameText(-94, "achievement_criteria,12");
           if (null != byteArrayLocal111) {
             GameDomainSupport004.stringArrayState0016[12] = MarkerSliderPainter.computeString1370(byteArrayLocal111, 2);
           }
-          byteArrayLocal112 = MixedSupport067.computeByteArray0840(-40, "achievement_criteria,13");
+          byteArrayLocal112 = GameTextResources.readNamedGameText(-40, "achievement_criteria,13");
           if (byteArrayLocal112 != null) {
             GameDomainSupport004.stringArrayState0016[13] = MarkerSliderPainter.computeString1370(byteArrayLocal112, 2);
           }
-          byteArrayLocal113 = MixedSupport067.computeByteArray0840(-28, "achievement_criteria,14");
+          byteArrayLocal113 = GameTextResources.readNamedGameText(-28, "achievement_criteria,14");
           if (byteArrayLocal113 != null) {
             GameDomainSupport004.stringArrayState0016[14] = MarkerSliderPainter.computeString1370(byteArrayLocal113, 2);
           }
-          byteArrayLocal114 = MixedSupport067.computeByteArray0840(-46, "achievement_criteria,15");
+          byteArrayLocal114 = GameTextResources.readNamedGameText(-46, "achievement_criteria,15");
           if (null != byteArrayLocal114) {
             GameDomainSupport004.stringArrayState0016[15] = MarkerSliderPainter.computeString1370(byteArrayLocal114, 2);
           }
-          byteArrayLocal115 = MixedSupport067.computeByteArray0840(-82, "achievement_criteria,16");
+          byteArrayLocal115 = GameTextResources.readNamedGameText(-82, "achievement_criteria,16");
           if (byteArrayLocal115 != null) {
             GameDomainSupport004.stringArrayState0016[16] = MarkerSliderPainter.computeString1370(byteArrayLocal115, 2);
           }
-          byteArrayLocal116 = MixedSupport067.computeByteArray0840(-61, "achievement_criteria,17");
+          byteArrayLocal116 = GameTextResources.readNamedGameText(-61, "achievement_criteria,17");
           if (null != byteArrayLocal116) {
             GameDomainSupport004.stringArrayState0016[17] = MarkerSliderPainter.computeString1370(byteArrayLocal116, 2);
           }
-          byteArrayLocal117 = MixedSupport067.computeByteArray0840(-87, "achievement_criteria,18");
+          byteArrayLocal117 = GameTextResources.readNamedGameText(-87, "achievement_criteria,18");
           if (byteArrayLocal117 != null) {
             GameDomainSupport004.stringArrayState0016[18] = MarkerSliderPainter.computeString1370(byteArrayLocal117, 2);
           }
-          byteArrayLocal118 = MixedSupport067.computeByteArray0840(-62, "achievement_criteria,19");
+          byteArrayLocal118 = GameTextResources.readNamedGameText(-62, "achievement_criteria,19");
           if (byteArrayLocal118 != null) {
             GameDomainSupport004.stringArrayState0016[19] = MarkerSliderPainter.computeString1370(byteArrayLocal118, 2);
           }
-          byteArrayLocal119 = MixedSupport067.computeByteArray0840(-123, "achievement_criteria,20");
+          byteArrayLocal119 = GameTextResources.readNamedGameText(-123, "achievement_criteria,20");
           if (byteArrayLocal119 != null) {
             GameDomainSupport004.stringArrayState0016[20] = MarkerSliderPainter.computeString1370(byteArrayLocal119, 2);
           }
-          byteArrayLocal120 = MixedSupport067.computeByteArray0840(-97, "achievement_criteria,21");
+          byteArrayLocal120 = GameTextResources.readNamedGameText(-97, "achievement_criteria,21");
           if (byteArrayLocal120 != null) {
             GameDomainSupport004.stringArrayState0016[21] = MarkerSliderPainter.computeString1370(byteArrayLocal120, 2);
           }
-          byteArrayLocal121 = MixedSupport067.computeByteArray0840(-111, "achievement_criteria,22");
+          byteArrayLocal121 = GameTextResources.readNamedGameText(-111, "achievement_criteria,22");
           if (null != byteArrayLocal121) {
             GameDomainSupport004.stringArrayState0016[22] = MarkerSliderPainter.computeString1370(byteArrayLocal121, 2);
           }
-          byteArrayLocal122 = MixedSupport067.computeByteArray0840(-38, "achievement_criteria,23");
+          byteArrayLocal122 = GameTextResources.readNamedGameText(-38, "achievement_criteria,23");
           if (byteArrayLocal122 != null) {
             GameDomainSupport004.stringArrayState0016[23] = MarkerSliderPainter.computeString1370(byteArrayLocal122, 2);
           }
-          byteArrayLocal123 = MixedSupport067.computeByteArray0840(-86, "achievement_criteria,24");
+          byteArrayLocal123 = GameTextResources.readNamedGameText(-86, "achievement_criteria,24");
           if (byteArrayLocal123 != null) {
             GameDomainSupport004.stringArrayState0016[24] = MarkerSliderPainter.computeString1370(byteArrayLocal123, 2);
           }
-          byteArrayLocal124 = MixedSupport067.computeByteArray0840(-51, "achievement_criteria,25");
+          byteArrayLocal124 = GameTextResources.readNamedGameText(-51, "achievement_criteria,25");
           if (byteArrayLocal124 != null) {
             GameDomainSupport004.stringArrayState0016[25] = MarkerSliderPainter.computeString1370(byteArrayLocal124, 2);
           }
-          byteArrayLocal125 = MixedSupport067.computeByteArray0840(-117, "achievement_criteria,26");
+          byteArrayLocal125 = GameTextResources.readNamedGameText(-117, "achievement_criteria,26");
           if (byteArrayLocal125 != null) {
             GameDomainSupport004.stringArrayState0016[26] = MarkerSliderPainter.computeString1370(byteArrayLocal125, 2);
           }
-          byteArrayLocal126 = MixedSupport067.computeByteArray0840(-109, "achievement_criteria,27");
+          byteArrayLocal126 = GameTextResources.readNamedGameText(-109, "achievement_criteria,27");
           if (null != byteArrayLocal126) {
             GameDomainSupport004.stringArrayState0016[27] = MarkerSliderPainter.computeString1370(byteArrayLocal126, 2);
           }
-          byteArrayLocal127 = MixedSupport067.computeByteArray0840(-21, "achievement_criteria,28");
+          byteArrayLocal127 = GameTextResources.readNamedGameText(-21, "achievement_criteria,28");
           if (null != byteArrayLocal127) {
             GameDomainSupport004.stringArrayState0016[28] = MarkerSliderPainter.computeString1370(byteArrayLocal127, 2);
           }
-          byteArrayLocal128 = MixedSupport067.computeByteArray0840(-16, "achievement_criteria,29");
+          byteArrayLocal128 = GameTextResources.readNamedGameText(-16, "achievement_criteria,29");
           if (null != byteArrayLocal128) {
             GameDomainSupport004.stringArrayState0016[29] = MarkerSliderPainter.computeString1370(byteArrayLocal128, 2);
           }
-          byteArrayLocal129 = MixedSupport067.computeByteArray0840(-97, "achievement_criteria,30");
+          byteArrayLocal129 = GameTextResources.readNamedGameText(-97, "achievement_criteria,30");
           if (byteArrayLocal129 != null) {
             GameDomainSupport004.stringArrayState0016[30] = MarkerSliderPainter.computeString1370(byteArrayLocal129, 2);
           }
-          byteArrayLocal130 = MixedSupport067.computeByteArray0840(-68, "gameoptlabels,0");
+          byteArrayLocal130 = GameTextResources.readNamedGameText(-68, "gameoptlabels,0");
           if (byteArrayLocal130 != null) {
             NodeHashTable.stringArrayState0045[0] = MarkerSliderPainter.computeString1370(byteArrayLocal130, 2);
           }
-          byteArrayLocal131 = MixedSupport067.computeByteArray0840(-72, "gameoptlabels,1");
+          byteArrayLocal131 = GameTextResources.readNamedGameText(-72, "gameoptlabels,1");
           if (null != byteArrayLocal131) {
             NodeHashTable.stringArrayState0045[1] = MarkerSliderPainter.computeString1370(byteArrayLocal131, 2);
           }
-          byteArrayLocal132 = MixedSupport067.computeByteArray0840(-25, "gameoptlabels,2");
+          byteArrayLocal132 = GameTextResources.readNamedGameText(-25, "gameoptlabels,2");
           if (null != byteArrayLocal132) {
             NodeHashTable.stringArrayState0045[2] = MarkerSliderPainter.computeString1370(byteArrayLocal132, 2);
           }
-          byteArrayLocal133 = MixedSupport067.computeByteArray0840(-126, "gameoptlabels,3");
+          byteArrayLocal133 = GameTextResources.readNamedGameText(-126, "gameoptlabels,3");
           if (null != byteArrayLocal133) {
             NodeHashTable.stringArrayState0045[3] = MarkerSliderPainter.computeString1370(byteArrayLocal133, 2);
           }
-          byteArrayLocal134 = MixedSupport067.computeByteArray0840(-90, "gameoptlabels,4");
+          byteArrayLocal134 = GameTextResources.readNamedGameText(-90, "gameoptlabels,4");
           if (byteArrayLocal134 != null) {
             NodeHashTable.stringArrayState0045[4] = MarkerSliderPainter.computeString1370(byteArrayLocal134, 2);
           }
-          byteArrayLocal135 = MixedSupport067.computeByteArray0840(-58, "gameopt_buttonnames,0,0");
+          byteArrayLocal135 = GameTextResources.readNamedGameText(-58, "gameopt_buttonnames,0,0");
           if (null != byteArrayLocal135) {
             MixedSupport121.stringArrayArrayState0008[0][0] = MarkerSliderPainter.computeString1370(byteArrayLocal135, 2);
           }
-          byteArrayLocal136 = MixedSupport067.computeByteArray0840(-116, "gameopt_buttonnames,0,1");
+          byteArrayLocal136 = GameTextResources.readNamedGameText(-116, "gameopt_buttonnames,0,1");
           if (byteArrayLocal136 != null) {
             MixedSupport121.stringArrayArrayState0008[0][1] = MarkerSliderPainter.computeString1370(byteArrayLocal136, 2);
           }
-          byteArrayLocal137 = MixedSupport067.computeByteArray0840(-64, "gameopt_buttonnames,1,0");
+          byteArrayLocal137 = GameTextResources.readNamedGameText(-64, "gameopt_buttonnames,1,0");
           if (null != byteArrayLocal137) {
             MixedSupport121.stringArrayArrayState0008[1][0] = MarkerSliderPainter.computeString1370(byteArrayLocal137, 2);
           }
-          byteArrayLocal138 = MixedSupport067.computeByteArray0840(-104, "gameopt_buttonnames,1,1");
+          byteArrayLocal138 = GameTextResources.readNamedGameText(-104, "gameopt_buttonnames,1,1");
           if (null != byteArrayLocal138) {
             MixedSupport121.stringArrayArrayState0008[1][1] = MarkerSliderPainter.computeString1370(byteArrayLocal138, 2);
           }
-          byteArrayLocal139 = MixedSupport067.computeByteArray0840(-77, "gameopt_buttonnames,1,2");
+          byteArrayLocal139 = GameTextResources.readNamedGameText(-77, "gameopt_buttonnames,1,2");
           if (null != byteArrayLocal139) {
             MixedSupport121.stringArrayArrayState0008[1][2] = MarkerSliderPainter.computeString1370(byteArrayLocal139, 2);
           }
-          byteArrayLocal140 = MixedSupport067.computeByteArray0840(-25, "gameopt_buttonnames,1,3");
+          byteArrayLocal140 = GameTextResources.readNamedGameText(-25, "gameopt_buttonnames,1,3");
           if (null != byteArrayLocal140) {
             MixedSupport121.stringArrayArrayState0008[1][3] = MarkerSliderPainter.computeString1370(byteArrayLocal140, 2);
           }
-          byteArrayLocal141 = MixedSupport067.computeByteArray0840(-37, "gameopt_buttonnames,1,4");
+          byteArrayLocal141 = GameTextResources.readNamedGameText(-37, "gameopt_buttonnames,1,4");
           if (byteArrayLocal141 != null) {
             MixedSupport121.stringArrayArrayState0008[1][4] = MarkerSliderPainter.computeString1370(byteArrayLocal141, 2);
           }
-          byteArrayLocal142 = MixedSupport067.computeByteArray0840(-105, "gameopt_buttonnames,2,0");
+          byteArrayLocal142 = GameTextResources.readNamedGameText(-105, "gameopt_buttonnames,2,0");
           if (null != byteArrayLocal142) {
             MixedSupport121.stringArrayArrayState0008[2][0] = MarkerSliderPainter.computeString1370(byteArrayLocal142, 2);
           }
-          byteArrayLocal143 = MixedSupport067.computeByteArray0840(-37, "gameopt_buttonnames,2,1");
+          byteArrayLocal143 = GameTextResources.readNamedGameText(-37, "gameopt_buttonnames,2,1");
           if (byteArrayLocal143 != null) {
             MixedSupport121.stringArrayArrayState0008[2][1] = MarkerSliderPainter.computeString1370(byteArrayLocal143, 2);
           }
-          byteArrayLocal144 = MixedSupport067.computeByteArray0840(-37, "gameopt_buttonnames,2,2");
+          byteArrayLocal144 = GameTextResources.readNamedGameText(-37, "gameopt_buttonnames,2,2");
           if (byteArrayLocal144 != null) {
             MixedSupport121.stringArrayArrayState0008[2][2] = MarkerSliderPainter.computeString1370(byteArrayLocal144, 2);
           }
-          byteArrayLocal145 = MixedSupport067.computeByteArray0840(-46, "gameopt_buttonnames,2,3");
+          byteArrayLocal145 = GameTextResources.readNamedGameText(-46, "gameopt_buttonnames,2,3");
           if (null != byteArrayLocal145) {
             MixedSupport121.stringArrayArrayState0008[2][3] = MarkerSliderPainter.computeString1370(byteArrayLocal145, 2);
           }
-          byteArrayLocal146 = MixedSupport067.computeByteArray0840(-101, "gameopt_buttonnames,2,4");
+          byteArrayLocal146 = GameTextResources.readNamedGameText(-101, "gameopt_buttonnames,2,4");
           if (null != byteArrayLocal146) {
             MixedSupport121.stringArrayArrayState0008[2][4] = MarkerSliderPainter.computeString1370(byteArrayLocal146, 2);
           }
-          byteArrayLocal147 = MixedSupport067.computeByteArray0840(-50, "gameopt_buttonnames,3,0");
+          byteArrayLocal147 = GameTextResources.readNamedGameText(-50, "gameopt_buttonnames,3,0");
           if (byteArrayLocal147 != null) {
             MixedSupport121.stringArrayArrayState0008[3][0] = MarkerSliderPainter.computeString1370(byteArrayLocal147, 2);
           }
-          byteArrayLocal148 = MixedSupport067.computeByteArray0840(-106, "gameopt_buttonnames,3,1");
+          byteArrayLocal148 = GameTextResources.readNamedGameText(-106, "gameopt_buttonnames,3,1");
           if (null != byteArrayLocal148) {
             MixedSupport121.stringArrayArrayState0008[3][1] = MarkerSliderPainter.computeString1370(byteArrayLocal148, 2);
           }
-          byteArrayLocal149 = MixedSupport067.computeByteArray0840(-63, "gameopt_buttonnames,3,2");
+          byteArrayLocal149 = GameTextResources.readNamedGameText(-63, "gameopt_buttonnames,3,2");
           if (null != byteArrayLocal149) {
             MixedSupport121.stringArrayArrayState0008[3][2] = MarkerSliderPainter.computeString1370(byteArrayLocal149, 2);
           }
-          byteArrayLocal150 = MixedSupport067.computeByteArray0840(-49, "gameopt_buttonnames,3,3");
+          byteArrayLocal150 = GameTextResources.readNamedGameText(-49, "gameopt_buttonnames,3,3");
           if (null != byteArrayLocal150) {
             MixedSupport121.stringArrayArrayState0008[3][3] = MarkerSliderPainter.computeString1370(byteArrayLocal150, 2);
           }
-          byteArrayLocal151 = MixedSupport067.computeByteArray0840(-79, "gameopt_buttonnames,3,4");
+          byteArrayLocal151 = GameTextResources.readNamedGameText(-79, "gameopt_buttonnames,3,4");
           if (null != byteArrayLocal151) {
             MixedSupport121.stringArrayArrayState0008[3][4] = MarkerSliderPainter.computeString1370(byteArrayLocal151, 2);
           }
-          byteArrayLocal152 = MixedSupport067.computeByteArray0840(-89, "gameopt_buttonnames,4,0");
+          byteArrayLocal152 = GameTextResources.readNamedGameText(-89, "gameopt_buttonnames,4,0");
           if (byteArrayLocal152 != null) {
             MixedSupport121.stringArrayArrayState0008[4][0] = MarkerSliderPainter.computeString1370(byteArrayLocal152, 2);
           }
-          byteArrayLocal153 = MixedSupport067.computeByteArray0840(-36, "gameopt_buttonnames,4,1");
+          byteArrayLocal153 = GameTextResources.readNamedGameText(-36, "gameopt_buttonnames,4,1");
           if (byteArrayLocal153 != null) {
             MixedSupport121.stringArrayArrayState0008[4][1] = MarkerSliderPainter.computeString1370(byteArrayLocal153, 2);
           }
-          byteArrayLocal154 = MixedSupport067.computeByteArray0840(-82, "gameopt_buttonnames,4,2");
+          byteArrayLocal154 = GameTextResources.readNamedGameText(-82, "gameopt_buttonnames,4,2");
           if (null != byteArrayLocal154) {
             MixedSupport121.stringArrayArrayState0008[4][2] = MarkerSliderPainter.computeString1370(byteArrayLocal154, 2);
           }
-          byteArrayLocal155 = MixedSupport067.computeByteArray0840(-18, "gameopt_buttonnames,4,3");
+          byteArrayLocal155 = GameTextResources.readNamedGameText(-18, "gameopt_buttonnames,4,3");
           if (null != byteArrayLocal155) {
             MixedSupport121.stringArrayArrayState0008[4][3] = MarkerSliderPainter.computeString1370(byteArrayLocal155, 2);
           }
-          byteArrayLocal156 = MixedSupport067.computeByteArray0840(-121, "gameopt_tooltipnames,0,0");
+          byteArrayLocal156 = GameTextResources.readNamedGameText(-121, "gameopt_tooltipnames,0,0");
           if (byteArrayLocal156 != null) {
             IconLabelWidget.stringArrayArrayState0007[0][0] = MarkerSliderPainter.computeString1370(byteArrayLocal156, 2);
           }
-          byteArrayLocal157 = MixedSupport067.computeByteArray0840(-62, "gameopt_tooltipnames,0,1");
+          byteArrayLocal157 = GameTextResources.readNamedGameText(-62, "gameopt_tooltipnames,0,1");
           if (null != byteArrayLocal157) {
             IconLabelWidget.stringArrayArrayState0007[0][1] = MarkerSliderPainter.computeString1370(byteArrayLocal157, 2);
           }
-          byteArrayLocal158 = MixedSupport067.computeByteArray0840(-71, "gameopt_tooltipnames,1,0");
+          byteArrayLocal158 = GameTextResources.readNamedGameText(-71, "gameopt_tooltipnames,1,0");
           if (byteArrayLocal158 != null) {
             IconLabelWidget.stringArrayArrayState0007[1][0] = MarkerSliderPainter.computeString1370(byteArrayLocal158, 2);
           }
-          byteArrayLocal159 = MixedSupport067.computeByteArray0840(-103, "gameopt_tooltipnames,1,1");
+          byteArrayLocal159 = GameTextResources.readNamedGameText(-103, "gameopt_tooltipnames,1,1");
           if (byteArrayLocal159 != null) {
             IconLabelWidget.stringArrayArrayState0007[1][1] = MarkerSliderPainter.computeString1370(byteArrayLocal159, 2);
           }
-          byteArrayLocal160 = MixedSupport067.computeByteArray0840(-38, "gameopt_tooltipnames,1,2");
+          byteArrayLocal160 = GameTextResources.readNamedGameText(-38, "gameopt_tooltipnames,1,2");
           if (null != byteArrayLocal160) {
             IconLabelWidget.stringArrayArrayState0007[1][2] = MarkerSliderPainter.computeString1370(byteArrayLocal160, 2);
           }
-          byteArrayLocal161 = MixedSupport067.computeByteArray0840(-123, "gameopt_tooltipnames,1,3");
+          byteArrayLocal161 = GameTextResources.readNamedGameText(-123, "gameopt_tooltipnames,1,3");
           if (byteArrayLocal161 != null) {
             IconLabelWidget.stringArrayArrayState0007[1][3] = MarkerSliderPainter.computeString1370(byteArrayLocal161, 2);
           }
-          byteArrayLocal162 = MixedSupport067.computeByteArray0840(-128, "gameopt_tooltipnames,1,4");
+          byteArrayLocal162 = GameTextResources.readNamedGameText(-128, "gameopt_tooltipnames,1,4");
           if (null != byteArrayLocal162) {
             IconLabelWidget.stringArrayArrayState0007[1][4] = MarkerSliderPainter.computeString1370(byteArrayLocal162, 2);
           }
-          byteArrayLocal163 = MixedSupport067.computeByteArray0840(-86, "gameopt_tooltipnames,2,0");
+          byteArrayLocal163 = GameTextResources.readNamedGameText(-86, "gameopt_tooltipnames,2,0");
           if (byteArrayLocal163 != null) {
             IconLabelWidget.stringArrayArrayState0007[2][0] = MarkerSliderPainter.computeString1370(byteArrayLocal163, 2);
           }
-          byteArrayLocal164 = MixedSupport067.computeByteArray0840(-43, "gameopt_tooltipnames,2,1");
+          byteArrayLocal164 = GameTextResources.readNamedGameText(-43, "gameopt_tooltipnames,2,1");
           if (byteArrayLocal164 != null) {
             IconLabelWidget.stringArrayArrayState0007[2][1] = MarkerSliderPainter.computeString1370(byteArrayLocal164, 2);
           }
-          byteArrayLocal165 = MixedSupport067.computeByteArray0840(-107, "gameopt_tooltipnames,2,2");
+          byteArrayLocal165 = GameTextResources.readNamedGameText(-107, "gameopt_tooltipnames,2,2");
           if (byteArrayLocal165 != null) {
             IconLabelWidget.stringArrayArrayState0007[2][2] = MarkerSliderPainter.computeString1370(byteArrayLocal165, 2);
           }
-          byteArrayLocal166 = MixedSupport067.computeByteArray0840(-80, "gameopt_tooltipnames,2,3");
+          byteArrayLocal166 = GameTextResources.readNamedGameText(-80, "gameopt_tooltipnames,2,3");
           if (byteArrayLocal166 != null) {
             IconLabelWidget.stringArrayArrayState0007[2][3] = MarkerSliderPainter.computeString1370(byteArrayLocal166, 2);
           }
-          byteArrayLocal167 = MixedSupport067.computeByteArray0840(-46, "gameopt_tooltipnames,2,4");
+          byteArrayLocal167 = GameTextResources.readNamedGameText(-46, "gameopt_tooltipnames,2,4");
           if (null != byteArrayLocal167) {
             IconLabelWidget.stringArrayArrayState0007[2][4] = MarkerSliderPainter.computeString1370(byteArrayLocal167, 2);
           }
-          byteArrayLocal168 = MixedSupport067.computeByteArray0840(-45, "gameopt_tooltipnames,3,0");
+          byteArrayLocal168 = GameTextResources.readNamedGameText(-45, "gameopt_tooltipnames,3,0");
           if (null != byteArrayLocal168) {
             IconLabelWidget.stringArrayArrayState0007[3][0] = MarkerSliderPainter.computeString1370(byteArrayLocal168, 2);
           }
-          byteArrayLocal169 = MixedSupport067.computeByteArray0840(-17, "gameopt_tooltipnames,3,1");
+          byteArrayLocal169 = GameTextResources.readNamedGameText(-17, "gameopt_tooltipnames,3,1");
           if (null != byteArrayLocal169) {
             IconLabelWidget.stringArrayArrayState0007[3][1] = MarkerSliderPainter.computeString1370(byteArrayLocal169, 2);
           }
-          byteArrayLocal170 = MixedSupport067.computeByteArray0840(-51, "gameopt_tooltipnames,3,2");
+          byteArrayLocal170 = GameTextResources.readNamedGameText(-51, "gameopt_tooltipnames,3,2");
           if (byteArrayLocal170 != null) {
             IconLabelWidget.stringArrayArrayState0007[3][2] = MarkerSliderPainter.computeString1370(byteArrayLocal170, 2);
           }
-          byteArrayLocal171 = MixedSupport067.computeByteArray0840(-83, "gameopt_tooltipnames,3,3");
+          byteArrayLocal171 = GameTextResources.readNamedGameText(-83, "gameopt_tooltipnames,3,3");
           if (null != byteArrayLocal171) {
             IconLabelWidget.stringArrayArrayState0007[3][3] = MarkerSliderPainter.computeString1370(byteArrayLocal171, 2);
           }
-          byteArrayLocal172 = MixedSupport067.computeByteArray0840(-118, "gameopt_tooltipnames,3,4");
+          byteArrayLocal172 = GameTextResources.readNamedGameText(-118, "gameopt_tooltipnames,3,4");
           if (null != byteArrayLocal172) {
             IconLabelWidget.stringArrayArrayState0007[3][4] = MarkerSliderPainter.computeString1370(byteArrayLocal172, 2);
           }
-          byteArrayLocal173 = MixedSupport067.computeByteArray0840(-79, "gameopt_tooltipnames,4,0");
+          byteArrayLocal173 = GameTextResources.readNamedGameText(-79, "gameopt_tooltipnames,4,0");
           if (byteArrayLocal173 != null) {
             IconLabelWidget.stringArrayArrayState0007[4][0] = MarkerSliderPainter.computeString1370(byteArrayLocal173, 2);
           }
-          byteArrayLocal174 = MixedSupport067.computeByteArray0840(-116, "gameopt_tooltipnames,4,1");
+          byteArrayLocal174 = GameTextResources.readNamedGameText(-116, "gameopt_tooltipnames,4,1");
           if (byteArrayLocal174 != null) {
             IconLabelWidget.stringArrayArrayState0007[4][1] = MarkerSliderPainter.computeString1370(byteArrayLocal174, 2);
           }
-          byteArrayLocal175 = MixedSupport067.computeByteArray0840(-63, "gameopt_tooltipnames,4,2");
+          byteArrayLocal175 = GameTextResources.readNamedGameText(-63, "gameopt_tooltipnames,4,2");
           if (null != byteArrayLocal175) {
             IconLabelWidget.stringArrayArrayState0007[4][2] = MarkerSliderPainter.computeString1370(byteArrayLocal175, 2);
           }
-          byteArrayLocal176 = MixedSupport067.computeByteArray0840(-28, "instructions_titles_thebasics");
+          byteArrayLocal176 = GameTextResources.readNamedGameText(-28, "instructions_titles_thebasics");
           if (byteArrayLocal176 != null) {
             HighscoreTableRequest.stringState0302 = MarkerSliderPainter.computeString1370(byteArrayLocal176, 2);
           }
-          byteArrayLocal177 = MixedSupport067.computeByteArray0840(-46, "instructions_titles_thecontrols");
+          byteArrayLocal177 = GameTextResources.readNamedGameText(-46, "instructions_titles_thecontrols");
           if (null != byteArrayLocal177) {
             MixedSupport129.stringState0559 = MarkerSliderPainter.computeString1370(byteArrayLocal177, 2);
           }
-          byteArrayLocal178 = MixedSupport067.computeByteArray0840(-116, "instructions_titles_thetwist");
+          byteArrayLocal178 = GameTextResources.readNamedGameText(-116, "instructions_titles_thetwist");
           if (byteArrayLocal178 != null) {
-            MixedSupport011.stringState0054 = MarkerSliderPainter.computeString1370(byteArrayLocal178, 2);
+            InterfaceSpriteThemeBuilder.stringState0054 = MarkerSliderPainter.computeString1370(byteArrayLocal178, 2);
           }
-          byteArrayLocal179 = MixedSupport067.computeByteArray0840(-58, "instructions_titles_inmultiplayer");
+          byteArrayLocal179 = GameTextResources.readNamedGameText(-58, "instructions_titles_inmultiplayer");
           if (null != byteArrayLocal179) {
             HighscoreTableRequest.stringState0303 = MarkerSliderPainter.computeString1370(byteArrayLocal179, 2);
           }
-          byteArrayLocal180 = MixedSupport067.computeByteArray0840(-94, "instructions_titles_insingleplayer");
+          byteArrayLocal180 = GameTextResources.readNamedGameText(-94, "instructions_titles_insingleplayer");
           if (null != byteArrayLocal180) {
             LoginCredentialPayload.stringState0185 = MarkerSliderPainter.computeString1370(byteArrayLocal180, 2);
           }
-          byteArrayLocal181 = MixedSupport067.computeByteArray0840(-36, "instructions_titles_specialitems");
+          byteArrayLocal181 = GameTextResources.readNamedGameText(-36, "instructions_titles_specialitems");
           if (null != byteArrayLocal181) {
             GrowableIntArray.stringState0339 = MarkerSliderPainter.computeString1370(byteArrayLocal181, 2);
           }
-          byteArrayLocal182 = MixedSupport067.computeByteArray0840(-28, "instructions_titles_activatingspecialitems");
+          byteArrayLocal182 = GameTextResources.readNamedGameText(-28, "instructions_titles_activatingspecialitems");
           if (byteArrayLocal182 != null) {
             MixedSupport054.stringState0233 = MarkerSliderPainter.computeString1370(byteArrayLocal182, 2);
           }
-          byteArrayLocal183 = MixedSupport067.computeByteArray0840(-89, "instructions_piecesarefalling");
+          byteArrayLocal183 = GameTextResources.readNamedGameText(-89, "instructions_piecesarefalling");
           if (null != byteArrayLocal183) {
             NineSliceSprite.stringState0072 = MarkerSliderPainter.computeString1370(byteArrayLocal183, 2);
           }
-          byteArrayLocal184 = MixedSupport067.computeByteArray0840(-42, "instructions_matchthepieces");
+          byteArrayLocal184 = GameTextResources.readNamedGameText(-42, "instructions_matchthepieces");
           if (null != byteArrayLocal184) {
             NanoFrameTimer.stringState0129 = MarkerSliderPainter.computeString1370(byteArrayLocal184, 2);
           }
-          byteArrayLocal185 = MixedSupport067.computeByteArray0840(-121, "instructions_machinetransforms");
+          byteArrayLocal185 = GameTextResources.readNamedGameText(-121, "instructions_machinetransforms");
           if (byteArrayLocal185 != null) {
             ReturnedShape.stringState0474 = MarkerSliderPainter.computeString1370(byteArrayLocal185, 2);
           }
-          byteArrayLocal186 = MixedSupport067.computeByteArray0840(-62, "instructions_clearingsolids");
+          byteArrayLocal186 = GameTextResources.readNamedGameText(-62, "instructions_clearingsolids");
           if (null != byteArrayLocal186) {
             EditableTextField.stringState0480 = MarkerSliderPainter.computeString1370(byteArrayLocal186, 2);
           }
-          byteArrayLocal187 = MixedSupport067.computeByteArray0840(-52, "instructions_multiplayer_solids");
+          byteArrayLocal187 = GameTextResources.readNamedGameText(-52, "instructions_multiplayer_solids");
           if (byteArrayLocal187 != null) {
             MixedSupport024.stringState0116 = MarkerSliderPainter.computeString1370(byteArrayLocal187, 2);
           }
-          byteArrayLocal188 = MixedSupport067.computeByteArray0840(-69, "instructions_singleplayer_solids");
+          byteArrayLocal188 = GameTextResources.readNamedGameText(-69, "instructions_singleplayer_solids");
           if (null != byteArrayLocal188) {
             MixedSupport005.stringState0019 = MarkerSliderPainter.computeString1370(byteArrayLocal188, 2);
           }
-          byteArrayLocal189 = MixedSupport067.computeByteArray0840(-122, "instructions_wildcard");
+          byteArrayLocal189 = GameTextResources.readNamedGameText(-122, "instructions_wildcard");
           if (null != byteArrayLocal189) {
             SecondaryNodeHashTable.stringState0367 = MarkerSliderPainter.computeString1370(byteArrayLocal189, 2);
           }
-          byteArrayLocal190 = MixedSupport067.computeByteArray0840(-122, "instructions_gettingspecials");
+          byteArrayLocal190 = GameTextResources.readNamedGameText(-122, "instructions_gettingspecials");
           if (byteArrayLocal190 != null) {
-            MixedSupport067.stringState0301 = MarkerSliderPainter.computeString1370(byteArrayLocal190, 2);
+            GameTextResources.stringState0301 = MarkerSliderPainter.computeString1370(byteArrayLocal190, 2);
           }
-          byteArrayLocal191 = MixedSupport067.computeByteArray0840(-33, "instructions_activatingspecials");
+          byteArrayLocal191 = GameTextResources.readNamedGameText(-33, "instructions_activatingspecials");
           if (byteArrayLocal191 != null) {
             DelegatingCanvas.stringState0123 = MarkerSliderPainter.computeString1370(byteArrayLocal191, 2);
           }
-          byteArrayLocal192 = MixedSupport067.computeByteArray0840(-65, "instructions_multiplayer_specials");
+          byteArrayLocal192 = GameTextResources.readNamedGameText(-65, "instructions_multiplayer_specials");
           if (null != byteArrayLocal192) {
             AchievementSubmission.stringState0313 = MarkerSliderPainter.computeString1370(byteArrayLocal192, 2);
           }
-          byteArrayLocal193 = MixedSupport067.computeByteArray0840(-47, "instructions_itemdescriptions,0,0");
+          byteArrayLocal193 = GameTextResources.readNamedGameText(-47, "instructions_itemdescriptions,0,0");
           if (byteArrayLocal193 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[0][0] = MarkerSliderPainter.computeString1370(byteArrayLocal193, 2);
           }
-          byteArrayLocal194 = MixedSupport067.computeByteArray0840(-17, "instructions_itemdescriptions,0,1");
+          byteArrayLocal194 = GameTextResources.readNamedGameText(-17, "instructions_itemdescriptions,0,1");
           if (byteArrayLocal194 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[0][1] = MarkerSliderPainter.computeString1370(byteArrayLocal194, 2);
           }
-          byteArrayLocal195 = MixedSupport067.computeByteArray0840(-98, "instructions_itemdescriptions,1,0");
+          byteArrayLocal195 = GameTextResources.readNamedGameText(-98, "instructions_itemdescriptions,1,0");
           if (byteArrayLocal195 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[1][0] = MarkerSliderPainter.computeString1370(byteArrayLocal195, 2);
           }
-          byteArrayLocal196 = MixedSupport067.computeByteArray0840(-103, "instructions_itemdescriptions,1,1");
+          byteArrayLocal196 = GameTextResources.readNamedGameText(-103, "instructions_itemdescriptions,1,1");
           if (byteArrayLocal196 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[1][1] = MarkerSliderPainter.computeString1370(byteArrayLocal196, 2);
           }
-          byteArrayLocal197 = MixedSupport067.computeByteArray0840(-27, "instructions_itemdescriptions,2,0");
+          byteArrayLocal197 = GameTextResources.readNamedGameText(-27, "instructions_itemdescriptions,2,0");
           if (null != byteArrayLocal197) {
             SecondaryNodeHashTable.stringArrayArrayState0006[2][0] = MarkerSliderPainter.computeString1370(byteArrayLocal197, 2);
           }
-          byteArrayLocal198 = MixedSupport067.computeByteArray0840(-82, "instructions_itemdescriptions,2,1");
+          byteArrayLocal198 = GameTextResources.readNamedGameText(-82, "instructions_itemdescriptions,2,1");
           if (byteArrayLocal198 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[2][1] = MarkerSliderPainter.computeString1370(byteArrayLocal198, 2);
           }
-          byteArrayLocal199 = MixedSupport067.computeByteArray0840(-53, "instructions_itemdescriptions,3,0");
+          byteArrayLocal199 = GameTextResources.readNamedGameText(-53, "instructions_itemdescriptions,3,0");
           if (byteArrayLocal199 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[3][0] = MarkerSliderPainter.computeString1370(byteArrayLocal199, 2);
           }
-          byteArrayLocal200 = MixedSupport067.computeByteArray0840(-128, "instructions_itemdescriptions,3,1");
+          byteArrayLocal200 = GameTextResources.readNamedGameText(-128, "instructions_itemdescriptions,3,1");
           if (null != byteArrayLocal200) {
             SecondaryNodeHashTable.stringArrayArrayState0006[3][1] = MarkerSliderPainter.computeString1370(byteArrayLocal200, 2);
           }
-          byteArrayLocal201 = MixedSupport067.computeByteArray0840(-79, "instructions_itemdescriptions,4,0");
+          byteArrayLocal201 = GameTextResources.readNamedGameText(-79, "instructions_itemdescriptions,4,0");
           if (byteArrayLocal201 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[4][0] = MarkerSliderPainter.computeString1370(byteArrayLocal201, 2);
           }
-          byteArrayLocal202 = MixedSupport067.computeByteArray0840(-123, "instructions_itemdescriptions,4,1");
+          byteArrayLocal202 = GameTextResources.readNamedGameText(-123, "instructions_itemdescriptions,4,1");
           if (null != byteArrayLocal202) {
             SecondaryNodeHashTable.stringArrayArrayState0006[4][1] = MarkerSliderPainter.computeString1370(byteArrayLocal202, 2);
           }
-          byteArrayLocal203 = MixedSupport067.computeByteArray0840(-62, "instructions_itemdescriptions,5,0");
+          byteArrayLocal203 = GameTextResources.readNamedGameText(-62, "instructions_itemdescriptions,5,0");
           if (byteArrayLocal203 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[5][0] = MarkerSliderPainter.computeString1370(byteArrayLocal203, 2);
           }
-          byteArrayLocal204 = MixedSupport067.computeByteArray0840(-60, "instructions_itemdescriptions,5,1");
+          byteArrayLocal204 = GameTextResources.readNamedGameText(-60, "instructions_itemdescriptions,5,1");
           if (byteArrayLocal204 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[5][1] = MarkerSliderPainter.computeString1370(byteArrayLocal204, 2);
           }
-          byteArrayLocal205 = MixedSupport067.computeByteArray0840(-102, "instructions_itemdescriptions,6,0");
+          byteArrayLocal205 = GameTextResources.readNamedGameText(-102, "instructions_itemdescriptions,6,0");
           if (null != byteArrayLocal205) {
             SecondaryNodeHashTable.stringArrayArrayState0006[6][0] = MarkerSliderPainter.computeString1370(byteArrayLocal205, 2);
           }
-          byteArrayLocal206 = MixedSupport067.computeByteArray0840(-55, "instructions_itemdescriptions,6,1");
+          byteArrayLocal206 = GameTextResources.readNamedGameText(-55, "instructions_itemdescriptions,6,1");
           if (byteArrayLocal206 != null) {
             SecondaryNodeHashTable.stringArrayArrayState0006[6][1] = MarkerSliderPainter.computeString1370(byteArrayLocal206, 2);
           }
-          byteArrayLocal207 = MixedSupport067.computeByteArray0840(-124, "instructions_controls,0");
+          byteArrayLocal207 = GameTextResources.readNamedGameText(-124, "instructions_controls,0");
           if (null != byteArrayLocal207) {
             GameplayControls.stringArrayState0056[0] = MarkerSliderPainter.computeString1370(byteArrayLocal207, 2);
           }
-          byteArrayLocal208 = MixedSupport067.computeByteArray0840(-92, "instructions_controls,1");
+          byteArrayLocal208 = GameTextResources.readNamedGameText(-92, "instructions_controls,1");
           if (byteArrayLocal208 != null) {
             GameplayControls.stringArrayState0056[1] = MarkerSliderPainter.computeString1370(byteArrayLocal208, 2);
           }
-          byteArrayLocal209 = MixedSupport067.computeByteArray0840(-117, "instructions_controls,2");
+          byteArrayLocal209 = GameTextResources.readNamedGameText(-117, "instructions_controls,2");
           if (byteArrayLocal209 != null) {
             GameplayControls.stringArrayState0056[2] = MarkerSliderPainter.computeString1370(byteArrayLocal209, 2);
           }
-          byteArrayLocal210 = MixedSupport067.computeByteArray0840(-108, "instructions_controls,3");
+          byteArrayLocal210 = GameTextResources.readNamedGameText(-108, "instructions_controls,3");
           if (byteArrayLocal210 != null) {
             GameplayControls.stringArrayState0056[3] = MarkerSliderPainter.computeString1370(byteArrayLocal210, 2);
           }
-          byteArrayLocal211 = MixedSupport067.computeByteArray0840(-61, "instructions_controls,4");
+          byteArrayLocal211 = GameTextResources.readNamedGameText(-61, "instructions_controls,4");
           if (byteArrayLocal211 != null) {
             GameplayControls.stringArrayState0056[4] = MarkerSliderPainter.computeString1370(byteArrayLocal211, 2);
           }
-          byteArrayLocal212 = MixedSupport067.computeByteArray0840(-61, "instructions_controls,5");
+          byteArrayLocal212 = GameTextResources.readNamedGameText(-61, "instructions_controls,5");
           if (null != byteArrayLocal212) {
             GameplayControls.stringArrayState0056[5] = MarkerSliderPainter.computeString1370(byteArrayLocal212, 2);
           }
-          byteArrayLocal213 = MixedSupport067.computeByteArray0840(-31, "instructions_controls,6");
+          byteArrayLocal213 = GameTextResources.readNamedGameText(-31, "instructions_controls,6");
           if (byteArrayLocal213 != null) {
             GameplayControls.stringArrayState0056[6] = MarkerSliderPainter.computeString1370(byteArrayLocal213, 2);
           }
-          byteArrayLocal214 = MixedSupport067.computeByteArray0840(-53, "didyouknow_title");
+          byteArrayLocal214 = GameTextResources.readNamedGameText(-53, "didyouknow_title");
           if (null != byteArrayLocal214) {
             MixedSupport088.stringState0371 = MarkerSliderPainter.computeString1370(byteArrayLocal214, 2);
           }
-          byteArrayLocal215 = MixedSupport067.computeByteArray0840(-87, "didyouknow,0");
+          byteArrayLocal215 = GameTextResources.readNamedGameText(-87, "didyouknow,0");
           if (null != byteArrayLocal215) {
             LoginCredentials.tutorialTips[0] = MarkerSliderPainter.computeString1370(byteArrayLocal215, 2);
           }
-          byteArrayLocal216 = MixedSupport067.computeByteArray0840(-89, "didyouknow,1");
+          byteArrayLocal216 = GameTextResources.readNamedGameText(-89, "didyouknow,1");
           if (byteArrayLocal216 != null) {
             LoginCredentials.tutorialTips[1] = MarkerSliderPainter.computeString1370(byteArrayLocal216, 2);
           }
-          byteArrayLocal217 = MixedSupport067.computeByteArray0840(-112, "didyouknow,2");
+          byteArrayLocal217 = GameTextResources.readNamedGameText(-112, "didyouknow,2");
           if (null != byteArrayLocal217) {
             LoginCredentials.tutorialTips[2] = MarkerSliderPainter.computeString1370(byteArrayLocal217, 2);
           }
-          byteArrayLocal218 = MixedSupport067.computeByteArray0840(-72, "didyouknow,3");
+          byteArrayLocal218 = GameTextResources.readNamedGameText(-72, "didyouknow,3");
           if (null != byteArrayLocal218) {
             LoginCredentials.tutorialTips[3] = MarkerSliderPainter.computeString1370(byteArrayLocal218, 2);
           }
-          byteArrayLocal219 = MixedSupport067.computeByteArray0840(-127, "didyouknow,4");
+          byteArrayLocal219 = GameTextResources.readNamedGameText(-127, "didyouknow,4");
           if (null != byteArrayLocal219) {
             LoginCredentials.tutorialTips[4] = MarkerSliderPainter.computeString1370(byteArrayLocal219, 2);
           }
-          byteArrayLocal220 = MixedSupport067.computeByteArray0840(-32, "didyouknow,5");
+          byteArrayLocal220 = GameTextResources.readNamedGameText(-32, "didyouknow,5");
           if (byteArrayLocal220 != null) {
             LoginCredentials.tutorialTips[5] = MarkerSliderPainter.computeString1370(byteArrayLocal220, 2);
           }
-          byteArrayLocal221 = MixedSupport067.computeByteArray0840(-116, "didyouknow,6");
+          byteArrayLocal221 = GameTextResources.readNamedGameText(-116, "didyouknow,6");
           if (null != byteArrayLocal221) {
             LoginCredentials.tutorialTips[6] = MarkerSliderPainter.computeString1370(byteArrayLocal221, 2);
           }
-          byteArrayLocal222 = MixedSupport067.computeByteArray0840(-97, "didyouknow,7");
+          byteArrayLocal222 = GameTextResources.readNamedGameText(-97, "didyouknow,7");
           if (null != byteArrayLocal222) {
             LoginCredentials.tutorialTips[7] = MarkerSliderPainter.computeString1370(byteArrayLocal222, 2);
           }
-          byteArrayLocal223 = MixedSupport067.computeByteArray0840(-117, "didyouknow,8");
+          byteArrayLocal223 = GameTextResources.readNamedGameText(-117, "didyouknow,8");
           if (byteArrayLocal223 != null) {
             LoginCredentials.tutorialTips[8] = MarkerSliderPainter.computeString1370(byteArrayLocal223, 2);
           }
-          byteArrayLocal224 = MixedSupport067.computeByteArray0840(-112, "didyouknow,9");
+          byteArrayLocal224 = GameTextResources.readNamedGameText(-112, "didyouknow,9");
           if (null != byteArrayLocal224) {
             LoginCredentials.tutorialTips[9] = MarkerSliderPainter.computeString1370(byteArrayLocal224, 2);
           }
-          byteArrayLocal225 = MixedSupport067.computeByteArray0840(-99, "didyouknow,10");
+          byteArrayLocal225 = GameTextResources.readNamedGameText(-99, "didyouknow,10");
           if (null != byteArrayLocal225) {
             LoginCredentials.tutorialTips[10] = MarkerSliderPainter.computeString1370(byteArrayLocal225, 2);
           }
-          byteArrayLocal226 = MixedSupport067.computeByteArray0840(-57, "didyouknow,11");
+          byteArrayLocal226 = GameTextResources.readNamedGameText(-57, "didyouknow,11");
           if (byteArrayLocal226 != null) {
             LoginCredentials.tutorialTips[11] = MarkerSliderPainter.computeString1370(byteArrayLocal226, 2);
           }
-          byteArrayLocal227 = MixedSupport067.computeByteArray0840(-104, "tutorial,0");
+          byteArrayLocal227 = GameTextResources.readNamedGameText(-104, "tutorial,0");
           if (byteArrayLocal227 != null) {
             EditableTextField.stringArrayState0040[0] = MarkerSliderPainter.computeString1370(byteArrayLocal227, 2);
           }
-          byteArrayLocal228 = MixedSupport067.computeByteArray0840(-90, "tutorial,1");
+          byteArrayLocal228 = GameTextResources.readNamedGameText(-90, "tutorial,1");
           if (null != byteArrayLocal228) {
             EditableTextField.stringArrayState0040[1] = MarkerSliderPainter.computeString1370(byteArrayLocal228, 2);
           }
-          byteArrayLocal229 = MixedSupport067.computeByteArray0840(-77, "tutorial,2");
+          byteArrayLocal229 = GameTextResources.readNamedGameText(-77, "tutorial,2");
           if (null != byteArrayLocal229) {
             EditableTextField.stringArrayState0040[2] = MarkerSliderPainter.computeString1370(byteArrayLocal229, 2);
           }
-          byteArrayLocal230 = MixedSupport067.computeByteArray0840(-76, "tutorial,3");
+          byteArrayLocal230 = GameTextResources.readNamedGameText(-76, "tutorial,3");
           if (byteArrayLocal230 != null) {
             EditableTextField.stringArrayState0040[3] = MarkerSliderPainter.computeString1370(byteArrayLocal230, 2);
           }
-          byteArrayLocal231 = MixedSupport067.computeByteArray0840(-97, "to_activate_specials");
+          byteArrayLocal231 = GameTextResources.readNamedGameText(-97, "to_activate_specials");
           if (null != byteArrayLocal231) {
             WhirlpoolHasher.stringState0443 = MarkerSliderPainter.computeString1370(byteArrayLocal231, 2);
           }
-          byteArrayLocal232 = MixedSupport067.computeByteArray0840(-49, "premultiplayer_tutorial,0");
+          byteArrayLocal232 = GameTextResources.readNamedGameText(-49, "premultiplayer_tutorial,0");
           if (null != byteArrayLocal232) {
             HighscorePlayerNameEntry.stringArrayState0043[0] = MarkerSliderPainter.computeString1370(byteArrayLocal232, 2);
           }
-          byteArrayLocal233 = MixedSupport067.computeByteArray0840(-42, "premultiplayer_tutorial,1");
+          byteArrayLocal233 = GameTextResources.readNamedGameText(-42, "premultiplayer_tutorial,1");
           if (byteArrayLocal233 != null) {
             HighscorePlayerNameEntry.stringArrayState0043[1] = MarkerSliderPainter.computeString1370(byteArrayLocal233, 2);
           }
-          byteArrayLocal234 = MixedSupport067.computeByteArray0840(-36, "masterchallengeintro,0");
+          byteArrayLocal234 = GameTextResources.readNamedGameText(-36, "masterchallengeintro,0");
           if (null != byteArrayLocal234) {
             ByteArrayPoolSupport.stringArrayState0050[0] = MarkerSliderPainter.computeString1370(byteArrayLocal234, 2);
           }
-          byteArrayLocal235 = MixedSupport067.computeByteArray0840(-52, "masterchallengeintro,1");
+          byteArrayLocal235 = GameTextResources.readNamedGameText(-52, "masterchallengeintro,1");
           if (byteArrayLocal235 != null) {
             ByteArrayPoolSupport.stringArrayState0050[1] = MarkerSliderPainter.computeString1370(byteArrayLocal235, 2);
           }
-          byteArrayLocal236 = MixedSupport067.computeByteArray0840(-78, "showtutorialagain");
+          byteArrayLocal236 = GameTextResources.readNamedGameText(-78, "showtutorialagain");
           if (byteArrayLocal236 != null) {
             BirthDateInput.stringState0581 = MarkerSliderPainter.computeString1370(byteArrayLocal236, 2);
           }
-          byteArrayLocal237 = MixedSupport067.computeByteArray0840(-83, "challengestrategy,0");
+          byteArrayLocal237 = GameTextResources.readNamedGameText(-83, "challengestrategy,0");
           if (null != byteArrayLocal237) {
             ThemeTips.themeTips[0] = MarkerSliderPainter.computeString1370(byteArrayLocal237, 2);
           }
-          byteArrayLocal238 = MixedSupport067.computeByteArray0840(-39, "challengestrategy,1");
+          byteArrayLocal238 = GameTextResources.readNamedGameText(-39, "challengestrategy,1");
           if (null != byteArrayLocal238) {
             ThemeTips.themeTips[1] = MarkerSliderPainter.computeString1370(byteArrayLocal238, 2);
           }
-          byteArrayLocal239 = MixedSupport067.computeByteArray0840(-73, "challengestrategy,2");
+          byteArrayLocal239 = GameTextResources.readNamedGameText(-73, "challengestrategy,2");
           if (null != byteArrayLocal239) {
             ThemeTips.themeTips[2] = MarkerSliderPainter.computeString1370(byteArrayLocal239, 2);
           }
-          byteArrayLocal240 = MixedSupport067.computeByteArray0840(-75, "challengestrategy,3");
+          byteArrayLocal240 = GameTextResources.readNamedGameText(-75, "challengestrategy,3");
           if (byteArrayLocal240 != null) {
             ThemeTips.themeTips[3] = MarkerSliderPainter.computeString1370(byteArrayLocal240, 2);
           }
-          byteArrayLocal241 = MixedSupport067.computeByteArray0840(-54, "challengestrategy,4");
+          byteArrayLocal241 = GameTextResources.readNamedGameText(-54, "challengestrategy,4");
           if (null != byteArrayLocal241) {
             ThemeTips.themeTips[4] = MarkerSliderPainter.computeString1370(byteArrayLocal241, 2);
           }
-          byteArrayLocal242 = MixedSupport067.computeByteArray0840(-96, "challengestrategy,5");
+          byteArrayLocal242 = GameTextResources.readNamedGameText(-96, "challengestrategy,5");
           if (byteArrayLocal242 != null) {
             ThemeTips.themeTips[5] = MarkerSliderPainter.computeString1370(byteArrayLocal242, 2);
           }
-          byteArrayLocal243 = MixedSupport067.computeByteArray0840(-67, "challengestrategy,6");
+          byteArrayLocal243 = GameTextResources.readNamedGameText(-67, "challengestrategy,6");
           if (null != byteArrayLocal243) {
             ThemeTips.themeTips[6] = MarkerSliderPainter.computeString1370(byteArrayLocal243, 2);
           }
-          byteArrayLocal244 = MixedSupport067.computeByteArray0840(-60, "challengestrategy,7");
+          byteArrayLocal244 = GameTextResources.readNamedGameText(-60, "challengestrategy,7");
           if (null != byteArrayLocal244) {
             ThemeTips.themeTips[7] = MarkerSliderPainter.computeString1370(byteArrayLocal244, 2);
           }
-          byteArrayLocal245 = MixedSupport067.computeByteArray0840(-16, "x_at_once");
+          byteArrayLocal245 = GameTextResources.readNamedGameText(-16, "x_at_once");
           if (null != byteArrayLocal245) {
             LinkWidgetPainter.stringState0395 = MarkerSliderPainter.computeString1370(byteArrayLocal245, 2);
           }
-          byteArrayLocal246 = MixedSupport067.computeByteArray0840(-59, "x_chain");
+          byteArrayLocal246 = GameTextResources.readNamedGameText(-59, "x_chain");
           if (byteArrayLocal246 != null) {
             MixedSupport027.stringState0132 = MarkerSliderPainter.computeString1370(byteArrayLocal246, 2);
           }
-          byteArrayLocal247 = MixedSupport067.computeByteArray0840(-35, "x_shapes");
+          byteArrayLocal247 = GameTextResources.readNamedGameText(-35, "x_shapes");
           if (null != byteArrayLocal247) {
             ByteArrayPoolSupport.stringState0564 = MarkerSliderPainter.computeString1370(byteArrayLocal247, 2);
           }
-          byteArrayLocal248 = MixedSupport067.computeByteArray0840(-95, "start");
+          byteArrayLocal248 = GameTextResources.readNamedGameText(-95, "start");
           if (null != byteArrayLocal248) {
             MenuSelectionInput.stringState0511 = MarkerSliderPainter.computeString1370(byteArrayLocal248, 2);
           }
-          byteArrayLocal249 = MixedSupport067.computeByteArray0840(-72, "challenge");
+          byteArrayLocal249 = GameTextResources.readNamedGameText(-72, "challenge");
           if (null != byteArrayLocal249) {
             ModalDialogHost.stringState0296 = MarkerSliderPainter.computeString1370(byteArrayLocal249, 2);
           }
-          byteArrayLocal250 = MixedSupport067.computeByteArray0840(-89, "new_theme_unlocked");
+          byteArrayLocal250 = GameTextResources.readNamedGameText(-89, "new_theme_unlocked");
           if (null != byteArrayLocal250) {
             ValidationStatus.stringState0524 = MarkerSliderPainter.computeString1370(byteArrayLocal250, 2);
           }
-          byteArrayLocal251 = MixedSupport067.computeByteArray0840(-110, "speedup");
+          byteArrayLocal251 = GameTextResources.readNamedGameText(-110, "speedup");
           if (byteArrayLocal251 != null) {
             GameBoardSet.stringState0140 = MarkerSliderPainter.computeString1370(byteArrayLocal251, 2);
           }
-          byteArrayLocal252 = MixedSupport067.computeByteArray0840(-61, "panic");
+          byteArrayLocal252 = GameTextResources.readNamedGameText(-61, "panic");
           if (byteArrayLocal252 != null) {
             MixedSupport013.stringState0062 = MarkerSliderPainter.computeString1370(byteArrayLocal252, 2);
           }
-          byteArrayLocal253 = MixedSupport067.computeByteArray0840(-90, "fight");
+          byteArrayLocal253 = GameTextResources.readNamedGameText(-90, "fight");
           if (null != byteArrayLocal253) {
             TextLayout.stringState0083 = MarkerSliderPainter.computeString1370(byteArrayLocal253, 2);
           }
-          byteArrayLocal254 = MixedSupport067.computeByteArray0840(-93, "finish_name");
+          byteArrayLocal254 = GameTextResources.readNamedGameText(-93, "finish_name");
           if (byteArrayLocal254 != null) {
             MixedSupport096.stringState0409 = MarkerSliderPainter.computeString1370(byteArrayLocal254, 2);
           }
-          byteArrayLocal255 = MixedSupport067.computeByteArray0840(-60, "you_win");
+          byteArrayLocal255 = GameTextResources.readNamedGameText(-60, "you_win");
           if (byteArrayLocal255 != null) {
             DisplayNameSelectionPanel.stringState0101 = MarkerSliderPainter.computeString1370(byteArrayLocal255, 2);
           }
-          byteArrayLocal256 = MixedSupport067.computeByteArray0840(-36, "name_wins");
+          byteArrayLocal256 = GameTextResources.readNamedGameText(-36, "name_wins");
           if (null != byteArrayLocal256) {
             MixedSupport039.stringState0176 = MarkerSliderPainter.computeString1370(byteArrayLocal256, 2);
           }
-          byteArrayLocal257 = MixedSupport067.computeByteArray0840(-107, "draw");
+          byteArrayLocal257 = GameTextResources.readNamedGameText(-107, "draw");
           if (null != byteArrayLocal257) {
             DisplayModeController.stringState0479 = MarkerSliderPainter.computeString1370(byteArrayLocal257, 2);
           }
-          byteArrayLocal258 = MixedSupport067.computeByteArray0840(-100, "well_done");
+          byteArrayLocal258 = GameTextResources.readNamedGameText(-100, "well_done");
           if (null != byteArrayLocal258) {
             StrongObjectCacheEntry.stringState0546 = MarkerSliderPainter.computeString1370(byteArrayLocal258, 2);
           }
-          byteArrayLocal259 = MixedSupport067.computeByteArray0840(-101, "oh_no");
+          byteArrayLocal259 = GameTextResources.readNamedGameText(-101, "oh_no");
           if (byteArrayLocal259 != null) {
             StartupArchiveLoadQueue.stringState0070 = MarkerSliderPainter.computeString1370(byteArrayLocal259, 2);
           }
-          byteArrayLocal260 = MixedSupport067.computeByteArray0840(-61, "thefinal");
+          byteArrayLocal260 = GameTextResources.readNamedGameText(-61, "thefinal");
           if (byteArrayLocal260 != null) {
             ResourceArchive.stringState0286 = MarkerSliderPainter.computeString1370(byteArrayLocal260, 2);
           }
-          byteArrayLocal261 = MixedSupport067.computeByteArray0840(-70, "name_is_out");
+          byteArrayLocal261 = GameTextResources.readNamedGameText(-70, "name_is_out");
           if (null != byteArrayLocal261) {
             DefaultTextWidgetRenderer.stringState0001 = MarkerSliderPainter.computeString1370(byteArrayLocal261, 2);
           }
-          byteArrayLocal262 = MixedSupport067.computeByteArray0840(-40, "main_menu_ticker,0");
+          byteArrayLocal262 = GameTextResources.readNamedGameText(-40, "main_menu_ticker,0");
           if (null != byteArrayLocal262) {
             StartupArchiveLoadStep.stringArrayState0028[0] = MarkerSliderPainter.computeString1370(byteArrayLocal262, 2);
           }
-          byteArrayLocal263 = MixedSupport067.computeByteArray0840(-59, "main_menu_ticker,1");
+          byteArrayLocal263 = GameTextResources.readNamedGameText(-59, "main_menu_ticker,1");
           if (null != byteArrayLocal263) {
             StartupArchiveLoadStep.stringArrayState0028[1] = MarkerSliderPainter.computeString1370(byteArrayLocal263, 2);
           }
-          byteArrayLocal264 = MixedSupport067.computeByteArray0840(-34, "main_menu_ticker,2");
+          byteArrayLocal264 = GameTextResources.readNamedGameText(-34, "main_menu_ticker,2");
           if (null != byteArrayLocal264) {
             StartupArchiveLoadStep.stringArrayState0028[2] = MarkerSliderPainter.computeString1370(byteArrayLocal264, 2);
           }
-          byteArrayLocal265 = MixedSupport067.computeByteArray0840(-87, "main_menu_ticker,3");
+          byteArrayLocal265 = GameTextResources.readNamedGameText(-87, "main_menu_ticker,3");
           if (null != byteArrayLocal265) {
             StartupArchiveLoadStep.stringArrayState0028[3] = MarkerSliderPainter.computeString1370(byteArrayLocal265, 2);
           }
-          byteArrayLocal266 = MixedSupport067.computeByteArray0840(-101, "devquote");
+          byteArrayLocal266 = GameTextResources.readNamedGameText(-101, "devquote");
           if (byteArrayLocal266 != null) {
             StandardContentDialog.stringState0424 = MarkerSliderPainter.computeString1370(byteArrayLocal266, 2);
           }

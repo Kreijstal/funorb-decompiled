@@ -94,7 +94,7 @@ final class RenderingSupport003 {
         mixedSupport061State0002 = null;
     }
 
-    final static PalettedBitmapFont computeRenderingSupport0100569(byte byteArgument1, int integerArgument2, int integerArgument3, IndexedSprite[] indexedSpriteArrayArgument4, byte[] byteArrayArgument5, int integerArgument6) {
+    final static PalettedBitmapFont buildPalettedBitmapFontFromGlyphs(byte byteArgument1, int integerArgument2, int integerArgument3, IndexedSprite[] indexedSpriteArrayArgument4, byte[] byteArrayArgument5, int integerArgument6) {
         int integerLocal1 = 0;
         byte[] byteArrayLocal2 = null;
         int previousIntegerLocal3 = 0;
@@ -277,7 +277,7 @@ final class RenderingSupport003 {
         try {
           if (byteArgument1 > -65) {
             byte[] byteArrayLocal1 = (byte[]) null;
-            RenderingSupport003.computeRenderingSupport0100569((byte) -116, -89, -66, (IndexedSprite[]) null, (byte[]) null, 119);
+            RenderingSupport003.buildPalettedBitmapFontFromGlyphs((byte) -116, -89, -66, (IndexedSprite[]) null, (byte[]) null, 119);
           }
           QuickChatPhrase.huffmanCodecState0001 = huffmanCodecArgument2;
         } catch (RuntimeException runtimeException) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport011 {
+final class InterfaceSpriteThemeBuilder {
     static String stringState0054;
     static boolean[] booleanArrayState0002;
     static BitmapFont bitmapFontState0006;
@@ -20,7 +20,7 @@ final class MixedSupport011 {
         }
     }
 
-    final static void performAction0155(int integerArgument1, RgbSprite[] rgbSpriteArrayArgument2, BitmapFont bitmapFontArgument3, boolean booleanArgument4, BitmapFont bitmapFontArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, RgbSprite[] rgbSpriteArrayArgument13, int integerArgument14, int integerArgument15, int integerArgument16, RgbSprite[] rgbSpriteArrayArgument17, int integerArgument18, int integerArgument19, int integerArgument20, int integerArgument21) {
+    final static void configureInterfaceThemeFromSprites(int integerArgument1, RgbSprite[] rgbSpriteArrayArgument2, BitmapFont bitmapFontArgument3, boolean booleanArgument4, BitmapFont bitmapFontArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, RgbSprite[] rgbSpriteArrayArgument13, int integerArgument14, int integerArgument15, int integerArgument16, RgbSprite[] rgbSpriteArrayArgument17, int integerArgument18, int integerArgument19, int integerArgument20, int integerArgument21) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -78,7 +78,7 @@ final class MixedSupport011 {
         }
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0154(int integerArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, String stringArgument4) {
+    final static RgbSprite[] loadRgbSpriteFramesByName(int integerArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, String stringArgument4) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -99,7 +99,7 @@ final class MixedSupport011 {
           }
           integerLocal1 = resourceArchiveArgument2.getGroupIdByName(integerArgument1 - 113, stringArgument3);
           integerLocal3 = resourceArchiveArgument2.getFileIdByName(integerLocal1, 13030, stringArgument4);
-          stackRgbSpriteArrayLocal5 = SocketFactory.computeRgbSpriteArray1793(resourceArchiveArgument2, -126, integerLocal3, integerLocal1);
+          stackRgbSpriteArrayLocal5 = SocketFactory.loadRgbSpriteFramesById(resourceArchiveArgument2, -126, integerLocal3, integerLocal1);
           return stackRgbSpriteArrayLocal5;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
           caughtExceptionLocal13 = caughtParameterLocal14;
@@ -127,7 +127,7 @@ final class MixedSupport011 {
         }
     }
 
-    final static LobbyPlayerRow computeSceneWidgetPart0120156(long longArgument1, byte byteArgument2) {
+    final static LobbyPlayerRow findLobbyPlayerRowById(long longArgument1, byte byteArgument2) {
         if (byteArgument2 < 47) {
           return (LobbyPlayerRow) null;
         }

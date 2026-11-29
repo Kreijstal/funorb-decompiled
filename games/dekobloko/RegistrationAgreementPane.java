@@ -61,7 +61,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
           this.uiComponentPart033State0001 = uiComponentPart033Argument1;
           this.interactiveComponentState0010 = new InteractiveComponent(MixedSupport034.stringState0163, (WidgetEventListener) null);
           this.interactiveComponentState0010.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedButtonPainter());
-          stringLocal1 = NodeHashTableIterator.substituteIndexedPlaceholders(118, MixedSupport057.stringState0247, new String[]{this.getAgreementLinkOpeningTag((byte) 60), this.getAgreementLinkClosingTag((byte) 57)});
+          stringLocal1 = NodeHashTableIterator.substituteIndexedPlaceholders(118, ArchiveContainerDecoder.stringState0247, new String[]{this.getAgreementLinkOpeningTag((byte) 60), this.getAgreementLinkClosingTag((byte) 57)});
           integerLocal2 = 20;
           mixedSupport001Local3 = new DefaultTextWidgetRenderer(GameDomainSupport003.bitmapFontState0015, 0, 0, 0, 0, 16777215, -1, 3, 0, GameDomainSupport003.bitmapFontState0015.integerState0518, -1, 2147483647, true);
           this.uiComponentPart025State0001 = new RichTextWidget(stringLocal1, mixedSupport001Local3);

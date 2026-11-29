@@ -129,7 +129,7 @@ final class NodeHashTable implements Iterable {
         NodeHashTable.computeInteger1504(true, (String) null, true);
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1499(int integerArgument1, int integerArgument2, ResourceArchive resourceArchiveArgument3, byte byteArgument4) {
+    final static RgbSprite[] loadSpriteFramesById(int integerArgument1, int integerArgument2, ResourceArchive resourceArchiveArgument3, byte byteArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         RgbSprite[] rgbSpriteArrayLocal2 = null;
         RgbSprite[] stackRgbSpriteArrayLocal3 = null;
@@ -138,14 +138,14 @@ final class NodeHashTable implements Iterable {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          if (!PopupActionMenu.computeBoolean0558(integerArgument2, resourceArchiveArgument3, integerArgument1, 106)) {
+          if (!PopupActionMenu.decodeArchivedSpriteSheet(integerArgument2, resourceArchiveArgument3, integerArgument1, 106)) {
             return null;
           }
           if (byteArgument4 != -46) {
             rgbSpriteArrayLocal2 = (RgbSprite[]) null;
-            NodeHashTable.computeRgbSpriteArray1501(55, false, (RgbSprite[]) null, true);
+            NodeHashTable.doubleSpriteFramesWithInterpolation(55, false, (RgbSprite[]) null, true);
           }
-          stackRgbSpriteArrayLocal3 = ContentTransitionDialog.computeRgbSpriteArray0189(0);
+          stackRgbSpriteArrayLocal3 = ContentTransitionDialog.buildDecodedSpriteFrames(0);
           return stackRgbSpriteArrayLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;
@@ -161,7 +161,7 @@ final class NodeHashTable implements Iterable {
         }
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1501(int integerArgument1, boolean booleanArgument2, RgbSprite[] rgbSpriteArrayArgument3, boolean booleanArgument4) {
+    final static RgbSprite[] doubleSpriteFramesWithInterpolation(int integerArgument1, boolean booleanArgument2, RgbSprite[] rgbSpriteArrayArgument3, boolean booleanArgument4) {
         int integerLocal1 = 0;
         RgbSprite[] rgbSpriteArrayLocal2 = null;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -182,7 +182,7 @@ final class NodeHashTable implements Iterable {
           rgbSpriteArrayLocal5 = new RgbSprite[rgbSpriteArrayArgument3.length];
           rgbSpriteArrayLocal2 = rgbSpriteArrayLocal5;
           for (integerLocal1 = 0; rgbSpriteArrayArgument3.length > integerLocal1; integerLocal1++) {
-            rgbSpriteArrayLocal5[integerLocal1] = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayArgument3[integerLocal1], booleanArgument4, (byte) -87, booleanArgument2);
+            rgbSpriteArrayLocal5[integerLocal1] = QuickChatPhrase.doubleSpriteWithInterpolation(rgbSpriteArrayArgument3[integerLocal1], booleanArgument4, (byte) -87, booleanArgument2);
           }
           stackRgbSpriteArrayLocal7 = rgbSpriteArrayLocal2;
           return stackRgbSpriteArrayLocal7;

@@ -403,7 +403,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           uiComponentLocal2.integerState0110 = 0;
           uiComponentLocal2.integerState0108 = 80;
           uiComponentLocal2.integerState0104 = 50;
-          uiComponentLocal2.callbackContract004State0006 = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(MixedSupport011.bitmapFontState0006, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          uiComponentLocal2.callbackContract004State0006 = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(InterfaceSpriteThemeBuilder.bitmapFontState0006, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(uiComponentLocal2, (byte) -55);
           this.interactiveComponentState0006 = this.createCloseButton((WidgetEventListener) (this), ValidatedTextField.stringState0383, (byte) -90);
           return;

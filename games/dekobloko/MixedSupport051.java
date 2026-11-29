@@ -38,7 +38,7 @@ final class MixedSupport051 {
     }
 
     final static void performAction0605(int integerArgument1, boolean booleanArgument2) {
-        MixedSupport042.performAction0537(130, 256, 16694016, MixedSupport011.stringState0054, integerArgument1 + 82, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(130, 256, 16694016, InterfaceSpriteThemeBuilder.stringState0054, integerArgument1 + 82, SceneWidget.renderingSupport009State0007);
         int integerLocal1 = 1 == AgeValidator.integerState0360 ? 140 : 145;
         MixedSupport035.rgbSpriteArrayArrayState0006[0][1].drawScaled(82 + integerArgument1, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + ((AgeValidator.integerState0360 != 1 ? 16 : 8) + 16 * MixedSupport045.computeInteger0552(198, 0, integerLocal1, ReturnedShape.stringState0474, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -125, 0, 110 + integerArgument1));

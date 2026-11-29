@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport018 {
+final class ChatAndSpriteSupport {
     static String stringState0088;
     static String stringState0089;
     static String stringState0090;
@@ -24,7 +24,7 @@ final class MixedSupport018 {
         nodeDequeState0005 = null;
     }
 
-    final static IndexedSprite[] computeIndexedSpriteArray0254(int integerArgument1) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         IndexedSprite[] indexedSpriteArrayLocal3 = new IndexedSprite[GameMenuOption.integerState0177];
@@ -32,13 +32,13 @@ final class MixedSupport018 {
           return (IndexedSprite[]) null;
         }
         for (integerLocal1 = 0; integerLocal1 < GameMenuOption.integerState0177; integerLocal1++) {
-          indexedSpriteArrayLocal3[integerLocal1] = new IndexedSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], TabbedPane.byteArrayArrayState0008[integerLocal1], GrowableIntArray.integerArrayState0152);
+          indexedSpriteArrayLocal3[integerLocal1] = new IndexedSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], TabbedPane.byteArrayArrayState0008[integerLocal1], GrowableIntArray.integerArrayState0152);
         }
         AppletSessionCookie.clearSpriteDecodeBuffers(126);
         return indexedSpriteArrayLocal3;
     }
 
-    final static void performAction0251(byte byteArgument1) {
+    final static void clearChatCategoryCounts(byte byteArgument1) {
         int[] integerArrayLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -89,7 +89,7 @@ final class MixedSupport018 {
 
     final static boolean computeBoolean0252(char characterArgument1, byte byteArgument2) {
         if (byteArgument2 < 66) {
-          MixedSupport018.performAction0251((byte) -16);
+          ChatAndSpriteSupport.clearChatCategoryCounts((byte) -16);
         }
         if (Character.isISOControl(characterArgument1)) {
           return false;

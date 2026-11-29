@@ -232,7 +232,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
         this.bitmapFontState0009.drawParagraph(this.stringState0110, integerLocal3 + integerLocal1 + this.integerState0134, integerLocal2 + this.integerState0134, -this.integerState0134 + this.integerState0136, this.integerState0108 - 2 * this.integerState0134, this.integerState0135, -1, this.booleanState0026 ? 0 : 2, 1, this.bitmapFontState0009.integerState0518);
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0356(boolean booleanArgument1) {
+    final static RgbSprite[] buildDecodedRgbSpriteFrames(boolean booleanArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         byte[] byteArrayLocal3 = null;
@@ -247,7 +247,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
           for (integerLocal5 = 0; integerLocal5 < integerLocal2; integerLocal5++) {
             integerArrayLocal4[integerLocal5] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal3[integerLocal5], 255)];
           }
-          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
+          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
         }
         AppletSessionCookie.clearSpriteDecodeBuffers(126);
         if (booleanArgument1) {

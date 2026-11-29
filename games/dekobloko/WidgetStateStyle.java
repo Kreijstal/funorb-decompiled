@@ -317,7 +317,7 @@ final class WidgetStateStyle {
               }
               stackBooleanLocal7 = (0 != (16 & integerLocal22));
               MixedSupport047.booleanState0057 = stackBooleanLocal7;
-              if (MixedSupport018.booleanState0021) {
+              if (ChatAndSpriteSupport.booleanState0021) {
                 LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -25);
                 LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -71);
                 LabeledWidgetContainer.cipherPacketBufferState0001.readInt(byteArgument4 ^ 7606);

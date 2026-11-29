@@ -47,7 +47,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     abstract void updateGameTick(int integerArgument1);
 
-    final static IndexedSprite computeIndexedSprite0676(String stringArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, byte byteArgument4) {
+    final static IndexedSprite loadNamedIndexedSprite(String stringArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, byte byteArgument4) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -66,7 +66,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           integerLocal1 = resourceArchiveArgument2.getGroupIdByName(-1, stringArgument3);
           integerLocal3 = resourceArchiveArgument2.getFileIdByName(integerLocal1, 13030, stringArgument1);
-          stackIndexedSpriteLocal4 = ComponentDecorator.computeIndexedSprite1015(resourceArchiveArgument2, integerLocal1, integerLocal3, 21828);
+          stackIndexedSpriteLocal4 = ComponentDecorator.loadFirstIndexedSpriteById(resourceArchiveArgument2, integerLocal1, integerLocal3, 21828);
           return stackIndexedSpriteLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal12 = caughtParameterLocal13;
@@ -108,9 +108,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackObjectLocal2 = null;
             return (String) (stackObjectLocal2);
           }
-          if (null != MixedSupport067.appletState0001 &&
-            this != MixedSupport067.appletState0001) {
-            stackStringLocal3 = MixedSupport067.appletState0001.getParameter(stringArgument1);
+          if (null != GameTextResources.appletState0001 &&
+            this != GameTextResources.appletState0001) {
+            stackStringLocal3 = GameTextResources.appletState0001.getParameter(stringArgument1);
             return stackStringLocal3;
           }
           stackStringLocal4 = super.getParameter(stringArgument1);
@@ -140,9 +140,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackObjectLocal2 = null;
             return (java.applet.AppletContext) (stackObjectLocal2);
           }
-          if (MixedSupport067.appletState0001 != null &&
-            MixedSupport067.appletState0001 != this) {
-            stackAppletContextLocal3 = MixedSupport067.appletState0001.getAppletContext();
+          if (GameTextResources.appletState0001 != null &&
+            GameTextResources.appletState0001 != this) {
+            stackAppletContextLocal3 = GameTextResources.appletState0001.getAppletContext();
             return stackAppletContextLocal3;
           }
           stackAppletContextLocal4 = super.getAppletContext();
@@ -236,7 +236,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          MixedSupport067.appletState0001 = appletArgument1;
+          GameTextResources.appletState0001 = appletArgument1;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
@@ -345,8 +345,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           if (frameRemainderLocal7) {
             if (MixedSupport054.frameState0001 == null) {
-              if (MixedSupport067.appletState0001 != null) {
-                objectLocal2 = MixedSupport067.appletState0001;
+              if (GameTextResources.appletState0001 != null) {
+                objectLocal2 = GameTextResources.appletState0001;
                 if (integerLocal4 != 0) {
                   objectLocal2 = AccountValidationRequest.gameAppletState0001;
                   objectLocal2 = MixedSupport054.frameState0001;
@@ -405,8 +405,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
             MixedSupport031.booleanState0032 = true;
           }
-          if (null != MixedSupport067.appletState0001) {
-            MixedSupport067.appletState0001.destroy();
+          if (null != GameTextResources.appletState0001) {
+            GameTextResources.appletState0001.destroy();
           }
           try {
             this.prepareGameShutdown(0);
@@ -672,8 +672,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               if (frameRemainderLocal15) {
                 objectLocal6 = AccountValidationRequest.gameAppletState0001;
-                if (null != MixedSupport067.appletState0001) {
-                  objectLocal6 = MixedSupport067.appletState0001;
+                if (null != GameTextResources.appletState0001) {
+                  objectLocal6 = GameTextResources.appletState0001;
                 }
                 methodLocal10 = PlatformService.methodState0001;
                 if (methodLocal10 != null) {
@@ -778,9 +778,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         if (null != MixedSupport054.frameState0001) {
           return null;
         }
-        if (null != MixedSupport067.appletState0001 &&
-          MixedSupport067.appletState0001 != this) {
-          return MixedSupport067.appletState0001.getCodeBase();
+        if (null != GameTextResources.appletState0001 &&
+          GameTextResources.appletState0001 != this) {
+          return GameTextResources.appletState0001.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -851,9 +851,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackObjectLocal2 = null;
             return (java.net.URL) (stackObjectLocal2);
           }
-          if (null != MixedSupport067.appletState0001 &&
-            MixedSupport067.appletState0001 != this) {
-            stackURLLocal3 = MixedSupport067.appletState0001.getDocumentBase();
+          if (null != GameTextResources.appletState0001 &&
+            GameTextResources.appletState0001 != this) {
+            stackURLLocal3 = GameTextResources.appletState0001.getDocumentBase();
             return stackURLLocal3;
           }
           stackURLLocal4 = super.getDocumentBase();

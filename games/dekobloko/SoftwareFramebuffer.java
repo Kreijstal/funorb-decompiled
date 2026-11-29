@@ -181,10 +181,10 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         if (booleanArgument1) {
           return true;
         }
-        RgbSprite rgbSpriteLocal1 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "borders", "benefits", 8192);
-        RgbSprite rgbSpriteLocal2 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "price", "benefits", 8192);
-        RgbSprite rgbSpriteLocal3 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "logo", "benefits", 8192);
-        RgbSprite[] rgbSpriteArrayLocal4 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "benefits", "screenshots");
+        RgbSprite rgbSpriteLocal1 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "borders", "benefits", 8192);
+        RgbSprite rgbSpriteLocal2 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "price", "benefits", 8192);
+        RgbSprite rgbSpriteLocal3 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "logo", "benefits", 8192);
+        RgbSprite[] rgbSpriteArrayLocal4 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "benefits", "screenshots");
         MixedSupport062.performAction0735(200, rgbSpriteLocal1, StandardContentDialog.stringState0425);
         DropTargetWidgetContainer.performAction0703(103, 92, 2, -2400, 35, 13, 8192, rgbSpriteLocal2, 15);
         FullscreenStatusDialog.performAction0697((byte) -108, rgbSpriteArrayLocal4);
@@ -213,7 +213,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
               integerLocal6 = 0;
               integerLocal2 = integerLocal6;
               while (integerLocal6 < 112) {
-                MixedSupport011.booleanArrayState0002[integerLocal6] = false;
+                InterfaceSpriteThemeBuilder.booleanArrayState0002[integerLocal6] = false;
                 integerLocal6++;
               }
               MixedSupport147.integerState0933 = PcmPlayerService.integerState0685;
@@ -222,10 +222,10 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
                 integerLocal2 = WeightedObjectCache.integerArrayState0141[PcmPlayerService.integerState0685];
                 PcmPlayerService.integerState0685 = 1 + PcmPlayerService.integerState0685 & 127;
                 if (0 > integerLocal2) {
-                  MixedSupport011.booleanArrayState0002[~integerLocal2] = false;
+                  InterfaceSpriteThemeBuilder.booleanArrayState0002[~integerLocal2] = false;
                   continue;
                 }
-                MixedSupport011.booleanArrayState0002[integerLocal2] = true;
+                InterfaceSpriteThemeBuilder.booleanArrayState0002[integerLocal2] = true;
               }
             }
             RichTextLayout.integerState0160 = GameDomainSupport004.integerState0349;

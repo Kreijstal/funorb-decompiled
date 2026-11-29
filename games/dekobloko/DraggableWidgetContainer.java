@@ -73,13 +73,13 @@ final class DraggableWidgetContainer extends ComponentDecorator {
     final static java.applet.Applet computeApplet1485(int integerArgument1) {
         if (integerArgument1 != 25144) {
           DraggableWidgetContainer.computeBoolean1486(-107);
-          if (MixedSupport067.appletState0001 != null) {
-            return MixedSupport067.appletState0001;
+          if (GameTextResources.appletState0001 != null) {
+            return GameTextResources.appletState0001;
           }
           return (java.applet.Applet) ((Object) AccountValidationRequest.gameAppletState0001);
         }
-        if (MixedSupport067.appletState0001 != null) {
-          return MixedSupport067.appletState0001;
+        if (GameTextResources.appletState0001 != null) {
+          return GameTextResources.appletState0001;
         }
         return (java.applet.Applet) ((Object) AccountValidationRequest.gameAppletState0001);
     }

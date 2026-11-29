@@ -104,7 +104,7 @@ final class PopupActionMenu extends SceneWidget {
         }
     }
 
-    final static boolean computeBoolean0558(int integerArgument1, ResourceArchive resourceArchiveArgument2, int integerArgument3, int integerArgument4) {
+    final static boolean decodeArchivedSpriteSheet(int integerArgument1, ResourceArchive resourceArchiveArgument2, int integerArgument3, int integerArgument4) {
         byte[] byteArrayLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         byte[] byteArrayLocal3 = null;
@@ -121,7 +121,7 @@ final class PopupActionMenu extends SceneWidget {
           if (byteArrayLocal3 == null) {
             return false;
           }
-          Framebuffer.performAction0422((byte) -72, byteArrayLocal3);
+          Framebuffer.decodeIndexedSpriteSheet((byte) -72, byteArrayLocal3);
           return true;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

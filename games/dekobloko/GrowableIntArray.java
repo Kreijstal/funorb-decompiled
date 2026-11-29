@@ -42,7 +42,7 @@ final class GrowableIntArray {
               GameDomainSupport001.integerState0051 = stackIntegerLocal5;
               ComponentContainer.integerState0378 = stackIntegerLocal5;
               cipherPacketBufferLocal3.position = 0;
-              MixedSupport049.performAction0587(MixedSupport067.integerState0356, MixedSupport073.integerState0415, 17, SocketFactory.cipherPacketBufferState0002, BufferedSocket.integerState0662);
+              MixedSupport049.performAction0587(GameTextResources.integerState0356, MixedSupport073.integerState0415, 17, SocketFactory.cipherPacketBufferState0002, BufferedSocket.integerState0662);
               AccountCreationResultPanel.performAction1818(4792, -1);
             } catch (java.io.IOException caughtParameterLocal7) {
               caughtExceptionLocal6 = caughtParameterLocal7;

@@ -332,7 +332,7 @@ final class ResourceArchive {
             byteArrayLocal18 = TextLayout.computeByteArray0237(false, integerArgument4 ^ 26717, this.objectArrayState0001[integerArgument2]);
           }
           try {
-            byteArrayLocal44 = MixedSupport057.decompressArchiveContainer(byteArrayLocal18, -120);
+            byteArrayLocal44 = ArchiveContainerDecoder.decompressArchiveContainer(byteArrayLocal18, -120);
             byteArrayLocal37 = byteArrayLocal44;
             byteArrayLocal33 = byteArrayLocal37;
             byteArrayLocal47 = byteArrayLocal33;

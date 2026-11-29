@@ -111,13 +111,13 @@ final class StartupArchiveLoadStep {
             GameBoardSet.resourceArchiveState0004 != null &&
             GameBoardSet.resourceArchiveState0004.ensureIndexLoaded((byte) 121) &&
             GameBoardSet.resourceArchiveState0004.tryLoadGroupByName("benefits", (byte) 102)) {
-            DialogMessagePane.rgbSpriteState0012 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "headline", "benefits", integerArgument1 + 7802);
-            MixedSupport054.rgbSpriteState0019 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "blurbpane", "benefits", 8192);
-            RichTextLayout.rgbSpriteState0015 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "button", "benefits", 8192);
-            NetworkArchiveRequest.rgbSpriteState0043 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "signup_text", "benefits", 8192);
-            GzipDecompressor.rgbSpriteState0031 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "menu_text", "benefits", 8192);
-            NetworkSupport002.rgbSpriteState0008 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "button_frame", "benefits", integerArgument1 ^ 8582);
-            RenderingSupport003.rgbSpriteState0017 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "arrow", "benefits", 8192);
+            DialogMessagePane.rgbSpriteState0012 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "headline", "benefits", integerArgument1 + 7802);
+            MixedSupport054.rgbSpriteState0019 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "blurbpane", "benefits", 8192);
+            RichTextLayout.rgbSpriteState0015 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "button", "benefits", 8192);
+            NetworkArchiveRequest.rgbSpriteState0043 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "signup_text", "benefits", 8192);
+            GzipDecompressor.rgbSpriteState0031 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "menu_text", "benefits", 8192);
+            NetworkSupport002.rgbSpriteState0008 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "button_frame", "benefits", integerArgument1 ^ 8582);
+            RenderingSupport003.rgbSpriteState0017 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "arrow", "benefits", 8192);
             AppletPageNavigation.bitmapFontState0002 = (BitmapFont) ((Object) AccountValidationResult.loadBitmapFontByName("large_font", GameBoardSet.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 114, "benefits"));
             MixedSupport013.bitmapFontState0007 = (BitmapFont) ((Object) AccountValidationResult.loadBitmapFontByName("small_font", GameBoardSet.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 112, "benefits"));
             integerArrayLocal28 = SoftwareRaster.integerArrayState0063;

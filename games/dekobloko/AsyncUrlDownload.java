@@ -107,7 +107,7 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final static byte[] computeByteArray1172(String stringArgument1, int integerArgument2) {
+    final static byte[] readNamedLocalizedGameText(String stringArgument1, int integerArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         String stringLocal2 = null;
         byte[] stackByteArrayLocal3 = null;
@@ -118,7 +118,7 @@ final class AsyncUrlDownload implements Runnable {
         try {
           if (integerArgument2 != -15192) {
             stringLocal2 = (String) null;
-            AsyncUrlDownload.computeMusicTrack1173((ResourceArchive) null, -55, (String) null, (SoundCache) null, (String) null);
+            AsyncUrlDownload.loadMusicTrackByName((ResourceArchive) null, -55, (String) null, (SoundCache) null, (String) null);
           }
           stackByteArrayLocal3 = Sprite.resourceArchiveState0010.getFileByName(0, stringArgument1, "");
           return stackByteArrayLocal3;
@@ -194,7 +194,7 @@ final class AsyncUrlDownload implements Runnable {
     final static void performAction1170(byte byteArgument1) {
         if (byteArgument1 != 13) {
           String stringLocal1 = (String) null;
-          AsyncUrlDownload.computeByteArray1172((String) null, -97);
+          AsyncUrlDownload.readNamedLocalizedGameText((String) null, -97);
         }
     }
 
@@ -227,7 +227,7 @@ final class AsyncUrlDownload implements Runnable {
         this.asyncTaskState0007 = null;
     }
 
-    final static MusicTrack computeMusicTrack1173(ResourceArchive resourceArchiveArgument1, int integerArgument2, String stringArgument3, SoundCache networkSupport011Argument4, String stringArgument5) {
+    final static MusicTrack loadMusicTrackByName(ResourceArchive resourceArchiveArgument1, int integerArgument2, String stringArgument3, SoundCache networkSupport011Argument4, String stringArgument5) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;

@@ -5,7 +5,7 @@ final class MixedSupport039 {
     static String stringState0176;
     static int[] integerArrayState0047;
     static int integerState0232;
-    static MixedSupport057 mixedSupport057State0003;
+    static ArchiveContainerDecoder mixedSupport057State0003;
     static int integerState0233;
     static SceneWidget sceneWidgetState0029;
     static RawSound rawSoundState0007;
@@ -142,6 +142,6 @@ final class MixedSupport039 {
 
     static {
         stringState0176 = "<%0> WINS!";
-        mixedSupport057State0003 = new MixedSupport057();
+        mixedSupport057State0003 = new ArchiveContainerDecoder();
     }
 }

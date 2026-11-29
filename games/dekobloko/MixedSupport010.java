@@ -15,7 +15,7 @@ final class MixedSupport010 {
           MixedSupport053.networkSupport002State0002 = new NetworkSupport002();
           MixedSupport053.networkSupport002State0002.performAction0179(13421772, GameDomainSupport003.bitmapFontState0015);
           MixedSupport053.networkSupport002State0002.integerState0086 = 14;
-          MixedSupport053.networkSupport002State0002.bitmapFontState0008 = MixedSupport011.bitmapFontState0006;
+          MixedSupport053.networkSupport002State0002.bitmapFontState0008 = InterfaceSpriteThemeBuilder.bitmapFontState0006;
           MixedSupport053.networkSupport002State0002.integerState0081 = 0;
           MixedSupport053.networkSupport002State0002.integerState0085 = 5;
           MixedSupport053.networkSupport002State0002.integerState0083 = 7697781;

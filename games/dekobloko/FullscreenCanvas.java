@@ -21,7 +21,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
     public final void focusGained(java.awt.event.FocusEvent focusEventArgument1) {
     }
 
-    final static BinaryBitmapFont computeRenderingSupport0091382(ResourceArchive resourceArchiveArgument1, byte byteArgument2, int integerArgument3, int integerArgument4, ResourceArchive resourceArchiveArgument5) {
+    final static BinaryBitmapFont loadBitmapFontById(ResourceArchive resourceArchiveArgument1, byte byteArgument2, int integerArgument3, int integerArgument4, ResourceArchive resourceArchiveArgument5) {
         RuntimeException runtimeExceptionLocal1 = null;
         BinaryBitmapFont stackRenderingSupport009Local2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -34,10 +34,10 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           if (byteArgument2 != 41) {
             stringState0454 = (String) null;
           }
-          if (!PopupActionMenu.computeBoolean0558(integerArgument4, resourceArchiveArgument1, integerArgument3, 56)) {
+          if (!PopupActionMenu.decodeArchivedSpriteSheet(integerArgument4, resourceArchiveArgument1, integerArgument3, 56)) {
             return null;
           }
-          stackRenderingSupport009Local2 = SceneWidget.computeRenderingSupport0091773(resourceArchiveArgument5.getFile(integerArgument3, -117, integerArgument4), (byte) -5);
+          stackRenderingSupport009Local2 = SceneWidget.buildDecodedBitmapFont(resourceArchiveArgument5.getFile(integerArgument3, -117, integerArgument4), (byte) -5);
           return stackRenderingSupport009Local2;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal8 = caughtParameterLocal9;

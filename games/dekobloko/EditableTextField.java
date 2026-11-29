@@ -400,7 +400,7 @@ class EditableTextField extends InteractiveComponent {
 
     private final void moveCaret(int integerArgument1, int integerArgument2) {
         this.integerState0718 = integerArgument2;
-        if (!MixedSupport011.booleanArrayState0002[81]) {
+        if (!InterfaceSpriteThemeBuilder.booleanArrayState0002[81]) {
           this.integerState0717 = this.integerState0718;
         }
         if (integerArgument1 != -30305) {
@@ -476,7 +476,7 @@ class EditableTextField extends InteractiveComponent {
                   if (integerArgument2 == 97) {
                     if (this.integerState0718 < this.stringState0078.length()) {
                       stackIntegerLocal4 = -30305;
-                      if (MixedSupport011.booleanArrayState0002[82]) {
+                      if (InterfaceSpriteThemeBuilder.booleanArrayState0002[82]) {
                         stackIntegerLocal5 = this.findNextWordBoundary((byte) -30);
                       } else {
                         stackIntegerLocal5 = 1 + this.integerState0718;
@@ -497,17 +497,17 @@ class EditableTextField extends InteractiveComponent {
                       this.submitText(false);
                       return true;
                     }
-                    if (MixedSupport011.booleanArrayState0002[82] &&
+                    if (InterfaceSpriteThemeBuilder.booleanArrayState0002[82] &&
                       integerArgument2 == 65) {
                       this.cutSelection((byte) -76);
                       return true;
                     }
-                    if (MixedSupport011.booleanArrayState0002[82] &&
+                    if (InterfaceSpriteThemeBuilder.booleanArrayState0002[82] &&
                       66 == integerArgument2) {
                       this.copySelection((byte) -101);
                       return true;
                     }
-                    if (MixedSupport011.booleanArrayState0002[82] &&
+                    if (InterfaceSpriteThemeBuilder.booleanArrayState0002[82] &&
                       integerArgument2 == 67) {
                       this.pasteClipboardText(118);
                       return true;
@@ -516,7 +516,7 @@ class EditableTextField extends InteractiveComponent {
                 } else {
                   if (0 < this.integerState0718) {
                     stackIntegerLocal2 = -30305;
-                    if (MixedSupport011.booleanArrayState0002[82]) {
+                    if (InterfaceSpriteThemeBuilder.booleanArrayState0002[82]) {
                       stackIntegerLocal3 = this.findPreviousWordBoundary(0);
                     } else {
                       stackIntegerLocal3 = -1 + this.integerState0718;

@@ -57,7 +57,7 @@ final class ArchiveIndex {
         cipherPacketBufferLocal1.writeByte(true, 0);
     }
 
-    final static String computeString0045(ResourceArchive resourceArchiveArgument1, String stringArgument2, boolean booleanArgument3, String stringArgument4) {
+    final static String formatArchiveLoadingProgress(ResourceArchive resourceArchiveArgument1, String stringArgument2, boolean booleanArgument3, String stringArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         byte[] byteArrayLocal2 = null;
         String stackStringLocal3 = null;
@@ -177,7 +177,7 @@ final class ArchiveIndex {
         int integerLocal44;
         integerLocal29 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          packetBufferLocal30 = new PacketBuffer(MixedSupport057.decompressArchiveContainer(byteArrayArgument1, -89));
+          packetBufferLocal30 = new PacketBuffer(ArchiveContainerDecoder.decompressArchiveContainer(byteArrayArgument1, -89));
           integerLocal17 = packetBufferLocal30.readUnsignedByte((byte) -114);
           if (integerLocal17 >= 5 &&
             integerLocal17 <= 7) {

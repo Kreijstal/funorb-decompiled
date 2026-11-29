@@ -225,7 +225,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return;
     }
 
-    final static IndexedSprite[] computeIndexedSpriteArray1554(String stringArgument1, ResourceArchive resourceArchiveArgument2, boolean booleanArgument3, String stringArgument4) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(String stringArgument1, ResourceArchive resourceArchiveArgument2, boolean booleanArgument3, String stringArgument4) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -246,7 +246,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           integerLocal1 = resourceArchiveArgument2.getGroupIdByName(-1, stringArgument4);
           integerLocal3 = resourceArchiveArgument2.getFileIdByName(integerLocal1, 13030, stringArgument1);
-          stackIndexedSpriteArrayLocal5 = LinkWidgetPainter.computeIndexedSpriteArray1199(integerLocal3, (byte) 37, integerLocal1, resourceArchiveArgument2);
+          stackIndexedSpriteArrayLocal5 = LinkWidgetPainter.loadIndexedSpriteFramesById(integerLocal3, (byte) 37, integerLocal1, resourceArchiveArgument2);
           return stackIndexedSpriteArrayLocal5;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
           caughtExceptionLocal13 = caughtParameterLocal14;
@@ -279,7 +279,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         stringState0520 = null;
         if (byteArgument1 != 94) {
           String stringLocal1 = (String) null;
-          ResizableModalDialog.computeIndexedSpriteArray1554((String) null, (ResourceArchive) null, true, (String) null);
+          ResizableModalDialog.loadIndexedSpriteFramesByName((String) null, (ResourceArchive) null, true, (String) null);
         }
         stringArrayState0046 = null;
     }

@@ -34,14 +34,14 @@ final class MixedSupport063 {
             if (!booleanArgument12) {
               return;
             }
-            MixedSupport067.integerState0356 = integerArgument9;
+            GameTextResources.integerState0356 = integerArgument9;
             MixedSupport073.integerState0415 = integerArgument7;
             BufferedSocket.integerState0662 = integerArgument1;
             UiComponent.booleanState0017 = booleanArgument11;
             MixedSupport110.longState0045 = longArgument6;
             AlphaWidgetContainer.integerState0189 = integerArgument10;
             MixedSupport052.integerState0270 = integerArgument13;
-            MixedSupport018.booleanState0021 = booleanArgument8;
+            ChatAndSpriteSupport.booleanState0021 = booleanArgument8;
             MatchingFieldValidator.integerState0686 = integerArgument2;
             if (null != GzipDecompressor.platformServiceState0002.boundedRandomAccessFileState0002) {
               try {

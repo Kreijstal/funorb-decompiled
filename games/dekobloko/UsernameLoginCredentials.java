@@ -25,10 +25,10 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           sceneWidgetPart012Argument2.unlink((byte) 111);
-          sceneWidgetPart012Local1 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.beginBackward((byte) -61));
+          sceneWidgetPart012Local1 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.beginBackward((byte) -61));
           while (sceneWidgetPart012Local1 != null) {
             if (sceneWidgetPart012Local1.computeBoolean1607(-985, sceneWidgetPart012Argument2)) {
-              sceneWidgetPart012Local1 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.nextBackward(true));
+              sceneWidgetPart012Local1 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.nextBackward(true));
               continue;
             }
             break;
@@ -40,7 +40,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
             LoginCredentialPayload.performAction0540(114, sceneWidgetPart012Argument2, sceneWidgetPart012Local1);
             return;
           }
-          MixedSupport057.nodeDequeState0010.addFirst(sceneWidgetPart012Argument2, 2777);
+          ArchiveContainerDecoder.nodeDequeState0010.addFirst(sceneWidgetPart012Argument2, 2777);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

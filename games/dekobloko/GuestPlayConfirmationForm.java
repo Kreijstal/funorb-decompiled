@@ -12,7 +12,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
-        this.interactiveComponentState0009 = new InteractiveComponent(MixedSupport057.stringState0246, (WidgetEventListener) null);
+        this.interactiveComponentState0009 = new InteractiveComponent(ArchiveContainerDecoder.stringState0246, (WidgetEventListener) null);
         this.interactiveComponentState0008 = new InteractiveComponent(GameMenuOption.stringState0146, (WidgetEventListener) null);
         this.interactiveComponentState0007 = new InteractiveComponent(MixedSupport058.stringState0250, (WidgetEventListener) null);
         FramedButtonPainter mixedSupport041Local1 = new FramedButtonPainter();
@@ -203,9 +203,9 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         if (integerArgument2 > -101) {
           return;
         }
-        if (null != MixedSupport067.sceneWidgetPart001State0001) {
+        if (null != GameTextResources.sceneWidgetPart001State0001) {
           SoftwareRaster.darkenRectangleHalf(SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0281 - SoftwareRaster.integerState0282, SoftwareRaster.integerState0283 - SoftwareRaster.integerState0280);
-          MixedSupport067.sceneWidgetPart001State0001.performAction1767(1141039778, booleanArgument1);
+          GameTextResources.sceneWidgetPart001State0001.performAction1767(1141039778, booleanArgument1);
           return;
         }
     }

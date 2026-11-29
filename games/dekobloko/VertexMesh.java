@@ -273,7 +273,7 @@ final class VertexMesh {
                 }
                 MixedSupport127.performAction1629(-1, true, -1, 0, -1, MixedSupport063.integerState0336, ValidationStatusIcon.sceneWidgetPart013State0002, false);
                 if (!(2 > PasswordValidator.integerState0776) &&
-                  MixedSupport011.booleanArrayState0002[12]) {
+                  InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                   LobbyRoomRow.booleanState0207 = true;
                 }
               }
@@ -350,7 +350,7 @@ final class VertexMesh {
         if (integerArgument2 <= 20) {
           integerArrayState0248 = (int[]) null;
         }
-        return HighscoreTableRequest.computeResourceArchive0841(true, 1, integerArgument1, false, false, false);
+        return HighscoreTableRequest.openIndexedResourceArchive(true, 1, integerArgument1, false, false, false);
     }
 
     final void translateVertices(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {

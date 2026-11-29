@@ -105,7 +105,7 @@ final class IterableNodeCollection implements Iterable {
           mixedSupport144Local3 = new RasterStateSnapshot();
         }
         mixedSupport144Local3.captureRasterState((byte) 37, SoftwareRaster.integerState0284, SoftwareRaster.integerArrayState0063, SoftwareRaster.integerState0285, SoftwareRaster.integerState0281, SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0283);
-        MixedSupport018.nodeDequeState0005.addFirst(mixedSupport144Local3, 2777);
+        ChatAndSpriteSupport.nodeDequeState0005.addFirst(mixedSupport144Local3, 2777);
     }
 
     final static void performAction1658(IndexedSprite[] indexedSpriteArrayArgument1, byte byteArgument2) {
@@ -159,7 +159,7 @@ final class IterableNodeCollection implements Iterable {
               if (AccountCreationResultPanel.mixedSupport116State0004.integerState0754 == integerLocal10) {
                 integerLocal11 = MixedSupport053.integerState0271;
               } else {
-                integerLocal11 = MixedSupport057.integerState0296;
+                integerLocal11 = ArchiveContainerDecoder.integerState0296;
               }
             } else {
               integerLocal11 = FrameTimer.integerState0320;

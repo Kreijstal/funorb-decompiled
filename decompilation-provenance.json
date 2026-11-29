@@ -117,17 +117,17 @@
       "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
       "sources": {
         "files": 343,
-        "sha256": "d77b09998a56d77071521342491f3a17f270d42224a9bef3c66b87e111264887"
+        "sha256": "453fefd60fa8123f501ffbae230d3ce309a0e52488451623422138241aca4f1c"
       },
       "dictionary": {
         "path": "decompilation/dekobloko-naming.json",
-        "sha256": "94fe296a595b941b601ab31416762299c2d6217f853d1e2eef0e7d690491c6a1"
+        "sha256": "36cef6d4de347c5144a28296ed8898fdae3dccd48f7b8b52559ebdd7cc1059f1"
       },
       "readingGuide": {
         "path": "games/dekobloko/README.md",
-        "sha256": "0b54a8c7565fe49417e0e3f1a0b82b7ade44fcc29d1c927723d7fcb8bbe37c1c"
+        "sha256": "fc3aae1b997c10fc2dfc2dd6a3bbe59aaebb8b0de52092b245db11ffd905afa9"
       },
-      "rulesSha256": "2afc9f038c7f7a42f8681f0fcae44f6e3a9d0ed2bdc868fad85bb3171bab4cf4",
+      "rulesSha256": "62cdae386b527775060e397d428fac406b716ad35e2dd04fd7a488072df26d1f",
       "compiler": {
         "repository": "Kreijstal/java-tools",
         "commit": "92e6a69ec0692bf9e6b1f63a30406bfc5455e86c",
@@ -12086,7 +12086,7 @@
         },
         "publishedSources": {
           "files": 343,
-          "sha256": "d77b09998a56d77071521342491f3a17f270d42224a9bef3c66b87e111264887"
+          "sha256": "453fefd60fa8123f501ffbae230d3ce309a0e52488451623422138241aca4f1c"
         }
       },
       "drphlogistonsavestheearth": {

@@ -293,7 +293,7 @@ final class HighscorePlayerNameEntry {
             sceneWidgetPart014Local1.stringState0604 != null) {
             return true;
           }
-          stackBooleanLocal3 = (AccountValidationResult.sceneWidgetPart013State0001 != null) && (MixedSupport011.computeSceneWidgetPart0120156(longArgument3, (byte) 50) != null);
+          stackBooleanLocal3 = (AccountValidationResult.sceneWidgetPart013State0001 != null) && (InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(longArgument3, (byte) 50) != null);
           return stackBooleanLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

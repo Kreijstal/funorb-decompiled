@@ -11,7 +11,7 @@ abstract class ObjectCacheEntry extends DualNode {
         rgbSpriteArrayState0031 = null;
         if (byteArgument1 != 46) {
           String stringLocal1 = (String) null;
-          ObjectCacheEntry.computeRenderingSupport0111727((ResourceArchive) null, (ResourceArchive) null, (String) null, (byte) -124, (String) null);
+          ObjectCacheEntry.loadCoverageBitmapFontByName((ResourceArchive) null, (ResourceArchive) null, (String) null, (byte) -124, (String) null);
         }
     }
 
@@ -23,7 +23,7 @@ abstract class ObjectCacheEntry extends DualNode {
         this.integerState0858 = integerArgument1;
     }
 
-    final static CoverageBitmapFont computeRenderingSupport0111727(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, byte byteArgument4, String stringArgument5) {
+    final static CoverageBitmapFont loadCoverageBitmapFontByName(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, byte byteArgument4, String stringArgument5) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -43,7 +43,7 @@ abstract class ObjectCacheEntry extends DualNode {
           integerLocal1 = resourceArchiveArgument2.getGroupIdByName(-1, stringArgument3);
           integerLocal4 = -37 % ((byteArgument4 - 39) / 44);
           integerLocal3 = resourceArchiveArgument2.getFileIdByName(integerLocal1, 13030, stringArgument5);
-          stackRenderingSupport011Local5 = MixedSupport027.computeRenderingSupport0110388(resourceArchiveArgument1, integerLocal1, integerLocal3, (byte) -75, resourceArchiveArgument2);
+          stackRenderingSupport011Local5 = MixedSupport027.loadCoverageBitmapFontById(resourceArchiveArgument1, integerLocal1, integerLocal3, (byte) -75, resourceArchiveArgument2);
           return stackRenderingSupport011Local5;
         } catch (java.lang.RuntimeException caughtParameterLocal16) {
           caughtExceptionLocal15 = caughtParameterLocal16;
@@ -106,7 +106,7 @@ abstract class ObjectCacheEntry extends DualNode {
           longLocal7 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 4);
           if (MixedSupport126.integerState0792 != 0 &&
             CheckboxWidget.integerState0150 < 0) {
-            renderingSupport001Local9 = (DelayedInboundPacket) (MixedSupport018.nodeDequeState0006.beginBackward((byte) -98));
+            renderingSupport001Local9 = (DelayedInboundPacket) (ChatAndSpriteSupport.nodeDequeState0006.beginBackward((byte) -98));
             if (renderingSupport001Local9 != null &&
               renderingSupport001Local9.longState0004 < longLocal7) {
               renderingSupport001Local9.unlink((byte) 112);
@@ -157,7 +157,7 @@ abstract class ObjectCacheEntry extends DualNode {
             for (integerLocal2 = 0; QuickChatPhraseArchive.integerState0759 > integerLocal2; integerLocal2++) {
               renderingSupport001Local11.byteArrayState0003[integerLocal2] = LabeledWidgetContainer.cipherPacketBufferState0001.payload[integerLocal2];
             }
-            MixedSupport018.nodeDequeState0006.addFirst(renderingSupport001Local11, integerArgument2 ^ 2777);
+            ChatAndSpriteSupport.nodeDequeState0006.addFirst(renderingSupport001Local11, integerArgument2 ^ 2777);
             CheckboxWidget.integerState0150 = -1;
           }
         } catch (java.lang.RuntimeException caughtParameterLocal13) {

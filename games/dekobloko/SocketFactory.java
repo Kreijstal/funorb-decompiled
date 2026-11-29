@@ -30,7 +30,7 @@ abstract class SocketFactory {
         SocketFactory.computeInteger1794(true);
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1793(ResourceArchive resourceArchiveArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static RgbSprite[] loadRgbSpriteFramesById(ResourceArchive resourceArchiveArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         RgbSprite[] stackRgbSpriteArrayLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -38,13 +38,13 @@ abstract class SocketFactory {
         String stackStringLocal5 = null;
         RuntimeException caughtExceptionLocal6 = null;
         try {
-          if (!PopupActionMenu.computeBoolean0558(integerArgument4, resourceArchiveArgument1, integerArgument3, 115)) {
+          if (!PopupActionMenu.decodeArchivedSpriteSheet(integerArgument4, resourceArchiveArgument1, integerArgument3, 115)) {
             return null;
           }
           if (integerArgument2 >= -123) {
             SocketFactory.performAction1792((byte) 55);
           }
-          stackRgbSpriteArrayLocal2 = LabeledWidgetContainer.computeRgbSpriteArray0356(false);
+          stackRgbSpriteArrayLocal2 = LabeledWidgetContainer.buildDecodedRgbSpriteFrames(false);
           return stackRgbSpriteArrayLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

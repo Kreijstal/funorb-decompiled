@@ -32,7 +32,7 @@ final class LevelProgressStateRequest extends HashNode {
         LobbyPlayerRow sceneWidgetPart012Local7;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          sceneWidgetPart012Local2 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.beginBackward((byte) -53));
+          sceneWidgetPart012Local2 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.beginBackward((byte) -53));
           while (sceneWidgetPart012Local2 != null) {
             if (sceneWidgetPart012Local2.integerState0785 > 0) {
               sceneWidgetPart012Local2.integerState0785 = sceneWidgetPart012Local2.integerState0785 - 1;
@@ -43,7 +43,7 @@ final class LevelProgressStateRequest extends HashNode {
                 }
               }
             }
-            sceneWidgetPart012Local2 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.nextBackward(true));
+            sceneWidgetPart012Local2 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.nextBackward(true));
           }
           sceneWidgetPart013Local3 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.beginBackward((byte) 26));
           while (sceneWidgetPart013Local3 != null) {

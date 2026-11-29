@@ -1097,7 +1097,7 @@ final class BucketBoard {
           boolean frameRemainderLocal54 = true;
           NanoFrameTimer.booleanState0029 = false;
           FramedButtonPainter.integerState0234 = 0;
-          MixedSupport011.booleanState0010 = false;
+          InterfaceSpriteThemeBuilder.booleanState0010 = false;
           BirthDateTextFields.booleanState0137 = false;
           integerLocal14 = 0;
           if (1 == this.integerState0467) {
@@ -1132,7 +1132,7 @@ final class BucketBoard {
                   if (integerLocal18 > 0) {
                     if (this.booleanState0108) {
                       if (this.computeBoolean0964(-101, integerLocal18)) {
-                        MixedSupport011.booleanState0010 = true;
+                        InterfaceSpriteThemeBuilder.booleanState0010 = true;
                       }
                       if (this.computeBoolean0986(integerLocal18, -15303)) {
                         NanoFrameTimer.booleanState0029 = true;
@@ -1262,7 +1262,7 @@ final class BucketBoard {
               if (this.integerState0446 < integerLocal44) {
                 integerLocal44 = this.integerState0446;
               }
-              RenderingSupport003.performAction0571(this.integerState0458, integerLocal44, (byte) 127, MixedSupport011.rawSoundState0004);
+              RenderingSupport003.performAction0571(this.integerState0458, integerLocal44, (byte) 127, InterfaceSpriteThemeBuilder.rawSoundState0004);
             }
             if (integerLocal14 != 0) {
               this.integerState0481 = -this.integerState0481;
@@ -1283,7 +1283,7 @@ final class BucketBoard {
               if (integerLocal18 > 0) {
                 if (this.booleanState0108) {
                   if (this.computeBoolean0964(-101, integerLocal18)) {
-                    MixedSupport011.booleanState0010 = true;
+                    InterfaceSpriteThemeBuilder.booleanState0010 = true;
                   }
                   if (this.computeBoolean0986(integerLocal18, -15303)) {
                     NanoFrameTimer.booleanState0029 = true;

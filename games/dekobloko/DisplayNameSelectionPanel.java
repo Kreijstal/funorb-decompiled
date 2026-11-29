@@ -384,7 +384,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.uiComponentPart021State0001 = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer mixedSupport001Local1 = new DefaultTextWidgetRenderer(MixedSupport011.bitmapFontState0006, 0, 0, 0, 0, 16777215, -1, 3, 0, GameDomainSupport003.bitmapFontState0015.integerState0518, -1, 2147483647, true);
+        DefaultTextWidgetRenderer mixedSupport001Local1 = new DefaultTextWidgetRenderer(InterfaceSpriteThemeBuilder.bitmapFontState0006, 0, 0, 0, 0, 16777215, -1, 3, 0, GameDomainSupport003.bitmapFontState0015.integerState0518, -1, 2147483647, true);
         UiComponent uiComponentLocal2 = new UiComponent(stringState0102, mixedSupport001Local1, (WidgetEventListener) null);
         this.interactiveComponentState0002 = new InteractiveComponent(MixedSupport050.stringState0208, (WidgetEventListener) null);
         this.interactiveComponentState0001 = new InteractiveComponent(MixedSupport036.stringState0167, (WidgetEventListener) null);

@@ -1295,7 +1295,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         DekoBlokoClient.clearDekoBlokoGlobals((byte) -56);
         AchievementPopupEntry.clearStaticReferences((byte) 101);
         NodeDeque.clearStaticReferences((byte) 79);
-        MixedSupport011.clearStaticReferences(112);
+        InterfaceSpriteThemeBuilder.clearStaticReferences(112);
         SceneWidgetNode.clearStaticReferences(710);
         KeyboardInputHandler.clearStaticReferences(128);
         TranslatedUiText.performAction1062((byte) -33);
@@ -1404,7 +1404,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         MixedSupport058.clearStaticReferences(-18551);
         MixedSupport137.resetStaticState(27067);
         MixedSupport093.resetStaticState(false);
-        MixedSupport067.resetStaticState(-109);
+        GameTextResources.resetStaticState(-109);
         HuffmanCodec.clearStaticReferences((byte) -91);
         GameDomainSupport003.clearStaticReferences(-9724);
         NineSliceSprite.clearStaticReferences((byte) -94);
@@ -1441,7 +1441,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         ArchiveRequestManager.performAction0468(true);
         CachedArchiveSource.clearStaticReferences(true);
         BoundedRandomAccessFile.clearStaticReferences(12741);
-        MixedSupport018.clearStaticReferences(-27513);
+        ChatAndSpriteSupport.clearStaticReferences(-27513);
         ArchiveRequest.performAction1488((byte) -126);
         MixedSupport100.clearStaticReferences((byte) 126);
         FullscreenStatusDialog.discardDeclaredStaticReferences(-30);
@@ -1582,7 +1582,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           ConfirmedEmailAvailabilityValidator.clearEmailValidatorResources((byte) -68);
           AgeValidator.clearStaticReferences(127);
           MatchingFieldValidator.performAction1427((byte) -112);
-          MixedSupport057.clearStaticReferences(28180);
+          ArchiveContainerDecoder.clearStaticReferences(28180);
           TextHotspotBounds.clearStaticReferences(-59);
           ValidationStatus.clearStaticReferences(20908);
           DebouncedFieldValidator.clearStaticReferences((byte) 127);
@@ -2617,7 +2617,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             MixedSupport100.rawSoundState0016 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "fruit_step", integerArgument1 ^ 0);
             rawSoundState0005 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "cooked_fruit_step", 0);
             FullscreenStatusDialog.rawSoundState0010 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_loose_shape_rotate", 0);
-            MixedSupport011.rawSoundState0004 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_loose_shape_land_squish", 0);
+            InterfaceSpriteThemeBuilder.rawSoundState0004 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_loose_shape_land_squish", 0);
             MixedSupport039.rawSoundState0007 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_group_shape_land", 0);
             MouseWheelInput.rawSoundState0009 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "fruit_move", 0);
             MixedSupport145.rawSoundState0023 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_loose_tiles_pop", 0);
@@ -2655,45 +2655,45 @@ public final class DekoBlokoClient extends FunOrbClient {
           if (MouseInput.resourceArchiveState0026 != null) {
             RichTextWidget.performAction1359(75.0f, -96, MixedSupport134.stringState0577);
             this.renderFrame(320);
-            LoginCredentials.musicTrackState0004 = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko Bloko Titlescreen");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_FINISH_THEM");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_FINISH_THEM");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_FINISH_THEM");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_FINISH_THEM");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_FINISH_THEM");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_FINISH_THEM");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_FINISH_THEM");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_NORMAL");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_REALLY_PANIC");
-            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_FINISH_THEM");
-            IsaacRandom.musicTrackArrayState0001[0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_NORMAL");
-            IsaacRandom.musicTrackArrayState0001[1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_PANIC");
-            IsaacRandom.musicTrackArrayState0001[2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_REALLY_PANIC");
-            IsaacRandom.musicTrackArrayState0001[3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_FINISH_THEM");
-            PlayerNamePrompt.musicTrackState0001 = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko Bloko Game Win");
-            MixedSupport110.musicTrackState0006 = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko Bloko Game Lose");
+            LoginCredentials.musicTrackState0004 = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko Bloko Titlescreen");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_FINISH_THEM");
+            IsaacRandom.musicTrackArrayState0001[0] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_NORMAL");
+            IsaacRandom.musicTrackArrayState0001[1] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_PANIC");
+            IsaacRandom.musicTrackArrayState0001[2] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_REALLY_PANIC");
+            IsaacRandom.musicTrackArrayState0001[3] = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_FINISH_THEM");
+            PlayerNamePrompt.musicTrackState0001 = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko Bloko Game Win");
+            MixedSupport110.musicTrackState0006 = AsyncUrlDownload.loadMusicTrackByName(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko Bloko Game Lose");
             MouseInput.resourceArchiveState0026 = null;
             NodeDeque.performAction1737(true);
             return false;
@@ -2705,7 +2705,7 @@ public final class DekoBlokoClient extends FunOrbClient {
               NodeDeque.performAction1737(true);
               return false;
             }
-            MixedSupport011.performAction0155(320, LinkWidgetPainter.rgbSpriteArrayState0020, Framebuffer.renderingSupport010State0001, true, SceneWidgetNode.renderingSupport010State0002, 20, integerArgument1, 4, 1, 20, 20, 20, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 14, 480, 240, CacheWorkQueue.rgbSpriteArrayState0016, 32, 16, 0, 5);
+            InterfaceSpriteThemeBuilder.configureInterfaceThemeFromSprites(320, LinkWidgetPainter.rgbSpriteArrayState0020, Framebuffer.renderingSupport010State0001, true, SceneWidgetNode.renderingSupport010State0002, 20, integerArgument1, 4, 1, 20, 20, 20, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 14, 480, 240, CacheWorkQueue.rgbSpriteArrayState0016, 32, 16, 0, 5);
             FrameTimer.performAction0709(LinkWidgetPainter.rgbSpriteArrayState0020, SceneWidgetNode.renderingSupport010State0002, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 320, 20, 0, 32, 20, 240, 4, 5, 20, Framebuffer.renderingSupport010State0001, CacheWorkQueue.rgbSpriteArrayState0016, 1, 14, 10406, 0, 16, 20);
             ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, false, 32357, false, false);
             FunOrbClient.setTargetFrameRate(50, -27096);
@@ -2718,11 +2718,11 @@ public final class DekoBlokoClient extends FunOrbClient {
           RichTextWidget.performAction1359(90.0f, 96, AchievementPopupEntry.stringState0582);
           this.renderFrame(320);
           DraggableWidgetContainer.renderingSupport009State0005 = AccountValidationResult.loadBitmapFontByName("", GameSession.resourceArchiveState0019, MixedSupport005.resourceArchiveState0002, (byte) 108, "arial13");
-          indexedSpriteArrayLocal25 = ResizableModalDialog.computeIndexedSpriteArray1554("", MixedSupport005.resourceArchiveState0002, false, "arialbold14");
+          indexedSpriteArrayLocal25 = ResizableModalDialog.loadIndexedSpriteFramesByName("", MixedSupport005.resourceArchiveState0002, false, "arialbold14");
           byteArrayLocal26 = GameSession.resourceArchiveState0019.getFileByName(0, "", "arialbold14");
           SceneWidget.renderingSupport009State0007 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal25, 55, byteArrayLocal26);
-          SceneWidgetNode.renderingSupport010State0002 = RenderingSupport003.computeRenderingSupport0100569((byte) -49, 16777215, 1, indexedSpriteArrayLocal25, byteArrayLocal26, 1);
-          indexedSpriteArrayLocal27 = ResizableModalDialog.computeIndexedSpriteArray1554("tinybloko", EmailFormatValidator.resourceArchiveState0008, false, "");
+          SceneWidgetNode.renderingSupport010State0002 = RenderingSupport003.buildPalettedBitmapFontFromGlyphs((byte) -49, 16777215, 1, indexedSpriteArrayLocal25, byteArrayLocal26, 1);
+          indexedSpriteArrayLocal27 = ResizableModalDialog.loadIndexedSpriteFramesByName("tinybloko", EmailFormatValidator.resourceArchiveState0008, false, "");
           byteArrayLocal28 = StandardContentDialog.resourceArchiveState0015.getFileByName(integerArgument1 ^ 0, "tinybloko", "");
           AnimatedTextPopup.renderingSupport009State0003 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, integerArgument1 ^ 111, byteArrayLocal28);
           integerLocal29 = 0;
@@ -2768,7 +2768,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             do {
               if (integerLocal29 >= byteArrayLocal28.length) {
                 DefaultTextWidgetRenderer.renderingSupport009State0001 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, integerArgument1 ^ 103, byteArrayLocal28);
-                Framebuffer.renderingSupport010State0001 = RenderingSupport003.computeRenderingSupport0100569((byte) 100, 16694016, 2, indexedSpriteArrayLocal27, byteArrayLocal28, 1);
+                Framebuffer.renderingSupport010State0001 = RenderingSupport003.buildPalettedBitmapFontFromGlyphs((byte) 100, 16694016, 2, indexedSpriteArrayLocal27, byteArrayLocal28, 1);
                 Framebuffer.renderingSupport010State0001.integerArrayArrayState0018[1] = new int[]{0, 16777215, 1};
                 break;
               }
@@ -2823,13 +2823,13 @@ public final class DekoBlokoClient extends FunOrbClient {
               do {
                 if (byteArrayLocal28.length <= integerLocal29) {
                   GameApplet.renderingSupport009State0002 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, 121, byteArrayLocal28);
-                  DefaultTextWidgetRenderer.rgbSpriteArrayState0001 = ProxyAuthenticationRequiredException.computeRgbSpriteArray0334("ui_frame_vbrick", "ui_frame_hbrick", EmailFormatValidator.resourceArchiveState0008, true, "ui_frame_corner");
+                  DefaultTextWidgetRenderer.rgbSpriteArrayState0001 = ProxyAuthenticationRequiredException.loadSymmetricNineSliceSprites("ui_frame_vbrick", "ui_frame_hbrick", EmailFormatValidator.resourceArchiveState0008, true, "ui_frame_corner");
                   LinkWidgetPainter.rgbSpriteArrayState0020 = InteractiveComponent.computeRgbSpriteArray0463("ui_button_up", "", integerArgument1 ^ -95, EmailFormatValidator.resourceArchiveState0008);
                   CacheWorkQueue.rgbSpriteArrayState0016 = InteractiveComponent.computeRgbSpriteArray0463("ui_button_highlight", "", -114, EmailFormatValidator.resourceArchiveState0008);
-                  UiComponent.rgbSpriteArrayState0005 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "chat_toggle_button");
-                  MixedSupport046.rgbSpriteArrayState0015 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "chat_toggle_button_highlight");
-                  VertexMesh.rgbSpriteState0063 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport005.resourceArchiveState0002, "unachieved", "basic", 8192);
-                  MouseInput.rgbSpriteState0072 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport005.resourceArchiveState0002, "locked", "basic", integerArgument1 + 8192);
+                  UiComponent.rgbSpriteArrayState0005 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "chat_toggle_button");
+                  MixedSupport046.rgbSpriteArrayState0015 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "chat_toggle_button_highlight");
+                  VertexMesh.rgbSpriteState0063 = DropTargetWidgetContainer.loadNamedRgbSprite(MixedSupport005.resourceArchiveState0002, "unachieved", "basic", 8192);
+                  MouseInput.rgbSpriteState0072 = DropTargetWidgetContainer.loadNamedRgbSprite(MixedSupport005.resourceArchiveState0002, "locked", "basic", integerArgument1 + 8192);
                   ProxyAuthenticationRequiredException.rgbSpriteState0011 = new RgbSprite(32, 32);
                   ProxyAuthenticationRequiredException.rgbSpriteState0011.bindAsRenderTarget();
                   VertexMesh.rgbSpriteState0063.drawDownscaledAreaAveraged(0, 0, 32, 32);
@@ -2842,18 +2842,18 @@ public final class DekoBlokoClient extends FunOrbClient {
                 byteArrayLocal28[integerLocal29] = (byte)(byteArrayLocal28[integerLocal29] * 3 / 2);
                 integerLocal29++;
               } while (integerLocal10 == 0);
-              rgbSpriteLocal30 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport005.resourceArchiveState0002, "orbcoin", "basic", 8192);
+              rgbSpriteLocal30 = DropTargetWidgetContainer.loadNamedRgbSprite(MixedSupport005.resourceArchiveState0002, "orbcoin", "basic", 8192);
               MixedSupport111.rgbSpriteState0052 = new RgbSprite(20, 20);
               MixedSupport111.rgbSpriteState0052.bindAsRenderTarget();
               rgbSpriteLocal30.drawDownscaledAreaAveraged(0, 0, 20, 20);
               CachedArchiveSource.framebufferState0001.performAction0420((byte) -106);
               objectLocal31 = null;
-              MixedSupport047.indexedSpriteArrayState0003 = ResizableModalDialog.computeIndexedSpriteArray1554("solid_mask", EmailFormatValidator.resourceArchiveState0008, false, "");
-              AppletSessionCookie.rgbSpriteArrayState0019 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "pop");
-              BirthDateValidator.rgbSpriteArrayState0022 = NodeHashTable.computeRgbSpriteArray1501(integerArgument1 ^ 25972, false, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "explode"), false);
-              QuickChatParameterKind.rgbSpriteState0047 = QuickChatPhrase.computeRgbSprite1040(DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "wildcard", "", 8192), false, (byte) -28, false);
+              MixedSupport047.indexedSpriteArrayState0003 = ResizableModalDialog.loadIndexedSpriteFramesByName("solid_mask", EmailFormatValidator.resourceArchiveState0008, false, "");
+              AppletSessionCookie.rgbSpriteArrayState0019 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "pop");
+              BirthDateValidator.rgbSpriteArrayState0022 = NodeHashTable.doubleSpriteFramesWithInterpolation(integerArgument1 ^ 25972, false, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "explode"), false);
+              QuickChatParameterKind.rgbSpriteState0047 = QuickChatPhrase.doubleSpriteWithInterpolation(DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "wildcard", "", 8192), false, (byte) -28, false);
               AgeValidator.rgbSpriteState0026 = QuickChatParameterKind.rgbSpriteState0047.copy();
-              rgbSpriteArrayLocal33 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "specialitems");
+              rgbSpriteArrayLocal33 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "specialitems");
               integerLocal35 = 0;
               scanLoop1: while (true) {
                 if (integerLocal35 < 6) {
@@ -2863,7 +2863,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   }
                   integerLocal36 = stackIntegerLocal15;
                   while (4 > integerLocal36) {
-                    MixedSupport062.rgbSpriteArrayArrayState0008[integerLocal35][integerLocal36] = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal35 * 4 + integerLocal36], false, (byte) -55, false);
+                    MixedSupport062.rgbSpriteArrayArrayState0008[integerLocal35][integerLocal36] = QuickChatPhrase.doubleSpriteWithInterpolation(rgbSpriteArrayLocal33[integerLocal35 * 4 + integerLocal36], false, (byte) -55, false);
                     integerLocal36++;
                   }
                   integerLocal35++;
@@ -2877,13 +2877,13 @@ public final class DekoBlokoClient extends FunOrbClient {
                 stackIntegerLocal16 = ~integerLocal35;
                 boolean frameRemainderLocal58 = true;
                 if (stackIntegerLocal16 > -9) {
-                  rgbSpriteArrayLocal33 = MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", DisplayModeController.stringArrayState0038[integerLocal35] + "_tiles");
+                  rgbSpriteArrayLocal33 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", DisplayModeController.stringArrayState0038[integerLocal35] + "_tiles");
                   stackIntegerLocal20 = 0;
                   frameRemainderLocal58 = (integerLocal10 == 0);
                   if (frameRemainderLocal58) {
                     integerLocal36 = stackIntegerLocal20;
                     while (7 > integerLocal36) {
-                      MixedSupport035.rgbSpriteArrayArrayState0006[integerLocal35][integerLocal36] = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal36], false, (byte) -63, false);
+                      MixedSupport035.rgbSpriteArrayArrayState0006[integerLocal35][integerLocal36] = QuickChatPhrase.doubleSpriteWithInterpolation(rgbSpriteArrayLocal33[integerLocal36], false, (byte) -63, false);
                       integerLocal36++;
                     }
                     MixedSupport035.rgbSpriteArrayArrayState0006[integerLocal35][7] = AgeValidator.rgbSpriteState0026;
@@ -2891,7 +2891,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     scanLoop2: while (true) {
                       stackIntegerLocal17 = -8;
                       if (stackIntegerLocal17 < ~integerLocal36) {
-                        rgbSpriteLocal39 = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal36 + 7], true, (byte) -124, true);
+                        rgbSpriteLocal39 = QuickChatPhrase.doubleSpriteWithInterpolation(rgbSpriteArrayLocal33[integerLocal36 + 7], true, (byte) -124, true);
                         stackIntegerLocal16 = 0;
                         integerLocal41 = stackIntegerLocal16;
                         scanLoop3: while (true) {
@@ -2937,7 +2937,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       }
                       break;
                     }
-                    LobbyListPane.rgbSpriteArrayState0025[integerLocal35] = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, DisplayModeController.stringArrayState0038[integerLocal35] + "_bucketback", "", 8192);
+                    LobbyListPane.rgbSpriteArrayState0025[integerLocal35] = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, DisplayModeController.stringArrayState0038[integerLocal35] + "_bucketback", "", 8192);
                     LobbyListPane.rgbSpriteArrayState0025[integerLocal35].normalizeCanvas();
                     integerLocal35++;
                     continue;
@@ -2966,7 +2966,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                 TabbedPane.rgbSpriteState0058 = new RgbSprite(byteArrayLocal34, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
                 byteArrayLocal53 = MixedSupport031.resourceArchiveState0005.getFileByName(0, "", "achievements.jpg");
                 CipherPacketBuffer.rgbSpriteArrayState0030 = MixedSupport036.computeRgbSpriteArray0506(31, new RgbSprite(byteArrayLocal53, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001)), -10241);
-                rgbSpriteArrayLocal40 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "achievements");
+                rgbSpriteArrayLocal40 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "achievements");
                 integerLocal41 = 0;
                 while (integerLocal41 < 31) {
                   rgbSpriteArrayLocal40[integerLocal41].normalizeCanvas();
@@ -2984,17 +2984,17 @@ public final class DekoBlokoClient extends FunOrbClient {
                 do {
                   if (integerLocal41 >= 31) {
                     CachedArchiveSource.framebufferState0001.performAction0420((byte) -108);
-                    MixedSupport100.rgbSpriteState0042 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_clouds", "", 8192);
-                    DelegatingCanvas.rgbSpriteState0013 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_tl", "", 8192);
-                    GameDomainSupport004.rgbSpriteState0024 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_t", "", 8192);
-                    MenuSelectionInput.rgbSpriteState0056 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_tr", "", 8192);
-                    MixedSupport042.rgbSpriteState0016 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_l", "", integerArgument1 ^ 8192);
-                    TextFieldValidator.rgbSpriteState0076 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_r", "", 8192);
-                    VertexMesh.rgbSpriteState0064 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_bl", "", 8192);
-                    MixedSupport100.rgbSpriteState0041 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_b", "", 8192);
-                    RasterStateSnapshot.rgbSpriteState0071 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_br", "", integerArgument1 ^ 8192);
-                    UsernameLoginCredentials.rgbSpriteState0075 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_menu_title", "", 8192);
-                    LobbyRoomRow.rgbSpriteState0062 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_lobby_logo", "", 8192);
+                    MixedSupport100.rgbSpriteState0042 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_clouds", "", 8192);
+                    DelegatingCanvas.rgbSpriteState0013 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_tl", "", 8192);
+                    GameDomainSupport004.rgbSpriteState0024 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_t", "", 8192);
+                    MenuSelectionInput.rgbSpriteState0056 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_tr", "", 8192);
+                    MixedSupport042.rgbSpriteState0016 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_l", "", integerArgument1 ^ 8192);
+                    TextFieldValidator.rgbSpriteState0076 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_r", "", 8192);
+                    VertexMesh.rgbSpriteState0064 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_bl", "", 8192);
+                    MixedSupport100.rgbSpriteState0041 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_b", "", 8192);
+                    RasterStateSnapshot.rgbSpriteState0071 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_border_br", "", integerArgument1 ^ 8192);
+                    UsernameLoginCredentials.rgbSpriteState0075 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_menu_title", "", 8192);
+                    LobbyRoomRow.rgbSpriteState0062 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "ui_lobby_logo", "", 8192);
                     RememberedLoginMethod.rgbSpriteState0021 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport131.stringState0567, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 107);
                     KeyboardEventState.rgbSpriteState0074 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport006.stringState0028, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 120);
                     rgbSpriteArrayState0007[0] = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, BirthDateChatEnableForm.stringState0350, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 120);
@@ -3003,69 +3003,69 @@ public final class DekoBlokoClient extends FunOrbClient {
                     IntrusiveNodeHashTable.rgbSpriteState0036 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, LabeledWidgetContainer.stringState0109, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 102);
                     MixedSupport073.rgbSpriteState0029 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, CacheWorkQueue.stringState0265, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 99);
                     ArchiveIndex.rgbSpriteState0004 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, SessionAndPrivateChatState.stringState0542, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 88);
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[0] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_buckettop");
-                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_lefttex"), true);
-                    GameDomainSupport001.rgbSpriteArrayArrayState0002[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_leftsidetex"), true);
-                    NineSliceSprite.indexedSpriteArrayArrayState0001[0] = ResizableModalDialog.computeIndexedSpriteArray1554("fruit_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    MixedSupport107.rgbSpriteArrayArrayState0009[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[0] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_rightsidetex"), true);
-                    ProxySocketFactory.indexedSpriteArrayArrayState0003[0] = ResizableModalDialog.computeIndexedSpriteArray1554("fruit_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    ArchiveIndex.rgbSpriteArrayArrayState0001[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_bottomtex"), true);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[0] = ResizableModalDialog.computeIndexedSpriteArray1554("fruit_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[1] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "animals_buckettop");
-                    cachedRgbSpriteArrayLocal1 = NodeHashTable.computeRgbSpriteArray1501(25972, false, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "animals_sidespr"), true);
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[0] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_buckettop");
+                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[0] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_lefttex"), true);
+                    GameDomainSupport001.rgbSpriteArrayArrayState0002[0] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_leftsidetex"), true);
+                    NineSliceSprite.indexedSpriteArrayArrayState0001[0] = ResizableModalDialog.loadIndexedSpriteFramesByName("fruit_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    MixedSupport107.rgbSpriteArrayArrayState0009[0] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_righttex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[0] = NodeHashTable.doubleSpriteFramesWithInterpolation(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_rightsidetex"), true);
+                    ProxySocketFactory.indexedSpriteArrayArrayState0003[0] = ResizableModalDialog.loadIndexedSpriteFramesByName("fruit_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    ArchiveIndex.rgbSpriteArrayArrayState0001[0] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_bottomtex"), true);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[0] = ResizableModalDialog.loadIndexedSpriteFramesByName("fruit_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[1] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "animals_buckettop");
+                    cachedRgbSpriteArrayLocal1 = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, false, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "animals_sidespr"), true);
                     MixedSupport107.rgbSpriteArrayArrayState0010[1] = cachedRgbSpriteArrayLocal1;
                     BoundedRandomAccessFile.rgbSpriteArrayArrayState0007[1] = cachedRgbSpriteArrayLocal1;
-                    HashNode.rgbSpriteArrayArrayState0004[1] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "animals_bottomspecial"), false);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[1] = ResizableModalDialog.computeIndexedSpriteArray1554("animals_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[2] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_buckettop");
-                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[2] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_lefttex"), true);
-                    GameDomainSupport001.rgbSpriteArrayArrayState0002[2] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_leftsidetex"), true);
-                    NineSliceSprite.indexedSpriteArrayArrayState0001[2] = ResizableModalDialog.computeIndexedSpriteArray1554("breakfast_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    MixedSupport107.rgbSpriteArrayArrayState0009[2] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[2] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_rightsidetex"), true);
-                    ProxySocketFactory.indexedSpriteArrayArrayState0003[2] = ResizableModalDialog.computeIndexedSpriteArray1554("breakfast_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    ArchiveIndex.rgbSpriteArrayArrayState0001[2] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_bottomtex"), true);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[2] = ResizableModalDialog.computeIndexedSpriteArray1554("breakfast_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[3] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_buckettop");
-                    cachedRgbSpriteArrayLocal2 = NodeHashTable.computeRgbSpriteArray1501(25972, false, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_sidespr"), true);
+                    HashNode.rgbSpriteArrayArrayState0004[1] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "animals_bottomspecial"), false);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[1] = ResizableModalDialog.loadIndexedSpriteFramesByName("animals_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[2] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_buckettop");
+                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[2] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_lefttex"), true);
+                    GameDomainSupport001.rgbSpriteArrayArrayState0002[2] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_leftsidetex"), true);
+                    NineSliceSprite.indexedSpriteArrayArrayState0001[2] = ResizableModalDialog.loadIndexedSpriteFramesByName("breakfast_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    MixedSupport107.rgbSpriteArrayArrayState0009[2] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_righttex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[2] = NodeHashTable.doubleSpriteFramesWithInterpolation(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_rightsidetex"), true);
+                    ProxySocketFactory.indexedSpriteArrayArrayState0003[2] = ResizableModalDialog.loadIndexedSpriteFramesByName("breakfast_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    ArchiveIndex.rgbSpriteArrayArrayState0001[2] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_bottomtex"), true);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[2] = ResizableModalDialog.loadIndexedSpriteFramesByName("breakfast_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[3] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_buckettop");
+                    cachedRgbSpriteArrayLocal2 = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, false, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_sidespr"), true);
                     MixedSupport107.rgbSpriteArrayArrayState0010[3] = cachedRgbSpriteArrayLocal2;
                     BoundedRandomAccessFile.rgbSpriteArrayArrayState0007[3] = cachedRgbSpriteArrayLocal2;
-                    HashNode.rgbSpriteArrayArrayState0004[3] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_bottomspecial"), false);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[3] = ResizableModalDialog.computeIndexedSpriteArray1554("bugs_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[4] = MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_buckettop");
-                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_lefttex"), true);
-                    GameDomainSupport001.rgbSpriteArrayArrayState0002[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_leftsidetex"), true);
-                    NineSliceSprite.indexedSpriteArrayArrayState0001[4] = ResizableModalDialog.computeIndexedSpriteArray1554("flowers_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    MixedSupport107.rgbSpriteArrayArrayState0009[4] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_rightsidetex"), true);
-                    ProxySocketFactory.indexedSpriteArrayArrayState0003[4] = ResizableModalDialog.computeIndexedSpriteArray1554("flowers_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    ArchiveIndex.rgbSpriteArrayArrayState0001[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_bottomtex"), true);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[4] = ResizableModalDialog.computeIndexedSpriteArray1554("flowers_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[5] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_buckettop");
-                    cachedRgbSpriteArrayLocal3 = NodeHashTable.computeRgbSpriteArray1501(25972, false, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_sidespr"), true);
+                    HashNode.rgbSpriteArrayArrayState0004[3] = NodeHashTable.doubleSpriteFramesWithInterpolation(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_bottomspecial"), false);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[3] = ResizableModalDialog.loadIndexedSpriteFramesByName("bugs_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[4] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_buckettop");
+                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[4] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_lefttex"), true);
+                    GameDomainSupport001.rgbSpriteArrayArrayState0002[4] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_leftsidetex"), true);
+                    NineSliceSprite.indexedSpriteArrayArrayState0001[4] = ResizableModalDialog.loadIndexedSpriteFramesByName("flowers_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    MixedSupport107.rgbSpriteArrayArrayState0009[4] = NodeHashTable.doubleSpriteFramesWithInterpolation(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_righttex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[4] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_rightsidetex"), true);
+                    ProxySocketFactory.indexedSpriteArrayArrayState0003[4] = ResizableModalDialog.loadIndexedSpriteFramesByName("flowers_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    ArchiveIndex.rgbSpriteArrayArrayState0001[4] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_bottomtex"), true);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[4] = ResizableModalDialog.loadIndexedSpriteFramesByName("flowers_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[5] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_buckettop");
+                    cachedRgbSpriteArrayLocal3 = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, false, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_sidespr"), true);
                     MixedSupport107.rgbSpriteArrayArrayState0010[5] = cachedRgbSpriteArrayLocal3;
                     BoundedRandomAccessFile.rgbSpriteArrayArrayState0007[5] = cachedRgbSpriteArrayLocal3;
-                    HashNode.rgbSpriteArrayArrayState0004[5] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_bottomspecial"), false);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[5] = ResizableModalDialog.computeIndexedSpriteArray1554("undersea_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[6] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_buckettop");
-                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[6] = NodeHashTable.computeRgbSpriteArray1501(integerArgument1 + 25972, true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "city_lefttex"), true);
-                    GameDomainSupport001.rgbSpriteArrayArrayState0002[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_leftsidetex"), true);
-                    NineSliceSprite.indexedSpriteArrayArrayState0001[6] = ResizableModalDialog.computeIndexedSpriteArray1554("city_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    MixedSupport107.rgbSpriteArrayArrayState0009[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "city_rightsidetex"), true);
-                    ProxySocketFactory.indexedSpriteArrayArrayState0003[6] = ResizableModalDialog.computeIndexedSpriteArray1554("city_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    ArchiveIndex.rgbSpriteArrayArrayState0001[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_bottomtex"), true);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[6] = ResizableModalDialog.computeIndexedSpriteArray1554("city_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[7] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_buckettop");
-                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[7] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_lefttex"), true);
-                    GameDomainSupport001.rgbSpriteArrayArrayState0002[7] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_leftsidetex"), true);
-                    NineSliceSprite.indexedSpriteArrayArrayState0001[7] = ResizableModalDialog.computeIndexedSpriteArray1554("eightbit_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    MixedSupport107.rgbSpriteArrayArrayState0009[7] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[7] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "eightbit_rightsidetex"), true);
-                    ProxySocketFactory.indexedSpriteArrayArrayState0003[7] = ResizableModalDialog.computeIndexedSpriteArray1554("eightbit_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    ArchiveIndex.rgbSpriteArrayArrayState0001[7] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_bottomtex"), true);
-                    FramedButtonPainter.indexedSpriteArrayArrayState0002[7] = ResizableModalDialog.computeIndexedSpriteArray1554("eightbit_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    HashNode.rgbSpriteArrayArrayState0004[5] = NodeHashTable.doubleSpriteFramesWithInterpolation(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_bottomspecial"), false);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[5] = ResizableModalDialog.loadIndexedSpriteFramesByName("undersea_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[6] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "city_buckettop");
+                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[6] = NodeHashTable.doubleSpriteFramesWithInterpolation(integerArgument1 + 25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "city_lefttex"), true);
+                    GameDomainSupport001.rgbSpriteArrayArrayState0002[6] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "city_leftsidetex"), true);
+                    NineSliceSprite.indexedSpriteArrayArrayState0001[6] = ResizableModalDialog.loadIndexedSpriteFramesByName("city_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    MixedSupport107.rgbSpriteArrayArrayState0009[6] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "city_righttex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[6] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "city_rightsidetex"), true);
+                    ProxySocketFactory.indexedSpriteArrayArrayState0003[6] = ResizableModalDialog.loadIndexedSpriteFramesByName("city_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    ArchiveIndex.rgbSpriteArrayArrayState0001[6] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "city_bottomtex"), true);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[6] = ResizableModalDialog.loadIndexedSpriteFramesByName("city_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[7] = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_buckettop");
+                    ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[7] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_lefttex"), true);
+                    GameDomainSupport001.rgbSpriteArrayArrayState0002[7] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_leftsidetex"), true);
+                    NineSliceSprite.indexedSpriteArrayArrayState0001[7] = ResizableModalDialog.loadIndexedSpriteFramesByName("eightbit_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    MixedSupport107.rgbSpriteArrayArrayState0009[7] = NodeHashTable.doubleSpriteFramesWithInterpolation(25972, true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_righttex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[7] = NodeHashTable.doubleSpriteFramesWithInterpolation(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "eightbit_rightsidetex"), true);
+                    ProxySocketFactory.indexedSpriteArrayArrayState0003[7] = ResizableModalDialog.loadIndexedSpriteFramesByName("eightbit_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
+                    ArchiveIndex.rgbSpriteArrayArrayState0001[7] = NodeHashTable.doubleSpriteFramesWithInterpolation(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_bottomtex"), true);
+                    FramedButtonPainter.indexedSpriteArrayArrayState0002[7] = ResizableModalDialog.loadIndexedSpriteFramesByName("eightbit_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     break;
                   }
                   ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0029[integerLocal41] = new RgbSprite(32, 32);
@@ -3076,9 +3076,9 @@ public final class DekoBlokoClient extends FunOrbClient {
                 integerLocal41 = 0;
                 scanLoop4: while (true) {
                   if (integerLocal41 < 8) {
-                    LinkWidgetPainter.performAction1202(ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[integerLocal41], 19264);
-                    LinkWidgetPainter.performAction1202(MixedSupport107.rgbSpriteArrayArrayState0009[integerLocal41], integerArgument1 + 19264);
-                    LinkWidgetPainter.performAction1202(ArchiveIndex.rgbSpriteArrayArrayState0001[integerLocal41], 19264);
+                    LinkWidgetPainter.normalizeSpriteCanvases(ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[integerLocal41], 19264);
+                    LinkWidgetPainter.normalizeSpriteCanvases(MixedSupport107.rgbSpriteArrayArrayState0009[integerLocal41], integerArgument1 + 19264);
+                    LinkWidgetPainter.normalizeSpriteCanvases(ArchiveIndex.rgbSpriteArrayArrayState0001[integerLocal41], 19264);
                     IterableNodeCollection.performAction1658(NineSliceSprite.indexedSpriteArrayArrayState0001[integerLocal41], (byte) 115);
                     IterableNodeCollection.performAction1658(ProxySocketFactory.indexedSpriteArrayArrayState0003[integerLocal41], (byte) -118);
                     IterableNodeCollection.performAction1658(FramedButtonPainter.indexedSpriteArrayArrayState0002[integerLocal41], (byte) 114);
@@ -3094,45 +3094,45 @@ public final class DekoBlokoClient extends FunOrbClient {
                     integerLocal41++;
                     continue scanLoop4;
                   }
-                  CipherPacketBuffer.rgbSpriteState0061 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_buttons1", "", 8192);
-                  MixedSupport013.rgbSpriteState0007 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_front", "", integerArgument1 ^ 8192);
-                  AccountValidationResult.rgbSpriteState0010 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_glass", "", 8192);
-                  MixedSupport027.rgbSpriteState0014 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_glasslit", "", integerArgument1 ^ 8192);
-                  ContentTransitionDialog.rgbSpriteState0009 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_lights1", "", 8192);
-                  FullscreenNoticeType.rgbSpriteState0033 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_mouth", "", 8192);
-                  MixedSupport002.rgbSpriteState0002 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_next", "", integerArgument1 + 8192);
-                  EmailValidationError.rgbSpriteState0023 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_nextlit", "", 8192);
-                  GameDomainSupport001.rgbSpriteState0006 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_pipe", "", 8192);
-                  SessionAndPrivateChatState.rgbSpriteState0059 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_portal", "", integerArgument1 + 8192);
-                  StatefulWidgetPainter.integerArrayState0015 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "blobmatch_scorecols", "", 8192).integerArrayState0024;
-                  DefaultTextWidgetRenderer.integerArrayState0002 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "eliminatetile_scorecols", "", integerArgument1 ^ 8192).integerArrayState0024;
-                  LoginCredentials.integerArrayState0115 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "simultaneous_scorecols", "", 8192).integerArrayState0024;
-                  TextLineMetrics.integerArrayState0167 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "chain_scorecols", "", 8192).integerArrayState0024;
-                  AsyncUrlDownload.integerArrayState0176 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "bomb_scorecols", "", integerArgument1 ^ 8192).integerArrayState0024;
-                  Bzip2State.integerArrayState0252 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "bombardmessagecols", "", 8192).integerArrayState0024;
-                  StandardContentDialog.rgbSpriteArrayState0021 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "instructions_keys");
-                  ComponentDecorator.rgbSpriteState0034 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "instructions_arrow", "", 8192);
-                  AppletPageNavigation.rgbSpriteState0005 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "instructions_inmultiplayer", "", 8192);
-                  MixedSupport077.rgbSpriteState0032 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "instructions_insingleplayer", "", integerArgument1 + 8192);
+                  CipherPacketBuffer.rgbSpriteState0061 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_buttons1", "", 8192);
+                  MixedSupport013.rgbSpriteState0007 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_front", "", integerArgument1 ^ 8192);
+                  AccountValidationResult.rgbSpriteState0010 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_glass", "", 8192);
+                  MixedSupport027.rgbSpriteState0014 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_glasslit", "", integerArgument1 ^ 8192);
+                  ContentTransitionDialog.rgbSpriteState0009 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_lights1", "", 8192);
+                  FullscreenNoticeType.rgbSpriteState0033 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_mouth", "", 8192);
+                  MixedSupport002.rgbSpriteState0002 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_next", "", integerArgument1 + 8192);
+                  EmailValidationError.rgbSpriteState0023 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_nextlit", "", 8192);
+                  GameDomainSupport001.rgbSpriteState0006 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_pipe", "", 8192);
+                  SessionAndPrivateChatState.rgbSpriteState0059 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "machine_portal", "", integerArgument1 + 8192);
+                  StatefulWidgetPainter.integerArrayState0015 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "blobmatch_scorecols", "", 8192).integerArrayState0024;
+                  DefaultTextWidgetRenderer.integerArrayState0002 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "eliminatetile_scorecols", "", integerArgument1 ^ 8192).integerArrayState0024;
+                  LoginCredentials.integerArrayState0115 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "simultaneous_scorecols", "", 8192).integerArrayState0024;
+                  TextLineMetrics.integerArrayState0167 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "chain_scorecols", "", 8192).integerArrayState0024;
+                  AsyncUrlDownload.integerArrayState0176 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "bomb_scorecols", "", integerArgument1 ^ 8192).integerArrayState0024;
+                  Bzip2State.integerArrayState0252 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "bombardmessagecols", "", 8192).integerArrayState0024;
+                  StandardContentDialog.rgbSpriteArrayState0021 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "instructions_keys");
+                  ComponentDecorator.rgbSpriteState0034 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "instructions_arrow", "", 8192);
+                  AppletPageNavigation.rgbSpriteState0005 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "instructions_inmultiplayer", "", 8192);
+                  MixedSupport077.rgbSpriteState0032 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "instructions_insingleplayer", "", integerArgument1 + 8192);
                   stackIntegerLocal22 = 5;
                   break;
                 }
                 rgbSpriteArrayArrayLocal42 = new RgbSprite[stackIntegerLocal22][];
                 rgbSpriteArrayArrayLocal45 = new RgbSprite[5][];
-                cachedRgbSpriteArrayLocal4 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "bucketsize_icons");
+                cachedRgbSpriteArrayLocal4 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "bucketsize_icons");
                 rgbSpriteArrayArrayLocal45[0] = cachedRgbSpriteArrayLocal4;
                 rgbSpriteArrayArrayLocal42[0] = cachedRgbSpriteArrayLocal4;
-                cachedRgbSpriteArrayLocal5 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "speed_icons");
+                cachedRgbSpriteArrayLocal5 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "speed_icons");
                 rgbSpriteArrayArrayLocal45[1] = cachedRgbSpriteArrayLocal5;
                 rgbSpriteArrayArrayLocal42[1] = cachedRgbSpriteArrayLocal5;
-                cachedRgbSpriteArrayLocal6 = MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "shapefeedback_icons");
+                cachedRgbSpriteArrayLocal6 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "shapefeedback_icons");
                 rgbSpriteArrayArrayLocal45[4] = cachedRgbSpriteArrayLocal6;
                 rgbSpriteArrayArrayLocal42[4] = cachedRgbSpriteArrayLocal6;
                 GzipDecompressor.rgbSpriteArrayState0018 = cachedRgbSpriteArrayLocal6;
-                cachedRgbSpriteArrayLocal7 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "colours_icons");
+                cachedRgbSpriteArrayLocal7 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "colours_icons");
                 rgbSpriteArrayArrayLocal45[2] = cachedRgbSpriteArrayLocal7;
                 rgbSpriteArrayArrayLocal42[2] = cachedRgbSpriteArrayLocal7;
-                cachedRgbSpriteArrayLocal8 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "specialitems_icons");
+                cachedRgbSpriteArrayLocal8 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "specialitems_icons");
                 rgbSpriteArrayArrayLocal45[3] = cachedRgbSpriteArrayLocal8;
                 rgbSpriteArrayArrayLocal42[3] = cachedRgbSpriteArrayLocal8;
                 MixedSupport010.performAction0143(Bzip2State.byteArrayState0040, MixedSupport085.integerArrayState0166, NodeHashTable.stringArrayState0045, MixedSupport099.byteArrayState0020, 8, IconLabelWidget.stringArrayArrayState0007, MixedSupport005.resourceArchiveState0002, 5, 25150, GameSession.resourceArchiveState0019, rgbSpriteArrayArrayLocal42, rgbSpriteArrayArrayLocal45, true, BirthDateInput.resourceArchiveState0024, MixedSupport121.stringArrayArrayState0008);

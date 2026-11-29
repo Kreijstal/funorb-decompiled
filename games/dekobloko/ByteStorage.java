@@ -40,7 +40,7 @@ abstract class ByteStorage {
         if (byteArgument1 != -5) {
           NineSliceSprite mixedSupport015Local2 = (NineSliceSprite) null;
           ByteStorage.performAction1061(-94, -9, (byte) -115, (NineSliceSprite) null, -10, (NineSliceSprite) null);
-          mixedSupport144Local1 = (RasterStateSnapshot) (MixedSupport018.nodeDequeState0005.removeFirst(byteArgument1 ^ 113));
+          mixedSupport144Local1 = (RasterStateSnapshot) (ChatAndSpriteSupport.nodeDequeState0005.removeFirst(byteArgument1 ^ 113));
           if (mixedSupport144Local1 == null) {
             throw new IllegalStateException();
           }
@@ -50,7 +50,7 @@ abstract class ByteStorage {
           WidgetStateStyle.nodeDequeState0032.addFirst(mixedSupport144Local1, byteArgument1 ^ -2782);
           return;
         }
-        RasterStateSnapshot mixedSupport144Local3 = (RasterStateSnapshot) (MixedSupport018.nodeDequeState0005.removeFirst(byteArgument1 ^ 113));
+        RasterStateSnapshot mixedSupport144Local3 = (RasterStateSnapshot) (ChatAndSpriteSupport.nodeDequeState0005.removeFirst(byteArgument1 ^ 113));
         if (mixedSupport144Local3 == null) {
           throw new IllegalStateException();
         }

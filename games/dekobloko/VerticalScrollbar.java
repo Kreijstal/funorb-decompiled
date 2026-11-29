@@ -150,9 +150,9 @@ final class VerticalScrollbar extends SceneWidget {
           MixedSupport040.booleanState0047 = false;
           AccountValidationResult.sceneWidgetPart013State0001 = null;
           ValidationStatusIcon.sceneWidgetPart013State0002 = null;
-          if (null != MixedSupport057.nodeDequeState0010) {
-            MixedSupport057.nodeDequeState0010.clear(120);
-            MixedSupport057.nodeDequeState0010 = null;
+          if (null != ArchiveContainerDecoder.nodeDequeState0010) {
+            ArchiveContainerDecoder.nodeDequeState0010.clear(120);
+            ArchiveContainerDecoder.nodeDequeState0010 = null;
           }
           EmailLoginCredentials.secondaryNodeHashTableState0004 = null;
           if (null != MixedSupport051.nodeDequeState0009) {

@@ -18,7 +18,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         this.longState0001 = MixedSupport062.correctedCurrentTimeMillis(byteArgument1 + 55);
     }
 
-    final static boolean computeBoolean0087(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;

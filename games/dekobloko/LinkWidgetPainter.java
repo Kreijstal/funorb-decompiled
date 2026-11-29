@@ -13,7 +13,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
     static String stringState0397;
     static int[] integerArrayState0178;
 
-    final static CoverageBitmapFont computeRenderingSupport0111201(byte[] byteArrayArgument1, byte byteArgument2) {
+    final static CoverageBitmapFont buildDecodedCoverageBitmapFont(byte[] byteArrayArgument1, byte byteArgument2) {
         CoverageBitmapFont renderingSupport011Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         Object stackObjectLocal3 = null;
@@ -187,7 +187,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
                 integerLocal29 = mixedSupport138Argument7.integerArrayState0241[integerLocal28];
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0245[integerLocal28];
                 integerLocal31 = mixedSupport138Argument7.integerArrayState0242[integerLocal28];
-                MixedSupport067.integerArrayState0120[integerLocal28] = (integerLocal31 * integerLocal23 + integerLocal17 * integerLocal29 + integerLocal30 * integerLocal20 >> 16) + integerLocal14;
+                GameTextResources.integerArrayState0120[integerLocal28] = (integerLocal31 * integerLocal23 + integerLocal17 * integerLocal29 + integerLocal30 * integerLocal20 >> 16) + integerLocal14;
                 AccountValidationResult.integerArrayState0021[integerLocal28] = integerLocal15 + (integerLocal21 * integerLocal30 + integerLocal18 * integerLocal29 + integerLocal24 * integerLocal31 >> 16);
                 DualNode.integerArrayState0017[integerLocal28] = (integerLocal31 * integerLocal25 + (integerLocal22 * integerLocal30 + integerLocal19 * integerLocal29) >> 16) + integerLocal16;
                 integerLocal29 = mixedSupport138Argument7.integerArrayState0244[integerLocal28];
@@ -381,7 +381,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
         }
     }
 
-    final static IndexedSprite[] computeIndexedSpriteArray1199(int integerArgument1, byte byteArgument2, int integerArgument3, ResourceArchive resourceArchiveArgument4) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int integerArgument1, byte byteArgument2, int integerArgument3, ResourceArchive resourceArchiveArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         Object stackObjectLocal2 = null;
         IndexedSprite[] stackIndexedSpriteArrayLocal3 = null;
@@ -390,14 +390,14 @@ final class LinkWidgetPainter implements WidgetRenderer {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          if (!PopupActionMenu.computeBoolean0558(integerArgument3, resourceArchiveArgument4, integerArgument1, 38)) {
+          if (!PopupActionMenu.decodeArchivedSpriteSheet(integerArgument3, resourceArchiveArgument4, integerArgument1, 38)) {
             stackObjectLocal2 = null;
             return (IndexedSprite[]) (stackObjectLocal2);
           }
           if (byteArgument2 != 37) {
             LinkWidgetPainter.performAction1203((byte) 98);
           }
-          stackIndexedSpriteArrayLocal3 = MixedSupport018.computeIndexedSpriteArray0254(-112);
+          stackIndexedSpriteArrayLocal3 = ChatAndSpriteSupport.buildDecodedIndexedSpriteFrames(-112);
           return stackIndexedSpriteArrayLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;
@@ -429,7 +429,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
         }
     }
 
-    final static void performAction1202(RgbSprite[] rgbSpriteArrayArgument1, int integerArgument2) {
+    final static void normalizeSpriteCanvases(RgbSprite[] rgbSpriteArrayArgument1, int integerArgument2) {
         RuntimeException runtimeException = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

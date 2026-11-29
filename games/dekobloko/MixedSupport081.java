@@ -421,7 +421,7 @@ final class MixedSupport081 {
                 integerLocal71 = stackIntegerLocal41;
               }
               if (PasswordValidator.integerState0776 >= 2 &&
-                MixedSupport011.booleanArrayState0002[12]) {
+                InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                 integerLocal71 = 0;
                 integerLocal69 = 0;
                 integerLocal70 = 0;
@@ -454,7 +454,7 @@ final class MixedSupport081 {
                 }
                 MixedSupport127.performAction1629(-1, booleanArgument2, -1, 0, integerLocal67, integerLocal63, sceneWidgetPart013Argument1, false);
                 if (2 <= PasswordValidator.integerState0776 &&
-                  MixedSupport011.booleanArrayState0002[12]) {
+                  InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                   LobbyRoomRow.booleanState0207 = true;
                 }
                 if (!LobbyRoomRow.booleanState0207) {

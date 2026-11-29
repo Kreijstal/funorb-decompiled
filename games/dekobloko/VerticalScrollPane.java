@@ -125,7 +125,7 @@ final class VerticalScrollPane extends SceneWidget {
         this.sceneWidgetPart006State0001.setScrollbarBounds(this.integerState0896 - integerArgument3, (byte) -32, this.integerState0915, this.sceneWidgetState0090.integerState0915, integerArgument3, -this.sceneWidgetState0090.integerState0903, this.sceneWidgetState0089.integerState0915, 0);
     }
 
-    final static RgbSprite computeRgbSprite1130(byte byteArgument1) {
+    final static RgbSprite buildFirstDecodedRgbSprite(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal3 = MixedSupport123.integerArrayState0208[0] * MixedSupport052.integerArrayState0054[0];
@@ -136,7 +136,7 @@ final class VerticalScrollPane extends SceneWidget {
           integerArrayLocal5[integerLocal1] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd(255, (int) byteArrayLocal4[integerLocal1])];
         }
         integerLocal6 = -8 % ((byteArgument1 + 40) / 42);
-        RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
+        RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
         AppletSessionCookie.clearSpriteDecodeBuffers(127);
         return rgbSpriteLocal7;
     }

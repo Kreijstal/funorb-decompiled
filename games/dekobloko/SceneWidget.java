@@ -303,7 +303,7 @@ class SceneWidget extends SceneWidgetNode {
         return;
     }
 
-    final static BinaryBitmapFont computeRenderingSupport0091773(byte[] byteArrayArgument1, byte byteArgument2) {
+    final static BinaryBitmapFont buildDecodedBitmapFont(byte[] byteArrayArgument1, byte byteArgument2) {
         BinaryBitmapFont renderingSupport009Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         byte[] byteArrayLocal3 = null;
@@ -322,7 +322,7 @@ class SceneWidget extends SceneWidgetNode {
           AppletSessionCookie.clearSpriteDecodeBuffers(127);
           if (byteArgument2 != -5) {
             byteArrayLocal3 = (byte[]) null;
-            SceneWidget.computeRenderingSupport0091773((byte[]) null, (byte) -7);
+            SceneWidget.buildDecodedBitmapFont((byte[]) null, (byte) -7);
           }
           stackRenderingSupport009Local5 = renderingSupport009Local1;
           return stackRenderingSupport009Local5;

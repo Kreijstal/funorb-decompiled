@@ -78,7 +78,7 @@ final class ReturnedShapeUpdate extends HashNode {
         int stackIntegerLocal3 = 0;
         int stackIntegerLocal4 = 0;
         integerLocal1 = 104 % ((3 - integerArgument1) / 61);
-        if (MixedSupport067.sceneWidgetPart001State0001 == null) {
+        if (GameTextResources.sceneWidgetPart001State0001 == null) {
           if (!LoginCredentials.booleanState0085) {
             if (!GameDomainSupport004.booleanState0087 &&
               KeyboardEventState.integerState0931 != 9 &&
@@ -105,7 +105,7 @@ final class ReturnedShapeUpdate extends HashNode {
           }
         } else {
           if (13 == KeyboardEventState.integerState0931) {
-            MixedSupport067.sceneWidgetPart001State0001 = null;
+            GameTextResources.sceneWidgetPart001State0001 = null;
             return true;
           }
           if (!LoginCredentials.booleanState0085) {

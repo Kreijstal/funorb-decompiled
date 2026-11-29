@@ -66,7 +66,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         integerLocal5 = integerLocal5 + (this.addLabeledFieldWithDefaultValidationMessage(125, this.uiComponentPart021State0006, integerLocal5, MixedSupport117.stringState0518, MixedSupport045.stringState0191, 170) + 5);
         integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithDefaultValidationMessage(114, this.uiComponentPart021State0002, integerLocal5, MixedSupport109.stringState0476, RememberedLoginMethod.stringState0260, 170));
         integerLocal5 = integerLocal5 + this.addLabeledFieldWithValidationIcon(WhirlpoolHasher.stringState0444, (byte) -107, this.uiComponentPart021State0003, 170, integerLocal5);
-        LabeledWidgetContainer uiComponentPart006Local6 = new LabeledWidgetContainer(46, integerLocal5, -90 + this.integerState0107, 25, this.uiComponentPart009State0001, true, -120 + this.integerState0107, 5, MixedSupport011.bitmapFontState0006, 11579568, MixedSupport051.stringState0211);
+        LabeledWidgetContainer uiComponentPart006Local6 = new LabeledWidgetContainer(46, integerLocal5, -90 + this.integerState0107, 25, this.uiComponentPart009State0001, true, -120 + this.integerState0107, 5, InterfaceSpriteThemeBuilder.bitmapFontState0006, 11579568, MixedSupport051.stringState0211);
         this.addChild(uiComponentPart006Local6, (byte) -55);
         integerLocal5 = integerLocal5 + uiComponentPart006Local6.integerState0108;
         DefaultTextWidgetRenderer mixedSupport001Local7 = new DefaultTextWidgetRenderer(GameDomainSupport003.bitmapFontState0015, 0, 0, 0, 0, 16777215, -1, 0, 0, GameDomainSupport003.bitmapFontState0015.integerState0518, -1, 2147483647, true);
@@ -423,7 +423,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         if (integerArgument2 < 73) {
           stringState0528 = (String) null;
         }
-        return HighscoreTableRequest.computeResourceArchive0841(booleanArgument4, integerArgument1, integerArgument5, false, false, booleanArgument3);
+        return HighscoreTableRequest.openIndexedResourceArchive(booleanArgument4, integerArgument1, integerArgument5, false, false, booleanArgument3);
     }
 
     public final void onTextHotspotActivated(RichTextWidget uiComponentPart025Argument1, int integerArgument2, int integerArgument3, int integerArgument4) {

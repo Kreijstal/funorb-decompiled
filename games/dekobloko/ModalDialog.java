@@ -267,7 +267,7 @@ abstract class ModalDialog extends ComponentContainer {
               MixedSupport066.integerArrayState0119[integerLocal22] = -1;
             }
             BirthDateValidator.integerArrayState0192 = new int[2];
-            EditableTextField.stringArrayState0039[1] = MixedSupport057.stringState0245;
+            EditableTextField.stringArrayState0039[1] = ArchiveContainerDecoder.stringState0245;
             MixedSupport066.integerArrayState0119[1] = 0;
             EditableTextField.stringArrayState0039[0] = AccountRegistrationPanel.stringState0528;
             BirthDateValidator.integerArrayState0192[0] = 5;
@@ -387,7 +387,7 @@ abstract class ModalDialog extends ComponentContainer {
         AgeValidator.rgbSpriteState0026.drawScaled(integerArgument1 + 82, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + (16 + MixedSupport045.computeInteger0552(188, 0, integerLocal2, SecondaryNodeHashTable.stringState0367, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
         MixedSupport121.computeRgbSprite1601(true, 2).drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
-        integerLocal2 = integerLocal2 + ((AgeValidator.integerState0360 == 0 ? 16 : 0) + MixedSupport045.computeInteger0552(188, 0, integerLocal2, MixedSupport067.stringState0301, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
+        integerLocal2 = integerLocal2 + ((AgeValidator.integerState0360 == 0 ? 16 : 0) + MixedSupport045.computeInteger0552(188, 0, integerLocal2, GameTextResources.stringState0301, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
         GameplayControls.performAction1750(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, MixedSupport049.integerState0264, MixedSupport070.integerState0396, integerLocal2, -22981);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(310 + integerArgument1, 117, 242, 6316128);

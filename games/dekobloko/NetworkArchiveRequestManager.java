@@ -269,9 +269,9 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               SocketFactory.cipherPacketBufferState0002.writeLengthShort(true, -integerLocal27 + SocketFactory.cipherPacketBufferState0002.position);
             }
             AccountCreationResultPanel.performAction1818(4792, -1);
-            StandardContentDialog.mixedSupport132State0009 = MixedSupport067.mixedSupport132State0003;
+            StandardContentDialog.mixedSupport132State0009 = GameTextResources.mixedSupport132State0003;
           }
-          if (MixedSupport067.mixedSupport132State0003 == StandardContentDialog.mixedSupport132State0009 &&
+          if (GameTextResources.mixedSupport132State0003 == StandardContentDialog.mixedSupport132State0009 &&
             MixedSupport098.computeBoolean1219(25973, 1)) {
             integerLocal39 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -70);
             LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;

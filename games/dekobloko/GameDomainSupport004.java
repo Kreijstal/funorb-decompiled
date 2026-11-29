@@ -96,7 +96,7 @@ final class GameDomainSupport004 {
         }
     }
 
-    final static void performAction0796(byte byteArgument1, BitmapFont bitmapFontArgument2, ResourceArchive resourceArchiveArgument3) {
+    final static void initializeQuickChatResources(byte byteArgument1, BitmapFont bitmapFontArgument2, ResourceArchive resourceArchiveArgument3) {
         int integerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

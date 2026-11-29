@@ -128,7 +128,7 @@ final class MixedSupport099 {
             AccountValidationResult.sceneWidgetPart013State0001 != null &&
             QuickChatMenu.computeBoolean0716(true)) {
             sceneWidgetPart012Local4 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
-            sceneWidgetPart012Local1 = MixedSupport011.computeSceneWidgetPart0120156(this.longState0041, (byte) 58);
+            sceneWidgetPart012Local1 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(this.longState0041, (byte) 58);
             stringLocal2 = this.computeString1236(-124);
             if (sceneWidgetPart012Local1 != null) {
               if (!AccountValidationResult.sceneWidgetPart013State0001.booleanState0204) {
@@ -176,7 +176,7 @@ final class MixedSupport099 {
           return;
         }
         sceneWidgetPart012Local6 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
-        sceneWidgetPart012Local5 = MixedSupport011.computeSceneWidgetPart0120156(this.longState0041, (byte) 58);
+        sceneWidgetPart012Local5 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(this.longState0041, (byte) 58);
         stringLocal2 = this.computeString1236(-124);
         if (sceneWidgetPart012Local5 != null) {
           if (AccountValidationResult.sceneWidgetPart013State0001.booleanState0204 &&
@@ -444,7 +444,7 @@ final class MixedSupport099 {
             if (PacketBuffer.integerState0936 == 0) {
               this.sceneWidgetPart002State0002.addTextAction(GameMenuOption.stringState0143, 12, byteArgument1 ^ -10);
             }
-            this.sceneWidgetPart002State0002.addTextAction(MixedSupport018.stringState0088, 13, -77);
+            this.sceneWidgetPart002State0002.addTextAction(ChatAndSpriteSupport.stringState0088, 13, -77);
           }
           if (byteArgument1 == -51) {
             return;
