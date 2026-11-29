@@ -176,17 +176,17 @@ final class tm extends IntrusiveNode {
               }
               else {
                 if (stackIn_61_0 >= stackIn_61_1) {
-                  wa.field_d[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
+                  SecondaryNodeQueue.field_d[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
                   ti.field_O[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;
                   }
-                  oc.field_l[var23Lifetime2] = var29Lifetime1;
+                  EmailLoginCredentials.field_l[var23Lifetime2] = var29Lifetime1;
                   if (var29Lifetime1 < var7_int) {
                     var7_int = var29Lifetime1;
                   }
                 } else {
-                  oc.field_l[var23Lifetime2] = -2147483648;
+                  EmailLoginCredentials.field_l[var23Lifetime2] = -2147483648;
                 }
                 if (param5) {
                   kk.field_b[var23Lifetime2] = var27Lifetime1 >> MineMenuPage.field_d;
@@ -219,7 +219,7 @@ final class tm extends IntrusiveNode {
                   var24Lifetime1Lifetime1 = param0.field_p[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param0.field_N[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_S[var23Lifetime2];
-                  bl.field_z[var23Lifetime2] = (var24Lifetime1Lifetime1 * var12 + (var25Lifetime1Lifetime1 * var15 + var18 * var26Lifetime1Lifetime1) >> 16) + var9;
+                  CacheValueEntry.field_z[var23Lifetime2] = (var24Lifetime1Lifetime1 * var12 + (var25Lifetime1Lifetime1 * var15 + var18 * var26Lifetime1Lifetime1) >> 16) + var9;
                   SingleChildWidgetContainer.field_F[var23Lifetime2] = var10 + (var13 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var16 + var19 * var26Lifetime1Lifetime1 >> 16);
                   id.field_b[var23Lifetime2] = var11 + (var14 * var24Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1 + var20 * var26Lifetime1Lifetime1 >> 16);
                   var24Lifetime1Lifetime1 = param0.field_m[var23Lifetime2];
@@ -645,7 +645,7 @@ final class tm extends IntrusiveNode {
               }
               var23 = var20;
               while (var17Lifetime1 > var23) {
-                var24 = ec.field_b[var14Lifetime1];
+                var24 = LoginCredentialKind.field_b[var14Lifetime1];
                 var25 = -var24 + 256;
                 var26 = SoftwareRasterizer.field_f[SoftwareRasterizer.field_g * var19 + var23];
                 incrementValue$1 = var14Lifetime1;

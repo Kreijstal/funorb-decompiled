@@ -17,7 +17,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_J = param0;
-          this.field_I = new InteractiveWidget(oh.field_A, (WidgetEventListener) null);
+          this.field_I = new InteractiveWidget(StrongCacheValueEntry.field_A, (WidgetEventListener) null);
           this.field_I.field_A = (WidgetRenderer) ((Object) new wi());
           var7 = oa.substituteIndexedPlaceholders((byte) -98, PlaceEffluviumOreEditorTool.field_b, new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag((byte) -65)});
           var3 = 20;

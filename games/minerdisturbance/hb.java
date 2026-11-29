@@ -10,7 +10,7 @@ final class hb {
 
     final fc a(int param0, int param1) {
         byte[] var4 = null;
-        fc var3 = (fc) (this.field_c.a((long)param1, (byte) 95));
+        fc var3 = (fc) (this.field_c.getCachedValueAndRefreshRecency((long)param1, (byte) 95));
         if (var3 != null) {
           return var3;
         }
@@ -26,7 +26,7 @@ final class hb {
         if (32768 <= param1) {
           var3.g(60);
         }
-        this.field_c.a(6565, (long)param1, var3);
+        this.field_c.putUnitWeightCacheValue(6565, (long)param1, var3);
         if (param0 == 25461) {
           return var3;
         }

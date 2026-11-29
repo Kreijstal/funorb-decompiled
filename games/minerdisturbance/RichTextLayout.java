@@ -15,7 +15,7 @@ final class RichTextLayout extends TextLayout {
     static String field_r;
     static String field_q;
 
-    final static java.applet.Applet c(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (param0 >= -73) {
           return (java.applet.Applet) null;
         }

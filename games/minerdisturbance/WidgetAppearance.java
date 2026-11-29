@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb {
+final class WidgetAppearance {
     static int[][] field_g;
     private int field_b;
     static Sprite[] field_a;
@@ -43,15 +43,15 @@ final class nb {
         }
     }
 
-    final nb b(int param0, boolean param1) {
+    final WidgetAppearance setTextShadowColor(int param0, boolean param1) {
         this.field_j = param0;
         if (!param1) {
-          return (nb) null;
+          return (WidgetAppearance) null;
         }
         return this;
     }
 
-    final void a(int param0, UiWidget param1, on param2, int param3, int param4) {
+    final void drawWidgetAppearance(int param0, UiWidget param1, StatefulWidgetRenderer param2, int param3, int param4) {
         BitmapFont stackIn_19_0 = null;
         String stackIn_19_1 = null;
         int stackIn_19_2 = 0;
@@ -150,17 +150,17 @@ final class nb {
         }
     }
 
-    final nb a(int param0, boolean param1) {
+    final WidgetAppearance setDrawBeforeMerge(int param0, boolean param1) {
         if (param0 == -13903) {
           this.field_l = param1 ? true : false;
           return this;
         }
-        this.a(-40, (byte) 105);
+        this.setContentOffsetY(-40, (byte) 105);
         this.field_l = param1 ? true : false;
         return this;
     }
 
-    final nb a(Sprite[] param0, int param1) {
+    final WidgetAppearance setFrameSprites(Sprite[] param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -169,7 +169,7 @@ final class nb {
         try {
           this.field_d = param0;
           if (param1 != 7392) {
-            this.b(64, false);
+            this.setTextShadowColor(64, false);
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -186,7 +186,7 @@ final class nb {
         }
     }
 
-    final void a(nb param0, byte param1) {
+    final void copyAppearanceTo(WidgetAppearance param0, byte param1) {
         try {
           param0.field_c = this.field_c;
           param0.field_h = this.field_h;
@@ -202,23 +202,23 @@ final class nb {
         }
     }
 
-    final nb a(int param0, byte param1) {
+    final WidgetAppearance setContentOffsetY(int param0, byte param1) {
         if (param1 >= -32) {
-          return (nb) null;
+          return (WidgetAppearance) null;
         }
         this.field_k = param0;
         return this;
     }
 
-    final nb b(int param0, byte param1) {
+    final WidgetAppearance setContentOffsetX(int param0, byte param1) {
         if (param1 != -93) {
-          return (nb) null;
+          return (WidgetAppearance) null;
         }
         this.field_c = param0;
         return this;
     }
 
-    final void b(int param0) {
+    final void resetAppearance(int param0) {
         this.field_j = param0;
         this.field_b = 256;
         this.field_k = 0;
@@ -228,7 +228,7 @@ final class nb {
         this.field_d = null;
     }
 
-    final void a(int param0, UiWidget param1, on param2, nb param3, int param4, int param5) {
+    final void applyAppearanceOverrides(int param0, UiWidget param1, StatefulWidgetRenderer param2, WidgetAppearance param3, int param4, int param5) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -240,8 +240,8 @@ final class nb {
         RuntimeException var7 = null;
         try {
           if (this.field_l) {
-            param3.a(param5, param1, param2, param4, param0 - 14206);
-            param3.b(param0 ^ -14098);
+            param3.drawWidgetAppearance(param5, param1, param2, param4, param0 - 14206);
+            param3.resetAppearance(param0 ^ -14098);
           }
           if (param0 != 14097) {
             this.field_d = (Sprite[]) null;
@@ -299,23 +299,23 @@ final class nb {
         field_g = (int[][]) null;
         field_i = null;
         if (param0 != 19) {
-          nb.a((byte) -93, 97);
+          WidgetAppearance.a((byte) -93, 97);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final nb a(int param0, int param1) {
+    final WidgetAppearance setTextColor(int param0, int param1) {
         this.field_h = param1;
         if (param0 <= 63) {
-          nb.a((byte) 61, -107);
+          WidgetAppearance.a((byte) 61, -107);
           return this;
         }
         return this;
     }
 
-    nb() {
+    WidgetAppearance() {
         this.field_l = false;
         this.field_b = -2147483648;
         this.field_e = null;

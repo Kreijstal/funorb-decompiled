@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc extends hn {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_k;
     private String field_g;
     static int[] field_e;
@@ -11,7 +11,7 @@ final class oc extends hn {
     static int[] field_l;
     static String field_j;
 
-    final ec b(int param0) {
+    final LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 0) {
           field_j = (String) null;
         }
@@ -37,10 +37,10 @@ final class oc extends hn {
           if (fl.field_d) {
             return;
           }
-          tl.field_q = tl.field_q + 1;
+          AlternateEncodedNameLoginCredentials.field_q = AlternateEncodedNameLoginCredentials.field_q + 1;
           if (PlaceEffluviumOreEditorTool.field_a) {
             if (-1 == AlphaWidgetContainer.field_J ||
-              nb.field_i[AlphaWidgetContainer.field_J].c(-41)) {
+              WidgetAppearance.field_i[AlphaWidgetContainer.field_J].c(-41)) {
               stackIn_13_0 = (11 >= MineGridAndClientState.field_c) ? 0 : 1;
               var1_int = stackIn_13_0;
               if (var1_int == 0) {
@@ -86,7 +86,7 @@ final class oc extends hn {
           var1_intLifetime1 = -2;
           if (EditableTextField.field_L != 0) {
             if (AlphaWidgetContainer.field_J >= 0) {
-              stackIn_40_0 = (nb.field_i[AlphaWidgetContainer.field_J].c(-39)) ? 1 : 0;
+              stackIn_40_0 = (WidgetAppearance.field_i[AlphaWidgetContainer.field_J].c(-39)) ? 1 : 0;
             } else {
               stackIn_40_0 = 0;
             }
@@ -120,7 +120,7 @@ final class oc extends hn {
               } else {
                 if (AlphaWidgetContainer.field_J != -1 &&
                   var2 == 0) {
-                  var3 = nb.field_i[AlphaWidgetContainer.field_J].e(1);
+                  var3 = WidgetAppearance.field_i[AlphaWidgetContainer.field_J].e(1);
                   if (var3 > -2) {
                     var1_intLifetime1 = var3;
                   }
@@ -137,17 +137,17 @@ final class oc extends hn {
             }
             if (0 <= var1_intLifetime1 &&
               var2 == 0) {
-              nb.field_i[var1_intLifetime1].initializeMenuSelection(-1, AlphaWidgetContainer.field_J);
-              nb.field_i[var1_intLifetime1].resetMenuPage((byte) -108);
+              WidgetAppearance.field_i[var1_intLifetime1].initializeMenuSelection(-1, AlphaWidgetContainer.field_J);
+              WidgetAppearance.field_i[var1_intLifetime1].resetMenuPage((byte) -108);
             }
           }
           if (AlphaWidgetContainer.field_J >= 0 &&
             var2 == 0) {
-            var3 = nb.field_i[AlphaWidgetContainer.field_J].updateMenuPointerSelection(8779);
+            var3 = WidgetAppearance.field_i[AlphaWidgetContainer.field_J].updateMenuPointerSelection(8779);
             if (-2 < var3) {
               if (var3 >= 0) {
-                nb.field_i[var3].initializeMenuSelection(-1, AlphaWidgetContainer.field_J);
-                nb.field_i[var3].resetMenuPage((byte) 55);
+                WidgetAppearance.field_i[var3].initializeMenuSelection(-1, AlphaWidgetContainer.field_J);
+                WidgetAppearance.field_i[var3].resetMenuPage((byte) 55);
               }
               var1_intLifetime1 = var3;
             }
@@ -187,7 +187,7 @@ final class oc extends hn {
                 0 == GuestPlayConfirmationForm.field_R) {
                 try {
                   GuestPlayConfirmationForm.field_R = 25;
-                  Bzip2State.a(RichTextLayout.c(-125), "http://itunes.apple.com/us/app/miner-disturbance/id374275550?mt=8", 11050, true);
+                  Bzip2State.a(RichTextLayout.getActiveApplet(-125), "http://itunes.apple.com/us/app/miner-disturbance/id374275550?mt=8", 11050, true);
                 } catch (java.lang.Exception decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var5 = (Exception) (Object) decompiledCaughtException;
@@ -197,7 +197,7 @@ final class oc extends hn {
             }
           }
           if (param0 != -18627) {
-            oc.e(5);
+            EmailLoginCredentials.e(5);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -270,7 +270,7 @@ final class oc extends hn {
         field_l = null;
         field_e = null;
         if (param0 != -640) {
-          oc.f(74);
+          EmailLoginCredentials.f(74);
         }
         field_h = null;
     }
@@ -278,12 +278,12 @@ final class oc extends hn {
     final static boolean d(int param0) {
         if (param0 <= 42) {
           ResourceArchive var2 = (ResourceArchive) null;
-          oc.a((ResourceArchive) null, (byte) -68, (String) null, (String) null, (ResourceArchive) null);
+          EmailLoginCredentials.a((ResourceArchive) null, (byte) -68, (String) null, (String) null, (ResourceArchive) null);
         }
         return MusicPatchNode.field_C;
     }
 
-    oc(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_k = param1;
           this.field_g = param0;
@@ -292,7 +292,7 @@ final class oc extends hn {
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentials(PacketBuffer param0, byte param1) {
         if (param1 > -85) {
           return;
         }

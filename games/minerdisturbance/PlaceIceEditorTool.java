@@ -259,9 +259,9 @@ final class PlaceIceEditorTool implements MineEditorAction {
 
     final static void b(int param0) {
         int var1 = 0;
-        if (oc.field_f < 224) {
-          var1 = oc.field_f % 32;
-          DraggableWidgetContainer.a(param0 - 181, 32 + oc.field_f - var1);
+        if (EmailLoginCredentials.field_f < 224) {
+          var1 = EmailLoginCredentials.field_f % 32;
+          DraggableWidgetContainer.a(param0 - 181, 32 + EmailLoginCredentials.field_f - var1);
           if (param0 != 60) {
             PlaceIceEditorTool.a(-31, -49, 109);
             return;

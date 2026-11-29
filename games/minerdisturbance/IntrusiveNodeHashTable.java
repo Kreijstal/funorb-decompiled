@@ -113,7 +113,7 @@ final class IntrusiveNodeHashTable {
           CrossfadingMidiPcmStream.field_y = -1;
           h.field_b = -1;
           if (il.field_n) {
-            if (oh.field_E != pe.field_pb) {
+            if (StrongCacheValueEntry.field_E != pe.field_pb) {
               return;
             }
             il.field_n = false;
@@ -139,7 +139,7 @@ final class IntrusiveNodeHashTable {
         int var3;
         int var2Lifetime1;
         var3 = MinerDisturbance.field_ab;
-        tl.field_m = 0;
+        AlternateEncodedNameLoginCredentials.field_m = 0;
         mb.field_c = null;
         if (param1 >= -44) {
           field_f = 31;

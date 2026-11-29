@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class hn {
+abstract class LoginCredentials {
     static String field_a;
     static int field_b;
     static String field_d;
@@ -21,7 +21,7 @@ abstract class hn {
           }
           return var1;
         }
-        hn.createAccountSuccessResult(true, (byte) 38);
+        LoginCredentials.createAccountSuccessResult(true, (byte) 38);
         if (var1.length() == 0) {
           var1 = TextFieldValidator.a((byte) -98);
         }
@@ -31,7 +31,7 @@ abstract class hn {
         return var1;
     }
 
-    abstract ec b(int param0);
+    abstract LoginCredentialKind getCredentialKind(int param0);
 
     public static void resetStaticState(int param0) {
         field_a = null;
@@ -41,7 +41,7 @@ abstract class hn {
         }
     }
 
-    abstract void a(PacketBuffer param0, byte param1);
+    abstract void writeCredentials(PacketBuffer param0, byte param1);
 
     final static AccountServiceResult createAccountSuccessResult(boolean param0, byte param1) {
         AccountServiceResult var2 = null;
@@ -58,7 +58,7 @@ abstract class hn {
         CharSequence var2 = (CharSequence) ((Object) ti.field_J);
         in.field_b = LoginPanel.a(-95, var2);
         if (param0 > -22) {
-          hn.createAccountSuccessResult(true, (byte) 100);
+          LoginCredentials.createAccountSuccessResult(true, (byte) 100);
         }
     }
 

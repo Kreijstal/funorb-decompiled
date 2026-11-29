@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tl extends pc {
+final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredentials {
     static int field_q;
     static String[][] field_n;
     static bg field_l;
@@ -83,7 +83,7 @@ final class tl extends pc {
           }
           return;
         }
-        tl.b((byte) 89);
+        AlternateEncodedNameLoginCredentials.b((byte) 89);
         if (mj.field_o != null) {
           mj.field_o.dispose();
         }
@@ -92,13 +92,13 @@ final class tl extends pc {
         }
     }
 
-    tl(long param0, String param1) {
+    AlternateEncodedNameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final ec b(int param0) {
+    final LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 0) {
-          return (ec) null;
+          return (LoginCredentialKind) null;
         }
         return WidgetStyleProperties.field_H;
     }

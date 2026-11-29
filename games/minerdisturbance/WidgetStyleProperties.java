@@ -39,7 +39,7 @@ class WidgetStyleProperties extends ja {
     private boolean field_fb;
     private boolean field_B;
     private Sprite field_Q;
-    static ec field_H;
+    static LoginCredentialKind field_H;
     static String field_W;
     static String[] field_J;
     static int field_F;
@@ -190,7 +190,7 @@ class WidgetStyleProperties extends ja {
           if (sj.field_h != null) {
             sj.field_h.closeDialog(2121792);
           }
-          var1 = hn.c(105);
+          var1 = LoginCredentials.c(105);
           MidiPcmStream.field_D = new LoginPanel(var1, (String) null, param0, false, false);
           mb.field_b.showDialog(1, de.field_a);
           de.field_a.replaceContent((byte) -127, (UiWidget) (MidiPcmStream.field_D));
@@ -345,7 +345,7 @@ class WidgetStyleProperties extends ja {
     }
 
     static {
-        field_H = new ec(0);
+        field_H = new LoginCredentialKind(0);
         field_W = "Click on the top of the map to collapse or expand it.";
         field_F = 0;
         field_J = new String[16];

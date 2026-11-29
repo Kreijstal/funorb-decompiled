@@ -386,9 +386,9 @@ final class MineFluidGrid {
             if (var7Lifetime1 < 1) {
               var7Lifetime1 = 1;
             }
-            var9Lifetime2 = 80 * oc.field_f / (int)Math.sqrt((double)var7Lifetime1);
-            if (oc.field_f < var9Lifetime2) {
-              var9Lifetime2 = oc.field_f;
+            var9Lifetime2 = 80 * EmailLoginCredentials.field_f / (int)Math.sqrt((double)var7Lifetime1);
+            if (EmailLoginCredentials.field_f < var9Lifetime2) {
+              var9Lifetime2 = EmailLoginCredentials.field_f;
             }
             var10Lifetime1 = 10;
             var11Lifetime1 = (var8Lifetime1 >> 2) - NanoFrameTimer.field_k;
@@ -1348,9 +1348,9 @@ final class MineFluidGrid {
               if (var10Lifetime2 < 1) {
                 var10Lifetime2 = 1;
               }
-              var12Lifetime1Lifetime1 = 80 * oc.field_f / (int)Math.sqrt((double)var10Lifetime2);
-              if (var12Lifetime1Lifetime1 > oc.field_f) {
-                var12Lifetime1Lifetime1 = oc.field_f;
+              var12Lifetime1Lifetime1 = 80 * EmailLoginCredentials.field_f / (int)Math.sqrt((double)var10Lifetime2);
+              if (var12Lifetime1Lifetime1 > EmailLoginCredentials.field_f) {
+                var12Lifetime1Lifetime1 = EmailLoginCredentials.field_f;
               }
               var13Lifetime1 = 10;
               var14Lifetime1 = (var11Lifetime2 >> 2) - NanoFrameTimer.field_k;

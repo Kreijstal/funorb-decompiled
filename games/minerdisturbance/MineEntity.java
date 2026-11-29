@@ -870,7 +870,7 @@ final class MineEntity {
             !MineTile.field_O.hasBurningOilInTile(this.field_n, this.field_p, (byte) 120)) {
             return;
           }
-          hn.field_c = true;
+          LoginCredentials.field_c = true;
           this.field_h = 16;
           this.field_b = 250;
           this.field_g = 0;
@@ -1041,7 +1041,7 @@ final class MineEntity {
                       this.field_p + 1 >= SocketArchiveNetworkClient.field_p[var4].field_p) {
                       var3 = 1;
                       if (SocketArchiveNetworkClient.field_p[var4].field_h == 19) {
-                        hn.field_c = true;
+                        LoginCredentials.field_c = true;
                       }
                       SocketArchiveNetworkClient.field_p[var4].field_h = 6;
                       SocketArchiveNetworkClient.field_p[var4].field_b = 250;
@@ -1155,7 +1155,7 @@ final class MineEntity {
                     fn.a(19, 236, 3);
                   }
                 }
-                if (!hn.field_c) {
+                if (!LoginCredentials.field_c) {
                   eb.field_e = eb.field_e + var4Lifetime1Lifetime1;
                   if (eb.field_e > 100000 &&
                     1 == cm.field_o) {
@@ -1446,7 +1446,7 @@ final class MineEntity {
                       SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_n <= this.field_n + 1 &&
                       SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_p <= this.field_p + 1) {
                       if (19 == SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_h) {
-                        hn.field_c = true;
+                        LoginCredentials.field_c = true;
                       }
                       SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_h = 16;
                       SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_b = 250;
@@ -1744,7 +1744,7 @@ final class MineEntity {
                       if (var5Lifetime6Lifetime1 * var5Lifetime6Lifetime1 <= 1) {
                         var9_ref_je = PlaceSilverOreEditorTool.field_e[var8_ref_gf.field_n][var8_ref_gf.field_p];
                         if (19 == var8_ref_gf.field_h) {
-                          hn.field_c = true;
+                          LoginCredentials.field_c = true;
                         }
                         var9_ref_je.field_a = true;
                         var9_ref_je.field_E = true;

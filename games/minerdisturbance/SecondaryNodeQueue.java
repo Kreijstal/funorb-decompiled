@@ -3,13 +3,13 @@
  */
 import java.util.*;
 
-final class wa {
+final class SecondaryNodeQueue {
     private DualLinkNode field_c;
     static java.util.zip.CRC32 field_b;
     static int[] field_d;
     private DualLinkNode field_a;
 
-    final DualLinkNode d(int param0) {
+    final DualLinkNode next(int param0) {
         int var3 = -97 / ((param0 - 73) / 51);
         DualLinkNode var2 = this.field_a;
         if (this.field_c != var2) {
@@ -20,10 +20,10 @@ final class wa {
         return null;
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_c.field_t;
         if (param0 != 8192) {
-          this.b(-20);
+          this.size(-20);
           if (var2 != this.field_c) {
             var2.unlinkSecondary((byte) -119);
             return var2;
@@ -37,7 +37,7 @@ final class wa {
         return null;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode first(int param0) {
         int var2 = 13 / ((param0 - 24) / 52);
         DualLinkNode var3 = this.field_c.field_t;
         if (var3 == this.field_c) {
@@ -48,7 +48,7 @@ final class wa {
         return var3;
     }
 
-    final int b(int param0) {
+    final int size(int param0) {
         int var5 = MinerDisturbance.field_ab;
         int var2 = 0;
         int var4 = 119 / ((param0 - 25) / 53);
@@ -60,7 +60,7 @@ final class wa {
         return var2;
     }
 
-    final void a(DualLinkNode param0, boolean param1) {
+    final void addLast(DualLinkNode param0, boolean param1) {
         if (param0.field_q != null) {
           param0.unlinkSecondary((byte) -112);
         }
@@ -77,7 +77,7 @@ final class wa {
         }
     }
 
-    public wa() {
+    public SecondaryNodeQueue() {
         this.field_c = new DualLinkNode();
         this.field_c.field_q = this.field_c;
         this.field_c.field_t = this.field_c;

@@ -1066,7 +1066,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(103, "reloadgame");
                 if (null != var2) {
-                  pc.field_i = FullscreenStatusDialog.a(var2, -128);
+                  EncodedNameLoginCredentials.field_i = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = PasswordValidator.a(67, "toserverlist");
                 if (var2 != null) {
@@ -1364,51 +1364,51 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(49, "monthnames,0");
                 if (var2 != null) {
-                  hh.field_a[0] = FullscreenStatusDialog.a(var2, 73);
+                  IntrusiveDequeCursor.field_a[0] = FullscreenStatusDialog.a(var2, 73);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9286, "monthnames,1");
                 if (null != var2) {
-                  hh.field_a[1] = FullscreenStatusDialog.a(var2, -123);
+                  IntrusiveDequeCursor.field_a[1] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(-121, "monthnames,2");
                 if (var2 != null) {
-                  hh.field_a[2] = FullscreenStatusDialog.a(var2, -123);
+                  IntrusiveDequeCursor.field_a[2] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(param0 - 9374, "monthnames,3");
                 if (null != var2) {
-                  hh.field_a[3] = FullscreenStatusDialog.a(var2, -123);
+                  IntrusiveDequeCursor.field_a[3] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(75, "monthnames,4");
                 if (var2 != null) {
-                  hh.field_a[4] = FullscreenStatusDialog.a(var2, 18);
+                  IntrusiveDequeCursor.field_a[4] = FullscreenStatusDialog.a(var2, 18);
                 }
                 var2 = PasswordValidator.a(-112, "monthnames,5");
                 if (null != var2) {
-                  hh.field_a[5] = FullscreenStatusDialog.a(var2, -118);
+                  IntrusiveDequeCursor.field_a[5] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = PasswordValidator.a(57, "monthnames,6");
                 if (var2 != null) {
-                  hh.field_a[6] = FullscreenStatusDialog.a(var2, 122);
+                  IntrusiveDequeCursor.field_a[6] = FullscreenStatusDialog.a(var2, 122);
                 }
                 var2 = PasswordValidator.a(52, "monthnames,7");
                 if (var2 != null) {
-                  hh.field_a[7] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9293));
+                  IntrusiveDequeCursor.field_a[7] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9293));
                 }
                 var2 = PasswordValidator.a(-107, "monthnames,8");
                 if (var2 != null) {
-                  hh.field_a[8] = FullscreenStatusDialog.a(var2, -121);
+                  IntrusiveDequeCursor.field_a[8] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = PasswordValidator.a(-109, "monthnames,9");
                 if (var2 != null) {
-                  hh.field_a[9] = FullscreenStatusDialog.a(var2, 4);
+                  IntrusiveDequeCursor.field_a[9] = FullscreenStatusDialog.a(var2, 4);
                 }
                 var2 = PasswordValidator.a(107, "monthnames,10");
                 if (var2 != null) {
-                  hh.field_a[10] = FullscreenStatusDialog.a(var2, 127);
+                  IntrusiveDequeCursor.field_a[10] = FullscreenStatusDialog.a(var2, 127);
                 }
                 var2 = PasswordValidator.a(-103, "monthnames,11");
                 if (null != var2) {
-                  hh.field_a[11] = FullscreenStatusDialog.a(var2, param0 - 9380);
+                  IntrusiveDequeCursor.field_a[11] = FullscreenStatusDialog.a(var2, param0 - 9380);
                 }
                 var2 = PasswordValidator.a(-115, "create_welcome");
                 if (null != var2) {
@@ -1448,7 +1448,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(39, "create_age");
                 if (var2 != null) {
-                  oc.field_j = FullscreenStatusDialog.a(var2, -126);
+                  EmailLoginCredentials.field_j = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = PasswordValidator.a(-112, "create_u13_email");
                 if (null != var2) {
@@ -1660,7 +1660,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 - 9188, "create_alert_invalidemail");
                 if (var2 != null) {
-                  hn.field_d = FullscreenStatusDialog.a(var2, -121);
+                  LoginCredentials.field_d = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = PasswordValidator.a(110, "create_alert_email_unavailable");
                 if (var2 != null) {
@@ -1863,7 +1863,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-109, "loading_extradata");
                 if (var2 != null) {
-                  ec.field_f = FullscreenStatusDialog.a(var2, param0 - 9135);
+                  LoginCredentialKind.field_f = FullscreenStatusDialog.a(var2, param0 - 9135);
                 }
                 var2 = PasswordValidator.a(param0 - 9362, "loading_languages");
                 if (var2 != null) {
@@ -1931,7 +1931,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-104, "fullscreen");
                 if (var2 != null) {
-                  tl.field_p = FullscreenStatusDialog.a(var2, -6);
+                  AlternateEncodedNameLoginCredentials.field_p = FullscreenStatusDialog.a(var2, -6);
                 }
                 var2 = PasswordValidator.a(-108, "screensize");
                 if (var2 != null) {
@@ -2125,7 +2125,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-106, "cont");
                 if (null != var2) {
-                  oh.field_A = FullscreenStatusDialog.a(var2, -121);
+                  StrongCacheValueEntry.field_A = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = PasswordValidator.a(26, "continue_spectating");
                 if (var2 != null) {
@@ -2729,7 +2729,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 ^ -9294, "fs_focus_or_resolution");
                 if (null != var2) {
-                  on.field_s = FullscreenStatusDialog.a(var2, -118);
+                  StatefulWidgetRenderer.field_s = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = PasswordValidator.a(-123, "fs_timeout");
                 if (null != var2) {
@@ -2777,7 +2777,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(105, "me_extra_benefits");
                 if (null != var2) {
-                  on.field_z = FullscreenStatusDialog.a(var2, -120);
+                  StatefulWidgetRenderer.field_z = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = PasswordValidator.a(-117, "hs_friend_tip");
                 if (null != var2) {

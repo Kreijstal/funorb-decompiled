@@ -26,8 +26,8 @@ final class DirectByteStorage extends ByteStorage {
 
     final static void a(boolean param0, String param1, int param2) {
         ClearFluidEditorTool.field_b = true;
-        oh.field_F = param0 ? true : false;
-        sj.field_h = new ProgressMessageDialog(mb.field_b, Bzip2State.field_g, param1, MusicPatchPcmStream.field_B, oh.field_F);
+        StrongCacheValueEntry.field_F = param0 ? true : false;
+        sj.field_h = new ProgressMessageDialog(mb.field_b, Bzip2State.field_g, param1, MusicPatchPcmStream.field_B, StrongCacheValueEntry.field_F);
         if (param2 != 0) {
           return;
         }

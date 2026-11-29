@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ec {
+final class LoginCredentialKind {
     int field_a;
     static int[] field_b;
     static String[][] field_g;
@@ -18,7 +18,7 @@ final class ec {
         MusicPatchEnvelope.field_e = null;
         bg.field_d = null;
         int var1 = 25 % ((-35 - param0) / 32);
-        oc.field_e = null;
+        EmailLoginCredentials.field_e = null;
         af.field_p = null;
         qk.field_b = null;
         ClientException.field_b = (byte[][]) null;
@@ -33,7 +33,7 @@ final class ec {
         field_b = null;
     }
 
-    ec(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_a = param0;
     }
 

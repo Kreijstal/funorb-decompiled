@@ -140,7 +140,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           var6 = (CharSequence) ((Object) param0);
-          var3_int = md.a(var6, true);
+          var3_int = md.parseDecimalInt(var6, true);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return sc.field_a;

@@ -34,7 +34,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.field_i = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments((byte) 18, "loggedout", RichTextLayout.c(-86));
+              JavaScriptBridge.callWithoutArguments((byte) 18, "loggedout", RichTextLayout.getActiveApplet(-86));
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = decompiledCaughtException;
@@ -301,7 +301,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (StripedProgressWidget.a(-19804, (CharSequence) ((Object) var4)) &&
-                        !(md.a((CharSequence) ((Object) var4), true) >= 10)) {
+                        !(md.parseDecimalInt((CharSequence) ((Object) var4), true) >= 10)) {
                         this.showErrorPage((byte) -128, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -826,7 +826,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 field_m = (Sprite) null;
               }
               PcmOutputWorker.field_h = this;
-              CenterCameraOnMinerAction.field_d = RichTextLayout.c(-108);
+              CenterCameraOnMinerAction.field_d = RichTextLayout.getActiveApplet(-108);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param4, param1, true);
               qa.field_a = dupTemp$0;
               IndexedSpriteState.field_g = dupTemp$0;

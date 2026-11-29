@@ -91,7 +91,7 @@ final class dl {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var5_int = 1 / ((37 - param3) / 62);
-          stackIn_4_0 = FullscreenStatusDialog.a((byte) 104, param0.getFile(false, param2, param1));
+          stackIn_4_0 = FullscreenStatusDialog.buildDecodedBinaryBitmapFont((byte) 104, param0.getFile(false, param2, param1));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -163,7 +163,7 @@ final class dl {
           }
           if (var3 == 0 &&
             ti.field_M == 2) {
-            var4 = -tl.field_o + sf.correctedCurrentTimeMillis((byte) -57);
+            var4 = -AlternateEncodedNameLoginCredentials.field_o + sf.correctedCurrentTimeMillis((byte) -57);
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;

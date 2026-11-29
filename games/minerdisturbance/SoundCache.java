@@ -162,20 +162,20 @@ final class SoundCache {
             stackIn_10_0 = stackOut_9_0;
             if (var19 == 0) {
               if (stackIn_10_0) {
-                var12 = wa.field_d[var9];
+                var12 = SecondaryNodeQueue.field_d[var9];
                 var13 = ti.field_O[var9];
-                var14 = wa.field_d[var10] - var12;
-                var15 = wa.field_d[var11] - var12;
+                var14 = SecondaryNodeQueue.field_d[var10] - var12;
+                var15 = SecondaryNodeQueue.field_d[var11] - var12;
                 var16 = ti.field_O[var10] - var13;
                 var17 = ti.field_O[var11] - var13;
               }
               if (!stackIn_10_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
-                var12Lifetime1 = oc.field_l[var9];
+                var12Lifetime1 = EmailLoginCredentials.field_l[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = oc.field_l[var10];
+                  var13Lifetime1 = EmailLoginCredentials.field_l[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = oc.field_l[var11];
+                    var14 = EmailLoginCredentials.field_l[var11];
                     if (-2147483648 != var14) {
                       var15 = -var6 + (var14 + var13Lifetime1 + var12Lifetime1);
                       if (var7 < 0) {

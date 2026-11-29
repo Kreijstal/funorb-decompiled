@@ -546,7 +546,7 @@ final class MidiPcmStream extends PcmStream {
             var9 = (int)var8.field_d;
             var12 = (MusicPatch) (this.field_F.findByKey((long)var9, -27109));
             if (var12 == null) {
-              var13 = oh.loadMusicPatch(-126, var9, param4);
+              var13 = StrongCacheValueEntry.loadMusicPatch(-126, var9, param4);
               if (var13 == null) {
                 var6_int = 0;
               } else {

@@ -141,21 +141,21 @@ final class sl extends IntrusiveNode {
               stackIn_33_0 = param4.field_d[var14Lifetime1];
             }
             var20 = stackIn_33_0;
-            if (bl.field_v != null &&
+            if (CacheValueEntry.field_v != null &&
               null != param4.field_G &&
               var14Lifetime1 < param4.field_G.length &&
               param4.field_G[var14Lifetime1] != -1 &&
-              param4.field_G[var14Lifetime1] < bl.field_v.length) {
-              stackIn_40_0 = bl.field_v[param4.field_G[var14Lifetime1]];
+              param4.field_G[var14Lifetime1] < CacheValueEntry.field_v.length) {
+              stackIn_40_0 = CacheValueEntry.field_v[param4.field_G[var14Lifetime1]];
             } else {
               stackIn_40_0 = null;
             }
             var21 = stackIn_40_0;
-            var22 = wa.field_d[var15Lifetime1];
+            var22 = SecondaryNodeQueue.field_d[var15Lifetime1];
             var23 = ti.field_O[var15Lifetime1];
-            var24 = wa.field_d[var16];
+            var24 = SecondaryNodeQueue.field_d[var16];
             var25 = ti.field_O[var16];
-            var26 = wa.field_d[var17];
+            var26 = SecondaryNodeQueue.field_d[var17];
             var27 = ti.field_O[var17];
             if (var18 == var19 &&
               var19 == var20) {
@@ -240,12 +240,12 @@ final class sl extends IntrusiveNode {
         return Bzip2State.field_v;
     }
 
-    final static hn a(byte param0, String param1, String param2, boolean param3) {
+    final static LoginCredentials createLoginCredentialsFromText(byte param0, String param1, String param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        hn stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -264,7 +264,7 @@ final class sl extends IntrusiveNode {
           } else {
             var6 = param1;
           }
-          stackIn_6_0 = qg.a(var4_long, param2, 0, (String) (var6), param3);
+          stackIn_6_0 = qg.createLoginCredentials(var4_long, param2, 0, (String) (var6), param3);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

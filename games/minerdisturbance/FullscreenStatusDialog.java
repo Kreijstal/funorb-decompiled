@@ -96,7 +96,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static BinaryBitmapFont a(byte param0, byte[] param1) {
+    final static BinaryBitmapFont buildDecodedBinaryBitmapFont(byte param0, byte[] param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         BinaryBitmapFont stackIn_2_0 = null;
@@ -115,8 +115,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             stackIn_5_0 = null;
             return (BinaryBitmapFont) (stackIn_5_0);
           }
-          var2 = new BinaryBitmapFont(param1, bg.field_d, oc.field_e, qk.field_b, MusicPatchEnvelope.field_e, ClientException.field_b);
-          ec.a((byte) 106);
+          var2 = new BinaryBitmapFont(param1, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, ClientException.field_b);
+          LoginCredentialKind.a((byte) 106);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -148,7 +148,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           return;
         }
         byte[] var3 = (byte[]) null;
-        FullscreenStatusDialog.a((byte) 29, (byte[]) null);
+        FullscreenStatusDialog.buildDecodedBinaryBitmapFont((byte) 29, (byte[]) null);
         this.field_K = false;
     }
 
@@ -184,7 +184,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         int var3 = var2_int / 12;
         if (param1 != -115) {
           PacketBuffer var5 = (PacketBuffer) null;
-          FullscreenStatusDialog.a((PacketBuffer) null, -119);
+          FullscreenStatusDialog.readBooleanByte((PacketBuffer) null, -119);
         }
         if (4 <= var3) {
           return;
@@ -197,7 +197,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -255,7 +255,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               this.field_q = this.field_q + 10;
               if (BoundedRandomAccessFile.c(0)) {
                 this.field_q = this.field_q + 20;
-                var3 = on.field_s;
+                var3 = StatefulWidgetRenderer.field_s;
               }
             }
           }

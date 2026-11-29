@@ -30,14 +30,14 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         sa var2Lifetime1;
         var3 = MinerDisturbance.field_ab;
         try {
-          oc.field_f = param1;
+          EmailLoginCredentials.field_f = param1;
           if (param0 > -88) {
             return;
           }
           var2 = (sa) (hj.field_b.beginForward(61));
           while (var2 != null) {
             if (var2.field_p.isLinked(123)) {
-              var2.field_n.setVolume(oc.field_f * var2.field_q + 128 >> 8);
+              var2.field_n.setVolume(EmailLoginCredentials.field_f * var2.field_q + 128 >> 8);
             } else {
               var2.unlink(34);
             }
@@ -52,7 +52,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             if (!stackIn_15_0) {
               var2Lifetime1.unlink(34);
             } else {
-              var2Lifetime1.field_n.setVolume(128 + oc.field_f * var2Lifetime1.field_q >> 8);
+              var2Lifetime1.field_n.setVolume(128 + EmailLoginCredentials.field_f * var2Lifetime1.field_q >> 8);
             }
             var2Lifetime1 = (sa) (GameAppletShell.field_c.nextForward((byte) 56));
           }

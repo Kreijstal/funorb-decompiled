@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class on extends DefaultTextWidgetRenderer {
+final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     static IntrusiveDeque field_t;
-    private nb[] field_w;
+    private WidgetAppearance[] field_w;
     static String field_z;
-    private nb field_y;
+    private WidgetAppearance field_y;
     static IntrusiveDeque field_v;
     static Sprite field_x;
     static int field_u;
     static String field_s;
 
-    final void a(byte param0, Sprite param1) {
+    final void setContentSpriteForAllStates(byte param0, Sprite param1) {
         int var4 = 0;
-        nb[] var3 = null;
-        nb var5 = null;
+        WidgetAppearance[] var3 = null;
+        WidgetAppearance var5 = null;
         int var6 = 0;
-        on var7 = null;
-        nb[] var8 = null;
+        StatefulWidgetRenderer var7 = null;
+        WidgetAppearance[] var8 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -28,8 +28,8 @@ final class on extends DefaultTextWidgetRenderer {
           var8 = this.field_w;
           var3 = var8;
           if (param0 <= 67) {
-            var7 = (on) null;
-            this.a(false, (byte) -94, (on) null);
+            var7 = (StatefulWidgetRenderer) null;
+            this.copyRendererStylesTo(false, (byte) -94, (StatefulWidgetRenderer) null);
           }
           for (var4 = 0; var8.length > var4; var4++) {
             var5 = var8[var4];
@@ -52,21 +52,21 @@ final class on extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(boolean param0, byte param1, on param2) {
+    private final void copyRendererStylesTo(boolean param0, byte param1, StatefulWidgetRenderer param2) {
         int var4_int = 0;
-        nb dupTemp$0 = null;
-        nb stackIn_10_0 = null;
-        nb stackIn_11_1 = null;
+        WidgetAppearance dupTemp$0 = null;
+        WidgetAppearance stackIn_10_0 = null;
+        WidgetAppearance stackIn_11_1 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        nb var5 = null;
-        nb var6 = null;
+        WidgetAppearance var5 = null;
+        WidgetAppearance var6 = null;
         int var7 = 0;
-        nb var6Lifetime1;
-        nb var6Lifetime2;
+        WidgetAppearance var6Lifetime1;
+        WidgetAppearance var6Lifetime2;
         var7 = MinerDisturbance.field_ab;
         try {
           super.copyStyleTo(-3, param2);
@@ -87,11 +87,11 @@ final class on extends DefaultTextWidgetRenderer {
               if (var6Lifetime2 != null) {
                 stackIn_11_1 = var6Lifetime2;
               } else {
-                dupTemp$0 = new nb();
+                dupTemp$0 = new WidgetAppearance();
                 param2.field_w[var4_int] = dupTemp$0;
                 stackIn_11_1 = dupTemp$0;
               }
-              ((nb) (Object) stackIn_10_0).a(stackIn_11_1, (byte) -123);
+              ((WidgetAppearance) (Object) stackIn_10_0).copyAppearanceTo(stackIn_11_1, (byte) -123);
             } else {
               param2.field_w[var4_int] = null;
             }
@@ -111,13 +111,13 @@ final class on extends DefaultTextWidgetRenderer {
         }
     }
 
-    public on() {
-        this.field_w = new nb[6];
-        this.field_y = new nb();
-        nb dupTemp$0 = new nb();
+    public StatefulWidgetRenderer() {
+        this.field_w = new WidgetAppearance[6];
+        this.field_y = new WidgetAppearance();
+        WidgetAppearance dupTemp$0 = new WidgetAppearance();
         this.field_w[0] = dupTemp$0;
-        nb var1 = dupTemp$0;
-        var1.b(-1);
+        WidgetAppearance var1 = dupTemp$0;
+        var1.resetAppearance(-1);
     }
 
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {
@@ -127,13 +127,13 @@ final class on extends DefaultTextWidgetRenderer {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        nb var7 = null;
-        nb var9 = null;
+        WidgetAppearance var7 = null;
+        WidgetAppearance var9 = null;
         InteractiveWidget var10 = null;
-        nb var11 = null;
-        nb var12 = null;
-        nb var13 = null;
-        nb var14 = null;
+        WidgetAppearance var11 = null;
+        WidgetAppearance var12 = null;
+        WidgetAppearance var13 = null;
+        WidgetAppearance var14 = null;
         try {
           if (!(param2 instanceof InteractiveWidget)) {
             stackIn_3_0 = null;
@@ -143,30 +143,30 @@ final class on extends DefaultTextWidgetRenderer {
           var10 = (InteractiveWidget) (stackIn_3_0);
           ResizableModalDialog.a(param2.field_t + param3, param2.field_u + param1, (byte) 8, param2.field_u + param1 + param2.field_v, param3 + param2.field_t + param2.field_q);
           if (param0 != 12088) {
-            this.field_y = (nb) null;
+            this.field_y = (WidgetAppearance) null;
           }
           if (var10 != null) {
             param4 = param4 & var10.field_E;
           }
           var7 = this.field_w[0];
-          this.field_y.b(-1);
-          var7.a(param0 ^ 6185, param2, this, this.field_y, param3, param1);
+          this.field_y.resetAppearance(-1);
+          var7.applyAppearanceOverrides(param0 ^ 6185, param2, this, this.field_y, param3, param1);
           if (var10 != null) {
             if (var10.field_H) {
               var11 = this.field_w[1];
               if (var11 != null) {
-                var11.a(14097, param2, this, this.field_y, param3, param1);
+                var11.applyAppearanceOverrides(14097, param2, this, this.field_y, param3, param1);
               }
             }
             if (var10.field_x) {
               var12 = this.field_w[3];
               if (var10.field_w != 0 &&
                 var12 != null) {
-                var12.a(14097, param2, this, this.field_y, param3, param1);
+                var12.applyAppearanceOverrides(14097, param2, this, this.field_y, param3, param1);
               } else {
                 var9 = this.field_w[2];
                 if (var9 != null) {
-                  var9.a(14097, param2, this, this.field_y, param3, param1);
+                  var9.applyAppearanceOverrides(14097, param2, this, this.field_y, param3, param1);
                 }
               }
             }
@@ -174,16 +174,16 @@ final class on extends DefaultTextWidgetRenderer {
           if (param2.isFocused(param0 - 12188)) {
             var13 = this.field_w[5];
             if (var13 != null) {
-              var13.a(14097, param2, this, this.field_y, param3, param1);
+              var13.applyAppearanceOverrides(14097, param2, this, this.field_y, param3, param1);
             }
           }
           if (!param4) {
             var14 = this.field_w[4];
             if (var14 != null) {
-              var14.a(param0 + 2009, param2, this, this.field_y, param3, param1);
+              var14.applyAppearanceOverrides(param0 + 2009, param2, this, this.field_y, param3, param1);
             }
           }
-          this.field_y.a(param1, param2, this, param3, 100);
+          this.field_y.drawWidgetAppearance(param1, param2, this, param3, 100);
           PlaceEffluviumOreEditorTool.b(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -200,12 +200,12 @@ final class on extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(int param0, Sprite[] param1, byte param2) {
+    final void setFrameSpritesForState(int param0, Sprite[] param1, byte param2) {
         int var4_int = 0;
         try {
           var4_int = param0;
           if (this.field_w[var4_int] == null) {
-            this.field_w[var4_int] = new nb();
+            this.field_w[var4_int] = new WidgetAppearance();
           }
           if (param2 != 24) {
             field_z = (String) null;
@@ -216,12 +216,12 @@ final class on extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(Sprite[] param0, boolean param1) {
+    final void setFrameSpritesForAllStates(Sprite[] param0, boolean param1) {
         int var4 = 0;
-        nb[] var3 = null;
-        nb var5 = null;
+        WidgetAppearance[] var3 = null;
+        WidgetAppearance var5 = null;
         int var6 = 0;
-        nb[] var7 = null;
+        WidgetAppearance[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -266,23 +266,23 @@ final class on extends DefaultTextWidgetRenderer {
         }
     }
 
-    final nb a(byte param0, int param1) {
-        nb dupTemp$0 = null;
+    final WidgetAppearance createStateAppearance(byte param0, int param1) {
+        WidgetAppearance dupTemp$0 = null;
         if (param0 < -96) {
-          dupTemp$0 = new nb();
+          dupTemp$0 = new WidgetAppearance();
           this.field_w[param1] = dupTemp$0;
           return dupTemp$0;
         }
-        on.clearDeclaredStaticReferences(-8);
-        nb dupTemp$1 = new nb();
+        StatefulWidgetRenderer.clearDeclaredStaticReferences(-8);
+        WidgetAppearance dupTemp$1 = new WidgetAppearance();
         this.field_w[param1] = dupTemp$1;
         return dupTemp$1;
     }
 
-    on(on param0, boolean param1) {
+    StatefulWidgetRenderer(StatefulWidgetRenderer param0, boolean param1) {
         this();
         try {
-          param0.a(param1, (byte) 36, this);
+          param0.copyRendererStylesTo(param1, (byte) 36, this);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "on.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

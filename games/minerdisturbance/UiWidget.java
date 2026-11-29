@@ -324,7 +324,7 @@ class UiWidget extends IntrusiveNode {
                 this.blur(4966);
               }
               if (CipherPacketBuffer.field_B == 0 &&
-                nb.field_f != 0) {
+                WidgetAppearance.field_f != 0) {
                 this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
                 var8 = PcmOutputWorker.field_d;
                 if (var8 != null) {
@@ -346,15 +346,15 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               if (CipherPacketBuffer.field_B != 0) {
-                nb.field_f = CipherPacketBuffer.field_B;
+                WidgetAppearance.field_f = CipherPacketBuffer.field_B;
                 if (param3 != 0) {
                   return true;
                 }
                 IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                 return param0;
               }
-              if (nb.field_f == 0) {
-                nb.field_f = CipherPacketBuffer.field_B;
+              if (WidgetAppearance.field_f == 0) {
+                WidgetAppearance.field_f = CipherPacketBuffer.field_B;
                 if (param3 != 0) {
                   return true;
                 }
@@ -369,7 +369,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 PcmOutputWorker.field_d = null;
               }
-              nb.field_f = CipherPacketBuffer.field_B;
+              WidgetAppearance.field_f = CipherPacketBuffer.field_B;
               if (param3 != 0) {
                 return true;
               }
@@ -389,11 +389,11 @@ class UiWidget extends IntrusiveNode {
               if (var5 != 0) {
                 this.blur(4966);
                 if (CipherPacketBuffer.field_B == 0 &&
-                  nb.field_f != 0) {
+                  WidgetAppearance.field_f != 0) {
                   this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
                   var10 = PcmOutputWorker.field_d;
                   if (var10 == null) {
-                    nb.field_f = CipherPacketBuffer.field_B;
+                    WidgetAppearance.field_f = CipherPacketBuffer.field_B;
                     if (param3 != 0) {
                       return true;
                     }
@@ -402,7 +402,7 @@ class UiWidget extends IntrusiveNode {
                   }
                   if (!(var10.field_y instanceof WidgetDropListener)) {
                     PcmOutputWorker.field_d = null;
-                    nb.field_f = CipherPacketBuffer.field_B;
+                    WidgetAppearance.field_f = CipherPacketBuffer.field_B;
                     if (param3 != 0) {
                       return true;
                     }
@@ -411,14 +411,14 @@ class UiWidget extends IntrusiveNode {
                   }
                   ((WidgetDropListener) (var10.field_y)).widgetDropped(27055, (DropTargetWidgetContainer) null, var10);
                   PcmOutputWorker.field_d = null;
-                  nb.field_f = CipherPacketBuffer.field_B;
+                  WidgetAppearance.field_f = CipherPacketBuffer.field_B;
                   if (param3 != 0) {
                     return true;
                   }
                   IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                   return param0;
                 }
-                nb.field_f = CipherPacketBuffer.field_B;
+                WidgetAppearance.field_f = CipherPacketBuffer.field_B;
                 if (param3 != 0) {
                   return true;
                 }
@@ -428,7 +428,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (CipherPacketBuffer.field_B == 0 &&
-            nb.field_f != 0) {
+            WidgetAppearance.field_f != 0) {
             this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
             var11 = PcmOutputWorker.field_d;
             if (var11 != null) {
@@ -437,7 +437,7 @@ class UiWidget extends IntrusiveNode {
               }
               PcmOutputWorker.field_d = null;
             }
-            nb.field_f = CipherPacketBuffer.field_B;
+            WidgetAppearance.field_f = CipherPacketBuffer.field_B;
             if (param3 != 0) {
               return true;
             }
@@ -445,7 +445,7 @@ class UiWidget extends IntrusiveNode {
             return param0;
           }
         }
-        nb.field_f = CipherPacketBuffer.field_B;
+        WidgetAppearance.field_f = CipherPacketBuffer.field_B;
         if (param3 != 0) {
           return true;
         }

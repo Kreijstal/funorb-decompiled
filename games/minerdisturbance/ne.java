@@ -92,7 +92,7 @@ final class ne extends InteractiveWidget {
     }
 
     final static void playMineSound(int param0, int param1) {
-        ConfirmedEmailAvailabilityValidator.playMineSoundWithPan(128, param0, oc.field_f, 4);
+        ConfirmedEmailAvailabilityValidator.playMineSoundWithPan(128, param0, EmailLoginCredentials.field_f, 4);
         int var2 = 45 % ((-17 - param1) / 46);
     }
 

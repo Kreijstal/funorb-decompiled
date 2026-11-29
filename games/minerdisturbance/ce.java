@@ -121,16 +121,16 @@ final class ce {
     final static void a(int param0) {
         int[] var2 = new int[]{14, 1, 5, 6, 12, 2, 3, 4};
         int[] var1 = var2;
-        nb.field_i[4] = new MineMenuPage(4, var1, 10, 200, kb.field_c == 2 ? 350 : 320, 270, 270 / var2.length, true, 1);
+        WidgetAppearance.field_i[4] = new MineMenuPage(4, var1, 10, 200, kb.field_c == 2 ? 350 : 320, 270, 270 / var2.length, true, 1);
         int[] var3 = new int[]{13, 1, 19, 5, 6, 12, 3, 17};
         var1 = var3;
-        nb.field_i[0] = new MineMenuPage(0, var1, 10, 180, 320, 280, 280 / var3.length, true, 1);
+        WidgetAppearance.field_i[0] = new MineMenuPage(0, var1, 10, 180, 320, 280, 280 / var3.length, true, 1);
         int[] var4 = new int[]{21, 20, 0};
         var1 = var4;
-        nb.field_i[9] = new MineMenuPage(9, var1, 10, 356, 390, 340, 110 / var4.length, true, 1);
+        WidgetAppearance.field_i[9] = new MineMenuPage(9, var1, 10, 356, 390, 340, 110 / var4.length, true, 1);
         int[] var5 = new int[]{7, 8, 9, 0, 25};
         var1 = var5;
-        nb.field_i[2] = new MineMenuPage(2, var1, 320, 372, 640, param0, 600 / (var5.length - 2), false, 1);
+        WidgetAppearance.field_i[2] = new MineMenuPage(2, var1, 320, 372, 640, param0, 600 / (var5.length - 2), false, 1);
     }
 
     final static int a(int param0, int param1, int param2) {

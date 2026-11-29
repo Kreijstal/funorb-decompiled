@@ -65,7 +65,7 @@ final class ge {
         field_h = null;
     }
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont buildDecodedCoverageBitmapFont(byte[] param0, int param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CoverageBitmapFont stackIn_6_0 = null;
@@ -80,8 +80,8 @@ final class ge {
           if (param1 != -569) {
             field_d = (String) null;
           }
-          var2 = new CoverageBitmapFont(param0, bg.field_d, oc.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
-          ec.a((byte) -111);
+          var2 = new CoverageBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
+          LoginCredentialKind.a((byte) -111);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

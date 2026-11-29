@@ -21,9 +21,9 @@ final class jf {
         fh.field_a = jn.a("jagex_logo_grey", param2 - 29571, "commonui", param0);
         FullscreenNoticeType.field_a = td.a("button", param0, "commonui", (byte) 109);
         AccountServiceResult.field_g = md.a("validation", param0, 10, "commonui");
-        sl.field_q = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo12", param0));
-        FinishEditingAction.field_d = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo14", param0));
-        Bzip2State.field_g = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo14bold", param0));
+        sl.field_q = (BitmapFont) ((Object) EmailLoginCredentials.a(param3, (byte) 125, "commonui", "arezzo12", param0));
+        FinishEditingAction.field_d = (BitmapFont) ((Object) EmailLoginCredentials.a(param3, (byte) 125, "commonui", "arezzo14", param0));
+        Bzip2State.field_g = (BitmapFont) ((Object) EmailLoginCredentials.a(param3, (byte) 125, "commonui", "arezzo14bold", param0));
         Sprite var17 = new Sprite(param1.getFileByName("", param2 ^ 18, "button.gif"), (java.awt.Component) ((Object) ef.field_c));
         pb.a("commonui", param0, "dropdown", (byte) -77);
         IndexedSprite[] var5 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("screen_options", "commonui", param0, 1);
@@ -46,7 +46,7 @@ final class jf {
           var14 = var6[var9];
           IndexedSprite[] var10 = var14;
           for (var11_int = 0; var14.length > var11_int; var11_int++) {
-            var14[var11_int] = AwtRasterBuffer.a(var5[var9], (byte) -114, var19[var11_int]);
+            var14[var11_int] = AwtRasterBuffer.copyIndexedSpriteWithPalette(var5[var9], (byte) -114, var19[var11_int]);
           }
         }
         var9Lifetime1 = var17.field_C;

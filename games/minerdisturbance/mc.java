@@ -182,7 +182,7 @@ final class mc {
           }
         } else {
           if (-4 != param2) {
-            param2 = nb.field_g[ah.field_f][param2];
+            param2 = WidgetAppearance.field_g[ah.field_f][param2];
           } else {
             stackIn_80_0 = !(sc.field_b);
             sc.field_b = stackIn_80_0;
@@ -676,7 +676,7 @@ final class mc {
           }
           if (97 == lj.field_t) {
             var12Lifetime2 = 1;
-            if (this.field_a < -1 + nb.field_g[ah.field_f].length &&
+            if (this.field_a < -1 + WidgetAppearance.field_g[ah.field_f].length &&
               -2 < this.field_a) {
               this.field_a = this.field_a + 1;
             } else {
@@ -691,13 +691,13 @@ final class mc {
           }
           if (99 == lj.field_t) {
             if (this.field_a >= 0 &&
-              5 < -this.field_a + nb.field_g[ah.field_f].length) {
+              5 < -this.field_a + WidgetAppearance.field_g[ah.field_f].length) {
               this.field_a = this.field_a + 5;
-              if (!(this.field_a < nb.field_g[ah.field_f].length - 1)) {
-                this.field_a = nb.field_g[ah.field_f].length - 1;
+              if (!(this.field_a < WidgetAppearance.field_g[ah.field_f].length - 1)) {
+                this.field_a = WidgetAppearance.field_g[ah.field_f].length - 1;
               }
             } else if (this.field_a >= 0 &&
-              -this.field_a + nb.field_g[ah.field_f].length <= 5) {
+              -this.field_a + WidgetAppearance.field_g[ah.field_f].length <= 5) {
               this.field_l = this.field_a;
               this.field_a = -2;
             } else {
@@ -900,7 +900,7 @@ final class mc {
             if (var21 >= 21) {
               break;
             }
-            var9_intLifetime1 = nb.field_g[ah.field_f][var21];
+            var9_intLifetime1 = WidgetAppearance.field_g[ah.field_f][var21];
             var10Lifetime1 = this.field_g[var9_intLifetime1];
             var11Lifetime1 = this.field_p[var9_intLifetime1];
             var12 = var11Lifetime1 + var3Lifetime1;
@@ -1043,8 +1043,8 @@ final class mc {
         if (this.field_v == 0) {
           var12 = -1;
           if (this.field_a >= 0 &&
-            nb.field_g[ah.field_f].length > this.field_a) {
-            var12 = nb.field_g[ah.field_f][this.field_a];
+            WidgetAppearance.field_g[ah.field_f].length > this.field_a) {
+            var12 = WidgetAppearance.field_g[ah.field_f][this.field_a];
           }
           var13 = null;
           if (6 == var12) {
@@ -1118,7 +1118,7 @@ final class mc {
                                     }
                                   } else {
                                     RichTextWidget.field_K[12].drawOpaque(487, 326);
-                                    var13_ref = hh.field_c;
+                                    var13_ref = IntrusiveDequeCursor.field_c;
                                   }
                                 }
                               } else {

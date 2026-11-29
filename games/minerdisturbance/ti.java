@@ -97,8 +97,8 @@ final class ti extends InteractiveWidget {
         for (var4_int = param0; var1 > var4_int; var4_int++) {
           var3[var4_int] = af.field_p[c.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        Sprite var4 = new Sprite(pf.field_c, wd.field_a, bg.field_d[0], oc.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var3);
-        ec.a((byte) -106);
+        Sprite var4 = new Sprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var3);
+        LoginCredentialKind.a((byte) -106);
         return var4;
     }
 

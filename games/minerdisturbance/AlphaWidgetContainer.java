@@ -45,7 +45,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var13Lifetime1;
         var19 = MinerDisturbance.field_ab;
         try {
-          pc.field_g = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          EncodedNameLoginCredentials.field_g = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = CenterCameraOnMinerAction.field_b.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -57,17 +57,17 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var5 = var4_ref_pb.field_H + var4_ref_pb.field_v >> 1;
             var6 = var4_ref_pb.field_h + var4_ref_pb.field_l >> 1;
             var7 = var4_ref_pb.field_J + var4_ref_pb.field_j >> 1;
-            var8 = pc.field_g[9] >> 2;
-            var9 = pc.field_g[10] >> 2;
-            var10_int = pc.field_g[11] >> 2;
+            var8 = EncodedNameLoginCredentials.field_g[9] >> 2;
+            var9 = EncodedNameLoginCredentials.field_g[10] >> 2;
+            var10_int = EncodedNameLoginCredentials.field_g[11] >> 2;
             var11 = var8 * PlaceEffluviumOreEditorTool.field_d[3] - (-(var9 * PlaceEffluviumOreEditorTool.field_d[4]) - var10_int * PlaceEffluviumOreEditorTool.field_d[5]) >> 14;
             var12 = var10_int * PlaceEffluviumOreEditorTool.field_d[8] + var9 * PlaceEffluviumOreEditorTool.field_d[7] + PlaceEffluviumOreEditorTool.field_d[6] * var8 >> 14;
             var13 = PlaceEffluviumOreEditorTool.field_d[9] * var8 - (-(PlaceEffluviumOreEditorTool.field_d[10] * var9) - var10_int * PlaceEffluviumOreEditorTool.field_d[11]) >> 14;
             var2[var3] = var13 * var7 + var11 * var5 + var6 * var12 >> 16;
           }
-          var3Lifetime1 = pc.field_g[9] >> 8;
-          var4 = pc.field_g[10] >> 8;
-          var5Lifetime1 = pc.field_g[11] >> 8;
+          var3Lifetime1 = EncodedNameLoginCredentials.field_g[9] >> 8;
+          var4 = EncodedNameLoginCredentials.field_g[10] >> 8;
+          var5Lifetime1 = EncodedNameLoginCredentials.field_g[11] >> 8;
           var6Lifetime1 = mn.field_x << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = DiskCacheWorker.sampleFixedPointSine(var6Lifetime1, (byte) -128) >> 8;
@@ -106,7 +106,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             for (var18 = 0; var18 < 3; var18++) {
               PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + pa.field_b[var15][var18];
             }
-            tm.a(var17, -363953584, pc.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
+            tm.a(var17, -363953584, EncodedNameLoginCredentials.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
             sl.a(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);
             var15++;
           }

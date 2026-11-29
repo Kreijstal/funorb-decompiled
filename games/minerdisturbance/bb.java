@@ -79,7 +79,7 @@ final class bb {
           if (param2 > -92) {
             field_a = (IntrusiveDeque) null;
           }
-          stackIn_3_0 = bl.a(var5, param1, (byte) -79, var4_int);
+          stackIn_3_0 = CacheValueEntry.a(var5, param1, (byte) -79, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

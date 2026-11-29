@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-abstract class bl extends DualLinkNode {
+abstract class CacheValueEntry extends DualLinkNode {
     static String field_u;
     int field_y;
     static Sprite field_x;
@@ -48,7 +48,7 @@ abstract class bl extends DualLinkNode {
               }
             }
             if (!param0) {
-              bl.clearStaticReferences((byte) 56);
+              CacheValueEntry.clearStaticReferences((byte) 56);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
@@ -63,9 +63,9 @@ abstract class bl extends DualLinkNode {
         }
     }
 
-    abstract boolean h(int param0);
+    abstract boolean isWeaklyRetained(int param0);
 
-    abstract Object f(int param0);
+    abstract Object getCachedValue(int param0);
 
     final static boolean g(int param0) {
         if (IsaacRandom.field_i < param0) {
@@ -235,7 +235,7 @@ abstract class bl extends DualLinkNode {
         field_x = null;
     }
 
-    bl(int param0) {
+    CacheValueEntry(int param0) {
         this.field_y = param0;
     }
 

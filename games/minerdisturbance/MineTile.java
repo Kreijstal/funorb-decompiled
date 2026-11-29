@@ -1093,7 +1093,7 @@ final class MineTile {
             for (var9 = var5 - var6; var9 < 640; var9 = var9 + PlaceWalrusEditorTool.field_c[0].field_x) {
               incrementValue$1 = var4;
               var4++;
-              nb.field_a[field_K[incrementValue$1 % field_K.length]].drawScaled(var9, var3 + var8 * 2, (int)((double)var6 * 0.8), (int)((double)var7 * 0.8));
+              WidgetAppearance.field_a[field_K[incrementValue$1 % field_K.length]].drawScaled(var9, var3 + var8 * 2, (int)((double)var6 * 0.8), (int)((double)var7 * 0.8));
             }
             return;
           }
@@ -1171,10 +1171,10 @@ final class MineTile {
                 var7 = ProgressMessageDialog.field_tb[PlaceGoldOreEditorTool.field_c];
               } else {
                 if (!(PlaceGoldOreEditorTool.field_c >= 0) ||
-                  !(PlaceGoldOreEditorTool.field_c < pc.field_f.length)) {
+                  !(PlaceGoldOreEditorTool.field_c < EncodedNameLoginCredentials.field_f.length)) {
                   PlaceGoldOreEditorTool.field_c = 0;
                 }
-                var7 = pc.field_f[PlaceGoldOreEditorTool.field_c];
+                var7 = EncodedNameLoginCredentials.field_f[PlaceGoldOreEditorTool.field_c];
               }
             }
           } else {

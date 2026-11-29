@@ -211,7 +211,7 @@ final class MineMenuPage {
                                                       if (!(!this.field_o.isActivationRequested((byte) -45))) {
                                                         MusicPatchEnvelope.a((byte) 73);
                                                         try {
-                                                          SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.c(param0 - 555));
+                                                          SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.getActiveApplet(param0 - 555));
                                                         } catch (java.lang.Exception decompiledCaughtParameter0) {
                                                           decompiledCaughtException = decompiledCaughtParameter0;
                                                           var5_ref_Exception = (Exception) (Object) decompiledCaughtException;
@@ -239,12 +239,12 @@ final class MineMenuPage {
                                                             }
                                                             var6 = nk.field_w - (var5 + 134);
                                                             if (var6 <= 0) {
-                                                              oc.field_f = 0;
+                                                              EmailLoginCredentials.field_f = 0;
                                                             } else {
                                                               if (144 <= var6) {
-                                                                oc.field_f = 256;
+                                                                EmailLoginCredentials.field_f = 256;
                                                               } else {
-                                                                oc.field_f = var6 * 256 / 144;
+                                                                EmailLoginCredentials.field_f = var6 * 256 / 144;
                                                               }
                                                             }
                                                           }
@@ -1451,7 +1451,7 @@ final class MineMenuPage {
             if ((!param1 ||
               var17 == 0) && (!param1 ||
               var18 != 0)) {
-              var16_ref_ea = bl.field_w;
+              var16_ref_ea = CacheValueEntry.field_w;
               break regionExit1;
             }
             var16_ref_ea = h.field_c;
@@ -1462,7 +1462,7 @@ final class MineMenuPage {
             if ((!param1 ||
               var18 == 0) && (!param1 ||
               var17 != 0)) {
-              var16_ref_ea = bl.field_w;
+              var16_ref_ea = CacheValueEntry.field_w;
               break regionExit2;
             }
             var16_ref_ea = h.field_c;
@@ -1532,7 +1532,7 @@ final class MineMenuPage {
           SoftwareRasterizer.drawHorizontalLine(var17Lifetime2 + var10, 30 + var11, 144, 1);
           SoftwareRasterizer.fillRectangle(var17Lifetime2 + var10, 23 + var11, 144, 7, var15Lifetime4);
           SoftwareRasterizer.drawHorizontalLine(var10 + var17Lifetime2, var11 + 22, 144, 1);
-          var18Lifetime2 = -2 + (144 * oc.field_f / 256 + var17Lifetime2) + var10;
+          var18Lifetime2 = -2 + (144 * EmailLoginCredentials.field_f / 256 + var17Lifetime2) + var10;
           SoftwareRasterizer.drawRectangleOutline(-1 + var18Lifetime2, 18 + var11, 6, 18, 1);
           SoftwareRasterizer.fillRectangle(var18Lifetime2, var11 + 19, 4, 16, var15Lifetime4);
         }
@@ -1789,7 +1789,7 @@ final class MineMenuPage {
           var7 = 0;
         }
         if (param2 == 0) {
-          on.field_x.draw(640 + (-(on.field_x.field_x >> 1) + (320 + (-param0 - 640)) + var7), 6);
+          StatefulWidgetRenderer.field_x.draw(640 + (-(StatefulWidgetRenderer.field_x.field_x >> 1) + (320 + (-param0 - 640)) + var7), 6);
         } else {
           if (param2 == 2) {
             PlaceSnowEditorTool.field_e.draw(var7 + 640 + (-(PlaceSnowEditorTool.field_e.field_x >> 1) - param0 - 320), 6);
@@ -2086,7 +2086,7 @@ final class MineMenuPage {
     private final void a(int param0, int param1) {
         int var3 = this.field_e;
         int var4 = var3 + (-param1 + 755);
-        on.field_x.draw(var3 + (-param1 + 640 + (320 - (on.field_x.field_x >> 1))), 15);
+        StatefulWidgetRenderer.field_x.draw(var3 + (-param1 + 640 + (320 - (StatefulWidgetRenderer.field_x.field_x >> 1))), 15);
         ArchiveIndex.a(param0, 235, var4, 410, (byte) 113, IndexedSpriteState.field_d);
         String var5 = ae.field_b;
         int var6 = 176 + pk.field_b.field_I;

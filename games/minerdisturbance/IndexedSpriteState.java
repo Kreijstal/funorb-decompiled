@@ -18,7 +18,7 @@ abstract class IndexedSpriteState {
     abstract void draw(int param0, int param1);
 
     final static void a(int param0) {
-        on.field_t = new IntrusiveDeque();
+        StatefulWidgetRenderer.field_t = new IntrusiveDeque();
         if (param0 >= -35) {
           field_l = -104;
         }

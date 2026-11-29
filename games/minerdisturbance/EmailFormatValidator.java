@@ -15,7 +15,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(param1, 5) == CsvAndClientPacketSupport.field_d) {
-            stackIn_3_0 = hn.field_d;
+            stackIn_3_0 = LoginCredentials.field_d;
             return stackIn_3_0;
           }
           var3_int = 9 % ((49 - param0) / 56);
@@ -83,11 +83,11 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (!pb.field_r.tryLoadGroupByName(false, "commonui")) {
           return mb.field_a + " - " + pb.field_r.getGroupLoadPercentByName("commonui", -121) + "%";
         }
-        if (!oh.field_C.ensureIndexLoaded((byte) 85)) {
+        if (!StrongCacheValueEntry.field_C.ensureIndexLoaded((byte) 85)) {
           return FullscreenFocusCanvas.field_e;
         }
-        if (!oh.field_C.tryLoadAllGroups(-1)) {
-          return ec.field_f + " - " + oh.field_C.getArchiveLoadPercent(-14858) + "%";
+        if (!StrongCacheValueEntry.field_C.tryLoadAllGroups(-1)) {
+          return LoginCredentialKind.field_f + " - " + StrongCacheValueEntry.field_C.getArchiveLoadPercent(-14858) + "%";
         }
         if (param0 == -22962) {
           return nj.field_d;

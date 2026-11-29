@@ -54,7 +54,7 @@ final class ii {
         int var4 = MinerDisturbance.field_ab;
         Sprite var1 = new Sprite(540, 140);
         ArchiveProvider.a(var1, 127);
-        dj.a();
+        dj.syncProjectionToRasterClip();
         SoftwareRasterizer.clearRaster();
         mn.field_x = 0;
         AlphaWidgetContainer.o(param0 - 1236579268);

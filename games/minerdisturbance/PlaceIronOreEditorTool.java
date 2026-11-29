@@ -150,13 +150,13 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
             if (GuestPlayConfirmationForm.field_Q == cm.field_p) {
               if (param4) {
                 var10 = (String) null;
-                PlaceGoldOreEditorTool.field_d = qg.a(ne.field_Q, param5, 0, (String) null, false);
+                PlaceGoldOreEditorTool.field_d = qg.createLoginCredentials(ne.field_Q, param5, 0, (String) null, false);
               } else {
-                PlaceGoldOreEditorTool.field_d = sl.a((byte) 86, param3, param5, false);
+                PlaceGoldOreEditorTool.field_d = sl.createLoginCredentialsFromText((byte) 86, param3, param5, false);
               }
               sn.field_c.position = 0;
               sn.field_c.writeByte(14, 25564);
-              sn.field_c.writeByte(PlaceGoldOreEditorTool.field_d.b(0).field_a, 25564);
+              sn.field_c.writeByte(PlaceGoldOreEditorTool.field_d.getCredentialKind(0).field_a, 25564);
               ArchiveSourceManager.a((byte) -104, -1);
               GuestPlayConfirmationForm.field_Q = ra.field_c;
             }
@@ -239,28 +239,28 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               in.field_b = LoginPanel.a(-95, var12);
               a.field_d = kj.field_a.readUnsignedByte((byte) -54);
               GuestPlayConfirmationForm.field_Q = pb.field_c;
-              if (PlaceGoldOreEditorTool.field_d.b(0) == hk.field_i) {
-                ak.field_b.rememberLoginMethod(RichTextLayout.c(-122), 447616545);
+              if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == hk.field_i) {
+                ak.field_b.rememberLoginMethod(RichTextLayout.getActiveApplet(-122), 447616545);
               } else {
-                if (PlaceGoldOreEditorTool.field_d.b(0) == kl.field_a) {
-                  hj.field_e.rememberLoginMethod(RichTextLayout.c(-116), 447616545);
+                if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == kl.field_a) {
+                  hj.field_e.rememberLoginMethod(RichTextLayout.getActiveApplet(-116), 447616545);
                 }
               }
               FrameTimer.field_c = false;
               if (var11 != null) {
-                nc.writeAppletSettingsCookie(RichTextLayout.c(-93), var11, (byte) 78);
+                nc.writeAppletSettingsCookie(RichTextLayout.getActiveApplet(-93), var11, (byte) 78);
               }
               if (0 >= PlaceMythEditorTool.field_a &&
                 !fa.field_b) {
                 try {
-                  JavaScriptBridge.callWithoutArguments((byte) 18, "unzap", RichTextLayout.c(-96));
+                  JavaScriptBridge.callWithoutArguments((byte) 18, "unzap", RichTextLayout.getActiveApplet(-96));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", RichTextLayout.c(-111), 16715, new Object[]{oh.decodeBase37DisplayName(ne.field_Q, 95)});
+                  JavaScriptBridge.callWithArguments("zap", RichTextLayout.getActiveApplet(-111), 16715, new Object[]{StrongCacheValueEntry.decodeBase37DisplayName(ne.field_Q, 95)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

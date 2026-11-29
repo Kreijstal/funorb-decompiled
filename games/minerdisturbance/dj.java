@@ -12,20 +12,20 @@ final class dj {
     private static int[] field_h;
     static int field_f;
 
-    private final static void b() {
+    private final static void centerProjection() {
         field_d = field_b / 2;
         field_c = field_f / 2;
     }
 
-    final static void a() {
-        dj.a(SoftwareRasterizer.field_a, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, SoftwareRasterizer.field_e);
+    final static void syncProjectionToRasterClip() {
+        dj.setProjectionViewportBounds(SoftwareRasterizer.field_a, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, SoftwareRasterizer.field_e);
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setProjectionViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_b = param2 - param0;
         field_f = param3 - param1;
-        dj.b();
+        dj.centerProjection();
         if (field_a.length < field_f) {
           field_a = new int[ab.roundUpPowerOfTwo(field_f, 15952)];
         }

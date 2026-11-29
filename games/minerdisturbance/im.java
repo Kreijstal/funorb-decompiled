@@ -210,7 +210,7 @@ final class im {
           sc.field_d = var17.readUnsignedShort(-120);
           ClientException.field_b = new byte[sc.field_d][];
           ContentTransitionDialog.field_gb = new boolean[sc.field_d];
-          oc.field_e = new int[sc.field_d];
+          EmailLoginCredentials.field_e = new int[sc.field_d];
           bg.field_d = new int[sc.field_d];
           MusicPatchEnvelope.field_e = new int[sc.field_d];
           qk.field_b = new int[sc.field_d];
@@ -223,7 +223,7 @@ final class im {
             bg.field_d[var4] = var16.readUnsignedShort(-89);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < sc.field_d; var4Lifetime1++) {
-            oc.field_e[var4Lifetime1] = var17.readUnsignedShort(-43);
+            EmailLoginCredentials.field_e[var4Lifetime1] = var17.readUnsignedShort(-43);
           }
           if (param0 > -4) {
             field_a = (id[]) null;

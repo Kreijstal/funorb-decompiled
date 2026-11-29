@@ -78,7 +78,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           ProxySocketConnector.field_l = MembershipExpansionPanel.field_p;
           if (param3 == 255) {
             stackIn_7_0 = !(BufferedRandomAccessFile.field_j >= 13);
-            DisplayMode.field_g = hn.createAccountSuccessResult(stackIn_7_0, (byte) 105);
+            DisplayMode.field_g = LoginCredentials.createAccountSuccessResult(stackIn_7_0, (byte) 105);
             return;
           }
           if (100 > param3) {

@@ -55,10 +55,10 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
           if (!pb.field_r.tryLoadGroupByName(false, "commonui")) {
             return 60;
           }
-          if (!oh.field_C.ensureIndexLoaded((byte) 94)) {
+          if (!StrongCacheValueEntry.field_C.ensureIndexLoaded((byte) 94)) {
             return 70;
           }
-          if (oh.field_C.tryLoadAllGroups(-1)) {
+          if (StrongCacheValueEntry.field_C.tryLoadAllGroups(-1)) {
             return 100;
           }
           return 80;
@@ -86,10 +86,10 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
         if (!pb.field_r.tryLoadGroupByName(false, "commonui")) {
           return 80;
         }
-        if (!oh.field_C.ensureIndexLoaded((byte) 115)) {
+        if (!StrongCacheValueEntry.field_C.ensureIndexLoaded((byte) 115)) {
           return 82;
         }
-        if (oh.field_C.tryLoadAllGroups(-1)) {
+        if (StrongCacheValueEntry.field_C.tryLoadAllGroups(-1)) {
           return 100;
         }
         return 86;

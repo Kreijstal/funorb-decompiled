@@ -14,7 +14,7 @@ final class IntHashTable {
         if (null != nd.field_f) {
           return (java.awt.Container) ((Object) nd.field_f);
         }
-        return (java.awt.Container) ((Object) RichTextLayout.c(-74));
+        return (java.awt.Container) ((Object) RichTextLayout.getActiveApplet(-74));
     }
 
     final static PcmStreamMixer a(int param0) {
@@ -55,7 +55,7 @@ final class IntHashTable {
               if (wi.field_C) {
                 param1 = oa.substituteIndexedPlaceholders((byte) -93, UiWidget.field_r, new String[]{param1});
               }
-              if (oh.field_F) {
+              if (StrongCacheValueEntry.field_F) {
                 param1 = MatchingFieldValidator.field_j;
               }
               sj.field_h.showResult(param1, param2, (byte) -115);

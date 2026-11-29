@@ -401,7 +401,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(170, var3, PlaceEffluviumOreEditorTool.field_c, this.field_J, -2791);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, MidiPcmStream.field_E, var3, this.field_O, -100, DirectByteStorage.field_d));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, SpriteState.field_w, var3, this.field_I, -100, PcmResampler.field_c));
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(oc.field_j, this.field_Q, 170, var3, 105);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(EmailLoginCredentials.field_j, this.field_Q, 170, var3, 105);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_v - 90, 25, this.field_V, true, -120 + this.field_v, 5, sl.field_q, 11579568, mc.field_x);
         this.addChild(-1, var4);
         var3 = var3 + var4.field_q;
@@ -485,7 +485,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var1_int = lj.field_p;
           var2 = 0;
           if (ti.field_M == 2) {
-            var3_long = sf.correctedCurrentTimeMillis((byte) 121) - tl.field_o;
+            var3_long = sf.correctedCurrentTimeMillis((byte) 121) - AlternateEncodedNameLoginCredentials.field_o;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;

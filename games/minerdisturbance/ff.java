@@ -16,7 +16,7 @@ final class ff {
         int stackIn_19_3;
         if (AlphaWidgetContainer.field_J > 11) {
           if (AlphaWidgetContainer.field_J < 9) {
-            nb.field_i[mc.field_w].drawMenuPage(tl.field_q, -22674, 0);
+            WidgetAppearance.field_i[mc.field_w].drawMenuPage(AlternateEncodedNameLoginCredentials.field_q, -22674, 0);
             nj.a(!param0);
           } else {
             if (GzipDecompressor.field_b.field_K &&
@@ -31,8 +31,8 @@ final class ff {
           }
         }
         if (AlphaWidgetContainer.field_J >= 0) {
-          stackIn_18_0 = nb.field_i[AlphaWidgetContainer.field_J];
-          stackIn_18_1 = tl.field_q;
+          stackIn_18_0 = WidgetAppearance.field_i[AlphaWidgetContainer.field_J];
+          stackIn_18_1 = AlternateEncodedNameLoginCredentials.field_q;
           stackIn_18_2 = -22674;
           if (11 < mc.field_w &&
             !PlaceEffluviumOreEditorTool.field_a) {
@@ -172,7 +172,7 @@ final class ff {
             if (!param3) {
               field_f = (Sprite) null;
             }
-            on.field_t.addLast((byte) 69, var18);
+            StatefulWidgetRenderer.field_t.addLast((byte) 69, var18);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;

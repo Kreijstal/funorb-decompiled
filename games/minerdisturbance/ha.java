@@ -40,7 +40,7 @@ final class ha {
             return stackIn_4_0;
           }
           if (64 < var2_int) {
-            stackIn_8_0 = ec.field_d;
+            stackIn_8_0 = LoginCredentialKind.field_d;
             return stackIn_8_0;
           }
           if (param0 != 92) {

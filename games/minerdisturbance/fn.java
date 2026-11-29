@@ -34,37 +34,37 @@ final class fn extends IntrusiveNode {
             return 4;
           }
           try {
-            if (tl.field_m == 0) {
+            if (AlternateEncodedNameLoginCredentials.field_m == 0) {
               ArchiveRequest.field_B = ProgressDialog.field_fb.requestDirectSocket(fb.field_a, kb.field_a, (byte) 60);
-              tl.field_m = tl.field_m + 1;
+              AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
             }
-            if (1 == tl.field_m) {
+            if (1 == AlternateEncodedNameLoginCredentials.field_m) {
               if (ArchiveRequest.field_B.status == 2) {
                 stackIn_15_0 = IntrusiveNodeHashTable.a(-1, -106);
                 return stackIn_15_0;
               }
               if (ArchiveRequest.field_B.status == 1) {
-                tl.field_m = tl.field_m + 1;
+                AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
               }
             }
-            if (tl.field_m == 2) {
+            if (AlternateEncodedNameLoginCredentials.field_m == 2) {
               mb.field_c = new BufferedSocket((java.net.Socket) (ArchiveRequest.field_B.result), ProgressDialog.field_fb);
               var2 = new PacketBuffer(13);
               ClearRockEditorTool.a(IntHashTable.field_a, var2, ph.field_f, PlaceDiamondOreEditorTool.field_a, -91);
               var2.writeByte(15, 25564);
               var2.writeInt((byte) 120, MusicPatchPcmStream.field_y);
               mb.field_c.queueWrite((byte) 104, var2.payload, 13, 0);
-              tl.field_m = tl.field_m + 1;
+              AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
               PlaceSnowEditorTool.field_a = 30000L + sf.correctedCurrentTimeMillis((byte) -54);
             }
-            if (tl.field_m == 3) {
+            if (AlternateEncodedNameLoginCredentials.field_m == 3) {
               if (mb.field_c.availableBytes(0) > 0) {
                 var1_int = mb.field_c.readSingleByte(false);
                 if (var1_int != 0) {
                   stackIn_29_0 = IntrusiveNodeHashTable.a(var1_int, -118);
                   return stackIn_29_0;
                 }
-                tl.field_m = tl.field_m + 1;
+                AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
               } else {
                 if (sf.correctedCurrentTimeMillis((byte) -5) > PlaceSnowEditorTool.field_a) {
                   stackIn_26_0 = IntrusiveNodeHashTable.a(-2, -115);
@@ -72,12 +72,12 @@ final class fn extends IntrusiveNode {
                 }
               }
             }
-            if (tl.field_m != 4) {
+            if (AlternateEncodedNameLoginCredentials.field_m != 4) {
               stackIn_35_0 = -1;
               return stackIn_35_0;
             }
             CenterCameraOnMinerAction.field_c.attachSocket(mb.field_c, gl.field_o, 24458);
-            tl.field_m = 0;
+            AlternateEncodedNameLoginCredentials.field_m = 0;
             ArchiveRequest.field_B = null;
             mb.field_c = null;
             stackIn_33_0 = 0;
@@ -324,7 +324,7 @@ final class fn extends IntrusiveNode {
         if (25 == sj.field_f) {
           sj.field_f = 0;
         }
-        dn.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, oc.field_f);
+        dn.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, EmailLoginCredentials.field_f);
         TextLineMetrics.a(1963987425, dn.field_t[sj.field_f]);
         MineFluidGrid.field_l[sj.field_f] = param0;
     }

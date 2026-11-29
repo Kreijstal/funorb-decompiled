@@ -87,11 +87,11 @@ final class qg implements WidgetRenderer {
         }
     }
 
-    final static hn a(long param0, String param1, int param2, String param3, boolean param4) {
+    final static LoginCredentials createLoginCredentials(long param0, String param1, int param2, String param3, boolean param4) {
         RuntimeException var6 = null;
-        oc stackIn_5_0 = null;
-        tl stackIn_8_0 = null;
-        pc stackIn_10_0 = null;
+        EmailLoginCredentials stackIn_5_0 = null;
+        AlternateEncodedNameLoginCredentials stackIn_8_0 = null;
+        EncodedNameLoginCredentials stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -104,15 +104,15 @@ final class qg implements WidgetRenderer {
           }
           if (param0 == 0L &&
             param3 != null) {
-            stackIn_5_0 = new oc(param3, param1);
-            return (hn) ((Object) stackIn_5_0);
+            stackIn_5_0 = new EmailLoginCredentials(param3, param1);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (!param4) {
-            stackIn_10_0 = new pc(param0, param1);
-            return (hn) ((Object) stackIn_10_0);
+            stackIn_10_0 = new EncodedNameLoginCredentials(param0, param1);
+            return (LoginCredentials) ((Object) stackIn_10_0);
           }
-          stackIn_8_0 = new tl(param0, param1);
-          return (hn) ((Object) stackIn_8_0);
+          stackIn_8_0 = new AlternateEncodedNameLoginCredentials(param0, param1);
+          return (LoginCredentials) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

@@ -81,7 +81,7 @@ final class PcmOutputWorker implements Runnable {
               sn.field_c.writeByte(18, 25564);
               sn.field_c.position = sn.field_c.position + 2;
               var10 = sn.field_c.position;
-              var11_ref_String = MineHintAndSpriteState.readSavedAppletSettings(RichTextLayout.c(-104), true);
+              var11_ref_String = MineHintAndSpriteState.readSavedAppletSettings(RichTextLayout.getActiveApplet(-104), true);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -127,7 +127,7 @@ final class PcmOutputWorker implements Runnable {
               FillOilEditorTool.field_i = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
-                SoundCache.setAppletStartupMarker((byte) -125, RichTextLayout.c(-99));
+                SoundCache.setAppletStartupMarker((byte) -125, RichTextLayout.getActiveApplet(-99));
                 TextLayout.field_g = d.field_a;
                 si.a(-98);
                 FrameTimer.field_c = false;
@@ -140,7 +140,7 @@ final class PcmOutputWorker implements Runnable {
                 GuestPlayConfirmationForm.field_Q = GrowableIntArray.field_l;
               } else {
                 IntrusiveDeque.a(0, PlaceBouldersEditorTool.a(-92));
-                IsaacRandom.field_a = new Boolean(FullscreenStatusDialog.a(kj.field_a, -29320));
+                IsaacRandom.field_a = new Boolean(FullscreenStatusDialog.readBooleanByte(kj.field_a, -29320));
                 kj.field_a.position = 0;
               }
             }
@@ -169,7 +169,7 @@ final class PcmOutputWorker implements Runnable {
             } else {
               var9_ref_String = kj.field_a.readNullableString(81);
               if (var9_ref_String != null) {
-                nc.writeAppletSettingsCookie(RichTextLayout.c(-76), var9_ref_String, (byte) 115);
+                nc.writeAppletSettingsCookie(RichTextLayout.getActiveApplet(-76), var9_ref_String, (byte) 115);
               }
             }
             si.a(-82);

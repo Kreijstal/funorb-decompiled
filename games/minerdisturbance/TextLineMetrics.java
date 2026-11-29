@@ -69,7 +69,7 @@ final class TextLineMetrics {
             break;
           }
           while (true) {
-            dupTemp$3 = (tm) (ec.field_c.removeFirst(63854));
+            dupTemp$3 = (tm) (LoginCredentialKind.field_c.removeFirst(63854));
             var4 = dupTemp$3;
             var1Lifetime1 = var4;
             if (null == dupTemp$3) {

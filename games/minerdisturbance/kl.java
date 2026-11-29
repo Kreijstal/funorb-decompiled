@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kl {
-    static ec field_a;
+    static LoginCredentialKind field_a;
 
     final static String joinTextRange(CharSequence[] param0, int param1, int param2, boolean param3) {
         int var6_int = 0;
@@ -87,6 +87,6 @@ final class kl {
     }
 
     static {
-        field_a = new ec(2);
+        field_a = new LoginCredentialKind(2);
     }
 }

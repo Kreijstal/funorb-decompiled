@@ -37,7 +37,7 @@ final class MembershipExpansionPanel {
     }
 
     final static void initializeExpansionMenuSelection(int param0, byte param1) {
-        nb.field_i[2].setHighscoreVolcanoMode((byte) 7, param0);
+        WidgetAppearance.field_i[2].setHighscoreVolcanoMode((byte) 7, param0);
         if (param1 >= -77) {
           field_b = (String[][]) null;
         }
@@ -90,7 +90,7 @@ final class MembershipExpansionPanel {
           this.a(622, this.field_h, DualLinkNode.field_r, (byte) 120, var15, 0, 47, 0);
           PlaceEffluviumOreEditorTool.b(true);
           this.field_a = new Sprite(475, 24);
-          this.a((byte) 99, 0.75f, this.field_a, var15, DualLinkNode.field_r, -4, 475, on.field_z, 24, 0);
+          this.a((byte) 99, 0.75f, this.field_a, var15, DualLinkNode.field_r, -4, 475, StatefulWidgetRenderer.field_z, 24, 0);
           var13 = DisplayMode.a(526344, 526344, (byte) 105);
           var11 = var13;
           var9 = var11;
@@ -169,7 +169,7 @@ final class MembershipExpansionPanel {
 
     private final void openExpansionSubscriptionPage(byte param0) {
         try {
-          ArchiveIndex.openSubscriptionPage(RichTextLayout.c(-119), 88);
+          ArchiveIndex.openSubscriptionPage(RichTextLayout.getActiveApplet(-119), 88);
         } catch (Exception exception) {
           exception.printStackTrace();
         }
@@ -195,7 +195,7 @@ final class MembershipExpansionPanel {
           var7 = param2.getParameter("currency");
           if (var7 != null &&
             StripedProgressWidget.a(-19804, (CharSequence) ((Object) var7))) {
-            this.field_m = md.a((CharSequence) ((Object) var7), param3);
+            this.field_m = md.parseDecimalInt((CharSequence) ((Object) var7), param3);
           } else {
             this.field_m = 2;
           }
@@ -283,7 +283,7 @@ final class MembershipExpansionPanel {
           RegistrationAgreementPane.field_K = pb.a("members_expansion_screen", wk.field_c, "frame", (byte) -77);
           ah.field_d = jn.a("arrow", -29553, "members_expansion_screen", wk.field_c);
           MineDepthProfile.field_m = rd.a("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
-          DualLinkNode.field_r = oc.a(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
+          DualLinkNode.field_r = EmailLoginCredentials.a(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
           pk.field_c = bb.a("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
           ClientException.field_f = bb.a("button_text", wk.field_c, param0 - 235, "members_expansion_screen");
           PcmResampler.field_g = md.a("button_highlights", wk.field_c, 10, "members_expansion_screen");

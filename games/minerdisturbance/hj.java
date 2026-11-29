@@ -82,7 +82,7 @@ final class hj {
           var10 = var8;
           var3 = var10.readUnsignedByte((byte) -54);
           var10.beginBitAccess((byte) 16);
-          bl.field_v = PlaceEffluviumOreEditorTool.a(-123, var10);
+          CacheValueEntry.field_v = PlaceEffluviumOreEditorTool.a(-123, var10);
           CenterCameraOnMinerAction.field_b = new pb[var3];
           pa.field_b = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {

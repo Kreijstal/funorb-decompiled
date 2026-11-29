@@ -34,7 +34,7 @@ final class ShowMinerAndLightAction implements MineEditorAction {
         RuntimeException decompiledCaughtException = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          var4 = (gl) (on.field_t.beginForward(123));
+          var4 = (gl) (StatefulWidgetRenderer.field_t.beginForward(123));
           var1 = var4;
           if (var1 == null) {
             return false;

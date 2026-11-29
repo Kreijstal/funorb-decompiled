@@ -38,7 +38,7 @@ final class MineHintAndSpriteState {
           ValidatedTextField.field_X[param1] = true;
           if (!fi.field_a[param1]) {
             if (DebouncedFieldValidator.field_b.isEmpty((byte) 119) &&
-              bl.g(0) &&
+              CacheValueEntry.g(0) &&
               ja.field_u > 150) {
               DebouncedFieldValidator.field_b.addLast((byte) -93, new tm(param1, param3, param2, false));
               ra.a(param1, (byte) -59);
@@ -47,7 +47,7 @@ final class MineHintAndSpriteState {
               ValidatedTextField.field_X[param1] = false;
             }
           } else {
-            ec.field_c.addLast((byte) -93, new tm(param1, param3, param2, true));
+            LoginCredentialKind.field_c.addLast((byte) -93, new tm(param1, param3, param2, true));
             ra.a(param1, (byte) -59);
           }
         }

@@ -361,7 +361,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               stackIn_38_0[stackIn_38_1] = stackIn_41_2;
             }
-            tl.field_o = sf.correctedCurrentTimeMillis((byte) -24);
+            AlternateEncodedNameLoginCredentials.field_o = sf.correctedCurrentTimeMillis((byte) -24);
           }
           PlaceIceEditorTool.field_a.field_i = ResizableModalDialog.field_P.length;
           var3_intLifetime1 = 0;
@@ -393,19 +393,19 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
           }
           si.field_d = -(var3_intLifetime1 >> 1) + (PlaceRockEditorTool.field_e + var3_intLifetime1);
-          hn.field_b = PlaceIceEditorTool.field_a.field_i * (sn.field_d + SpriteState.field_z << 1);
+          LoginCredentials.field_b = PlaceIceEditorTool.field_a.field_i * (sn.field_d + SpriteState.field_z << 1);
           MusicPatchNode.field_o = -(var3_intLifetime1 >> 1) + PlaceRockEditorTool.field_e;
           for (var4Lifetime2 = 0; var4Lifetime2 < ne.field_K.length; var4Lifetime2++) {
-            stackIn_115_0 = hn.field_b;
+            stackIn_115_0 = LoginCredentials.field_b;
             if (0 <= IsaacRandom.field_m[var4Lifetime2]) {
               stackIn_116_1 = nk.field_u;
             } else {
               stackIn_116_1 = CrossfadingMidiPcmStream.field_z;
             }
-            hn.field_b = stackIn_115_0 + stackIn_116_1;
+            LoginCredentials.field_b = stackIn_115_0 + stackIn_116_1;
           }
           var4Lifetime3 = 86 % ((72 - param0) / 52);
-          lj.field_p = GrowableIntArray.field_d - (hn.field_b >> 1);
+          lj.field_p = GrowableIntArray.field_d - (LoginCredentials.field_b >> 1);
           AccountServiceResult.field_a = new int[ne.field_K.length][];
           var5Lifetime3 = 0;
           var6Lifetime1 = lj.field_p;
@@ -467,10 +467,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param1 >= -81) {
             GuestPlayConfirmationForm.clearStaticReferences(false);
           }
-          var2 = on.field_v.beginForward(99);
+          var2 = StatefulWidgetRenderer.field_v.beginForward(99);
           while (var2 != null) {
             MineEditorShortcut.a(1, param0);
-            var2 = on.field_v.nextForward((byte) 56);
+            var2 = StatefulWidgetRenderer.field_v.nextForward((byte) 56);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -516,11 +516,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         GameAppletShell.field_g[7] = ck.field_c[0];
         GameAppletShell.field_g[9] = ck.field_c[2];
         GameAppletShell.field_g[11] = jf.field_e;
-        GameAppletShell.field_g[12] = tl.field_p + ":";
+        GameAppletShell.field_g[12] = AlternateEncodedNameLoginCredentials.field_p + ":";
         PasswordValidator.field_i[11] = AwtRasterBuffer.field_h;
         PasswordValidator.field_i[10] = pb.field_R;
         PasswordValidator.field_i[0] = nk.field_v;
-        PasswordValidator.field_i[14] = ec.field_g;
+        PasswordValidator.field_i[14] = LoginCredentialKind.field_g;
         PasswordValidator.field_i[15] = dh.field_b;
         PasswordValidator.field_i[28] = pf.field_g;
         PasswordValidator.field_i[27] = ResizableModalDialog.field_Y;
@@ -532,12 +532,12 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[13] = AlphaWidgetContainer.field_M;
         PasswordValidator.field_i[12] = WhirlpoolHasher.field_g;
         PasswordValidator.field_i[20] = SocketConnector.field_c;
-        PasswordValidator.field_i[25] = pc.field_e;
+        PasswordValidator.field_i[25] = EncodedNameLoginCredentials.field_e;
         PasswordValidator.field_i[29] = DebouncedFieldValidator.field_d;
         PasswordValidator.field_i[4] = pf.field_d;
         PasswordValidator.field_i[2] = wi.field_u;
         PasswordValidator.field_i[8] = DequeWidgetContainer.field_D;
-        PasswordValidator.field_i[17] = tl.field_n;
+        PasswordValidator.field_i[17] = AlternateEncodedNameLoginCredentials.field_n;
         PasswordValidator.field_i[5] = AsyncUrlDownload.field_i;
         PasswordValidator.field_i[1] = AccountServiceResult.field_b;
         PasswordValidator.field_i[3] = vi.field_c;

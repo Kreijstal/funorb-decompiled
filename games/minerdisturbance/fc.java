@@ -78,12 +78,12 @@ final class fc extends DualLinkNode {
         if (param0) {
           fc.b((byte) -36);
         }
-        if (oc.field_f > 32) {
-          var1 = oc.field_f % 32;
+        if (EmailLoginCredentials.field_f > 32) {
+          var1 = EmailLoginCredentials.field_f % 32;
           if (0 == var1) {
             var1 = 32;
           }
-          DraggableWidgetContainer.a(-96, oc.field_f - var1);
+          DraggableWidgetContainer.a(-96, EmailLoginCredentials.field_f - var1);
         } else {
           DraggableWidgetContainer.a(-102, 0);
         }

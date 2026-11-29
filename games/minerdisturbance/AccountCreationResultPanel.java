@@ -95,17 +95,17 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent((byte) -53, (UiWidget) (new RegistrationAgreementPane(this)));
               return;
             }
-            var5.addListenerButton(oh.field_A, 53, (WidgetEventListener) (this));
+            var5.addListenerButton(StrongCacheValueEntry.field_A, 53, (WidgetEventListener) (this));
           } else {
             if (!this.field_zb) {
               if (5 == param0.statusCode) {
-                var5.addActionButton(11, pc.field_i, -56);
+                var5.addActionButton(11, EncodedNameLoginCredentials.field_i, -56);
                 var5.addActionButton(17, o.field_b, -117);
               } else {
                 var5.addActionButton(-1, hk.field_d, param1 ^ -107);
               }
             } else {
-              var5.addListenerButton(oh.field_A, 82, (WidgetEventListener) (this));
+              var5.addListenerButton(StrongCacheValueEntry.field_A, 82, (WidgetEventListener) (this));
             }
             if (param0.statusCode != 3) {
               if (param0.statusCode == 6) {

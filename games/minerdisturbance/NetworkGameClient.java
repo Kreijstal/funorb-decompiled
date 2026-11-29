@@ -62,7 +62,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             MouseInputHandler.a(-1, 2);
           }
           if (mk.field_b[2]) {
-            nb.a((byte) -52, 3);
+            WidgetAppearance.a((byte) -52, 3);
           }
           if (mk.field_b[3]) {
             GuestPlayConfirmationForm.a(4, (byte) -125);
@@ -242,7 +242,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           hj.field_i = eb.a(true, fn.field_p, false, 1, true);
           pb.field_r = eb.a(true, DropTargetWidgetContainer.field_N, false, 1, true);
-          oh.field_C = eb.a(true, IntHashTable.field_c, false, 1, true);
+          StrongCacheValueEntry.field_C = eb.a(true, IntHashTable.field_c, false, 1, true);
           RadialSelectorWidget.field_P = pb.field_r;
           af.field_u = 2;
           field_q = hj.field_i;
@@ -265,13 +265,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (3 == af.field_u &&
-          DefaultTextWidgetRenderer.areStartupUiAssetsReady(pb.field_r, 4, hj.field_i, oh.field_C) &&
-          eb.a(oh.field_C, (byte) 124)) {
+          DefaultTextWidgetRenderer.areStartupUiAssetsReady(pb.field_r, 4, hj.field_i, StrongCacheValueEntry.field_C) &&
+          eb.a(StrongCacheValueEntry.field_C, (byte) 124)) {
           FullscreenStatusDialog.h((byte) 123);
           ArchiveRequest.g(-1719110238);
           ResourceArchive.field_c = BufferedSocket.field_e;
           jb.field_q = false;
-          mj.a(PlaceBonesEditorTool.field_e, hj.field_i, 43, oh.field_C, pb.field_r);
+          mj.a(PlaceBonesEditorTool.field_e, hj.field_i, 43, StrongCacheValueEntry.field_C, pb.field_r);
           if (nc.field_e ||
             null != RichTextLayout.field_q) {
             stackIn_96_0 = param1 + 1123;
@@ -287,10 +287,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             hj.field_o = IntHashTable.a(param1 - 17950);
             tm.field_I = ModalDialogHost.f((byte) -67);
           }
-          fi.a((byte) 104, oh.field_C, hj.field_o, tm.field_I);
+          fi.a((byte) 104, StrongCacheValueEntry.field_C, hj.field_o, tm.field_I);
           pb.field_r = null;
           hj.field_i = null;
-          oh.field_C = null;
+          StrongCacheValueEntry.field_C = null;
           DisplayMode.a(true, (java.applet.Applet) (this));
           ResizableModalDialog.p(param1 ^ 22550);
           af.field_u = 10;
@@ -478,7 +478,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = PlaceRockEditorTool.field_d - 1;
         byte[] var5 = new byte[var4];
         kj.field_a.readCipheredBytes(var5, 113, var4, param0);
-        Bzip2State.a(RichTextLayout.c(-98), FullscreenStatusDialog.a(var5, 88), 11050, var3 != 0);
+        Bzip2State.a(RichTextLayout.getActiveApplet(-98), FullscreenStatusDialog.a(var5, 88), 11050, var3 != 0);
     }
 
     final static boolean l(int param0) {
@@ -529,7 +529,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final void readSessionCookieUpdate(int param0) {
         String var2 = NanoFrameTimer.b((byte) -124);
-        PlaceEffluviumOreEditorTool.writeAppletSessionCookie(var2, RichTextLayout.c(-116), (byte) -15);
+        PlaceEffluviumOreEditorTool.writeAppletSessionCookie(var2, RichTextLayout.getActiveApplet(-116), (byte) -15);
         if (param0 != -18) {
           this.reconnectAndResendRequests((byte) 99);
         }
@@ -548,7 +548,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         qg.a(qa.field_a, this.field_t, this.field_B, param1, this.field_y, this.field_u, this.field_o, this.field_s, this.field_x, 5000, true, param0, 5000, kb.field_c);
         MineGridAndClientState.initializeAppletClientComponents(this.field_t, qa.field_a, kb.field_c, this.field_s, this.field_o, param1, 20, this.field_B, this.field_y);
         km.initializePunctuationKeyMappings((byte) 109);
-        pf.field_e = oh.createMouseWheelInput((byte) 119);
+        pf.field_e = StrongCacheValueEntry.createMouseWheelInput((byte) 119);
         ab.a((byte) -13, ef.field_c);
         DropTargetWidgetContainer.field_N = param5;
         IntHashTable.field_c = param7;
@@ -629,36 +629,36 @@ abstract class NetworkGameClient extends GameAppletShell {
               SecondaryNodeDeque.field_b = true;
               fh.field_b = 10;
             } else {
-              DequeWidgetContainer.a(13569, RichTextLayout.c(-89));
+              DequeWidgetContainer.a(13569, RichTextLayout.getActiveApplet(-89));
             }
           }
           if (5 == var4) {
-            SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.c(-84));
+            SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.getActiveApplet(-84));
           }
           if (var4 == 6 &&
             jb.field_q) {
             fh.field_b = 10;
           }
           if (var4 == 7) {
-            IntrusiveNodeHashTable.openServerListPage((byte) -114, RichTextLayout.c(-112));
+            IntrusiveNodeHashTable.openServerListPage((byte) -114, RichTextLayout.getActiveApplet(-112));
           }
           if (var4 == 8) {
-            DequeWidgetContainer.a(13569, RichTextLayout.c(-112));
+            DequeWidgetContainer.a(13569, RichTextLayout.getActiveApplet(-112));
           }
           if (var4 == 9) {
-            dk.openSupportPage(RichTextLayout.c(-77), (byte) -27);
+            dk.openSupportPage(RichTextLayout.getActiveApplet(-77), (byte) -27);
           }
           if (var4 == 10) {
             sn.field_c.writeCipheredByte((byte) -51, 17);
           }
           if (var4 == 11) {
-            ne.reloadAppletPage(RichTextLayout.c(-108), 30433);
+            ne.reloadAppletPage(RichTextLayout.getActiveApplet(-108), 30433);
           }
           if (!param0) {
             return 19;
           }
           if (12 == var4) {
-            ContentTransitionDialog.a(RichTextLayout.c(-86), 68, DequeWidgetContainer.a(0));
+            ContentTransitionDialog.a(RichTextLayout.getActiveApplet(-86), 68, DequeWidgetContainer.a(0));
           }
           if (13 == var4) {
             try {
@@ -737,7 +737,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                       if (var2 != 7) {
                         if (var2 != 8) {
                           if (16 == var2) {
-                            hn.a((byte) -125);
+                            LoginCredentials.a((byte) -125);
                           } else {
                             if (var2 != 11 &&
                               12 != var2) {

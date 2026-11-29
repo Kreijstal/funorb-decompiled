@@ -47,7 +47,7 @@ class IntrusiveNode {
         if (param1 != 2) {
           return;
         }
-        tm var4 = (tm) (ec.field_c.beginForward(106));
+        tm var4 = (tm) (LoginCredentialKind.field_c.beginForward(106));
         if (var4 != null) {
           var4.a(param0, (byte) 41);
           return;

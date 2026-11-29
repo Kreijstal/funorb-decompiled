@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh extends bl {
+final class StrongCacheValueEntry extends CacheValueEntry {
     static int field_E;
     static String field_A;
     private Object field_B;
     static ResourceArchive field_C;
     static boolean field_F;
 
-    final boolean h(int param0) {
+    final boolean isWeaklyRetained(int param0) {
         if (param0 != 0) {
-          oh.createMouseWheelInput((byte) 92);
+          StrongCacheValueEntry.createMouseWheelInput((byte) 92);
           return false;
         }
         return false;
     }
 
-    oh(Object param0, int param1) {
+    StrongCacheValueEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_B = param0;
@@ -75,7 +75,7 @@ final class oh extends bl {
         field_C = null;
     }
 
-    final Object f(int param0) {
+    final Object getCachedValue(int param0) {
         int var2 = 32 % ((5 - param0) / 45);
         return this.field_B;
     }
@@ -93,7 +93,7 @@ final class oh extends bl {
         try {
           if (param0 >= -86) {
             var4 = (ResourceArchive) null;
-            oh.loadMusicPatch(-87, 94, (ResourceArchive) null);
+            StrongCacheValueEntry.loadMusicPatch(-87, 94, (ResourceArchive) null);
           }
           var5 = param2.getFlatFile(param1, 1);
           var3 = var5;

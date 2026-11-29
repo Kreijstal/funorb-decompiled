@@ -68,7 +68,7 @@ final class h {
     }
 
     final static void a(boolean param0) {
-        SoundCache.setAppletStartupMarker((byte) -112, RichTextLayout.c(-125));
+        SoundCache.setAppletStartupMarker((byte) -112, RichTextLayout.getActiveApplet(-125));
         if (param0) {
           h.b(true);
         }
@@ -271,7 +271,7 @@ final class h {
     }
 
     final static void a(int param0) {
-        if (!oc.d(param0 + 59)) {
+        if (!EmailLoginCredentials.d(param0 + 59)) {
           return;
         }
         GuestPlayConfirmationForm.a(126, false, param0);

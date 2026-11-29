@@ -4,7 +4,7 @@
 final class md {
     static String field_a;
 
-    final static int a(CharSequence param0, boolean param1) {
+    final static int parseDecimalInt(CharSequence param0, boolean param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

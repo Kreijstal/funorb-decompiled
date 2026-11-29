@@ -20,13 +20,13 @@ class gk extends DefaultTextWidgetRenderer {
         ki var2Lifetime1;
         if (param1 == 1) {
           var2 = new ki();
-          on.field_v.addLast((byte) 103, var2);
+          StatefulWidgetRenderer.field_v.addLast((byte) 103, var2);
           MineEditorShortcut.a(param1 + 0, param0);
           return var2;
         }
         gk.b(-117, -125);
         var2Lifetime1 = new ki();
-        on.field_v.addLast((byte) 103, var2Lifetime1);
+        StatefulWidgetRenderer.field_v.addLast((byte) 103, var2Lifetime1);
         MineEditorShortcut.a(param1 + 0, param0);
         return var2Lifetime1;
     }

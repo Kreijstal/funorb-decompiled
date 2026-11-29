@@ -36,7 +36,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return stackIn_4_0;
           }
           if (var2_int > 63) {
-            stackIn_7_0 = ec.field_d;
+            stackIn_7_0 = LoginCredentialKind.field_d;
             return stackIn_7_0;
           }
           for (var3 = 0; var3 < var2_int; var3++) {
@@ -112,7 +112,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             AlphaWidgetContainer.a(3, 3);
             this.closeDialog(2121792);
           } else {
-            ContentTransitionDialog.a(RichTextLayout.c(-121), 78, "tochangedisplayname.ws");
+            ContentTransitionDialog.a(RichTextLayout.getActiveApplet(-121), 78, "tochangedisplayname.ws");
           }
           if (param1 != 6) {
             var7 = (String) null;
@@ -174,7 +174,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var6.addListenerButton(af.field_s, 95, (WidgetEventListener) (this));
             }
           } else {
-            var6.addActionButton(11, pc.field_i, -89);
+            var6.addActionButton(11, EncodedNameLoginCredentials.field_i, -89);
             var6.addActionButton(17, o.field_b, -68);
           }
           if (param1 == 3) {

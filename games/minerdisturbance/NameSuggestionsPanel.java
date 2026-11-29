@@ -81,7 +81,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param0 != 0) {
           NameSuggestionsPanel.o(116);
         }
-        return hn.field_b;
+        return LoginCredentials.field_b;
     }
 
     final void drawWidget(byte param0, int param1, int param2, int param3) {

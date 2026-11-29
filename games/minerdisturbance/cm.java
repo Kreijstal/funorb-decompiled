@@ -9,7 +9,7 @@ final class cm extends IntrusiveNode {
     static int field_q;
     static int field_n;
 
-    final static void a(byte param0, boolean param1, int param2, hn param3, boolean param4) {
+    final static void a(byte param0, boolean param1, int param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -30,7 +30,7 @@ final class cm extends IntrusiveNode {
           rf.field_c.writeInt((byte) 114, PlaceBonesEditorTool.field_b[3]);
           CachedArchiveSource.a(true, rf.field_c);
           rf.field_c.writeShort((byte) 125, param2);
-          param3.a(rf.field_c, (byte) -87);
+          param3.writeCredentials(rf.field_c, (byte) -87);
           sn.field_c.position = 0;
           if (param1) {
             sn.field_c.writeByte(18, 25564);
@@ -58,7 +58,7 @@ final class cm extends IntrusiveNode {
           if (param0 != 6) {
             return;
           }
-          var7 = MineHintAndSpriteState.readSavedAppletSettings(RichTextLayout.c(-90), true);
+          var7 = MineHintAndSpriteState.readSavedAppletSettings(RichTextLayout.getActiveApplet(-90), true);
           if (var7 == null) {
             var7 = "";
           }
@@ -87,9 +87,9 @@ final class cm extends IntrusiveNode {
     final static boolean a(boolean param0) {
         if (!param0) {
           field_o = -3;
-          return rd.isAppletStartupMarkerSet((byte) 27, RichTextLayout.c(-118));
+          return rd.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
         }
-        return rd.isAppletStartupMarkerSet((byte) 27, RichTextLayout.c(-118));
+        return rd.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
     }
 
     cm(int param0) {

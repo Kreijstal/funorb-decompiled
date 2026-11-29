@@ -68,7 +68,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
           var22 = null;
           var12 = MinerDisturbance.field_ab;
           try {
-            var13 = (gl) (on.field_t.beginForward(105));
+            var13 = (gl) (StatefulWidgetRenderer.field_t.beginForward(105));
             var17 = var13;
             if (param0 != 119) {
               field_e = (Sprite[]) null;
@@ -286,7 +286,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
           if (!Bzip2State.a(param3, 258, param1, param2)) {
             return null;
           }
-          stackIn_6_0 = lg.a(param4.getFile(false, param1, param3), param0 - 6623);
+          stackIn_6_0 = lg.buildDecodedSpriteBitmapFont(param4.getFile(false, param1, param3), param0 - 6623);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

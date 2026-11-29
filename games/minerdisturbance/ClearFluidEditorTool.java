@@ -35,12 +35,12 @@ final class ClearFluidEditorTool implements MineEditorAction {
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = af.field_p[c.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(pf.field_c, wd.field_a, bg.field_d[var2], oc.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
+          var1[var2] = new Sprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
         }
         if (param0 > -27) {
           ClearFluidEditorTool.buildDecodedRgbSpriteFrames(-122);
         }
-        ec.a((byte) 96);
+        LoginCredentialKind.a((byte) 96);
         return var1;
     }
 

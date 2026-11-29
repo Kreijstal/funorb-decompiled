@@ -81,7 +81,7 @@ final class dn extends IntrusiveNode {
           if (param1) {
             field_n = (String) null;
           }
-          var2 = oh.decodeBase37DisplayName(ah.encodeBase37AccountName(-97, param0), 95);
+          var2 = StrongCacheValueEntry.decodeBase37DisplayName(ah.encodeBase37AccountName(-97, param0), 95);
           if (var2 == null) {
             var2 = "";
           }
@@ -128,13 +128,13 @@ final class dn extends IntrusiveNode {
           var3 = var2.field_y;
           var4 = var2.field_C;
           ti.a((byte) -4);
-          bl.field_x = new Sprite(var3, var4 * 3 / 4);
-          bl.field_x.bindAsRenderTarget();
+          CacheValueEntry.field_x = new Sprite(var3, var4 * 3 / 4);
+          CacheValueEntry.field_x.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          DefaultTextWidgetRenderer.field_b = new Sprite(var3, -bl.field_x.field_C + var4);
+          DefaultTextWidgetRenderer.field_b = new Sprite(var3, -CacheValueEntry.field_x.field_C + var4);
           DefaultTextWidgetRenderer.field_b.bindAsRenderTarget();
-          var2.drawOpaque(0, -bl.field_x.field_C);
-          DefaultTextWidgetRenderer.field_b.field_u = bl.field_x.field_C;
+          var2.drawOpaque(0, -CacheValueEntry.field_x.field_C);
+          DefaultTextWidgetRenderer.field_b.field_u = CacheValueEntry.field_x.field_C;
           PlaceEffluviumOreEditorTool.b(true);
           if (param1 == 29) {
             return;

@@ -90,7 +90,7 @@ abstract class AwtRasterBuffer {
         field_i = null;
     }
 
-    final static IndexedSprite a(IndexedSprite param0, byte param1, int[] param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, byte param1, int[] param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class pc extends hn {
+class EncodedNameLoginCredentials extends LoginCredentials {
     static String[][] field_e;
     static String field_i;
     private long field_j;
@@ -16,11 +16,11 @@ class pc extends hn {
         field_i = null;
         field_e = (String[][]) null;
         if (param0 != 12) {
-          pc.b(false, (byte) 60);
+          EncodedNameLoginCredentials.b(false, (byte) 60);
         }
     }
 
-    ec b(int param0) {
+    LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 0) {
           field_e = (String[][]) null;
           return kl.field_a;
@@ -31,11 +31,11 @@ class pc extends hn {
     final static void b(boolean param0, byte param1) {
         ArchiveIndex.a(true, 98, param0);
         if (param1 <= 102) {
-          pc.b(true, (byte) 28);
+          EncodedNameLoginCredentials.b(true, (byte) 28);
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentials(PacketBuffer param0, byte param1) {
         try {
           param0.writeLong(-1, this.field_j);
           param0.writeBase38String((byte) 97, this.field_h);
@@ -47,7 +47,7 @@ class pc extends hn {
         }
     }
 
-    pc(long param0, String param1) {
+    EncodedNameLoginCredentials(long param0, String param1) {
         try {
           this.field_j = param0;
           this.field_h = param1;

@@ -75,7 +75,7 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(int param0) {
         if (param0 >= -116) {
           field_h = 12;
-          if (ec.field_e < this.field_s) {
+          if (LoginCredentialKind.field_e < this.field_s) {
             return false;
           }
           if (PlaceMythEditorTool.field_a > 0) {
@@ -83,7 +83,7 @@ final class ViewportSizingController {
           }
           return false;
         }
-        if (ec.field_e < this.field_s) {
+        if (LoginCredentialKind.field_e < this.field_s) {
           return false;
         }
         if (PlaceMythEditorTool.field_a > 0) {
@@ -264,7 +264,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_m = this.field_v;
-            if (ec.field_e < this.field_s) {
+            if (LoginCredentialKind.field_e < this.field_s) {
               this.field_n = false;
             } else {
               this.applyAdaptiveSize(2);
@@ -312,7 +312,7 @@ final class ViewportSizingController {
           return;
         }
         this.field_m = this.field_v;
-        if (ec.field_e < this.field_s) {
+        if (LoginCredentialKind.field_e < this.field_s) {
           this.field_n = false;
         } else {
           this.applyAdaptiveSize(2);

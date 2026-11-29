@@ -83,7 +83,7 @@ final class om {
           if (var2 != null) {
             var2.b((byte) 94);
           }
-          var2Lifetime3 = (tm) (ec.field_c.beginForward(117));
+          var2Lifetime3 = (tm) (LoginCredentialKind.field_c.beginForward(117));
           if (var2Lifetime3 != null) {
             var2Lifetime3.b((byte) 94);
           }
@@ -94,7 +94,7 @@ final class om {
         if (var2Lifetime1 != null) {
           var2Lifetime1.b((byte) 94);
         }
-        var2Lifetime2 = (tm) (ec.field_c.beginForward(117));
+        var2Lifetime2 = (tm) (LoginCredentialKind.field_c.beginForward(117));
         if (var2Lifetime2 != null) {
           var2Lifetime2.b((byte) 94);
         }

@@ -4,7 +4,7 @@
 final class PlaceGoldOreEditorTool implements MineEditorAction {
     static String field_b;
     static int field_c;
-    static hn field_d;
+    static LoginCredentials field_d;
     static int field_h;
     static boolean field_e;
     static int field_a;
@@ -13,7 +13,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
 
     public final void activateEditorAction(boolean param0) {
         if (param0) {
-          field_d = (hn) null;
+          field_d = (LoginCredentials) null;
           MusicPatchPcmStream.field_x = 2;
           field_a = 1;
           return;

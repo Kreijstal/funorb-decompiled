@@ -1321,7 +1321,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseQuit");
                 if (null != var2) {
-                  hh.field_d = FullscreenStatusDialog.a(var2, -119);
+                  IntrusiveDequeCursor.field_d = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseSurvived");
                 if (null != var2) {
@@ -1489,7 +1489,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialSeimographSpike,0,0");
                 if (var2 != null) {
-                  ec.field_g[0][0] = FullscreenStatusDialog.a(var2, 48);
+                  LoginCredentialKind.field_g[0][0] = FullscreenStatusDialog.a(var2, 48);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialInRubble,0,0");
                 if (var2 != null) {
@@ -1509,7 +1509,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialInWater,0,0");
                 if (var2 != null) {
-                  tl.field_n[0][0] = FullscreenStatusDialog.a(var2, -123);
+                  AlternateEncodedNameLoginCredentials.field_n[0][0] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre4,0,0");
                 if (var2 != null) {
@@ -1565,7 +1565,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialSnowMelting,1,0");
                 if (var2 != null) {
-                  pc.field_e[1][0] = FullscreenStatusDialog.a(var2, -122);
+                  EncodedNameLoginCredentials.field_e[1][0] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialIceBomb,1,0");
                 if (null != var2) {
@@ -1637,7 +1637,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipScanner");
                 if (var2 != null) {
-                  oc.field_h = FullscreenStatusDialog.a(var2, -119);
+                  EmailLoginCredentials.field_h = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipFist");
                 if (null != var2) {
@@ -1645,7 +1645,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipGun");
                 if (null != var2) {
-                  hn.field_a = FullscreenStatusDialog.a(var2, -119);
+                  LoginCredentials.field_a = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipHooks");
                 if (var2 != null) {
@@ -1777,7 +1777,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shop2X");
                 if (var2 != null) {
-                  hh.field_c = FullscreenStatusDialog.a(var2, -121);
+                  IntrusiveDequeCursor.field_c = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shop3X");
                 if (null != var2) {
@@ -1861,7 +1861,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "times2500");
                 if (null != var2) {
-                  bl.field_u = FullscreenStatusDialog.a(var2, 55);
+                  CacheValueEntry.field_u = FullscreenStatusDialog.a(var2, 55);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "optionsPlayVolcano");
                 if (null != var2) {
@@ -1974,7 +1974,7 @@ final class lg {
         decompiledBody.run();
     }
 
-    final static PalettedBitmapFont a(byte[] param0, int param1) {
+    final static PalettedBitmapFont buildDecodedSpriteBitmapFont(byte[] param0, int param1) {
         PalettedBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_5_0 = null;
@@ -1991,8 +1991,8 @@ final class lg {
             stackIn_5_0 = null;
             return (PalettedBitmapFont) (stackIn_5_0);
           }
-          var2 = new PalettedBitmapFont(param0, bg.field_d, oc.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
-          ec.a((byte) 70);
+          var2 = new PalettedBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
+          LoginCredentialKind.a((byte) 70);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

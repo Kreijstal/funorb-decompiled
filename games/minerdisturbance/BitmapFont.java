@@ -108,7 +108,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = md.a(var10, true);
+                                  var9_int = md.parseDecimalInt(var10, true);
                                   var4 = var4 + this.field_x[var9_int].field_j;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -220,7 +220,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_K = md.a(var4, true);
+                field_K = md.parseDecimalInt(var4, true);
               }
             } else {
               field_A = field_y;
@@ -423,7 +423,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = md.a(var18, true);
+                                    var16_int = md.parseDecimalInt(var18, true);
                                     var4 = var4 + this.field_x[var16_int].field_j;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -623,7 +623,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = md.a(var13, true);
+                                  var10 = md.parseDecimalInt(var13, true);
                                   var11_ref_hd = this.field_x[var10];
                                   if (this.field_O == null) {
                                     stackIn_27_0 = var11_ref_hd.field_k;
