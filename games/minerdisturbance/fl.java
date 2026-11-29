@@ -105,7 +105,7 @@ final class fl implements WidgetRenderer {
             return stackIn_3_0;
           }
           for (var4 = 0; var4 < param1.length(); var4++) {
-            if (!rb.a((byte) 121, param1.charAt(var4))) {
+            if (!MineFluidGrid.isAllowedPlayerNameCharacter((byte) 121, param1.charAt(var4))) {
               stackIn_9_0 = ti.field_K;
               return stackIn_9_0;
             }

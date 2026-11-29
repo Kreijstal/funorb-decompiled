@@ -316,7 +316,7 @@ final class fn extends IntrusiveNode {
           byte[] var2 = (byte[]) null;
           fn.a((byte[]) null, false);
         }
-        return MineTile.field_O.f(hf.field_t, 2, NanoFrameTimer.field_k);
+        return MineTile.field_O.hasOilInTile(hf.field_t, 2, NanoFrameTimer.field_k);
     }
 
     final static void b(int param0, int param1) {
@@ -326,7 +326,7 @@ final class fn extends IntrusiveNode {
         }
         dn.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(re.field_a[18], param1, oc.field_f);
         TextLineMetrics.a(1963987425, dn.field_t[sj.field_f]);
-        rb.field_l[sj.field_f] = param0;
+        MineFluidGrid.field_l[sj.field_f] = param0;
     }
 
     public static void clearStaticReferences(byte param0) {

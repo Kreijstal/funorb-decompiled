@@ -10852,17 +10852,17 @@
       "inputTreeSha256": "ff6d9362791f2ad19a9e37d017e10388ebbd0b667d416d672c04c59a0a462cbf",
       "sources": {
         "files": 341,
-        "sha256": "1a698f6c388c9239179c5755ac2b6233c419ebed4b4f5565cd5b56150f50249b"
+        "sha256": "2a75c5ff654e0e6d3b9a834e8623596c019f1a828a90272355fe4674254a49f3"
       },
       "dictionary": {
         "path": "decompilation/minerdisturbance-naming.json",
-        "sha256": "6bbe824744f610ac10fbe305b41111b5793664cd16499d8d0007f2c75ad2aef4"
+        "sha256": "0f4b3648d320981c3848dffd740063326847a968cbe02381ebeaea5f1b819919"
       },
       "readingGuide": {
         "path": "games/minerdisturbance/README.md",
-        "sha256": "64ca1fcda7d954ad94630e206a52209778c912377f0ddcf1a7bfe98456c9c8ef"
+        "sha256": "64f64af38a50b9c667aaa034b45135afba3e408d868a2b4e1fd9ab5e5baa9c7e"
       },
-      "rulesSha256": "eb0420321163502477220b6acaf75c844a95e376b6f0b74d9735428c0a470ec5",
+      "rulesSha256": "ed7d10469a051113893c480b73a228fa84e216d913cba98e23ca5bd58e5ff5d8",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12678,7 +12678,7 @@
         },
         "publishedSources": {
           "files": 341,
-          "sha256": "1a698f6c388c9239179c5755ac2b6233c419ebed4b4f5565cd5b56150f50249b"
+          "sha256": "2a75c5ff654e0e6d3b9a834e8623596c019f1a828a90272355fe4674254a49f3"
         }
       },
       "monkeypuzzle2": {

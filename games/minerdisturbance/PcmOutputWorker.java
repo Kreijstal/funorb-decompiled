@@ -124,7 +124,7 @@ final class PcmOutputWorker implements Runnable {
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
               GuestPlayConfirmationForm.field_Q = DisplayNameSelectionPanel.field_M;
-              vh.field_i = new String[var9Lifetime1 - 100];
+              FillOilEditorTool.field_i = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
                 SoundCache.setAppletStartupMarker((byte) -125, RichTextLayout.c(-99));
@@ -151,9 +151,9 @@ final class PcmOutputWorker implements Runnable {
               var10Lifetime1 = kj.field_a.readUnsignedShort(-25);
               kj.field_a.position = 0;
               if (IntrusiveDeque.a(0, var10Lifetime1)) {
-                var11 = vh.field_i.length;
+                var11 = FillOilEditorTool.field_i.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  vh.field_i[var12] = kj.field_a.readPrefixedString(-1);
+                  FillOilEditorTool.field_i[var12] = kj.field_a.readPrefixedString(-1);
                 }
                 si.a(-34);
                 FrameTimer.field_c = false;

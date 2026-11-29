@@ -85,7 +85,7 @@ final class ql {
           var3 = 0;
           while (true) {
             if (var2_int <= var3) {
-              stackIn_12_0 = vh.field_f;
+              stackIn_12_0 = FillOilEditorTool.field_f;
               return stackIn_12_0;
             }
             var4 = param1.charAt(var3);

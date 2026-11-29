@@ -49,7 +49,7 @@ final class ha {
           }
           if (34 == param1.charAt(0)) {
             if (param1.charAt(-1 + var2_int) != 34) {
-              stackIn_14_0 = vh.field_f;
+              stackIn_14_0 = FillOilEditorTool.field_f;
               return stackIn_14_0;
             }
             var3 = 0;
@@ -61,7 +61,7 @@ final class ha {
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_28_0 = vh.field_f;
+                  stackIn_28_0 = FillOilEditorTool.field_f;
                   return stackIn_28_0;
                 }
                 var3 = 0;
@@ -81,13 +81,13 @@ final class ha {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_41_0 = vh.field_f;
+                stackIn_41_0 = FillOilEditorTool.field_f;
                 return stackIn_41_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (DualLinkNode.field_o.indexOf(var5Lifetime1) == -1) {
-                stackIn_46_0 = vh.field_f;
+                stackIn_46_0 = FillOilEditorTool.field_f;
                 return stackIn_46_0;
               }
               var3Lifetime1 = 0;

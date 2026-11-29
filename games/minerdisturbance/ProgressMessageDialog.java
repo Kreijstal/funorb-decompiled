@@ -44,12 +44,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (var4 == 45) {
               if (var3 == 0 ||
                 var2_int - 1 == var3) {
-                stackIn_17_0 = vh.field_f;
+                stackIn_17_0 = FillOilEditorTool.field_f;
                 return stackIn_17_0;
               }
             } else {
               if (wd.field_d.indexOf(var4) == -1) {
-                stackIn_20_0 = vh.field_f;
+                stackIn_20_0 = FillOilEditorTool.field_f;
                 return stackIn_20_0;
               }
             }

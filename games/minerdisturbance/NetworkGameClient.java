@@ -584,9 +584,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 1) {
             var5_int = NetworkGameClient.a((byte) 112, IsaacRandom.a(15), UiWidget.f(0));
             if (-1 != var5_int) {
-              ImageProducerRasterBuffer.a(-21614, TextLayout.field_g, var5_int, vh.field_i);
+              ImageProducerRasterBuffer.a(-21614, TextLayout.field_g, var5_int, FillOilEditorTool.field_i);
               TextLayout.field_g = null;
-              vh.field_i = null;
+              FillOilEditorTool.field_i = null;
             }
             var10 = aj.a(103);
             if (var10 != null) {
@@ -596,9 +596,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = dn.a(DisplayNameSelectionPanel.n(-124), fa.a(true), mb.b((byte) -95), fc.b((byte) 123), ii.b((byte) 63), this.field_A, -14543);
             if (-1 != var5_intLifetime1) {
-              NetworkArchiveRequest.a(TextLayout.field_g, vh.field_i, (byte) -98, var5_intLifetime1);
+              NetworkArchiveRequest.a(TextLayout.field_g, FillOilEditorTool.field_i, (byte) -98, var5_intLifetime1);
               TextLayout.field_g = null;
-              vh.field_i = null;
+              FillOilEditorTool.field_i = null;
             }
           }
           if (var4 == 3) {

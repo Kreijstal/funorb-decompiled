@@ -24,7 +24,7 @@ final class bi extends IntrusiveNode {
             field_p = -19;
           }
           for (var3_int = 0; param2.length() > var3_int; var3_int++) {
-            if (!rb.a((byte) 124, param2.charAt(var3_int))) {
+            if (!MineFluidGrid.isAllowedPlayerNameCharacter((byte) 124, param2.charAt(var3_int))) {
               return false;
             }
           }

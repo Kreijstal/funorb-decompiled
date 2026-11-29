@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vh implements uj {
+final class FillOilEditorTool implements uj {
     static String field_e;
     static EmailValidationError field_f;
     static Sprite field_c;
@@ -38,7 +38,7 @@ final class vh implements uj {
 
     final static void a(int param0) {
         if (param0 > -113) {
-          vh.a(-8);
+          FillOilEditorTool.a(-8);
           fa.c(-9);
           return;
         }

@@ -1585,7 +1585,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOil,1,0");
                 if (null != var2) {
-                  vh.field_b[1][0] = FullscreenStatusDialog.a(var2, 99);
+                  FillOilEditorTool.field_b[1][0] = FullscreenStatusDialog.a(var2, 99);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialCoatedInOil,1,0");
                 if (null != var2) {
@@ -1713,11 +1713,11 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopTorch,0");
                 if (var2 != null) {
-                  vh.field_h[0] = FullscreenStatusDialog.a(var2, 40);
+                  FillOilEditorTool.field_h[0] = FullscreenStatusDialog.a(var2, 40);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopTorch,1");
                 if (null != var2) {
-                  vh.field_h[1] = FullscreenStatusDialog.a(var2, -123);
+                  FillOilEditorTool.field_h[1] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopDynamite,0");
                 if (null != var2) {
@@ -1769,7 +1769,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopShaft");
                 if (null != var2) {
-                  wc.field_d = FullscreenStatusDialog.a(var2, 93);
+                  ClearFluidEditorTool.field_d = FullscreenStatusDialog.a(var2, 93);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopDrill");
                 if (var2 != null) {

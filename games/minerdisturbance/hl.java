@@ -60,7 +60,7 @@ final class hl implements uj {
         if (a.field_d <= 0) {
           return false;
         }
-        if (!wc.b(false)) {
+        if (!ClearFluidEditorTool.b(false)) {
           return true;
         }
         return false;

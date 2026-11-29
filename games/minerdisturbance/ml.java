@@ -50,21 +50,21 @@ final class ml {
               if (var5 != 3) {
                 if (var5 == 4) {
                   ac.field_b = ac.field_b + 1;
-                  vh.field_g = vh.field_g + GuestPlayConfirmationForm.field_M;
+                  FillOilEditorTool.field_g = FillOilEditorTool.field_g + GuestPlayConfirmationForm.field_M;
                 } else {
                   if (var5 != 5) {
                     if (var5 == 6) {
-                      vh.field_g = vh.field_g - GuestPlayConfirmationForm.field_M;
+                      FillOilEditorTool.field_g = FillOilEditorTool.field_g - GuestPlayConfirmationForm.field_M;
                       ac.field_b = ac.field_b - 1;
                     } else {
                       if (var5 == 7) {
-                        vh.field_g = vh.field_g - ac.field_b;
+                        FillOilEditorTool.field_g = FillOilEditorTool.field_g - ac.field_b;
                         GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M - 1;
                       }
                     }
                   } else {
                     GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M + 1;
-                    vh.field_g = vh.field_g + ac.field_b;
+                    FillOilEditorTool.field_g = FillOilEditorTool.field_g + ac.field_b;
                   }
                 }
               } else {
@@ -968,7 +968,7 @@ final class ml {
                   } else {
                     var11Lifetime1 = var11Lifetime1 + var8 * ce.field_d.drawParagraph(var19[var12], var6, var11Lifetime1 - ce.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8);
                     var11Lifetime1 = var11Lifetime1 + var8;
-                    ib.field_a.draw(var6, var11Lifetime1);
+                    FillGasEditorTool.field_a.draw(var6, var11Lifetime1);
                   }
                 } else {
                   var11Lifetime1 = var11Lifetime1 + ce.field_d.drawParagraph(var19[var12], var6 + 40, -ce.field_d.field_I + var11Lifetime1, var7Lifetime1 - 40, 480, 1, -1, 0, 0, var8) * var8;
@@ -2168,7 +2168,7 @@ final class ml {
           if (this.field_n == 1) {
             for (var10_int = 0; var10_int < 11; var10_int++) {
               if (var10_int < 8) {
-                ti.field_N[var10_int] = -10 - ib.field_a.field_x + 390;
+                ti.field_N[var10_int] = -10 - FillGasEditorTool.field_a.field_x + 390;
               } else {
                 ti.field_N[var10_int] = 390;
               }

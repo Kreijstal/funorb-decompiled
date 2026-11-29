@@ -203,7 +203,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var9 = ModalDialogHost.readRememberedLoginMethod(28, RichTextLayout.c(-83));
           if (var9 != ak.field_b) {
             if (var9 == hj.field_e) {
-              var8 = ka.field_b;
+              var8 = FillWaterEditorTool.field_b;
             }
           } else {
             var8 = bg.field_b;

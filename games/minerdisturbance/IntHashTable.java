@@ -33,7 +33,7 @@ final class IntHashTable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          wc.field_b = false;
+          ClearFluidEditorTool.field_b = false;
           wi.field_C = false;
           if (null != sj.field_h &&
             sj.field_h.field_K) {

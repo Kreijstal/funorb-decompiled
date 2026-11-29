@@ -144,13 +144,13 @@ final class MineEditorTools {
               mh.field_e[var4][var5].field_v = false;
               mh.field_e[var4][var5].field_b = false;
               if (ha.field_e == 0) {
-                MineTile.field_O.g(var5, var4, 4);
+                MineTile.field_O.clearTileFluids(var5, var4, 4);
               } else {
                 if (ha.field_e == 1) {
-                  MineTile.field_O.c(var5, var4, (byte) -48);
+                  MineTile.field_O.fillTileWithGas(var5, var4, (byte) -48);
                 } else {
                   if (ha.field_e == 2) {
-                    MineTile.field_O.h(var4, 4, var5);
+                    MineTile.field_O.fillTileWithWater(var4, 4, var5);
                   } else {
                     if (ha.field_e != 3) {
                       if (tb.field_a != 4) {
@@ -163,7 +163,7 @@ final class MineEditorTools {
                       SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4, var5, om.field_g);
                       return;
                     }
-                    MineTile.field_O.d(var5, var4, -5);
+                    MineTile.field_O.fillTileWithOil(var5, var4, -5);
                   }
                 }
               }
@@ -236,13 +236,13 @@ final class MineEditorTools {
           mh.field_e[var4Lifetime1][var5Lifetime1].field_v = false;
           mh.field_e[var4Lifetime1][var5Lifetime1].field_b = false;
           if (ha.field_e == 0) {
-            MineTile.field_O.g(var5Lifetime1, var4Lifetime1, 4);
+            MineTile.field_O.clearTileFluids(var5Lifetime1, var4Lifetime1, 4);
           } else {
             if (ha.field_e == 1) {
-              MineTile.field_O.c(var5Lifetime1, var4Lifetime1, (byte) -48);
+              MineTile.field_O.fillTileWithGas(var5Lifetime1, var4Lifetime1, (byte) -48);
             } else {
               if (ha.field_e == 2) {
-                MineTile.field_O.h(var4Lifetime1, 4, var5Lifetime1);
+                MineTile.field_O.fillTileWithWater(var4Lifetime1, 4, var5Lifetime1);
               } else {
                 if (ha.field_e != 3) {
                   if (tb.field_a != 4) {
@@ -255,7 +255,7 @@ final class MineEditorTools {
                   SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4Lifetime1, var5Lifetime1, om.field_g);
                   return;
                 }
-                MineTile.field_O.d(var5Lifetime1, var4Lifetime1, -5);
+                MineTile.field_O.fillTileWithOil(var5Lifetime1, var4Lifetime1, -5);
               }
             }
           }
@@ -278,12 +278,12 @@ final class MineEditorTools {
         this.field_b[4] = (uj) ((Object) new i());
         this.field_b[5] = (uj) ((Object) new tk());
         this.field_b[6] = (uj) ((Object) new ug());
-        this.field_b[7] = (uj) ((Object) new ib());
-        this.field_b[8] = (uj) ((Object) new vh());
-        this.field_b[9] = (uj) ((Object) new ka());
+        this.field_b[7] = (uj) ((Object) new FillGasEditorTool());
+        this.field_b[8] = (uj) ((Object) new FillOilEditorTool());
+        this.field_b[9] = (uj) ((Object) new FillWaterEditorTool());
         this.field_b[10] = (uj) ((Object) new tb());
         this.field_b[11] = (uj) ((Object) new re());
-        this.field_b[12] = (uj) ((Object) new wc());
+        this.field_b[12] = (uj) ((Object) new ClearFluidEditorTool());
         this.field_b[13] = (uj) ((Object) new le());
         this.field_b[14] = (uj) ((Object) new pn());
         this.field_b[15] = (uj) ((Object) new sk());

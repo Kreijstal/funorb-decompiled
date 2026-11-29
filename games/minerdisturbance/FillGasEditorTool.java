@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ib implements uj {
+final class FillGasEditorTool implements uj {
     static IndexedSprite[] field_c;
     static Sprite field_a;
     static int[] field_b;
@@ -15,7 +15,7 @@ final class ib implements uj {
         tb.field_a = 3;
         ha.field_e = 1;
         if (param0) {
-          ib.clearStaticReferences(-48);
+          FillGasEditorTool.clearStaticReferences(-48);
         }
     }
 
@@ -26,7 +26,7 @@ final class ib implements uj {
           field_b = null;
           return;
         }
-        ib.clearStaticReferences(-66);
+        FillGasEditorTool.clearStaticReferences(-66);
         field_a = null;
         field_c = null;
         field_b = null;

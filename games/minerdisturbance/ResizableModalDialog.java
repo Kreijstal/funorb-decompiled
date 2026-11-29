@@ -181,7 +181,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param0 < 2) {
           return true;
         }
-        return -vh.field_g + (MidiPcmStream.field_X + GuestPlayConfirmationForm.field_M * ac.field_b) == 11055064 + a.field_c ? true : false;
+        return -FillOilEditorTool.field_g + (MidiPcmStream.field_X + GuestPlayConfirmationForm.field_M * ac.field_b) == 11055064 + a.field_c ? true : false;
     }
 
     ResizableModalDialog(ModalDialogHost param0, int param1, int param2) {

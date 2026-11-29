@@ -44,7 +44,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
             stackIn_10_0 = var1_int;
             return stackIn_10_0;
           }
-          if (wc.field_b) {
+          if (ClearFluidEditorTool.field_b) {
             stackIn_13_0 = 3;
             return stackIn_13_0;
           }

@@ -26,7 +26,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, Bzip2State.field_g, vh.field_e, false, false);
+        super(param0, Bzip2State.field_g, FillOilEditorTool.field_e, false, false);
         try {
           this.field_Ab = param1;
         } catch (RuntimeException runtimeException) {

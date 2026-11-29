@@ -227,7 +227,7 @@ final class tm extends IntrusiveNode {
                   var26Lifetime1Lifetime1 = param0.field_k[var23Lifetime2];
                   qg.field_n[var23Lifetime2] = var9 + (var15 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1 >> 16);
                   pk.field_f[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19 >> 16) + var10;
-                  wc.field_a[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var17 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
+                  ClearFluidEditorTool.field_a[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var17 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
                     decompiledFrameCompleted0 = false;

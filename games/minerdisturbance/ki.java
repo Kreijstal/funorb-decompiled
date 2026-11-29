@@ -95,7 +95,7 @@ final class ki extends IntrusiveNode {
             var5 = (ResourceArchive) null;
             ki.a(-56, (ResourceArchive) null, -11, (byte) 16);
           }
-          stackIn_6_0 = wc.a(-29);
+          stackIn_6_0 = ClearFluidEditorTool.buildDecodedRgbSpriteFrames(-29);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -78,7 +78,7 @@ final class sl extends IntrusiveNode {
             var60 = var44.field_x;
             re.a(0, var60, MidiPcmStream.field_V, 0, 0);
           } else {
-            wc.c((byte) -29);
+            ClearFluidEditorTool.compactFaceDepthBuckets((byte) -29);
           }
           var54 = new int[param4.field_g];
           var49 = var54;

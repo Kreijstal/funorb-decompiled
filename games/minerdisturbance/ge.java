@@ -25,7 +25,7 @@ final class ge {
           }
           if (param2) {
             for (var3_int = 0; var3_int < 25; var3_int++) {
-              if (rb.field_l[var3_int] == param0 &&
+              if (MineFluidGrid.field_l[var3_int] == param0 &&
                 null != dn.field_t[var3_int]) {
                 kf.a(dn.field_t[var3_int], (byte) -114);
                 dn.field_t[var3_int] = null;

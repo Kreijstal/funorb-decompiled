@@ -165,14 +165,14 @@ final class re implements uj {
               var6_int = kj.field_a.readUnsignedByte((byte) -54);
               kj.field_a.position = 0;
               if (var6_int == 0) {
-                GuestPlayConfirmationForm.field_Q = ka.field_d;
+                GuestPlayConfirmationForm.field_Q = FillWaterEditorTool.field_d;
               } else {
                 AlphaWidgetContainer.field_K = var6_int;
                 GuestPlayConfirmationForm.field_Q = FullscreenStatusDialog.field_bb;
                 rj.field_d = -1;
               }
             }
-            if (GuestPlayConfirmationForm.field_Q == ka.field_d &&
+            if (GuestPlayConfirmationForm.field_Q == FillWaterEditorTool.field_d &&
               IntrusiveDeque.a(0, 8)) {
               MusicPatchPcmStream.field_s = kj.field_a.readLong(81);
               kj.field_a.position = 0;

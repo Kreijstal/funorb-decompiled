@@ -74,7 +74,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final static void h(int param0) {
         MusicPatchPcmStream.field_B = false;
-        wc.field_b = false;
+        ClearFluidEditorTool.field_b = false;
         AlphaWidgetContainer.a(param0, 3);
         ProxySocketConnector.field_l = mc.field_t;
         AccountRequestState.field_h = mc.field_t;

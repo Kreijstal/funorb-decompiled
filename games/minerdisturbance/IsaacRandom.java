@@ -215,7 +215,7 @@ final class IsaacRandom {
 
     final static pf a(int param0) {
         int var1 = 78 / ((param0 - 80) / 44);
-        return new pf(DisplayNameSelectionPanel.n(81), wc.b((byte) 117));
+        return new pf(DisplayNameSelectionPanel.n(81), ClearFluidEditorTool.b((byte) 117));
     }
 
     final int nextInt(int param0) {

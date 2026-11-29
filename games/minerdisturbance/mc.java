@@ -342,7 +342,7 @@ final class mc {
         if (param0 > -68) {
           return;
         }
-        wc.field_b = false;
+        ClearFluidEditorTool.field_b = false;
         ProxySocketConnector.field_i = null;
         if (MusicPatchPcmStream.field_B) {
           sj.field_h.showConnectionFailure((byte) -97);
@@ -478,8 +478,8 @@ final class mc {
           }
         }
         this.field_k = 30 + (int)(0.5 + Math.sin((double)(this.field_c >> 2)) * 30.0);
-        var5 = wc.field_c[ah.field_f][0].field_A;
-        var6 = wc.field_c[ah.field_f][0].field_x;
+        var5 = ClearFluidEditorTool.field_c[ah.field_f][0].field_A;
+        var6 = ClearFluidEditorTool.field_c[ah.field_f][0].field_x;
         var7 = 5;
         var8 = 0;
         var9 = 0;
@@ -832,12 +832,12 @@ final class mc {
         int var11Lifetime2;
         var20 = MinerDisturbance.field_ab;
         if (this.field_v != 0) {
-          vh.field_a[ah.field_f].drawTransparentWithIntensity(this.field_v, 0, 100);
+          FillOilEditorTool.field_a[ah.field_f].drawTransparentWithIntensity(this.field_v, 0, 100);
         } else {
           if (this.field_c <= 40) {
-            vh.field_a[ah.field_f].drawTransparentWithIntensity(this.field_v, 0, 178 + (int)(60.0 * Math.sin((double)(this.field_c * 2)) + 18.0 * Math.cos((double)(3 * this.field_c))));
+            FillOilEditorTool.field_a[ah.field_f].drawTransparentWithIntensity(this.field_v, 0, 178 + (int)(60.0 * Math.sin((double)(this.field_c * 2)) + 18.0 * Math.cos((double)(3 * this.field_c))));
           } else {
-            vh.field_a[ah.field_f].drawOpaque(this.field_v, 0);
+            FillOilEditorTool.field_a[ah.field_f].drawOpaque(this.field_v, 0);
           }
         }
         SecondaryNodeDeque.field_d.draw(-(SecondaryNodeDeque.field_d.field_x >> 1) + 320, this.field_v);
@@ -856,8 +856,8 @@ final class mc {
           }
           SoftwareRasterizer.addRadialGlow(var4 << 4, 42 + this.field_v << 4, 800, var2, RadialSelectorWidget.field_I);
         }
-        var2Lifetime1 = wc.field_c[ah.field_f][0].field_A;
-        var3Lifetime1 = wc.field_c[ah.field_f][0].field_x;
+        var2Lifetime1 = ClearFluidEditorTool.field_c[ah.field_f][0].field_A;
+        var3Lifetime1 = ClearFluidEditorTool.field_c[ah.field_f][0].field_x;
         var4Lifetime1 = 5;
         var5 = 0;
         var6 = 3;
@@ -905,7 +905,7 @@ final class mc {
             var11Lifetime1 = this.field_p[var9_intLifetime1];
             var12 = var11Lifetime1 + var3Lifetime1;
             var13_int = this.field_i[var9_intLifetime1] ? 1 : 0;
-            var22 = wc.field_c[ah.field_f][var9_intLifetime1];
+            var22 = ClearFluidEditorTool.field_c[ah.field_f][var9_intLifetime1];
             var15 = te.field_e[ah.field_f][var9_intLifetime1];
             var16 = this.field_v + (var8_intLifetime1 * (16 + var3Lifetime1) + 40);
             var17 = 80 + var7Lifetime1 * (var2Lifetime1 + 4);
@@ -1049,7 +1049,7 @@ final class mc {
           var13 = null;
           if (6 == var12) {
             RichTextWidget.field_K[6].drawOpaque(487, 326);
-            var13_ref = vh.field_h[ah.field_f];
+            var13_ref = FillOilEditorTool.field_h[ah.field_f];
           } else {
             if (var12 != 0) {
               if (var12 == 2) {
@@ -1123,7 +1123,7 @@ final class mc {
                                 }
                               } else {
                                 RichTextWidget.field_K[10].drawOpaque(487, 326);
-                                var13_ref = wc.field_d;
+                                var13_ref = ClearFluidEditorTool.field_d;
                               }
                             }
                           } else {
@@ -1236,8 +1236,8 @@ final class mc {
               var5++;
             }
           }
-          this.field_d = wc.field_c[ah.field_f][0].field_x;
-          this.field_h = new Sprite(this.field_d, wc.field_c[ah.field_f][0].field_A);
+          this.field_d = ClearFluidEditorTool.field_c[ah.field_f][0].field_x;
+          this.field_h = new Sprite(this.field_d, ClearFluidEditorTool.field_c[ah.field_f][0].field_A);
           this.field_l = -1;
           this.field_y = 0;
           this.field_r = new Sprite(kd.field_r.field_x, kd.field_r.field_A);

@@ -24,7 +24,7 @@ final class GrowableIntArray {
             ac var7 = (ac) null;
             GrowableIntArray.a(-42, (ac) null, -120, -123, (ac) null, -33);
           }
-          ka.field_a = param3;
+          FillWaterEditorTool.field_a = param3;
           SpriteState.field_z = param0;
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "aa.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');

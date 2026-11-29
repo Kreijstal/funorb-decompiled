@@ -78,7 +78,7 @@ final class mh implements uj {
               MusicPatchNode.field_H = dm.field_b;
             } else {
               while (dm.field_b != MusicPatchNode.field_H) {
-                var2 = ib.field_b[dm.field_b];
+                var2 = FillGasEditorTool.field_b[dm.field_b];
                 dm.field_b = dm.field_b + 1 & 127;
                 if (var2 < 0) {
                   GuestPlayConfirmationForm.field_O[~var2] = false;

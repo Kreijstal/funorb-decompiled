@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ka implements uj {
+final class FillWaterEditorTool implements uj {
     static ae field_d;
     static String field_c;
     static String field_b;
@@ -17,7 +17,7 @@ final class ka implements uj {
         field_c = null;
         field_b = null;
         if (param0 != 3) {
-          ka.clearStaticReferences(-55);
+          FillWaterEditorTool.clearStaticReferences(-55);
         }
     }
 

@@ -98,7 +98,7 @@ final class MineEntity {
             return;
           }
           if (MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
-            if (!MineTile.field_O.f(this.field_p, 2, this.field_n) &&
+            if (!MineTile.field_O.hasOilInTile(this.field_p, 2, this.field_n) &&
               !MineGridAndClientState.field_b[this.field_n][this.field_p].field_A) {
               return;
             }
@@ -112,7 +112,7 @@ final class MineEntity {
             }
             var2_intLifetime1 = -li.field_c + 32 * this.field_n + this.field_k / 10;
             var3Lifetime1 = -ClientException.field_d + (this.field_p * 32 + this.field_f / 10);
-            stackIn_18_0 = (!MineTile.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
+            stackIn_18_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
             var4Lifetime1 = stackIn_18_0;
             var5 = (this.field_c & 63) / 16;
             if (this.field_i == 0) {
@@ -158,7 +158,7 @@ final class MineEntity {
               var10Lifetime1 = -ClientException.field_d + 8 * var8;
               var13 = var8;
               for (var14 = 0; var14 <= 5; var14++) {
-                if (MineTile.field_O.a(var7Lifetime1, var13, (byte) 61)) {
+                if (MineTile.field_O.hasOilAtSubtile(var7Lifetime1, var13, (byte) 61)) {
                   SoftwareRasterizer.setClip(var9, var10Lifetime1, var9 + 8, var10Lifetime1 + 8);
                   if (this.field_i >= 0) {
                     var6.draw(var2_intLifetime1, var3Lifetime1);
@@ -255,7 +255,7 @@ final class MineEntity {
                     return;
                   }
                   if (21 == this.field_h) {
-                    stackIn_51_0 = (!MineTile.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
+                    stackIn_51_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
                     var4Lifetime1 = stackIn_51_0;
                     if (var4Lifetime1 == 0) {
                       stackIn_55_0 = fi.field_b[0];
@@ -271,7 +271,7 @@ final class MineEntity {
                     return;
                   }
                   if (this.field_h == 19) {
-                    stackIn_81_0 = (!MineTile.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
+                    stackIn_81_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
                     var4Lifetime2 = stackIn_81_0;
                     var5 = (this.field_c & 63) / 16;
                     if (this.field_i == 0) {
@@ -331,7 +331,7 @@ final class MineEntity {
               if (this.field_g != 0) {
                 te.field_d[4 + this.field_g].draw(-16 + var2_int, var3);
               } else {
-                if (!MineTile.c(this.field_n, this.field_p, 3, 3)) {
+                if (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 3, 3)) {
                   if (this.field_b >= 240) {
                     te.field_d[1].draw(-16 + var2_int, var3);
                   } else {
@@ -405,7 +405,7 @@ final class MineEntity {
           if (this.field_j > 100) {
             this.field_j = this.field_j - 100;
           }
-          if (MineTile.c(this.field_n, this.field_p, 1, 1)) {
+          if (MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) {
             if (MineGridAndClientState.field_b[this.field_n][this.field_p + 1].isSolidTile()) {
               this.field_m = this.field_m - 40;
             } else {
@@ -557,8 +557,8 @@ final class MineEntity {
             return;
           }
           if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_a &&
-            !MineTile.field_O.b(this.field_n, this.field_p, (byte) 50)) {
-            if (!(MineTile.e(this.field_n, this.field_p, 1, 1) <= 0)) {
+            !MineTile.field_O.hasBurningOilInTile(this.field_n, this.field_p, (byte) 50)) {
+            if (!(MineTile.getLavaLevelAtTileOffset(this.field_n, this.field_p, 1, 1) <= 0)) {
               this.field_b = 0;
               this.field_h = 8;
               this.field_g = 0;
@@ -731,12 +731,12 @@ final class MineEntity {
           }
           var4Lifetime1 = 40;
           var5Lifetime1 = 2;
-          stackIn_106_0 = (!MineTile.c(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
+          stackIn_106_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
           var6Lifetime1 = stackIn_106_0;
           if (var6Lifetime1 == 0) {
             var4Lifetime1 = 6;
           }
-          stackIn_113_0 = (!MineTile.c(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
+          stackIn_113_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
           var7Lifetime1 = stackIn_113_0;
           if (!param0) {
             return;
@@ -867,7 +867,7 @@ final class MineEntity {
             }
           }
           if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_a &&
-            !MineTile.field_O.b(this.field_n, this.field_p, (byte) 120)) {
+            !MineTile.field_O.hasBurningOilInTile(this.field_n, this.field_p, (byte) 120)) {
             return;
           }
           hn.field_c = true;
@@ -1171,11 +1171,11 @@ final class MineEntity {
                   var6 = ProgressMessageDialog.field_sb % 3;
                   if (var6 != 0) {
                     if (1 == var6) {
-                      vh.field_g = vh.field_g - var5Lifetime8;
+                      FillOilEditorTool.field_g = FillOilEditorTool.field_g - var5Lifetime8;
                     } else {
                       var7 = var5Lifetime8 / 3;
                       MidiPcmStream.field_X = MidiPcmStream.field_X + var7;
-                      vh.field_g = vh.field_g - (var5Lifetime8 - var7);
+                      FillOilEditorTool.field_g = FillOilEditorTool.field_g - (var5Lifetime8 - var7);
                     }
                   } else {
                     MidiPcmStream.field_X = MidiPcmStream.field_X + var5Lifetime8;
@@ -1187,7 +1187,7 @@ final class MineEntity {
                 if (ValidatedTextField.field_V) {
                   DiskCacheWorker.field_g[this.field_h] = DiskCacheWorker.field_g[this.field_h] + 1;
                 }
-                if (MineTile.c(this.field_n, this.field_p, 1, 1)) {
+                if (MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) {
                   vi.field_q = vi.field_q + 1;
                   if (vi.field_q == 25 &&
                     ValidatedTextField.field_V) {
@@ -1264,9 +1264,9 @@ final class MineEntity {
                 this.field_e = stackIn_257_1;
                 var6Lifetime1 = 40;
                 var7Lifetime1 = 4;
-                stackIn_260_0 = (!MineTile.c(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
+                stackIn_260_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
                 var8 = stackIn_260_0;
-                stackIn_263_0 = (!MineTile.c(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
+                stackIn_263_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
                 var9 = stackIn_263_0;
                 if (var8 == 0) {
                   var6Lifetime1 = 6;
@@ -1274,7 +1274,7 @@ final class MineEntity {
                 if (var5Lifetime1 == 0) {
                   var10 = 4 * (this.field_k + 160) / 320 + (this.field_n << 2);
                   if (this.field_g != 0) {
-                    if (!MineTile.i(var10, this.field_p << 2)) {
+                    if (!MineTile.blocksWaterAndGasAtSubtile(var10, this.field_p << 2)) {
                       if (-10 < this.field_i) {
                         this.field_i = this.field_i - var7Lifetime1;
                       }
@@ -1282,7 +1282,7 @@ final class MineEntity {
                       this.field_g = 0;
                     }
                   } else {
-                    if (MineTile.i(var10, this.field_p << 2)) {
+                    if (MineTile.blocksWaterAndGasAtSubtile(var10, this.field_p << 2)) {
                       this.field_g = 1;
                     } else {
                       if (this.field_i < 10) {
@@ -1356,10 +1356,10 @@ final class MineEntity {
                       MidiPcmStream.field_X = MidiPcmStream.field_X + var13;
                     } else {
                       if (var14 == 1) {
-                        vh.field_g = vh.field_g - var13;
+                        FillOilEditorTool.field_g = FillOilEditorTool.field_g - var13;
                       } else {
                         var15 = var13 / 3;
-                        vh.field_g = vh.field_g - (var13 - var15);
+                        FillOilEditorTool.field_g = FillOilEditorTool.field_g - (var13 - var15);
                         MidiPcmStream.field_X = MidiPcmStream.field_X + var15;
                       }
                     }
@@ -1371,7 +1371,7 @@ final class MineEntity {
                 if (MineGridAndClientState.field_b[this.field_n][this.field_p].field_a) {
                   return null;
                 }
-                if (MineTile.field_O.b(this.field_n, this.field_p, (byte) 15)) {
+                if (MineTile.field_O.hasBurningOilInTile(this.field_n, this.field_p, (byte) 15)) {
                   stackIn_354_0 = null;
                   return (MineEntity) (stackIn_354_0);
                 }
@@ -1403,7 +1403,7 @@ final class MineEntity {
             7 == this.field_h ||
             this.field_h == 16) {
             this.field_b = this.field_b + 1;
-            if (MineTile.c(this.field_n, this.field_p, 1, 3) && (this.field_h == 6 ||
+            if (MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 3) && (this.field_h == 6 ||
               this.field_h == 17) && 250 < this.field_b) {
               this.field_g = 0;
               this.field_h = 8;
@@ -1412,7 +1412,7 @@ final class MineEntity {
             }
             if (this.field_g == 0 &&
               this.field_h == 6 &&
-              MineTile.c(this.field_n, this.field_p, 3, 3) &&
+              MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 3, 3) &&
               this.field_b < 250) {
               this.field_h = 17;
               for (var4Lifetime3 = 0; var4Lifetime3 < 1000; var4Lifetime3++) {
@@ -1424,7 +1424,7 @@ final class MineEntity {
               }
             }
             if (this.field_b < 250 &&
-              MineTile.field_O.b(this.field_n, this.field_p, (byte) 80)) {
+              MineTile.field_O.hasBurningOilInTile(this.field_n, this.field_p, (byte) 80)) {
               this.field_b = 251;
             }
             if (0 == this.field_g &&
@@ -1531,7 +1531,7 @@ final class MineEntity {
                         MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_a = false;
                         MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_E = false;
                         MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_v = false;
-                        MineTile.field_O.h(var5Lifetime2, 4, var6Lifetime2);
+                        MineTile.field_O.fillTileWithWater(var5Lifetime2, 4, var6Lifetime2);
                         if (sc.field_b) {
                           ag.a(param0, 25, 32 * var6Lifetime2, var5Lifetime2 * 32);
                         }
@@ -1565,8 +1565,8 @@ final class MineEntity {
               }
               for (var9Lifetime1 = var5Lifetime2Lifetime1; var6Lifetime2Lifetime1 > var9Lifetime1; var9Lifetime1++) {
                 for (var10Lifetime1 = var7Lifetime2Lifetime1; var10Lifetime1 < var8Lifetime1Lifetime1; var10Lifetime1++) {
-                  if (MineTile.field_O.i(-120, var9Lifetime1, var10Lifetime1) &&
-                    !MineTile.field_O.e(var9Lifetime1, var10Lifetime1, 2)) {
+                  if (MineTile.field_O.hasGasAtSubtile(-120, var9Lifetime1, var10Lifetime1) &&
+                    !MineTile.field_O.hasWaterAtSubtile(var9Lifetime1, var10Lifetime1, 2)) {
                     lj.field_r = lj.field_r + 25;
                     if ((3 & var9Lifetime1) == 1 &&
                       1 == (3 & var10Lifetime1)) {
@@ -1576,19 +1576,19 @@ final class MineEntity {
                       SocketArchiveNetworkClient.field_p[var11_intLifetime1].field_g = 0;
                       SocketArchiveNetworkClient.field_p[var11_intLifetime1].field_b = 244;
                     }
-                    MineTile.field_O.b(117, false, var9Lifetime1, var10Lifetime1);
-                    MineTile.field_O.a(-122, var10Lifetime1, 0, var9Lifetime1);
+                    MineTile.field_O.setGasAtSubtile(117, false, var9Lifetime1, var10Lifetime1);
+                    MineTile.field_O.setGasTrailIntensity(-122, var10Lifetime1, 0, var9Lifetime1);
                   }
                 }
               }
               if (1 == cm.field_o) {
                 for (var9Lifetime1Lifetime1 = var5Lifetime2Lifetime1; var6Lifetime2Lifetime1 > var9Lifetime1Lifetime1; var9Lifetime1Lifetime1++) {
                   for (var10Lifetime1Lifetime1 = var7Lifetime2Lifetime1; var10Lifetime1Lifetime1 < var8Lifetime1Lifetime1; var10Lifetime1Lifetime1++) {
-                    if (!MineTile.field_O.a(var9Lifetime1Lifetime1, var10Lifetime1Lifetime1, (byte) 61)) {
+                    if (!MineTile.field_O.hasOilAtSubtile(var9Lifetime1Lifetime1, var10Lifetime1Lifetime1, (byte) 61)) {
                       continue;
                     }
                     lj.field_r = lj.field_r + 10;
-                    MineTile.field_O.a(false, (byte) 63, var9Lifetime1Lifetime1 >> 2, var10Lifetime1Lifetime1 >> 2);
+                    MineTile.field_O.igniteOilAcrossTile(false, (byte) 63, var9Lifetime1Lifetime1 >> 2, var10Lifetime1Lifetime1 >> 2);
                     break;
                   }
                 }
@@ -1622,7 +1622,7 @@ final class MineEntity {
                     31 > var5Lifetime3 &&
                     var6Lifetime3 < MineTile.field_t - 1 &&
                     var6Lifetime3 > var7Lifetime3 / 2) {
-                    MineTile.field_O.h(var5Lifetime3, 4, var6Lifetime3);
+                    MineTile.field_O.fillTileWithWater(var5Lifetime3, 4, var6Lifetime3);
                   }
                   MineGridAndClientState.field_b[var5Lifetime3][var6Lifetime3].field_b = false;
                   MineGridAndClientState.field_b[var5Lifetime3][var6Lifetime3].field_a = false;
@@ -1657,7 +1657,7 @@ final class MineEntity {
                     var5Lifetime4 < 31 &&
                     var6Lifetime4 < -1 + MineTile.field_t &&
                     var7Lifetime4 / 2 < var6Lifetime4) {
-                    MineTile.field_O.c(var6Lifetime4, var5Lifetime4, (byte) -48);
+                    MineTile.field_O.fillTileWithGas(var6Lifetime4, var5Lifetime4, (byte) -48);
                   }
                   MineGridAndClientState.field_b[var5Lifetime4][var6Lifetime4].field_b = false;
                   MineGridAndClientState.field_b[var5Lifetime4][var6Lifetime4].field_a = false;
@@ -1693,7 +1693,7 @@ final class MineEntity {
                     31 > var5Lifetime5 &&
                     MineTile.field_t - 1 > var6Lifetime5 &&
                     var7Lifetime5 / 2 < var6Lifetime5) {
-                    MineTile.field_O.d(var6Lifetime5, var5Lifetime5, -5);
+                    MineTile.field_O.fillTileWithOil(var6Lifetime5, var5Lifetime5, -5);
                   }
                   MineGridAndClientState.field_b[var5Lifetime5][var6Lifetime5].field_b = false;
                   MineGridAndClientState.field_b[var5Lifetime5][var6Lifetime5].field_a = false;
@@ -1779,8 +1779,8 @@ final class MineEntity {
                       MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_v = false;
                       MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_q = -400;
                     } else {
-                      if (MineTile.field_O.a(var7Lifetime6Lifetime1, (byte) -87, var8Lifetime2)) {
-                        MineTile.field_O.b(122, var7Lifetime6Lifetime1, var8Lifetime2);
+                      if (MineTile.field_O.hasWaterInTile(var7Lifetime6Lifetime1, (byte) -87, var8Lifetime2)) {
+                        MineTile.field_O.clearWaterInTile(122, var7Lifetime6Lifetime1, var8Lifetime2);
                         var10Lifetime2 = 1;
                       }
                       if (var10Lifetime2 != 0) {
@@ -1829,7 +1829,7 @@ final class MineEntity {
             this.field_h != 10 &&
             19 != this.field_h &&
             21 != this.field_h) {
-            if (!MineTile.c(this.field_n, this.field_p, 1, 1)) {
+            if (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) {
               if (this.field_m < 40) {
                 this.field_m = this.field_m + 1;
               }
@@ -1848,7 +1848,7 @@ final class MineEntity {
               }
             }
           } else if ((this.field_h == 19 ||
-            this.field_h == 21) && (!MineTile.c(this.field_n, this.field_p, 1, 1) &&
+            this.field_h == 21) && (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1) &&
             this.field_m < 40)) {
             this.field_m = this.field_m + 1;
           }

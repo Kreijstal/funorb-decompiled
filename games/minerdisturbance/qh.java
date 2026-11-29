@@ -146,10 +146,10 @@ final class qh implements WidgetRenderer {
                 if (0 >= var5) {
                   return null;
                 }
-                stackIn_36_0 = vh.field_d;
+                stackIn_36_0 = FillOilEditorTool.field_d;
                 return stackIn_36_0;
               }
-              stackIn_22_0 = vh.field_d;
+              stackIn_22_0 = FillOilEditorTool.field_d;
               return stackIn_22_0;
             }
             stackIn_17_0 = rd.field_c;

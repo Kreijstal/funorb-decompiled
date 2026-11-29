@@ -552,7 +552,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               }
               var9 = stackIn_45_0;
               if (var9 != null) {
-                var9.a(nk.field_u + (sn.field_d << 1), var1_int, var7Lifetime1 + (ka.field_a << 1), 26202, var8Lifetime1 - ka.field_a);
+                var9.a(nk.field_u + (sn.field_d << 1), var1_int, var7Lifetime1 + (FillWaterEditorTool.field_a << 1), 26202, var8Lifetime1 - FillWaterEditorTool.field_a);
               }
               var1_int = var1_int + sn.field_d;
             }

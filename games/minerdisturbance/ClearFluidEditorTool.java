@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wc implements uj {
+final class ClearFluidEditorTool implements uj {
     static boolean field_b;
     static Sprite[][] field_c;
     static int[] field_a;
@@ -20,7 +20,7 @@ final class wc implements uj {
         ha.field_e = 0;
     }
 
-    final static Sprite[] a(int param0) {
+    final static Sprite[] buildDecodedRgbSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -38,13 +38,13 @@ final class wc implements uj {
           var1[var2] = new Sprite(pf.field_c, wd.field_a, bg.field_d[var2], oc.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
         }
         if (param0 > -27) {
-          wc.a(-122);
+          ClearFluidEditorTool.buildDecodedRgbSpriteFrames(-122);
         }
         ec.a((byte) 96);
         return var1;
     }
 
-    final static void a(int param0, java.awt.Canvas param1, boolean param2) {
+    final static void drawStartupScreenToCanvas(int param0, java.awt.Canvas param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -98,7 +98,7 @@ final class wc implements uj {
         return "Clear All Fluid";
     }
 
-    final static void c(byte param0) {
+    final static void compactFaceDepthBuckets(byte param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -128,7 +128,7 @@ final class wc implements uj {
         field_d = null;
         field_c = (Sprite[][]) null;
         if (param0 != 0) {
-          wc.b(false);
+          ClearFluidEditorTool.b(false);
         }
         field_a = null;
     }

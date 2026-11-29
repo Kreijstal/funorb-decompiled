@@ -36,7 +36,7 @@ final class eb {
           dg.a((byte) 117);
           fh.field_b = 11;
         } else {
-          if (!wc.b(false)) {
+          if (!ClearFluidEditorTool.b(false)) {
             dg.a((byte) 117);
             fh.field_b = 11;
           }

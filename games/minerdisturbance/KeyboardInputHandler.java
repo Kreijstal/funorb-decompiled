@@ -25,7 +25,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (MusicPatchNode.field_H >= 0 &&
               var2_int >= 0) {
-              ib.field_b[MusicPatchNode.field_H] = ~var2_int;
+              FillGasEditorTool.field_b[MusicPatchNode.field_H] = ~var2_int;
               MusicPatchNode.field_H = 127 & 1 + MusicPatchNode.field_H;
               if (dm.field_b == MusicPatchNode.field_H) {
                 MusicPatchNode.field_H = -1;
@@ -146,7 +146,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           if (0 <= MusicPatchNode.field_H &&
             var2_int >= 0) {
-            ib.field_b[MusicPatchNode.field_H] = var2_int;
+            FillGasEditorTool.field_b[MusicPatchNode.field_H] = var2_int;
             MusicPatchNode.field_H = 127 & MusicPatchNode.field_H + 1;
             if (MusicPatchNode.field_H == dm.field_b) {
               MusicPatchNode.field_H = -1;

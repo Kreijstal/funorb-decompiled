@@ -1336,7 +1336,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(54, "creatingyouraccount");
                 if (null != var2) {
-                  vh.field_e = FullscreenStatusDialog.a(var2, param0 - 9253);
+                  FillOilEditorTool.field_e = FullscreenStatusDialog.a(var2, param0 - 9253);
                 }
                 var2 = PasswordValidator.a(-127, "create_youmustaccept");
                 if (var2 != null) {
@@ -1504,7 +1504,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(40, "login_username");
                 if (var2 != null) {
-                  ka.field_b = FullscreenStatusDialog.a(var2, 119);
+                  FillWaterEditorTool.field_b = FullscreenStatusDialog.a(var2, 119);
                 }
                 var2 = PasswordValidator.a(-127, "login_email");
                 if (var2 != null) {
@@ -1624,7 +1624,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-106, "create_alert_nameleadingspace");
                 if (null != var2) {
-                  vh.field_d = FullscreenStatusDialog.a(var2, -123);
+                  FillOilEditorTool.field_d = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(-118, "create_alert_doublespace");
                 if (null != var2) {
@@ -1652,7 +1652,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(23, "create_alert_passcontainsname_partial");
                 if (null != var2) {
-                  rb.field_f = FullscreenStatusDialog.a(var2, param0 - 9133);
+                  MineFluidGrid.field_f = FullscreenStatusDialog.a(var2, param0 - 9133);
                 }
                 var2 = PasswordValidator.a(71, "create_alert_checkname");
                 if (var2 != null) {
@@ -1939,7 +1939,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(31, "highscores");
                 if (var2 != null) {
-                  ka.field_c = FullscreenStatusDialog.a(var2, param0 ^ 9286);
+                  FillWaterEditorTool.field_c = FullscreenStatusDialog.a(var2, param0 ^ 9286);
                 }
                 var2 = PasswordValidator.a(69, "rankings");
                 if (null != var2) {

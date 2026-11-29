@@ -4,7 +4,7 @@
 final class MineTile {
     private static int[] field_K;
     static double field_l;
-    static rb field_O;
+    static MineFluidGrid field_O;
     static Sprite[][] field_j;
     static Sprite[] field_w;
     private static int field_F;
@@ -53,8 +53,8 @@ final class MineTile {
     boolean field_V;
     private static String field_X;
 
-    final static boolean c(int param0, int param1, int param2, int param3) {
-        return field_O.e((param0 << 2) + param2, (param1 << 2) + param3, 2);
+    final static boolean hasWaterAtTileOffset(int param0, int param1, int param2, int param3) {
+        return field_O.hasWaterAtSubtile((param0 << 2) + param2, (param1 << 2) + param3, 2);
     }
 
     private final static void resetMineGenerationState() {
@@ -63,7 +63,7 @@ final class MineTile {
         field_F = (int)(Math.random() * 10000.0) + 100000 ^ 238298623;
     }
 
-    final static boolean i(int param0, int param1) {
+    final static boolean blocksWaterAndGasAtSubtile(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -118,11 +118,11 @@ final class MineTile {
         return true;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
-        return field_O.a((param0 << 2) + param2, (param1 << 2) + param3, (byte) 61);
+    final static boolean hasOilAtTileOffset(int param0, int param1, int param2, int param3) {
+        return field_O.hasOilAtSubtile((param0 << 2) + param2, (param1 << 2) + param3, (byte) 61);
     }
 
-    final static void g(int param0, int param1) {
+    final static void drawRelicAndExposedCaveWalls(int param0, int param1) {
         int var9 = 0;
         int var10 = 0;
         int stackIn_42_0 = 0;
@@ -356,7 +356,7 @@ final class MineTile {
         return;
     }
 
-    private final static void a(int param0, int param1, MineTile param2, MineTile param3) {
+    private final static void revealNeighborsOfOpenTile(int param0, int param1, MineTile param2, MineTile param3) {
         if (param2.field_V &&
           !param2.field_a) {
           field_I[param0 - 1][param1].field_V = true;
@@ -382,7 +382,7 @@ final class MineTile {
         SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 95)] = new MineEntity(var1, var2, 10);
     }
 
-    private final static void a(int param0, int param1, MineTile param2) {
+    private final static void spreadTileIllumination(int param0, int param1, MineTile param2) {
         int incrementValue$0 = 0;
         int var3;
         int var4;
@@ -394,7 +394,7 @@ final class MineTile {
             !param2.field_V) {
             var3 = var3 - 64;
           }
-          if (MineTile.c(param0, param1, 1, 1) &&
+          if (MineTile.hasWaterAtTileOffset(param0, param1, 1, 1) &&
             param2.field_V) {
             var3 = var3 - 32;
           }
@@ -411,7 +411,7 @@ final class MineTile {
             !param2.field_V) {
             var3 = var3 - 64;
           }
-          if (MineTile.c(param0, param1, 1, 1) &&
+          if (MineTile.hasWaterAtTileOffset(param0, param1, 1, 1) &&
             param2.field_V) {
             var3 = var3 - 32;
           }
@@ -449,7 +449,7 @@ final class MineTile {
         return gh.field_a;
     }
 
-    final static void b(int param0, int param1) {
+    final static void drawMineTilesAndEffects(int param0, int param1) {
         int var16 = 0;
         int var32 = 0;
         MineTile dupTemp$0 = null;
@@ -516,10 +516,10 @@ final class MineTile {
         int var29Lifetime1Lifetime1;
         int var30Lifetime1Lifetime1;
         int var35Lifetime1Lifetime1;
-        MineTile.b(param0, param1, false);
+        MineTile.drawWormLayers(param0, param1, false);
         stackIn_3_0 = (cm.field_o != 1) ? 0 : 1;
         var2 = stackIn_3_0;
-        var3 = MineTile.a(param0, param1, var2 != 0);
+        var3 = MineTile.selectAndDrawMinerSprite(param0, param1, var2 != 0);
         var4 = li.field_c / 32;
         var5 = (640 + li.field_c) / 32;
         var6 = ClientException.field_d / 32 - 1;
@@ -539,7 +539,7 @@ final class MineTile {
         var8 = 512 - li.field_c;
         var9 = -ClientException.field_d;
         hj.field_h.draw(var8, var9);
-        field_O.a(var5, var6, var4, var7, 17761, field_I);
+        field_O.drawVisibleMineFluids(var5, var6, var4, var7, 17761, field_I);
         var10 = cm.field_o;
         var11 = null;
         var12 = null;
@@ -853,7 +853,7 @@ final class MineTile {
                   var15.field_A) {
                   var34Lifetime1 = 0;
                   for (var35Lifetime1 = 3; var35Lifetime1 >= 0; var35Lifetime1--) {
-                    if (MineTile.c(var32, var16, 1, var35Lifetime1)) {
+                    if (MineTile.hasWaterAtTileOffset(var32, var16, 1, var35Lifetime1)) {
                       var34Lifetime1++;
                       continue;
                     }
@@ -878,17 +878,17 @@ final class MineTile {
             }
           }
         }
-        MineTile.b(param0, param1, true);
+        MineTile.drawWormLayers(param0, param1, true);
         nd.field_d.a((byte) -19);
-        MineTile.c(param0, param1);
+        MineTile.drawTileLighting(param0, param1);
         MineTile.a(param0, param1, var3);
     }
 
-    private final static boolean b(int param0, int param1, int param2, int param3) {
-        return field_O.d((param1 << 2) + param3, (param0 << 2) + param2, (byte) -122);
+    private final static boolean hasRecentFluidAtTileOffset(int param0, int param1, int param2, int param3) {
+        return field_O.hasRecentFluidAtSubtile((param1 << 2) + param3, (param0 << 2) + param2, (byte) -122);
     }
 
-    private final static void b(int param0, int param1, MineTile param2) {
+    private final static void updateFallingRockTile(int param0, int param1, MineTile param2) {
         int var4 = 0;
         if (param2.field_S &&
           param2.field_a &&
@@ -910,7 +910,7 @@ final class MineTile {
             if (!field_I[param0][param1 + 1].field_a) {
               boolean decompiledFrameRemainder0 = true;
               if (param2.field_r >= 1000) {
-                if (field_O.a(param0, true, param1)) {
+                if (field_O.displaceWaterForFallingTile(param0, true, param1)) {
                   ne.a(19, 29);
                 }
                 param2.field_a = false;
@@ -996,7 +996,7 @@ final class MineTile {
 
     }
 
-    final static boolean e(int param0, int param1) {
+    final static boolean blocksOilAtSubtile(int param0, int param1) {
         int var2 = param0 >> 2;
         int var3 = param1 >> 2;
         if (var2 < 0) {
@@ -1035,7 +1035,7 @@ final class MineTile {
         return true;
     }
 
-    private final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14) {
+    private final static void shadePixelsWithBilinearLight(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14) {
         int var19 = 0;
         int var17 = 0;
         int var18 = 0;
@@ -1065,7 +1065,7 @@ final class MineTile {
         }
     }
 
-    private final static void b(int param0, int param1, boolean param2) {
+    private final static void drawWormLayers(int param0, int param1, boolean param2) {
         int incrementValue$1 = 0;
         int incrementValue$0 = 0;
         int var10 = 0;
@@ -1123,7 +1123,7 @@ final class MineTile {
         }
     }
 
-    private final static Sprite a(int param0, int param1, boolean param2) {
+    private final static Sprite selectAndDrawMinerSprite(int param0, int param1, boolean param2) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_16_0 = 0;
@@ -1262,7 +1262,7 @@ final class MineTile {
         return (Sprite) (var7);
     }
 
-    private final static void c(int param0, int param1) {
+    private final static void drawTileLighting(int param0, int param1) {
         int var10 = 0;
         int var11 = 0;
         int stackIn_14_0 = 0;
@@ -1443,7 +1443,7 @@ final class MineTile {
                 }
                 var37 = SoftwareRasterizer.field_g - var31;
                 var38 = var25 + SoftwareRasterizer.field_g * var26;
-                MineTile.a(SoftwareRasterizer.field_f, 0, 0, var37, var33, var34, var27, var28, var29, var30, var38, var31, var32, var35, var36);
+                MineTile.shadePixelsWithBilinearLight(SoftwareRasterizer.field_f, 0, 0, var37, var33, var34, var27, var28, var29, var30, var38, var31, var32, var35, var36);
               }
               if (var8 != 0 &&
                 var9.field_U >= 0 && (!var9.field_b ||
@@ -1463,7 +1463,7 @@ final class MineTile {
         }
     }
 
-    private final static void d(int param0, int param1) {
+    private final static void relocateTrappedWaterToOpenTiles(int param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         MineTile var4;
@@ -1493,10 +1493,10 @@ final class MineTile {
               var4 = field_I[var3][var2];
               if (var4.field_s == -1 &&
                 !var4.field_a &&
-                MineTile.c(var3, var2, 1, 1) && (!MineTile.c(var3, var2, 1, 0) ||
-                !MineTile.c(var3, var2 - 1, 1, 1) ||
-                !MineTile.c(var3, var2 - 1, 1, 2) ||
-                !MineTile.c(var3, var2 - 1, 1, 3))) {
+                MineTile.hasWaterAtTileOffset(var3, var2, 1, 1) && (!MineTile.hasWaterAtTileOffset(var3, var2, 1, 0) ||
+                !MineTile.hasWaterAtTileOffset(var3, var2 - 1, 1, 1) ||
+                !MineTile.hasWaterAtTileOffset(var3, var2 - 1, 1, 2) ||
+                !MineTile.hasWaterAtTileOffset(var3, var2 - 1, 1, 3))) {
                 var4.field_s = 0;
                 var5 = var3;
                 var6 = var3;
@@ -1606,40 +1606,40 @@ final class MineTile {
                         if (field_I[var10 + 1][var11 + 1].field_s == -1) {
                           field_I[var10 + 1][var11 + 1].field_s = var9 + 1;
                         }
-                        if (!MineTile.c(var10, var11 - 1, 1, 1) &&
+                        if (!MineTile.hasWaterAtTileOffset(var10, var11 - 1, 1, 1) &&
                           !field_I[var10][var11 - 1].field_a &&
                           var11 > var2) {
                           var12 = 0;
-                          if (MineTile.c(var3, var2, 1, 1) &&
-                            !MineTile.c(var10, var11 - 1, 1, 3)) {
+                          if (MineTile.hasWaterAtTileOffset(var3, var2, 1, 1) &&
+                            !MineTile.hasWaterAtTileOffset(var10, var11 - 1, 1, 3)) {
                             var13 = var3;
                             var14 = var2;
-                            field_O.a((var14 << 2) + 1, false, (var13 << 2) + 1, 74);
+                            field_O.setWaterAtSubtile((var14 << 2) + 1, false, (var13 << 2) + 1, 74);
                             var13Lifetime3 = var10;
                             var14Lifetime3 = var11 - 1;
-                            field_O.a((var14Lifetime3 << 2) + 3, true, (var13Lifetime3 << 2) + 1, 119);
+                            field_O.setWaterAtSubtile((var14Lifetime3 << 2) + 3, true, (var13Lifetime3 << 2) + 1, 119);
                             var12 = 1;
                           }
                           if (var12 == 0 &&
-                            MineTile.c(var3, var2, 1, 1) &&
-                            !MineTile.c(var10, var11 - 1, 1, 2)) {
+                            MineTile.hasWaterAtTileOffset(var3, var2, 1, 1) &&
+                            !MineTile.hasWaterAtTileOffset(var10, var11 - 1, 1, 2)) {
                             var13Lifetime1 = var3;
                             var14Lifetime1 = var2;
-                            field_O.a((var14Lifetime1 << 2) + 1, false, (var13Lifetime1 << 2) + 1, 51);
+                            field_O.setWaterAtSubtile((var14Lifetime1 << 2) + 1, false, (var13Lifetime1 << 2) + 1, 51);
                             var13Lifetime1Lifetime1 = var10;
                             var14Lifetime1Lifetime1 = var11 - 1;
-                            field_O.a((var14Lifetime1Lifetime1 << 2) + 2, true, (var13Lifetime1Lifetime1 << 2) + 1, 74);
+                            field_O.setWaterAtSubtile((var14Lifetime1Lifetime1 << 2) + 2, true, (var13Lifetime1Lifetime1 << 2) + 1, 74);
                             var12 = 1;
                           }
                           if (var12 == 0 &&
-                            MineTile.c(var3, var2, 1, 1) &&
-                            !MineTile.c(var10, var11 - 1, 1, 1)) {
+                            MineTile.hasWaterAtTileOffset(var3, var2, 1, 1) &&
+                            !MineTile.hasWaterAtTileOffset(var10, var11 - 1, 1, 1)) {
                             var13Lifetime2 = var3;
                             var14Lifetime2 = var2;
-                            field_O.a((var14Lifetime2 << 2) + 1, false, (var13Lifetime2 << 2) + 1, -115);
+                            field_O.setWaterAtSubtile((var14Lifetime2 << 2) + 1, false, (var13Lifetime2 << 2) + 1, -115);
                             var13Lifetime2Lifetime1 = var10;
                             var14Lifetime2Lifetime1 = var11 - 1;
-                            field_O.a((var14Lifetime2Lifetime1 << 2) + 1, true, (var13Lifetime2Lifetime1 << 2) + 1, -74);
+                            field_O.setWaterAtSubtile((var14Lifetime2Lifetime1 << 2) + 1, true, (var13Lifetime2Lifetime1 << 2) + 1, -74);
                           }
                           var9 = 50;
                           var10 = var6 + 1;
@@ -1658,8 +1658,8 @@ final class MineTile {
         }
     }
 
-    final static int e(int param0, int param1, int param2, int param3) {
-        return field_O.a((byte) -114, (param1 << 2) + param3, (param0 << 2) + param2);
+    final static int getLavaLevelAtTileOffset(int param0, int param1, int param2, int param3) {
+        return field_O.getLavaLevelAtSubtile((byte) -114, (param1 << 2) + param3, (param0 << 2) + param2);
     }
 
     private final static void a(int param0, int param1, Sprite param2) {
@@ -1722,7 +1722,7 @@ final class MineTile {
               var14 = var9;
               var11Lifetime3 = var9 * 8 - ClientException.field_d;
               for (var15 = 0; var15 <= 5; var15++) {
-                if (field_O.a(var8, var14, (byte) 61)) {
+                if (field_O.hasOilAtSubtile(var8, var14, (byte) 61)) {
                   SoftwareRasterizer.setClip(var10, var11Lifetime3, var10 + 8, var11Lifetime3 + 8);
                   if (MidiPcmStream.field_K >= 0) {
                     param2.drawSilhouette(var6 + param0 / 2 - 4, var7 + param1 / 2 - 4, 1);
@@ -1871,7 +1871,7 @@ final class MineTile {
         }
     }
 
-    final static void j() {
+    final static void refreshVisibleTileLighting() {
         int var4 = 0;
         int var5 = 0;
         int var7 = 0;
@@ -1910,7 +1910,7 @@ final class MineTile {
               boolean decompiledFrameRemainder0 = true;
               if (field_I[var5][var4].field_e) {
                 if (!field_I[var5][var4].field_a &&
-                  !MineTile.c(var5, var4, 1, 1)) {
+                  !MineTile.hasWaterAtTileOffset(var5, var4, 1, 1)) {
                   if (!(field_I[var5][var4].field_i >= 80)) {
                     field_I[var5][var4].field_i = 80;
                   }
@@ -1939,7 +1939,7 @@ final class MineTile {
                 !field_I[var5][var4].field_V) {
                 var6 = var6 - 64;
               }
-              if (MineTile.c(var5, var4, 1, 1) &&
+              if (MineTile.hasWaterAtTileOffset(var5, var4, 1, 1) &&
                 field_I[var5][var4].field_V) {
                 var6 = var6 - 32;
               }
@@ -1955,7 +1955,7 @@ final class MineTile {
         }
     }
 
-    private final static void b() {
+    private final static void carveStartingShaft() {
         field_I[16][0].field_V = true;
         field_I[16][0].field_a = false;
         field_I[16][1].field_V = true;
@@ -1994,24 +1994,24 @@ final class MineTile {
         }
         field_u = -1;
         MineTile.resetMineGenerationState();
-        field_O = new rb(32, 24 * field_N[cm.field_o]);
-        MineTile.k();
-        MineTile.k();
+        field_O = new MineFluidGrid(32, 24 * field_N[cm.field_o]);
+        MineTile.generateNextMineSection();
+        MineTile.generateNextMineSection();
         if (qe.field_b[10]) {
           for (var0Lifetime1 = 0; var0Lifetime1 < 5; var0Lifetime1++) {
-            MineTile.k();
+            MineTile.generateNextMineSection();
           }
           for (var0Lifetime1Lifetime1 = 4; var0Lifetime1Lifetime1 < field_t - 1; var0Lifetime1Lifetime1++) {
             field_I[18][var0Lifetime1Lifetime1].field_a = false;
             field_I[18][var0Lifetime1Lifetime1].field_V = true;
           }
         }
-        MineTile.b();
+        MineTile.carveStartingShaft();
         return field_I;
     }
 
-    final static boolean a() {
-        return field_O.c(121, (hf.field_t << 2) + (IsaacRandom.field_i + 160) / 80, (NanoFrameTimer.field_k << 2) + (sk.field_d + 160) / 80);
+    final static boolean hasBurningOilNearMiner() {
+        return field_O.hasBurningOilInSubtileArea(121, (hf.field_t << 2) + (IsaacRandom.field_i + 160) / 80, (NanoFrameTimer.field_k << 2) + (sk.field_d + 160) / 80);
     }
 
     private final void resetTileForGeneration() {
@@ -2028,7 +2028,7 @@ final class MineTile {
         this.field_r = (int)(Math.random() * 1000.0 + 0.0);
     }
 
-    final static void k() {
+    final static void generateNextMineSection() {
         int var5 = 0;
         int var6 = 0;
         int var0;
@@ -2073,7 +2073,7 @@ final class MineTile {
         }
         var1 = field_t;
         field_t = field_t + 24;
-        MineTile.b(var1);
+        MineTile.populateGeneratedMineRows(var1);
         mh.field_e = field_I;
         MineGridAndClientState.field_b = field_I;
         if (field_u != field_N[cm.field_o] &&
@@ -2097,13 +2097,13 @@ final class MineTile {
               field_I[var5][var6].field_E = false;
               field_I[var5][var6].field_v = false;
               field_I[var5][var6].field_b = false;
-              field_O.b(124, var5, var6);
+              field_O.clearWaterInTile(124, var5, var6);
             }
           }
         }
     }
 
-    private final static void a(int param0, int param1) {
+    private final static void applyTileHeatingAndCooling(int param0, int param1) {
         int var2 = 0;
         MineTile dupTemp$0 = null;
         MineTile dupTemp$1 = null;
@@ -2132,7 +2132,7 @@ final class MineTile {
             var6 = stackIn_14_0;
             while (var5 < 29) {
               if (!field_I[var6][var2].field_A) {
-                if (!field_O.b(var6, var2, (byte) 84)) {
+                if (!field_O.hasBurningOilInTile(var6, var2, (byte) 84)) {
                   if (!field_I[var6][var2].field_E &&
                     field_I[var6][var2].field_q < 0) {
                     dupTemp$0 = field_I[var6][var2];
@@ -2224,30 +2224,30 @@ final class MineTile {
             for (var3 = 1; var3 <= 30; var3++) {
               boolean decompiledFrameRemainder0 = true;
               if (field_I[var3][var2].field_A) {
-                if (!field_I[var3][var2].field_a && (MineTile.c(var3, var2, 1, 3) ||
-                  MineTile.b(var3, var2, 1, 3))) {
-                  if (MineTile.c(var3 + 1, var2, 1, 3)) {
+                if (!field_I[var3][var2].field_a && (MineTile.hasWaterAtTileOffset(var3, var2, 1, 3) ||
+                  MineTile.hasRecentFluidAtTileOffset(var3, var2, 1, 3))) {
+                  if (MineTile.hasWaterAtTileOffset(var3 + 1, var2, 1, 3)) {
                     field_I[var3 + 1][var2].field_A = true;
                   }
-                  if (MineTile.c(var3 - 1, var2, 1, 3)) {
+                  if (MineTile.hasWaterAtTileOffset(var3 - 1, var2, 1, 3)) {
                     field_I[var3 - 1][var2].field_A = true;
                   }
-                  if (MineTile.c(var3, var2 - 1, 1, 3)) {
+                  if (MineTile.hasWaterAtTileOffset(var3, var2 - 1, 1, 3)) {
                     field_I[var3][var2 - 1].field_A = true;
                   }
-                  if (MineTile.c(var3, var2 + 1, 1, 3)) {
+                  if (MineTile.hasWaterAtTileOffset(var3, var2 + 1, 1, 3)) {
                     field_I[var3][var2 + 1].field_A = true;
                   }
-                  if (MineTile.c(var3 + 1, var2 + 1, 1, 3)) {
+                  if (MineTile.hasWaterAtTileOffset(var3 + 1, var2 + 1, 1, 3)) {
                     field_I[var3 + 1][var2 + 1].field_A = true;
                   }
-                  if (MineTile.c(var3 + 1, var2 - 1, 1, 3)) {
+                  if (MineTile.hasWaterAtTileOffset(var3 + 1, var2 - 1, 1, 3)) {
                     field_I[var3 + 1][var2 - 1].field_A = true;
                   }
-                  if (MineTile.c(var3 - 1, var2 + 1, 1, 3)) {
+                  if (MineTile.hasWaterAtTileOffset(var3 - 1, var2 + 1, 1, 3)) {
                     field_I[var3 - 1][var2 + 1].field_A = true;
                   }
-                  if (!(!MineTile.c(var3 - 1, var2 - 1, 1, 3))) {
+                  if (!(!MineTile.hasWaterAtTileOffset(var3 - 1, var2 - 1, 1, 3))) {
                     field_I[var3 - 1][var2 - 1].field_A = true;
                   }
                   decompiledFrameRemainder0 = false;
@@ -2261,7 +2261,7 @@ final class MineTile {
         }
     }
 
-    private final static void h(int param0, int param1) {
+    private final static void diffuseHeatAcrossTiles(int param0, int param1) {
         int var2 = 0;
         MineTile dupTemp$0 = null;
         MineTile dupTemp$1 = null;
@@ -2313,7 +2313,7 @@ final class MineTile {
                 var7 = 8;
                 var8 = 7;
                 if (field_I[var6][var2].field_q > 250 &&
-                  MineTile.e(var6, var2, 1, 1) == 0) {
+                  MineTile.getLavaLevelAtTileOffset(var6, var2, 1, 1) == 0) {
                   dupTemp$0 = field_I[var6][var2];
                   dupTemp$0.field_q = dupTemp$0.field_q - 1;
                 }
@@ -2400,7 +2400,7 @@ final class MineTile {
         }
     }
 
-    final static void l() {
+    final static void printRemainingGemValue() {
         int var2 = 0;
         int var3 = 0;
         int var0;
@@ -2443,7 +2443,7 @@ final class MineTile {
         System.out.println(field_X + var1 * 2);
     }
 
-    private final static void b(int param0) {
+    private final static void populateGeneratedMineRows(int param0) {
         int incrementValue$0 = 0;
         MineTile stackIn_49_0 = null;
         boolean stackIn_50_1 = false;
@@ -2506,27 +2506,27 @@ final class MineTile {
                 field_I[var3][var5].field_a = false;
                 if (!var2.field_k) {
                   if (var2.field_i) {
-                    field_O.a(var4 - field_t / 4, 24, var3, var5, true);
+                    field_O.seedTileWaterCells(var4 - field_t / 4, 24, var3, var5, true);
                   }
                 } else {
-                  field_O.h(var3, 4, var5);
+                  field_O.fillTileWithWater(var3, 4, var5);
                 }
                 if (!var2.field_f) {
                   if (var2.field_b) {
-                    field_O.a(24, -4, var5, var3, var4 - field_t / 4);
+                    field_O.seedTileGasCells(24, -4, var5, var3, var4 - field_t / 4);
                   }
                 } else {
-                  field_O.c(var5, var3, (byte) -48);
+                  field_O.fillTileWithGas(var5, var3, (byte) -48);
                 }
                 if (var2.field_a) {
-                  field_O.a(24, 6, var5, (byte) -110, var3);
+                  field_O.seedTileOilCells(24, 6, var5, (byte) -110, var3);
                 }
               } else {
                 field_I[var3][var5].field_a = false;
                 if (field_H > var5) {
                   field_H = var5;
                 }
-                field_O.a(false, var3, 1, var5);
+                field_O.setTileLavaLevel(false, var3, 1, var5);
               }
             }
           }
@@ -2720,8 +2720,8 @@ final class MineTile {
         return;
     }
 
-    final static boolean d(int param0, int param1, int param2, int param3) {
-        return field_O.i(98, (param0 << 2) + param2, (param1 << 2) + param3);
+    final static boolean hasGasAtTileOffset(int param0, int param1, int param2, int param3) {
+        return field_O.hasGasAtSubtile(98, (param0 << 2) + param2, (param1 << 2) + param3);
     }
 
     public static void clearStaticReferences() {
@@ -2749,7 +2749,7 @@ final class MineTile {
         field_K = null;
     }
 
-    final static void d() {
+    final static void tickMineTerrain() {
         MineTile dupTemp$0 = null;
         int var7 = 0;
         int stackIn_185_0 = 0;
@@ -2880,8 +2880,8 @@ final class MineTile {
             }
           }
         }
-        MineTile.h(var0Lifetime1, var1Lifetime1);
-        MineTile.a(var0Lifetime1, var1Lifetime1);
+        MineTile.diffuseHeatAcrossTiles(var0Lifetime1, var1Lifetime1);
+        MineTile.applyTileHeatingAndCooling(var0Lifetime1, var1Lifetime1);
         for (var2Lifetime2 = var0Lifetime1; var2Lifetime2 <= var1Lifetime1; var2Lifetime2++) {
           if (var2Lifetime2 < hf.field_t + 16) {
             for (var3_intLifetime2 = 1; var3_intLifetime2 <= 30; var3_intLifetime2++) {
@@ -2895,7 +2895,7 @@ final class MineTile {
                 }
               }
               field_I[var3_intLifetime2][var2Lifetime2].field_s = -1;
-              if (!MineTile.c(var3_intLifetime2, var2Lifetime2, 1, 1)) {
+              if (!MineTile.hasWaterAtTileOffset(var3_intLifetime2, var2Lifetime2, 1, 1)) {
                 field_I[var3_intLifetime2][var2Lifetime2].field_s = -2;
               }
               if (field_I[var3_intLifetime2][var2Lifetime2].field_a) {
@@ -2903,7 +2903,7 @@ final class MineTile {
               }
               if (!MouseWheelInput.field_b &&
                 field_I[var3_intLifetime2][var2Lifetime2].field_U == 3) {
-                field_O.b(7, 0, var2Lifetime2, var3_intLifetime2);
+                field_O.fillTileGasRow(7, 0, var2Lifetime2, var3_intLifetime2);
               } else {
                 if (field_I[var3_intLifetime2][var2Lifetime2].field_U == 5) {
                   for (var4Lifetime2 = var3_intLifetime2 - 1; var4Lifetime2 <= var3_intLifetime2 + 1; var4Lifetime2++) {
@@ -2926,39 +2926,39 @@ final class MineTile {
                     if (var4Lifetime2Lifetime1 * var4Lifetime2Lifetime1 + var5Lifetime2Lifetime1 * var5Lifetime2Lifetime1 < 40) {
                       if (!field_I[var3_intLifetime2][var2Lifetime2].field_a) {
                         if (!ByteStorage.a(0, 11764) &&
-                          field_O.i(-62, var3_intLifetime2 << 2, var2Lifetime2 << 2) &&
-                          field_O.j(-126, var2Lifetime2 << 2, var3_intLifetime2 << 2) > 50) {
+                          field_O.hasGasAtSubtile(-62, var3_intLifetime2 << 2, var2Lifetime2 << 2) &&
+                          field_O.getGasTrailIntensity(-126, var2Lifetime2 << 2, var3_intLifetime2 << 2) > 50) {
                           ag.a(true, 0, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                         }
                         if (cm.field_o == 1) {
                           if (!ByteStorage.a(24, 11764)) {
                             if (field_I[var3_intLifetime2][var2Lifetime2].field_A) {
-                              if (MineTile.c(var3_intLifetime2, var2Lifetime2, 1, 1)) {
+                              if (MineTile.hasWaterAtTileOffset(var3_intLifetime2, var2Lifetime2, 1, 1)) {
                                 ag.a(true, 24, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                                 if (!ByteStorage.a(30, 11764) &&
-                                  field_O.f(var2Lifetime2, 2, var3_intLifetime2)) {
+                                  field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                                   ag.a(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                                 }
                               } else {
                                 if (!ByteStorage.a(30, 11764) &&
-                                  field_O.f(var2Lifetime2, 2, var3_intLifetime2)) {
+                                  field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                                   ag.a(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                                 }
                               }
                             } else {
                               if (!ByteStorage.a(30, 11764) &&
-                                field_O.f(var2Lifetime2, 2, var3_intLifetime2)) {
+                                field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                                 ag.a(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                               }
                             }
                           } else {
                             if (!ByteStorage.a(30, 11764) &&
-                              field_O.f(var2Lifetime2, 2, var3_intLifetime2)) {
+                              field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                               ag.a(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                             }
                           }
                           if (!ByteStorage.a(34, 11764) &&
-                            field_O.b(var3_intLifetime2, var2Lifetime2, (byte) 76)) {
+                            field_O.hasBurningOilInTile(var3_intLifetime2, var2Lifetime2, (byte) 76)) {
                             ag.a(true, 34, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                           }
                         }
@@ -3023,7 +3023,7 @@ final class MineTile {
               regionExit1: {
                 if (var4_ref_je.field_e) {
                   if (!var4_ref_je.field_a &&
-                    !MineTile.c(var3_intLifetime2, var2Lifetime2, 1, 1)) {
+                    !MineTile.hasWaterAtTileOffset(var3_intLifetime2, var2Lifetime2, 1, 1)) {
                     if (!(var4_ref_je.field_i >= 80)) {
                       var4_ref_je.field_i = 80;
                     }
@@ -3033,16 +3033,16 @@ final class MineTile {
                 }
               }
               var5_ref_je = field_I[var3_intLifetime2][var2Lifetime2 - 1];
-              MineTile.a(var3_intLifetime2, var2Lifetime2, var4_ref_je, var5_ref_je);
+              MineTile.revealNeighborsOfOpenTile(var3_intLifetime2, var2Lifetime2, var4_ref_je, var5_ref_je);
               if (var2Lifetime2 < 6) {
                 var4_ref_je.field_i = 255;
               }
-              MineTile.a(var3_intLifetime2, var2Lifetime2, var4_ref_je);
-              MineTile.b(var3_intLifetime2, var2Lifetime2, var4_ref_je);
+              MineTile.spreadTileIllumination(var3_intLifetime2, var2Lifetime2, var4_ref_je);
+              MineTile.updateFallingRockTile(var3_intLifetime2, var2Lifetime2, var4_ref_je);
             }
           }
         }
-        MineTile.d(var0Lifetime1, var1Lifetime1);
+        MineTile.relocateTrappedWaterToOpenTiles(var0Lifetime1, var1Lifetime1);
         MineTile.f(var0Lifetime1, var1Lifetime1);
         for (var2Lifetime3 = var0Lifetime1; var2Lifetime3 <= var1Lifetime1; var2Lifetime3++) {
           if (var2Lifetime3 < hf.field_t + 16) {
@@ -3052,10 +3052,10 @@ final class MineTile {
         }
         if (field_u >= field_N[cm.field_o] &&
           !field_J) {
-          field_O.a(true, field_I);
+          field_O.tickLavaAndHeatDamage(true, field_I);
         }
-        field_O.a(var1Lifetime1, true, field_I, var0Lifetime1);
-        field_O.a(var1Lifetime1, -29, var0Lifetime1, field_I);
+        field_O.tickOilAndCombustion(var1Lifetime1, true, field_I, var0Lifetime1);
+        field_O.tickWaterAndGas(var1Lifetime1, -29, var0Lifetime1, field_I);
         field_W = 0;
         field_M = 0;
         var4Lifetime3 = 0;
@@ -3066,7 +3066,7 @@ final class MineTile {
           for (var7 = 0; var7 < 32; var7++) {
             var3 = mh.field_e[var7][var6Lifetime2];
             if (!var3.field_V) {
-              if (MineTile.e(var7, var6Lifetime2, 1, 1) > 0) {
+              if (MineTile.getLavaLevelAtTileOffset(var7, var6Lifetime2, 1, 1) > 0) {
                 var2Lifetime4++;
                 if (field_H > var6Lifetime2 - 2) {
                   field_H = field_H - 1;
@@ -3084,13 +3084,13 @@ final class MineTile {
                 var8 = 6710886;
               }
               if (var5Lifetime3 != 0 &&
-                MineTile.d(var7, var6Lifetime2, 1, 1)) {
+                MineTile.hasGasAtTileOffset(var7, var6Lifetime2, 1, 1)) {
                 var8 = 65280;
               }
-              if (MineTile.c(var7, var6Lifetime2, 1, 1)) {
+              if (MineTile.hasWaterAtTileOffset(var7, var6Lifetime2, 1, 1)) {
                 var8 = 255;
               }
-              var9 = MineTile.e(var7, var6Lifetime2, 1, 1);
+              var9 = MineTile.getLavaLevelAtTileOffset(var7, var6Lifetime2, 1, 1);
               if (var9 > 0) {
                 var8 = 16711680;
                 var2Lifetime4++;
@@ -3142,7 +3142,7 @@ final class MineTile {
         var4 = 9;
         if (var3.field_h) {
           var4 = 19;
-          field_O.h(var1, 4, var2);
+          field_O.fillTileWithWater(var1, 4, var2);
         }
         SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 64)] = new MineEntity(var1, var2, var4);
         SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 62)] = new MineEntity(var1, var2, (int)(12.0 + Math.random() * 3.0));
@@ -3169,7 +3169,7 @@ final class MineTile {
             field_I[var1Lifetime1 + 1][var2Lifetime1].field_E = false;
             field_I[var1Lifetime1 + 1][var2Lifetime1].field_v = false;
           }
-          field_O.h(var1Lifetime1, 4, var2Lifetime1);
+          field_O.fillTileWithWater(var1Lifetime1, 4, var2Lifetime1);
         }
     }
 

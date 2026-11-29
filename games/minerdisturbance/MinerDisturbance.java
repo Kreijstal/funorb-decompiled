@@ -183,7 +183,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             } else {
               stackIn_12_2 = true;
             }
-            wc.a(stackIn_11_0, (java.awt.Canvas) (stackIn_11_1), stackIn_12_2);
+            ClearFluidEditorTool.drawStartupScreenToCanvas(stackIn_11_0, (java.awt.Canvas) (stackIn_11_1), stackIn_12_2);
             return;
           }
           if (!MenuSelectionInput.field_n) {
@@ -631,7 +631,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               fl.field_d) {
               IntrusiveNode.a(this.field_K, 2);
             }
-            MineTile.j();
+            MineTile.refreshVisibleTileLighting();
           }
           if (ug.field_a != null) {
             ug.field_a.applyEditorToolToTile(32);
@@ -819,7 +819,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               var3Lifetime1 = -8;
             }
           }
-          MineTile.g(var2_int, var3Lifetime1);
+          MineTile.drawRelicAndExposedCaveWalls(var2_int, var3Lifetime1);
           if (param0 <= 13) {
             return;
           }
@@ -840,7 +840,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 continue;
               }
             } else {
-              MineTile.b(var2_int, var3Lifetime1);
+              MineTile.drawMineTilesAndEffects(var2_int, var3Lifetime1);
               this.y(1);
               var4Lifetime2 = 0;
               while (var4Lifetime2 < 1000) {
@@ -955,7 +955,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           if (ViewportSizingController.field_h == 3) {
             ProgressMessageDialog.field_wb = ProgressMessageDialog.field_wb / 2;
             AccountRequestState.field_k = AccountRequestState.field_k / 2;
-            if (MineTile.e(NanoFrameTimer.field_k, hf.field_t, 1, 1) >= 5) {
+            if (MineTile.getLavaLevelAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) >= 5) {
               var6 = 12;
               if (cm.field_r > 12) {
                 var6++;
@@ -973,7 +973,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               }
             }
             if (decompiledFrameRemainder0) {
-              boolean decompiledSharedTail0 = !(0 >= MineTile.e(NanoFrameTimer.field_k, hf.field_t, 1, 1));
+              boolean decompiledSharedTail0 = !(0 >= MineTile.getLavaLevelAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1));
               if (!decompiledSharedTail0) {
                 ViewportSizingController.field_h = 15;
                 cm.field_r = 0;
@@ -1299,7 +1299,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           }
           if (MineTile.field_N[cm.field_o] > MineTile.field_u &&
             hf.field_t > (-24 + MineTile.field_t)) {
-            MineTile.k();
+            MineTile.generateNextMineSection();
             ProxySocketConnector.field_k = ProxySocketConnector.field_k + 6000;
             if (ProxySocketConnector.field_k > 6000) {
               ProxySocketConnector.field_k = 6000;
@@ -1311,7 +1311,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 ProxySocketConnector.field_k = ProxySocketConnector.field_k - 1;
                 if (var21 != 0) {
                   MineTile.field_u = MineTile.field_N[cm.field_o];
-                  MineTile.k();
+                  MineTile.generateNextMineSection();
                   if (BufferedRandomAccessFile.field_h < 2000) {
                     fn.a(31, 224, 3);
                   }
@@ -1319,7 +1319,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               }
             } else {
               MineTile.field_u = MineTile.field_N[cm.field_o];
-              MineTile.k();
+              MineTile.generateNextMineSection();
               if (BufferedRandomAccessFile.field_h < 2000) {
                 fn.a(31, 224, 3);
               }
@@ -1437,7 +1437,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               lj.field_r = lj.field_r - (1 + lj.field_r / 10);
             }
             nd.field_d.a(param0 ^ 16444);
-            MineTile.d();
+            MineTile.tickMineTerrain();
           }
           if (!kd.field_i) {
             ClientException.field_d = 16 + hf.field_t * 32 + IsaacRandom.field_i / 10 - 240;
@@ -1499,13 +1499,13 @@ public final class MinerDisturbance extends NetworkGameClient {
                 if (var6 != 1) {
                   var7 = var5 / 3;
                   MidiPcmStream.field_X = MidiPcmStream.field_X + var7;
-                  vh.field_g = vh.field_g - (-var7 + var5);
+                  FillOilEditorTool.field_g = FillOilEditorTool.field_g - (-var7 + var5);
                   if (var21 != 0) {
-                    vh.field_g = vh.field_g - var5;
+                    FillOilEditorTool.field_g = FillOilEditorTool.field_g - var5;
                     MidiPcmStream.field_X = MidiPcmStream.field_X + var5;
                   }
                 } else {
-                  vh.field_g = vh.field_g - var5;
+                  FillOilEditorTool.field_g = FillOilEditorTool.field_g - var5;
                   if (var21 != 0) {
                     MidiPcmStream.field_X = MidiPcmStream.field_X + var5;
                   }
@@ -1532,7 +1532,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             ProgressMessageDialog.field_wb = 0;
             AccountRequestState.field_k = 0;
           }
-          if (!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
+          if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
             pc.field_k = 0;
             if (var21 != 0) {
               ul.field_b = 0;
@@ -1545,7 +1545,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           if (pc.field_k > 5) {
             if (tc.field_s > 0) {
               tc.field_s = tc.field_s - 1;
-              MineTile.field_O.a((NanoFrameTimer.field_k << 2) + 1, 88, (hf.field_t << 2) - 1, true);
+              MineTile.field_O.setOilAtSubtile((NanoFrameTimer.field_k << 2) + 1, 88, (hf.field_t << 2) - 1, true);
             }
             pc.field_k = 0;
           }
@@ -1557,7 +1557,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             }
             if (!qe.field_b[15]) {
               tc.field_s = tc.field_s + 1;
-              MineTile.field_O.e(hf.field_t, NanoFrameTimer.field_k, (byte) 83);
+              MineTile.field_O.removeFirstOilCellInTile(hf.field_t, NanoFrameTimer.field_k, (byte) 83);
             }
           }
           if (tc.field_s > 0) {
@@ -1751,7 +1751,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 if ((!mh.field_e[-1 + NanoFrameTimer.field_k][hf.field_t].field_b ||
                   !mh.field_e[1 + NanoFrameTimer.field_k][hf.field_t].field_b ||
                   !mh.field_e[NanoFrameTimer.field_k][1 + hf.field_t].field_b) &&
-                  (decompiledFrameRemainder7 = !(MineTile.c(NanoFrameTimer.field_k, hf.field_t, 3, 3))) &&
+                  (decompiledFrameRemainder7 = !(MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 3, 3))) &&
                   (decompiledFrameRemainder7 = !(!mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].field_b))) {
                   stackIn_517_0 = mh.field_e[1 + NanoFrameTimer.field_k][hf.field_t].field_b;
                   stackIn_518_1 = !(mh.field_e[1 + NanoFrameTimer.field_k][hf.field_t].field_a);
@@ -1792,7 +1792,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 if (250 <= DequeWidgetContainer.field_E) {
                   break;
                 }
-                if (!MineTile.c(NanoFrameTimer.field_k, -1 + hf.field_t, 1, 1)) {
+                if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, -1 + hf.field_t, 1, 1)) {
                   break;
                 }
                 if (mh.field_e[NanoFrameTimer.field_k][hf.field_t - 1].field_a) {
@@ -1866,8 +1866,8 @@ public final class MinerDisturbance extends NetworkGameClient {
                   if (GuestPlayConfirmationForm.field_K > 0) {
                     GuestPlayConfirmationForm.field_K = GuestPlayConfirmationForm.field_K - 1;
                   }
-                  if (MineTile.d(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
-                    MineTile.field_O.a(NanoFrameTimer.field_k, -4, hf.field_t);
+                  if (MineTile.hasGasAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
+                    MineTile.field_O.clearGasAndTrailInTile(NanoFrameTimer.field_k, -4, hf.field_t);
                     SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 108)] = new MineEntity(NanoFrameTimer.field_k, hf.field_t, 16);
                   }
                   if (d.field_b &&
@@ -1946,7 +1946,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                     IsaacRandom.field_i = IsaacRandom.field_i + 320;
                     hf.field_t = hf.field_t - 1;
                   }
-                  if (!(!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1))) {
+                  if (!(!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1))) {
                     rj.field_f = 2;
                   }
                   break regionExit2;
@@ -2352,8 +2352,8 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (var2_int == 0) {
                 rj.field_f = 4;
               }
-              if ((MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
-                MineTile.a(NanoFrameTimer.field_k, hf.field_t, 1, 1)) &&
+              if ((MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
+                MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) &&
                 var2_int == 0) {
                 rj.field_f = 2;
                 ne.a(30, 59);
@@ -2612,14 +2612,14 @@ public final class MinerDisturbance extends NetworkGameClient {
                 hf.field_t = hf.field_t - 1;
                 IsaacRandom.field_i = IsaacRandom.field_i + 320;
               }
-              if (!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
-                !MineTile.c(NanoFrameTimer.field_k, hf.field_t, 0, 1) &&
-                !MineTile.c(NanoFrameTimer.field_k, hf.field_t, 2, 1) &&
-                !MineTile.c(NanoFrameTimer.field_k, hf.field_t, 3, 1) &&
-                !MineTile.a(NanoFrameTimer.field_k, hf.field_t, 0, 1) &&
-                !MineTile.a(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
-                !MineTile.a(NanoFrameTimer.field_k, hf.field_t, 2, 1) &&
-                !MineTile.a(NanoFrameTimer.field_k, hf.field_t, 3, 1)) {
+              if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
+                !MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 0, 1) &&
+                !MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 2, 1) &&
+                !MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 3, 1) &&
+                !MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 0, 1) &&
+                !MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
+                !MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 2, 1) &&
+                !MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 3, 1)) {
                 rj.field_f = 3;
               }
               BoundedRandomAccessFile.field_f = BoundedRandomAccessFile.field_f - 1;
@@ -2696,7 +2696,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               sk.field_d = sk.field_d + ProgressMessageDialog.field_wb;
               if (IsaacRandom.field_i > 0 &&
                 mh.field_e[NanoFrameTimer.field_k][hf.field_t + 1].isSolidTile()) {
-                if (!MineTile.c(NanoFrameTimer.field_k, hf.field_t + 1, 1, 0)) {
+                if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t + 1, 1, 0)) {
                   if (cm.field_o == 0 ||
                     mh.field_e[NanoFrameTimer.field_k][hf.field_t + 1].field_E) {
                     ne.a(32, 94);
@@ -2892,7 +2892,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               }
               if (var9Lifetime1 != 0 &&
                 var4Lifetime3 == 0 &&
-                MineTile.field_O.f(hf.field_t, 2, NanoFrameTimer.field_k)) {
+                MineTile.field_O.hasOilInTile(hf.field_t, 2, NanoFrameTimer.field_k)) {
                 ne.a(BufferedSocket.a((byte) -73, 4) + 57, 85);
               }
               boolean decompiledFrameRemainder2 = true;
@@ -2911,8 +2911,8 @@ public final class MinerDisturbance extends NetworkGameClient {
                   ProgressMessageDialog.field_wb = 15;
                 }
               }
-              if (var2_int == 0 && (MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
-                MineTile.a(NanoFrameTimer.field_k, hf.field_t, 1, 1))) {
+              if (var2_int == 0 && (MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
+                MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1))) {
                 if (sc.field_b) {
                   ag.a(true, 17, hf.field_t * 32, NanoFrameTimer.field_k * 32);
                 }
@@ -2925,13 +2925,13 @@ public final class MinerDisturbance extends NetworkGameClient {
                 !GuestPlayConfirmationForm.field_O[49] ||
                 !qe.field_b[20] ||
                 !(10 < GuestPlayConfirmationForm.field_K)) {
-                if ((!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 3)) &&
+                if ((!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 3)) &&
                   (ViewportSizingController.field_h == 15)) {
                   var13 = (640 + IsaacRandom.field_i * 4) / 320;
                   if (var13 == 4) {
                     var13--;
                   }
-                  if (MineTile.c(NanoFrameTimer.field_k, hf.field_t + 1, 1, var13)) {
+                  if (MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t + 1, 1, var13)) {
                     gm.b(100);
                   }
                   if (var21 != 0) {
@@ -3108,7 +3108,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 var13Lifetime2 = jf.findFreeMineEntitySlot((byte) 52);
                 SocketArchiveNetworkClient.field_p[var13Lifetime2] = new MineEntity(NanoFrameTimer.field_k, hf.field_t, 11);
                 SocketArchiveNetworkClient.field_p[var13Lifetime2].field_i = MidiPcmStream.field_K;
-                if (MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
+                if (MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
                   SocketArchiveNetworkClient.field_p[var13Lifetime2].field_g = -1;
                 }
                 ne.a(0, param0 + 16391);
@@ -3266,8 +3266,8 @@ public final class MinerDisturbance extends NetworkGameClient {
               ProgressMessageDialog.field_wb = 10;
               MidiPcmStream.field_K = 1;
             }
-            if (MineTile.d(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
-              MineTile.field_O.a(NanoFrameTimer.field_k, param0 ^ 16506, hf.field_t);
+            if (MineTile.hasGasAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
+              MineTile.field_O.clearGasAndTrailInTile(NanoFrameTimer.field_k, param0 ^ 16506, hf.field_t);
               dupTemp$2 = jf.findFreeMineEntitySlot((byte) 73);
               dupTemp$3 = new MineEntity(NanoFrameTimer.field_k, hf.field_t, 16);
               SocketArchiveNetworkClient.field_p[dupTemp$2] = dupTemp$3;
@@ -3414,18 +3414,18 @@ public final class MinerDisturbance extends NetworkGameClient {
               IsaacRandom.field_i = IsaacRandom.field_i + 320;
               hf.field_t = hf.field_t - 1;
             }
-            if (MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
+            if (MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
               rj.field_f = 2;
             }
           }
           boolean decompiledFrameRemainder1 = true;
-          if (MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
-            MineTile.a(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
-            MineTile.d(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
+          if (MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
+            MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) ||
+            MineTile.hasGasAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
             !qe.field_b[3]) {
             boolean decompiledFrameRemainder0 = true;
-            if (!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
-              MineTile.d(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
+            if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
+              MineTile.hasGasAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) &&
               DequeWidgetContainer.field_E > 300 &&
               !qe.field_b[3]) {
               if (sc.field_b &&
@@ -3471,13 +3471,13 @@ public final class MinerDisturbance extends NetworkGameClient {
             }
             if (decompiledFrameRemainder1) {
               tb.field_c = 55;
-              if (MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
+              if (MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
                 tb.field_c = 63;
               }
               if (!(DequeWidgetContainer.field_E >= 0)) {
-                if (!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
-                  if ((!MineTile.a(NanoFrameTimer.field_k, hf.field_t, 1, 1)) &&
-                    (decompiledFrameRemainder1 = !(!MineTile.d(NanoFrameTimer.field_k, hf.field_t, 1, 1)))) {
+                if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) {
+                  if ((!MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) &&
+                    (decompiledFrameRemainder1 = !(!MineTile.hasGasAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)))) {
                     rj.a((byte) -38, 2);
                     decompiledFrameRemainder1 = (var21 != 0);
                   }
@@ -3520,8 +3520,8 @@ public final class MinerDisturbance extends NetworkGameClient {
           if (qe.field_b[16] ||
             1 != cm.field_o ||
             !mh.field_e[NanoFrameTimer.field_k][hf.field_t].field_A) {
-            if ((!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 1, 1)) &&
-              (!MineTile.a(NanoFrameTimer.field_k, hf.field_t, 1, 1))) {
+            if ((!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1)) &&
+              (!MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1))) {
               Bzip2State.field_C = Bzip2State.field_C + 1;
               if (!(Bzip2State.field_C <= 0)) {
                 Bzip2State.field_C = 0;
@@ -3563,17 +3563,17 @@ public final class MinerDisturbance extends NetworkGameClient {
               rj.a((byte) -38, 8);
             }
           }
-          if (!(MineTile.e(NanoFrameTimer.field_k, hf.field_t, 1, 1) <= 0) ||
-            !(MineTile.e(NanoFrameTimer.field_k, hf.field_t, 2, 2) <= 0)) {
+          if (!(MineTile.getLavaLevelAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 1, 1) <= 0) ||
+            !(MineTile.getLavaLevelAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 2, 2) <= 0)) {
             rj.a((byte) -38, 3);
           }
-          var6Lifetime5 = MineTile.a() ? 1 : 0;
+          var6Lifetime5 = MineTile.hasBurningOilNearMiner() ? 1 : 0;
           if (ViewportSizingController.field_h == 15 &&
             ul.field_b == 0 &&
             var6Lifetime5 != 0) {
             ul.field_b = 30;
           }
-          var7Lifetime5 = MineTile.field_O.f(hf.field_t, 2, NanoFrameTimer.field_k) ? 1 : 0;
+          var7Lifetime5 = MineTile.field_O.hasOilInTile(hf.field_t, 2, NanoFrameTimer.field_k) ? 1 : 0;
           if (ul.field_b > 0 && (var2_int != 0 ||
             var6Lifetime5 != 0 ||
             var7Lifetime5 != 0)) {
@@ -3992,7 +3992,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         var13 = field_ab;
         try {
           if (pj.field_a <= 0) {
-            ib.field_c = tb.a("screenshots", "membersexpansion", fl.field_f, 1);
+            FillGasEditorTool.field_c = tb.a("screenshots", "membersexpansion", fl.field_f, 1);
           }
           ce.field_d = rd.a("", -90, ne.field_L, fl.field_f, "b12");
           pk.field_b = rd.a("", -116, ne.field_L, fl.field_f, "big_font");
@@ -4019,7 +4019,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           pk.field_d = jn.a("gold", -29553, "shop", fl.field_f);
           NodeHashTableIterator.field_a = jn.a("sold", -29553, "shop", fl.field_f);
           kd.field_r = jn.a("green_frame", -29553, "shop", fl.field_f);
-          ib.field_a = jn.a("controls", -29553, "", fl.field_f);
+          FillGasEditorTool.field_a = jn.a("controls", -29553, "", fl.field_f);
           MusicPatch.field_p = new Sprite[9];
           var2_int = 0;
           while (var2_int < 9) {
@@ -4130,22 +4130,22 @@ public final class MinerDisturbance extends NetworkGameClient {
             } else {
               pj.field_e = md.a("shadow", fl.field_f, 10, "");
               RichTextWidget.field_K = td.a("shop_illustrations", fl.field_f, "shop", (byte) 118);
-              wc.field_c[0] = td.a("powerups_volc", fl.field_f, "shop", (byte) 109);
-              array$2 = new Sprite[wc.field_c[0].length];
+              ClearFluidEditorTool.field_c[0] = td.a("powerups_volc", fl.field_f, "shop", (byte) 109);
+              array$2 = new Sprite[ClearFluidEditorTool.field_c[0].length];
               te.field_e[0] = array$2;
               stackIn_53_0 = 0;
             }
             var8_int = stackIn_53_0;
             do {
               if (!(var8_int < te.field_e[0].length)) {
-                wc.field_c[1] = td.a("powerups_super", fl.field_f, "shop", (byte) 127);
-                array$3 = new Sprite[wc.field_c[1].length];
+                ClearFluidEditorTool.field_c[1] = td.a("powerups_super", fl.field_f, "shop", (byte) 127);
+                array$3 = new Sprite[ClearFluidEditorTool.field_c[1].length];
                 te.field_e[1] = array$3;
                 break;
               }
-              te.field_e[0][var8_int] = new Sprite(wc.field_c[0][var8_int].field_x, wc.field_c[0][var8_int].field_A);
+              te.field_e[0][var8_int] = new Sprite(ClearFluidEditorTool.field_c[0][var8_int].field_x, ClearFluidEditorTool.field_c[0][var8_int].field_A);
               te.field_e[0][var8_int].bindAsRenderTarget();
-              wc.field_c[0][var8_int].drawHorizontalFlip(0, 0);
+              ClearFluidEditorTool.field_c[0][var8_int].drawHorizontalFlip(0, 0);
               var8_int++;
             } while (var13 == 0);
             var8_int = 0;
@@ -4153,9 +4153,9 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (!(te.field_e[1].length > var8_int)) {
                 ResourceArchive.field_e.setAsRasterTarget((byte) -45);
                 he.field_b = td.a("shopframe", fl.field_f, "shop", (byte) 125);
-                vh.field_a = new Sprite[2];
-                vh.field_a[0] = jn.a("shop_background", -29553, "shop", fl.field_f);
-                vh.field_a[1] = jn.a("shop_background_ice", -29553, "shop", fl.field_f);
+                FillOilEditorTool.field_a = new Sprite[2];
+                FillOilEditorTool.field_a[0] = jn.a("shop_background", -29553, "shop", fl.field_f);
+                FillOilEditorTool.field_a[1] = jn.a("shop_background_ice", -29553, "shop", fl.field_f);
                 SecondaryNodeDeque.field_d = jn.a("shop_sign", -29553, "shop", fl.field_f);
                 IndexedSpriteState.field_d = new Sprite[9];
                 IndexedSpriteState.field_d[0] = jn.a("frame_topleft", -29553, "", fl.field_f);
@@ -4212,9 +4212,9 @@ public final class MinerDisturbance extends NetworkGameClient {
                 nb.field_a = new Sprite[te.field_c.length];
                 break;
               }
-              te.field_e[1][var8_int] = new Sprite(wc.field_c[1][var8_int].field_x, wc.field_c[1][var8_int].field_A);
+              te.field_e[1][var8_int] = new Sprite(ClearFluidEditorTool.field_c[1][var8_int].field_x, ClearFluidEditorTool.field_c[1][var8_int].field_A);
               te.field_e[1][var8_int].bindAsRenderTarget();
-              wc.field_c[1][var8_int].drawHorizontalFlip(0, 0);
+              ClearFluidEditorTool.field_c[1][var8_int].drawHorizontalFlip(0, 0);
               var8_int++;
             } while (var13 == 0);
             var8_int = 0;
@@ -4748,7 +4748,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           dh.clearStaticReferences(-123);
           in.clearStaticReferences(param0 ^ 14913);
           kb.clearStaticReferences((byte) 60);
-          rb.clearStaticReferences(-2004317953);
+          MineFluidGrid.clearStaticReferences(-2004317953);
           ak.clearStaticReferences(false);
           MineGridAndClientState.clearMineGridReferences(20);
           MusicPatchNode.clearDeclaredStaticReferences(param0 ^ 1);
@@ -4926,10 +4926,10 @@ public final class MinerDisturbance extends NetworkGameClient {
           pn.a(param0 ^ 16777214);
           sk.clearStaticReferences(true);
           hl.clearStaticReferences(false);
-          wc.b(0);
-          ka.clearStaticReferences(param0 + 2);
-          ib.clearStaticReferences(1);
-          vh.clearStaticReferences(3);
+          ClearFluidEditorTool.b(0);
+          FillWaterEditorTool.clearStaticReferences(param0 + 2);
+          FillGasEditorTool.clearStaticReferences(1);
+          FillOilEditorTool.clearStaticReferences(3);
           pj.clearStaticReferences(param0 ^ 3);
           te.clearStaticReferences(31960);
           v.clearStaticReferences((byte) -44);
@@ -5496,7 +5496,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -80, MenuSelectionInput.field_a, new String[]{Integer.toString(DiskCacheWorker.field_g[5]), Integer.toString(1000 * DiskCacheWorker.field_g[5])}), 32 + var6, var7 + 30, var14, -1);
               var7 = var7 + var13;
             }
-            vh.field_c.draw(var6, var7 + 15);
+            FillOilEditorTool.field_c.draw(var6, var7 + 15);
             var14 = 16777215;
             if (ViewportSizingController.field_h == 0) {
               var14 = 0;
@@ -5764,12 +5764,12 @@ public final class MinerDisturbance extends NetworkGameClient {
             !WhirlpoolHasher.field_f) {
             boolean decompiledSharedTail0 = (0 != cm.field_o);
             if (!decompiledSharedTail0) {
-              tj.a(ac.field_b, 65529, GuestPlayConfirmationForm.field_M, (byte) -66, MidiPcmStream.field_X, new int[]{param1}, 6, vh.field_g, 3);
+              tj.a(ac.field_b, 65529, GuestPlayConfirmationForm.field_M, (byte) -66, MidiPcmStream.field_X, new int[]{param1}, 6, FillOilEditorTool.field_g, 3);
               decompiledSharedTail0 = (field_ab != 0);
             }
             if ((decompiledSharedTail0) &&
               (cm.field_o == 1)) {
-              tj.a(ac.field_b, 65528, GuestPlayConfirmationForm.field_M, (byte) -66, MidiPcmStream.field_X, new int[]{param1}, 7, vh.field_g, 3);
+              tj.a(ac.field_b, 65528, GuestPlayConfirmationForm.field_M, (byte) -66, MidiPcmStream.field_X, new int[]{param1}, 7, FillOilEditorTool.field_g, 3);
             }
             sn.field_b[cm.field_o] = null;
           }
@@ -5847,7 +5847,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             ArchiveRequest.field_y = jn.a("certificate_silver", -29553, "volcano", fl.field_f);
             sn.field_a = jn.a("certificate_gold", -29553, "volcano", fl.field_f);
             MidiPcmStream.field_ab = jn.a("certificate_efluvium", -29553, "volcano", fl.field_f);
-            vh.field_c = jn.a("certificate_diamond", -29553, "volcano", fl.field_f);
+            FillOilEditorTool.field_c = jn.a("certificate_diamond", -29553, "volcano", fl.field_f);
             MidiNoteMask.field_o[0][0] = jn.a("certificate_topleft", -29553, "volcano", fl.field_f);
             MidiNoteMask.field_o[0][1] = jn.a("certificate_top", -29553, "volcano", fl.field_f);
             MidiNoteMask.field_o[0][2] = jn.a("certificate_topright", -29553, "volcano", fl.field_f);
@@ -6012,7 +6012,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                       } else {
                         var13Lifetime1 = 13016173;
                       }
-                      var14Lifetime1 = MineTile.e(var12Lifetime1, var10Lifetime1, 1, 1);
+                      var14Lifetime1 = MineTile.getLavaLevelAtTileOffset(var12Lifetime1, var10Lifetime1, 1, 1);
                       if (var14Lifetime1 > 0) {
                         if (var14Lifetime1 == 1) {
                           var13Lifetime1 = 7748154;
@@ -6191,7 +6191,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             if (!param0) {
                               return;
                             }
-                            vh.a(-128);
+                            FillOilEditorTool.a(-128);
                             this.renderClientFrame(false);
                             LabeledWidgetContainer.a(NameSuggestionsPanel.field_Q, 27);
                             ResizableModalDialog.p(4462);
@@ -6230,7 +6230,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             ResizableModalDialog.p(4462);
                             kf.a(this, 45977);
                             if (pj.field_a <= 0) {
-                              vh.a(3, ib.field_c);
+                              FillOilEditorTool.a(3, FillGasEditorTool.field_c);
                               if (var5 != 0) {
                                 ce.a(320);
                               }
@@ -6329,7 +6329,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             GuestPlayConfirmationForm.field_M = 4533;
             pe.field_sb = 1633100126;
             GrowableIntArray.field_b = 32424;
-            vh.field_g = 1235;
+            FillOilEditorTool.field_g = 1235;
           }
           ProxySocketConnector.field_k = 1500;
           var2_intLifetime1 = -102 / ((param0 + 1) / 60);
@@ -6368,16 +6368,16 @@ public final class MinerDisturbance extends NetworkGameClient {
             if (var3 >= 1000) {
               d.field_b = true;
               mh.field_e = MineTile.generateInitialMineGrid();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
-              MineTile.d();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
+              MineTile.tickMineTerrain();
               GuestPlayConfirmationForm.field_K = 100;
               tc.field_s = 0;
               hf.field_t = 4;
@@ -6786,17 +6786,17 @@ public final class MinerDisturbance extends NetworkGameClient {
                 MidiPcmStream.field_X = MidiPcmStream.field_X - ac.field_b;
               } else if (4 == var6Lifetime1) {
                 ac.field_b = ac.field_b + 1;
-                vh.field_g = vh.field_g + GuestPlayConfirmationForm.field_M;
+                FillOilEditorTool.field_g = FillOilEditorTool.field_g + GuestPlayConfirmationForm.field_M;
               } else if (var6Lifetime1 == 5) {
                 GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M + 1;
-                vh.field_g = vh.field_g + ac.field_b;
+                FillOilEditorTool.field_g = FillOilEditorTool.field_g + ac.field_b;
               } else if (var6Lifetime1 != 6) {
                 if (var6Lifetime1 == 7) {
-                  vh.field_g = vh.field_g - ac.field_b;
+                  FillOilEditorTool.field_g = FillOilEditorTool.field_g - ac.field_b;
                   GuestPlayConfirmationForm.field_M = GuestPlayConfirmationForm.field_M - 1;
                 }
               } else {
-                vh.field_g = vh.field_g - GuestPlayConfirmationForm.field_M;
+                FillOilEditorTool.field_g = FillOilEditorTool.field_g - GuestPlayConfirmationForm.field_M;
                 ac.field_b = ac.field_b - 1;
               }
             } else {
@@ -6851,7 +6851,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("lavafld")) {
                 WhirlpoolHasher.field_f = true;
                 MineTile.field_u = MineTile.field_N[cm.field_o];
-                MineTile.k();
+                MineTile.generateNextMineSection();
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("prtyhrd")) {
                 stackIn_240_0 = !(RegistrationAgreementPane.field_M);
@@ -6904,10 +6904,10 @@ public final class MinerDisturbance extends NetworkGameClient {
                 if (var8 != 0) {
                   if (var8 != 1) {
                     var9 = var7 / 3;
-                    vh.field_g = vh.field_g - (-var9 + var7);
+                    FillOilEditorTool.field_g = FillOilEditorTool.field_g - (-var9 + var7);
                     MidiPcmStream.field_X = MidiPcmStream.field_X + var9;
                   } else {
-                    vh.field_g = vh.field_g - var7;
+                    FillOilEditorTool.field_g = FillOilEditorTool.field_g - var7;
                   }
                   decompiledFrameRemainder3 = false;
                 }
@@ -6989,7 +6989,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               var6Lifetime1Lifetime5 != 0 &&
               qe.field_b[8] &&
               ValidatedTextField.field_V) {
-              if (!MineTile.c(NanoFrameTimer.field_k, hf.field_t, 3, 3)) {
+              if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, hf.field_t, 3, 3)) {
                 rj.field_f = 9;
               } else {
                 rj.field_f = 11;

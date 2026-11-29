@@ -418,9 +418,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               var9 = -(var8Lifetime1 >> 1) + rj.field_e;
               var6Lifetime1 = var6Lifetime1 + SpriteState.field_z;
               AccountServiceResult.field_a[var5Lifetime3] = new int[4];
-              AccountServiceResult.field_a[var5Lifetime3][0] = -ka.field_a + var9;
+              AccountServiceResult.field_a[var5Lifetime3][0] = -FillWaterEditorTool.field_a + var9;
               AccountServiceResult.field_a[var5Lifetime3][1] = var6Lifetime1;
-              AccountServiceResult.field_a[var5Lifetime3][2] = (ka.field_a << 1) + var8Lifetime1;
+              AccountServiceResult.field_a[var5Lifetime3][2] = (FillWaterEditorTool.field_a << 1) + var8Lifetime1;
               var6Lifetime1 = var6Lifetime1 + (nk.field_u + SpriteState.field_z + (sn.field_d << 1));
               AccountServiceResult.field_a[var5Lifetime3][3] = (sn.field_d << 1) + nk.field_u;
             }
@@ -495,7 +495,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         GameAppletShell.field_g[3] = ArchiveRequest.field_u;
         GameAppletShell.field_g[1] = MusicPatch.field_w;
         GameAppletShell.field_g[6] = ModalDialog.field_M;
-        GameAppletShell.field_g[2] = ka.field_c;
+        GameAppletShell.field_g[2] = FillWaterEditorTool.field_c;
         GameAppletShell.field_g[4] = qe.field_e;
         GameAppletShell.field_g[5] = MusicPatchEnvelope.field_i;
         GameAppletShell.field_g[21] = md.field_a;
@@ -551,7 +551,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[28] = pf.field_g;
         PasswordValidator.field_i[33] = i.field_b;
         PasswordValidator.field_i[32] = NetworkGameClient.field_n;
-        PasswordValidator.field_i[30] = vh.field_b;
+        PasswordValidator.field_i[30] = FillOilEditorTool.field_b;
         PasswordValidator.field_i[31] = PacketBuffer.field_s;
     }
 

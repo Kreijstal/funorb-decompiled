@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rb {
+final class MineFluidGrid {
     static ac field_e;
     private boolean field_o;
     private boolean[] field_b;
@@ -19,7 +19,7 @@ final class rb {
     private int[] field_c;
     private boolean[] field_d;
 
-    final void b(int param0, int param1, int param2, int param3) {
+    final void fillTileGasRow(int param0, int param1, int param2, int param3) {
         int var7 = 0;
         int incrementValue$0 = 0;
         int var8 = MinerDisturbance.field_ab;
@@ -38,7 +38,7 @@ final class rb {
         }
     }
 
-    final void g(int param0, int param1, int param2) {
+    final void clearTileFluids(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int var8 = MinerDisturbance.field_ab;
@@ -58,15 +58,15 @@ final class rb {
         }
     }
 
-    final int a(byte param0, int param1, int param2) {
+    final int getLavaLevelAtSubtile(byte param0, int param1, int param2) {
         if (param0 > -56) {
-          this.a(75, 49, 83, true);
+          this.setOilAtSubtile(75, 49, 83, true);
         }
         int var4 = param2 + param1 * this.field_k;
         return this.field_c[var4];
     }
 
-    final boolean c(int param0, int param1, int param2) {
+    final boolean hasBurningOilInSubtileArea(int param0, int param1, int param2) {
         int var8 = 0;
         int incrementValue$0 = 0;
         int var9 = MinerDisturbance.field_ab;
@@ -88,7 +88,7 @@ final class rb {
         return false;
     }
 
-    final void a(boolean param0, MineTile[][] param1) {
+    final void tickLavaAndHeatDamage(boolean param0, MineTile[][] param1) {
         int var15 = 0;
         int var18 = 0;
         MineTile dupTemp$0 = null;
@@ -202,7 +202,7 @@ final class rb {
                 if (var11Lifetime2 > 15) {
                   this.field_h[var9] = 0;
                   if (var10 > 1 &&
-                    !MineTile.i(var8, var6 - 1)) {
+                    !MineTile.blocksWaterAndGasAtSubtile(var8, var6 - 1)) {
                     var12Lifetime2 = this.field_c[var9];
                     if (var12Lifetime2 < 10) {
                       this.field_c[-this.field_k + var9] = 1 + var12Lifetime2;
@@ -216,7 +216,7 @@ final class rb {
                   }
                   if (var10 > 1 &&
                     this.field_c[var9 + this.field_k] <= 0 &&
-                    !MineTile.i(var8, 1 + var6)) {
+                    !MineTile.blocksWaterAndGasAtSubtile(var8, 1 + var6)) {
                     this.field_c[var9] = 0;
                     this.field_c[var9 + this.field_k] = var10;
                     var10 = 0;
@@ -226,20 +226,20 @@ final class rb {
                       var12Lifetime2 = stackIn_45_0;
                       if (var12Lifetime2 != 0 &&
                         this.field_c[var9 + 1] < var10 &&
-                        !MineTile.i(1 + var8, var6)) {
+                        !MineTile.blocksWaterAndGasAtSubtile(1 + var8, var6)) {
                         var10--;
                         this.field_c[var9] = var10;
                         this.field_c[1 + var9] = this.field_c[1 + var9] + 1;
                       }
                       if (var10 > this.field_c[-1 + var9] &&
-                        !MineTile.i(-1 + var8, var6)) {
+                        !MineTile.blocksWaterAndGasAtSubtile(-1 + var8, var6)) {
                         var10--;
                         this.field_c[var9] = var10;
                         this.field_c[var9 - 1] = this.field_c[var9 - 1] + 1;
                       }
                       if (var12Lifetime2 == 0 &&
                         var10 > this.field_c[var9 + 1] &&
-                        !MineTile.i(1 + var8, var6)) {
+                        !MineTile.blocksWaterAndGasAtSubtile(1 + var8, var6)) {
                         var10--;
                         this.field_c[var9] = var10;
                         this.field_c[var9 + 1] = this.field_c[var9 + 1] + 1;
@@ -297,7 +297,7 @@ final class rb {
                 if (param1[var12Lifetime3][var7].field_E) {
                   param1[var12Lifetime3][var7].field_E = false;
                   param1[var12Lifetime3][var7].field_a = false;
-                  this.h(var12Lifetime3, 4, var7);
+                  this.fillTileWithWater(var12Lifetime3, 4, var7);
                 }
                 if (param1[var12Lifetime3][var7].field_a) {
                   if (1 >= var10) {
@@ -347,7 +347,7 @@ final class rb {
                         param1[var12Lifetime3][var7].field_E = false;
                         param1[var12Lifetime3][var7].field_U = -1;
                         param1[var12Lifetime3][var7].field_b = false;
-                        this.a(false, var12Lifetime3, 9, var7);
+                        this.setTileLavaLevel(false, var12Lifetime3, 9, var7);
                         lj.field_r = lj.field_r + 25;
                       } else {
                         param1[var12Lifetime3][var7].field_q = 768;
@@ -423,7 +423,7 @@ final class rb {
         }
     }
 
-    final boolean a(int param0, boolean param1, int param2) {
+    final boolean displaceWaterForFallingTile(int param0, boolean param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -487,10 +487,10 @@ final class rb {
         return var5 != 0;
     }
 
-    final int j(int param0, int param1, int param2) {
+    final int getGasTrailIntensity(int param0, int param1, int param2) {
         int var4 = this.field_k * param1 + param2;
         if (param0 > -112) {
-          this.j(50, 67, 7);
+          this.getGasTrailIntensity(50, 67, 7);
         }
         return this.field_p[var4];
     }
@@ -504,7 +504,7 @@ final class rb {
         field_e = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, boolean param4) {
+    final void seedTileWaterCells(int param0, int param1, int param2, int param3, boolean param4) {
         int var8 = 0;
         int var9 = 0;
         int incrementValue$0 = 0;
@@ -526,13 +526,13 @@ final class rb {
         }
     }
 
-    final void a(int param0, boolean param1, int param2, int param3) {
+    final void setWaterAtSubtile(int param0, boolean param1, int param2, int param3) {
         int var5 = param2 + this.field_k * param0;
         this.field_b[var5] = param1;
         int var6 = -112 % ((param3 + 40) / 34);
     }
 
-    final void a(int param0, int param1, int param2, byte param3, int param4) {
+    final void seedTileOilCells(int param0, int param1, int param2, byte param3, int param4) {
         int var10 = 0;
         int incrementValue$0 = 0;
         int var11 = MinerDisturbance.field_ab;
@@ -553,7 +553,7 @@ final class rb {
         }
     }
 
-    final boolean a(int param0, byte param1, int param2) {
+    final boolean hasWaterInTile(int param0, byte param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int incrementValue$0 = 0;
@@ -578,7 +578,7 @@ final class rb {
         return false;
     }
 
-    final void h(int param0, int param1, int param2) {
+    final void fillTileWithWater(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int incrementValue$0 = 0;
@@ -597,7 +597,7 @@ final class rb {
         }
     }
 
-    final void e(int param0, int param1, byte param2) {
+    final void removeFirstOilCellInTile(int param0, int param1, byte param2) {
         int var6 = 0;
         int var7 = 0;
         int var8 = MinerDisturbance.field_ab;
@@ -620,7 +620,7 @@ final class rb {
         }
     }
 
-    final void b(int param0, boolean param1, int param2, int param3) {
+    final void setGasAtSubtile(int param0, boolean param1, int param2, int param3) {
         int var5 = param2 + this.field_k * param3;
         if (param0 <= 91) {
           return;
@@ -628,7 +628,7 @@ final class rb {
         this.field_m[var5] = param1;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void seedTileGasCells(int param0, int param1, int param2, int param3, int param4) {
         int var8 = 0;
         int var9 = 0;
         int incrementValue$0 = 0;
@@ -647,7 +647,7 @@ final class rb {
         }
     }
 
-    final boolean d(int param0, int param1, byte param2) {
+    final boolean hasRecentFluidAtSubtile(int param0, int param1, byte param2) {
         int var4 = param1 + param0 * this.field_k;
         if (param2 > -76) {
           return false;
@@ -655,7 +655,7 @@ final class rb {
         return this.field_i[var4] > 0 ? true : false;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAllowedPlayerNameCharacter(byte param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -675,7 +675,7 @@ final class rb {
         return true;
     }
 
-    final boolean b(int param0, int param1, byte param2) {
+    final boolean hasBurningOilInTile(int param0, int param1, byte param2) {
         int var6 = 0;
         int var7 = 0;
         int incrementValue$0 = 0;
@@ -700,7 +700,7 @@ final class rb {
         return false;
     }
 
-    final void a(boolean param0, byte param1, int param2, int param3) {
+    final void igniteOilAcrossTile(boolean param0, byte param1, int param2, int param3) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$0 = 0;
@@ -722,7 +722,7 @@ final class rb {
         }
     }
 
-    final boolean e(int param0, int param1, int param2) {
+    final boolean hasWaterAtSubtile(int param0, int param1, int param2) {
         if (param2 != 2) {
           this.field_a = false;
         }
@@ -730,7 +730,7 @@ final class rb {
         return this.field_b[var4];
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void setTileLavaLevel(boolean param0, int param1, int param2, int param3) {
         int var8 = 0;
         int incrementValue$0 = 0;
         int var9 = MinerDisturbance.field_ab;
@@ -753,7 +753,7 @@ final class rb {
         }
     }
 
-    final boolean f(int param0, int param1, int param2) {
+    final boolean hasOilInTile(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int incrementValue$0 = 0;
@@ -778,7 +778,7 @@ final class rb {
         return false;
     }
 
-    final boolean i(int param0, int param1, int param2) {
+    final boolean hasGasAtSubtile(int param0, int param1, int param2) {
         int var4;
         int var5;
         if (param1 >= 0 &&
@@ -792,7 +792,7 @@ final class rb {
         return false;
     }
 
-    final void a(int param0, int param1, int param2, MineTile[][] param3) {
+    final void tickWaterAndGas(int param0, int param1, int param2, MineTile[][] param3) {
         MineTile dupTemp$0 = null;
         MineTile dupTemp$1 = null;
         boolean stackIn_7_1 = false;
@@ -832,26 +832,26 @@ final class rb {
               for (var8 = 0; 124 >= var8; var8++) {
                 var9 = var8 + this.field_k * var7;
                 if (this.field_b[var9]) {
-                  if (MineTile.i(var8, var7)) {
+                  if (MineTile.blocksWaterAndGasAtSubtile(var8, var7)) {
                     if (!this.field_b[var9 - this.field_k]) {
                       this.field_b[var9 - this.field_k] = true;
                       this.field_b[var9] = false;
                     }
                   } else {
                     if (!this.field_b[var9 + this.field_k] &&
-                      !MineTile.i(var8, var7 + 1)) {
+                      !MineTile.blocksWaterAndGasAtSubtile(var8, var7 + 1)) {
                       this.field_b[var9] = false;
                       this.field_b[this.field_k + var9] = true;
                     } else {
                       var10 = this.field_b[var5_int + var9] ? 1 : 0;
                       var11 = this.field_b[var9 - var5_int] ? 1 : 0;
                       if (var10 == 0 &&
-                        !MineTile.i(var5_int + var8, var7)) {
+                        !MineTile.blocksWaterAndGasAtSubtile(var5_int + var8, var7)) {
                         this.field_b[var9] = false;
                         this.field_b[var9 + var5_int] = true;
                       } else {
                         if (var11 == 0 &&
-                          !MineTile.i(var8 - var5_int, var7)) {
+                          !MineTile.blocksWaterAndGasAtSubtile(var8 - var5_int, var7)) {
                           this.field_b[var9] = false;
                           this.field_b[var9 - var5_int] = true;
                         }
@@ -874,19 +874,19 @@ final class rb {
                     this.field_p[var9] = 64;
                     if (!this.field_m[-this.field_k + var9] &&
                       !this.field_b[-this.field_k + var9] &&
-                      !MineTile.i(var8, var7 - 1)) {
+                      !MineTile.blocksWaterAndGasAtSubtile(var8, var7 - 1)) {
                       this.field_m[var9] = false;
                       this.field_m[var9 - this.field_k] = true;
                     } else {
                       if (!this.field_m[var9 + var5_int] &&
                         !this.field_b[var9 + var5_int] &&
-                        !MineTile.i(var5_int + var8, var7)) {
+                        !MineTile.blocksWaterAndGasAtSubtile(var5_int + var8, var7)) {
                         this.field_m[var9] = false;
                         this.field_m[var9 + var5_int] = true;
                       } else {
                         if (!this.field_m[var9 - var5_int] &&
                           !this.field_b[var9 - var5_int] &&
-                          !MineTile.i(-var5_int + var8, var7)) {
+                          !MineTile.blocksWaterAndGasAtSubtile(-var5_int + var8, var7)) {
                           this.field_m[var9] = false;
                           this.field_m[-var5_int + var9] = true;
                         }
@@ -927,17 +927,17 @@ final class rb {
                   }
                   if (this.field_b[var10Lifetime1]) {
                     if (!this.field_b[var10Lifetime1 + this.field_k] &&
-                      !MineTile.i(var9Lifetime1, var8Lifetime1 + 1)) {
+                      !MineTile.blocksWaterAndGasAtSubtile(var9Lifetime1, var8Lifetime1 + 1)) {
                       this.field_b[var10Lifetime1] = false;
                       this.field_b[this.field_k + var10Lifetime1] = true;
                     } else {
                       if (!this.field_b[var10Lifetime1 + var5_int] &&
-                        !MineTile.i(var9Lifetime1 + var5_int, var8Lifetime1)) {
+                        !MineTile.blocksWaterAndGasAtSubtile(var9Lifetime1 + var5_int, var8Lifetime1)) {
                         this.field_b[var10Lifetime1] = false;
                         this.field_b[var5_int + var10Lifetime1] = true;
                       } else {
                         if (!this.field_b[var10Lifetime1 - var5_int] &&
-                          !MineTile.i(var9Lifetime1 - var5_int, var8Lifetime1)) {
+                          !MineTile.blocksWaterAndGasAtSubtile(var9Lifetime1 - var5_int, var8Lifetime1)) {
                           this.field_b[var10Lifetime1] = false;
                           this.field_b[var10Lifetime1 - var5_int] = true;
                         }
@@ -948,18 +948,18 @@ final class rb {
                 if (this.field_m[var10Lifetime1]) {
                   this.field_p[var10Lifetime1] = 64;
                   if (!this.field_m[-this.field_k + var10Lifetime1] &&
-                    !MineTile.i(var9Lifetime1, var8Lifetime1 - 1) &&
+                    !MineTile.blocksWaterAndGasAtSubtile(var9Lifetime1, var8Lifetime1 - 1) &&
                     !MouseWheelInput.field_b) {
                     this.field_m[var10Lifetime1] = false;
                     this.field_m[var10Lifetime1 - this.field_k] = true;
                   } else {
                     if (!this.field_m[var10Lifetime1 + var5_int] &&
-                      !MineTile.i(var9Lifetime1 + var5_int, var8Lifetime1)) {
+                      !MineTile.blocksWaterAndGasAtSubtile(var9Lifetime1 + var5_int, var8Lifetime1)) {
                       this.field_m[var10Lifetime1] = false;
                       this.field_m[var10Lifetime1 + var5_int] = true;
                     } else {
-                      if (!this.i(123, var9Lifetime1 - var5_int, var8Lifetime1) &&
-                        !MineTile.i(-var5_int + var9Lifetime1, var8Lifetime1)) {
+                      if (!this.hasGasAtSubtile(123, var9Lifetime1 - var5_int, var8Lifetime1) &&
+                        !MineTile.blocksWaterAndGasAtSubtile(-var5_int + var9Lifetime1, var8Lifetime1)) {
                         this.field_m[var10Lifetime1] = false;
                         this.field_m[-var5_int + var10Lifetime1] = true;
                       }
@@ -984,7 +984,7 @@ final class rb {
         }
     }
 
-    final void d(int param0, int param1, int param2) {
+    final void fillTileWithOil(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int incrementValue$0 = 0;
@@ -1006,7 +1006,7 @@ final class rb {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void clearWaterInTile(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int incrementValue$0 = 0;
@@ -1028,7 +1028,7 @@ final class rb {
         }
     }
 
-    final void c(int param0, int param1, byte param2) {
+    final void fillTileWithGas(int param0, int param1, byte param2) {
         int var6 = 0;
         int var7 = 0;
         int incrementValue$0 = 0;
@@ -1050,7 +1050,7 @@ final class rb {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void clearGasAndTrailInTile(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int var8 = MinerDisturbance.field_ab;
@@ -1067,7 +1067,7 @@ final class rb {
         }
     }
 
-    final boolean a(int param0, int param1, byte param2) {
+    final boolean hasOilAtSubtile(int param0, int param1, byte param2) {
         if (param2 != 61) {
           return true;
         }
@@ -1075,7 +1075,7 @@ final class rb {
         return this.field_g[var4];
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void setGasTrailIntensity(int param0, int param1, int param2, int param3) {
         int var5 = param3 + this.field_k * param1;
         this.field_p[var5] = param2;
         if (param0 >= -91) {
@@ -1083,15 +1083,15 @@ final class rb {
         }
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void setOilAtSubtile(int param0, int param1, int param2, boolean param3) {
         if (param1 < 71) {
-          this.f(109, -23, 126);
+          this.hasOilInTile(109, -23, 126);
         }
         int var5 = this.field_k * param2 + param0;
         this.field_g[var5] = param3;
     }
 
-    final void a(int param0, boolean param1, MineTile[][] param2, int param3) {
+    final void tickOilAndCombustion(int param0, boolean param1, MineTile[][] param2, int param3) {
         int fieldTemp$0 = 0;
         int var7_int = 0;
         int stackIn_14_0 = 0;
@@ -1165,7 +1165,7 @@ final class rb {
                     this.field_m[var11] = false;
                   }
                   if (!this.field_g[-this.field_k + var11] &&
-                    MineTile.e(var10, 1 + var7_int)) {
+                    MineTile.blocksOilAtSubtile(var10, 1 + var7_int)) {
                     this.field_g[var11] = false;
                     this.field_g[var11 - this.field_k] = true;
                   } else {
@@ -1176,20 +1176,20 @@ final class rb {
                     } else {
                       if (!this.field_g[this.field_k + var11] &&
                         !this.field_b[this.field_k + var11] &&
-                        !MineTile.e(var10, var7_int + 1)) {
+                        !MineTile.blocksOilAtSubtile(var10, var7_int + 1)) {
                         this.field_g[var11] = false;
                         this.field_g[var11 + this.field_k] = true;
                       } else {
                         if (this.field_g[this.field_k + var11] ||
                           this.field_g[-this.field_k + var11] ||
-                          MineTile.e(var10, var7_int + 1)) {
+                          MineTile.blocksOilAtSubtile(var10, var7_int + 1)) {
                           if (!this.field_g[var5_int + var11] &&
-                            !MineTile.e(var5_int + var10, var7_int)) {
+                            !MineTile.blocksOilAtSubtile(var5_int + var10, var7_int)) {
                             this.field_g[var11] = false;
                             this.field_g[var11 + var5_int] = true;
                           } else {
                             if (!this.field_g[var11 - var5_int] &&
-                              !MineTile.e(var10 - var5_int, var7_int)) {
+                              !MineTile.blocksOilAtSubtile(var10 - var5_int, var7_int)) {
                               this.field_g[var11] = false;
                               this.field_g[-var5_int + var11] = true;
                             }
@@ -1221,14 +1221,14 @@ final class rb {
                 } else {
                   if (this.field_g[var13 + this.field_k] ||
                     this.field_g[-this.field_k + var13] ||
-                    MineTile.e(var12, var9Lifetime1 + 1)) {
+                    MineTile.blocksOilAtSubtile(var12, var9Lifetime1 + 1)) {
                     if (!this.field_g[var13 + var5_int] &&
-                      !MineTile.e(var5_int + var12, var9Lifetime1)) {
+                      !MineTile.blocksOilAtSubtile(var5_int + var12, var9Lifetime1)) {
                       this.field_g[var13] = false;
                       this.field_g[var13 + var5_int] = true;
                     } else {
                       if (!this.field_g[var13 - var5_int] &&
-                        !MineTile.e(-var5_int + var12, var9Lifetime1)) {
+                        !MineTile.blocksOilAtSubtile(-var5_int + var12, var9Lifetime1)) {
                         this.field_g[var13] = false;
                         this.field_g[var13 - var5_int] = true;
                       }
@@ -1253,7 +1253,7 @@ final class rb {
                       }
                       if (!MouseWheelInput.field_b &&
                         this.field_m[var13]) {
-                        this.a(var12 >> 2, -4, var9Lifetime1 >> 2);
+                        this.clearGasAndTrailInTile(var12 >> 2, -4, var9Lifetime1 >> 2);
                         SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 56)] = new MineEntity(var12 >> 2, var9Lifetime1 >> 2, 16);
                       }
                       stackIn_88_0 = ((15 & (this.field_n >> 2) + var13) != 0) ? 0 : 1;
@@ -1387,7 +1387,7 @@ final class rb {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, MineTile[][] param5) {
+    final void drawVisibleMineFluids(int param0, int param1, int param2, int param3, int param4, MineTile[][] param5) {
         RuntimeException stackIn_127_0 = null;
         StringBuilder stackIn_127_1 = null;
         String stackIn_128_2 = null;
@@ -1482,7 +1482,7 @@ final class rb {
               }
             }
             if (param4 != 17761) {
-              rb.clearStaticReferences(-117);
+              MineFluidGrid.clearStaticReferences(-117);
             }
             var10Lifetime1 = jb.field_o[cm.field_o];
             var11Lifetime1 = sk.field_b[cm.field_o];
@@ -1598,7 +1598,7 @@ final class rb {
         }
     }
 
-    rb(int param0, int param1) {
+    MineFluidGrid(int param0, int param1) {
         int var3 = 0;
         this.field_j = param1 * 4;
         this.field_k = param0 * 4;
