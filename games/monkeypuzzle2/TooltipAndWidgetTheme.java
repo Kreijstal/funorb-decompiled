@@ -241,7 +241,7 @@ final class TooltipAndWidgetTheme {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createAppearanceForState((byte) -102, 4).setPaintBeforeApplying((byte) -48, true).setFrameSprites(-20433, var5);
-          var4.createAppearanceForState((byte) -102, 5).setFrameSprites(-20433, jc.a(65793, 0, 64, 0, 0)).setPaintBeforeApplying((byte) -48, true).setTextColor(-1, (byte) -3);
+          var4.createAppearanceForState((byte) -102, 5).setFrameSprites(-20433, EmailQueryAndPieceConnectionSupport.a(65793, 0, 64, 0, 0)).setPaintBeforeApplying((byte) -48, true).setTextColor(-1, (byte) -3);
           this.field_i = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulStyledWidget(var4, true);
           var6.field_l = 0;

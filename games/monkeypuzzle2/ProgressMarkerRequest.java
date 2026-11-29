@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class k extends IntrusiveNode {
+final class ProgressMarkerRequest extends IntrusiveNode {
     static IntrusiveDeque field_l;
     int[] field_h;
     static boolean field_i;
@@ -84,7 +84,7 @@ final class k extends IntrusiveNode {
         }
     }
 
-    final static void a(java.applet.Applet param0, byte param1, String param2) {
+    final static void openAppletRelativePage(java.applet.Applet param0, byte param1, String param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;
@@ -143,7 +143,7 @@ final class k extends IntrusiveNode {
         field_f = null;
     }
 
-    k() {
+    ProgressMarkerRequest() {
         this.field_j = false;
     }
 

@@ -108,9 +108,9 @@ final class ViewportSizingController {
         int var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var1_intLifetime1;
         try {
-          ne.field_c.resetTiming(true);
+          DomainValidationAndNoticeSupport.field_c.resetTiming(true);
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            dl.field_a[var1_int] = 0L;
+            DualLinkNodeDeque.field_a[var1_int] = 0L;
           }
           if (param0 <= 100) {
             ViewportSizingController.resetStaticState(-61);

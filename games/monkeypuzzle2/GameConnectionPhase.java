@@ -16,7 +16,7 @@ final class GameConnectionPhase {
         if (param0 != 2) {
           return true;
         }
-        stackIn_8_0 = (this == qk.field_c) || (ea.field_a == this) || (this == wh.field_b);
+        stackIn_8_0 = (this == qk.field_c) || (ea.field_a == this) || (this == QuickChatPhraseArchive.field_b);
         return stackIn_8_0;
     }
 

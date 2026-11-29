@@ -46,7 +46,7 @@ final class VineParticle extends IntrusiveNode {
                   if (var3 == 1) {
                     StatefulStyledWidget.field_t[1].draw(15, 15);
                     StatefulStyledWidget.field_t[2].draw(15, 47);
-                    tl.field_b.draw(15, 79);
+                    TutorialAndRasterBlendSupport.field_b.draw(15, 79);
                   } else {
                     if (var3 == 2) {
                       SoftwareRasterizer.setClip(15, 15, 42, 106);

@@ -60,7 +60,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         if (ed.field_c == cf.field_b) {
           return QuickChatPhraseDefinition.field_p;
         }
-        if (bb.field_a.a(param0 + 56)) {
+        if (EmailQueryState.field_a.isComplete(param0 + 56)) {
           return IndexedSpriteState.field_b;
         }
         return QuickChatPhraseDefinition.field_p;
@@ -77,7 +77,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (this.field_F == param4) {
-            WeightedObjectCache.a(-117);
+            WeightedObjectCache.showEmptyLoginForm(-117);
           } else {
             if (this.field_G != param4) {
               if (param4 == this.field_B) {

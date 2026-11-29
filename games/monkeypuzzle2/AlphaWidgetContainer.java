@@ -100,7 +100,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 122) {
           field_D = 13;
           if (CanvasInputAndNoticeSupport.field_c <= 0) {
-            if (!ok.a(false)) {
+            if (!GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
               var2 = 1;
               var3 = BoundedRandomAccessFile.field_e;
               PcmOutputWorker.a(RichTextLayout.field_r, DelegatingCanvas.field_b, 480, ((BitmapFont) ((Object) var3)).field_j + ((BitmapFont) ((Object) var3)).field_D, (RichTextLayout.field_r.field_C + RichTextLayout.field_r.field_D) / 2, SpriteState.field_o, 8, 2, var2, param1, 240, ((BitmapFont) ((Object) var3)).field_j, RichTextLayout.field_r.field_j, 8, 320, var3);
@@ -125,7 +125,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         if (CanvasInputAndNoticeSupport.field_c <= 0) {
-          if (!ok.a(false)) {
+          if (!GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
             var2Lifetime1 = 1;
             var3Lifetime1 = BoundedRandomAccessFile.field_e;
             PcmOutputWorker.a(RichTextLayout.field_r, DelegatingCanvas.field_b, 480, ((BitmapFont) ((Object) var3Lifetime1)).field_j + ((BitmapFont) ((Object) var3Lifetime1)).field_D, (RichTextLayout.field_r.field_C + RichTextLayout.field_r.field_D) / 2, SpriteState.field_o, 8, 2, var2Lifetime1, param1, 240, ((BitmapFont) ((Object) var3Lifetime1)).field_j, RichTextLayout.field_r.field_j, 8, 320, var3Lifetime1);

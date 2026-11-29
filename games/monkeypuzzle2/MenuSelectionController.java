@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sg {
+final class MenuSelectionController {
     int field_a;
     static String field_h;
     private int field_g;
@@ -12,20 +12,20 @@ final class sg {
     boolean field_b;
     private int field_f;
 
-    final static void a(String param0, byte param1) {
+    final static void showAccountDialogForSelectedName(String param0, byte param1) {
         try {
           if (param1 != -120) {
             String var3 = (String) null;
-            sg.a((String) null, false);
+            MenuSelectionController.hasUniformCharacters((String) null, false);
           }
           ld.a(param0, (byte) -13);
-          vi.a(k.field_k, 12345, false);
+          vi.a(ProgressMarkerRequest.field_k, 12345, false);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void b(byte param0) {
+    final void captureKeyboardEvent(byte param0) {
         this.field_d = 0;
         if (param0 < 60) {
           this.field_a = -93;
@@ -37,7 +37,7 @@ final class sg {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void setKeyboardSelection(int param0, int param1) {
         int var3 = 0 / ((param1 - 25) / 40);
         if (this.field_f == 0) {
           this.field_b = false;
@@ -45,21 +45,21 @@ final class sg {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean isPointerButtonHeld(byte param0) {
         if (param0 != 10) {
-          this.e(-63);
+          this.updateVerticalKeyboardSelection(-63);
         }
         return 0 != this.field_f ? true : false;
     }
 
-    final boolean f(int param0) {
+    final boolean isLeftPressed(int param0) {
         if (param0 != 0) {
-          this.a(-79, -5, -113, false);
+          this.setSelectionState(-79, -5, -113, false);
         }
         return 96 == this.field_g ? true : false;
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void setSelectionState(int param0, int param1, int param2, boolean param3) {
         this.field_f = param2;
         this.field_b = param3 ? true : false;
         if (this.field_b) {
@@ -69,19 +69,19 @@ final class sg {
         }
     }
 
-    final boolean d(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 != 25149) {
-          this.a(-106, -108, false);
+          this.updatePointerSelection(-106, -108, false);
         }
         return this.field_g == 97 ? true : false;
     }
 
-    final static int a(int param0, boolean param1, int param2, int param3) {
+    final static int pollAccountDialogInput(int param0, boolean param1, int param2, int param3) {
         int var4 = -19 / ((-92 - param2) / 34);
         return ClientStartupAndDialogSupport.pollAccountDialogAction(1);
     }
 
-    final void e(int param0) {
+    final void updateVerticalKeyboardSelection(int param0) {
         this.field_g = 0;
         this.field_c = 0;
         this.field_d = 0;
@@ -106,25 +106,25 @@ final class sg {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean isHomePressed(int param0) {
         if (param0 != 102) {
           this.field_d = 74;
         }
         return this.field_g == 102 ? true : false;
     }
 
-    final boolean c(byte param0) {
+    final boolean isPrimaryActivation(byte param0) {
         String var3;
         boolean stackIn_8_0 = false;
         if (param0 > -76) {
           var3 = (String) null;
-          sg.a((String) null, (byte) 84);
+          MenuSelectionController.showAccountDialogForSelectedName((String) null, (byte) 84);
         }
         stackIn_8_0 = (this.field_d != 0) || (84 == this.field_g) || (this.field_g == 83);
         return stackIn_8_0;
     }
 
-    final void a(byte param0, int param1, boolean param2) {
+    final void resetPointerSelection(byte param0, int param1, boolean param2) {
         this.field_f = 0;
         this.field_b = param2 ? true : false;
         if (param0 != 60) {
@@ -135,7 +135,7 @@ final class sg {
         }
     }
 
-    final void a(int param0, int param1, boolean param2) {
+    final void updatePointerSelection(int param0, int param1, boolean param2) {
         if (this.field_i <= param0) {
           throw new IllegalArgumentException();
         }
@@ -144,7 +144,7 @@ final class sg {
         }
         this.field_g = 0;
         if (!param2) {
-          this.d(47);
+          this.isRightPressed(47);
         }
         this.field_d = 0;
         this.field_c = 0;
@@ -190,7 +190,7 @@ final class sg {
         field_h = null;
     }
 
-    final boolean g(int param0) {
+    final boolean isRepeatableActivation(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 0) {
           field_h = (String) null;
@@ -199,7 +199,7 @@ final class sg {
         return stackIn_8_0;
     }
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean hasUniformCharacters(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -240,14 +240,14 @@ final class sg {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 != -29996) {
           this.field_b = true;
         }
         return 103 == this.field_g ? true : false;
     }
 
-    sg(int param0) {
+    MenuSelectionController(int param0) {
         this.field_a = 0;
         this.field_b = false;
         this.field_i = param0;

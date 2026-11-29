@@ -265,14 +265,14 @@ final class CachedArchiveSource extends ArchiveProvider {
                         var18 = MeshViewport.field_c + (-var17 - 1);
                       }
                       if (var17 >= 0) {
-                        tl.a(var18, param0, (byte) -76, var16Lifetime2 + var17, param6);
+                        TutorialAndRasterBlendSupport.blendHalfRgbSpan(var18, param0, (byte) -76, var16Lifetime2 + var17, param6);
                       } else {
-                        tl.a(var17 + var18, param0, (byte) -115, var16Lifetime2, param6);
+                        TutorialAndRasterBlendSupport.blendHalfRgbSpan(var17 + var18, param0, (byte) -115, var16Lifetime2, param6);
                       }
                     } else {
                       if (var17 >= 0 &&
                         MeshViewport.field_c > var17) {
-                        tl.a(var18, param0, (byte) -97, var17 + var16Lifetime2, param6);
+                        TutorialAndRasterBlendSupport.blendHalfRgbSpan(var18, param0, (byte) -97, var17 + var16Lifetime2, param6);
                       }
                     }
                   }
@@ -317,16 +317,16 @@ final class CachedArchiveSource extends ArchiveProvider {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     MeshViewport.field_c > var16Lifetime1) {
-                    tl.a(var17Lifetime1, param0, (byte) -106, var15Lifetime1 + var16Lifetime1, param6);
+                    TutorialAndRasterBlendSupport.blendHalfRgbSpan(var17Lifetime1, param0, (byte) -106, var15Lifetime1 + var16Lifetime1, param6);
                   }
                 } else {
                   if (var16Lifetime1 + var17Lifetime1 >= MeshViewport.field_c) {
                     var17Lifetime1 = -var16Lifetime1 + (MeshViewport.field_c - 1);
                   }
                   if (0 > var16Lifetime1) {
-                    tl.a(var17Lifetime1 + var16Lifetime1, param0, (byte) -91, var15Lifetime1, param6);
+                    TutorialAndRasterBlendSupport.blendHalfRgbSpan(var17Lifetime1 + var16Lifetime1, param0, (byte) -91, var15Lifetime1, param6);
                   } else {
-                    tl.a(var17Lifetime1, param0, (byte) -106, var16Lifetime1 + var15Lifetime1, param6);
+                    TutorialAndRasterBlendSupport.blendHalfRgbSpan(var17Lifetime1, param0, (byte) -106, var16Lifetime1 + var15Lifetime1, param6);
                   }
                 }
               }

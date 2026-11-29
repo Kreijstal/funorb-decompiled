@@ -21,7 +21,7 @@ final class DequeCursor {
         field_f = null;
     }
 
-    final IntrusiveNode a(byte param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(byte param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -72,7 +72,7 @@ final class DequeCursor {
         return var2;
     }
 
-    final IntrusiveNode a(boolean param0) {
+    final IntrusiveNode nextBackward(boolean param0) {
         IntrusiveNode var2 = this.field_c;
         if (var2 == this.field_h.sentinel) {
           this.field_c = null;
@@ -87,7 +87,7 @@ final class DequeCursor {
         return var2;
     }
 
-    final IntrusiveNode b(byte param0) {
+    final IntrusiveNode beginForward(byte param0) {
         if (param0 > -95) {
           return (IntrusiveNode) null;
         }
@@ -100,11 +100,11 @@ final class DequeCursor {
         return null;
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != -3703) {
-          this.a(false);
+          this.nextBackward(false);
           var2 = this.field_c;
           if (var2 == this.field_h.sentinel) {
             this.field_c = null;
@@ -130,7 +130,7 @@ final class DequeCursor {
         }
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode beginBackward(byte param0) {
         IntrusiveNode var2 = this.field_h.sentinel.previous;
         if (var2 == this.field_h.sentinel) {
           this.field_c = null;
@@ -143,7 +143,7 @@ final class DequeCursor {
         return (IntrusiveNode) null;
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginForwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;

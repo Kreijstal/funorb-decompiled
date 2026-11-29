@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tl {
+final class TutorialAndRasterBlendSupport {
     static String field_a;
     static Sprite field_b;
 
@@ -42,7 +42,7 @@ final class tl {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasInvalidPasswordLength(int param0, String param1) {
         RuntimeException var2 = null;
         int[] var3 = null;
         RuntimeException stackIn_12_0 = null;
@@ -52,7 +52,7 @@ final class tl {
         try {
           if (param0 != 0) {
             var3 = (int[]) null;
-            tl.a(113, -12, (byte) -41, 79, (int[]) null);
+            TutorialAndRasterBlendSupport.blendHalfRgbSpan(113, -12, (byte) -41, 79, (int[]) null);
           }
           if (param1 != null &&
             param1.length() >= HighscoreSubmission.field_e) {
@@ -76,7 +76,7 @@ final class tl {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int[] param4) {
+    final static void blendHalfRgbSpan(int param0, int param1, byte param2, int param3, int[] param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -90,7 +90,7 @@ final class tl {
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param2 >= -75) {
-            tl.clearStaticReferences((byte) 106);
+            TutorialAndRasterBlendSupport.clearStaticReferences((byte) 106);
           }
           while (true) {
             param0--;

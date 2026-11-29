@@ -103,7 +103,7 @@ final class WhirlpoolHasher {
             var5.field_c = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_c);
           }
           if (ValidationStatusWidget.a(75, param1)) {
-            var5.field_N = GameMenuPage.a(16, param1, var5.field_N, (byte) 99);
+            var5.field_N = GameMenuPage.readPackedByteArray(16, param1, var5.field_N, (byte) 99);
             var6 = 0;
             for (var7 = 0; var5.field_N.length > var7; var7++) {
               if (var6 < (var5.field_N[var7] & 255)) {

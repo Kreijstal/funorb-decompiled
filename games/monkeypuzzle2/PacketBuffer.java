@@ -418,7 +418,7 @@ class PacketBuffer extends IntrusiveNode {
               ByteArrayPoolSupport.drawStartupLogoAnimation(-21639, 320, 240);
               oh.drawRasterToCanvas(0, (byte) 76, 0, param0);
             } else {
-              if (k.field_g != 0) {
+              if (ProgressMarkerRequest.field_g != 0) {
                 LoginPanel.a(param0, (byte) -114);
               } else {
                 MouseWheelInput.drawAccountDialogBackdrop(192, false, param2);

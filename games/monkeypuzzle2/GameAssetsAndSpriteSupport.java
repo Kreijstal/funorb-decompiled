@@ -211,7 +211,7 @@ final class GameAssetsAndSpriteSupport {
               IntHashTable.field_b[var5].draw(25, 25);
             }
           } else {
-            if (ok.a(false)) {
+            if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
               RichTextLayout.field_r.drawParagraph(el.field_c, 20, 15, -40 + ke.field_f[1].field_k, ke.field_f[1].field_j - 40, 9330743, -1, 1, 1, 0);
             }
           }

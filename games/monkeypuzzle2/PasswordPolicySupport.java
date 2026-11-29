@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ph {
+final class PasswordPolicySupport {
     static te field_b;
     static Sprite field_d;
     static String field_a;
@@ -16,7 +16,7 @@ final class ph {
         field_a = null;
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean isAcceptablePassword(String param0, int param1, String param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_28_0 = null;
@@ -29,16 +29,16 @@ final class ph {
           if (AccountRegistrationPanel.a(4826, param2)) {
             return false;
           }
-          if (sg.a(param2, false)) {
+          if (MenuSelectionController.hasUniformCharacters(param2, false)) {
             return false;
           }
-          if (tl.a(0, param2)) {
+          if (TutorialAndRasterBlendSupport.hasInvalidPasswordLength(0, param2)) {
             return false;
           }
           if (0 == param0.length()) {
             return true;
           }
-          if (qj.a(param2, false, param0)) {
+          if (DiscreteSliderWidget.excludesTextAndItsReverse(param2, false, param0)) {
             return false;
           }
           var3_int = -121 % ((param1 - 42) / 59);

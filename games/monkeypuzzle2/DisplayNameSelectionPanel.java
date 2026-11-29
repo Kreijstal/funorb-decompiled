@@ -21,7 +21,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return;
           }
           if (this.field_z == param4) {
-            WeightedObjectCache.a(53);
+            WeightedObjectCache.showEmptyLoginForm(53);
           } else {
             if (param4 == this.field_D) {
               this.submitDisplayName(true);
@@ -171,7 +171,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         int var9 = 0;
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var1 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.beginBackward((byte) -117));
           if (param0 != -93) {
             field_A = (MouseWheelInput) null;
           }
@@ -211,7 +211,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                 }
               }
             }
-            var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -267,8 +267,8 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         PuzzlePiece var4 = null;
         int var5_int = 0;
         PuzzlePieceConnection var5 = null;
-        dl var6 = null;
-        dl var7 = null;
+        DualLinkNodeDeque var6 = null;
+        DualLinkNodeDeque var7 = null;
         int var8 = 0;
         int var9 = 0;
         PuzzlePiece var10 = null;
@@ -299,13 +299,13 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         try {
           var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
           while (var1 != null) {
-            if (var1.field_t == ok.field_a) {
+            if (var1.field_t == GameMenuAndGuestPlaySupport.field_a) {
               var1.c((byte) -94);
               var1.field_D = 0.0f;
               var1.field_v = 0.0f;
               var1.unlink(-19822);
               var1.unlinkSecondary(7847);
-              ok.field_a.addFirst(-8212, var1);
+              GameMenuAndGuestPlaySupport.field_a.addFirst(-8212, var1);
             } else {
               if (GameAssetsAndSpriteSupport.field_b == var1.field_t) {
                 var1.unlink(-19822);
@@ -322,7 +322,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return;
           }
           var3 = 0;
-          var4 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
+          var4 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.beginBackward((byte) -117));
           while (null != var4) {
             if (var4.field_t != null) {
               boolean decompiledFrameCompleted8 = true;
@@ -398,13 +398,13 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                     decompiledFrameCompleted7 = false;
                     break;
                   }
-                  var6 = new dl();
-                  var7 = new dl();
-                  var6.a(-106, var4.field_o[var5_intLifetime2]);
+                  var6 = new DualLinkNodeDeque();
+                  var7 = new DualLinkNodeDeque();
+                  var6.addFirst(-106, var4.field_o[var5_intLifetime2]);
                   var8 = 1;
                   var9 = 1;
                   while (true) {
-                    var17_ref = (PuzzlePiece) (var6.a((byte) -120));
+                    var17_ref = (PuzzlePiece) (var6.removeFirst((byte) -120));
                     if (var17_ref != null) {
                       if (var17_ref.field_q <= var4.field_q) {
                         stackIn_55_0 = (var17_ref.field_w != 4) ? 1 : 0;
@@ -432,31 +432,31 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                         if (1 != var17_ref.field_w &&
                           var17_ref.field_w == 6) {
                         }
-                        var7.a(-122, var17_ref);
+                        var7.addFirst(-122, var17_ref);
                         for (var13_int = 0; var13_int < var17_ref.field_m; var13_int++) {
                           boolean decompiledFrameCompleted6 = true;
                           boolean decompiledFrameCompleted5 = true;
                           var18 = var17_ref.field_o[var13_int];
                           if (hd.field_u != var18.field_t) {
-                            var15 = (PuzzlePiece) (var7.a(true));
+                            var15 = (PuzzlePiece) (var7.beginForward(true));
                             while (var15 != null) {
                               if (var18 == var15) {
                                 decompiledFrameCompleted6 = false;
                                 break;
                               }
-                              var15 = (PuzzlePiece) (var7.c((byte) -75));
+                              var15 = (PuzzlePiece) (var7.nextForward((byte) -75));
                             }
                             if (decompiledFrameCompleted6) {
-                              var15Lifetime1 = (PuzzlePiece) (var6.a(true));
+                              var15Lifetime1 = (PuzzlePiece) (var6.beginForward(true));
                               while (var15Lifetime1 != null) {
                                 if (var18 == var15Lifetime1) {
                                   decompiledFrameCompleted5 = false;
                                   break;
                                 }
-                                var15Lifetime1 = (PuzzlePiece) (var6.c((byte) -75));
+                                var15Lifetime1 = (PuzzlePiece) (var6.nextForward((byte) -75));
                               }
                               if (decompiledFrameCompleted5) {
-                                var6.a(-122, var18);
+                                var6.addFirst(-122, var18);
                               }
                             }
                           }
@@ -477,27 +477,27 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                   regionExit1: {
                     boolean decompiledFrameCompleted4 = true;
                     if (var8 != 0) {
-                      var10 = (PuzzlePiece) (var7.a((byte) -120));
+                      var10 = (PuzzlePiece) (var7.removeFirst((byte) -120));
                       while (var10 != null) {
                         if (!var10.field_A) {
                           var3++;
                           var10.field_A = true;
                         }
                         var10.field_t = hd.field_u;
-                        var10 = (PuzzlePiece) (var7.a((byte) -120));
+                        var10 = (PuzzlePiece) (var7.removeFirst((byte) -120));
                       }
                       decompiledFrameRemainder0 = (var9 != 0);
                       if (decompiledFrameRemainder0) {
-                        var7.c(32);
-                        var6.a(-124, var4.field_o[var5_intLifetime2]);
+                        var7.clear(32);
+                        var6.addFirst(-124, var4.field_o[var5_intLifetime2]);
                         var10 = var4.field_o[var5_intLifetime2];
                         while (true) {
-                          var11_ref = (PuzzlePiece) (var6.a((byte) -120));
+                          var11_ref = (PuzzlePiece) (var6.removeFirst((byte) -120));
                           if (var11_ref == null) {
                             decompiledFrameCompleted4 = false;
                             break;
                           }
-                          var7.a(-119, var11_ref);
+                          var7.addFirst(-119, var11_ref);
                           if (var10.field_q > var11_ref.field_q) {
                             var10 = var11_ref;
                           }
@@ -512,25 +512,25 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                               var11_ref.field_m = var11_ref.field_m - 1;
                             } else {
                               if (hd.field_u != var13.field_t) {
-                                var14 = (PuzzlePiece) (var7.a(true));
+                                var14 = (PuzzlePiece) (var7.beginForward(true));
                                 while (var14 != null) {
                                   if (var14 == var13) {
                                     decompiledFrameCompleted3 = false;
                                     break;
                                   }
-                                  var14 = (PuzzlePiece) (var7.c((byte) -75));
+                                  var14 = (PuzzlePiece) (var7.nextForward((byte) -75));
                                 }
                                 if (decompiledFrameCompleted3) {
-                                  var14Lifetime2 = (PuzzlePiece) (var6.a(true));
+                                  var14Lifetime2 = (PuzzlePiece) (var6.beginForward(true));
                                   while (var14Lifetime2 != null) {
                                     if (var13 == var14Lifetime2) {
                                       decompiledFrameCompleted2 = false;
                                       break;
                                     }
-                                    var14Lifetime2 = (PuzzlePiece) (var6.c((byte) -75));
+                                    var14Lifetime2 = (PuzzlePiece) (var6.nextForward((byte) -75));
                                   }
                                   if (decompiledFrameCompleted2) {
-                                    var6.a(-107, var13);
+                                    var6.addFirst(-107, var13);
                                   }
                                 }
                               }
@@ -542,15 +542,15 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                     }
                     if (((decompiledFrameRemainder0) && (decompiledFrameCompleted4)) &&
                       (decompiledFrameRemainder0 = (var9 != 0))) {
-                      var7.c(32);
-                      var6.a(-124, var4.field_o[var5_intLifetime2]);
+                      var7.clear(32);
+                      var6.addFirst(-124, var4.field_o[var5_intLifetime2]);
                       var10 = var4.field_o[var5_intLifetime2];
                       while (true) {
-                        var11_refLifetime1 = (PuzzlePiece) (var6.a((byte) -120));
+                        var11_refLifetime1 = (PuzzlePiece) (var6.removeFirst((byte) -120));
                         if (var11_refLifetime1 == null) {
                           break;
                         }
-                        var7.a(-119, var11_refLifetime1);
+                        var7.addFirst(-119, var11_refLifetime1);
                         if (var10.field_q > var11_refLifetime1.field_q) {
                           var10 = var11_refLifetime1;
                         }
@@ -567,11 +567,11 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                             scanLoop2: while (true) {
                               var12Lifetime1Lifetime1++;
                               while (var12Lifetime1Lifetime1 >= var11_refLifetime1.field_m) {
-                                var11_refLifetime1 = (PuzzlePiece) (var6.a((byte) -120));
+                                var11_refLifetime1 = (PuzzlePiece) (var6.removeFirst((byte) -120));
                                 if (var11_refLifetime1 == null) {
                                   break regionExit1;
                                 }
-                                var7.a(-119, var11_refLifetime1);
+                                var7.addFirst(-119, var11_refLifetime1);
                                 if (var10.field_q > var11_refLifetime1.field_q) {
                                   var10 = var11_refLifetime1;
                                 }
@@ -584,21 +584,21 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                               if (hd.field_u == var13Lifetime1.field_t) {
                                 continue;
                               }
-                              var14Lifetime1 = (PuzzlePiece) (var7.a(true));
+                              var14Lifetime1 = (PuzzlePiece) (var7.beginForward(true));
                               while (var14Lifetime1 != null) {
                                 if (var14Lifetime1 == var13Lifetime1) {
                                   continue scanLoop2;
                                 }
-                                var14Lifetime1 = (PuzzlePiece) (var7.c((byte) -75));
+                                var14Lifetime1 = (PuzzlePiece) (var7.nextForward((byte) -75));
                               }
-                              var14Lifetime1 = (PuzzlePiece) (var6.a(true));
+                              var14Lifetime1 = (PuzzlePiece) (var6.beginForward(true));
                               while (var14Lifetime1 != null) {
                                 if (var13Lifetime1 == var14Lifetime1) {
                                   continue scanLoop2;
                                 }
-                                var14Lifetime1 = (PuzzlePiece) (var6.c((byte) -75));
+                                var14Lifetime1 = (PuzzlePiece) (var6.nextForward((byte) -75));
                               }
-                              var6.a(-107, var13Lifetime1);
+                              var6.addFirst(-107, var13Lifetime1);
                             }
                           }
                         }
@@ -606,36 +606,36 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                           boolean decompiledFrameCompleted1 = true;
                           boolean decompiledFrameCompleted0 = true;
                           if (hd.field_u != var13Lifetime1.field_t) {
-                            var14Lifetime1Lifetime1 = (PuzzlePiece) (var7.a(true));
+                            var14Lifetime1Lifetime1 = (PuzzlePiece) (var7.beginForward(true));
                             while (var14Lifetime1Lifetime1 != null) {
                               if (var14Lifetime1Lifetime1 == var13Lifetime1) {
                                 decompiledFrameCompleted1 = false;
                                 break;
                               }
-                              var14Lifetime1Lifetime1 = (PuzzlePiece) (var7.c((byte) -75));
+                              var14Lifetime1Lifetime1 = (PuzzlePiece) (var7.nextForward((byte) -75));
                             }
                             if (decompiledFrameCompleted1) {
-                              var14Lifetime1Lifetime1 = (PuzzlePiece) (var6.a(true));
+                              var14Lifetime1Lifetime1 = (PuzzlePiece) (var6.beginForward(true));
                               while (var14Lifetime1Lifetime1 != null) {
                                 if (var13Lifetime1 == var14Lifetime1Lifetime1) {
                                   decompiledFrameCompleted0 = false;
                                   break;
                                 }
-                                var14Lifetime1Lifetime1 = (PuzzlePiece) (var6.c((byte) -75));
+                                var14Lifetime1Lifetime1 = (PuzzlePiece) (var6.nextForward((byte) -75));
                               }
                               if (decompiledFrameCompleted0) {
-                                var6.a(-107, var13Lifetime1);
+                                var6.addFirst(-107, var13Lifetime1);
                               }
                             }
                           }
                           while (true) {
                             var12Lifetime1Lifetime1++;
                             while (var12Lifetime1Lifetime1 >= var11_refLifetime1.field_m) {
-                              var11_refLifetime1 = (PuzzlePiece) (var6.a((byte) -120));
+                              var11_refLifetime1 = (PuzzlePiece) (var6.removeFirst((byte) -120));
                               if (var11_refLifetime1 == null) {
                                 break regionExit1;
                               }
-                              var7.a(-119, var11_refLifetime1);
+                              var7.addFirst(-119, var11_refLifetime1);
                               if (var10.field_q > var11_refLifetime1.field_q) {
                                 var10 = var11_refLifetime1;
                               }
@@ -666,7 +666,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               }
               var4.field_t = null;
             }
-            var4 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
+            var4 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
           }
           if (var1_int == 0) {
             if (RasterBufferAndIntroSupport.field_a) {
@@ -718,7 +718,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (!this.canSubmitDisplayName(-60)) {
           return;
         }
-        sg.a(this.field_G.field_s, (byte) -120);
+        MenuSelectionController.showAccountDialogForSelectedName(this.field_G.field_s, (byte) -120);
         if (!param0) {
           field_A = (MouseWheelInput) null;
         }

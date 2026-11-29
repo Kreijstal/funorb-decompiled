@@ -15,10 +15,10 @@ final class cf {
     }
 
     final static void enterConnectionLostState(byte param0) {
-        if (k.field_g == 10 ||
+        if (ProgressMarkerRequest.field_g == 10 ||
           !ej.a(12931)) {
           ModalDialog.d((byte) -117);
-          k.field_g = 11;
+          ProgressMarkerRequest.field_g = 11;
         }
         lh.field_e = true;
         if (param0 < 1) {

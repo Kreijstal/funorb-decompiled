@@ -3,7 +3,7 @@
  */
 final class IntrusiveDeque {
     static PlatformTaskDispatcher field_g;
-    static vd field_a;
+    static SecondaryNodeHashTable field_a;
     static LoginCredentials field_b;
     static BitmapFont field_c;
     IntrusiveNode sentinel;
@@ -50,7 +50,7 @@ final class IntrusiveDeque {
           var3 = new byte[var2_int];
           var4 = 0;
           if (param0 != 3231) {
-            field_a = (vd) null;
+            field_a = (SecondaryNodeHashTable) null;
           }
           while (var2_int > var4) {
             {
@@ -570,10 +570,10 @@ final class IntrusiveDeque {
             EmailFormatValidator.field_r = fj.field_E.field_e;
             FrameTimer.field_b = FrameTimer.field_b & ~EmailFormatValidator.field_r;
             fj.field_E = null;
-            k.field_i = true;
+            ProgressMarkerRequest.field_i = true;
             FullscreenNoticeType.field_c = FullscreenNoticeType.field_c | EmailFormatValidator.field_r;
           }
-          if (ok.a(false)) {
+          if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
             return;
           }
           while (true) {

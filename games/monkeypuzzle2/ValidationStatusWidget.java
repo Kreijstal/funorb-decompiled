@@ -14,7 +14,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (param0) {
           return false;
         }
-        if (k.field_g < 10) {
+        if (ProgressMarkerRequest.field_g < 10) {
           return false;
         }
         if (SliderPainter.field_a >= 13) {

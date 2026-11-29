@@ -26,8 +26,8 @@ final class sc {
             if (TrackerMusicModule.field_n != null) {
               TrackerMusicModule.field_n.close((byte) 7);
             }
-            if (null != jc.field_c) {
-              jc.field_c.shutdown(true);
+            if (null != EmailQueryAndPieceConnectionSupport.field_c) {
+              EmailQueryAndPieceConnectionSupport.field_c.shutdown(true);
             }
             if (null != ah.field_f) {
               try {

@@ -103,7 +103,7 @@ final class ld {
     final static boolean b(boolean param0) {
         if (!param0) {
           field_a = 113L;
-          if (10 > k.field_g) {
+          if (10 > ProgressMarkerRequest.field_g) {
             return false;
           }
           if (!ProgressMessageDialog.field_db) {
@@ -111,7 +111,7 @@ final class ld {
           }
           return false;
         }
-        if (10 > k.field_g) {
+        if (10 > ProgressMarkerRequest.field_g) {
           return false;
         }
         if (!ProgressMessageDialog.field_db) {

@@ -90,7 +90,7 @@ final class GameSocketAndFontSupport {
           if (null == IsaacRandom.field_g) {
             return false;
           }
-          if (wh.field_b == TooltipAndWidgetTheme.field_h) {
+          if (QuickChatPhraseArchive.field_b == TooltipAndWidgetTheme.field_h) {
             return true;
           }
           return false;
@@ -98,7 +98,7 @@ final class GameSocketAndFontSupport {
         if (null == IsaacRandom.field_g) {
           return false;
         }
-        if (wh.field_b == TooltipAndWidgetTheme.field_h) {
+        if (QuickChatPhraseArchive.field_b == TooltipAndWidgetTheme.field_h) {
           return true;
         }
         return false;

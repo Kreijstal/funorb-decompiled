@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh {
+final class QuickChatPhraseArchive {
     private ResourceArchive field_c;
     static GameConnectionPhase field_b;
     private WeightedObjectCache field_a;
@@ -19,7 +19,7 @@ final class wh {
         field_e = null;
     }
 
-    final static void a(String[] args, boolean param1) {
+    final static void publishAccountNameSuggestions(String[] args, boolean param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -51,9 +51,9 @@ final class wh {
         }
     }
 
-    final QuickChatPhraseDefinition a(int param0, int param1) {
+    final QuickChatPhraseDefinition getPhrase(int param0, int param1) {
         byte[] var4 = null;
-        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_a.a((long)param0, (byte) 114));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_a.get((long)param0, (byte) 114));
         if (var3 != null) {
           return var3;
         }
@@ -67,15 +67,15 @@ final class wh {
           var3.decode(new PacketBuffer(var4), true);
         }
         if (param0 < 32768) {
-          this.field_a.a((long)param0, var3, -92);
+          this.field_a.put((long)param0, var3, -92);
           return var3;
         }
         var3.markResponseIdsAsGlobal(0);
-        this.field_a.a((long)param0, var3, -92);
+        this.field_a.put((long)param0, var3, -92);
         return var3;
     }
 
-    final static void a(byte param0, Sprite param1) {
+    final static void padSpriteToMultipleOfFour(byte param0, Sprite param1) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$1 = 0;
@@ -115,7 +115,7 @@ final class wh {
           if (param0 < -66) {
             return;
           }
-          wh.clearStaticReferences(-77);
+          QuickChatPhraseArchive.clearStaticReferences(-77);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -131,7 +131,7 @@ final class wh {
         }
     }
 
-    private wh() throws Throwable {
+    private QuickChatPhraseArchive() throws Throwable {
         throw new Error();
     }
 

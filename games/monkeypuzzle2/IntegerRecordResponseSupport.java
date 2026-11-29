@@ -87,11 +87,11 @@ final class IntegerRecordResponseSupport {
             return;
           }
           var4 = var10.readSignedSmart(-129);
-          var5 = (PendingIntegerRecordWrite) (k.field_l.beginBackward((byte) -117));
+          var5 = (PendingIntegerRecordWrite) (ProgressMarkerRequest.field_l.beginBackward((byte) -117));
           while (var5 != null) {
             if (var5.field_e != var3 ||
               var5.field_f != var4) {
-              var5 = (PendingIntegerRecordWrite) (k.field_l.nextBackward((byte) 63));
+              var5 = (PendingIntegerRecordWrite) (ProgressMarkerRequest.field_l.nextBackward((byte) 63));
               continue;
             }
             break;

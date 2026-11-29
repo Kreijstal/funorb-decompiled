@@ -216,7 +216,7 @@ abstract class CacheValueEntry extends DualLinkNode {
               var20Lifetime1 = param4.field_p[var18Lifetime1];
               var21Lifetime3 = param4.field_K[var18Lifetime1];
               ClientNoticeAndMenuTransitions.field_c[var18Lifetime1] = var12Lifetime1 * var20Lifetime1 + var19Lifetime1 * var9Lifetime1 + var15Lifetime1 * var21Lifetime3 >> 16;
-              vd.field_a[var18Lifetime1] = var20Lifetime1 * var13Lifetime1 + (var19Lifetime1 * var10Lifetime1 + var21Lifetime3 * var16Lifetime1) >> 16;
+              SecondaryNodeHashTable.field_a[var18Lifetime1] = var20Lifetime1 * var13Lifetime1 + (var19Lifetime1 * var10Lifetime1 + var21Lifetime3 * var16Lifetime1) >> 16;
               TextAccountCredentials.field_j[var18Lifetime1] = var21Lifetime3 * var17Lifetime1 + (var11Lifetime1 * var19Lifetime1 + var20Lifetime1 * var14Lifetime1) >> 16;
               var18Lifetime1++;
             }

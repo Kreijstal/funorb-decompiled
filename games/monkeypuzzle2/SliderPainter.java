@@ -27,15 +27,15 @@ final class SliderPainter implements WidgetRenderer {
         int var9 = 0;
         int var11 = 0;
         UiWidget var12 = null;
-        qj var13 = null;
+        DiscreteSliderWidget var13 = null;
         var11 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          if (!(param1 instanceof qj)) {
+          if (!(param1 instanceof DiscreteSliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param1);
           }
-          var13 = (qj) (stackIn_4_0);
+          var13 = (DiscreteSliderWidget) (stackIn_4_0);
           if (param4 < 19) {
             var12 = (UiWidget) null;
             this.paintWidget(false, (UiWidget) null, 106, 30, 56);
@@ -47,8 +47,8 @@ final class SliderPainter implements WidgetRenderer {
           var8 = var13.field_B + param1.field_r + param3;
           var9 = var13.field_F + (param1.field_e + param2);
           SoftwareRasterizer.drawLine(var8, var9, var8 + var7, var9, this.field_k);
-          for (var10 = -1 + var13.a(true); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var13.a(false, var10) * var7 / var13.k(-64) + var8, var9, this.field_h, this.field_d);
+          for (var10 = -1 + var13.getMarkerCount(true); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var13.getMarkerPosition(false, var10) * var7 / var13.getValueRange(-64) + var8, var9, this.field_h, this.field_d);
           }
           if (null == this.field_f) {
             return;

@@ -285,11 +285,11 @@ final class PlayerStatsRequest extends IntrusiveNode {
               var11 = ChatMessage.field_f[var9];
               var6[0][var10] = SecondaryNodeDeque.field_d[var11];
               var19[0][4 * var10] = WhirlpoolHasher.field_e[var11];
-              var19[0][1 + var10 * 4] = jc.field_a[var11];
+              var19[0][1 + var10 * 4] = EmailQueryAndPieceConnectionSupport.field_a[var11];
               var19[0][2 + 4 * var10] = DebouncedFieldValidator.field_c[var11];
               var19[0][3 + var10 * 4] = SocialContactEntry.field_fb[var11];
               if (AccountIdCredentials.matchesLocalDisplayName(-15189, SecondaryNodeDeque.field_d[var11]) &&
-                0 == jc.field_a[var11] - (-DebouncedFieldValidator.field_c[var11] - SocialContactEntry.field_fb[var11])) {
+                0 == EmailQueryAndPieceConnectionSupport.field_a[var11] - (-DebouncedFieldValidator.field_c[var11] - SocialContactEntry.field_fb[var11])) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -303,11 +303,11 @@ final class PlayerStatsRequest extends IntrusiveNode {
               var11Lifetime1 = ChatMessage.field_f[var9Lifetime1 + var5];
               var6[1][var14] = SecondaryNodeDeque.field_d[var11Lifetime1];
               var19[1][var14 * 4] = WhirlpoolHasher.field_e[var11Lifetime1];
-              var19[1][1 + 4 * var14] = jc.field_a[var11Lifetime1];
+              var19[1][1 + 4 * var14] = EmailQueryAndPieceConnectionSupport.field_a[var11Lifetime1];
               var19[1][2 + var14 * 4] = DebouncedFieldValidator.field_c[var11Lifetime1];
               var19[1][4 * var14 + 3] = SocialContactEntry.field_fb[var11Lifetime1];
               if (AccountIdCredentials.matchesLocalDisplayName(-15189, SecondaryNodeDeque.field_d[var11Lifetime1]) &&
-                DebouncedFieldValidator.field_c[var11Lifetime1] + jc.field_a[var11Lifetime1] + SocialContactEntry.field_fb[var11Lifetime1] == 0) {
+                DebouncedFieldValidator.field_c[var11Lifetime1] + EmailQueryAndPieceConnectionSupport.field_a[var11Lifetime1] + SocialContactEntry.field_fb[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }

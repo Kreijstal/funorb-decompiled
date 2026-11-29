@@ -178,7 +178,7 @@ final class GrowableIntArray {
               var4_ref_ki.field_q = (float)var1_int;
               var1_int += 59;
               if (var4_ref_ki.field_w == 6) {
-                h.queueTutorialHint(1, true);
+                EmailAvailabilityQuery.queueTutorialHint(1, true);
               }
             } else {
               var2 = 0;
@@ -196,7 +196,7 @@ final class GrowableIntArray {
             var6 = 0;
             var7 = 0;
             var8 = 0;
-            var9_ref_ki = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
+            var9_ref_ki = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.beginBackward((byte) -117));
             while (var9_ref_ki != null) {
               if (2 == var9_ref_ki.field_l) {
                 var8 = 1;
@@ -213,7 +213,7 @@ final class GrowableIntArray {
               if (var9_ref_ki.field_l == 3) {
                 var5 = 1;
               }
-              var9_ref_ki = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
+              var9_ref_ki = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
             }
             stackIn_30_0 = (var8 == 0) ? 0 : 1;
             if (var5 == 0) {
@@ -351,7 +351,7 @@ final class GrowableIntArray {
                 IterableNodeHashTable.field_c >= 3 &&
                 var10 <= 1) {
                 var19_ref.setPieceTypeAndColor(6, var16, -1);
-                h.queueTutorialHint(1, true);
+                EmailAvailabilityQuery.queueTutorialHint(1, true);
               } else {
                 var19_ref.setPieceTypeAndColor(1, var16, -1);
               }

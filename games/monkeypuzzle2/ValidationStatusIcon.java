@@ -90,7 +90,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         int var7 = 0;
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          if (wh.field_b != TooltipAndWidgetTheme.field_h) {
+          if (QuickChatPhraseArchive.field_b != TooltipAndWidgetTheme.field_h) {
             return false;
           }
           var2_long = pf.correctedCurrentTimeMillis(0);

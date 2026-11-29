@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc {
+final class EmailQueryAndPieceConnectionSupport {
     static float[][] field_f;
     static int field_b;
     static pe field_d;
@@ -14,21 +14,21 @@ final class jc {
         return ArchiveSourceManager.a(param0, 3, param3, 1, param4, param1, 1, 1, true);
     }
 
-    final static h a(int param0, String param1) {
+    final static EmailAvailabilityQuery getOrRefreshEmailQuery(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        h stackIn_4_0 = null;
+        EmailAvailabilityQuery stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (bb.field_a.a(0) &&
-            !param1.equals(bb.field_a.a(true))) {
-            bb.field_a = ProxySocketConnector.createAvailabilityQuery(29, param1);
+          if (EmailQueryState.field_a.isComplete(0) &&
+            !param1.equals(EmailQueryState.field_a.getEmailAddress(true))) {
+            EmailQueryState.field_a = ProxySocketConnector.createAvailabilityQuery(29, param1);
           }
           var2_int = 9 / ((param0 - 35) / 62);
-          stackIn_4_0 = bb.field_a;
+          stackIn_4_0 = EmailQueryState.field_a;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -107,7 +107,7 @@ final class jc {
             return;
           }
           if (param1 >= -88) {
-            jc.a(117, 85, 82, 12, -45);
+            EmailQueryAndPieceConnectionSupport.a(117, 85, 82, 12, -45);
           }
           if (2 != param0.field_w &&
             param0.field_w != 3) {
@@ -139,7 +139,7 @@ final class jc {
             }
             param2.field_F = param2.field_F + 1;
             param0.field_F = param0.field_F + 1;
-            ok.field_d = true;
+            GameMenuAndGuestPlaySupport.field_d = true;
             return;
           }
           if (3 == param0.field_w) {

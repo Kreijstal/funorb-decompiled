@@ -25,11 +25,11 @@ final class IntrusiveNodeHashTable {
     }
 
     final static void a(boolean param0) {
-        if (ok.a(param0)) {
+        if (GameMenuAndGuestPlaySupport.isGuestPlay(param0)) {
           return;
         }
         if (null == fj.field_E) {
-          fj.field_E = WeightedObjectCache.a(4, -128);
+          fj.field_E = WeightedObjectCache.queueProgressMarkerRequest(4, -128);
         }
     }
 

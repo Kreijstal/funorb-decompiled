@@ -70,25 +70,25 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
         if (!param0) {
           AwtRasterBuffer.field_h = ea.readHuffmanCompressedText((byte) 90, var8, 80);
-          wh.field_e = null;
+          QuickChatPhraseArchive.field_e = null;
           return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(17277);
         try {
-          var9 = GzipDecompressor.field_a.a(var5, param1 ^ -32769);
+          var9 = GzipDecompressor.field_a.getPhrase(var5, param1 ^ -32769);
           AwtRasterBuffer.field_h = var9.getPhrasePreviewText((byte) -54);
           if (!ReflectionCheckRequest.field_h.equals(HighscoreAndMeshSupport.field_e)) {
             stackIn_25_0 = var9.field_q;
           } else {
             stackIn_25_0 = null;
           }
-          wh.field_e = stackIn_25_0;
+          QuickChatPhraseArchive.field_e = stackIn_25_0;
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           GameMenuPage.reportClientError("CC1", (byte) 123, (Throwable) ((Object) var6));
           AwtRasterBuffer.field_h = null;
-          wh.field_e = null;
+          QuickChatPhraseArchive.field_e = null;
           return new ChatMessage(param0);
         }
         return new ChatMessage(param0);

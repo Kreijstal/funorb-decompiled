@@ -135,7 +135,7 @@ final class hd extends DefaultTextWidgetRenderer {
     private hd(int param0, int param1, int param2) {
         this.field_p = IntrusiveDeque.field_c;
         this.field_q = param0;
-        this.field_r = qj.field_C;
+        this.field_r = DiscreteSliderWidget.field_C;
         this.field_s = param1;
         this.field_t = param2;
     }

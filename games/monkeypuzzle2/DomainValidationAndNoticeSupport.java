@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne {
+final class DomainValidationAndNoticeSupport {
     static IndexedSprite[] field_a;
     static FrameTimer field_c;
     static int field_b;
@@ -104,7 +104,7 @@ final class ne {
             }
           }
           if (param0 != -107) {
-            ne.a(-67);
+            DomainValidationAndNoticeSupport.a(-67);
           }
           for (var3 = 0; BoundedRandomAccessFile.field_k.length > var3; var3++) {
             var4 = gh.field_a[var3];
@@ -112,7 +112,7 @@ final class ne {
               var5 = UnderlinedLinkPainter.field_e;
             } else {
               if (ModelMesh.field_f.field_a != var4) {
-                var5 = qj.field_D;
+                var5 = DiscreteSliderWidget.field_D;
               } else {
                 var5 = PuzzlePiece.field_s;
               }
@@ -158,7 +158,7 @@ final class ne {
             stackIn_39_1 = var6;
             stackIn_40_2 = !(0 > var4);
             var7Lifetime1 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(stackIn_39_0, stackIn_39_1, stackIn_40_2);
-            var8Lifetime1 = -(var7Lifetime1 >> 1) + jc.field_b;
+            var8Lifetime1 = -(var7Lifetime1 >> 1) + EmailQueryAndPieceConnectionSupport.field_b;
             if (var4 >= 0) {
               if (var4 == ModelMesh.field_f.field_a) {
                 stackIn_44_0 = BeveledTextWidget.field_u;
@@ -198,17 +198,17 @@ final class ne {
 
     final static int a(int param0) {
         if (param0 != -1) {
-          ne.resetStaticState((byte) 95);
+          DomainValidationAndNoticeSupport.resetStaticState((byte) 95);
         }
         return GameConnectionPhase.field_a;
     }
 
-    final static void a(boolean param0) {
+    final static void resetClientDialogState(boolean param0) {
         if (null != VineParticle.field_j) {
           VineParticle.field_j.snapAndPruneDialogs(true);
         }
         if (!param0) {
-          ne.drawClientNoticeRows((byte) -120);
+          DomainValidationAndNoticeSupport.drawClientNoticeRows((byte) -120);
         }
         if (null != PendingGameProgressWrite.field_f) {
           PendingGameProgressWrite.field_f.freezeNormalProgressAnimation(true);

@@ -69,8 +69,8 @@ final class ti {
         }
     }
 
-    final static void a(int param0, boolean param1) {
-        bb.field_a.b(16564, param1);
+    final static void completeEmailQuery(int param0, boolean param1) {
+        EmailQueryState.field_a.complete(16564, param1);
         if (param0 != 0) {
           HighscoreSubmission var3 = (HighscoreSubmission) null;
           ti.findSubmittedHighscoreRow(72, (HighscoreTableRequest) null, -117, (HighscoreSubmission) null);

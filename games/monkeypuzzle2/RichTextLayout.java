@@ -403,7 +403,7 @@ final class RichTextLayout extends TextLayout {
             if (param0 != 28079) {
               field_f = 55;
             }
-            stackIn_14_0 = ne.validateEmailDomain(var4, (byte) -98);
+            stackIn_14_0 = DomainValidationAndNoticeSupport.validateEmailDomain(var4, (byte) -98);
             return stackIn_14_0;
           }
           stackIn_4_0 = qb.field_a;
@@ -447,9 +447,9 @@ final class RichTextLayout extends TextLayout {
                 var4 = (String) null;
                 RichTextLayout.validateEmailAddress(-117, (String) null);
               }
-              if (jc.field_a == null ||
-                !(jc.field_a.length >= param2)) {
-                jc.field_a = new int[param2 * 2];
+              if (EmailQueryAndPieceConnectionSupport.field_a == null ||
+                !(EmailQueryAndPieceConnectionSupport.field_a.length >= param2)) {
+                EmailQueryAndPieceConnectionSupport.field_a = new int[param2 * 2];
               }
               if (null == DebouncedFieldValidator.field_c ||
                 !(param2 <= DebouncedFieldValidator.field_c.length)) {
@@ -477,9 +477,9 @@ final class RichTextLayout extends TextLayout {
                   var4 = (String) null;
                   RichTextLayout.validateEmailAddress(-117, (String) null);
                 }
-                if (jc.field_a == null ||
-                  !(jc.field_a.length >= param2)) {
-                  jc.field_a = new int[param2 * 2];
+                if (EmailQueryAndPieceConnectionSupport.field_a == null ||
+                  !(EmailQueryAndPieceConnectionSupport.field_a.length >= param2)) {
+                  EmailQueryAndPieceConnectionSupport.field_a = new int[param2 * 2];
                 }
                 if (null == DebouncedFieldValidator.field_c ||
                   !(param2 <= DebouncedFieldValidator.field_c.length)) {
@@ -507,9 +507,9 @@ final class RichTextLayout extends TextLayout {
                   var4 = (String) null;
                   RichTextLayout.validateEmailAddress(-117, (String) null);
                 }
-                if (jc.field_a == null ||
-                  !(jc.field_a.length >= param2)) {
-                  jc.field_a = new int[param2 * 2];
+                if (EmailQueryAndPieceConnectionSupport.field_a == null ||
+                  !(EmailQueryAndPieceConnectionSupport.field_a.length >= param2)) {
+                  EmailQueryAndPieceConnectionSupport.field_a = new int[param2 * 2];
                 }
                 if (null == DebouncedFieldValidator.field_c ||
                   !(param2 <= DebouncedFieldValidator.field_c.length)) {
@@ -548,9 +548,9 @@ final class RichTextLayout extends TextLayout {
         if (param0 != 2) {
           var4Lifetime1 = (String) null;
           RichTextLayout.validateEmailAddress(-117, (String) null);
-          if (jc.field_a == null ||
-            !(jc.field_a.length >= param2)) {
-            jc.field_a = new int[param2 * 2];
+          if (EmailQueryAndPieceConnectionSupport.field_a == null ||
+            !(EmailQueryAndPieceConnectionSupport.field_a.length >= param2)) {
+            EmailQueryAndPieceConnectionSupport.field_a = new int[param2 * 2];
           }
           if (null == DebouncedFieldValidator.field_c ||
             !(param2 <= DebouncedFieldValidator.field_c.length)) {
@@ -585,9 +585,9 @@ final class RichTextLayout extends TextLayout {
             }
           }
         } else {
-          if (jc.field_a == null ||
-            !(jc.field_a.length >= param2)) {
-            jc.field_a = new int[param2 * 2];
+          if (EmailQueryAndPieceConnectionSupport.field_a == null ||
+            !(EmailQueryAndPieceConnectionSupport.field_a.length >= param2)) {
+            EmailQueryAndPieceConnectionSupport.field_a = new int[param2 * 2];
           }
           if (null == DebouncedFieldValidator.field_c ||
             !(param2 <= DebouncedFieldValidator.field_c.length)) {

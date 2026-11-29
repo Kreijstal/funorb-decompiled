@@ -335,7 +335,7 @@ class RichTextWidget extends ButtonWidget {
                     stackIn_31_1 = 1;
                   }
                   var28 = stackIn_30_0 | stackIn_31_1;
-                  jc.a(var32_ref_ki, (byte) -124, param1);
+                  EmailQueryAndPieceConnectionSupport.a(var32_ref_ki, (byte) -124, param1);
                 }
               }
               var14++;
@@ -374,8 +374,8 @@ class RichTextWidget extends ButtonWidget {
               var31Lifetime1 = var27 / RichTextLayout.field_m.field_k;
               var32 = var27 - RichTextLayout.field_m.field_k * var31Lifetime1;
               if (DelayedIncomingPacket.computeLineIntersection(var32 + 1, var31Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1)) {
-                if ((param1.field_q - (float)ok.field_b) * (param1.field_q - (float)ok.field_b) < 100.0f) {
-                  param1.field_q = (float)(ok.field_b - param1.field_y);
+                if ((param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b) * (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b) < 100.0f) {
+                  param1.field_q = (float)(GameMenuAndGuestPlaySupport.field_b - param1.field_y);
                 }
                 if (var29Lifetime1 == 0 &&
                   100.0f > ((float)(-ll.field_a) + param1.field_B) * ((float)(-ll.field_a) + param1.field_B)) {
@@ -395,8 +395,8 @@ class RichTextWidget extends ButtonWidget {
                 var31Lifetime1Lifetime1 = var24 / RichTextLayout.field_m.field_k;
                 var32Lifetime2 = var24 - var31Lifetime1Lifetime1 * RichTextLayout.field_m.field_k;
                 if (DelayedIncomingPacket.computeLineIntersection(1 + var32Lifetime2, var31Lifetime1Lifetime1, (int)param1.field_q, (int)(param1.field_q + param1.field_D), -5425, var32Lifetime2, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1Lifetime1)) {
-                  if (100.0f > ((float)(-ok.field_b) + param1.field_q) * (param1.field_q - (float)ok.field_b)) {
-                    param1.field_q = (float)(ok.field_b + param1.field_y);
+                  if (100.0f > ((float)(-GameMenuAndGuestPlaySupport.field_b) + param1.field_q) * (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b)) {
+                    param1.field_q = (float)(GameMenuAndGuestPlaySupport.field_b + param1.field_y);
                   }
                   if (var29Lifetime1 == 0 &&
                     ((float)(-ll.field_a) + param1.field_B) * ((float)(-ll.field_a) + param1.field_B) < 100.0f) {
@@ -419,8 +419,8 @@ class RichTextWidget extends ButtonWidget {
               var32Lifetime1 = -(var31Lifetime2 * RichTextLayout.field_m.field_k) + var26 + 80;
               if (DelayedIncomingPacket.computeLineIntersection(var32Lifetime1, var31Lifetime2, (int)param1.field_q, (int)(param1.field_D + param1.field_q), param0 + 27255, var32Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2 - 1)) {
                 if (var30Lifetime1 == 0 &&
-                  100.0f > (param1.field_q - (float)ok.field_b) * (param1.field_q - (float)ok.field_b)) {
-                  param1.field_q = (float)ok.field_b;
+                  100.0f > (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b) * (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b)) {
+                  param1.field_q = (float)GameMenuAndGuestPlaySupport.field_b;
                 }
                 if (100.0f > ((float)(-ll.field_a) + param1.field_B) * ((float)(-ll.field_a) + param1.field_B)) {
                   param1.field_B = (float)(ll.field_a - param1.field_G);
@@ -443,8 +443,8 @@ class RichTextWidget extends ButtonWidget {
                     param1.field_B = (float)(ll.field_a + param1.field_G);
                   }
                   if (var30Lifetime1 == 0 &&
-                    100.0f > (param1.field_q - (float)ok.field_b) * (param1.field_q - (float)ok.field_b)) {
-                    param1.field_q = (float)ok.field_b;
+                    100.0f > (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b) * (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b)) {
+                    param1.field_q = (float)GameMenuAndGuestPlaySupport.field_b;
                   }
                 }
                 if (param1.field_m != 0) {

@@ -163,8 +163,8 @@ final class PuzzlePiece extends DualLinkNode {
             }
           }
           if (var2Lifetime1 != 0 &&
-            Math.abs(-this.field_q + (float)ok.field_b) < 10.0f) {
-            this.field_q = (float)ok.field_b;
+            Math.abs(-this.field_q + (float)GameMenuAndGuestPlaySupport.field_b) < 10.0f) {
+            this.field_q = (float)GameMenuAndGuestPlaySupport.field_b;
           }
           GameConnectionPhase.c(100);
           this.field_v = this.field_v * -1.0f;
@@ -492,7 +492,7 @@ final class PuzzlePiece extends DualLinkNode {
                     this.field_z = pf.a((byte) -92, 2000);
                   } else {
                     if (this.field_w == 6) {
-                      this.field_I = tl.field_b;
+                      this.field_I = TutorialAndRasterBlendSupport.field_b;
                     }
                   }
                 } else {

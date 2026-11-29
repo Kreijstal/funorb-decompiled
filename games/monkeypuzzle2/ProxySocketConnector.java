@@ -312,17 +312,17 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static h createAvailabilityQuery(int param0, String param1) {
+    final static EmailAvailabilityQuery createAvailabilityQuery(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        h stackIn_1_0 = null;
+        EmailAvailabilityQuery stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -7 % ((-25 - param0) / 35);
-          stackIn_1_0 = new h(param1);
+          stackIn_1_0 = new EmailAvailabilityQuery(param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

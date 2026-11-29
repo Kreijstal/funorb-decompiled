@@ -57,9 +57,9 @@ abstract class SocketConnector {
           tj.field_a.draw(0, 0);
           return;
         }
-        ne.field_a[1].drawOpaque(0, 0);
+        DomainValidationAndNoticeSupport.field_a[1].drawOpaque(0, 0);
         var3 = 50 + (int)(ProxySocketConnector.a(true, 0.14000000059604645f * (float)param0) * 30.0f + 10.0f * ProgressMessageDialog.a((byte) 51, (float)param0 * 0.11999999731779099f));
-        ne.field_a[0].b(0, 0, var3);
+        DomainValidationAndNoticeSupport.field_a[0].b(0, 0, var3);
         SoftwareRasterizer.setClip(80, 0, 560, 480);
         SpriteState.field_p[ReflectionCheckRequest.field_n].drawWithOpacity(100, 0, 70);
         HighscoreAndMeshSupport.field_c[DialogMessagePane.field_G].drawWithOpacity(0, 0, 100);
@@ -90,7 +90,7 @@ abstract class SocketConnector {
             SocketConnector.buildCharacterFilledString('ﾑ', -120, -100);
           }
           if (null != IsaacRandom.field_g && (0 > param1 ||
-            TooltipAndWidgetTheme.field_h == wh.field_b)) {
+            TooltipAndWidgetTheme.field_h == QuickChatPhraseArchive.field_b)) {
             if (SectorCacheStore.field_c.position == 0 &&
               10000L + qg.field_d < pf.correctedCurrentTimeMillis(0)) {
               SectorCacheStore.field_c.writeCipheredByte(true, param1);

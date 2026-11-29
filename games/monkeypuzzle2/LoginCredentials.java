@@ -56,7 +56,7 @@ abstract class LoginCredentials {
               var5 = 0;
               var2 = var5;
               while (112 > var5) {
-                dl.field_c[var5] = false;
+                DualLinkNodeDeque.field_c[var5] = false;
                 var5++;
               }
               vf.field_a = ImageProducerRasterBuffer.field_j;
@@ -65,10 +65,10 @@ abstract class LoginCredentials {
                 var2 = ProxySocketConnector.field_g[ImageProducerRasterBuffer.field_j];
                 ImageProducerRasterBuffer.field_j = 127 & ImageProducerRasterBuffer.field_j + 1;
                 if (var2 < 0) {
-                  dl.field_c[~var2] = false;
+                  DualLinkNodeDeque.field_c[~var2] = false;
                   continue;
                 }
-                dl.field_c[var2] = true;
+                DualLinkNodeDeque.field_c[var2] = true;
               }
             }
             IndexedSpriteState.field_e = SingleChildWidgetContainer.field_w;

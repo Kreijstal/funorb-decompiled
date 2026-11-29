@@ -10,7 +10,7 @@ final class ah {
     static int[] field_i;
     static int field_d;
     static TrackerMusicModule[] field_g;
-    static vd field_b;
+    static SecondaryNodeHashTable field_b;
     static volatile long field_e;
     private static String field_z;
 

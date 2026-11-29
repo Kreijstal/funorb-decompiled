@@ -13,13 +13,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     final void blur(int param0) {
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         DequeCursor var2 = new DequeCursor(this.field_u);
-        UiWidget var3 = (UiWidget) (var2.a((byte) -37));
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) -37));
         if (param0 != 13104) {
           this.blur(53);
         }
         while (var3 != null) {
           var3.blur(13104);
-          var3 = (UiWidget) (var2.a(true));
+          var3 = (UiWidget) (var2.nextBackward(true));
         }
     }
 
@@ -28,13 +28,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var2 = param0;
         DequeCursor var3 = new DequeCursor(this.field_u);
-        UiWidget var4 = (UiWidget) (var3.a((byte) -37));
+        UiWidget var4 = (UiWidget) (var3.beginBackward((byte) -37));
         while (var4 != null) {
           var5 = var4.getMaximumRenderLayer(0);
           if (var2 < var5) {
             var2 = var5;
           }
-          var4 = (UiWidget) (var3.a(true));
+          var4 = (UiWidget) (var3.nextBackward(true));
         }
         return var2;
     }
@@ -56,14 +56,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param1) {
             return false;
           }
-          var4 = (UiWidget) (var3.a((byte) -37));
+          var4 = (UiWidget) (var3.beginBackward((byte) -37));
           while (var4 != null) {
             if (var4.takeFocus(param0, false)) {
               return true;
             }
             stackIn_12_0 = var3;
             stackIn_13_1 = !(param1);
-            var4 = (UiWidget) (((DequeCursor) (Object) stackIn_12_0).a(stackIn_13_1));
+            var4 = (UiWidget) (((DequeCursor) (Object) stackIn_12_0).nextBackward(stackIn_13_1));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -109,14 +109,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           super.updatePointer(param0, param1, param2, (byte) -103);
           var5 = new DequeCursor(this.field_u);
-          var6 = (UiWidget) (var5.a((byte) -37));
+          var6 = (UiWidget) (var5.beginBackward((byte) -37));
           if (param3 >= -13) {
             field_v = (IntrusiveDeque) null;
           }
           while (var6 != null) {
             if (var6.isLinked(-3548)) {
               var6.updatePointer(param0, param1 + this.field_e, param2 + this.field_r, (byte) -64);
-              var6 = (UiWidget) (var5.a(true));
+              var6 = (UiWidget) (var5.nextBackward(true));
               continue;
             }
             break;
@@ -165,14 +165,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var5 = new DequeCursor(this.field_u);
-          var6 = (UiWidget) (var5.a((byte) -37));
+          var6 = (UiWidget) (var5.beginBackward((byte) -37));
           while (var6 != null) {
             discarded$2 = param2.append('\n');
             for (var7 = 0; var7 <= param1; var7++) {
               discarded$3 = param2.append(' ');
             }
             var6.appendDebugTree(false, param2, param0, 1 + param1);
-            var6 = (UiWidget) (var5.a(true));
+            var6 = (UiWidget) (var5.nextBackward(true));
           }
           if (param3 != 13467) {
             field_w = (int[]) null;
@@ -214,14 +214,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           var9 = new DequeCursor(this.field_u);
           var6 = -77 % ((param3 - 37) / 50);
-          var7 = (UiWidget) (var9.a((byte) -37));
+          var7 = (UiWidget) (var9.beginBackward((byte) -37));
           while (var7 != null) {
             if (var7.isLinked(-3548)) {
               if (var7.isFocused((byte) 103) &&
                 var7.handleKey(param0, param1, param2, 124)) {
                 return true;
               }
-              var7 = (UiWidget) (var9.a(true));
+              var7 = (UiWidget) (var9.nextBackward(true));
               continue;
             }
             break;
@@ -230,7 +230,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (80 != var6Lifetime1) {
             return false;
           }
-          if (!dl.field_c[81]) {
+          if (!DualLinkNodeDeque.field_c[81]) {
             stackIn_14_0 = this.focusNextChild(param0, false);
           } else {
             stackIn_14_0 = this.focusPreviousChild((byte) 119, param0);
@@ -257,10 +257,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           this.field_h.paintWidget(true, (UiWidget) (this), param2, param3, 69);
         }
         DequeCursor var5 = new DequeCursor(this.field_u);
-        UiWidget var6 = (UiWidget) (var5.b((byte) -102));
+        UiWidget var6 = (UiWidget) (var5.beginForward((byte) -102));
         while (var6 != null) {
           var6.drawWidget(param0 ^ 0, param1, this.field_e + param2, param3 + this.field_r);
-          var6 = (UiWidget) (var5.a(param0 - 3733));
+          var6 = (UiWidget) (var5.nextForward(param0 - 3733));
         }
         if (param0 != 30) {
           this.isFocused((byte) 23);
@@ -281,13 +281,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         String var4 = null;
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         DequeCursor var2 = new DequeCursor(this.field_u);
-        UiWidget var3 = (UiWidget) (var2.a((byte) -37));
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           var4 = var3.getTooltipText((byte) 54);
           if (var4 != null) {
             return var4;
           }
-          var3 = (UiWidget) (var2.a(true));
+          var3 = (UiWidget) (var2.nextBackward(true));
         }
         if (param0 == 54) {
           return null;
@@ -302,10 +302,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0 < 80) {
           this.isFocused((byte) -67);
         }
-        UiWidget var3 = (UiWidget) (var2.a((byte) -37));
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           var3.refreshLayout(-1);
-          var3 = (UiWidget) (var2.a(true));
+          var3 = (UiWidget) (var2.nextBackward(true));
         }
     }
 
@@ -324,11 +324,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param3 != -1625) {
             WidgetContainer.clearDeclaredStaticReferences(-119);
           }
-          var9 = (UiWidget) (var8.a((byte) -37));
+          var9 = (UiWidget) (var8.beginBackward((byte) -37));
           while (var9 != null) {
             if (var9.isLinked(-3548)) {
               if (!var9.pointerPressed(param0 + this.field_e, param1, param2, -1625, param4, param5, param6 + this.field_r)) {
-                var9 = (UiWidget) (var8.a(true));
+                var9 = (UiWidget) (var8.nextBackward(true));
                 continue;
               }
               return true;
@@ -363,11 +363,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var7 = new DequeCursor(this.field_u);
-          var8 = (UiWidget) (var7.a((byte) -37));
+          var8 = (UiWidget) (var7.beginBackward((byte) -37));
           while (var8 != null) {
             if (var8.isLinked(-3548)) {
               var8.pointerReleased(this.field_e + param0, param1, param2, param3, 0, param5 + this.field_r);
-              var8 = (UiWidget) (var7.a(true));
+              var8 = (UiWidget) (var7.nextBackward(true));
               continue;
             }
             break;
@@ -409,12 +409,12 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           var5 = (UiWidget) null;
           this.focusPreviousChild((byte) -39, (UiWidget) null);
         }
-        var3 = (UiWidget) (var2.a((byte) -37));
+        var3 = (UiWidget) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           if (var3.isFocused((byte) 40)) {
             return var3;
           }
-          var3 = (UiWidget) (var2.a(param0));
+          var3 = (UiWidget) (var2.nextBackward(param0));
         }
         return null;
     }
@@ -434,14 +434,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return false;
           }
           var8 = new DequeCursor(this.field_u);
-          var9 = (UiWidget) (var8.a((byte) -37));
+          var9 = (UiWidget) (var8.beginBackward((byte) -37));
           while (var9 != null) {
             if (var9.isLinked(-3548)) {
               if (var9.isFocused((byte) 87) &&
                 var9.handleWheel(param0, param1, param2, param3, param4, param5, -119)) {
                 return true;
               }
-              var9 = (UiWidget) (var8.a(true));
+              var9 = (UiWidget) (var8.nextBackward(true));
               continue;
             }
             break;
@@ -481,20 +481,20 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return false;
           }
           var3 = new DequeCursor(this.field_u);
-          var4 = (UiWidget) (var3.a((byte) -37));
+          var4 = (UiWidget) (var3.beginBackward((byte) -37));
           while (var4 != null) {
             if (var4.isFocused((byte) 122)) {
               var5 = new DequeCursor(this.field_u);
-              var5.a((byte) -127, (IntrusiveNode) (var4));
-              var6 = (UiWidget) (var5.a(true));
+              var5.beginBackwardAt((byte) -127, (IntrusiveNode) (var4));
+              var6 = (UiWidget) (var5.nextBackward(true));
               while (var6 != null) {
                 if (var6.takeFocus(param0, false)) {
                   return true;
                 }
-                var6 = (UiWidget) (var5.a(true));
+                var6 = (UiWidget) (var5.nextBackward(true));
               }
             }
-            var4 = (UiWidget) (var3.a(true));
+            var4 = (UiWidget) (var3.nextBackward(true));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -575,21 +575,21 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param0 <= 54) {
             return false;
           }
-          var4 = (UiWidget) (var3.b((byte) -96));
+          var4 = (UiWidget) (var3.beginForward((byte) -96));
           while (var4 != null) {
             if (var4.isFocused((byte) 116)) {
               var5 = new DequeCursor(this.field_u);
-              var5.a(-11121, var4);
-              var6 = (UiWidget) (var5.a(-3703));
+              var5.beginForwardAt(-11121, var4);
+              var6 = (UiWidget) (var5.nextForward(-3703));
               while (var6 != null) {
                 if (!var6.takeFocus(param1, false)) {
-                  var6 = (UiWidget) (var5.a(-3703));
+                  var6 = (UiWidget) (var5.nextForward(-3703));
                   continue;
                 }
                 return true;
               }
             }
-            var4 = (UiWidget) (var3.a(-3703));
+            var4 = (UiWidget) (var3.nextForward(-3703));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

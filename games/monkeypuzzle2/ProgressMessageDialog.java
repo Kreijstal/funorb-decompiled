@@ -58,7 +58,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.showResult(59, (String) null, -95);
           }
           if (!this.field_bb) {
-            k.a(WidgetStyleProperties.getActiveApplet(false), (byte) -31, "tochangedisplayname.ws");
+            ProgressMarkerRequest.openAppletRelativePage(WidgetStyleProperties.getActiveApplet(false), (byte) -31, "tochangedisplayname.ws");
             return;
           }
           MouseInputHandler.queueAccountDialogAction(3, true);
@@ -232,7 +232,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_gb.setColours((byte) -115, 2121792, 4210752);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_ib, sg.field_h);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_ib, MenuSelectionController.field_h);
         int var3 = 123 % ((11 - param0) / 43);
         var2.addActionButton((byte) -10, 15, DefaultTextWidgetRenderer.field_d);
         this.replaceContent((byte) 50, var2);

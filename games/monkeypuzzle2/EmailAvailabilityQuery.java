@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class h {
+final class EmailAvailabilityQuery {
     private boolean field_c;
     private boolean field_d;
     static int field_b;
@@ -9,7 +9,7 @@ final class h {
     static String field_f;
     private String field_e;
 
-    final boolean b(int param0) {
+    final boolean isAvailable(int param0) {
         int var2 = 12 / ((-44 - param0) / 59);
         return this.field_c;
     }
@@ -26,7 +26,7 @@ final class h {
         SingleChildWidgetContainer.field_u = 0;
     }
 
-    final void b(int param0, boolean param1) {
+    final void complete(int param0, boolean param1) {
         this.field_c = param1 ? true : false;
         if (param0 != 16564) {
           this.field_d = true;
@@ -34,15 +34,15 @@ final class h {
         this.field_d = true;
     }
 
-    final boolean a(int param0) {
+    final boolean isComplete(int param0) {
         if (param0 != 0) {
           Sprite var3 = (Sprite) null;
-          h.a(-89, 11, 65, false, -65, -84, -84, (Sprite) null);
+          EmailAvailabilityQuery.expandSpriteOutline(-89, 11, 65, false, -65, -84, -84, (Sprite) null);
         }
         return this.field_d;
     }
 
-    final static LoginCredentials a(int param0, boolean param1, String param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(int param0, boolean param1, String param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         int var6 = 0;
@@ -104,7 +104,7 @@ final class h {
         return param0 & 255;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6, Sprite param7) {
+    final static void expandSpriteOutline(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6, Sprite param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_46_0 = null;
@@ -143,7 +143,7 @@ final class h {
           if (param6 > 0 &&
             param4 > 0) {
             if (param3) {
-              h.countSetBits(31, (byte) 107);
+              EmailAvailabilityQuery.countSetBits(31, (byte) 107);
             }
             var21 = param7.copy();
             var30 = SoftwareRasterizer.field_i;
@@ -195,14 +195,14 @@ final class h {
         }
     }
 
-    final String a(boolean param0) {
+    final String getEmailAddress(boolean param0) {
         if (!param0) {
           return (String) null;
         }
         return this.field_e;
     }
 
-    h(String param0) {
+    EmailAvailabilityQuery(String param0) {
         this.field_c = false;
         this.field_d = false;
         try {

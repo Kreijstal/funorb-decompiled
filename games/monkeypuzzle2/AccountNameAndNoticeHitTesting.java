@@ -119,7 +119,7 @@ final class AccountNameAndNoticeHitTesting {
             var5 = gh.field_a[var3_int];
             if (var5 >= 0) {
               var6 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(74, BoundedRandomAccessFile.field_k[var3_int], true);
-              var7 = jc.field_b - (var6 >> 1);
+              var7 = EmailQueryAndPieceConnectionSupport.field_b - (var6 >> 1);
               var4 = var4 + SoundCache.field_a;
               if (lf.a(param1 - 19828, param2, param0, GamePacketBuffer.field_n + (vf.field_b << 1), (BoundedRandomAccessFile.field_h << 1) + var6, -BoundedRandomAccessFile.field_h + var7, var4)) {
                 stackIn_10_0 = var5;

@@ -145,8 +145,8 @@ final class UnderlinedLinkPainter implements WidgetRenderer {
           if (param3 != 3249872) {
             field_b = (int[]) null;
           }
-          bb.field_a = ProxySocketConnector.createAvailabilityQuery(-66, "");
-          bb.field_a.b(16564, false);
+          EmailQueryState.field_a = ProxySocketConnector.createAvailabilityQuery(-66, "");
+          EmailQueryState.field_a.complete(16564, false);
           lh.loadCommonInterfaceAssets(param2, param0, param4, param3 - 3249767);
           GrowableIntArray.a(-2);
           ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;

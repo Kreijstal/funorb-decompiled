@@ -39,7 +39,7 @@ final class ModelMesh {
     short[] field_a;
     int[] field_v;
     short[] field_A;
-    static sg field_f;
+    static MenuSelectionController field_f;
     short[] field_y;
     int field_t;
     short[] field_K;
@@ -114,17 +114,17 @@ final class ModelMesh {
         int var10_intLifetime2;
         int var10_intLifetime3;
         try {
-          RichTextLayout.field_r = vd.a(true, "", param0, param3, "big_font");
-          BoundedRandomAccessFile.field_e = vd.a(true, "kartika13", param2, param1, "");
+          RichTextLayout.field_r = SecondaryNodeHashTable.loadBinaryBitmapFontByName(true, "", param0, param3, "big_font");
+          BoundedRandomAccessFile.field_e = SecondaryNodeHashTable.loadBinaryBitmapFontByName(true, "kartika13", param2, param1, "");
           ke.field_i = ma.a(param3, "background", param4 + 16711680, "");
           fi.field_a = GuestPlayConfirmationForm.a(false, "", param3, "river_background");
           var13 = DiskCacheWorker.loadIndexedSpriteFramesByName("", "jungle_background", param3, false);
           PlayerStatsRequest.field_k = var13[0];
           PlayerStatsRequest.field_k.encodeTransparentRuns();
           GameConnectionPhase.field_b = var13[1].toRgbSprite();
-          ne.field_a = DiskCacheWorker.loadIndexedSpriteFramesByName("", "waterfall_background", param3, false);
-          for (var6_int = 0; var6_int < ne.field_a.length; var6_int++) {
-            ne.field_a[var6_int].encodeTransparentRuns();
+          DomainValidationAndNoticeSupport.field_a = DiskCacheWorker.loadIndexedSpriteFramesByName("", "waterfall_background", param3, false);
+          for (var6_int = 0; var6_int < DomainValidationAndNoticeSupport.field_a.length; var6_int++) {
+            DomainValidationAndNoticeSupport.field_a[var6_int].encodeTransparentRuns();
           }
           tj.field_a = ma.a(param3, "aztec_background", param4 + 16711680, "");
           DisplayMode.field_d = new IndexedSprite[4];
@@ -171,7 +171,7 @@ final class ModelMesh {
             NameSuggestionsPanel.field_F[var7] = new Sprite(6 + AwtRasterBuffer.field_a[0][var7].field_m, AwtRasterBuffer.field_a[0][var7].field_n + 6);
             NameSuggestionsPanel.field_F[var7].bindAsRenderTarget();
             AwtRasterBuffer.field_a[0][var7].drawOpaque(3, 3);
-            h.a(3, 16777215, 0, false, NameSuggestionsPanel.field_F[var7].field_j, 0, NameSuggestionsPanel.field_F[var7].field_k, NameSuggestionsPanel.field_F[var7]);
+            EmailAvailabilityQuery.expandSpriteOutline(3, 16777215, 0, false, NameSuggestionsPanel.field_F[var7].field_j, 0, NameSuggestionsPanel.field_F[var7].field_k, NameSuggestionsPanel.field_F[var7]);
           }
           ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 119);
           ArchiveNetworkClient.field_f = GuestPlayConfirmationForm.a(false, "", param3, "catapult");
@@ -185,7 +185,7 @@ final class ModelMesh {
           Bzip2State.field_D[4] = ma.a(param3, "game_complete", 16711680, "");
           GameConnectionPhase.field_d = ma.a(param3, "game_over", 16711680, "");
           PlayerStatsRequest.field_i = GuestPlayConfirmationForm.a(false, "", param3, "water");
-          ph.field_d = ma.a(param3, "map", param4 ^ 16711680, "");
+          PasswordPolicySupport.field_d = ma.a(param3, "map", param4 ^ 16711680, "");
           var15 = GuestPlayConfirmationForm.a(false, "", param3, "monkeys_idle");
           for (var8_int = 0; var8_int < 5; var8_int++) {
             DelayedIncomingPacket.field_f[0][var8_int] = new Sprite[4];
@@ -234,7 +234,7 @@ final class ModelMesh {
           HighscoreTableRequest.field_f = ma.a(param3, "slider", param4 ^ 16711680, "");
           sd.field_f = ma.a(param3, "bar", 16711680, "");
           NodeHashTableIterator.field_h = ma.a(param3, "web", 16711680, "");
-          tl.field_b = ma.a(param3, "heavy_nut", 16711680, "");
+          TutorialAndRasterBlendSupport.field_b = ma.a(param3, "heavy_nut", 16711680, "");
           SecondaryNodeDeque.field_c[0] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x1");
           SecondaryNodeDeque.field_c[1] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x2");
           SecondaryNodeDeque.field_c[2] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x3");
@@ -259,9 +259,9 @@ final class ModelMesh {
           var17 = IntHashTable.field_b;
           for (var10_intLifetime3 = 0; var10_intLifetime3 < var17.length; var10_intLifetime3++) {
             var11_ref_le = var17[var10_intLifetime3];
-            wh.a((byte) -114, var11_ref_le);
+            QuickChatPhraseArchive.padSpriteToMultipleOfFour((byte) -114, var11_ref_le);
           }
-          wh.a((byte) -68, ByteStorage.field_b);
+          QuickChatPhraseArchive.padSpriteToMultipleOfFour((byte) -68, ByteStorage.field_b);
           for (var9_intLifetime3 = 0; var9_intLifetime3 < 300; var9_intLifetime3++) {
             sc.field_h[var9_intLifetime3] = pf.a((byte) 125, 16);
           }
@@ -388,6 +388,6 @@ final class ModelMesh {
 
     static {
         field_g = new LoginCredentialKind(2);
-        field_f = new sg(1);
+        field_f = new MenuSelectionController(1);
     }
 }

@@ -5,7 +5,7 @@ import java.util.*;
 
 final class GzipDecompressor {
     private java.util.zip.Inflater field_d;
-    static wh field_a;
+    static QuickChatPhraseArchive field_a;
     static int field_c;
     static TooltipAndWidgetTheme field_b;
 

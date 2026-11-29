@@ -211,9 +211,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var10);
             }
             SocketConnector.flushGamePackets((byte) -71, -1);
-            TooltipAndWidgetTheme.field_h = vd.field_e;
+            TooltipAndWidgetTheme.field_h = SecondaryNodeHashTable.field_e;
           }
-          if (vd.field_e == TooltipAndWidgetTheme.field_h &&
+          if (SecondaryNodeHashTable.field_e == TooltipAndWidgetTheme.field_h &&
             MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
             var9Lifetime1 = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
             MonkeyPuzzle2.field_D.position = 0;

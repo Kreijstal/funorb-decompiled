@@ -47,7 +47,7 @@ final class ClientStartupAndDialogSupport {
             stackIn_16_0 = -20;
             return stackIn_16_0;
           }
-          if (!bb.field_a.a(0)) {
+          if (!EmailQueryState.field_a.isComplete(0)) {
             stackIn_20_0 = 1;
             return stackIn_20_0;
           }

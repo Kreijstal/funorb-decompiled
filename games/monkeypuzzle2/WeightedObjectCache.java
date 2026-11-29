@@ -12,7 +12,7 @@ final class WeightedObjectCache {
     private int field_d;
     private SecondaryNodeDeque field_g;
 
-    private final void a(Object param0, int param1, int param2, long param3) {
+    private final void putWeighted(Object param0, int param1, int param2, long param3) {
         CacheValueEntry var6 = null;
         StrongCacheValueEntry var6_ref = null;
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -20,11 +20,11 @@ final class WeightedObjectCache {
           if (param1 > this.field_d) {
             throw new IllegalStateException();
           }
-          this.a(0, param3);
+          this.removeByKey(0, param3);
           this.field_e = this.field_e - param1;
           while (this.field_e < 0) {
             var6 = (CacheValueEntry) (this.field_g.removeFirst((byte) -86));
-            this.a(var6, 4821);
+            this.removeEntry(var6, 4821);
           }
           var6_ref = new StrongCacheValueEntry(param0, param1);
           this.field_b.put(param3, true, var6_ref);
@@ -35,13 +35,13 @@ final class WeightedObjectCache {
         }
     }
 
-    final static void a(int param0) {
+    final static void showEmptyLoginForm(int param0) {
         String var2 = (String) null;
         ValidationStatusIcon.a("", (String) null, (byte) 115);
         int var1 = 58 / ((-18 - param0) / 61);
     }
 
-    private final void a(CacheValueEntry param0, int param1) {
+    private final void removeEntry(CacheValueEntry param0, int param1) {
         RuntimeException var3 = null;
         Object var4 = null;
         RuntimeException stackIn_7_0 = null;
@@ -51,7 +51,7 @@ final class WeightedObjectCache {
         try {
           if (param1 != 4821) {
             var4 = (Object) null;
-            this.a(72L, (Object) null, 37);
+            this.put(72L, (Object) null, 37);
           }
           if (param0 == null) {
             return;
@@ -74,16 +74,16 @@ final class WeightedObjectCache {
         }
     }
 
-    final void a(long param0, Object param1, int param2) {
+    final void put(long param0, Object param1, int param2) {
         try {
           int var5_int = -91 / ((-39 - param2) / 45);
-          this.a(param1, 1, 0, param0);
+          this.putWeighted(param1, 1, 0, param0);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "je.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final Object a(long param0, byte param1) {
+    final Object get(long param0, byte param1) {
         CacheValueEntry var8 = (CacheValueEntry) (this.field_b.get((byte) -83, param0));
         int var5 = -6 / ((param1 + 61) / 51);
         if (var8 == null) {
@@ -110,18 +110,18 @@ final class WeightedObjectCache {
         return var6;
     }
 
-    private final void a(int param0, long param1) {
+    private final void removeByKey(int param0, long param1) {
         CacheValueEntry var4 = (CacheValueEntry) (this.field_b.get((byte) -85, param1));
         if (param0 == 0) {
-          this.a(var4, 4821);
+          this.removeEntry(var4, 4821);
           return;
         }
         this.field_d = 94;
-        this.a(var4, 4821);
+        this.removeEntry(var4, 4821);
     }
 
-    final static k a(int param0, int param1) {
-        k var2 = new k();
+    final static ProgressMarkerRequest queueProgressMarkerRequest(int param0, int param1) {
+        ProgressMarkerRequest var2 = new ProgressMarkerRequest();
         int var3 = -77 % ((-39 - param1) / 46);
         AccountServiceResult.field_a.addFirst(-8212, var2);
         AccountIdCredentials.writeProgressMarker(param0, 22492);

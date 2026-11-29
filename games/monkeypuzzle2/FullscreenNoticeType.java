@@ -11,10 +11,10 @@ final class FullscreenNoticeType {
         SecondaryNodeDequeIterator.field_a = true;
         ProgressMessageDialog.field_ab = 15000L + pf.correctedCurrentTimeMillis(0);
         if (param0 > 75) {
-          return k.field_g == 11 ? true : false;
+          return ProgressMarkerRequest.field_g == 11 ? true : false;
         }
         FullscreenNoticeType.a((byte) 72);
-        return k.field_g == 11 ? true : false;
+        return ProgressMarkerRequest.field_g == 11 ? true : false;
     }
 
     public static void clearStaticReferences(byte param0) {

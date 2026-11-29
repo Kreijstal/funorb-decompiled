@@ -74,7 +74,7 @@ class EditableTextField extends ButtonWidget {
                 }
                 if (param2 == 96) {
                   if (this.field_E > 0) {
-                    if (!dl.field_c[82]) {
+                    if (!DualLinkNodeDeque.field_c[82]) {
                       stackIn_68_1 = -1 + this.field_E;
                     } else {
                       stackIn_68_1 = this.findPreviousWordBoundary(-1);
@@ -96,24 +96,24 @@ class EditableTextField extends ButtonWidget {
                       this.submitText((byte) -118);
                       return true;
                     }
-                    if (dl.field_c[82] &&
+                    if (DualLinkNodeDeque.field_c[82] &&
                       param2 == 65) {
                       this.cutSelection((byte) -121);
                       return true;
                     }
-                    if (dl.field_c[82] &&
+                    if (DualLinkNodeDeque.field_c[82] &&
                       param2 == 66) {
                       this.copySelection(true);
                       return true;
                     }
-                    if (dl.field_c[82] &&
+                    if (DualLinkNodeDeque.field_c[82] &&
                       param2 == 67) {
                       this.pasteClipboardText((byte) 63);
                       return true;
                     }
                   } else {
                     if (this.field_E < this.field_s.length()) {
-                      if (dl.field_c[82]) {
+                      if (DualLinkNodeDeque.field_c[82]) {
                         stackIn_39_1 = this.findNextWordBoundary(-1033);
                       } else {
                         stackIn_39_1 = 1 + this.field_E;
@@ -164,7 +164,7 @@ class EditableTextField extends ButtonWidget {
 
     private final void moveCaret(int param0, int param1) {
         this.field_E = param0;
-        if (!dl.field_c[81]) {
+        if (!DualLinkNodeDeque.field_c[81]) {
           this.field_D = this.field_E;
         }
         if (param1 < -89) {

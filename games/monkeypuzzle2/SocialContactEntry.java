@@ -143,14 +143,14 @@ final class SocialContactEntry extends WidgetStyleProperties {
             var9_ref_ki = (PuzzlePiece) (GameAssetsAndSpriteSupport.field_b.removeLast(4011));
             var9_ref_ki.decodeAnchoredPiece((byte) 116, var3);
             if (var9_ref_ki.field_w == 2) {
-              h.queueTutorialHint(3, true);
+              EmailAvailabilityQuery.queueTutorialHint(3, true);
             } else {
               if (3 != var9_ref_ki.field_w) {
                 if (5 == var9_ref_ki.field_w) {
-                  h.queueTutorialHint(2, true);
+                  EmailAvailabilityQuery.queueTutorialHint(2, true);
                 }
               } else {
-                h.queueTutorialHint(4, true);
+                EmailAvailabilityQuery.queueTutorialHint(4, true);
               }
             }
             var9_ref_ki.c((byte) -113);
@@ -159,7 +159,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
             if (var9_ref_ki.field_w == 0) {
               VineDistanceConstraint.field_o = VineDistanceConstraint.field_o + 1;
             }
-            ok.field_a.addFirst(-8212, var9_ref_ki);
+            GameMenuAndGuestPlaySupport.field_a.addFirst(-8212, var9_ref_ki);
           }
           if (param1 != -58) {
             field_hb = (String[]) null;

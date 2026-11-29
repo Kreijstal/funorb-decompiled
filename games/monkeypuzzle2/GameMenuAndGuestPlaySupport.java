@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok {
+final class GameMenuAndGuestPlaySupport {
     static TooltipAndWidgetTheme field_f;
     static IntrusiveDeque field_a;
     static boolean field_e;
@@ -9,9 +9,9 @@ final class ok {
     static int[] field_c;
     static int field_b;
 
-    final static boolean a(boolean param0) {
+    final static boolean isGuestPlay(boolean param0) {
         if (param0) {
-          ok.a(-101);
+          GameMenuAndGuestPlaySupport.queueGuestPlayAction(-101);
           return ProgressMessageDialog.field_db;
         }
         return ProgressMessageDialog.field_db;
@@ -26,7 +26,7 @@ final class ok {
 
     final static boolean isAccountNameSeparator(int param0, char param1) {
         if (param0 >= -38) {
-          ok.b(90);
+          GameMenuAndGuestPlaySupport.initializeMenuLabels(90);
           if (param1 == 160) {
             return true;
           }
@@ -56,10 +56,10 @@ final class ok {
         return true;
     }
 
-    final static void b(int param0) {
+    final static void initializeMenuLabels(int param0) {
         ma.field_a = new String[20];
         ma.field_a[10] = AccountIdCredentials.field_e;
-        ma.field_a[12] = dl.field_f;
+        ma.field_a[12] = DualLinkNodeDeque.field_f;
         ma.field_a[2] = AccountRequestState.field_b;
         ma.field_a[0] = HighscoreSubmissionAndStartupSupport.field_b;
         ma.field_a[4] = ValidationStatusIcon.field_F;
@@ -70,11 +70,11 @@ final class ok {
         ma.field_a[6] = me.field_n;
         ma.field_a[15] = lh.field_a;
         if (param0 == -29387) {
-          ma.field_a[3] = qj.field_E;
+          ma.field_a[3] = DiscreteSliderWidget.field_E;
           ma.field_a[1] = nc.field_a;
           ma.field_a[8] = AccountRegistrationPanel.field_B[1];
           ma.field_a[17] = wa.field_c;
-          ma.field_a[19] = ph.field_a;
+          ma.field_a[19] = PasswordPolicySupport.field_a;
           ma.field_a[7] = AccountRegistrationPanel.field_B[0];
           ma.field_a[18] = ej.field_a;
           ma.field_a[16] = pe.field_c;
@@ -82,20 +82,20 @@ final class ok {
           return;
         }
         field_e = true;
-        ma.field_a[3] = qj.field_E;
+        ma.field_a[3] = DiscreteSliderWidget.field_E;
         ma.field_a[1] = nc.field_a;
         ma.field_a[8] = AccountRegistrationPanel.field_B[1];
         ma.field_a[17] = wa.field_c;
-        ma.field_a[19] = ph.field_a;
+        ma.field_a[19] = PasswordPolicySupport.field_a;
         ma.field_a[7] = AccountRegistrationPanel.field_B[0];
         ma.field_a[18] = ej.field_a;
         ma.field_a[16] = pe.field_c;
         ma.field_a[9] = AccountRegistrationPanel.field_B[2];
     }
 
-    final static void a(int param0) {
+    final static void queueGuestPlayAction(int param0) {
         if (param0 != 15376) {
-          ok.isAccountNameSeparator(-54, '>');
+          GameMenuAndGuestPlaySupport.isAccountNameSeparator(-54, '>');
           MouseInputHandler.queueAccountDialogAction(4, true);
           return;
         }

@@ -458,7 +458,7 @@ abstract class ModalDialog extends WidgetContainer {
           var3 = var1.readUnsignedByte((byte) 114);
           if (var3 == 0) {
             if (null == ah.field_b) {
-              ah.field_b = new vd(128);
+              ah.field_b = new SecondaryNodeHashTable(128);
               RichTextWidget.field_F = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte((byte) 114) != 1) ? 0 : 1;
@@ -476,12 +476,12 @@ abstract class ModalDialog extends WidgetContainer {
             if (null == var6_ref) {
               var6_ref = RegistrationAgreementPane.a(var7_ref, -1684349368);
               if (var6_ref != null) {
-                ah.field_b.a(var6_ref, (long)var8_ref.hashCode(), -90);
+                ah.field_b.put(var6_ref, (long)var8_ref.hashCode(), -90);
               }
             }
             if (var6_ref == null) {
               var6_ref = new SocialContactEntry();
-              ah.field_b.a(var6_ref, (long)var8_ref.hashCode(), -98);
+              ah.field_b.put(var6_ref, (long)var8_ref.hashCode(), -98);
               fieldTemp$1 = RichTextWidget.field_F;
               RichTextWidget.field_F = RichTextWidget.field_F + 1;
               var6_ref.field_gb = fieldTemp$1;
@@ -516,7 +516,7 @@ abstract class ModalDialog extends WidgetContainer {
             return;
           }
           if (null == IntrusiveDeque.field_a) {
-            IntrusiveDeque.field_a = new vd(128);
+            IntrusiveDeque.field_a = new SecondaryNodeHashTable(128);
             nc.field_f = 0;
           }
           var4Lifetime1 = var1.readString(-1);
@@ -529,12 +529,12 @@ abstract class ModalDialog extends WidgetContainer {
           if (var7 == null) {
             var7 = BufferedRandomAccessFile.a(var6, -1);
             if (var7 != null) {
-              IntrusiveDeque.field_a.a(var7, (long)BoundedRandomAccessFile.a((byte) 123, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -101);
+              IntrusiveDeque.field_a.put(var7, (long)BoundedRandomAccessFile.a((byte) 123, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -101);
             }
           }
           if (null == var7) {
             var7 = new SocialContactEntry();
-            IntrusiveDeque.field_a.a(var7, (long)BoundedRandomAccessFile.a((byte) 109, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -98);
+            IntrusiveDeque.field_a.put(var7, (long)BoundedRandomAccessFile.a((byte) 109, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -98);
             fieldTemp$0 = nc.field_f;
             nc.field_f = nc.field_f + 1;
             var7.field_gb = fieldTemp$0;

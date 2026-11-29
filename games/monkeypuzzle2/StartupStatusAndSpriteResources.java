@@ -37,7 +37,7 @@ final class StartupStatusAndSpriteResources {
         }
         var1 = 112 % ((param0 - 21) / 62);
         if (!WidgetStyleProperties.field_m.ensureIndexLoaded(-108)) {
-          return h.field_f;
+          return EmailAvailabilityQuery.field_f;
         }
         if (!WidgetStyleProperties.field_m.tryLoadAllGroups(0)) {
           return CircularSelectorPainter.field_b + " - " + WidgetStyleProperties.field_m.getArchiveLoadPercent(true) + "%";

@@ -2,12 +2,12 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveNetworkClient {
-    dl field_n;
+    DualLinkNodeDeque field_n;
     static Sprite[] field_f;
-    dl field_j;
+    DualLinkNodeDeque field_j;
     static IntrusiveDeque field_d;
-    dl field_i;
-    dl field_c;
+    DualLinkNodeDeque field_i;
+    DualLinkNodeDeque field_c;
     long field_e;
     int field_h;
     PacketBuffer field_l;
@@ -26,10 +26,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(int param0) {
         if (param0 == 24547) {
-          return this.field_n.a(-110) + this.field_j.a(-108);
+          return this.field_n.size(-110) + this.field_j.size(-108);
         }
         this.isPriorityQueueFull(-103);
-        return this.field_n.a(-110) + this.field_j.a(-108);
+        return this.field_n.size(-110) + this.field_j.size(-108);
     }
 
     abstract void attachSocket(int param0, boolean param1, Object param2);
@@ -40,10 +40,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(byte param0) {
         if (param0 == -25) {
-          return this.field_i.a(param0 - 82) + this.field_c.a(-112);
+          return this.field_i.size(param0 - 82) + this.field_c.size(-112);
         }
         this.enqueueRequest(63, 40, 75, true, (byte) 12);
-        return this.field_i.a(param0 - 82) + this.field_c.a(-112);
+        return this.field_i.size(param0 - 82) + this.field_c.size(-112);
     }
 
     final NetworkArchiveRequest enqueueRequest(int param0, int param1, int param2, boolean param3, byte param4) {
@@ -66,13 +66,13 @@ abstract class ArchiveNetworkClient {
             if (20 <= this.getPriorityRequestCount(24547)) {
               throw new RuntimeException();
             }
-            this.field_n.a(var8, (byte) -73);
+            this.field_n.addLast(var8, (byte) -73);
             return var8;
           }
           if (this.getPrefetchRequestCount((byte) -25) >= 20) {
             throw new RuntimeException();
           }
-          this.field_i.a(var8, (byte) -105);
+          this.field_i.addLast(var8, (byte) -105);
           return var8;
         }
         field_d = (IntrusiveDeque) null;
@@ -86,13 +86,13 @@ abstract class ArchiveNetworkClient {
           if (20 <= this.getPriorityRequestCount(24547)) {
             throw new RuntimeException();
           }
-          this.field_n.a(var8Lifetime1, (byte) -73);
+          this.field_n.addLast(var8Lifetime1, (byte) -73);
           return var8Lifetime1;
         }
         if (this.getPrefetchRequestCount((byte) -25) >= 20) {
           throw new RuntimeException();
         }
-        this.field_i.a(var8Lifetime1, (byte) -105);
+        this.field_i.addLast(var8Lifetime1, (byte) -105);
         return var8Lifetime1;
     }
 
@@ -148,7 +148,7 @@ abstract class ArchiveNetworkClient {
         if (param0 == 20) {
           return 20 <= this.getPriorityRequestCount(param0 + 24527) ? true : false;
         }
-        this.field_n = (dl) null;
+        this.field_n = (DualLinkNodeDeque) null;
         return 20 <= this.getPriorityRequestCount(param0 + 24527) ? true : false;
     }
 
@@ -169,10 +169,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_n = new dl();
-        this.field_j = new dl();
-        this.field_i = new dl();
-        this.field_c = new dl();
+        this.field_n = new DualLinkNodeDeque();
+        this.field_j = new DualLinkNodeDeque();
+        this.field_i = new DualLinkNodeDeque();
+        this.field_c = new DualLinkNodeDeque();
         this.field_l = new PacketBuffer(6);
         this.field_b = 0;
         this.field_a = 0;

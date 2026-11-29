@@ -138,7 +138,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
         cf.field_c = true;
         ChatMessage.a((byte) -60, true);
-        k.field_g = 0;
+        ProgressMarkerRequest.field_g = 0;
     }
 
     private final void growActions(int param0, int param1) {

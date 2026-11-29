@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vd {
+final class SecondaryNodeHashTable {
     static GameConnectionPhase field_e;
     private long field_f;
     private DualLinkNode[] field_c;
@@ -9,7 +9,7 @@ final class vd {
     private DualLinkNode field_d;
     private int field_b;
 
-    final void a(DualLinkNode param0, long param1, int param2) {
+    final void put(DualLinkNode param0, long param1, int param2) {
         if (param0.field_e != null) {
           param0.unlinkSecondary(7847);
         }
@@ -28,7 +28,7 @@ final class vd {
         }
     }
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var3 = null;
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (this.field_d == null) {
@@ -47,11 +47,11 @@ final class vd {
         if (param0 < -28) {
           return null;
         }
-        vd.a(true);
+        SecondaryNodeHashTable.getSharedPcmMixer(true);
         return null;
     }
 
-    final static String a(CharSequence[] param0, byte param1) {
+    final static String joinText(CharSequence[] param0, byte param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -62,7 +62,7 @@ final class vd {
           if (param1 >= -115) {
             field_e = (GameConnectionPhase) null;
           }
-          stackIn_3_0 = k.joinTextRange(0, param0.length, 0, param0);
+          stackIn_3_0 = ProgressMarkerRequest.joinTextRange(0, param0.length, 0, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -78,7 +78,7 @@ final class vd {
         }
     }
 
-    final DualLinkNode a(long param0, boolean param1) {
+    final DualLinkNode findFirstByKey(long param0, boolean param1) {
         DualLinkNode var4;
         DualLinkNode var5;
         int var6;
@@ -124,15 +124,15 @@ final class vd {
         return var5Lifetime1;
     }
 
-    final static PcmStreamMixer a(boolean param0) {
+    final static PcmStreamMixer getSharedPcmMixer(boolean param0) {
         if (param0) {
           field_e = (GameConnectionPhase) null;
-          return k.field_f;
+          return ProgressMarkerRequest.field_f;
         }
-        return k.field_f;
+        return ProgressMarkerRequest.field_f;
     }
 
-    final static BinaryBitmapFont a(boolean param0, String param1, ResourceArchive param2, ResourceArchive param3, String param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontByName(boolean param0, String param1, ResourceArchive param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -189,7 +189,7 @@ final class vd {
         }
     }
 
-    vd(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;
@@ -208,7 +208,7 @@ final class vd {
         field_a = null;
         field_e = null;
         if (param0 <= 106) {
-          vd.clearStaticReferences(-53);
+          SecondaryNodeHashTable.clearStaticReferences(-53);
         }
     }
 

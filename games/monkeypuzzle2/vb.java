@@ -33,7 +33,7 @@ class vb extends DualLinkNode {
           }
           ClientException.field_e = ClientException.field_e + 6;
           ChatMessage.field_a = ChatMessage.field_a + 1;
-          ne.field_b = ne.field_b + 6;
+          DomainValidationAndNoticeSupport.field_b = DomainValidationAndNoticeSupport.field_b + 6;
           if (60 < ChatMessage.field_a) {
             ChatMessage.field_a = 60;
           }
@@ -41,7 +41,7 @@ class vb extends DualLinkNode {
             !(ah.field_d <= 1800)) &&
             (TooltipAndWidgetTheme.field_j == 0 &&
             Math.random() > 0.99)) {
-            stackIn_17_0 = (480 >= ne.field_b) ? 0 : 1;
+            stackIn_17_0 = (480 >= DomainValidationAndNoticeSupport.field_b) ? 0 : 1;
             var1_int = stackIn_17_0;
             stackIn_20_0 = (ClientException.field_e <= 480) ? 0 : 1;
             var2 = stackIn_20_0;
@@ -57,7 +57,7 @@ class vb extends DualLinkNode {
               ClientException.field_e = -PasswordValidator.field_q[0].field_n;
             }
             if (var1_int != 0) {
-              ne.field_b = -PasswordValidator.field_q[0].field_n;
+              DomainValidationAndNoticeSupport.field_b = -PasswordValidator.field_q[0].field_n;
             }
           }
           ah.field_d = ah.field_d + 2;

@@ -208,19 +208,19 @@ final class NineSliceFrame {
         if (param0 != -11451) {
           return (TooltipAndWidgetTheme) null;
         }
-        if (null == ok.field_f) {
-          ok.field_f = new TooltipAndWidgetTheme();
-          ok.field_f.initializeDefaultWidgetStyles(ButtonWidget.field_z, false);
-          ok.field_f.field_m = pf.field_c;
-          ok.field_f.field_p = 6;
-          ok.field_f.field_f = 4;
-          ok.field_f.field_b = 14;
-          ok.field_f.field_r = 7697781;
-          ok.field_f.field_k = 0;
-          ok.field_f.field_n = 5;
-          ok.field_f.field_s = 2763306;
+        if (null == GameMenuAndGuestPlaySupport.field_f) {
+          GameMenuAndGuestPlaySupport.field_f = new TooltipAndWidgetTheme();
+          GameMenuAndGuestPlaySupport.field_f.initializeDefaultWidgetStyles(ButtonWidget.field_z, false);
+          GameMenuAndGuestPlaySupport.field_f.field_m = pf.field_c;
+          GameMenuAndGuestPlaySupport.field_f.field_p = 6;
+          GameMenuAndGuestPlaySupport.field_f.field_f = 4;
+          GameMenuAndGuestPlaySupport.field_f.field_b = 14;
+          GameMenuAndGuestPlaySupport.field_f.field_r = 7697781;
+          GameMenuAndGuestPlaySupport.field_f.field_k = 0;
+          GameMenuAndGuestPlaySupport.field_f.field_n = 5;
+          GameMenuAndGuestPlaySupport.field_f.field_s = 2763306;
         }
-        return ok.field_f;
+        return GameMenuAndGuestPlaySupport.field_f;
     }
 
     NineSliceFrame(Sprite[] param0) {

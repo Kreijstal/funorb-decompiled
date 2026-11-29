@@ -80,10 +80,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final void closeAllDialogs(int param0) {
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         DequeCursor var2 = new DequeCursor(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -37));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           var3.field_z = false;
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
         if (param0 <= 43) {
           return;
@@ -100,12 +100,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           return (UiWidget) null;
         }
         var2 = new DequeCursor(this.field_D);
-        var3 = (ModalDialog) (var2.a((byte) -37));
+        var3 = (ModalDialog) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           if (var3.field_z) {
             return var3.getFocusedChild(true);
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
         return null;
     }
@@ -158,10 +158,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           this.field_h.paintWidget(true, (UiWidget) (this), param2, param3, 55);
         }
         DequeCursor var5 = new DequeCursor(this.field_D);
-        UiWidget var6 = (UiWidget) (var5.b((byte) -103));
+        UiWidget var6 = (UiWidget) (var5.beginForward((byte) -103));
         while (var6 != null) {
           var6.drawWidget(30, param1, this.field_e + param2, param3 + this.field_r);
-          var6 = (UiWidget) (var5.a(param0 - 3733));
+          var6 = (UiWidget) (var5.nextForward(param0 - 3733));
         }
     }
 
@@ -171,12 +171,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           field_F = (Sprite) null;
         }
         DequeCursor var2 = new DequeCursor(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -37));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           if (var3.snapDialogAnimation(false)) {
             var3.unlink(-19822);
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
     }
 
@@ -184,12 +184,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var4 = -104 / ((75 - param0) / 44);
         DequeCursor var2 = new DequeCursor(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -37));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(-23913)) {
             var3.unlink(-19822);
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
         this.field_v = (UiWidget) ((Object) this.getTopOpenDialog(-73));
     }
@@ -259,12 +259,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final ModalDialog getTopOpenDialog(int param0) {
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         DequeCursor var2 = new DequeCursor(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -37));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -37));
         while (var3 != null) {
           if (var3.field_z) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.nextBackward(true));
         }
         if (param0 <= -32) {
           return null;

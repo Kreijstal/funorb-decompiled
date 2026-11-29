@@ -145,7 +145,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           }
           return true;
         }
-        AccountServiceResult var2 = dl.pollAccountCreationResult(param0 + 23913);
+        AccountServiceResult var2 = DualLinkNodeDeque.pollAccountCreationResult(param0 + 23913);
         if (var2 == null) {
           if (param0 == -23913) {
             return super.advanceDialogAnimation(param0 ^ 0);

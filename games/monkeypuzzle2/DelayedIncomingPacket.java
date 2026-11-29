@@ -22,7 +22,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
           field_f = (Sprite[][][]) null;
         }
         ll.field_a = (var10 * var14 - var11 * var13) / var9;
-        ok.field_b = (-(var12 * var13) + var10 * var15) / var9;
+        GameMenuAndGuestPlaySupport.field_b = (-(var12 * var13) + var10 * var15) / var9;
         return true;
     }
 

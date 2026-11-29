@@ -15,18 +15,18 @@ final class pf {
         long var1 = System.currentTimeMillis();
         if (field_a <= var1) {
           field_a = var1;
-          return var1 + bb.field_b;
+          return var1 + EmailQueryState.field_b;
         }
-        bb.field_b = bb.field_b + (-var1 + field_a);
+        EmailQueryState.field_b = EmailQueryState.field_b + (-var1 + field_a);
         field_a = var1;
-        return var1 + bb.field_b;
+        return var1 + EmailQueryState.field_b;
     }
 
     final static int getNoticeContentWidth(int param0) {
         if (param0 != 1) {
           return -78;
         }
-        return -sc.field_g + h.field_b;
+        return -sc.field_g + EmailAvailabilityQuery.field_b;
     }
 
     final static int a(byte param0, int param1) {

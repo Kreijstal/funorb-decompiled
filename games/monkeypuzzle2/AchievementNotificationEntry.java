@@ -23,7 +23,7 @@ final class AchievementNotificationEntry extends IntrusiveNode {
           ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 115);
           ek.field_b = 0;
           IterableNodeHashTable.field_e = 0;
-          ok.field_d = false;
+          GameMenuAndGuestPlaySupport.field_d = false;
           sc.field_c = 0;
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "he.C(" + param0 + ')');
@@ -37,10 +37,10 @@ final class AchievementNotificationEntry extends IntrusiveNode {
     final static void f(int param0) {
         if (param0 != 0) {
           field_f = (String[]) null;
-          ne.a(true);
+          DomainValidationAndNoticeSupport.resetClientDialogState(true);
           return;
         }
-        ne.a(true);
+        DomainValidationAndNoticeSupport.resetClientDialogState(true);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

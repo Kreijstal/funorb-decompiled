@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dl {
+final class DualLinkNodeDeque {
     private DualLinkNode field_d;
     static boolean[] field_c;
     static boolean field_b;
@@ -20,7 +20,7 @@ final class dl {
         field_a = null;
     }
 
-    final void c(int param0) {
+    final void clear(int param0) {
         DualLinkNode var2;
         int var3;
         String var4;
@@ -38,11 +38,11 @@ final class dl {
           return;
         }
         var4 = (String) null;
-        dl.getCookieValue((java.applet.Applet) null, 95, (String) null);
+        DualLinkNodeDeque.getCookieValue((java.applet.Applet) null, 95, (String) null);
         return;
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode beginForward(boolean param0) {
         DualLinkNode var2 = this.field_d.field_g;
         if (this.field_d == var2) {
           this.field_e = null;
@@ -55,11 +55,11 @@ final class dl {
         return (DualLinkNode) null;
     }
 
-    final DualLinkNode c(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != -75) {
-          this.c(82);
+          this.clear(82);
           var2 = this.field_e;
           if (this.field_d == var2) {
             this.field_e = null;
@@ -77,7 +77,7 @@ final class dl {
         return var2Lifetime1;
     }
 
-    final void a(DualLinkNode param0, byte param1) {
+    final void addLast(DualLinkNode param0, byte param1) {
         try {
           if (param0.field_e != null) {
             param0.unlinkSecondary(7847);
@@ -92,7 +92,7 @@ final class dl {
         }
     }
 
-    final int a(int param0) {
+    final int size(int param0) {
         DualLinkNode var3 = null;
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var2 = 0;
@@ -106,7 +106,7 @@ final class dl {
           return var2;
         }
         String var5 = (String) null;
-        dl.getCookieValue((java.applet.Applet) null, -12, (String) null);
+        DualLinkNodeDeque.getCookieValue((java.applet.Applet) null, -12, (String) null);
         var3Lifetime1 = this.field_d.field_g;
         while (var3Lifetime1 != this.field_d) {
           var3Lifetime1 = var3Lifetime1.field_g;
@@ -195,13 +195,13 @@ final class dl {
         return null;
     }
 
-    public dl() {
+    public DualLinkNodeDeque() {
         this.field_d = new DualLinkNode();
         this.field_d.field_e = this.field_d;
         this.field_d.field_g = this.field_d;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode removeFirst(byte param0) {
         DualLinkNode var2 = this.field_d.field_g;
         if (param0 != -120) {
           return (DualLinkNode) null;
@@ -213,7 +213,7 @@ final class dl {
         return null;
     }
 
-    final void a(int param0, DualLinkNode param1) {
+    final void addFirst(int param0, DualLinkNode param1) {
         try {
           if (null != param1.field_e) {
             param1.unlinkSecondary(7847);
@@ -230,7 +230,7 @@ final class dl {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupFinalFrameSlices(int param0, ResourceArchive param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;

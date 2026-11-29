@@ -131,7 +131,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           if (PlayerStatsRequest.field_f == this &&
-            !dl.field_b) {
+            !DualLinkNodeDeque.field_b) {
             MonkeyPuzzleGame.field_db = pf.correctedCurrentTimeMillis(0);
             em.sleepMillis(5000L, false);
             LoginCredentialKind.field_c = null;
@@ -265,7 +265,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.a(false);
                 ClientRasterAndVectorSupport.field_a = RasterBufferAndIntroSupport.createComponentRasterBuffer((byte) -85, RasterBufferAndIntroSupport.field_b, (java.awt.Component) ((Object) IntHashTable.field_e), GuestPlayConfirmationForm.field_z);
                 this.initializeClient(-17);
-                ne.field_c = PuzzlePieceConnection.createGameFrameClock(-20601);
+                DomainValidationAndNoticeSupport.field_c = PuzzlePieceConnection.createGameFrameClock(-20601);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (MonkeyPuzzleGame.field_db != 0L) {
@@ -277,7 +277,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    AccountRegistrationPanel.field_E = ne.field_c.waitAndCountTicks(ed.field_d, -128);
+                    AccountRegistrationPanel.field_E = DomainValidationAndNoticeSupport.field_c.waitAndCountTicks(ed.field_d, -128);
                     stackIn_102_0 = 0;
                   }
                   var3 = stackIn_102_0;
@@ -321,7 +321,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException var2_ref = null;
         try {
           if (this == PlayerStatsRequest.field_f &&
-            !dl.field_b) {
+            !DualLinkNodeDeque.field_b) {
             VineDistanceConstraint.field_j = true;
             if (sd.field_c &&
               pf.correctedCurrentTimeMillis(0) - ah.field_e > 1000L) {
@@ -420,10 +420,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           var3_ref = this;
           synchronized (var3_ref) {
-            if (dl.field_b) {
+            if (DualLinkNodeDeque.field_b) {
               return;
             }
-            dl.field_b = true;
+            DualLinkNodeDeque.field_b = true;
           }
           if (ll.field_b != null) {
             ll.field_b.destroy();
@@ -678,8 +678,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.awt.Insets var6 = null;
         try {
           var2_long = pf.correctedCurrentTimeMillis(0);
-          var4 = dl.field_a[IndexedSpriteState.field_f];
-          dl.field_a[IndexedSpriteState.field_f] = var2_long;
+          var4 = DualLinkNodeDeque.field_a[IndexedSpriteState.field_f];
+          DualLinkNodeDeque.field_a[IndexedSpriteState.field_f] = var2_long;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(var2_long - var4);
@@ -776,7 +776,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           ed.loadStartupLogoSound(param2, param1 ^ 31);
           nc.a(param2, 2);
-          dl.a(param1 ^ 11490, param2);
+          DualLinkNodeDeque.loadStartupFinalFrameSlices(param1 ^ 11490, param2);
           MouseWheelInput.initializeLogoRasterization(true);
           NameSuggestionsPanel.a(15);
           DiskCacheWorker.field_i = -ea.field_b + 0;
@@ -803,7 +803,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public final void start() {
         if (this != PlayerStatsRequest.field_f ||
-          dl.field_b) {
+          DualLinkNodeDeque.field_b) {
           return;
         }
         try {
@@ -951,7 +951,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           if (this == PlayerStatsRequest.field_f &&
-            !dl.field_b) {
+            !DualLinkNodeDeque.field_b) {
             MonkeyPuzzleGame.field_db = 4000L + pf.correctedCurrentTimeMillis(0);
             return;
           }

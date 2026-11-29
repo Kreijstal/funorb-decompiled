@@ -237,8 +237,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             var4 = BoundedRandomAccessFile.a((byte) 109, param2);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!ok.isAccountNameSeparator(-61, var4.charAt(0)) &&
-                !ok.isAccountNameSeparator(-57, var4.charAt(-1 + var4.length()))) {
+              if (!GameMenuAndGuestPlaySupport.isAccountNameSeparator(-61, var4.charAt(0)) &&
+                !GameMenuAndGuestPlaySupport.isAccountNameSeparator(-57, var4.charAt(-1 + var4.length()))) {
                 if (param0 > -92) {
                   ContentTransitionDialog.a((byte) 28, false, (CharSequence) null);
                 }
@@ -247,7 +247,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 boolean decompiledNaturalLoopExit0 = false;
                 while (!(decompiledNaturalLoopExit0 = (!(var6 < param2.length())))) {
                   var7 = param2.charAt(var6);
-                  stackOut_23_0 = ok.isAccountNameSeparator(-115, (char) var7);
+                  stackOut_23_0 = GameMenuAndGuestPlaySupport.isAccountNameSeparator(-115, (char) var7);
                   stackIn_34_0 = stackOut_23_0 ? 1 : 0;
                   stackIn_24_0 = stackOut_23_0;
                   if (var8 == 0) {

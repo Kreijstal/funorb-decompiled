@@ -17,7 +17,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           int var2_int = 56 / ((param0 - 32) / 33);
           DelayedIncomingPacket.initializeVinePhysics((byte) 62);
           UnderlinedLinkPainter.field_e = 7829367;
-          qj.field_D = 1;
+          DiscreteSliderWidget.field_D = 1;
           PuzzlePiece.field_s = 5683782;
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.AA(" + param0 + ')');
@@ -85,7 +85,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ChatMessage.clearStaticReferences(2);
           DistortionFalloffTables.clearStaticReferences(9050);
           qb.clearStaticReferences(203);
-          ne.resetStaticState((byte) -17);
+          DomainValidationAndNoticeSupport.resetStaticState((byte) -17);
           AwtRasterBuffer.clearStaticReferences(false);
           pd.clearStaticReferences((byte) 105);
           FullscreenFocusCanvas.clearStaticReferences((byte) -124);
@@ -105,13 +105,13 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           AudioOutput.clearStaticReferences();
           TrackerMusicModule.clearStaticReferences(-24358);
           ce.clearStaticReferences(65);
-          dl.clearStaticReferences((byte) 54);
+          DualLinkNodeDeque.clearStaticReferences((byte) 54);
           PuzzlePiece.clearDeclaredStaticReferences(12950);
           GameSocketAndFontSupport.clearStaticReferences((byte) 8);
           VineParticle.clearStaticReferences(false);
           VineDistanceConstraint.clearVineSupportReferences((byte) -123);
           sc.a(-21718);
-          sg.clearStaticReferences(27303);
+          MenuSelectionController.clearStaticReferences(27303);
           vb.clearDeclaredStaticReferences(-76);
           NineSliceFrame.clearStaticReferences(38);
           RasterBufferAndIntroSupport.clearRasterSupportReferences(false);
@@ -143,7 +143,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ma.clearStaticReferences((byte) 94);
           e.clearStaticReferences((byte) 31);
           HighscoreAndMeshSupport.clearStaticReferences(52);
-          ph.clearStaticReferences(1);
+          PasswordPolicySupport.clearStaticReferences(1);
           kh.a(106);
           ClientRasterAndVectorSupport.clearStaticReferences((byte) 79);
           LoginCredentialKind.clearStaticReferences((byte) -113);
@@ -153,7 +153,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           cf.clearStaticReferences((byte) 126);
           da.clearStaticReferences(-119);
           AchievementNotificationEntry.clearDeclaredStaticReferences(4);
-          jc.clearStaticReferences(336);
+          EmailQueryAndPieceConnectionSupport.clearStaticReferences(336);
           v.clearStaticReferences(false);
           IndexedSpriteState.clearStaticReferences(-8765);
           lf.clearStaticReferences(false);
@@ -168,7 +168,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           CachedArchiveSource.clearStaticReferences(-1);
           ArchiveRequest.clearStaticReferences((byte) -61);
           IntrusiveNodeHashTable.resetStaticState((byte) -115);
-          tl.clearStaticReferences((byte) -17);
+          TutorialAndRasterBlendSupport.clearStaticReferences((byte) -17);
           FullscreenStatusDialog.releaseDeclaredStaticReferences(7993);
           wk.clearStaticReferences(false);
           DefaultTextWidgetRenderer.clearStaticReferences(true);
@@ -186,7 +186,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ej.clearStaticReferences((byte) -99);
           AccountNameAndNoticeHitTesting.resetStaticState((byte) 74);
           WidgetStyleProperties.clearStaticReferences((byte) 120);
-          vd.clearStaticReferences(112);
+          SecondaryNodeHashTable.clearStaticReferences(112);
           IntHashTable.clearStaticReferences((byte) -107);
           ByteStorage.clearStaticReferences(-123);
           Bzip2Decompressor.clearStaticReferences();
@@ -210,7 +210,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ll.clearAppletAndTextSupportReferences((byte) 115);
           QuickChatPhraseDefinition.clearDeclaredStaticReferences(-13739);
           nc.clearStaticReferences(124);
-          wh.clearStaticReferences(-18728);
+          QuickChatPhraseArchive.clearStaticReferences(-18728);
           WeightedObjectCache.clearStaticReferences((byte) 12);
           n.clearStaticReferences(-6991);
           pe.b(16711680);
@@ -224,7 +224,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           oh.a((byte) 4);
           StartupStatusAndSpriteResources.clearStaticReferences(16384);
           ei.a(-22787);
-          ok.clearStaticReferences((byte) 123);
+          GameMenuAndGuestPlaySupport.clearStaticReferences((byte) 123);
           uc.clearStaticReferences(-2355);
           WhirlpoolHasher.b(8);
           PcmOutputWorker.clearStaticReferences((byte) -7);
@@ -244,9 +244,9 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           VineAndMusicSupport.clearStaticReferences((byte) -45);
           RegistrationAgreementPane.clearStaticReferences(false);
           fj.c((byte) 62);
-          qj.clearDeclaredStaticReferences(4201);
+          DiscreteSliderWidget.clearDeclaredStaticReferences(4201);
           SynthesizerVoice.clearStaticReferences();
-          bb.clearStaticReferences(true);
+          EmailQueryState.clearStaticReferences(true);
           RichTextLayout.clearStaticReferences(12817);
           GrowableIntArray.a((byte) -90);
           DropTargetWidgetContainer.clearStaticReferences(false);
@@ -273,14 +273,14 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           rk.clearStaticReferences(10);
           AccountRequestState.clearStaticReferences(true);
           AccountServiceResult.clearStaticReferences(50);
-          h.clearStaticReferences((byte) 85);
+          EmailAvailabilityQuery.clearStaticReferences((byte) 85);
           GameConnectionPhase.clearStaticReferences(55);
           DelayedIncomingPacket.clearDeclaredStaticReferences(-19931);
           DialogMessagePane.clearStaticReferences(false);
           AccountIdCredentials.clearAccountIdSupportReferences((byte) -77);
           AlternateAccountIdCredentials.clearStaticReferences((byte) -57);
           TextAccountCredentials.clearStaticReferences((byte) 117);
-          k.clearStaticReferences((byte) -85);
+          ProgressMarkerRequest.clearStaticReferences((byte) -85);
           PendingGameProgressWrite.clearStaticReferences(false);
           FullscreenNoticeType.clearStaticReferences((byte) 0);
           jf.e(-51);
@@ -350,7 +350,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
               return;
             }
             if (!this.m(0)) {
-              ResourceArchive.setLoadingStatus(h.field_f, -24119, 100.0f);
+              ResourceArchive.setLoadingStatus(EmailAvailabilityQuery.field_f, -24119, 100.0f);
               LoginPanel.a((java.awt.Canvas) (var5), (byte) -111);
               return;
             }
@@ -543,7 +543,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                     }
                   } else {
                     if (sc.field_e == 2) {
-                      if (ok.a(false)) {
+                      if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
                         MouseInputHandler.field_b = HighscoreSubmissionAndStartupSupport.field_c;
                       } else {
                         IntrusiveNodeHashTable.a(false);
@@ -608,7 +608,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           if (param0 != 15245) {
             field_E = (String) null;
           }
-          while (ValidationStatusIcon.a(ok.field_c, (byte) 125)) {
+          while (ValidationStatusIcon.a(GameMenuAndGuestPlaySupport.field_c, (byte) 125)) {
             this.dispatchCommonPacket(-28710);
           }
           SocketConnector.flushGamePackets((byte) -71, 0);
@@ -660,7 +660,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           if (param0 != 0) {
             this.clearClientResources((byte) -92);
           }
-          stackIn_8_0 = (k.field_i) || (ok.a(false));
+          stackIn_8_0 = (ProgressMarkerRequest.field_i) || (GameMenuAndGuestPlaySupport.isGuestPlay(false));
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -718,7 +718,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                         }
                       }
                       if (decompiledFrameRemainder0) {
-                        ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(hk.field_k, "", PacketBuffer.field_f, param0 ^ 37, tl.field_a), param0 - 24155, 55.0f);
+                        ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(hk.field_k, "", PacketBuffer.field_f, param0 ^ 37, TutorialAndRasterBlendSupport.field_a), param0 - 24155, 55.0f);
                         return false;
                       }
                     }
@@ -778,7 +778,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
             ViewportSizingController.resetFrameTiming((byte) 109);
             return false;
           }
-          ok.b(-29387);
+          GameMenuAndGuestPlaySupport.initializeMenuLabels(-29387);
           CircularSelectorPainter.initializeMenuPageLayouts((byte) 80);
           stackIn_69_0 = 119;
           stackIn_70_1 = !(CanvasInputAndNoticeSupport.field_c <= 0);
@@ -794,7 +794,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           RichTextWidget.c((byte) 60);
           VineParticle.a(-106);
           ClientNoticeAndMenuTransitions.allocateAchievementPanelBuffers((byte) -31);
-          if (!ok.a(false)) {
+          if (!GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
             FullscreenStatusDialog.field_S = PcmResampler.a(41, 10, 3, 1, -46);
             IntrusiveNodeHashTable.a(false);
           }

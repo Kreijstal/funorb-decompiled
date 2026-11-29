@@ -5,7 +5,7 @@ final class DiskCacheWorker implements Runnable {
     static int field_h;
     static int[] field_k;
     static String field_f;
-    private dl field_d;
+    private DualLinkNodeDeque field_d;
     static String field_b;
     static int field_g;
     static int field_i;
@@ -33,7 +33,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_q = param1;
           var5 = this.field_d;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_d.a(true));
+            var6 = (DiskArchiveRequest) (this.field_d.beginForward(true));
             while (var6 != null) {
               if (~(long)param2 == ~var6.field_f &&
                 var6.field_t == param0 &&
@@ -43,7 +43,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_8_0 = var4;
                 return stackIn_8_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_d.c((byte) -75));
+              var6 = (DiskArchiveRequest) (this.field_d.nextForward((byte) -75));
             }
           }
           var4.field_p = param0.read(param2, (byte) 100);
@@ -171,7 +171,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_e) {
             var2 = this.field_d;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_d.a((byte) -120));
+              var7 = (DiskArchiveRequest) (this.field_d.removeFirst((byte) -120));
               if (var7 == null) {
                 try {
                   this.field_d.wait();
@@ -227,7 +227,7 @@ final class DiskCacheWorker implements Runnable {
 
     final static void resetLevelObjects(int param0) {
         hd.field_u.moveAllToFront(GameAssetsAndSpriteSupport.field_b, param0 + 0);
-        ok.field_a.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
+        GameMenuAndGuestPlaySupport.field_a.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
         ArchiveIndex.field_h.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
         ArchiveProvider.field_a.moveAllToFront(AccountFormTextValue.field_b, param0 + param0);
         RichTextLayout.field_m.bindAsRenderTarget();
@@ -235,7 +235,7 @@ final class DiskCacheWorker implements Runnable {
         ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 114);
         ek.field_b = 0;
         IterableNodeHashTable.field_e = 0;
-        ok.field_d = false;
+        GameMenuAndGuestPlaySupport.field_d = false;
         sc.field_c = 0;
     }
 
@@ -297,11 +297,11 @@ final class DiskCacheWorker implements Runnable {
         Throwable decompiledCaughtException = null;
         try {
           if (param0 > -29) {
-            this.field_d = (dl) null;
+            this.field_d = (DualLinkNodeDeque) null;
           }
           var3 = this.field_d;
           synchronized (var3) {
-            this.field_d.a(param1, (byte) -100);
+            this.field_d.addLast(param1, (byte) -100);
             this.field_j = this.field_j + 1;
             this.field_d.notifyAll();
           }
@@ -388,7 +388,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_d = new dl();
+        this.field_d = new DualLinkNodeDeque();
         this.field_j = 0;
         this.field_e = false;
         try {

@@ -46,7 +46,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             var6 = (String) null;
             RegistrationAgreementPane.a((String) null, -90);
           }
-          var3 = (SocialContactEntry) (ah.field_b.a((long)var2.hashCode(), false));
+          var3 = (SocialContactEntry) (ah.field_b.findFirstByKey((long)var2.hashCode(), false));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_db);
             var4 = BoundedRandomAccessFile.a((byte) 108, var8);
@@ -57,7 +57,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (SocialContactEntry) (ah.field_b.b(param1 + 1684349273));
+            var3 = (SocialContactEntry) (ah.field_b.findNextByKey(param1 + 1684349273));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -291,7 +291,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             var61 = var45.field_N;
             NineSliceFrame.groupMeshFacesByPriority(HighscoreAndMeshSupport.field_g, 0, var61, 0, 115);
           } else {
-            bb.a(121);
+            EmailQueryState.compactFaceDepthBuckets(121);
           }
           var55 = new int[param5.field_r];
           var50 = var55;
@@ -299,7 +299,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var8 = var41;
           var65 = new int[param5.field_r];
           var64 = ClientNoticeAndMenuTransitions.field_c;
-          var63 = vd.field_a;
+          var63 = SecondaryNodeHashTable.field_a;
           var62 = TextAccountCredentials.field_j;
           for (var13 = 0; var13 < param5.field_r; var13++) {
             var14 = var62[var13] * param1 + (param4 * var63[var13] + param7 * var64[var13]) >> 8;

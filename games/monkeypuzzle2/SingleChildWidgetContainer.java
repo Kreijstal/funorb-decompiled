@@ -348,7 +348,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             var5_int = 9 % ((37 - param3) / 50);
             return false;
           }
-          if (dl.field_c[81]) {
+          if (DualLinkNodeDeque.field_c[81]) {
             stackIn_11_0 = this.focusPreviousChild((byte) -94, param0);
           } else {
             stackIn_11_0 = this.focusNextChild(-12, param0);
@@ -661,8 +661,8 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               }
             }
           }
-          h.field_b = -(var3_intLifetime1 >> 1) + (jc.field_b + var3_intLifetime1);
-          sc.field_g = jc.field_b - (var3_intLifetime1 >> 1);
+          EmailAvailabilityQuery.field_b = -(var3_intLifetime1 >> 1) + (EmailQueryAndPieceConnectionSupport.field_b + var3_intLifetime1);
+          sc.field_g = EmailQueryAndPieceConnectionSupport.field_b - (var3_intLifetime1 >> 1);
           ConfirmedEmailAvailabilityValidator.field_s = (SoundCache.field_a + vf.field_b << 1) * ModelMesh.field_f.field_i;
           if (param0 >= -92) {
             return;
@@ -686,7 +686,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               var5Lifetime3 = var5Lifetime3 + WhirlpoolHasher.field_a;
             } else {
               var7Lifetime2 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(-115, BoundedRandomAccessFile.field_k[var4Lifetime3], true);
-              var8Lifetime1 = jc.field_b - (var7Lifetime2 >> 1);
+              var8Lifetime1 = EmailQueryAndPieceConnectionSupport.field_b - (var7Lifetime2 >> 1);
               var5Lifetime3 = var5Lifetime3 + SoundCache.field_a;
               RegistrationAgreementPane.field_A[var4Lifetime3] = new int[4];
               RegistrationAgreementPane.field_A[var4Lifetime3][0] = -BoundedRandomAccessFile.field_h + var8Lifetime1;
@@ -698,9 +698,9 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             var4Lifetime3++;
           }
           if (SoundCache.field_b == 2) {
-            ModelMesh.field_f.a(-1, -1, 0, param1);
+            ModelMesh.field_f.setSelectionState(-1, -1, 0, param1);
           } else {
-            ModelMesh.field_f.a(0, AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), 0, param1);
+            ModelMesh.field_f.setSelectionState(0, AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), 0, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

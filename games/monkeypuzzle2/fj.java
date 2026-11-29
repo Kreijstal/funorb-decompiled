@@ -3,7 +3,7 @@
  */
 final class fj extends ButtonWidget {
     static java.math.BigInteger field_F;
-    static k field_E;
+    static ProgressMarkerRequest field_E;
     int field_C;
     static boolean field_J;
     int field_H;

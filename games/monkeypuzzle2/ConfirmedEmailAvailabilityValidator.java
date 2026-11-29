@@ -11,7 +11,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static boolean[] field_o;
 
     final na getValidationStatus(String param0, int param1) {
-        h var3 = null;
+        EmailAvailabilityQuery var3 = null;
         RuntimeException var3_ref = null;
         na stackIn_3_0 = null;
         na stackIn_10_0 = null;
@@ -29,13 +29,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             field_o = (boolean[]) null;
           }
           if (!param0.equals(this.field_p)) {
-            var3 = jc.a(param1 - 4015, param0);
-            if (!var3.a(param1 - 3917)) {
+            var3 = EmailQueryAndPieceConnectionSupport.getOrRefreshEmailQuery(param1 - 4015, param0);
+            if (!var3.isComplete(param1 - 3917)) {
               stackIn_10_0 = AccountIdCredentials.field_g;
               return stackIn_10_0;
             }
             this.field_p = param0;
-            this.field_t = var3.b(param1 ^ 3879);
+            this.field_t = var3.isAvailable(param1 ^ 3879);
           }
           if (this.field_t) {
             stackIn_15_0 = TextFieldValidator.field_i;

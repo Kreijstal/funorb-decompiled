@@ -42,8 +42,8 @@ final class j {
           var1_int = 0;
           var2 = 0;
           while (AwtRasterBuffer.a(-1)) {
-            ModelMesh.field_f.e(0);
-            if (ModelMesh.field_f.c((byte) -84)) {
+            ModelMesh.field_f.updateVerticalKeyboardSelection(0);
+            if (ModelMesh.field_f.isPrimaryActivation((byte) -84)) {
               var1_int = 1;
             }
             if (DropTargetWidgetContainer.field_H != 13) {
@@ -55,8 +55,8 @@ final class j {
             stackIn_10_0 = 127;
             return stackIn_10_0;
           }
-          ModelMesh.field_f.a(AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), AccountNameAndNoticeHitTesting.findNoticeActionAt(DirectByteStorage.field_e, (byte) -36, qg.field_c), true);
-          if (ModelMesh.field_f.c((byte) -99)) {
+          ModelMesh.field_f.updatePointerSelection(AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), AccountNameAndNoticeHitTesting.findNoticeActionAt(DirectByteStorage.field_e, (byte) -36, qg.field_c), true);
+          if (ModelMesh.field_f.isPrimaryActivation((byte) -99)) {
             var1_int = 1;
           }
           var3 = 0;

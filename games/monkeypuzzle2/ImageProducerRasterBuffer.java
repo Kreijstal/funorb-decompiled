@@ -146,7 +146,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                     IterableNodeHashTable.field_e = 0;
                     var1.field_q = var1.field_q - (var1.field_q + (float)var1.field_y);
                     var1.field_j = true;
-                    var1.field_t = ok.field_a;
+                    var1.field_t = GameMenuAndGuestPlaySupport.field_a;
                     AccountServiceResult.a((byte) -73, ke.field_h[3]);
                   } else {
                     if (SpriteOverlapTest.hasNontransparentPixelOverlap(var1.field_I, (int)((float)var1.field_G + var1.field_B), var1.field_y + (int)var1.field_q, RichTextLayout.field_m, 80, 0)) {
@@ -156,7 +156,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                         var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
                         continue;
                       }
-                      var1.field_t = ok.field_a;
+                      var1.field_t = GameMenuAndGuestPlaySupport.field_a;
                       UnderlinedLinkPainter.field_f = true;
                       var2 = 1;
                       for (var3 = 0; var1.field_m > var3; var3++) {

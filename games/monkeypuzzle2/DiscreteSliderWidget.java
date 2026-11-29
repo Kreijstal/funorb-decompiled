@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj extends ButtonWidget {
+final class DiscreteSliderWidget extends ButtonWidget {
     static boolean field_J;
     static String field_E;
     private int field_G;
@@ -11,7 +11,7 @@ final class qj extends ButtonWidget {
     private GrowableIntArray field_I;
     int field_F;
 
-    final static boolean a(String param0, boolean param1, String param2) {
+    final static boolean excludesTextAndItsReverse(String param0, boolean param1, String param2) {
         String var3 = null;
         boolean stackIn_14_0 = false;
         RuntimeException stackIn_17_0 = null;
@@ -23,7 +23,7 @@ final class qj extends ButtonWidget {
         RuntimeException var3_ref = null;
         try {
           if (param1) {
-            qj.clearDeclaredStaticReferences(-18);
+            DiscreteSliderWidget.clearDeclaredStaticReferences(-18);
           }
           var3 = PuzzlePiece.reverseString((byte) 43, param2);
           if (-1 == param0.indexOf(param2) &&
@@ -52,19 +52,19 @@ final class qj extends ButtonWidget {
         }
     }
 
-    final static AccountFormTextValue l(int param0) {
+    final static AccountFormTextValue getEmailQueryState(int param0) {
         int var1 = -66 % ((param0 - 51) / 60);
-        return new AccountFormTextValue(BoundedRandomAccessFile.a((byte) -69), bb.a((byte) -121));
+        return new AccountFormTextValue(BoundedRandomAccessFile.a((byte) -69), EmailQueryState.isEmailQueryPending((byte) -121));
     }
 
-    final int a(boolean param0) {
+    final int getMarkerCount(boolean param0) {
         if (!param0) {
           return -126;
         }
         return this.field_I.size(-1);
     }
 
-    final int k(int param0) {
+    final int getValueRange(int param0) {
         int var2 = -80 % ((param0 + 20) / 39);
         return this.field_G;
     }
@@ -86,7 +86,7 @@ final class qj extends ButtonWidget {
         try {
           if (!super.pointerPressed(param0, param1, param2, param3 + 0, param4, param5, param6)) {
             if (param3 != -1625) {
-              qj.l(78);
+              DiscreteSliderWidget.getEmailQueryState(78);
             }
             return false;
           }
@@ -142,20 +142,20 @@ final class qj extends ButtonWidget {
         }
     }
 
-    final int a(boolean param0, int param1) {
+    final int getMarkerPosition(boolean param0, int param1) {
         String var4;
         if (param1 >= 0 &&
           this.field_I.size(-1) > param1) {
           if (param0) {
             var4 = (String) null;
-            qj.a((String) null, false, (String) null);
+            DiscreteSliderWidget.excludesTextAndItsReverse((String) null, false, (String) null);
           }
           return this.field_I.get(-22544, param1);
         }
         return -1;
     }
 
-    private qj() throws Throwable {
+    private DiscreteSliderWidget() throws Throwable {
         throw new Error();
     }
 

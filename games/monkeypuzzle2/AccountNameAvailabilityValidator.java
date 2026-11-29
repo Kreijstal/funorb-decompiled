@@ -201,10 +201,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         int[] var11 = null;
         PendingGameProgressWrite var12 = null;
         GamePacketBuffer var13 = null;
-        k var14 = null;
+        ProgressMarkerRequest var14 = null;
         int[] var15 = null;
         Object var16 = null;
-        k var16_ref = null;
+        ProgressMarkerRequest var16_ref = null;
         int[] var17 = null;
         var16 = null;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -226,7 +226,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             for (var7 = 0; var6 > var7; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt(-127);
             }
-            var16_ref = (k) (AccountServiceResult.field_a.beginBackward((byte) -117));
+            var16_ref = (ProgressMarkerRequest) (AccountServiceResult.field_a.beginBackward((byte) -117));
             if (var16_ref == null) {
               PacketBuffer.a(-1);
               return;
@@ -251,7 +251,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             PacketBuffer.a(-1);
             return;
           }
-          var14 = (k) (AccountServiceResult.field_a.beginBackward((byte) -117));
+          var14 = (ProgressMarkerRequest) (AccountServiceResult.field_a.beginBackward((byte) -117));
           if (var14 == null) {
             PacketBuffer.a(-1);
             return;

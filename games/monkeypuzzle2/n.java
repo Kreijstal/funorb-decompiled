@@ -85,7 +85,7 @@ final class n {
         if (sc.field_c >= 300) {
           e.unlockAchievement(255, (byte) 40, 0);
         }
-        ok.field_d = false;
+        GameMenuAndGuestPlaySupport.field_d = false;
         if (param4 == -301) {
           return;
         }

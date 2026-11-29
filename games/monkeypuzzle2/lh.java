@@ -30,7 +30,7 @@ final class lh {
           pe.field_a = GuestPlayConfirmationForm.a(false, "commonui", param1, "frame_top");
           StandardContentDialog.field_Z = GuestPlayConfirmationForm.a(false, "commonui", param1, "frame_bottom");
           CanvasInputAndNoticeSupport.field_e = ma.a(param1, "jagex_logo_grey", 16711680, "commonui");
-          qj.field_C = GuestPlayConfirmationForm.a(false, "commonui", param1, "button");
+          DiscreteSliderWidget.field_C = GuestPlayConfirmationForm.a(false, "commonui", param1, "button");
           hk.field_i = MatchingFieldValidator.a("validation", param1, 0, "commonui");
           pf.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -103, param1, "arezzo12"));
           ButtonWidget.field_z = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -99, param1, "arezzo14"));
@@ -76,7 +76,7 @@ final class lh {
           var13.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
           tj.b(653);
-          qj.field_C = new Sprite[]{var16, var13, var11};
+          DiscreteSliderWidget.field_C = new Sprite[]{var16, var13, var11};
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "lh.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

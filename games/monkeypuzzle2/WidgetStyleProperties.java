@@ -58,11 +58,11 @@ class WidgetStyleProperties extends vb {
           SocialContactEntry.field_eb = param3;
           mk.field_f = param6;
           TrackerMusicModule.field_n = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          jc.field_c = new DiskCacheWorker(param0);
+          EmailQueryAndPieceConnectionSupport.field_c = new DiskCacheWorker(param0);
           if (param8 != -2045) {
             WidgetStyleProperties.clearStaticReferences((byte) 62);
           }
-          ArchiveSourceManager.field_h = new ArchiveSourceManager(TrackerMusicModule.field_n, jc.field_c);
+          ArchiveSourceManager.field_h = new ArchiveSourceManager(TrackerMusicModule.field_n, EmailQueryAndPieceConnectionSupport.field_c);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ii.L(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

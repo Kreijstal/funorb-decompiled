@@ -202,12 +202,12 @@ final class p {
             stackIn_12_1 = !(ClientException.field_d >= 13);
             w.field_c = MonkeyPuzzleGame.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
             var6 = (String[]) null;
-            wh.a((String[]) null, true);
+            QuickChatPhraseArchive.publishAccountNameSuggestions((String[]) null, true);
           } else {
             if (param2 >= 100 &&
               105 >= param2) {
               var4 = param3;
-              wh.a(var4, true);
+              QuickChatPhraseArchive.publishAccountNameSuggestions(var4, true);
               w.field_c = RichTextWidget.createAccountSuggestionsResult(param3, true);
               return;
             }

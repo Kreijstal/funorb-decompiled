@@ -486,7 +486,7 @@ final class BufferedRandomAccessFile {
           if (var2 == null) {
             return null;
           }
-          var3 = (SocialContactEntry) (IntrusiveDeque.field_a.a((long)var2.hashCode(), false));
+          var3 = (SocialContactEntry) (IntrusiveDeque.field_a.findFirstByKey((long)var2.hashCode(), false));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_db);
             var4 = BoundedRandomAccessFile.a((byte) 126, var7);
@@ -494,7 +494,7 @@ final class BufferedRandomAccessFile {
               stackIn_20_0 = var3;
               return stackIn_20_0;
             }
-            var3 = (SocialContactEntry) (IntrusiveDeque.field_a.b(-34));
+            var3 = (SocialContactEntry) (IntrusiveDeque.field_a.findNextByKey(-34));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

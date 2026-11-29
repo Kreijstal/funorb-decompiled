@@ -9,7 +9,7 @@ final class w {
     final static void a(int param0, int param1, int param2, int param3) {
         PuzzlePiece.field_s = param0;
         UnderlinedLinkPainter.field_e = param2;
-        qj.field_D = param1;
+        DiscreteSliderWidget.field_D = param1;
         if (param3 != -21734) {
           HighscoreTableRequest var5 = (HighscoreTableRequest) null;
           w.writeHighscoreTableRequest(-62, 77, (HighscoreTableRequest) null);

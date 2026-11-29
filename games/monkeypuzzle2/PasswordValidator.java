@@ -70,7 +70,7 @@ final class PasswordValidator extends TextFieldValidator {
         cf.field_c = true;
         ChatMessage.a((byte) -60, false);
         int var1 = -79 % ((21 - param0) / 46);
-        k.field_g = 0;
+        ProgressMarkerRequest.field_g = 0;
     }
 
     PasswordValidator(EditableTextField param0, EditableTextField param1, EditableTextField param2) {
@@ -112,7 +112,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           var5 = var4;
-          if (tl.a(0, var5)) {
+          if (TutorialAndRasterBlendSupport.hasInvalidPasswordLength(0, var5)) {
             stackIn_8_0 = ClientException.field_a;
             return stackIn_8_0;
           }
@@ -120,7 +120,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_11_0 = LoginPanel.field_E;
             return stackIn_11_0;
           }
-          if (sg.a(var5, false)) {
+          if (MenuSelectionController.hasUniformCharacters(var5, false)) {
             stackIn_14_0 = DisplayNameSelectionPanel.field_E;
             return stackIn_14_0;
           }
@@ -132,7 +132,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_33_0 = pb.field_i;
             return stackIn_33_0;
           }
-          if (qj.a(var5, false, var6)) {
+          if (DiscreteSliderWidget.excludesTextAndItsReverse(var5, false, var6)) {
             stackIn_23_0 = GameApplet.field_b;
             return stackIn_23_0;
           }
@@ -352,7 +352,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_4_0 = IsaacRandom.field_h;
             return stackIn_4_0;
           }
-          if (!ph.a(var3, -67, var4)) {
+          if (!PasswordPolicySupport.isAcceptablePassword(var3, -67, var4)) {
             stackIn_7_0 = IsaacRandom.field_h;
             return stackIn_7_0;
           }

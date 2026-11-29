@@ -838,7 +838,7 @@ final class ResourceArchive {
             }
             if (TooltipAndWidgetTheme.field_h == WidgetStyleProperties.field_r) {
               if (!param3) {
-                IntrusiveDeque.field_b = h.a(param1 ^ -739, false, param4, param5);
+                IntrusiveDeque.field_b = EmailAvailabilityQuery.createLoginCredentialsFromText(param1 ^ -739, false, param4, param5);
               } else {
                 var11 = (String) null;
                 IntrusiveDeque.field_b = DialogMessagePane.createLoginCredentials(param4, ProxySocketConnector.field_f, false, true, (String) null);
@@ -927,7 +927,7 @@ final class ResourceArchive {
               var12 = (CharSequence) ((Object) HighscoreAndMeshSupport.field_e);
               DiskCacheWorker.field_f = BoundedRandomAccessFile.a((byte) 109, var12);
               AlphaWidgetContainer.field_G = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
-              TooltipAndWidgetTheme.field_h = wh.field_b;
+              TooltipAndWidgetTheme.field_h = QuickChatPhraseArchive.field_b;
               if (IntrusiveDeque.field_b.getCredentialKind(false) != te.field_a) {
                 if (IntrusiveDeque.field_b.getCredentialKind(false) == ModelMesh.field_g) {
                   dh.field_d.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));

@@ -43,7 +43,7 @@ final class GamePacketBuffer extends PacketBuffer {
         if (ah.field_j > param3) {
           ModalDialog.field_C = param3;
         }
-        jc.field_a[ConfirmedEmailAvailabilityValidator.field_n] = param2;
+        EmailQueryAndPieceConnectionSupport.field_a[ConfirmedEmailAvailabilityValidator.field_n] = param2;
         DebouncedFieldValidator.field_c[ConfirmedEmailAvailabilityValidator.field_n] = param0;
         SocialContactEntry.field_fb[ConfirmedEmailAvailabilityValidator.field_n] = param5;
         int var6 = param0 + (param2 + param5);

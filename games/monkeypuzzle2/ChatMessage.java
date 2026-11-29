@@ -117,7 +117,7 @@ final class ChatMessage {
         if (!param0) {
           this.field_l = null;
         } else {
-          this.field_l = wh.field_e;
+          this.field_l = QuickChatPhraseArchive.field_e;
         }
         this.field_h = ReflectionCheckRequest.field_h;
         this.field_i = lf.field_c;

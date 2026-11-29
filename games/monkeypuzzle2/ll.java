@@ -1098,7 +1098,7 @@ final class ll {
                 }
                 var2 = te.a("logging_in", param0 ^ -72);
                 if (null != var2) {
-                  k.field_k = TextLineMetrics.a(var2, (byte) -41);
+                  ProgressMarkerRequest.field_k = TextLineMetrics.a(var2, (byte) -41);
                 }
                 var2 = te.a("reconnect", -125);
                 if (var2 != null) {
@@ -1150,7 +1150,7 @@ final class ll {
                 }
                 var2 = te.a("connectionrestored", -125);
                 if (var2 != null) {
-                  sg.field_h = TextLineMetrics.a(var2, (byte) -119);
+                  MenuSelectionController.field_h = TextLineMetrics.a(var2, (byte) -119);
                 }
                 var2 = te.a("warning_ifyouquit", -121);
                 if (null != var2) {
@@ -1790,11 +1790,11 @@ final class ll {
                 }
                 var2 = te.a("waitingfor_levels", -30);
                 if (null != var2) {
-                  tl.field_a = TextLineMetrics.a(var2, (byte) -108);
+                  TutorialAndRasterBlendSupport.field_a = TextLineMetrics.a(var2, (byte) -108);
                 }
                 var2 = te.a("waitingfor_extradata", param0 - 33);
                 if (var2 != null) {
-                  h.field_f = TextLineMetrics.a(var2, (byte) -110);
+                  EmailAvailabilityQuery.field_f = TextLineMetrics.a(var2, (byte) -110);
                 }
                 var2 = te.a("waitingfor_languages", -124);
                 if (null != var2) {
@@ -1886,7 +1886,7 @@ final class ll {
                 }
                 var2 = te.a("instructions", param0 - 32);
                 if (var2 != null) {
-                  qj.field_E = TextLineMetrics.a(var2, (byte) 103);
+                  DiscreteSliderWidget.field_E = TextLineMetrics.a(var2, (byte) 103);
                 }
                 var2 = te.a("tutorial", -40);
                 if (var2 != null) {
@@ -1902,7 +1902,7 @@ final class ll {
                 }
                 var2 = te.a("music_colon", -94);
                 if (var2 != null) {
-                  dl.field_f = TextLineMetrics.a(var2, (byte) -75);
+                  DualLinkNodeDeque.field_f = TextLineMetrics.a(var2, (byte) -75);
                 }
                 var2 = te.a("fullscreen", -125);
                 if (null != var2) {
@@ -2052,7 +2052,7 @@ final class ll {
                 }
                 var2 = te.a("next", -73);
                 if (var2 != null) {
-                  ph.field_a = TextLineMetrics.a(var2, (byte) -46);
+                  PasswordPolicySupport.field_a = TextLineMetrics.a(var2, (byte) -46);
                 }
                 var2 = te.a("graphics_colon", -47);
                 if (var2 != null) {
@@ -3090,7 +3090,7 @@ final class ll {
           if (param0 != 24733) {
             return;
           }
-          var1 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.beginBackward((byte) -117));
           scanLoop1: while (true) {
             boolean decompiledFrameCompleted0 = true;
             if (null != var1) {
@@ -3102,7 +3102,7 @@ final class ll {
                     var1.field_w == 3) {
                     var1.drawPiece((byte) -13);
                   }
-                  var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
+                  var1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
                   decompiledFrameCompleted0 = false;
                   break;
                 }
@@ -3112,14 +3112,14 @@ final class ll {
                   var1.field_w != 3) {
                   var1.drawPiece((byte) -100);
                 }
-                var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
+                var1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
                 if (var2 == 0) {
                   continue;
                 }
               }
             }
             if (decompiledFrameCompleted0) {
-              var1 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
+              var1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.beginBackward((byte) -117));
               while (var1 != null) {
                 stackIn_29_0 = var1;
                 if (var2 != 0) {
@@ -3131,7 +3131,7 @@ final class ll {
                   var1.field_w == 3) {
                   var1.drawPiece((byte) -13);
                 }
-                var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
+                var1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
               }
             }
             stackIn_29_0 = (PuzzlePiece) (hd.field_u.beginForward(-1));

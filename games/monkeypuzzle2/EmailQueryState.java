@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class EmailQueryState {
     static long field_b;
-    static h field_a;
+    static EmailAvailabilityQuery field_a;
 
-    final static boolean a(byte param0) {
+    final static boolean isEmailQueryPending(byte param0) {
         if (param0 <= -44) {
-          return !field_a.a(0) ? true : false;
+          return !field_a.isComplete(0) ? true : false;
         }
         field_b = -103L;
-        return !field_a.a(0) ? true : false;
+        return !field_a.isComplete(0) ? true : false;
     }
 
-    final static void a(int param0) {
+    final static void compactFaceDepthBuckets(int param0) {
         int var3 = 0;
         int var1_int = 0;
         int var2 = 0;
@@ -41,7 +41,7 @@ final class bb {
     public static void clearStaticReferences(boolean param0) {
         field_a = null;
         if (!param0) {
-          field_a = (h) null;
+          field_a = (EmailAvailabilityQuery) null;
         }
     }
 

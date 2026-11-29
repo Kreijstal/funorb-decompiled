@@ -26,9 +26,9 @@ final class e {
           if (AccountServiceResult.field_c[param1] < AccountServiceResult.field_c[param2]) {
             return false;
           }
-          var4 = SocialContactEntry.field_fb[param2] + jc.field_a[param2] + DebouncedFieldValidator.field_c[param2];
+          var4 = SocialContactEntry.field_fb[param2] + EmailQueryAndPieceConnectionSupport.field_a[param2] + DebouncedFieldValidator.field_c[param2];
           var6 = -70 / ((param3 - 51) / 41);
-          var5 = jc.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - SocialContactEntry.field_fb[param1]);
+          var5 = EmailQueryAndPieceConnectionSupport.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - SocialContactEntry.field_fb[param1]);
           if (var4 < var5) {
             return true;
           }
@@ -49,9 +49,9 @@ final class e {
         if (WhirlpoolHasher.field_e[param2] > WhirlpoolHasher.field_e[param1]) {
           return false;
         }
-        var4Lifetime1 = SocialContactEntry.field_fb[param2] + jc.field_a[param2] + DebouncedFieldValidator.field_c[param2];
+        var4Lifetime1 = SocialContactEntry.field_fb[param2] + EmailQueryAndPieceConnectionSupport.field_a[param2] + DebouncedFieldValidator.field_c[param2];
         var6Lifetime1 = -70 / ((param3 - 51) / 41);
-        var5Lifetime1 = jc.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - SocialContactEntry.field_fb[param1]);
+        var5Lifetime1 = EmailQueryAndPieceConnectionSupport.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - SocialContactEntry.field_fb[param1]);
         if (var4Lifetime1 < var5Lifetime1) {
           return true;
         }
@@ -90,22 +90,22 @@ final class e {
             var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
             mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
             if (var4 == 0) {
-              em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+              em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
               return;
             }
             ke.b(8192);
-            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
           field_a = (PuzzlePiece[]) null;
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
           ke.b(8192);
-          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
         DebouncedFieldValidator.field_f.field_P = DebouncedFieldValidator.field_f.field_P + 1;
@@ -116,21 +116,21 @@ final class e {
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
           ke.b(8192);
-          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
         var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
         mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
         if (var4 == 0) {
-          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
         ke.b(8192);
-        em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
+        em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
     }
 
     final static void b(byte param0) {
@@ -187,7 +187,7 @@ final class e {
           }
           for (var7 = 0; WidgetStyleProperties.field_E > var7; var7++) {
             if (WidgetStyleProperties.field_U[var7] >= 0) {
-              w.field_b[WidgetStyleProperties.field_U[var7]].draw((int)((float)(-(w.field_b[0].field_m >> 1)) + jc.field_f[var7][0]) + var2, (int)((float)(-(w.field_b[0].field_n >> 1)) + jc.field_f[var7][1] + (float)var1_int));
+              w.field_b[WidgetStyleProperties.field_U[var7]].draw((int)((float)(-(w.field_b[0].field_m >> 1)) + EmailQueryAndPieceConnectionSupport.field_f[var7][0]) + var2, (int)((float)(-(w.field_b[0].field_n >> 1)) + EmailQueryAndPieceConnectionSupport.field_f[var7][1] + (float)var1_int));
             }
           }
           AccountIdCredentials.drawBackgroundTileReveal(PlayerStatsRequest.field_h - 374, (byte) 84);

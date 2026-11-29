@@ -32,7 +32,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
 
     final static void a(java.awt.Canvas param0, byte param1) {
         try {
-          if (k.field_g == 11) {
+          if (ProgressMarkerRequest.field_g == 11) {
             RasterBufferAndIntroSupport.clearStaticReferences(250);
           }
           if (param1 >= -82) {
@@ -366,7 +366,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               if (this.field_C == param4) {
                 if (!this.field_z) {
                   if (!this.field_F) {
-                    ok.a(15376);
+                    GameMenuAndGuestPlaySupport.queueGuestPlayAction(15376);
                   } else {
                     VineParticle.f(-1);
                   }
@@ -415,10 +415,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (param0) {
             return;
           }
-          var4 = (PendingIntegerRecordWrite) (k.field_l.beginBackward((byte) -117));
+          var4 = (PendingIntegerRecordWrite) (ProgressMarkerRequest.field_l.beginBackward((byte) -117));
           while (var4 != null) {
             TextFieldValidator.writeIntegerRecordUpdate(25533, var4, param1);
-            var4 = (PendingIntegerRecordWrite) (k.field_l.nextBackward((byte) 63));
+            var4 = (PendingIntegerRecordWrite) (ProgressMarkerRequest.field_l.nextBackward((byte) 63));
           }
           var5 = (PendingIntegerArrayRead) (VineParticle.field_k.beginBackward((byte) -117));
           while (var5 != null) {
