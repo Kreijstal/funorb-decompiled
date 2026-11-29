@@ -13,10 +13,10 @@ final class LoginDialogState {
         RuntimeException var1_ref = null;
         var4 = Main.field_T;
         try {
-          var1 = sj.field_d;
+          var1 = KeyboardAndLeaderboardState.field_d;
           synchronized (var1) {
             DiskArchiveRequest.field_t = DelegatingCanvas.field_b;
-            mh.field_b = mh.field_b + 1;
+            AccountResponseAndChatArchive.field_b = AccountResponseAndChatArchive.field_b + 1;
             if (AccountCreationResultPanel.field_rb < 0) {
               for (var2 = 0; 112 > var2; var2++) {
                 GzipInflater.field_c[var2] = false;
@@ -33,7 +33,7 @@ final class LoginDialogState {
                 GzipInflater.field_c[~var2] = false;
               }
             }
-            DelegatingCanvas.field_b = sa.field_b;
+            DelegatingCanvas.field_b = KeyQueueAndRankingState.field_b;
           }
           if (param0 < -123) {
             return;

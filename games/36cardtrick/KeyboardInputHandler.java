@@ -15,8 +15,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (null != sj.field_d) {
-            mh.field_b = 0;
+          if (null != KeyboardAndLeaderboardState.field_d) {
+            AccountResponseAndChatArchive.field_b = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               var2_int < UsernameLoginCredentials.field_c.length) {
@@ -36,11 +36,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               }
             }
             if (var2_int >= 0) {
-              var3 = 1 + sa.field_b & 127;
+              var3 = 1 + KeyQueueAndRankingState.field_b & 127;
               if (DiskArchiveRequest.field_t != var3) {
-                CheckboxRenderer.field_c[sa.field_b] = var2_int;
-                e.field_b[sa.field_b] = (char)0;
-                sa.field_b = var3;
+                CheckboxRenderer.field_c[KeyQueueAndRankingState.field_b] = var2_int;
+                FaceNormal.field_b[KeyQueueAndRankingState.field_b] = (char)0;
+                KeyQueueAndRankingState.field_b = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -79,7 +79,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sj.field_d == null) {
+          if (KeyboardAndLeaderboardState.field_d == null) {
             return;
           }
           AccountCreationResultPanel.field_rb = -1;
@@ -106,8 +106,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sj.field_d != null) {
-            mh.field_b = 0;
+          if (KeyboardAndLeaderboardState.field_d != null) {
+            AccountResponseAndChatArchive.field_b = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               UsernameLoginCredentials.field_c.length > var2_int) {
@@ -147,15 +147,15 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (sj.field_d != null) {
+          if (KeyboardAndLeaderboardState.field_d != null) {
             var2_int = param0.getKeyChar();
             if (0 != var2_int && 65535 != var2_int &&
               TextFieldValidator.isSupportedCp1252KeyCharacter(111, (char) var2_int)) {
-              var3 = sa.field_b + 1 & 127;
+              var3 = KeyQueueAndRankingState.field_b + 1 & 127;
               if (var3 != DiskArchiveRequest.field_t) {
-                CheckboxRenderer.field_c[sa.field_b] = -1;
-                e.field_b[sa.field_b] = (char)var2_int;
-                sa.field_b = var3;
+                CheckboxRenderer.field_c[KeyQueueAndRankingState.field_b] = -1;
+                FaceNormal.field_b[KeyQueueAndRankingState.field_b] = (char)var2_int;
+                KeyQueueAndRankingState.field_b = var3;
               }
             }
           }
@@ -166,8 +166,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     }
 
     final static void a(int param0, int param1) {
-        ti.field_c = ArchiveLoadProgress.field_h[param1];
-        FullscreenFocusCanvas.field_d = ri.field_a[param1];
+        ScoreAndDisplayNameResources.field_c = ArchiveLoadProgress.field_h[param1];
+        FullscreenFocusCanvas.field_d = PlayerNameAndInterfaceText.field_a[param1];
         int var2 = -109 / ((-56 - param0) / 40);
         MatchingFieldValidator.field_j = RichTextWidget.field_I[param1];
     }

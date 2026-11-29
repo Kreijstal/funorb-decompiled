@@ -48,7 +48,7 @@ final class IntHashTable {
               if (~incrementValue$1 != ~param10) {
                 var17 = param8[param6];
                 if (param5 != var17) {
-                  param8[param6] = bc.bitwiseAnd(param3 * bc.bitwiseAnd(var17, 65280) >> 8, 65280) + bc.bitwiseAnd(bc.bitwiseAnd(16711935, var17) * param3 >> 8, 16711935) + param11;
+                  param8[param6] = ScoreRowDecoder.bitwiseAnd(param3 * ScoreRowDecoder.bitwiseAnd(var17, 65280) >> 8, 65280) + ScoreRowDecoder.bitwiseAnd(ScoreRowDecoder.bitwiseAnd(16711935, var17) * param3 >> 8, 16711935) + param11;
                 }
                 var16++;
                 param6++;
@@ -110,7 +110,7 @@ final class IntHashTable {
         field_c = null;
     }
 
-    final static void a(AchievementSubmission param0, int param1, int param2) {
+    final static void writeAchievementUnlockSubmission(AchievementSubmission param0, int param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

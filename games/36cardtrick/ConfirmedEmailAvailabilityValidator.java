@@ -9,7 +9,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static int[] field_n;
     private boolean field_m;
 
-    final static QuickChatDynamicCommand a(int param0, int param1) {
+    final static QuickChatDynamicCommand findQuickChatCommandById(int param0, int param1) {
         int var3 = 0;
         QuickChatDynamicCommand[] var2;
         int var4;
@@ -83,12 +83,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final sg getValidationStatus(String param0, int param1) {
+    final ValidationResultCode getValidationStatus(String param0, int param1) {
         AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
-        sg stackIn_5_0 = null;
-        sg stackIn_11_0 = null;
-        sg stackIn_16_0 = null;
+        ValidationResultCode stackIn_5_0 = null;
+        ValidationResultCode stackIn_11_0 = null;
+        ValidationResultCode stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -111,7 +111,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_m = var3.isNameAvailable(640);
           }
           if (this.field_m) {
-            stackIn_16_0 = ii.field_e;
+            stackIn_16_0 = ClientFocusAndValidationState.field_e;
           } else {
             stackIn_16_0 = ArchiveProvider.field_b;
           }

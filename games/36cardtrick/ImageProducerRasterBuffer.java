@@ -23,7 +23,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(java.awt.Canvas param0, boolean param1, boolean param2) {
+    final static void drawStartupOrMenuFrame(java.awt.Canvas param0, boolean param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -36,29 +36,29 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         try {
           if (param1) {
             var5 = (java.awt.Canvas) null;
-            ImageProducerRasterBuffer.a((java.awt.Canvas) null, false, false);
+            ImageProducerRasterBuffer.drawStartupOrMenuFrame((java.awt.Canvas) null, false, false);
           }
           if (DequeWidgetContainer.field_A < 10) {
             var3_int = 0;
-            if (ii.field_a) {
+            if (ClientFocusAndValidationState.field_a) {
               var3_int = 1;
-              ii.field_a = false;
+              ClientFocusAndValidationState.field_a = false;
             }
-            IndexedSpriteState.drawStartupProgressBar(StandardContentDialog.getCommonUiLoadPercent(-6545), var3_int != 0, (byte) -96, TooltipStyle.field_p, TextLayout.a(-1));
+            IndexedSpriteState.drawStartupProgressBar(StandardContentDialog.getCommonUiLoadPercent(-6545), var3_int != 0, (byte) -96, TooltipStyle.field_p, TextLayout.getStartupLoadingStatusText(-1));
             return;
           }
           if (!StartupMusicState.hasStartupDelayElapsed((byte) -82)) {
             SoftwareRasterizer.clearRaster();
-            SoftwareMeshGeometry.a(320, 207, 240);
-            ll.drawRasterToCanvas(0, (byte) 115, param0, 0);
+            SoftwareMeshGeometry.drawStartupLogoAnimation(320, 207, 240);
+            FullscreenAndAccountMessages.drawRasterToCanvas(0, (byte) 115, param0, 0);
             return;
           }
           if (SecondaryLinkDeque.field_e != 0) {
-            nl.a(param0, -125);
+            PointerAndMeshState.a(param0, -125);
             return;
           }
           StandardContentDialog.a(false, (byte) 55, param2);
-          ll.drawRasterToCanvas(0, (byte) 115, param0, 0);
+          FullscreenAndAccountMessages.drawRasterToCanvas(0, (byte) 115, param0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

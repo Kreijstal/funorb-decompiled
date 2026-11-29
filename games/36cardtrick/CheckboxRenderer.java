@@ -130,8 +130,8 @@ final class CheckboxRenderer implements WidgetRenderer {
           var18 = var17;
           var18.position = -2 + param1.length;
           SpriteTextureProvider.field_c = var18.readUnsignedShort((byte) 72);
-          hb.field_a = new int[SpriteTextureProvider.field_c];
-          kb.field_c = new int[SpriteTextureProvider.field_c];
+          MenuTransitionAndSpriteState.field_a = new int[SpriteTextureProvider.field_c];
+          DialogLayoutAndSpriteOffsets.field_c = new int[SpriteTextureProvider.field_c];
           EmailFormatValidator.field_k = new byte[SpriteTextureProvider.field_c][];
           NetworkArchiveRequest.field_q = new int[SpriteTextureProvider.field_c];
           FullscreenNoticeType.field_b = new int[SpriteTextureProvider.field_c];
@@ -146,7 +146,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           FrameTimer.field_a = var18.readUnsignedShort((byte) 72);
           var3 = 1 + (255 & var18.readUnsignedByte(27));
           for (var4 = 0; var4 < SpriteTextureProvider.field_c; var4++) {
-            kb.field_c[var4] = var17.readUnsignedShort((byte) 72);
+            DialogLayoutAndSpriteOffsets.field_c[var4] = var17.readUnsignedShort((byte) 72);
           }
           for (var4Lifetime1 = 0; SpriteTextureProvider.field_c > var4Lifetime1; var4Lifetime1++) {
             FullscreenNoticeType.field_b[var4Lifetime1] = var18.readUnsignedShort((byte) 72);
@@ -155,7 +155,7 @@ final class CheckboxRenderer implements WidgetRenderer {
             NetworkArchiveRequest.field_q[var4Lifetime2] = var18.readUnsignedShort((byte) 72);
           }
           for (var4Lifetime3 = 0; SpriteTextureProvider.field_c > var4Lifetime3; var4Lifetime3++) {
-            hb.field_a[var4Lifetime3] = var18.readUnsignedShort((byte) 72);
+            MenuTransitionAndSpriteState.field_a[var4Lifetime3] = var18.readUnsignedShort((byte) 72);
           }
           var18.position = param1.length + (-7 - SpriteTextureProvider.field_c * 8 - 3 * (var3 - 1));
           ImageProducerRasterBuffer.field_i = new int[var3];
@@ -169,7 +169,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           for (var4Lifetime5 = 0; SpriteTextureProvider.field_c > var4Lifetime5; var4Lifetime5++) {
             regionExit1: {
               var5 = NetworkArchiveRequest.field_q[var4Lifetime5];
-              var6 = hb.field_a[var4Lifetime5];
+              var6 = MenuTransitionAndSpriteState.field_a[var4Lifetime5];
               var7 = var5 * var6;
               var21 = new byte[var7];
               var19 = var21;

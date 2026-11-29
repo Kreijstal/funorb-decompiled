@@ -205,7 +205,7 @@ final class LayeredWidgetRenderer extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          DefaultTextWidgetRenderer.a(param1.field_i + param3, param1.field_h + param1.field_o + param0, param0 + param1.field_o, (byte) 43, param1.field_q + (param1.field_i + param3));
+          DefaultTextWidgetRenderer.pushAndIntersectRasterClip(param1.field_i + param3, param1.field_h + param1.field_o + param0, param0 + param1.field_o, (byte) 43, param1.field_q + (param1.field_i + param3));
           if (var10 != null) {
             param4 = param4 & var10.field_B;
           }
@@ -248,7 +248,7 @@ final class LayeredWidgetRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_p.drawStyledWidget(param0, param1, param3, (byte) 88, this);
-          gg.popRasterState(14756);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

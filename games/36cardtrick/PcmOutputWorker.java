@@ -19,11 +19,11 @@ final class PcmOutputWorker implements Runnable {
         field_b = null;
         if (!param0) {
           byte[] var2 = (byte[]) null;
-          PcmOutputWorker.a(-5, (IndexedSprite[]) null, (byte[]) null);
+          PcmOutputWorker.createBitmapFontFromGlyphSprites(-5, (IndexedSprite[]) null, (byte[]) null);
         }
     }
 
-    final static BinaryBitmapFont a(int param0, IndexedSprite[] param1, byte[] param2) {
+    final static BinaryBitmapFont createBitmapFontFromGlyphSprites(int param0, IndexedSprite[] param1, byte[] param2) {
         int var9 = 0;
         BinaryBitmapFont stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -134,7 +134,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          DebouncedFieldValidator.a((Throwable) ((Object) exception), (byte) -96, (String) null);
+          DebouncedFieldValidator.reportClientError((Throwable) ((Object) exception), (byte) -96, (String) null);
         } finally {
           this.field_c = false;
         }

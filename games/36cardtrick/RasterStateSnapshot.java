@@ -80,9 +80,9 @@ final class RasterStateSnapshot extends IntrusiveNode {
     final static boolean d(int param0) {
         if (param0 != 19314) {
           RasterStateSnapshot.d(-9);
-          return gh.field_g;
+          return PendingLeaderboardAcknowledgement.field_g;
         }
-        return gh.field_g;
+        return PendingLeaderboardAcknowledgement.field_g;
     }
 
     RasterStateSnapshot() {

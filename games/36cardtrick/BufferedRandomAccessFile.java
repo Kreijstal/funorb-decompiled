@@ -336,7 +336,7 @@ final class BufferedRandomAccessFile {
         var2 = -69 / ((param0 - 38) / 54);
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         if (param1 != -1) {
           return;
         }

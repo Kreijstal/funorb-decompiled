@@ -120,7 +120,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 if (null != this.field_l.field_l &&
                   this.field_l.field_l[param1] != null) {
                   var28 = this.field_l.field_l[param1];
-                  var27 = ti.whirlpoolDigest(0, var5, var18.length - 2, param0 - 124);
+                  var27 = ScoreAndDisplayNameResources.whirlpoolDigest(0, var5, var18.length - 2, param0 - 124);
                   for (var9 = 0; var9 < 64; var9++) {
                     if (~var27[var9] != ~var28[var9]) {
                       throw new RuntimeException();
@@ -169,7 +169,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (this.field_l.field_l != null &&
                 this.field_l.field_l[param1] != null) {
                 var30 = this.field_l.field_l[param1];
-                var29 = ti.whirlpoolDigest(0, var5, -2 + var18.length, 0);
+                var29 = ScoreAndDisplayNameResources.whirlpoolDigest(0, var5, -2 + var18.length, 0);
                 var11 = 0;
                 var9 = var11;
                 while (64 > var11) {
@@ -485,7 +485,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
           }
           if (this.field_g &&
-            id.correctedCurrentTimeMillis(36) >= this.field_i) {
+            ClientClockAndStartupResources.correctedCurrentTimeMillis(36) >= this.field_i) {
             var2_ref = (ArchiveRequest) (this.field_n.first(-119));
             while (var2_ref != null) {
               if (!var2_ref.field_n) {
@@ -500,7 +500,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               }
               var2_ref = (ArchiveRequest) (this.field_n.next(true));
             }
-            this.field_i = 1000L + id.correctedCurrentTimeMillis(109);
+            this.field_i = 1000L + ClientClockAndStartupResources.correctedCurrentTimeMillis(109);
           }
           if (param0 != -3028) {
             this.field_v = (ArchiveNetworkClient) null;
@@ -559,24 +559,24 @@ final class CachedArchiveSource extends ArchiveProvider {
           ProxyAuthenticationRequiredException.field_b.writeBytes(param2, param4, param6, (byte) -121);
           ProxyAuthenticationRequiredException.field_b.padZerosTo(1442653008, var7_int);
           ProxyAuthenticationRequiredException.field_b.encryptXtea(var13, 8);
-          if (null == oj.field_a ||
-            !(oj.field_a.payload.length >= 100)) {
-            oj.field_a = new PacketBuffer(100);
+          if (null == UsernameLoginAndArchiveState.field_a ||
+            !(UsernameLoginAndArchiveState.field_a.payload.length >= 100)) {
+            UsernameLoginAndArchiveState.field_a = new PacketBuffer(100);
           }
           if (param3 != 0) {
-            CachedArchiveSource.b(57);
+            CachedArchiveSource.clearDeclaredStaticReferences(57);
           }
-          oj.field_a.position = 0;
-          oj.field_a.writeByte(-9469, 10);
+          UsernameLoginAndArchiveState.field_a.position = 0;
+          UsernameLoginAndArchiveState.field_a.writeByte(-9469, 10);
           var11 = 0;
           var9Lifetime1 = var11;
           while (var11 < 4) {
-            oj.field_a.writeInt(-246, var13[var11]);
+            UsernameLoginAndArchiveState.field_a.writeInt(-246, var13[var11]);
             var11++;
           }
-          oj.field_a.writeShort(param2, 26040);
-          oj.field_a.applyRsa(param1, param5, -15792);
-          param0.writeBytes(oj.field_a.position, 0, oj.field_a.payload, (byte) -84);
+          UsernameLoginAndArchiveState.field_a.writeShort(param2, 26040);
+          UsernameLoginAndArchiveState.field_a.applyRsa(param1, param5, -15792);
+          param0.writeBytes(UsernameLoginAndArchiveState.field_a.position, 0, UsernameLoginAndArchiveState.field_a.payload, (byte) -84);
           param0.writeBytes(ProxyAuthenticationRequiredException.field_b.position, 0, ProxyAuthenticationRequiredException.field_b.payload, (byte) -113);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -620,7 +620,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         try {
           field_r = null;
           field_o = null;

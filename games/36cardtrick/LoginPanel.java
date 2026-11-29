@@ -123,7 +123,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = oa.field_b;
+              stackIn_19_3 = AudioAndViewportState.field_b;
             }
             this.field_H = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_D) {
@@ -164,11 +164,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_i = this.field_i + (5 + var7.textHeight(this.field_F, this.field_h - 40, var7.field_s));
           }
           var8 = LabeledWidgetContainer.field_F;
-          var9 = ClientExceptionFactory.readRememberedLoginMethod(PasswordValidator.g(-122), -3825);
+          var9 = ClientExceptionFactory.readRememberedLoginMethod(PasswordValidator.getActiveApplet(-122), -3825);
           if (IntHashTable.field_c == var9) {
             var8 = QuickChatPhraseLoader.field_d;
           } else {
-            if (oj.field_e == var9) {
+            if (UsernameLoginAndArchiveState.field_e == var9) {
               var8 = DiskArchiveRequest.field_q;
             }
           }

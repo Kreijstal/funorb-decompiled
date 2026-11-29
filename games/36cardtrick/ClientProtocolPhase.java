@@ -42,10 +42,10 @@ final class ClientProtocolPhase {
         RuntimeException var1 = null;
         var4 = Main.field_T;
         try {
-          var1_int = mb.field_c[0];
-          for (var2 = 1; var2 < mb.field_c.length; var2++) {
-            var3 = mb.field_c[var2];
-            ArrayBlockSupport.copyIntRange(lf.field_a, var2 << 4, lf.field_a, var1_int, var3);
+          var1_int = LoginAndMenuTextResources.field_c[0];
+          for (var2 = 1; var2 < LoginAndMenuTextResources.field_c.length; var2++) {
+            var3 = LoginAndMenuTextResources.field_c[var2];
+            ArrayBlockSupport.copyIntRange(ArchiveFactoryAndRenderBuffers.field_a, var2 << 4, ArchiveFactoryAndRenderBuffers.field_a, var1_int, var3);
             var1_int = var1_int + var3;
           }
           if (param0 <= 34) {

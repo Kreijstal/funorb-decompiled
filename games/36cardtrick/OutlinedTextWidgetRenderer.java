@@ -199,12 +199,12 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
         if (param0 != 123) {
           return;
         }
-        if (sj.field_d == null) {
+        if (KeyboardAndLeaderboardState.field_d == null) {
           return;
         }
-        var1 = sj.field_d;
+        var1 = KeyboardAndLeaderboardState.field_d;
         synchronized (var1) {
-          sj.field_d = null;
+          KeyboardAndLeaderboardState.field_d = null;
         }
     }
 
@@ -212,7 +212,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
         this(ModalDialogHost.field_C, param0);
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean fillIncomingPacketBuffer(int param0, byte param1) {
         try {
           if (!(param0 > EmailFormatValidator.field_j.position)) {
             return true;
@@ -229,7 +229,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
               var2_int = param0 - EmailFormatValidator.field_j.position;
             }
             GameConnectionState.field_j.readFully((byte) 66, EmailFormatValidator.field_j.payload, var2_int, EmailFormatValidator.field_j.position);
-            IndexedSpriteState.field_a = id.correctedCurrentTimeMillis(71);
+            IndexedSpriteState.field_a = ClientClockAndStartupResources.correctedCurrentTimeMillis(71);
             EmailFormatValidator.field_j.position = EmailFormatValidator.field_j.position + var2_int;
             if (param0 > EmailFormatValidator.field_j.position) {
               return false;
@@ -240,7 +240,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
           try {
             if (false) throw (IOException) null;
             if (var2_int >= 0 &&
-              we.a((byte) 79) <= 30000L) {
+              AccountUiSupport.a((byte) 79) <= 30000L) {
               return false;
             }
             GameConnectionCleanup.closeGameConnection((byte) -126);
@@ -255,7 +255,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         field_r = null;
         if (param0 != 19017) {
           OutlinedTextWidgetRenderer.b((byte) -25);
@@ -264,9 +264,9 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
 
     final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5, int param6, BitmapFont param7, int param8, RgbSprite[] param9, int param10) {
         try {
-          wd.a(31668);
+          RankingAndAccountDialogSupport.a(31668);
           if (param2 != -250) {
-            OutlinedTextWidgetRenderer.b(-3);
+            OutlinedTextWidgetRenderer.clearDeclaredStaticReferences(-3);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "r.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ')');

@@ -41,13 +41,13 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.field_i + param1;
         this.drawStripeTexture(this.field_K[0], var6, false, var5);
         if (65536 > this.field_J) {
-          DefaultTextWidgetRenderer.a(var6, this.field_h + var5, (this.field_J * this.field_h >> 16) + var5, (byte) 74, this.field_q + var6);
+          DefaultTextWidgetRenderer.pushAndIntersectRasterClip(var6, this.field_h + var5, (this.field_J * this.field_h >> 16) + var5, (byte) 74, this.field_q + var6);
           this.drawStripeTexture(this.field_K[1], var6, false, var5);
-          gg.popRasterState(14756);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
         }
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean hasAtMostOneSetBit(int param0, byte param1) {
         if (param1 >= -68) {
           return false;
         }
@@ -100,7 +100,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Main.field_T;
         try {
           var5_int = param3 + this.field_h;
-          DefaultTextWidgetRenderer.a(param1, -this.field_D.field_p + var5_int, this.field_D.field_p + param3, (byte) 96, this.field_q + param1);
+          DefaultTextWidgetRenderer.pushAndIntersectRasterClip(param1, -this.field_D.field_p + var5_int, this.field_D.field_p + param3, (byte) 96, this.field_q + param1);
           var6 = -this.field_B + param3;
           if (param2) {
             var9 = (UiWidget) null;
@@ -110,13 +110,13 @@ final class StripedProgressWidget extends UiWidget {
             param0.draw(var6, param1);
             var6 = var6 + param0.field_p;
           }
-          gg.popRasterState(14756);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
           if (this.field_D.field_p + param3 >= SoftwareRasterizer.field_f) {
             LeaderboardDataRequest.pushSpriteRasterTarget(80, this.field_F);
             param0.draw(-this.field_B, 0);
             param0.draw(this.field_G * 2 - this.field_B, 0);
             this.field_E.drawMultiply(0, 0);
-            gg.popRasterState(14756);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
             this.field_F.draw(param3, param1);
           }
           if (SoftwareRasterizer.field_a >= -this.field_D.field_p + var5_int) {
@@ -126,7 +126,7 @@ final class StripedProgressWidget extends UiWidget {
             param0.draw(-var7, 0);
             param0.draw(-var7 + this.field_G * 2, 0);
             this.field_D.drawMultiply(0, 0);
-            gg.popRasterState(14756);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
             this.field_F.draw(-this.field_D.field_p + var5_int, param1);
             return;
           }
@@ -179,7 +179,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 << 8 | var8));
           }
         }
-        gg.popRasterState(14756);
+        RasterRestoreAndMusicSupport.popRasterState(14756);
         return var3;
     }
 
@@ -216,7 +216,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_G + var7, var6, this.field_G, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_G + var7, var6, this.field_G, var12Lifetime1);
         }
-        gg.popRasterState(param2 ^ 14844);
+        RasterRestoreAndMusicSupport.popRasterState(param2 ^ 14844);
         return var14;
     }
 

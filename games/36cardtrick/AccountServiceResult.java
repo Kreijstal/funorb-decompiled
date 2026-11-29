@@ -85,7 +85,7 @@ final class AccountServiceResult {
               if (DirectByteArrayStore.field_e) {
                 param2 = UiFontTextWidgetRenderer.field_t;
               } else {
-                param2 = jh.field_d;
+                param2 = LoginMessagesAndChatCount.field_d;
               }
               param0 = 2;
               LoginDialogState.field_a.setAccountAndClearPassword(StripedProgressWidget.field_y, -95);
@@ -99,7 +99,7 @@ final class AccountServiceResult {
               if (TextFieldValidator.field_f) {
                 param2 = GameMenuScreen.substituteIndexedPlaceholders(UiWidget.field_p, new String[]{param2}, (byte) -50);
               }
-              if (ij.field_g) {
+              if (AchievementQueueAndOverlayResources.field_g) {
                 param2 = SecondaryNodeHashTable.field_a;
               }
               Crc32Table.field_a.showResult(param2, (byte) -109, param0);

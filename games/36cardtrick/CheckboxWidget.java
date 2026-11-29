@@ -13,9 +13,9 @@ final class CheckboxWidget extends InteractiveWidget {
     }
 
     private CheckboxWidget(String param0, WidgetEventListener param1) {
-        this(param0, pj.field_a.field_i, param1);
+        this(param0, SharedUiTheme.field_a.field_i, param1);
         try {
-          this.field_v = pj.field_a.field_m;
+          this.field_v = SharedUiTheme.field_a.field_m;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ua.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -29,7 +29,7 @@ final class CheckboxWidget extends InteractiveWidget {
     private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_v = pj.field_a.field_m;
+          this.field_v = SharedUiTheme.field_a.field_m;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ua.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -6,13 +6,13 @@ import java.io.*;
 final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static int field_o;
     private BufferedSocket field_m;
-    static sg field_n;
+    static ValidationResultCode field_n;
 
     final static AccountRequestText getLoginNamePrefill(int param0) {
         if (param0 != 48) {
-          field_n = (sg) null;
+          field_n = (ValidationResultCode) null;
         }
-        return new AccountRequestText(QuickChatPhraseLoader.a(-7705), oj.a(104));
+        return new AccountRequestText(QuickChatPhraseLoader.a(-7705), UsernameLoginAndArchiveState.a(104));
     }
 
     public static void resetStaticState(int param0) {
@@ -74,7 +74,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           int var2_intLifetime1;
           var16 = Main.field_T;
           if (null != this.field_m) {
-            var2_long = id.correctedCurrentTimeMillis(25);
+            var2_long = ClientClockAndStartupResources.correctedCurrentTimeMillis(25);
             var4 = (int)(-this.field_d + var2_long);
             this.field_d = var2_long;
             if (var4 > 200) {
@@ -148,7 +148,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_m.readFully((byte) 66, this.field_j.field_s.payload, var6, this.field_j.field_s.position);
                   if (this.field_f != 0) {
                     for (var7 = 0; var6 > var7; var7++) {
-                      this.field_j.field_s.payload[var7 + this.field_j.field_s.position] = (byte)hi.bitwiseXor((int) this.field_j.field_s.payload[var7 + this.field_j.field_s.position], (int) this.field_f);
+                      this.field_j.field_s.payload[var7 + this.field_j.field_s.position] = (byte)AppletUrlAndChatText.bitwiseXor((int) this.field_j.field_s.payload[var7 + this.field_j.field_s.position], (int) this.field_f);
                     }
                   }
                   this.field_j.field_t = this.field_j.field_t + var6;
@@ -170,7 +170,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_m.readFully((byte) 66, this.field_i.payload, var5, this.field_i.position);
                   if (this.field_f != 0) {
                     for (var6 = 0; var6 < var5; var6++) {
-                      this.field_i.payload[var6 + this.field_i.position] = (byte)hi.bitwiseXor((int) this.field_i.payload[var6 + this.field_i.position], (int) this.field_f);
+                      this.field_i.payload[var6 + this.field_i.position] = (byte)AppletUrlAndChatText.bitwiseXor((int) this.field_i.payload[var6 + this.field_i.position], (int) this.field_f);
                     }
                   }
                   this.field_i.position = this.field_i.position + var5;
@@ -264,29 +264,29 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     final static void recordRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
-        ah.field_c[DirectByteArrayStore.field_f] = param4;
+        MusicLoadAndRankingState.field_c[DirectByteArrayStore.field_f] = param4;
         if (param3 != -23576) {
           field_o = 23;
         }
         GameMenuScreen.field_c[DirectByteArrayStore.field_f] = DirectByteArrayStore.field_f;
         ConfirmedEmailAvailabilityValidator.field_n[DirectByteArrayStore.field_f] = param1;
         if (NameSuggestionsPanel.field_F < param1) {
-          ah.field_d = param1;
+          MusicLoadAndRankingState.field_d = param1;
         }
         if (param1 < TextHotspotBounds.field_h) {
           PlayerStatsRequest.field_g = param1;
         }
         ProxySocketConnector.field_h[DirectByteArrayStore.field_f] = param2;
         TextLayout.field_b[DirectByteArrayStore.field_f] = param0;
-        ij.field_c[DirectByteArrayStore.field_f] = param5;
+        AchievementQueueAndOverlayResources.field_c[DirectByteArrayStore.field_f] = param5;
         int var6 = param5 + (param2 + param0);
         int var7 = var6 == 0 ? 0 : 1000 * param2 / var6;
         CheckboxRenderer.field_l[DirectByteArrayStore.field_f] = var7;
         if (!(PlayerStatsRequest.field_g <= var7)) {
           PlayerStatsRequest.field_g = var7;
         }
-        if (!(var7 <= ah.field_d)) {
-          ah.field_d = var7;
+        if (!(var7 <= MusicLoadAndRankingState.field_d)) {
+          MusicLoadAndRankingState.field_d = var7;
         }
         DirectByteArrayStore.field_f = DirectByteArrayStore.field_f + 1;
     }
@@ -361,7 +361,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_k = 0;
-            this.field_d = id.correctedCurrentTimeMillis(114);
+            this.field_d = ClientClockAndStartupResources.correctedCurrentTimeMillis(114);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -399,7 +399,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             param2--;
             if (param2 < 0) {
               if (param4 != -1483723263) {
-                field_n = (sg) null;
+                field_n = (ValidationResultCode) null;
               }
               return;
             }
@@ -407,7 +407,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var5 = var9;
             var6 = param0;
             var7 = param1;
-            var9[var6] = bc.bitwiseAnd(8355711, var9[var6] >> 1) + var7;
+            var9[var6] = ScoreRowDecoder.bitwiseAnd(8355711, var9[var6] >> 1) + var7;
             param0++;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -522,7 +522,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             return;
           }
           if (param0 != 29034) {
-            field_n = (sg) null;
+            field_n = (ValidationResultCode) null;
           }
           try {
             this.field_c.position = 0;
@@ -552,7 +552,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
 
     final static void showBrowserLinkPanel(byte param0) {
         if (param0 <= 28) {
-          field_n = (sg) null;
+          field_n = (ValidationResultCode) null;
         }
         IntrusiveNodeHashTable.field_h.replaceContent(new GuestPlayConfirmationForm(), (byte) 35);
     }
@@ -581,6 +581,6 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     static {
-        field_n = new sg();
+        field_n = new ValidationResultCode();
     }
 }

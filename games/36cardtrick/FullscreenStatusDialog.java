@@ -121,19 +121,19 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (param1 == rc.field_l) {
-            var3 = ll.field_a;
+          if (param1 == AchievementProgressRequest.field_l) {
+            var3 = FullscreenAndAccountMessages.field_a;
           } else {
             if (param1 == BufferedRandomAccessFile.field_b) {
               var3 = LoginCredentialType.field_d;
               this.field_q = this.field_q + 10;
-              if (kb.a(false)) {
+              if (DialogLayoutAndSpriteOffsets.a(false)) {
                 this.field_q = this.field_q + 20;
                 var3 = GameApplet.field_f;
               }
             } else {
               if (IndexedSpriteState.field_d == param1) {
-                var3 = ij.field_b;
+                var3 = AchievementQueueAndOverlayResources.field_b;
                 this.field_q = this.field_q + 30;
               }
             }
@@ -143,9 +143,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_q = 80;
           var4.field_i = 50;
           var4.field_h = this.field_h;
-          var4.field_v = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(me.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_v = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(MenuThemeAndChatHistory.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, (byte) 118);
-          this.field_Y = this.createCloseButton(gh.field_i, -29995, (WidgetEventListener) (this));
+          this.field_Y = this.createCloseButton(PendingLeaderboardAcknowledgement.field_i, -29995, (WidgetEventListener) (this));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -197,15 +197,15 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         var8 = Main.field_T;
         var1 = new RgbSprite[SpriteTextureProvider.field_c];
         for (var2 = 0; var2 < SpriteTextureProvider.field_c; var2++) {
-          var3 = NetworkArchiveRequest.field_q[var2] * hb.field_a[var2];
+          var3 = NetworkArchiveRequest.field_q[var2] * MenuTransitionAndSpriteState.field_a[var2];
           var21 = EmailFormatValidator.field_k[var2];
           if (!InteractiveWidget.field_y[var2]) {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {
-              var10[var6] = ImageProducerRasterBuffer.field_i[bc.bitwiseAnd((int) var21[var6], 255)];
+              var10[var6] = ImageProducerRasterBuffer.field_i[ScoreRowDecoder.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new RgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], var22);
+            var1[var2] = new RgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, DialogLayoutAndSpriteOffsets.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], MenuTransitionAndSpriteState.field_a[var2], var22);
           } else {
             var15 = QuickChatPhraseDefinition.field_r[var2];
             var11 = var15;
@@ -215,12 +215,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var3 > var7; var7++) {
-              var6_ref_int__[var7] = GameApplet.intOr(bc.bitwiseAnd(255, (int) var15[var7]) << 24, ImageProducerRasterBuffer.field_i[bc.bitwiseAnd((int) var21[var7], 255)]);
+              var6_ref_int__[var7] = GameApplet.intOr(ScoreRowDecoder.bitwiseAnd(255, (int) var15[var7]) << 24, ImageProducerRasterBuffer.field_i[ScoreRowDecoder.bitwiseAnd((int) var21[var7], 255)]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, DialogLayoutAndSpriteOffsets.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], MenuTransitionAndSpriteState.field_a[var2], var17));
           }
         }
-        rh.clearDecodedSpriteData(79);
+        PendingAchievementAcknowledgement.clearDecodedSpriteData(79);
         if (param0 >= -84) {
           FullscreenStatusDialog.createDecodedRgbOrArgbSprites(-125);
         }

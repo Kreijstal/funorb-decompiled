@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class InheritableRenderProperties extends cj {
+class InheritableRenderProperties extends AccountUiResourceNode {
     private boolean field_p;
     private RgbSprite field_V;
     private RgbSprite[] field_Q;
@@ -45,16 +45,16 @@ class InheritableRenderProperties extends cj {
     private int field_y;
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
-        sa.field_d = param1;
+        KeyQueueAndRankingState.field_d = param1;
         SoftwareMeshGeometry.field_q = param4;
         if (param3 > -79) {
           return;
         }
         SocketConnector.field_b = param2;
-        sj.field_c = param0;
+        KeyboardAndLeaderboardState.field_c = param0;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void updateLogoMeshRotation(byte param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -122,7 +122,7 @@ class InheritableRenderProperties extends cj {
           var4 = 1;
           var5 = 1;
         }
-        nl.field_c = lf.a(var2 * var4, var5 * var2, true);
+        PointerAndMeshState.field_c = ArchiveFactoryAndRenderBuffers.createTwoAngleRotationTransform(var2 * var4, var5 * var2, true);
     }
 
     private final void copySpecifiedStyleOverrides(InheritableRenderProperties param0, int param1) {

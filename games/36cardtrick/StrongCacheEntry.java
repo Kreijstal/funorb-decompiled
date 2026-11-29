@@ -34,8 +34,8 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          mb.field_a = param0;
-          rc.field_o = param3;
+          LoginAndMenuTextResources.field_a = param0;
+          AchievementProgressRequest.field_o = param3;
           NetworkGameClient.field_u = param2;
           HuffmanDecoder.a(SoftwareRasterizer.field_g / 2, -2694, SoftwareRasterizer.field_l / 2);
           InheritableRenderProperties.a(param2.field_q, param0.field_x + param0.field_q, param2.field_x + param2.field_q, -88, param0.field_q);
@@ -100,13 +100,13 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         int var13Lifetime1;
         var19 = Main.field_T;
         try {
-          var5_int = ia.bitLength(3 * (-param4 + param1), 2);
+          var5_int = MenuAssetsAndLoginText.bitLength(3 * (-param4 + param1), 2);
           var6 = param4 * 3;
           if (param3 != 23) {
             return;
           }
           var7 = -10 + var5_int;
-          sa.a(param3 ^ -123);
+          KeyQueueAndRankingState.a(param3 ^ -123);
           if (param2.field_E > 0 &&
             null != param2.field_D) {
             RadialSelectorWidget.clearModelFaceGroupCounts((byte) 124);
@@ -139,7 +139,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                     var14 = Bzip2State.field_c[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + var14 + (var12Lifetime1 + var13Lifetime1);
-                      stackIn_33_0 = mb.field_c.length;
+                      stackIn_33_0 = LoginAndMenuTextResources.field_c.length;
                       stackIn_33_1 = -1;
                       if (var7 >= 0) {
                         stackIn_34_2 = var15 >> var7;
@@ -147,7 +147,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                         stackIn_34_2 = var15 << -var7;
                       }
                       var16 = stackIn_33_0 + (stackIn_33_1 - stackIn_34_2);
-                      var17 = mb.field_c[var16];
+                      var17 = LoginAndMenuTextResources.field_c[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -156,13 +156,13 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = mb.field_c[var16];
+                          var17 = LoginAndMenuTextResources.field_c[var16];
                           continue;
                         }
                         stackIn_44_0Lifetime1 = (var16 << 4) + var17;
                         var18 = stackIn_44_0Lifetime1;
-                        lf.field_a[var18] = var8;
-                        mb.field_c[var16] = 1 + var17;
+                        ArchiveFactoryAndRenderBuffers.field_a[var18] = var8;
+                        LoginAndMenuTextResources.field_c[var16] = 1 + var17;
                         if (param2.field_E > 0 &&
                           param2.field_D != null) {
                           dupTemp$0 = param2.field_D[var8];

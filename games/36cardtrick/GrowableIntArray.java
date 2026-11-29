@@ -56,7 +56,7 @@ final class GrowableIntArray {
         this.field_f = var5;
     }
 
-    final static void a(BitPacketBuffer param0, boolean param1) {
+    final static void writeReflectionCheckReplies(BitPacketBuffer param0, boolean param1) {
         try {
           int var5 = 0;
           int var10_int = 0;

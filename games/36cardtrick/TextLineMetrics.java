@@ -171,8 +171,8 @@ final class TextLineMetrics {
         if (null != Crc32Table.field_a) {
           Crc32Table.field_a.closeDialog(-94);
         }
-        ti.field_e = new DisplayNameSelectionPanel();
-        IntrusiveNodeHashTable.field_h.replaceContent(ti.field_e, (byte) 57);
+        ScoreAndDisplayNameResources.field_e = new DisplayNameSelectionPanel();
+        IntrusiveNodeHashTable.field_h.replaceContent(ScoreAndDisplayNameResources.field_e, (byte) 57);
         if (param0 != 1) {
           IndexedSprite var2 = (IndexedSprite) null;
           TextLineMetrics.a((IndexedSprite) null, -23, -72, 49, -91, 49);
@@ -202,7 +202,7 @@ final class TextLineMetrics {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = we.validateEmailLocalPart(var3, 34);
+            var5 = AccountUiSupport.validateEmailLocalPart(var3, 34);
             if (var5 == null) {
               return AlphaWidgetContainer.validateEmailDomain(var4, (byte) -117);
             }

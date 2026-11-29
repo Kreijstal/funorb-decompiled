@@ -40,7 +40,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
               JavaScriptBridge.evaluate(param0, "document.cookie=\"" + var5Lifetime4 + "\"", -12300);
             } catch (Throwable throwable) {
             }
-            GuestPlayConfirmationForm.a(true, param0);
+            GuestPlayConfirmationForm.updateBrowserNavigationLinks(true, param0);
           } catch (RuntimeException runtimeException) {
             throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "h.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -52,32 +52,32 @@ final class MarkerSliderWidget extends InteractiveWidget {
     }
 
     final static String formatCookieExpiryDate(int param0, long param1) {
-        sj.field_b.setTime(new Date(param1));
-        int var3 = sj.field_b.get(7);
-        int var4 = sj.field_b.get(5);
-        int var5 = sj.field_b.get(2);
+        KeyboardAndLeaderboardState.field_b.setTime(new Date(param1));
+        int var3 = KeyboardAndLeaderboardState.field_b.get(7);
+        int var4 = KeyboardAndLeaderboardState.field_b.get(5);
+        int var5 = KeyboardAndLeaderboardState.field_b.get(2);
         if (param0 > -8) {
           return (String) null;
         }
-        int var6 = sj.field_b.get(1);
-        int var7 = sj.field_b.get(11);
-        int var8 = sj.field_b.get(12);
-        int var9 = sj.field_b.get(13);
-        return ModalDialog.field_I[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + nf.field_b[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        int var6 = KeyboardAndLeaderboardState.field_b.get(1);
+        int var7 = KeyboardAndLeaderboardState.field_b.get(11);
+        int var8 = KeyboardAndLeaderboardState.field_b.get(12);
+        int var9 = KeyboardAndLeaderboardState.field_b.get(13);
+        return ModalDialog.field_I[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + AccountScreenAndDateResources.field_b[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     final static void serviceAudioOutputs(byte param0) {
         SoundPlaybackNode var1 = null;
         int var2 = Main.field_T;
         try {
-          wd.field_e.serviceOutput();
+          RankingAndAccountDialogSupport.field_e.serviceOutput();
           if (param0 != -84) {
             field_F = -57;
           }
           GameConnectionState.field_g.serviceOutput();
-          bi.field_d = bi.field_d - 1;
-          if (bi.field_d == 0) {
-            bi.field_d = 200;
+          AppletSettings.field_d = AppletSettings.field_d - 1;
+          if (AppletSettings.field_d == 0) {
+            AppletSettings.field_d = 200;
             var1 = (SoundPlaybackNode) (TooltipStyle.field_s.beginForward((byte) 74));
             while (var1 != null) {
               if (!var1.field_i.isLinked(125)) {

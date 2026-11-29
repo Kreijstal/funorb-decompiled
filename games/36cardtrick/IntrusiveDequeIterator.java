@@ -192,11 +192,11 @@ final class IntrusiveDequeIterator {
           throw new IllegalStateException();
         }
         int var1 = -14 % ((param0 + 25) / 60);
-        if (gg.field_b != ResizableModalDialog.field_P) {
+        if (RasterRestoreAndMusicSupport.field_b != ResizableModalDialog.field_P) {
           return null;
         }
         ResizableModalDialog.field_P = GuestPlayConfirmationForm.field_F;
-        return mh.field_a;
+        return AccountResponseAndChatArchive.field_a;
     }
 
     IntrusiveDequeIterator(IntrusiveDeque param0) {

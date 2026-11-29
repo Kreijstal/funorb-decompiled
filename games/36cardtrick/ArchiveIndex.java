@@ -273,7 +273,7 @@ final class ArchiveIndex {
             if (64 != param2.length) {
               throw new RuntimeException();
             }
-            this.field_v = ti.whirlpoolDigest(0, param0, param0.length, 0);
+            this.field_v = ScoreAndDisplayNameResources.whirlpoolDigest(0, param0, param0.length, 0);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_v[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();

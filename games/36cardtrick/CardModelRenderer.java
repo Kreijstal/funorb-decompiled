@@ -26,18 +26,18 @@ final class CardModelRenderer {
 
     final static void setCardFaceAppearance(int param0, int param1) {
         byte dupTemp$0 = 0;
-        ResizableModalDialog.field_O.field_l[oj.field_c] = (short)(param0 >> 1);
+        ResizableModalDialog.field_O.field_l[UsernameLoginAndArchiveState.field_c] = (short)(param0 >> 1);
         ResizableModalDialog.field_O.field_l[ArchiveSourceManager.field_d] = (short)(param0 >> 1);
         if (param1 == 24355) {
-          dupTemp$0 = 0 != bc.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : CheckboxRenderer.field_p;
+          dupTemp$0 = 0 != ScoreRowDecoder.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : CheckboxRenderer.field_p;
           ResizableModalDialog.field_O.field_O[ArchiveSourceManager.field_d] = dupTemp$0;
-          ResizableModalDialog.field_O.field_O[oj.field_c] = dupTemp$0;
+          ResizableModalDialog.field_O.field_O[UsernameLoginAndArchiveState.field_c] = dupTemp$0;
           return;
         }
         field_b = (String) null;
-        byte dupTemp$1 = 0 != bc.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : CheckboxRenderer.field_p;
+        byte dupTemp$1 = 0 != ScoreRowDecoder.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : CheckboxRenderer.field_p;
         ResizableModalDialog.field_O.field_O[ArchiveSourceManager.field_d] = dupTemp$1;
-        ResizableModalDialog.field_O.field_O[oj.field_c] = dupTemp$1;
+        ResizableModalDialog.field_O.field_O[UsernameLoginAndArchiveState.field_c] = dupTemp$1;
     }
 
     final static void initializeCardModel(byte param0, RgbSprite[] param1) {
@@ -94,7 +94,7 @@ final class CardModelRenderer {
           }
           PendingScoreSubmissions.field_a = var19.addFace(var7, var5, var9, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
           ArchiveSourceManager.field_d = var19.addFace(var4, var10, var6, (byte) 1, CheckboxRenderer.field_p, (short) 1, (short) 1);
-          oj.field_c = var19.addFace(var8, var10, var4, (byte) 1, CheckboxRenderer.field_p, (short) 1, (short) 1);
+          UsernameLoginAndArchiveState.field_c = var19.addFace(var8, var10, var4, (byte) 1, CheckboxRenderer.field_p, (short) 1, (short) 1);
           ResizableModalDialog.field_O = (SoftwareModelMesh) (var19.createModel(127, 65535, -1, 0, 0));
           ResizableModalDialog.field_O.field_h = LoginMethodPreference.widenUnsignedShortArray(-100, var19.field_d);
           ResizableModalDialog.field_O.field_u = LoginMethodPreference.widenUnsignedShortArray(-36, var19.field_B);

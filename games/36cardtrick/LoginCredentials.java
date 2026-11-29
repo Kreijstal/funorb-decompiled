@@ -9,14 +9,14 @@ abstract class LoginCredentials {
 
     abstract LoginCredentialType getCredentialType(byte param0);
 
-    final static LoginMethodPreference[] a(int param0) {
+    final static LoginMethodPreference[] getLoginMethodPreferences(int param0) {
         if (param0 != -21739) {
           field_a = 28L;
         }
-        return new LoginMethodPreference[]{IntHashTable.field_c, oj.field_e, bf.field_c};
+        return new LoginMethodPreference[]{IntHashTable.field_c, UsernameLoginAndArchiveState.field_e, FullscreenAndLoginResources.field_c};
     }
 
-    final static void b(int param0) {
+    final static void reopenLoginFormWithSavedName(int param0) {
         if (param0 > -76) {
           field_b = -43;
         }
@@ -61,7 +61,7 @@ abstract class LoginCredentials {
             break;
           }
           if (param0 != 116) {
-            LoginCredentials.b(-19);
+            LoginCredentials.reopenLoginFormWithSavedName(-19);
           }
           var4 = -var2_int + var3;
           if (var4 < 1) {

@@ -205,7 +205,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(-13453, var8);
             var11 = var18.getLineIndexForTextOffset(-13453, var9);
-            DefaultTextWidgetRenderer.a(param0.field_i + param2, param3 - (-param0.field_o - param0.field_h), param0.field_o + param3, (byte) 125, param2 + param0.field_i + param0.field_q);
+            DefaultTextWidgetRenderer.pushAndIntersectRasterClip(param0.field_i + param2, param3 - (-param0.field_o - param0.field_h), param0.field_o + param3, (byte) 125, param2 + param0.field_i + param0.field_q);
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_d[var12];
               if (var10 == var12) {
@@ -224,9 +224,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_20_0;
-              pj.field_a.drawTooltipBackgroundAlpha(this.field_o, 10066329, this.getUnalignedTextOriginX(param0, var14, param3, -3), param2 - (-param0.field_i - (this.field_m + param0.field_m) - var13.field_b), var13.field_c, var15 - var14, this.field_o >>> 24);
+              SharedUiTheme.field_a.drawTooltipBackgroundAlpha(this.field_o, 10066329, this.getUnalignedTextOriginX(param0, var14, param3, -3), param2 - (-param0.field_i - (this.field_m + param0.field_m) - var13.field_b), var13.field_c, var15 - var14, this.field_o >>> 24);
             }
-            gg.popRasterState(14756);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
             return;
           }
           return;
@@ -310,9 +310,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_7_3 = var8.field_c;
             }
             var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
-            DefaultTextWidgetRenderer.a(param2 + param4.field_i, param0 - (-param4.field_o - param4.field_h), param4.field_o + param0, (byte) 55, param2 + param4.field_i + param4.field_q);
-            pj.field_a.drawTooltipLine(var11, var10, var10, this.field_l, 0, var12);
-            gg.popRasterState(14756);
+            DefaultTextWidgetRenderer.pushAndIntersectRasterClip(param2 + param4.field_i, param0 - (-param4.field_o - param4.field_h), param4.field_o + param0, (byte) 55, param2 + param4.field_i + param4.field_q);
+            SharedUiTheme.field_a.drawTooltipLine(var11, var10, var10, this.field_l, 0, var12);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -399,7 +399,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = Main.field_T;
         try {
-          DefaultTextWidgetRenderer.a(param7.field_i + param5, param4 + (param7.field_o + param7.field_h), param4 + param7.field_o, (byte) 61, param5 - (-param7.field_i - param7.field_q));
+          DefaultTextWidgetRenderer.pushAndIntersectRasterClip(param7.field_i + param5, param4 + (param7.field_o + param7.field_h), param4 + param7.field_o, (byte) 61, param5 - (-param7.field_i - param7.field_q));
           var9_int = this.getTextAreaWidth(param7, 0);
           var10 = this.getTextAreaHeight(param7, -32260);
           if (param2 != 108) {
@@ -438,7 +438,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_c.drawString(this.resolveDisplayText(11, param7), this.getUnalignedTextOriginX(param7, param0, param4, param2 - 111), this.getUnalignedTextOriginY(param7, param2 ^ 22, param5, param1) + var11, param3, param6);
             }
           }
-          gg.popRasterState(14756);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -661,7 +661,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void pushAndIntersectRasterClip(int param0, int param1, int param2, byte param3, int param4) {
         if (param3 < 15) {
           DefaultTextWidgetRenderer.clearStaticReferences((byte) 49);
         }

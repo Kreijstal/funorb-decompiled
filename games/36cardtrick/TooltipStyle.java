@@ -125,7 +125,7 @@ final class TooltipStyle {
         if (param0 != 1) {
           TooltipStyle.openStartupArchive(38, 2);
         }
-        return lf.createResourceArchive(true, false, 1, param1, (byte) -70, false);
+        return ArchiveFactoryAndRenderBuffers.createResourceArchive(true, false, 1, param1, (byte) -70, false);
     }
 
     private final void drawSingleLineTooltip(int param0, String param1, int param2, byte param3) {
@@ -193,9 +193,9 @@ final class TooltipStyle {
           this.field_o = param1;
           this.field_f = 3;
           var4.field_o = 11711154;
-          var4.createStyleAtIndex((byte) -1, 0).setTextColor(15658734, (byte) 52).setFrameSprites(fb.a(18457, 8947848, 10066329, 7829367), true);
-          var4.createStyleAtIndex((byte) -1, 1).setFrameSprites(fb.a(18457, 11184810, 10066329, 13421772), true);
-          var4.createStyleAtIndex((byte) -1, 3).setFrameSprites(fb.a(18457, 8947848, 7829367, 10066329), true).setHorizontalOffset(1, (byte) -51).setVerticalOffset(1, -99);
+          var4.createStyleAtIndex((byte) -1, 0).setTextColor(15658734, (byte) 52).setFrameSprites(LeaderboardModeAndSpriteResources.createBeveledFrameSprites(18457, 8947848, 10066329, 7829367), true);
+          var4.createStyleAtIndex((byte) -1, 1).setFrameSprites(LeaderboardModeAndSpriteResources.createBeveledFrameSprites(18457, 11184810, 10066329, 13421772), true);
+          var4.createStyleAtIndex((byte) -1, 3).setFrameSprites(LeaderboardModeAndSpriteResources.createBeveledFrameSprites(18457, 8947848, 7829367, 10066329), true).setHorizontalOffset(1, (byte) -51).setVerticalOffset(1, -99);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -204,20 +204,20 @@ final class TooltipStyle {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.createStyleAtIndex((byte) -1, 4).a(true, (byte) -74).setFrameSprites(var5, true);
-          var4.createStyleAtIndex((byte) -1, 5).setFrameSprites(wf.a(0, 1, 0, 0, 65793), true).a(true, (byte) -104).setTextColor(-1, (byte) 73);
+          var4.createStyleAtIndex((byte) -1, 5).setFrameSprites(MusicVolumeAndNamedTextResources.a(0, 1, 0, 0, 65793), true).a(true, (byte) -104).setTextColor(-1, (byte) 73);
           this.field_i = (WidgetRenderer) ((Object) var4);
           var6 = new LayeredWidgetRenderer(var4, true);
           var6.field_i = 0;
           var7 = new LayeredWidgetRenderer(var4, true);
           var7.field_i = 0;
-          var7.setBackgroundSlicesForAllStyles(we.createSolidCenterNineSlice(102, 8947848), -120);
-          var7.createStyleAtIndex((byte) -1, 1).setFrameSprites(we.createSolidCenterNineSlice(param0 + 48, 11184810), true).setTextColor(2236962, (byte) 48);
+          var7.setBackgroundSlicesForAllStyles(AccountUiSupport.createSolidCenterNineSlice(102, 8947848), -120);
+          var7.createStyleAtIndex((byte) -1, 1).setFrameSprites(AccountUiSupport.createSolidCenterNineSlice(param0 + 48, 11184810), true).setTextColor(2236962, (byte) 48);
           this.field_m = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new DialRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkerSliderRenderer(param1, 16777215, param0, 125269879, 4473924, 3, 268435455);
           var8 = new LayeredWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -101);
-          var8.createStyleAtIndex((byte) -1, 0).setFrameSprites(fb.a(18457, 15658734, 7829367, 10066329), true).setTextColor(1118481, (byte) 68).setTextShadowColor(-1, (byte) -118);
+          var8.createStyleAtIndex((byte) -1, 0).setFrameSprites(LeaderboardModeAndSpriteResources.createBeveledFrameSprites(18457, 15658734, 7829367, 10066329), true).setTextColor(1118481, (byte) 68).setTextShadowColor(-1, (byte) -118);
           var8.createStyleAtIndex((byte) -1, 4).a(true, (byte) -93).setFrameSprites(var5, true);
           this.field_r = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
@@ -269,7 +269,7 @@ final class TooltipStyle {
         if (param0 != 92) {
           return (String) null;
         }
-        var6 = "(" + ni.field_d + " " + SectorCacheStore.field_f + " " + sb.field_a + ") " + WeightedCacheEntry.field_l;
+        var6 = "(" + LoginStatusAndMusicResources.field_d + " " + SectorCacheStore.field_f + " " + IncomingMessageAndDiscardPrompts.field_a + ") " + WeightedCacheEntry.field_l;
         var1 = var6;
         if (IncomingPacketState.field_a > 0) {
           var1 = var6 + ":";

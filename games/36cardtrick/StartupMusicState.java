@@ -15,8 +15,8 @@ final class StartupMusicState {
     }
 
     final static void a(int param0) {
-        e.a((byte) 112);
-        gh.a(param0, 31888);
+        FaceNormal.showLoadingProgressDialog((byte) 112);
+        PendingLeaderboardAcknowledgement.a(param0, 31888);
     }
 
     final static boolean hasStartupDelayElapsed(byte param0) {
@@ -63,7 +63,7 @@ final class StartupMusicState {
     }
 
     final static void a(int param0, int param1, NineSliceFrame param2, int param3, NineSliceFrame param4, int param5) {
-        e.field_i = param5;
+        FaceNormal.field_i = param5;
         SocketArchiveNetworkClient.field_o = param3;
         if (param1 != 4) {
           return;
@@ -71,7 +71,7 @@ final class StartupMusicState {
         try {
           OverlayFrameResources.field_b = param0;
           SpriteGeometry.field_m = param2;
-          wd.field_b = param4;
+          RankingAndAccountDialogSupport.field_b = param4;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "lc.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }

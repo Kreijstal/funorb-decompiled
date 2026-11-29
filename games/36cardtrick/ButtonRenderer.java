@@ -13,13 +13,13 @@ final class ButtonRenderer extends DefaultTextWidgetRenderer {
 
     final static void a(int param0, byte param1, int param2, int param3) {
         if (param1 < -86) {
-          wg.field_a = param0;
+          PlayerStatsRequestQueue.field_a = param0;
           ProgressMessageDialog.field_jb = param3;
           CommonUiResources.field_b = param2;
           return;
         }
         ButtonRenderer.a(118, (byte) 95, 42, -10);
-        wg.field_a = param0;
+        PlayerStatsRequestQueue.field_a = param0;
         ProgressMessageDialog.field_jb = param3;
         CommonUiResources.field_b = param2;
     }
@@ -85,7 +85,7 @@ final class ButtonRenderer extends DefaultTextWidgetRenderer {
         this.field_p = param0;
         this.field_c = QuickChatPhraseDefinition.field_p;
         this.field_q = param1;
-        this.field_r = eg.field_c;
+        this.field_r = ButtonSpritesAndOverlayState.field_c;
     }
 
     static {

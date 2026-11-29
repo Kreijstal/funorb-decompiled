@@ -77,7 +77,7 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static CoverageBitmapFont a(String param0, ResourceArchive param1, boolean param2, String param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadSpriteFontByName(String param0, ResourceArchive param1, boolean param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

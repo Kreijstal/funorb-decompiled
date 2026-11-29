@@ -166,9 +166,9 @@ final class DialogTransitionPhase {
         field_c = null;
     }
 
-    final static String a(int param0) {
+    final static String getLoginPasswordText(int param0) {
         if (ResizableModalDialog.field_P == AchievementNotification.field_g) {
-          return ri.field_b;
+          return PlayerNameAndInterfaceText.field_b;
         }
         if (param0 != -2) {
           return (String) null;
@@ -178,9 +178,9 @@ final class DialogTransitionPhase {
 
     final static void a(byte param0) {
         if (param0 != -11) {
-          DialogTransitionPhase.a(64);
+          DialogTransitionPhase.getLoginPasswordText(64);
         }
-        gh.a(4, 31888);
+        PendingLeaderboardAcknowledgement.a(4, 31888);
     }
 
     static {

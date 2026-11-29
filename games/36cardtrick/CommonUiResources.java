@@ -9,13 +9,13 @@ final class CommonUiResources {
 
     final static void showAccountProgressDialog(String param0, boolean param1, int param2) {
         try {
-          ij.field_g = param1;
+          AchievementQueueAndOverlayResources.field_g = param1;
           OutlinedTextWidgetRenderer.field_p = true;
           if (param2 != 16777215) {
             PcmStreamMixer var4 = (PcmStreamMixer) null;
             CommonUiResources.a((ResourceArchive) null, (PcmStreamMixer) null, -27, -28);
           }
-          Crc32Table.field_a = new ProgressMessageDialog(DialogAndTextResources.field_c, QuickChatPhraseDefinition.field_p, param0, DirectByteArrayStore.field_e, ij.field_g);
+          Crc32Table.field_a = new ProgressMessageDialog(DialogAndTextResources.field_c, QuickChatPhraseDefinition.field_p, param0, DirectByteArrayStore.field_e, AchievementQueueAndOverlayResources.field_g);
           DialogAndTextResources.field_c.showDialog(Crc32Table.field_a, (byte) -98);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
@@ -24,12 +24,12 @@ final class CommonUiResources {
 
     final static void a(ResourceArchive param0, PcmStreamMixer param1, int param2, int param3) {
         try {
-          IntrusiveNodeHashTable.field_b = SecondaryNodeDeque.a(22018) * param2 / 1000;
-          ArchiveNetworkClient.a(-114, param0);
+          IntrusiveNodeHashTable.field_b = SecondaryNodeDeque.getConfiguredTickRate(22018) * param2 / 1000;
+          ArchiveNetworkClient.loadStartupLogoJingle(-114, param0);
           LogoMeshResources.loadLogoMeshes(-16998, param0);
-          DiskArchiveRequest.a(param0, 0);
-          pf.initializeSpecularTable(260);
-          ri.a((byte) -124);
+          DiskArchiveRequest.loadStartupFinalFrameSlices(param0, 0);
+          PendingAchievementDataRequest.initializeSpecularTable(260);
+          PlayerNameAndInterfaceText.a((byte) -124);
           MarkerSliderWidget.field_F = param3 - IntrusiveNodeHashTable.field_b;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -56,20 +56,20 @@ final class CommonUiResources {
         int var9Lifetime1;
         try {
           RadialSelectorWidget.field_G = ValidationStatusIcon.loadSpriteStripByName("frame_top", param1, "commonui", -13244);
-          rc.field_k = ValidationStatusIcon.loadSpriteStripByName("frame_bottom", param1, "commonui", param3 + 11944);
-          PacketBuffer.field_k = DelegatingCanvas.a(param3 ^ 25118, "jagex_logo_grey", "commonui", param1);
-          eg.field_c = ValidationStatusIcon.loadSpriteStripByName("button", param1, "commonui", -13244);
-          gh.field_n = ProxyAuthenticationRequiredException.loadRgbSpritesByName("validation", "commonui", 0, param1);
-          me.field_c = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo12", param1));
-          ModalDialogHost.field_C = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14", param1));
-          QuickChatPhraseDefinition.field_p = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14bold", param1));
+          AchievementProgressRequest.field_k = ValidationStatusIcon.loadSpriteStripByName("frame_bottom", param1, "commonui", param3 + 11944);
+          PacketBuffer.field_k = DelegatingCanvas.loadRgbSpriteByName(param3 ^ 25118, "jagex_logo_grey", "commonui", param1);
+          ButtonSpritesAndOverlayState.field_c = ValidationStatusIcon.loadSpriteStripByName("button", param1, "commonui", -13244);
+          PendingLeaderboardAcknowledgement.field_n = ProxyAuthenticationRequiredException.loadRgbSpritesByName("validation", "commonui", 0, param1);
+          MenuThemeAndChatHistory.field_c = (BitmapFont) ((Object) NanoFrameTimer.loadSpriteFontByName("commonui", param2, false, "arezzo12", param1));
+          ModalDialogHost.field_C = (BitmapFont) ((Object) NanoFrameTimer.loadSpriteFontByName("commonui", param2, false, "arezzo14", param1));
+          QuickChatPhraseDefinition.field_p = (BitmapFont) ((Object) NanoFrameTimer.loadSpriteFontByName("commonui", param2, false, "arezzo14bold", param1));
           var17 = new RgbSprite(param0.getFileByName((byte) 7, "", "button.gif"), (java.awt.Component) ((Object) MarkerSliderRenderer.field_c));
           MenuSelectionState.loadIndexedSpriteByName("dropdown", param1, "commonui", 105);
           var5 = UiWidget.a("screen_options", "commonui", (byte) 98, param1);
-          ri.field_d = new IndexedSprite[4];
-          fb.field_b = new IndexedSprite[4];
+          PlayerNameAndInterfaceText.field_d = new IndexedSprite[4];
+          LeaderboardModeAndSpriteResources.field_b = new IndexedSprite[4];
           LinkButtonRenderer.field_d = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{LinkButtonRenderer.field_d, fb.field_b, ri.field_d};
+          var6 = new IndexedSprite[][]{LinkButtonRenderer.field_d, LeaderboardModeAndSpriteResources.field_b, PlayerNameAndInterfaceText.field_d};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -105,8 +105,8 @@ final class CommonUiResources {
           var12 = new RgbSprite(-(2 * var9Lifetime1) + var17.field_p, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          gg.popRasterState(14756);
-          eg.field_c = new RgbSprite[]{var15, var12, var11};
+          RasterRestoreAndMusicSupport.popRasterState(14756);
+          ButtonSpritesAndOverlayState.field_c = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

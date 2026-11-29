@@ -62,7 +62,7 @@ final class SampledMusicTrack {
               var4 = this.field_l.getSoundEffectByGroup(this.field_G[var3], -1703274388, this.field_t[var3]);
             }
             if (var4 != null) {
-              this.field_z[var3] = bc.bitwiseAnd(this.field_z[var3], 15);
+              this.field_z[var3] = ScoreRowDecoder.bitwiseAnd(this.field_z[var3], 15);
               this.field_D[var3] = var4;
             } else {
               var2 = 0;
@@ -131,13 +131,13 @@ final class SampledMusicTrack {
           for (var5 = 0; this.field_o > var5; var5++) {
             dupTemp$0 = var4 + param0.readUnsignedByte(18);
             var4 = dupTemp$0;
-            this.field_i[var5] = bc.bitwiseAnd(255, dupTemp$0);
+            this.field_i[var5] = ScoreRowDecoder.bitwiseAnd(255, dupTemp$0);
           }
           this.field_c = new int[256];
           this.field_s = new byte[256][];
           ArrayBlockSupport.fillInts(this.field_c, 0, 256, 64);
           for (var5Lifetime1 = 0; var5Lifetime1 < 256; var5Lifetime1++) {
-            this.field_s[var5Lifetime1] = sh.field_j;
+            this.field_s[var5Lifetime1] = LoginAndSoundState.field_j;
           }
           for (var5Lifetime2 = 0; var5Lifetime2 < this.field_d; var5Lifetime2++) {
             this.field_c[var5Lifetime2] = param0.readUnsignedByte(-101) + 1;
@@ -182,7 +182,7 @@ final class SampledMusicTrack {
               for (var8 = 0; var8 < 96; var8++) {
                 dupTemp$1 = var4Lifetime1 + param0.readUnsignedByte(98);
                 var4Lifetime1 = dupTemp$1;
-                this.field_n[var6Lifetime1][var8] = bc.bitwiseAnd(255, dupTemp$1) + var5Lifetime4;
+                this.field_n[var6Lifetime1][var8] = ScoreRowDecoder.bitwiseAnd(255, dupTemp$1) + var5Lifetime4;
               }
               this.field_k[var6Lifetime1] = param0.readUnsignedByte(-97);
               var8Lifetime1 = param0.readUnsignedByte(-128);
@@ -211,7 +211,7 @@ final class SampledMusicTrack {
               for (var11Lifetime1 = 0; var11Lifetime1 < var8Lifetime1; var11Lifetime1++) {
                 dupTemp$6 = var4Lifetime1Lifetime2 + param0.readUnsignedByte(99);
                 var4Lifetime1Lifetime2 = dupTemp$6;
-                this.field_B[var6Lifetime1][var11Lifetime1] = bc.bitwiseAnd(dupTemp$6, 255);
+                this.field_B[var6Lifetime1][var11Lifetime1] = ScoreRowDecoder.bitwiseAnd(dupTemp$6, 255);
               }
               var10Lifetime1 = 0;
               var4Lifetime1Lifetime3 = 0;
@@ -230,7 +230,7 @@ final class SampledMusicTrack {
               for (var11Lifetime3 = 0; var11Lifetime3 < var9; var11Lifetime3++) {
                 dupTemp$11 = var4Lifetime1Lifetime4 + param0.readUnsignedByte(51);
                 var4Lifetime1Lifetime4 = dupTemp$11;
-                this.field_g[var6Lifetime1][var11Lifetime3] = bc.bitwiseAnd(255, dupTemp$11);
+                this.field_g[var6Lifetime1][var11Lifetime3] = ScoreRowDecoder.bitwiseAnd(255, dupTemp$11);
               }
               this.field_J[var6Lifetime1] = param0.readUnsignedShort((byte) 72);
               for (var11Lifetime4 = 0; var11Lifetime4 < var7; var11Lifetime4++) {

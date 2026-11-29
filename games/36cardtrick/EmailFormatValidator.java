@@ -34,9 +34,9 @@ final class EmailFormatValidator extends TextFieldValidator {
         return 255 & param0;
     }
 
-    final static void a(byte param0, String param1) {
+    final static void showLoginProgressWithOptionalText(byte param0, String param1) {
         try {
-          we.setOptionalLoginText(-119, param1);
+          AccountUiSupport.setOptionalLoginText(-119, param1);
           if (param0 <= 54) {
             field_j = (BitPacketBuffer) null;
           }
@@ -46,12 +46,12 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final sg getValidationStatus(String param0, int param1) {
+    final ValidationResultCode getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        sg stackIn_7_0 = null;
-        sg stackIn_9_0 = null;
+        ValidationResultCode stackIn_7_0 = null;
+        ValidationResultCode stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -63,7 +63,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             field_j = (BitPacketBuffer) null;
           }
           if (var3_int != 0) {
-            stackIn_9_0 = ii.field_e;
+            stackIn_9_0 = ClientFocusAndValidationState.field_e;
             return stackIn_9_0;
           }
           stackIn_7_0 = ArchiveProvider.field_b;
@@ -94,7 +94,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             CardModelRenderer.field_a.freezeNormalProgressAnimation(true);
           }
           var1 = -127 / ((param0 - 12) / 41);
-          IntrusiveNodeHashTable.a((byte) 44);
+          IntrusiveNodeHashTable.resetTooltipState((byte) 44);
           return;
         }
         DialogAndTextResources.field_c.snapAndPruneDialogs(true);
@@ -102,7 +102,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           CardModelRenderer.field_a.freezeNormalProgressAnimation(true);
         }
         var1Lifetime1 = -127 / ((param0 - 12) / 41);
-        IntrusiveNodeHashTable.a((byte) 44);
+        IntrusiveNodeHashTable.resetTooltipState((byte) 44);
     }
 
     final String getValidationMessage(String param0, boolean param1) {

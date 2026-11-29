@@ -638,9 +638,9 @@ final class SoftwareModelMesh extends RenderableMesh {
                 break regionExit1;
               }
               if (param1 &&
-                this.isPointInTriangleBounds(ll.field_d + TriangleRasterizer.field_m, ClientProtocolPhase.field_a + TriangleRasterizer.field_g, field_k[var9], field_k[var10], field_k[var11], var12, var13, var14_int)) {
-                fieldTemp$13 = ra.field_c;
-                ra.field_c = ra.field_c + 1;
+                this.isPointInTriangleBounds(FullscreenAndAccountMessages.field_d + TriangleRasterizer.field_m, ClientProtocolPhase.field_a + TriangleRasterizer.field_g, field_k[var9], field_k[var10], field_k[var11], var12, var13, var14_int)) {
+                fieldTemp$13 = ClientRequestAndOverlayState.field_c;
+                ClientRequestAndOverlayState.field_c = ClientRequestAndOverlayState.field_c + 1;
                 RadialSelectorWidget.field_J[fieldTemp$13] = param2;
                 param1 = false;
               }
@@ -995,13 +995,13 @@ final class SoftwareModelMesh extends RenderableMesh {
         int var10;
         int var11;
         int var12;
-        dj var13;
+        VertexNormal var13;
         int var14;
         int var15;
         int var16;
         int[] var17;
-        e var18;
-        e var19;
+        FaceNormal var18;
+        FaceNormal var19;
         int[] var20;
         int var9Lifetime1;
         int var10Lifetime1;

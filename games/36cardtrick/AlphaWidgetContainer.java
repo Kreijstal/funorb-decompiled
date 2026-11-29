@@ -9,11 +9,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static String[] field_B;
     static int field_E;
 
-    final static void a(String param0, byte param1) {
-        System.out.println("Error: " + sb.replaceAllOccurrences(param0, "%0a", "\n", 127));
+    final static void printClientError(String param0, byte param1) {
+        System.out.println("Error: " + IncomingMessageAndDiscardPrompts.replaceAllOccurrences(param0, "%0a", "\n", 127));
         if (param1 < 105) {
           String var3 = (String) null;
-          AlphaWidgetContainer.a((String) null, (byte) 75);
+          AlphaWidgetContainer.printClientError((String) null, (byte) 75);
         }
     }
 
@@ -54,10 +54,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             return stackIn_3_0;
           }
           if (255 < var2_int) {
-            stackIn_7_0 = dj.field_f;
+            stackIn_7_0 = VertexNormal.field_f;
             return stackIn_7_0;
           }
-          var3 = rh.splitOnCharacter('.', param0, -68);
+          var3 = PendingAchievementAcknowledgement.splitOnCharacter('.', param0, -68);
           var4 = 17 % ((param1 + 44) / 33);
           if (2 > var3.length) {
             stackIn_11_0 = NanoFrameTimer.field_j;
@@ -66,7 +66,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var5 = var3;
           for (var6 = 0; var5.length > var6; var6++) {
             var7 = var5[var6];
-            var8 = sj.validateEmailDomainLabel(var7, (byte) 8);
+            var8 = KeyboardAndLeaderboardState.validateEmailDomainLabel(var7, (byte) 8);
             if (var8 != null) {
               stackIn_17_0 = var8;
               return stackIn_17_0;
@@ -121,7 +121,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         RgbSprite var6 = new RgbSprite(this.field_y.field_h, this.field_y.field_q);
         LeaderboardDataRequest.pushSpriteRasterTarget(-27, var6);
         this.field_y.drawWidget(0, 0, param2 + 0, param3);
-        gg.popRasterState(14756);
+        RasterRestoreAndMusicSupport.popRasterState(14756);
         var6.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_A);
     }
 

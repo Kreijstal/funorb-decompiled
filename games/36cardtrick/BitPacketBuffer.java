@@ -304,14 +304,14 @@ final class BitPacketBuffer extends PacketBuffer {
         while (var4 < param0) {
           incrementValue$0 = var3;
           var3++;
-          var5 = var5 + ((this.payload[incrementValue$0] & sg.field_g[var4]) << param0 - var4);
+          var5 = var5 + ((this.payload[incrementValue$0] & ValidationResultCode.field_g[var4]) << param0 - var4);
           param0 = param0 - var4;
           var4 = 8;
         }
         if (var4 != param0) {
-          var5 = var5 + (this.payload[var3] >> -param0 + var4 & sg.field_g[param0]);
+          var5 = var5 + (this.payload[var3] >> -param0 + var4 & ValidationResultCode.field_g[param0]);
         } else {
-          var5 = var5 + (this.payload[var3] & sg.field_g[var4]);
+          var5 = var5 + (this.payload[var3] & ValidationResultCode.field_g[var4]);
         }
         return var5;
     }

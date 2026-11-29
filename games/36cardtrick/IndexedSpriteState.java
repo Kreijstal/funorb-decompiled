@@ -108,26 +108,26 @@ abstract class IndexedSpriteState {
               var19 = param2 * var8 / (var8 + var9) + param3;
               var18 = param2 * var8 / (var8 + var9) + param3;
             }
-            SoftwareRasterizer.saveClip(kg.field_a);
+            SoftwareRasterizer.saveClip(AccountReplyAndRasterClipState.field_a);
             if (param0[0] != null) {
               SoftwareRasterizer.intersectClip(param5, param3, var16, var18);
               param0[0].draw(param5, param3);
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (null != param0[2]) {
               SoftwareRasterizer.intersectClip(var17, param3, var10, var18);
               param0[2].draw(var13, param3);
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (param0[6] != null) {
               SoftwareRasterizer.intersectClip(param5, var19, var16, var11);
               param0[6].draw(param5, var15);
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (param0[8] != null) {
               SoftwareRasterizer.intersectClip(var17, var19, var10, var11);
               param0[8].draw(var13, var15);
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (null != param0[1] &&
               0 != param0[1].field_l) {
@@ -135,7 +135,7 @@ abstract class IndexedSpriteState {
               for (var20 = var12; var20 < var13; var20 = var20 + param0[1].field_l) {
                 param0[1].draw(var20, param3);
               }
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (null != param0[7] &&
               param0[7].field_l != 0) {
@@ -143,7 +143,7 @@ abstract class IndexedSpriteState {
               for (var20Lifetime1 = var12; var13 > var20Lifetime1; var20Lifetime1 = var20Lifetime1 + param0[7].field_l) {
                 param0[7].draw(var20Lifetime1, var15);
               }
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (null != param0[3] &&
               param0[3].field_k != 0) {
@@ -151,7 +151,7 @@ abstract class IndexedSpriteState {
               for (var20Lifetime2 = var14; var15 > var20Lifetime2; var20Lifetime2 = var20Lifetime2 + param0[3].field_k) {
                 param0[3].draw(param5, var20Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (param0[5] != null &&
               0 != param0[5].field_k) {
@@ -159,7 +159,7 @@ abstract class IndexedSpriteState {
               for (var20Lifetime3 = var14; var15 > var20Lifetime3; var20Lifetime3 = var20Lifetime3 + param0[5].field_k) {
                 param0[5].draw(var13, var20Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             if (null != param0[4] &&
               param0[4].field_l != 0) {
@@ -172,7 +172,7 @@ abstract class IndexedSpriteState {
                   param0[4].draw(var21, var20Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(kg.field_a);
+              SoftwareRasterizer.restoreClip(AccountReplyAndRasterClipState.field_a);
             }
             return;
           }
@@ -224,12 +224,12 @@ abstract class IndexedSpriteState {
         try {
           try {
             var9 = MarkerSliderRenderer.field_c.getGraphics();
-            if (hk.field_a == null) {
-              hk.field_a = new java.awt.Font("Helvetica", 1, 13);
+            if (MeshMaterialAndFontResources.field_a == null) {
+              MeshMaterialAndFontResources.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param1) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, gg.field_d, AccountNameAvailabilityValidator.field_j);
+              var9.fillRect(0, 0, RasterRestoreAndMusicSupport.field_d, AccountNameAvailabilityValidator.field_j);
             }
             if (param3 == null) {
               param3 = new java.awt.Color(140, 17, 17);
@@ -245,14 +245,14 @@ abstract class IndexedSpriteState {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(2 + param0 * 3, 2, -(param0 * 3) + 300, 30);
-              var10.setFont(hk.field_a);
+              var10.setFont(MeshMaterialAndFontResources.field_a);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param4, (-(param4.length() * 6) + 304) / 2, 22);
-              var9.drawImage(CheckboxWidget.field_F, -152 + gg.field_d / 2, AccountNameAvailabilityValidator.field_j / 2 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(CheckboxWidget.field_F, -152 + RasterRestoreAndMusicSupport.field_d / 2, AccountNameAvailabilityValidator.field_j / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6_ref_Exception = (Exception) (Object) decompiledCaughtException;
-              var7 = gg.field_d / 2 - 152;
+              var7 = RasterRestoreAndMusicSupport.field_d / 2 - 152;
               var8 = AccountNameAvailabilityValidator.field_j / 2 - 18;
               var9.setColor(param3);
               var9.drawRect(var7, var8, 303, 33);
@@ -260,14 +260,14 @@ abstract class IndexedSpriteState {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, 1 + var8, 301, 31);
               var9.fillRect(3 * param0 + (var7 + 2), 2 + var8, 300 - 3 * param0, 30);
-              var9.setFont(hk.field_a);
+              var9.setFont(MeshMaterialAndFontResources.field_a);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param4, (-(param4.length() * 6) + 304) / 2 + var7, 22 + var8);
             }
             if (null != RichTextLayout.field_k) {
-              var9.setFont(hk.field_a);
+              var9.setFont(MeshMaterialAndFontResources.field_a);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(RichTextLayout.field_k, gg.field_d / 2 - 6 * RichTextLayout.field_k.length() / 2, AccountNameAvailabilityValidator.field_j / 2 - 26);
+              var9.drawString(RichTextLayout.field_k, RasterRestoreAndMusicSupport.field_d / 2 - 6 * RichTextLayout.field_k.length() / 2, AccountNameAvailabilityValidator.field_j / 2 - 26);
             }
             var6 = -29 % ((-48 - param2) / 46);
           } catch (java.lang.Exception decompiledCaughtParameter1) {

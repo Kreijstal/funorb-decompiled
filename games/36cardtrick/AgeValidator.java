@@ -47,7 +47,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
+    final static void sortRankingRange(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_23_0 = 0;
@@ -100,15 +100,15 @@ final class AgeValidator extends TextFieldValidator {
                 }
               }
             }
-            AgeValidator.a(param0, param1, var8, param3, param4, var9, 8192);
-            AgeValidator.a(var10, param1, param2, var8, param4, param5, param6);
+            AgeValidator.sortRankingRange(param0, param1, var8, param3, param4, var9, 8192);
+            AgeValidator.sortRankingRange(var10, param1, param2, var8, param4, param5, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param2; var7_intLifetime1 > param3; var7_intLifetime1--) {
             for (var8Lifetime1 = param3; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
               var9Lifetime1 = GameMenuScreen.field_c[var8Lifetime1];
               var10Lifetime1 = GameMenuScreen.field_c[1 + var8Lifetime1];
-              if (oa.a(-29680, var9Lifetime1, param4, var10Lifetime1)) {
+              if (AudioAndViewportState.rankingEntryPrecedes(-29680, var9Lifetime1, param4, var10Lifetime1)) {
                 GameMenuScreen.field_c[var8Lifetime1] = var10Lifetime1;
                 GameMenuScreen.field_c[1 + var8Lifetime1] = var9Lifetime1;
               }
@@ -126,15 +126,15 @@ final class AgeValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final sg getValidationStatus(String param0, int param1) {
+    final ValidationResultCode getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        sg stackIn_3_0 = null;
-        sg stackIn_6_0 = null;
-        sg stackIn_11_0 = null;
-        sg stackIn_13_0 = null;
+        ValidationResultCode stackIn_3_0 = null;
+        ValidationResultCode stackIn_6_0 = null;
+        ValidationResultCode stackIn_11_0 = null;
+        ValidationResultCode stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -146,14 +146,14 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = SpriteGeometry.a(false, var5);
+          var3_int = SpriteGeometry.parseSignedDecimalInt(false, var5);
           if (param1 > -58) {
-            stackIn_6_0 = (sg) null;
+            stackIn_6_0 = (ValidationResultCode) null;
             return stackIn_6_0;
           }
           if (var3_int > 0 &&
             var3_int <= 130) {
-            stackIn_13_0 = ii.field_e;
+            stackIn_13_0 = ClientFocusAndValidationState.field_e;
             return stackIn_13_0;
           }
           stackIn_11_0 = ArchiveProvider.field_b;

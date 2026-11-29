@@ -46,7 +46,7 @@ final class ArchiveLoadStep {
             return stackIn_2_0;
           }
           if (param1 > -54) {
-            ArchiveLoadStep.a((byte) 20);
+            ArchiveLoadStep.readLocalPlayerDisplayName((byte) 20);
           }
           if (param0.equals("I")) {
             stackIn_8_0 = Integer.TYPE;
@@ -92,12 +92,12 @@ final class ArchiveLoadStep {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readLocalPlayerDisplayName(byte param0) {
         if (param0 < 84) {
           return;
         }
-        ri.field_c = EmailFormatValidator.field_j.readString(false);
-        CharSequence var2 = (CharSequence) ((Object) ri.field_c);
+        PlayerNameAndInterfaceText.field_c = EmailFormatValidator.field_j.readString(false);
+        CharSequence var2 = (CharSequence) ((Object) PlayerNameAndInterfaceText.field_c);
         ContactListEntry.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var2);
     }
 

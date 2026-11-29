@@ -33,8 +33,8 @@ final class EmailLoginCredentials extends LoginCredentials {
         if (param0 != 22) {
           return;
         }
-        if (null != wd.field_e) {
-          wd.field_e.dispose();
+        if (null != RankingAndAccountDialogSupport.field_e) {
+          RankingAndAccountDialogSupport.field_e.dispose();
         }
         if (null != GameConnectionState.field_g) {
           GameConnectionState.field_g.dispose();

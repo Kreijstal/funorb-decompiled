@@ -23,7 +23,7 @@ final class LeaderboardResponseHandler {
         LeaderboardDataRequest var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        gh var5_ref_gh = null;
+        PendingLeaderboardAcknowledgement var5_ref_gh = null;
         int[] var6 = null;
         int var8 = 0;
         BitPacketBuffer var9 = null;
@@ -48,22 +48,22 @@ final class LeaderboardResponseHandler {
               var5 = var11.length << 2;
             }
             for (var7 = 0; var5 > var7; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(-126) << (bc.bitwiseAnd(var7, 3) << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(-126) << (ScoreRowDecoder.bitwiseAnd(var7, 3) << 8));
             }
             var4.unlink(106);
             return;
           }
           if (1 != var2) {
-            DebouncedFieldValidator.a((Throwable) null, (byte) 79, "LR1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
+            DebouncedFieldValidator.reportClientError((Throwable) null, (byte) 79, "LR1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
             GameConnectionCleanup.closeGameConnection((byte) -127);
             return;
           }
           var4_int = var9.readSignedSmart((byte) 59);
-          var5_ref_gh = (gh) (sj.field_a.beginForward((byte) 74));
+          var5_ref_gh = (PendingLeaderboardAcknowledgement) (KeyboardAndLeaderboardState.field_a.beginForward((byte) 74));
           while (var5_ref_gh != null) {
             if (var3 != var5_ref_gh.field_m ||
               var4_int != var5_ref_gh.field_l) {
-              var5_ref_gh = (gh) (sj.field_a.nextForward((byte) -106));
+              var5_ref_gh = (PendingLeaderboardAcknowledgement) (KeyboardAndLeaderboardState.field_a.nextForward((byte) -106));
               continue;
             }
             break;
@@ -90,7 +90,7 @@ final class LeaderboardResponseHandler {
         String stackIn_35_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (hi.a(param0, 0)) {
+          if (AppletUrlAndChatText.containsNonAsciiAlphanumeric(param0, 0)) {
             return false;
           }
           if (StartupMusicState.isRepeatedCharacterString((byte) -33, param0)) {

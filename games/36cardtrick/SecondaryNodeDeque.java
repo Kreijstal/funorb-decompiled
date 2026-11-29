@@ -44,7 +44,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final static int a(int param0) {
+    final static int getConfiguredTickRate(int param0) {
         if (param0 != 22018) {
           return 36;
         }

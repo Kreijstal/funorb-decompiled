@@ -27,7 +27,7 @@ final class IncomingPacketState {
             ProgressDialog.field_ab = AccountCreationResultPanel.joinCharSequences((byte) 92, new CharSequence[]{(CharSequence) ((Object) ProgressDialog.field_ab), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) TextHotspotBounds.field_l)});
           }
           Crc32Table.field_a.closeDialog(-93);
-          e.a((byte) 112);
+          FaceNormal.showLoadingProgressDialog((byte) 112);
           return;
         }
         field_b = (byte[][]) null;
@@ -45,7 +45,7 @@ final class IncomingPacketState {
             ProgressDialog.field_ab = AccountCreationResultPanel.joinCharSequences((byte) 92, new CharSequence[]{(CharSequence) ((Object) ProgressDialog.field_ab), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) TextHotspotBounds.field_l)});
           }
           Crc32Table.field_a.closeDialog(-93);
-          e.a((byte) 112);
+          FaceNormal.showLoadingProgressDialog((byte) 112);
         }
     }
 

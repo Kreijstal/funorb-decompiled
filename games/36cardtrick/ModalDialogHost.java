@@ -58,9 +58,9 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final static void i(int param0) {
-        gh.a(17, 31888);
+        PendingLeaderboardAcknowledgement.a(17, 31888);
         if (param0 <= 91) {
-          ModalDialogHost.j(50);
+          ModalDialogHost.resetAccountUiFlow(50);
         }
     }
 
@@ -122,7 +122,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, AccountNameValidationResult.field_g, kb.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, AccountNameValidationResult.field_g, DialogLayoutAndSpriteOffsets.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_D = new IntrusiveDeque();
     }
 
@@ -141,10 +141,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static void j(int param0) {
+    final static void resetAccountUiFlow(int param0) {
         OutlinedTextWidgetRenderer.field_p = false;
         DirectByteArrayStore.field_e = false;
-        gh.a(-1, 31888);
+        PendingLeaderboardAcknowledgement.a(-1, 31888);
         ResizableModalDialog.field_P = GuestPlayConfirmationForm.field_F;
         if (param0 != -23687) {
           field_A = (String) null;

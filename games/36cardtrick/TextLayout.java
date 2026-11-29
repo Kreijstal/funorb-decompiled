@@ -27,12 +27,12 @@ abstract class TextLayout {
         return 0;
     }
 
-    final static String a(int param0) {
+    final static String getStartupLoadingStatusText(int param0) {
         if (!(DequeWidgetContainer.field_A >= 2)) {
-          return ti.field_c;
+          return ScoreAndDisplayNameResources.field_c;
         }
         if (param0 != -1) {
-          TextLayout.a(30);
+          TextLayout.getStartupLoadingStatusText(30);
         }
         if (AccountNameValidationResult.field_a != null) {
           if (!AccountNameValidationResult.field_a.ensureIndexLoaded(4)) {
@@ -52,11 +52,11 @@ abstract class TextLayout {
         if (!ContactListEntry.field_db.tryLoadGroupByName(4, "commonui")) {
           return EmailValidationError.field_b + " - " + ContactListEntry.field_db.getGroupLoadPercentByName("commonui", 0) + "%";
         }
-        if (!sg.field_a.ensureIndexLoaded(4)) {
+        if (!ValidationResultCode.field_a.ensureIndexLoaded(4)) {
           return MarkerSliderRenderer.field_e;
         }
-        if (!sg.field_a.tryLoadAllGroups((byte) 88)) {
-          return SampledMusicTrack.field_w + " - " + sg.field_a.getArchiveLoadPercent(2) + "%";
+        if (!ValidationResultCode.field_a.tryLoadAllGroups((byte) 88)) {
+          return SampledMusicTrack.field_w + " - " + ValidationResultCode.field_a.getArchiveLoadPercent(2) + "%";
         }
         return GuestPlayConfirmationForm.field_H;
     }
@@ -125,7 +125,7 @@ abstract class TextLayout {
         return -1;
     }
 
-    public static void a(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         field_b = null;
         field_a = null;
         field_c = null;

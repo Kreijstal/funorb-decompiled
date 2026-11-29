@@ -57,7 +57,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadLocalizedClientText(byte param0, ResourceArchive param1) {
         RuntimeException stackIn_145_0 = null;
         StringBuilder stackIn_145_1 = null;
         String stackIn_146_2 = null;
@@ -107,170 +107,170 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         byte[] var2Lifetime40;
         try {
           DialogAndTextResources.field_a = param1;
-          var2 = wf.getNamedTextResource("achievements_names,0", -19073);
+          var2 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,0", -19073);
           if (null != var2) {
-            GzipInflater.field_b[0] = GzipInflater.a(var2, (byte) 109);
+            GzipInflater.field_b[0] = GzipInflater.decodeCp1252Bytes(var2, (byte) 109);
           }
-          var2Lifetime1 = wf.getNamedTextResource("achievements_names,1", -19073);
+          var2Lifetime1 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,1", -19073);
           if (var2Lifetime1 != null) {
-            GzipInflater.field_b[1] = GzipInflater.a(var2Lifetime1, (byte) 94);
+            GzipInflater.field_b[1] = GzipInflater.decodeCp1252Bytes(var2Lifetime1, (byte) 94);
           }
-          var2Lifetime2 = wf.getNamedTextResource("achievements_names,2", -19073);
+          var2Lifetime2 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,2", -19073);
           if (null != var2Lifetime2) {
-            GzipInflater.field_b[2] = GzipInflater.a(var2Lifetime2, (byte) 121);
+            GzipInflater.field_b[2] = GzipInflater.decodeCp1252Bytes(var2Lifetime2, (byte) 121);
           }
-          var2Lifetime3 = wf.getNamedTextResource("achievements_names,3", -19073);
+          var2Lifetime3 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,3", -19073);
           if (null != var2Lifetime3) {
-            GzipInflater.field_b[3] = GzipInflater.a(var2Lifetime3, (byte) 86);
+            GzipInflater.field_b[3] = GzipInflater.decodeCp1252Bytes(var2Lifetime3, (byte) 86);
           }
-          var2Lifetime4 = wf.getNamedTextResource("achievements_names,4", -19073);
+          var2Lifetime4 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,4", -19073);
           if (var2Lifetime4 != null) {
-            GzipInflater.field_b[4] = GzipInflater.a(var2Lifetime4, (byte) 97);
+            GzipInflater.field_b[4] = GzipInflater.decodeCp1252Bytes(var2Lifetime4, (byte) 97);
           }
-          var2Lifetime5 = wf.getNamedTextResource("achievements_names,5", -19073);
+          var2Lifetime5 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,5", -19073);
           if (null != var2Lifetime5) {
-            GzipInflater.field_b[5] = GzipInflater.a(var2Lifetime5, (byte) 82);
+            GzipInflater.field_b[5] = GzipInflater.decodeCp1252Bytes(var2Lifetime5, (byte) 82);
           }
-          var2Lifetime6 = wf.getNamedTextResource("achievements_names,6", -19073);
+          var2Lifetime6 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,6", -19073);
           if (null != var2Lifetime6) {
-            GzipInflater.field_b[6] = GzipInflater.a(var2Lifetime6, (byte) 93);
+            GzipInflater.field_b[6] = GzipInflater.decodeCp1252Bytes(var2Lifetime6, (byte) 93);
           }
-          var2Lifetime7 = wf.getNamedTextResource("achievements_names,7", -19073);
+          var2Lifetime7 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,7", -19073);
           if (null != var2Lifetime7) {
-            GzipInflater.field_b[7] = GzipInflater.a(var2Lifetime7, (byte) 89);
+            GzipInflater.field_b[7] = GzipInflater.decodeCp1252Bytes(var2Lifetime7, (byte) 89);
           }
-          var2Lifetime8 = wf.getNamedTextResource("achievements_names,8", -19073);
+          var2Lifetime8 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,8", -19073);
           if (var2Lifetime8 != null) {
-            GzipInflater.field_b[8] = GzipInflater.a(var2Lifetime8, (byte) 120);
+            GzipInflater.field_b[8] = GzipInflater.decodeCp1252Bytes(var2Lifetime8, (byte) 120);
           }
-          var2Lifetime9 = wf.getNamedTextResource("achievements_names,9", -19073);
+          var2Lifetime9 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,9", -19073);
           if (var2Lifetime9 != null) {
-            GzipInflater.field_b[9] = GzipInflater.a(var2Lifetime9, (byte) 83);
+            GzipInflater.field_b[9] = GzipInflater.decodeCp1252Bytes(var2Lifetime9, (byte) 83);
           }
-          var2Lifetime10 = wf.getNamedTextResource("achievements_names,10", -19073);
+          var2Lifetime10 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,10", -19073);
           if (var2Lifetime10 != null) {
-            GzipInflater.field_b[10] = GzipInflater.a(var2Lifetime10, (byte) 85);
+            GzipInflater.field_b[10] = GzipInflater.decodeCp1252Bytes(var2Lifetime10, (byte) 85);
           }
-          var2Lifetime11 = wf.getNamedTextResource("achievements_names,11", -19073);
+          var2Lifetime11 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,11", -19073);
           if (var2Lifetime11 != null) {
-            GzipInflater.field_b[11] = GzipInflater.a(var2Lifetime11, (byte) 86);
+            GzipInflater.field_b[11] = GzipInflater.decodeCp1252Bytes(var2Lifetime11, (byte) 86);
           }
-          var2Lifetime12 = wf.getNamedTextResource("achievements_names,12", -19073);
+          var2Lifetime12 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,12", -19073);
           if (var2Lifetime12 != null) {
-            GzipInflater.field_b[12] = GzipInflater.a(var2Lifetime12, (byte) 119);
+            GzipInflater.field_b[12] = GzipInflater.decodeCp1252Bytes(var2Lifetime12, (byte) 119);
           }
-          var2Lifetime13 = wf.getNamedTextResource("achievements_names,13", -19073);
+          var2Lifetime13 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,13", -19073);
           if (var2Lifetime13 != null) {
-            GzipInflater.field_b[13] = GzipInflater.a(var2Lifetime13, (byte) 82);
+            GzipInflater.field_b[13] = GzipInflater.decodeCp1252Bytes(var2Lifetime13, (byte) 82);
           }
-          var2Lifetime14 = wf.getNamedTextResource("achievements_names,14", -19073);
+          var2Lifetime14 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_names,14", -19073);
           if (null != var2Lifetime14) {
-            GzipInflater.field_b[14] = GzipInflater.a(var2Lifetime14, (byte) 107);
+            GzipInflater.field_b[14] = GzipInflater.decodeCp1252Bytes(var2Lifetime14, (byte) 107);
           }
-          var2Lifetime15 = wf.getNamedTextResource("achievements_crit,0", -19073);
+          var2Lifetime15 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,0", -19073);
           if (var2Lifetime15 != null) {
-            UiWidget.field_u[0] = GzipInflater.a(var2Lifetime15, (byte) 82);
+            UiWidget.field_u[0] = GzipInflater.decodeCp1252Bytes(var2Lifetime15, (byte) 82);
           }
-          var2Lifetime16 = wf.getNamedTextResource("achievements_crit,1", -19073);
+          var2Lifetime16 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,1", -19073);
           if (var2Lifetime16 != null) {
-            UiWidget.field_u[1] = GzipInflater.a(var2Lifetime16, (byte) 111);
+            UiWidget.field_u[1] = GzipInflater.decodeCp1252Bytes(var2Lifetime16, (byte) 111);
           }
-          var2Lifetime17 = wf.getNamedTextResource("achievements_crit,2", -19073);
+          var2Lifetime17 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,2", -19073);
           if (var2Lifetime17 != null) {
-            UiWidget.field_u[2] = GzipInflater.a(var2Lifetime17, (byte) 97);
+            UiWidget.field_u[2] = GzipInflater.decodeCp1252Bytes(var2Lifetime17, (byte) 97);
           }
-          var2Lifetime18 = wf.getNamedTextResource("achievements_crit,3", -19073);
+          var2Lifetime18 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,3", -19073);
           if (null != var2Lifetime18) {
-            UiWidget.field_u[3] = GzipInflater.a(var2Lifetime18, (byte) 90);
+            UiWidget.field_u[3] = GzipInflater.decodeCp1252Bytes(var2Lifetime18, (byte) 90);
           }
-          var2Lifetime19 = wf.getNamedTextResource("achievements_crit,4", -19073);
+          var2Lifetime19 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,4", -19073);
           if (null != var2Lifetime19) {
-            UiWidget.field_u[4] = GzipInflater.a(var2Lifetime19, (byte) 115);
+            UiWidget.field_u[4] = GzipInflater.decodeCp1252Bytes(var2Lifetime19, (byte) 115);
           }
-          var2Lifetime20 = wf.getNamedTextResource("achievements_crit,5", -19073);
+          var2Lifetime20 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,5", -19073);
           if (null != var2Lifetime20) {
-            UiWidget.field_u[5] = GzipInflater.a(var2Lifetime20, (byte) 111);
+            UiWidget.field_u[5] = GzipInflater.decodeCp1252Bytes(var2Lifetime20, (byte) 111);
           }
-          var2Lifetime21 = wf.getNamedTextResource("achievements_crit,6", -19073);
+          var2Lifetime21 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,6", -19073);
           if (null != var2Lifetime21) {
-            UiWidget.field_u[6] = GzipInflater.a(var2Lifetime21, (byte) 124);
+            UiWidget.field_u[6] = GzipInflater.decodeCp1252Bytes(var2Lifetime21, (byte) 124);
           }
-          var2Lifetime22 = wf.getNamedTextResource("achievements_crit,7", -19073);
+          var2Lifetime22 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,7", -19073);
           if (var2Lifetime22 != null) {
-            UiWidget.field_u[7] = GzipInflater.a(var2Lifetime22, (byte) 85);
+            UiWidget.field_u[7] = GzipInflater.decodeCp1252Bytes(var2Lifetime22, (byte) 85);
           }
           var3 = 56 % ((1 - param0) / 55);
-          var2Lifetime23 = wf.getNamedTextResource("achievements_crit,8", -19073);
+          var2Lifetime23 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,8", -19073);
           if (null != var2Lifetime23) {
-            UiWidget.field_u[8] = GzipInflater.a(var2Lifetime23, (byte) 84);
+            UiWidget.field_u[8] = GzipInflater.decodeCp1252Bytes(var2Lifetime23, (byte) 84);
           }
-          var2Lifetime24 = wf.getNamedTextResource("achievements_crit,9", -19073);
+          var2Lifetime24 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,9", -19073);
           if (null != var2Lifetime24) {
-            UiWidget.field_u[9] = GzipInflater.a(var2Lifetime24, (byte) 105);
+            UiWidget.field_u[9] = GzipInflater.decodeCp1252Bytes(var2Lifetime24, (byte) 105);
           }
-          var2Lifetime25 = wf.getNamedTextResource("achievements_crit,10", -19073);
+          var2Lifetime25 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,10", -19073);
           if (var2Lifetime25 != null) {
-            UiWidget.field_u[10] = GzipInflater.a(var2Lifetime25, (byte) 101);
+            UiWidget.field_u[10] = GzipInflater.decodeCp1252Bytes(var2Lifetime25, (byte) 101);
           }
-          var2Lifetime26 = wf.getNamedTextResource("achievements_crit,11", -19073);
+          var2Lifetime26 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,11", -19073);
           if (var2Lifetime26 != null) {
-            UiWidget.field_u[11] = GzipInflater.a(var2Lifetime26, (byte) 93);
+            UiWidget.field_u[11] = GzipInflater.decodeCp1252Bytes(var2Lifetime26, (byte) 93);
           }
-          var2Lifetime27 = wf.getNamedTextResource("achievements_crit,12", -19073);
+          var2Lifetime27 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,12", -19073);
           if (null != var2Lifetime27) {
-            UiWidget.field_u[12] = GzipInflater.a(var2Lifetime27, (byte) 91);
+            UiWidget.field_u[12] = GzipInflater.decodeCp1252Bytes(var2Lifetime27, (byte) 91);
           }
-          var2Lifetime28 = wf.getNamedTextResource("achievements_crit,13", -19073);
+          var2Lifetime28 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,13", -19073);
           if (var2Lifetime28 != null) {
-            UiWidget.field_u[13] = GzipInflater.a(var2Lifetime28, (byte) 79);
+            UiWidget.field_u[13] = GzipInflater.decodeCp1252Bytes(var2Lifetime28, (byte) 79);
           }
-          var2Lifetime29 = wf.getNamedTextResource("achievements_crit,14", -19073);
+          var2Lifetime29 = MusicVolumeAndNamedTextResources.getNamedTextResource("achievements_crit,14", -19073);
           if (var2Lifetime29 != null) {
-            UiWidget.field_u[14] = GzipInflater.a(var2Lifetime29, (byte) 126);
+            UiWidget.field_u[14] = GzipInflater.decodeCp1252Bytes(var2Lifetime29, (byte) 126);
           }
-          var2Lifetime30 = wf.getNamedTextResource("coins", -19073);
+          var2Lifetime30 = MusicVolumeAndNamedTextResources.getNamedTextResource("coins", -19073);
           if (var2Lifetime30 != null) {
-            GzipInflater.a(var2Lifetime30, (byte) 82);
+            GzipInflater.decodeCp1252Bytes(var2Lifetime30, (byte) 82);
           }
-          var2Lifetime31 = wf.getNamedTextResource("easy", -19073);
+          var2Lifetime31 = MusicVolumeAndNamedTextResources.getNamedTextResource("easy", -19073);
           if (var2Lifetime31 != null) {
-            AsyncUrlDownload.field_e = GzipInflater.a(var2Lifetime31, (byte) 127);
+            AsyncUrlDownload.field_e = GzipInflater.decodeCp1252Bytes(var2Lifetime31, (byte) 127);
           }
-          var2Lifetime32 = wf.getNamedTextResource("hard", -19073);
+          var2Lifetime32 = MusicVolumeAndNamedTextResources.getNamedTextResource("hard", -19073);
           if (var2Lifetime32 != null) {
-            sg.field_e = GzipInflater.a(var2Lifetime32, (byte) 117);
+            ValidationResultCode.field_e = GzipInflater.decodeCp1252Bytes(var2Lifetime32, (byte) 117);
           }
-          var2Lifetime33 = wf.getNamedTextResource("level", -19073);
+          var2Lifetime33 = MusicVolumeAndNamedTextResources.getNamedTextResource("level", -19073);
           if (null != var2Lifetime33) {
-            ChatMessage.field_j = GzipInflater.a(var2Lifetime33, (byte) 93);
+            ChatMessage.field_j = GzipInflater.decodeCp1252Bytes(var2Lifetime33, (byte) 93);
           }
-          var2Lifetime34 = wf.getNamedTextResource("misses", -19073);
+          var2Lifetime34 = MusicVolumeAndNamedTextResources.getNamedTextResource("misses", -19073);
           if (null != var2Lifetime34) {
-            GuestPlayConfirmationForm.field_D = GzipInflater.a(var2Lifetime34, (byte) 122);
+            GuestPlayConfirmationForm.field_D = GzipInflater.decodeCp1252Bytes(var2Lifetime34, (byte) 122);
           }
-          var2Lifetime35 = wf.getNamedTextResource("score", -19073);
+          var2Lifetime35 = MusicVolumeAndNamedTextResources.getNamedTextResource("score", -19073);
           if (var2Lifetime35 != null) {
-            ti.field_b = GzipInflater.a(var2Lifetime35, (byte) 109);
+            ScoreAndDisplayNameResources.field_b = GzipInflater.decodeCp1252Bytes(var2Lifetime35, (byte) 109);
           }
-          var2Lifetime36 = wf.getNamedTextResource("time", -19073);
+          var2Lifetime36 = MusicVolumeAndNamedTextResources.getNamedTextResource("time", -19073);
           if (null != var2Lifetime36) {
-            CachedArchiveSource.field_o = GzipInflater.a(var2Lifetime36, (byte) 103);
+            CachedArchiveSource.field_o = GzipInflater.decodeCp1252Bytes(var2Lifetime36, (byte) 103);
           }
-          var2Lifetime37 = wf.getNamedTextResource("instructions_text", -19073);
+          var2Lifetime37 = MusicVolumeAndNamedTextResources.getNamedTextResource("instructions_text", -19073);
           if (var2Lifetime37 != null) {
-            rc.field_n = GzipInflater.a(var2Lifetime37, (byte) 98);
+            AchievementProgressRequest.field_n = GzipInflater.decodeCp1252Bytes(var2Lifetime37, (byte) 98);
           }
-          var2Lifetime38 = wf.getNamedTextResource("login_create", -19073);
+          var2Lifetime38 = MusicVolumeAndNamedTextResources.getNamedTextResource("login_create", -19073);
           if (null != var2Lifetime38) {
-            WhirlpoolHasher.field_e = GzipInflater.a(var2Lifetime38, (byte) 117);
+            WhirlpoolHasher.field_e = GzipInflater.decodeCp1252Bytes(var2Lifetime38, (byte) 117);
           }
-          var2Lifetime39 = wf.getNamedTextResource("empty_string", -19073);
+          var2Lifetime39 = MusicVolumeAndNamedTextResources.getNamedTextResource("empty_string", -19073);
           if (var2Lifetime39 != null) {
-            Main.field_y = GzipInflater.a(var2Lifetime39, (byte) 87);
+            Main.field_y = GzipInflater.decodeCp1252Bytes(var2Lifetime39, (byte) 87);
           }
-          var2Lifetime40 = wf.getNamedTextResource("fps_label", -19073);
+          var2Lifetime40 = MusicVolumeAndNamedTextResources.getNamedTextResource("fps_label", -19073);
           if (null != var2Lifetime40) {
-            SecondaryLinkDeque.field_f = GzipInflater.a(var2Lifetime40, (byte) 78);
+            SecondaryLinkDeque.field_f = GzipInflater.decodeCp1252Bytes(var2Lifetime40, (byte) 78);
           }
           DialogAndTextResources.field_a = null;
           return;
@@ -322,7 +322,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4 == 2147483647) {
-            stackIn_4_0 = lf.createResourceArchive(param0, param3, param2, param1, (byte) -70, false);
+            stackIn_4_0 = ArchiveFactoryAndRenderBuffers.createResourceArchive(param0, param3, param2, param1, (byte) -70, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = (ResourceArchive) null;
@@ -334,7 +334,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         field_A = null;
         field_D = null;
         if (param0 <= 11) {
@@ -371,7 +371,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           this.field_x = param5;
           if (param5 == 1) {
             this.field_C = -param0 + (param2 - this.field_o);
-            sh.field_i = this;
+            LoginAndSoundState.field_i = this;
             this.field_G = -this.field_i + (param6 - param1);
           }
           return true;
@@ -408,8 +408,8 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_y instanceof InteractiveWidget) ||
             ((InteractiveWidget) (this.field_y)).field_B) &&
             this.field_x == 1) {
-            var5_int = -this.field_C + eg.field_b - param1;
-            var6 = ij.field_e + (-this.field_G - param0);
+            var5_int = -this.field_C + ButtonSpritesAndOverlayState.field_b - param1;
+            var6 = AchievementQueueAndOverlayResources.field_e + (-this.field_G - param0);
             if (var5_int != this.field_o ||
               var6 != this.field_i) {
               this.field_i = var6;

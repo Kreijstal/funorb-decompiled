@@ -16,7 +16,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             IntrusiveDequeIterator.field_a = 0;
             OutlinedTextWidgetRenderer.field_s = -1;
             QuickChatPhraseDefinition.field_s = -1;
-            oa.field_d = true;
+            AudioAndViewportState.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ag.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -24,9 +24,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     }
 
     final static boolean b(int param0) {
-        ve.field_e = true;
+        StartupFlagsAndSoundState.field_e = true;
         if (param0 < -81) {
-          PlayerStatsRequest.field_j = id.correctedCurrentTimeMillis(62) + 15000L;
+          PlayerStatsRequest.field_j = ClientClockAndStartupResources.correctedCurrentTimeMillis(62) + 15000L;
           return SecondaryLinkDeque.field_e == 11 ? true : false;
         }
         return true;
@@ -64,7 +64,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (DropTargetWidgetContainer.field_B != null) {
             IntrusiveDequeIterator.field_a = 0;
             GzipInflater.field_a = 0;
-            oa.field_d = true;
+            AudioAndViewportState.field_d = true;
             var2_int = param0.getModifiers();
             if ((16 & var2_int) == 0) {
             }
@@ -118,7 +118,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             IntrusiveDequeIterator.field_a = 0;
             OutlinedTextWidgetRenderer.field_s = param0.getX();
             QuickChatPhraseDefinition.field_s = param0.getY();
-            oa.field_d = true;
+            AudioAndViewportState.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ag.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -135,9 +135,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (DropTargetWidgetContainer.field_B != null) {
             IntrusiveDequeIterator.field_a = 0;
-            nl.field_d = param0.getX();
+            PointerAndMeshState.field_d = param0.getX();
             FrameTimer.field_b = param0.getY();
-            id.correctedCurrentTimeMillis(39);
+            ClientClockAndStartupResources.correctedCurrentTimeMillis(39);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               LogoMeshResources.field_b = 2;
               GzipInflater.field_a = 2;
@@ -148,7 +148,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             var2_int = param0.getModifiers();
             if ((var2_int & 4) == 0) {
             }
-            oa.field_d = true;
+            AudioAndViewportState.field_d = true;
             if ((16 & var2_int) != 0) {
             }
             if ((8 & var2_int) != 0) {
@@ -176,7 +176,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    public static void a(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         field_c = null;
         field_b = null;
         field_g = null;
@@ -201,7 +201,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             IntrusiveDequeIterator.field_a = 0;
             OutlinedTextWidgetRenderer.field_s = param0.getX();
             QuickChatPhraseDefinition.field_s = param0.getY();
-            oa.field_d = true;
+            AudioAndViewportState.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ag.mouseMoved(" + (param0 != null ? "{...}" : "null") + ')');
@@ -247,7 +247,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           IntrusiveDequeIterator.field_a = 0;
           OutlinedTextWidgetRenderer.field_s = param0.getX();
           QuickChatPhraseDefinition.field_s = param0.getY();
-          oa.field_d = true;
+          AudioAndViewportState.field_d = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -30,7 +30,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
           }
           try {
             if (IterableNodeHashTable.field_c == 0) {
-              ArchiveIndex.field_a = bi.field_b.requestDirectSocket(IncomingPacketState.field_c, (byte) -122, LoginPanel.field_O);
+              ArchiveIndex.field_a = AppletSettings.field_b.requestDirectSocket(IncomingPacketState.field_c, (byte) -122, LoginPanel.field_O);
               IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
             }
             if (param0 <= 58) {
@@ -46,18 +46,18 @@ final class DelayedIncomingPacket extends IntrusiveNode {
               }
             }
             if (2 == IterableNodeHashTable.field_c) {
-              StrongCacheEntry.field_r = new BufferedSocket((java.net.Socket) (ArchiveIndex.field_a.result), bi.field_b);
+              StrongCacheEntry.field_r = new BufferedSocket((java.net.Socket) (ArchiveIndex.field_a.result), AppletSettings.field_b);
               var2 = new PacketBuffer(13);
-              nf.a(var2, false, ClientProtocolPhase.field_c, RasterStateSnapshot.field_l, pf.field_h);
+              AccountScreenAndDateResources.a(var2, false, ClientProtocolPhase.field_c, RasterStateSnapshot.field_l, PendingAchievementDataRequest.field_h);
               var2.writeByte(-9469, 15);
-              var2.writeInt(-246, oj.field_d);
+              var2.writeInt(-246, UsernameLoginAndArchiveState.field_d);
               StrongCacheEntry.field_r.queueWrite(0, (byte) -89, 13, var2.payload);
               IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
-              StartupMusicState.field_b = id.correctedCurrentTimeMillis(70) + 30000L;
+              StartupMusicState.field_b = ClientClockAndStartupResources.correctedCurrentTimeMillis(70) + 30000L;
             }
             if (IterableNodeHashTable.field_c == 3) {
               if (StrongCacheEntry.field_r.availableBytes(-108) <= 0) {
-                if (id.correctedCurrentTimeMillis(120) > StartupMusicState.field_b) {
+                if (ClientClockAndStartupResources.correctedCurrentTimeMillis(120) > StartupMusicState.field_b) {
                   stackIn_29_0 = ClientExceptionFactory.recordArchiveConnectionFailure(2, -2);
                   return stackIn_29_0;
                 }
@@ -73,7 +73,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             if (4 != IterableNodeHashTable.field_c) {
               return -1;
             }
-            RichTextWidget.field_H.attachSocket(StrongCacheEntry.field_r, ii.field_d, false);
+            RichTextWidget.field_H.attachSocket(StrongCacheEntry.field_r, ClientFocusAndValidationState.field_d, false);
             ArchiveIndex.field_a = null;
             StrongCacheEntry.field_r = null;
             IterableNodeHashTable.field_c = 0;

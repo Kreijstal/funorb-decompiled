@@ -62,7 +62,7 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var15 = ti.whirlpoolDigest(5, var10.payload, var10.position - var13.length - 5, 0);
+        var15 = ScoreAndDisplayNameResources.whirlpoolDigest(5, var10.payload, var10.position - var13.length - 5, 0);
         for (var7 = 0; var7 < 64; var7++) {
           if (var5[1 + var7] != var15[var7]) {
             throw new RuntimeException();
@@ -149,7 +149,7 @@ final class ArchiveSourceManager {
               if (param0 != -3124) {
                 ArchiveSourceManager.clearStaticReferences(false);
               }
-              stackIn_13_0 = ij.field_i;
+              stackIn_13_0 = AchievementQueueAndOverlayResources.field_i;
               return stackIn_13_0;
             }
             var4 = param1.charAt(var3);
@@ -210,15 +210,15 @@ final class ArchiveSourceManager {
         field_c = null;
     }
 
-    final static void a(PlatformTaskDispatcher param0, int param1, int param2, String param3, int param4, byte param5, int param6, int param7, int param8) {
+    final static void initializeArchiveNetwork(PlatformTaskDispatcher param0, int param1, int param2, String param3, int param4, byte param5, int param6, int param7, int param8) {
         try {
           ClientProtocolPhase.field_c = param4;
           IncomingPacketState.field_c = param3;
           RasterStateSnapshot.field_l = param2;
-          bi.field_b = param0;
-          oj.field_d = param1;
+          AppletSettings.field_b = param0;
+          UsernameLoginAndArchiveState.field_d = param1;
           LoginPanel.field_O = param8;
-          pf.field_h = param6;
+          PendingAchievementDataRequest.field_h = param6;
           StandardContentDialog.field_kb = param7;
           if (param5 > -52) {
             ArchiveSourceManager.clearStaticReferences(true);

@@ -44,7 +44,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, int param4) {
         if (this.field_ub) {
-          nf.a(false, (byte) -2, true);
+          AccountScreenAndDateResources.a(false, (byte) -2, true);
           return;
         }
         try {
@@ -113,10 +113,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             }
             if (3 != param0.statusCode) {
               if (param0.statusCode == 6) {
-                var5.addActionButton(jh.field_a, 9, -14);
+                var5.addActionButton(LoginMessagesAndChatCount.field_a, 9, -14);
               }
             } else {
-              var5.addActionButton(sk.field_a, 7, -14);
+              var5.addActionButton(LogoMeshAndViewportState.field_a, 7, -14);
             }
           }
           this.replaceContent(var5, (byte) 92);
@@ -154,7 +154,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
-        pk.detachKeyboardListeners((byte) -107, (java.awt.Component) ((Object) param0));
+        LeaderboardSubmissionAndLabels.detachKeyboardListeners((byte) -107, (java.awt.Component) ((Object) param0));
         ArchiveIndex.detachMouseListeners((java.awt.Component) ((Object) param0), 0);
         if (param1 >= -52) {
           return;
@@ -202,7 +202,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final static QuickChatDynamicCommand[] getQuickChatDynamicCommands(int param0) {
         int var1 = 5 / ((param0 - 40) / 58);
-        return new QuickChatDynamicCommand[]{HighscoreRequest.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, kg.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, nf.field_d, DraggableWidgetContainer.field_A, rc.field_g, MenuSelectionState.field_a, ra.field_a, ChatMessage.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
+        return new QuickChatDynamicCommand[]{HighscoreRequest.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, AccountReplyAndRasterClipState.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, AccountScreenAndDateResources.field_d, DraggableWidgetContainer.field_A, AchievementProgressRequest.field_g, MenuSelectionState.field_a, ClientRequestAndOverlayState.field_a, ChatMessage.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
     }
 
     final static int a(int param0, int param1, IsaacRandom param2) {
@@ -219,7 +219,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param0 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (StripedProgressWidget.a(param0, (byte) -128)) {
+          if (StripedProgressWidget.hasAtMostOneSetBit(param0, (byte) -128)) {
             stackIn_6_0 = (int)((long)param0 * ((long)param2.nextInt(-1427) & 4294967295L) >> 32);
             return stackIn_6_0;
           }
@@ -227,7 +227,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           do {
             var4 = param2.nextInt(-1427);
           } while (var4 >= var3_int);
-          stackIn_11_0 = sk.positiveModulo(124, param0, var4);
+          stackIn_11_0 = LogoMeshAndViewportState.positiveModulo(124, param0, var4);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

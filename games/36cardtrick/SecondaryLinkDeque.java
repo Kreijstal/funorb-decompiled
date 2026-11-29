@@ -45,7 +45,7 @@ final class SecondaryLinkDeque {
             var7 = param0[1].field_l;
             param0[0].draw(param3, param4);
             param0[2].draw(param1 + param3 - var6, param4);
-            SoftwareRasterizer.saveClip(sg.field_c);
+            SoftwareRasterizer.saveClip(ValidationResultCode.field_c);
             SoftwareRasterizer.intersectClip(var5_int + param3, param4, -var6 + param1 + param3, param4 + param0[1].field_k);
             if (param2 != -94) {
               return;
@@ -55,7 +55,7 @@ final class SecondaryLinkDeque {
             for (param3 = var8; var9 > param3; param3 = param3 + var7) {
               param0[1].draw(param3, param4);
             }
-            SoftwareRasterizer.restoreClip(sg.field_c);
+            SoftwareRasterizer.restoreClip(ValidationResultCode.field_c);
             return;
           }
           return;

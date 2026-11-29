@@ -8,8 +8,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static PacketBuffer field_b;
 
     final static IndexedSprite takeFirstDecodedIndexedSprite(int param0) {
-        IndexedSprite var1 = new IndexedSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[0], FullscreenNoticeType.field_b[param0], NetworkArchiveRequest.field_q[0], hb.field_a[0], EmailFormatValidator.field_k[0], ImageProducerRasterBuffer.field_i);
-        rh.clearDecodedSpriteData(-123);
+        IndexedSprite var1 = new IndexedSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, DialogLayoutAndSpriteOffsets.field_c[0], FullscreenNoticeType.field_b[param0], NetworkArchiveRequest.field_q[0], MenuTransitionAndSpriteState.field_a[0], EmailFormatValidator.field_k[0], ImageProducerRasterBuffer.field_i);
+        PendingAchievementAcknowledgement.clearDecodedSpriteData(-123);
         return var1;
     }
 
@@ -85,7 +85,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    public static void a(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         if (param0 != 0) {
           ProxyAuthenticationRequiredException.takeFirstDecodedIndexedSprite(123);
           field_a = null;

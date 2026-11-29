@@ -24,7 +24,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_o instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_o)).getFieldValidator(-53);
             if (var3 != null) {
-              if (var3.getValidationStatus(true) == ii.field_e &&
+              if (var3.getValidationStatus(true) == ClientFocusAndValidationState.field_e &&
                 !param0.equals(this.field_o.field_r)) {
                 stackIn_7_0 = OutlinedTextWidgetRenderer.field_r;
                 return stackIn_7_0;
@@ -76,11 +76,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final sg getValidationStatus(String param0, int param1) {
+    final ValidationResultCode getValidationStatus(String param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        sg stackIn_7_0 = null;
-        sg stackIn_11_0 = null;
+        ValidationResultCode stackIn_7_0 = null;
+        ValidationResultCode stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -92,7 +92,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_o instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_o)).getFieldValidator(116);
             if (var3 != null &&
-              var3.getValidationStatus(true) != ii.field_e) {
+              var3.getValidationStatus(true) != ClientFocusAndValidationState.field_e) {
               stackIn_7_0 = ArchiveProvider.field_b;
               return stackIn_7_0;
             }
@@ -100,7 +100,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param0.equals(this.field_o.field_r)) {
             stackIn_11_0 = ArchiveProvider.field_b;
           } else {
-            stackIn_11_0 = ii.field_e;
+            stackIn_11_0 = ClientFocusAndValidationState.field_e;
           }
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

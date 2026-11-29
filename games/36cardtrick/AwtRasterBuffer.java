@@ -23,7 +23,7 @@ abstract class AwtRasterBuffer {
 
     abstract void initialize(java.awt.Component param0, int param1, byte param2, int param3);
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointCosine(int param0, int param1) {
         int var2 = -73 / ((param0 + 36) / 39);
         param1 = param1 & 8191;
         if (param1 >= 4096) {

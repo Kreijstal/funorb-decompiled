@@ -47,12 +47,12 @@ abstract class ByteArrayStore {
         try {
           DialogAndTextResources.field_c.processPointerInput((byte) -116, Bzip2State.field_E, MouseWheelInput.field_a, true);
           DialogAndTextResources.field_c.advanceDialogs(-2054);
-          while (GzipInflater.b((byte) -114)) {
+          while (GzipInflater.pollKeyboardEvent((byte) -114)) {
             DialogAndTextResources.field_c.processKeyInput(ReflectionCheckRequest.field_n, 34, MarkerSliderRenderer.field_d);
           }
           if (FullscreenNoticeType.field_a != -1) {
             var1_int = FullscreenNoticeType.field_a;
-            gh.a(-1, 31888);
+            PendingLeaderboardAcknowledgement.a(-1, 31888);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
@@ -113,10 +113,10 @@ abstract class ByteArrayStore {
             ByteArrayStore.handlePlayerStatsResponse(-72);
           }
           var2 = var14.readUnsignedByte(param0 ^ 28154);
-          var3 = (PlayerStatsRequest) (wg.field_b.beginForward((byte) 74));
+          var3 = (PlayerStatsRequest) (PlayerStatsRequestQueue.field_b.beginForward((byte) 74));
           while (var3 != null) {
             if (var3.field_k != var2) {
-              var3 = (PlayerStatsRequest) (wg.field_b.nextForward((byte) -115));
+              var3 = (PlayerStatsRequest) (PlayerStatsRequestQueue.field_b.nextForward((byte) -115));
               continue;
             }
             break;
@@ -127,18 +127,18 @@ abstract class ByteArrayStore {
           }
           var4 = var14.readUnsignedByte(64);
           if (0 != var4) {
-            PendingScoreSubmission.field_i[0] = ri.field_c;
+            PendingScoreSubmission.field_i[0] = PlayerNameAndInterfaceText.field_c;
             var5 = var3.field_h;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               PendingScoreSubmission.field_i[var6_int] = var14.readString(false);
             }
-            wd.prepareRankingWorkingArrays((byte) 36, var5, var4);
+            RankingAndAccountDialogSupport.prepareRankingWorkingArrays((byte) 36, var5, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              bc.readPackedScoreRow(false, var14);
+              ScoreRowDecoder.readPackedScoreRow(false, var14);
               if (var6_intLifetime1 == 0) {
-                SocketArchiveNetworkClient.recordRankingRow(sa.field_a, nl.field_b, TextFieldValidator.field_h, -23576, var6_intLifetime1, Crc32Table.field_c);
+                SocketArchiveNetworkClient.recordRankingRow(KeyQueueAndRankingState.field_a, PointerAndMeshState.field_b, TextFieldValidator.field_h, -23576, var6_intLifetime1, Crc32Table.field_c);
               } else {
-                SocketArchiveNetworkClient.recordRankingRow(sa.field_a, nl.field_b, TextFieldValidator.field_h, param0 ^ 12691, var6_intLifetime1, Crc32Table.field_c);
+                SocketArchiveNetworkClient.recordRankingRow(KeyQueueAndRankingState.field_a, PointerAndMeshState.field_b, TextFieldValidator.field_h, param0 ^ 12691, var6_intLifetime1, Crc32Table.field_c);
               }
             }
             AsyncUrlDownload.sortAndLimitScoreRows(-23243, var5);
@@ -153,9 +153,9 @@ abstract class ByteArrayStore {
               var18[0][4 * var10] = ConfirmedEmailAvailabilityValidator.field_n[var11];
               var18[0][1 + var10 * 4] = ProxySocketConnector.field_h[var11];
               var18[0][2 + 4 * var10] = TextLayout.field_b[var11];
-              var18[0][var10 * 4 + 3] = ij.field_c[var11];
-              if (rc.isLocalPlayerName(true, PendingScoreSubmission.field_i[var11]) &&
-                ij.field_c[var11] + ProxySocketConnector.field_h[var11] + TextLayout.field_b[var11] == 0) {
+              var18[0][var10 * 4 + 3] = AchievementQueueAndOverlayResources.field_c[var11];
+              if (AchievementProgressRequest.isLocalPlayerName(true, PendingScoreSubmission.field_i[var11]) &&
+                AchievementQueueAndOverlayResources.field_c[var11] + ProxySocketConnector.field_h[var11] + TextLayout.field_b[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -171,9 +171,9 @@ abstract class ByteArrayStore {
               var18[1][var13 * 4] = ConfirmedEmailAvailabilityValidator.field_n[var11Lifetime1];
               var18[1][1 + 4 * var13] = ProxySocketConnector.field_h[var11Lifetime1];
               var18[1][2 + 4 * var13] = TextLayout.field_b[var11Lifetime1];
-              var18[1][4 * var13 + 3] = ij.field_c[var11Lifetime1];
-              if (rc.isLocalPlayerName(true, PendingScoreSubmission.field_i[var11Lifetime1]) &&
-                ProxySocketConnector.field_h[var11Lifetime1] - (-TextLayout.field_b[var11Lifetime1] - ij.field_c[var11Lifetime1]) == 0) {
+              var18[1][4 * var13 + 3] = AchievementQueueAndOverlayResources.field_c[var11Lifetime1];
+              if (AchievementProgressRequest.isLocalPlayerName(true, PendingScoreSubmission.field_i[var11Lifetime1]) &&
+                ProxySocketConnector.field_h[var11Lifetime1] - (-TextLayout.field_b[var11Lifetime1] - AchievementQueueAndOverlayResources.field_c[var11Lifetime1]) == 0) {
                 var6[1][var13] = null;
                 var13--;
               }

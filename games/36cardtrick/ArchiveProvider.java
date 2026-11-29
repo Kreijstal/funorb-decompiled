@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveProvider {
-    static sg field_b;
+    static ValidationResultCode field_b;
     static int[] field_a;
     private static String field_z;
 
@@ -25,6 +25,6 @@ abstract class ArchiveProvider {
     static {
         field_z = "pe.A(";
         field_a = new int[8192];
-        field_b = new sg();
+        field_b = new ValidationResultCode();
     }
 }

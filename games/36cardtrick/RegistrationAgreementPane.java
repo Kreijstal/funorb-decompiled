@@ -72,8 +72,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var4 = new DefaultTextWidgetRenderer(ModalDialogHost.field_C, 0, 0, 0, 0, 16777215, -1, 3, 0, ModalDialogHost.field_C.field_s, -1, 2147483647, true);
           this.field_D = new RichTextWidget(var7, var4);
           this.field_D.field_n = "";
-          this.field_D.setHotspotTooltip(ni.field_b, (byte) 126, 0);
-          this.field_D.setHotspotTooltip(ni.field_b, (byte) 98, 1);
+          this.field_D.setHotspotTooltip(LoginStatusAndMusicResources.field_b, (byte) 126, 0);
+          this.field_D.setHotspotTooltip(LoginStatusAndMusicResources.field_b, (byte) 98, 1);
           this.field_D.field_k = (WidgetEventListener) (this);
           this.field_D.field_h = -40 + this.field_h;
           this.field_D.setTextBounds(96, -40 + this.field_h, 26, var3);
@@ -108,14 +108,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           RuntimeException var2_ref2 = null;
           var8 = Main.field_T;
           try {
-            if (rc.field_m) {
+            if (AchievementProgressRequest.field_m) {
               return true;
             }
             try {
               var2 = "tuhstatbut";
               var4 = 75 / ((-12 - param1) / 46);
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", -12151, param0));
-              var5 = rh.splitOnCharacter(';', var3, -44);
+              var5 = PendingAchievementAcknowledgement.splitOnCharacter(';', var3, -44);
               for (var6 = 0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&
@@ -206,17 +206,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             this.onTextHotspotActivated(-56, -104, (byte) -34, (RichTextWidget) null);
           }
           if (param1 == 0) {
-            DualLinkNode.a(param2 - 26, "terms.ws");
+            DualLinkNode.queuePolicyPageNavigation(param2 - 26, "terms.ws");
             return;
           }
           if (param1 == 1) {
-            DualLinkNode.a(param2 ^ 26, "privacy.ws");
+            DualLinkNode.queuePolicyPageNavigation(param2 ^ 26, "privacy.ws");
             return;
           }
           if (param1 != 2) {
             return;
           }
-          DualLinkNode.a(0, "conduct.ws");
+          DualLinkNode.queuePolicyPageNavigation(0, "conduct.ws");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -14,7 +14,7 @@ final class SectorCacheStore {
     static EmailValidationError field_b;
     static String field_e;
 
-    final static void a(boolean param0) {
+    final static void initializeMenuLabels(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -29,11 +29,11 @@ final class SectorCacheStore {
           IntrusiveDeque.field_c[0] = GuestPlayConfirmationForm.field_J;
           IntrusiveDeque.field_c[5] = field_e;
           IntrusiveDeque.field_c[15] = HighscorePlayerEntry.field_g;
-          IntrusiveDeque.field_c[12] = ii.field_f;
+          IntrusiveDeque.field_c[12] = ClientFocusAndValidationState.field_f;
           IntrusiveDeque.field_c[9] = field_a;
           IntrusiveDeque.field_c[13] = WhirlpoolHasher.field_e;
-          IntrusiveDeque.field_c[1] = sg.field_e;
-          IntrusiveDeque.field_c[14] = gg.field_c;
+          IntrusiveDeque.field_c[1] = ValidationResultCode.field_e;
+          IntrusiveDeque.field_c[14] = RasterRestoreAndMusicSupport.field_c;
           IntrusiveDeque.field_c[16] = ProxySocketConnector.field_f;
           IntrusiveDeque.field_c[17] = CheckboxRenderer.field_b;
           IntrusiveDeque.field_c[10] = StrongCacheEntry.field_m;
@@ -41,10 +41,10 @@ final class SectorCacheStore {
             return;
           }
           IntrusiveDeque.field_c[2] = AsyncUrlDownload.field_e;
-          IntrusiveDeque.field_c[4] = lf.field_d;
+          IntrusiveDeque.field_c[4] = ArchiveFactoryAndRenderBuffers.field_d;
           IntrusiveDeque.field_c[11] = Main.field_y;
           IntrusiveDeque.field_c[8] = WeightedObjectCache.field_b;
-          IntrusiveDeque.field_c[7] = id.field_f;
+          IntrusiveDeque.field_c[7] = ClientClockAndStartupResources.field_f;
           IntrusiveDeque.field_c[6] = AlphaWidgetContainer.field_D;
           IntrusiveDeque.field_c[20] = AccountRequestText.field_d[2];
           IntrusiveDeque.field_c[19] = AccountRequestText.field_d[1];
@@ -109,16 +109,16 @@ final class SectorCacheStore {
         int var3 = Main.field_T;
         IndexedSprite[] var1 = new IndexedSprite[SpriteTextureProvider.field_c];
         for (var2 = 0; var2 < SpriteTextureProvider.field_c; var2++) {
-          var1[var2] = new IndexedSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], EmailFormatValidator.field_k[var2], ImageProducerRasterBuffer.field_i);
+          var1[var2] = new IndexedSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, DialogLayoutAndSpriteOffsets.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], MenuTransitionAndSpriteState.field_a[var2], EmailFormatValidator.field_k[var2], ImageProducerRasterBuffer.field_i);
         }
-        rh.clearDecodedSpriteData(param0 ^ -3343315);
+        PendingAchievementAcknowledgement.clearDecodedSpriteData(param0 ^ -3343315);
         if (param0 != 3343272) {
           return (IndexedSprite[]) null;
         }
         return var1;
     }
 
-    final static byte[] a(String param0, byte param1) {
+    final static byte[] getNamedClientTextBytes(String param0, byte param1) {
         RuntimeException var2 = null;
         String var3 = null;
         byte[] stackIn_3_0 = null;
@@ -129,7 +129,7 @@ final class SectorCacheStore {
         try {
           if (param1 != -127) {
             var3 = (String) null;
-            SectorCacheStore.a((String) null, (byte) 7);
+            SectorCacheStore.getNamedClientTextBytes((String) null, (byte) 7);
           }
           stackIn_3_0 = FrameTimer.field_d.getFileByName((byte) 7, param0, "");
           return stackIn_3_0;
@@ -184,13 +184,13 @@ final class SectorCacheStore {
                 return (byte[]) (stackIn_3_0);
               }
               this.field_g.seek((long)(param1 * 6), 79);
-              this.field_g.readFully((byte) -118, fb.field_e, 0, 6);
+              this.field_g.readFully((byte) -118, LeaderboardModeAndSpriteResources.field_e, 0, 6);
               if (param0 != 19) {
                 stackIn_7_0 = (byte[]) null;
                 return stackIn_7_0;
               }
-              var4_int = (255 & fb.field_e[2]) + (((fb.field_e[0] & 255) << 16) + (fb.field_e[1] << 8 & 65280));
-              var5 = (255 & fb.field_e[5]) + ((255 & fb.field_e[3]) << 16) + ((255 & fb.field_e[4]) << 8);
+              var4_int = (255 & LeaderboardModeAndSpriteResources.field_e[2]) + (((LeaderboardModeAndSpriteResources.field_e[0] & 255) << 16) + (LeaderboardModeAndSpriteResources.field_e[1] << 8 & 65280));
+              var5 = (255 & LeaderboardModeAndSpriteResources.field_e[5]) + ((255 & LeaderboardModeAndSpriteResources.field_e[3]) << 16) + ((255 & LeaderboardModeAndSpriteResources.field_e[4]) << 8);
               if (var4_int < 0) {
                 return null;
               }
@@ -219,21 +219,21 @@ final class SectorCacheStore {
                   if (var9 > 512) {
                     var9 = 512;
                   }
-                  this.field_d.readFully((byte) -118, fb.field_e, 0, var14 + var9);
-                  var12 = ((fb.field_e[4] & 255) << 16) + ((255 & fb.field_e[5]) << 8) + (fb.field_e[6] & 255);
-                  var11 = (fb.field_e[2] << 8 & 65280) + (fb.field_e[3] & 255);
-                  var13 = fb.field_e[7] & 255;
-                  var10 = (fb.field_e[1] & 255) + ((255 & fb.field_e[0]) << 8);
+                  this.field_d.readFully((byte) -118, LeaderboardModeAndSpriteResources.field_e, 0, var14 + var9);
+                  var12 = ((LeaderboardModeAndSpriteResources.field_e[4] & 255) << 16) + ((255 & LeaderboardModeAndSpriteResources.field_e[5]) << 8) + (LeaderboardModeAndSpriteResources.field_e[6] & 255);
+                  var11 = (LeaderboardModeAndSpriteResources.field_e[2] << 8 & 65280) + (LeaderboardModeAndSpriteResources.field_e[3] & 255);
+                  var13 = LeaderboardModeAndSpriteResources.field_e[7] & 255;
+                  var10 = (LeaderboardModeAndSpriteResources.field_e[1] & 255) + ((255 & LeaderboardModeAndSpriteResources.field_e[0]) << 8);
                 } else {
                   var14 = 10;
                   if (var9 > 510) {
                     var9 = 510;
                   }
-                  this.field_d.readFully((byte) -118, fb.field_e, 0, var9 + var14);
-                  var10 = (255 & fb.field_e[3]) + ((fb.field_e[0] & 255) << 24) - (-((fb.field_e[1] & 255) << 16) - (65280 & fb.field_e[2] << 8));
-                  var13 = fb.field_e[9] & 255;
-                  var12 = (16711680 & fb.field_e[6] << 16) + ((fb.field_e[7] << 8 & 65280) + (fb.field_e[8] & 255));
-                  var11 = (255 & fb.field_e[5]) + (65280 & fb.field_e[4] << 8);
+                  this.field_d.readFully((byte) -118, LeaderboardModeAndSpriteResources.field_e, 0, var9 + var14);
+                  var10 = (255 & LeaderboardModeAndSpriteResources.field_e[3]) + ((LeaderboardModeAndSpriteResources.field_e[0] & 255) << 24) - (-((LeaderboardModeAndSpriteResources.field_e[1] & 255) << 16) - (65280 & LeaderboardModeAndSpriteResources.field_e[2] << 8));
+                  var13 = LeaderboardModeAndSpriteResources.field_e[9] & 255;
+                  var12 = (16711680 & LeaderboardModeAndSpriteResources.field_e[6] << 16) + ((LeaderboardModeAndSpriteResources.field_e[7] << 8 & 65280) + (LeaderboardModeAndSpriteResources.field_e[8] & 255));
+                  var11 = (255 & LeaderboardModeAndSpriteResources.field_e[5]) + (65280 & LeaderboardModeAndSpriteResources.field_e[4] << 8);
                 }
                 if (var10 != param1) {
                   return null;
@@ -257,7 +257,7 @@ final class SectorCacheStore {
                 for (var16 = var14; var15 > var16; var16++) {
                   incrementValue$2 = var7;
                   var7++;
-                  var6[incrementValue$2] = fb.field_e[var16];
+                  var6[incrementValue$2] = LeaderboardModeAndSpriteResources.field_e[var16];
                 }
               }
               stackIn_54_0 = var6;
@@ -334,8 +334,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_g.seek((long)(param2 * 6), -65);
-                  this.field_g.readFully((byte) -118, fb.field_e, 0, 6);
-                  var7_int = (fb.field_e[3] << 16 & 16711680) + ((255 & fb.field_e[4]) << 8) + (255 & fb.field_e[5]);
+                  this.field_g.readFully((byte) -118, LeaderboardModeAndSpriteResources.field_e, 0, 6);
+                  var7_int = (LeaderboardModeAndSpriteResources.field_e[3] << 16 & 16711680) + ((255 & LeaderboardModeAndSpriteResources.field_e[4]) << 8) + (255 & LeaderboardModeAndSpriteResources.field_e[5]);
                   if (var7_int <= 0 ||
                     !((long)var7_int <= this.field_d.length((byte) -95) / 520L)) {
                     return false;
@@ -346,14 +346,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                fb.field_e[2] = (byte)param3;
-                fb.field_e[5] = (byte)var7_int;
-                fb.field_e[1] = (byte)(param3 >> 8);
-                fb.field_e[0] = (byte)(param3 >> 16);
-                fb.field_e[3] = (byte)(var7_int >> 16);
-                fb.field_e[4] = (byte)(var7_int >> 8);
+                LeaderboardModeAndSpriteResources.field_e[2] = (byte)param3;
+                LeaderboardModeAndSpriteResources.field_e[5] = (byte)var7_int;
+                LeaderboardModeAndSpriteResources.field_e[1] = (byte)(param3 >> 8);
+                LeaderboardModeAndSpriteResources.field_e[0] = (byte)(param3 >> 16);
+                LeaderboardModeAndSpriteResources.field_e[3] = (byte)(var7_int >> 16);
+                LeaderboardModeAndSpriteResources.field_e[4] = (byte)(var7_int >> 8);
                 this.field_g.seek((long)(6 * param2), -76);
-                this.field_g.write(fb.field_e, 0, 6, -1);
+                this.field_g.write(LeaderboardModeAndSpriteResources.field_e, 0, 6, -1);
                 if (param4 != 2) {
                   return false;
                 }
@@ -367,7 +367,7 @@ final class SectorCacheStore {
                       this.field_d.seek((long)(var7_int * 520), -98);
                       if (param2 > 65535) {
                         try {
-                          this.field_d.readFully((byte) -118, fb.field_e, 0, 10);
+                          this.field_d.readFully((byte) -118, LeaderboardModeAndSpriteResources.field_e, 0, 10);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -377,13 +377,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var10 = (16711680 & fb.field_e[6] << 16) + (fb.field_e[7] << 8 & 65280) + (fb.field_e[8] & 255);
-                        var13 = 255 & fb.field_e[9];
-                        var12 = (fb.field_e[5] & 255) + ((fb.field_e[4] & 255) << 8);
-                        var11 = ((255 & fb.field_e[1]) << 16) + ((255 & fb.field_e[0]) << 24) - (-(fb.field_e[2] << 8 & 65280) - (fb.field_e[3] & 255));
+                        var10 = (16711680 & LeaderboardModeAndSpriteResources.field_e[6] << 16) + (LeaderboardModeAndSpriteResources.field_e[7] << 8 & 65280) + (LeaderboardModeAndSpriteResources.field_e[8] & 255);
+                        var13 = 255 & LeaderboardModeAndSpriteResources.field_e[9];
+                        var12 = (LeaderboardModeAndSpriteResources.field_e[5] & 255) + ((LeaderboardModeAndSpriteResources.field_e[4] & 255) << 8);
+                        var11 = ((255 & LeaderboardModeAndSpriteResources.field_e[1]) << 16) + ((255 & LeaderboardModeAndSpriteResources.field_e[0]) << 24) - (-(LeaderboardModeAndSpriteResources.field_e[2] << 8 & 65280) - (LeaderboardModeAndSpriteResources.field_e[3] & 255));
                       } else {
                         try {
-                          this.field_d.readFully((byte) -118, fb.field_e, 0, 8);
+                          this.field_d.readFully((byte) -118, LeaderboardModeAndSpriteResources.field_e, 0, 8);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -393,10 +393,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var11 = ((255 & fb.field_e[0]) << 8) + (fb.field_e[1] & 255);
-                        var12 = ((255 & fb.field_e[2]) << 8) + (255 & fb.field_e[3]);
-                        var13 = fb.field_e[7] & 255;
-                        var10 = (fb.field_e[6] & 255) + ((fb.field_e[5] << 8 & 65280) + (16711680 & fb.field_e[4] << 16));
+                        var11 = ((255 & LeaderboardModeAndSpriteResources.field_e[0]) << 8) + (LeaderboardModeAndSpriteResources.field_e[1] & 255);
+                        var12 = ((255 & LeaderboardModeAndSpriteResources.field_e[2]) << 8) + (255 & LeaderboardModeAndSpriteResources.field_e[3]);
+                        var13 = LeaderboardModeAndSpriteResources.field_e[7] & 255;
+                        var10 = (LeaderboardModeAndSpriteResources.field_e[6] & 255) + ((LeaderboardModeAndSpriteResources.field_e[5] << 8 & 65280) + (16711680 & LeaderboardModeAndSpriteResources.field_e[4] << 16));
                       }
                       if ((var11 == param2 &&
                         var12 == var9 &&
@@ -423,16 +423,16 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (65535 >= param2) {
-                      fb.field_e[4] = (byte)(var10 >> 16);
-                      fb.field_e[5] = (byte)(var10 >> 8);
-                      fb.field_e[3] = (byte)var9;
-                      fb.field_e[6] = (byte)var10;
-                      fb.field_e[7] = (byte)this.field_c;
-                      fb.field_e[1] = (byte)param2;
-                      fb.field_e[0] = (byte)(param2 >> 8);
-                      fb.field_e[2] = (byte)(var9 >> 8);
+                      LeaderboardModeAndSpriteResources.field_e[4] = (byte)(var10 >> 16);
+                      LeaderboardModeAndSpriteResources.field_e[5] = (byte)(var10 >> 8);
+                      LeaderboardModeAndSpriteResources.field_e[3] = (byte)var9;
+                      LeaderboardModeAndSpriteResources.field_e[6] = (byte)var10;
+                      LeaderboardModeAndSpriteResources.field_e[7] = (byte)this.field_c;
+                      LeaderboardModeAndSpriteResources.field_e[1] = (byte)param2;
+                      LeaderboardModeAndSpriteResources.field_e[0] = (byte)(param2 >> 8);
+                      LeaderboardModeAndSpriteResources.field_e[2] = (byte)(var9 >> 8);
                       this.field_d.seek((long)(520 * var7_int), 23);
-                      this.field_d.write(fb.field_e, 0, 8, param4 ^ -3);
+                      this.field_d.write(LeaderboardModeAndSpriteResources.field_e, 0, 8, param4 ^ -3);
                       var11 = param3 - var8;
                       if (var11 > 512) {
                         var11 = 512;
@@ -440,18 +440,18 @@ final class SectorCacheStore {
                       this.field_d.write(param1, var8, var11, -1);
                       var8 = var8 + var11;
                     } else {
-                      fb.field_e[5] = (byte)var9;
-                      fb.field_e[2] = (byte)(param2 >> 8);
-                      fb.field_e[9] = (byte)this.field_c;
-                      fb.field_e[3] = (byte)param2;
-                      fb.field_e[1] = (byte)(param2 >> 16);
-                      fb.field_e[4] = (byte)(var9 >> 8);
-                      fb.field_e[8] = (byte)var10;
-                      fb.field_e[7] = (byte)(var10 >> 8);
-                      fb.field_e[6] = (byte)(var10 >> 16);
-                      fb.field_e[0] = (byte)(param2 >> 24);
+                      LeaderboardModeAndSpriteResources.field_e[5] = (byte)var9;
+                      LeaderboardModeAndSpriteResources.field_e[2] = (byte)(param2 >> 8);
+                      LeaderboardModeAndSpriteResources.field_e[9] = (byte)this.field_c;
+                      LeaderboardModeAndSpriteResources.field_e[3] = (byte)param2;
+                      LeaderboardModeAndSpriteResources.field_e[1] = (byte)(param2 >> 16);
+                      LeaderboardModeAndSpriteResources.field_e[4] = (byte)(var9 >> 8);
+                      LeaderboardModeAndSpriteResources.field_e[8] = (byte)var10;
+                      LeaderboardModeAndSpriteResources.field_e[7] = (byte)(var10 >> 8);
+                      LeaderboardModeAndSpriteResources.field_e[6] = (byte)(var10 >> 16);
+                      LeaderboardModeAndSpriteResources.field_e[0] = (byte)(param2 >> 24);
                       this.field_d.seek((long)(var7_int * 520), 108);
-                      this.field_d.write(fb.field_e, 0, 10, -1);
+                      this.field_d.write(LeaderboardModeAndSpriteResources.field_e, 0, 10, -1);
                       var11 = param3 - var8;
                       if (var11 > 510) {
                         var11 = 510;

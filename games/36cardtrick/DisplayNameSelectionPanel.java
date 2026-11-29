@@ -137,10 +137,10 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(me.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, ModalDialogHost.field_C.field_s, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(MenuThemeAndChatHistory.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, ModalDialogHost.field_C.field_s, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(DialogMessagePane.field_F, var1, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(HighscorePlayerEntry.field_g, (WidgetEventListener) null);
-        this.field_H = new InteractiveWidget(cj.field_m, (WidgetEventListener) null);
+        this.field_H = new InteractiveWidget(AccountUiResourceNode.field_m, (WidgetEventListener) null);
         this.field_E.field_n = GameMenuScreen.field_h;
         this.field_E.setFieldValidator((byte) 68, new AccountNameAvailabilityValidator(this.field_E));
         this.field_F.field_B = false;
@@ -153,7 +153,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         int var5 = 200;
         var3 += 50;
         this.addChild(var2, (byte) 118);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_E, pk.field_c, var3, 35, TextLayout.field_a, 170));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_E, LeaderboardSubmissionAndLabels.field_c, var3, 35, TextLayout.field_a, 170));
         this.field_F.setBounds(40, var3, var5, -var5 + 496 >> 1, true);
         this.field_H.setBounds(40, var3 + 15, 60, var4 + 3, true);
         this.field_H.field_k = (WidgetEventListener) (this);
@@ -222,18 +222,18 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           String var3 = (String) null;
           this.onNameSuggestionSelected((String) null, true);
           if (this.canSubmitDisplayName((byte) 68)) {
-            EmailFormatValidator.a((byte) 68, this.field_E.field_r);
+            EmailFormatValidator.showLoginProgressWithOptionalText((byte) 68, this.field_E.field_r);
             return;
           }
           return;
         }
         if (this.canSubmitDisplayName((byte) 68)) {
-          EmailFormatValidator.a((byte) 68, this.field_E.field_r);
+          EmailFormatValidator.showLoginProgressWithOptionalText((byte) 68, this.field_E.field_r);
           return;
         }
     }
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, int param2) {
+    final static java.net.URL applySessionOverridesToUrl(java.applet.Applet param0, java.net.URL param1, int param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_2_0 = null;
@@ -252,9 +252,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return stackIn_2_0;
           }
           var3 = null;
-          if (ni.field_a != null &&
-            !ni.field_a.equals(param0.getParameter("settings"))) {
-            var3 = ni.field_a;
+          if (LoginStatusAndMusicResources.field_a != null &&
+            !LoginStatusAndMusicResources.field_a.equals(param0.getParameter("settings"))) {
+            var3 = LoginStatusAndMusicResources.field_a;
             var4 = var3;
             var4Lifetime2 = var3;
           }
@@ -263,7 +263,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             !ImageProducerRasterBuffer.field_l.equals(param0.getParameter("session"))) {
             var4Lifetime1 = ImageProducerRasterBuffer.field_l;
           }
-          stackIn_11_0 = hi.rewriteAppletUrlContext((String) (var3), param1, (String) (var4Lifetime1), -1, 353);
+          stackIn_11_0 = AppletUrlAndChatText.rewriteAppletUrlContext((String) (var3), param1, (String) (var4Lifetime1), -1, 353);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -331,7 +331,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        sg var4 = null;
+        ValidationResultCode var4 = null;
         boolean stackIn_10_0 = false;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -346,7 +346,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return false;
           }
           var4 = var3.getValidationStatus(true);
-          stackIn_10_0 = (ii.field_e == var4);
+          stackIn_10_0 = (ClientFocusAndValidationState.field_e == var4);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -133,14 +133,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param1 != 0) {
             if (param1 == 1) {
-              DualLinkNode.a(0, "privacy.ws");
+              DualLinkNode.queuePolicyPageNavigation(0, "privacy.ws");
             } else {
               if (param1 == 2) {
-                DualLinkNode.a(0, "conduct.ws");
+                DualLinkNode.queuePolicyPageNavigation(0, "conduct.ws");
               }
             }
           } else {
-            DualLinkNode.a(0, "terms.ws");
+            DualLinkNode.queuePolicyPageNavigation(0, "terms.ws");
           }
           if (param2 == 26) {
             return;
@@ -173,7 +173,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_I.field_r);
         } catch (NumberFormatException numberFormatException) {
         }
-        return WidgetStyleDefinition.a(this.field_M.field_r, this, this.field_D.field_r, this.field_G.field_r, this.field_N.field_D, param0 ^ 20, var2);
+        return WidgetStyleDefinition.beginAccountCreation(this.field_M.field_r, this, this.field_D.field_r, this.field_G.field_r, this.field_N.field_D, param0 ^ 20, var2);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -356,7 +356,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String discarded$1 = null;
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        sg var4 = null;
+        ValidationResultCode var4 = null;
         FieldValidator stackIn_6_0 = null;
         boolean stackIn_7_1 = false;
         RuntimeException stackIn_24_0 = null;
@@ -504,7 +504,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_O = new InteractiveWidget(ResourceArchive.field_h, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(LeaderboardDataRequest.field_j, (WidgetEventListener) null);
         this.field_D.field_n = GameMenuScreen.field_h;
-        this.field_M.field_n = pf.field_g;
+        this.field_M.field_n = PendingAchievementDataRequest.field_g;
         this.field_J.field_n = MouseWheelInput.field_b;
         this.field_G.field_n = CheckboxRenderer.field_f;
         this.field_K.field_n = QuickChatPhraseLoader.field_c;
@@ -531,19 +531,19 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String var2 = GameMenuScreen.substituteIndexedPlaceholders(UiWidget.field_t, new String[]{this.getLinkOpenMarkup(2716), this.getLinkCloseMarkup((byte) 62)}, (byte) -50);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(SpriteTextureProvider.field_a, 170, this.field_M, -74, var3);
-        var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_J, 170, "", mb.field_b, var3, 25, 20));
+        var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_J, 170, "", LoginAndMenuTextResources.field_b, var3, 25, 20));
         var3 = var3 + this.addLabeledField(GrowableIntArray.field_b, 170, this.field_G, -96, var3);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_K, true, var3, hk.field_c, GameConnectionCleanup.field_a, 170) + 5);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_D, true, var3, TextLayout.field_a, pk.field_c, 170) + 5);
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, th.field_b, (byte) -21, this.field_I);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_h, 25, this.field_N, true, -120 + this.field_h, 5, me.field_c, 11579568, Main.field_M);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_K, true, var3, MeshMaterialAndFontResources.field_c, GameConnectionCleanup.field_a, 170) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_D, true, var3, TextLayout.field_a, LeaderboardSubmissionAndLabels.field_c, 170) + 5);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, CardFaceAndAchievementSupport.field_b, (byte) -21, this.field_I);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_h, 25, this.field_N, true, -120 + this.field_h, 5, MenuThemeAndChatHistory.field_c, 11579568, Main.field_M);
         this.addChild(var4, (byte) 118);
         var3 = var3 + var4.field_q;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(ModalDialogHost.field_C, 0, 0, 0, 0, 16777215, -1, 0, 0, ModalDialogHost.field_C.field_s, -1, 2147483647, true);
         this.field_H = new RichTextWidget(var2, var5);
         this.field_H.field_n = "";
-        this.field_H.setHotspotTooltip(ni.field_b, (byte) -117, 0);
-        this.field_H.setHotspotTooltip(ni.field_b, (byte) 52, 1);
+        this.field_H.setHotspotTooltip(LoginStatusAndMusicResources.field_b, (byte) -117, 0);
+        this.field_H.setHotspotTooltip(LoginStatusAndMusicResources.field_b, (byte) 52, 1);
         this.field_H.field_k = (WidgetEventListener) (this);
         this.field_H.setTextBounds(-63, this.field_h - 90, 46, var3);
         var3 = var3 + (15 + this.field_H.field_q);

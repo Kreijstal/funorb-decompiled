@@ -76,7 +76,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void b(byte param0) {
+    final static void resetFrameTimingHistory(byte param0) {
         int var1_int = 0;
         int var2 = Main.field_T;
         int var1_intLifetime1;
@@ -99,7 +99,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(boolean param0, boolean param1, String param2) {
+    final static int measureMenuTextWidth(boolean param0, boolean param1, String param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
@@ -112,7 +112,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             AccountNameAvailabilityValidator.resetStaticState(107);
           }
           if (!param1) {
-            stackIn_6_0 = mb.field_a.stringWidth(param2);
+            stackIn_6_0 = LoginAndMenuTextResources.field_a.stringWidth(param2);
             return stackIn_6_0;
           }
           stackIn_4_0 = NetworkGameClient.field_u.stringWidth(param2);
@@ -143,20 +143,20 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final sg getValidationStatus(String param0, int param1) {
+    final ValidationResultCode getValidationStatus(String param0, int param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        sg stackIn_3_0 = null;
-        sg stackIn_12_0 = null;
-        sg stackIn_17_0 = null;
+        ValidationResultCode stackIn_3_0 = null;
+        ValidationResultCode stackIn_12_0 = null;
+        ValidationResultCode stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!bi.isValidDisplayName(var4, (byte) 28)) {
+          if (!AppletSettings.isValidDisplayName(var4, (byte) 28)) {
             stackIn_3_0 = ArchiveProvider.field_b;
             return stackIn_3_0;
           }
@@ -164,7 +164,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             AccountNameAvailabilityValidator.a(-78, 71);
           }
           if (!param0.equals(this.checkedName)) {
-            var3 = mh.pollAccountNameCheck(-63, param0);
+            var3 = AccountResponseAndChatArchive.pollAccountNameCheck(-63, param0);
             if (var3 != null &&
               null == var3.message) {
               this.nameAvailable = var3.success;
@@ -175,7 +175,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = ii.field_e;
+            stackIn_17_0 = ClientFocusAndValidationState.field_e;
           } else {
             stackIn_17_0 = ArchiveProvider.field_b;
           }
@@ -217,7 +217,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var4 = mh.pollAccountNameCheck(-63, param0);
+            var4 = AccountResponseAndChatArchive.pollAccountNameCheck(-63, param0);
             if (var4 == null) {
               return null;
             }
@@ -250,7 +250,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static void a(int param0, int param1) {
         if (param0 != 2) {
           String var3 = (String) null;
-          AccountNameAvailabilityValidator.a(true, false, (String) null);
+          AccountNameAvailabilityValidator.measureMenuTextWidth(true, false, (String) null);
         }
         ByteArrayStore.b((byte) 99);
     }

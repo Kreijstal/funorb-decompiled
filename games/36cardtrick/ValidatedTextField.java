@@ -10,7 +10,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(int param0, int param1, UiWidget param2, int param3) {
         try {
           super.updatePointer(param0, param1, param2, param3 ^ 0);
-          this.field_E = -param1 + eg.field_b - this.field_o;
+          this.field_E = -param1 + ButtonSpritesAndOverlayState.field_b - this.field_o;
           if (param3 != 3) {
             this.notifyTextChanged(25);
           }
@@ -26,7 +26,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return null;
           }
           if (null != this.field_n) {
-            DropTargetWidgetContainer.a(ij.field_e, -16923, eg.field_b + (-this.field_E + this.field_h));
+            DropTargetWidgetContainer.a(AchievementQueueAndOverlayResources.field_e, -16923, ButtonSpritesAndOverlayState.field_b + (-this.field_E + this.field_h));
             return this.field_n;
           }
           return null;
@@ -35,7 +35,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (null != this.field_n) {
-          DropTargetWidgetContainer.a(ij.field_e, -16923, eg.field_b + (-this.field_E + this.field_h));
+          DropTargetWidgetContainer.a(AchievementQueueAndOverlayResources.field_e, -16923, ButtonSpritesAndOverlayState.field_b + (-this.field_E + this.field_h));
           return this.field_n;
         }
         return null;

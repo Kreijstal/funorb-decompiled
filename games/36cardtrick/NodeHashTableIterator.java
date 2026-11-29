@@ -7,7 +7,7 @@ final class NodeHashTableIterator implements Iterator {
     private int nextBucketIndex;
     private IterableNodeHashTable table;
     private IntrusiveNode lastReturned;
-    static sg field_e;
+    static ValidationResultCode field_e;
     private IntrusiveNode nextNode;
     static SoftwareMeshGeometry[] field_a;
     static char[] field_f;
@@ -18,7 +18,7 @@ final class NodeHashTableIterator implements Iterator {
         if (param0 == -1) {
           return var2;
         }
-        NodeHashTableIterator.b((byte) 34);
+        NodeHashTableIterator.clearDeclaredStaticReferences((byte) 34);
         return var2;
     }
 
@@ -35,7 +35,7 @@ final class NodeHashTableIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static HighscoreRequest a(int param0, int param1, int param2, int param3, int param4) {
+    final static HighscoreRequest getOrQueueLeaderboardRequest(int param0, int param1, int param2, int param3, int param4) {
         int var6 = Main.field_T;
         HighscoreRequest var5 = (HighscoreRequest) (SocketConnector.field_a.beginForward((byte) 74));
         while (var5 != null) {
@@ -51,12 +51,12 @@ final class NodeHashTableIterator implements Iterator {
         var7.field_k = param0;
         if (param2 == 25404) {
           SocketConnector.field_a.addLast(var5, 27362);
-          DirectByteArrayStore.a(-91, var5, param1);
+          DirectByteArrayStore.writeLeaderboardDataRequest(-91, var5, param1);
           return var5;
         }
         field_f = (char[]) null;
         SocketConnector.field_a.addLast(var5, 27362);
-        DirectByteArrayStore.a(-91, var5, param1);
+        DirectByteArrayStore.writeLeaderboardDataRequest(-91, var5, param1);
         return var5;
     }
 
@@ -112,14 +112,14 @@ final class NodeHashTableIterator implements Iterator {
         return var3;
     }
 
-    public static void b(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         field_a = null;
         field_e = null;
         field_f = null;
         if (param0 == 38) {
           return;
         }
-        NodeHashTableIterator.a(103, 62, -72, -123, -10);
+        NodeHashTableIterator.getOrQueueLeaderboardRequest(103, 62, -72, -123, -10);
     }
 
     public final void remove() {
@@ -141,7 +141,7 @@ final class NodeHashTableIterator implements Iterator {
     }
 
     static {
-        field_e = new sg();
+        field_e = new ValidationResultCode();
         field_f = new char[]{(char)95, (char)97, (char)98, (char)99, (char)100, (char)101, (char)102, (char)103, (char)104, (char)105, (char)106, (char)107, (char)108, (char)109, (char)110, (char)111, (char)112, (char)113, (char)114, (char)115, (char)116, (char)117, (char)118, (char)119, (char)120, (char)121, (char)122, (char)48, (char)49, (char)50, (char)51, (char)52, (char)53, (char)54, (char)55, (char)56, (char)57};
     }
 }

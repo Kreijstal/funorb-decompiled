@@ -19,7 +19,7 @@ abstract class MouseWheelInput {
         return var3;
     }
 
-    public static void a(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         field_b = null;
         if (param0 != 87) {
           MouseWheelInput.createSolidColorSquare(64, 51, -77);

@@ -16,7 +16,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static double field_Z;
     static String[] field_ib;
 
-    final static int a(int param0, CharSequence param1) {
+    final static int hashCp1252Text(int param0, CharSequence param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

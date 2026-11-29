@@ -28,7 +28,7 @@ final class ViewportSizingController {
     private int field_i;
 
     final FullscreenFocusCanvas enterFullscreen(int param0) {
-        this.field_r = gg.field_d;
+        this.field_r = RasterRestoreAndMusicSupport.field_d;
         this.field_o = AccountNameAvailabilityValidator.field_j;
         if (param0 != -1) {
           this.enterFullscreen(-67);
@@ -84,14 +84,14 @@ final class ViewportSizingController {
           }
           return;
         }
-        if (this.field_c <= gg.field_d) {
+        if (this.field_c <= RasterRestoreAndMusicSupport.field_d) {
           if (0 < this.field_c) {
-            sk.field_d = 0;
+            LogoMeshAndViewportState.field_d = 0;
           }
         } else {
-          sk.field_d = (this.field_c - gg.field_d) / 2;
+          LogoMeshAndViewportState.field_d = (this.field_c - RasterRestoreAndMusicSupport.field_d) / 2;
         }
-        if (gg.field_d != this.field_a ||
+        if (RasterRestoreAndMusicSupport.field_d != this.field_a ||
           AccountNameAvailabilityValidator.field_j != this.field_j) {
           this.field_q.resizeViewport(-23603, this.field_j, this.field_a);
         }
@@ -135,7 +135,7 @@ final class ViewportSizingController {
               }
             }
           }
-          if (var2 != gg.field_d) {
+          if (var2 != RasterRestoreAndMusicSupport.field_d) {
             this.field_q.resizeViewport(-23603, var3, var2);
           } else {
             if (AccountNameAvailabilityValidator.field_j != var3) {
@@ -143,7 +143,7 @@ final class ViewportSizingController {
             }
           }
           if (0 < this.field_c) {
-            sk.field_d = (this.field_c - gg.field_d) / 2;
+            LogoMeshAndViewportState.field_d = (this.field_c - RasterRestoreAndMusicSupport.field_d) / 2;
           }
         }
     }
@@ -187,10 +187,10 @@ final class ViewportSizingController {
             var10 = var6;
             var8 = var10;
             var2 = var8;
-            if (e.field_e != null) {
+            if (FaceNormal.field_e != null) {
               try {
-                e.field_e.seek(0L, -67);
-                e.field_e.readFully(param1 + 25, var9);
+                FaceNormal.field_e.seek(0L, -67);
+                FaceNormal.field_e.readFully(param1 + 25, var9);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (var10[var3_int] == 0) {
                     continue;

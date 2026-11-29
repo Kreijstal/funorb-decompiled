@@ -13,12 +13,12 @@ abstract class SpriteGeometry extends DualLinkNode {
     final static boolean b(byte param0) {
         if (param0 != 34) {
           CharSequence var2 = (CharSequence) null;
-          SpriteGeometry.a(false, (CharSequence) null);
+          SpriteGeometry.parseSignedDecimalInt(false, (CharSequence) null);
           if (SecondaryLinkDeque.field_e < 10) {
             return false;
           }
           if (!NineSliceFrame.field_d) {
-            return !DequeWidgetContainer.j(param0 - 27) ? true : false;
+            return !DequeWidgetContainer.hasAuthenticatedGameConnection(param0 - 27) ? true : false;
           }
           return false;
         }
@@ -26,7 +26,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           return false;
         }
         if (!NineSliceFrame.field_d) {
-          return !DequeWidgetContainer.j(param0 - 27) ? true : false;
+          return !DequeWidgetContainer.hasAuthenticatedGameConnection(param0 - 27) ? true : false;
         }
         return false;
     }
@@ -58,7 +58,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final static int a(boolean param0, CharSequence param1) {
+    final static int parseSignedDecimalInt(boolean param0, CharSequence param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         int stackIn_3_0 = 0;
@@ -69,7 +69,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         try {
           if (param0) {
             var3 = (CharSequence) null;
-            SpriteGeometry.a(false, (CharSequence) null);
+            SpriteGeometry.parseSignedDecimalInt(false, (CharSequence) null);
           }
           stackIn_3_0 = NameSuggestionsPanel.parseIntInRadix(true, param1, (byte) 122, 10);
           return stackIn_3_0;

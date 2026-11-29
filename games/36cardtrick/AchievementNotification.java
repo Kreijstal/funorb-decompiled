@@ -23,7 +23,7 @@ final class AchievementNotification extends IntrusiveNode {
             var1 = LoginDialogState.field_a.getAccountIdentifier((byte) -99);
           }
           if (var1.length() == 0) {
-            var1 = sg.b(param0 + 91);
+            var1 = ValidationResultCode.b(param0 + 91);
           }
           if (var1.length() == 0) {
             var1 = QuickChatPhraseDefinition.field_l;
@@ -36,7 +36,7 @@ final class AchievementNotification extends IntrusiveNode {
           var1Lifetime1 = LoginDialogState.field_a.getAccountIdentifier((byte) -99);
         }
         if (var1Lifetime1.length() == 0) {
-          var1Lifetime1 = sg.b(param0 + 91);
+          var1Lifetime1 = ValidationResultCode.b(param0 + 91);
         }
         if (var1Lifetime1.length() == 0) {
           var1Lifetime1 = QuickChatPhraseDefinition.field_l;

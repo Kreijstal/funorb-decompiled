@@ -17,7 +17,7 @@ abstract class ArchiveNetworkClient {
 
     abstract void resetAfterValidationFailure(byte param0);
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoJingle(int param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param1.getFileByName((byte) 7, "", "headers.packvorbis"));

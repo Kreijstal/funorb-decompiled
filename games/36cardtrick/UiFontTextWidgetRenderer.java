@@ -161,14 +161,14 @@ final class UiFontTextWidgetRenderer extends OutlinedTextWidgetRenderer {
           if (param0 <= 123) {
             field_u = -23;
           }
-          if (bc.field_b != param2.field_cb) {
+          if (ScoreRowDecoder.field_b != param2.field_cb) {
             if (param2.field_cb == null) {
               var3_int += 200;
             }
           } else {
             var3_int -= 200;
           }
-          if (bc.field_b == param1.field_cb) {
+          if (ScoreRowDecoder.field_b == param1.field_cb) {
             var3_int += 200;
           } else {
             if (param1.field_cb == null) {
@@ -228,8 +228,8 @@ final class UiFontTextWidgetRenderer extends OutlinedTextWidgetRenderer {
           field_u = -103;
         }
         int var2 = ValidatedTextField.g((byte) -111);
-        ij.field_f.draw((byte) -115, RegistrationAgreementPane.field_E - AchievementSubmission.field_k, var2 + (AchievementSubmission.field_k << 1), GameConnectionState.field_i - eg.field_d, var1 + (eg.field_d << 1));
-        sj.a((byte) -100);
+        AchievementQueueAndOverlayResources.field_f.draw((byte) -115, RegistrationAgreementPane.field_E - AchievementSubmission.field_k, var2 + (AchievementSubmission.field_k << 1), GameConnectionState.field_i - ButtonSpritesAndOverlayState.field_d, var1 + (ButtonSpritesAndOverlayState.field_d << 1));
+        KeyboardAndLeaderboardState.a((byte) -100);
     }
 
     static {

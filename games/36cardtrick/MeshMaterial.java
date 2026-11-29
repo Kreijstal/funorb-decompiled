@@ -41,7 +41,7 @@ final class MeshMaterial {
             }
             break;
           }
-          stackIn_11_0 = nf.field_a;
+          stackIn_11_0 = AccountScreenAndDateResources.field_a;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -57,7 +57,7 @@ final class MeshMaterial {
         }
     }
 
-    final static int a(boolean param0, String param1, int param2, boolean param3, int param4, String param5) {
+    final static int advanceGameLoginHandshake(boolean param0, String param1, int param2, boolean param3, int param4, String param5) {
         try {
           int stackIn_6_0 = 0;
           int stackIn_29_0 = 0;
@@ -89,54 +89,54 @@ final class MeshMaterial {
           var9 = Main.field_T;
           try {
             if (null == GameConnectionState.field_j &&
-              !DisplayMode.a(113, param3)) {
+              !DisplayMode.pollGameSocketConnection(113, param3)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
-            if (ByteArrayStore.field_a == ra.field_b) {
+            if (ByteArrayStore.field_a == ClientRequestAndOverlayState.field_b) {
               if (param3) {
                 var10 = (String) null;
-                sh.field_k = AccountServiceResult.createLoginCredentials(-108, false, SecondaryLinkDeque.field_a, (String) null, param1);
+                LoginAndSoundState.field_k = AccountServiceResult.createLoginCredentials(-108, false, SecondaryLinkDeque.field_a, (String) null, param1);
               } else {
-                sh.field_k = MarkerSliderRenderer.createLoginCredentialsFromText(param1, param5, (byte) -18, false);
+                LoginAndSoundState.field_k = MarkerSliderRenderer.createLoginCredentialsFromText(param1, param5, (byte) -18, false);
               }
               NetworkArchiveRequest.field_r.position = 0;
               NetworkArchiveRequest.field_r.writeByte(-9469, 14);
-              NetworkArchiveRequest.field_r.writeByte(-9469, sh.field_k.getCredentialType((byte) -24).field_b);
-              LoginCredentialType.a((byte) -118, -1);
-              ra.field_b = QuickChatPhraseDefinition.field_q;
+              NetworkArchiveRequest.field_r.writeByte(-9469, LoginAndSoundState.field_k.getCredentialType((byte) -24).field_b);
+              LoginCredentialType.flushOutgoingGamePackets((byte) -118, -1);
+              ClientRequestAndOverlayState.field_b = QuickChatPhraseDefinition.field_q;
             }
-            if (ra.field_b == QuickChatPhraseDefinition.field_q &&
-              OutlinedTextWidgetRenderer.a(1, (byte) 122)) {
+            if (ClientRequestAndOverlayState.field_b == QuickChatPhraseDefinition.field_q &&
+              OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(1, (byte) 122)) {
               var6_int = EmailFormatValidator.field_j.readUnsignedByte(94);
               if (var6_int == 0) {
-                ra.field_b = DiskArchiveRequest.field_w;
+                ClientRequestAndOverlayState.field_b = DiskArchiveRequest.field_w;
               } else {
-                ra.field_b = field_a;
+                ClientRequestAndOverlayState.field_b = field_a;
                 IncomingPacketState.field_a = -1;
                 WeightedCacheEntry.field_l = var6_int;
               }
               EmailFormatValidator.field_j.position = 0;
             }
-            if (DiskArchiveRequest.field_w == ra.field_b &&
-              OutlinedTextWidgetRenderer.a(8, (byte) 127)) {
-              hb.field_b = EmailFormatValidator.field_j.readLong(true);
+            if (DiskArchiveRequest.field_w == ClientRequestAndOverlayState.field_b &&
+              OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(8, (byte) 127)) {
+              MenuTransitionAndSpriteState.field_b = EmailFormatValidator.field_j.readLong(true);
               EmailFormatValidator.field_j.position = 0;
-              ResizableModalDialog.a(param4, (byte) -111, param3, sh.field_k, param0);
-              ra.field_b = ProgressDialog.field_eb;
+              ResizableModalDialog.writeEncryptedLoginRequest(param4, (byte) -111, param3, LoginAndSoundState.field_k, param0);
+              ClientRequestAndOverlayState.field_b = ProgressDialog.field_eb;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (ProgressDialog.field_eb == ra.field_b &&
-              OutlinedTextWidgetRenderer.a(1, (byte) 121)) {
+            if (ProgressDialog.field_eb == ClientRequestAndOverlayState.field_b &&
+              OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(1, (byte) 121)) {
               var6_intLifetime1 = EmailFormatValidator.field_j.readUnsignedByte(34);
               WeightedCacheEntry.field_l = var6_intLifetime1;
-              ia.field_b = null;
+              MenuAssetsAndLoginText.field_b = null;
               EmailFormatValidator.field_j.position = 0;
               if (0 != var6_intLifetime1 &&
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
                   IncomingPacketState.field_a = -1;
-                  ra.field_b = field_a;
+                  ClientRequestAndOverlayState.field_b = field_a;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -148,10 +148,10 @@ final class MeshMaterial {
               }
               if (decompiledFrameRemainder0) {
                 IncomingPacketState.field_a = -1;
-                ra.field_b = NineSliceFrame.field_a;
+                ClientRequestAndOverlayState.field_b = NineSliceFrame.field_a;
               }
             }
-            if (ra.field_b == NineSliceFrame.field_a &&
+            if (ClientRequestAndOverlayState.field_b == NineSliceFrame.field_a &&
               ValidationStatusIcon.readVariablePacketLength(false)) {
               SecondaryLinkDeque.field_a = EmailFormatValidator.field_j.readLong(true);
               NanoFrameTimer.field_f = EmailFormatValidator.field_j.readUnsignedByte(-109);
@@ -160,11 +160,11 @@ final class MeshMaterial {
               var11 = EmailFormatValidator.field_j.readNullableString((byte) 29);
               var7 = EmailFormatValidator.field_j.readUnsignedByte(113);
               if (0 != (var7 & 1)) {
-                NameSuggestionsPanel.d((byte) -86);
+                NameSuggestionsPanel.persistClientRandomSeed((byte) -86);
               }
               if (!param3) {
                 stackIn_43_0 = ((var7 & 4) != 0);
-                bi.field_c = stackIn_43_0;
+                AppletSettings.field_c = stackIn_43_0;
                 stackIn_46_0 = ((8 & var7) != 0);
                 SoundCache.field_b = stackIn_46_0;
                 if (SoundCache.field_b) {
@@ -175,38 +175,38 @@ final class MeshMaterial {
                 EmailFormatValidator.field_j.readUnsignedByte(101);
                 EmailFormatValidator.field_j.readInt((byte) 125);
                 PacketBuffer.field_j = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
-                fb.field_d = new byte[PacketBuffer.field_j];
+                LeaderboardModeAndSpriteResources.field_d = new byte[PacketBuffer.field_j];
                 for (var8 = 0; var8 < PacketBuffer.field_j; var8++) {
-                  fb.field_d[var8] = EmailFormatValidator.field_j.readByte(true);
+                  LeaderboardModeAndSpriteResources.field_d[var8] = EmailFormatValidator.field_j.readByte(true);
                 }
               }
-              ri.field_c = EmailFormatValidator.field_j.readString(false);
-              var12 = (CharSequence) ((Object) ri.field_c);
+              PlayerNameAndInterfaceText.field_c = EmailFormatValidator.field_j.readString(false);
+              var12 = (CharSequence) ((Object) PlayerNameAndInterfaceText.field_c);
               ContactListEntry.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var12);
               IntrusiveNode.field_b = EmailFormatValidator.field_j.readUnsignedByte(-117);
-              ra.field_b = PendingScoreSubmission.field_q;
-              if (sh.field_k.getCredentialType((byte) -24) != StrongCacheEntry.field_o) {
-                if (sh.field_k.getCredentialType((byte) -24) == SectorCacheStore.field_h) {
-                  oj.field_e.rememberLoginMethod(PasswordValidator.g(-120), 0);
+              ClientRequestAndOverlayState.field_b = PendingScoreSubmission.field_q;
+              if (LoginAndSoundState.field_k.getCredentialType((byte) -24) != StrongCacheEntry.field_o) {
+                if (LoginAndSoundState.field_k.getCredentialType((byte) -24) == SectorCacheStore.field_h) {
+                  UsernameLoginAndArchiveState.field_e.rememberLoginMethod(PasswordValidator.getActiveApplet(-120), 0);
                 }
               } else {
-                IntHashTable.field_c.rememberLoginMethod(PasswordValidator.g(-125), 0);
+                IntHashTable.field_c.rememberLoginMethod(PasswordValidator.getActiveApplet(-125), 0);
               }
               UiWidget.field_w = false;
               if (var11 != null) {
-                UiWidget.writeAppletSettingsCookie(PasswordValidator.g(-128), 0, var11);
+                UiWidget.writeAppletSettingsCookie(PasswordValidator.getActiveApplet(-128), 0, var11);
               }
               if (ArchiveIndex.field_c <= 0 &&
-                !bi.field_c) {
+                !AppletSettings.field_c) {
                 try {
-                  JavaScriptBridge.callWithoutArguments("unzap", -12151, PasswordValidator.g(-125));
+                  JavaScriptBridge.callWithoutArguments("unzap", -12151, PasswordValidator.getActiveApplet(-125));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{RasterStateSnapshot.decodeBase37DisplayName(0, SecondaryLinkDeque.field_a)}, "zap", (byte) 111, PasswordValidator.g(-125));
+                  JavaScriptBridge.callWithArguments(new Object[]{RasterStateSnapshot.decodeBase37DisplayName(0, SecondaryLinkDeque.field_a)}, "zap", (byte) 111, PasswordValidator.getActiveApplet(-125));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -215,15 +215,15 @@ final class MeshMaterial {
               if (ArchiveIndex.field_c > 0) {
                 RichTextWidget.field_F = true;
               }
-              NetworkArchiveRequest.field_r.setCipherSeed(kb.field_e, 8);
+              NetworkArchiveRequest.field_r.setCipherSeed(DialogLayoutAndSpriteOffsets.field_e, 8);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
-                kb.field_e[var8Lifetime1] = kb.field_e[var8Lifetime1] + 50;
+                DialogLayoutAndSpriteOffsets.field_e[var8Lifetime1] = DialogLayoutAndSpriteOffsets.field_e[var8Lifetime1] + 50;
               }
-              EmailFormatValidator.field_j.setCipherSeed(kb.field_e, 8);
+              EmailFormatValidator.field_j.setCipherSeed(DialogLayoutAndSpriteOffsets.field_e, 8);
               stackIn_73_0 = WeightedCacheEntry.field_l;
               return stackIn_73_0;
             }
-            if (field_a == ra.field_b &&
+            if (field_a == ClientRequestAndOverlayState.field_b &&
               ValidationStatusIcon.readVariablePacketLength(false)) {
               GameConnectionCleanup.closeGameConnection((byte) -125);
               if (7 == WeightedCacheEntry.field_l &&
@@ -235,7 +235,7 @@ final class MeshMaterial {
               if (WeightedCacheEntry.field_l == 7) {
                 WeightedCacheEntry.field_l = 3;
               }
-              e.field_a = EmailFormatValidator.field_j.readString(false);
+              FaceNormal.field_a = EmailFormatValidator.field_j.readString(false);
               UiWidget.field_w = false;
               stackIn_84_0 = WeightedCacheEntry.field_l;
               return stackIn_84_0;
@@ -245,10 +245,10 @@ final class MeshMaterial {
             }
             if (GameConnectionState.field_j == null) {
               if (UiWidget.field_w) {
-                if (we.a((byte) 79) > 30000L) {
-                  e.field_a = ImageProducerRasterBuffer.field_k;
+                if (AccountUiSupport.a((byte) 79) > 30000L) {
+                  FaceNormal.field_a = ImageProducerRasterBuffer.field_k;
                 } else {
-                  e.field_a = e.field_f;
+                  FaceNormal.field_a = FaceNormal.field_f;
                 }
                 UiWidget.field_w = false;
                 stackIn_95_0 = 3;

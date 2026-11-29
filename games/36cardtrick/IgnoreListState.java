@@ -15,12 +15,12 @@ final class IgnoreListState {
     }
 
     final static void applyPackedClientPreferences(byte param0, int param1) {
-        ia.field_a = (59 & param1) >> 4;
+        MenuAssetsAndLoginText.field_a = (59 & param1) >> 4;
         if (param0 <= 77) {
           field_c = (String) null;
           IntrusiveDequeIterator.field_c = param1 >> 2 & 3;
-          if (!(2 >= ia.field_a)) {
-            ia.field_a = 2;
+          if (!(2 >= MenuAssetsAndLoginText.field_a)) {
+            MenuAssetsAndLoginText.field_a = 2;
           }
           AlphaWidgetContainer.field_E = param1 & 3;
           if (!(IntrusiveDequeIterator.field_c <= 2)) {
@@ -33,8 +33,8 @@ final class IgnoreListState {
           return;
         }
         IntrusiveDequeIterator.field_c = param1 >> 2 & 3;
-        if (!(2 >= ia.field_a)) {
-          ia.field_a = 2;
+        if (!(2 >= MenuAssetsAndLoginText.field_a)) {
+          MenuAssetsAndLoginText.field_a = 2;
         }
         AlphaWidgetContainer.field_E = param1 & 3;
         if (!(IntrusiveDequeIterator.field_c <= 2)) {

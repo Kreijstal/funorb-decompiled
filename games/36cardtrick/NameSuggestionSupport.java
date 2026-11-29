@@ -63,7 +63,7 @@ final class NameSuggestionSupport {
             for (var6 = 0; var5 > var6; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (~param3.field_h == ~param0.field_j[param1][var6] &&
-                rc.isLocalPlayerName(true, param0.field_m[param1][var6])) {
+                AchievementProgressRequest.isLocalPlayerName(true, param0.field_m[param1][var6])) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param0.field_q[param1][var6 * var4_int + var7] != param3.field_o[var7]) {
                     decompiledFrameCompleted0 = false;
@@ -114,8 +114,8 @@ final class NameSuggestionSupport {
           if (param1 != 61) {
             field_a = (AccountNameValidationResult) null;
           }
-          if (ti.field_e != null) {
-            ti.field_e.field_I.setNameSuggestions(-102, args);
+          if (ScoreAndDisplayNameResources.field_e != null) {
+            ScoreAndDisplayNameResources.field_e.field_I.setNameSuggestions(-102, args);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -157,7 +157,7 @@ final class NameSuggestionSupport {
                 var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
               }
               var5 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-              param0.getAppletContext().showDocument(DisplayNameSelectionPanel.a(param0, var5, -1), "_self");
+              param0.getAppletContext().showDocument(DisplayNameSelectionPanel.applySessionOverridesToUrl(param0, var5, -1), "_self");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -222,10 +222,10 @@ final class NameSuggestionSupport {
           }
           var5_int = 0;
           while (true) {
-            if (mb.field_c.length <= var5_int) {
+            if (LoginAndMenuTextResources.field_c.length <= var5_int) {
               return;
             }
-            param2 = mb.field_c[var5_int];
+            param2 = LoginAndMenuTextResources.field_c[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param2;
@@ -236,11 +236,11 @@ final class NameSuggestionSupport {
               }
               incrementValue$1 = var6;
               var6++;
-              param1 = lf.field_a[incrementValue$1];
+              param1 = ArchiveFactoryAndRenderBuffers.field_a[incrementValue$1];
               dupTemp$2 = param0[param1];
               dupTemp$3 = param3[dupTemp$2];
               param3[dupTemp$2] = dupTemp$3 + 1;
-              lf.field_a[dupTemp$3] = param1;
+              ArchiveFactoryAndRenderBuffers.field_a[dupTemp$3] = param1;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -280,7 +280,7 @@ final class NameSuggestionSupport {
         if (Main.field_G < DefaultTextWidgetRenderer.field_e) {
           return null;
         }
-        if (Main.field_G >= DefaultTextWidgetRenderer.field_e + ra.field_e) {
+        if (Main.field_G >= DefaultTextWidgetRenderer.field_e + ClientRequestAndOverlayState.field_e) {
           return null;
         }
         return ArchiveLoadStep.field_e;

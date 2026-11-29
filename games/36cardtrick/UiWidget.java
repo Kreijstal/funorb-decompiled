@@ -36,9 +36,9 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) 28);
           }
         } else {
-          if (eg.field_f != 0 &&
+          if (ButtonSpritesAndOverlayState.field_f != 0 &&
             var5 != 0) {
-            this.handleWheel(param1, eg.field_b, param2, ij.field_e, eg.field_f, -1, this);
+            this.handleWheel(param1, ButtonSpritesAndOverlayState.field_b, param2, AchievementQueueAndOverlayResources.field_e, ButtonSpritesAndOverlayState.field_f, -1, this);
           }
           if (LeaderboardDataRequest.field_h != 0) {
             if (this.pointerPressed(param1, param2, MouseInputHandler.field_a, param0 + 77, this, LeaderboardDataRequest.field_h, ResizableModalDialog.field_N)) {
@@ -50,19 +50,19 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (DebouncedFieldValidator.field_c == 0 &&
-            sa.field_c != 0) {
-            this.pointerReleased(false, this, eg.field_b, param1, param2, ij.field_e);
-            var6 = sh.field_i;
+            KeyQueueAndRankingState.field_c != 0) {
+            this.pointerReleased(false, this, ButtonSpritesAndOverlayState.field_b, param1, param2, AchievementQueueAndOverlayResources.field_e);
+            var6 = LoginAndSoundState.field_i;
             if (var6 != null) {
               if (var6.field_k instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var6.field_k)).widgetDropped((DropTargetWidgetContainer) null, 15254, var6);
               }
-              sh.field_i = null;
+              LoginAndSoundState.field_i = null;
             }
           }
         }
-        sa.field_c = DebouncedFieldValidator.field_c;
-        hi.a(this.getTooltipText((byte) -79), (byte) -111);
+        KeyQueueAndRankingState.field_c = DebouncedFieldValidator.field_c;
+        AppletUrlAndChatText.a(this.getTooltipText((byte) -79), (byte) -111);
         if (param0 == -116) {
           return param3;
         }
@@ -196,7 +196,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(param3 - 31, param1, ij.field_e, eg.field_b, param0) ? 1 : 0;
+          var5_int = this.containsPointer(param3 - 31, param1, AchievementQueueAndOverlayResources.field_e, ButtonSpritesAndOverlayState.field_b, param0) ? 1 : 0;
           stackIn_3_0 = (var5_int != 0) ? 0 : 1;
           if (this.field_j) {
             stackIn_6_1 = 0;
@@ -373,7 +373,7 @@ class UiWidget extends IntrusiveNode {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            ni.field_a = param2;
+            LoginStatusAndMusicResources.field_a = param2;
             try {
               var6 = param0.getParameter("cookieprefix");
               var5 = var6;
@@ -385,14 +385,14 @@ class UiWidget extends IntrusiveNode {
               var5Lifetime4 = var7;
               var5Lifetime5 = var7;
               if (param2.length() != param1) {
-                var5Lifetime6 = var7 + "; Expires=" + MarkerSliderWidget.formatCookieExpiryDate(-117, 94608000000L + id.correctedCurrentTimeMillis(105)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + MarkerSliderWidget.formatCookieExpiryDate(-117, 94608000000L + ClientClockAndStartupResources.correctedCurrentTimeMillis(105)) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
               JavaScriptBridge.evaluate(param0, "document.cookie=\"" + var5Lifetime6 + "\"", param1 ^ -12300);
             } catch (Throwable throwable) {
             }
-            GuestPlayConfirmationForm.a(true, param0);
+            GuestPlayConfirmationForm.updateBrowserNavigationLinks(true, param0);
           } catch (RuntimeException runtimeException) {
             throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "lk.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -404,7 +404,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, pj.field_a.field_h, param1);
+        this(param0, SharedUiTheme.field_a.field_h, param1);
     }
 
     void pointerReleased(boolean param0, UiWidget param1, int param2, int param3, int param4, int param5) {
@@ -637,7 +637,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var6 = NameSuggestionSupport.a((byte) -108);
         if (var6 != null) {
-          pj.field_a.drawTooltip(ConfirmedEmailAvailabilityValidator.field_k, (byte) -53, var6, ti.field_a);
+          SharedUiTheme.field_a.drawTooltip(ConfirmedEmailAvailabilityValidator.field_k, (byte) -53, var6, ScoreAndDisplayNameResources.field_a);
         }
     }
 

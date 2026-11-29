@@ -8,14 +8,14 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     private String[] field_E;
     static int field_F;
 
-    final static void d(byte param0) {
+    final static void persistClientRandomSeed(byte param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
-          if (null != e.field_e) {
+          if (null != FaceNormal.field_e) {
             try {
-              e.field_e.seek(0L, 10);
-              e.field_e.write(EmailFormatValidator.field_j.payload, EmailFormatValidator.field_j.position, 24, -1);
+              FaceNormal.field_e.seek(0L, 10);
+              FaceNormal.field_e.write(EmailFormatValidator.field_j.payload, EmailFormatValidator.field_j.position, 24, -1);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;
@@ -221,7 +221,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             param3 <= 36) {
             var4_int = 0;
             if (param2 != 122) {
-              NameSuggestionsPanel.d((byte) -54);
+              NameSuggestionsPanel.persistClientRandomSeed((byte) -54);
             }
             var5 = 0;
             var6 = 0;
@@ -325,7 +325,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               this.field_G[var5].setBounds(15, var5 * 16 + 20, 80, 0, true);
               this.addChild(this.field_G[var5], (byte) 118);
             }
-            this.field_G[var3_int] = new InteractiveWidget(sh.field_f, (WidgetEventListener) (this));
+            this.field_G[var3_int] = new InteractiveWidget(LoginAndSoundState.field_f, (WidgetEventListener) (this));
             this.field_G[var3_int].field_v = (WidgetRenderer) ((Object) var4);
             this.field_G[var3_int].setBounds(15, 36 + var3_int * 16, 100, 0, true);
             this.addChild(this.field_G[var3_int], (byte) 118);

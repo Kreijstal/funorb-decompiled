@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MeshData extends pj {
+final class MeshData extends SharedUiTheme {
     int[] field_e;
     int[] field_q;
     int field_b;
@@ -19,19 +19,19 @@ final class MeshData extends pj {
     short[] field_B;
     byte[] field_k;
     int field_y;
-    dj[] field_t;
+    VertexNormal[] field_t;
     int[] field_v;
     int[] field_u;
     int[] field_w;
     private int[] field_g;
     private int[][] field_m;
-    dj[] field_j;
+    VertexNormal[] field_j;
     byte[] field_p;
-    e[] field_n;
+    FaceNormal[] field_n;
     short[] field_i;
 
     final void calculateNormals() {
-        e dupTemp$0 = null;
+        FaceNormal dupTemp$0 = null;
         int var1;
         int var2;
         int var3;
@@ -47,17 +47,17 @@ final class MeshData extends pj {
         int var13;
         int var14;
         int var15;
-        e var16;
-        dj var17;
-        dj var18;
-        dj var19;
+        FaceNormal var16;
+        VertexNormal var17;
+        VertexNormal var18;
+        VertexNormal var19;
         int var1Lifetime1;
         if (this.field_j != null) {
           return;
         }
-        this.field_j = new dj[this.field_b];
+        this.field_j = new VertexNormal[this.field_b];
         for (var1 = 0; var1 < this.field_b; var1++) {
-          this.field_j[var1] = new dj();
+          this.field_j[var1] = new VertexNormal();
         }
         var1Lifetime1 = 0;
         while (true) {
@@ -98,9 +98,9 @@ final class MeshData extends pj {
               if (var15 != 0) {
                 if (var15 == 1) {
                   if (this.field_n == null) {
-                    this.field_n = new e[this.field_y];
+                    this.field_n = new FaceNormal[this.field_y];
                   }
-                  dupTemp$0 = new e();
+                  dupTemp$0 = new FaceNormal();
                   this.field_n[var1Lifetime1] = dupTemp$0;
                   var16 = dupTemp$0;
                   var16.field_g = var11;

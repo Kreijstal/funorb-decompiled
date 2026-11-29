@@ -71,7 +71,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         field_F = null;
     }
 
-    final static void d(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var1_int = 0;
           int var3 = Main.field_T;
@@ -85,9 +85,9 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (null != AccountRequestState.field_b) {
               AccountRequestState.field_b.shutdown(124);
             }
-            if (ni.field_c != null) {
+            if (LoginStatusAndMusicResources.field_c != null) {
               try {
-                ni.field_c.close((byte) -120);
+                LoginStatusAndMusicResources.field_c.close((byte) -120);
               } catch (IOException iOException) {
               }
             }
@@ -184,7 +184,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (var8 == -1) {
               this.field_E.closeDialog(81);
             } else {
-              gh.a(this.field_G[var6_int], 31888);
+              PendingLeaderboardAcknowledgement.a(this.field_G[var6_int], 31888);
             }
             break;
           }

@@ -14,7 +14,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     final void showConnectionFailure(boolean param0) {
         this.field_kb.setColours(0, 4210752, 2121792);
         DialogMessagePane var2 = new DialogMessagePane(this, this.field_pb, RichTextWidget.field_E);
-        var2.addActionButton(sh.field_h, 15, -14);
+        var2.addActionButton(LoginAndSoundState.field_h, 15, -14);
         if (param0) {
           UiWidget var3 = (UiWidget) null;
           this.handleKey('9', (byte) -80, 48, (UiWidget) null);
@@ -56,10 +56,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     public void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, int param4) {
         try {
           if (this.field_qb) {
-            gh.a(3, 31888);
+            PendingLeaderboardAcknowledgement.a(3, 31888);
             this.closeDialog(13);
           } else {
-            ValidationStatusWidget.openAppletRelativePage(PasswordValidator.g(-125), "tochangedisplayname.ws", -61);
+            ValidationStatusWidget.openAppletRelativePage(PasswordValidator.getActiveApplet(-125), "tochangedisplayname.ws", -61);
           }
           int var6_int = -72 % ((-62 - param1) / 32);
         } catch (RuntimeException runtimeException) {
@@ -82,19 +82,19 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var3_int = 0;
           var4 = RegistrationAgreementPane.field_E;
-          while (var3_int < me.field_a.length) {
-            var5 = wd.field_d[var3_int];
+          while (var3_int < MenuThemeAndChatHistory.field_a.length) {
+            var5 = RankingAndAccountDialogSupport.field_d[var3_int];
             if (var5 < 0) {
-              var4 = var4 + sa.field_d;
+              var4 = var4 + KeyQueueAndRankingState.field_d;
             } else {
-              var6 = AccountNameAvailabilityValidator.a(false, true, me.field_a[var3_int]);
-              var4 = var4 + e.field_i;
+              var6 = AccountNameAvailabilityValidator.measureMenuTextWidth(false, true, MenuThemeAndChatHistory.field_a[var3_int]);
+              var4 = var4 + FaceNormal.field_i;
               var7 = -(var6 >> 1) + LeaderboardDataRequest.field_g;
               if (ProxyAuthenticationRequiredException.containsPoint(SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), param2, param0, var4, var7 - OverlayFrameResources.field_b, 0, var6 + (OverlayFrameResources.field_b << 1))) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
-              var4 = var4 + (e.field_i + ((SocketArchiveNetworkClient.field_o << 1) + SocketConnector.field_b));
+              var4 = var4 + (FaceNormal.field_i + ((SocketArchiveNetworkClient.field_o << 1) + SocketConnector.field_b));
             }
             var3_int++;
           }
@@ -121,7 +121,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           MouseInputHandler.a(-9145);
         } else {
           if (this.field_nb) {
-            LoginCredentials.b(-96);
+            LoginCredentials.reopenLoginFormWithSavedName(-96);
           }
         }
     }
@@ -130,7 +130,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param0 != 77) {
           return (PcmStreamMixer) null;
         }
-        return gh.field_k;
+        return PendingLeaderboardAcknowledgement.field_k;
     }
 
     final static java.awt.Container getAppletContainer(int param0) {
@@ -140,7 +140,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param0 != 3) {
           return (java.awt.Container) null;
         }
-        return (java.awt.Container) ((Object) PasswordValidator.g(-120));
+        return (java.awt.Container) ((Object) PasswordValidator.getActiveApplet(-120));
     }
 
     ProgressMessageDialog(ModalDialogHost param0, BitmapFont param1, String param2, boolean param3, boolean param4) {
@@ -159,7 +159,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static String a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static String getDiscardResultsPrompt(int param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param0 < 33) {
           CharSequence var5 = (CharSequence) null;
@@ -174,7 +174,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param1) {
           var4++;
         }
-        return sb.field_b[var4];
+        return IncomingMessageAndDiscardPrompts.field_b[var4];
     }
 
     final static void configureMenuThemeFromSprites(BitmapFont param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8, int param9, int param10, RgbSprite[] param11, int param12, RgbSprite[] param13, int param14, int param15, BitmapFont param16, int param17, int param18, int param19, RgbSprite[] param20) {
@@ -194,7 +194,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var21 = null;
         try {
           var21_int = 82 / ((-59 - param4) / 59);
-          me.configureMenuTheme(param0, param5, param16, param8, param3, param14, param9, new NineSliceFrame(param13), param12, param10, param2, param15, -26024, param17, param6, param7, new NineSliceFrame(param20), param18, param19, param1, new NineSliceFrame(param11));
+          MenuThemeAndChatHistory.configureMenuTheme(param0, param5, param16, param8, param3, param14, param9, new NineSliceFrame(param13), param12, param10, param2, param15, -26024, param17, param6, param7, new NineSliceFrame(param20), param18, param19, param1, new NineSliceFrame(param11));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -312,13 +312,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                   this.replaceContent(var6, (byte) 95);
                   return;
                 }
-                var6.addListenerButton((WidgetEventListener) (this), true, wf.field_a);
+                var6.addListenerButton((WidgetEventListener) (this), true, MusicVolumeAndNamedTextResources.field_a);
               } else {
-                var6.addActionButton(jh.field_a, 9, -14);
+                var6.addActionButton(LoginMessagesAndChatCount.field_a, 9, -14);
               }
             }
           } else {
-            var6.addActionButton(sk.field_a, 7, -14);
+            var6.addActionButton(LogoMeshAndViewportState.field_a, 7, -14);
           }
           this.replaceContent(var6, (byte) 95);
           return;

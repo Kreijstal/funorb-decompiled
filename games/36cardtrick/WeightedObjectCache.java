@@ -12,7 +12,7 @@ final class WeightedObjectCache {
     static String field_f;
     static String field_b;
 
-    final static void a(boolean param0, int param1) {
+    final static void resendPendingLeaderboardRequests(boolean param0, int param1) {
         int var3 = 0;
         PendingScoreSubmission var4 = null;
         HighscoreRequest var5 = null;
@@ -21,7 +21,7 @@ final class WeightedObjectCache {
         var3 = Main.field_T;
         try {
           if (!param0) {
-            WeightedObjectCache.a(false, 127);
+            WeightedObjectCache.resendPendingLeaderboardRequests(false, 127);
           }
           var4 = (PendingScoreSubmission) (PendingScoreSubmissions.field_b.beginForward((byte) 74));
           while (var4 != null) {
@@ -30,7 +30,7 @@ final class WeightedObjectCache {
           }
           var5 = (HighscoreRequest) (SocketConnector.field_a.beginForward((byte) 74));
           while (var5 != null) {
-            DirectByteArrayStore.a(-64, var5, param1);
+            DirectByteArrayStore.writeLeaderboardDataRequest(-64, var5, param1);
             var5 = (HighscoreRequest) (SocketConnector.field_a.nextForward((byte) -113));
           }
           return;

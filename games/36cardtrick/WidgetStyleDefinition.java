@@ -27,8 +27,8 @@ final class WidgetStyleDefinition {
             field_h = (int[]) null;
           }
           param0.setFocusTraversalKeysEnabled(false);
-          param0.addKeyListener(sj.field_d);
-          param0.addFocusListener(sj.field_d);
+          param0.addKeyListener(KeyboardAndLeaderboardState.field_d);
+          param0.addFocusListener(KeyboardAndLeaderboardState.field_d);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "oc.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -202,7 +202,7 @@ final class WidgetStyleDefinition {
         }
     }
 
-    final static boolean a(String param0, AccountRegistrationPanel param1, String param2, String param3, boolean param4, int param5, int param6) {
+    final static boolean beginAccountCreation(String param0, AccountRegistrationPanel param1, String param2, String param3, boolean param4, int param5, int param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_16_0 = null;
@@ -230,11 +230,11 @@ final class WidgetStyleDefinition {
           }
           MenuSelectionState.field_c = param0;
           ResizableModalDialog.field_P = AchievementNotification.field_g;
-          mh.field_a = null;
-          ri.field_b = param3;
-          lf.field_b = param4;
+          AccountResponseAndChatArchive.field_a = null;
+          PlayerNameAndInterfaceText.field_b = param3;
+          ArchiveFactoryAndRenderBuffers.field_b = param4;
           CardModelRenderer.field_b = param2;
-          ok.field_c = param6;
+          AccountAgeAndContactCount.field_c = param6;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

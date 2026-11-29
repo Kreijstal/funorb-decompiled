@@ -73,7 +73,7 @@ final class SoftwareMeshGeometry {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -95,18 +95,18 @@ final class SoftwareMeshGeometry {
         if (MarkerSliderWidget.field_F > 200) {
           var5 = (-MarkerSliderWidget.field_F + 250 << 8) / 50;
         }
-        LeaderboardDataRequest.pushSpriteRasterTarget(88, id.field_e);
+        LeaderboardDataRequest.pushSpriteRasterTarget(88, ClientClockAndStartupResources.field_e);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        QuickChatDynamicCommand.b(33);
+        QuickChatDynamicCommand.drawStartupLogoMeshes(33);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g, 0, 256 - var5);
         }
-        gg.popRasterState(14756);
+        RasterRestoreAndMusicSupport.popRasterState(14756);
         if (MarkerSliderWidget.field_F < 150) {
-          id.field_e.drawHalfSize(var3, var4);
+          ClientClockAndStartupResources.field_e.drawHalfSize(var3, var4);
         } else {
-          sg.field_d.drawWithOpacity(15 + var3, 10 + var4, var5);
+          ValidationResultCode.field_d.drawWithOpacity(15 + var3, 10 + var4, var5);
         }
         var6 = MarkerSliderWidget.field_F - 125;
         if (param1 != 207) {
@@ -116,14 +116,14 @@ final class SoftwareMeshGeometry {
           var6 < 50) {
           if (var6 >= 20) {
             if (var6 < 30) {
-              rc.field_i.drawAdditive(var3, var4, 256);
+              AchievementProgressRequest.field_i.drawAdditive(var3, var4, 256);
             } else {
               var7 = (12800 - var6 * 256) / 20;
-              rc.field_i.drawAdditive(var3, var4, var7);
+              AchievementProgressRequest.field_i.drawAdditive(var3, var4, var7);
             }
           } else {
             var7 = 256 * var6 / 20;
-            rc.field_i.drawAdditive(var3, var4, var7);
+            AchievementProgressRequest.field_i.drawAdditive(var3, var4, var7);
           }
         }
         var6Lifetime1 = MarkerSliderWidget.field_F - 140;
@@ -150,11 +150,11 @@ final class SoftwareMeshGeometry {
         int var3Lifetime1;
         int var4Lifetime1;
         try {
-          cj.field_l = new int[]{105, 151, 380, 418, 411, 373, 368, 368, 368, 368, 368};
+          AccountUiResourceNode.field_l = new int[]{105, 151, 380, 418, 411, 373, 368, 368, 368, 368, 368};
           AccountServiceResult.field_a = new int[]{217, 216, 34, 263, 347, 148, 149, 149, 149, 104, 62};
           DisplayNameSelectionPanel.field_G = new int[][]{new int[]{0, 5, 1, 3, 4, 8, 6, 9, 12}, new int[]{7, 3, 4, 5, 10}, new int[]{11}, new int[]{17}, new int[]{16, 17}, new int[]{16, 17}, new int[]{15}, new int[]{15}, new int[]{15}, new int[]{13, 14}, new int[]{21, 17}};
-          kb.field_b = new int[]{36, 36, 64, 64, 36, 36, 36, 36, 36, 36, 36};
-          ia.field_c = new RgbSprite[22];
+          DialogLayoutAndSpriteOffsets.field_b = new int[]{36, 36, 64, 64, 36, 36, 36, 36, 36, 36, 36};
+          MenuAssetsAndLoginText.field_c = new RgbSprite[22];
           var1_int = LoginMethodPreference.field_b.stringWidth(IntrusiveDeque.field_c[3]);
           var2 = LoginMethodPreference.field_b.stringWidth(IntrusiveDeque.field_c[4]);
           if (var1_int < var2) {
@@ -162,8 +162,8 @@ final class SoftwareMeshGeometry {
           }
           ArchiveLoadStep.field_i = -80 + (207 + var1_int) >> 1;
           for (var1_intLifetime1 = 0; var1_intLifetime1 <= 14; var1_intLifetime1++) {
-            ia.field_c[var1_intLifetime1] = new RgbSprite(207, 34);
-            ia.field_c[var1_intLifetime1].bindAsRenderTarget();
+            MenuAssetsAndLoginText.field_c[var1_intLifetime1] = new RgbSprite(207, 34);
+            MenuAssetsAndLoginText.field_c[var1_intLifetime1].bindAsRenderTarget();
             SoftwareRasterizer.fillRectangle(0, 0, 207, 34, 6962948);
             SoftwareRasterizer.setClip(4, 4, 203, 30);
             field_j[4].drawOpaque(0, 0);
@@ -177,11 +177,11 @@ final class SoftwareMeshGeometry {
             SocketArchiveNetworkClient.drawTextWithGlow(16777214, var6, -1, var4, 16777215, 23);
           }
           if (param0 != 96) {
-            SoftwareMeshGeometry.a(-44, 89, -75);
+            SoftwareMeshGeometry.drawStartupLogoAnimation(-44, 89, -75);
           }
           for (var1_intLifetime2 = 15; var1_intLifetime2 <= 21; var1_intLifetime2++) {
-            ia.field_c[var1_intLifetime2] = new RgbSprite(120, 31);
-            ia.field_c[var1_intLifetime2].bindAsRenderTarget();
+            MenuAssetsAndLoginText.field_c[var1_intLifetime2] = new RgbSprite(120, 31);
+            MenuAssetsAndLoginText.field_c[var1_intLifetime2].bindAsRenderTarget();
             SoftwareRasterizer.fillRectangle(0, 0, 207, 34, 6962948);
             SoftwareRasterizer.setClip(2, 2, 118, 29);
             field_j[4].drawOpaque(0, 0);
@@ -263,7 +263,7 @@ final class SoftwareMeshGeometry {
               NetworkGameClient.field_w[0].field_d = false;
               NetworkGameClient.field_w[0].field_f = null;
               var7 = var4_ref_uh.field_h;
-              NetworkGameClient.field_w[0].field_e = ri.field_c;
+              NetworkGameClient.field_w[0].field_e = PlayerNameAndInterfaceText.field_c;
               for (var8_int = 1; var8_int < var5; var8_int++) {
                 NetworkGameClient.field_w[var8_int].field_e = var27.readString(false);
                 NetworkGameClient.field_w[var8_int].field_d = false;
@@ -308,8 +308,8 @@ final class SoftwareMeshGeometry {
                     }
                   }
                   if (var21 != null &&
-                    rc.isLocalPlayerName(true, var21)) {
-                    var8[1][var13] = ri.field_c;
+                    AchievementProgressRequest.isLocalPlayerName(true, var21)) {
+                    var8[1][var13] = PlayerNameAndInterfaceText.field_c;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var13++;
@@ -360,7 +360,7 @@ final class SoftwareMeshGeometry {
             var6.unlink(83);
             return;
           }
-          DebouncedFieldValidator.a((Throwable) null, (byte) -101, "HS1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
+          DebouncedFieldValidator.reportClientError((Throwable) null, (byte) -101, "HS1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
           GameConnectionCleanup.closeGameConnection((byte) -126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -36,8 +36,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
 
     final static void a(byte param0) {
         int var1 = 54 / ((param0 - 58) / 42);
-        StandardContentDialog.showLoginProgressForCredentials((byte) -118, MenuSelectionState.field_c, ri.field_b, true);
-        ij.field_g = true;
+        StandardContentDialog.showLoginProgressForCredentials((byte) -118, MenuSelectionState.field_c, PlayerNameAndInterfaceText.field_b, true);
+        AchievementQueueAndOverlayResources.field_g = true;
     }
 
     SecondaryNodeDequeIterator(SecondaryNodeDeque param0) {

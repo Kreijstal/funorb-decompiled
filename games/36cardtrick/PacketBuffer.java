@@ -186,7 +186,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void clearAppletSessionAndReload(java.applet.Applet param0, byte param1) {
         MarkerSliderWidget.writeAppletSessionCookie(param0, (byte) 52, "");
         if (param1 < 4) {
           return;
@@ -260,7 +260,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param1);
-          this.position = this.position + hi.encodeCp1252Subsequence(param1.length(), 0, this.payload, var4, this.position, false);
+          this.position = this.position + AppletUrlAndChatText.encodeCp1252Subsequence(param1.length(), 0, this.payload, var4, this.position, false);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;
@@ -269,11 +269,11 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(RawPcmStream param0, int param1) {
+    final static void removeMenuSoundStream(RawPcmStream param0, int param1) {
         try {
           if (param1 != 13427) {
             java.applet.Applet var3 = (java.applet.Applet) null;
-            PacketBuffer.a((java.applet.Applet) null, (byte) -39);
+            PacketBuffer.clearAppletSessionAndReload((java.applet.Applet) null, (byte) -39);
           }
           AccountCreationResultPanel.field_tb.removeChildStream(param0);
         } catch (RuntimeException runtimeException) {
@@ -511,7 +511,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var4 = (CharSequence) ((Object) param0);
-          this.position = this.position + hi.encodeCp1252Subsequence(param0.length(), 0, this.payload, var4, this.position, false);
+          this.position = this.position + AppletUrlAndChatText.encodeCp1252Subsequence(param0.length(), 0, this.payload, var4, this.position, false);
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
@@ -580,7 +580,7 @@ class PacketBuffer extends IntrusiveNode {
                 field_h = false;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
-              param1.getAppletContext().showDocument(DisplayNameSelectionPanel.a(param1, var2, -1), "_top");
+              param1.getAppletContext().showDocument(DisplayNameSelectionPanel.applySessionOverridesToUrl(param1, var2, -1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

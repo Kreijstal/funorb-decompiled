@@ -44,10 +44,10 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (!ContactListEntry.field_db.tryLoadGroupByName(4, "commonui")) {
             return 80;
           }
-          if (!sg.field_a.ensureIndexLoaded(4)) {
+          if (!ValidationResultCode.field_a.ensureIndexLoaded(4)) {
             return 82;
           }
-          if (!sg.field_a.tryLoadAllGroups((byte) 32)) {
+          if (!ValidationResultCode.field_a.tryLoadAllGroups((byte) 32)) {
             return 86;
           }
         } else {
@@ -63,10 +63,10 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (!ContactListEntry.field_db.tryLoadGroupByName(4, "commonui")) {
             return 60;
           }
-          if (!sg.field_a.ensureIndexLoaded(4)) {
+          if (!ValidationResultCode.field_a.ensureIndexLoaded(4)) {
             return 70;
           }
-          if (!sg.field_a.tryLoadAllGroups((byte) 109)) {
+          if (!ValidationResultCode.field_a.tryLoadAllGroups((byte) 109)) {
             return 80;
           }
         }

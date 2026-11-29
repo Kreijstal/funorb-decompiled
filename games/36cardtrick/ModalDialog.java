@@ -18,7 +18,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + AccountNameValidationResult.field_g >> 1, kb.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + AccountNameValidationResult.field_g >> 1, DialogLayoutAndSpriteOffsets.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_D = param0;
           this.field_E = false;
@@ -29,7 +29,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final void setCenteredSize(int param0, int param1, int param2) {
-        this.setBounds(param0, -param0 + kb.field_d >> 1, param1, -param1 + AccountNameValidationResult.field_g >> 1, true);
+        this.setBounds(param0, -param0 + DialogLayoutAndSpriteOffsets.field_d >> 1, param1, -param1 + AccountNameValidationResult.field_g >> 1, true);
         if (param2 != -1) {
           field_J = (HuffmanDecoder) null;
         }
@@ -37,7 +37,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     abstract void drawDialogBackground(int param0, byte param1, int param2);
 
-    public static void n(int param0) {
+    public static void clearModalDialogStaticReferences(int param0) {
         field_J = null;
         field_I = null;
         if (param0 != 8736) {
@@ -155,7 +155,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -77, 0);
           super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-          gg.popRasterState(14756);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
           PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
           return;
         }
@@ -165,7 +165,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -77, 0);
           super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-          gg.popRasterState(14756);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
           PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
           return;
         }
@@ -175,7 +175,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -77, 0);
           super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-          gg.popRasterState(14756);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
           PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
           return;
         }
@@ -183,7 +183,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) -77, 0);
         super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-        gg.popRasterState(14756);
+        RasterRestoreAndMusicSupport.popRasterState(14756);
         PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
     }
 

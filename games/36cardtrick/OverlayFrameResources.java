@@ -19,8 +19,8 @@ final class OverlayFrameResources {
 
     final static void setOverlayFrameStyle(int param0, RgbSprite[] param1, int param2, int param3) {
         try {
-          ij.field_f = new NineSliceFrame(param1);
-          eg.field_d = param3;
+          AchievementQueueAndOverlayResources.field_f = new NineSliceFrame(param1);
+          ButtonSpritesAndOverlayState.field_d = param3;
           AchievementSubmission.field_k = param2;
           UiFontTextWidgetRenderer.updateOverlayFrameBounds(false);
           if (param0 != -17185) {

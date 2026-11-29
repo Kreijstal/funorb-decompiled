@@ -75,7 +75,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = TextJustification.field_b;
             return stackIn_6_0;
           }
-          if (hi.a(var5, 0)) {
+          if (AppletUrlAndChatText.containsNonAsciiAlphanumeric(var5, 0)) {
             stackIn_10_0 = InteractiveWidget.field_C;
             return stackIn_10_0;
           }
@@ -91,7 +91,7 @@ final class PasswordValidator extends TextFieldValidator {
             this.field_l = (EditableTextField) null;
           }
           if (var6.length() <= 0) {
-            stackIn_34_0 = ll.field_g;
+            stackIn_34_0 = FullscreenAndAccountMessages.field_g;
             return stackIn_34_0;
           }
           if (SoundPlaybackNode.containsTextOrReverse(var5, -123, var6)) {
@@ -122,33 +122,33 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static java.applet.Applet g(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (HighscoreRequest.field_i != null) {
           return HighscoreRequest.field_i;
         }
         if (param0 >= -116) {
           PasswordValidator.a(-119, false, true, false);
-          return (java.applet.Applet) ((Object) jj.field_a);
+          return (java.applet.Applet) ((Object) AppletInstance.field_a);
         }
-        return (java.applet.Applet) ((Object) jj.field_a);
+        return (java.applet.Applet) ((Object) AppletInstance.field_a);
     }
 
     final static int h(int param0) {
         if (param0 != -1) {
           PasswordValidator.clearStaticReferences((byte) -72);
-          return mh.field_b;
+          return AccountResponseAndChatArchive.field_b;
         }
-        return mh.field_b;
+        return AccountResponseAndChatArchive.field_b;
     }
 
-    final sg getValidationStatus(String param0, int param1) {
+    final ValidationResultCode getValidationStatus(String param0, int param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        sg stackIn_4_0 = null;
-        sg stackIn_8_0 = null;
-        sg stackIn_11_0 = null;
-        sg stackIn_13_0 = null;
+        ValidationResultCode stackIn_4_0 = null;
+        ValidationResultCode stackIn_8_0 = null;
+        ValidationResultCode stackIn_11_0 = null;
+        ValidationResultCode stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -168,7 +168,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           if (!this.containsEmailComponent(param0, 0)) {
-            stackIn_13_0 = ii.field_e;
+            stackIn_13_0 = ClientFocusAndValidationState.field_e;
             return stackIn_13_0;
           }
           stackIn_11_0 = ArchiveProvider.field_b;
@@ -250,7 +250,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (param3) {
             var4++;
           }
-          return bf.field_d[var4];
+          return FullscreenAndLoginResources.field_d[var4];
         }
         PasswordValidator.c((byte) -75);
         var4Lifetime1 = 0;
@@ -263,7 +263,7 @@ final class PasswordValidator extends TextFieldValidator {
         if (param3) {
           var4Lifetime1++;
         }
-        return bf.field_d[var4Lifetime1];
+        return FullscreenAndLoginResources.field_d[var4Lifetime1];
     }
 
     static {

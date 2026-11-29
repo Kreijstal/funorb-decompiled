@@ -48,7 +48,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               this.field_t = new int[var5];
               for (var6 = 0; var5 > var6; var6++) {
                 var7 = param1.readUnsignedShort((byte) 72);
-                var8 = ConfirmedEmailAvailabilityValidator.a(-1, var7);
+                var8 = ConfirmedEmailAvailabilityValidator.findQuickChatCommandById(-1, var7);
                 if (var8 != null) {
                   this.field_t[var6] = var7;
                   array$0 = new int[var8.field_d];
@@ -64,7 +64,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               }
             }
           } else {
-            this.field_o = rh.splitOnCharacter('<', param1.readString(false), -124);
+            this.field_o = PendingAchievementAcknowledgement.splitOnCharacter('<', param1.readString(false), -124);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -84,7 +84,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
     final static void notifyBrowserOfResize(int param0, int param1) {
         try {
           try {
-            JavaScriptBridge.callWithArguments(new Object[]{new Integer(param0)}, "resizing", (byte) 115, PasswordValidator.g(-123));
+            JavaScriptBridge.callWithArguments(new Object[]{new Integer(param0)}, "resizing", (byte) 115, PasswordValidator.getActiveApplet(-123));
           } catch (Throwable throwable) {
           }
           if (param1 != -1) {
@@ -113,7 +113,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             AccountNameAvailabilityValidator.field_l = param8;
             MouseInputHandler.field_e = param10;
             MouseInputHandler.field_d = param4;
-            nf.field_c = param0;
+            AccountScreenAndDateResources.field_c = param0;
             DialogTransitionPhase.field_b = param12;
             PasswordValidator.field_k = param6;
             BoundedRandomAccessFile.field_d = param3;
@@ -126,7 +126,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             }
             if (null != DialogTransitionPhase.field_b.field_x) {
               try {
-                e.field_e = new BufferedRandomAccessFile(DialogTransitionPhase.field_b.field_x, 64, 0);
+                FaceNormal.field_e = new BufferedRandomAccessFile(DialogTransitionPhase.field_b.field_x, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

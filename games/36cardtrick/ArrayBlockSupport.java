@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ArrayBlockSupport {
-    final static void a(byte[] param0, int param1, int param2, byte param3) {
+    final static void fillByteArrayRange(byte[] param0, int param1, int param2, byte param3) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

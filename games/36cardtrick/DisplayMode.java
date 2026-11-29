@@ -11,13 +11,13 @@ final class DisplayMode {
 
     final static boolean a(byte param0) {
         if (param0 > -6) {
-          DisplayMode.a(122, false);
-          return RegistrationAgreementPane.isAppletStartupMarkerSet(PasswordValidator.g(-122), (byte) -98);
+          DisplayMode.pollGameSocketConnection(122, false);
+          return RegistrationAgreementPane.isAppletStartupMarkerSet(PasswordValidator.getActiveApplet(-122), (byte) -98);
         }
-        return RegistrationAgreementPane.isAppletStartupMarkerSet(PasswordValidator.g(-122), (byte) -98);
+        return RegistrationAgreementPane.isAppletStartupMarkerSet(PasswordValidator.getActiveApplet(-122), (byte) -98);
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean pollGameSocketConnection(int param0, boolean param1) {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;
@@ -34,11 +34,11 @@ final class DisplayMode {
           if (0 == LoginCredentialType.field_c.status) {
             return false;
           }
-          dupTemp$1 = id.correctedCurrentTimeMillis(94);
+          dupTemp$1 = ClientClockAndStartupResources.correctedCurrentTimeMillis(94);
           CheckboxWidget.field_E = dupTemp$1;
           IndexedSpriteState.field_a = dupTemp$1;
           if (LoginCredentialType.field_c.status != 1) {
-            ra.field_b = ProgressDialog.field_fb;
+            ClientRequestAndOverlayState.field_b = ProgressDialog.field_fb;
           } else {
             try {
               GameConnectionState.field_j = new BufferedSocket((java.net.Socket) (LoginCredentialType.field_c.result), DialogTransitionPhase.field_b);
@@ -47,16 +47,16 @@ final class DisplayMode {
               NetworkArchiveRequest.field_r.position = 0;
               var5.position = 0;
               stackIn_13_0 = (param1) ? -2 : -1;
-              ni.field_d = stackIn_13_0;
+              LoginStatusAndMusicResources.field_d = stackIn_13_0;
               SectorCacheStore.field_f = stackIn_13_0;
-              sb.field_a = stackIn_13_0;
-              ra.field_b = ByteArrayStore.field_a;
-              nf.a(NetworkArchiveRequest.field_r, false, MouseInputHandler.field_d, AwtRasterBuffer.field_g, InheritableRenderProperties.field_t);
-              LoginCredentialType.a((byte) -36, -1);
+              IncomingMessageAndDiscardPrompts.field_a = stackIn_13_0;
+              ClientRequestAndOverlayState.field_b = ByteArrayStore.field_a;
+              AccountScreenAndDateResources.a(NetworkArchiveRequest.field_r, false, MouseInputHandler.field_d, AwtRasterBuffer.field_g, InheritableRenderProperties.field_t);
+              LoginCredentialType.flushOutgoingGamePackets((byte) -36, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              ra.field_b = ProgressDialog.field_fb;
+              ClientRequestAndOverlayState.field_b = ProgressDialog.field_fb;
               LoginCredentialType.field_c = null;
               return true;
             }

@@ -17,7 +17,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
     static int[] field_g;
     int field_l;
 
-    final static void a(int param0) {
+    final static void clearStaticReferencesIfRequested(int param0) {
         if (param0 < 40) {
           PendingScoreSubmission.clearStaticReferences(90);
         }

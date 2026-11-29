@@ -22,7 +22,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_r;
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadStartupFinalFrameSlices(ResourceArchive param0, int param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -31,14 +31,14 @@ final class DiskArchiveRequest extends ArchiveRequest {
           var3 = var2.field_p;
           var4 = var2.field_o;
           CardModelRenderer.pushRasterState(true);
-          sg.field_d = new RgbSprite(var3, 3 * var4 / 4);
-          sg.field_d.bindAsRenderTarget();
+          ValidationResultCode.field_d = new RgbSprite(var3, 3 * var4 / 4);
+          ValidationResultCode.field_d.bindAsRenderTarget();
           var2.drawOpaque(param1, 0);
-          SingleChildWidgetContainer.field_z = new RgbSprite(var3, var4 - sg.field_d.field_o);
+          SingleChildWidgetContainer.field_z = new RgbSprite(var3, var4 - ValidationResultCode.field_d.field_o);
           SingleChildWidgetContainer.field_z.bindAsRenderTarget();
-          var2.drawOpaque(0, -sg.field_d.field_o);
-          SingleChildWidgetContainer.field_z.field_n = sg.field_d.field_o;
-          gg.popRasterState(14756);
+          var2.drawOpaque(0, -ValidationResultCode.field_d.field_o);
+          SingleChildWidgetContainer.field_z.field_n = ValidationResultCode.field_d.field_o;
+          RasterRestoreAndMusicSupport.popRasterState(14756);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ab.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

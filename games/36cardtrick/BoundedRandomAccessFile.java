@@ -149,7 +149,7 @@ final class BoundedRandomAccessFile {
         if (null == GameConnectionState.field_j) {
           return false;
         }
-        if (!ra.field_b.c(0)) {
+        if (!ClientRequestAndOverlayState.field_b.c(0)) {
           return false;
         }
         return true;
@@ -169,7 +169,7 @@ final class BoundedRandomAccessFile {
         RuntimeException var1 = null;
         var2 = Main.field_T;
         try {
-          if (!ia.hasOpenDialog((byte) -79)) {
+          if (!MenuAssetsAndLoginText.hasOpenDialog((byte) -79)) {
             if (null != DiskCacheWorker.field_a &&
               DiskCacheWorker.field_a.focusLost) {
               PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
@@ -177,12 +177,12 @@ final class BoundedRandomAccessFile {
             }
             return;
           }
-          TextJustification.field_d.processPointerInput((byte) -116, hk.field_b, e.field_c, true);
+          TextJustification.field_d.processPointerInput((byte) -116, MeshMaterialAndFontResources.field_b, FaceNormal.field_c, true);
           TextJustification.field_d.advanceDialogs(-2054);
           if (param0) {
             return;
           }
-          while (GzipInflater.b((byte) -114)) {
+          while (GzipInflater.pollKeyboardEvent((byte) -114)) {
             TextJustification.field_d.processKeyInput(ReflectionCheckRequest.field_n, 34, MarkerSliderRenderer.field_d);
           }
           return;

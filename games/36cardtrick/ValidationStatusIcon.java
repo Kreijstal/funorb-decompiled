@@ -189,84 +189,84 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         int var5 = this.field_o + param0 + (this.field_h >> 1);
         int var6 = (this.field_q >> 1) + this.field_i + param1;
-        sg var8 = this.field_F.getValidationStatus(true);
+        ValidationResultCode var8 = this.field_F.getValidationStatus(true);
         if (MarkerSliderRenderer.field_b == var8) {
-          var15 = gh.field_n[0];
+          var15 = PendingLeaderboardAcknowledgement.field_n[0];
           var9 = var15.field_l << 1;
           var10 = var15.field_k << 1;
-          if (null == hb.field_c) {
-            hb.field_c = new RgbSprite(var9, var10);
-            LeaderboardDataRequest.pushSpriteRasterTarget(97, hb.field_c);
+          if (null == MenuTransitionAndSpriteState.field_c) {
+            MenuTransitionAndSpriteState.field_c = new RgbSprite(var9, var10);
+            LeaderboardDataRequest.pushSpriteRasterTarget(97, MenuTransitionAndSpriteState.field_c);
             var15.drawRotatedAbout(112, 144, var15.field_l << 4, var15.field_k << 4, -this.field_E << 10, 4096);
-            gg.popRasterState(14756);
-            hb.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
+            MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
             return;
           }
-          if (var9 > hb.field_c.field_p) {
-            hb.field_c = new RgbSprite(var9, var10);
-            LeaderboardDataRequest.pushSpriteRasterTarget(97, hb.field_c);
+          if (var9 > MenuTransitionAndSpriteState.field_c.field_p) {
+            MenuTransitionAndSpriteState.field_c = new RgbSprite(var9, var10);
+            LeaderboardDataRequest.pushSpriteRasterTarget(97, MenuTransitionAndSpriteState.field_c);
             var15.drawRotatedAbout(112, 144, var15.field_l << 4, var15.field_k << 4, -this.field_E << 10, 4096);
-            gg.popRasterState(14756);
-            hb.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
+            MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
             return;
           }
-          if (var10 <= hb.field_c.field_o) {
-            LeaderboardDataRequest.pushSpriteRasterTarget(param2 + 96, hb.field_c);
+          if (var10 <= MenuTransitionAndSpriteState.field_c.field_o) {
+            LeaderboardDataRequest.pushSpriteRasterTarget(param2 + 96, MenuTransitionAndSpriteState.field_c);
             SoftwareRasterizer.clearRaster();
             var15.drawRotatedAbout(112, 144, var15.field_l << 4, var15.field_k << 4, -this.field_E << 10, 4096);
-            gg.popRasterState(14756);
-            hb.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
+            MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
             return;
           }
-          hb.field_c = new RgbSprite(var9, var10);
-          LeaderboardDataRequest.pushSpriteRasterTarget(97, hb.field_c);
+          MenuTransitionAndSpriteState.field_c = new RgbSprite(var9, var10);
+          LeaderboardDataRequest.pushSpriteRasterTarget(97, MenuTransitionAndSpriteState.field_c);
           var15.drawRotatedAbout(112, 144, var15.field_l << 4, var15.field_k << 4, -this.field_E << 10, 4096);
-          gg.popRasterState(14756);
-          hb.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
+          MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var15.field_l, -var15.field_k + var6, 256);
           return;
         }
         if (SocketArchiveNetworkClient.field_n == var8) {
-          var16 = gh.field_n[0];
+          var16 = PendingLeaderboardAcknowledgement.field_n[0];
           var9Lifetime1 = var16.field_l << 1;
           var10Lifetime1 = var16.field_k << 1;
-          if (null == hb.field_c) {
-            hb.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            LeaderboardDataRequest.pushSpriteRasterTarget(97, hb.field_c);
+          if (null == MenuTransitionAndSpriteState.field_c) {
+            MenuTransitionAndSpriteState.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
+            LeaderboardDataRequest.pushSpriteRasterTarget(97, MenuTransitionAndSpriteState.field_c);
             var16.drawRotatedAbout(112, 144, var16.field_l << 4, var16.field_k << 4, -this.field_E << 10, 4096);
-            gg.popRasterState(14756);
-            hb.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
+            MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
             return;
           }
-          if (var9Lifetime1 > hb.field_c.field_p) {
-            hb.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            LeaderboardDataRequest.pushSpriteRasterTarget(97, hb.field_c);
+          if (var9Lifetime1 > MenuTransitionAndSpriteState.field_c.field_p) {
+            MenuTransitionAndSpriteState.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
+            LeaderboardDataRequest.pushSpriteRasterTarget(97, MenuTransitionAndSpriteState.field_c);
             var16.drawRotatedAbout(112, 144, var16.field_l << 4, var16.field_k << 4, -this.field_E << 10, 4096);
-            gg.popRasterState(14756);
-            hb.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
+            MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
             return;
           }
-          if (var10Lifetime1 <= hb.field_c.field_o) {
-            LeaderboardDataRequest.pushSpriteRasterTarget(param2 + 96, hb.field_c);
+          if (var10Lifetime1 <= MenuTransitionAndSpriteState.field_c.field_o) {
+            LeaderboardDataRequest.pushSpriteRasterTarget(param2 + 96, MenuTransitionAndSpriteState.field_c);
             SoftwareRasterizer.clearRaster();
             var16.drawRotatedAbout(112, 144, var16.field_l << 4, var16.field_k << 4, -this.field_E << 10, 4096);
-            gg.popRasterState(14756);
-            hb.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
+            RasterRestoreAndMusicSupport.popRasterState(14756);
+            MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
             return;
           }
-          hb.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
-          LeaderboardDataRequest.pushSpriteRasterTarget(97, hb.field_c);
+          MenuTransitionAndSpriteState.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
+          LeaderboardDataRequest.pushSpriteRasterTarget(97, MenuTransitionAndSpriteState.field_c);
           var16.drawRotatedAbout(112, 144, var16.field_l << 4, var16.field_k << 4, -this.field_E << 10, 4096);
-          gg.popRasterState(14756);
-          hb.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
+          RasterRestoreAndMusicSupport.popRasterState(14756);
+          MenuTransitionAndSpriteState.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
           return;
         }
         if (ArchiveProvider.field_b == var8) {
-          var13 = gh.field_n[2];
+          var13 = PendingLeaderboardAcknowledgement.field_n[2];
           var13.drawAdditive(var5 - (var13.field_p >> 1), -(var13.field_o >> 1) + var6, 256);
           return;
         }
-        if (ii.field_e == var8) {
-          var12 = gh.field_n[1];
+        if (ClientFocusAndValidationState.field_e == var8) {
+          var12 = PendingLeaderboardAcknowledgement.field_n[1];
           var12.drawAdditive(-(var12.field_p >> 1) + var5, var6 - (var12.field_o >> 1), 256);
           return;
         }
@@ -299,25 +299,25 @@ final class ValidationStatusIcon extends InteractiveWidget {
 
     final static boolean readVariablePacketLength(boolean param0) {
         if (IncomingPacketState.field_a == -1) {
-          if (!OutlinedTextWidgetRenderer.a(1, (byte) 123)) {
+          if (!OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(1, (byte) 123)) {
             return false;
           }
           IncomingPacketState.field_a = EmailFormatValidator.field_j.readUnsignedByte(-97);
           EmailFormatValidator.field_j.position = 0;
         }
         if (IncomingPacketState.field_a == -2) {
-          if (!OutlinedTextWidgetRenderer.a(2, (byte) 127)) {
+          if (!OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(2, (byte) 127)) {
             return false;
           }
           IncomingPacketState.field_a = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
           EmailFormatValidator.field_j.position = 0;
         }
         if (!param0) {
-          return OutlinedTextWidgetRenderer.a(IncomingPacketState.field_a, (byte) 123);
+          return OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(IncomingPacketState.field_a, (byte) 123);
         }
         String var2 = (String) null;
         ValidationStatusIcon.openHttpUrlOnWindows((String) null, 98);
-        return OutlinedTextWidgetRenderer.a(IncomingPacketState.field_a, (byte) 123);
+        return OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(IncomingPacketState.field_a, (byte) 123);
     }
 
     final static void playDelayedSoundAtRate(int param0, PcmSample param1, int param2, int param3) {

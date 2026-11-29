@@ -28,7 +28,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (!RasterStateSnapshot.d(19314)) {
           return;
         }
-        AccountRequestState.a(param0, (byte) 122, false);
+        AccountRequestState.buildPopupMenu(param0, (byte) 122, false);
     }
 
     final void setBounds(int param0, int param1, int param2, int param3, boolean param4) {
@@ -599,14 +599,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static boolean j(int param0) {
+    final static boolean hasAuthenticatedGameConnection(int param0) {
         String var2;
         boolean stackIn_6_0 = false;
         if (param0 != 7) {
           var2 = (String) null;
           DequeWidgetContainer.containsNameOrReverseWithoutUnderscores((String) null, (String) null, 67);
         }
-        stackIn_6_0 = (null != GameConnectionState.field_j) && (ra.field_b == PendingScoreSubmission.field_q);
+        stackIn_6_0 = (null != GameConnectionState.field_j) && (ClientRequestAndOverlayState.field_b == PendingScoreSubmission.field_q);
         return stackIn_6_0;
     }
 
@@ -645,9 +645,9 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     final static void increaseMusicVolume(int param0) {
         int var1 = -50 % ((param0 - 41) / 51);
         if (PlayerStatsRequest.field_i < 70) {
-          wf.setMusicVolume(PlayerStatsRequest.field_i + 10, -78);
+          MusicVolumeAndNamedTextResources.setMusicVolume(PlayerStatsRequest.field_i + 10, -78);
         } else {
-          wf.setMusicVolume(80, -114);
+          MusicVolumeAndNamedTextResources.setMusicVolume(80, -114);
         }
     }
 

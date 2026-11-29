@@ -78,7 +78,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, pj.field_a.field_i, param1);
+        this(param0, SharedUiTheme.field_a.field_i, param1);
     }
 
     final boolean isFocused(int param0) {
@@ -94,11 +94,11 @@ class InteractiveWidget extends UiWidget {
           super.updatePointer(param0, param1, param2, param3);
           if (this.field_x != 0 &&
             DebouncedFieldValidator.field_c != this.field_x) {
-            if (this.containsPointer(-47, param1, ij.field_e, eg.field_b, param0) &&
+            if (this.containsPointer(-47, param1, AchievementQueueAndOverlayResources.field_e, ButtonSpritesAndOverlayState.field_b, param0) &&
               DebouncedFieldValidator.field_c == 0) {
-              this.activateFromInput(-param0 + ij.field_e, true, this.field_x, -param1 + eg.field_b);
+              this.activateFromInput(-param0 + AchievementQueueAndOverlayResources.field_e, true, this.field_x, -param1 + ButtonSpritesAndOverlayState.field_b);
             }
-            this.pointerReleased(false, param2, eg.field_b, param1, param0, ij.field_e);
+            this.pointerReleased(false, param2, ButtonSpritesAndOverlayState.field_b, param1, param0, AchievementQueueAndOverlayResources.field_e);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "hl.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -292,7 +292,7 @@ class InteractiveWidget extends UiWidget {
         try {
           var4_int = 57 / ((param1 - 0) / 50);
           if (OverlayFrameResources.decodeSpriteSheetFromArchive(param3, param2, 25479, param0)) {
-            stackIn_4_0 = pf.createDecodedRgbSprites(111);
+            stackIn_4_0 = PendingAchievementDataRequest.createDecodedRgbSprites(111);
             return stackIn_4_0;
           }
           stackIn_2_0 = null;
@@ -315,7 +315,7 @@ class InteractiveWidget extends UiWidget {
         this.field_z = false;
         this.field_A = true;
         this.field_B = true;
-        this.field_v = pj.field_a.field_n;
+        this.field_v = SharedUiTheme.field_a.field_n;
     }
 
     static {

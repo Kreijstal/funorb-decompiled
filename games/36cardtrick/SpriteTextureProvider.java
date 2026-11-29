@@ -60,14 +60,14 @@ final class SpriteTextureProvider implements TextureProvider {
         RuntimeException var2 = null;
         Main var3 = null;
         try {
-          cj.field_l[5] = 373 - kb.field_b[5];
+          AccountUiResourceNode.field_l[5] = 373 - DialogLayoutAndSpriteOffsets.field_b[5];
           DisplayNameSelectionPanel.field_G[5] = new int[]{18, 19, 20, 17};
           param0.field_E[5] = new GameMenuScreen(param0, 5);
           if (param1 < 34) {
             var3 = (Main) null;
             SpriteTextureProvider.initializePostLoginMenuEntries((Main) null, (byte) 68);
           }
-          cj.field_l[4] = 428;
+          AccountUiResourceNode.field_l[4] = 428;
           DisplayNameSelectionPanel.field_G[4] = new int[]{17};
           param0.field_E[4] = new GameMenuScreen(param0, 4);
           if (ArchiveIndex.field_c > 0 &&
@@ -138,11 +138,11 @@ final class SpriteTextureProvider implements TextureProvider {
             var8 = 0;
             var5Lifetime1 = var8;
             while (var8 < 16384) {
-              this.field_e[var2_int][var8] = bc.bitwiseAnd(this.field_e[var2_int][var8], 16316671);
+              this.field_e[var2_int][var8] = ScoreRowDecoder.bitwiseAnd(this.field_e[var2_int][var8], 16316671);
               var6 = this.field_e[var2_int][var8];
-              this.field_e[var2_int][16384 + var8] = bc.bitwiseAnd(var6 - (var6 >>> 3), 16316671);
-              this.field_e[var2_int][16384 + (var8 + 16384)] = bc.bitwiseAnd(-(var6 >>> 2) + var6, 16316671);
-              this.field_e[var2_int][32768 + (var8 + 16384)] = bc.bitwiseAnd(16316671, -(var6 >>> 3) + (-(var6 >>> 2) + var6));
+              this.field_e[var2_int][16384 + var8] = ScoreRowDecoder.bitwiseAnd(var6 - (var6 >>> 3), 16316671);
+              this.field_e[var2_int][16384 + (var8 + 16384)] = ScoreRowDecoder.bitwiseAnd(-(var6 >>> 2) + var6, 16316671);
+              this.field_e[var2_int][32768 + (var8 + 16384)] = ScoreRowDecoder.bitwiseAnd(16316671, -(var6 >>> 3) + (-(var6 >>> 2) + var6));
               var8++;
             }
           }

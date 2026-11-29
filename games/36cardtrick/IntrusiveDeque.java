@@ -28,7 +28,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2, boolean param3) {
+    final static void openExternalUrl(java.applet.Applet param0, int param1, String param2, boolean param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -52,7 +52,7 @@ final class IntrusiveDeque {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              DebouncedFieldValidator.a((Throwable) null, (byte) -120, "MGR1: " + param2);
+              DebouncedFieldValidator.reportClientError((Throwable) null, (byte) -120, "MGR1: " + param2);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -157,7 +157,7 @@ final class IntrusiveDeque {
           param1.previous = this.sentinel;
           if (param0 > -119) {
             String var4 = (String) null;
-            IntrusiveDeque.a((java.applet.Applet) null, 44, (String) null, true);
+            IntrusiveDeque.openExternalUrl((java.applet.Applet) null, 44, (String) null, true);
           }
           param1.next = this.sentinel.next;
           param1.previous.next = param1;
@@ -192,7 +192,7 @@ final class IntrusiveDeque {
             return;
           }
           var4 = (String) null;
-          IntrusiveDeque.a((java.applet.Applet) null, -120, (String) null, false);
+          IntrusiveDeque.openExternalUrl((java.applet.Applet) null, -120, (String) null, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

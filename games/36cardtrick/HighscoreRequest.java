@@ -20,11 +20,11 @@ final class HighscoreRequest extends IntrusiveNode {
         AchievementSubmission var8 = new AchievementSubmission(param5, param3, param0, param6, param4, param7);
         IntrusiveNodeHashTable.field_c.addLast(var8, 27362);
         if (param1 > 49) {
-          IntHashTable.a(var8, param2, 21719);
+          IntHashTable.writeAchievementUnlockSubmission(var8, param2, 21719);
           return var8;
         }
         field_i = (java.applet.Applet) null;
-        IntHashTable.a(var8, param2, 21719);
+        IntHashTable.writeAchievementUnlockSubmission(var8, param2, 21719);
         return var8;
     }
 
@@ -185,7 +185,7 @@ final class HighscoreRequest extends IntrusiveNode {
                 return;
               }
               if (0L <= param0) {
-                var7Lifetime4 = var9 + "; Expires=" + MarkerSliderWidget.formatCookieExpiryDate(-60, id.correctedCurrentTimeMillis(106) + param0 * 1000L) + "; Max-Age=" + param0;
+                var7Lifetime4 = var9 + "; Expires=" + MarkerSliderWidget.formatCookieExpiryDate(-60, ClientClockAndStartupResources.correctedCurrentTimeMillis(106) + param0 * 1000L) + "; Max-Age=" + param0;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }

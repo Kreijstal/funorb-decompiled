@@ -65,7 +65,7 @@ final class MenuSelectionState {
         if (0 != this.field_j &&
           DebouncedFieldValidator.field_c != 0) {
           if (this.field_g <= 0) {
-            this.field_g = ah.field_b;
+            this.field_g = MusicLoadAndRankingState.field_b;
             this.field_f = this.field_j;
           }
           this.field_g = this.field_g - 1;
@@ -189,19 +189,19 @@ final class MenuSelectionState {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             DiskArchiveRequest.field_u[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; var2_intLifetime1 < jh.field_c; var2_intLifetime1++) {
-            if (param1.field_k == me.field_b[var2_intLifetime1].field_k) {
-              dupTemp$3 = me.field_b[var2_intLifetime1].b(2);
+          for (var2_intLifetime1 = 0; var2_intLifetime1 < LoginMessagesAndChatCount.field_c; var2_intLifetime1++) {
+            if (param1.field_k == MenuThemeAndChatHistory.field_b[var2_intLifetime1].field_k) {
+              dupTemp$3 = MenuThemeAndChatHistory.field_b[var2_intLifetime1].b(2);
               DiskArchiveRequest.field_u[dupTemp$3] = DiskArchiveRequest.field_u[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param1.b(2);
           DiskArchiveRequest.field_u[dupTemp$0] = DiskArchiveRequest.field_u[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; var3 < jh.field_c; var3++) {
+          for (var3 = 0; var3 < LoginMessagesAndChatCount.field_c; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (me.field_b[var3].field_k == param1.field_k) {
-              var4 = me.field_b[var3].b(2);
+            if (MenuThemeAndChatHistory.field_b[var3].field_k == param1.field_k) {
+              var4 = MenuThemeAndChatHistory.field_b[var3].b(2);
               if (TextLayout.field_e < DiskArchiveRequest.field_u[var4]) {
                 DiskArchiveRequest.field_u[var4] = DiskArchiveRequest.field_u[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -210,13 +210,13 @@ final class MenuSelectionState {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              me.field_b[incrementValue$2] = me.field_b[var3];
+              MenuThemeAndChatHistory.field_b[incrementValue$2] = MenuThemeAndChatHistory.field_b[var3];
             }
           }
-          jh.field_c = var2_intLifetime2;
-          fieldTemp$1 = jh.field_c;
-          jh.field_c = jh.field_c + 1;
-          me.field_b[fieldTemp$1] = param1;
+          LoginMessagesAndChatCount.field_c = var2_intLifetime2;
+          fieldTemp$1 = LoginMessagesAndChatCount.field_c;
+          LoginMessagesAndChatCount.field_c = LoginMessagesAndChatCount.field_c + 1;
+          MenuThemeAndChatHistory.field_b[fieldTemp$1] = param1;
           if (param0 != 7743) {
             field_a = (QuickChatDynamicCommand) null;
           }
@@ -300,7 +300,7 @@ final class MenuSelectionState {
           var4_int = param1.getGroupIdByName(18659, param2);
           var5 = 1 % ((param3 - 43) / 62);
           var6 = param1.getFileIdByName(var4_int, param0, (byte) 7);
-          stackIn_1_0 = oj.a(var4_int, param1, var6, -8691);
+          stackIn_1_0 = UsernameLoginAndArchiveState.a(var4_int, param1, var6, -8691);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

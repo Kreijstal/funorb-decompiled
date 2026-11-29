@@ -26,13 +26,13 @@ final class ProxySocketConnector extends SocketConnector {
         String[] var6 = null;
         var5 = Main.field_T;
         try {
-          DirectByteArrayStore.field_d = gg.field_b;
+          DirectByteArrayStore.field_d = RasterRestoreAndMusicSupport.field_b;
           if (param2 != -106) {
             field_g = (java.awt.Frame) null;
           }
           if (255 == param1) {
             stackIn_11_0 = -1;
-            stackIn_12_1 = !(ok.field_c >= 13);
+            stackIn_12_1 = !(AccountAgeAndContactCount.field_c >= 13);
             StrongCacheEntry.field_s = NodeHashTableIterator.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
             var6 = (String[]) null;
             NameSuggestionSupport.publishAccountNameSuggestions((String[]) null, 61);
@@ -41,7 +41,7 @@ final class ProxySocketConnector extends SocketConnector {
               param1 <= 105) {
               var4 = args;
               NameSuggestionSupport.publishAccountNameSuggestions(var4, param2 + 167);
-              StrongCacheEntry.field_s = pf.createAccountSuggestionsResult(param2 ^ 28, args);
+              StrongCacheEntry.field_s = PendingAchievementDataRequest.createAccountSuggestionsResult(param2 ^ 28, args);
               return;
             }
             StrongCacheEntry.field_s = EmailValidationError.createAccountErrorResult(param1, 0, param3);
@@ -268,7 +268,7 @@ final class ProxySocketConnector extends SocketConnector {
         this.field_e = java.net.ProxySelector.getDefault();
     }
 
-    public static void c(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         field_h = null;
         field_g = null;
         field_f = null;

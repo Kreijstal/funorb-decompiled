@@ -33,7 +33,7 @@ class DualLinkNode extends IntrusiveNode {
                 stackIn_3_0 = (String) null;
                 return stackIn_3_0;
               }
-              var4 = rh.splitOnCharacter(';', var3, -85);
+              var4 = PendingAchievementAcknowledgement.splitOnCharacter(';', var3, -85);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -76,10 +76,10 @@ class DualLinkNode extends IntrusiveNode {
     protected DualLinkNode() {
     }
 
-    final static void a(int param0, String param1) {
+    final static void queuePolicyPageNavigation(int param0, String param1) {
         try {
-          pk.field_a = param1;
-          gh.a(12, 31888);
+          LeaderboardSubmissionAndLabels.field_a = param1;
+          PendingLeaderboardAcknowledgement.a(12, 31888);
           if (param0 != 0) {
             field_g = -1.2815539836883545f;
           }
@@ -92,8 +92,8 @@ class DualLinkNode extends IntrusiveNode {
         if (param0 != 59) {
           return (Boolean) null;
         }
-        Boolean var1 = ni.field_f;
-        ni.field_f = null;
+        Boolean var1 = LoginStatusAndMusicResources.field_f;
+        LoginStatusAndMusicResources.field_f = null;
         return var1;
     }
 

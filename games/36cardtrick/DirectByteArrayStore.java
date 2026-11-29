@@ -42,7 +42,7 @@ final class DirectByteArrayStore extends ByteArrayStore {
         field_d = null;
     }
 
-    final static int c(int param0) {
+    final static int pollArchiveNetwork(int param0) {
         if (param0 != 0) {
           return 57;
         }
@@ -56,7 +56,7 @@ final class DirectByteArrayStore extends ByteArrayStore {
     DirectByteArrayStore() {
     }
 
-    final static void a(int param0, HighscoreRequest param1, int param2) {
+    final static void writeLeaderboardDataRequest(int param0, HighscoreRequest param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param0 >= -40) {

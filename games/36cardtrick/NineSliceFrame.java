@@ -47,8 +47,8 @@ final class NineSliceFrame {
           }
           if (~param0.field_c != param1 ||
             param0.field_h != 0) {
-            for (var2_int = 0; jh.field_c > var2_int; var2_int++) {
-              var3 = me.field_b[var2_int];
+            for (var2_int = 0; LoginMessagesAndChatCount.field_c > var2_int; var2_int++) {
+              var3 = MenuThemeAndChatHistory.field_b[var2_int];
               if (var3.field_k == 2 &&
                 param0.field_c == var3.field_c &&
                 var3.field_h == param0.field_h) {

@@ -145,12 +145,12 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetTooltipState(byte param0) {
         if (param0 < 1) {
           return;
         }
         Main.field_G = 0;
-        ti.field_a = -1;
+        ScoreAndDisplayNameResources.field_a = -1;
         ArchiveLoadStep.field_e = null;
         DebouncedFieldValidator.field_b = false;
         ConfirmedEmailAvailabilityValidator.field_k = -1;

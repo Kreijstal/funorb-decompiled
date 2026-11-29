@@ -7,7 +7,7 @@ final class ClientExceptionFactory {
     static String[] field_d;
     static int field_c;
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
+    final static RgbSprite[] buildNineSlicePanelSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
         int var14 = 0;
         int var9;
         RgbSprite[] var10;
@@ -93,17 +93,17 @@ final class ClientExceptionFactory {
         try {
           var2 = DualLinkNode.getCookieValue(param1 - 21124, param0, "jagex-last-login-method");
           if (var2 == null) {
-            stackIn_4_0 = bf.field_c;
+            stackIn_4_0 = FullscreenAndLoginResources.field_c;
             return stackIn_4_0;
           }
-          var3 = LoginCredentials.a(param1 - 17914);
+          var3 = LoginCredentials.getLoginMethodPreferences(param1 - 17914);
           var4 = 0;
           while (true) {
             if (var3.length <= var4) {
               if (param1 != -3825) {
                 field_c = -86;
               }
-              stackIn_14_0 = bf.field_c;
+              stackIn_14_0 = FullscreenAndLoginResources.field_c;
               return stackIn_14_0;
             }
             var5 = var3[var4];

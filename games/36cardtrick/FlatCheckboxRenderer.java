@@ -137,7 +137,7 @@ final class FlatCheckboxRenderer implements WidgetRenderer {
           var6_int = param1.field_o + param0;
           var7 = param1.field_i + param3;
           AccountRegistrationPanel.b(param1.field_q, var7, var6_int, 48, param1.field_h);
-          var8 = gh.field_n[1];
+          var8 = PendingLeaderboardAcknowledgement.field_n[1];
           if (param2 != 11447) {
             var9 = (PacketBuffer) null;
             FlatCheckboxRenderer.readBooleanByte(65, (PacketBuffer) null);

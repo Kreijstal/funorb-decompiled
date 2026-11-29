@@ -63,7 +63,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
 
     final static void playSoundAtRate(int param0, PcmSample param1, boolean param2) {
         try {
-          gh.addAudioPlaybackStream(RawPcmStream.createForPlaybackRate(param1, 100, param0), (byte) -109);
+          PendingLeaderboardAcknowledgement.addAudioPlaybackStream(RawPcmStream.createForPlaybackRate(param1, 100, param0), (byte) -109);
           if (param2) {
             field_h = 107;
           }

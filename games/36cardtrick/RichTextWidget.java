@@ -250,8 +250,8 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1, param2, param3);
           this.field_M = null;
           if (this.field_j) {
-            var5_int = -param1 + eg.field_b - this.field_o;
-            var6 = -this.field_i + (ij.field_e - param0);
+            var5_int = -param1 + ButtonSpritesAndOverlayState.field_b - this.field_o;
+            var6 = -this.field_i + (AchievementQueueAndOverlayResources.field_e - param0);
             this.field_M = this.findHotspotAt(var6, (byte) 116, var5_int);
           }
           return;

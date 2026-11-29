@@ -120,7 +120,7 @@ final class RichTextLayout extends TextLayout {
         IndexedSpriteState.replaceAccountContentWithLoginForm("", param0 - 23804, (String) null);
     }
 
-    public static void d(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         if (param0 > -112) {
           RichTextLayout.c(-70);
         }

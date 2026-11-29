@@ -50,7 +50,7 @@ final class VorbisFloor {
         var2 = this.field_a.length;
         System.arraycopy(this.field_a, 0, field_d, 0, var2);
         var3 = field_h[this.field_i - 1];
-        var4 = ia.bitLength(var3 - 1, 2);
+        var4 = MenuAssetsAndLoginText.bitLength(var3 - 1, 2);
         field_e[0] = VorbisSample.readBits(var4);
         field_e[1] = VorbisSample.readBits(var4);
         var5 = 2;

@@ -66,7 +66,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_E = new InteractiveWidget(SoftwareMeshGeometry.field_K, (WidgetEventListener) null);
         this.field_I = new InteractiveWidget(LeaderboardDataRequest.field_j, (WidgetEventListener) null);
-        this.field_G = new InteractiveWidget(oa.field_b, (WidgetEventListener) null);
+        this.field_G = new InteractiveWidget(AudioAndViewportState.field_b, (WidgetEventListener) null);
         ButtonRenderer var1 = new ButtonRenderer();
         this.field_E.field_v = (WidgetRenderer) ((Object) var1);
         this.field_I.field_v = (WidgetRenderer) ((Object) var1);
@@ -94,7 +94,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super.drawWidget(param0, param1, -1, param3);
     }
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(boolean param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -108,10 +108,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           try {
             try {
               var5 = param1.getCodeBase();
-              var3 = DisplayNameSelectionPanel.a(param1, var5, -1).getFile();
+              var3 = DisplayNameSelectionPanel.applySessionOverridesToUrl(param1, var5, -1).getFile();
               if (!param0) {
                 var4 = (java.applet.Applet) null;
-                GuestPlayConfirmationForm.a(false, (java.applet.Applet) null);
+                GuestPlayConfirmationForm.updateBrowserNavigationLinks(false, (java.applet.Applet) null);
               }
               JavaScriptBridge.callWithArguments(new Object[]{"home", var3 + "home.ws"}, "updatelinks", (byte) -30, param1);
               JavaScriptBridge.callWithArguments(new Object[]{"gamelist", var3 + "togamelist.ws"}, "updatelinks", (byte) 121, param1);

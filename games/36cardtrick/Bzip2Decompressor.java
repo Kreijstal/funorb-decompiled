@@ -72,8 +72,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_G = 1;
-        if (ia.field_f == null) {
-          ia.field_f = new int[param0.field_G * 100000];
+        if (MenuAssetsAndLoginText.field_f == null) {
+          MenuAssetsAndLoginText.field_f = new int[param0.field_G * 100000];
         }
         var26 = 1;
         while (true) {
@@ -244,14 +244,14 @@ final class Bzip2Decompressor {
                 param0.field_y[var4] = param0.field_y[var4] + param0.field_y[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(ia.field_f[var4] & 255);
+                var1 = (byte)(MenuAssetsAndLoginText.field_f[var4] & 255);
                 dupTemp$1 = param0.field_y[var1 & 255];
-                ia.field_f[dupTemp$1] = ia.field_f[dupTemp$1] | var4 << 8;
+                MenuAssetsAndLoginText.field_f[dupTemp$1] = MenuAssetsAndLoginText.field_f[dupTemp$1] | var4 << 8;
                 param0.field_y[var1 & 255] = param0.field_y[var1 & 255] + 1;
               }
-              param0.field_r = ia.field_f[param0.field_p] >> 8;
+              param0.field_r = MenuAssetsAndLoginText.field_f[param0.field_p] >> 8;
               param0.field_t = 0;
-              param0.field_r = ia.field_f[param0.field_r];
+              param0.field_r = MenuAssetsAndLoginText.field_f[param0.field_r];
               param0.field_D = (byte)(param0.field_r & 255);
               param0.field_r = param0.field_r >> 8;
               param0.field_t = param0.field_t + 1;
@@ -315,7 +315,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_g[var1 & 255] & 255;
               param0.field_J[dupTemp$0] = param0.field_J[dupTemp$0] + 1;
-              ia.field_f[var14] = param0.field_g[var1 & 255] & 255;
+              MenuAssetsAndLoginText.field_f[var14] = param0.field_g[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -372,7 +372,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_g[param0.field_u[param0.field_q[0]] & 255];
             param0.field_J[var1 & 255] = param0.field_J[var1 & 255] + var15;
             while (var15 > 0) {
-              ia.field_f[var14] = var1 & 255;
+              MenuAssetsAndLoginText.field_f[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -401,7 +401,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_m;
         var4 = param0.field_t;
         var5 = param0.field_D;
-        var15 = ia.field_f;
+        var15 = MenuAssetsAndLoginText.field_f;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_r;
@@ -503,7 +503,7 @@ final class Bzip2Decompressor {
         param0.field_m = var3;
         param0.field_t = var4;
         param0.field_D = var5;
-        ia.field_f = var6;
+        MenuAssetsAndLoginText.field_f = var6;
         param0.field_r = var7;
         param0.field_h = var8;
         param0.field_s = var9;

@@ -64,10 +64,10 @@ final class SecondaryNodeHashTable {
           AccountCreationResultPanel.detachCanvasInputListeners(MarkerSliderRenderer.field_c, (byte) -76);
           OutlinedTextWidgetRenderer.b((byte) 123);
           DelayedIncomingPacket.d(param0 ^ param0);
-          DialogMessagePane.d((byte) -122);
+          DialogMessagePane.closeArchiveAndCacheServices((byte) -122);
           if (BoundedRandomAccessFile.b((byte) -112)) {
             NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
-            LoginCredentialType.a((byte) -38, 0);
+            LoginCredentialType.flushOutgoingGamePackets((byte) -38, 0);
             GameConnectionCleanup.closeGameConnection((byte) -126);
             return;
           }
@@ -76,13 +76,13 @@ final class SecondaryNodeHashTable {
         }
         OutlinedTextWidgetRenderer.b((byte) 123);
         DelayedIncomingPacket.d(param0 ^ param0);
-        DialogMessagePane.d((byte) -122);
+        DialogMessagePane.closeArchiveAndCacheServices((byte) -122);
         if (!BoundedRandomAccessFile.b((byte) -112)) {
           GameConnectionCleanup.closeGameConnection((byte) -126);
           return;
         }
         NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
-        LoginCredentialType.a((byte) -38, 0);
+        LoginCredentialType.flushOutgoingGamePackets((byte) -38, 0);
         GameConnectionCleanup.closeGameConnection((byte) -126);
     }
 

@@ -30,7 +30,7 @@ final class ProgressDialog extends ResizableModalDialog {
                 var3 = (java.applet.Applet) null;
                 ProgressDialog.openSupportPage((java.applet.Applet) null, (byte) 125);
               }
-              param0.getAppletContext().showDocument(DisplayNameSelectionPanel.a(param0, var2, -1), "_top");
+              param0.getAppletContext().showDocument(DisplayNameSelectionPanel.applySessionOverridesToUrl(param0, var2, -1), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -66,7 +66,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(boolean param0, TrackerMusicPlayer param1, boolean param2) {
+    final static void replaceActiveMusicStream(boolean param0, TrackerMusicPlayer param1, boolean param2) {
         if (param1 == null ||
           ProxyAuthenticationRequiredException.field_a == param1) {
           return;
@@ -76,14 +76,14 @@ final class ProgressDialog extends ResizableModalDialog {
           param1.resetWhileDetached();
         }
         if (null != ProxyAuthenticationRequiredException.field_a) {
-          sh.field_e.removeOwnedListener(ProxyAuthenticationRequiredException.field_a);
+          LoginAndSoundState.field_e.removeOwnedListener(ProxyAuthenticationRequiredException.field_a);
         }
         if (param2) {
           return;
         }
         try {
           ProxyAuthenticationRequiredException.field_a = param1;
-          sh.field_e.addListener(ProxyAuthenticationRequiredException.field_a);
+          LoginAndSoundState.field_e.addListener(ProxyAuthenticationRequiredException.field_a);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "rk.HA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

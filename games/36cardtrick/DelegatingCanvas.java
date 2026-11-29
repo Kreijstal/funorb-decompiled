@@ -13,7 +13,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static RgbSprite a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static RgbSprite loadRgbSpriteByName(int param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -34,7 +34,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           }
           var4_int = param3.getGroupIdByName(18659, param2);
           var5 = param3.getFileIdByName(var4_int, param1, (byte) 7);
-          stackIn_3_0 = rh.loadFirstRgbSprite(var4_int, param3, var5, -30851);
+          stackIn_3_0 = PendingAchievementAcknowledgement.loadFirstRgbSprite(var4_int, param3, var5, -30851);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -68,7 +68,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         BitPacketBuffer var2Lifetime1;
         if (param0 != 0) {
           ResourceArchive var3 = (ResourceArchive) null;
-          DelegatingCanvas.a(-22, (String) null, (String) null, (ResourceArchive) null);
+          DelegatingCanvas.loadRgbSpriteByName(-22, (String) null, (String) null, (ResourceArchive) null);
           if (var1 != null) {
             var2 = EmailFormatValidator.field_j;
             var2.readInt((byte) 127);
@@ -146,7 +146,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           }
           var3 = (byte[]) (param2);
           if (param0) {
-            stackIn_10_0 = bf.copyBytes(param1 ^ 0, var3);
+            stackIn_10_0 = FullscreenAndLoginResources.copyBytes(param1 ^ 0, var3);
             return stackIn_10_0;
           }
           stackIn_8_0 = var3;

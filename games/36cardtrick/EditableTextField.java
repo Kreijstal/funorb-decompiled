@@ -75,7 +75,7 @@ class EditableTextField extends InteractiveWidget {
                 var14 = 256 - param3;
                 incrementValue$1 = param6;
                 param6++;
-                param9[incrementValue$1] = bc.bitwiseAnd(-16711936, bc.bitwiseAnd(param2, 16711935) * param3 + bc.bitwiseAnd(16711935, var13) * var14) + bc.bitwiseAnd(var14 * bc.bitwiseAnd(var13, 65280) + param3 * bc.bitwiseAnd(param2, 65280), 16711680) >> 8;
+                param9[incrementValue$1] = ScoreRowDecoder.bitwiseAnd(-16711936, ScoreRowDecoder.bitwiseAnd(param2, 16711935) * param3 + ScoreRowDecoder.bitwiseAnd(16711935, var13) * var14) + ScoreRowDecoder.bitwiseAnd(var14 * ScoreRowDecoder.bitwiseAnd(var13, 65280) + param3 * ScoreRowDecoder.bitwiseAnd(param2, 65280), 16711680) >> 8;
               }
             }
             param6 = param6 + param7;
@@ -146,11 +146,11 @@ class EditableTextField extends InteractiveWidget {
         this.field_L = -1;
         this.field_G = false;
         try {
-          this.field_v = pj.field_a.field_r;
+          this.field_v = SharedUiTheme.field_a.field_r;
           this.field_K = param2;
           this.setText(param0, -18845, true);
           this.field_J = true;
-          this.field_M = id.correctedCurrentTimeMillis(39);
+          this.field_M = ClientClockAndStartupResources.correctedCurrentTimeMillis(39);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "hf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -178,14 +178,14 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_v instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_v)).findTextOffsetAtScreenPosition(eg.field_b, param1, -10989, param0, (UiWidget) (this), ij.field_e);
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_v)).findTextOffsetAtScreenPosition(ButtonSpritesAndOverlayState.field_b, param1, -10989, param0, (UiWidget) (this), AchievementQueueAndOverlayResources.field_e);
           if (-1 == var8_int) {
             stackIn_8_1 = 0;
           } else {
             stackIn_8_1 = var8_int;
           }
           this.moveCaret(stackIn_8_1, 72);
-          var8_long = id.correctedCurrentTimeMillis(117);
+          var8_long = ClientClockAndStartupResources.correctedCurrentTimeMillis(117);
           stackIn_11_1 = !(250L <= var8_long - this.field_O);
           this.field_G = stackIn_11_1;
           if (this.field_G) {
@@ -265,7 +265,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_M = id.correctedCurrentTimeMillis(93);
+          this.field_M = ClientClockAndStartupResources.correctedCurrentTimeMillis(93);
           if (param0 == 60) {
             return false;
           }
@@ -427,7 +427,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_x == 1) {
             if (this.field_v instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_v);
-              var6 = var7.findTextOffsetAtScreenPosition(eg.field_b, param0, -10989, param1, (UiWidget) (this), ij.field_e);
+              var6 = var7.findTextOffsetAtScreenPosition(ButtonSpritesAndOverlayState.field_b, param0, -10989, param1, (UiWidget) (this), AchievementQueueAndOverlayResources.field_e);
               if (-1 != var6) {
                 if (this.field_G &&
                   this.field_L > var6 &&
@@ -437,7 +437,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_N = var6;
               }
             }
-            this.field_M = id.correctedCurrentTimeMillis(57);
+            this.field_M = ClientClockAndStartupResources.correctedCurrentTimeMillis(57);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -538,7 +538,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_F != this.field_N) {
               var8.paintSelection((UiWidget) (this), (byte) 67, param1, param0, this.field_N, this.field_F);
             }
-            var6 = id.correctedCurrentTimeMillis(62);
+            var6 = ClientClockAndStartupResources.correctedCurrentTimeMillis(62);
             if ((-this.field_M + var6) % 1000L < 500L) {
               var8.paintCaret(param0, this.field_N, param1, (byte) 55, (UiWidget) (this));
             }

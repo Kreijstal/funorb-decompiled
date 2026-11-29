@@ -19,11 +19,11 @@ final class ByteArrayPoolSupport {
         byte[] var3_ref_byte__Lifetime2;
         var2 = 100 % ((10 - param0) / 54);
         if (param1 == 100 &&
-          ll.field_c > 0) {
-          fieldTemp$0 = ll.field_c - 1;
-          ll.field_c = ll.field_c - 1;
+          FullscreenAndAccountMessages.field_c > 0) {
+          fieldTemp$0 = FullscreenAndAccountMessages.field_c - 1;
+          FullscreenAndAccountMessages.field_c = FullscreenAndAccountMessages.field_c - 1;
           var3_ref_byte__ = IncomingPacketState.field_b[fieldTemp$0];
-          IncomingPacketState.field_b[ll.field_c] = null;
+          IncomingPacketState.field_b[FullscreenAndAccountMessages.field_c] = null;
           return var3_ref_byte__;
         }
         if (5000 == param1 &&
@@ -36,22 +36,22 @@ final class ByteArrayPoolSupport {
         }
         if (30000 == param1 &&
           LoginMethodPreference.field_c > 0) {
-          fieldTemp$2 = lf.field_c;
+          fieldTemp$2 = ArchiveFactoryAndRenderBuffers.field_c;
           fieldTemp$3 = LoginMethodPreference.field_c - 1;
           LoginMethodPreference.field_c = LoginMethodPreference.field_c - 1;
           var3_ref_byte__Lifetime2 = fieldTemp$2[fieldTemp$3];
-          lf.field_c[LoginMethodPreference.field_c] = null;
+          ArchiveFactoryAndRenderBuffers.field_c[LoginMethodPreference.field_c] = null;
           return var3_ref_byte__Lifetime2;
         }
         if (null != DialogMessagePane.field_H) {
           for (var3 = 0; var3 < ReflectionCheckRequest.field_q.length; var3++) {
             if (param1 == ReflectionCheckRequest.field_q[var3] &&
-              sg.field_f[var3] > 0) {
-              dupTemp$4 = sg.field_f[var3] - 1;
+              ValidationResultCode.field_f[var3] > 0) {
+              dupTemp$4 = ValidationResultCode.field_f[var3] - 1;
               arrayValue$5 = DialogMessagePane.field_H[var3];
-              sg.field_f[var3] = dupTemp$4;
+              ValidationResultCode.field_f[var3] = dupTemp$4;
               var4 = arrayValue$5[dupTemp$4];
-              DialogMessagePane.field_H[var3][sg.field_f[var3]] = null;
+              DialogMessagePane.field_H[var3][ValidationResultCode.field_f[var3]] = null;
               return var4;
             }
           }

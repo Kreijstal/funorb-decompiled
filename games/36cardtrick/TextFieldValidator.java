@@ -75,7 +75,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    final sg evaluateValidationStatus(int param0) {
+    final ValidationResultCode evaluateValidationStatus(int param0) {
         if (param0 == 14) {
           return this.getValidationStatus(this.field_g.field_r, -103);
         }
@@ -83,16 +83,16 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationStatus(this.field_g.field_r, -103);
     }
 
-    abstract sg getValidationStatus(String param0, int param1);
+    abstract ValidationResultCode getValidationStatus(String param0, int param1);
 
-    final static TooltipStyle b(boolean param0) {
+    final static TooltipStyle getSharedUiTheme(boolean param0) {
         if (TooltipStyle.field_a == null) {
           TooltipStyle.field_a = new TooltipStyle();
           TooltipStyle.field_a.initializeTooltipStyle(-1, ModalDialogHost.field_C);
           TooltipStyle.field_a.field_d = 2763306;
           TooltipStyle.field_a.field_e = 0;
           TooltipStyle.field_a.field_l = 6;
-          TooltipStyle.field_a.field_o = me.field_c;
+          TooltipStyle.field_a.field_o = MenuThemeAndChatHistory.field_c;
           TooltipStyle.field_a.field_g = 7697781;
           TooltipStyle.field_a.field_f = 4;
           TooltipStyle.field_a.field_j = 5;

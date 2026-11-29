@@ -59,19 +59,19 @@ final class GzipInflater {
             var6_int = param1[0].field_l;
             var7 = param1[2].field_l;
             if (param5 != -10) {
-              GzipInflater.b((byte) 56);
+              GzipInflater.pollKeyboardEvent((byte) 56);
             }
             var8 = param1[1].field_l;
             param1[0].drawTintedGray(param3, param4, param2);
             param1[2].drawTintedGray(param0 + param3 - var7, param4, param2);
-            SoftwareRasterizer.saveClip(sg.field_c);
+            SoftwareRasterizer.saveClip(ValidationResultCode.field_c);
             SoftwareRasterizer.intersectClip(var6_int + param3, param4, -var7 + param0 + param3, param1[1].field_k + param4);
             var9 = var6_int + param3;
             var10 = -var7 + param3 + param0;
             for (param3 = var9; var10 > param3; param3 = param3 + var8) {
               param1[1].drawTintedGray(param3, param4, param2);
             }
-            SoftwareRasterizer.restoreClip(sg.field_c);
+            SoftwareRasterizer.restoreClip(ValidationResultCode.field_c);
             return;
           }
           return;
@@ -89,44 +89,44 @@ final class GzipInflater {
         }
     }
 
-    final static AccountRequestText a(int param0) {
+    final static AccountRequestText createCurrentLoginIdentity(int param0) {
         String var1 = null;
         String var1Lifetime1;
         if (param0 != -23339) {
           field_b = (String[]) null;
-          var1 = ij.a((byte) 114);
+          var1 = AchievementQueueAndOverlayResources.a((byte) 114);
           if (var1 != null) {
             if (!(var1.indexOf('@') < 0)) {
               var1 = "";
             }
-            return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
+            return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
           }
-          return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
         }
-        var1Lifetime1 = ij.a((byte) 114);
+        var1Lifetime1 = AchievementQueueAndOverlayResources.a((byte) 114);
         if (var1Lifetime1 == null) {
-          return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
         }
         if (var1Lifetime1.indexOf('@') >= 0) {
           var1Lifetime1 = "";
-          return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
         }
-        return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
+        return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
     }
 
-    final static boolean b(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
         Throwable decompiledCaughtException = null;
-        var1_ref = sj.field_d;
+        var1_ref = KeyboardAndLeaderboardState.field_d;
         synchronized (var1_ref) {
           if (DelegatingCanvas.field_b == DiskArchiveRequest.field_t) {
             return false;
           }
           MarkerSliderRenderer.field_d = CheckboxRenderer.field_c[DiskArchiveRequest.field_t];
-          ReflectionCheckRequest.field_n = e.field_b[DiskArchiveRequest.field_t];
+          ReflectionCheckRequest.field_n = FaceNormal.field_b[DiskArchiveRequest.field_t];
           if (param0 != -114) {
             return false;
           }
@@ -136,7 +136,7 @@ final class GzipInflater {
         return stackIn_8_0;
     }
 
-    public static void a(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         field_b = null;
         field_c = null;
         if (param0 != -117) {
@@ -152,7 +152,7 @@ final class GzipInflater {
     private GzipInflater(int param0, int param1, int param2) {
     }
 
-    final static String a(byte[] param0, byte param1) {
+    final static String decodeCp1252Bytes(byte[] param0, byte param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;

@@ -201,7 +201,7 @@ final class WhirlpoolHasher {
                 this.field_b = 0;
                 this.field_a = 0;
               }
-              this.field_k[this.field_a] = (byte)bc.bitwiseAnd(var8 << 8 - var7, 255);
+              this.field_k[this.field_a] = (byte)ScoreRowDecoder.bitwiseAnd(var8 << 8 - var7, 255);
               var5_int++;
               param0 = param0 - 8L;
               this.field_b = this.field_b + var7;
@@ -226,7 +226,7 @@ final class WhirlpoolHasher {
               this.field_b = 0;
               this.field_a = 0;
             }
-            this.field_k[this.field_a] = (byte)bc.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
+            this.field_k[this.field_a] = (byte)ScoreRowDecoder.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
             this.field_b = this.field_b + (int)param0;
           }
           return;
@@ -258,7 +258,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Main.field_T;
         try {
-          this.field_k[this.field_a] = (byte)GameApplet.intOr((int) this.field_k[this.field_a], 128 >>> bc.bitwiseAnd(this.field_b, 7));
+          this.field_k[this.field_a] = (byte)GameApplet.intOr((int) this.field_k[this.field_a], 128 >>> ScoreRowDecoder.bitwiseAnd(this.field_b, 7));
           this.field_a = this.field_a + 1;
           if (this.field_a > 32) {
             while (this.field_a < 64) {
@@ -365,7 +365,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_l[var3Lifetime1] = CardModelRenderer.bitwiseXor(this.field_l[var3Lifetime1], AccountNameAvailabilityValidator.field_k[var4][bc.bitwiseAnd((int)(this.field_c[bc.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
+              this.field_l[var3Lifetime1] = CardModelRenderer.bitwiseXor(this.field_l[var3Lifetime1], AccountNameAvailabilityValidator.field_k[var4][ScoreRowDecoder.bitwiseAnd((int)(this.field_c[ScoreRowDecoder.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -380,7 +380,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (8 > var7) {
-              this.field_l[var3Lifetime1Lifetime2] = CardModelRenderer.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], AccountNameAvailabilityValidator.field_k[var7][bc.bitwiseAnd((int)(this.field_i[bc.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1), 255)]);
+              this.field_l[var3Lifetime1Lifetime2] = CardModelRenderer.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], AccountNameAvailabilityValidator.field_k[var7][ScoreRowDecoder.bitwiseAnd((int)(this.field_i[ScoreRowDecoder.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1), 255)]);
               var7++;
               var5Lifetime1 -= 8;
             }

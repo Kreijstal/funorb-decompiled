@@ -12,34 +12,34 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     abstract String evaluateValidationMessage(int param0);
 
     final static void c(int param0) {
-        ModalDialogHost.j(-23687);
+        ModalDialogHost.resetAccountUiFlow(-23687);
         if (param0 >= -107) {
           return;
         }
         TextFieldValidator.field_f = true;
         DirectByteArrayStore.field_e = true;
         DialogAndTextResources.field_c.closeAllDialogs(117);
-        CommonUiResources.showAccountProgressDialog(ni.field_e, false, 16777215);
+        CommonUiResources.showAccountProgressDialog(LoginStatusAndMusicResources.field_e, false, 16777215);
     }
 
-    public final sg getValidationStatus(boolean param0) {
+    public final ValidationResultCode getValidationStatus(boolean param0) {
         if (this.hasMissingInput((byte) -31)) {
           return NodeHashTableIterator.field_e;
         }
         if (!param0) {
           this.field_d = 73L;
-          if (!(id.correctedCurrentTimeMillis(43) >= this.field_d + 350L)) {
+          if (!(ClientClockAndStartupResources.correctedCurrentTimeMillis(43) >= this.field_d + 350L)) {
             return MarkerSliderRenderer.field_b;
           }
           return this.evaluateValidationStatus(14);
         }
-        if (!(id.correctedCurrentTimeMillis(43) >= this.field_d + 350L)) {
+        if (!(ClientClockAndStartupResources.correctedCurrentTimeMillis(43) >= this.field_d + 350L)) {
           return MarkerSliderRenderer.field_b;
         }
         return this.evaluateValidationStatus(14);
     }
 
-    final static void a(Throwable param0, byte param1, String param2) {
+    final static void reportClientError(Throwable param0, byte param1, String param2) {
         try {
           PlatformTaskDispatcher stackIn_11_0;
           java.net.URL stackIn_11_1;
@@ -72,12 +72,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
               }
               var3 = var3 + param2;
             }
-            AlphaWidgetContainer.a(var3, (byte) 120);
+            AlphaWidgetContainer.printClientError(var3, (byte) 120);
             var4 = 71 % ((param1 + 20) / 48);
-            var8 = sb.replaceAllOccurrences(var3, ":", "%3a", 96);
-            var9 = sb.replaceAllOccurrences(var8, "@", "%40", 118);
-            var10 = sb.replaceAllOccurrences(var9, "&", "%26", 109);
-            var11 = sb.replaceAllOccurrences(var10, "#", "%23", 90);
+            var8 = IncomingMessageAndDiscardPrompts.replaceAllOccurrences(var3, ":", "%3a", 96);
+            var9 = IncomingMessageAndDiscardPrompts.replaceAllOccurrences(var8, "@", "%40", 118);
+            var10 = IncomingMessageAndDiscardPrompts.replaceAllOccurrences(var9, "&", "%26", 109);
+            var11 = IncomingMessageAndDiscardPrompts.replaceAllOccurrences(var10, "#", "%23", 90);
             if (BufferedRandomAccessFile.field_o == null) {
               return;
             }
@@ -89,7 +89,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             if (TextHotspotBounds.field_o == null) {
               stackIn_12_1 = null;
               stackIn_12_2 = null;
-              stackIn_12_5 = "" + kb.field_f;
+              stackIn_12_5 = "" + DialogLayoutAndSpriteOffsets.field_f;
             } else {
               stackIn_12_1 = null;
               stackIn_12_2 = null;
@@ -118,13 +118,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     public final void recordInputChange(int param0) {
         if (param0 >= -96) {
           DebouncedFieldValidator.c(58);
-          this.field_d = id.correctedCurrentTimeMillis(111);
+          this.field_d = ClientClockAndStartupResources.correctedCurrentTimeMillis(111);
           return;
         }
-        this.field_d = id.correctedCurrentTimeMillis(111);
+        this.field_d = ClientClockAndStartupResources.correctedCurrentTimeMillis(111);
     }
 
-    abstract sg evaluateValidationStatus(int param0);
+    abstract ValidationResultCode evaluateValidationStatus(int param0);
 
     public final String getValidationMessage(int param0) {
         if (this.hasMissingInput((byte) -60)) {
@@ -132,12 +132,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         if (param0 != 26766) {
           this.field_d = 5L;
-          if (id.correctedCurrentTimeMillis(46) >= (350L + this.field_d)) {
+          if (ClientClockAndStartupResources.correctedCurrentTimeMillis(46) >= (350L + this.field_d)) {
             return this.evaluateValidationMessage(-5777);
           }
           return null;
         }
-        if (id.correctedCurrentTimeMillis(46) >= (350L + this.field_d)) {
+        if (ClientClockAndStartupResources.correctedCurrentTimeMillis(46) >= (350L + this.field_d)) {
           return this.evaluateValidationMessage(-5777);
         }
         return null;

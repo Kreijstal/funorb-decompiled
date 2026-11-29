@@ -23,7 +23,7 @@ final class ChatMessage {
           if (~this.field_d == ~HighscoreRequest.field_p) {
             return 1;
           }
-          if (ii.field_c != param0) {
+          if (ClientFocusAndValidationState.field_c != param0) {
             return 0;
           }
           if (NameSuggestionSupport.a(this.field_g, false)) {
@@ -37,7 +37,7 @@ final class ChatMessage {
         if (~this.field_d == ~HighscoreRequest.field_p) {
           return 1;
         }
-        if (ii.field_c != param0) {
+        if (ClientFocusAndValidationState.field_c != param0) {
           return 0;
         }
         if (!NameSuggestionSupport.a(this.field_g, false)) {
@@ -60,7 +60,7 @@ final class ChatMessage {
     ChatMessage(boolean param0) {
         this.field_d = LoginCredentials.field_a;
         this.field_l = KeyboardInputHandler.field_a;
-        this.field_f = gg.field_a;
+        this.field_f = RasterRestoreAndMusicSupport.field_a;
         if (!param0) {
           this.field_a = null;
         } else {
@@ -69,8 +69,8 @@ final class ChatMessage {
         this.field_k = IsaacRandom.field_b;
         this.field_g = GameApplet.field_c;
         this.field_c = MatchingFieldValidator.field_l;
-        this.field_i = hi.field_b;
-        this.field_h = bi.field_a;
+        this.field_i = AppletUrlAndChatText.field_b;
+        this.field_h = AppletSettings.field_a;
     }
 
     static {

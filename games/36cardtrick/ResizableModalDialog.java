@@ -46,7 +46,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.resizeCompleted((byte) -120);
     }
 
-    final static void a(int param0, byte param1, boolean param2, LoginCredentials param3, boolean param4) {
+    final static void writeEncryptedLoginRequest(int param0, byte param1, boolean param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -57,18 +57,18 @@ abstract class ResizableModalDialog extends ModalDialog {
         int var7 = 0;
         String var8 = null;
         try {
-          kb.field_e[0] = WeightedObjectCache.field_a.nextInt();
-          kb.field_e[1] = WeightedObjectCache.field_a.nextInt();
-          kb.field_e[3] = (int)hb.field_b;
-          gh.field_h.position = 0;
-          kb.field_e[2] = (int)(hb.field_b >> 32);
-          gh.field_h.writeInt(-246, kb.field_e[0]);
-          gh.field_h.writeInt(-246, kb.field_e[1]);
-          gh.field_h.writeInt(-246, kb.field_e[2]);
-          gh.field_h.writeInt(-246, kb.field_e[3]);
-          ViewportSizingController.writeClientRandomSeed(gh.field_h, -25);
-          gh.field_h.writeShort(param0, 26040);
-          param3.writeCredentials(-1, gh.field_h);
+          DialogLayoutAndSpriteOffsets.field_e[0] = WeightedObjectCache.field_a.nextInt();
+          DialogLayoutAndSpriteOffsets.field_e[1] = WeightedObjectCache.field_a.nextInt();
+          DialogLayoutAndSpriteOffsets.field_e[3] = (int)MenuTransitionAndSpriteState.field_b;
+          PendingLeaderboardAcknowledgement.field_h.position = 0;
+          DialogLayoutAndSpriteOffsets.field_e[2] = (int)(MenuTransitionAndSpriteState.field_b >> 32);
+          PendingLeaderboardAcknowledgement.field_h.writeInt(-246, DialogLayoutAndSpriteOffsets.field_e[0]);
+          PendingLeaderboardAcknowledgement.field_h.writeInt(-246, DialogLayoutAndSpriteOffsets.field_e[1]);
+          PendingLeaderboardAcknowledgement.field_h.writeInt(-246, DialogLayoutAndSpriteOffsets.field_e[2]);
+          PendingLeaderboardAcknowledgement.field_h.writeInt(-246, DialogLayoutAndSpriteOffsets.field_e[3]);
+          ViewportSizingController.writeClientRandomSeed(PendingLeaderboardAcknowledgement.field_h, -25);
+          PendingLeaderboardAcknowledgement.field_h.writeShort(param0, 26040);
+          param3.writeCredentials(-1, PendingLeaderboardAcknowledgement.field_h);
           NetworkArchiveRequest.field_r.position = 0;
           if (param2) {
             NetworkArchiveRequest.field_r.writeByte(-9469, 18);
@@ -78,7 +78,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var5_int = -40 % ((param1 - 14) / 58);
           NetworkArchiveRequest.field_r.position = NetworkArchiveRequest.field_r.position + 2;
           var6 = NetworkArchiveRequest.field_r.position;
-          NetworkArchiveRequest.field_r.writeInt(-246, nf.field_c);
+          NetworkArchiveRequest.field_r.writeInt(-246, AccountScreenAndDateResources.field_c);
           NetworkArchiveRequest.field_r.writeLong(BoundedRandomAccessFile.field_d, (byte) 98);
           var7 = 0;
           if (RichTextWidget.field_F) {
@@ -90,21 +90,21 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param4) {
             var7 = var7 | 8;
           }
-          if (null != ia.field_b) {
+          if (null != MenuAssetsAndLoginText.field_b) {
             var7 = var7 | 16;
           }
           NetworkArchiveRequest.field_r.writeByte(-9469, var7);
-          var8 = bi.readSavedAppletSettings((byte) 95, PasswordValidator.g(-128));
+          var8 = AppletSettings.readSavedAppletSettings((byte) 95, PasswordValidator.getActiveApplet(-128));
           if (var8 == null) {
             var8 = "";
           }
           NetworkArchiveRequest.field_r.writeString(var8, 19235);
-          if (null != ia.field_b) {
-            NetworkArchiveRequest.field_r.writePrefixedString(744825352, ia.field_b);
+          if (null != MenuAssetsAndLoginText.field_b) {
+            NetworkArchiveRequest.field_r.writePrefixedString(744825352, MenuAssetsAndLoginText.field_b);
           }
-          lf.a(wd.field_c, NetworkArchiveRequest.field_r, id.field_c, (byte) -75, gh.field_h);
+          ArchiveFactoryAndRenderBuffers.writeEncryptedCredentialPayload(RankingAndAccountDialogSupport.field_c, NetworkArchiveRequest.field_r, ClientClockAndStartupResources.field_c, (byte) -75, PendingLeaderboardAcknowledgement.field_h);
           NetworkArchiveRequest.field_r.backpatchShortLength(NetworkArchiveRequest.field_r.position - var6, -27308);
-          LoginCredentialType.a((byte) -75, -1);
+          LoginCredentialType.flushOutgoingGamePackets((byte) -75, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -308,7 +308,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
         PacketBuffer.field_k.draw(-90 + (param0 + this.field_h), 10 + param2);
         SecondaryLinkDeque.drawHorizontalThreeSlice(RadialSelectorWidget.field_G, this.field_h - 10, (byte) -94, param0 + 5, param2 + 35);
-        SecondaryLinkDeque.drawHorizontalThreeSlice(rc.field_k, this.field_h, (byte) -94, param0, -22 + this.field_q + param2);
+        SecondaryLinkDeque.drawHorizontalThreeSlice(AchievementProgressRequest.field_k, this.field_h, (byte) -94, param0, -22 + this.field_q + param2);
         var4Lifetime2 = this.field_q - 79;
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;

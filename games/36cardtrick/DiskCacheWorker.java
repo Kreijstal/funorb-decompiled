@@ -12,11 +12,11 @@ final class DiskCacheWorker implements Runnable {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        rh var4_ref_rh = null;
+        PendingAchievementAcknowledgement var4_ref_rh = null;
         int var4 = 0;
         Object var5 = null;
         int var6 = 0;
-        pf var8 = null;
+        PendingAchievementDataRequest var8 = null;
         BitPacketBuffer var9 = null;
         byte[] var13 = null;
         RuntimeException decompiledCaughtException = null;
@@ -28,7 +28,7 @@ final class DiskCacheWorker implements Runnable {
           var9 = EmailFormatValidator.field_j;
           var2 = var9.readUnsignedByte(-128);
           if (var2 == 0) {
-            var8 = (pf) (CheckboxWidget.field_G.beginForward((byte) 74));
+            var8 = (PendingAchievementDataRequest) (CheckboxWidget.field_G.beginForward((byte) 74));
             if (var8 == null) {
               GameConnectionCleanup.closeGameConnection((byte) -128);
               return;
@@ -49,15 +49,15 @@ final class DiskCacheWorker implements Runnable {
             return;
           }
           if (var2 != 1) {
-            DebouncedFieldValidator.a((Throwable) null, (byte) 41, "A1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
+            DebouncedFieldValidator.reportClientError((Throwable) null, (byte) 41, "A1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
             GameConnectionCleanup.closeGameConnection((byte) -126);
             return;
           }
           var3 = var9.readInt((byte) 124);
-          var4_ref_rh = (rh) (QuickChatDynamicCommand.field_e.beginForward((byte) 74));
+          var4_ref_rh = (PendingAchievementAcknowledgement) (QuickChatDynamicCommand.field_e.beginForward((byte) 74));
           while (var4_ref_rh != null) {
             if (var4_ref_rh.field_i != var3) {
-              var4_ref_rh = (rh) (QuickChatDynamicCommand.field_e.nextForward((byte) -120));
+              var4_ref_rh = (PendingAchievementAcknowledgement) (QuickChatDynamicCommand.field_e.nextForward((byte) -120));
               continue;
             }
             break;
@@ -192,7 +192,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              DebouncedFieldValidator.a((Throwable) ((Object) var2_ref), (byte) 119, (String) null);
+              DebouncedFieldValidator.reportClientError((Throwable) ((Object) var2_ref), (byte) 119, (String) null);
               decompiledRegionSelector1 = 1;
             }
             if (decompiledRegionSelector1 == 0) {

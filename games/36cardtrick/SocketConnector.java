@@ -50,15 +50,15 @@ abstract class SocketConnector {
         var2 = var8;
         var3 = var8.readUnsignedByte(-112);
         stackIn_5_0 = (0 != (var3 & 128));
-        gg.field_a = stackIn_5_0;
+        RasterRestoreAndMusicSupport.field_a = stackIn_5_0;
         IsaacRandom.field_b = 127 & var3;
         KeyboardInputHandler.field_a = var8.readUnsignedByte(102);
         LoginCredentials.field_a = var8.readLong(true);
         if (IsaacRandom.field_b == 2) {
           MatchingFieldValidator.field_l = var8.readUnsignedShort((byte) 72);
-          bi.field_a = var8.readUnsignedMedium(true);
+          AppletSettings.field_a = var8.readUnsignedMedium(true);
         } else {
-          bi.field_a = 0;
+          AppletSettings.field_a = 0;
           MatchingFieldValidator.field_l = 0;
         }
         stackIn_11_0 = (var8.readUnsignedByte(76) != 1) ? 0 : 1;
@@ -79,15 +79,15 @@ abstract class SocketConnector {
           }
         }
         if (!param1) {
-          hi.field_b = DiskArchiveRequest.readHuffmanCompressedText(var8, param0 ^ 24921, 80);
+          AppletUrlAndChatText.field_b = DiskArchiveRequest.readHuffmanCompressedText(var8, param0 ^ 24921, 80);
           HighscorePlayerEntry.field_c = null;
           return new ChatMessage(param1);
         }
         var5 = var8.readUnsignedShort((byte) 72);
         try {
-          var9 = mh.field_d.getPhraseDefinition(var5, -32769);
-          hi.field_b = var9.getTemplatePreview((byte) 28);
-          if (!GameApplet.field_c.equals(ri.field_c)) {
+          var9 = AccountResponseAndChatArchive.field_d.getPhraseDefinition(var5, -32769);
+          AppletUrlAndChatText.field_b = var9.getTemplatePreview((byte) 28);
+          if (!GameApplet.field_c.equals(PlayerNameAndInterfaceText.field_c)) {
             stackIn_24_0 = var9.field_m;
           } else {
             stackIn_24_0 = null;
@@ -96,9 +96,9 @@ abstract class SocketConnector {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          DebouncedFieldValidator.a((Throwable) ((Object) var6), (byte) 111, "CC1");
+          DebouncedFieldValidator.reportClientError((Throwable) ((Object) var6), (byte) 111, "CC1");
           HighscorePlayerEntry.field_c = null;
-          hi.field_b = null;
+          AppletUrlAndChatText.field_b = null;
           return new ChatMessage(param1);
         }
         return new ChatMessage(param1);

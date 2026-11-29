@@ -3,7 +3,7 @@
  */
 final class MarkerSliderRenderer implements WidgetRenderer {
     private int field_f;
-    static sg field_b;
+    static ValidationResultCode field_b;
     static int[] field_h;
     private int field_a;
     static String field_e;
@@ -79,7 +79,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         try {
           var5 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
           while (var5 != null) {
-            IntHashTable.a(var5, param0, 21719);
+            IntHashTable.writeAchievementUnlockSubmission(var5, param0, 21719);
             var5 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.nextForward((byte) -104));
           }
           var2 = HuffmanDecoder.field_b.beginForward((byte) 74);
@@ -175,7 +175,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
     }
 
     static {
-        field_b = new sg();
+        field_b = new ValidationResultCode();
         field_e = "Waiting for extra data";
         field_h = new int[128];
     }
