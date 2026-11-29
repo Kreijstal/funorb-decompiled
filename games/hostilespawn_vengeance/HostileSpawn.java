@@ -2050,7 +2050,7 @@ public final class HostileSpawn extends NetworkGameClient {
           if (decompiledFrameRemainder0) {
             if (null != ClientLookupTables.field_h) {
               ContentTransitionDialog.b(108, 0);
-              ClientLookupTables.field_h.h(26);
+              ClientLookupTables.field_h.renderMenuFrame(26);
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {

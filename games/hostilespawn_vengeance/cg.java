@@ -38,7 +38,7 @@ final class cg {
                 if (1 == uj.field_l) {
                   eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                 }
-                ClientLookupTables.field_h.d((byte) -100);
+                ClientLookupTables.field_h.activateDefaultActionForScreen((byte) -100);
                 continue;
               }
               if (ClientLookupTables.field_h.field_d != 1 &&
@@ -47,13 +47,13 @@ final class cg {
                   if (uj.field_l == 1) {
                     eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
-                  ClientLookupTables.field_h.i((byte) -104);
+                  ClientLookupTables.field_h.handleUpNavigation((byte) -104);
                 }
                 if (InfestStationMissionScript.field_e == 99) {
                   if (1 == uj.field_l) {
                     eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
-                  ClientLookupTables.field_h.c((byte) 124);
+                  ClientLookupTables.field_h.handleDownNavigation((byte) 124);
                 }
                 if (102 == InfestStationMissionScript.field_e) {
                   if (1 == uj.field_l) {
@@ -70,14 +70,14 @@ final class cg {
                       eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                     }
                   }
-                  ClientLookupTables.field_h.k(-109);
-                  ClientLookupTables.field_h.k(-96);
-                  ClientLookupTables.field_h.k(-64);
-                  ClientLookupTables.field_h.k(param0 + 27474);
-                  ClientLookupTables.field_h.k(-113);
-                  ClientLookupTables.field_h.k(-16);
-                  ClientLookupTables.field_h.k(-57);
-                  ClientLookupTables.field_h.k(-74);
+                  ClientLookupTables.field_h.handleLeftNavigation(-109);
+                  ClientLookupTables.field_h.handleLeftNavigation(-96);
+                  ClientLookupTables.field_h.handleLeftNavigation(-64);
+                  ClientLookupTables.field_h.handleLeftNavigation(param0 + 27474);
+                  ClientLookupTables.field_h.handleLeftNavigation(-113);
+                  ClientLookupTables.field_h.handleLeftNavigation(-16);
+                  ClientLookupTables.field_h.handleLeftNavigation(-57);
+                  ClientLookupTables.field_h.handleLeftNavigation(-74);
                 }
                 if (InfestStationMissionScript.field_e == 103) {
                   if (uj.field_l == 1) {
@@ -94,14 +94,14 @@ final class cg {
                       eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                     }
                   }
-                  ClientLookupTables.field_h.b(param0 ^ 27640);
-                  ClientLookupTables.field_h.b(param0 ^ 27547);
-                  ClientLookupTables.field_h.b(-63);
-                  ClientLookupTables.field_h.b(-127);
-                  ClientLookupTables.field_h.b(106);
-                  ClientLookupTables.field_h.b(param0 + 27474);
-                  ClientLookupTables.field_h.b(param0 ^ 27559);
-                  ClientLookupTables.field_h.b(param0 ^ 27548);
+                  ClientLookupTables.field_h.handleRightNavigation(param0 ^ 27640);
+                  ClientLookupTables.field_h.handleRightNavigation(param0 ^ 27547);
+                  ClientLookupTables.field_h.handleRightNavigation(-63);
+                  ClientLookupTables.field_h.handleRightNavigation(-127);
+                  ClientLookupTables.field_h.handleRightNavigation(106);
+                  ClientLookupTables.field_h.handleRightNavigation(param0 + 27474);
+                  ClientLookupTables.field_h.handleRightNavigation(param0 ^ 27559);
+                  ClientLookupTables.field_h.handleRightNavigation(param0 ^ 27548);
                 }
               } else {
                 GamePacketDiagnostics.field_i = InfestStationMissionScript.field_e;
@@ -121,7 +121,7 @@ final class cg {
                     eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                 }
-                ClientLookupTables.field_h.k(param0 ^ 27620);
+                ClientLookupTables.field_h.handleLeftNavigation(param0 ^ 27620);
               }
               if (97 == InfestStationMissionScript.field_e) {
                 if (uj.field_l == 1) {
@@ -138,7 +138,7 @@ final class cg {
                     eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                 }
-                ClientLookupTables.field_h.b(param0 ^ 27552);
+                ClientLookupTables.field_h.handleRightNavigation(param0 ^ 27552);
               }
               if (InfestStationMissionScript.field_e != 84 &&
                 InfestStationMissionScript.field_e != 83) {
@@ -151,7 +151,7 @@ final class cg {
             }
           }
           if (ClientLookupTables.field_h != null) {
-            ClientLookupTables.field_h.a(pf.field_o, CachedArchiveSource.field_m, j.field_c, -99);
+            ClientLookupTables.field_h.updateMenuTick(pf.field_o, CachedArchiveSource.field_m, j.field_c, -99);
           }
           if (PendingIntegerArrayRequest.field_o) {
             LabeledWidgetContainer.a(false, (byte) -64);

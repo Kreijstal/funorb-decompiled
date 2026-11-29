@@ -201,7 +201,7 @@ final class lb {
             rc.field_a = GameMenuController.field_r;
           }
           if (GameMenuController.field_r == rc.field_a &&
-            GameMenuController.c((byte) 33, 1)) {
+            GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
             var9Lifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
             AsyncUrlDownload.field_g.field_i = 0;
             if (var9Lifetime1 >= 100 &&
@@ -218,7 +218,7 @@ final class lb {
                 return stackIn_36_0;
               }
               if (99 == var9Lifetime1) {
-                GameMenuController.c((byte) 33, NightmareMissionScript.c((byte) -79));
+                GameMenuController.readPendingGameSocketBytes((byte) 33, NightmareMissionScript.c((byte) -79));
                 ii.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
                 AsyncUrlDownload.field_g.field_i = 0;
               } else {
@@ -230,10 +230,10 @@ final class lb {
           }
           if (rc.field_a == gj.field_b) {
             var9Lifetime2 = 2;
-            if (GameMenuController.c((byte) 33, var9Lifetime2)) {
+            if (GameMenuController.readPendingGameSocketBytes((byte) 33, var9Lifetime2)) {
               var10Lifetime1 = AsyncUrlDownload.field_g.readUnsignedShort(8);
               AsyncUrlDownload.field_g.field_i = 0;
-              if (GameMenuController.c((byte) 33, var10Lifetime1)) {
+              if (GameMenuController.readPendingGameSocketBytes((byte) 33, var10Lifetime1)) {
                 var11 = ea.field_a.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   ea.field_a[var12] = AsyncUrlDownload.field_g.readCircumfixedString(-31298);

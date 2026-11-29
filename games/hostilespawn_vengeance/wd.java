@@ -56,7 +56,7 @@ final class wd {
           while (true) {
             if (tc.field_a < 0) {
               AsyncUrlDownload.field_g.field_i = 0;
-              if (!GameMenuController.c((byte) 33, 1)) {
+              if (!GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
                 return false;
               }
               tc.field_a = AsyncUrlDownload.field_g.readCipheredByte(param0 - 23214);

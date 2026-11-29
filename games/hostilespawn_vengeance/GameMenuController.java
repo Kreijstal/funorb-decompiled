@@ -42,7 +42,7 @@ final class GameMenuController {
     static String field_I;
     static RgbSprite field_q;
 
-    private final void b(int param0, int param1, int param2) {
+    private final void drawHorizontalMenuArrow(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -60,9 +60,9 @@ final class GameMenuController {
         if (!this.field_K &&
           EmailFormatValidator.a(var5, 0, 21, 11, var4)) {
           if (param0 != 18) {
-            decompiledFrameRemainder0 = !(!this.c(24834));
+            decompiledFrameRemainder0 = !(!this.canScrollMenuLeft(24834));
           } else {
-            decompiledFrameRemainder0 = !(!this.g((byte) 30));
+            decompiledFrameRemainder0 = !(!this.canScrollMenuRight((byte) 30));
           }
           if (decompiledFrameRemainder0) {
             this.field_t = param2;
@@ -76,9 +76,9 @@ final class GameMenuController {
         }
         SoftwareRasterizer.fillRoundedRectangle(var4, var5, 11, 21, 2, var6);
         if (param0 == 18 &&
-          !this.g((byte) 30) ||
+          !this.canScrollMenuRight((byte) 30) ||
           param0 == 17 &&
-          !this.c(24834)) {
+          !this.canScrollMenuLeft(24834)) {
           SoftwareRasterizer.fillRectangleAlpha(var4, var5, 11, 21, 0, 192);
         }
         regionExit1: {
@@ -140,7 +140,7 @@ final class GameMenuController {
         }
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void drawAchievementsScreen(int param0, boolean param1) {
         int stackIn_10_0 = 0;
         int[] stackIn_10_1 = null;
         boolean stackIn_11_2 = false;
@@ -169,8 +169,8 @@ final class GameMenuController {
           this.field_C = (MenuSelectionInput) null;
         }
         boolean decompiledFrameCompleted1 = true;
-        this.l(-7);
-        this.a((byte) -119, NightmareMissionScript.field_E.toUpperCase());
+        this.refreshAchievementPanel(-7);
+        this.drawAnimatedMenuHeading((byte) -119, NightmareMissionScript.field_E.toUpperCase());
         SoftwareRasterizer.setClip(0, 0, 640, 400);
         var3 = ib.a((byte) -72) ? 1 : 0;
         if (!StandardContentDialog.p(3)) {
@@ -211,7 +211,7 @@ final class GameMenuController {
                   this.field_x < 0 &&
                   ~this.field_J == ~var4) {
                   var5_ref_bd.bindAsRenderTarget();
-                  this.a(-1 + var5_ref_bd.field_A, 0, 0, -18, -1 + var5_ref_bd.field_z);
+                  this.drawMenuPanelOutline(-1 + var5_ref_bd.field_A, 0, 0, -18, -1 + var5_ref_bd.field_z);
                 }
                 this.field_b[var4].field_Y = var5_ref_bd;
               }
@@ -221,7 +221,7 @@ final class GameMenuController {
         }
         if (decompiledFrameCompleted1) {
           TormentMissionScript.field_n.setAsRasterTarget((byte) 108);
-          this.a(100, (byte) -55, 286, 72, 496);
+          this.drawShadedMenuPanel(100, (byte) -55, 286, 72, 496);
           SoftwareRasterizer.setClip(72, 286, 568, 386);
           this.field_F.drawRootWidget(103, false);
           SoftwareRasterizer.resetClip();
@@ -235,8 +235,8 @@ final class GameMenuController {
             decompiledFrameRemainder0 = (var9 != 0);
           }
           if (decompiledFrameRemainder0) {
-            this.a(160, (byte) -55, 92, 58, 160);
-            this.a(160, (byte) -55, 92, 244, 340);
+            this.drawShadedMenuPanel(160, (byte) -55, 92, 58, 160);
+            this.drawShadedMenuPanel(160, (byte) -55, 92, 244, 340);
             var4Lifetime1 = this.field_x;
             if (var4Lifetime1 == -1) {
               var4Lifetime1 = this.field_J;
@@ -313,7 +313,7 @@ final class GameMenuController {
 
     }
 
-    final void k(int param0) {
+    final void handleLeftNavigation(int param0) {
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
         if (12 == this.field_f) {
@@ -415,14 +415,14 @@ final class GameMenuController {
         }
     }
 
-    private final boolean g(byte param0) {
+    private final boolean canScrollMenuRight(byte param0) {
         if (param0 != 30) {
           this.field_o = 3;
         }
         return (lh.field_b.length - 1) * 500 > -AccountServiceResult.field_g ? true : false;
     }
 
-    final void c(byte param0) {
+    final void handleDownNavigation(byte param0) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -435,7 +435,7 @@ final class GameMenuController {
             if (6 != this.field_d) {
               if (this.field_d != 4) {
                 if (2 == this.field_d &&
-                  this.a((byte) -126) < 0) {
+                  this.findFirstSelectableMission((byte) -126) < 0) {
                   this.field_t = 1;
                   decompiledFrameRemainder0 = (var3 != 0);
                 }
@@ -481,7 +481,7 @@ final class GameMenuController {
 
     }
 
-    private final void a(int param0, int param1, int param2, String param3, boolean param4, int param5) {
+    private final void drawHighscoreRow(int param0, int param1, int param2, String param3, boolean param4, int param5) {
         String dupTemp$0 = null;
         int stackIn_11_0;
         int stackIn_11_1;
@@ -509,7 +509,7 @@ final class GameMenuController {
           }
           var7_int = PendingScoreLookup.positiveModulo(19926, 20, param0);
           if (param2 >= -114) {
-            this.a(-24, 74, -79, 78, -101);
+            this.drawMenuPanelOutline(-24, 74, -79, 78, -101);
           }
           param0 = SectorCacheStore.floorDivideByPositiveDivisor(20, param0, 10179);
           var8 = PendingScoreLookup.positiveModulo(19926, 11, param0);
@@ -557,7 +557,7 @@ final class GameMenuController {
         }
     }
 
-    final void d(byte param0) {
+    final void activateDefaultActionForScreen(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -600,7 +600,7 @@ final class GameMenuController {
             (decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
             this.field_f = 5;
-            this.a((byte) -79, false);
+            this.applyMenuAction((byte) -79, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if ((decompiledFrameRemainder8) &&
@@ -612,7 +612,7 @@ final class GameMenuController {
             (decompiledFrameRemainder2) &&
             (decompiledFrameRemainder1)) {
             this.field_f = 6;
-            this.a((byte) 117, false);
+            this.applyMenuAction((byte) 117, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if ((decompiledFrameRemainder8) &&
@@ -623,7 +623,7 @@ final class GameMenuController {
             (decompiledFrameRemainder3) &&
             (decompiledFrameRemainder2)) {
             this.field_f = 5;
-            this.a((byte) 106, false);
+            this.applyMenuAction((byte) 106, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if ((decompiledFrameRemainder8) &&
@@ -633,13 +633,13 @@ final class GameMenuController {
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3)) {
             this.field_f = 5;
-            this.a((byte) -59, false);
+            this.applyMenuAction((byte) -59, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if (((decompiledFrameRemainder8) && (decompiledFrameRemainder7) && (decompiledFrameRemainder6) && (decompiledFrameRemainder5) && (decompiledFrameRemainder4)) &&
             (decompiledFrameRemainder8 = (u.field_f[7] == nl.field_f))) {
             this.field_f = 7;
-            this.a((byte) -56, false);
+            this.applyMenuAction((byte) -56, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if ((decompiledFrameRemainder8) &&
@@ -647,32 +647,32 @@ final class GameMenuController {
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder5)) {
             this.field_f = 5;
-            this.a((byte) -33, false);
+            this.applyMenuAction((byte) -33, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if ((decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6)) {
             this.field_f = 5;
-            this.a((byte) 103, false);
+            this.applyMenuAction((byte) 103, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if ((decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7)) {
             this.field_f = 1;
-            this.a((byte) 104, false);
+            this.applyMenuAction((byte) 104, false);
             decompiledFrameRemainder8 = (var4 != 0);
           }
           if (decompiledFrameRemainder8) {
             this.field_f = 5;
-            this.a((byte) 125, false);
+            this.applyMenuAction((byte) 125, false);
           }
         }
     }
 
-    private final RgbSprite e(byte param0, int param1) {
+    private final RgbSprite composeWeaponInstructionSprite(byte param0, int param1) {
         if (param0 != -44) {
-          this.a(false);
+          this.initializeScrollbarStyle(false);
         }
         int var3 = BreachMissionScript.field_r[param1];
         RgbSprite var4 = new RgbSprite(128, 128);
@@ -691,7 +691,7 @@ final class GameMenuController {
         return var4;
     }
 
-    private final void a(boolean param0) {
+    private final void initializeScrollbarStyle(boolean param0) {
         MenuWidget var3 = null;
         MenuWidget var4 = null;
         MenuWidget var5 = null;
@@ -705,7 +705,7 @@ final class GameMenuController {
         }
         var9 = new MenuWidget(0L, (MenuWidget) null);
         if (param0) {
-          this.a(-34, 19, 26, -62);
+          this.updateMenuTick(-34, 19, 26, -62);
         }
         var3 = new MenuWidget(0L, (MenuWidget) null);
         var4 = new MenuWidget(0L, (MenuWidget) null);
@@ -736,14 +736,14 @@ final class GameMenuController {
         return;
     }
 
-    private final void e(int param0, int param1) {
+    private final void drawUnlockedAchievementIcons(int param0, int param1) {
         int var3;
         int var4;
         int var5;
         int var6;
         var6 = HostileSpawn.field_I ? 1 : 0;
         if (param0 != 16777215) {
-          this.k(38);
+          this.handleLeftNavigation(38);
         }
         var3 = ec.a(bm.field_b, (byte) 19);
         if (var3 > 0) {
@@ -771,14 +771,14 @@ final class GameMenuController {
         }
     }
 
-    private final void d(byte param0, int param1) {
+    private final void drawMissionSelectionScreen(byte param0, int param1) {
         int var3;
         int var4;
         int var5;
         int var6;
         var6 = HostileSpawn.field_I ? 1 : 0;
         var3 = 79 % ((-56 - param0) / 44);
-        this.a((byte) 114, nl.field_f);
+        this.drawAnimatedMenuHeading((byte) 114, nl.field_f);
         var4 = -3 + (448 - BridgeMissionScript.field_o[this.field_d].length * 30);
         var5 = -10 + (-99 + var4);
         if (~var5 != ~this.field_E.field_sb) {
@@ -786,22 +786,22 @@ final class GameMenuController {
           this.field_E.a(16, 0, (byte) -101);
         }
         if (ib.a((byte) -72)) {
-          this.a(288, (byte) -55, 74, 57, 228);
-          this.a(288, (byte) -55, 74, 290, 20);
+          this.drawShadedMenuPanel(288, (byte) -55, 74, 57, 228);
+          this.drawShadedMenuPanel(288, (byte) -55, 74, 290, 20);
           if (var6 != 0) {
-            this.a(288, (byte) -55, 74, 57, 240);
+            this.drawShadedMenuPanel(288, (byte) -55, 74, 57, 240);
           }
         } else {
-          this.a(288, (byte) -55, 74, 57, 240);
+          this.drawShadedMenuPanel(288, (byte) -55, 74, 57, 240);
         }
         if (rl.field_c < 0) {
           if (!StandardContentDialog.p(3)) {
             ModalDialog.field_O = false;
             if (var6 != 0) {
-              this.a(138, (byte) -55, 74, 324, 235);
+              this.drawShadedMenuPanel(138, (byte) -55, 74, 324, 235);
               ByteStorage.field_d[bm.field_c][rl.field_c].drawTransparent(327, 77);
-              this.a(146, (byte) -55, 216, 324, 235);
-              this.a(146, (byte) -55, 216, 567, 20);
+              this.drawShadedMenuPanel(146, (byte) -55, 216, 324, 235);
+              this.drawShadedMenuPanel(146, (byte) -55, 216, 567, 20);
               if (null != this.field_G) {
                 this.field_G.drawRootWidget(106, false);
               }
@@ -809,41 +809,41 @@ final class GameMenuController {
             }
           }
         } else {
-          this.a(138, (byte) -55, 74, 324, 235);
+          this.drawShadedMenuPanel(138, (byte) -55, 74, 324, 235);
           ByteStorage.field_d[bm.field_c][rl.field_c].drawTransparent(327, 77);
-          this.a(146, (byte) -55, 216, 324, 235);
-          this.a(146, (byte) -55, 216, 567, 20);
+          this.drawShadedMenuPanel(146, (byte) -55, 216, 324, 235);
+          this.drawShadedMenuPanel(146, (byte) -55, 216, 567, 20);
           if (null != this.field_G) {
             this.field_G.drawRootWidget(106, false);
           }
           ModalDialog.field_O = false;
         }
         if (ModalDialog.field_O) {
-          this.a(70, (byte) -55, 74, 324, 235);
+          this.drawShadedMenuPanel(70, (byte) -55, 74, 324, 235);
           ValidationStatusWidget.field_Z.drawParagraph(TextIdentifierCredentials.field_i.toUpperCase(), 334, 80, 215, 200, 16776960, -1, 0, 0, 16);
         }
         this.field_E.drawRootWidget(124, false);
     }
 
-    private final void e(byte param0) {
+    private final void refreshMissionSelectionPanel(byte param0) {
         if (param0 != -29) {
-          this.h(-58, -28);
+          this.renderMenuOnGuardMismatch(-58, -28);
         }
         if (this.field_d != 2) {
           ModalDialog.field_O = false;
           this.field_E = null;
           if ((HostileSpawn.field_I) &&
             (null == this.field_E)) {
-            this.h((byte) 33);
+            this.buildMissionSelectionPanel((byte) 33);
           }
         } else {
           if (null == this.field_E) {
-            this.h((byte) 33);
+            this.buildMissionSelectionPanel((byte) 33);
           }
         }
     }
 
-    private final int a(byte param0) {
+    private final int findFirstSelectableMission(byte param0) {
         int var5;
         int stackIn_5_0 = 0;
         int stackIn_19_0 = 0;
@@ -912,7 +912,7 @@ final class GameMenuController {
         return -1;
     }
 
-    private final void e(int param0) {
+    private final void buildAchievementGrid(int param0) {
         boolean stackIn_17_0 = false;
         int stackIn_23_0 = 0;
         int stackIn_25_0 = 0;
@@ -1161,14 +1161,14 @@ final class GameMenuController {
         }
     }
 
-    private final void j(byte param0) {
+    private final void drawMissionBriefingScreen(byte param0) {
         StringBuilder discarded$1 = null;
         Object var2;
         String var2_ref;
         int var3;
         StringBuilder var4;
         String var5;
-        this.a((byte) 121, FullscreenNoticeType.field_a);
+        this.drawAnimatedMenuHeading((byte) 121, FullscreenNoticeType.field_a);
         var2 = null;
         if (om.field_b &&
           ~fg.field_c[bm.field_c] == ~rl.field_c) {
@@ -1177,7 +1177,7 @@ final class GameMenuController {
           var2_ref = CheckboxWidgetRenderer.field_a[bm.field_c][rl.field_c];
         }
         var3 = 10;
-        this.a(275, (byte) -55, 86, 57, 2 * var3 + 270);
+        this.drawShadedMenuPanel(275, (byte) -55, 86, 57, 2 * var3 + 270);
         var4 = new StringBuilder(32);
         StringBuilder discarded$0 = var4.append(NameSuggestionsPanel.field_J);
         if (rl.field_c < 9) {
@@ -1188,20 +1188,20 @@ final class GameMenuController {
         StringBuilder discarded$4 = var4.append(VolumeRampingMidiPcmStream.field_fb[bm.field_c][rl.field_c].toUpperCase());
         StringBuilder discarded$5 = var4.append("</col>");
         if (param0 != 84) {
-          this.j((byte) 35);
+          this.drawMissionBriefingScreen((byte) 35);
         }
         wh.field_d.drawString(var4.toString(), 67, 110, 16776960, -1);
         if (var2_ref != null) {
           var5 = var2_ref.toUpperCase();
           ValidationStatusWidget.field_Z.drawParagraph(var5, 67, 120, 270, 210, 16776960, -1, 0, 0, 14);
         }
-        this.a(138, (byte) -55, 86, 353, 235);
+        this.drawShadedMenuPanel(138, (byte) -55, 86, 353, 235);
         ByteStorage.field_d[bm.field_c][rl.field_c].drawTransparent(356, 89);
-        this.a(131, (byte) -55, 230, 353, 235);
-        this.a(235, 230, (byte) 56, 353, 131);
+        this.drawShadedMenuPanel(131, (byte) -55, 230, 353, 235);
+        this.drawWeaponInventory(235, 230, (byte) 56, 353, 131);
     }
 
-    private final void c(boolean param0) {
+    private final void drawHighscoresScreen(boolean param0) {
         int stackIn_16_0 = 0;
         Object stackIn_26_0;
         int stackIn_26_1;
@@ -1232,12 +1232,12 @@ final class GameMenuController {
         var2 = null;
         if (param0) {
           var13 = (vh) null;
-          GameMenuController.a(-52, (vh) null, -73, -122, 75, (vh) null);
+          GameMenuController.configureSessionOptionFrames(-52, (vh) null, -73, -122, 75, (vh) null);
         }
         var3 = q.field_m[bm.field_c];
         var4 = var3;
         var4Lifetime1 = var3;
-        this.a((byte) -36, var3.toUpperCase());
+        this.drawAnimatedMenuHeading((byte) -36, var3.toUpperCase());
         if (StandardContentDialog.p(3)) {
           wh.field_d.drawParagraph(VolumeRampingMidiPcmStream.field_X.toUpperCase(), 64, 200, 512, 100, 16776960, -1, 1, 0, wh.field_d.field_y + wh.field_d.field_F);
           ValidationStatusWidget.field_Z.drawParagraph(u.field_a.toUpperCase(), 64, 345, 512, 1000, 16776960, -1, 1, 0, wh.field_d.field_F + wh.field_d.field_y);
@@ -1271,7 +1271,7 @@ final class GameMenuController {
                   var8 += 2;
                 }
                 var10 = 90;
-                this.a(244, (byte) -55, 90, 56, 528);
+                this.drawShadedMenuPanel(244, (byte) -55, 90, 56, 528);
                 var10 += 16;
                 ValidationStatusWidget.field_Z.drawString(ii.field_f[0].toUpperCase(), TextLayout.field_b[0], var10, 16776960, -1);
                 ValidationStatusWidget.field_Z.drawString(ii.field_f[1].toUpperCase(), TextLayout.field_b[1], var10, 16776960, -1);
@@ -1298,14 +1298,14 @@ final class GameMenuController {
                       stackIn_27_0 = this;
                       stackIn_27_5 = true;
                     }
-                    this.a(stackIn_26_1, stackIn_26_2, stackIn_26_3, stackIn_26_4, stackIn_27_5, var11 + 1);
+                    this.drawHighscoreRow(stackIn_26_1, stackIn_26_2, stackIn_26_3, stackIn_26_4, stackIn_27_5, var11 + 1);
                     var4Lifetime2 = "";
                   }
                   var10 = var10 + var8;
                   var11++;
                 }
                 if ((var9 != 0)) {
-                  this.a(tf.field_a, 8 + var10, -126, PositionalAmbientSoundLoop.field_r.toUpperCase(), true, -1);
+                  this.drawHighscoreRow(tf.field_a, 8 + var10, -126, PositionalAmbientSoundLoop.field_r.toUpperCase(), true, -1);
                 }
                 break regionExit2;
               }
@@ -1316,10 +1316,10 @@ final class GameMenuController {
           }
           if (var4Lifetime2 != null &&
             var4Lifetime2.length() > 0) {
-            this.a(26, (byte) -55, 174, 56, 528);
+            this.drawShadedMenuPanel(26, (byte) -55, 174, 56, 528);
             ValidationStatusWidget.field_Z.drawCentred(var4Lifetime2.toUpperCase(), 320, 193, 16776960, -1);
           }
-          this.a(30, (byte) -55, 360, 56, 528);
+          this.drawShadedMenuPanel(30, (byte) -55, 360, 56, 528);
           wh.field_d.drawCentred(MusicPatchEnvelope.field_a.toUpperCase(), 320, 383, 16776960, -1);
           if (StandardContentDialog.p(3)) {
             return;
@@ -1337,14 +1337,14 @@ final class GameMenuController {
         return;
     }
 
-    private final boolean c(int param0) {
+    private final boolean canScrollMenuLeft(int param0) {
         if (param0 != 24834) {
           this.field_g = -26;
         }
         return -AccountServiceResult.field_g > 0 ? true : false;
     }
 
-    private final void a(byte param0, boolean param1) {
+    private final void applyMenuAction(byte param0, boolean param1) {
         int stackIn_115_0 = 0;
         int[][] stackIn_151_0 = null;
         int stackIn_151_1 = 0;
@@ -1389,9 +1389,9 @@ final class GameMenuController {
               this.field_j = 1;
               this.field_s = 1;
               SoftwareRasterizer.setClip(0, 0, 0, 0);
-              this.field_g = this.b((byte) 82, 0);
+              this.field_g = this.drawInstructionsPage((byte) 82, 0);
               SoftwareRasterizer.resetClip();
-              this.g(12169);
+              this.buildInstructionsScrollbar(12169);
               if (param1) {
                 break regionExit1;
               }
@@ -1482,7 +1482,7 @@ final class GameMenuController {
                       if (this.field_d != 6) {
                         break regionExit1;
                       }
-                      if (!this.g((byte) 30)) {
+                      if (!this.canScrollMenuRight((byte) 30)) {
                         break regionExit1;
                       }
                       AccountServiceResult.field_g = AccountServiceResult.field_g - 500;
@@ -1492,7 +1492,7 @@ final class GameMenuController {
                     }
                     if (decompiledFrameRemainder21) {
                       if (((this.field_d == 6)) &&
-                        (!(!this.c(24834)))) {
+                        (!(!this.canScrollMenuLeft(24834)))) {
                         AccountServiceResult.field_g = AccountServiceResult.field_g + 500;
                       }
                       break regionExit1;
@@ -1626,7 +1626,7 @@ final class GameMenuController {
                   (decompiledFrameRemainder6) &&
                   (decompiledFrameRemainder5)) {
                   bm.field_c = 1 - bm.field_c;
-                  this.h((byte) 33);
+                  this.buildMissionSelectionPanel((byte) 33);
                   if (var7 == 0) {
                     break regionExit1;
                   }
@@ -1646,7 +1646,7 @@ final class GameMenuController {
                   (decompiledFrameRemainder6)) {
                   if (this.field_d != 4) {
                     bm.field_c = 0;
-                    this.h((byte) 33);
+                    this.buildMissionSelectionPanel((byte) 33);
                     this.field_s = 2;
                     this.field_j = 1;
                     if (var7 == 0) {
@@ -1654,7 +1654,7 @@ final class GameMenuController {
                     }
                   }
                   bm.field_c = 0;
-                  this.h((byte) 33);
+                  this.buildMissionSelectionPanel((byte) 33);
                   this.field_s = 4;
                   this.field_j = 1;
                   if (var7 == 0) {
@@ -1674,7 +1674,7 @@ final class GameMenuController {
                   (decompiledFrameRemainder8) &&
                   (decompiledFrameRemainder7)) {
                   bm.field_c = 1;
-                  this.h((byte) 33);
+                  this.buildMissionSelectionPanel((byte) 33);
                   this.field_j = 1;
                   if (this.field_d != 4) {
                     this.field_s = 2;
@@ -1915,9 +1915,9 @@ final class GameMenuController {
               this.field_s = 7;
               this.field_j = 1;
               SoftwareRasterizer.setClip(0, 0, 0, 0);
-              this.field_g = this.b((byte) 82, 0);
+              this.field_g = this.drawInstructionsPage((byte) 82, 0);
               SoftwareRasterizer.resetClip();
-              this.g(12169);
+              this.buildInstructionsScrollbar(12169);
               if (param1) {
                 break regionExit1;
               }
@@ -1994,7 +1994,7 @@ final class GameMenuController {
                 (this.field_d == 2)) {
                 var4_int = 0;
                 var5 = 0;
-                var6 = this.a((byte) -110);
+                var6 = this.findFirstSelectableMission((byte) -110);
                 if (!param1) {
                   this.field_t = 0;
                 }
@@ -2114,7 +2114,7 @@ final class GameMenuController {
 
     }
 
-    private final int a(RgbSprite param0, String param1, int param2, String param3, byte param4, RgbSprite param5) {
+    private final int drawInstructionRow(RgbSprite param0, String param1, int param2, String param3, byte param4, RgbSprite param5) {
         int stackIn_5_0 = 0;
         int stackIn_13_0 = 0;
         int stackIn_24_0 = 0;
@@ -2182,8 +2182,8 @@ final class GameMenuController {
             stackIn_24_0 = param2;
             return stackIn_24_0;
           }
-          param2 = this.a((RgbSprite) null, param1, param2, (String) null, (byte) 80, param5);
-          param2 = this.a((RgbSprite) null, param3, param2, (String) null, (byte) 80, param0);
+          param2 = this.drawInstructionRow((RgbSprite) null, param1, param2, (String) null, (byte) 80, param5);
+          param2 = this.drawInstructionRow((RgbSprite) null, param3, param2, (String) null, (byte) 80, param0);
           stackIn_5_0 = param2;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2218,13 +2218,13 @@ final class GameMenuController {
         }
     }
 
-    private final void b(byte param0) {
+    private final void advanceSelectionOnGuardMismatch(byte param0) {
         if (param0 > -119) {
-          this.c((byte) -6);
+          this.handleDownNavigation((byte) -6);
         }
     }
 
-    final static boolean c(byte param0, int param1) {
+    final static boolean readPendingGameSocketBytes(byte param0, int param1) {
         try {
           int var2_int = 0;
           IOException var2 = null;
@@ -2271,7 +2271,7 @@ final class GameMenuController {
         }
     }
 
-    private final void c(int param0, int param1) {
+    private final void updateMissionSelectionInput(int param0, int param1) {
         MenuWidget dupTemp$0 = null;
         int stackIn_7_0 = 0;
         int stackIn_9_0 = 0;
@@ -2420,7 +2420,7 @@ final class GameMenuController {
               }
               if (((stackIn_64_0 != stackIn_64_1 ||
                 bm.field_c != var4Lifetime1)) && (!(rl.field_c < 0))) {
-                this.i(104);
+                this.buildMissionBriefingPane(104);
                 eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
               }
               break;
@@ -2436,7 +2436,7 @@ final class GameMenuController {
         }
     }
 
-    private final void a(int param0, int param1, byte param2, int param3, int param4) {
+    private final void drawWeaponInventory(int param0, int param1, byte param2, int param3, int param4) {
         boolean stackIn_6_2 = false;
         boolean stackIn_12_0 = false;
         String stackIn_35_0 = null;
@@ -2627,13 +2627,13 @@ final class GameMenuController {
         }
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void clearMenuSpriteOnGuardMismatch(int param0, int param1, int param2) {
         if (param0 != 89) {
           field_q = (RgbSprite) null;
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4) {
+    private final void drawMenuPanelOutline(int param0, int param1, int param2, int param3, int param4) {
         int var6;
         if (param3 != -18) {
           return;
@@ -2646,7 +2646,7 @@ final class GameMenuController {
         ViewportSizingController.drawTranslucentCornerBrackets(param1, param4, param2, var6, param0, (byte) 74);
     }
 
-    private final void a(int param0, byte param1) {
+    private final void drawMissionCompleteScreen(int param0, byte param1) {
         int var3;
         int var4;
         String var5;
@@ -2679,7 +2679,7 @@ final class GameMenuController {
         var12Lifetime1 = var5Lifetime2;
         var5Lifetime3 = var12Lifetime1;
         if (param1 < 98) {
-          this.a(-98, false);
+          this.drawAchievementsScreen(-98, false);
         }
         var3Lifetime1 = rl.field_c - hh.field_d;
         if (0 < MidiPcmStream.field_r) {
@@ -2730,22 +2730,22 @@ final class GameMenuController {
         var8 = (640 - var7) / 2;
         var9 = 130;
         var10 = 180;
-        this.a(var10 + 16, (byte) -55, -8 + var9, -8 + var8, 16 + var7);
+        this.drawShadedMenuPanel(var10 + 16, (byte) -55, -8 + var9, -8 + var8, 16 + var7);
         wh.field_d.drawParagraph(var5Lifetime3.toUpperCase(), var8, var9, var7, var10, 16776960, -1, 1, 1, var6);
-        this.e(16777215, 340);
+        this.drawUnlockedAchievementIcons(16777215, 340);
     }
 
-    private final void j(int param0) {
+    private final void drawCampaignSelectionScreen(int param0) {
         int var2 = -113 % ((71 - param0) / 52);
         hm.a(8, ModalDialog.field_J, false, 330, 76, 316);
         hm.a(576, ModalDialog.field_J, false, 47, 32, 32);
-        this.a((byte) -29, il.field_e);
+        this.drawAnimatedMenuHeading((byte) -29, il.field_e);
         hm.a(576, ModalDialog.field_J, false, 46, 362, 32);
-        this.a((byte) 50, 39, hn.field_e, 80);
-        this.a((byte) 50, 325, ec.field_c, 80);
+        this.drawAnimatedMenuSprite((byte) 50, 39, hn.field_e, 80);
+        this.drawAnimatedMenuSprite((byte) 50, 325, ec.field_c, 80);
     }
 
-    private final void h(byte param0) {
+    private final void buildMissionSelectionPanel(byte param0) {
         MenuWidget stackIn_16_0 = null;
         int stackIn_16_1 = 0;
         int stackIn_17_2 = 0;
@@ -2772,7 +2772,7 @@ final class GameMenuController {
         int var14 = 0;
         MenuWidget var15 = null;
         var14 = HostileSpawn.field_I ? 1 : 0;
-        this.a(false);
+        this.initializeScrollbarStyle(false);
         rl.field_c = -1;
         var4_int = 0;
         while (2 > var4_int) {
@@ -2899,7 +2899,7 @@ final class GameMenuController {
         return;
     }
 
-    final void i(byte param0) {
+    final void handleUpNavigation(byte param0) {
         int var3;
         boolean decompiledFrameRemainder0 = true;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -2907,7 +2907,7 @@ final class GameMenuController {
           if ((this.field_d == 6) &&
             (decompiledFrameRemainder0 = (this.field_C.field_b == 3)) &&
             (decompiledFrameRemainder0 = !(this.field_t > 0))) {
-            if (this.g((byte) 30)) {
+            if (this.canScrollMenuRight((byte) 30)) {
               this.field_t = 2;
               decompiledFrameRemainder0 = (var3 != 0);
             }
@@ -2924,7 +2924,7 @@ final class GameMenuController {
             }
             if (decompiledFrameRemainder0) {
               if (2 == this.field_d &&
-                this.a((byte) -119) < 0) {
+                this.findFirstSelectableMission((byte) -119) < 0) {
                 this.field_t = 1;
                 if (var3 != 0) {
                   this.field_t = this.field_t - 1;
@@ -2958,51 +2958,51 @@ final class GameMenuController {
         }
     }
 
-    private final int b(byte param0, int param1) {
+    private final int drawInstructionsPage(byte param0, int param1) {
         int var3;
         int var4;
         var3 = param1;
         var4 = SoftwareRasterizer.field_a;
-        this.a(320, (byte) -55, 78, 60, 481);
+        this.drawShadedMenuPanel(320, (byte) -55, 78, 60, 481);
         if (null != this.field_h) {
-          this.a(10 + this.field_h.field_sb, (byte) -55, -5 + this.field_h.field_mb, this.field_h.field_K - 5, 10 + this.field_h.field_qb);
+          this.drawShadedMenuPanel(10 + this.field_h.field_sb, (byte) -55, -5 + this.field_h.field_mb, this.field_h.field_K - 5, 10 + this.field_h.field_qb);
           SoftwareRasterizer.intersectClip(32, 83, 605, 393);
         }
         var3 += 81;
-        var3 = this.a(DebouncedFieldValidator.field_g, 82, var3);
+        var3 = this.drawInstructionSectionHeading(DebouncedFieldValidator.field_g, 82, var3);
         if (!SavedRasterState.field_q) {
-          var3 = this.a(il.field_c[1], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[0]);
+          var3 = this.drawInstructionRow(il.field_c[1], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[0]);
           if (HostileSpawn.field_I) {
-            var3 = this.a(il.field_c[0], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[1]);
+            var3 = this.drawInstructionRow(il.field_c[0], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[1]);
           }
         } else {
-          var3 = this.a(il.field_c[0], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[1]);
+          var3 = this.drawInstructionRow(il.field_c[0], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[1]);
         }
-        var3 = this.a(MusicPatchEnvelope.field_f, wl.field_a, var3, rl.field_a, (byte) 80, DialogMessagePane.field_H);
+        var3 = this.drawInstructionRow(MusicPatchEnvelope.field_f, wl.field_a, var3, rl.field_a, (byte) 80, DialogMessagePane.field_H);
         if (param0 != 82) {
           this.field_o = 34;
         }
-        var3 = this.a(il.field_c[4], field_I, var3, StartupAudioAndSamplePlayback.field_f, (byte) 80, il.field_c[3]);
-        var3 = this.a(il.field_c[6], u.field_c, var3, ClientLookupTables.field_b, (byte) 80, il.field_c[5]);
-        var3 = this.a(FullscreenNoticeType.field_f, param0 + 8, var3);
-        var3 = this.a((RgbSprite) null, ValidationStatusWidget.field_S, var3, (String) null, (byte) 80, il.field_c[7]);
-        var3 = this.a(il.field_c[10], RadialSelectorWidget.field_K, var3, AccountSessionSnapshot.field_p, (byte) 80, il.field_c[8]);
-        var3 = this.a((RgbSprite) null, MouseWheelInput.field_a, var3, (String) null, (byte) 80, il.field_c[9]);
-        var3 = this.a((RgbSprite) null, eh.field_h, var3, (String) null, (byte) 80, km.field_A[0]);
-        var3 = this.a((RgbSprite) null, PackedByteArrayReader.field_c, var3, (String) null, (byte) 80, HighscoreRequestAndHudAssets.field_b);
-        var3 = this.a(RichTextLayout.field_k, param0 ^ 58, var3);
-        var3 = this.a((RgbSprite) null, MidiPcmStream.field_A, var3, (String) null, (byte) 80, this.e((byte) -44, 0));
-        var3 = this.a((RgbSprite) null, uj.field_q, var3, (String) null, (byte) 80, this.e((byte) -44, 1));
-        var3 = this.a((RgbSprite) null, h.field_f, var3, (String) null, (byte) 80, this.e((byte) -44, 2));
-        var3 = this.a((RgbSprite) null, StartupAudioAndSamplePlayback.field_b, var3, (String) null, (byte) 80, this.e((byte) -44, 3));
-        var3 = this.a((RgbSprite) null, vb.field_Hb, var3, (String) null, (byte) 80, this.e((byte) -44, 4));
-        var3 = this.a((RgbSprite) null, di.field_c, var3, (String) null, (byte) 80, this.e((byte) -44, 5));
-        var3 = this.a((RgbSprite) null, m.field_r, var3, (String) null, (byte) 80, this.e((byte) -44, 6));
-        var3 = this.a((RgbSprite) null, DropTargetWidgetContainer.field_C, var3, (String) null, (byte) 80, this.e((byte) -44, 7));
-        var3 = this.a(ValidationStatusWidget.field_O, 87, var3);
-        var3 = this.a((RgbSprite) null, DropTargetWidgetContainer.field_B, var3, (String) null, (byte) 80, wk.field_b[1]);
-        var3 = this.a((RgbSprite) null, mf.field_a, var3, (String) null, (byte) 80, wk.field_b[3]);
-        var3 = this.a((RgbSprite) null, StatefulWidgetRenderer.field_x, var3, (String) null, (byte) 80, wk.field_b[11]);
+        var3 = this.drawInstructionRow(il.field_c[4], field_I, var3, StartupAudioAndSamplePlayback.field_f, (byte) 80, il.field_c[3]);
+        var3 = this.drawInstructionRow(il.field_c[6], u.field_c, var3, ClientLookupTables.field_b, (byte) 80, il.field_c[5]);
+        var3 = this.drawInstructionSectionHeading(FullscreenNoticeType.field_f, param0 + 8, var3);
+        var3 = this.drawInstructionRow((RgbSprite) null, ValidationStatusWidget.field_S, var3, (String) null, (byte) 80, il.field_c[7]);
+        var3 = this.drawInstructionRow(il.field_c[10], RadialSelectorWidget.field_K, var3, AccountSessionSnapshot.field_p, (byte) 80, il.field_c[8]);
+        var3 = this.drawInstructionRow((RgbSprite) null, MouseWheelInput.field_a, var3, (String) null, (byte) 80, il.field_c[9]);
+        var3 = this.drawInstructionRow((RgbSprite) null, eh.field_h, var3, (String) null, (byte) 80, km.field_A[0]);
+        var3 = this.drawInstructionRow((RgbSprite) null, PackedByteArrayReader.field_c, var3, (String) null, (byte) 80, HighscoreRequestAndHudAssets.field_b);
+        var3 = this.drawInstructionSectionHeading(RichTextLayout.field_k, param0 ^ 58, var3);
+        var3 = this.drawInstructionRow((RgbSprite) null, MidiPcmStream.field_A, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 0));
+        var3 = this.drawInstructionRow((RgbSprite) null, uj.field_q, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 1));
+        var3 = this.drawInstructionRow((RgbSprite) null, h.field_f, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 2));
+        var3 = this.drawInstructionRow((RgbSprite) null, StartupAudioAndSamplePlayback.field_b, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 3));
+        var3 = this.drawInstructionRow((RgbSprite) null, vb.field_Hb, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 4));
+        var3 = this.drawInstructionRow((RgbSprite) null, di.field_c, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 5));
+        var3 = this.drawInstructionRow((RgbSprite) null, m.field_r, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 6));
+        var3 = this.drawInstructionRow((RgbSprite) null, DropTargetWidgetContainer.field_C, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 7));
+        var3 = this.drawInstructionSectionHeading(ValidationStatusWidget.field_O, 87, var3);
+        var3 = this.drawInstructionRow((RgbSprite) null, DropTargetWidgetContainer.field_B, var3, (String) null, (byte) 80, wk.field_b[1]);
+        var3 = this.drawInstructionRow((RgbSprite) null, mf.field_a, var3, (String) null, (byte) 80, wk.field_b[3]);
+        var3 = this.drawInstructionRow((RgbSprite) null, StatefulWidgetRenderer.field_x, var3, (String) null, (byte) 80, wk.field_b[11]);
         SoftwareRasterizer.setClip(0, 0, 640, var4);
         if (null != this.field_h) {
           this.field_h.drawRootWidget(param0 - 177, false);
@@ -3023,7 +3023,7 @@ final class GameMenuController {
         int var1 = -29 / ((param0 + 75) / 39);
     }
 
-    private final void d(int param0, int param1, int param2) {
+    private final void drawActiveScreenAndOptions(int param0, int param1, int param2) {
         int stackIn_80_0 = 0;
         int stackIn_82_0 = 0;
         int stackIn_83_1 = 0;
@@ -3120,7 +3120,7 @@ final class GameMenuController {
             (decompiledFrameRemainder2) &&
             (decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
-            this.c(-50, param0, param1);
+            this.drawMissionFailedScreen(-50, param0, param1);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
@@ -3135,7 +3135,7 @@ final class GameMenuController {
             (decompiledFrameRemainder3) &&
             (decompiledFrameRemainder2) &&
             (decompiledFrameRemainder1)) {
-            this.f(117, param1);
+            this.drawCampaignDebrief(117, param1);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
@@ -3149,7 +3149,7 @@ final class GameMenuController {
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3) &&
             (decompiledFrameRemainder2)) {
-            this.a(param1, (byte) 126);
+            this.drawMissionCompleteScreen(param1, (byte) 126);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
@@ -3162,7 +3162,7 @@ final class GameMenuController {
             (decompiledFrameRemainder5) &&
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3)) {
-            this.f(114, param1);
+            this.drawCampaignDebrief(114, param1);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if (((decompiledFrameRemainder12) && (decompiledFrameRemainder11) && (decompiledFrameRemainder10) && (decompiledFrameRemainder9) && (decompiledFrameRemainder8) && (decompiledFrameRemainder7) && (decompiledFrameRemainder6) && (decompiledFrameRemainder5) && (decompiledFrameRemainder4)) &&
@@ -3178,7 +3178,7 @@ final class GameMenuController {
             (decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder5)) {
-            this.d(-112, param1);
+            this.drawMainMenuHeader(-112, param1);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
@@ -3188,7 +3188,7 @@ final class GameMenuController {
             (decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6)) {
-            this.g(152, 7 + param1);
+            this.drawTacticalMapScreen(152, 7 + param1);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
@@ -3197,7 +3197,7 @@ final class GameMenuController {
             (decompiledFrameRemainder9) &&
             (decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7)) {
-            this.c(false);
+            this.drawHighscoresScreen(false);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
@@ -3205,30 +3205,30 @@ final class GameMenuController {
             (decompiledFrameRemainder10) &&
             (decompiledFrameRemainder9) &&
             (decompiledFrameRemainder8)) {
-            this.d((byte) 28, param1);
+            this.drawMissionSelectionScreen((byte) 28, param1);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11) &&
             (decompiledFrameRemainder10) &&
             (decompiledFrameRemainder9)) {
-            this.j((byte) 84);
+            this.drawMissionBriefingScreen((byte) 84);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11) &&
             (decompiledFrameRemainder10)) {
-            this.a(param1, true);
+            this.drawAchievementsScreen(param1, true);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11)) {
-            this.a((byte) -109, il.field_d.toUpperCase());
-            this.field_g = this.b((byte) 82, -this.field_v);
+            this.drawAnimatedMenuHeading((byte) -109, il.field_d.toUpperCase());
+            this.field_g = this.drawInstructionsPage((byte) 82, -this.field_v);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if (decompiledFrameRemainder12) {
-            this.j(18);
+            this.drawCampaignSelectionScreen(18);
           }
         }
         if (this.field_C == null) {
@@ -3428,7 +3428,7 @@ final class GameMenuController {
               }
               if (stackIn_310_0 == stackIn_310_1 ||
                 17 == var14) {
-                this.b(var14, 89, var13);
+                this.drawHorizontalMenuArrow(var14, 89, var13);
               } else {
                 var15 = 8421376;
                 var16 = u.field_f[var14];
@@ -3503,7 +3503,7 @@ final class GameMenuController {
                       break regionExit1;
                     }
                     if ((var14 != 24 ||
-                      !(this.a((byte) 123) < 0)) && (!this.field_K &&
+                      !(this.findFirstSelectableMission((byte) 123) < 0)) && (!this.field_K &&
                       var10 != 0 &&
                       j.field_c > -(var6 / 2) + 320 &&
                       j.field_c < 320 + var6 / 2 &&
@@ -3552,13 +3552,13 @@ final class GameMenuController {
                   SoftwareRasterizer.fillRectangleAlpha(-16 + var9, var5 - 17, 8, 8, var15, this.field_e);
                 } else {
                   if (param0 != 8 &&
-                    this.a((byte) -108) < 0) {
+                    this.findFirstSelectableMission((byte) -108) < 0) {
                     stackIn_294_0 = 0;
                   } else {
                     stackIn_294_0 = 1;
                   }
                   var17 = stackIn_294_0;
-                  this.a(26, (byte) -55, 365, 57, 530);
+                  this.drawShadedMenuPanel(26, (byte) -55, 365, 57, 530);
                   if (var17 != 0) {
                     if ((LoginCredentials.field_c & 128) == 0) {
                       var15 = 16777215;
@@ -3571,12 +3571,12 @@ final class GameMenuController {
                 if (var14 == 12) {
                   var17 = -17 + var5;
                   var18 = ValidationStatusIcon.field_O << 1;
-                  this.b(-18902, var18, var9 + MatchingFieldValidator.field_p, var17);
+                  this.drawVolumeSlider(-18902, var18, var9 + MatchingFieldValidator.field_p, var17);
                 }
                 if (var14 == 13) {
                   var17 = var5 - 17;
                   var18 = PackedByteArrayReader.field_b >> 1;
-                  this.b(-18902, var18, MatchingFieldValidator.field_p + var9, var17);
+                  this.drawVolumeSlider(-18902, var18, MatchingFieldValidator.field_p + var9, var17);
                 }
                 if (var11 == 0) {
                   var5 = var5 + var8;
@@ -3601,19 +3601,19 @@ final class GameMenuController {
         return;
     }
 
-    final void h(int param0) {
+    final void renderMenuFrame(int param0) {
         int var2;
         if (3 == this.field_d) {
         }
         if (wl.field_b) {
           this.refreshCampaignMenuAndScores(-112);
         }
-        this.l(param0 - 33);
-        this.e((byte) -29);
+        this.refreshAchievementPanel(param0 - 33);
+        this.refreshMissionSelectionPanel((byte) -29);
         SoftwareRasterizer.clearRaster();
         RegistrationAgreementPane.a(true);
         this.field_e = 256;
-        this.a(430, 32, 32, -18, 608);
+        this.drawMenuPanelOutline(430, 32, 32, -18, 608);
         if (param0 != 26) {
           return;
         }
@@ -3624,7 +3624,7 @@ final class GameMenuController {
           }
           this.field_e = 256 - var2;
         }
-        this.d(this.field_d, DisplayNameSelectionPanel.field_F, 67);
+        this.drawActiveScreenAndOptions(this.field_d, DisplayNameSelectionPanel.field_F, 67);
         if (this.field_d == 3) {
           return;
         }
@@ -3637,7 +3637,7 @@ final class GameMenuController {
         }
     }
 
-    private final void c(int param0, int param1, int param2) {
+    private final void drawMissionFailedScreen(int param0, int param1, int param2) {
         boolean stackIn_15_0 = false;
         boolean stackIn_18_1 = false;
         String[] stackIn_21_0 = null;
@@ -3718,15 +3718,15 @@ final class GameMenuController {
         var8 = 120;
         var9 = (-var7 + 640) / 2;
         var10 = 180;
-        this.a(var8 + 16, (byte) -55, -8 + var10, var9 - 8, 16 + var7);
+        this.drawShadedMenuPanel(var8 + 16, (byte) -55, -8 + var10, var9 - 8, 16 + var7);
         wh.field_d.drawParagraph(var5Lifetime2.toUpperCase(), var9, var10, var7, var8, 16776960, -1, 1, 1, var6);
         if (!StandardContentDialog.p(3)) {
-          this.e(16777215, 340);
+          this.drawUnlockedAchievementIcons(16777215, 340);
         }
         return;
     }
 
-    final void b(int param0) {
+    final void handleRightNavigation(int param0) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -3765,7 +3765,7 @@ final class GameMenuController {
           this.field_t = 1;
         }
         if (this.field_d == 2) {
-          if (this.a((byte) -106) >= 0) {
+          if (this.findFirstSelectableMission((byte) -106) >= 0) {
             this.field_t = 0;
             if (var3 != 0) {
               this.field_t = 1;
@@ -3835,7 +3835,7 @@ final class GameMenuController {
         }
     }
 
-    private final void a(int param0, byte param1, int param2, int param3, int param4) {
+    private final void drawShadedMenuPanel(int param0, byte param1, int param2, int param3, int param4) {
         int var6;
         if (param1 != -55) {
           this.field_o = 40;
@@ -3846,26 +3846,26 @@ final class GameMenuController {
           var6 = 256;
         }
         SoftwareRasterizer.fillRectangleAlpha(param3, param2, param4, param0, 0, 160 * var6 / 256);
-        this.a(-1 + (param0 + param2), param2, param3, -18, -1 + param3 + param4);
+        this.drawMenuPanelOutline(-1 + (param0 + param2), param2, param3, -18, -1 + param3 + param4);
     }
 
-    private final void i(int param0, int param1) {
+    private final void advanceDebriefTimer(int param0, int param1) {
         if (30000 > ArchiveProvider.field_e) {
           ArchiveProvider.field_e = ArchiveProvider.field_e + 1;
         }
         if (param1 != 17691) {
           String var4 = (String) null;
-          this.a(2, 78, 7, (String) null, false, -14);
+          this.drawHighscoreRow(2, 78, 7, (String) null, false, -14);
         }
     }
 
-    private final void h(int param0, int param1) {
+    private final void renderMenuOnGuardMismatch(int param0, int param1) {
         if (param1 != -4) {
-          this.h(115);
+          this.renderMenuFrame(115);
         }
     }
 
-    private final void g(int param0, int param1) {
+    private final void drawTacticalMapScreen(int param0, int param1) {
         String stackIn_50_0 = null;
         int var3;
         String var4;
@@ -3886,7 +3886,7 @@ final class GameMenuController {
         String var5Lifetime2;
         String var5Lifetime3;
         String var5Lifetime4;
-        this.a((byte) -103, StartupCanvasAndEntityShadows.field_d);
+        this.drawAnimatedMenuHeading((byte) -103, StartupCanvasAndEntityShadows.field_d);
         var3 = 2;
         if (null == this.field_H) {
           this.field_H = new RgbSprite(AccountSessionSnapshot.field_a.field_d * var3, var3 * AccountSessionSnapshot.field_a.field_a);
@@ -3894,10 +3894,10 @@ final class GameMenuController {
           IntrusiveNode.field_d.drawMissionMap(4, var3);
           TormentMissionScript.field_n.setAsRasterTarget((byte) 113);
         }
-        this.a(150, (byte) -55, 70, 52, 304);
-        this.a(150, (byte) -55, 70, 364, 220);
-        this.a(176, (byte) -55, 228, 52, 304);
-        this.a(176, (byte) -55, 228, 364, 220);
+        this.drawShadedMenuPanel(150, (byte) -55, 70, 52, 304);
+        this.drawShadedMenuPanel(150, (byte) -55, 70, 364, 220);
+        this.drawShadedMenuPanel(176, (byte) -55, 228, 52, 304);
+        this.drawShadedMenuPanel(176, (byte) -55, 228, 364, 220);
         SoftwareRasterizer.setClip(367, 73, 581, 217);
         this.field_H.draw(364 + -TextHotspotBounds.field_m[0].field_j.field_e * var3 + 110, -TextHotspotBounds.field_m[0].field_j.field_g * var3 + 150);
         if ((LoginCredentials.field_c & 128) <= 0) {
@@ -4008,11 +4008,11 @@ final class GameMenuController {
           var9Lifetime1 = 348;
           wh.field_d.drawRightAligned(var14, var9Lifetime1, var7Lifetime1, 16776960, -1);
         }
-        this.a(220, 228, (byte) 56, 364, 176);
+        this.drawWeaponInventory(220, 228, (byte) 56, 364, 176);
         return;
     }
 
-    private final int a(String param0, int param1, int param2) {
+    private final int drawInstructionSectionHeading(String param0, int param1, int param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String var5 = null;
@@ -4048,7 +4048,7 @@ final class GameMenuController {
         }
     }
 
-    private final void f(int param0, int param1) {
+    private final void drawCampaignDebrief(int param0, int param1) {
         int stackIn_5_0 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -4096,7 +4096,7 @@ final class GameMenuController {
           var10 = 38 + var7;
           SoftwareRasterizer.fillRectangleAlpha(var5, var7, var6, var8, 0, 160 * var4 / 480);
           SoftwareRasterizer.setClip(0, 0, 640, var4);
-          this.a(1 + var7 + var8, var7 - 2, var5 - 2, -18, 1 + var5 + var6);
+          this.drawMenuPanelOutline(1 + var7 + var8, var7 - 2, var5 - 2, -18, 1 + var5 + var6);
           AccountRegistrationPanel.field_L.drawCentred(MusicPatchPcmStream.field_p, var9, var10, 16777215, -1);
           var10 += 38;
           var12 = wh.field_d;
@@ -4156,13 +4156,13 @@ final class GameMenuController {
         }
     }
 
-    private final void a(int param0, int param1) {
+    private final void clearMenuWidgetsOnGuardMismatch(int param0, int param1) {
         if (param1 != -25345) {
           this.field_b = (MenuWidget[]) null;
         }
     }
 
-    private final void a(byte param0, int param1) {
+    private final void updateAchievementSelection(byte param0, int param1) {
         boolean stackIn_15_0 = false;
         int stackIn_24_0 = 0;
         boolean stackOut_14_0;
@@ -4174,7 +4174,7 @@ final class GameMenuController {
         var3 = this.field_J;
         this.field_J = -1;
         if (param0 != -125) {
-          this.h((byte) -70);
+          this.buildMissionSelectionPanel((byte) -70);
         }
         if (AccountServiceResult.field_g > this.field_F.field_Ib.field_tb) {
           this.field_F.field_Ib.field_tb = this.field_F.field_Ib.field_tb + 8;
@@ -4242,7 +4242,7 @@ final class GameMenuController {
 
     }
 
-    private final void a(int param0, byte param1, int param2) {
+    private final void updateActiveMenuScreen(int param0, byte param1, int param2) {
         int stackIn_57_0 = 0;
         int var4;
         int var5;
@@ -4260,7 +4260,7 @@ final class GameMenuController {
           var4 = 256;
         }
         if (param1 > -6) {
-          this.h(46, 16);
+          this.renderMenuOnGuardMismatch(46, 16);
         }
         var5 = this.field_t;
         if (this.field_t != var5 &&
@@ -4294,7 +4294,7 @@ final class GameMenuController {
               boolean decompiledFrameRemainder0 = true;
               if (var8 == 0 &&
                 var9 == 0) {
-                this.h(param2, -4);
+                this.renderMenuOnGuardMismatch(param2, -4);
                 decompiledFrameRemainder10 = false;
               } else {
                 if ((5 != var8) &&
@@ -4320,7 +4320,7 @@ final class GameMenuController {
                 (decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1) &&
                 (decompiledFrameRemainder0)) {
-                this.b(param2, -27961);
+                this.drawBriefingOnGuardMismatch(param2, -27961);
                 decompiledFrameRemainder10 = (var9 != 0);
               }
               if ((decompiledFrameRemainder10) &&
@@ -4337,25 +4337,25 @@ final class GameMenuController {
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2)) {
-                this.c(param2, -10099);
+                this.updateMissionSelectionInput(param2, -10099);
                 decompiledFrameRemainder10 = (var9 != 0);
               }
               if ((decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3)) {
-                this.b((byte) -123);
+                this.advanceSelectionOnGuardMismatch((byte) -123);
                 decompiledFrameRemainder10 = (var9 != 0);
               }
               if ((decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4)) {
-                this.a((byte) -125, param2);
+                this.updateAchievementSelection((byte) -125, param2);
                 decompiledFrameRemainder10 = (var9 != 0);
               }
               if ((decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder5)) {
-                this.b(false);
+                this.drawCampaignSelectionIfRequested(false);
                 return;
               }
             }
@@ -4365,25 +4365,25 @@ final class GameMenuController {
             (decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6)) {
-            this.a(89, param0, param2);
+            this.clearMenuSpriteOnGuardMismatch(89, param0, param2);
             decompiledFrameRemainder10 = (var9 != 0);
           }
           if ((decompiledFrameRemainder10) &&
             (decompiledFrameRemainder9) &&
             (decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7)) {
-            this.i(param2, 17691);
+            this.advanceDebriefTimer(param2, 17691);
             decompiledFrameRemainder10 = (var9 != 0);
           }
           if ((decompiledFrameRemainder10) &&
             (decompiledFrameRemainder9) &&
             (decompiledFrameRemainder8)) {
-            this.a(param2, -25345);
+            this.clearMenuWidgetsOnGuardMismatch(param2, -25345);
             decompiledFrameRemainder10 = (var9 != 0);
           }
           if ((decompiledFrameRemainder10) &&
             (decompiledFrameRemainder9)) {
-            this.i(param2, 17691);
+            this.advanceDebriefTimer(param2, 17691);
             decompiledFrameRemainder10 = (var9 != 0);
           }
           if (decompiledFrameRemainder10) {
@@ -4408,7 +4408,7 @@ final class GameMenuController {
         return;
     }
 
-    private final void a(byte param0, int param1, RgbSprite param2, int param3) {
+    private final void drawAnimatedMenuSprite(byte param0, int param1, RgbSprite param2, int param3) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -4479,7 +4479,7 @@ final class GameMenuController {
         }
     }
 
-    private final void i(int param0) {
+    private final void buildMissionBriefingPane(int param0) {
         MenuWidget var2_ref = null;
         if (0 > rl.field_c) {
           return;
@@ -4501,7 +4501,7 @@ final class GameMenuController {
         var2_ref.field_ab = (BitmapFont) ((Object) ValidationStatusWidget.field_Z);
         var2_ref.field_L = 4;
         var2_ref.field_sb = Math.max(141, var2_ref.field_ab.textHeight(var2_ref.field_fb, var2_ref.field_qb - 2 * var2_ref.field_L, var2_ref.field_R));
-        this.a(false);
+        this.initializeScrollbarStyle(false);
         MenuWidget var3 = new MenuWidget(-1L, (MenuWidget) null);
         var3.field_qb = 41 + var2_ref.field_qb;
         var3.field_sb = 140;
@@ -4517,16 +4517,16 @@ final class GameMenuController {
         this.field_G.updateRootWidget(true, true);
     }
 
-    private final void b(boolean param0) {
+    private final void drawCampaignSelectionIfRequested(boolean param0) {
         if (param0) {
-          this.j(118);
+          this.drawCampaignSelectionScreen(118);
         }
     }
 
-    private final void l(int param0) {
+    private final void refreshAchievementPanel(int param0) {
         if (~this.field_d == param0) {
           if (null == this.field_F) {
-            this.e(-18);
+            this.buildAchievementGrid(-18);
             if (HostileSpawn.field_I) {
               this.field_F = null;
             }
@@ -4536,7 +4536,7 @@ final class GameMenuController {
         }
     }
 
-    private final void b(int param0, int param1, int param2, int param3) {
+    private final void drawVolumeSlider(int param0, int param1, int param2, int param3) {
         SoftwareRasterizer.fillRectangleAlpha(-3 + param2, param3 - 3, 174, 13, 0, this.field_e);
         SoftwareRasterizer.setClip(0, 0, param2 + 160 * param1 / 128, 480);
         SoftwareRasterizer.fillRectangleAlpha(param2, param3, 160, 8, 4210688, this.field_e);
@@ -4548,7 +4548,7 @@ final class GameMenuController {
         SoftwareRasterizer.fillRectangleAlpha(param1 * 160 / 128 + param2, param3, 8, 8, 14408449, this.field_e);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void updateMenuTick(int param0, int param1, int param2, int param3) {
         int fieldTemp$0 = 0;
         int stackIn_50_0 = 0;
         float var5;
@@ -4638,8 +4638,8 @@ final class GameMenuController {
         if (wl.field_b) {
           this.refreshCampaignMenuAndScores(param3 ^ 31);
         }
-        this.l(-7);
-        this.e((byte) -29);
+        this.refreshAchievementPanel(-7);
+        this.refreshMissionSelectionPanel((byte) -29);
         if (~this.field_a != ~param2 ||
           param1 != this.field_o ||
           this.field_y != param0 ||
@@ -4649,7 +4649,7 @@ final class GameMenuController {
           this.field_a = param2;
           this.field_y = param0;
         }
-        this.a(this.field_d, (byte) -86, DisplayNameSelectionPanel.field_F);
+        this.updateActiveMenuScreen(this.field_d, (byte) -86, DisplayNameSelectionPanel.field_F);
         if (this.field_d == 0 &&
           BridgeMissionScript.field_o[this.field_d].length == 9) {
           stackIn_50_0 = 26;
@@ -4763,7 +4763,7 @@ final class GameMenuController {
           if (uj.field_l == 1) {
             eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
           }
-          this.a((byte) 111, true);
+          this.applyMenuAction((byte) 111, true);
           if (var9 == 0) {
             return;
           }
@@ -4772,13 +4772,13 @@ final class GameMenuController {
           this.field_f > -1 &&
           this.field_u && (this.field_f == 12 ||
           this.field_f == 13)) {
-          this.a((byte) 121, true);
+          this.applyMenuAction((byte) 121, true);
           return;
         }
         return;
     }
 
-    final static void a(int param0, vh param1, int param2, int param3, int param4, vh param5) {
+    final static void configureSessionOptionFrames(int param0, vh param1, int param2, int param3, int param4, vh param5) {
         try {
           ValidationStatusWidget.field_N = param1;
           ProxyAuthenticationRequiredException.field_b = param2;
@@ -4793,9 +4793,9 @@ final class GameMenuController {
         }
     }
 
-    private final void b(int param0, int param1) {
+    private final void drawBriefingOnGuardMismatch(int param0, int param1) {
         if (param1 != -27961) {
-          this.j((byte) 93);
+          this.drawMissionBriefingScreen((byte) 93);
         }
     }
 
@@ -4819,7 +4819,7 @@ final class GameMenuController {
         return param0;
     }
 
-    private final void g(int param0) {
+    private final void buildInstructionsScrollbar(int param0) {
         MenuWidget var3 = null;
         MenuWidget var4 = null;
         MenuWidget var5 = null;
@@ -4832,7 +4832,7 @@ final class GameMenuController {
         var10 = HostileSpawn.field_I ? 1 : 0;
         var11 = new MenuWidget(0L, (MenuWidget) null);
         if (param0 != 12169) {
-          this.b((byte) -30);
+          this.advanceSelectionOnGuardMismatch((byte) -30);
         }
         var3 = new MenuWidget(0L, (MenuWidget) null);
         var4 = new MenuWidget(0L, (MenuWidget) null);
@@ -4910,7 +4910,7 @@ final class GameMenuController {
         var2 = 0;
         if (ib.a((byte) -72)) {
           if (this.field_d == 2) {
-            this.h((byte) 33);
+            this.buildMissionSelectionPanel((byte) 33);
           }
           stackIn_14_0 = BridgeMissionScript.field_o;
           stackIn_14_1 = 2;
@@ -4973,16 +4973,16 @@ final class GameMenuController {
 
     final void activateMenuSelection(byte param0) {
         if (param0 <= 57) {
-          this.b(true);
+          this.drawCampaignSelectionIfRequested(true);
         }
         if (this.field_f == -1) {
-          this.d((byte) 101);
+          this.activateDefaultActionForScreen((byte) 101);
           if (HostileSpawn.field_I) {
-            this.a((byte) 116, false);
+            this.applyMenuAction((byte) 116, false);
             this.field_t = 0;
           }
         } else {
-          this.a((byte) 116, false);
+          this.applyMenuAction((byte) 116, false);
           this.field_t = 0;
         }
     }
@@ -5001,21 +5001,21 @@ final class GameMenuController {
         }
     }
 
-    private final void d(int param0, int param1) {
+    private final void drawMainMenuHeader(int param0, int param1) {
         int var3;
-        this.a(200, (byte) -55, 140, 54, 200);
-        this.a((byte) 50, 54 + (200 - SavedRasterState.field_h.field_z) / 2, SavedRasterState.field_h, 140 + (200 - SavedRasterState.field_h.field_A) / 2);
+        this.drawShadedMenuPanel(200, (byte) -55, 140, 54, 200);
+        this.drawAnimatedMenuSprite((byte) 50, 54 + (200 - SavedRasterState.field_h.field_z) / 2, SavedRasterState.field_h, 140 + (200 - SavedRasterState.field_h.field_A) / 2);
         if (param0 >= -103) {
           return;
         }
-        this.a(200, (byte) -55, 140, 280, 300);
+        this.drawShadedMenuPanel(200, (byte) -55, 140, 280, 300);
         if (this.field_d != 17) {
-          this.a((byte) -126, sa.field_d.toUpperCase());
+          this.drawAnimatedMenuHeading((byte) -126, sa.field_d.toUpperCase());
           if (HostileSpawn.field_I) {
-            this.a((byte) 112, AccountSessionSnapshot.field_h.toUpperCase());
+            this.drawAnimatedMenuHeading((byte) 112, AccountSessionSnapshot.field_h.toUpperCase());
           }
         } else {
-          this.a((byte) 112, AccountSessionSnapshot.field_h.toUpperCase());
+          this.drawAnimatedMenuHeading((byte) 112, AccountSessionSnapshot.field_h.toUpperCase());
         }
         if (ib.a((byte) -72)) {
           var3 = this.field_e;
@@ -5027,7 +5027,7 @@ final class GameMenuController {
         }
     }
 
-    private final void a(byte param0, String param1) {
+    private final void drawAnimatedMenuHeading(byte param0, String param1) {
         int stackIn_5_0 = 0;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;

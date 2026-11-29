@@ -165,7 +165,7 @@ final class BoundedRandomAccessFile {
               rc.field_a = MouseInput.field_h;
             }
             if (rc.field_a == MouseInput.field_h &&
-              GameMenuController.c((byte) 33, 1)) {
+              GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
               var6_int = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               if (var6_int != 0) {
                 PendingScoreSubmission.field_q = -1;
@@ -177,7 +177,7 @@ final class BoundedRandomAccessFile {
               AsyncUrlDownload.field_g.field_i = 0;
             }
             if (dc.field_e == rc.field_a &&
-              GameMenuController.c((byte) 33, 8)) {
+              GameMenuController.readPendingGameSocketBytes((byte) 33, 8)) {
               NetworkGameClient.field_y = AsyncUrlDownload.field_g.readLong(10818);
               AsyncUrlDownload.field_g.field_i = 0;
               AccountSessionSnapshot.writeGameLoginPacket(AchievementNotification.field_i, (byte) -73, param1, param0, param2);
@@ -185,7 +185,7 @@ final class BoundedRandomAccessFile {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ArchiveNetworkClient.field_q == rc.field_a &&
-              GameMenuController.c((byte) 33, 1)) {
+              GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
               var6_intLifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               ImageProducerRasterBuffer.field_k = var6_intLifetime1;
               AsyncUrlDownload.field_g.field_i = 0;

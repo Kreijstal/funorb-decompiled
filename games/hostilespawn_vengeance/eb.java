@@ -85,36 +85,36 @@ final class eb {
         if (param0 != 13372) {
           field_c = (AsyncUrlDownload) null;
           if (-1 == PendingScoreSubmission.field_q) {
-            if (!GameMenuController.c((byte) 33, 1)) {
+            if (!GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
               return false;
             }
             PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
             AsyncUrlDownload.field_g.field_i = 0;
           }
           if (-2 == PendingScoreSubmission.field_q) {
-            if (!GameMenuController.c((byte) 33, 2)) {
+            if (!GameMenuController.readPendingGameSocketBytes((byte) 33, 2)) {
               return false;
             }
             PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
             AsyncUrlDownload.field_g.field_i = 0;
           }
-          return GameMenuController.c((byte) 33, PendingScoreSubmission.field_q);
+          return GameMenuController.readPendingGameSocketBytes((byte) 33, PendingScoreSubmission.field_q);
         }
         if (-1 == PendingScoreSubmission.field_q) {
-          if (!GameMenuController.c((byte) 33, 1)) {
+          if (!GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
             return false;
           }
           PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
           AsyncUrlDownload.field_g.field_i = 0;
         }
         if (-2 == PendingScoreSubmission.field_q) {
-          if (!GameMenuController.c((byte) 33, 2)) {
+          if (!GameMenuController.readPendingGameSocketBytes((byte) 33, 2)) {
             return false;
           }
           PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
           AsyncUrlDownload.field_g.field_i = 0;
         }
-        return GameMenuController.c((byte) 33, PendingScoreSubmission.field_q);
+        return GameMenuController.readPendingGameSocketBytes((byte) 33, PendingScoreSubmission.field_q);
     }
 
     static {
