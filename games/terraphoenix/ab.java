@@ -22,7 +22,7 @@ final class ab {
         if (param0 != -27737) {
           return -43;
         }
-        return wf.field_q;
+        return ReflectionCheckRequest.field_q;
     }
 
     final static String c(int param0) {

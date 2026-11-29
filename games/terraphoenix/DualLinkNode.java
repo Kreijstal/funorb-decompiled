@@ -28,7 +28,7 @@ class DualLinkNode extends IntrusiveNode {
           if (var5 == null) {
             return false;
           }
-          RandomAccessCacheFile.a(var5, (byte) -110);
+          RandomAccessCacheFile.decodeIndexedSpriteSheet(var5, (byte) -110);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

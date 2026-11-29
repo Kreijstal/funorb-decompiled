@@ -49,7 +49,7 @@ final class ResearchScreen {
             CampaignSaveRequest.field_i[param0].a(192, 128, 164 + this.field_i + (-64 + var7_int), var8 + (2 + param5 + 50), (byte) 21);
           }
           SoftwareRasterizer.setClip(this.field_i + 57, 62, 323 + this.field_i, 415);
-          AccountRequestState.field_f.drawString(od.field_c[param0].field_j, 65 + this.field_i, 82 + param5, param1, -1);
+          AccountRequestState.field_f.drawString(EquipmentCatalog.field_c[param0].field_j, 65 + this.field_i, 82 + param5, param1, -1);
           if (param4) {
             if (param0 == 17) {
               AccountRequestState.field_f.drawRightAligned(ImageProducerRasterBuffer.field_n + "50", 319 + this.field_i, param5 + 16, 0, -1);
@@ -62,22 +62,22 @@ final class ResearchScreen {
                   param0 != 9 &&
                   param0 != 10) {
                   if (param0 != 1) {
-                    AccountRequestState.field_f.drawRightAligned(ab.field_e + od.field_c[param0].field_l, 319 + this.field_i, 16 + param5, param1, -1);
+                    AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[param0].field_l, 319 + this.field_i, 16 + param5, param1, -1);
                   } else {
-                    AccountRequestState.field_f.drawRightAligned(ab.field_e + od.field_c[param0].field_l * 10, this.field_i + 319, 16 + param5, param1, -1);
+                    AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[param0].field_l * 10, this.field_i + 319, 16 + param5, param1, -1);
                   }
                 } else {
-                  AccountRequestState.field_f.drawRightAligned(ab.field_e + 3 * od.field_c[param0].field_l, 319 + this.field_i, param5 + 16, param1, -1);
+                  AccountRequestState.field_f.drawRightAligned(ab.field_e + 3 * EquipmentCatalog.field_c[param0].field_l, 319 + this.field_i, param5 + 16, param1, -1);
                 }
               } else {
-                AccountRequestState.field_f.drawRightAligned(ab.field_e + od.field_c[param0].field_l + im.field_a, 319 + this.field_i, 16 + param5, param1, -1);
+                AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[param0].field_l + im.field_a, 319 + this.field_i, 16 + param5, param1, -1);
               }
-              if (od.field_c[param0].field_o > 1) {
-                AccountRequestState.field_f.drawRightAligned(lm.field_f + od.field_c[param0].field_o, 319 + this.field_i, 16 + (param5 + 14), param1, -1);
+              if (EquipmentCatalog.field_c[param0].field_o > 1) {
+                AccountRequestState.field_f.drawRightAligned(lm.field_f + EquipmentCatalog.field_c[param0].field_o, 319 + this.field_i, 16 + (param5 + 14), param1, -1);
               }
               if (param0 != 5 &&
                 param0 != 11) {
-                var7_intLifetime1 = od.field_c[param0].field_g[0];
+                var7_intLifetime1 = EquipmentCatalog.field_c[param0].field_g[0];
                 if (param0 == 8 ||
                   param0 == 9) {
                   var7_intLifetime1 = var7_intLifetime1 * 4 / 5;
@@ -90,22 +90,22 @@ final class ResearchScreen {
                   var7_intLifetime1 = var7_intLifetime1 * 2 / 3;
                 }
                 AccountRequestState.field_f.drawRightAligned(DiskCacheWorker.field_g + var7_intLifetime1 + "%", 319 + this.field_i, 16 + param5 + 28, param1, -1);
-                if (0 == od.field_c[param0].field_b[2]) {
+                if (0 == EquipmentCatalog.field_c[param0].field_b[2]) {
                   AccountRequestState.field_f.drawRightAligned(TextFieldValidator.field_h[4], this.field_i + 319, 42 + (16 + param5), param1, -1);
                 }
-                if (od.field_c[param0].field_b[2] > 0 &&
-                  od.field_c[param0].field_b[2] <= 5) {
+                if (EquipmentCatalog.field_c[param0].field_b[2] > 0 &&
+                  EquipmentCatalog.field_c[param0].field_b[2] <= 5) {
                   AccountRequestState.field_f.drawRightAligned(TextFieldValidator.field_h[0], this.field_i + 319, 42 + (param5 + 16), param1, -1);
                 }
-                if (5 < od.field_c[param0].field_b[2] &&
-                  od.field_c[param0].field_b[2] <= 10) {
+                if (5 < EquipmentCatalog.field_c[param0].field_b[2] &&
+                  EquipmentCatalog.field_c[param0].field_b[2] <= 10) {
                   AccountRequestState.field_f.drawRightAligned(TextFieldValidator.field_h[1], 319 + this.field_i, 42 + (16 + param5), param1, -1);
                 }
-                if (od.field_c[param0].field_b[2] > 10 &&
-                  od.field_c[param0].field_b[2] <= 20) {
+                if (EquipmentCatalog.field_c[param0].field_b[2] > 10 &&
+                  EquipmentCatalog.field_c[param0].field_b[2] <= 20) {
                   AccountRequestState.field_f.drawRightAligned(TextFieldValidator.field_h[2], 319 + this.field_i, 16 + param5 + 42, param1, -1);
                 }
-                if (od.field_c[param0].field_b[2] > 20) {
+                if (EquipmentCatalog.field_c[param0].field_b[2] > 20) {
                   AccountRequestState.field_f.drawRightAligned(TextFieldValidator.field_h[3], this.field_i + 319, 42 + param5 + 16, param1, -1);
                 }
               }
@@ -247,7 +247,7 @@ final class ResearchScreen {
           param1.field_gb = 0;
           var3_int = 58;
           var4 = 4;
-          if (od.field_c[6].field_t ||
+          if (EquipmentCatalog.field_c[6].field_t ||
             !(param1.field_Bb <= 2)) {
             var4 = 5;
           }
@@ -304,7 +304,7 @@ final class ResearchScreen {
             if (1 != var5) {
             }
             if (var5 == 2) {
-              if (!od.field_c[17].field_t &&
+              if (!EquipmentCatalog.field_c[17].field_t &&
                 param1.field_I.field_a[17] > 0) {
                 var6_int = 1;
               }
@@ -314,59 +314,59 @@ final class ResearchScreen {
               }
               if (!sj.field_a[3].field_l &&
                 sj.field_a[2].field_l &&
-                od.field_c[17].field_t) {
+                EquipmentCatalog.field_c[17].field_t) {
                 var6_int = 1;
               }
             }
             if (var5 == 3 &&
-              !od.field_c[11].field_t &&
+              !EquipmentCatalog.field_c[11].field_t &&
               param1.field_I.field_a[11] > 0) {
               var6_int = 1;
             }
             if (var5 == 4) {
-              if (!od.field_c[6].field_t) {
+              if (!EquipmentCatalog.field_c[6].field_t) {
                 var6_int = 1;
               }
-              if (!od.field_c[7].field_t &&
-                od.field_c[6].field_t) {
+              if (!EquipmentCatalog.field_c[7].field_t &&
+                EquipmentCatalog.field_c[6].field_t) {
                 var6_int = 1;
               }
-              if (!od.field_c[10].field_t &&
-                od.field_c[9].field_t) {
+              if (!EquipmentCatalog.field_c[10].field_t &&
+                EquipmentCatalog.field_c[9].field_t) {
                 var6_int = 1;
               }
-              if (!od.field_c[16].field_t &&
-                od.field_c[13].field_t) {
+              if (!EquipmentCatalog.field_c[16].field_t &&
+                EquipmentCatalog.field_c[13].field_t) {
                 var6_int = 1;
               }
             }
             if (var5 == 5) {
-              if (!od.field_c[8].field_t &&
+              if (!EquipmentCatalog.field_c[8].field_t &&
                 param1.field_I.field_a[8] > 0) {
                 var6_int = 1;
               }
-              if (!od.field_c[9].field_t &&
+              if (!EquipmentCatalog.field_c[9].field_t &&
                 param1.field_I.field_a[9] > 0) {
                 var6_int = 1;
               }
-              if (!od.field_c[12].field_t &&
-                od.field_c[8].field_t &&
+              if (!EquipmentCatalog.field_c[12].field_t &&
+                EquipmentCatalog.field_c[8].field_t &&
                 0 < param1.field_I.field_a[12]) {
                 var6_int = 1;
               }
-              if (!od.field_c[13].field_t &&
-                od.field_c[8].field_t &&
+              if (!EquipmentCatalog.field_c[13].field_t &&
+                EquipmentCatalog.field_c[8].field_t &&
                 param1.field_I.field_a[13] > 0) {
                 var6_int = 1;
               }
-              if (!od.field_c[14].field_t &&
-                od.field_c[12].field_t &&
+              if (!EquipmentCatalog.field_c[14].field_t &&
+                EquipmentCatalog.field_c[12].field_t &&
                 0 < param1.field_I.field_a[14]) {
                 var6_int = 1;
               }
-              if (!od.field_c[15].field_t &&
-                od.field_c[11].field_t &&
-                od.field_c[12].field_t &&
+              if (!EquipmentCatalog.field_c[15].field_t &&
+                EquipmentCatalog.field_c[11].field_t &&
+                EquipmentCatalog.field_c[12].field_t &&
                 param1.field_I.field_a[15] > 0) {
                 var6_int = 1;
               }
@@ -387,7 +387,7 @@ final class ResearchScreen {
           SoftwareRasterizer.setClip(57 + this.field_i, 62, 323 + this.field_i, 415);
           var3_int = -param1.field_G + 62;
           if (param1.field_hb == 2) {
-            if (!od.field_c[17].field_t &&
+            if (!EquipmentCatalog.field_c[17].field_t &&
               param1.field_I.field_a[17] > 0) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
               this.drawResearchEquipmentCard(17, 16777215, 319, param1, false, var3_int);
@@ -402,93 +402,93 @@ final class ResearchScreen {
             if (0 < param1.field_jb &&
               !sj.field_a[3].field_l &&
               sj.field_a[2].field_l &&
-              od.field_c[17].field_t) {
+              EquipmentCatalog.field_c[17].field_t) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
               this.drawResearchArmorCard(false, (byte) 29, 3, var3_int, param1, 16777215);
               var3_int += 92;
             }
           }
           if (param1.field_hb == 3 &&
-            !od.field_c[11].field_t &&
+            !EquipmentCatalog.field_c[11].field_t &&
             param1.field_I.field_a[11] > 0) {
             bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
             this.drawResearchEquipmentCard(11, 16777215, 319, param1, false, var3_int);
             var3_int += 92;
           }
           if (param1.field_hb == 4) {
-            if (!od.field_c[6].field_t) {
+            if (!EquipmentCatalog.field_c[6].field_t) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
               this.drawResearchEquipmentCard(6, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (param1.field_jb > 0 &&
-              !od.field_c[7].field_t &&
-              od.field_c[6].field_t) {
+              !EquipmentCatalog.field_c[7].field_t &&
+              EquipmentCatalog.field_c[6].field_t) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
               this.drawResearchEquipmentCard(7, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (param1.field_jb > 0 &&
-              !od.field_c[10].field_t &&
-              od.field_c[9].field_t) {
+              !EquipmentCatalog.field_c[10].field_t &&
+              EquipmentCatalog.field_c[9].field_t) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
               this.drawResearchEquipmentCard(10, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (0 < param1.field_jb &&
-              !od.field_c[16].field_t &&
-              od.field_c[13].field_t) {
+              !EquipmentCatalog.field_c[16].field_t &&
+              EquipmentCatalog.field_c[13].field_t) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
               this.drawResearchEquipmentCard(16, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
           }
           if (param1.field_hb == 5) {
-            if (!od.field_c[8].field_t &&
+            if (!EquipmentCatalog.field_c[8].field_t &&
               param1.field_I.field_a[8] > 0) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
               this.drawResearchEquipmentCard(8, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
-            if (!od.field_c[9].field_t &&
+            if (!EquipmentCatalog.field_c[9].field_t &&
               param1.field_I.field_a[9] > 0) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
               this.drawResearchEquipmentCard(9, 16777215, param0 + 3569, param1, false, var3_int);
               var3_int += 92;
             }
-            if (!od.field_c[12].field_t &&
-              od.field_c[8].field_t &&
+            if (!EquipmentCatalog.field_c[12].field_t &&
+              EquipmentCatalog.field_c[8].field_t &&
               param1.field_I.field_a[12] > 0) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
               this.drawResearchEquipmentCard(12, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
-            if (!od.field_c[13].field_t &&
-              od.field_c[8].field_t &&
+            if (!EquipmentCatalog.field_c[13].field_t &&
+              EquipmentCatalog.field_c[8].field_t &&
               0 < param1.field_I.field_a[13]) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
               this.drawResearchEquipmentCard(13, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
-            if (!od.field_c[14].field_t &&
-              od.field_c[12].field_t &&
+            if (!EquipmentCatalog.field_c[14].field_t &&
+              EquipmentCatalog.field_c[12].field_t &&
               param1.field_I.field_a[14] > 0) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
               this.drawResearchEquipmentCard(14, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
-            if (!od.field_c[15].field_t &&
-              od.field_c[11].field_t &&
-              od.field_c[12].field_t &&
+            if (!EquipmentCatalog.field_c[15].field_t &&
+              EquipmentCatalog.field_c[11].field_t &&
+              EquipmentCatalog.field_c[12].field_t &&
               param1.field_I.field_a[15] > 0) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
               this.drawResearchEquipmentCard(15, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
           }
-          for (var6_int = -1 + od.field_c.length; var6_int >= 0; var6_int--) {
+          for (var6_int = -1 + EquipmentCatalog.field_c.length; var6_int >= 0; var6_int--) {
             boolean decompiledFrameRemainder0 = true;
-            if (od.field_c[var6_int].field_t) {
+            if (EquipmentCatalog.field_c[var6_int].field_t) {
               regionExit1: {
                 if (param1.field_hb == 0) {
                   if (var6_int == 0) {
@@ -630,7 +630,7 @@ final class ResearchScreen {
           } else {
             if (param1.field_D > 0) {
               var6_int = -1 + param1.field_D;
-              if (!od.field_c[var6_int].field_t) {
+              if (!EquipmentCatalog.field_c[var6_int].field_t) {
                 if (param1.field_jb > 0) {
                   bl.field_b[0].draw(-this.field_i + 357, 386);
                   if (DisplayMode.field_j >= -this.field_i + 357 &&
@@ -642,12 +642,12 @@ final class ResearchScreen {
                   }
                 }
                 CampaignSaveRequest.field_i[var6_int].draw(-CampaignSaveRequest.field_i[var6_int].field_p + (362 - this.field_i), 100 - CampaignSaveRequest.field_i[var6_int].field_v);
-                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, param0 - 28085, od.field_c[var6_int].field_k);
-                var7 = AccountRequestState.field_f.lineCount(od.field_c[var6_int].field_i, 263);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, param0 - 28085, EquipmentCatalog.field_c[var6_int].field_k);
+                var7 = AccountRequestState.field_f.lineCount(EquipmentCatalog.field_c[var6_int].field_i, 263);
                 SoftwareRasterizer.fillRectangleAlpha(360 - this.field_i, -90 + (397 - 14 * var7 + 8), 268, 14 * var7 + 4, 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 397 + (-(var7 * 14) - 90) + 8, 268, 16777215, 192);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 318, 268, 16777215, 192);
-                ji.a(362 - this.field_i, 14, 16777215, 397 - (var7 * 14 + 60), od.field_c[var6_int].field_i, (byte) 89, -this.field_i + 625);
+                ji.a(362 - this.field_i, 14, 16777215, 397 - (var7 * 14 + 60), EquipmentCatalog.field_c[var6_int].field_i, (byte) 89, -this.field_i + 625);
               } else {
                 bl.field_b[1].draw(357 - this.field_i, 386);
                 if (var6_int != 5 &&
@@ -658,37 +658,37 @@ final class ResearchScreen {
                   var7_ref_ci.rotateClockwise();
                   var7_ref_ci.draw(362 - (var7_ref_ci.field_p + this.field_i) + 16, 16 + (-var7_ref_ci.field_v + 100));
                 }
-                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, od.field_c[var6_int].field_j);
-                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 154, 0, 16777215, 493 - this.field_i + 64, -31335, od.field_c[var6_int].field_r);
-                var7 = AccountRequestState.field_f.lineCount(od.field_c[var6_int].field_e, 263);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, EquipmentCatalog.field_c[var6_int].field_j);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 154, 0, 16777215, 493 - this.field_i + 64, -31335, EquipmentCatalog.field_c[var6_int].field_r);
+                var7 = AccountRequestState.field_f.lineCount(EquipmentCatalog.field_c[var6_int].field_e, 263);
                 SoftwareRasterizer.fillRectangleAlpha(-this.field_i + 360, -(var7 * 14) + 397 - 82, 268, 14 + (var7 * 14 - 10), 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, 307 - (var7 * 14 - 8), 268, 16777215, 192);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 318, 268, 16777215, 192);
-                ji.a(362 - this.field_i, 14, 16777215, -60 + (397 - 14 * var7), od.field_c[var6_int].field_e, (byte) 98, 625 - this.field_i);
+                ji.a(362 - this.field_i, 14, 16777215, -60 + (397 - 14 * var7), EquipmentCatalog.field_c[var6_int].field_e, (byte) 98, 625 - this.field_i);
                 if (var6_int != 5 &&
                   var6_int != 11) {
                   if (17 == var6_int) {
                     AccountRequestState.field_f.drawString(u.field_b, -this.field_i + 362, 332, 0, -1);
-                    AccountRequestState.field_f.drawString(ai.field_e + od.field_c[var6_int].field_s, -this.field_i + 362, 347, 0, -1);
+                    AccountRequestState.field_f.drawString(ai.field_e + EquipmentCatalog.field_c[var6_int].field_s, -this.field_i + 362, 347, 0, -1);
                     return;
                   }
                   if (4 != var6_int &&
                     var6_int != 15) {
                     if (var6_int == 1) {
-                      AccountRequestState.field_f.drawString(ab.field_e + 10 * od.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
+                      AccountRequestState.field_f.drawString(ab.field_e + 10 * EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
                     } else {
                       if (var6_int != 8 &&
                         var6_int != 9 &&
                         var6_int != 10) {
-                        AccountRequestState.field_f.drawString(ab.field_e + od.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
+                        AccountRequestState.field_f.drawString(ab.field_e + EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
                       } else {
-                        AccountRequestState.field_f.drawString(ab.field_e + 3 * od.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
+                        AccountRequestState.field_f.drawString(ab.field_e + 3 * EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
                       }
                     }
-                    if (od.field_c[var6_int].field_o > 0) {
-                      AccountRequestState.field_f.drawString(lm.field_f + od.field_c[var6_int].field_o, -this.field_i + 512, 377, 0, -1);
+                    if (EquipmentCatalog.field_c[var6_int].field_o > 0) {
+                      AccountRequestState.field_f.drawString(lm.field_f + EquipmentCatalog.field_c[var6_int].field_o, -this.field_i + 512, 377, 0, -1);
                     }
-                    var8 = od.field_c[var6_int].field_g[0];
+                    var8 = EquipmentCatalog.field_c[var6_int].field_g[0];
                     if (var6_int == 8 ||
                       var6_int == 9) {
                       var8 = 4 * var8 / 5;
@@ -701,26 +701,26 @@ final class ResearchScreen {
                       var8 = 2 * var8 / 3;
                     }
                     AccountRequestState.field_f.drawString(ConfirmedEmailAvailabilityValidator.field_m + var8 + "%", -this.field_i + 362, 347, 0, -1);
-                    if (od.field_c[var6_int].field_b[2] > 0) {
+                    if (EquipmentCatalog.field_c[var6_int].field_b[2] > 0) {
                       if (var6_int != 8 &&
                         var6_int != 9) {
-                        AccountRequestState.field_f.drawString(WeightedObjectCache.field_k + od.field_c[var6_int].field_b[1] + "%", -this.field_i + 512, 347, 0, -1);
+                        AccountRequestState.field_f.drawString(WeightedObjectCache.field_k + EquipmentCatalog.field_c[var6_int].field_b[1] + "%", -this.field_i + 512, 347, 0, -1);
                       } else {
-                        AccountRequestState.field_f.drawString(WeightedObjectCache.field_k + od.field_c[var6_int].field_b[1] * 2 + "%", -this.field_i + 512, 347, 0, -1);
+                        AccountRequestState.field_f.drawString(WeightedObjectCache.field_k + EquipmentCatalog.field_c[var6_int].field_b[1] * 2 + "%", -this.field_i + 512, 347, 0, -1);
                       }
                     }
-                    if (od.field_c[var6_int].field_b[2] <= 0) {
-                      AccountRequestState.field_f.drawString(ModalDialog.field_K + od.field_c[var6_int].field_b[1] + "%", -this.field_i + 512, 347, 0, -1);
+                    if (EquipmentCatalog.field_c[var6_int].field_b[2] <= 0) {
+                      AccountRequestState.field_f.drawString(ModalDialog.field_K + EquipmentCatalog.field_c[var6_int].field_b[1] + "%", -this.field_i + 512, 347, 0, -1);
                     }
-                    AccountRequestState.field_f.drawString(DisplayMode.field_c + od.field_c[var6_int].field_g[1] + "%", 362 - this.field_i, 362, 0, -1);
-                    if (0 < od.field_c[var6_int].field_b[2]) {
-                      AccountRequestState.field_f.drawString(ModalDialog.field_K + od.field_c[var6_int].field_b[2] + "%", 512 - this.field_i, 362, 0, -1);
+                    AccountRequestState.field_f.drawString(DisplayMode.field_c + EquipmentCatalog.field_c[var6_int].field_g[1] + "%", 362 - this.field_i, 362, 0, -1);
+                    if (0 < EquipmentCatalog.field_c[var6_int].field_b[2]) {
+                      AccountRequestState.field_f.drawString(ModalDialog.field_K + EquipmentCatalog.field_c[var6_int].field_b[2] + "%", 512 - this.field_i, 362, 0, -1);
                     }
-                    AccountRequestState.field_f.drawString(ai.field_e + od.field_c[var6_int].field_s, 362 - this.field_i, 377, 0, -1);
+                    AccountRequestState.field_f.drawString(ai.field_e + EquipmentCatalog.field_c[var6_int].field_s, 362 - this.field_i, 377, 0, -1);
                     return;
                   }
-                  AccountRequestState.field_f.drawString(ab.field_e + od.field_c[var6_int].field_l + rl.field_a, 362 - this.field_i, 332, 0, -1);
-                  var8 = od.field_c[var6_int].field_g[0];
+                  AccountRequestState.field_f.drawString(ab.field_e + EquipmentCatalog.field_c[var6_int].field_l + rl.field_a, 362 - this.field_i, 332, 0, -1);
+                  var8 = EquipmentCatalog.field_c[var6_int].field_g[0];
                   if (var6_int == 8 ||
                     var6_int == 9) {
                     var8 = 4 * var8 / 5;
@@ -733,13 +733,13 @@ final class ResearchScreen {
                     var8 = 2 * var8 / 3;
                   }
                   AccountRequestState.field_f.drawString(DiskCacheWorker.field_g + var8 + "%", 362 - this.field_i, 347, 0, -1);
-                  AccountRequestState.field_f.drawString(ModalDialog.field_K + od.field_c[var6_int].field_b[0] + "%", -this.field_i + 512, 347, 0, -1);
-                  AccountRequestState.field_f.drawString(ai.field_e + od.field_c[var6_int].field_s, -this.field_i + 362, 362, 0, -1);
+                  AccountRequestState.field_f.drawString(ModalDialog.field_K + EquipmentCatalog.field_c[var6_int].field_b[0] + "%", -this.field_i + 512, 347, 0, -1);
+                  AccountRequestState.field_f.drawString(ai.field_e + EquipmentCatalog.field_c[var6_int].field_s, -this.field_i + 362, 362, 0, -1);
                   return;
                 }
-                AccountRequestState.field_f.drawString(ab.field_e + od.field_c[var6_int].field_l + rl.field_a, -this.field_i + 362, 332, 0, -1);
+                AccountRequestState.field_f.drawString(ab.field_e + EquipmentCatalog.field_c[var6_int].field_l + rl.field_a, -this.field_i + 362, 332, 0, -1);
                 AccountRequestState.field_f.drawString(IntHashTable.field_c + "15", 362 - this.field_i, 347, 0, -1);
-                AccountRequestState.field_f.drawString(ai.field_e + od.field_c[var6_int].field_s, -this.field_i + 362, 362, 0, -1);
+                AccountRequestState.field_f.drawString(ai.field_e + EquipmentCatalog.field_c[var6_int].field_s, -this.field_i + 362, 362, 0, -1);
               }
             } else {
               var6_int = -1 - param1.field_D;

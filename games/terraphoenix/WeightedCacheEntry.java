@@ -199,10 +199,10 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                 p.field_a[var4_intLifetime1].field_b != 5 &&
                 p.field_a[var4_intLifetime1].field_b != 12) {
                 if (p.field_a[var4_intLifetime1].field_d != null) {
-                  if (p.field_a[var4_intLifetime1].field_d.field_E > eg.field_p) {
+                  if (p.field_a[var4_intLifetime1].field_d.field_E > AchievementUpdateRequest.field_p) {
                     var8Lifetime1 = 1;
                   }
-                  if (p.field_a[var4_intLifetime1].field_d.field_E < eg.field_p) {
+                  if (p.field_a[var4_intLifetime1].field_d.field_E < AchievementUpdateRequest.field_p) {
                     var8Lifetime1 = -1;
                   }
                 }
@@ -250,10 +250,10 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                 }
               }
               if (p.field_a[var4_intLifetime1].field_d != null) {
-                if (eg.field_p < p.field_a[var4_intLifetime1].field_d.field_E) {
+                if (AchievementUpdateRequest.field_p < p.field_a[var4_intLifetime1].field_d.field_E) {
                   var8Lifetime1 = 1;
                 }
-                if (p.field_a[var4_intLifetime1].field_d.field_E < eg.field_p) {
+                if (p.field_a[var4_intLifetime1].field_d.field_E < AchievementUpdateRequest.field_p) {
                   var8Lifetime1 = -1;
                 }
               }
@@ -283,7 +283,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               p.field_a[var4_intLifetime1].field_b == 5 ||
               p.field_a[var4_intLifetime1].field_b == 6) && (var5Lifetime1 != 0 &&
               DefaultTextWidgetRenderer.field_o &&
-              eg.field_p == p.field_a[var4_intLifetime1].field_d.field_E)) {
+              AchievementUpdateRequest.field_p == p.field_a[var4_intLifetime1].field_d.field_E)) {
               var9Lifetime2 = 100;
               var10Lifetime1 = 110;
               if (9 == p.field_a[var4_intLifetime1].field_d.field_t) {
@@ -341,11 +341,11 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               p.field_a[var4_intLifetime1].field_d != null &&
               IterableNodeHashTable.field_e) {
               var9Lifetime4 = 255;
-              AccountRequestState.field_f.drawCentred(ig.field_c, 16 + p.field_a[var4_intLifetime1].field_f, 16 + (p.field_a[var4_intLifetime1].field_e + 6 - 1), 0, -1);
-              AccountRequestState.field_f.drawCentred(ig.field_c, p.field_a[var4_intLifetime1].field_f + 16, 6 + p.field_a[var4_intLifetime1].field_e + 17, 0, -1);
-              AccountRequestState.field_f.drawCentred(ig.field_c, -1 + (p.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + p.field_a[var4_intLifetime1].field_e), 0, -1);
-              AccountRequestState.field_f.drawCentred(ig.field_c, 1 + (16 + p.field_a[var4_intLifetime1].field_f), 22 + p.field_a[var4_intLifetime1].field_e, 0, -1);
-              AccountRequestState.field_f.drawCentred(ig.field_c, p.field_a[var4_intLifetime1].field_f + 16, 16 + (p.field_a[var4_intLifetime1].field_e + 6), var9Lifetime4, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, 16 + p.field_a[var4_intLifetime1].field_f, 16 + (p.field_a[var4_intLifetime1].field_e + 6 - 1), 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, p.field_a[var4_intLifetime1].field_f + 16, 6 + p.field_a[var4_intLifetime1].field_e + 17, 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, -1 + (p.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + p.field_a[var4_intLifetime1].field_e), 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, 1 + (16 + p.field_a[var4_intLifetime1].field_f), 22 + p.field_a[var4_intLifetime1].field_e, 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, p.field_a[var4_intLifetime1].field_f + 16, 16 + (p.field_a[var4_intLifetime1].field_e + 6), var9Lifetime4, -1);
             }
             if (var5Lifetime1 != 0) {
               p.field_a[var4_intLifetime1].field_d = null;

@@ -49,7 +49,7 @@ final class pe {
           SoundCache.field_h = param1;
           WeightedObjectCache.field_a = param3;
           ResearchScreen.field_c = param0;
-          CachedArchiveSource.a(SoftwareRasterizer.field_k / 2, 21361, SoftwareRasterizer.field_j / 2);
+          CachedArchiveSource.setNoticeCenter(SoftwareRasterizer.field_k / 2, 21361, SoftwareRasterizer.field_j / 2);
           aj.a(param3.field_p + param3.field_u, param2 - 19653, param1.field_p + param1.field_u, param3.field_u, param1.field_u);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pe.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

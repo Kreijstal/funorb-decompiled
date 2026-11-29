@@ -24,7 +24,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (null != bi.a(-29456, param0)) ? 0 : 1;
+          stackIn_3_0 = (null != bi.validateEmailAddress(-29456, param0)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param1 != 0) {
             stackIn_5_0 = (im) null;

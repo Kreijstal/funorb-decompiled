@@ -152,7 +152,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 101, "groundlevel");
                 if (null != var2) {
-                  cm.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginMethodCode.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 110, "terraintype");
                 if (null != var2) {
@@ -264,7 +264,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 83, "contin");
                 if (var2 != null) {
-                  ba.field_c = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
+                  HighscorePlayerEntry.field_c = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 108, "youcannotsave");
                 if (var2 != null) {
@@ -304,7 +304,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 98, "savegameandexitdebriefing");
                 if (null != var2) {
-                  eg.field_n = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AchievementUpdateRequest.field_n = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 108, "exitdebriefingwithoutsaving");
                 if (null != var2) {
@@ -396,7 +396,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 108, "clicktoreturntomove");
                 if (var2 != null) {
-                  cm.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginMethodCode.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 92, "notenoughtus");
                 if (var2 != null) {
@@ -416,7 +416,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 84, "closemap");
                 if (var2 != null) {
-                  od.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  EquipmentCatalog.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 110, "openmap");
                 if (null != var2) {
@@ -1038,7 +1038,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 93, "alliedsoldier");
                 if (var2 != null) {
-                  ig.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountConnectionState.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 115, "instructions0,0");
                 if (null != var2) {
@@ -2228,7 +2228,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 120, "startmiss");
                 if (var2 != null) {
-                  od.field_f = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  EquipmentCatalog.field_f = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 122, "act4");
                 if (var2 != null) {

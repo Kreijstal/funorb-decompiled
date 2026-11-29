@@ -14,18 +14,18 @@ final class ra extends IntrusiveNode {
     final static boolean c(byte param0) {
         if (param0 < 26) {
           field_j = (String) null;
-          if (null == ig.field_e) {
+          if (null == AccountConnectionState.field_e) {
             return false;
           }
-          if (mh.field_a == od.field_g) {
+          if (mh.field_a == EquipmentCatalog.field_g) {
             return true;
           }
           return false;
         }
-        if (null == ig.field_e) {
+        if (null == AccountConnectionState.field_e) {
           return false;
         }
-        if (mh.field_a == od.field_g) {
+        if (mh.field_a == EquipmentCatalog.field_g) {
           return true;
         }
         return false;

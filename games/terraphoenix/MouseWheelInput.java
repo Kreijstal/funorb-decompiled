@@ -48,7 +48,7 @@ abstract class MouseWheelInput {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = PasswordValidator.a(param5, param1, param3, param0, 10, param2);
+          var8 = PasswordValidator.openFullscreenFrame(param5, param1, param3, param0, 10, param2);
           var6 = var8;
           if (var8 == null) {
             return null;
@@ -94,7 +94,7 @@ abstract class MouseWheelInput {
         BitPacketBuffer var2 = null;
         ji var1 = (ji) (FrameTimer.field_d.beginBackward(9272));
         if (var1 == null) {
-          WidgetContainer.g(-17464);
+          WidgetContainer.closeAccountConnection(-17464);
           return;
         }
         if (param0 < -125) {

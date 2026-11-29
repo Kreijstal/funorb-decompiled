@@ -5,7 +5,7 @@ final class li {
     static String field_b;
     static boolean field_a;
 
-    final static void a(int param0, String[] param1, int param2, int param3, int param4, java.applet.Applet param5) {
+    final static void readMembershipOfferParameters(int param0, String[] param1, int param2, int param3, int param4, java.applet.Applet param5) {
         int var7 = 0;
         String var6 = null;
         int var8 = 0;
@@ -31,7 +31,7 @@ final class li {
             EditableTextField.field_S = 2;
           } else {
             if (RasterBuffer.a((CharSequence) ((Object) var6), true)) {
-              EditableTextField.field_S = ta.a((CharSequence) ((Object) var6), -121);
+              EditableTextField.field_S = ta.parseDecimalInt((CharSequence) ((Object) var6), -121);
             } else {
               EditableTextField.field_S = 2;
             }
@@ -97,7 +97,7 @@ final class li {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, int param2) {
+    final static boolean hasValidAccountNameStructure(boolean param0, CharSequence param1, int param2) {
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;
@@ -124,7 +124,7 @@ final class li {
           }
           if (param2 != 18116) {
             var9 = (CharSequence) null;
-            li.a(true, (CharSequence) null, 20);
+            li.hasValidAccountNameStructure(true, (CharSequence) null, 20);
           }
           var4 = StripedProgressWidget.a((byte) 6, param1);
           if (var4 != null &&
@@ -166,7 +166,7 @@ final class li {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int multiplyFixed16(int param0, int param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         int var3 = param0 >> 16;
@@ -179,10 +179,10 @@ final class li {
         return 76;
     }
 
-    public static void a(int param0) {
+    public static void clearMembershipOfferStatics(int param0) {
         field_b = null;
         if (param0 != -394132240) {
-          li.a(83, 64, 84);
+          li.multiplyFixed16(83, 64, 84);
         }
     }
 

@@ -19,7 +19,7 @@ final class RandomAccessCacheFile {
         }
         if (param0 <= 113) {
           String var3 = (String) null;
-          RandomAccessCacheFile.a(false, (String) null);
+          RandomAccessCacheFile.hasSecondaryContactNamed(false, (String) null);
         }
     }
 
@@ -46,7 +46,7 @@ final class RandomAccessCacheFile {
           }
           if (param3 != 12955) {
             var6 = (String) null;
-            RandomAccessCacheFile.a((byte) 62, (String) null);
+            RandomAccessCacheFile.updateTooltipState((byte) 62, (String) null);
           }
           stackIn_6_0 = var5_int;
           return stackIn_6_0;
@@ -64,7 +64,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean hasSecondaryContactNamed(boolean param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -73,7 +73,7 @@ final class RandomAccessCacheFile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            stackIn_6_0 = (ValidationStatusIcon.a((byte) 104, param1) != null);
+            stackIn_6_0 = (ValidationStatusIcon.findSecondaryContactByName((byte) 104, param1) != null);
             return stackIn_6_0;
           }
           return true;
@@ -110,23 +110,23 @@ final class RandomAccessCacheFile {
         this.field_a = param0;
         if (param1 < 64) {
           String var5 = (String) null;
-          RandomAccessCacheFile.a(true, (String) null);
+          RandomAccessCacheFile.hasSecondaryContactNamed(true, (String) null);
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isPendingReflectionCheckReady(byte param0) {
         int var2 = 0;
-        wf var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        wf var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (wf) (RichTextLayout.field_k.beginBackward(9272));
+          var4 = (ReflectionCheckRequest) (RichTextLayout.field_k.beginBackward(9272));
           var1 = var4;
           if (param0 > -86) {
-            RandomAccessCacheFile.a((byte) -125);
+            RandomAccessCacheFile.isPendingReflectionCheckReady((byte) -125);
           }
           if (var1 == null) {
             return false;
@@ -149,7 +149,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void updateTooltipState(byte param0, String param1) {
         int stackIn_18_0 = 0;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
@@ -251,7 +251,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static void a(byte[] param0, byte param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, byte param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_24_0 = 0;
@@ -308,7 +308,7 @@ final class RandomAccessCacheFile {
           MidiNoteMask.field_j = var18.readUnsignedShort(-25578);
           if (param1 > -58) {
             var16 = (String) null;
-            RandomAccessCacheFile.a((byte) 57, (String) null);
+            RandomAccessCacheFile.updateTooltipState((byte) 57, (String) null);
           }
           var3 = (255 & var18.readUnsignedByte(-16384)) + 1;
           for (var4 = 0; var4 < kf.field_b; var4++) {

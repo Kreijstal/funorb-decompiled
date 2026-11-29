@@ -98,7 +98,7 @@ final class MessageKeys {
               if (var3_int > var5 &&
                 param2.charAt(var5) == 62) {
                 var5++;
-                var8 = ta.a((CharSequence) ((Object) var7_ref_String), 112);
+                var8 = ta.parseDecimalInt((CharSequence) ((Object) var7_ref_String), 112);
                 var4 = var4 + (var6_int - var5 + args[var8].length());
               }
               if (var11 == 0) {
@@ -143,7 +143,7 @@ final class MessageKeys {
               if (var5Lifetime1 < var3_int &&
                 param2.charAt(var5Lifetime1) == 62) {
                 var5Lifetime1++;
-                var10 = ta.a((CharSequence) ((Object) var9), -103);
+                var10 = ta.parseDecimalInt((CharSequence) ((Object) var9), -103);
                 discarded$0 = var6.append(param2.substring(var7, var8Lifetime1));
                 discarded$1 = var6.append(args[var10]);
                 var7 = var5Lifetime1;
@@ -1399,7 +1399,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("checking", false);
                 if (var2 != null) {
-                  eg.field_k = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AchievementUpdateRequest.field_k = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_namealreadytaken", false);
                 if (var2 != null) {
@@ -1451,7 +1451,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("openinpopupwindow", false);
                 if (null != var2) {
-                  ig.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountConnectionState.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create", false);
                 if (var2 != null) {
@@ -1586,7 +1586,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_age", false);
                 if (null != var2) {
-                  ig.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountConnectionState.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_u13_email", false);
                 if (null != var2) {
@@ -1942,7 +1942,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("waitingfor_music", false);
                 if (null != var2) {
-                  od.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  EquipmentCatalog.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("waitingfor_instruments", false);
                 if (var2 != null) {

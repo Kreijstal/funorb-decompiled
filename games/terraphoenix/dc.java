@@ -98,7 +98,7 @@ final class dc {
             return 57;
           }
           if (StandardContentDialog.field_gb == 2 &&
-            RandomAccessCacheFile.a(true, this.field_d)) {
+            RandomAccessCacheFile.hasSecondaryContactNamed(true, this.field_d)) {
             return 1;
           }
           return 0;

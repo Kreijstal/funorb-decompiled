@@ -106,7 +106,7 @@ class NumericNameCredentials extends LoginCredentials {
         }
     }
 
-    cm getLoginMethod(int param0) {
+    LoginMethodCode getLoginMethod(int param0) {
         if (param0 != 0) {
           GameShell var3 = (GameShell) null;
           NumericNameCredentials.pollAccountMenuActions((GameShell) null, 1, true);

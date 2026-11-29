@@ -617,7 +617,7 @@ final class BattleState {
                   this.field_q = this.units[var3_int];
                   sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
                   lg.field_c = 16 * (this.field_q.field_F + this.field_q.field_H) - this.field_q.field_E * 48;
-                  eg.field_p = this.field_q.field_E;
+                  AchievementUpdateRequest.field_p = this.field_q.field_E;
                 }
                 if (7 <= this.field_B &&
                   10 > this.field_B) {
@@ -651,7 +651,7 @@ final class BattleState {
               var3 = null;
               var4_ref = null;
               if (!ConfirmedEmailAvailabilityValidator.field_o) {
-                var5 = this.map.getTileAtLayer(94, vf.field_a, cm.field_d, IntrusiveNode.field_c);
+                var5 = this.map.getTileAtLayer(94, vf.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c);
                 if (null != this.field_q &&
                   IntrusiveNode.field_c != -1) {
                   var3 = ByteStorage.field_g;
@@ -668,7 +668,7 @@ final class BattleState {
                     var3 = rl.field_c;
                     if (EquipmentInstance.field_f != 0) {
                       sj.field_b = 32 * IntrusiveNode.field_c - 32 * vf.field_a;
-                      lg.field_c = -(eg.field_p * 48) + vf.field_a * 16 + 16 * IntrusiveNode.field_c;
+                      lg.field_c = -(AchievementUpdateRequest.field_p * 48) + vf.field_a * 16 + 16 * IntrusiveNode.field_c;
                     }
                     var4_ref = null;
                   }
@@ -688,7 +688,7 @@ final class BattleState {
                     var3 = StripedProgressWidget.field_G;
                   }
                   if (this.field_L == 1) {
-                    var4_ref = cm.field_a;
+                    var4_ref = LoginMethodCode.field_a;
                   }
                   var6 = this.field_q.field_U;
                   var7 = this.field_q.field_ab;
@@ -771,7 +771,7 @@ final class BattleState {
                   regionExit2: {
                     MusicPatch.playIndexedSoundEffectWithIntGuard(45, 22);
                     ok.field_i = true;
-                    var5Lifetime1 = this.map.getTileAtLayer(117, vf.field_a, cm.field_d, IntrusiveNode.field_c);
+                    var5Lifetime1 = this.map.getTileAtLayer(117, vf.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c);
                     this.field_m = false;
                     if (this.field_q != null) {
                       if ((!ConfirmedEmailAvailabilityValidator.field_o ||
@@ -790,7 +790,7 @@ final class BattleState {
                         this.field_q.field_A = 0;
                         this.field_q.field_d = this.field_q.field_B;
                         this.field_q.field_X = IntrusiveNode.field_c;
-                        this.field_q.field_N = cm.field_d;
+                        this.field_q.field_N = LoginMethodCode.field_d;
                       }
                       if (null == var5Lifetime1) {
                         this.clearBattleTargetingState((byte) -3);
@@ -808,7 +808,7 @@ final class BattleState {
                           this.field_B < 10) {
                           this.field_B = this.field_B + 1;
                         }
-                        this.field_q = this.map.getTileAtLayer(102, vf.field_a, cm.field_d, IntrusiveNode.field_c).unit;
+                        this.field_q = this.map.getTileAtLayer(102, vf.field_a, LoginMethodCode.field_d, IntrusiveNode.field_c).unit;
                         this.updateVisibleEnemyIndicators(-1);
                         this.field_m = false;
                         this.field_L = 0;
@@ -819,7 +819,7 @@ final class BattleState {
                         5 <= this.field_B)) {
                         this.field_q.field_X = IntrusiveNode.field_c;
                         this.field_q.field_d = 2;
-                        this.field_q.field_N = cm.field_d;
+                        this.field_q.field_N = LoginMethodCode.field_d;
                         ok.field_i = true;
                         this.field_q.field_n = vf.field_a;
                         this.field_q.field_S = true;
@@ -955,7 +955,7 @@ final class BattleState {
                   this.field_B = 5;
                 }
                 this.field_q.field_n = vf.field_a;
-                this.field_q.field_N = cm.field_d;
+                this.field_q.field_N = LoginMethodCode.field_d;
                 this.field_q.field_d = 2;
                 this.field_q.field_S = true;
                 if (this.field_m) {
@@ -1082,13 +1082,13 @@ final class BattleState {
               var3_int < 210 &&
               var4 >= 66 &&
               var4 < 92 &&
-              eg.field_p > 0 && (!ConfirmedEmailAvailabilityValidator.field_o ||
+              AchievementUpdateRequest.field_p > 0 && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 12)) {
-              if (eg.field_p > 1) {
+              if (AchievementUpdateRequest.field_p > 1) {
                 param0.field_Eb = new String[1];
-                param0.field_Eb[0] = TextFieldValidator.field_g + (eg.field_p - 1);
+                param0.field_Eb[0] = TextFieldValidator.field_g + (AchievementUpdateRequest.field_p - 1);
               }
-              if (eg.field_p == 1) {
+              if (AchievementUpdateRequest.field_p == 1) {
                 param0.field_Eb = new String[1];
                 param0.field_Eb[0] = PasswordValidator.field_u;
               }
@@ -1097,23 +1097,23 @@ final class BattleState {
                 if (this.field_B == 12) {
                   this.field_B = 13;
                 }
-                eg.field_p = eg.field_p - 1;
+                AchievementUpdateRequest.field_p = AchievementUpdateRequest.field_p - 1;
               }
             }
             if (212 <= var3_int &&
               238 > var3_int &&
               var4 >= 66 &&
               92 > var4 &&
-              eg.field_p < 5 && (!ConfirmedEmailAvailabilityValidator.field_o ||
+              AchievementUpdateRequest.field_p < 5 && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 12)) {
               param0.field_Eb = new String[1];
-              param0.field_Eb[0] = TextFieldValidator.field_g + (eg.field_p + 1);
+              param0.field_Eb[0] = TextFieldValidator.field_g + (AchievementUpdateRequest.field_p + 1);
               if (this.field_N == 1) {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(107, 24);
                 if (this.field_B == 12) {
                   this.field_B = 13;
                 }
-                eg.field_p = eg.field_p + 1;
+                AchievementUpdateRequest.field_p = AchievementUpdateRequest.field_p + 1;
               }
             }
             if (var3_int >= 241 &&
@@ -1191,7 +1191,7 @@ final class BattleState {
                     this.field_B = this.field_B + 1;
                   }
                   sj.field_b = 32 * (-this.field_q.field_H + this.field_q.field_F);
-                  eg.field_p = this.field_q.field_E;
+                  AchievementUpdateRequest.field_p = this.field_q.field_E;
                   this.field_L = 0;
                   this.updateVisibleEnemyIndicators(-1);
                   break;
@@ -1213,7 +1213,7 @@ final class BattleState {
               if (this.field_N == 1) {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(18, 33);
                 lg.field_c = -(48 * this.field_q.field_E) + (this.field_q.field_F + this.field_q.field_H) * 16;
-                eg.field_p = this.field_q.field_E;
+                AchievementUpdateRequest.field_p = this.field_q.field_E;
                 sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
               }
             }
@@ -1233,9 +1233,9 @@ final class BattleState {
               }
               if (null != var5_ref) {
                 param0.field_Eb = new String[1];
-                param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + od.field_c[var5_ref.field_g].field_j + " " + UiWidget.field_h;
+                param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + EquipmentCatalog.field_c[var5_ref.field_g].field_j + " " + UiWidget.field_h;
                 if (this.field_L == 1) {
-                  param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + od.field_c[var5_ref.field_g].field_j + " " + IndexedSpriteState.field_a;
+                  param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + EquipmentCatalog.field_c[var5_ref.field_g].field_j + " " + IndexedSpriteState.field_a;
                 }
                 if (DisplayMode.field_j >= 324 &&
                   DisplayMode.field_j <= 354 &&
@@ -1245,13 +1245,13 @@ final class BattleState {
                   var5_ref.field_g != 6 &&
                   var5_ref.field_g != 7) {
                   param0.field_Eb = new String[1];
-                  param0.field_Eb[0] = ArchiveRequest.field_q + od.field_c[var5_ref.field_g].field_j + FullscreenStatusDialog.field_Y;
+                  param0.field_Eb[0] = ArchiveRequest.field_q + EquipmentCatalog.field_c[var5_ref.field_g].field_j + FullscreenStatusDialog.field_Y;
                   decompiledFrameRemainder0 = (1 == this.field_N);
                   if (decompiledFrameRemainder0) {
                     var6Lifetime2 = 14;
                     if (var6Lifetime2 <= this.field_q.field_jb) {
                       var5_ref.refillEquipmentAmmunition(0);
-                      MusicPatch.playIndexedSoundEffectWithIntGuard(120, od.field_c[var5_ref.field_g].field_n);
+                      MusicPatch.playIndexedSoundEffectWithIntGuard(120, EquipmentCatalog.field_c[var5_ref.field_g].field_n);
                       this.field_q.field_jb = this.field_q.field_jb - var6Lifetime2;
                       this.field_q.updateNearbyEnemyReactions(var6Lifetime2, (byte) -116);
                       this.field_q.field_ab = 0;
@@ -1320,9 +1320,9 @@ final class BattleState {
               }
               if (var5_refLifetime1 != null) {
                 param0.field_Eb = new String[1];
-                param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + od.field_c[var5_refLifetime1.field_g].field_j + " " + UiWidget.field_h;
+                param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + EquipmentCatalog.field_c[var5_refLifetime1.field_g].field_j + " " + UiWidget.field_h;
                 if (this.field_L == 1) {
-                  param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + od.field_c[var5_refLifetime1.field_g].field_j + " " + IndexedSpriteState.field_a;
+                  param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + EquipmentCatalog.field_c[var5_refLifetime1.field_g].field_j + " " + IndexedSpriteState.field_a;
                 }
                 if (!(DisplayMode.field_j >= 481) ||
                   !(DisplayMode.field_j <= 511) ||
@@ -1378,12 +1378,12 @@ final class BattleState {
                     MusicPatch.playIndexedSoundEffectWithIntGuard(stackIn_927_0, stackIn_928_1);
                     if (var9 != 0) {
                       param0.field_Eb = new String[1];
-                      param0.field_Eb[0] = ArchiveRequest.field_q + od.field_c[var5_refLifetime1.field_g].field_j + FullscreenStatusDialog.field_Y;
+                      param0.field_Eb[0] = ArchiveRequest.field_q + EquipmentCatalog.field_c[var5_refLifetime1.field_g].field_j + FullscreenStatusDialog.field_Y;
                       if (this.field_N == 1) {
                         var6Lifetime3 = 14;
                         if (this.field_q.field_jb >= var6Lifetime3) {
                           var5_refLifetime1.refillEquipmentAmmunition(0);
-                          MusicPatch.playIndexedSoundEffectWithIntGuard(25, od.field_c[var5_refLifetime1.field_g].field_n);
+                          MusicPatch.playIndexedSoundEffectWithIntGuard(25, EquipmentCatalog.field_c[var5_refLifetime1.field_g].field_n);
                           this.field_q.field_jb = this.field_q.field_jb - var6Lifetime3;
                           this.field_q.updateNearbyEnemyReactions(var6Lifetime3, (byte) -117);
                           this.field_q.field_ab = 0;
@@ -1393,12 +1393,12 @@ final class BattleState {
                   }
                 } else {
                   param0.field_Eb = new String[1];
-                  param0.field_Eb[0] = ArchiveRequest.field_q + od.field_c[var5_refLifetime1.field_g].field_j + FullscreenStatusDialog.field_Y;
+                  param0.field_Eb[0] = ArchiveRequest.field_q + EquipmentCatalog.field_c[var5_refLifetime1.field_g].field_j + FullscreenStatusDialog.field_Y;
                   if (this.field_N == 1) {
                     var6Lifetime3 = 14;
                     if (this.field_q.field_jb >= var6Lifetime3) {
                       var5_refLifetime1.refillEquipmentAmmunition(0);
-                      MusicPatch.playIndexedSoundEffectWithIntGuard(25, od.field_c[var5_refLifetime1.field_g].field_n);
+                      MusicPatch.playIndexedSoundEffectWithIntGuard(25, EquipmentCatalog.field_c[var5_refLifetime1.field_g].field_n);
                       this.field_q.field_jb = this.field_q.field_jb - var6Lifetime3;
                       this.field_q.updateNearbyEnemyReactions(var6Lifetime3, (byte) -117);
                       this.field_q.field_ab = 0;
@@ -1554,10 +1554,10 @@ final class BattleState {
             param1 == 56) {
             var3_intLifetime1 = 14;
             var4_ref_oh = this.field_q.field_nb;
-            if (od.field_c[var4_ref_oh.field_g].field_o > var4_ref_oh.field_c &&
+            if (EquipmentCatalog.field_c[var4_ref_oh.field_g].field_o > var4_ref_oh.field_c &&
               this.field_q.field_jb >= var3_intLifetime1) {
               var4_ref_oh.refillEquipmentAmmunition(0);
-              MusicPatch.playIndexedSoundEffectWithIntGuard(73, od.field_c[var4_ref_oh.field_g].field_n);
+              MusicPatch.playIndexedSoundEffectWithIntGuard(73, EquipmentCatalog.field_c[var4_ref_oh.field_g].field_n);
               this.field_q.field_jb = this.field_q.field_jb - var3_intLifetime1;
               this.field_q.updateNearbyEnemyReactions(var3_intLifetime1, (byte) -111);
               this.field_q.field_ab = 0;
@@ -1619,7 +1619,7 @@ final class BattleState {
                 this.units[var3_intLifetime2].field_P > 0) {
                 this.field_q = this.units[var3_intLifetime2];
                 sj.field_b = 32 * (-this.field_q.field_H + this.field_q.field_F);
-                eg.field_p = this.field_q.field_E;
+                AchievementUpdateRequest.field_p = this.field_q.field_E;
                 lg.field_c = (this.field_q.field_H + this.field_q.field_F) * 16 - this.field_q.field_E * 48;
               }
               if (this.field_B >= 7 &&
@@ -1638,7 +1638,7 @@ final class BattleState {
               this.field_B >= 9)) {
               lg.field_c = 16 * (this.field_q.field_F + this.field_q.field_H) - this.field_q.field_E * 48;
               sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
-              eg.field_p = this.field_q.field_E;
+              AchievementUpdateRequest.field_p = this.field_q.field_E;
             }
             if (param0 != -106) {
               return;
@@ -1674,7 +1674,7 @@ final class BattleState {
                 sj.field_b = 32 * (-this.units[this.field_s].field_H + this.units[this.field_s].field_F);
                 var4Lifetime1 = 1;
                 lg.field_c = -(48 * this.units[this.field_s].field_E) + (this.units[this.field_s].field_H + this.units[this.field_s].field_F) * 16;
-                eg.field_p = this.units[this.field_s].field_E;
+                AchievementUpdateRequest.field_p = this.units[this.field_s].field_E;
               }
             }
             if (decompiledFrameCompleted0) {
@@ -1748,12 +1748,12 @@ final class BattleState {
               !WidgetNode.field_tb && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 12)) {
               this.clearBattleTargetingState((byte) -3);
-              eg.field_p = eg.field_p - 1;
+              AchievementUpdateRequest.field_p = AchievementUpdateRequest.field_p - 1;
               if (this.field_B == 12) {
                 this.field_B = 13;
               }
-              if (eg.field_p < 0) {
-                eg.field_p = 0;
+              if (AchievementUpdateRequest.field_p < 0) {
+                AchievementUpdateRequest.field_p = 0;
               }
             }
             if (this.field_J &&
@@ -1764,9 +1764,9 @@ final class BattleState {
               if (this.field_B == 12) {
                 this.field_B = 13;
               }
-              eg.field_p = eg.field_p + 1;
-              if (eg.field_p > 5) {
-                eg.field_p = 5;
+              AchievementUpdateRequest.field_p = AchievementUpdateRequest.field_p + 1;
+              if (AchievementUpdateRequest.field_p > 5) {
+                AchievementUpdateRequest.field_p = 5;
               }
             }
             stackIn_330_0 = 55;
@@ -2080,7 +2080,7 @@ final class BattleState {
           }
           var7 = (int)Math.sqrt((double)var7);
           if (0 == ((BattleUnit) (var4)).field_w) {
-            var8 = od.field_c[((BattleUnit) (var4)).field_nb.field_g].field_m;
+            var8 = EquipmentCatalog.field_c[((BattleUnit) (var4)).field_nb.field_g].field_m;
             if ((0 == var8 ||
               1 == var8 &&
               10.0 > Math.random() * 100.0) && ((BattleUnit) (var4)).field_B == 1) {
@@ -2349,7 +2349,7 @@ final class BattleState {
                     if (var9 > 25) {
                       ((BattleUnit) (var4)).field_w = 1;
                       var8 = 1;
-                      if (od.field_c[((BattleUnit) (var4)).field_nb.field_g].field_m > 1) {
+                      if (EquipmentCatalog.field_c[((BattleUnit) (var4)).field_nb.field_g].field_m > 1) {
                         ((BattleUnit) (var4)).field_Y = true;
                       }
                       ((BattleUnit) (var4)).field_X = ((BattleUnit) (var4)).field_F;
@@ -3909,7 +3909,7 @@ final class BattleState {
                 WhirlpoolHasher.field_l = this.field_q.field_E;
               }
             }
-            WhirlpoolHasher.field_l = eg.field_p;
+            WhirlpoolHasher.field_l = AchievementUpdateRequest.field_p;
           }
           var4 = 0;
           stackIn_22_0 = (SecondaryNodeQueue.field_a) ? 0 : 1;
@@ -3964,7 +3964,7 @@ final class BattleState {
             var6Lifetime1 = 240 - lg.field_c;
             var6Lifetime1 = var6Lifetime1 + 16 * (vf.field_a + IntrusiveNode.field_c);
             var7Lifetime1 = 0;
-            while (!(var7Lifetime1 > eg.field_p)) {
+            while (!(var7Lifetime1 > AchievementUpdateRequest.field_p)) {
               var8_ref_dl = this.map.getTileAtLayer(-99, vf.field_a, var7Lifetime1, IntrusiveNode.field_c);
               stackIn_573_0 = var8_ref_dl;
               if (var19 != 0) {
@@ -3974,7 +3974,7 @@ final class BattleState {
               if (stackIn_573_0 != null) {
                 var9_ref = NumericNameCredentials.field_p[0];
                 if (var8_ref_dl.unit != null &&
-                  ~eg.field_p == ~var7Lifetime1) {
+                  ~AchievementUpdateRequest.field_p == ~var7Lifetime1) {
                   if (null != var8_ref_dl.unit.field_Z) {
                     var9_ref = NumericNameCredentials.field_p[2];
                   } else {
@@ -3988,7 +3988,7 @@ final class BattleState {
                   }
                 }
                 if (this.field_L != 0 &&
-                  ~eg.field_p == ~var7Lifetime1) {
+                  ~AchievementUpdateRequest.field_p == ~var7Lifetime1) {
                   var9_ref = NumericNameCredentials.field_p[1];
                 }
                 boolean decompiledFrameRemainder1 = true;
@@ -4029,7 +4029,7 @@ final class BattleState {
                   }
                 }
                 if (NumericNameCredentials.field_p[0] == var9_ref &&
-                  var7Lifetime1 == eg.field_p && (var8_ref_dl.field_z ||
+                  var7Lifetime1 == AchievementUpdateRequest.field_p && (var8_ref_dl.field_z ||
                   !var8_ref_dl.field_d)) {
                   if (var8_ref_dl.field_v == 4) {
                     QuickChatParameterType.field_b[9].draw(-16 + var4Lifetime1, var6Lifetime1 + (-36 - 48 * var7Lifetime1));
@@ -4378,7 +4378,7 @@ final class BattleState {
                       if (this.field_q.field_B == 1) {
                         SoftwareRasterizer.fillRectangleAlpha(128, 67 + var8, 24, 24, 0, 128);
                       }
-                      if (eg.field_p != 0) {
+                      if (AchievementUpdateRequest.field_p != 0) {
                         break regionExit1;
                       }
                       stackIn_426_0 = 185;
@@ -4389,7 +4389,7 @@ final class BattleState {
                     }
                     SoftwareRasterizer.fillRectangleAlpha(stackIn_426_0, stackIn_426_1, stackIn_426_2, stackIn_426_3, stackIn_426_4, 128);
                   }
-                  if (5 <= eg.field_p) {
+                  if (5 <= AchievementUpdateRequest.field_p) {
                     SoftwareRasterizer.fillRectangleAlpha(213, var8 + 67, 24, 24, 0, 128);
                   }
                   var10_int = 133;
@@ -4529,7 +4529,7 @@ final class BattleState {
                           this.field_B = this.field_B + 1;
                         }
                         this.field_q = this.units[var11_intLifetime1Lifetime1];
-                        eg.field_p = this.field_q.field_E;
+                        AchievementUpdateRequest.field_p = this.field_q.field_E;
                         sj.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
                         lg.field_c = 16 * (this.field_q.field_F + this.field_q.field_H);
                         this.updateVisibleEnemyIndicators(-1);
@@ -4575,7 +4575,7 @@ final class BattleState {
               (decompiledFrameRemainder2 = !(!WidgetNode.field_tb)) &&
               (decompiledFrameRemainder2 = !(mm.field_e < 2))) {
               FrameTimer.field_f.drawString("QA MODE", 10, 70, 16711823, 0);
-              stackIn_573_0 = this.map.getTileAtLayer(-111, vf.field_a, eg.field_p, IntrusiveNode.field_c);
+              stackIn_573_0 = this.map.getTileAtLayer(-111, vf.field_a, AchievementUpdateRequest.field_p, IntrusiveNode.field_c);
             }
           }
           if ((decompiledFrameRemainder2) &&
@@ -4599,10 +4599,10 @@ final class BattleState {
                 var10_intLifetime2 += 12;
                 AccountRequestState.field_f.drawRightAligned("Shield " + ((BattleUnit) (var9_refLifetime1)).field_m + "/" + ((BattleUnit) (var9_refLifetime1)).field_J, 630, var10_intLifetime2, 16777215, 0);
                 var10_intLifetime2 += 12;
-                AccountRequestState.field_f.drawRightAligned("Weapon: " + od.field_c[((BattleUnit) (var9_refLifetime1)).field_nb.field_g].field_j, 630, var10_intLifetime2, 16777215, 0);
+                AccountRequestState.field_f.drawRightAligned("Weapon: " + EquipmentCatalog.field_c[((BattleUnit) (var9_refLifetime1)).field_nb.field_g].field_j, 630, var10_intLifetime2, 16777215, 0);
                 var10_intLifetime2 += 12;
                 if (null != ((BattleUnit) (var9_refLifetime1)).field_b) {
-                  AccountRequestState.field_f.drawRightAligned("Nades:  " + od.field_c[((BattleUnit) (var9_refLifetime1)).field_b.field_g].field_j + "*" + ((BattleUnit) (var9_refLifetime1)).field_b.field_d, 630, var10_intLifetime2, 16777215, 0);
+                  AccountRequestState.field_f.drawRightAligned("Nades:  " + EquipmentCatalog.field_c[((BattleUnit) (var9_refLifetime1)).field_b.field_g].field_j + "*" + ((BattleUnit) (var9_refLifetime1)).field_b.field_d, 630, var10_intLifetime2, 16777215, 0);
                 }
                 var10_intLifetime2 += 12;
                 AccountRequestState.field_f.drawRightAligned("Tus " + ((BattleUnit) (var9_refLifetime1)).field_jb + "/" + ((BattleUnit) (var9_refLifetime1)).field_v, 630, var10_intLifetime2, 16777215, 0);
@@ -4760,7 +4760,7 @@ final class BattleState {
                     this.units[var12Lifetime1] = (BattleUnit) (var11);
                     ((BattleUnit) (var11)).tile = var8_ref_dlLifetime1;
                     ((BattleUnit) (var11)).field_H = vf.field_a;
-                    ((BattleUnit) (var11)).field_E = eg.field_p;
+                    ((BattleUnit) (var11)).field_E = AchievementUpdateRequest.field_p;
                     var8_ref_dlLifetime1.unit = (BattleUnit) (var11);
                     ((BattleUnit) (var11)).field_F = IntrusiveNode.field_c;
                     var11 = null;
@@ -4779,7 +4779,7 @@ final class BattleState {
                       this.units[var12Lifetime1Lifetime1] = (BattleUnit) (var11);
                       ((BattleUnit) (var11)).field_H = vf.field_a;
                       ((BattleUnit) (var11)).tile = var8_ref_dlLifetime1;
-                      ((BattleUnit) (var11)).field_E = eg.field_p;
+                      ((BattleUnit) (var11)).field_E = AchievementUpdateRequest.field_p;
                       var8_ref_dlLifetime1.unit = (BattleUnit) (var11);
                       ((BattleUnit) (var11)).field_F = IntrusiveNode.field_c;
                       var11 = null;
@@ -4830,7 +4830,7 @@ final class BattleState {
               this.field_K = null;
               sj.field_b = this.field_c;
               DelegatingCanvas.field_h = 0;
-              eg.field_p = this.field_E;
+              AchievementUpdateRequest.field_p = this.field_E;
             }
             var8 = FrameTimer.field_f.stringWidth(this.field_K);
             var9 = 24;
@@ -5502,7 +5502,7 @@ final class BattleState {
                 lg.field_c = -(this.field_q.field_E * 48) + 16 * (this.field_q.field_F + this.field_q.field_H);
                 stackIn_170_0 = this.field_q;
               }
-              eg.field_p = stackIn_170_0.field_E;
+              AchievementUpdateRequest.field_p = stackIn_170_0.field_E;
               sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
               this.updateVisibleEnemyIndicators(-1);
               this.field_d = this.field_d + 1;
@@ -5510,7 +5510,7 @@ final class BattleState {
               this.field_L = 0;
               DelegatingCanvas.field_h = 0;
               this.field_k = lg.field_c;
-              this.field_E = eg.field_p;
+              this.field_E = AchievementUpdateRequest.field_p;
               this.field_c = sj.field_b;
               this.field_K = mc.field_a + this.field_d;
               this.field_a = this.field_q.field_F;
@@ -6423,7 +6423,7 @@ final class BattleState {
                                                         this.units[var4_int].tile = this.map.tiles[this.units[var4_int].field_F][this.units[var4_int].field_H];
                                                         this.field_q = this.units[var4_int];
                                                         lg.field_c = 16 * (this.field_q.field_F + this.field_q.field_H);
-                                                        eg.field_p = this.field_q.field_E;
+                                                        AchievementUpdateRequest.field_p = this.field_q.field_E;
                                                         sj.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
                                                         if (null == this.units[var4_int].field_nb) {
                                                             statePc = 103;
@@ -6450,7 +6450,7 @@ final class BattleState {
                 }
                 case 100: {
                     try {
-                        MusicPatch.playIndexedSoundEffectWithIntGuard(114, od.field_c[this.units[var4_int].field_nb.field_g].field_n);
+                        MusicPatch.playIndexedSoundEffectWithIntGuard(114, EquipmentCatalog.field_c[this.units[var4_int].field_nb.field_g].field_n);
                         if (var12 == 0) {
                             statePc = 105;
                             continue scanLoop1;
@@ -6472,7 +6472,7 @@ final class BattleState {
                 }
                 case 103: {
                     try {
-                        MusicPatch.playIndexedSoundEffectWithIntGuard(127, od.field_c[this.units[var4_int].field_eb.field_g].field_n);
+                        MusicPatch.playIndexedSoundEffectWithIntGuard(127, EquipmentCatalog.field_c[this.units[var4_int].field_eb.field_g].field_n);
                         statePc = 105;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_103) {
@@ -10004,8 +10004,8 @@ final class BattleState {
                                 this.field_x = this.units[var5].field_H;
                                 this.field_k = lg.field_c;
                                 this.field_c = sj.field_b;
-                                this.field_E = eg.field_p;
-                                eg.field_p = this.units[var5].field_E;
+                                this.field_E = AchievementUpdateRequest.field_p;
+                                AchievementUpdateRequest.field_p = this.units[var5].field_E;
                                 this.field_K = ValidatedTextField.field_X;
                                 if (this.units[var5].field_t < 1) {
                                     statePc = 644;
@@ -10124,8 +10124,8 @@ final class BattleState {
                         this.field_x = this.units[var5].field_H;
                         this.field_c = sj.field_b;
                         this.field_k = lg.field_c;
-                        this.field_E = eg.field_p;
-                        eg.field_p = this.units[var5].field_E;
+                        this.field_E = AchievementUpdateRequest.field_p;
+                        AchievementUpdateRequest.field_p = this.units[var5].field_E;
                         this.field_K = this.units[var5].field_Z.getRecruitNameWithRank(1) + RasterStateSnapshot.field_r;
                         if (this.units[var5].field_T <= 0) {
                             statePc = 659;
@@ -12078,7 +12078,7 @@ final class BattleState {
           this.field_J = false;
           this.field_b = false;
           this.field_B = -1;
-          eg.field_p = 0;
+          AchievementUpdateRequest.field_p = 0;
           li.field_a = false;
           this.field_r = false;
           this.field_A = false;
@@ -12500,7 +12500,7 @@ final class BattleState {
                       this.units[var15].tile = var17_ref_dl;
                       this.field_q = this.units[var15];
                       lg.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
-                      eg.field_p = this.field_q.field_E;
+                      AchievementUpdateRequest.field_p = this.field_q.field_E;
                       sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
                     }
                     while (true) {
@@ -12532,7 +12532,7 @@ final class BattleState {
                 this.field_u = true;
                 this.units[1] = null;
                 this.units[2] = null;
-                eg.field_p = this.field_q.field_E;
+                AchievementUpdateRequest.field_p = this.field_q.field_E;
                 this.units[3] = null;
                 lg.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
                 sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
@@ -12587,7 +12587,7 @@ final class BattleState {
                     var17_ref_dl.field_v = 0;
                     this.units[var15].tile = var17_ref_dl;
                     this.field_q = this.units[var15];
-                    eg.field_p = this.field_q.field_E;
+                    AchievementUpdateRequest.field_p = this.field_q.field_E;
                     lg.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
                     sj.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
                   }
@@ -12624,7 +12624,7 @@ final class BattleState {
                       this.units[var15].tile = var17_ref_dl;
                       this.field_q = this.units[var15];
                       lg.field_c = (this.field_q.field_F + this.field_q.field_H) * 16;
-                      eg.field_p = this.field_q.field_E;
+                      AchievementUpdateRequest.field_p = this.field_q.field_E;
                       sj.field_b = (this.field_q.field_F - this.field_q.field_H) * 32;
                     }
                   }

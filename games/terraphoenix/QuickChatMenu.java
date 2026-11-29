@@ -198,7 +198,7 @@ final class QuickChatMenu {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          wf var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -206,7 +206,7 @@ final class QuickChatMenu {
           int var13Lifetime1;
           var14 = Terraphoenix.field_V;
           try {
-            var18 = new wf();
+            var18 = new ReflectionCheckRequest();
             var18.field_p = param2.readUnsignedByte(-16384);
             var18.field_i = param2.readInt((byte) -107);
             var18.field_o = new byte[var18.field_p][][];

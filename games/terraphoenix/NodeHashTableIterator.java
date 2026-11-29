@@ -234,7 +234,7 @@ final class NodeHashTableIterator implements Iterator {
         }
         boolean decompiledFrameRemainder0 = true;
         if (20 <= LoginPanel.field_H &&
-          wf.a(31996) && (!(0 < MouseInputHandler.field_b) ||
+          ReflectionCheckRequest.isMainUiReady(31996) && (!(0 < MouseInputHandler.field_b) ||
           TextNameCredentials.a((byte) -95))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;

@@ -19,7 +19,7 @@ final class ag {
           ArchiveSourceManager.field_b = true;
           dj.field_d = true;
           AlphaWidgetContainer.field_I.closeAllDialogs(false);
-          ta.a(jh.field_o, false, 10);
+          ta.showAccountLoginDialog(jh.field_o, false, 10);
           return;
         }
         ag.clearStaticReferences((byte) -118);
@@ -27,7 +27,7 @@ final class ag {
         ArchiveSourceManager.field_b = true;
         dj.field_d = true;
         AlphaWidgetContainer.field_I.closeAllDialogs(false);
-        ta.a(jh.field_o, false, 10);
+        ta.showAccountLoginDialog(jh.field_o, false, 10);
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
@@ -35,49 +35,49 @@ final class ag {
         if (param4 == 29842) {
           if (param1 > param3) {
             if (param1 < param6) {
-              PasswordValidator.a(param3, param1, param2, (byte) -123, param5, param6, SoftwareRasterizer.field_i, param0, param7);
+              PasswordValidator.rasterizeHalfBlendedTriangle(param3, param1, param2, (byte) -123, param5, param6, SoftwareRasterizer.field_i, param0, param7);
               return;
             }
             if (param3 >= param6) {
-              PasswordValidator.a(param6, param3, param7, (byte) -124, param5, param1, SoftwareRasterizer.field_i, param2, param0);
+              PasswordValidator.rasterizeHalfBlendedTriangle(param6, param3, param7, (byte) -124, param5, param1, SoftwareRasterizer.field_i, param2, param0);
               return;
             }
-            PasswordValidator.a(param3, param6, param2, (byte) -111, param5, param1, SoftwareRasterizer.field_i, param7, param0);
+            PasswordValidator.rasterizeHalfBlendedTriangle(param3, param6, param2, (byte) -111, param5, param1, SoftwareRasterizer.field_i, param7, param0);
             return;
           }
           if (param6 > param3) {
-            PasswordValidator.a(param1, param3, param0, (byte) -121, param5, param6, SoftwareRasterizer.field_i, param2, param7);
+            PasswordValidator.rasterizeHalfBlendedTriangle(param1, param3, param0, (byte) -121, param5, param6, SoftwareRasterizer.field_i, param2, param7);
             return;
           }
           if (param6 > param1) {
-            PasswordValidator.a(param1, param6, param0, (byte) -123, param5, param3, SoftwareRasterizer.field_i, param7, param2);
+            PasswordValidator.rasterizeHalfBlendedTriangle(param1, param6, param0, (byte) -123, param5, param3, SoftwareRasterizer.field_i, param7, param2);
             return;
           }
-          PasswordValidator.a(param6, param1, param7, (byte) -113, param5, param3, SoftwareRasterizer.field_i, param0, param2);
+          PasswordValidator.rasterizeHalfBlendedTriangle(param6, param1, param7, (byte) -113, param5, param3, SoftwareRasterizer.field_i, param0, param2);
           return;
         }
         ag.clearStaticReferences((byte) -90);
         if (param1 > param3) {
           if (param1 < param6) {
-            PasswordValidator.a(param3, param1, param2, (byte) -123, param5, param6, SoftwareRasterizer.field_i, param0, param7);
+            PasswordValidator.rasterizeHalfBlendedTriangle(param3, param1, param2, (byte) -123, param5, param6, SoftwareRasterizer.field_i, param0, param7);
             return;
           }
           if (param3 >= param6) {
-            PasswordValidator.a(param6, param3, param7, (byte) -124, param5, param1, SoftwareRasterizer.field_i, param2, param0);
+            PasswordValidator.rasterizeHalfBlendedTriangle(param6, param3, param7, (byte) -124, param5, param1, SoftwareRasterizer.field_i, param2, param0);
             return;
           }
-          PasswordValidator.a(param3, param6, param2, (byte) -111, param5, param1, SoftwareRasterizer.field_i, param7, param0);
+          PasswordValidator.rasterizeHalfBlendedTriangle(param3, param6, param2, (byte) -111, param5, param1, SoftwareRasterizer.field_i, param7, param0);
           return;
         }
         if (param6 > param3) {
-          PasswordValidator.a(param1, param3, param0, (byte) -121, param5, param6, SoftwareRasterizer.field_i, param2, param7);
+          PasswordValidator.rasterizeHalfBlendedTriangle(param1, param3, param0, (byte) -121, param5, param6, SoftwareRasterizer.field_i, param2, param7);
           return;
         }
         if (param6 > param1) {
-          PasswordValidator.a(param1, param6, param0, (byte) -123, param5, param3, SoftwareRasterizer.field_i, param7, param2);
+          PasswordValidator.rasterizeHalfBlendedTriangle(param1, param6, param0, (byte) -123, param5, param3, SoftwareRasterizer.field_i, param7, param2);
           return;
         }
-        PasswordValidator.a(param6, param1, param7, (byte) -113, param5, param3, SoftwareRasterizer.field_i, param0, param2);
+        PasswordValidator.rasterizeHalfBlendedTriangle(param6, param1, param7, (byte) -113, param5, param3, SoftwareRasterizer.field_i, param0, param2);
     }
 
     static {

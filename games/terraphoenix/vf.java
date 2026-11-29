@@ -6,7 +6,7 @@ final class vf {
     static o field_c;
     static int field_a;
 
-    final static boolean a(AccountRegistrationPanel param0, String param1, boolean param2, int param3, boolean param4, String param5, String param6) {
+    final static boolean beginAccountCreation(AccountRegistrationPanel param0, String param1, boolean param2, int param3, boolean param4, String param5, String param6) {
         AccountCreationResultPanel var7 = null;
         RuntimeException var7_ref = null;
         AccountCreationResultPanel var8 = null;
@@ -40,7 +40,7 @@ final class vf {
           GuestPlayConfirmationForm.field_H = param6;
           PcmPlayerPump.field_c = param2;
           IsaacCipher.field_f = SectorCacheStore.field_d;
-          wf.field_q = param3;
+          ReflectionCheckRequest.field_q = param3;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -74,21 +74,21 @@ final class vf {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAccountFormStatics(int param0) {
         field_c = null;
         if (param0 == 29227) {
           field_b = null;
           return;
         }
         String var2 = (String) null;
-        vf.a((String) null, (String) null, (Archive) null, (String) null, 121);
+        vf.formatNamedGroupLoadingProgress((String) null, (String) null, (Archive) null, (String) null, 121);
         field_b = null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void submitLoginWithToken(String param0, int param1) {
         try {
           BitPacketBuffer.setLoginRequestToken(121, param0);
-          ta.a(TooltipTheme.field_x, false, 10);
+          ta.showAccountLoginDialog(TooltipTheme.field_x, false, 10);
           if (param1 < 7) {
             field_a = 60;
           }
@@ -97,7 +97,7 @@ final class vf {
         }
     }
 
-    final static String a(String param0, String param1, Archive param2, String param3, int param4) {
+    final static String formatNamedGroupLoadingProgress(String param0, String param1, Archive param2, String param3, int param4) {
         RuntimeException var5 = null;
         String stackIn_3_0 = null;
         String stackIn_5_0 = null;

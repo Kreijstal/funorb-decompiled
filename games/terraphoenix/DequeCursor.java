@@ -43,7 +43,7 @@ final class DequeCursor {
             }
             var3_int = 1;
             if (param0 == 10) {
-              cm.a((byte) 124);
+              LoginMethodCode.showAccountCreationForm((byte) 124);
               var3_int = 0;
             }
             if (var3_int != 0) {

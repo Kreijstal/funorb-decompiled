@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cm {
+final class LoginMethodCode {
     static int field_d;
     int field_c;
     static String field_e;
     static StartupMesh[] field_b;
     static String field_a;
 
-    final static void a(byte param0) {
+    final static void showAccountCreationForm(byte param0) {
         if (param0 < 121) {
           return;
         }
@@ -31,9 +31,9 @@ final class cm {
         field_e = null;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean pollLengthPrefixedGamePacket(byte param0) {
         if (param0 >= -8) {
-          cm.clearStaticReferences((byte) 60);
+          LoginMethodCode.clearStaticReferences((byte) 60);
         }
         if (qh.field_d == -1) {
           if (!FrameTimer.a(-127, 1)) {
@@ -53,7 +53,7 @@ final class cm {
         return FrameTimer.a(-122, qh.field_d);
     }
 
-    cm(int param0) {
+    LoginMethodCode(int param0) {
         this.field_c = param0;
     }
 
@@ -61,7 +61,7 @@ final class cm {
         throw new IllegalStateException();
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAccountCreationOptionEnabled(int param0) {
         if (param0 > -116) {
           field_a = (String) null;
           return PcmPlayerPump.field_c;

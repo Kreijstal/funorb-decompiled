@@ -131,22 +131,22 @@ final class BrowserCookieSupport {
     final synchronized static long correctedCurrentTimeMillis(int param0) {
         long var1 = System.currentTimeMillis();
         if (var1 < MusicPatchNode.field_n) {
-          ba.field_i = ba.field_i + (MusicPatchNode.field_n - var1);
+          HighscorePlayerEntry.field_i = HighscorePlayerEntry.field_i + (MusicPatchNode.field_n - var1);
           if (param0 != 1000) {
             BrowserCookieSupport.correctedCurrentTimeMillis(101);
             MusicPatchNode.field_n = var1;
-            return var1 + ba.field_i;
+            return var1 + HighscorePlayerEntry.field_i;
           }
           MusicPatchNode.field_n = var1;
-          return var1 + ba.field_i;
+          return var1 + HighscorePlayerEntry.field_i;
         }
         if (param0 == 1000) {
           MusicPatchNode.field_n = var1;
-          return var1 + ba.field_i;
+          return var1 + HighscorePlayerEntry.field_i;
         }
         BrowserCookieSupport.correctedCurrentTimeMillis(101);
         MusicPatchNode.field_n = var1;
-        return var1 + ba.field_i;
+        return var1 + HighscorePlayerEntry.field_i;
     }
 
     static {

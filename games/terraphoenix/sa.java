@@ -19,7 +19,7 @@ final class sa {
         RuntimeException decompiledCaughtException = null;
         var4 = Terraphoenix.field_V;
         try {
-          if (!li.a(param0, param2, 18116)) {
+          if (!li.hasValidAccountNameStructure(param0, param2, 18116)) {
             return false;
           }
           var3_int = param1;

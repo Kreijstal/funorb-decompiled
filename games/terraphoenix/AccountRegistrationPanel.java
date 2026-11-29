@@ -145,15 +145,15 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + this.addLabeledField(InteractiveWidget.field_E, this.field_H, 170, 16777215, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(q.field_Kb, this.field_U, var3, EditableTextField.field_N, 170, 16777215));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(im.field_b, this.field_J, var3, ag.field_b, 170, 16777215) + 5);
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(170, false, ig.field_d, this.field_R, var3);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(170, false, AccountConnectionState.field_d, this.field_R, var3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.width - 90, 25, this.field_W, true, this.width - 120, 5, ra.field_l, 11579568, p.field_b);
         this.addChild((byte) 95, var4);
         var3 = var3 + var4.height;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(WeightedObjectCache.field_e, 0, 0, 0, 0, 16777215, -1, 0, 0, WeightedObjectCache.field_e.field_s, -1, 2147483647, true);
         this.field_T = new RichTextWidget(var2, var5);
         this.field_T.field_x = "";
-        this.field_T.setHotspotTooltip(0, ig.field_b, (byte) -104);
-        this.field_T.setHotspotTooltip(1, ig.field_b, (byte) -12);
+        this.field_T.setHotspotTooltip(0, AccountConnectionState.field_b, (byte) -104);
+        this.field_T.setHotspotTooltip(1, AccountConnectionState.field_b, (byte) -12);
         this.field_T.field_r = (WidgetEventListener) (this);
         this.field_T.setTextBounds(var3, -57, 46, -90 + this.width);
         var3 = var3 + (15 + this.field_T.height);
@@ -253,7 +253,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var2 = Integer.parseInt(this.field_R.text);
         } catch (NumberFormatException numberFormatException) {
         }
-        return vf.a(this, this.field_S.text, this.field_W.field_C, var2, false, this.field_J.text, this.field_H.text);
+        return vf.beginAccountCreation(this, this.field_S.text, this.field_W.field_C, var2, false, this.field_J.text, this.field_H.text);
     }
 
     public final void onNameSuggestionSelected(String param0, int param1) {

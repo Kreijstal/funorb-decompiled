@@ -63,7 +63,7 @@ final class o {
             return true;
           }
           if (WidgetContainer.field_B != this) {
-            return this == od.field_g ? true : false;
+            return this == EquipmentCatalog.field_g ? true : false;
           }
           return true;
         }
@@ -73,7 +73,7 @@ final class o {
         if (WidgetContainer.field_B == this) {
           return true;
         }
-        if (this != od.field_g) {
+        if (this != EquipmentCatalog.field_g) {
           return false;
         }
         return true;

@@ -53,16 +53,16 @@ abstract class FrameTimer {
           if (LevelEditor.field_j.position >= param1) {
             return true;
           }
-          if (null == ig.field_e) {
+          if (null == AccountConnectionState.field_e) {
             return false;
           }
           try {
-            var2_int = ig.field_e.available(0);
+            var2_int = AccountConnectionState.field_e.available(0);
             if (var2_int > 0) {
               if (param1 - LevelEditor.field_j.position < var2_int) {
                 var2_int = param1 - LevelEditor.field_j.position;
               }
-              ig.field_e.readFully(LevelEditor.field_j.payload, var2_int, LevelEditor.field_j.position, (byte) 114);
+              AccountConnectionState.field_e.readFully(LevelEditor.field_j.payload, var2_int, LevelEditor.field_j.position, (byte) 114);
               dm.field_c = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
               LevelEditor.field_j.position = LevelEditor.field_j.position + var2_int;
               if (param1 > LevelEditor.field_j.position) {
@@ -72,17 +72,17 @@ abstract class FrameTimer {
               return true;
             }
             if (0 > var2_int) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
             } else {
               if (30000L >= IterableNodeHashTable.getGameConnectionElapsedMillis(1)) {
                 return false;
               }
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            WidgetContainer.g(-17464);
+            WidgetContainer.closeAccountConnection(-17464);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

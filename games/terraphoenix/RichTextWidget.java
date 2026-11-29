@@ -78,7 +78,7 @@ class RichTextWidget extends InteractiveWidget {
         var2 = Terraphoenix.field_V;
         try {
           for (var1_int = param0; 21 > var1_int; var1_int++) {
-            od.field_c[var1_int] = new EquipmentDefinition(var1_int);
+            EquipmentCatalog.field_c[var1_int] = new EquipmentDefinition(var1_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

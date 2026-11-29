@@ -46,12 +46,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         var19 = Terraphoenix.field_V;
         try {
           ik.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = cm.field_b.length;
+          var1_int = LoginMethodCode.field_b.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
-            var4_ref_ee = cm.field_b[var3];
+            var4_ref_ee = LoginMethodCode.field_b[var3];
             var4_ref_ee.ensureMeshBounds((byte) 41);
             TutorialController.updateIntroMeshTransform(var3, -6);
             var5 = var4_ref_ee.field_r + var4_ref_ee.field_K >> 1;
@@ -92,15 +92,15 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var14 = (int)((double)var14 * var10Lifetime1);
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
-          for (var15 = 0; var15 < cm.field_b.length; var15++) {
+          for (var15 = 0; var15 < LoginMethodCode.field_b.length; var15++) {
             var16 = 0;
-            for (var17_int = 1; var17_int < cm.field_b.length; var17_int++) {
+            for (var17_int = 1; var17_int < LoginMethodCode.field_b.length; var17_int++) {
               if (var21[var17_int] > var21[var16]) {
                 var16 = var17_int;
               }
             }
             var21[var16] = -2147483648;
-            var17 = cm.field_b[var16];
+            var17 = LoginMethodCode.field_b[var16];
             TutorialController.updateIntroMeshTransform(var16, -6);
             for (var18 = 0; 3 > var18; var18++) {
               TextLayout.field_a[var18] = TextLayout.field_a[var18] + DualLinkNode.field_j[var15][var18];

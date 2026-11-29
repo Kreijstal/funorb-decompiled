@@ -272,14 +272,14 @@ final class StartupMesh {
             if (var3_int != 0) {
               var1.readString(-1);
             }
-            var5_ref = dm.a((byte) -85, var4_ref_String);
+            var5_ref = dm.findPrimaryContactByName((byte) -85, var4_ref_String);
             var6_ref = var1.readString(-1);
             var7_ref = StripedProgressWidget.a((byte) 106, (CharSequence) ((Object) var4_ref_String));
             if (var7_ref == null) {
               var7_ref = var4_ref_String;
             }
             if (null == var5_ref) {
-              var5_ref = dm.a((byte) -85, var6_ref);
+              var5_ref = dm.findPrimaryContactByName((byte) -85, var6_ref);
               if (var5_ref != null) {
                 ai.field_f.put(false, var5_ref, (long)var7_ref.hashCode());
               }
@@ -313,7 +313,7 @@ final class StartupMesh {
             }
             if (var2 != 4) {
               WidgetStyleLayer.reportClientError((Throwable) null, "F1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 111);
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             StandardContentDialog.field_gb = 1;
@@ -333,9 +333,9 @@ final class StartupMesh {
           }
           var4_ref_StringLifetime1 = var1.readString(-1);
           var5 = var1.readString(-1);
-          var6 = ValidationStatusIcon.a((byte) 104, var4_ref_StringLifetime1);
+          var6 = ValidationStatusIcon.findSecondaryContactByName((byte) 104, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = ValidationStatusIcon.a((byte) 104, var5);
+            var6 = ValidationStatusIcon.findSecondaryContactByName((byte) 104, var5);
             if (null != var6) {
               WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.a((byte) 92, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }

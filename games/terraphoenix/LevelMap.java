@@ -588,7 +588,7 @@ final class LevelMap {
         var6 = Terraphoenix.field_V;
         try {
           var2_int = RasterStateSnapshot.field_m;
-          var3 = -(eg.field_p * 2) + AccountServiceResult.field_h;
+          var3 = -(AchievementUpdateRequest.field_p * 2) + AccountServiceResult.field_h;
           if (param0 != -96) {
             this.findCostedPathToTile(29, 74, -97, 18, 98, 87, true);
           }
@@ -1773,11 +1773,11 @@ final class LevelMap {
                   if (var5 >= 16) {
                     var6Lifetime1 = 5;
                     var7Lifetime1 = 8;
-                    var8 = ImageProducerRasterBuffer.field_k[wf.a("City" + ((int)((double)var6Lifetime1 * Math.random()) + 1), true)];
+                    var8 = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("City" + ((int)((double)var6Lifetime1 * Math.random()) + 1), true)];
                     if (var5 >= 32) {
-                      var8 = ImageProducerRasterBuffer.field_k[wf.a("City" + (1 + (int)((double)var7Lifetime1 * Math.random())), true)];
+                      var8 = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("City" + (1 + (int)((double)var7Lifetime1 * Math.random())), true)];
                       if (100.0 * Math.random() < 90.0) {
-                        var8 = ImageProducerRasterBuffer.field_k[wf.a("City" + (6 + (int)(3.0 * Math.random())), true)];
+                        var8 = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("City" + (6 + (int)(3.0 * Math.random())), true)];
                       }
                     }
                     if (null != var8) {
@@ -2953,13 +2953,13 @@ final class LevelMap {
                           break;
                         }
                         var13 = 0;
-                        while (!(eg.field_p < var13)) {
+                        while (!(AchievementUpdateRequest.field_p < var13)) {
                           var14 = this.getTileAtLayer(-124, vf.field_a, var13, IntrusiveNode.field_c);
                           stackIn_89_0 = var14;
                           if (stackIn_89_0 != null) {
                             var15 = NumericNameCredentials.field_p[0];
                             if (null != var14.unit &&
-                              ~var13 == ~eg.field_p) {
+                              ~var13 == ~AchievementUpdateRequest.field_p) {
                               if (null != var14.unit.field_Z) {
                                 var15 = NumericNameCredentials.field_p[2];
                               } else {
@@ -2974,7 +2974,7 @@ final class LevelMap {
                             }
                             if (this.state != null &&
                               this.state.field_L != 0 &&
-                              eg.field_p == var13) {
+                              AchievementUpdateRequest.field_p == var13) {
                               var15 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15) {
@@ -2984,7 +2984,7 @@ final class LevelMap {
                             var15 = NumericNameCredentials.field_p[0];
                             if (null != this.state &&
                               this.state.field_L != 0 &&
-                              var13 == eg.field_p) {
+                              var13 == AchievementUpdateRequest.field_p) {
                               var15 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15) {
@@ -3026,7 +3026,7 @@ final class LevelMap {
                               ((Sprite) (var16)).drawSilhouette(0, 0, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
                               ug.field_b = -64 + var5;
-                              NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
+                              NumericNameCredentials.field_n = -(48 * AchievementUpdateRequest.field_p) + (-124 + var6);
                               ((Sprite) (var16)).draw(-64 + var5, -124 + var6);
                             }
                           }
@@ -3041,13 +3041,13 @@ final class LevelMap {
                       (decompiledFrameCompleted5) &&
                       (decompiledFrameCompleted4)) {
                       if (this.state != null) {
-                        var13Lifetime2 = 48 * -eg.field_p;
+                        var13Lifetime2 = 48 * -AchievementUpdateRequest.field_p;
                         if (Math.abs(this.state.field_y - var5) + Math.abs(-var13Lifetime2 + (-var6 + this.state.field_j)) * 2 < 32 &&
                           param1 &&
                           !this.state.field_w) {
                           vf.field_a = var12;
                           IntrusiveNode.field_c = var11;
-                          cm.field_d = eg.field_p;
+                          LoginMethodCode.field_d = AchievementUpdateRequest.field_p;
                         }
                       }
                       if (null != this.editor) {
@@ -3059,7 +3059,7 @@ final class LevelMap {
                           16 + var5 >= this.editor.field_k &&
                           var13Lifetime2 + (var6 - 8) <= this.editor.field_d &&
                           var13Lifetime2 + (var6 + 8) >= this.editor.field_d) {
-                          cm.field_d = 0;
+                          LoginMethodCode.field_d = 0;
                           vf.field_a = var12;
                           IntrusiveNode.field_c = var11;
                           if (~var11 == ~IntrusiveNode.field_c &&
@@ -3096,13 +3096,13 @@ final class LevelMap {
                           break;
                         }
                         var13Lifetime2 = 0;
-                        while (!(eg.field_p < var13Lifetime2)) {
+                        while (!(AchievementUpdateRequest.field_p < var13Lifetime2)) {
                           var14Lifetime2 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime2, IntrusiveNode.field_c);
                           stackIn_89_0Lifetime2 = var14Lifetime2;
                           if (stackIn_89_0Lifetime2 != null) {
                             var15Lifetime2 = NumericNameCredentials.field_p[0];
                             if (null != var14Lifetime2.unit &&
-                              ~var13Lifetime2 == ~eg.field_p) {
+                              ~var13Lifetime2 == ~AchievementUpdateRequest.field_p) {
                               if (null != var14Lifetime2.unit.field_Z) {
                                 var15Lifetime2 = NumericNameCredentials.field_p[2];
                               } else {
@@ -3117,7 +3117,7 @@ final class LevelMap {
                             }
                             if (this.state != null &&
                               this.state.field_L != 0 &&
-                              eg.field_p == var13Lifetime2) {
+                              AchievementUpdateRequest.field_p == var13Lifetime2) {
                               var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
@@ -3127,7 +3127,7 @@ final class LevelMap {
                             var15Lifetime2 = NumericNameCredentials.field_p[0];
                             if (null != this.state &&
                               this.state.field_L != 0 &&
-                              var13Lifetime2 == eg.field_p) {
+                              var13Lifetime2 == AchievementUpdateRequest.field_p) {
                               var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
@@ -3169,7 +3169,7 @@ final class LevelMap {
                               ((Sprite) (var16Lifetime2)).drawSilhouette(0, 0, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
                               ug.field_b = -64 + var5;
-                              NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
+                              NumericNameCredentials.field_n = -(48 * AchievementUpdateRequest.field_p) + (-124 + var6);
                               ((Sprite) (var16Lifetime2)).draw(-64 + var5, -124 + var6);
                             }
                           }
@@ -3196,13 +3196,13 @@ final class LevelMap {
                         break;
                       }
                       var13Lifetime1 = 0;
-                      while (!(eg.field_p < var13Lifetime1)) {
+                      while (!(AchievementUpdateRequest.field_p < var13Lifetime1)) {
                         var14Lifetime1 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime1, IntrusiveNode.field_c);
                         stackIn_89_0Lifetime1 = var14Lifetime1;
                         if (stackIn_89_0Lifetime1 != null) {
                           var15Lifetime1 = NumericNameCredentials.field_p[0];
                           if (null != var14Lifetime1.unit &&
-                            ~var13Lifetime1 == ~eg.field_p) {
+                            ~var13Lifetime1 == ~AchievementUpdateRequest.field_p) {
                             if (null != var14Lifetime1.unit.field_Z) {
                               var15Lifetime1 = NumericNameCredentials.field_p[2];
                             } else {
@@ -3217,7 +3217,7 @@ final class LevelMap {
                           }
                           if (this.state != null &&
                             this.state.field_L != 0 &&
-                            eg.field_p == var13Lifetime1) {
+                            AchievementUpdateRequest.field_p == var13Lifetime1) {
                             var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
                           if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
@@ -3227,7 +3227,7 @@ final class LevelMap {
                           var15Lifetime1 = NumericNameCredentials.field_p[0];
                           if (null != this.state &&
                             this.state.field_L != 0 &&
-                            var13Lifetime1 == eg.field_p) {
+                            var13Lifetime1 == AchievementUpdateRequest.field_p) {
                             var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
                           if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
@@ -3269,7 +3269,7 @@ final class LevelMap {
                             ((Sprite) (var16Lifetime1)).drawSilhouette(0, 0, 0);
                             DequeCursor.field_f.setAsRasterTarget(0);
                             ug.field_b = -64 + var5;
-                            NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
+                            NumericNameCredentials.field_n = -(48 * AchievementUpdateRequest.field_p) + (-124 + var6);
                             ((Sprite) (var16Lifetime1)).draw(-64 + var5, -124 + var6);
                           }
                         }
@@ -3379,7 +3379,7 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(kj.field_a, var6, var7, 16777215, -1);
             var7 = var7 + (var16_int + 6);
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var8);
-            AccountRequestState.field_f.drawString(cm.field_e, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(LoginMethodCode.field_e, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var9);
             AccountRequestState.field_f.drawString(RadialSelectorWidget.field_L, var6, var7, 16777215, -1);
@@ -3416,14 +3416,14 @@ final class LevelMap {
             var7 = var7 + var16_int;
           }
           if (param2 != 50) {
-            eg.field_p = 5;
+            AchievementUpdateRequest.field_p = 5;
           }
           if (param1 != -122) {
             this.drawOutlinedBattleLabel(1, -41, -108, 47, (String) null);
           }
           var16_intLifetime1 = 0;
           while (true) {
-            stackIn_13_0 = ~eg.field_p;
+            stackIn_13_0 = ~AchievementUpdateRequest.field_p;
             boolean decompiledFrameRemainder2 = true;
             if (stackIn_13_0 <= ~var16_intLifetime1) {
               var6Lifetime1 = 5 + var4_int;
@@ -3520,7 +3520,7 @@ final class LevelMap {
                         5 == var20.field_b) {
                         var19 = var19 & 16711935;
                       }
-                      if (eg.field_p == var16_intLifetime1) {
+                      if (AchievementUpdateRequest.field_p == var16_intLifetime1) {
                         if (var20.field_v == 4) {
                           var19 = 16777215;
                         }
@@ -3644,7 +3644,7 @@ final class LevelMap {
               stackIn_265_0 = 50;
             }
             if (stackIn_265_0 != param2) {
-              eg.field_p = 0;
+              AchievementUpdateRequest.field_p = 0;
             }
             if (param2 == 50) {
               var7Lifetime1Lifetime1 = -(sj.field_b * 5 / 64) + var5 + 5 * lg.field_c / 32;
@@ -3665,7 +3665,7 @@ final class LevelMap {
                     var7Lifetime1Lifetime2 = (int)(2.0 + (this.state.field_F[var16_intLifetime1].field_p / 10.0 + (double)(var5 + 5 * this.state.field_F[var16_intLifetime1].field_m)));
                     var6Lifetime1Lifetime2 = (int)(2.0 + (this.state.field_F[var16_intLifetime1].field_y / 10.0 + (double)(5 * this.state.field_F[var16_intLifetime1].field_c + var4_int)));
                     var17Lifetime1 = 16776960;
-                    if (~eg.field_p != ~this.state.field_F[var16_intLifetime1].field_x) {
+                    if (~AchievementUpdateRequest.field_p != ~this.state.field_F[var16_intLifetime1].field_x) {
                       var17Lifetime1 = 14540032;
                     }
                     SoftwareRasterizer.fillRectangle(-1 + var6Lifetime1Lifetime2, -1 + var7Lifetime1Lifetime2, 2, 2, var17Lifetime1);
@@ -3684,7 +3684,7 @@ final class LevelMap {
                     boolean decompiledFrameRemainder0 = true;
                     if (null != var16 &&
                       var16.field_P > 0 &&
-                      eg.field_p >= var16.field_E) {
+                      AchievementUpdateRequest.field_p >= var16.field_E) {
                       var6Lifetime1Lifetime2 = var4_int + var16.field_F * 5;
                       var7Lifetime1Lifetime2 = var5 + var16.field_H * 5;
                       if (var16.field_Z != null ||
@@ -3749,7 +3749,7 @@ final class LevelMap {
               boolean decompiledFrameRemainder1 = true;
               if (null != var16Lifetime1 &&
                 var16Lifetime1.field_P > 0 &&
-                eg.field_p >= var16Lifetime1.field_E) {
+                AchievementUpdateRequest.field_p >= var16Lifetime1.field_E) {
                 var7Lifetime1Lifetime3 = var16Lifetime1.field_H * 5 + var5;
                 var6Lifetime1Lifetime3 = var4_int + var16Lifetime1.field_F * 5;
                 if (null != var16Lifetime1.field_Z ||
@@ -4164,48 +4164,48 @@ final class LevelMap {
                     if (var22 == 0) {
                       var14 = stackIn_257_0;
                       while (var14 <= 2) {
-                        var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Corridors", true)];
+                        var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Corridors", true)];
                         var15 = (int)(6.0 * Math.random());
                         stackIn_161_0 = -2;
                         stackIn_161_1 = ~var15;
                         if (stackIn_161_0 == stackIn_161_1) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room0", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room0", true)];
                         }
                         if (var15 == 2) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room1", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room1", true)];
                         }
                         if (var15 == 3) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room2", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room2", true)];
                         }
                         if (var15 == 4) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room3", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room3", true)];
                         }
                         if (var15 == 5) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room4", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room4", true)];
                         }
                         if (~var6 == ~var13 &&
                           ~var14 == ~var7 &&
                           6 == this.field_k) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-CommandCenter", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-CommandCenter", true)];
                         }
                         if (~var13 == ~var8 &&
                           ~var14 == ~var9) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Entrance", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Entrance", true)];
                         }
                         if (~var13 == ~var6 &&
                           ~var14 == ~var7 &&
                           this.field_k == 9) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Reactor", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Reactor", true)];
                         }
                         if (var13 == 2 &&
                           var14 == 2 &&
                           this.field_k == 9) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Hangerdoor", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Hangerdoor", true)];
                         }
                         if (var13 == 2 &&
                           var14 == 2 &&
                           this.field_k == 6) {
-                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Maindoor", true)];
+                          var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Maindoor", true)];
                         }
                         var11 = this.field_b / 2 + 12 * var13;
                         var12 = this.field_b / 2 + var14 * 12;
@@ -4291,36 +4291,36 @@ final class LevelMap {
                 }
                 var14 = stackIn_328_0;
                 while (var14 <= 1) {
-                  var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Corridors", true)];
+                  var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Corridors", true)];
                   var15 = (int)(6.0 * Math.random());
                   stackIn_282_0 = ~var15;
                   stackIn_282_1 = -2;
                   if (stackIn_282_0 == stackIn_282_1) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room0", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room0", true)];
                   }
                   if (var15 == 2) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room1", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room1", true)];
                   }
                   if (3 == var15) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room2", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room2", true)];
                   }
                   if (4 == var15) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room3", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room3", true)];
                   }
                   if (var15 == 5) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Room4", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Room4", true)];
                   }
                   if (var13 == var8 &&
                     ~var9 == ~var14) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Hanger", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Hanger", true)];
                   }
                   if (var13 == var6 &&
                     var7 == var14) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Entrance", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Entrance", true)];
                   }
                   if (var13 == 1 &&
                     var14 == 1) {
-                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("AB-Maindoor", true)];
+                    var10_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AB-Maindoor", true)];
                   }
                   if (8 == this.field_k &&
                     ~var13 == ~var8 &&
@@ -4338,7 +4338,7 @@ final class LevelMap {
               stackIn_328_0 = this.field_k;
             }
             if (stackIn_328_0 == 7) {
-              var6_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("MissileBase", true)];
+              var6_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("MissileBase", true)];
               var7 = this.field_b / 2;
               var8 = this.field_e / 2;
               this.decodeMapTilesAtOffset(var7 - var6_ref_byte__[0] / 2, (byte) 104, -(var6_ref_byte__[1] / 2) + var8, var6_ref_byte__);
@@ -4446,7 +4446,7 @@ final class LevelMap {
               stackIn_387_0 = -2;
             }
             if (stackIn_387_0 == ~this.field_k) {
-              var6_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("Tutorial", true)];
+              var6_ref_byte__ = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("Tutorial", true)];
               this.decodeMapTilesAtOffset(0, (byte) 104, 0, var6_ref_byte__);
             }
           }
@@ -4516,44 +4516,44 @@ final class LevelMap {
               if (var12 != 0 &&
                 var6 != 0) {
                 var12 = 0;
-                var13_ref = ImageProducerRasterBuffer.field_k[wf.a("Hanger", true)];
+                var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("Hanger", true)];
                 var6 = 0;
                 if (param0.client.field_Bb == 3) {
-                  var13_ref = ImageProducerRasterBuffer.field_k[wf.a("AlienHanger", true)];
+                  var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AlienHanger", true)];
                 }
               }
               if (var12 != 0 &&
                 var8 != 0) {
                 var8 = 0;
-                var13_ref = ImageProducerRasterBuffer.field_k[wf.a("ResearchBase", true)];
+                var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("ResearchBase", true)];
                 var12 = 0;
               }
               if (var12 != 0 &&
                 var9 != 0) {
-                var13_ref = ImageProducerRasterBuffer.field_k[wf.a("FactoryBase", true)];
+                var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("FactoryBase", true)];
                 var9 = 0;
                 var12 = 0;
                 if (param0.client.field_Bb == 3) {
-                  var13_ref = ImageProducerRasterBuffer.field_k[wf.a("AlienFactoryBase", true)];
+                  var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("AlienFactoryBase", true)];
                 }
               }
               if (var12 != 0 &&
                 var7 != 0) {
                 var12 = 0;
-                var13_ref = ImageProducerRasterBuffer.field_k[wf.a("Helepad", true)];
+                var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("Helepad", true)];
                 var7 = 0;
               }
               if (var12 != 0 &&
                 var10 > 0) {
                 var12 = 0;
                 var10--;
-                var13_ref = ImageProducerRasterBuffer.field_k[wf.a("Barracks", true)];
+                var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("Barracks", true)];
               }
               if (var12 != 0 &&
                 var11 > 0) {
                 var11--;
                 var12 = 0;
-                var13_ref = ImageProducerRasterBuffer.field_k[wf.a("FuelDump", true)];
+                var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("FuelDump", true)];
               }
               boolean decompiledFrameRemainder1 = true;
               var14 = 0;
@@ -4566,24 +4566,24 @@ final class LevelMap {
                     var14 = 1;
                     var12 = 0;
                     if (var4 == 1) {
-                      var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
+                      var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Transport", true)];
                     }
                     if (var4 == 2) {
-                      var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Invader", true)];
+                      var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Invader", true)];
                     }
                     if (var4 == 3) {
-                      var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Dominator", true)];
+                      var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Dominator", true)];
                     }
                     if (3 >= var4) {
                       var4 = 0;
                     }
                     if (5 == var4) {
-                      var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
+                      var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Transport", true)];
                       var4 = 1;
                     }
                     if (4 == var4) {
                       var4 = 5;
-                      var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
+                      var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Transport", true)];
                     }
                   }
                   if (var13_ref != null) {
@@ -4722,26 +4722,26 @@ final class LevelMap {
                   var14 = 1;
                   var12 = 0;
                   if (var4 == 1) {
-                    var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
+                    var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Transport", true)];
                   }
                   if (var4 == 2) {
-                    var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Invader", true)];
+                    var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Invader", true)];
                   }
                   if (var4 == 3) {
-                    var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Dominator", true)];
+                    var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Dominator", true)];
                   }
                   if (3 >= var4) {
                     var4 = 0;
                   }
                   if (5 == var4) {
-                    var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
+                    var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Transport", true)];
                     var4 = 1;
                   }
                   if (4 != var4) {
                     continue;
                   }
                   var4 = 5;
-                  var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
+                  var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Transport", true)];
                 }
               }
               if (stackIn_478_0 != stackIn_478_1) {
@@ -4810,15 +4810,15 @@ final class LevelMap {
                   stackIn_563_1 = 1;
                 }
                 if (stackIn_563_0 == stackIn_563_1) {
-                  var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
+                  var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Transport", true)];
                   this.decodeMapTilesAtOffset(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
                 }
                 if (var4 == 2) {
-                  var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Invader", true)];
+                  var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Invader", true)];
                   this.decodeMapTilesAtOffset(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
                 }
                 if (3 == var4) {
-                  var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Dominator", true)];
+                  var13_ref = ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex("UFO-Dominator", true)];
                   this.decodeMapTilesAtOffset(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
                 }
                 var13 = 0;

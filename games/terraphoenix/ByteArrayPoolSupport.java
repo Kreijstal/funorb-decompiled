@@ -27,8 +27,8 @@ final class ByteArrayPoolSupport {
           var9 = new PacketBuffer(param1);
           var3 = var9.readUnsignedByte(-16384);
           var4 = var9.readInt((byte) -107);
-          if (0 <= var4 && (eg.field_h == 0 ||
-            !(var4 > eg.field_h))) {
+          if (0 <= var4 && (AchievementUpdateRequest.field_h == 0 ||
+            !(var4 > AchievementUpdateRequest.field_h))) {
             if (~var3 == param0) {
               var13 = new byte[var4];
               var11 = var13;
@@ -38,8 +38,8 @@ final class ByteArrayPoolSupport {
               return stackIn_21_0;
             }
             var5_int = var9.readInt((byte) -107);
-            if (var5_int >= 0 && (eg.field_h == 0 ||
-              !(eg.field_h < var5_int))) {
+            if (var5_int >= 0 && (AchievementUpdateRequest.field_h == 0 ||
+              !(AchievementUpdateRequest.field_h < var5_int))) {
               var12 = new byte[var5_int];
               var10 = var12;
               var6 = var10;
@@ -111,12 +111,12 @@ final class ByteArrayPoolSupport {
         if (null != VerticalScrollbar.field_Kb) {
           for (var2 = 0; SecondaryNodeDeque.field_c.length > var2; var2++) {
             if (param1 == SecondaryNodeDeque.field_c[var2] &&
-              ba.field_g[var2] > 0) {
-              dupTemp$8 = ba.field_g[var2] - 1;
+              HighscorePlayerEntry.field_g[var2] > 0) {
+              dupTemp$8 = HighscorePlayerEntry.field_g[var2] - 1;
               arrayValue$9 = VerticalScrollbar.field_Kb[var2];
-              ba.field_g[var2] = dupTemp$8;
+              HighscorePlayerEntry.field_g[var2] = dupTemp$8;
               var3 = arrayValue$9[dupTemp$8];
-              VerticalScrollbar.field_Kb[var2][ba.field_g[var2]] = null;
+              VerticalScrollbar.field_Kb[var2][HighscorePlayerEntry.field_g[var2]] = null;
               return var3;
             }
           }

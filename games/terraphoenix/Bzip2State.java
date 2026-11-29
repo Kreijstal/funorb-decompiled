@@ -70,7 +70,7 @@ final class Bzip2State {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3) {
+    final static void configureNoticeFontColors(int param0, int param1, int param2, byte param3) {
         AccountRegistrationPanel.field_P = param2;
         if (param3 != -83) {
           field_a = (Sprite[]) null;

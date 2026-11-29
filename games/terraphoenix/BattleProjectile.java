@@ -327,7 +327,7 @@ final class BattleProjectile {
         if (var3 > 0) {
           var5 = 32 * this.field_c - this.field_m * 32;
           sj.field_b = var5;
-          eg.field_p = this.field_x;
+          AchievementUpdateRequest.field_p = this.field_x;
           var6 = -(this.field_x * 48) + (16 * this.field_c + 16 * this.field_m);
           lg.field_c = var6;
         }
@@ -745,7 +745,7 @@ final class BattleProjectile {
           if (param3 != 3) {
             field_h = 67;
           }
-          stackIn_3_0 = CachedArchiveSource.a(param1, var8, var7, param2, param0, (byte) 96, param4);
+          stackIn_3_0 = CachedArchiveSource.pollAccountRegistrationRequest(param1, var8, var7, param2, param0, (byte) 96, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -907,23 +907,23 @@ final class BattleProjectile {
               break;
             }
             if (var5 == null) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var6 = var28.readUnsignedByte(-16384);
             if (var6 != 0) {
               var7 = var5.field_n;
-              od.field_h[0].field_d = null;
+              EquipmentCatalog.field_h[0].field_d = null;
               var8 = var5.field_j;
-              od.field_h[0].field_f = kj.field_f;
-              od.field_h[0].field_a = false;
+              EquipmentCatalog.field_h[0].field_f = kj.field_f;
+              EquipmentCatalog.field_h[0].field_a = false;
               for (var9_int = 1; var6 > var9_int; var9_int++) {
-                od.field_h[var9_int].field_f = var28.readString(-1);
-                od.field_h[var9_int].field_a = false;
+                EquipmentCatalog.field_h[var9_int].field_f = var28.readString(-1);
+                EquipmentCatalog.field_h[var9_int].field_a = false;
                 if (1 == var28.readUnsignedByte(-16384)) {
-                  od.field_h[var9_int].field_d = var28.readString(-1);
+                  EquipmentCatalog.field_h[var9_int].field_d = var28.readString(-1);
                 } else {
-                  od.field_h[var9_int].field_d = null;
+                  EquipmentCatalog.field_h[var9_int].field_d = null;
                 }
               }
               dupTemp$0 = new String[3][var7];
@@ -946,12 +946,12 @@ final class BattleProjectile {
               if (0 < var19) {
                 for (var20 = 0; var19 > var20; var20++) {
                   var21 = var28.readUnsignedByte(-16384);
-                  var22 = od.field_h[var21].field_f;
+                  var22 = EquipmentCatalog.field_h[var21].field_f;
                   var23 = var28.readLong((byte) 78);
                   var25 = var28.position;
                   if (var7 > var20) {
                     var9[0][var13] = var22;
-                    var10[0][var13] = od.field_h[var21].field_d;
+                    var10[0][var13] = EquipmentCatalog.field_h[var21].field_d;
                     var11[0][var13] = var23;
                     var13++;
                     for (var26 = 0; var26 < var8; var26++) {
@@ -974,10 +974,10 @@ final class BattleProjectile {
                     }
                   }
                   if (var7 > var15 &&
-                    !od.field_h[var21].field_a) {
-                    od.field_h[var21].field_a = true;
+                    !EquipmentCatalog.field_h[var21].field_a) {
+                    EquipmentCatalog.field_h[var21].field_a = true;
                     var9[2][var15] = var22;
-                    var10[2][var15] = od.field_h[var21].field_d;
+                    var10[2][var15] = EquipmentCatalog.field_h[var21].field_d;
                     var11[2][var15] = var23;
                     var28.position = var25;
                     var15++;
@@ -1006,7 +1006,7 @@ final class BattleProjectile {
               break;
             }
             if (var7_ref_fb == null) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var7_ref_fb.field_p = var5_long;
@@ -1014,7 +1014,7 @@ final class BattleProjectile {
             return;
           }
           WidgetStyleLayer.reportClientError((Throwable) null, "HS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -60);
-          WidgetContainer.g(-17464);
+          WidgetContainer.closeAccountConnection(-17464);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1187,10 +1187,10 @@ final class BattleProjectile {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          BattleState.field_p = ig.loadNamedRgbSpriteFrames(param0, 0, "frame_top", "commonui");
-          qb.field_f = ig.loadNamedRgbSpriteFrames(param0, 0, "frame_bottom", "commonui");
+          BattleState.field_p = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "frame_top", "commonui");
+          qb.field_f = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "frame_bottom", "commonui");
           AchievementNotification.field_o = IntrusiveNodeHashTable.loadNamedSprite("jagex_logo_grey", "commonui", param0, param3 + 2039);
-          i.field_c = ig.loadNamedRgbSpriteFrames(param0, 0, "button", "commonui");
+          i.field_c = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "button", "commonui");
           AccountRequestState.field_c = IterableNodeHashTable.loadNamedSpriteFrames("validation", (byte) -90, "commonui", param0);
           ra.field_l = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", 8192, param1, param0, "arezzo12"));
           WeightedObjectCache.field_e = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", 8192, param1, param0, "arezzo14"));

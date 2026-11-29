@@ -34,7 +34,7 @@ final class fg {
         try {
           var3_int = 9 / ((param1 + 24) / 60);
           var4 = (String) null;
-          stackIn_1_0 = CachedArchiveSource.a((String) null, param0, param2, false, 0, (byte) 96, 0);
+          stackIn_1_0 = CachedArchiveSource.pollAccountRegistrationRequest((String) null, param0, param2, false, 0, (byte) 96, 0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wf extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     static int field_q;
     AsyncRequest[] field_j;
     int field_p;
@@ -16,7 +16,7 @@ final class wf extends IntrusiveNode {
     byte[][][] field_o;
     static int field_t;
 
-    final static int a(String param0, boolean param1) {
+    final static int findLevelResourceIndex(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -55,7 +55,7 @@ final class wf extends IntrusiveNode {
         }
     }
 
-    final static void c(int param0) {
+    final static void resetMenuAndDialogState(int param0) {
         dg.field_d = false;
         AccountNameAvailabilityValidator.field_r = null;
         kj.field_c = null;
@@ -66,19 +66,19 @@ final class wf extends IntrusiveNode {
         ArchiveIndex.field_c = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isMainUiReady(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 31996) {
-          wf.a(-109);
+          ReflectionCheckRequest.isMainUiReady(-109);
         }
         stackIn_6_0 = (q.field_Jb >= 10) && (LoginPanel.field_H >= 13);
         return stackIn_6_0;
     }
 
-    wf() {
+    ReflectionCheckRequest() {
     }
 
-    final static oa a(int param0, String param1) {
+    final static oa rejectNumericEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

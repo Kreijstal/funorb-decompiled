@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
-    static cm field_s;
+    static LoginMethodCode field_s;
     private WidgetStyleLayer field_v;
     private WidgetStyleLayer[] field_A;
     static int[] field_B;
@@ -319,7 +319,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
     }
 
     static {
-        field_s = new cm(2);
+        field_s = new LoginMethodCode(2);
         field_u = "Reload game";
         field_t = true;
         field_z = "Not yet achieved";

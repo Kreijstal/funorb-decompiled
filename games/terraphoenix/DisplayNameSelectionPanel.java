@@ -253,7 +253,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (param0 != 50) {
           return;
         }
-        vf.a(this.field_J.text, param0 - 17);
+        vf.submitLoginWithToken(this.field_J.text, param0 - 17);
     }
 
     public final void onNameSuggestionSelected(String param0, int param1) {

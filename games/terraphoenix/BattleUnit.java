@@ -748,7 +748,7 @@ final class BattleUnit {
         }
         if (this.field_F == IntrusiveNode.field_c &&
           this.field_H == vf.field_a &&
-          cm.field_d == this.field_E) {
+          LoginMethodCode.field_d == this.field_E) {
           if (this.field_Z != null) {
             NodeHashTableIterator.a((byte) -86, var12, 255);
             NodeHashTableIterator.a((byte) -86, var12, 128);
@@ -801,22 +801,22 @@ final class BattleUnit {
         this.field_i = this.field_F;
         this.field_R = this.field_E;
         var4 = 1.04;
-        if (0 == od.field_c[param0].field_c) {
+        if (0 == EquipmentCatalog.field_c[param0].field_c) {
           var4 = var4 / 16.0;
         }
-        if (od.field_c[param0].field_c == 1) {
+        if (EquipmentCatalog.field_c[param0].field_c == 1) {
           var4 = var4 / 6.0;
         }
-        if (2 == od.field_c[param0].field_c) {
+        if (2 == EquipmentCatalog.field_c[param0].field_c) {
           var4 = 0.0;
         }
-        if (3 == od.field_c[param0].field_c) {
+        if (3 == EquipmentCatalog.field_c[param0].field_c) {
           var4 = var4 / 4.0;
         }
-        if (4 == od.field_c[param0].field_c) {
+        if (4 == EquipmentCatalog.field_c[param0].field_c) {
           var4 = var4 / 16.0;
         }
-        if (od.field_c[param0].field_c == 5) {
+        if (EquipmentCatalog.field_c[param0].field_c == 5) {
           var4 = var4 / 6.0;
         }
         var6 = (double)((this.field_X - this.field_F) * 100);
@@ -954,8 +954,8 @@ final class BattleUnit {
         }
         var34 += 12;
         var34 = (int)((double)(var34 * 100) / Math.sqrt(2048.0));
-        var37.field_o = od.field_c[param0].field_l;
-        var37.field_s = od.field_c[param0].field_c;
+        var37.field_o = EquipmentCatalog.field_c[param0].field_l;
+        var37.field_s = EquipmentCatalog.field_c[param0].field_c;
         var38.field_b = var19 * (var28 * var6 + var32 * var8 - var30 * var13);
         var38.field_c = this.field_F;
         var38.field_m = this.field_H;
@@ -1121,13 +1121,13 @@ final class BattleUnit {
                 FullscreenStatusDialog.field_W[this.field_e + 4 * var5].draw(-(FullscreenStatusDialog.field_W[0].field_f / 2) + 53, 77 - FullscreenStatusDialog.field_W[0].field_i);
                 break;
               case 5:
-                ba.field_e[4 * var5 + this.field_e].draw(53 - FullscreenStatusDialog.field_W[0].field_f / 2, 77 - FullscreenStatusDialog.field_W[0].field_i);
+                HighscorePlayerEntry.field_e[4 * var5 + this.field_e].draw(53 - FullscreenStatusDialog.field_W[0].field_f / 2, 77 - FullscreenStatusDialog.field_W[0].field_i);
                 break;
               case 10:
                 FullscreenStatusDialog.field_W[20 + this.field_e + var5 * 4].draw(53 - FullscreenStatusDialog.field_W[0].field_f / 2, -FullscreenStatusDialog.field_W[0].field_i + 77);
                 break;
               case 15:
-                ba.field_e[this.field_e + 4 * var5 + 20].draw(53 - FullscreenStatusDialog.field_W[0].field_f / 2, 77 - FullscreenStatusDialog.field_W[0].field_i);
+                HighscorePlayerEntry.field_e[this.field_e + 4 * var5 + 20].draw(53 - FullscreenStatusDialog.field_W[0].field_f / 2, 77 - FullscreenStatusDialog.field_W[0].field_i);
               default:
                 break regionExit1;
               case 20:
@@ -1177,7 +1177,7 @@ final class BattleUnit {
         if (this.field_U != 5 &&
           this.field_F == IntrusiveNode.field_c &&
           this.field_H == vf.field_a &&
-          this.field_E == cm.field_d) {
+          this.field_E == LoginMethodCode.field_d) {
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 16711680);
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 8388608);
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 4194304);
@@ -1390,7 +1390,7 @@ final class BattleUnit {
         }
         if (IntrusiveNode.field_c == this.field_F &&
           this.field_H == vf.field_a &&
-          cm.field_d == this.field_E) {
+          LoginMethodCode.field_d == this.field_E) {
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 16711680);
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 8388608);
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 4194304);
@@ -1438,7 +1438,7 @@ final class BattleUnit {
         if (param0 != 6) {
           this.field_q = -127;
         }
-        MusicPatch.playIndexedSoundEffectWithIntGuard(59, od.field_c[this.field_b.field_g].field_a);
+        MusicPatch.playIndexedSoundEffectWithIntGuard(59, EquipmentCatalog.field_c[this.field_b.field_g].field_a);
         if (this.field_b.field_d <= 0) {
           this.field_b = null;
         }
@@ -1833,7 +1833,7 @@ final class BattleUnit {
         }
         if (IntrusiveNode.field_c == this.field_F &&
           vf.field_a == this.field_H &&
-          cm.field_d == this.field_E) {
+          LoginMethodCode.field_d == this.field_E) {
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 16711680);
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 8388608);
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 4194304);
@@ -2157,8 +2157,8 @@ final class BattleUnit {
 
     final int getReadyModeActionCost(int param0) {
         int var2;
-        if (od.field_c[this.field_nb.field_g].field_p != 0) {
-          var2 = -od.field_c[this.field_nb.field_g].field_b[1] + od.field_c[this.field_nb.field_g].field_b[0];
+        if (EquipmentCatalog.field_c[this.field_nb.field_g].field_p != 0) {
+          var2 = -EquipmentCatalog.field_c[this.field_nb.field_g].field_b[1] + EquipmentCatalog.field_c[this.field_nb.field_g].field_b[0];
           if (Terraphoenix.field_V != 0) {
             var2 = 25;
           }
@@ -2516,7 +2516,7 @@ final class BattleUnit {
           }
         }
         if (decompiledFrameCompleted1) {
-          decompiledFrameRemainder0 = (od.field_c[this.field_nb.field_g].field_c == 3);
+          decompiledFrameRemainder0 = (EquipmentCatalog.field_c[this.field_nb.field_g].field_c == 3);
         }
         if (decompiledFrameRemainder0) {
           var2Lifetime1 = 0;
@@ -2530,7 +2530,7 @@ final class BattleUnit {
           }
         }
         if (decompiledFrameCompleted0) {
-          MusicPatch.playIndexedSoundEffectWithIntGuard(84, od.field_c[this.field_nb.field_g].field_a);
+          MusicPatch.playIndexedSoundEffectWithIntGuard(84, EquipmentCatalog.field_c[this.field_nb.field_g].field_a);
         }
 
     }
@@ -2618,7 +2618,7 @@ final class BattleUnit {
                   if (!this.tile.map.state.field_J) {
                     var3 = this.field_F * 32 - 32 * this.field_H + this.field_hb;
                     var4 = 16 * this.field_H + this.field_F * 16 - (-this.field_L + this.field_E * 48);
-                    eg.field_p = this.field_E;
+                    AchievementUpdateRequest.field_p = this.field_E;
                     if (-1000 == sj.field_b) {
                       lg.field_c = var4;
                       sj.field_b = var3;
@@ -2705,7 +2705,7 @@ final class BattleUnit {
               !param0) &&
               (decompiledFrameRemainder2 = !(!this.tile.field_a))) {
               var5_int = this.field_F * 32 - 32 * this.field_H;
-              eg.field_p = this.field_E;
+              AchievementUpdateRequest.field_p = this.field_E;
               var6 = 16 * this.field_H + (this.field_F * 16 - this.field_E * 48);
               if (-1000 == sj.field_b) {
                 lg.field_c = var6;
@@ -2725,7 +2725,7 @@ final class BattleUnit {
             if (decompiledFrameRemainder2) {
               var5_intLifetime4 = -(32 * this.field_n) + this.field_X * 32;
               var6Lifetime3 = this.field_X * 16 + 16 * this.field_n - this.field_N * 48;
-              eg.field_p = this.field_N;
+              AchievementUpdateRequest.field_p = this.field_N;
               if (-1000 == sj.field_b) {
                 lg.field_c = var6Lifetime3;
                 sj.field_b = var5_intLifetime4;
@@ -2747,7 +2747,7 @@ final class BattleUnit {
             !this.field_f) {
             var5_intLifetime2 = 32 * this.field_F - this.field_H * 32;
             var6Lifetime1 = -(this.field_E * 48) + 16 * this.field_H + 16 * this.field_F;
-            eg.field_p = this.field_N;
+            AchievementUpdateRequest.field_p = this.field_N;
             if (sj.field_b == -1000) {
               sj.field_b = var5_intLifetime2;
               lg.field_c = var6Lifetime1;
@@ -2792,11 +2792,11 @@ final class BattleUnit {
           }
           if (this.field_A >= var4Lifetime1) {
             var5_intLifetime3 = this.field_nb.field_g;
-            if (od.field_c[var5_intLifetime3].field_p == 2) {
+            if (EquipmentCatalog.field_c[var5_intLifetime3].field_p == 2) {
               var6Lifetime2 = (int)this.computeWeaponAccuracy(false) - this.field_ab;
-              this.field_ab = this.field_ab + od.field_c[var5_intLifetime3].field_g[2];
-              if (this.field_ab + var6Lifetime2 > od.field_c[var5_intLifetime3].field_g[4 - this.field_B]) {
-                this.field_ab = od.field_c[var5_intLifetime3].field_g[4 - this.field_B] - var6Lifetime2;
+              this.field_ab = this.field_ab + EquipmentCatalog.field_c[var5_intLifetime3].field_g[2];
+              if (this.field_ab + var6Lifetime2 > EquipmentCatalog.field_c[var5_intLifetime3].field_g[4 - this.field_B]) {
+                this.field_ab = EquipmentCatalog.field_c[var5_intLifetime3].field_g[4 - this.field_B] - var6Lifetime2;
               }
             }
             this.field_S = false;
@@ -2810,7 +2810,7 @@ final class BattleUnit {
             !q.field_Ib &&
             !this.tile.map.state.field_J) {
             var4Lifetime2 = 32 * this.field_X - 32 * this.field_n;
-            eg.field_p = this.field_N;
+            AchievementUpdateRequest.field_p = this.field_N;
             var5_intLifetime1 = -(this.field_N * 48) + this.field_X * 16 + this.field_n * 16;
             if (sj.field_b == -1000) {
               sj.field_b = var4Lifetime2;
@@ -2831,7 +2831,7 @@ final class BattleUnit {
             !this.tile.map.state.field_J) {
             var4Lifetime2Lifetime1 = this.field_F * 32 - 32 * this.field_H;
             var5_intLifetime1Lifetime1 = this.field_F * 16 + 16 * this.field_H - this.field_E * 48;
-            eg.field_p = this.field_E;
+            AchievementUpdateRequest.field_p = this.field_E;
             if (sj.field_b == -1000) {
               sj.field_b = var4Lifetime2Lifetime1;
               lg.field_c = var5_intLifetime1Lifetime1;
@@ -3064,7 +3064,7 @@ final class BattleUnit {
           BattleUnit.clearStaticReferences(-82);
         }
         boolean decompiledFrameCompleted0 = true;
-        var6 = "(" + WeightedCacheEntry.field_r + " " + wf.field_n + " " + BitPacketBuffer.field_r + ") " + WeightedObjectCache.field_b;
+        var6 = "(" + WeightedCacheEntry.field_r + " " + ReflectionCheckRequest.field_n + " " + BitPacketBuffer.field_r + ") " + WeightedObjectCache.field_b;
         var1 = var6;
         if (qh.field_d > 0) {
           var1 = var6 + ":";
@@ -3219,10 +3219,10 @@ final class BattleUnit {
         var22 = 100.0;
         var10Lifetime1 = Math.sqrt(var18 * var18 + var20 * var20 + var22 * var22);
         var20 = var20 / var10Lifetime1;
-        var24.field_o = od.field_c[this.field_b.field_g].field_l;
+        var24.field_o = EquipmentCatalog.field_c[this.field_b.field_g].field_l;
         var18 = var18 / var10Lifetime1;
         var22 = var22 / var10Lifetime1;
-        var24.field_s = od.field_c[this.field_b.field_g].field_c;
+        var24.field_s = EquipmentCatalog.field_c[this.field_b.field_g].field_c;
         var25.field_x = this.field_E;
         var25.field_c = this.field_F;
         var25.field_i = var14 * (var8 * var18 + (var22 * var3 + var5 * var20));
@@ -3314,7 +3314,7 @@ final class BattleUnit {
             this.field_T = 0;
           }
         }
-        if (od.field_c[this.field_nb.field_g].field_g[2] > 0 &&
+        if (EquipmentCatalog.field_c[this.field_nb.field_g].field_g[2] > 0 &&
           this.field_jb > this.getWeaponActionCost(false) / 2 &&
           this.field_ab == 0) {
           this.field_ab = 1;
@@ -3713,17 +3713,17 @@ final class BattleUnit {
                 -1 == this.tile.field_v) && (this.tile.field_c != null)) {
                 this.tile = this.tile.field_c;
                 this.field_E = this.tile.field_r;
-                eg.field_p = this.field_E;
+                AchievementUpdateRequest.field_p = this.field_E;
                 if (var6 != 0) {
                   this.tile = this.tile.field_C;
                   this.field_E = this.tile.field_r;
-                  eg.field_p = this.field_E;
+                  AchievementUpdateRequest.field_p = this.field_E;
                 }
               }
             } else {
               this.tile = this.tile.field_C;
               this.field_E = this.tile.field_r;
-              eg.field_p = this.field_E;
+              AchievementUpdateRequest.field_p = this.field_E;
             }
             var5 = this.field_E * 48;
             if (this.tile.field_C != null &&
@@ -3764,13 +3764,13 @@ final class BattleUnit {
 
     final int getWeaponActionCost(boolean param0) {
         int var2;
-        if (od.field_c[this.field_nb.field_g].field_p == 0) {
-          var2 = od.field_c[this.field_nb.field_g].field_b[0];
+        if (EquipmentCatalog.field_c[this.field_nb.field_g].field_p == 0) {
+          var2 = EquipmentCatalog.field_c[this.field_nb.field_g].field_b[0];
           if (Terraphoenix.field_V != 0) {
-            var2 = od.field_c[this.field_nb.field_g].field_b[1];
+            var2 = EquipmentCatalog.field_c[this.field_nb.field_g].field_b[1];
           }
         } else {
-          var2 = od.field_c[this.field_nb.field_g].field_b[1];
+          var2 = EquipmentCatalog.field_c[this.field_nb.field_g].field_b[1];
         }
         if ((this.field_nb.field_g == 8 ||
           this.field_nb.field_g == 9) &&
@@ -3778,7 +3778,7 @@ final class BattleUnit {
           var2 = var2 * 2;
         }
         if (this.field_ab > 0) {
-          var2 = od.field_c[this.field_nb.field_g].field_b[2];
+          var2 = EquipmentCatalog.field_c[this.field_nb.field_g].field_b[2];
         }
         if (param0) {
           field_bb = (String) null;
@@ -3796,15 +3796,15 @@ final class BattleUnit {
     private final double computeWeaponAccuracy(boolean param0) {
         double var2 = 0.0;
         if (1 == this.field_B) {
-          var2 = (double)od.field_c[this.field_nb.field_g].field_g[0];
+          var2 = (double)EquipmentCatalog.field_c[this.field_nb.field_g].field_g[0];
         }
         if (this.field_B == 0) {
-          var2 = (double)od.field_c[this.field_nb.field_g].field_g[1];
+          var2 = (double)EquipmentCatalog.field_c[this.field_nb.field_g].field_g[1];
         }
         if (param0) {
           this.applyDamage((byte) 27, 16);
         }
-        if (od.field_c[this.field_nb.field_g].field_p == 2) {
+        if (EquipmentCatalog.field_c[this.field_nb.field_g].field_p == 2) {
           var2 = var2 + (double)this.field_ab;
         }
         if ((this.field_nb.field_g == 8 || this.field_nb.field_g == 9) &&

@@ -189,7 +189,7 @@ final class EquipmentInstance {
         if (!param0) {
           return -114;
         }
-        return od.field_c[this.field_g].field_o;
+        return EquipmentCatalog.field_c[this.field_g].field_o;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -342,7 +342,7 @@ final class EquipmentInstance {
     EquipmentInstance(int param0) {
         this.field_d = 8;
         this.field_g = param0;
-        this.field_c = od.field_c[param0].field_o;
+        this.field_c = EquipmentCatalog.field_c[param0].field_o;
         if (this.field_c == -1) {
           this.field_c = 1;
         }

@@ -18,7 +18,7 @@ final class qc {
         return ClientSharedState.field_b == null ? uk.field_c : true;
     }
 
-    final static void a(int[] param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
+    final static void blitScaledRgbSprite(int[] param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         int var11_int = 0;
         int var12 = 0;
         int incrementValue$1 = 0;
@@ -74,7 +74,7 @@ final class qc {
         }
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean passesPasswordRestrictions(byte param0, String param1, String param2) {
         RuntimeException var3 = null;
         String var4 = null;
         RuntimeException stackIn_29_0 = null;
@@ -98,7 +98,7 @@ final class qc {
           }
           if (param0 != 80) {
             var4 = (String) null;
-            qc.a((String) null, (Archive) null, (String) null, (byte) -43);
+            qc.formatArchiveLoadStatus((String) null, (Archive) null, (String) null, (byte) -43);
           }
           if (BufferedRandomAccessFile.a(param1, param2, false)) {
             return false;
@@ -130,7 +130,7 @@ final class qc {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearClientServiceStatics(int param0) {
         field_f = null;
         field_e = null;
         field_b = (byte[][]) null;
@@ -139,13 +139,13 @@ final class qc {
           field_d = null;
           return;
         }
-        eg var2 = (eg) null;
-        qc.writeAchievementUpdate(-108, (eg) null, (byte) -24);
+        AchievementUpdateRequest var2 = (AchievementUpdateRequest) null;
+        qc.writeAchievementUpdate(-108, (AchievementUpdateRequest) null, (byte) -24);
         field_a = null;
         field_d = null;
     }
 
-    final static void writeAchievementUpdate(int param0, eg param1, byte param2) {
+    final static void writeAchievementUpdate(int param0, AchievementUpdateRequest param1, byte param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -168,22 +168,22 @@ final class qc {
         }
     }
 
-    final static FrameTimer a(int param0) {
+    final static FrameTimer createFrameClock(int param0) {
         if (param0 != -1) {
           return (FrameTimer) null;
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void showLoginDialog(boolean param0, boolean param1, int param2) {
         String var4 = (String) null;
         sj.showLoginDialogWithIntGuard(param1, 68, param0, (String) null);
         if (param2 <= 104) {
-          qc.a(false, true, 19);
+          qc.showLoginDialog(false, true, 19);
         }
     }
 
-    final static String a(String param0, Archive param1, String param2, byte param3) {
+    final static String formatArchiveLoadStatus(String param0, Archive param1, String param2, byte param3) {
         RuntimeException var4 = null;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;

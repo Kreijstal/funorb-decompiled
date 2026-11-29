@@ -22,7 +22,7 @@ abstract class RasterBuffer {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        eg var11 = null;
+        AchievementUpdateRequest var11 = null;
         BitPacketBuffer var12 = null;
         ok var13 = null;
         int[] var14 = null;
@@ -49,7 +49,7 @@ abstract class RasterBuffer {
             }
             var15 = (ok) (FrameTimer.field_g.beginBackward(9272));
             if (var15 == null) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var15.field_l = var3;
@@ -59,20 +59,20 @@ abstract class RasterBuffer {
             return;
           }
           if (var2 == 1) {
-            var11 = (eg) (ic.field_s.beginBackward(9272));
+            var11 = (AchievementUpdateRequest) (ic.field_s.beginBackward(9272));
             if (var11 == null) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var11.unlink((byte) 12);
           } else {
             if (var2 != 2) {
               WidgetStyleLayer.reportClientError((Throwable) null, "A1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -87);
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
             } else {
               var13 = (ok) (FrameTimer.field_g.beginBackward(9272));
               if (var13 == null) {
-                WidgetContainer.g(param0 - 17531);
+                WidgetContainer.closeAccountConnection(param0 - 17531);
                 return;
               }
               var13.field_l = ClientSharedState.createAchievementStateWords(3922);

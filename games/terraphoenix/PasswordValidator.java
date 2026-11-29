@@ -13,7 +13,7 @@ final class PasswordValidator extends TextFieldValidator {
     static String field_u;
     static int[] field_m;
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5, int[] param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedTriangle(int param0, int param1, int param2, byte param3, int param4, int param5, int[] param6, int param7, int param8) {
         RuntimeException stackIn_78_0 = null;
         StringBuilder stackIn_78_1 = null;
         String stackIn_79_2 = null;
@@ -219,7 +219,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static java.awt.Frame a(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_26_0 = null;
         Object stackIn_37_0 = null;
@@ -313,7 +313,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = FullscreenNoticeType.field_d;
             return stackIn_3_0;
           }
-          if (!qc.a((byte) 80, var4, var3)) {
+          if (!qc.passesPasswordRestrictions((byte) 80, var4, var3)) {
             stackIn_7_0 = FullscreenNoticeType.field_d;
             return stackIn_7_0;
           }
@@ -337,7 +337,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, NineSliceFrame param1, int param2, int param3) {
+    final static void configureNoticePanelFrame(int param0, NineSliceFrame param1, int param2, int param3) {
         try {
           FullscreenFocusCanvas.field_a = param1;
           LoginCredentials.field_e = param0;
@@ -441,7 +441,7 @@ final class PasswordValidator extends TextFieldValidator {
         try {
           if (param1 != -1) {
             var8 = (NineSliceFrame) null;
-            PasswordValidator.a(-49, (NineSliceFrame) null, -94, 122);
+            PasswordValidator.configureNoticePanelFrame(-49, (NineSliceFrame) null, -94, 122);
           }
           var9 = this.field_s.text.toLowerCase();
           var4 = param0.toLowerCase();

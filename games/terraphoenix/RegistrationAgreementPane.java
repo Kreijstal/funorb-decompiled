@@ -24,8 +24,8 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var4 = new DefaultTextWidgetRenderer(WeightedObjectCache.field_e, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedObjectCache.field_e.field_s, -1, 2147483647, true);
           this.field_F = new RichTextWidget(var7, var4);
           this.field_F.field_x = "";
-          this.field_F.setHotspotTooltip(0, ig.field_b, (byte) 126);
-          this.field_F.setHotspotTooltip(1, ig.field_b, (byte) 25);
+          this.field_F.setHotspotTooltip(0, AccountConnectionState.field_b, (byte) 126);
+          this.field_F.setHotspotTooltip(1, AccountConnectionState.field_b, (byte) 25);
           this.field_F.field_r = (WidgetEventListener) (this);
           this.field_F.width = -40 + this.width;
           this.field_F.setTextBounds(var3, -96, 26, -40 + this.width);
@@ -93,12 +93,12 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    final static eg queueAndSendAchievementUpdate(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
+    final static AchievementUpdateRequest queueAndSendAchievementUpdate(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
         if (param7 != 43) {
           Sprite var9 = (Sprite) null;
           RegistrationAgreementPane.a(-72, 87, (byte) 30, (Sprite) null, -31, 97);
         }
-        eg var8 = new eg(param3, param6, param1, param4, param2, param5);
+        AchievementUpdateRequest var8 = new AchievementUpdateRequest(param3, param6, param1, param4, param2, param5);
         ic.field_s.addFirst(var8, -16611);
         qc.writeAchievementUpdate(param0, var8, (byte) -7);
         return var8;

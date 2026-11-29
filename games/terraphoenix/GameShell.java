@@ -123,7 +123,7 @@ abstract class GameShell extends GameApplet {
         if (q.field_Gb) {
           return -1;
         }
-        int var2 = GameLoginFlow.pollGameLogin(true, 29398, AgeValidator.a(false), pb.getActiveAccountName((byte) -47), this.field_o, this.field_r);
+        int var2 = GameLoginFlow.pollGameLogin(true, 29398, AgeValidator.getLoginPasswordText(false), pb.getActiveAccountName((byte) -47), this.field_o, this.field_r);
         if (var2 == -1) {
           return -1;
         }
@@ -202,9 +202,9 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = BattleProjectile.pollAccountCreation(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), SquadEquipmentScreen.getAccountFormName(3), pb.getActiveAccountName((byte) -47));
+            var5Lifetime1 = BattleProjectile.pollAccountCreation(this.field_o, AgeValidator.getLoginPasswordText(false), LoginMethodCode.isAccountCreationOptionEnabled(-125), 3, ab.b(-27737), SquadEquipmentScreen.getAccountFormName(3), pb.getActiveAccountName((byte) -47));
             if (var5Lifetime1 != -1) {
-              bi.a(var5Lifetime1, AsyncUrlDownload.field_d, RasterBuffer.field_a, -14);
+              bi.handleAccountCreationResult(var5Lifetime1, AsyncUrlDownload.field_d, RasterBuffer.field_a, -14);
               RasterBuffer.field_a = null;
               AsyncUrlDownload.field_d = null;
             }
@@ -218,7 +218,7 @@ abstract class GameShell extends GameApplet {
             if (param1) {
               q.field_Gb = false;
             } else {
-              var5Lifetime2 = GameLoginFlow.pollGameLogin(false, 29398, AgeValidator.a(false), pb.getActiveAccountName((byte) -47), this.field_o, this.field_r);
+              var5Lifetime2 = GameLoginFlow.pollGameLogin(false, 29398, AgeValidator.getLoginPasswordText(false), pb.getActiveAccountName((byte) -47), this.field_o, this.field_r);
               if (var5Lifetime2 != -1) {
                 if (0 == var5Lifetime2) {
                   pf.field_c = SpriteState.field_y;
@@ -345,7 +345,7 @@ abstract class GameShell extends GameApplet {
             !(var3 >= ResearchScreen.getDialogTop((byte) -5)) &&
             !(var3 >= GameLoginFlow.getDialogBottom(-127))) {
             this.field_q = false;
-            WidgetContainer.g(-17464);
+            WidgetContainer.closeAccountConnection(-17464);
             UiWidget.c((byte) 127);
             DequeCursor.showLoginResult(2, DisplayNameSelectionPanel.field_F, false);
             ByteStorage.a((byte) -107);
@@ -475,7 +475,7 @@ abstract class GameShell extends GameApplet {
             stackIn_106_2 = !(ea.field_j);
             sj.showLoginDialogWithIntGuard(stackIn_103_0, stackIn_105_1, stackIn_106_2, i.field_d);
           }
-          if (od.field_a) {
+          if (EquipmentCatalog.field_a) {
             NineSliceFrame.a(-128);
           }
           if (kj.field_b == null) {
@@ -500,7 +500,7 @@ abstract class GameShell extends GameApplet {
         if (LoginPanel.field_H == 11) {
           if (bi.field_b != null && (!bi.field_b.ensureIndexLoaded(0) ||
             !bi.field_b.tryLoadAllGroups((byte) -128))) {
-            DualLinkNode.a(qc.a(qb.field_e, bi.field_b, ProgressMessageDialog.field_hb, (byte) 123), (byte) 66, 0.0f);
+            DualLinkNode.a(qc.formatArchiveLoadStatus(qb.field_e, bi.field_b, ProgressMessageDialog.field_hb, (byte) 123), (byte) 66, 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -612,12 +612,12 @@ abstract class GameShell extends GameApplet {
                                 return;
                               }
                               WidgetStyleLayer.reportClientError((Throwable) null, "MGS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -87);
-                              WidgetContainer.g(-17464);
+                              WidgetContainer.closeAccountConnection(-17464);
                               return;
                             }
                             stackIn_32_0 = (12 == var2);
                             var4 = NineSliceFrame.decodeChatMessagePacket(stackIn_32_0, 0);
-                            od.a(var4, (byte) -97);
+                            EquipmentCatalog.a(var4, (byte) -97);
                           } else {
                             Terraphoenix.readLocalDisplayNamePacket(320);
                           }
@@ -642,7 +642,7 @@ abstract class GameShell extends GameApplet {
           return;
         }
         WidgetStyleLayer.reportClientError((Throwable) null, "MGS2: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -109);
-        WidgetContainer.g(-17464);
+        WidgetContainer.closeAccountConnection(-17464);
     }
 
     private final void enableDefaultPacketHandlers(byte param0, boolean param1) {
@@ -703,7 +703,7 @@ abstract class GameShell extends GameApplet {
             if (param0 >= -39) {
               return;
             }
-            od.field_a = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
+            EquipmentCatalog.field_a = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
             this.startApplet(param2, 50, 32, this.field_B, param4, param3, param1);
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -782,7 +782,7 @@ abstract class GameShell extends GameApplet {
         if (param0 != -20858) {
           return;
         }
-        if (wf.a(31996)) {
+        if (ReflectionCheckRequest.isMainUiReady(31996)) {
           discarded$1 = this.processAccountUiActions(null != ClientSharedState.field_b ? true : false, false, -65);
         } else {
           if (10 <= LoginPanel.field_H) {

@@ -80,19 +80,19 @@ final class ValidationStatusWidget extends RichTextWidget {
             MidiNoteMask.field_p = IntrusiveNodeHashTable.loadNamedSprite("signup_text", "benefits", sj.field_f, -1);
             ArmorSelection.field_d = IntrusiveNodeHashTable.loadNamedSprite("menu_text", "benefits", sj.field_f, -1);
             IntrusiveNode.field_f = IntrusiveNodeHashTable.loadNamedSprite("button_frame", "benefits", sj.field_f, -1);
-            ig.field_a = IntrusiveNodeHashTable.loadNamedSprite("arrow", "benefits", sj.field_f, -1);
+            AccountConnectionState.field_a = IntrusiveNodeHashTable.loadNamedSprite("arrow", "benefits", sj.field_f, -1);
             Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "large_font"));
             ClientScreenState.field_m = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "small_font"));
             var27 = SoftwareRasterizer.field_i;
             var2 = SoftwareRasterizer.field_k;
             var3 = SoftwareRasterizer.field_j;
             SoftwareRasterizer.saveClip(rb.field_a);
-            var11 = new Sprite(4 + ig.field_a.field_r, 4 + ig.field_a.field_t);
+            var11 = new Sprite(4 + AccountConnectionState.field_a.field_r, 4 + AccountConnectionState.field_a.field_t);
             var11.bindAsRenderTarget();
-            ig.field_a.drawGrayModulated(2, 2, me.field_k);
+            AccountConnectionState.field_a.drawGrayModulated(2, 2, me.field_k);
             wa.a(var11, 0, var11.field_t, 93, 1, 0, 2, var11.field_r);
-            ig.field_a = var11;
-            ve.field_a = ig.field_a.copyMirroredHorizontally();
+            AccountConnectionState.field_a = var11;
+            ve.field_a = AccountConnectionState.field_a.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
             var6 = var12.field_r / 2;
             var12.bindAsRenderTarget();
@@ -284,23 +284,23 @@ final class ValidationStatusWidget extends RichTextWidget {
             stackIn_66_2 = (ProgressMessageDialog.field_ob.field_h == 1);
             NanoFrameTimer.drawBenefitsButtonFrameWithIntGuard(stackIn_65_0, stackIn_65_1, stackIn_66_2, DirectByteStorage.field_j);
           }
-          if (null != ig.field_a) {
-            var1_int = 357 - ig.field_a.field_u / 2;
-            ig.field_a.draw(-ig.field_a.field_q + 269, var1_int);
+          if (null != AccountConnectionState.field_a) {
+            var1_int = 357 - AccountConnectionState.field_a.field_u / 2;
+            AccountConnectionState.field_a.draw(-AccountConnectionState.field_a.field_q + 269, var1_int);
             ve.field_a.draw(586, var1_int);
             if (var1_int < MouseWheelInput.field_b &&
-              MouseWheelInput.field_b < var1_int + ig.field_a.field_t) {
+              MouseWheelInput.field_b < var1_int + AccountConnectionState.field_a.field_t) {
               var2Lifetime5 = (40 * MessageKeys.a(2, ClientException.field_e << 4) >> 16) + 40;
               if (0 < var2Lifetime5) {
-                if (DisplayMode.field_j > -ig.field_a.field_r + 269 &&
+                if (DisplayMode.field_j > -AccountConnectionState.field_a.field_r + 269 &&
                   DisplayMode.field_j < 269) {
-                  ig.field_a.drawAdditive(-1 + (-ig.field_a.field_q + 269), var1_int - 1, var2Lifetime5);
-                  ig.field_a.drawAdditive(269 - ig.field_a.field_q + 1, -1 + var1_int, var2Lifetime5);
-                  ig.field_a.drawAdditive(268 - ig.field_a.field_q, var1_int + 1, var2Lifetime5);
-                  ig.field_a.drawAdditive(1 + (269 - ig.field_a.field_q), var1_int + 1, var2Lifetime5);
+                  AccountConnectionState.field_a.drawAdditive(-1 + (-AccountConnectionState.field_a.field_q + 269), var1_int - 1, var2Lifetime5);
+                  AccountConnectionState.field_a.drawAdditive(269 - AccountConnectionState.field_a.field_q + 1, -1 + var1_int, var2Lifetime5);
+                  AccountConnectionState.field_a.drawAdditive(268 - AccountConnectionState.field_a.field_q, var1_int + 1, var2Lifetime5);
+                  AccountConnectionState.field_a.drawAdditive(1 + (269 - AccountConnectionState.field_a.field_q), var1_int + 1, var2Lifetime5);
                 } else {
                   if (DisplayMode.field_j > 586) {
-                    if (DisplayMode.field_j >= ig.field_a.field_r + 586) {
+                    if (DisplayMode.field_j >= AccountConnectionState.field_a.field_r + 586) {
                       mh.drawBenefitsScreenshotPreview((byte) -85);
                       wg.field_l[vi.field_q].draw(269, 340);
                       return;
@@ -403,7 +403,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var5 = this.field_V;
           }
         } else {
-          var5 = eg.field_k;
+          var5 = AchievementUpdateRequest.field_k;
         }
         if (!var5.equals(this.text)) {
           this.text = var5;

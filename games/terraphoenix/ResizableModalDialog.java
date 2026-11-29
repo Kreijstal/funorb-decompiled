@@ -59,7 +59,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         var5 = Terraphoenix.field_V;
         try {
           ArchiveProvider.field_d = ArchiveProvider.field_d + 65536;
-          while (65536 <= li.a(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
+          while (65536 <= li.multiplyFixed16(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
             ClientException.field_e = ClientException.field_e + 1;
             ArchiveProvider.field_d = ArchiveProvider.field_d - ByteStorage.field_e;
           }
@@ -109,20 +109,20 @@ abstract class ResizableModalDialog extends ModalDialog {
               ve.field_c = true;
             }
           }
-          if (ig.field_a != null) {
-            var3 = 357 - ig.field_a.field_u / 2;
+          if (AccountConnectionState.field_a != null) {
+            var3 = 357 - AccountConnectionState.field_a.field_u / 2;
             var4 = 0;
             if (DiskArchiveRequest.field_I != 0 &&
               lm.field_c > var3 &&
-              lm.field_c < var3 + ig.field_a.field_t) {
-              if (-ig.field_a.field_r + 269 < mm.field_c &&
+              lm.field_c < var3 + AccountConnectionState.field_a.field_t) {
+              if (-AccountConnectionState.field_a.field_r + 269 < mm.field_c &&
                 mm.field_c < 269) {
                 var4 = 1;
                 ve.field_c = false;
                 vi.field_p = ByteStorage.field_f;
               }
               if (586 < mm.field_c &&
-                ig.field_a.field_r + 586 > mm.field_c) {
+                AccountConnectionState.field_a.field_r + 586 > mm.field_c) {
                 ve.field_c = true;
                 vi.field_p = ByteStorage.field_f;
                 var4 = 1;
@@ -131,13 +131,13 @@ abstract class ResizableModalDialog extends ModalDialog {
             if (var4 == 0 &&
               ByteStorage.field_c < vi.field_p &&
               MouseWheelInput.field_b > var3 &&
-              ig.field_a.field_t + var3 > MouseWheelInput.field_b) {
-              if (DisplayMode.field_j > 269 - ig.field_a.field_r &&
+              AccountConnectionState.field_a.field_t + var3 > MouseWheelInput.field_b) {
+              if (DisplayMode.field_j > 269 - AccountConnectionState.field_a.field_r &&
                 269 > DisplayMode.field_j) {
                 vi.field_p = ByteStorage.field_c;
               }
               if (586 < DisplayMode.field_j &&
-                DisplayMode.field_j < ig.field_a.field_r + 586) {
+                DisplayMode.field_j < AccountConnectionState.field_a.field_r + 586) {
                 vi.field_p = ByteStorage.field_c;
               }
             }
@@ -497,7 +497,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         var5 = Terraphoenix.field_V;
         try {
           ArchiveProvider.field_d = ArchiveProvider.field_d + 65536;
-          while (65536 <= li.a(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
+          while (65536 <= li.multiplyFixed16(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
             ClientException.field_e = ClientException.field_e + 1;
             ArchiveProvider.field_d = ArchiveProvider.field_d - ByteStorage.field_e;
           }
@@ -547,20 +547,20 @@ abstract class ResizableModalDialog extends ModalDialog {
               ve.field_c = true;
             }
           }
-          if (ig.field_a != null) {
-            var3 = 357 - ig.field_a.field_u / 2;
+          if (AccountConnectionState.field_a != null) {
+            var3 = 357 - AccountConnectionState.field_a.field_u / 2;
             var4 = 0;
             if (DiskArchiveRequest.field_I != 0 &&
               lm.field_c > var3 &&
-              lm.field_c < var3 + ig.field_a.field_t) {
-              if (-ig.field_a.field_r + 269 < mm.field_c &&
+              lm.field_c < var3 + AccountConnectionState.field_a.field_t) {
+              if (-AccountConnectionState.field_a.field_r + 269 < mm.field_c &&
                 mm.field_c < 269) {
                 var4 = 1;
                 ve.field_c = false;
                 vi.field_p = ByteStorage.field_f;
               }
               if (586 < mm.field_c &&
-                ig.field_a.field_r + 586 > mm.field_c) {
+                AccountConnectionState.field_a.field_r + 586 > mm.field_c) {
                 ve.field_c = true;
                 vi.field_p = ByteStorage.field_f;
                 var4 = 1;
@@ -569,13 +569,13 @@ abstract class ResizableModalDialog extends ModalDialog {
             if (var4 == 0 &&
               ByteStorage.field_c < vi.field_p &&
               MouseWheelInput.field_b > var3 &&
-              ig.field_a.field_t + var3 > MouseWheelInput.field_b) {
-              if (DisplayMode.field_j > 269 - ig.field_a.field_r &&
+              AccountConnectionState.field_a.field_t + var3 > MouseWheelInput.field_b) {
+              if (DisplayMode.field_j > 269 - AccountConnectionState.field_a.field_r &&
                 269 > DisplayMode.field_j) {
                 vi.field_p = ByteStorage.field_c;
               }
               if (586 < DisplayMode.field_j &&
-                DisplayMode.field_j < ig.field_a.field_r + 586) {
+                DisplayMode.field_j < AccountConnectionState.field_a.field_r + 586) {
                 vi.field_p = ByteStorage.field_c;
               }
             }

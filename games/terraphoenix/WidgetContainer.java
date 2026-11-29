@@ -141,13 +141,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void g(int param0) {
+    final static void closeAccountConnection(int param0) {
         if (param0 != -17464) {
           field_z = (SecondaryNodeHashTable) null;
         }
-        if (null != ig.field_e) {
-          ig.field_e.close((byte) -126);
-          ig.field_e = null;
+        if (null != AccountConnectionState.field_e) {
+          AccountConnectionState.field_e.close((byte) -126);
+          AccountConnectionState.field_e = null;
         }
     }
 
@@ -336,7 +336,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
+    final static boolean containsPoint(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
         boolean stackIn_8_0 = false;
         if (param3 != 76) {
           field_A = (String) null;
@@ -348,7 +348,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     final static boolean isAsciiDigit(byte param0, char param1) {
         boolean stackIn_6_0 = false;
         if (param0 != 41) {
-          WidgetContainer.a(92, 99, -125);
+          WidgetContainer.scheduleOfflineLoginPanel(92, 99, -125);
         }
         stackIn_6_0 = (param1 >= 48) && (57 >= param1);
         return stackIn_6_0;
@@ -367,7 +367,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void scheduleOfflineLoginPanel(int param0, int param1, int param2) {
         ClientScreenState.field_i = 15;
         GameLoginFlow.field_a = param2;
         LoginCredentials.field_g = param0;

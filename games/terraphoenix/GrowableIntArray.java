@@ -475,7 +475,7 @@ final class GrowableIntArray {
             var5.field_x = dc.readPackedShortArray(param0 ^ -19153, var5.field_x, 16, param1);
           }
           if (DiskArchiveRequest.a(param1, (byte) 98)) {
-            var5.field_f = ig.readPackedByteArray(16, 125, param1, var5.field_f);
+            var5.field_f = AccountConnectionState.readPackedByteArray(16, 125, param1, var5.field_f);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_f.length; var7++) {
               if ((255 & var5.field_f[var7]) > var6) {

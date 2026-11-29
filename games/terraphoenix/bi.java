@@ -7,7 +7,7 @@ final class bi {
     static String field_a;
     static Archive field_d;
 
-    final static oa a(int param0, String param1) {
+    final static oa validateEmailAddress(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -31,7 +31,7 @@ final class bi {
             }
             if (param0 != -29456) {
               var6 = (java.awt.Component) null;
-              bi.a(-98, -86, 70, (java.awt.Component) null);
+              bi.createComponentRasterBuffer(-98, -86, 70, (java.awt.Component) null);
             }
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(1 + var2_int);
@@ -58,7 +58,7 @@ final class bi {
         }
     }
 
-    final static void a(int param0, String param1, String[] param2, int param3) {
+    final static void handleAccountCreationResult(int param0, String param1, String[] param2, int param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         java.awt.Component var6 = null;
@@ -74,7 +74,7 @@ final class bi {
         try {
           if (param3 != -14) {
             var6 = (java.awt.Component) null;
-            bi.a(-13, 13, 17, (java.awt.Component) null);
+            bi.createComponentRasterBuffer(-13, 13, 17, (java.awt.Component) null);
           }
           IsaacCipher.field_f = DequeCursor.field_b;
           if (param0 != 255) {
@@ -90,7 +90,7 @@ final class bi {
             return;
           }
           stackIn_6_0 = param3 ^ -10;
-          stackIn_7_1 = !(wf.field_q >= 13);
+          stackIn_7_1 = !(ReflectionCheckRequest.field_q >= 13);
           MidiPcmStream.field_Q = AccountNameAvailabilityValidator.createAccountSuccessResult(stackIn_6_0, stackIn_7_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -127,7 +127,7 @@ final class bi {
         field_a = null;
     }
 
-    final static RasterBuffer a(int param0, int param1, int param2, java.awt.Component param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, int param1, int param2, java.awt.Component param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;

@@ -17,7 +17,7 @@ final class ProgressDialog extends ResizableModalDialog {
           NetworkArchiveRequest.field_D = param3;
           VerticalScrollbar.field_Hb = param1;
           int var4_int = -26 / ((32 - param2) / 55);
-          ta.a(TooltipTheme.field_x, param0, 10);
+          ta.showAccountLoginDialog(TooltipTheme.field_x, param0, 10);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "na.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

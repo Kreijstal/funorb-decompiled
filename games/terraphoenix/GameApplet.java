@@ -247,7 +247,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (RasterBuffer.a((CharSequence) ((Object) var4), true) &&
-                        !(10 <= ta.a((CharSequence) ((Object) var4), 121))) {
+                        !(10 <= ta.parseDecimalInt((CharSequence) ((Object) var4), 121))) {
                         this.showErrorPage("wrongjava", true);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -305,9 +305,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 oa.recordMaximumHeapMegabytes((byte) -119);
                 this.recreateGameCanvas(0);
-                DequeCursor.field_f = bi.a(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
+                DequeCursor.field_f = bi.createComponentRasterBuffer(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
                 this.initializeClient(-120);
-                ea.field_k = qc.a(-1);
+                ea.field_k = qc.createFrameClock(-1);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (DisplayNameSelectionPanel.field_M != 0L) {

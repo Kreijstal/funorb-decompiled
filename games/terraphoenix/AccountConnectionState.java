@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ig {
+final class AccountConnectionState {
     static Sprite field_a;
     static String field_c;
     static String field_b;
@@ -141,7 +141,7 @@ final class ig {
           try {
             if (param1 != 12) {
               var3 = (BitPacketBuffer) null;
-              ig.readLogoMaterials(47, (BitPacketBuffer) null);
+              AccountConnectionState.readLogoMaterials(47, (BitPacketBuffer) null);
             }
             JavaScriptBridge.callWithArguments(dg.a(false), "resizing", new Object[]{new Integer(param0)}, 10056);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -172,7 +172,7 @@ final class ig {
         try {
           if (param1 != 0) {
             var6 = (BitPacketBuffer) null;
-            ig.readLogoMaterials(-76, (BitPacketBuffer) null);
+            AccountConnectionState.readLogoMaterials(-76, (BitPacketBuffer) null);
           }
           var4_int = param0.getGroupIdByName(-1, param3);
           var5 = param0.getFileIdByName(-104, var4_int, param2);

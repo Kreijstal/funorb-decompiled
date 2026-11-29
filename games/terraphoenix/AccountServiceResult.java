@@ -144,12 +144,12 @@ final class AccountServiceResult {
             ai.field_i.field_h >= 0) {
             var3 = ViewportSizingController.field_l[ai.field_i.field_h];
             if (var3 == 2) {
-              wf.c(25501);
+              ReflectionCheckRequest.resetMenuAndDialogState(25501);
               decompiledFrameRemainder0 = false;
             }
             else {
               if (var3 == 5) {
-                wf.c(25501);
+                ReflectionCheckRequest.resetMenuAndDialogState(25501);
                 decompiledFrameRemainder0 = false;
               }
               else {
@@ -168,7 +168,7 @@ final class AccountServiceResult {
           }
           if ((decompiledFrameRemainder0) && (var2 != 0 &&
             pe.field_e != 2)) {
-            wf.c(25501);
+            ReflectionCheckRequest.resetMenuAndDialogState(25501);
           }
           if (var3 == 0 &&
             pe.field_e == 2) {

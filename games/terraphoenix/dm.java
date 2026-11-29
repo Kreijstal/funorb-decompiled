@@ -10,7 +10,7 @@ final class dm {
     static long field_c;
     static String field_e;
 
-    public static void a(boolean param0) {
+    public static void clearSharedAccountAndGlyphStatics(boolean param0) {
         field_e = null;
         if (!param0) {
           field_a = null;
@@ -18,13 +18,13 @@ final class dm {
           field_b = null;
           return;
         }
-        dm.a((byte) -25);
+        dm.markAppletStarted((byte) -25);
         field_a = null;
         field_d = null;
         field_b = null;
     }
 
-    final static q a(byte param0, String param1) {
+    final static q findPrimaryContactByName(byte param0, String param1) {
         String var2 = null;
         q var3 = null;
         String var4 = null;
@@ -43,7 +43,7 @@ final class dm {
         try {
           if (param0 != -85) {
             var6 = (String) null;
-            dm.a((byte) 0, (String) null);
+            dm.findPrimaryContactByName((byte) 0, (String) null);
           }
           if (ai.field_f == null) {
             stackIn_5_0 = null;
@@ -82,9 +82,9 @@ final class dm {
         }
     }
 
-    final static void a(byte param0) {
+    final static void markAppletStarted(byte param0) {
         if (param0 >= -32) {
-          dm.a((byte) 65);
+          dm.markAppletStarted((byte) 65);
           ByteStorage.setAppletStartupMarker(dg.a(false), (byte) -110);
           return;
         }

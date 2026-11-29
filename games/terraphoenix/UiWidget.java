@@ -297,7 +297,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(-31);
           }
           ab.field_k = EquipmentInstance.field_f;
-          RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+          RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
         if (RichTextWidget.field_P == 0) {
@@ -329,19 +329,19 @@ class UiWidget extends IntrusiveNode {
                   }
                 }
                 ab.field_k = EquipmentInstance.field_f;
-                RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+                RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
                 return param0;
               }
             }
           }
           if (EquipmentInstance.field_f != 0) {
             ab.field_k = EquipmentInstance.field_f;
-            RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+            RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
           if (0 == ab.field_k) {
             ab.field_k = EquipmentInstance.field_f;
-            RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+            RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
           this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
@@ -358,7 +358,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(-31);
           }
           ab.field_k = EquipmentInstance.field_f;
-          RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+          RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
         if (var5 != 0) {
@@ -375,12 +375,12 @@ class UiWidget extends IntrusiveNode {
           }
           if (EquipmentInstance.field_f != 0) {
             ab.field_k = EquipmentInstance.field_f;
-            RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+            RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
           if (0 == ab.field_k) {
             ab.field_k = EquipmentInstance.field_f;
-            RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+            RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
           this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
@@ -396,7 +396,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(-31);
           }
           ab.field_k = EquipmentInstance.field_f;
-          RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+          RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
         if (DiskArchiveRequest.field_I != 0 &&
@@ -407,12 +407,12 @@ class UiWidget extends IntrusiveNode {
         }
         if (EquipmentInstance.field_f != 0) {
           ab.field_k = EquipmentInstance.field_f;
-          RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+          RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
         if (0 == ab.field_k) {
           ab.field_k = EquipmentInstance.field_f;
-          RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+          RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
         this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
@@ -429,7 +429,7 @@ class UiWidget extends IntrusiveNode {
           this.blur(-31);
         }
         ab.field_k = EquipmentInstance.field_f;
-        RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
+        RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
         return param0;
     }
 

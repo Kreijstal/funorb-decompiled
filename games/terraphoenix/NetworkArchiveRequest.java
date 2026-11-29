@@ -8,7 +8,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     static int[] field_E;
     int field_F;
 
-    final static LoginCredentials a(long param0, boolean param1, int param2, String param3, String param4) {
+    final static LoginCredentials createLoginCredentials(long param0, boolean param1, int param2, String param3, String param4) {
         RuntimeException var6 = null;
         AlternateNumericNameCredentials stackIn_6_0 = null;
         TextNameCredentials stackIn_8_0 = null;
@@ -56,19 +56,19 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearCredentialSupportStatics(int param0) {
         if (param0 == 30937) {
           field_D = null;
           field_E = null;
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        NetworkArchiveRequest.a(-94, (CharSequence) null);
+        NetworkArchiveRequest.normalizeAsciiAccountIdentifier(-94, (CharSequence) null);
         field_D = null;
         field_E = null;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAsciiAccountIdentifier(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;

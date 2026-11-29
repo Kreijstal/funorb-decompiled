@@ -5,14 +5,14 @@ final class ta {
     static String field_b;
     static String field_a;
 
-    final static void a(String param0, boolean param1, int param2) {
+    final static void showAccountLoginDialog(String param0, boolean param1, int param2) {
         try {
           DefaultTextWidgetRenderer.field_k = true;
           ok.field_h = param1 ? true : false;
           LoginCredentials.field_b = new ProgressMessageDialog(AlphaWidgetContainer.field_I, StrongCacheEntry.field_x, param0, ArchiveSourceManager.field_b, ok.field_h);
           if (param2 != 10) {
             CharSequence var4 = (CharSequence) null;
-            ta.a((CharSequence) null, 126);
+            ta.parseDecimalInt((CharSequence) null, 126);
           }
           AlphaWidgetContainer.field_I.showDialog((UiWidget) (LoginCredentials.field_b), (byte) -1);
         } catch (RuntimeException runtimeException) {
@@ -70,7 +70,7 @@ final class ta {
         }
     }
 
-    final static int a(CharSequence param0, int param1) {
+    final static int parseDecimalInt(CharSequence param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_1_0 = 0;

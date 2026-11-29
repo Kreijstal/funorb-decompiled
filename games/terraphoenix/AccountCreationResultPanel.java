@@ -92,7 +92,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   var4 = ValidatedTextField.field_ab;
                   this.field_xb = true;
                 } else {
-                  dm.a((byte) -119);
+                  dm.markAppletStarted((byte) -119);
                   var4 = ValidatedTextField.field_ab;
                   this.field_xb = true;
                 }
@@ -151,7 +151,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(InteractiveWidget param0, int param1, int param2, int param3, int param4) {
         if (this.field_xb) {
-          qc.a(false, true, 123);
+          qc.showLoginDialog(false, true, 123);
           return;
         }
         try {

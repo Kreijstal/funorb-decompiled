@@ -68,7 +68,7 @@ final class bb {
               var6 = bb.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
               var7 = -(var6 >> 1) + HighscoreQuery.field_r;
               var4 = var4 + FullscreenStatusDialog.field_ab;
-              if (WidgetContainer.a(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (dc.field_b << 1) + lm.field_d)) {
+              if (WidgetContainer.containsPoint(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (dc.field_b << 1) + lm.field_d)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }

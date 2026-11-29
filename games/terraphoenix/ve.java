@@ -90,9 +90,9 @@ final class ve {
     }
 
     final static void a(int param0, int param1) {
-        wf.field_l = (59 & param1) >> 4;
-        if (2 < wf.field_l) {
-          wf.field_l = 2;
+        ReflectionCheckRequest.field_l = (59 & param1) >> 4;
+        if (2 < ReflectionCheckRequest.field_l) {
+          ReflectionCheckRequest.field_l = 2;
         }
         TextFieldValidator.field_e = 3 & param1 >> 2;
         if (!(param0 >= TextFieldValidator.field_e)) {

@@ -32,7 +32,7 @@ final class lk {
         AccountNameAvailabilityValidator.e((byte) 113);
     }
 
-    final static String c(int param0) {
+    final static String getLoginPrefillIdentifier(int param0) {
         String var1 = null;
         String var1Lifetime1;
         if (param0 <= -30) {
@@ -64,7 +64,7 @@ final class lk {
 
     final static void d(int param0) {
         if (param0 < 79) {
-          lk.c(-88);
+          lk.getLoginPrefillIdentifier(-88);
         }
     }
 

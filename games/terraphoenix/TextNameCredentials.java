@@ -13,7 +13,7 @@ final class TextNameCredentials extends LoginCredentials {
         }
     }
 
-    final cm getLoginMethod(int param0) {
+    final LoginMethodCode getLoginMethod(int param0) {
         if (param0 != 0) {
           field_h = (Archive) null;
           return rj.field_a;

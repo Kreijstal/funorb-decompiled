@@ -120,14 +120,14 @@ final class SquadMemberProfile {
     final int recalculateEquipmentLoad(byte param0) {
         int var2 = 0;
         if (this.field_b != null) {
-          var2 = var2 + od.field_c[this.field_b.field_g].field_s;
+          var2 = var2 + EquipmentCatalog.field_c[this.field_b.field_g].field_s;
         }
         if (this.field_A != null) {
-          var2 = var2 + od.field_c[this.field_A.field_g].field_s;
+          var2 = var2 + EquipmentCatalog.field_c[this.field_A.field_g].field_s;
         }
         int var3 = -15 / ((param0 + 30) / 42);
         if (this.field_i != null) {
-          var2 = var2 + this.field_i.field_d * od.field_c[this.field_i.field_g].field_s;
+          var2 = var2 + this.field_i.field_d * EquipmentCatalog.field_c[this.field_i.field_g].field_s;
         }
         if (null != this.field_m) {
           var2 = var2 + sj.field_a[this.field_m.field_f].field_f;
@@ -160,11 +160,11 @@ final class SquadMemberProfile {
           }
           if (null != this.field_b) {
             this.field_b.field_d = 8;
-            this.field_b.field_c = od.field_c[this.field_b.field_g].field_o;
+            this.field_b.field_c = EquipmentCatalog.field_c[this.field_b.field_g].field_o;
           }
           if (this.field_A != null) {
             this.field_A.field_d = 8;
-            this.field_A.field_c = od.field_c[this.field_A.field_g].field_o;
+            this.field_A.field_c = EquipmentCatalog.field_c[this.field_A.field_g].field_o;
           }
           if (null != this.field_i &&
             this.field_i.field_d < 2) {

@@ -21,20 +21,20 @@ final class IntHashTable {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (null != ig.field_e && (param0 < 0 ||
-            od.field_g == mh.field_a)) {
+          if (null != AccountConnectionState.field_e && (param0 < 0 ||
+            EquipmentCatalog.field_g == mh.field_a)) {
             if (TextFieldValidator.field_l.position == 0 &&
               BrowserCookieSupport.correctedCurrentTimeMillis(1000) > (10000L + bl.field_h)) {
               TextFieldValidator.field_l.writeCipheredByte(-17410, param0);
             }
             if (TextFieldValidator.field_l.position > 0) {
               try {
-                ig.field_e.enqueueWrite(TextFieldValidator.field_l.position, 0, (byte) -97, TextFieldValidator.field_l.payload);
+                AccountConnectionState.field_e.enqueueWrite(TextFieldValidator.field_l.position, 0, (byte) -97, TextFieldValidator.field_l.payload);
                 bl.field_h = BrowserCookieSupport.correctedCurrentTimeMillis(param1 ^ 1000);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                WidgetContainer.g(-17464);
+                WidgetContainer.closeAccountConnection(-17464);
               }
               TextFieldValidator.field_l.position = 0;
             }

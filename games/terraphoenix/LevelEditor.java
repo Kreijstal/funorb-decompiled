@@ -363,7 +363,7 @@ final class LevelEditor {
         LabeledWidgetContainer.field_R = 256;
         String var2 = PasswordValidator.field_n[this.field_c] + ".lev";
         byte[] var3 = this.map.encodeMapTiles(true);
-        ImageProducerRasterBuffer.field_k[wf.a(var2, true)] = var3;
+        ImageProducerRasterBuffer.field_k[ReflectionCheckRequest.findLevelResourceIndex(var2, true)] = var3;
         fg.field_c = "MAP SAVED";
         LabeledWidgetContainer.field_R = 256;
         if (param0 != -13859) {

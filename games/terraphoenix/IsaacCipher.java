@@ -230,20 +230,20 @@ final class IsaacCipher {
           var10 = var8;
           var3 = var10.readUnsignedByte(-16384);
           var10.beginBitAccess(-1694261224);
-          WeightedObjectCache.field_l = ig.readLogoMaterials(-25831, var10);
-          cm.field_b = new StartupMesh[var3];
+          WeightedObjectCache.field_l = AccountConnectionState.readLogoMaterials(-25831, var10);
+          LoginMethodCode.field_b = new StartupMesh[var3];
           DualLinkNode.field_j = new int[var3][];
           if (param0 != -28664) {
             return;
           }
           for (var4 = 0; var3 > var4; var4++) {
-            cm.field_b[var4] = GrowableIntArray.decodeLogoMesh(11043, var8);
+            LoginMethodCode.field_b[var4] = GrowableIntArray.decodeLogoMesh(11043, var8);
           }
           var10.endBitAccess(8);
           var9 = 0;
           var4Lifetime1 = var9;
           while (var9 < var3) {
-            var5 = cm.field_b[var9];
+            var5 = LoginMethodCode.field_b[var9];
             var5.scaleMeshVertices(true, 6, 6, 1, 6);
             var5.ensureMeshBounds((byte) 41);
             var6 = new int[]{var5.field_K + var5.field_r >> 1, var5.field_a + var5.field_M >> 1, var5.field_t + var5.field_v >> 1};

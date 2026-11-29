@@ -273,7 +273,7 @@ final class HighscoreQuery extends IntrusiveNode {
           return;
         }
         try {
-          qc.a(true, true, 106);
+          qc.showLoginDialog(true, true, 106);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "nd.E(" + param0 + ')');
         }
@@ -311,7 +311,7 @@ final class HighscoreQuery extends IntrusiveNode {
           if (LoginCredentials.field_b != null) {
             LoginCredentials.field_b.closeDialog((byte) -126);
           }
-          var1 = lk.c(-62);
+          var1 = lk.getLoginPrefillIdentifier(-62);
           QuickChatPhrase.field_s = new LoginPanel(var1, (String) null, true, false, false);
           var2 = -47 % ((-58 - param0) / 40);
           AlphaWidgetContainer.field_I.showDialog((UiWidget) (bj.field_f), (byte) -1);

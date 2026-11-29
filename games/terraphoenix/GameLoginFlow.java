@@ -31,7 +31,7 @@ final class GameLoginFlow {
             ClientSharedState.field_b = MouseWheelInput.a(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
           } else {
             ClientSharedState.field_b = ab.field_b.enterFullscreen(0);
-            ig.notifyBrowserOfWindowResize(2, 12);
+            AccountConnectionState.notifyBrowserOfWindowResize(2, 12);
           }
           if (null != ClientSharedState.field_b) {
             NameSuggestionsPanel.attachCanvasInputListeners((byte) -114, ClientSharedState.field_b);
@@ -80,15 +80,15 @@ final class GameLoginFlow {
           int var8Lifetime1;
           var9 = Terraphoenix.field_V;
           try {
-            if (ig.field_e == null &&
-              !AgeValidator.a(param0, (byte) 117)) {
+            if (AccountConnectionState.field_e == null &&
+              !AgeValidator.pollAccountSocketConnection(param0, (byte) 117)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
             if (va.field_e == mh.field_a) {
               if (param0) {
                 var10 = (String) null;
-                NameSuggestionsPanel.field_K = NetworkArchiveRequest.a(SpriteState.field_y, false, -95, param2, (String) null);
+                NameSuggestionsPanel.field_K = NetworkArchiveRequest.createLoginCredentials(SpriteState.field_y, false, -95, param2, (String) null);
               } else {
                 NameSuggestionsPanel.field_K = ji.a(-1, param3, false, param2);
               }
@@ -135,7 +135,7 @@ final class GameLoginFlow {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  WidgetContainer.g(-17464);
+                  WidgetContainer.closeAccountConnection(-17464);
                   RichTextWidget.field_Q = false;
                   stackIn_32_0 = var6_intLifetime1;
                   return stackIn_32_0;
@@ -147,7 +147,7 @@ final class GameLoginFlow {
               }
             }
             if (WidgetContainer.field_B == mh.field_a &&
-              cm.b((byte) -61)) {
+              LoginMethodCode.pollLengthPrefixedGamePacket((byte) -61)) {
               SpriteState.field_y = LevelEditor.field_j.readLong((byte) 78);
               mm.field_e = LevelEditor.field_j.readUnsignedByte(-16384);
               LevelEditor.field_j.readUnsignedByte(param1 ^ -19754);
@@ -179,7 +179,7 @@ final class GameLoginFlow {
               var11 = (CharSequence) ((Object) kj.field_f);
               IntrusiveDeque.field_e = StripedProgressWidget.a((byte) 2, var11);
               MouseInputHandler.field_b = LevelEditor.field_j.readUnsignedByte(-16384);
-              mh.field_a = od.field_g;
+              mh.field_a = EquipmentCatalog.field_g;
               if (NameSuggestionsPanel.field_K.getLoginMethod(0) != rj.field_a) {
                 if (NameSuggestionsPanel.field_K.getLoginMethod(param1 ^ 29398) == StatefulWidgetStyle.field_s) {
                   GameShell.field_u.rememberLoginMethod(dg.a(false), (byte) 117);
@@ -219,8 +219,8 @@ final class GameLoginFlow {
               return stackIn_76_0;
             }
             if (vf.field_c == mh.field_a &&
-              cm.b((byte) -39)) {
-              WidgetContainer.g(-17464);
+              LoginMethodCode.pollLengthPrefixedGamePacket((byte) -39)) {
+              WidgetContainer.closeAccountConnection(-17464);
               if (WeightedObjectCache.field_b == 7 &&
                 !RichTextWidget.field_Q) {
                 RichTextWidget.field_Q = true;
@@ -235,7 +235,7 @@ final class GameLoginFlow {
               stackIn_85_0 = WeightedObjectCache.field_b;
               return stackIn_85_0;
             }
-            if (null == ig.field_e) {
+            if (null == AccountConnectionState.field_e) {
               if (RichTextWidget.field_Q) {
                 if (30000L >= IterableNodeHashTable.getGameConnectionElapsedMillis(1)) {
                   AsyncUrlDownload.field_d = RegistrationAgreementPane.field_I;

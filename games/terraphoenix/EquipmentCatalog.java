@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od {
-    static ba[] field_h;
+final class EquipmentCatalog {
+    static HighscorePlayerEntry[] field_h;
     static EquipmentDefinition[] field_c;
     static String field_b;
     static IndexedSprite field_e;
@@ -16,9 +16,9 @@ final class od {
         boolean stackIn_6_0 = false;
         if (param0 != 255) {
           var2 = (dc) null;
-          od.a((dc) null, (byte) -95);
+          EquipmentCatalog.a((dc) null, (byte) -95);
         }
-        stackIn_6_0 = (ig.field_e != null) && (mh.field_a.a(true));
+        stackIn_6_0 = (AccountConnectionState.field_e != null) && (mh.field_a.a(true));
         return stackIn_6_0;
     }
 
@@ -76,7 +76,7 @@ final class od {
         field_g = null;
         field_h = null;
         if (param0 != 21) {
-          od.b(-64);
+          EquipmentCatalog.b(-64);
         }
         field_c = null;
     }
@@ -85,9 +85,9 @@ final class od {
         int var0 = 0;
         field_c = new EquipmentDefinition[21];
         field_b = "Waiting for music";
-        field_h = new ba[255];
+        field_h = new HighscorePlayerEntry[255];
         for (var0 = 0; field_h.length > var0; var0++) {
-          field_h[var0] = new ba();
+          field_h[var0] = new HighscorePlayerEntry();
         }
         field_f = "Start the mission";
         field_g = new o();

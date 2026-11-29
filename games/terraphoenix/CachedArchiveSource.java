@@ -39,7 +39,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return var4;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setNoticeCenter(int param0, int param1, int param2) {
         HighscoreQuery.field_r = param0;
         DiskArchiveRequest.field_E = param2;
         if (param1 != 21361) {
@@ -110,7 +110,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static int a(String param0, gd param1, gd param2, boolean param3, int param4, byte param5, int param6) {
+    final static int pollAccountRegistrationRequest(String param0, gd param1, gd param2, boolean param3, int param4, byte param5, int param6) {
         int var12 = 0;
         int stackIn_8_0 = 0;
         PacketBuffer stackIn_21_0 = null;
@@ -151,8 +151,8 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           var14 = param2.a(119);
           var8 = param1.a(param5 ^ 25);
-          if (null == ig.field_e &&
-            !AgeValidator.a(false, (byte) 109)) {
+          if (null == AccountConnectionState.field_e &&
+            !AgeValidator.pollAccountSocketConnection(false, (byte) 109)) {
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
@@ -193,7 +193,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               nc.field_c.writePrefixedString(var14, -33);
               nc.field_c.writePrefixedString(var8, -101);
               var15 = (CharSequence) ((Object) param0);
-              nc.field_c.writePrefixedString(NetworkArchiveRequest.a(-31621, var15), -34);
+              nc.field_c.writePrefixedString(NetworkArchiveRequest.normalizeAsciiAccountIdentifier(-31621, var15), -34);
               nc.field_c.writeShort(-1564407352, param4);
               nc.field_c.writeByte(param6, -115);
               nc.field_c.writeByte(var9, -90);
@@ -223,7 +223,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (var9Lifetime1 == 248) {
                 ByteStorage.setAppletStartupMarker(dg.a(false), (byte) 95);
                 AsyncUrlDownload.field_d = kj.field_e;
-                WidgetContainer.g(-17464);
+                WidgetContainer.closeAccountConnection(-17464);
                 RichTextWidget.field_Q = false;
                 stackIn_36_0 = var9Lifetime1;
                 return stackIn_36_0;
@@ -249,7 +249,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 for (var12 = 0; var12 < var11; var12++) {
                   RasterBuffer.field_a[var12] = LevelEditor.field_j.readPrefixedString((byte) 46);
                 }
-                WidgetContainer.g(-17464);
+                WidgetContainer.closeAccountConnection(-17464);
                 RichTextWidget.field_Q = false;
                 stackIn_51_0 = 100 + var11;
                 return stackIn_51_0;
@@ -257,7 +257,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
           }
           if (BufferedSocket.field_d == mh.field_a &&
-            cm.b((byte) -98)) {
+            LoginMethodCode.pollLengthPrefixedGamePacket((byte) -98)) {
             if (WeightedObjectCache.field_b != 255) {
               AsyncUrlDownload.field_d = LevelEditor.field_j.readString(-1);
             } else {
@@ -266,12 +266,12 @@ final class CachedArchiveSource extends ArchiveProvider {
                 MissionResult.writeAppletSettingsCookie(var9_ref_String, (byte) 3, dg.a(false));
               }
             }
-            WidgetContainer.g(param5 ^ -17496);
+            WidgetContainer.closeAccountConnection(param5 ^ -17496);
             RichTextWidget.field_Q = false;
             stackIn_60_0 = WeightedObjectCache.field_b;
             return stackIn_60_0;
           }
-          if (ig.field_e == null) {
+          if (AccountConnectionState.field_e == null) {
             if (RichTextWidget.field_Q) {
               if (30000L < IterableNodeHashTable.getGameConnectionElapsedMillis(1)) {
                 AsyncUrlDownload.field_d = WeightedObjectCache.field_f;

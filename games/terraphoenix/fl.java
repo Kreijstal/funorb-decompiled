@@ -91,7 +91,7 @@ final class fl {
           pe.field_a = DequeCursor.field_b;
           if (param3 == 255) {
             stackIn_10_0 = 4;
-            stackIn_11_1 = !(wf.field_q >= 13);
+            stackIn_11_1 = !(ReflectionCheckRequest.field_q >= 13);
             ArchiveNetworkClient.field_c = AccountNameAvailabilityValidator.createAccountSuccessResult(stackIn_10_0, stackIn_11_1);
             var6 = (String[]) null;
             GameApplet.publishAccountNameSuggestions(-32202, (String[]) null);

@@ -34,7 +34,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static boolean f(byte param0) {
+    final static boolean isAlternateAccountNameMode(byte param0) {
         if (param0 == 105) {
           return pe.field_a == SectorCacheStore.field_d ? true : false;
         }
@@ -53,7 +53,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return null;
     }
 
-    final static q a(byte param0, String param1) {
+    final static q findSecondaryContactByName(byte param0, String param1) {
         String var2 = null;
         q var3 = null;
         String var4 = null;

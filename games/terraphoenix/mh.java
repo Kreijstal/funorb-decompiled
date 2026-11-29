@@ -59,7 +59,7 @@ final class mh {
           if (!bk.isOfflineInterfaceActive(-25704)) {
             RegistrationAgreementPane.queueAndSendAchievementUpdate(4, -ge.field_e + oe.field_c, EquipmentInstance.field_e, param1, ArchiveIndex.field_e, AsyncUrlDownload.field_a, param2, (byte) 43);
           } else {
-            u.field_c.addFirst(new eg(param1, param2, -ge.field_e + oe.field_c, ArchiveIndex.field_e, EquipmentInstance.field_e, AsyncUrlDownload.field_a), -16611);
+            u.field_c.addFirst(new AchievementUpdateRequest(param1, param2, -ge.field_e + oe.field_c, ArchiveIndex.field_e, EquipmentInstance.field_e, AsyncUrlDownload.field_a), -16611);
           }
         }
     }

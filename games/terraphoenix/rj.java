@@ -3,7 +3,7 @@
  */
 final class rj {
     static String field_c;
-    static cm field_a;
+    static LoginMethodCode field_a;
     static String field_e;
     static String field_d;
     static String field_b;
@@ -41,7 +41,7 @@ final class rj {
         int var7 = 0;
         var7 = Terraphoenix.field_V;
         try {
-          if (od.field_g != mh.field_a) {
+          if (EquipmentCatalog.field_g != mh.field_a) {
             return false;
           }
           var2_long = BrowserCookieSupport.correctedCurrentTimeMillis(param0 ^ -1491051318);
@@ -56,15 +56,15 @@ final class rj {
               for (var5_int = 0; var5_int < qh.field_d; var5_int++) {
                 LevelEditor.field_j.payload[var5_int] = var4_ref_ra.field_k[var5_int];
               }
-              WeightedCacheEntry.field_r = wf.field_n;
-              wf.field_n = BitPacketBuffer.field_r;
+              WeightedCacheEntry.field_r = ReflectionCheckRequest.field_n;
+              ReflectionCheckRequest.field_n = BitPacketBuffer.field_r;
               BitPacketBuffer.field_r = WeightedObjectCache.field_b;
               WeightedObjectCache.field_b = var4_ref_ra.field_n;
               return true;
             }
           }
           if (param0 != -1491050718) {
-            field_a = (cm) null;
+            field_a = (LoginMethodCode) null;
           }
           while (true) {
             if (fg.field_d < 0) {
@@ -76,12 +76,12 @@ final class rj {
               LevelEditor.field_j.position = 0;
               qh.field_d = param1[fg.field_d];
             }
-            if (!cm.b((byte) -43)) {
+            if (!LoginMethodCode.pollLengthPrefixedGamePacket((byte) -43)) {
               return false;
             }
             if (GameApplet.field_d == 0) {
-              WeightedCacheEntry.field_r = wf.field_n;
-              wf.field_n = BitPacketBuffer.field_r;
+              WeightedCacheEntry.field_r = ReflectionCheckRequest.field_n;
+              ReflectionCheckRequest.field_n = BitPacketBuffer.field_r;
               BitPacketBuffer.field_r = WeightedObjectCache.field_b;
               WeightedObjectCache.field_b = fg.field_d;
               fg.field_d = -1;
@@ -143,7 +143,7 @@ final class rj {
           if (0 == var2) {
             var4 = (me) (SquadMemberProfile.field_r.beginBackward(9272));
             if (var4 == null) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var5 = qh.field_d - var10.position;
@@ -171,14 +171,14 @@ final class rj {
               break;
             }
             if (var5_ref_vi == null) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var5_ref_vi.unlink((byte) 12);
             return;
           }
           WidgetStyleLayer.reportClientError((Throwable) null, "LR1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 67);
-          WidgetContainer.g(-17464);
+          WidgetContainer.closeAccountConnection(-17464);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -207,7 +207,7 @@ final class rj {
         field_c = "Exit debriefing without saving";
         field_e = "Continue";
         field_d = "Saved games can be continued from the main menu.<br>  You can only have one saved game.";
-        field_a = new cm(3);
+        field_a = new LoginMethodCode(3);
         field_f = "No route";
         field_b = "    Stairs";
     }

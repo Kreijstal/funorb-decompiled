@@ -236,7 +236,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               return stackIn_18_0;
             }
           }
-          stackIn_21_0 = wf.a(param1 - 46, var3[var3.length - 1]);
+          stackIn_21_0 = ReflectionCheckRequest.rejectNumericEmailDomainLabel(param1 - 46, var3[var3.length - 1]);
           return stackIn_21_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -41,18 +41,18 @@ final class uk {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                WidgetContainer.g(-17464);
+                WidgetContainer.closeAccountConnection(-17464);
                 return;
               }
             }
             if (decompiledFrameRemainder0) {
               WidgetStyleLayer.reportClientError((Throwable) null, "A1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 117);
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
             }
           } else {
             var3_ref_jh = (jh) (qc.field_a.beginBackward(9272));
             if (var3_ref_jh == null) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var4_int = var8.readUnsignedByte(-16384);
@@ -67,7 +67,7 @@ final class uk {
             }
             var8.position = var8.position + 4;
             if (!var8.verifyCrc32(0)) {
-              WidgetContainer.g(-17464);
+              WidgetContainer.closeAccountConnection(-17464);
               return;
             }
             var3_ref_jh.field_i = true;

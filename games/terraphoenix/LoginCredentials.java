@@ -27,10 +27,10 @@ abstract class LoginCredentials {
     final static void a(boolean param0, byte param1) {
         if (param1 != -126) {
           field_e = 80;
-          qc.a(param0, false, 115);
+          qc.showLoginDialog(param0, false, 115);
           return;
         }
-        qc.a(param0, false, 115);
+        qc.showLoginDialog(param0, false, 115);
     }
 
     final static void openOfflineLoginPanelAtStage(int param0) {
@@ -44,7 +44,7 @@ abstract class LoginCredentials {
 
     abstract void writeCredentials(byte param0, PacketBuffer param1);
 
-    abstract cm getLoginMethod(int param0);
+    abstract LoginMethodCode getLoginMethod(int param0);
 
     public static void clearLoginCredentialStatics(int param0) {
         field_a = null;

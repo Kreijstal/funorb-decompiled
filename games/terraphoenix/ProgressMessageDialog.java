@@ -7,7 +7,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     private boolean field_mb;
     private StripedProgressWidget field_kb;
     static String field_hb;
-    static cm field_nb;
+    static LoginMethodCode field_nb;
     private boolean field_qb;
     private boolean field_jb;
     static boolean field_gb;
@@ -181,7 +181,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final static boolean o(int param0) {
         if (param0 != 10) {
-          field_nb = (cm) null;
+          field_nb = (LoginMethodCode) null;
           if (null == RegistrationAgreementPane.field_J) {
             return false;
           }
@@ -253,7 +253,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     }
 
     static {
-        field_nb = new cm(0);
+        field_nb = new LoginMethodCode(0);
         field_ib = null;
         field_pb = "Connection restored.";
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg extends IntrusiveNode {
+final class AchievementUpdateRequest extends IntrusiveNode {
     static String field_n;
     static int field_p;
     int field_m;
@@ -21,7 +21,7 @@ final class eg extends IntrusiveNode {
         }
     }
 
-    eg(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementUpdateRequest(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_m = param3;
         this.field_j = param5;
         this.field_o = param0;

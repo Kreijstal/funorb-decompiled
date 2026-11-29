@@ -92,7 +92,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(eg param0, int param1, byte param2) {
+    final static void a(AchievementUpdateRequest param0, int param1, byte param2) {
         if (param2 <= 50) {
           return;
         }
@@ -137,8 +137,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_m = null;
         field_s = null;
         if (param0 != 0) {
-          eg var2 = (eg) null;
-          ConfirmedEmailAvailabilityValidator.a((eg) null, -9, (byte) -50);
+          AchievementUpdateRequest var2 = (AchievementUpdateRequest) null;
+          ConfirmedEmailAvailabilityValidator.a((AchievementUpdateRequest) null, -9, (byte) -50);
         }
     }
 

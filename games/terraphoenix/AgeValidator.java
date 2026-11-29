@@ -12,7 +12,7 @@ final class AgeValidator extends TextFieldValidator {
     static int[] field_s;
     static IndexedSprite field_p;
 
-    final static String a(boolean param0) {
+    final static String getLoginPasswordText(boolean param0) {
         if (IsaacCipher.field_f == SectorCacheStore.field_d) {
           return GuestPlayConfirmationForm.field_H;
         }
@@ -41,7 +41,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = ta.a(var5, 121);
+          var3_int = ta.parseDecimalInt(var5, 121);
           if (var3_int > param1 &&
             var3_int <= 130) {
             return dg.field_c;
@@ -62,9 +62,9 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void allocateRankingRowBuffers(int param0, int param1, boolean param2) {
         if (param2) {
-          AgeValidator.a(false, (byte) -3);
+          AgeValidator.pollAccountSocketConnection(false, (byte) -3);
         }
         if (lk.field_a == null ||
           !(param0 <= lk.field_a.length)) {
@@ -290,9 +290,9 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void shutdownGameClient(boolean param0) {
         if (!param0) {
-          AgeValidator.a(-62, 72, true);
+          AgeValidator.allocateRankingRowBuffers(-62, 72, true);
           SquadMemberProfile.exitFullscreen((byte) 111);
           if (null != DisplayNameSelectionPanel.field_G) {
             MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 6);
@@ -300,13 +300,13 @@ final class AgeValidator extends TextFieldValidator {
           ab.a((byte) -128);
           ArchiveRequest.d((byte) 93);
           lf.closeArchiveAndCacheServices(param0);
-          if (od.b(255)) {
+          if (EquipmentCatalog.b(255)) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
             IntHashTable.a(0, 0);
-            WidgetContainer.g(-17464);
+            WidgetContainer.closeAccountConnection(-17464);
             return;
           }
-          WidgetContainer.g(-17464);
+          WidgetContainer.closeAccountConnection(-17464);
           return;
         }
         SquadMemberProfile.exitFullscreen((byte) 111);
@@ -316,16 +316,16 @@ final class AgeValidator extends TextFieldValidator {
         ab.a((byte) -128);
         ArchiveRequest.d((byte) 93);
         lf.closeArchiveAndCacheServices(param0);
-        if (!od.b(255)) {
-          WidgetContainer.g(-17464);
+        if (!EquipmentCatalog.b(255)) {
+          WidgetContainer.closeAccountConnection(-17464);
           return;
         }
         TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
         IntHashTable.a(0, 0);
-        WidgetContainer.g(-17464);
+        WidgetContainer.closeAccountConnection(-17464);
     }
 
-    final static boolean a(boolean param0, byte param1) {
+    final static boolean pollAccountSocketConnection(boolean param0, byte param1) {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;
@@ -337,7 +337,7 @@ final class AgeValidator extends TextFieldValidator {
             WidgetStyleLayer.field_k = SoundCache.field_g.requestDirectSocket(MidiNoteMask.field_i, wa.field_t, (byte) 60);
           }
           if (param1 <= 82) {
-            AgeValidator.a(false);
+            AgeValidator.getLoginPasswordText(false);
           }
           if (WidgetStyleLayer.field_k.status == 0) {
             return false;
@@ -346,17 +346,17 @@ final class AgeValidator extends TextFieldValidator {
           bl.field_h = dupTemp$1;
           dm.field_c = dupTemp$1;
           if (1 != WidgetStyleLayer.field_k.status) {
-            mh.field_a = ba.field_b;
+            mh.field_a = HighscorePlayerEntry.field_b;
           } else {
             try {
-              ig.field_e = new BufferedSocket((java.net.Socket) (WidgetStyleLayer.field_k.result), SoundCache.field_g);
+              AccountConnectionState.field_e = new BufferedSocket((java.net.Socket) (WidgetStyleLayer.field_k.result), SoundCache.field_g);
               TextFieldValidator.field_l.position = 0;
               var4 = LevelEditor.field_j;
               var5 = var4;
               mh.field_a = va.field_e;
               stackIn_12_0 = (!param0) ? -1 : -2;
               WeightedCacheEntry.field_r = stackIn_12_0;
-              wf.field_n = stackIn_12_0;
+              ReflectionCheckRequest.field_n = stackIn_12_0;
               BitPacketBuffer.field_r = stackIn_12_0;
               var5.position = 0;
               EditableTextField.writeClientVersionHeader(BattleProjectile.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, NumericNameCredentials.field_i);
@@ -364,7 +364,7 @@ final class AgeValidator extends TextFieldValidator {
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              mh.field_a = ba.field_b;
+              mh.field_a = HighscorePlayerEntry.field_b;
               WidgetStyleLayer.field_k = null;
               return true;
             }

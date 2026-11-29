@@ -135,11 +135,11 @@ final class gj {
                 p.field_a[var4_int].field_d.field_C != 0) {
                 sj.field_b = (p.field_a[var4_int].field_d.field_i - p.field_a[var4_int].field_d.field_gb) * 32;
                 lg.field_c = (p.field_a[var4_int].field_d.field_i + p.field_a[var4_int].field_d.field_gb) * 16;
-                eg.field_p = p.field_a[var4_int].field_d.field_R;
+                AchievementUpdateRequest.field_p = p.field_a[var4_int].field_d.field_R;
               } else {
                 sj.field_b = (-p.field_a[var4_int].field_d.field_H + p.field_a[var4_int].field_d.field_F) * 32;
                 lg.field_c = 16 * (p.field_a[var4_int].field_d.field_H + p.field_a[var4_int].field_d.field_F);
-                eg.field_p = p.field_a[var4_int].field_d.field_E;
+                AchievementUpdateRequest.field_p = p.field_a[var4_int].field_d.field_E;
               }
               MusicPatch.playIndexedSoundEffectWithIntGuard(69, 33);
               return true;
@@ -177,13 +177,13 @@ final class gj {
         try {
           pe.a(param3, param4, 48, param17);
           aj.a(param7, -19605, param5, param15, param12);
-          CachedArchiveSource.a(param8, param2 ^ 21361, param19);
+          CachedArchiveSource.setNoticeCenter(param8, param2 ^ 21361, param19);
           LoginPanel.a(param0, param1, param13, param9, -128, param11);
-          PasswordValidator.a(param10, param14, param16, -1);
+          PasswordValidator.configureNoticePanelFrame(param10, param14, param16, -1);
           if (param2 != 0) {
             return;
           }
-          Bzip2State.a(param6, param20, param18, (byte) -83);
+          Bzip2State.configureNoticeFontColors(param6, param20, param18, (byte) -83);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

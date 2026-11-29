@@ -32,7 +32,7 @@ final class AlternateNumericNameCredentials extends NumericNameCredentials {
         return null;
     }
 
-    final cm getLoginMethod(int param0) {
+    final LoginMethodCode getLoginMethod(int param0) {
         if (param0 != 0) {
           field_s = -100;
           return ProgressMessageDialog.field_nb;
