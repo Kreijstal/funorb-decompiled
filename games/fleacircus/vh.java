@@ -10,7 +10,7 @@ final class vh extends IntrusiveNode {
     static int field_l;
     static int[] field_i;
 
-    public static void d(int param0) {
+    public static void clearControlRequestStaticReferences(int param0) {
         if (param0 == -889323520) {
           field_j = (int[][]) null;
           field_k = null;
@@ -27,7 +27,7 @@ final class vh extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0) {
+    final static void resetArchiveConnectionFailureCounters(int param0) {
         BufferedSocket.field_k.field_c = param0;
         BufferedSocket.field_k.field_b = 0;
     }

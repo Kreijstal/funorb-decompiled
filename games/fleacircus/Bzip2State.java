@@ -63,7 +63,7 @@ final class Bzip2State {
         ArchiveSourceManager.field_e[oe.field_a] = param0;
         PcmResampler.field_c[oe.field_a] = param4;
         ReflectionCheckRequest.field_u[oe.field_a] = param2;
-        ok.field_s[oe.field_a] = 0;
+        FadingTooltip.field_s[oe.field_a] = 0;
         oe.field_a = oe.field_a + 1;
         if (param1 <= 122) {
           field_G = (String) null;
@@ -93,13 +93,13 @@ final class Bzip2State {
           return MusicPatchEnvelope.field_j;
         }
         if (!oa.field_l.tryLoadGroupByName("commonui", param0 + 1793)) {
-          return rg.field_q + " - " + oa.field_l.getGroupLoadPercentByName(param0 ^ 1851, "commonui") + "%";
+          return AlternateUsernameLoginCredentials.field_q + " - " + oa.field_l.getGroupLoadPercentByName(param0 ^ 1851, "commonui") + "%";
         }
-        if (!kc.field_d.ensureIndexLoaded((byte) -108)) {
+        if (!LoginCredentials.field_d.ensureIndexLoaded((byte) -108)) {
           return IterableNodeHashTable.field_h;
         }
-        if (!kc.field_d.tryLoadAllGroups(-75)) {
-          return ob.field_b + " - " + kc.field_d.getArchiveLoadPercent((byte) -43) + "%";
+        if (!LoginCredentials.field_d.tryLoadAllGroups(-75)) {
+          return ob.field_b + " - " + LoginCredentials.field_d.getArchiveLoadPercent((byte) -43) + "%";
         }
         return RichTextWidget.field_L;
     }

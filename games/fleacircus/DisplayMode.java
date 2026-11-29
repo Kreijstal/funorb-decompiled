@@ -37,7 +37,7 @@ final class DisplayMode {
         RuntimeException var3_ref = null;
         try {
           var4 = -38 % ((-19 - param0) / 39);
-          param2 = uj.replaceCharacter('_', param2, 1, "");
+          param2 = LoginCredentialType.replaceCharacter('_', param2, 1, "");
           var3 = rk.a(param1, 5);
           stackIn_5_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_5_0;

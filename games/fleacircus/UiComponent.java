@@ -167,7 +167,7 @@ class UiComponent extends IntrusiveNode {
           if (param3 >= -85) {
             return;
           }
-          var5_int = this.containsPointer(param0, param1, 0, WeightedLruCache.field_f, kc.field_b) ? 1 : 0;
+          var5_int = this.containsPointer(param0, param1, 0, WeightedLruCache.field_f, LoginCredentials.field_b) ? 1 : 0;
           stackIn_5_0 = (var5_int != 0) ? 0 : 1;
           if (this.field_x) {
             stackIn_8_1 = 0;
@@ -271,15 +271,15 @@ class UiComponent extends IntrusiveNode {
                     this.blur(-1);
                     if (var7 != 0) {
                       param2 = false;
-                      if (0 == kc.field_f &&
+                      if (0 == LoginCredentials.field_f &&
                         SpriteGeometry.field_u != 0) {
-                        this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
-                        var8 = wi.field_e;
+                        this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
+                        var8 = MenuControl.field_e;
                         if (var8 != null) {
                           if (var8.field_s instanceof WidgetDropListener) {
                             ((WidgetDropListener) (var8.field_s)).widgetDropped(var8, (DropTargetWidgetContainer) null, (byte) -46);
                           }
-                          wi.field_e = null;
+                          MenuControl.field_e = null;
                         }
                         if (ProxySocketConnector.field_r != 0) {
                           this.blur(-1);
@@ -290,22 +290,22 @@ class UiComponent extends IntrusiveNode {
                   }
                 }
               }
-              if (0 == kc.field_f &&
+              if (0 == LoginCredentials.field_f &&
                 SpriteGeometry.field_u != 0) {
-                this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
-                var9 = wi.field_e;
+                this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
+                var9 = MenuControl.field_e;
                 var6 = var9;
                 if (var9 != null) {
                   if (var9.field_s instanceof WidgetDropListener) {
                     ((WidgetDropListener) (var9.field_s)).widgetDropped(var9, (DropTargetWidgetContainer) null, (byte) -46);
                   }
-                  wi.field_e = null;
+                  MenuControl.field_e = null;
                 }
                 if (var7 != 0 &&
                   var5 != 0 &&
                   ProxySocketConnector.field_r != 0) {
                   this.blur(-1);
-                  SpriteGeometry.field_u = kc.field_f;
+                  SpriteGeometry.field_u = LoginCredentials.field_f;
                   if (param1 < 38) {
                     return false;
                   }
@@ -316,7 +316,7 @@ class UiComponent extends IntrusiveNode {
             }
           } else {
             if (var5 != 0) {
-              this.handleWheel(param0, this, kc.field_b, -31628, WeightedLruCache.field_f, param3, al.field_f);
+              this.handleWheel(param0, this, LoginCredentials.field_b, -31628, WeightedLruCache.field_f, param3, al.field_f);
               if (ProxySocketConnector.field_r != 0) {
                 if (this.pointerPressed(param0, true, ob.field_e, this, pb.field_d, ProxySocketConnector.field_r, param3)) {
                   param2 = false;
@@ -324,22 +324,22 @@ class UiComponent extends IntrusiveNode {
                   this.blur(-1);
                   if (var7 != 0) {
                     param2 = false;
-                    if (0 == kc.field_f &&
+                    if (0 == LoginCredentials.field_f &&
                       SpriteGeometry.field_u != 0) {
-                      this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
-                      var12 = wi.field_e;
+                      this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
+                      var12 = MenuControl.field_e;
                       var6 = var12;
                       if (var12 != null) {
                         if (var12.field_s instanceof WidgetDropListener) {
                           ((WidgetDropListener) (var12.field_s)).widgetDropped(var12, (DropTargetWidgetContainer) null, (byte) -46);
                         }
-                        wi.field_e = null;
+                        MenuControl.field_e = null;
                       }
                       if (ProxySocketConnector.field_r != 0) {
                         this.blur(-1);
                       }
                     }
-                    SpriteGeometry.field_u = kc.field_f;
+                    SpriteGeometry.field_u = LoginCredentials.field_f;
                     if (param1 < 38) {
                       return false;
                     }
@@ -348,8 +348,8 @@ class UiComponent extends IntrusiveNode {
                   }
                 }
               }
-              if (0 != kc.field_f) {
-                SpriteGeometry.field_u = kc.field_f;
+              if (0 != LoginCredentials.field_f) {
+                SpriteGeometry.field_u = LoginCredentials.field_f;
                 if (param1 < 38) {
                   return false;
                 }
@@ -357,27 +357,27 @@ class UiComponent extends IntrusiveNode {
                 return param2;
               }
               if (SpriteGeometry.field_u == 0) {
-                SpriteGeometry.field_u = kc.field_f;
+                SpriteGeometry.field_u = LoginCredentials.field_f;
                 if (param1 < 38) {
                   return false;
                 }
                 df.a(0, this.getTooltipText(4));
                 return param2;
               }
-              this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
-              var13 = wi.field_e;
+              this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
+              var13 = MenuControl.field_e;
               var6 = var13;
               if (var13 != null) {
                 if (var13.field_s instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var13.field_s)).widgetDropped(var13, (DropTargetWidgetContainer) null, (byte) -46);
                 }
-                wi.field_e = null;
+                MenuControl.field_e = null;
               }
               if (var7 != 0 &&
                 ProxySocketConnector.field_r != 0) {
                 this.blur(-1);
               }
-              SpriteGeometry.field_u = kc.field_f;
+              SpriteGeometry.field_u = LoginCredentials.field_f;
               if (param1 < 38) {
                 return false;
               }
@@ -390,28 +390,28 @@ class UiComponent extends IntrusiveNode {
               } else {
               }
             }
-            if (0 == kc.field_f) {
+            if (0 == LoginCredentials.field_f) {
               if (SpriteGeometry.field_u == 0) {
-                SpriteGeometry.field_u = kc.field_f;
+                SpriteGeometry.field_u = LoginCredentials.field_f;
                 if (param1 < 38) {
                   return false;
                 }
                 df.a(0, this.getTooltipText(4));
                 return param2;
               }
-              this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, kc.field_b, param0);
-              var11 = wi.field_e;
+              this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
+              var11 = MenuControl.field_e;
               if (var11 != null) {
                 if (var11.field_s instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var11.field_s)).widgetDropped(var11, (DropTargetWidgetContainer) null, (byte) -46);
                 }
-                wi.field_e = null;
+                MenuControl.field_e = null;
               }
               if (var7 != 0 &&
                 var5 != 0 &&
                 ProxySocketConnector.field_r != 0) {
                 this.blur(-1);
-                SpriteGeometry.field_u = kc.field_f;
+                SpriteGeometry.field_u = LoginCredentials.field_f;
                 if (param1 < 38) {
                   return false;
                 }
@@ -421,7 +421,7 @@ class UiComponent extends IntrusiveNode {
             }
           }
         }
-        SpriteGeometry.field_u = kc.field_f;
+        SpriteGeometry.field_u = LoginCredentials.field_f;
         if (param1 < 38) {
           return false;
         }

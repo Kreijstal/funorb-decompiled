@@ -36,17 +36,17 @@ final class lg {
           ak.field_f = param2;
         }
         if (!(lc.field_u >= param2)) {
-          ok.field_L = param2;
+          FadingTooltip.field_L = param2;
         }
         kk.field_b[DiskArchiveRequest.field_D] = param0;
         RankingRequest.field_q[DiskArchiveRequest.field_D] = param3;
         vh.field_i[DiskArchiveRequest.field_D] = param5;
         int var6 = param5 + param0 + param3;
         int var7 = var6 != 0 ? param0 * 1000 / var6 : 0;
-        uj.field_a[DiskArchiveRequest.field_D] = var7;
+        LoginCredentialType.field_a[DiskArchiveRequest.field_D] = var7;
         DiskArchiveRequest.field_D = DiskArchiveRequest.field_D + 1;
-        if (!(ok.field_L >= var7)) {
-          ok.field_L = var7;
+        if (!(FadingTooltip.field_L >= var7)) {
+          FadingTooltip.field_L = var7;
         }
         if (!(var7 >= ak.field_f)) {
           ak.field_f = var7;
@@ -80,7 +80,7 @@ final class lg {
           }
           if (null == param0.field_c) {
           }
-          ef.a(param0, (byte) -101);
+          UsernameLoginCredentials.appendBoundedChatHistory(param0, (byte) -101);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

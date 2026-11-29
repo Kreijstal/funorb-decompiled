@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uj {
+final class LoginCredentialType {
     private static int[] field_b;
     int field_c;
     static String field_f;
@@ -35,7 +35,7 @@ final class uj {
           }
           if (param0) {
             var7 = (CharSequence) null;
-            uj.encodeBase37AccountName((CharSequence) null, (byte) -55);
+            LoginCredentialType.encodeBase37AccountName((CharSequence) null, (byte) -55);
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;
@@ -146,7 +146,7 @@ final class uj {
         try {
           if (param1 >= -94) {
             var8 = (CharSequence) null;
-            uj.encodeBase37AccountName((CharSequence) null, (byte) -74);
+            LoginCredentialType.encodeBase37AccountName((CharSequence) null, (byte) -74);
           }
           var2_long = 0L;
           var4 = param0.length();
@@ -193,7 +193,7 @@ final class uj {
         }
     }
 
-    uj(int param0) {
+    LoginCredentialType(int param0) {
         this.field_c = param0;
     }
 
@@ -201,7 +201,7 @@ final class uj {
         field_d = null;
         field_a = null;
         if (param0 <= 124) {
-          uj.clearStaticReferences((byte) -12);
+          LoginCredentialType.clearStaticReferences((byte) -12);
         }
         field_f = null;
         field_b = null;

@@ -48,8 +48,8 @@ final class BoundedRandomAccessFile {
           if (param2 < 85) {
             return;
           }
-          if (null != ok.field_x) {
-            if (!ok.field_x.field_G) {
+          if (null != FadingTooltip.field_x) {
+            if (!FadingTooltip.field_x.field_G) {
               return;
             }
             var3_int = 1;
@@ -73,7 +73,7 @@ final class BoundedRandomAccessFile {
               if (ud.field_c) {
                 param0 = BufferedRandomAccessFile.field_e;
               }
-              ok.field_x.showResult((byte) -97, param1, param0);
+              FadingTooltip.field_x.showResult((byte) -97, param1, param0);
             }
             if (param1 != 256) {
               if (param1 == 10) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ef extends kc {
+class UsernameLoginCredentials extends LoginCredentials {
     private String field_k;
     static ed field_h;
     private long field_i;
@@ -9,9 +9,9 @@ class ef extends kc {
     static int field_l;
     static String field_j;
 
-    uj a(boolean param0) {
+    LoginCredentialType getCredentialType(boolean param0) {
         if (!param0) {
-          this.a(false);
+          this.getCredentialType(false);
         }
         return AccountServiceResult.field_i;
     }
@@ -37,7 +37,7 @@ class ef extends kc {
         return DialogMessagePane.field_K - MidiPcmStream.field_M;
     }
 
-    final static void a(sg param0, byte param1) {
+    final static void appendBoundedChatHistory(sg param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -104,7 +104,7 @@ class ef extends kc {
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentialPayload(PacketBuffer param0, byte param1) {
         try {
           int var3_int = -115 % ((-62 - param1) / 38);
           param0.writeLong(-110, this.field_i);
@@ -114,7 +114,7 @@ class ef extends kc {
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasFriendWithName(byte param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -123,7 +123,7 @@ class ef extends kc {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= 17) {
-            stackIn_6_0 = (null != rg.b((byte) 59, param1));
+            stackIn_6_0 = (null != AlternateUsernameLoginCredentials.findFriendByName((byte) 59, param1));
             return stackIn_6_0;
           }
           return true;
@@ -141,7 +141,7 @@ class ef extends kc {
         }
     }
 
-    ef(long param0, String param1) {
+    UsernameLoginCredentials(long param0, String param1) {
         try {
           this.field_i = param0;
           this.field_k = param1;

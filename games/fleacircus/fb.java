@@ -38,7 +38,7 @@ final class fb {
             stackIn_10_0 = 3;
             return stackIn_10_0;
           }
-          if (wi.field_f == StandardContentDialog.field_kb) {
+          if (MenuControl.field_f == StandardContentDialog.field_kb) {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
@@ -47,7 +47,7 @@ final class fb {
             return stackIn_18_0;
           }
           var1_intLifetime1 = -26 / ((75 - param0) / 48);
-          if (wi.field_f != WeightedCacheEntry.field_v) {
+          if (MenuControl.field_f != WeightedCacheEntry.field_v) {
             return -1;
           }
           stackIn_22_0 = 2;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk extends wi {
+final class rk extends MenuControl {
     static ak field_w;
     private IndexedSprite field_r;
     int field_z;
@@ -37,14 +37,14 @@ final class rk extends wi {
           this.field_c = false;
           return;
         }
-        if (!this.a((byte) 122)) {
+        if (!this.containsPointer((byte) 122)) {
           return;
         }
         if (!this.field_c &&
-          kc.field_f == 1) {
+          LoginCredentials.field_f == 1) {
           this.field_t = !this.field_t ? true : false;
         }
-        this.field_c = kc.field_f == 1 ? true : false;
+        this.field_c = LoginCredentials.field_f == 1 ? true : false;
     }
 
     final void b(byte param0) {

@@ -47,34 +47,34 @@ final class l {
           var16 = new PacketBuffer(param0);
           var17 = var16;
           var17.position = param0.length - 2;
-          ef.field_l = var17.readUnsignedShort((byte) -68);
+          UsernameLoginCredentials.field_l = var17.readUnsignedShort((byte) -68);
           if (param1 != -91) {
             return;
           }
-          vg.field_I = new int[ef.field_l];
-          NetworkGameClient.field_t = new byte[ef.field_l][];
-          DebouncedFieldValidator.field_i = new boolean[ef.field_l];
-          of.field_d = new byte[ef.field_l][];
-          NameSuggestionsPanel.field_H = new int[ef.field_l];
-          ob.field_a = new int[ef.field_l];
-          b.field_b = new int[ef.field_l];
-          var17.position = -(ef.field_l * 8) + (-7 + param0.length);
+          vg.field_I = new int[UsernameLoginCredentials.field_l];
+          NetworkGameClient.field_t = new byte[UsernameLoginCredentials.field_l][];
+          DebouncedFieldValidator.field_i = new boolean[UsernameLoginCredentials.field_l];
+          of.field_d = new byte[UsernameLoginCredentials.field_l][];
+          NameSuggestionsPanel.field_H = new int[UsernameLoginCredentials.field_l];
+          ob.field_a = new int[UsernameLoginCredentials.field_l];
+          b.field_b = new int[UsernameLoginCredentials.field_l];
+          var17.position = -(UsernameLoginCredentials.field_l * 8) + (-7 + param0.length);
           DefaultTextWidgetRenderer.field_e = var17.readUnsignedShort((byte) 75);
           ArchiveSourceManager.field_k = var17.readUnsignedShort((byte) -49);
           var3 = 1 + (255 & var17.readUnsignedByte(false));
-          for (var4 = 0; ef.field_l > var4; var4++) {
+          for (var4 = 0; UsernameLoginCredentials.field_l > var4; var4++) {
             vg.field_I[var4] = var16.readUnsignedShort((byte) 62);
           }
-          for (var4Lifetime1 = 0; ef.field_l > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; UsernameLoginCredentials.field_l > var4Lifetime1; var4Lifetime1++) {
             b.field_b[var4Lifetime1] = var17.readUnsignedShort((byte) -124);
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < ef.field_l; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < UsernameLoginCredentials.field_l; var4Lifetime2++) {
             NameSuggestionsPanel.field_H[var4Lifetime2] = var17.readUnsignedShort((byte) 106);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < ef.field_l; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < UsernameLoginCredentials.field_l; var4Lifetime3++) {
             ob.field_a[var4Lifetime3] = var17.readUnsignedShort((byte) -74);
           }
-          var17.position = -(ef.field_l * 8) + param0.length - (7 + (-1 + var3) * 3);
+          var17.position = -(UsernameLoginCredentials.field_l * 8) + param0.length - (7 + (-1 + var3) * 3);
           MouseInputHandler.field_d = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             MouseInputHandler.field_d[var4Lifetime4] = var17.readUnsignedMedium(true);
@@ -83,7 +83,7 @@ final class l {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; ef.field_l > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; UsernameLoginCredentials.field_l > var4Lifetime5; var4Lifetime5++) {
             var5 = NameSuggestionsPanel.field_H[var4Lifetime5];
             var6 = ob.field_a[var4Lifetime5];
             var7 = var6 * var5;
@@ -171,8 +171,8 @@ final class l {
     }
 
     final static void a(int param0) {
-        if (ok.field_x != null) {
-          ok.field_x.closeDialog(param0 - 22645);
+        if (FadingTooltip.field_x != null) {
+          FadingTooltip.field_x.closeDialog(param0 - 22645);
         }
         if (param0 != 0) {
           field_a = (String) null;

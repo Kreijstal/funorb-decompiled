@@ -324,7 +324,7 @@ final class WidgetTheme {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (StandardContentDialog.field_kb == wi.field_f) {
+          if (StandardContentDialog.field_kb == MenuControl.field_f) {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
@@ -338,7 +338,7 @@ final class WidgetTheme {
             stackIn_11_0 = LevelDefinition.field_a;
             return stackIn_11_0;
           }
-          StandardContentDialog.field_kb = wi.field_f;
+          StandardContentDialog.field_kb = MenuControl.field_f;
           IterableNodeHashTable.field_d = param0;
           LevelDefinition.field_a = null;
           stackIn_9_0 = null;

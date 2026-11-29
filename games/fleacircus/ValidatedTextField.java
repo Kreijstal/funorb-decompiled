@@ -15,11 +15,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 4) {
-          GameAppletShell.a(-25343, kc.field_b, WeightedLruCache.field_f + (-this.field_X + this.field_u));
+          GameAppletShell.a(-25343, LoginCredentials.field_b, WeightedLruCache.field_f + (-this.field_X + this.field_u));
           return this.field_m;
         }
         this.field_X = 39;
-        GameAppletShell.a(-25343, kc.field_b, WeightedLruCache.field_f + (-this.field_X + this.field_u));
+        GameAppletShell.a(-25343, LoginCredentials.field_b, WeightedLruCache.field_f + (-this.field_X + this.field_u));
         return this.field_m;
     }
 
@@ -31,7 +31,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     }
 
     final static void s(int param0) {
-        ok.field_w = false;
+        FadingTooltip.field_w = false;
         EditableTextField.field_S = 0;
         ByteArrayPoolSupport.field_b = null;
         if (param0 <= -17) {

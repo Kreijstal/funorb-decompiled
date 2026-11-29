@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class kc {
+abstract class LoginCredentials {
     static String field_g;
     static qk field_c;
     static fh field_a;
@@ -11,9 +11,9 @@ abstract class kc {
     static ResourceArchive field_d;
     private static String field_z;
 
-    abstract uj a(boolean param0);
+    abstract LoginCredentialType getCredentialType(boolean param0);
 
-    abstract void a(PacketBuffer param0, byte param1);
+    abstract void writeCredentialPayload(PacketBuffer param0, byte param1);
 
     public static void clearStaticReferences(int param0) {
         field_c = null;
@@ -24,7 +24,7 @@ abstract class kc {
           field_g = null;
           return;
         }
-        kc.clearStaticReferences(-52);
+        LoginCredentials.clearStaticReferences(-52);
         field_g = null;
     }
 

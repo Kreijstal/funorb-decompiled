@@ -286,12 +286,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ol.field_e.setVisible(true);
           if (var2 == WeightedCacheEntry.field_t) {
             var4 = WeightedCacheEntry.field_t.getInsets();
-            ol.field_e.setLocation(ViewportSizingController.field_u + var4.left, rg.field_p + var4.top);
+            ol.field_e.setLocation(ViewportSizingController.field_u + var4.left, AlternateUsernameLoginCredentials.field_p + var4.top);
             if (var5 != 0) {
-              ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
+              ol.field_e.setLocation(ViewportSizingController.field_u, AlternateUsernameLoginCredentials.field_p);
             }
           } else {
-            ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
+            ol.field_e.setLocation(ViewportSizingController.field_u, AlternateUsernameLoginCredentials.field_p);
           }
           ol.field_e.addFocusListener((java.awt.event.FocusListener) (this));
           ol.field_e.requestFocus();
@@ -343,7 +343,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               gm.field_nb = param2;
               di.field_c = param2;
-              rg.field_p = 0;
+              AlternateUsernameLoginCredentials.field_p = 0;
               ki.field_a = param0;
               NanoFrameTimer.field_m = param0;
               ViewportSizingController.field_u = 0;
@@ -506,12 +506,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (WeightedCacheEntry.field_t != null &&
               null == ug.field_b) {
               var6 = WeightedCacheEntry.field_t.getInsets();
-              ol.field_e.setLocation(ViewportSizingController.field_u + var6.left, rg.field_p + var6.top);
+              ol.field_e.setLocation(ViewportSizingController.field_u + var6.left, AlternateUsernameLoginCredentials.field_p + var6.top);
               if (fleas.field_A) {
-                ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
+                ol.field_e.setLocation(ViewportSizingController.field_u, AlternateUsernameLoginCredentials.field_p);
               }
             } else {
-              ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
+              ol.field_e.setLocation(ViewportSizingController.field_u, AlternateUsernameLoginCredentials.field_p);
             }
           }
           this.renderClientFrame(true);

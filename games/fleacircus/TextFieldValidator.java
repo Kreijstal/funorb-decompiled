@@ -66,12 +66,12 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage((byte) 109, this.field_m.field_i);
     }
 
-    final static kc a(boolean param0, long param1, byte param2, String param3, String param4) {
+    final static LoginCredentials createCredentialsForLoginType(boolean param0, long param1, byte param2, String param3, String param4) {
         RuntimeException var6 = null;
         RgbSprite var7 = null;
-        rg stackIn_5_0 = null;
-        rj stackIn_7_0 = null;
-        ef stackIn_11_0 = null;
+        AlternateUsernameLoginCredentials stackIn_5_0 = null;
+        EmailLoginCredentials stackIn_7_0 = null;
+        UsernameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -81,19 +81,19 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           if (param1 == 0L &&
             param3 != null) {
-            stackIn_7_0 = new rj(param3, param4);
-            return (kc) ((Object) stackIn_7_0);
+            stackIn_7_0 = new EmailLoginCredentials(param3, param4);
+            return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (param0) {
-            stackIn_5_0 = new rg(param1, param4);
-            return (kc) ((Object) stackIn_5_0);
+            stackIn_5_0 = new AlternateUsernameLoginCredentials(param1, param4);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param2 != 84) {
             var7 = (RgbSprite) null;
             TextFieldValidator.a((RgbSprite) null, -52);
           }
-          stackIn_11_0 = new ef(param1, param4);
-          return (kc) ((Object) stackIn_11_0);
+          stackIn_11_0 = new UsernameLoginCredentials(param1, param4);
+          return (LoginCredentials) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

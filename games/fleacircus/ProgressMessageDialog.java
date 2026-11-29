@@ -68,7 +68,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           if (param1 != 3) {
             if (4 == param1) {
-              var7.addActionButton(uj.field_e, -23493, 8);
+              var7.addActionButton(LoginCredentialType.field_e, -23493, 8);
             } else {
               if (param1 == 6) {
                 var7.addActionButton(WeightedCacheEntry.field_s, -23493, 9);
@@ -267,10 +267,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else if (var2 == 1) {
             var3 = var28.readUnsignedShort((byte) -53);
             var4_long = var28.readLong(-102);
-            var6_ref_bh = (bh) (wi.field_j.beginForward((byte) 47));
+            var6_ref_bh = (bh) (MenuControl.field_j.beginForward((byte) 47));
             while (var6_ref_bh != null) {
               if (~var3 != ~var6_ref_bh.field_s) {
-                var6_ref_bh = (bh) (wi.field_j.nextForward((byte) -105));
+                var6_ref_bh = (bh) (MenuControl.field_j.nextForward((byte) -105));
                 continue;
               }
               break;

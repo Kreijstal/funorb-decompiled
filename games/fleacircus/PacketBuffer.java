@@ -72,7 +72,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = 56;
         }
         this.position = this.position - 4;
-        int var2 = uj.computeCrc32(false, 0, this.position, this.payload);
+        int var2 = LoginCredentialType.computeCrc32(false, 0, this.position, this.payload);
         int var3 = this.readInt((byte) 122);
         if (var3 != var2) {
           return false;
@@ -733,7 +733,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, int param1) {
-        int var3 = uj.computeCrc32(false, param0, this.position, this.payload);
+        int var3 = LoginCredentialType.computeCrc32(false, param0, this.position, this.payload);
         if (param1 != -30532) {
           this.position = -52;
         }

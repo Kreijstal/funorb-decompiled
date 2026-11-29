@@ -32,11 +32,11 @@ final class PasswordValidator extends TextFieldValidator {
             var8.showAccountCreationConnectionFailure((byte) -114);
             return true;
           }
-          WeightedCacheEntry.field_v = wi.field_f;
+          WeightedCacheEntry.field_v = MenuControl.field_f;
           ed.field_b = param3;
           ug.field_c = param1;
           WeightedLruCache.field_e = param0;
-          ef.field_j = param2;
+          UsernameLoginCredentials.field_j = param2;
           BoundedRandomAccessFile.field_b = null;
           oa.field_o = param6;
           return true;
@@ -116,7 +116,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_17_0;
           }
           if (0 >= var7.length()) {
-            stackIn_32_0 = ef.field_m;
+            stackIn_32_0 = UsernameLoginCredentials.field_m;
             return stackIn_32_0;
           }
           if (hj.a(var6, var7, 0)) {
@@ -124,7 +124,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_21_0;
           }
           if (DisplayMode.a((byte) -67, var6, var7)) {
-            stackIn_25_0 = el.field_B;
+            stackIn_25_0 = VolumeSlider.field_B;
             return stackIn_25_0;
           }
           if (!MusicPatchPcmStream.a(var7, -1, var6)) {
@@ -202,7 +202,7 @@ final class PasswordValidator extends TextFieldValidator {
               if (var5 != bk.field_a.field_k) {
                 var6 = fb.field_c;
               } else {
-                var6 = rg.field_n;
+                var6 = AlternateUsernameLoginCredentials.field_n;
               }
             }
             var7 = fb.field_d[var4];

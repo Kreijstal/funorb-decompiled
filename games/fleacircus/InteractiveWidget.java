@@ -134,14 +134,14 @@ class InteractiveWidget extends UiComponent {
         try {
           super.updatePointer(param0, param1, param2, (byte) -94);
           if (this.field_v != 0) {
-            if (this.field_v == kc.field_f) {
+            if (this.field_v == LoginCredentials.field_f) {
               return;
             }
-            if (this.containsPointer(param0, param1, 0, WeightedLruCache.field_f, kc.field_b) &&
-              kc.field_f == 0) {
-              this.activateFromInput(kc.field_b - param0, 84, -param1 + WeightedLruCache.field_f, this.field_v);
+            if (this.containsPointer(param0, param1, 0, WeightedLruCache.field_f, LoginCredentials.field_b) &&
+              LoginCredentials.field_f == 0) {
+              this.activateFromInput(LoginCredentials.field_b - param0, 84, -param1 + WeightedLruCache.field_f, this.field_v);
             }
-            this.pointerReleased((byte) 5, param2, param1, WeightedLruCache.field_f, kc.field_b, param0);
+            this.pointerReleased((byte) 5, param2, param1, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
           }
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bb.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

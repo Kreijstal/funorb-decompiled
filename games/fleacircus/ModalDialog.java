@@ -60,17 +60,17 @@ abstract class ModalDialog extends DequeWidgetContainer {
           super.drawWidget(param0, param1, true, param3);
           return;
         }
-        if (null == ok.field_y ||
-          !(this.field_u <= ok.field_y.field_w) ||
-          !(ok.field_y.field_t >= this.field_j)) {
-          ok.field_y = new RgbSprite(this.field_u, this.field_j);
+        if (null == FadingTooltip.field_y ||
+          !(this.field_u <= FadingTooltip.field_y.field_w) ||
+          !(FadingTooltip.field_y.field_t >= this.field_j)) {
+          FadingTooltip.field_y = new RgbSprite(this.field_u, this.field_j);
         }
-        TextFieldValidator.a(ok.field_y, 45);
+        TextFieldValidator.a(FadingTooltip.field_y, 45);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, 17344);
         super.drawWidget(-param0 - this.field_z, -param1 - this.field_y, param2, param3);
         AwardListRequest.restoreSavedRasterState(-62);
-        ok.field_y.drawWithOpacity(this.field_y + param1, this.field_z + param0, this.field_K);
+        FadingTooltip.field_y.drawWithOpacity(this.field_y + param1, this.field_z + param0, this.field_K);
     }
 
     boolean snapDialogAnimation(int param0) {

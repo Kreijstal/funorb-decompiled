@@ -38,7 +38,7 @@ final class pd extends IntrusiveNode {
             var4 = param1.substring(1 + var2_int);
             var5 = ProxySocketConnector.a(var3, (byte) 113);
             if (var5 == null) {
-              stackIn_14_0 = GrowableIntArray.a(var4, 31592);
+              stackIn_14_0 = GrowableIntArray.validateEmailDomain(var4, 31592);
               return stackIn_14_0;
             }
             stackIn_12_0 = var5;

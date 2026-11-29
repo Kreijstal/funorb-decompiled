@@ -14,19 +14,19 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         DraggableWidgetContainer var7 = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
-          var7 = wi.field_e;
+          var7 = MenuControl.field_e;
           if (var7 != null) {
             if (!this.containsPointer(param5, param2, param0 ^ 5, param3, param4)) {
               return;
             }
             if (this.field_s instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_s)).widgetDropped(var7, this, (byte) -46);
-              wi.field_e = null;
+              MenuControl.field_e = null;
               return;
             }
             if (var7.field_s instanceof WidgetDropListener) {
               ((WidgetDropListener) (var7.field_s)).widgetDropped(var7, this, (byte) -46);
-              wi.field_e = null;
+              MenuControl.field_e = null;
               return;
             }
           }

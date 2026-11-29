@@ -46,7 +46,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         SecondaryNodeQueue.field_b = 0;
         BufferedSocket.field_i = ByteStorage.field_c;
         LoginPanel.field_G = new MenuSelectionInput(2);
-        LoginPanel.field_G.initializeSelection(ProxyAuthenticationRequiredException.a(kc.field_b, param1, WeightedLruCache.field_f), -1, param0, -81);
+        LoginPanel.field_G.initializeSelection(ProxyAuthenticationRequiredException.a(LoginCredentials.field_b, param1, WeightedLruCache.field_f), -1, param0, -81);
     }
 
     final static int a(int param0, int param1) {

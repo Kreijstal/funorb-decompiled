@@ -113,9 +113,9 @@ final class LevelDefinition {
           !(vh.field_i.length >= param1)) {
           vh.field_i = new int[2 * param1];
         }
-        if (null == uj.field_a ||
-          !(uj.field_a.length >= param1)) {
-          uj.field_a = new int[2 * param1];
+        if (null == LoginCredentialType.field_a ||
+          !(LoginCredentialType.field_a.length >= param1)) {
+          LoginCredentialType.field_a = new int[2 * param1];
         }
         if (param2 != 26721) {
           LevelDefinition.ensureRankingRowCapacity(-42, -43, 83);
@@ -129,7 +129,7 @@ final class LevelDefinition {
           se.field_d = new boolean[param1 * 2];
         }
         lc.field_u = -2147483648;
-        ok.field_L = -2147483648;
+        FadingTooltip.field_L = -2147483648;
         ak.field_f = 2147483647;
         ea.field_a = 2147483647;
         DiskArchiveRequest.field_D = 0;

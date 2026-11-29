@@ -179,10 +179,10 @@ final class ii {
             if (var1 == 1) {
               ResourceArchive.field_e = ri.field_q;
             } else {
-              ResourceArchive.field_e = ModalDialog.substituteIndexedPlaceholders(rg.field_r, new String[]{Integer.toString(var1)}, true);
+              ResourceArchive.field_e = ModalDialog.substituteIndexedPlaceholders(AlternateUsernameLoginCredentials.field_r, new String[]{Integer.toString(var1)}, true);
             }
             ResourceArchive.field_e = DequeWidgetContainer.a(0, new CharSequence[]{(CharSequence) ((Object) ResourceArchive.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ProxySocketConnector.field_p)});
-            ok.field_x.closeDialog(-22645);
+            FadingTooltip.field_x.closeDialog(-22645);
             FullscreenStatusDialog.n(-128);
             if (param0 == -88) {
               return;
@@ -190,10 +190,10 @@ final class ii {
             ii.isAsciiLetterOrDigit(-2, 'D');
             return;
           }
-          ok.field_x.closeDialog(-22645);
+          FadingTooltip.field_x.closeDialog(-22645);
           FullscreenStatusDialog.n(-128);
         } else {
-          ok.field_x.showConnectionFailure(true);
+          FadingTooltip.field_x.showConnectionFailure(true);
         }
         if (param0 == -88) {
           return;

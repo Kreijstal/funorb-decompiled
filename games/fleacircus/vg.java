@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg extends wi {
+final class vg extends MenuControl {
     int field_B;
     int field_D;
     private boolean field_q;
@@ -33,8 +33,8 @@ final class vg extends wi {
         int var2;
         int var3;
         int stackIn_6_0 = 0;
-        if (this.a((byte) 104)) {
-          stackIn_6_0 = (1 == kc.field_f) ? 1 : 0;
+        if (this.containsPointer((byte) 104)) {
+          stackIn_6_0 = (1 == LoginCredentials.field_f) ? 1 : 0;
         } else {
           stackIn_6_0 = 0;
         }
@@ -81,7 +81,7 @@ final class vg extends wi {
         } else {
           this.d(-25579);
           if (this.field_g) {
-            if (kc.field_f != 0) {
+            if (LoginCredentials.field_f != 0) {
               if (0 != (!this.field_s ? 1 : 0)) {
               }
               this.field_s = true;
@@ -89,7 +89,7 @@ final class vg extends wi {
               this.field_s = false;
             }
           }
-          this.field_c = kc.field_f == 1 ? true : false;
+          this.field_c = LoginCredentials.field_f == 1 ? true : false;
         }
         if (!param0) {
           vg.c(114);
@@ -101,8 +101,8 @@ final class vg extends wi {
         boolean stackIn_16_1 = false;
         var3 = fleas.field_A ? 1 : 0;
         if (!this.field_g) {
-          if (this.a((byte) 89)) {
-            if (kc.field_f != 1) {
+          if (this.containsPointer((byte) 89)) {
+            if (LoginCredentials.field_f != 1) {
               this.field_o = IterableNodeHashTable.field_j;
             } else {
               this.field_o = ji.field_i;

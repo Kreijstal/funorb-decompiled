@@ -4,7 +4,7 @@
 final class cf {
     static IntrusiveDeque field_d;
     static String field_b;
-    static kc field_c;
+    static LoginCredentials field_c;
     static String field_a;
 
     public static void clearStaticReferences(int param0) {

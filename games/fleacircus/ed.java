@@ -84,7 +84,7 @@ final class ed {
             var11 = new RgbSprite(4 + MouseWheelInput.field_f.field_w, 4 + MouseWheelInput.field_f.field_t);
             var11.bindAsRenderTarget();
             MouseWheelInput.field_f.drawGrayModulated(2, 2, SecondaryNodeDequeIterator.field_e);
-            rg.a(0, var11, var11.field_w, var11.field_t, 1, -122, 2, 0);
+            AlternateUsernameLoginCredentials.expandSpriteOutline(0, var11, var11.field_w, var11.field_t, 1, -122, 2, 0);
             MouseWheelInput.field_f = var11;
             TextHotspotBounds.field_o = MouseWheelInput.field_f.copyMirroredHorizontally();
             var12 = new RgbSprite(195, 221);
@@ -96,13 +96,13 @@ final class ed {
             DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(lj.field_i, new String[]{GrowableIntArray.field_i}, true), var6, 130, 16777215, -1);
             ql.field_k.drawCentred(MidiPcmStream.field_N, var6, 180, 16777215, -1);
             DropTargetWidgetContainer.field_H.drawCentred(pg.field_b, var6, 200, 16777215, -1);
-            rg.a(0, var12, var12.field_w, var12.field_t, 1, -68, 3, 0);
+            AlternateUsernameLoginCredentials.expandSpriteOutline(0, var12, var12.field_w, var12.field_t, 1, -68, 3, 0);
             wh.field_b.bindAsRenderTarget();
             var12.draw(-wh.field_b.field_q + 18, 241 - wh.field_b.field_v);
             for (var7 = 0; var7 < vg.field_u.length; var7++) {
               of.field_h[var7].bindAsRenderTarget();
               DropTargetWidgetContainer.field_H.drawParagraph(vg.field_u[var7], 3, 3, -6 + of.field_h[var7].field_w, -6 + of.field_h[var7].field_t, SecondaryNodeDequeIterator.field_e, -1, 1, 1, DropTargetWidgetContainer.field_H.field_H + DropTargetWidgetContainer.field_H.field_K);
-              rg.a(0, of.field_h[var7], of.field_h[var7].field_w, of.field_h[var7].field_t, 1, -121, 3, 0);
+              AlternateUsernameLoginCredentials.expandSpriteOutline(0, of.field_h[var7], of.field_h[var7].field_w, of.field_h[var7].field_t, 1, -121, 3, 0);
             }
             vg.field_u = null;
             kf.field_i = sg.field_f.copy();
@@ -114,7 +114,7 @@ final class ed {
             GzipDecompressor.field_e = (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2 + 390;
             mh.field_w = (GameScoreTracker.field_c.field_w - df.field_b.field_w) / 2 + 434;
             ha.field_l = (-df.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
-            rj.field_o = 390 + (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2;
+            EmailLoginCredentials.field_o = 390 + (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2;
           }
           if (null == GameAppletShell.field_b) {
             return;
@@ -174,7 +174,7 @@ final class ed {
             var9 = new RgbSprite(pb.field_g.field_x, pb.field_g.field_r);
             var9.bindAsRenderTarget();
             ql.field_k.drawParagraph(var14, MidiPcmStream.field_V, IterableNodeHashTable.field_i, WhirlpoolHasher.field_m, bh.field_l, 16777215, -1, 1, 1, ql.field_k.field_H + ql.field_k.field_K);
-            rg.a(0, var9, var9.field_x, var9.field_r, 1, -14, 3, 0);
+            AlternateUsernameLoginCredentials.expandSpriteOutline(0, var9, var9.field_x, var9.field_r, 1, -14, 3, 0);
             pb.field_g.bindAsRenderTarget();
             var9.draw(0, 0);
             ArchiveSourceManager.field_f = new RgbSprite(640, 480);
@@ -196,7 +196,7 @@ final class ed {
             DualLinkNode.field_k = null;
             var16.bindAsRenderTarget();
             DropTargetWidgetContainer.field_H.drawParagraph(var5_ref_String, 3, 3, var16.field_w - 6, var16.field_t - 6, 16777215, -1, 0, 1, DropTargetWidgetContainer.field_H.field_H + DropTargetWidgetContainer.field_H.field_K);
-            rg.a(0, var16, var16.field_w, var16.field_t, 1, -27, 3, 0);
+            AlternateUsernameLoginCredentials.expandSpriteOutline(0, var16, var16.field_w, var16.field_t, 1, -27, 3, 0);
             GameAppletShell.field_b.bindAsRenderTarget();
             var16.draw(199 - GameAppletShell.field_b.field_q, 83 - GameAppletShell.field_b.field_v);
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
@@ -214,7 +214,7 @@ final class ed {
             var7Lifetime2 = 20 + (ArchiveRequest.field_s.field_x + var6Lifetime2);
             GameAppletShell.field_b.bindAsRenderTarget();
             DropTargetWidgetContainer.field_H.drawString(ContextualRuntimeException.field_d, -GameAppletShell.field_b.field_q + var7Lifetime2, DropTargetWidgetContainer.field_H.field_K + DropTargetWidgetContainer.field_H.field_H + (-GameAppletShell.field_b.field_v + 155), 16777215, -1);
-            rg.a(-GameAppletShell.field_b.field_q + (var7Lifetime2 - 4), GameAppletShell.field_b, var4, 50, 1, -90, 3, 155 - GameAppletShell.field_b.field_v);
+            AlternateUsernameLoginCredentials.expandSpriteOutline(-GameAppletShell.field_b.field_q + (var7Lifetime2 - 4), GameAppletShell.field_b, var4, 50, 1, -90, 3, 155 - GameAppletShell.field_b.field_v);
             var8Lifetime1 = -((-DropTargetWidgetContainer.field_H.field_K + (-DropTargetWidgetContainer.field_H.field_H - 3) + ArchiveRequest.field_s.field_r) / 2) + 155 - GameAppletShell.field_b.field_v;
             ArchiveRequest.field_s.draw(var6Lifetime2 - GameAppletShell.field_b.field_q, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
@@ -276,7 +276,7 @@ final class ed {
               nj.a(392, 64, GameScoreTracker.field_c.field_w - 4, 436, 7 * GameScoreTracker.field_c.field_t / 12, 1067);
             }
             stackIn_61_0 = -40;
-            stackIn_61_1 = rj.field_o;
+            stackIn_61_1 = EmailLoginCredentials.field_o;
             stackIn_61_2 = mh.field_w;
             stackIn_62_3 = (LoginPanel.field_G.field_k == 1);
             BufferedRandomAccessFile.a(stackIn_61_0, stackIn_61_1, stackIn_61_2, stackIn_62_3);
@@ -285,8 +285,8 @@ final class ed {
             var1_int = 357 - MouseWheelInput.field_f.field_r / 2;
             MouseWheelInput.field_f.draw(-MouseWheelInput.field_f.field_x + 269, var1_int);
             TextHotspotBounds.field_o.draw(586, var1_int);
-            if (kc.field_b > var1_int &&
-              kc.field_b < MouseWheelInput.field_f.field_t + var1_int) {
+            if (LoginCredentials.field_b > var1_int &&
+              LoginCredentials.field_b < MouseWheelInput.field_f.field_t + var1_int) {
               var2Lifetime5 = (40 * WidgetTheme.lookupFixedPointSine(false, SecondaryNodeQueue.field_b << 4) >> 16) + 40;
               if (var2Lifetime5 > 0) {
                 if (269 - MouseWheelInput.field_f.field_w < WeightedLruCache.field_f &&
@@ -325,7 +325,7 @@ final class ed {
         if (param0 != 16777215) {
           ed.c(18);
         }
-        rj.field_i.addLast(false, var2);
+        EmailLoginCredentials.field_i.addLast(false, var2);
         ki.a(param1, 1);
         return var2;
     }

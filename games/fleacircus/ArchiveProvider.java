@@ -106,7 +106,7 @@ abstract class ArchiveProvider {
             for (var11 = param1; param2 > var11; var11++) {
               var12 = mh.field_y[var11];
               if (!param0) {
-                stackIn_24_0 = uj.field_a[var12];
+                stackIn_24_0 = LoginCredentialType.field_a[var12];
               } else {
                 stackIn_24_0 = jl.field_b[var12];
               }

@@ -106,9 +106,9 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.field_v = false;
             BufferedRandomAccessFile.c(-28354);
             GrowableIntArray.a(false);
-            BoundedRandomAccessFile.a(wi.field_m, 2, 109);
+            BoundedRandomAccessFile.a(MenuControl.field_m, 2, 109);
             ji.a((byte) -69);
-            rj.field_j = true;
+            EmailLoginCredentials.field_j = true;
             AccountCreationResultPanel.field_sb = lj.correctedCurrentTimeMillis((byte) -95) + 15000L;
           }
         }
@@ -150,7 +150,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               } else {
                 BoundedRandomAccessFile.a(IterableNodeHashTable.field_c, 256, 102);
               }
-              rj.field_j = true;
+              EmailLoginCredentials.field_j = true;
             }
           } else {
             if (oa.field_j != 3) {
@@ -176,16 +176,16 @@ abstract class NetworkGameClient extends GameAppletShell {
           oa.field_j != 0 ||
           StripedProgressWidget.i(10)) &&
           AccountCreationResultPanel.field_sb <= lj.correctedCurrentTimeMillis((byte) -47)) {
-          rj.field_j = false;
+          EmailLoginCredentials.field_j = false;
           if (oa.field_j != -1 &&
             oa.field_j != 0) {
             oa.field_j = -1;
-            vh.a(0);
+            vh.resetArchiveConnectionFailureCounters(0);
           }
         }
         if (0 == oa.field_j &&
           !StripedProgressWidget.i(10)) {
-          rj.field_m = false;
+          EmailLoginCredentials.field_m = false;
         }
         if (ib.field_k == 0 &&
           gd.a((byte) 70)) {
@@ -197,7 +197,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           BoundedRandomAccessFile.field_d = uh.a(1, 26, false, true, ki.field_d);
           oa.field_l = uh.a(1, 26, false, true, DialogMessagePane.field_M);
-          kc.field_d = uh.a(1, 26, false, true, IntrusiveNode.field_f);
+          LoginCredentials.field_d = uh.a(1, 26, false, true, IntrusiveNode.field_f);
           pf.field_b = oa.field_l;
           ib.field_k = 2;
           a.field_a = BoundedRandomAccessFile.field_d;
@@ -220,13 +220,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (ib.field_k == 3 &&
-          MenuSelectionInput.areButtonAssetsReady(BoundedRandomAccessFile.field_d, oa.field_l, kc.field_d, true) &&
-          BoundedRandomAccessFile.a(kc.field_d, 0)) {
+          MenuSelectionInput.areButtonAssetsReady(BoundedRandomAccessFile.field_d, oa.field_l, LoginCredentials.field_d, true) &&
+          BoundedRandomAccessFile.a(LoginCredentials.field_d, 0)) {
           l.a((byte) -56);
           sd.clearStaticReferences((byte) -63);
           DropTargetWidgetContainer.field_I = MouseWheelInput.field_a;
           tb.field_c = false;
-          ContentTransitionDialog.a(kc.field_d, oa.field_l, ViewportSizingController.field_m, (byte) 28, BoundedRandomAccessFile.field_d);
+          ContentTransitionDialog.a(LoginCredentials.field_d, oa.field_l, ViewportSizingController.field_m, (byte) 28, BoundedRandomAccessFile.field_d);
           if (of.field_i ||
             null != IntrusiveNodeHashTable.field_d) {
             stackIn_100_0 = !(of.field_i);
@@ -240,10 +240,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             BufferedSocket.field_g = MusicPatch.a((byte) -95);
             u.field_a = rk.e(24089);
           }
-          kb.a(-1, BufferedSocket.field_g, kc.field_d, u.field_a);
+          kb.a(-1, BufferedSocket.field_g, LoginCredentials.field_d, u.field_a);
           BoundedRandomAccessFile.field_d = null;
           oa.field_l = null;
-          kc.field_d = null;
+          LoginCredentials.field_d = null;
           bh.a(false, (java.applet.Applet) (this));
           fleas.resetFrameTiming((byte) -127);
           ib.field_k = 10;
@@ -305,10 +305,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           var3 = (String) null;
           this.startWithDefaultSize(102, 69, (String) null);
         }
-        if (rj.field_j) {
+        if (EmailLoginCredentials.field_j) {
           return -1;
         }
-        var2 = GuestPlayConfirmationForm.a(this.field_s, lc.f(0), true, vi.b((byte) -55), this.field_k, -107);
+        var2 = GuestPlayConfirmationForm.pollLoginHandshake(this.field_s, lc.f(0), true, vi.b((byte) -55), this.field_k, -107);
         if (-1 == var2) {
           return -1;
         }
@@ -319,7 +319,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           GrowableIntArray.a(false);
           BoundedRandomAccessFile.a(fh.field_a, var2, param0 ^ 5115);
-          rj.field_j = true;
+          EmailLoginCredentials.field_j = true;
           AccountCreationResultPanel.field_sb = lj.correctedCurrentTimeMillis((byte) -53) + 15000L;
           return var2;
         }
@@ -614,7 +614,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ik.a(2, (byte) 110);
           }
           if (StandardContentDialog.field_mb[2]) {
-            pb.a(3, 0);
+            pb.resendPendingHighscoreRequests(3, 0);
           }
           if (StandardContentDialog.field_mb[3]) {
             wd.a(-29250, 4);
@@ -685,7 +685,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = RichTextLayout.a(this.field_k, b.a(param1 ^ 14638), lc.f(0), ti.a((byte) -8), (byte) -116, vi.b((byte) -55), uj.a(param1 - 2477));
+            var5_intLifetime1 = RichTextLayout.a(this.field_k, b.a(param1 ^ 14638), lc.f(0), ti.a((byte) -8), (byte) -116, vi.b((byte) -55), LoginCredentialType.a(param1 - 2477));
             if (-1 != var5_intLifetime1) {
               oc.a(false, tc.field_e, var5_intLifetime1, fh.field_a);
               tc.field_e = null;
@@ -696,12 +696,12 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (oa.field_j != -1 &&
               0 != oa.field_j) {
               oa.field_j = -1;
-              vh.a(0);
+              vh.resetArchiveConnectionFailureCounters(0);
             }
             if (param2) {
-              rj.field_j = false;
+              EmailLoginCredentials.field_j = false;
             } else {
-              var5_intLifetime2 = GuestPlayConfirmationForm.a(this.field_s, lc.f(0), false, vi.b((byte) -55), this.field_k, -99);
+              var5_intLifetime2 = GuestPlayConfirmationForm.pollLoginHandshake(this.field_s, lc.f(0), false, vi.b((byte) -55), this.field_k, -99);
               if (var5_intLifetime2 != -1) {
                 if (0 != var5_intLifetime2) {
                   BoundedRandomAccessFile.a(fh.field_a, var5_intLifetime2, 110);
@@ -720,7 +720,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               bh.field_t = 10;
               PcmResampler.field_f = true;
             } else {
-              hi.a((byte) -38, BoundedRandomAccessFile.getApplet((byte) -113));
+              hi.clearSessionCookieAndReload((byte) -38, BoundedRandomAccessFile.getApplet((byte) -113));
             }
           }
           if (var4 == 5) {
@@ -737,7 +737,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ha.openServerListPage(BoundedRandomAccessFile.getApplet((byte) -105), 7152);
           }
           if (8 == var4) {
-            hi.a((byte) -38, BoundedRandomAccessFile.getApplet((byte) -94));
+            hi.clearSessionCookieAndReload((byte) -38, BoundedRandomAccessFile.getApplet((byte) -94));
           }
           if (var4 == 9) {
             al.openSupportPage(-75, BoundedRandomAccessFile.getApplet((byte) -106));

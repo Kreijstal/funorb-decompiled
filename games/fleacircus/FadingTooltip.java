@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok extends wi {
+final class FadingTooltip extends MenuControl {
     private int field_N;
     static boolean field_w;
     private int field_K;
@@ -28,19 +28,19 @@ final class ok extends wi {
     private boolean field_A;
     static RgbSprite field_y;
 
-    final boolean a(byte param0) {
+    final boolean containsPointer(byte param0) {
         if (param0 < 67) {
-          this.c(-58);
+          this.drawTooltip(-58);
           if (this.field_C > WeightedLruCache.field_f) {
             return false;
           }
-          if (this.field_H > kc.field_b) {
+          if (this.field_H > LoginCredentials.field_b) {
             return false;
           }
           if (WeightedLruCache.field_f > this.field_C + this.field_G) {
             return false;
           }
-          if (this.field_H + this.field_z >= kc.field_b) {
+          if (this.field_H + this.field_z >= LoginCredentials.field_b) {
             return true;
           }
           return false;
@@ -48,19 +48,19 @@ final class ok extends wi {
         if (this.field_C > WeightedLruCache.field_f) {
           return false;
         }
-        if (this.field_H > kc.field_b) {
+        if (this.field_H > LoginCredentials.field_b) {
           return false;
         }
         if (WeightedLruCache.field_f > this.field_C + this.field_G) {
           return false;
         }
-        if (this.field_H + this.field_z >= kc.field_b) {
+        if (this.field_H + this.field_z >= LoginCredentials.field_b) {
           return true;
         }
         return false;
     }
 
-    final void d(int param0) {
+    final void updateTooltipFade(int param0) {
         int stackIn_28_1 = 0;
         int stackIn_40_1 = 0;
         int stackIn_62_1 = 0;
@@ -70,10 +70,10 @@ final class ok extends wi {
           return;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (this.a((byte) 70)) {
+        if (this.containsPointer((byte) 70)) {
           if (this.field_A) {
             if (this.field_A &&
-              !this.a((byte) 71)) {
+              !this.containsPointer((byte) 71)) {
               if (this.field_J <= 50) {
                 stackIn_28_1 = this.field_J;
               } else {
@@ -93,7 +93,7 @@ final class ok extends wi {
           }
         }
         if ((decompiledFrameRemainder0) && (this.field_A &&
-          !this.a((byte) 71))) {
+          !this.containsPointer((byte) 71))) {
           if (this.field_J <= 50) {
             stackIn_62_1 = this.field_J;
           } else {
@@ -101,7 +101,7 @@ final class ok extends wi {
           }
           this.field_J = stackIn_62_1;
         }
-        if (!this.a((byte) 77)) {
+        if (!this.containsPointer((byte) 77)) {
           this.field_J = this.field_J - 1;
         } else {
           this.field_J = this.field_J + 1;
@@ -109,7 +109,7 @@ final class ok extends wi {
         if (param0 < 63) {
           return;
         }
-        this.field_A = this.a((byte) 112);
+        this.field_A = this.containsPointer((byte) 112);
     }
 
     public static void clearDeclaredStaticReferences(boolean param0) {
@@ -122,7 +122,7 @@ final class ok extends wi {
         field_x = null;
     }
 
-    final void c(int param0) {
+    final void drawTooltip(int param0) {
         int var2 = 5 * this.field_J;
         int var3 = 123 % ((-41 - param0) / 48);
         if (var2 < 0) {
@@ -144,7 +144,7 @@ final class ok extends wi {
         }
     }
 
-    ok(int param0, int param1, String param2, BitmapFont param3) {
+    FadingTooltip(int param0, int param1, String param2, BitmapFont param3) {
         this.field_K = 0;
         this.field_N = -16777216;
         this.field_O = 5;

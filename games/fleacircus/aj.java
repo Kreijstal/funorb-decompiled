@@ -174,10 +174,10 @@ final class aj extends DualLinkNode {
         Object var1 = null;
         var1 = sg.field_i;
         synchronized (var1) {
-          kc.field_f = StripedProgressWidget.field_J;
+          LoginCredentials.field_f = StripedProgressWidget.field_J;
           m.field_a = m.field_a + 1;
           WeightedLruCache.field_f = gd.field_a;
-          kc.field_b = AccountNameAvailabilityValidator.field_p;
+          LoginCredentials.field_b = AccountNameAvailabilityValidator.field_p;
           MenuSelectionInput.field_c = WeightedLruCache.field_a;
           WeightedLruCache.field_a = false;
           ProxySocketConnector.field_r = vk.field_O;

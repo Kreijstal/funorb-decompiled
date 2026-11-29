@@ -200,7 +200,7 @@ final class IsaacRandom {
           var2 = (String) null;
           IsaacRandom.a(false, (String) null, (String) null);
         }
-        stackIn_9_0 = (wi.field_b != 0) || (fleas.field_L != 0) || (hj.field_a[1] != 0) || (hj.field_a[0] != 0);
+        stackIn_9_0 = (MenuControl.field_b != 0) || (fleas.field_L != 0) || (hj.field_a[1] != 0) || (hj.field_a[0] != 0);
         return stackIn_9_0;
     }
 

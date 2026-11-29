@@ -361,10 +361,10 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var8 = jc.sampleFixedPointSine(var6, 125) >> 8;
           var9 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) -87, var6) >> 8;
           if (WeightedLruCache.field_f != -1 &&
-            -1 != kc.field_b) {
+            -1 != LoginCredentials.field_b) {
             var7 = -320 + WeightedLruCache.field_f;
             var9 = -128;
-            var8 = -kc.field_b + 240;
+            var8 = -LoginCredentials.field_b + 240;
           }
           var10 = 256.0 / Math.sqrt((double)(var8 * var8 + var7 * var7 + var9 * var9));
           if (param0 != -515966495) {

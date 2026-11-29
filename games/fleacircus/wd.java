@@ -28,10 +28,10 @@ final class wd {
             sc.a(param1, var4, param0 + 29251);
             var4 = (hi) (SecondaryNodeQueue.field_e.nextForward((byte) -105));
           }
-          var2 = rj.field_i.beginForward((byte) 47);
+          var2 = EmailLoginCredentials.field_i.beginForward((byte) 47);
           while (var2 != null) {
             ki.a(param1, 1);
-            var2 = rj.field_i.nextForward((byte) -105);
+            var2 = EmailLoginCredentials.field_i.nextForward((byte) -105);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -41,7 +41,7 @@ final class wd {
         }
     }
 
-    final static void a(boolean param0, int param1, kc param2, int param3, boolean param4) {
+    final static void a(boolean param0, int param1, LoginCredentials param2, int param3, boolean param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -64,7 +64,7 @@ final class wd {
           sd.field_i.writeInt(ue.field_a[3], (byte) -104);
           lc.a(sd.field_i, (byte) -113);
           sd.field_i.writeShort((byte) 99, param3);
-          param2.a(sd.field_i, (byte) -100);
+          param2.writeCredentialPayload(sd.field_i, (byte) -100);
           ud.field_b.position = 0;
           if (param0) {
             ud.field_b.writeByte(-11, 18);

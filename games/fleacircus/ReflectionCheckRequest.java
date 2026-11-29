@@ -58,7 +58,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
               }
               if (8 == var4) {
                 Bzip2State.registerAnimatedLevelTile(var3, 125, 9, var2, 8);
-                ok.field_s[-1 + oe.field_a] = 1;
+                FadingTooltip.field_s[-1 + oe.field_a] = 1;
               }
               if (13 == var4 ||
                 var4 == 27) {

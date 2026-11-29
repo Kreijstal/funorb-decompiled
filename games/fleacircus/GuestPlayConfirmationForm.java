@@ -54,7 +54,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static int a(boolean param0, String param1, boolean param2, String param3, int param4, int param5) {
+    final static int pollLoginHandshake(boolean param0, String param1, boolean param2, String param3, int param4, int param5) {
         try {
           int stackIn_4_0 = 0;
           int stackIn_32_0 = 0;
@@ -87,20 +87,20 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           var9 = fleas.field_A ? 1 : 0;
           try {
             if (null == sg.field_h &&
-              !GrowableIntArray.a(false, param2)) {
+              !GrowableIntArray.pollLoginSocketConnection(false, param2)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
             if (ResourceArchive.field_k == d.field_O) {
               if (!param2) {
-                cf.field_c = StripedProgressWidget.a(param1, false, (byte) -35, param3);
+                cf.field_c = StripedProgressWidget.createLoginCredentials(param1, false, (byte) -35, param3);
               } else {
                 var10 = (String) null;
-                cf.field_c = TextFieldValidator.a(false, aj.field_w, (byte) 84, (String) null, param1);
+                cf.field_c = TextFieldValidator.createCredentialsForLoginType(false, aj.field_w, (byte) 84, (String) null, param1);
               }
               ud.field_b.position = 0;
               ud.field_b.writeByte(-11, 14);
-              ud.field_b.writeByte(-11, cf.field_c.a(true).field_c);
+              ud.field_b.writeByte(-11, cf.field_c.getCredentialType(true).field_c);
               SingleChildWidgetContainer.b((byte) 41, -1);
               ResourceArchive.field_k = ValidationStatusIcon.field_P;
             }
@@ -108,7 +108,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ArchiveProvider.a(1, true)) {
               var6_int = AccountRequestState.field_a.readUnsignedByte(false);
               if (var6_int == 0) {
-                ResourceArchive.field_k = ef.field_h;
+                ResourceArchive.field_k = UsernameLoginCredentials.field_h;
               } else {
                 ResourceArchive.field_k = TextLineMetrics.field_g;
                 be.field_a = var6_int;
@@ -116,7 +116,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               AccountRequestState.field_a.position = 0;
             }
-            if (ef.field_h == ResourceArchive.field_k &&
+            if (UsernameLoginCredentials.field_h == ResourceArchive.field_k &&
               ArchiveProvider.a(8, true)) {
               ug.field_a = AccountRequestState.field_a.readLong(-71);
               AccountRequestState.field_a.position = 0;
@@ -150,7 +150,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
             }
             if (HighscoreTableRequest.field_r == ResourceArchive.field_k &&
-              ByteArrayPoolSupport.b(-128)) {
+              ByteArrayPoolSupport.hasCompleteIncomingPacket(-128)) {
               aj.field_w = AccountRequestState.field_a.readLong(-109);
               DirectByteStorage.field_k = AccountRequestState.field_a.readUnsignedByte(false);
               AccountRequestState.field_a.readUnsignedByte(false);
@@ -183,10 +183,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ma.field_a = uk.a(92, var12);
               nb.field_h = AccountRequestState.field_a.readUnsignedByte(false);
               ResourceArchive.field_k = fh.field_b;
-              if (cf.field_c.a(true) == WhirlpoolHasher.field_g) {
+              if (cf.field_c.getCredentialType(true) == WhirlpoolHasher.field_g) {
                 LabeledWidgetContainer.field_F.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -111));
               } else {
-                if (cf.field_c.a(true) == AccountServiceResult.field_i) {
+                if (cf.field_c.getCredentialType(true) == AccountServiceResult.field_i) {
                   wd.field_b.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -116));
                 }
               }
@@ -226,7 +226,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               return stackIn_78_0;
             }
             if (TextLineMetrics.field_g == ResourceArchive.field_k &&
-              ByteArrayPoolSupport.b(115)) {
+              ByteArrayPoolSupport.hasCompleteIncomingPacket(115)) {
               BufferedRandomAccessFile.c(-28354);
               if (7 == be.field_a &&
                 !aa.field_q) {
@@ -247,7 +247,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 if (ContextualRuntimeException.b(102) <= 30000L) {
                   fh.field_a = jc.field_d;
                 } else {
-                  fh.field_a = ok.field_B;
+                  fh.field_a = FadingTooltip.field_B;
                 }
                 aa.field_q = false;
                 stackIn_98_0 = 3;

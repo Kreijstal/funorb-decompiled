@@ -7,7 +7,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     static String field_q;
     static AccountRequestState field_v;
     static RgbSprite field_u;
-    static el field_w;
+    static VolumeSlider field_w;
     static String field_s;
 
     abstract Object getValue(int param0);

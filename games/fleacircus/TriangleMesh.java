@@ -230,8 +230,8 @@ final class TriangleMesh {
             }
             if (var4 == 0 &&
               ByteStorage.field_c < BufferedSocket.field_i &&
-              var3 < kc.field_b &&
-              kc.field_b < MouseWheelInput.field_f.field_t + var3) {
+              var3 < LoginCredentials.field_b &&
+              LoginCredentials.field_b < MouseWheelInput.field_f.field_t + var3) {
               if (WeightedLruCache.field_f > 269 - MouseWheelInput.field_f.field_w &&
                 WeightedLruCache.field_f < 269) {
                 BufferedSocket.field_i = ByteStorage.field_c;
@@ -247,7 +247,7 @@ final class TriangleMesh {
             return stackIn_59_0;
           }
           if (param1) {
-            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.a(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.a(kc.field_b, false, WeightedLruCache.field_f));
+            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.a(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.a(LoginCredentials.field_b, false, WeightedLruCache.field_f));
             if (LoginPanel.field_G.isActivationRequested(-78)) {
               if (LoginPanel.field_G.field_k == 0) {
                 stackIn_64_0 = 3;

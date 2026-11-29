@@ -137,8 +137,8 @@ final class me implements ComponentLayout {
         int var7 = 0;
         int var8 = fleas.field_A ? 1 : 0;
         int var1 = -93 / ((param0 + 66) / 37);
-        RgbSprite[] var2 = new RgbSprite[ef.field_l];
-        for (var3 = 0; ef.field_l > var3; var3++) {
+        RgbSprite[] var2 = new RgbSprite[UsernameLoginCredentials.field_l];
+        for (var3 = 0; UsernameLoginCredentials.field_l > var3; var3++) {
           var4 = NameSuggestionsPanel.field_H[var3] * ob.field_a[var3];
           var5 = of.field_d[var3];
           var6 = new int[var4];

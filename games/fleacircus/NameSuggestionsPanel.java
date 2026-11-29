@@ -149,8 +149,8 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           if (param0 != -1) {
             NameSuggestionsPanel.clearDeclaredStaticReferences((byte) 47);
           }
-          if (ok.field_x != null) {
-            ok.field_x.closeDialog(-22645);
+          if (FadingTooltip.field_x != null) {
+            FadingTooltip.field_x.closeDialog(-22645);
           }
           lg.field_b = new LoginPanel(param1, param2, false, true, true);
           ak.field_a.replaceContent(lg.field_b, 26034);

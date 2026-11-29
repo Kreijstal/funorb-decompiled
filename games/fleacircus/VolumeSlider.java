@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class el extends wi {
+final class VolumeSlider extends MenuControl {
     private IndexedSprite field_z;
     RgbSprite field_w;
     private boolean field_x;
@@ -19,7 +19,7 @@ final class el extends wi {
     final static void a(String param0, byte param1) {
         try {
           if (param1 != 126) {
-            el.b((byte) 28);
+            VolumeSlider.b((byte) 28);
           }
           AccountRequestState.a(109, param0);
           SecondaryNodeDeque.a(HighscoreTableRequest.field_o, false, false);
@@ -48,7 +48,7 @@ final class el extends wi {
         return false;
     }
 
-    final static void a(java.applet.Applet param0, int param1, byte param2, int param3, String[] param4, int param5) {
+    final static void configureMembershipOffers(java.applet.Applet param0, int param1, byte param2, int param3, String[] param4, int param5) {
         int var7 = 0;
         String var6 = null;
         int var8 = 0;
@@ -88,7 +88,7 @@ final class el extends wi {
           }
           vg.field_u = param4;
           if (param2 <= 24) {
-            el.clearStaticReferences(18);
+            VolumeSlider.clearStaticReferences(18);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -111,7 +111,7 @@ final class el extends wi {
         }
     }
 
-    final void c(byte param0) {
+    final void drawSlider(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -159,7 +159,7 @@ final class el extends wi {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean containsPointer(byte param0) {
         int stackIn_13_0 = 0;
         int stackIn_21_0 = 0;
         int stackIn_21_1 = 0;
@@ -179,7 +179,7 @@ final class el extends wi {
           var4 = var4 + this.field_u.field_e;
         }
         if (null != this.field_v) {
-          var2 = var2 != 0 | this.field_v.containsOpaquePixel(var3, this.field_a, WeightedLruCache.field_f, kc.field_b) ? 1 : 0;
+          var2 = var2 != 0 | this.field_v.containsOpaquePixel(var3, this.field_a, WeightedLruCache.field_f, LoginCredentials.field_b) ? 1 : 0;
           var3 = var3 + this.field_v.field_c;
         }
         if (param0 > 67) {
@@ -187,7 +187,7 @@ final class el extends wi {
           if (WeightedLruCache.field_f >= var3) {
             var2 = stackIn_40_0 | 1;
           } else {
-            if (kc.field_b >= this.field_a) {
+            if (LoginCredentials.field_b >= this.field_a) {
               var2 = stackIn_40_0 | 1;
             } else {
               if (-var4 + this.field_n >= WeightedLruCache.field_f) {
@@ -195,7 +195,7 @@ final class el extends wi {
                 stackIn_48_1 = 1;
                 var2 = stackIn_48_0 | stackIn_48_1;
               } else {
-                if (this.field_z.field_d >= kc.field_b) {
+                if (this.field_z.field_d >= LoginCredentials.field_b) {
                   var2 = stackIn_40_0 | 1;
                 } else {
                   var2 = stackIn_40_0 | 0;
@@ -209,7 +209,7 @@ final class el extends wi {
           if (WeightedLruCache.field_f >= var3) {
             var2 = stackIn_13_0 | 1;
           } else {
-            if (kc.field_b >= this.field_a) {
+            if (LoginCredentials.field_b >= this.field_a) {
               var2 = stackIn_13_0 | 1;
             } else {
               if (-var4 + this.field_n >= WeightedLruCache.field_f) {
@@ -217,7 +217,7 @@ final class el extends wi {
                 stackIn_21_1 = 1;
                 var2 = stackIn_21_0 | stackIn_21_1;
               } else {
-                if (this.field_z.field_d >= kc.field_b) {
+                if (this.field_z.field_d >= LoginCredentials.field_b) {
                   var2 = stackIn_13_0 | 1;
                 } else {
                   var2 = stackIn_13_0 | 0;
@@ -228,12 +228,12 @@ final class el extends wi {
         }
         var3 = var3 + (this.field_n - var4);
         if (null != this.field_u) {
-          var2 = var2 != 0 | this.field_u.containsOpaquePixel(var3, this.field_a, WeightedLruCache.field_f, kc.field_b) ? 1 : 0;
+          var2 = var2 != 0 | this.field_u.containsOpaquePixel(var3, this.field_a, WeightedLruCache.field_f, LoginCredentials.field_b) ? 1 : 0;
         }
         return var2 != 0;
     }
 
-    final void c(int param0) {
+    final void updateSliderDrag(int param0) {
         int var2;
         int var3;
         int var4;
@@ -257,7 +257,7 @@ final class el extends wi {
             var2 = this.field_y.field_t / 4;
           }
           if (0 == ProxySocketConnector.field_r &&
-            kc.field_f == 0) {
+            LoginCredentials.field_f == 0) {
             this.field_g = false;
             this.field_x = false;
             if (this.field_A < this.field_q) {
@@ -269,7 +269,7 @@ final class el extends wi {
             return;
           }
           if (!this.field_x &&
-            kc.field_b < -(var2 / 2) + this.field_a) {
+            LoginCredentials.field_b < -(var2 / 2) + this.field_a) {
             this.field_g = false;
             if (this.field_A < this.field_q) {
               this.field_A = this.field_q;
@@ -280,7 +280,7 @@ final class el extends wi {
             return;
           }
           if (!this.field_x &&
-            kc.field_b > this.field_a - (var2 / 2 - var2)) {
+            LoginCredentials.field_b > this.field_a - (var2 / 2 - var2)) {
             this.field_g = false;
             if (this.field_A < this.field_q) {
               this.field_A = this.field_q;
@@ -324,7 +324,7 @@ final class el extends wi {
           }
           return;
         }
-        el.b((byte) 72);
+        VolumeSlider.b((byte) 72);
         if (!this.field_k) {
           this.field_g = false;
           this.field_c = false;
@@ -333,7 +333,7 @@ final class el extends wi {
         if (!this.field_r) {
           var2Lifetime1 = this.field_y.field_t / 4;
           if (0 == ProxySocketConnector.field_r &&
-            kc.field_f == 0) {
+            LoginCredentials.field_f == 0) {
             this.field_g = false;
             this.field_x = false;
             if (this.field_A < this.field_q) {
@@ -345,7 +345,7 @@ final class el extends wi {
             return;
           }
           if (!this.field_x &&
-            kc.field_b < -(var2Lifetime1 / 2) + this.field_a) {
+            LoginCredentials.field_b < -(var2Lifetime1 / 2) + this.field_a) {
             this.field_g = false;
             if (this.field_A < this.field_q) {
               this.field_A = this.field_q;
@@ -356,7 +356,7 @@ final class el extends wi {
             return;
           }
           if (!this.field_x &&
-            kc.field_b > this.field_a - (var2Lifetime1 / 2 - var2Lifetime1)) {
+            LoginCredentials.field_b > this.field_a - (var2Lifetime1 / 2 - var2Lifetime1)) {
             this.field_g = false;
             if (this.field_A < this.field_q) {
               this.field_A = this.field_q;
@@ -406,7 +406,7 @@ final class el extends wi {
           var2Lifetime2 = this.field_w.field_t;
         }
         if (0 == ProxySocketConnector.field_r &&
-          kc.field_f == 0) {
+          LoginCredentials.field_f == 0) {
           this.field_g = false;
           this.field_x = false;
           if (this.field_A < this.field_q) {
@@ -419,7 +419,7 @@ final class el extends wi {
           return;
         }
         if (!this.field_x) {
-          if (kc.field_b < -(var2Lifetime2 / 2) + this.field_a) {
+          if (LoginCredentials.field_b < -(var2Lifetime2 / 2) + this.field_a) {
             this.field_g = false;
             if (this.field_A < this.field_q) {
               this.field_A = this.field_q;
@@ -431,7 +431,7 @@ final class el extends wi {
             return;
           }
           if (!this.field_x &&
-            kc.field_b > this.field_a - (var2Lifetime2 / 2 - var2Lifetime2)) {
+            LoginCredentials.field_b > this.field_a - (var2Lifetime2 / 2 - var2Lifetime2)) {
             this.field_g = false;
             if (this.field_A < this.field_q) {
               this.field_A = this.field_q;
@@ -500,7 +500,7 @@ final class el extends wi {
           this.field_A = this.field_t;
           return;
         }
-        if (kc.field_b > this.field_a - (var2Lifetime2 / 2 - var2Lifetime2)) {
+        if (LoginCredentials.field_b > this.field_a - (var2Lifetime2 / 2 - var2Lifetime2)) {
           this.field_g = false;
           if (this.field_A < this.field_q) {
             this.field_A = this.field_q;
@@ -536,7 +536,7 @@ final class el extends wi {
         return;
     }
 
-    el(int param0, int param1, int param2, IndexedSprite param3, IndexedSprite param4, IndexedSprite param5, RgbSprite param6, RgbSprite param7) {
+    VolumeSlider(int param0, int param1, int param2, IndexedSprite param3, IndexedSprite param4, IndexedSprite param5, RgbSprite param6, RgbSprite param7) {
         this.field_x = false;
         this.field_q = 0;
         this.field_r = false;

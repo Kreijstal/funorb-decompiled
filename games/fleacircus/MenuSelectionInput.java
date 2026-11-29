@@ -238,14 +238,14 @@ final class MenuSelectionInput {
         this.field_b = 0;
         if (ProxySocketConnector.field_r == 0) {
           if (this.field_a != 0 &&
-            kc.field_f != 0) {
+            LoginCredentials.field_f != 0) {
             if (this.field_h <= 0) {
               this.field_h = UiComponent.field_k;
             }
             this.field_h = this.field_h - 1;
           }
           if (ProxySocketConnector.field_r == 0) {
-            if (0 != kc.field_f) {
+            if (0 != LoginCredentials.field_f) {
               if (this.field_a == 0 && (this.field_d ||
                 field_c)) {
                 if (0 > param2) {
@@ -304,7 +304,7 @@ final class MenuSelectionInput {
           if (this.field_a == 0) {
             boolean decompiledFrameRemainder2 = true;
             if (ProxySocketConnector.field_r == 0) {
-              if (0 != kc.field_f) {
+              if (0 != LoginCredentials.field_f) {
                 if (this.field_a == 0 && (this.field_d ||
                   field_c)) {
                   if (0 > param2) {
@@ -380,14 +380,14 @@ final class MenuSelectionInput {
             }
             return;
           }
-          if (kc.field_f != 0) {
+          if (LoginCredentials.field_f != 0) {
             if (this.field_h <= 0) {
               this.field_h = UiComponent.field_k;
             }
             this.field_h = this.field_h - 1;
           }
           if (ProxySocketConnector.field_r == 0) {
-            if (0 != kc.field_f) {
+            if (0 != LoginCredentials.field_f) {
               if (this.field_a == 0 && (this.field_d ||
                 field_c)) {
                 if (0 > param2) {

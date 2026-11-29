@@ -620,7 +620,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var3 = 20;
           var3 = var3 + this.addLabeledField(-61, 170, ff.field_a, var3, this.field_U);
           var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_H, 20, var3, b.field_c, "", (byte) -86, 170) + 5);
-          var3 = var3 + this.addLabeledField(-93, 170, kc.field_g, var3, this.field_F);
+          var3 = var3 + this.addLabeledField(-93, 170, LoginCredentials.field_g, var3, this.field_F);
           var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(gd.field_c, ByteStorage.field_f, 170, var3, -19983, this.field_M) + 5);
           var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(me.field_a, InteractiveWidget.field_J, 170, var3, -19983, this.field_K));
           var3 = var3 + this.addLabeledFieldWithValidationIcon(-15, this.field_S, me.field_f, 170, var3);

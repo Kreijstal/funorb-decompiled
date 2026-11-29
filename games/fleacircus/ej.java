@@ -3,7 +3,7 @@
  */
 final class ej {
     static String field_b;
-    static ok[] field_a;
+    static FadingTooltip[] field_a;
     private WeightedLruCache field_e;
     private ResourceArchive field_f;
     static int[] field_c;
@@ -59,7 +59,7 @@ final class ej {
         int var4 = 0;
         var4 = fleas.field_A ? 1 : 0;
         try {
-          RichTextLayout.field_f = wi.field_p.field_b;
+          RichTextLayout.field_f = MenuControl.field_p.field_b;
           if (fleas.field_E == 0 &&
             tj.field_a >= 15 && (DiskArchiveRequest.c((byte) 55) ||
             !(MusicPatch.field_q > 0))) {
@@ -80,7 +80,7 @@ final class ej {
           TriangleMesh.field_y.field_k = true;
           EditableTextField.field_U = false;
           AwtRasterBuffer.loadCurrentLevelBoard((byte) 84);
-          rg.b(4);
+          AlternateUsernameLoginCredentials.resetFleaSpawnState(4);
           ProxyAuthenticationRequiredException.field_b = 6000;
           fb.field_e = new int[100];
           oa.field_n = true;
@@ -125,7 +125,7 @@ final class ej {
 
     static {
         field_b = "You are unable to access this level yet.";
-        field_a = new ok[15];
+        field_a = new FadingTooltip[15];
         field_c = new int[8192];
     }
 }

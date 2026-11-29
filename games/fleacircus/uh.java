@@ -1167,7 +1167,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime213 = AlphaWidgetContainer.a(0, "LEVEL_FAIL_MESSAGE");
           if (var2Lifetime213 != null) {
-            uj.field_d = ab.decodeCp1252Bytes(0, var2Lifetime213);
+            LoginCredentialType.field_d = ab.decodeCp1252Bytes(0, var2Lifetime213);
           }
           var2Lifetime214 = AlphaWidgetContainer.a(0, "members_benefits_captions,0");
           if (null != var2Lifetime214) {

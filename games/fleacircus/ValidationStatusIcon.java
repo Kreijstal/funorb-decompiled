@@ -81,7 +81,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 wh.field_e = param0;
                 var2 = ad.a("loginm3", 0);
                 if (var2 != null) {
-                  ok.field_B = ab.decodeCp1252Bytes(0, var2);
+                  FadingTooltip.field_B = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("loginm2", 0);
                 if (null != var2) {
@@ -93,7 +93,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("idlemessage20min", 0);
                 if (var2 != null) {
-                  wi.field_m = ab.decodeCp1252Bytes(0, var2);
+                  MenuControl.field_m = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("error_js5crc", 0);
                 if (var2 != null) {
@@ -149,7 +149,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("ticketing_xunread", 0);
                 if (var2 != null) {
-                  rg.field_r = ab.decodeCp1252Bytes(0, var2);
+                  AlternateUsernameLoginCredentials.field_r = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("ticketing_gotowebsite", 0);
                 if (null != var2) {
@@ -1073,7 +1073,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("playfreeversion", 0);
                 if (var2 != null) {
-                  uj.field_e = ab.decodeCp1252Bytes(0, var2);
+                  LoginCredentialType.field_e = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("reloadgame", 0);
                 if (var2 != null) {
@@ -1105,7 +1105,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("login", 0);
                 if (var2 != null) {
-                  wi.field_h = ab.decodeCp1252Bytes(0, var2);
+                  MenuControl.field_h = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("goback", 0);
                 if (null != var2) {
@@ -1443,7 +1443,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_password", 0);
                 if (var2 != null) {
-                  kc.field_g = ab.decodeCp1252Bytes(0, var2);
+                  LoginCredentials.field_g = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("create_password_confirm", 0);
                 if (null != var2) {
@@ -1663,7 +1663,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_alert_passcontainsname_partial", 0);
                 if (null != var2) {
-                  el.field_B = ab.decodeCp1252Bytes(0, var2);
+                  VolumeSlider.field_B = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("create_alert_checkname", 0);
                 if (null != var2) {
@@ -1695,7 +1695,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_passwordvalid", 0);
                 if (var2 != null) {
-                  ef.field_m = ab.decodeCp1252Bytes(0, var2);
+                  UsernameLoginCredentials.field_m = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("create_emailvalid", 0);
                 if (var2 != null) {
@@ -1851,7 +1851,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("loading_fonts", 0);
                 if (var2 != null) {
-                  rg.field_q = ab.decodeCp1252Bytes(0, var2);
+                  AlternateUsernameLoginCredentials.field_q = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("loading_soundeffects", 0);
                 if (null != var2) {
@@ -2027,7 +2027,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("resumegame", 0);
                 if (null != var2) {
-                  uj.field_f = ab.decodeCp1252Bytes(0, var2);
+                  LoginCredentialType.field_f = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("resumetutorial", 0);
                 if (null != var2) {

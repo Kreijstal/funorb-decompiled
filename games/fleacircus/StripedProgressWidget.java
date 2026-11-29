@@ -99,13 +99,13 @@ final class StripedProgressWidget extends UiComponent {
         }
     }
 
-    final static kc a(String param0, boolean param1, byte param2, String param3) {
+    final static LoginCredentials createLoginCredentials(String param0, boolean param1, byte param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         String var7 = null;
         CharSequence var8 = null;
-        kc stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -123,9 +123,9 @@ final class StripedProgressWidget extends UiComponent {
             var6 = param3;
           } else {
             var8 = (CharSequence) ((Object) param3);
-            var4_long = uj.encodeBase37AccountName(var8, (byte) -126);
+            var4_long = LoginCredentialType.encodeBase37AccountName(var8, (byte) -126);
           }
-          stackIn_6_0 = TextFieldValidator.a(param1, var4_long, (byte) 84, (String) (var6), param0);
+          stackIn_6_0 = TextFieldValidator.createCredentialsForLoginType(param1, var4_long, (byte) 84, (String) (var6), param0);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -189,7 +189,7 @@ final class StripedProgressWidget extends UiComponent {
             }
             var2 = 1;
           }
-          bk.field_a.updatePointerSelection(105, bg.a(pb.field_d, ob.field_e, 96), bg.a(WeightedLruCache.field_f, kc.field_b, 115));
+          bk.field_a.updatePointerSelection(105, bg.a(pb.field_d, ob.field_e, 96), bg.a(WeightedLruCache.field_f, LoginCredentials.field_b, 115));
           if (bk.field_a.isActivationRequested(-46)) {
             var1_int = 1;
           }

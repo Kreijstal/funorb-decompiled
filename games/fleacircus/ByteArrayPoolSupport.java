@@ -210,7 +210,7 @@ final class ByteArrayPoolSupport {
         field_f = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasCompleteIncomingPacket(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (pd.field_l == -1) {

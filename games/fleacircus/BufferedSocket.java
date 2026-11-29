@@ -70,8 +70,8 @@ final class BufferedSocket implements Runnable {
           } else {
             ValidatedTextField.field_V = -1;
             if (ProxyAuthenticationRequiredException.field_b > 0) {
-              wi.field_p.addLevelPoints(-119, ProxyAuthenticationRequiredException.field_b);
-              wi.field_p.bankLevelScore(false);
+              MenuControl.field_p.addLevelPoints(-119, ProxyAuthenticationRequiredException.field_b);
+              MenuControl.field_p.bankLevelScore(false);
               ProxyAuthenticationRequiredException.field_b = 0;
             }
             if (tj.field_a == 12 &&

@@ -199,10 +199,10 @@ final class vi {
     }
 
     final static String b(byte param0) {
-        if (WeightedCacheEntry.field_v == wi.field_f) {
+        if (WeightedCacheEntry.field_v == MenuControl.field_f) {
           return WeightedLruCache.field_e;
         }
-        if (StandardContentDialog.field_kb == wi.field_f) {
+        if (StandardContentDialog.field_kb == MenuControl.field_f) {
           return IterableNodeHashTable.field_d;
         }
         if (!AwtRasterBuffer.field_c.a(param0 ^ 87)) {

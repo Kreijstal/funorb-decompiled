@@ -18,7 +18,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, wi.a(17641));
+        super(param1, MenuControl.getDefaultTextStyle(17641));
         try {
           this.field_V = param1;
           this.field_S = param0;

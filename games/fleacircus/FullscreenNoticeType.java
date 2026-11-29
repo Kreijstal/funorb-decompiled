@@ -22,8 +22,8 @@ final class FullscreenNoticeType {
         int[] var21;
         byte[] var22;
         var8 = fleas.field_A ? 1 : 0;
-        var1 = new RgbSprite[ef.field_l];
-        for (var2 = 0; ef.field_l > var2; var2++) {
+        var1 = new RgbSprite[UsernameLoginCredentials.field_l];
+        for (var2 = 0; UsernameLoginCredentials.field_l > var2; var2++) {
           var3 = NameSuggestionsPanel.field_H[var2] * ob.field_a[var2];
           var20 = of.field_d[var2];
           if (!DebouncedFieldValidator.field_i[var2]) {
@@ -208,9 +208,9 @@ final class FullscreenNoticeType {
             if (1 != WidgetTheme.field_o[var9] &&
               cl.field_d[var9] == 0) {
               if (ModalDialog.field_H == 0) {
-                el.field_s[ViewportSizingController.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + dh.field_b[var9]);
+                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + dh.field_b[var9]);
               } else {
-                el.field_s[ViewportSizingController.field_t[var9]].drawFlippedVertical(qg.field_a[var9] - 2, dh.field_b[var9] - 2);
+                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].drawFlippedVertical(qg.field_a[var9] - 2, dh.field_b[var9] - 2);
               }
             }
           }
@@ -253,12 +253,12 @@ final class FullscreenNoticeType {
           for (var9Lifetime3 = 0; var9Lifetime3 < nb.field_b; var9Lifetime3++) {
             if (1 == WidgetTheme.field_o[var9Lifetime3]) {
               aj.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, dh.field_b[var9Lifetime3] - 18);
-              el.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, dh.field_b[var9Lifetime3] - 2);
+              VolumeSlider.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, dh.field_b[var9Lifetime3] - 2);
             }
           }
           if (ab.field_b == -1) {
             var9Lifetime4 = WeightedLruCache.field_f / 16;
-            var10_int = kc.field_b / 16;
+            var10_int = LoginCredentials.field_b / 16;
             if (var9Lifetime4 >= 0 &&
               40 > var9Lifetime4 &&
               var10_int >= 0 &&
@@ -304,7 +304,7 @@ final class FullscreenNoticeType {
           stackIn_88_1 = ha.field_p.toLowerCase();
           stackIn_88_2 = 7 + (SingleChildWidgetContainer.field_C.field_l + 5);
           stackIn_88_3 = var9Lifetime6;
-          stackIn_88_4 = SingleChildWidgetContainer.field_C.a((byte) 114);
+          stackIn_88_4 = SingleChildWidgetContainer.field_C.containsPointer((byte) 114);
           stackIn_89_5 = (1 != ab.field_b);
           if (stackIn_88_4 & !stackIn_89_5) {
             stackIn_92_4 = 0;
@@ -324,7 +324,7 @@ final class FullscreenNoticeType {
           stackIn_97_1 = RichTextLayout.field_h.toLowerCase();
           stackIn_97_2 = 7 + (wd.field_a.field_l + 5);
           stackIn_97_3 = var9Lifetime6;
-          stackIn_97_4 = wd.field_a.a((byte) 71);
+          stackIn_97_4 = wd.field_a.containsPointer((byte) 71);
           stackIn_98_5 = (1 != ab.field_b);
           if (stackIn_97_4 & stackIn_98_5) {
             stackIn_101_4 = 1;
@@ -344,7 +344,7 @@ final class FullscreenNoticeType {
           stackIn_106_1 = tb.field_e.toLowerCase();
           stackIn_106_2 = 5 + (7 + MusicPatchEnvelope.field_b.field_l);
           stackIn_106_3 = var9Lifetime6;
-          stackIn_106_4 = MusicPatchEnvelope.field_b.a((byte) 127);
+          stackIn_106_4 = MusicPatchEnvelope.field_b.containsPointer((byte) 127);
           stackIn_107_5 = (ab.field_b != 1);
           if (stackIn_106_4 & !stackIn_107_5) {
             stackIn_110_4 = 0;
@@ -356,8 +356,8 @@ final class FullscreenNoticeType {
           var10 = ModalDialog.substituteIndexedPlaceholders(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var1_int]}, true);
           var12 = ModalDialog.substituteIndexedPlaceholders(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_f)}, true);
           var13 = ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_e)}, true);
-          var14 = ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true);
-          var15 = ModalDialog.substituteIndexedPlaceholders(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ wi.field_p.field_b)}, true);
+          var14 = ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(MenuControl.field_b)}, true);
+          var15 = ModalDialog.substituteIndexedPlaceholders(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ MenuControl.field_p.field_b)}, true);
           var16 = ve.field_d;
           var17 = 3 + (int)(1.5 * (double)var16.field_H);
           var18 = 0;
@@ -376,8 +376,8 @@ final class FullscreenNoticeType {
           ol.field_f.field_z = -1;
           ol.field_f.b((byte) -60);
           if (StripedProgressWidget.field_D.field_k) {
-            stackIn_114_0 = StripedProgressWidget.field_D.a((byte) 87);
-            stackIn_115_1 = (kc.field_f != 0);
+            stackIn_114_0 = StripedProgressWidget.field_D.containsPointer((byte) 87);
+            stackIn_115_1 = (LoginCredentials.field_f != 0);
             stackIn_117_0 = stackIn_114_0 & stackIn_115_1;
             stackIn_118_1 = (ab.field_b != 1);
             var22 = stackIn_117_0 & stackIn_118_1 ? 1 : 0;
@@ -389,7 +389,7 @@ final class FullscreenNoticeType {
             }
             RegistrationAgreementPane.a(stackIn_120_0, stackIn_121_1, 84, StripedProgressWidget.field_D.field_l, StripedProgressWidget.field_D.field_d + 6, 1 + StripedProgressWidget.field_D.field_n);
             stackIn_123_0 = StripedProgressWidget.field_D;
-            stackIn_123_1 = StripedProgressWidget.field_D.a((byte) 82);
+            stackIn_123_1 = StripedProgressWidget.field_D.containsPointer((byte) 82);
             stackIn_124_2 = (ab.field_b != 1);
             if (stackIn_123_1 & !stackIn_124_2) {
               stackIn_127_1 = 0;
@@ -416,8 +416,8 @@ final class FullscreenNoticeType {
             }
           }
           if (TriangleMesh.field_y.field_k) {
-            stackIn_137_0 = TriangleMesh.field_y.a((byte) 125);
-            stackIn_138_1 = (0 != kc.field_f);
+            stackIn_137_0 = TriangleMesh.field_y.containsPointer((byte) 125);
+            stackIn_138_1 = (0 != LoginCredentials.field_f);
             stackIn_140_0 = stackIn_137_0 & stackIn_138_1;
             stackIn_141_1 = (ab.field_b != 1);
             var22Lifetime1 = stackIn_140_0 & stackIn_141_1 ? 1 : 0;
@@ -429,7 +429,7 @@ final class FullscreenNoticeType {
             }
             RegistrationAgreementPane.a(stackIn_143_0, stackIn_144_1, -45, TriangleMesh.field_y.field_l, TriangleMesh.field_y.field_d + 6, TriangleMesh.field_y.field_n + 1);
             stackIn_146_0 = TriangleMesh.field_y;
-            stackIn_146_1 = TriangleMesh.field_y.a((byte) 121);
+            stackIn_146_1 = TriangleMesh.field_y.containsPointer((byte) 121);
             stackIn_147_2 = (ab.field_b != 1);
             if (stackIn_146_1 & !stackIn_147_2) {
               stackIn_150_1 = 0;
@@ -446,7 +446,7 @@ final class FullscreenNoticeType {
           }
           if (IntHashTable.field_f) {
             for (var22Lifetime2 = ob.field_c.length - 1; var22Lifetime2 >= 1; var22Lifetime2--) {
-              ob.field_c[var22Lifetime2].c(-105);
+              ob.field_c[var22Lifetime2].drawTooltip(-105);
             }
           }
           bk.b(7);
@@ -461,7 +461,7 @@ final class FullscreenNoticeType {
               var22Lifetime3 = 0;
             }
             stackIn_165_0 = MatchingFieldValidator.field_p;
-            stackIn_165_1 = uj.field_d;
+            stackIn_165_1 = LoginCredentialType.field_d;
             stackIn_165_2 = 220;
             stackIn_165_3 = -110;
             if (GzipDecompressor.field_d > 160) {

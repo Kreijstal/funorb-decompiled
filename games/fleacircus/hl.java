@@ -74,10 +74,10 @@ class hl extends lc {
           if (!oa.field_l.tryLoadGroupByName("commonui", -106)) {
             return 60;
           }
-          if (!kc.field_d.ensureIndexLoaded((byte) -122)) {
+          if (!LoginCredentials.field_d.ensureIndexLoaded((byte) -122)) {
             return 70;
           }
-          if (!kc.field_d.tryLoadAllGroups(-121)) {
+          if (!LoginCredentials.field_d.tryLoadAllGroups(-121)) {
             return 80;
           }
         } else {
@@ -104,10 +104,10 @@ class hl extends lc {
           if (!oa.field_l.tryLoadGroupByName("commonui", -95)) {
             return 80;
           }
-          if (!kc.field_d.ensureIndexLoaded((byte) -116)) {
+          if (!LoginCredentials.field_d.ensureIndexLoaded((byte) -116)) {
             return 82;
           }
-          if (!kc.field_d.tryLoadAllGroups(-122)) {
+          if (!LoginCredentials.field_d.tryLoadAllGroups(-122)) {
             return 86;
           }
         }

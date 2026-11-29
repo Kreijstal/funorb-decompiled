@@ -81,7 +81,7 @@ final class ri extends DefaultTextWidgetRenderer {
 
     private ri(int param0, int param1, int param2) {
         this.field_w = param2;
-        this.field_j = rg.field_o;
+        this.field_j = AlternateUsernameLoginCredentials.field_o;
         this.field_v = param1;
         this.field_t = SoundCache.field_h;
         this.field_y = param0;

@@ -141,8 +141,8 @@ final class ek {
         if (!MouseWheelInput.field_d) {
           throw new IllegalStateException();
         }
-        if (ok.field_x != null) {
-          ok.field_x.closeDialog(param0 ^ 22641);
+        if (FadingTooltip.field_x != null) {
+          FadingTooltip.field_x.closeDialog(param0 ^ 22641);
           var1 = PacketBuffer.d(true);
           lg.field_b = new LoginPanel(var1, (String) null, true, false, false);
           nb.field_a.showDialog(ak.field_a, (byte) -35);

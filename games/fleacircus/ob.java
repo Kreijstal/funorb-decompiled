@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ob {
-    static ok[] field_c;
+    static FadingTooltip[] field_c;
     static int[] field_a;
     static int field_e;
     static ResourceArchive field_d;
@@ -14,10 +14,10 @@ final class ob {
         int var4Lifetime1;
         int var5Lifetime1;
         if (!param0) {
-          if (uj.field_a[param3] > uj.field_a[param1]) {
+          if (LoginCredentialType.field_a[param3] > LoginCredentialType.field_a[param1]) {
             return true;
           }
-          if (uj.field_a[param3] < uj.field_a[param1]) {
+          if (LoginCredentialType.field_a[param3] < LoginCredentialType.field_a[param1]) {
             return false;
           }
           if (jl.field_b[param1] < jl.field_b[param3]) {
@@ -45,10 +45,10 @@ final class ob {
         if (jl.field_b[param3] < jl.field_b[param1]) {
           return false;
         }
-        if (uj.field_a[param3] > uj.field_a[param1]) {
+        if (LoginCredentialType.field_a[param3] > LoginCredentialType.field_a[param1]) {
           return true;
         }
-        if (uj.field_a[param1] > uj.field_a[param3]) {
+        if (LoginCredentialType.field_a[param1] > LoginCredentialType.field_a[param3]) {
           return false;
         }
         var4Lifetime1 = vh.field_i[param1] + kk.field_b[param1] + RankingRequest.field_q[param1];
@@ -102,7 +102,7 @@ final class ob {
 
     static {
         field_e = 0;
-        field_c = new ok[34];
+        field_c = new FadingTooltip[34];
         field_b = "Loading extra data";
     }
 }

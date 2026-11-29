@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik extends wi {
+final class ik extends MenuControl {
     int field_S;
     boolean[] field_t;
     int field_r;
@@ -233,7 +233,7 @@ final class ik extends wi {
           this.field_c = false;
           return;
         }
-        stackIn_6_1 = (kc.field_f == 1) && (this.a((byte) 103));
+        stackIn_6_1 = (LoginCredentials.field_f == 1) && (this.containsPointer((byte) 103));
         this.field_g = stackIn_6_1;
         if (param0 != 99) {
           this.e(1);
@@ -267,7 +267,7 @@ final class ik extends wi {
           }
         }
         if (!this.field_g) {
-          if (kc.field_f == 1) {
+          if (LoginCredentials.field_f == 1) {
             this.field_i = false;
           }
           if (0 > this.field_x) {
@@ -302,19 +302,19 @@ final class ik extends wi {
           return;
         }
         this.field_i = true;
-        if (this.field_a + this.field_D.field_N >= kc.field_b) {
+        if (this.field_a + this.field_D.field_N >= LoginCredentials.field_b) {
           return;
         }
         if (WeightedLruCache.field_f < this.field_l - (-this.field_n + this.field_P)) {
           if (ProxySocketConnector.field_r != 0) {
-            var5Lifetime1 = this.field_S + (-this.field_a - (this.field_D.field_N - kc.field_b));
+            var5Lifetime1 = this.field_S + (-this.field_a - (this.field_D.field_N - LoginCredentials.field_b));
             this.field_x = var5Lifetime1 / this.field_D.field_N;
           }
         } else {
-          if (kc.field_b > this.field_D.field_N + (this.field_a + this.field_P)) {
-            if (-this.field_P + (this.field_d + this.field_a) > kc.field_b) {
+          if (LoginCredentials.field_b > this.field_D.field_N + (this.field_a + this.field_P)) {
+            if (-this.field_P + (this.field_d + this.field_a) > LoginCredentials.field_b) {
               this.field_B = -1;
-              var5_double = (double)(-this.field_D.field_N + (-this.field_a + kc.field_b - (this.field_P + this.field_P / 2)));
+              var5_double = (double)(-this.field_D.field_N + (-this.field_a + LoginCredentials.field_b - (this.field_P + this.field_P / 2)));
               if (var5_double < 0.0) {
                 var5_double = 0.0;
               }

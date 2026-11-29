@@ -4,7 +4,7 @@
 final class WhirlpoolHasher {
     private int field_a;
     private long[] field_e;
-    static uj field_g;
+    static LoginCredentialType field_g;
     static int field_m;
     private byte[] field_n;
     static RgbSprite[] field_k;
@@ -313,7 +313,7 @@ final class WhirlpoolHasher {
     }
 
     static {
-        field_g = new uj(3);
+        field_g = new LoginCredentialType(3);
         field_p = "<%0>One-touch wall:<%1> Acts like a normal wall, but are destroyed after being touched once, from the side, by a flea.";
         field_f = new String[]{"Flea to the Circus", "Circus Performer", "Circus Act", "Circus Master", "Golden Fleas", "Master Flea", "Flea while you still can", "Lord of the Fleas", "Flea Lunch", "Fleadom", "Flea over troubled waters", "Frequent flea-er", "Sensi-flea", "Thought-flea", "Flea thinker", "Philoso-flea"};
         field_q = "If you do nothing the game will revert to normal view in <%0> second.";

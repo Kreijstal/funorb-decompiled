@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rj extends kc {
+final class EmailLoginCredentials extends LoginCredentials {
     static int field_k;
     static int field_o;
     private String field_l;
@@ -11,7 +11,7 @@ final class rj extends kc {
     static boolean field_j;
     static boolean field_n;
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentialPayload(PacketBuffer param0, byte param1) {
         try {
           param0.writePrefixedString(this.field_l, (byte) 81);
           int var3_int = 110 % ((param1 + 62) / 38);
@@ -21,15 +21,15 @@ final class rj extends kc {
         }
     }
 
-    final uj a(boolean param0) {
+    final LoginCredentialType getCredentialType(boolean param0) {
         if (!param0) {
-          rj.clearStaticReferences((byte) -81);
+          EmailLoginCredentials.clearStaticReferences((byte) -81);
           return WhirlpoolHasher.field_g;
         }
         return WhirlpoolHasher.field_g;
     }
 
-    rj(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_h = param1;
           this.field_l = param0;
@@ -41,7 +41,7 @@ final class rj extends kc {
     public static void clearStaticReferences(byte param0) {
         field_i = null;
         if (param0 != 75) {
-          rj.clearStaticReferences((byte) 16);
+          EmailLoginCredentials.clearStaticReferences((byte) 16);
         }
     }
 

@@ -115,7 +115,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_A)).field_D) &&
             this.field_v == 1) {
             var5_int = -param1 + (WeightedLruCache.field_f - this.field_F);
-            var6 = -param0 - this.field_L + kc.field_b;
+            var6 = -param0 - this.field_L + LoginCredentials.field_b;
             if ((this.field_y != var5_int ||
               this.field_z != var6)) {
               this.field_z = var6;
@@ -235,7 +235,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           this.field_F = -param6 - this.field_y + param4;
           this.field_L = -param0 + (-this.field_z + param2);
-          wi.field_e = this;
+          MenuControl.field_e = this;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

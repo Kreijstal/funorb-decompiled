@@ -14,7 +14,7 @@ abstract class IndexedSpriteState {
     int field_c;
 
     final static void a(byte param0) {
-        if (!hi.a((byte) -72)) {
+        if (!hi.isGameOverlayOpen((byte) -72)) {
           return;
         }
         if (param0 == -28) {
@@ -57,7 +57,7 @@ abstract class IndexedSpriteState {
             mh.field_y[param0 + var2_int] = var2_int;
           }
           var2_intLifetime1 = -9 % ((79 - param1) / 38);
-          ArchiveProvider.a(false, param0, DiskArchiveRequest.field_D + param0, -3300, ok.field_L, param0 + param0, ak.field_f);
+          ArchiveProvider.a(false, param0, DiskArchiveRequest.field_D + param0, -3300, FadingTooltip.field_L, param0 + param0, ak.field_f);
           if (param0 >= DiskArchiveRequest.field_D) {
             return;
           }

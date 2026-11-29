@@ -289,7 +289,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_L = new InteractiveWidget(vk.field_K, (WidgetEventListener) null);
             this.field_H.field_D = false;
           } else {
-            this.field_I = new InteractiveWidget(wi.field_h, (WidgetEventListener) null);
+            this.field_I = new InteractiveWidget(MenuControl.field_h, (WidgetEventListener) null);
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             if (!this.field_K) {
@@ -348,7 +348,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild((UiComponent) (dupTemp$0), (byte) -61);
           this.field_z = this.field_z + (5 + ((UiComponent) ((Object) var12)).field_j);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_z, this.field_u - 20, 25, this.field_J, false, 80, 3, var7, 16777215, kc.field_g);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_z, this.field_u - 20, 25, this.field_J, false, 80, 3, var7, 16777215, LoginCredentials.field_g);
           var13 = dupTemp$1;
           this.addChild((UiComponent) (dupTemp$1), (byte) -118);
           this.field_I.field_s = (WidgetEventListener) (this);

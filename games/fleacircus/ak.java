@@ -37,7 +37,7 @@ final class ak {
         if (!param0) {
           field_d = (IntrusiveDeque) null;
         }
-        String var6 = "(" + IntrusiveNodeHashTable.field_j + " " + rj.field_k + " " + vi.field_a + ") " + be.field_a;
+        String var6 = "(" + IntrusiveNodeHashTable.field_j + " " + EmailLoginCredentials.field_k + " " + vi.field_a + ") " + be.field_a;
         String var1 = var6;
         if (pd.field_l > 0) {
           var1 = var6 + ":";
@@ -136,7 +136,7 @@ final class ak {
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == sg.field_h &&
-            !GrowableIntArray.a(false, false)) {
+            !GrowableIntArray.pollLoginSocketConnection(false, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -244,7 +244,7 @@ final class ak {
             }
           }
           if (ResourceArchive.field_k == gd.field_b &&
-            ByteArrayPoolSupport.b(param1 - 14911)) {
+            ByteArrayPoolSupport.hasCompleteIncomingPacket(param1 - 14911)) {
             if (be.field_a != 255) {
               fh.field_a = AccountRequestState.field_a.readString(param1 - 15021);
             } else {
@@ -263,7 +263,7 @@ final class ak {
               if (ContextualRuntimeException.b(param1 ^ 15050) <= 30000L) {
                 fh.field_a = jc.field_d;
               } else {
-                fh.field_a = ok.field_B;
+                fh.field_a = FadingTooltip.field_B;
               }
               aa.field_q = false;
               stackIn_65_0 = 249;

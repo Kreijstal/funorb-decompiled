@@ -47,7 +47,7 @@ final class cl {
             for (var7 = 0; var6 > var7; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) -114);
             }
-            var16_ref = (AwardListRequest) (rj.field_i.beginForward((byte) 47));
+            var16_ref = (AwardListRequest) (EmailLoginCredentials.field_i.beginForward((byte) 47));
             if (var16_ref == null) {
               BufferedRandomAccessFile.c(-28354);
               return;
@@ -72,7 +72,7 @@ final class cl {
             BufferedRandomAccessFile.c(-28354);
             return;
           }
-          var14 = (AwardListRequest) (rj.field_i.beginForward((byte) 47));
+          var14 = (AwardListRequest) (EmailLoginCredentials.field_i.beginForward((byte) 47));
           if (var14 == null) {
             BufferedRandomAccessFile.c(-28354);
             return;

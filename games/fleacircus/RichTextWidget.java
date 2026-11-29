@@ -151,7 +151,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (this.field_x) {
             var5_int = WeightedLruCache.field_f - (param1 + this.field_y);
-            var6 = -param0 + kc.field_b - this.field_z;
+            var6 = -param0 + LoginCredentials.field_b - this.field_z;
             this.field_M = this.findHotspotAt(var5_int, var6, -1);
           }
         } catch (RuntimeException runtimeException) {

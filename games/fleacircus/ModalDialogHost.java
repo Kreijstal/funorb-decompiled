@@ -3,7 +3,7 @@
  */
 final class ModalDialogHost extends SingleChildWidgetContainer {
     static RgbSprite field_E;
-    static el field_G;
+    static VolumeSlider field_G;
     static String field_H;
     private IntrusiveDeque field_I;
     static int[] field_F;
@@ -52,7 +52,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final void closeAllDialogs(int param0) {
         int var4 = fleas.field_A ? 1 : 0;
         if (param0 >= -55) {
-          field_G = (el) null;
+          field_G = (VolumeSlider) null;
         }
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
         ModalDialog var3 = (ModalDialog) (var2.beginForward(84));
@@ -105,7 +105,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3 = (ModalDialog) (param0);
           this.field_I.addFirst(true, var3);
           if (param1 != -35) {
-            field_G = (el) null;
+            field_G = (VolumeSlider) null;
           }
           var3.field_G = true;
           var3.takeFocus((UiComponent) (this), -53);
@@ -117,7 +117,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     public static void releaseDeclaredStaticReferences(int param0) {
         field_E = null;
         if (param0 != -7409) {
-          field_G = (el) null;
+          field_G = (VolumeSlider) null;
         }
         field_G = null;
         field_F = null;

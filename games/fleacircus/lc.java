@@ -85,8 +85,8 @@ class lc extends DualLinkNode {
     }
 
     final static String f(int param0) {
-        if (wi.field_f == WeightedCacheEntry.field_v) {
-          return ef.field_j;
+        if (MenuControl.field_f == WeightedCacheEntry.field_v) {
+          return UsernameLoginCredentials.field_j;
         }
         if (param0 != 0) {
           return (String) null;

@@ -690,7 +690,7 @@ final class ResourceArchive {
         if (param1 < 0 ||
           param1 >= this.field_m.field_v.length ||
           this.field_m.field_v[param1] == 0) {
-          if (rj.field_n) {
+          if (EmailLoginCredentials.field_n) {
             throw new IllegalArgumentException(Integer.toString(param1));
           }
           return false;
@@ -803,7 +803,7 @@ final class ResourceArchive {
           param2 < this.field_m.field_v[param1]) {
           return true;
         }
-        if (!rj.field_n) {
+        if (!EmailLoginCredentials.field_n) {
           return false;
         }
         throw new IllegalArgumentException(param1 + " " + param2);

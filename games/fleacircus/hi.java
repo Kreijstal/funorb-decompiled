@@ -12,7 +12,7 @@ final class hi extends IntrusiveNode {
     int field_i;
     int field_o;
 
-    final static boolean a(byte param0) {
+    final static boolean isGameOverlayOpen(byte param0) {
         if (param0 != -72) {
           field_p = (PcmSample) null;
           return d.field_L;
@@ -20,7 +20,7 @@ final class hi extends IntrusiveNode {
         return d.field_L;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void clearSessionCookieAndReload(byte param0, java.applet.Applet param1) {
         try {
           if (param0 != -38) {
             hi.clearStaticReferences((byte) -59);

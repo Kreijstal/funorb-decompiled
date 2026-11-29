@@ -40,8 +40,8 @@ final class tb {
               for (var5_int = 0; pd.field_l > var5_int; var5_int++) {
                 AccountRequestState.field_a.payload[var5_int] = var4_ref_ha.field_r[var5_int];
               }
-              IntrusiveNodeHashTable.field_j = rj.field_k;
-              rj.field_k = vi.field_a;
+              IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
+              EmailLoginCredentials.field_k = vi.field_a;
               vi.field_a = be.field_a;
               be.field_a = var4_ref_ha.field_n;
               return true;
@@ -61,12 +61,12 @@ final class tb {
               AccountRequestState.field_a.position = 0;
               pd.field_l = param1[il.field_h];
             }
-            if (!ByteArrayPoolSupport.b(-9)) {
+            if (!ByteArrayPoolSupport.hasCompleteIncomingPacket(-9)) {
               return false;
             }
             if (RichTextWidget.field_P == 0) {
-              IntrusiveNodeHashTable.field_j = rj.field_k;
-              rj.field_k = vi.field_a;
+              IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
+              EmailLoginCredentials.field_k = vi.field_a;
               vi.field_a = be.field_a;
               be.field_a = il.field_h;
               il.field_h = -1;

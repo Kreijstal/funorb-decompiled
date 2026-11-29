@@ -47,8 +47,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
         if (param2 >= mh.field_w &&
           param2 < mh.field_w + df.field_b.field_w &&
-          rj.field_o <= param0 &&
-          df.field_b.field_t + rj.field_o > param0) {
+          EmailLoginCredentials.field_o <= param0 &&
+          df.field_b.field_t + EmailLoginCredentials.field_o > param0) {
           return 1;
         }
         if (param1) {

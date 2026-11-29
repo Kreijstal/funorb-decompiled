@@ -11,7 +11,7 @@ final class AccountServiceResult {
     static int field_h;
     int statusCode;
     static qc field_d;
-    static uj field_i;
+    static LoginCredentialType field_i;
     String[] suggestions;
 
     public static void clearStaticReferences(int param0) {
@@ -19,7 +19,7 @@ final class AccountServiceResult {
         field_d = null;
         field_a = null;
         if (param0 <= 85) {
-          field_i = (uj) null;
+          field_i = (LoginCredentialType) null;
           field_i = null;
           return;
         }
@@ -32,6 +32,6 @@ final class AccountServiceResult {
 
     static {
         field_c = "Fullscreen";
-        field_i = new uj(2);
+        field_i = new LoginCredentialType(2);
     }
 }

@@ -78,11 +78,11 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           return;
         }
         if (param0 == 3) {
-          el.a(this.field_I.field_i, (byte) 126);
+          VolumeSlider.a(this.field_I.field_i, (byte) 126);
           return;
         }
         DisplayNameSelectionPanel.clearDeclaredStaticReferences((byte) 10);
-        el.a(this.field_I.field_i, (byte) 126);
+        VolumeSlider.a(this.field_I.field_i, (byte) 126);
     }
 
     public final void onNameSuggestionsRefreshRequested(int param0) {

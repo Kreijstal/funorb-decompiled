@@ -86,7 +86,7 @@ final class ib implements ComponentLayout {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ri.a(param3, param12, param14, param8, param6, true, param7, param5, param2, param0, param10, rg.field_n, fb.field_c, 0, param9, 480, (RgbSprite[]) null, param4, param11, param1, IndexedSpriteState.field_j);
+          ri.a(param3, param12, param14, param8, param6, true, param7, param5, param2, param0, param10, AlternateUsernameLoginCredentials.field_n, fb.field_c, 0, param9, 480, (RgbSprite[]) null, param4, param11, param1, IndexedSpriteState.field_j);
           IterableNodeHashTable.a(param13, (byte) -74);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -150,8 +150,8 @@ final class ib implements ComponentLayout {
           var1 = AccountRequestState.field_a;
           var2 = var1.readUnsignedByte(false);
           if (var2 == 0) {
-            if (null == kc.field_c) {
-              kc.field_c = new qk(128);
+            if (null == LoginCredentials.field_c) {
+              LoginCredentials.field_c = new qk(128);
               NameSuggestionsPanel.field_I = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(false) != 1) ? 0 : 1;
@@ -169,12 +169,12 @@ final class ib implements ComponentLayout {
             if (null == var5_ref) {
               var5_ref = FullscreenFocusCanvas.a(var6_ref, (byte) 93);
               if (var5_ref != null) {
-                kc.field_c.a(var5_ref, -1, (long)var7_ref.hashCode());
+                LoginCredentials.field_c.a(var5_ref, -1, (long)var7_ref.hashCode());
               }
             }
             if (var5_ref == null) {
               var5_ref = new gm();
-              kc.field_c.a(var5_ref, -1, (long)var7_ref.hashCode());
+              LoginCredentials.field_c.a(var5_ref, -1, (long)var7_ref.hashCode());
               fieldTemp$1 = NameSuggestionsPanel.field_I;
               NameSuggestionsPanel.field_I = NameSuggestionsPanel.field_I + 1;
               var5_ref.field_mb = fieldTemp$1;
@@ -221,9 +221,9 @@ final class ib implements ComponentLayout {
           }
           var4_ref_StringLifetime1 = var1.readString(0);
           var5 = var1.readString(0);
-          var6 = rg.b((byte) -59, var4_ref_StringLifetime1);
+          var6 = AlternateUsernameLoginCredentials.findFriendByName((byte) -59, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = rg.b((byte) -126, var5);
+            var6 = AlternateUsernameLoginCredentials.findFriendByName((byte) -126, var5);
             if (null != var6) {
               di.field_b.a(var6, -1, (long)uk.a(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }

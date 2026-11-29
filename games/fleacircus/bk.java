@@ -169,7 +169,7 @@ final class bk {
             }
             ej.field_a[8].field_a = 115;
             ej.field_a[8].field_l = 250;
-            ej.field_a[8].c(18);
+            ej.field_a[8].drawTooltip(18);
             if (tj.field_a == 9) {
               var3Lifetime20 = 4;
               var4Lifetime20 = 17;
@@ -257,7 +257,7 @@ final class bk {
             }
             ej.field_a[8].field_a = 115;
             ej.field_a[8].field_l = 250;
-            ej.field_a[8].c(18);
+            ej.field_a[8].drawTooltip(18);
             if (tj.field_a == 9) {
               var3Lifetime3 = 4;
               var4Lifetime3 = 17;
@@ -314,7 +314,7 @@ final class bk {
           if (tj.field_a == 8) {
             ej.field_a[8].field_a = 115;
             ej.field_a[8].field_l = 250;
-            ej.field_a[8].c(18);
+            ej.field_a[8].drawTooltip(18);
             if (tj.field_a == 9) {
               var3Lifetime10 = 4;
               var4Lifetime10 = 17;

@@ -12,7 +12,7 @@ final class pb {
     static RgbSprite field_g;
     static RgbSprite field_c;
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingHighscoreRequests(int param0, int param1) {
         int var3 = 0;
         bh var4 = null;
         HighscoreTableRequest var5 = null;
@@ -23,10 +23,10 @@ final class pb {
           if (param1 != 0) {
             field_b = (String) null;
           }
-          var4 = (bh) (wi.field_j.beginForward((byte) 47));
+          var4 = (bh) (MenuControl.field_j.beginForward((byte) 47));
           while (var4 != null) {
             s.a(param1 ^ -4471, param0, var4);
-            var4 = (bh) (wi.field_j.nextForward((byte) -105));
+            var4 = (bh) (MenuControl.field_j.nextForward((byte) -105));
           }
           var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.beginForward((byte) 47));
           while (var5 != null) {

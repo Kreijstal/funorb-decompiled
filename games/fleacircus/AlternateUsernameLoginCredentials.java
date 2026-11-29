@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rg extends ef {
+final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static String field_r;
     static int field_p;
     static String field_q;
     static int field_n;
     static BitmapFont field_o;
 
-    final uj a(boolean param0) {
+    final LoginCredentialType getCredentialType(boolean param0) {
         if (!param0) {
-          rg.b(false);
+          AlternateUsernameLoginCredentials.clearStaticReferences(false);
         }
         return StandardContentDialog.field_nb;
     }
 
-    rg(long param0, String param1) {
+    AlternateUsernameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final static gm b(byte param0, String param1) {
+    final static gm findFriendByName(byte param0, String param1) {
         String var2 = null;
         gm var3 = null;
         int var4 = 0;
@@ -77,7 +77,7 @@ final class rg extends ef {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetFleaSpawnState(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -106,7 +106,7 @@ final class rg extends ef {
         }
     }
 
-    final static void a(int param0, RgbSprite param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void expandSpriteOutline(int param0, RgbSprite param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_44_0 = null;
@@ -208,11 +208,11 @@ final class rg extends ef {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_o = null;
         if (!param0) {
           String var2 = (String) null;
-          rg.b((byte) 68, (String) null);
+          AlternateUsernameLoginCredentials.findFriendByName((byte) 68, (String) null);
         }
         field_q = null;
         field_r = null;

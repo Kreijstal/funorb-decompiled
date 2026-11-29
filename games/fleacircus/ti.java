@@ -6,14 +6,14 @@ final class ti {
     static String field_b;
 
     final static String a(byte param0) {
-        if (WeightedCacheEntry.field_v == wi.field_f) {
+        if (WeightedCacheEntry.field_v == MenuControl.field_f) {
           return oa.field_o;
         }
         if (!AwtRasterBuffer.field_c.a(-117)) {
           return AwtRasterBuffer.field_c.c(-16955);
         }
         int var1 = 76 % ((param0 + 86) / 33);
-        if (wi.field_f != StandardContentDialog.field_kb) {
+        if (MenuControl.field_f != StandardContentDialog.field_kb) {
           return aa.field_s;
         }
         return AwtRasterBuffer.field_c.c(-16955);

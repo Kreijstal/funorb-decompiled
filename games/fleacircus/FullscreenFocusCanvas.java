@@ -42,7 +42,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         RuntimeException var2_ref = null;
         var6 = fleas.field_A ? 1 : 0;
         try {
-          if (null == kc.field_c) {
+          if (null == LoginCredentials.field_c) {
             return null;
           }
           var3 = -16 % ((param1 - 18) / 62);
@@ -51,7 +51,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           if (var2 == null) {
             var2 = param0;
           }
-          var4 = (gm) (kc.field_c.a((long)var2.hashCode(), 16571));
+          var4 = (gm) (LoginCredentials.field_c.a((long)var2.hashCode(), 16571));
           while (true) {
             if (var4 == null) {
               return null;
@@ -62,7 +62,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               var5 = var4.field_jb;
             }
             if (!var5.equals(var2)) {
-              var4 = (gm) (kc.field_c.a(-113));
+              var4 = (gm) (LoginCredentials.field_c.a(-113));
               continue;
             }
             break;

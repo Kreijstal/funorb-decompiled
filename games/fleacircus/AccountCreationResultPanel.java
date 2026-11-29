@@ -57,7 +57,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), rg.field_o, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), AlternateUsernameLoginCredentials.field_o, var4);
           if (!param1.success) {
             if (!this.field_vb) {
               if (param1.statusCode != 5) {
@@ -139,7 +139,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, rg.field_o, pb.field_b, false, false);
+        super(param0, AlternateUsernameLoginCredentials.field_o, pb.field_b, false, false);
         try {
           this.field_ub = param1;
         } catch (RuntimeException runtimeException) {

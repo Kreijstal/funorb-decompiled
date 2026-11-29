@@ -176,7 +176,7 @@ final class sg {
             return 1;
           }
           if (nb.field_i == 2 &&
-            ef.a((byte) 119, this.field_m)) {
+            UsernameLoginCredentials.hasFriendWithName((byte) 119, this.field_m)) {
             return 1;
           }
           if (param0 == 0) {

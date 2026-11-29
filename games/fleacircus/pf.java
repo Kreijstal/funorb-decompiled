@@ -406,7 +406,7 @@ final class pf {
           if (IntrusiveDeque.field_a == 2) {
             bk.field_a.initializeSelection(-1, -1, param2, -101);
           } else {
-            bk.field_a.initializeSelection(bg.a(WeightedLruCache.field_f, kc.field_b, 112), 0, param2, param1 - 85);
+            bk.field_a.initializeSelection(bg.a(WeightedLruCache.field_f, LoginCredentials.field_b, 112), 0, param2, param1 - 85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

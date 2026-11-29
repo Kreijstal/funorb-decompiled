@@ -21,7 +21,7 @@ final class df {
           if (~kb.field_r == param0 &&
             ArchiveIndex.field_a == -1) {
             kb.field_r = WeightedLruCache.field_f;
-            ArchiveIndex.field_a = kc.field_b;
+            ArchiveIndex.field_a = LoginCredentials.field_b;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 == null) {
@@ -30,7 +30,7 @@ final class df {
             decompiledFrameRemainder0 = !(param1.equals(ByteArrayPoolSupport.field_b));
           }
           if (decompiledFrameRemainder0) {
-            if (!ok.field_w) {
+            if (!FadingTooltip.field_w) {
               if (EditableTextField.field_S >= ContentTransitionDialog.field_db) {
                 stackIn_17_0 = (fj.field_b + ContentTransitionDialog.field_db > EditableTextField.field_S) ? 1 : 0;
               } else {
@@ -43,7 +43,7 @@ final class df {
             if (param1 == null) {
               EditableTextField.field_S = 0;
             } else {
-              if (ok.field_w) {
+              if (FadingTooltip.field_w) {
                 EditableTextField.field_S = ContentTransitionDialog.field_db;
               } else {
                 if (var2_int == 0) {
@@ -57,13 +57,13 @@ final class df {
             DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             if (param1 == null) {
               if (var2_int != 0) {
-                ok.field_w = true;
+                FadingTooltip.field_w = true;
               }
             } else {
-              ok.field_w = false;
+              FadingTooltip.field_w = false;
             }
           }
-          if (!ok.field_w &&
+          if (!FadingTooltip.field_w &&
             ContentTransitionDialog.field_db > EditableTextField.field_S &&
             MenuSelectionInput.field_c) {
             aa.field_t = kb.field_r;
@@ -72,9 +72,9 @@ final class df {
           }
           ByteArrayPoolSupport.field_b = param1;
           kb.field_r = -1;
-          if (ok.field_w &&
+          if (FadingTooltip.field_w &&
             NetworkGameClient.field_y == EditableTextField.field_S) {
-            ok.field_w = false;
+            FadingTooltip.field_w = false;
             EditableTextField.field_S = 0;
           }
           ArchiveIndex.field_a = -1;

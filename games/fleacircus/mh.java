@@ -12,13 +12,13 @@ final class mh extends aa {
         if (param1 == 1) {
           fb.field_c = param0;
           IndexedSpriteState.field_j = param3;
-          rg.field_n = param2;
+          AlternateUsernameLoginCredentials.field_n = param2;
           return;
         }
         mh.resetStaticState(124);
         fb.field_c = param0;
         IndexedSpriteState.field_j = param3;
-        rg.field_n = param2;
+        AlternateUsernameLoginCredentials.field_n = param2;
     }
 
     mh(int param0) {

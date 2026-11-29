@@ -15,7 +15,7 @@ final class GrowableIntArray {
     private boolean field_d;
     private int field_f;
 
-    final static boolean a(boolean param0, boolean param1) {
+    final static boolean pollLoginSocketConnection(boolean param0, boolean param1) {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;
@@ -47,7 +47,7 @@ final class GrowableIntArray {
               var5.position = 0;
               stackIn_13_0 = (!param1) ? -1 : -2;
               IntrusiveNodeHashTable.field_j = stackIn_13_0;
-              rj.field_k = stackIn_13_0;
+              EmailLoginCredentials.field_k = stackIn_13_0;
               vi.field_a = stackIn_13_0;
               ob.a(cj.field_b, RichTextLayout.field_g, (byte) -127, InteractiveWidget.field_E, ud.field_b);
               SingleChildWidgetContainer.b((byte) 41, -1);
@@ -81,7 +81,7 @@ final class GrowableIntArray {
         if (param0) {
           return;
         }
-        rj.field_m = true;
+        EmailLoginCredentials.field_m = true;
     }
 
     private final int computeCapacity(int param0, boolean param1) {
@@ -187,7 +187,7 @@ final class GrowableIntArray {
         this.field_e = this.field_e - 1;
     }
 
-    final static ob a(String param0, int param1) {
+    final static ob validateEmailDomain(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -273,7 +273,7 @@ final class GrowableIntArray {
         if (param0 != -5935) {
           return false;
         }
-        return wi.field_f == StandardContentDialog.field_kb ? true : false;
+        return MenuControl.field_f == StandardContentDialog.field_kb ? true : false;
     }
 
     private GrowableIntArray() throws Throwable {

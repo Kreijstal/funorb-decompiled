@@ -95,7 +95,7 @@ final class oe {
     }
 
     final static String a(int param0) {
-        if (ok.field_w) {
+        if (FadingTooltip.field_w) {
           if (param0 != 19007) {
             oe.a(-82);
             return null;
