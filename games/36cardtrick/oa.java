@@ -82,13 +82,13 @@ final class oa {
     final static void a(java.awt.Component param0, int param1, byte param2, PlatformTaskDispatcher param3, boolean param4) {
         AudioOutput.configureAudio(param1, param4, 10);
         wd.field_e = AudioOutput.createOutput(param3, param0, 0, 22050);
-        cb.field_g = AudioOutput.createOutput(param3, param0, 1, 1024);
+        GameConnectionState.field_g = AudioOutput.createOutput(param3, param0, 1, 1024);
         AccountCreationResultPanel.field_tb = new PcmStreamMixer();
         if (param2 <= 66) {
           return;
         }
         try {
-          cb.field_g.setRootStream(AccountCreationResultPanel.field_tb);
+          GameConnectionState.field_g.setRootStream(AccountCreationResultPanel.field_tb);
           sh.field_e = new PcmStreamMixer();
           wd.field_e.setRootStream(sh.field_e);
         } catch (RuntimeException runtimeException) {

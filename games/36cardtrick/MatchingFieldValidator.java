@@ -26,7 +26,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus(true) == ii.field_e &&
                 !param0.equals(this.field_o.field_r)) {
-                stackIn_7_0 = r.field_r;
+                stackIn_7_0 = OutlinedTextWidgetRenderer.field_r;
                 return stackIn_7_0;
               }
               stackIn_9_0 = var3.getValidationMessage(26766);
@@ -40,7 +40,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0.equals(this.field_o.field_r)) {
             return null;
           }
-          stackIn_15_0 = r.field_r;
+          stackIn_15_0 = OutlinedTextWidgetRenderer.field_r;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

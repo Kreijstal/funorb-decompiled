@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cc {
+final class ClientProtocolPhase {
     static int field_e;
     static GzipInflater field_f;
     static String field_b;
@@ -20,7 +20,7 @@ final class cc {
           throw new IllegalArgumentException("" + Integer.toString(var2, 16));
         }
         if (param1 != 63) {
-          cc.a(0);
+          ClientProtocolPhase.a(0);
         }
         if (var2 >= 128 &&
           var2 < 160) {

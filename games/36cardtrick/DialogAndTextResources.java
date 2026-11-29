@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sd {
+final class DialogAndTextResources {
     static int[] field_b;
     static ModalDialogHost field_c;
     static ResourceArchive field_a;

@@ -65,7 +65,7 @@ final class QuickChatDynamicCommand {
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_mg = NodeHashTableIterator.field_a[var3];
             var4_ref_mg.computeGeometryBounds((byte) 116);
-            kj.a((byte) 104, var3);
+            InheritableRenderProperties.a((byte) 104, var3);
             var5 = var4_ref_mg.field_f + var4_ref_mg.field_e >> 1;
             var6 = var4_ref_mg.field_s + var4_ref_mg.field_u >> 1;
             var7 = var4_ref_mg.field_z + var4_ref_mg.field_i >> 1;
@@ -113,12 +113,12 @@ final class QuickChatDynamicCommand {
             }
             var21[var16] = -2147483648;
             var17 = NodeHashTableIterator.field_a[var16];
-            kj.a((byte) 104, var16);
+            InheritableRenderProperties.a((byte) 104, var16);
             for (var18 = 0; var18 < 3; var18++) {
               nl.field_c[var18] = nl.field_c[var18] + sk.field_b[var15][var18];
             }
             me.projectMeshAndQueueFaces(false, false, nl.field_c, true, var17, rh.field_h, false);
-            GameApplet.a(-102, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, var7Lifetime1, var17, var13Lifetime1);
+            GameApplet.drawProjectedMeshFace(-102, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, var7Lifetime1, var17, var13Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

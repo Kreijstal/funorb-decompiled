@@ -30,7 +30,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
           }
           try {
             if (IterableNodeHashTable.field_c == 0) {
-              ArchiveIndex.field_a = bi.field_b.requestDirectSocket(al.field_c, (byte) -122, LoginPanel.field_O);
+              ArchiveIndex.field_a = bi.field_b.requestDirectSocket(IncomingPacketState.field_c, (byte) -122, LoginPanel.field_O);
               IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
             }
             if (param0 <= 58) {
@@ -48,16 +48,16 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             if (2 == IterableNodeHashTable.field_c) {
               StrongCacheEntry.field_r = new BufferedSocket((java.net.Socket) (ArchiveIndex.field_a.result), bi.field_b);
               var2 = new PacketBuffer(13);
-              nf.a(var2, false, cc.field_c, RasterStateSnapshot.field_l, pf.field_h);
+              nf.a(var2, false, ClientProtocolPhase.field_c, RasterStateSnapshot.field_l, pf.field_h);
               var2.writeByte(-9469, 15);
               var2.writeInt(-246, oj.field_d);
               StrongCacheEntry.field_r.queueWrite(0, (byte) -89, 13, var2.payload);
               IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
-              lc.field_b = id.correctedCurrentTimeMillis(70) + 30000L;
+              StartupMusicState.field_b = id.correctedCurrentTimeMillis(70) + 30000L;
             }
             if (IterableNodeHashTable.field_c == 3) {
               if (StrongCacheEntry.field_r.availableBytes(-108) <= 0) {
-                if (id.correctedCurrentTimeMillis(120) > lc.field_b) {
+                if (id.correctedCurrentTimeMillis(120) > StartupMusicState.field_b) {
                   stackIn_29_0 = ClientExceptionFactory.recordArchiveConnectionFailure(2, -2);
                   return stackIn_29_0;
                 }
@@ -122,7 +122,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             stackIn_2_0 = (CoverageBitmapFont) null;
             return stackIn_2_0;
           }
-          if (tc.decodeSpriteSheetFromArchive(param2, param3, 25479, param0)) {
+          if (OverlayFrameResources.decodeSpriteSheetFromArchive(param2, param3, 25479, param0)) {
             stackIn_7_0 = ValidationStatusWidget.createBitmapFontFromDecodedGlyphs(param4.getFile(param2, (byte) -115, param3), -1);
             return stackIn_7_0;
           }

@@ -130,11 +130,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_M = new InteractiveWidget(SoftwareMeshGeometry.field_K, (WidgetEventListener) (this));
             }
           } else {
-            this.field_I = new InteractiveWidget(tc.field_c, (WidgetEventListener) null);
+            this.field_I = new InteractiveWidget(OverlayFrameResources.field_c, (WidgetEventListener) null);
             this.field_H = new InteractiveWidget(WeightedObjectCache.field_f, (WidgetEventListener) null);
             this.field_J.field_B = false;
           }
-          this.field_J.field_v = (WidgetRenderer) ((Object) new r(10000536));
+          this.field_J.field_v = (WidgetRenderer) ((Object) new OutlinedTextWidgetRenderer(10000536));
           this.field_K.field_v = (WidgetRenderer) ((Object) new UiFontTextWidgetRenderer(10000536));
           var6 = new ButtonRenderer();
           this.field_I.field_v = (WidgetRenderer) ((Object) var6);
@@ -256,9 +256,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   ModalDialogHost.i(92);
                 } else {
                   if (this.field_E) {
-                    SocketArchiveNetworkClient.d((byte) 74);
+                    SocketArchiveNetworkClient.showBrowserLinkPanel((byte) 74);
                   } else {
-                    td.a((byte) -11);
+                    DialogTransitionPhase.a((byte) -11);
                   }
                 }
               }
@@ -364,7 +364,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 != 121) {
           this.field_E = false;
         }
-        if (cc.a(77) ||
+        if (ClientProtocolPhase.a(77) ||
           !(this.field_J.field_r.length() <= 0) &&
           !(this.field_K.field_r.length() <= 0)) {
           SocketConnector.submitLogin(this.field_J.field_r, this.field_K.field_r, param0 ^ 9);

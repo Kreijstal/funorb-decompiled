@@ -4,7 +4,7 @@
 final class NineSliceFrame {
     static String field_c;
     static boolean field_d;
-    static cc field_a;
+    static ClientProtocolPhase field_a;
     private RgbSprite[] field_b;
 
     final void draw(byte param0, int param1, int param2, int param3, int param4) {
@@ -58,7 +58,7 @@ final class NineSliceFrame {
           }
           if (null != param0.field_a) {
           }
-          MenuSelectionState.a(7743, param0);
+          MenuSelectionState.appendChatHistory(7743, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -77,6 +77,6 @@ final class NineSliceFrame {
     static {
         field_d = true;
         field_c = "Warning: if you quit, you will lose any game you are in the middle of!";
-        field_a = new cc();
+        field_a = new ClientProtocolPhase();
     }
 }

@@ -15,7 +15,7 @@ final class wf {
           if (param1 != -19073) {
             field_a = (String) null;
           }
-          stackIn_3_0 = sd.field_a.getFileByName((byte) 7, param0, "");
+          stackIn_3_0 = DialogAndTextResources.field_a.getFileByName((byte) 7, param0, "");
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -39,7 +39,7 @@ final class wf {
         RuntimeException var2_ref = null;
         var3 = Main.field_T;
         try {
-          mf.field_i = param0;
+          PlayerStatsRequest.field_i = param0;
           var2 = (SoundPlaybackNode) (TooltipStyle.field_s.beginForward((byte) 74));
           if (param1 >= -9) {
             var4 = (java.applet.Applet) null;
@@ -47,7 +47,7 @@ final class wf {
           }
           while (var2 != null) {
             if (var2.field_i.isLinked(-115)) {
-              var2.field_h.setVolume(mf.field_i * var2.field_j / 80);
+              var2.field_h.setVolume(PlayerStatsRequest.field_i * var2.field_j / 80);
             } else {
               var2.unlink(103);
             }

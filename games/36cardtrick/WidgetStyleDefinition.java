@@ -219,8 +219,8 @@ final class WidgetStyleDefinition {
           if (GuestPlayConfirmationForm.field_F != ResizableModalDialog.field_P) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(sd.field_c, param1);
-          sd.field_c.showDialog(var8, (byte) -121);
+          var8 = new AccountCreationResultPanel(DialogAndTextResources.field_c, param1);
+          DialogAndTextResources.field_c.showDialog(var8, (byte) -121);
           if (param5 != 0) {
             WidgetStyleDefinition.clearStaticReferences(-71);
           }

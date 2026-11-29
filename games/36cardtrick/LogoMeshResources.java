@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kk {
+final class LogoMeshResources {
     static String field_a;
     static volatile int field_b;
 
@@ -16,7 +16,7 @@ final class kk {
         try {
           if (param1 < 113) {
             var5 = (byte[]) null;
-            kk.createOutlinedBitmapFont((IndexedSprite[]) null, (byte[]) null, -29, 88, 105);
+            LogoMeshResources.createOutlinedBitmapFont((IndexedSprite[]) null, (byte[]) null, -29, 88, 105);
           }
           var3_int = 0;
           while (param2 > 0) {

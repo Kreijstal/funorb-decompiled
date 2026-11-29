@@ -34,7 +34,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           }
           var4_int = param3.getGroupIdByName(18659, param2);
           var5 = param3.getFileIdByName(var4_int, param1, (byte) 7);
-          stackIn_3_0 = rh.a(var4_int, param3, var5, -30851);
+          stackIn_3_0 = rh.loadFirstRgbSprite(var4_int, param3, var5, -30851);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -64,7 +64,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
 
     final static void a(int param0) {
         BitPacketBuffer var2 = null;
-        cb var1 = (cb) (ha.field_d.beginForward((byte) 74));
+        GameConnectionState var1 = (GameConnectionState) (MeshMaterial.field_d.beginForward((byte) 74));
         BitPacketBuffer var2Lifetime1;
         if (param0 != 0) {
           ResourceArchive var3 = (ResourceArchive) null;
@@ -78,7 +78,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             var1.unlink(96);
             return;
           }
-          mc.closeGameConnection((byte) -128);
+          GameConnectionCleanup.closeGameConnection((byte) -128);
           return;
         }
         if (var1 != null) {
@@ -90,7 +90,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           var1.unlink(96);
           return;
         }
-        mc.closeGameConnection((byte) -128);
+        GameConnectionCleanup.closeGameConnection((byte) -128);
     }
 
     public final void update(java.awt.Graphics param0) {

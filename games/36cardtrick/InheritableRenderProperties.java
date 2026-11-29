@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class kj extends cj {
+class InheritableRenderProperties extends cj {
     private boolean field_p;
     private RgbSprite field_V;
     private RgbSprite[] field_Q;
@@ -125,7 +125,7 @@ class kj extends cj {
         nl.field_c = lf.a(var2 * var4, var5 * var2, true);
     }
 
-    private final void copySpecifiedStyleOverrides(kj param0, int param1) {
+    private final void copySpecifiedStyleOverrides(InheritableRenderProperties param0, int param1) {
         RuntimeException stackIn_100_0 = null;
         StringBuilder stackIn_100_1 = null;
         String stackIn_101_2 = null;
@@ -246,7 +246,7 @@ class kj extends cj {
             }
           }
           if (param1 != 1) {
-            kj.a(-106, 57, -95, 68, -64);
+            InheritableRenderProperties.a(-106, 57, -95, 68, -64);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -271,11 +271,11 @@ class kj extends cj {
         field_z = null;
     }
 
-    kj(long param0, kj param1) {
+    InheritableRenderProperties(long param0, InheritableRenderProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private kj(long param0, kj param1, int param2, int param3, int param4, int param5, String param6) {
+    private InheritableRenderProperties(long param0, InheritableRenderProperties param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_K = -2147483648;
         this.field_p = false;
         this.field_S = -2147483648;

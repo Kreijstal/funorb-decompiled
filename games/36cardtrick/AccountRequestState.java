@@ -267,19 +267,19 @@ final class AccountRequestState {
               }
             }
           }
-          cc.field_d = LeaderboardDataRequest.field_g + var3_intLifetime1 - (var3_intLifetime1 >> 1);
-          cc.field_e = TextFieldValidator.field_e.field_i * (e.field_i + SocketArchiveNetworkClient.field_o << 1);
-          cb.field_i = LeaderboardDataRequest.field_g - (var3_intLifetime1 >> 1);
+          ClientProtocolPhase.field_d = LeaderboardDataRequest.field_g + var3_intLifetime1 - (var3_intLifetime1 >> 1);
+          ClientProtocolPhase.field_e = TextFieldValidator.field_e.field_i * (e.field_i + SocketArchiveNetworkClient.field_o << 1);
+          GameConnectionState.field_i = LeaderboardDataRequest.field_g - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; me.field_a.length > var4Lifetime2; var4Lifetime2++) {
-            stackIn_115_0 = cc.field_e;
+            stackIn_115_0 = ClientProtocolPhase.field_e;
             if (0 > wd.field_d[var4Lifetime2]) {
               stackIn_116_1 = sa.field_d;
             } else {
               stackIn_116_1 = SocketConnector.field_b;
             }
-            cc.field_e = stackIn_115_0 + stackIn_116_1;
+            ClientProtocolPhase.field_e = stackIn_115_0 + stackIn_116_1;
           }
-          RegistrationAgreementPane.field_E = TextJustification.field_c - (cc.field_e >> 1);
+          RegistrationAgreementPane.field_E = TextJustification.field_c - (ClientProtocolPhase.field_e >> 1);
           ud.field_a = new int[me.field_a.length][];
           var4Lifetime3 = 0;
           var6Lifetime1 = 90 / ((61 - param1) / 54);
@@ -291,9 +291,9 @@ final class AccountRequestState {
               var5Lifetime3 = var5Lifetime3 + e.field_i;
               var9 = LeaderboardDataRequest.field_g - (var8Lifetime1 >> 1);
               ud.field_a[var4Lifetime3] = new int[4];
-              ud.field_a[var4Lifetime3][0] = var9 - tc.field_b;
+              ud.field_a[var4Lifetime3][0] = var9 - OverlayFrameResources.field_b;
               ud.field_a[var4Lifetime3][1] = var5Lifetime3;
-              ud.field_a[var4Lifetime3][2] = var8Lifetime1 + (tc.field_b << 1);
+              ud.field_a[var4Lifetime3][2] = var8Lifetime1 + (OverlayFrameResources.field_b << 1);
               var5Lifetime3 = var5Lifetime3 + ((SocketArchiveNetworkClient.field_o << 1) + e.field_i + SocketConnector.field_b);
               ud.field_a[var4Lifetime3][3] = (SocketArchiveNetworkClient.field_o << 1) + SocketConnector.field_b;
             } else {
@@ -302,7 +302,7 @@ final class AccountRequestState {
             var4Lifetime3++;
           }
           if (2 != ValidatedTextField.field_R) {
-            TextFieldValidator.field_e.initializeSelection(-91, ProgressMessageDialog.a(ij.field_e, true, eg.field_b), 0, param2);
+            TextFieldValidator.field_e.initializeSelection(-91, ProgressMessageDialog.findOverlayMenuItemAt(ij.field_e, true, eg.field_b), 0, param2);
           } else {
             TextFieldValidator.field_e.initializeSelection(-88, -1, -1, param2);
           }

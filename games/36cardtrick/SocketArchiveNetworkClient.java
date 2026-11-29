@@ -28,7 +28,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         } catch (Exception exception) {
         }
         if (param0 != 0) {
-          SocketArchiveNetworkClient.d((byte) 104);
+          SocketArchiveNetworkClient.showBrowserLinkPanel((byte) 104);
         }
         this.field_b = this.field_b + 1;
         this.field_m = null;
@@ -41,7 +41,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           this.field_m.close(true);
         }
         if (param0 <= 22) {
-          SocketArchiveNetworkClient.a(124, 36, 81, 117, -47, 33);
+          SocketArchiveNetworkClient.recordRankingRow(124, 36, 81, 117, -47, 33);
         }
     }
 
@@ -263,7 +263,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void recordRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         ah.field_c[DirectByteArrayStore.field_f] = param4;
         if (param3 != -23576) {
           field_o = 23;
@@ -274,7 +274,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           ah.field_d = param1;
         }
         if (param1 < TextHotspotBounds.field_h) {
-          mf.field_g = param1;
+          PlayerStatsRequest.field_g = param1;
         }
         ProxySocketConnector.field_h[DirectByteArrayStore.field_f] = param2;
         TextLayout.field_b[DirectByteArrayStore.field_f] = param0;
@@ -282,8 +282,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var6 = param5 + (param2 + param0);
         int var7 = var6 == 0 ? 0 : 1000 * param2 / var6;
         CheckboxRenderer.field_l[DirectByteArrayStore.field_f] = var7;
-        if (!(mf.field_g <= var7)) {
-          mf.field_g = var7;
+        if (!(PlayerStatsRequest.field_g <= var7)) {
+          PlayerStatsRequest.field_g = var7;
         }
         if (!(var7 <= ah.field_d)) {
           ah.field_d = var7;
@@ -550,7 +550,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void d(byte param0) {
+    final static void showBrowserLinkPanel(byte param0) {
         if (param0 <= 28) {
           field_n = (sg) null;
         }

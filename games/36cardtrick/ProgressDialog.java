@@ -9,8 +9,8 @@ final class ProgressDialog extends ResizableModalDialog {
     static BufferedRandomAccessFile[] field_Z;
     private StripedProgressWidget field_Y;
     private boolean field_W;
-    static cc field_fb;
-    static cc field_eb;
+    static ClientProtocolPhase field_fb;
+    static ClientProtocolPhase field_eb;
     static String field_ab;
 
     final static void openSupportPage(java.applet.Applet param0, byte param1) {
@@ -147,8 +147,8 @@ final class ProgressDialog extends ResizableModalDialog {
     }
 
     static {
-        field_fb = new cc();
+        field_fb = new ClientProtocolPhase();
         field_ab = null;
-        field_eb = new cc();
+        field_eb = new ClientProtocolPhase();
     }
 }

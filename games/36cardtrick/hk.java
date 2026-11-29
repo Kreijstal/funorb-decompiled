@@ -14,8 +14,8 @@ final class hk {
         }
     }
 
-    final static ha[] a(int param0, BitPacketBuffer param1) {
-        ha[] stackIn_12_0 = null;
+    final static MeshMaterial[] a(int param0, BitPacketBuffer param1) {
+        MeshMaterial[] stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -23,11 +23,11 @@ final class hk {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        ha[] var4 = null;
+        MeshMaterial[] var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        ha var7_ref_ha = null;
+        MeshMaterial var7_ref_ha = null;
         int var8 = 0;
         var8 = Main.field_T;
         try {
@@ -36,15 +36,15 @@ final class hk {
             return null;
           }
           var3 = param1.readBits(12, -1);
-          var4 = new ha[var3];
+          var4 = new MeshMaterial[var3];
           var5 = 0;
           var6 = -40 % ((12 - param0) / 38);
           while (var3 > var5) {
             if (!TextLineMetrics.readBooleanBit((byte) -78, param1)) {
-              var7 = param1.readBits(AccountNameAvailabilityValidator.b(-27571, -1 + var5), -1);
+              var7 = param1.readBits(AccountNameAvailabilityValidator.signedBitLength(-27571, -1 + var5), -1);
               var4[var5] = var4[var7];
             } else {
-              var7_ref_ha = new ha();
+              var7_ref_ha = new MeshMaterial();
               param1.readBits(24, -1);
               param1.readBits(24, -1);
               var7_ref_ha.field_b = param1.readBits(24, -1);

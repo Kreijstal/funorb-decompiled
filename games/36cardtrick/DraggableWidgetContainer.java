@@ -106,7 +106,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         byte[] var2Lifetime39;
         byte[] var2Lifetime40;
         try {
-          sd.field_a = param1;
+          DialogAndTextResources.field_a = param1;
           var2 = wf.getNamedTextResource("achievements_names,0", -19073);
           if (null != var2) {
             GzipInflater.field_b[0] = GzipInflater.a(var2, (byte) 109);
@@ -272,7 +272,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (null != var2Lifetime40) {
             SecondaryLinkDeque.field_f = GzipInflater.a(var2Lifetime40, (byte) 78);
           }
-          sd.field_a = null;
+          DialogAndTextResources.field_a = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

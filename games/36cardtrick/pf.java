@@ -67,7 +67,7 @@ final class pf extends IntrusiveNode {
         throw new Error();
     }
 
-    final static String a(ResourceArchive param0, String param1, String param2, boolean param3) {
+    final static String formatArchiveLoadingProgress(ResourceArchive param0, String param1, String param2, boolean param3) {
         RuntimeException var4 = null;
         String stackIn_4_0 = null;
         String stackIn_6_0 = null;

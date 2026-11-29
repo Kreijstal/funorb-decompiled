@@ -207,7 +207,7 @@ final class sj {
               }
               var9 = stackIn_46_0;
               if (var9 != null) {
-                var9.draw((byte) -122, var1_int, SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), var8Lifetime1 - tc.field_b, var7Lifetime1 + (tc.field_b << 1));
+                var9.draw((byte) -122, var1_int, SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), var8Lifetime1 - OverlayFrameResources.field_b, var7Lifetime1 + (OverlayFrameResources.field_b << 1));
               }
               var1_int = var1_int + SocketArchiveNetworkClient.field_o;
             }

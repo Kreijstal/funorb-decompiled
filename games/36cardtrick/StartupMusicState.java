@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc {
+final class StartupMusicState {
     static TrackerMusicPlayer[] field_a;
     static long field_b;
 
     public static void clearStaticReferences(int param0) {
         if (param0 <= 75) {
-          lc.hasStartupDelayElapsed((byte) -52);
+          StartupMusicState.hasStartupDelayElapsed((byte) -52);
           field_a = null;
           return;
         }
@@ -23,7 +23,7 @@ final class lc {
         if (param0 <= -73) {
           return MarkerSliderWidget.field_F > 250 ? true : false;
         }
-        lc.clearStaticReferences(-42);
+        StartupMusicState.clearStaticReferences(-42);
         return MarkerSliderWidget.field_F > 250 ? true : false;
     }
 
@@ -69,7 +69,7 @@ final class lc {
           return;
         }
         try {
-          tc.field_b = param0;
+          OverlayFrameResources.field_b = param0;
           SpriteGeometry.field_m = param2;
           wd.field_b = param4;
         } catch (RuntimeException runtimeException) {

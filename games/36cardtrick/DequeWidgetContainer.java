@@ -477,7 +477,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         return null;
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
@@ -604,9 +604,9 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         boolean stackIn_6_0 = false;
         if (param0 != 7) {
           var2 = (String) null;
-          DequeWidgetContainer.a((String) null, (String) null, 67);
+          DequeWidgetContainer.containsNameOrReverseWithoutUnderscores((String) null, (String) null, 67);
         }
-        stackIn_6_0 = (null != cb.field_j) && (ra.field_b == PendingScoreSubmission.field_q);
+        stackIn_6_0 = (null != GameConnectionState.field_j) && (ra.field_b == PendingScoreSubmission.field_q);
         return stackIn_6_0;
     }
 
@@ -644,8 +644,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final static void increaseMusicVolume(int param0) {
         int var1 = -50 % ((param0 - 41) / 51);
-        if (mf.field_i < 70) {
-          wf.setMusicVolume(mf.field_i + 10, -78);
+        if (PlayerStatsRequest.field_i < 70) {
+          wf.setMusicVolume(PlayerStatsRequest.field_i + 10, -78);
         } else {
           wf.setMusicVolume(80, -114);
         }

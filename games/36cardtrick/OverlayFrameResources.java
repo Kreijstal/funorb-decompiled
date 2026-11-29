@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc {
+final class OverlayFrameResources {
     static int field_b;
     static RgbSprite[] field_a;
     static String field_c;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_c = null;
         if (param0 < -82) {
           field_a = null;
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        tc.decodeSpriteSheetFromArchive(51, -63, -35, (ResourceArchive) null);
+        OverlayFrameResources.decodeSpriteSheetFromArchive(51, -63, -35, (ResourceArchive) null);
         field_a = null;
     }
 
@@ -24,7 +24,7 @@ final class tc {
           AchievementSubmission.field_k = param2;
           UiFontTextWidgetRenderer.updateOverlayFrameBounds(false);
           if (param0 != -17185) {
-            tc.a((byte) 82);
+            OverlayFrameResources.clearStaticReferences((byte) 82);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "tc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

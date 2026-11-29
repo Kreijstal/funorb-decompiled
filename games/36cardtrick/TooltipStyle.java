@@ -20,7 +20,7 @@ final class TooltipStyle {
     BitmapFont field_o;
     WidgetRenderer field_m;
     static java.awt.Color field_p;
-    static td field_q;
+    static DialogTransitionPhase field_q;
 
     private final void drawWrappedTooltip(int param0, String param1, int param2, byte param3) {
         RuntimeException stackIn_28_0 = null;
@@ -271,9 +271,9 @@ final class TooltipStyle {
         }
         var6 = "(" + ni.field_d + " " + SectorCacheStore.field_f + " " + sb.field_a + ") " + WeightedCacheEntry.field_l;
         var1 = var6;
-        if (al.field_a > 0) {
+        if (IncomingPacketState.field_a > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; al.field_a > var2; var2++) {
+          for (var2 = 0; IncomingPacketState.field_a > var2; var2++) {
             var7 = var1 + ' ';
             var3 = 255 & EmailFormatValidator.field_j.payload[var2];
             var4 = var3 >> 4;
@@ -334,6 +334,6 @@ final class TooltipStyle {
     static {
         field_s = new IntrusiveDeque();
         field_p = new java.awt.Color(10040319);
-        field_q = new td();
+        field_q = new DialogTransitionPhase();
     }
 }

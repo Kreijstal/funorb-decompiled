@@ -491,7 +491,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           MarkerSliderRenderer.field_c.addFocusListener((java.awt.event.FocusListener) (this));
           MarkerSliderRenderer.field_c.requestFocus();
           gh.field_j = true;
-          r.field_q = true;
+          OutlinedTextWidgetRenderer.field_q = true;
           ii.field_a = true;
           QuickChatPhraseDefinition.field_w = false;
           StandardContentDialog.field_jb = id.correctedCurrentTimeMillis(33);
@@ -628,7 +628,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           AwtRasterBuffer.field_e = param0 & 1 + AwtRasterBuffer.field_e;
           var6 = this;
           synchronized (var6) {
-            r.field_q = gh.field_j;
+            OutlinedTextWidgetRenderer.field_q = gh.field_j;
           }
           this.updateClient(false);
           return;
@@ -700,7 +700,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           field_f = null;
           if (param0 != -67) {
-            GameApplet.a(102, 66, -111, -47, 21, -43, (SoftwareMeshGeometry) null, 86);
+            GameApplet.drawProjectedMeshFace(102, 66, -111, -47, 21, -43, (SoftwareMeshGeometry) null, 86);
           }
           field_c = null;
           return;
@@ -797,7 +797,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowIconified(java.awt.event.WindowEvent param0) {
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, SoftwareMeshGeometry param6, int param7) {
+    final static void drawProjectedMeshFace(int param0, int param1, int param2, int param3, int param4, int param5, SoftwareMeshGeometry param6, int param7) {
         int stackIn_25_0 = 0;
         int[] stackIn_28_0 = null;
         int stackIn_29_1 = 0;
@@ -805,7 +805,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int stackIn_40_0 = 0;
         int stackIn_44_0 = 0;
         int stackIn_48_0 = 0;
-        ha stackIn_64_0 = null;
+        MeshMaterial stackIn_64_0 = null;
         int stackIn_72_0 = 0;
         int stackIn_77_0 = 0;
         RuntimeException stackIn_83_0 = null;
@@ -828,7 +828,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        ha var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -863,15 +863,15 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             var9 = var8.field_D;
             NameSuggestionSupport.groupMeshFacesByPriority(var9, 0, 0, MarkerSliderRenderer.field_h, (byte) 80);
             if (var40 != 0) {
-              cc.compactFaceDepthBuckets(124);
+              ClientProtocolPhase.compactFaceDepthBuckets(124);
             }
           } else {
-            cc.compactFaceDepthBuckets(124);
+            ClientProtocolPhase.compactFaceDepthBuckets(124);
           }
           var8_array = new int[param6.field_c];
           var9_array = new int[param6.field_c];
           var10 = ve.field_d;
-          var11 = mc.field_b;
+          var11 = GameConnectionCleanup.field_b;
           var12 = oa.field_e;
           var13 = 0;
           boolean decompiledNaturalLoopExit0 = false;

@@ -25,7 +25,7 @@ final class SectorCacheStore {
             return;
           }
           IntrusiveDeque.field_c = new String[22];
-          IntrusiveDeque.field_c[3] = td.field_a;
+          IntrusiveDeque.field_c[3] = DialogTransitionPhase.field_a;
           IntrusiveDeque.field_c[0] = GuestPlayConfirmationForm.field_J;
           IntrusiveDeque.field_c[5] = field_e;
           IntrusiveDeque.field_c[15] = HighscorePlayerEntry.field_g;

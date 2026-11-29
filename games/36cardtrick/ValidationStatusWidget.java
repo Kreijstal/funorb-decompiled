@@ -107,7 +107,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           var14 = param1.getText(0);
           var8 = param2.getText(0);
-          if (null == cb.field_j &&
+          if (null == GameConnectionState.field_j &&
             !DisplayMode.a(100, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
@@ -170,7 +170,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             ra.field_b = kg.field_c;
           }
           if (kg.field_c == ra.field_b &&
-            r.a(1, (byte) 122)) {
+            OutlinedTextWidgetRenderer.a(1, (byte) 122)) {
             var9Lifetime1 = EmailFormatValidator.field_j.readUnsignedByte(72);
             EmailFormatValidator.field_j.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -181,17 +181,17 @@ final class ValidationStatusWidget extends RichTextWidget {
               if (var9Lifetime1 == 248) {
                 wf.setAppletStartupMarker((byte) -83, PasswordValidator.g(-126));
                 e.field_a = ResourceArchive.field_i;
-                mc.closeGameConnection((byte) -127);
+                GameConnectionCleanup.closeGameConnection((byte) -127);
                 UiWidget.field_w = false;
                 stackIn_34_0 = var9Lifetime1;
                 return stackIn_34_0;
               }
               if (var9Lifetime1 != 99) {
                 ra.field_b = kb.field_a;
-                al.field_a = -1;
+                IncomingPacketState.field_a = -1;
                 WeightedCacheEntry.field_l = var9Lifetime1;
               } else {
-                r.a(ia.b(param5 - 23), (byte) 119);
+                OutlinedTextWidgetRenderer.a(ia.b(param5 - 23), (byte) 119);
                 ni.field_f = new Boolean(FlatCheckboxRenderer.readBooleanByte(-2, EmailFormatValidator.field_j));
                 EmailFormatValidator.field_j.position = 0;
               }
@@ -199,15 +199,15 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           if (ContentTransitionDialog.field_eb == ra.field_b) {
             var9Lifetime2 = 2;
-            if (r.a(var9Lifetime2, (byte) 120)) {
+            if (OutlinedTextWidgetRenderer.a(var9Lifetime2, (byte) 120)) {
               var10Lifetime1 = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
               EmailFormatValidator.field_j.position = 0;
-              if (r.a(var10Lifetime1, (byte) 124)) {
+              if (OutlinedTextWidgetRenderer.a(var10Lifetime1, (byte) 124)) {
                 var11 = ll.field_f.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   ll.field_f[var12] = EmailFormatValidator.field_j.readPrefixedString(-74);
                 }
-                mc.closeGameConnection((byte) -125);
+                GameConnectionCleanup.closeGameConnection((byte) -125);
                 UiWidget.field_w = false;
                 stackIn_43_0 = 100 + var11;
                 return stackIn_43_0;
@@ -224,12 +224,12 @@ final class ValidationStatusWidget extends RichTextWidget {
                 UiWidget.writeAppletSettingsCookie(PasswordValidator.g(param5 - 146), 0, var9_ref_String);
               }
             }
-            mc.closeGameConnection((byte) -128);
+            GameConnectionCleanup.closeGameConnection((byte) -128);
             UiWidget.field_w = false;
             stackIn_52_0 = WeightedCacheEntry.field_l;
             return stackIn_52_0;
           }
-          if (cb.field_j == null) {
+          if (GameConnectionState.field_j == null) {
             if (UiWidget.field_w) {
               if (we.a((byte) 79) > 30000L) {
                 e.field_a = ImageProducerRasterBuffer.field_k;
@@ -391,7 +391,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
             var13 = (rc) (HuffmanDecoder.field_b.beginForward((byte) 74));
             if (var13 == null) {
-              mc.closeGameConnection((byte) -127);
+              GameConnectionCleanup.closeGameConnection((byte) -127);
               return;
             }
             var13.field_p = var3;
@@ -403,18 +403,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var2 == 1) {
             var15 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
             if (var15 == null) {
-              mc.closeGameConnection((byte) -128);
+              GameConnectionCleanup.closeGameConnection((byte) -128);
               return;
             }
             var15.unlink(param0 ^ 121);
           } else {
             if (var2 != 2) {
               DebouncedFieldValidator.a((Throwable) null, (byte) 70, "A1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-              mc.closeGameConnection((byte) -128);
+              GameConnectionCleanup.closeGameConnection((byte) -128);
             } else {
               var14 = (rc) (HuffmanDecoder.field_b.beginForward((byte) 74));
               if (var14 == null) {
-                mc.closeGameConnection((byte) -126);
+                GameConnectionCleanup.closeGameConnection((byte) -126);
                 return;
               }
               var14.field_p = eg.a(85);

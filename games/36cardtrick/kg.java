@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kg {
-    static cc field_c;
+    static ClientProtocolPhase field_c;
     static QuickChatDynamicCommand field_b;
     static int[] field_a;
 
@@ -31,7 +31,7 @@ final class kg {
         field_c = null;
         field_b = null;
         if (param0 < 83) {
-          field_c = (cc) null;
+          field_c = (ClientProtocolPhase) null;
           field_a = null;
           return;
         }
@@ -39,7 +39,7 @@ final class kg {
     }
 
     static {
-        field_c = new cc();
+        field_c = new ClientProtocolPhase();
         field_a = new int[4];
         field_b = new QuickChatDynamicCommand(4, 1, 1, 1);
     }

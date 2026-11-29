@@ -5,7 +5,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     int field_s;
     byte[] field_r;
     SectorCacheStore field_v;
-    static cc field_w;
+    static ClientProtocolPhase field_w;
     static String field_q;
     static int field_t;
     static int[] field_u;
@@ -113,7 +113,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     }
 
     static {
-        field_w = new cc();
+        field_w = new ClientProtocolPhase();
         field_q = "Username: ";
         field_t = 0;
     }

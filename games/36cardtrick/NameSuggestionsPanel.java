@@ -185,7 +185,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
         BitmapFont var5 = ModalDialogHost.field_C;
         if (this.field_E != null) {
-          var5.drawParagraph(cb.field_h, param0 + this.field_o, param1 + this.field_i, this.field_h, 20, 16777215, -1, 0, 0, var5.field_s + var5.field_x);
+          var5.drawParagraph(GameConnectionState.field_h, param0 + this.field_o, param1 + this.field_i, this.field_h, 20, 16777215, -1, 0, 0, var5.field_s + var5.field_x);
           if (param2 != -1) {
             var6 = (UiWidget) null;
             this.handleKey('\034', (byte) 54, 78, (UiWidget) null);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ContactListEntry extends kj {
+final class ContactListEntry extends InheritableRenderProperties {
     String field_gb;
     static ResourceArchive field_db;
     String field_cb;
@@ -9,7 +9,7 @@ final class ContactListEntry extends kj {
     int field_eb;
 
     ContactListEntry() {
-        super(0L, (kj) null);
+        super(0L, (InheritableRenderProperties) null);
     }
 
     final static void a(PendingScoreSubmission param0, int param1, int param2) {

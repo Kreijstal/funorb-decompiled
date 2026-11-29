@@ -69,7 +69,7 @@ final class AccountServiceResult {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, String param2) {
+    final static void showLoginResult(int param0, int param1, String param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_28_0 = null;
@@ -77,7 +77,7 @@ final class AccountServiceResult {
         String stackIn_29_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          r.field_p = false;
+          OutlinedTextWidgetRenderer.field_p = false;
           TextFieldValidator.field_f = false;
           if (Crc32Table.field_a != null &&
             Crc32Table.field_a.field_E) {
@@ -93,7 +93,7 @@ final class AccountServiceResult {
             var3_int = 1;
             if (param0 == 10) {
               var3_int = 0;
-              TextLineMetrics.b(param1 ^ -10);
+              TextLineMetrics.showDisplayNameForm(param1 ^ -10);
             }
             if (var3_int != 0) {
               if (TextFieldValidator.field_f) {

@@ -47,7 +47,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             IndexedSpriteState.drawStartupProgressBar(StandardContentDialog.getCommonUiLoadPercent(-6545), var3_int != 0, (byte) -96, TooltipStyle.field_p, TextLayout.a(-1));
             return;
           }
-          if (!lc.hasStartupDelayElapsed((byte) -82)) {
+          if (!StartupMusicState.hasStartupDelayElapsed((byte) -82)) {
             SoftwareRasterizer.clearRaster();
             SoftwareMeshGeometry.a(320, 207, 240);
             ll.drawRasterToCanvas(0, (byte) 115, param0, 0);

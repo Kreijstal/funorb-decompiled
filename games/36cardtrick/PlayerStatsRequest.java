@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class mf extends IntrusiveNode {
+final class PlayerStatsRequest extends IntrusiveNode {
     static int field_g;
     int field_k;
     int field_h;
@@ -121,7 +121,7 @@ final class mf extends IntrusiveNode {
         }
     }
 
-    private mf() throws Throwable {
+    private PlayerStatsRequest() throws Throwable {
         throw new Error();
     }
 

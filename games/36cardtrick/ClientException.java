@@ -91,9 +91,9 @@ final class ClientException extends RuntimeException {
               var10 = var12;
               var6 = var10;
               if (var3 != 1) {
-                var7 = cc.field_f;
+                var7 = ClientProtocolPhase.field_f;
                 synchronized (var7) {
-                  cc.field_f.inflate(var9, 2, var12);
+                  ClientProtocolPhase.field_f.inflate(var9, 2, var12);
                 }
               } else {
                 Bzip2Decompressor.decompress(var12, var5_int, param1, var4, 9);

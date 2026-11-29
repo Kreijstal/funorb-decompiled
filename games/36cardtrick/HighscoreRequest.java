@@ -65,7 +65,7 @@ final class HighscoreRequest extends IntrusiveNode {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!tc.decodeSpriteSheetFromArchive(param0, param2, param3 + 25552, param1)) {
+          if (!OverlayFrameResources.decodeSpriteSheetFromArchive(param0, param2, param3 + 25552, param1)) {
             return null;
           }
           if (param3 != -73) {

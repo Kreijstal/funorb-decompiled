@@ -6,12 +6,12 @@ final class PcmOutputWorker implements Runnable {
     volatile AudioOutput[] field_e;
     volatile boolean field_d;
     volatile boolean field_c;
-    static ha[] field_b;
+    static MeshMaterial[] field_b;
 
     final static void a(boolean param0, int param1) {
-        sd.field_c.drawAllLayers(0, (byte) -124, 0);
+        DialogAndTextResources.field_c.drawAllLayers(0, (byte) -124, 0);
         if (param1 < 35) {
-          field_b = (ha[]) null;
+          field_b = (MeshMaterial[]) null;
         }
     }
 
@@ -102,7 +102,7 @@ final class PcmOutputWorker implements Runnable {
 
     final static void exitFullscreenAndRestoreFocus(boolean param0) {
         if (!param0) {
-          field_b = (ha[]) null;
+          field_b = (MeshMaterial[]) null;
         }
         if (DiskCacheWorker.field_a == null) {
           return;

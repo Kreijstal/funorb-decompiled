@@ -83,7 +83,7 @@ final class LoginCredentialType {
             field_a = 102;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (cb.field_j != null) {
+          if (GameConnectionState.field_j != null) {
             if (param1 >= 0) {
               decompiledFrameRemainder0 = (ra.field_b == PendingScoreSubmission.field_q);
               if ((decompiledFrameRemainder0) && (NetworkArchiveRequest.field_r.position == 0 &&
@@ -99,12 +99,12 @@ final class LoginCredentialType {
             if (decompiledFrameRemainder0) {
               if (NetworkArchiveRequest.field_r.position > 0) {
                 try {
-                  cb.field_j.queueWrite(0, (byte) -89, NetworkArchiveRequest.field_r.position, NetworkArchiveRequest.field_r.payload);
+                  GameConnectionState.field_j.queueWrite(0, (byte) -89, NetworkArchiveRequest.field_r.position, NetworkArchiveRequest.field_r.payload);
                   CheckboxWidget.field_E = id.correctedCurrentTimeMillis(125);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;
-                  mc.closeGameConnection((byte) -126);
+                  GameConnectionCleanup.closeGameConnection((byte) -126);
                 }
                 NetworkArchiveRequest.field_r.position = 0;
               }

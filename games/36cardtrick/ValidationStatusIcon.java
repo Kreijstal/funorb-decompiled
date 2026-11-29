@@ -124,7 +124,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static RgbSprite[] a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static RgbSprite[] loadSpriteStripByName(String param0, ResourceArchive param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -298,26 +298,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
     }
 
     final static boolean readVariablePacketLength(boolean param0) {
-        if (al.field_a == -1) {
-          if (!r.a(1, (byte) 123)) {
+        if (IncomingPacketState.field_a == -1) {
+          if (!OutlinedTextWidgetRenderer.a(1, (byte) 123)) {
             return false;
           }
-          al.field_a = EmailFormatValidator.field_j.readUnsignedByte(-97);
+          IncomingPacketState.field_a = EmailFormatValidator.field_j.readUnsignedByte(-97);
           EmailFormatValidator.field_j.position = 0;
         }
-        if (al.field_a == -2) {
-          if (!r.a(2, (byte) 127)) {
+        if (IncomingPacketState.field_a == -2) {
+          if (!OutlinedTextWidgetRenderer.a(2, (byte) 127)) {
             return false;
           }
-          al.field_a = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
+          IncomingPacketState.field_a = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
           EmailFormatValidator.field_j.position = 0;
         }
         if (!param0) {
-          return r.a(al.field_a, (byte) 123);
+          return OutlinedTextWidgetRenderer.a(IncomingPacketState.field_a, (byte) 123);
         }
         String var2 = (String) null;
         ValidationStatusIcon.openHttpUrlOnWindows((String) null, 98);
-        return r.a(al.field_a, (byte) 123);
+        return OutlinedTextWidgetRenderer.a(IncomingPacketState.field_a, (byte) 123);
     }
 
     final static void playDelayedSoundAtRate(int param0, PcmSample param1, int param2, int param3) {

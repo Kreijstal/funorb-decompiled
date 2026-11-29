@@ -10,7 +10,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static long[][] field_k;
     static int field_j;
 
-    final static int b(int param0, int param1) {
+    final static int signedBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {

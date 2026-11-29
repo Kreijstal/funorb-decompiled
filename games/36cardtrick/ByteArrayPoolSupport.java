@@ -22,8 +22,8 @@ final class ByteArrayPoolSupport {
           ll.field_c > 0) {
           fieldTemp$0 = ll.field_c - 1;
           ll.field_c = ll.field_c - 1;
-          var3_ref_byte__ = al.field_b[fieldTemp$0];
-          al.field_b[ll.field_c] = null;
+          var3_ref_byte__ = IncomingPacketState.field_b[fieldTemp$0];
+          IncomingPacketState.field_b[ll.field_c] = null;
           return var3_ref_byte__;
         }
         if (5000 == param1 &&

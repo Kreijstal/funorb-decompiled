@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ByteArrayStore {
-    static cc field_a;
+    static ClientProtocolPhase field_a;
     static int field_b;
 
     abstract void setBytes(byte[] param0, byte param1);
@@ -12,7 +12,7 @@ abstract class ByteArrayStore {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 >= -88) {
-          field_a = (cc) null;
+          field_a = (ClientProtocolPhase) null;
         }
     }
 
@@ -45,10 +45,10 @@ abstract class ByteArrayStore {
         RuntimeException decompiledCaughtException = null;
         var2 = Main.field_T;
         try {
-          sd.field_c.processPointerInput((byte) -116, Bzip2State.field_E, MouseWheelInput.field_a, true);
-          sd.field_c.advanceDialogs(-2054);
+          DialogAndTextResources.field_c.processPointerInput((byte) -116, Bzip2State.field_E, MouseWheelInput.field_a, true);
+          DialogAndTextResources.field_c.advanceDialogs(-2054);
           while (GzipInflater.b((byte) -114)) {
-            sd.field_c.processKeyInput(ReflectionCheckRequest.field_n, 34, MarkerSliderRenderer.field_d);
+            DialogAndTextResources.field_c.processKeyInput(ReflectionCheckRequest.field_n, 34, MarkerSliderRenderer.field_d);
           }
           if (FullscreenNoticeType.field_a != -1) {
             var1_int = FullscreenNoticeType.field_a;
@@ -60,7 +60,7 @@ abstract class ByteArrayStore {
             stackIn_10_0 = 44;
             return stackIn_10_0;
           }
-          if (r.field_p) {
+          if (OutlinedTextWidgetRenderer.field_p) {
             stackIn_14_0 = 3;
             return stackIn_14_0;
           }
@@ -85,11 +85,11 @@ abstract class ByteArrayStore {
         }
     }
 
-    final static void a(int param0) {
+    final static void handlePlayerStatsResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        mf var3 = null;
+        PlayerStatsRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -110,19 +110,19 @@ abstract class ByteArrayStore {
         try {
           var14 = EmailFormatValidator.field_j;
           if (param0 != -28037) {
-            ByteArrayStore.a(-72);
+            ByteArrayStore.handlePlayerStatsResponse(-72);
           }
           var2 = var14.readUnsignedByte(param0 ^ 28154);
-          var3 = (mf) (wg.field_b.beginForward((byte) 74));
+          var3 = (PlayerStatsRequest) (wg.field_b.beginForward((byte) 74));
           while (var3 != null) {
             if (var3.field_k != var2) {
-              var3 = (mf) (wg.field_b.nextForward((byte) -115));
+              var3 = (PlayerStatsRequest) (wg.field_b.nextForward((byte) -115));
               continue;
             }
             break;
           }
           if (var3 == null) {
-            mc.closeGameConnection((byte) -125);
+            GameConnectionCleanup.closeGameConnection((byte) -125);
             return;
           }
           var4 = var14.readUnsignedByte(64);
@@ -132,13 +132,13 @@ abstract class ByteArrayStore {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               PendingScoreSubmission.field_i[var6_int] = var14.readString(false);
             }
-            wd.a((byte) 36, var5, var4);
+            wd.prepareRankingWorkingArrays((byte) 36, var5, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               bc.readPackedScoreRow(false, var14);
               if (var6_intLifetime1 == 0) {
-                SocketArchiveNetworkClient.a(sa.field_a, nl.field_b, TextFieldValidator.field_h, -23576, var6_intLifetime1, Crc32Table.field_c);
+                SocketArchiveNetworkClient.recordRankingRow(sa.field_a, nl.field_b, TextFieldValidator.field_h, -23576, var6_intLifetime1, Crc32Table.field_c);
               } else {
-                SocketArchiveNetworkClient.a(sa.field_a, nl.field_b, TextFieldValidator.field_h, param0 ^ 12691, var6_intLifetime1, Crc32Table.field_c);
+                SocketArchiveNetworkClient.recordRankingRow(sa.field_a, nl.field_b, TextFieldValidator.field_h, param0 ^ 12691, var6_intLifetime1, Crc32Table.field_c);
               }
             }
             AsyncUrlDownload.sortAndLimitScoreRows(-23243, var5);
@@ -154,7 +154,7 @@ abstract class ByteArrayStore {
               var18[0][1 + var10 * 4] = ProxySocketConnector.field_h[var11];
               var18[0][2 + 4 * var10] = TextLayout.field_b[var11];
               var18[0][var10 * 4 + 3] = ij.field_c[var11];
-              if (rc.a(true, PendingScoreSubmission.field_i[var11]) &&
+              if (rc.isLocalPlayerName(true, PendingScoreSubmission.field_i[var11]) &&
                 ij.field_c[var11] + ProxySocketConnector.field_h[var11] + TextLayout.field_b[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -172,7 +172,7 @@ abstract class ByteArrayStore {
               var18[1][1 + 4 * var13] = ProxySocketConnector.field_h[var11Lifetime1];
               var18[1][2 + 4 * var13] = TextLayout.field_b[var11Lifetime1];
               var18[1][4 * var13 + 3] = ij.field_c[var11Lifetime1];
-              if (rc.a(true, PendingScoreSubmission.field_i[var11Lifetime1]) &&
+              if (rc.isLocalPlayerName(true, PendingScoreSubmission.field_i[var11Lifetime1]) &&
                 ProxySocketConnector.field_h[var11Lifetime1] - (-TextLayout.field_b[var11Lifetime1] - ij.field_c[var11Lifetime1]) == 0) {
                 var6[1][var13] = null;
                 var13--;
@@ -193,7 +193,7 @@ abstract class ByteArrayStore {
     }
 
     static {
-        field_a = new cc();
+        field_a = new ClientProtocolPhase();
         field_b = -2014707693;
     }
 }

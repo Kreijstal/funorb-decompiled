@@ -159,7 +159,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           StripedProgressWidget.field_y = param1;
           QuickChatPhraseLoader.field_a = param2;
-          CommonUiResources.showAccountProgressDialog(kj.field_q, param3, 16777215);
+          CommonUiResources.showAccountProgressDialog(InheritableRenderProperties.field_q, param3, 16777215);
           if (param0 > -112) {
             String var5 = (String) null;
             StandardContentDialog.showLoginProgressForCredentials((byte) -128, (String) null, (String) null, false);

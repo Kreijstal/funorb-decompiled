@@ -26,7 +26,7 @@ final class id {
     }
 
     final static void a(byte param0) {
-        if (mf.field_i <= 10) {
+        if (PlayerStatsRequest.field_i <= 10) {
           wf.setMusicVolume(0, -12);
           if (param0 <= 96) {
             id.correctedCurrentTimeMillis(78);
@@ -34,7 +34,7 @@ final class id {
           }
           return;
         }
-        wf.setMusicVolume(-10 + mf.field_i, -22);
+        wf.setMusicVolume(-10 + PlayerStatsRequest.field_i, -22);
         if (param0 <= 96) {
           id.correctedCurrentTimeMillis(78);
           return;

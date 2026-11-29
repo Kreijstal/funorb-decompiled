@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cb extends IntrusiveNode {
+final class GameConnectionState extends IntrusiveNode {
     static BufferedSocket field_j;
     static String field_h;
     static AudioOutput field_g;
@@ -31,7 +31,7 @@ final class cb extends IntrusiveNode {
         return 125;
     }
 
-    private cb() throws Throwable {
+    private GameConnectionState() throws Throwable {
         throw new Error();
     }
 

@@ -79,9 +79,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final static int g(byte param0) {
         if (param0 != -111) {
           field_R = 8;
-          return cc.field_e;
+          return ClientProtocolPhase.field_e;
         }
-        return cc.field_e;
+        return ClientProtocolPhase.field_e;
     }
 
     static {

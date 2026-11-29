@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FlatCheckboxRenderer implements WidgetRenderer {
-    final static String a(byte param0, String param1, String param2, ResourceArchive param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(byte param0, String param1, String param2, ResourceArchive param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;
@@ -93,7 +93,7 @@ final class FlatCheckboxRenderer implements WidgetRenderer {
     final static boolean isAccountNameSeparator(byte param0, char param1) {
         if (param0 != -63) {
           String var3 = (String) null;
-          FlatCheckboxRenderer.a((byte) 33, (String) null, (String) null, (ResourceArchive) null, (String) null);
+          FlatCheckboxRenderer.formatArchiveGroupLoadingProgress((byte) 33, (String) null, (String) null, (ResourceArchive) null, (String) null);
           if (param1 == 160) {
             return true;
           }

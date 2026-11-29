@@ -5,14 +5,14 @@ final class ra {
     static QuickChatDynamicCommand field_a;
     static int field_e;
     static rc field_d;
-    static cc field_b;
+    static ClientProtocolPhase field_b;
     static int field_c;
 
     final static void a(int param0, NineSliceFrame param1, byte param2, int param3) {
         try {
           AchievementSubmission.field_k = param0;
           if (param2 != -106) {
-            field_b = (cc) null;
+            field_b = (ClientProtocolPhase) null;
           }
           ij.field_f = param1;
           eg.field_d = param3;

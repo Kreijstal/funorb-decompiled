@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountRequestText {
-    static td field_b;
+    static DialogTransitionPhase field_b;
     static ResourceArchive field_c;
     private boolean field_f;
     private String field_e;
@@ -42,7 +42,7 @@ final class AccountRequestText {
         field_b = null;
         field_d = null;
         if (param0 != -63) {
-          field_b = (td) null;
+          field_b = (DialogTransitionPhase) null;
           field_a = null;
           return;
         }
@@ -83,7 +83,7 @@ final class AccountRequestText {
     }
 
     static {
-        field_b = new td();
+        field_b = new DialogTransitionPhase();
         field_d = new String[]{"All scores", "My scores", "Best each"};
     }
 }

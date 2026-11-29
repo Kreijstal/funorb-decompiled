@@ -330,7 +330,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           var6_int = 37 / ((param1 + 62) / 32);
           if (param3 == this.field_F) {
-            SocketArchiveNetworkClient.d((byte) 63);
+            SocketArchiveNetworkClient.showBrowserLinkPanel((byte) 63);
             return;
           }
           if (this.field_O != param3) {
@@ -508,7 +508,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.field_n = MouseWheelInput.field_b;
         this.field_G.field_n = CheckboxRenderer.field_f;
         this.field_K.field_n = QuickChatPhraseLoader.field_c;
-        this.field_I.field_n = cc.field_b;
+        this.field_I.field_n = ClientProtocolPhase.field_b;
         this.field_N.field_n = EmailValidationError.field_c;
         this.field_D.setFieldValidator((byte) 68, new AccountNameAvailabilityValidator(this.field_D));
         this.field_M.setFieldValidator((byte) 68, new EmailFormatValidator(this.field_M));
@@ -519,11 +519,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_O.field_B = false;
         this.field_O.field_v = (WidgetRenderer) ((Object) new ButtonRenderer());
         this.field_F.field_v = (WidgetRenderer) ((Object) new LinkButtonRenderer());
-        this.field_D.field_v = (WidgetRenderer) ((Object) new r(10000536));
-        r dupTemp$0 = new r(10000536);
+        this.field_D.field_v = (WidgetRenderer) ((Object) new OutlinedTextWidgetRenderer(10000536));
+        OutlinedTextWidgetRenderer dupTemp$0 = new OutlinedTextWidgetRenderer(10000536);
         this.field_J.field_v = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_M.field_v = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_I.field_v = (WidgetRenderer) ((Object) new r(10000536));
+        this.field_I.field_v = (WidgetRenderer) ((Object) new OutlinedTextWidgetRenderer(10000536));
         this.field_N.field_v = (WidgetRenderer) ((Object) new FlatCheckboxRenderer());
         UiFontTextWidgetRenderer dupTemp$1 = new UiFontTextWidgetRenderer(10000536);
         this.field_K.field_v = (WidgetRenderer) ((Object) dupTemp$1);
@@ -533,7 +533,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(SpriteTextureProvider.field_a, 170, this.field_M, -74, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_J, 170, "", mb.field_b, var3, 25, 20));
         var3 = var3 + this.addLabeledField(GrowableIntArray.field_b, 170, this.field_G, -96, var3);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_K, true, var3, hk.field_c, mc.field_a, 170) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_K, true, var3, hk.field_c, GameConnectionCleanup.field_a, 170) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_D, true, var3, TextLayout.field_a, pk.field_c, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, th.field_b, (byte) -21, this.field_I);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_h, 25, this.field_N, true, -120 + this.field_h, 5, me.field_c, 11579568, Main.field_M);

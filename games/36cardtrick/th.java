@@ -43,7 +43,7 @@ final class th {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean queueAchievementUnlock(int param0, int param1, int param2) {
         BufferedRandomAccessFile.field_c = BufferedRandomAccessFile.field_c + 1;
         SampledMusicTrack.field_p = SampledMusicTrack.field_p - ProgressMessageDialog.field_ob;
         ByteArrayStore.field_b = ByteArrayStore.field_b + ProgressMessageDialog.field_ob;

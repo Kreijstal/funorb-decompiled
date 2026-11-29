@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha {
+final class MeshMaterial {
     int field_b;
     static IntrusiveDeque field_d;
-    private static cc field_a;
+    private static ClientProtocolPhase field_a;
     static String field_c;
 
-    final static String a(CharSequence param0, int param1, boolean param2) {
+    final static String getAccountNameValidationError(CharSequence param0, int param1, boolean param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -28,7 +28,7 @@ final class ha {
           }
           if (param1 != -30773) {
             var6 = (CharSequence) null;
-            ha.a((CharSequence) null, 19, false);
+            MeshMaterial.getAccountNameValidationError((CharSequence) null, 19, false);
           }
           var4 = 0;
           while (true) {
@@ -88,7 +88,7 @@ final class ha {
           int var8Lifetime1;
           var9 = Main.field_T;
           try {
-            if (null == cb.field_j &&
+            if (null == GameConnectionState.field_j &&
               !DisplayMode.a(113, param3)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
@@ -107,19 +107,19 @@ final class ha {
               ra.field_b = QuickChatPhraseDefinition.field_q;
             }
             if (ra.field_b == QuickChatPhraseDefinition.field_q &&
-              r.a(1, (byte) 122)) {
+              OutlinedTextWidgetRenderer.a(1, (byte) 122)) {
               var6_int = EmailFormatValidator.field_j.readUnsignedByte(94);
               if (var6_int == 0) {
                 ra.field_b = DiskArchiveRequest.field_w;
               } else {
                 ra.field_b = field_a;
-                al.field_a = -1;
+                IncomingPacketState.field_a = -1;
                 WeightedCacheEntry.field_l = var6_int;
               }
               EmailFormatValidator.field_j.position = 0;
             }
             if (DiskArchiveRequest.field_w == ra.field_b &&
-              r.a(8, (byte) 127)) {
+              OutlinedTextWidgetRenderer.a(8, (byte) 127)) {
               hb.field_b = EmailFormatValidator.field_j.readLong(true);
               EmailFormatValidator.field_j.position = 0;
               ResizableModalDialog.a(param4, (byte) -111, param3, sh.field_k, param0);
@@ -127,7 +127,7 @@ final class ha {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ProgressDialog.field_eb == ra.field_b &&
-              r.a(1, (byte) 121)) {
+              OutlinedTextWidgetRenderer.a(1, (byte) 121)) {
               var6_intLifetime1 = EmailFormatValidator.field_j.readUnsignedByte(34);
               WeightedCacheEntry.field_l = var6_intLifetime1;
               ia.field_b = null;
@@ -135,19 +135,19 @@ final class ha {
               if (0 != var6_intLifetime1 &&
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
-                  al.field_a = -1;
+                  IncomingPacketState.field_a = -1;
                   ra.field_b = field_a;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  mc.closeGameConnection((byte) -126);
+                  GameConnectionCleanup.closeGameConnection((byte) -126);
                   UiWidget.field_w = false;
                   stackIn_29_0 = var6_intLifetime1;
                   return stackIn_29_0;
                 }
               }
               if (decompiledFrameRemainder0) {
-                al.field_a = -1;
+                IncomingPacketState.field_a = -1;
                 ra.field_b = NineSliceFrame.field_a;
               }
             }
@@ -225,7 +225,7 @@ final class ha {
             }
             if (field_a == ra.field_b &&
               ValidationStatusIcon.readVariablePacketLength(false)) {
-              mc.closeGameConnection((byte) -125);
+              GameConnectionCleanup.closeGameConnection((byte) -125);
               if (7 == WeightedCacheEntry.field_l &&
                 !UiWidget.field_w) {
                 UiWidget.field_w = true;
@@ -241,9 +241,9 @@ final class ha {
               return stackIn_84_0;
             }
             if (param2 < 7) {
-              ha.clearStaticReferences(-3);
+              MeshMaterial.clearStaticReferences(-3);
             }
-            if (cb.field_j == null) {
+            if (GameConnectionState.field_j == null) {
               if (UiWidget.field_w) {
                 if (we.a((byte) 79) > 30000L) {
                   e.field_a = ImageProducerRasterBuffer.field_k;
@@ -297,7 +297,7 @@ final class ha {
 
     static {
         field_d = new IntrusiveDeque();
-        field_a = new cc();
+        field_a = new ClientProtocolPhase();
         field_c = "Please check if address is correct";
     }
 }

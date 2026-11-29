@@ -65,7 +65,7 @@ final class SoundPlaybackNode extends IntrusiveNode {
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverse(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_18_0 = null;
@@ -152,7 +152,7 @@ final class SoundPlaybackNode extends IntrusiveNode {
           this.field_h = param0;
           this.field_j = param0.getTargetVolume();
           this.field_i = param1;
-          this.field_h.setVolume(this.field_j * mf.field_i / 80);
+          this.field_h.setVolume(this.field_j * PlayerStatsRequest.field_i / 80);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "gi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

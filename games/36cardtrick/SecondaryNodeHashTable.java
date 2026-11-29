@@ -62,28 +62,28 @@ final class SecondaryNodeHashTable {
         PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
         if (MarkerSliderRenderer.field_c != null) {
           AccountCreationResultPanel.detachCanvasInputListeners(MarkerSliderRenderer.field_c, (byte) -76);
-          r.b((byte) 123);
+          OutlinedTextWidgetRenderer.b((byte) 123);
           DelayedIncomingPacket.d(param0 ^ param0);
           DialogMessagePane.d((byte) -122);
           if (BoundedRandomAccessFile.b((byte) -112)) {
             NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
             LoginCredentialType.a((byte) -38, 0);
-            mc.closeGameConnection((byte) -126);
+            GameConnectionCleanup.closeGameConnection((byte) -126);
             return;
           }
-          mc.closeGameConnection((byte) -126);
+          GameConnectionCleanup.closeGameConnection((byte) -126);
           return;
         }
-        r.b((byte) 123);
+        OutlinedTextWidgetRenderer.b((byte) 123);
         DelayedIncomingPacket.d(param0 ^ param0);
         DialogMessagePane.d((byte) -122);
         if (!BoundedRandomAccessFile.b((byte) -112)) {
-          mc.closeGameConnection((byte) -126);
+          GameConnectionCleanup.closeGameConnection((byte) -126);
           return;
         }
         NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
         LoginCredentialType.a((byte) -38, 0);
-        mc.closeGameConnection((byte) -126);
+        GameConnectionCleanup.closeGameConnection((byte) -126);
     }
 
     final DualLinkNode findNextByKey(int param0) {

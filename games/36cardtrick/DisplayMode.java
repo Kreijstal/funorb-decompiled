@@ -26,7 +26,7 @@ final class DisplayMode {
           int stackIn_13_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == LoginCredentialType.field_c) {
-            LoginCredentialType.field_c = td.field_b.requestDirectSocket(PasswordValidator.field_k, (byte) -108, MouseInputHandler.field_e);
+            LoginCredentialType.field_c = DialogTransitionPhase.field_b.requestDirectSocket(PasswordValidator.field_k, (byte) -108, MouseInputHandler.field_e);
           }
           if (param0 <= 47) {
             return true;
@@ -41,7 +41,7 @@ final class DisplayMode {
             ra.field_b = ProgressDialog.field_fb;
           } else {
             try {
-              cb.field_j = new BufferedSocket((java.net.Socket) (LoginCredentialType.field_c.result), td.field_b);
+              GameConnectionState.field_j = new BufferedSocket((java.net.Socket) (LoginCredentialType.field_c.result), DialogTransitionPhase.field_b);
               var4 = EmailFormatValidator.field_j;
               var5 = var4;
               NetworkArchiveRequest.field_r.position = 0;
@@ -51,7 +51,7 @@ final class DisplayMode {
               SectorCacheStore.field_f = stackIn_13_0;
               sb.field_a = stackIn_13_0;
               ra.field_b = ByteArrayStore.field_a;
-              nf.a(NetworkArchiveRequest.field_r, false, MouseInputHandler.field_d, AwtRasterBuffer.field_g, kj.field_t);
+              nf.a(NetworkArchiveRequest.field_r, false, MouseInputHandler.field_d, AwtRasterBuffer.field_g, InheritableRenderProperties.field_t);
               LoginCredentialType.a((byte) -36, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

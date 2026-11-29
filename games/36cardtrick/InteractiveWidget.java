@@ -291,7 +291,7 @@ class InteractiveWidget extends UiWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 57 / ((param1 - 0) / 50);
-          if (tc.decodeSpriteSheetFromArchive(param3, param2, 25479, param0)) {
+          if (OverlayFrameResources.decodeSpriteSheetFromArchive(param3, param2, 25479, param0)) {
             stackIn_4_0 = pf.createDecodedRgbSprites(111);
             return stackIn_4_0;
           }

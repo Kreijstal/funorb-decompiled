@@ -12,10 +12,10 @@ final class mb {
           if (param1 != 1024) {
             mb.clearStaticReferences(-72);
           }
-          sd.field_c.closeAllDialogs(126);
+          DialogAndTextResources.field_c.closeAllDialogs(126);
           LoginDialogState.field_a = new LoginPanel(StripedProgressWidget.field_y, (String) null, DirectByteArrayStore.field_e, param2, param3);
-          IntrusiveNodeHashTable.field_h = new StandardContentDialog(sd.field_c, LoginDialogState.field_a);
-          sd.field_c.showDialog(IntrusiveNodeHashTable.field_h, (byte) -34);
+          IntrusiveNodeHashTable.field_h = new StandardContentDialog(DialogAndTextResources.field_c, LoginDialogState.field_a);
+          DialogAndTextResources.field_c.showDialog(IntrusiveNodeHashTable.field_h, (byte) -34);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "mb.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

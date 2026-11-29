@@ -142,7 +142,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final static void j(int param0) {
-        r.field_p = false;
+        OutlinedTextWidgetRenderer.field_p = false;
         DirectByteArrayStore.field_e = false;
         gh.a(-1, 31888);
         ResizableModalDialog.field_P = GuestPlayConfirmationForm.field_F;

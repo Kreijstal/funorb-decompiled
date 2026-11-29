@@ -17,7 +17,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param3 != 505437496) {
             field_W = 25;
           }
-          if (!tc.decodeSpriteSheetFromArchive(param0, param2, param3 ^ 505429695, param1)) {
+          if (!OverlayFrameResources.decodeSpriteSheetFromArchive(param0, param2, param3 ^ 505429695, param1)) {
             return null;
           }
           stackIn_6_0 = SectorCacheStore.createDecodedIndexedSprites(param3 - 502094224);

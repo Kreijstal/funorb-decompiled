@@ -146,7 +146,7 @@ final class BoundedRandomAccessFile {
         if (param0 != -112) {
           return false;
         }
-        if (null == cb.field_j) {
+        if (null == GameConnectionState.field_j) {
           return false;
         }
         if (!ra.field_b.c(0)) {

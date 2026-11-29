@@ -3,7 +3,7 @@
  */
 final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static String field_f;
-    static td field_h;
+    static DialogTransitionPhase field_h;
     static int field_g;
 
     AlternateUsernameLoginCredentials(long param0, String param1) {
@@ -28,7 +28,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
 
     static {
         field_f = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'*+-/=?^_{}~";
-        field_h = new td();
+        field_h = new DialogTransitionPhase();
         field_g = 0;
     }
 }

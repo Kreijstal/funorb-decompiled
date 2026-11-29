@@ -27,7 +27,7 @@ final class wd {
         return pk.field_a;
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void prepareRankingWorkingArrays(byte param0, int param1, int param2) {
         if (null == ah.field_c ||
           !(param2 <= ah.field_c.length)) {
           ah.field_c = new int[2 * param2];
@@ -228,7 +228,7 @@ final class wd {
           }
         }
         TextHotspotBounds.field_h = 2147483647;
-        mf.field_g = 2147483647;
+        PlayerStatsRequest.field_g = 2147483647;
         DirectByteArrayStore.field_f = 0;
         ah.field_d = -2147483648;
         NameSuggestionsPanel.field_F = -2147483648;

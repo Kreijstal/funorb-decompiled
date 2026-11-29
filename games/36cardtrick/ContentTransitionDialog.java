@@ -3,8 +3,8 @@
  */
 abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_X;
-    static cc field_eb;
-    private td field_Y;
+    static ClientProtocolPhase field_eb;
+    private DialogTransitionPhase field_Y;
     private int field_gb;
     private int field_ab;
     private int field_cb;
@@ -246,7 +246,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     static {
         field_fb = "This password contains repeated characters, and would be easy to guess";
-        field_eb = new cc();
+        field_eb = new ClientProtocolPhase();
         field_Z = Math.atan2(1.0, 0.0);
         field_ib = new String[]{"£3.20", "€4.25", "US$ 5.00", "Can$ 4.95", "Aus$ 6.50", "Krn 29.95", "", "Rp 160", "Rng 17.95", "NZ$ 7.95", "SG$ 6.95", "Krn 44.95", "R$ 7,00"};
     }

@@ -65,17 +65,17 @@ final class AsyncUrlDownload implements Runnable {
         synchronized (var1) {
           IntrusiveDequeIterator.field_a = IntrusiveDequeIterator.field_a + 1;
           DebouncedFieldValidator.field_c = GzipInflater.field_a;
-          eg.field_b = r.field_s;
+          eg.field_b = OutlinedTextWidgetRenderer.field_s;
           ij.field_e = QuickChatPhraseDefinition.field_s;
           ArchiveIndex.field_s = oa.field_d;
           if (param0 > -48) {
             AsyncUrlDownload.clearStaticReferences(-41);
           }
           oa.field_d = false;
-          LeaderboardDataRequest.field_h = kk.field_b;
+          LeaderboardDataRequest.field_h = LogoMeshResources.field_b;
           MouseInputHandler.field_a = nl.field_d;
           ResizableModalDialog.field_N = FrameTimer.field_b;
-          kk.field_b = 0;
+          LogoMeshResources.field_b = 0;
         }
     }
 
@@ -247,7 +247,7 @@ final class AsyncUrlDownload implements Runnable {
           for (var2_int = 0; DirectByteArrayStore.field_f > var2_int; var2_int++) {
             GameMenuScreen.field_c[param1 + var2_int] = var2_int;
           }
-          AgeValidator.a(ah.field_d, param1 + param1, DirectByteArrayStore.field_f + param1, param1, false, mf.field_g, 8192);
+          AgeValidator.a(ah.field_d, param1 + param1, DirectByteArrayStore.field_f + param1, param1, false, PlayerStatsRequest.field_g, 8192);
           if (param1 < DirectByteArrayStore.field_f) {
             DirectByteArrayStore.field_f = param1;
           }

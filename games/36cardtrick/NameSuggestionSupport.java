@@ -63,7 +63,7 @@ final class NameSuggestionSupport {
             for (var6 = 0; var5 > var6; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (~param3.field_h == ~param0.field_j[param1][var6] &&
-                rc.a(true, param0.field_m[param1][var6])) {
+                rc.isLocalPlayerName(true, param0.field_m[param1][var6])) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param0.field_q[param1][var6 * var4_int + var7] != param3.field_o[var7]) {
                     decompiledFrameCompleted0 = false;

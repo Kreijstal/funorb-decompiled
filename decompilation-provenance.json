@@ -10521,17 +10521,17 @@
       "inputTreeSha256": "9b00eb3e786cad9d1609bd25c61e0bf6f08b492948e98a2e3642c56f4b17def5",
       "sources": {
         "files": 295,
-        "sha256": "a96c18b00aa245c93ae7d11a575e2f5980619e493914d435604d008b9f0d70a9"
+        "sha256": "df78f47f6fe17a77a9139a056e9f7e72c22c3473105de2baf6e8151e68bf40c6"
       },
       "dictionary": {
         "path": "decompilation/36cardtrick-naming.json",
-        "sha256": "ef77d111409ddabf31f9a168ceee7fa87a2b63e40026c4dfa4ff9ad0e037b3f1"
+        "sha256": "162b1a186ba9c3fc3c7b999fa5010ccaeda6e0f53ecbd080180f04c625f09c00"
       },
       "readingGuide": {
         "path": "games/36cardtrick/README.md",
-        "sha256": "aac0dd3f0f2ac35a2608abf2434fde8ff01a91d5fa5504ade41c066cda969b2c"
+        "sha256": "ee056e1acd0ff539ef612799fdff2bfa1d1b1cf1d8862cb7b23fe2d2fbf9b31a"
       },
-      "rulesSha256": "f6d80617fd6ef56efb1e00e4049be4003b9ab4999b57fbbe1f6b4e27ddd6f81b",
+      "rulesSha256": "749580237c901d0f36e80172b62986ef2f02453a9c57e2d844bf071c86fbf29b",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11524,7 +11524,7 @@
         },
         "publishedSources": {
           "files": 295,
-          "sha256": "a96c18b00aa245c93ae7d11a575e2f5980619e493914d435604d008b9f0d70a9"
+          "sha256": "df78f47f6fe17a77a9139a056e9f7e72c22c3473105de2baf6e8151e68bf40c6"
         }
       },
       "aceofskies": {

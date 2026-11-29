@@ -14,7 +14,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 != -32749) {
           return -57;
         }
-        return cc.field_d - cb.field_i;
+        return ClientProtocolPhase.field_d - GameConnectionState.field_i;
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {

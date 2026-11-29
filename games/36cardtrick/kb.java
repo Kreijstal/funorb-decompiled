@@ -4,7 +4,7 @@
 final class kb {
     static int field_d;
     static int[] field_b;
-    static cc field_a;
+    static ClientProtocolPhase field_a;
     static long field_f;
     static int[] field_e;
     static int[] field_c;
@@ -42,6 +42,6 @@ final class kb {
     static {
         field_d = 480;
         field_e = new int[4];
-        field_a = new cc();
+        field_a = new ClientProtocolPhase();
     }
 }

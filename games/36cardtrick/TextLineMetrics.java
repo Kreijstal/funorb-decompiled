@@ -167,7 +167,7 @@ final class TextLineMetrics {
         }
     }
 
-    final static void b(int param0) {
+    final static void showDisplayNameForm(int param0) {
         if (null != Crc32Table.field_a) {
           Crc32Table.field_a.closeDialog(-94);
         }
@@ -227,7 +227,7 @@ final class TextLineMetrics {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -1) {
-          TextLineMetrics.b(-101);
+          TextLineMetrics.showDisplayNameForm(-101);
         }
         field_d = null;
     }

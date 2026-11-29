@@ -67,7 +67,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int findOverlayMenuItemAt(int param0, boolean param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -90,7 +90,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var6 = AccountNameAvailabilityValidator.a(false, true, me.field_a[var3_int]);
               var4 = var4 + e.field_i;
               var7 = -(var6 >> 1) + LeaderboardDataRequest.field_g;
-              if (ProxyAuthenticationRequiredException.containsPoint(SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), param2, param0, var4, var7 - tc.field_b, 0, var6 + (tc.field_b << 1))) {
+              if (ProxyAuthenticationRequiredException.containsPoint(SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), param2, param0, var4, var7 - OverlayFrameResources.field_b, 0, var6 + (OverlayFrameResources.field_b << 1))) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
@@ -296,11 +296,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (!this.field_lb) {
                 stackIn_14_1 = CachedArchiveSource.field_r;
               } else {
-                stackIn_14_1 = tc.field_c;
+                stackIn_14_1 = OverlayFrameResources.field_c;
               }
               ((DialogMessagePane) (Object) stackIn_13_0).addActionButton(stackIn_14_1, -1, -14);
             } else {
-              var6.addListenerButton((WidgetEventListener) (this), true, tc.field_c);
+              var6.addListenerButton((WidgetEventListener) (this), true, OverlayFrameResources.field_c);
             }
           }
           if (param2 != 3) {

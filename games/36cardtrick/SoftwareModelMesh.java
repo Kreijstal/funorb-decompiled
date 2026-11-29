@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SoftwareModelMesh extends m {
+final class SoftwareModelMesh extends RenderableMesh {
     private short field_v;
     private int[] field_R;
     private int[] field_q;
@@ -638,7 +638,7 @@ final class SoftwareModelMesh extends m {
                 break regionExit1;
               }
               if (param1 &&
-                this.isPointInTriangleBounds(ll.field_d + TriangleRasterizer.field_m, cc.field_a + TriangleRasterizer.field_g, field_k[var9], field_k[var10], field_k[var11], var12, var13, var14_int)) {
+                this.isPointInTriangleBounds(ll.field_d + TriangleRasterizer.field_m, ClientProtocolPhase.field_a + TriangleRasterizer.field_g, field_k[var9], field_k[var10], field_k[var11], var12, var13, var14_int)) {
                 fieldTemp$13 = ra.field_c;
                 ra.field_c = ra.field_c + 1;
                 RadialSelectorWidget.field_J[fieldTemp$13] = param2;

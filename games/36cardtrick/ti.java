@@ -108,8 +108,8 @@ final class ti {
         RuntimeException decompiledCaughtException = null;
         try {
           if (null == CardModelRenderer.field_a) {
-            CardModelRenderer.field_a = new ProgressDialog(sd.field_c, ProgressDialog.field_ab);
-            sd.field_c.showDialog(CardModelRenderer.field_a, (byte) 117);
+            CardModelRenderer.field_a = new ProgressDialog(DialogAndTextResources.field_c, ProgressDialog.field_ab);
+            DialogAndTextResources.field_c.showDialog(CardModelRenderer.field_a, (byte) 117);
           }
           CardModelRenderer.field_a.setProgress(param2, param3, param0, (byte) -63);
           SoftwareRasterizer.clearRaster();

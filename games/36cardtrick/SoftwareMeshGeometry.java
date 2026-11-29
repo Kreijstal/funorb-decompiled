@@ -254,7 +254,7 @@ final class SoftwareMeshGeometry {
               break;
             }
             if (var4_ref_uh == null) {
-              mc.closeGameConnection((byte) -127);
+              GameConnectionCleanup.closeGameConnection((byte) -127);
               return;
             }
             var5 = var27.readUnsignedByte(-120);
@@ -308,7 +308,7 @@ final class SoftwareMeshGeometry {
                     }
                   }
                   if (var21 != null &&
-                    rc.a(true, var21)) {
+                    rc.isLocalPlayerName(true, var21)) {
                     var8[1][var13] = ri.field_c;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -353,7 +353,7 @@ final class SoftwareMeshGeometry {
               break;
             }
             if (var6 == null) {
-              mc.closeGameConnection((byte) -125);
+              GameConnectionCleanup.closeGameConnection((byte) -125);
               return;
             }
             var6.field_h = var4;
@@ -361,7 +361,7 @@ final class SoftwareMeshGeometry {
             return;
           }
           DebouncedFieldValidator.a((Throwable) null, (byte) -101, "HS1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-          mc.closeGameConnection((byte) -126);
+          GameConnectionCleanup.closeGameConnection((byte) -126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

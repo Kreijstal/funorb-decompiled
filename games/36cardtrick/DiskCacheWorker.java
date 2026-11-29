@@ -30,7 +30,7 @@ final class DiskCacheWorker implements Runnable {
           if (var2 == 0) {
             var8 = (pf) (CheckboxWidget.field_G.beginForward((byte) 74));
             if (var8 == null) {
-              mc.closeGameConnection((byte) -128);
+              GameConnectionCleanup.closeGameConnection((byte) -128);
               return;
             }
             var4 = var9.readUnsignedByte(24);
@@ -45,12 +45,12 @@ final class DiskCacheWorker implements Runnable {
               var8.unlink(96);
               return;
             }
-            mc.closeGameConnection((byte) -125);
+            GameConnectionCleanup.closeGameConnection((byte) -125);
             return;
           }
           if (var2 != 1) {
             DebouncedFieldValidator.a((Throwable) null, (byte) 41, "A1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-            mc.closeGameConnection((byte) -126);
+            GameConnectionCleanup.closeGameConnection((byte) -126);
             return;
           }
           var3 = var9.readInt((byte) 124);
@@ -63,7 +63,7 @@ final class DiskCacheWorker implements Runnable {
             break;
           }
           if (var4_ref_rh == null) {
-            mc.closeGameConnection((byte) -128);
+            GameConnectionCleanup.closeGameConnection((byte) -128);
             return;
           }
           var4_ref_rh.unlink(122);

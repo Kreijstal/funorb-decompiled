@@ -143,7 +143,7 @@ final class me {
                   var25Lifetime1 = param4.field_x[var23Lifetime2];
                   var26Lifetime1 = param4.field_P[var23Lifetime2];
                   GrowableIntArray.field_h[var23Lifetime2] = (var25Lifetime1 * var15 + var12 * var24Lifetime1 + var26Lifetime1 * var18 >> 16) + var9;
-                  sd.field_b[var23Lifetime2] = var10 + (var16 * var25Lifetime1 + (var24Lifetime1 * var13 + var19 * var26Lifetime1) >> 16);
+                  DialogAndTextResources.field_b[var23Lifetime2] = var10 + (var16 * var25Lifetime1 + (var24Lifetime1 * var13 + var19 * var26Lifetime1) >> 16);
                   GrowableIntArray.field_e[var23Lifetime2] = var11 + (var26Lifetime1 * var20 + var14 * var24Lifetime1 + var25Lifetime1 * var17 >> 16);
                   var24Lifetime1 = param4.field_o[var23Lifetime2];
                   var25Lifetime1 = param4.field_F[var23Lifetime2];
@@ -181,7 +181,7 @@ final class me {
                   var20 = param4.field_B[var18];
                   var21Lifetime2 = param4.field_I[var18];
                   ve.field_d[var18] = var21Lifetime2 * var15 + (var19 * var9 + var12 * var20) >> 16;
-                  mc.field_b[var18] = var16 * var21Lifetime2 + var13 * var20 + var19 * var10 >> 16;
+                  GameConnectionCleanup.field_b[var18] = var16 * var21Lifetime2 + var13 * var20 + var19 * var10 >> 16;
                   oa.field_e[var18] = var17 * var21Lifetime2 + var14 * var20 + var19 * var11 >> 16;
                   var18++;
                 }
@@ -249,12 +249,12 @@ final class me {
         RuntimeException var21 = null;
         try {
           StrongCacheEntry.a(param2, (byte) -114, param0, param9);
-          kj.a(param15, param8, param10, -112, param11);
+          InheritableRenderProperties.a(param15, param8, param10, -112, param11);
           HuffmanDecoder.a(param6, -2694, param19);
           if (param12 != -26024) {
             return;
           }
-          lc.a(param17, 4, param16, param14, param7, param5);
+          StartupMusicState.a(param17, 4, param16, param14, param7, param5);
           ra.a(param3, param20, (byte) -106, param4);
           ButtonRenderer.a(param13, (byte) -90, param18, param1);
           return;

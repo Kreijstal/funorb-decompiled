@@ -74,7 +74,7 @@ abstract class LoginCredentials {
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param1.charAt(var6);
             if (AsyncUrlDownload.isAllowedPlayerNameCharacter((char) var7, 0)) {
-              var8 = r.normalizeAccountNameCharacter(-219, (char) var7);
+              var8 = OutlinedTextWidgetRenderer.normalizeAccountNameCharacter(-219, (char) var7);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);
               }

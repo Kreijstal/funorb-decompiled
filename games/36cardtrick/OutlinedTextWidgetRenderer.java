@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class r extends DefaultTextWidgetRenderer {
+class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
     static volatile int field_s;
     static boolean field_p;
     static boolean field_q;
@@ -188,7 +188,7 @@ class r extends DefaultTextWidgetRenderer {
         return 'b';
     }
 
-    r(BitmapFont param0, int param1) {
+    OutlinedTextWidgetRenderer(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_s, -1, 2147483647, false);
     }
 
@@ -208,7 +208,7 @@ class r extends DefaultTextWidgetRenderer {
         }
     }
 
-    r(int param0) {
+    OutlinedTextWidgetRenderer(int param0) {
         this(ModalDialogHost.field_C, param0);
     }
 
@@ -217,18 +217,18 @@ class r extends DefaultTextWidgetRenderer {
           if (!(param0 > EmailFormatValidator.field_j.position)) {
             return true;
           }
-          if (null == cb.field_j) {
+          if (null == GameConnectionState.field_j) {
             return false;
           }
           if (param1 < 118) {
             field_s = 4;
           }
-          int var2_int = cb.field_j.availableBytes(126);
+          int var2_int = GameConnectionState.field_j.availableBytes(126);
           if (var2_int > 0) {
             if (!(param0 - EmailFormatValidator.field_j.position >= var2_int)) {
               var2_int = param0 - EmailFormatValidator.field_j.position;
             }
-            cb.field_j.readFully((byte) 66, EmailFormatValidator.field_j.payload, var2_int, EmailFormatValidator.field_j.position);
+            GameConnectionState.field_j.readFully((byte) 66, EmailFormatValidator.field_j.payload, var2_int, EmailFormatValidator.field_j.position);
             IndexedSpriteState.field_a = id.correctedCurrentTimeMillis(71);
             EmailFormatValidator.field_j.position = EmailFormatValidator.field_j.position + var2_int;
             if (param0 > EmailFormatValidator.field_j.position) {
@@ -243,9 +243,9 @@ class r extends DefaultTextWidgetRenderer {
               we.a((byte) 79) <= 30000L) {
               return false;
             }
-            mc.closeGameConnection((byte) -126);
+            GameConnectionCleanup.closeGameConnection((byte) -126);
           } catch (IOException iOException) {
-            mc.closeGameConnection((byte) -127);
+            GameConnectionCleanup.closeGameConnection((byte) -127);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -258,7 +258,7 @@ class r extends DefaultTextWidgetRenderer {
     public static void b(int param0) {
         field_r = null;
         if (param0 != 19017) {
-          r.b((byte) -25);
+          OutlinedTextWidgetRenderer.b((byte) -25);
         }
     }
 
@@ -266,7 +266,7 @@ class r extends DefaultTextWidgetRenderer {
         try {
           wd.a(31668);
           if (param2 != -250) {
-            r.b(-3);
+            OutlinedTextWidgetRenderer.b(-3);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "r.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ')');

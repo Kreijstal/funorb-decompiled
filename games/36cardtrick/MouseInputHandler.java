@@ -14,7 +14,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (DropTargetWidgetContainer.field_B != null) {
             IntrusiveDequeIterator.field_a = 0;
-            r.field_s = -1;
+            OutlinedTextWidgetRenderer.field_s = -1;
             QuickChatPhraseDefinition.field_s = -1;
             oa.field_d = true;
           }
@@ -26,7 +26,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     final static boolean b(int param0) {
         ve.field_e = true;
         if (param0 < -81) {
-          mf.field_j = id.correctedCurrentTimeMillis(62) + 15000L;
+          PlayerStatsRequest.field_j = id.correctedCurrentTimeMillis(62) + 15000L;
           return SecondaryLinkDeque.field_e == 11 ? true : false;
         }
         return true;
@@ -101,7 +101,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
         String var1 = AchievementNotification.getPlayerDisplayName((byte) 23);
         LoginDialogState.field_a = new LoginPanel(var1, (String) null, true, false, false);
-        sd.field_c.showDialog(IntrusiveNodeHashTable.field_h, (byte) -71);
+        DialogAndTextResources.field_c.showDialog(IntrusiveNodeHashTable.field_h, (byte) -71);
         if (param0 == -9145) {
           IntrusiveNodeHashTable.field_h.replaceContent(LoginDialogState.field_a, (byte) 33);
           IntrusiveNodeHashTable.field_h.finishResize(0);
@@ -116,7 +116,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (DropTargetWidgetContainer.field_B != null) {
             IntrusiveDequeIterator.field_a = 0;
-            r.field_s = param0.getX();
+            OutlinedTextWidgetRenderer.field_s = param0.getX();
             QuickChatPhraseDefinition.field_s = param0.getY();
             oa.field_d = true;
           }
@@ -139,10 +139,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             FrameTimer.field_b = param0.getY();
             id.correctedCurrentTimeMillis(39);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              kk.field_b = 2;
+              LogoMeshResources.field_b = 2;
               GzipInflater.field_a = 2;
             } else {
-              kk.field_b = 1;
+              LogoMeshResources.field_b = 1;
               GzipInflater.field_a = 1;
             }
             var2_int = param0.getModifiers();
@@ -199,7 +199,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (null != DropTargetWidgetContainer.field_B) {
             IntrusiveDequeIterator.field_a = 0;
-            r.field_s = param0.getX();
+            OutlinedTextWidgetRenderer.field_s = param0.getX();
             QuickChatPhraseDefinition.field_s = param0.getY();
             oa.field_d = true;
           }
@@ -245,7 +245,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             return;
           }
           IntrusiveDequeIterator.field_a = 0;
-          r.field_s = param0.getX();
+          OutlinedTextWidgetRenderer.field_s = param0.getX();
           QuickChatPhraseDefinition.field_s = param0.getY();
           oa.field_d = true;
           return;

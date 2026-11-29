@@ -16,7 +16,7 @@ final class oj {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!tc.decodeSpriteSheetFromArchive(param2, param0, param3 + 34170, param1)) {
+          if (!OverlayFrameResources.decodeSpriteSheetFromArchive(param2, param0, param3 + 34170, param1)) {
             return null;
           }
           if (param3 != -8691) {

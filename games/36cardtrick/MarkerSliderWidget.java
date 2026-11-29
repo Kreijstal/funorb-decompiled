@@ -74,7 +74,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
           if (param0 != -84) {
             field_F = -57;
           }
-          cb.field_g.serviceOutput();
+          GameConnectionState.field_g.serviceOutput();
           bi.field_d = bi.field_d - 1;
           if (bi.field_d == 0) {
             bi.field_d = 200;

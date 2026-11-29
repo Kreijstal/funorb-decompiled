@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class td {
+final class DialogTransitionPhase {
     static PlatformTaskDispatcher field_b;
     static String field_a;
     static RgbSprite[] field_c;
@@ -178,7 +178,7 @@ final class td {
 
     final static void a(byte param0) {
         if (param0 != -11) {
-          td.a(64);
+          DialogTransitionPhase.a(64);
         }
         gh.a(4, 31888);
     }

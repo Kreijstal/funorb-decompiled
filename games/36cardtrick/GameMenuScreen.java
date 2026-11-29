@@ -655,7 +655,7 @@ final class GameMenuScreen {
                                     this.field_d.field_C = this.field_d.field_C - 1;
                                   } else {
                                     if (3 == var8) {
-                                      var6 = mf.field_i;
+                                      var6 = PlayerStatsRequest.field_i;
                                       if (this.field_f.isNextOptionRequested(14354)) {
                                         DequeWidgetContainer.increaseMusicVolume(-114);
                                       }
@@ -681,7 +681,7 @@ final class GameMenuScreen {
                                         }
                                         wf.setMusicVolume(var9, -28);
                                       }
-                                      if (mf.field_i == var6) {
+                                      if (PlayerStatsRequest.field_i == var6) {
                                         var8_ref_Object = AccountCreationResultPanel.field_tb;
                                         synchronized (var8_ref_Object) {
                                           MenuSelectionState.field_d.setLoopCount(0);
@@ -829,7 +829,7 @@ final class GameMenuScreen {
                             PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
                           } else {
                             var8 = param0 ? 1 : 0;
-                            mb.a(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, var8 != 0, 9414, 240, tc.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
+                            mb.a(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, var8 != 0, 9414, 240, OverlayFrameResources.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
                           }
                         }
                       }
@@ -862,7 +862,7 @@ final class GameMenuScreen {
             } else {
               if (param2) {
                 this.field_d.setRoundState(126, 1);
-                ProgressDialog.a(false, lc.field_a[1], false);
+                ProgressDialog.a(false, StartupMusicState.field_a[1], false);
                 this.field_d.startMenuTransition(11246, 1, 1, param0);
               }
             }
@@ -929,12 +929,12 @@ final class GameMenuScreen {
             var18 = 7619584;
             var17 = 12217600;
             var15 = 3548426;
-            sd.a(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -111, 0, 32, var6);
+            DialogAndTextResources.a(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -111, 0, 32, var6);
             var16 = 5059597;
           } else {
             var17 = 3548426;
             var16 = 7619584;
-            sd.a(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -122, 16777215, 32, var6);
+            DialogAndTextResources.a(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -122, 16777215, 32, var6);
             var15 = 12217600;
             var18 = 5059597;
           }
@@ -971,7 +971,7 @@ final class GameMenuScreen {
           if (param1 == 4) {
             stackIn_27_0 = LoginCredentialType.field_a;
           } else {
-            stackIn_27_0 = mf.field_i;
+            stackIn_27_0 = PlayerStatsRequest.field_i;
           }
           var12Lifetime1 = stackIn_27_0;
           for (var13Lifetime1 = -3; 3 >= var13Lifetime1; var13Lifetime1++) {
@@ -1112,11 +1112,11 @@ final class GameMenuScreen {
         if (MarkerSliderWidget.field_E[this.field_i]) {
           if (SecondaryLinkDeque.field_h != -1 &&
             SecondaryLinkDeque.field_h != 1) {
-            f.field_a.drawOpaque(0, 0);
+            LeaderboardResponseHandler.field_a.drawOpaque(0, 0);
           } else {
             this.field_d.drawGameBoard(this.field_b, 2);
           }
-          td.field_c[-5 + this.field_i].drawOpaque(198, 33);
+          DialogTransitionPhase.field_c[-5 + this.field_i].drawOpaque(198, 33);
         } else {
           GridMaskedRaster.drawGridMaskedSprite(ArchiveIndex.field_u[this.field_i], 0, param2, 32, param0);
         }
@@ -1385,7 +1385,7 @@ final class GameMenuScreen {
                   var10Lifetime1Lifetime1 = this.field_g;
                 }
                 if (var10Lifetime1Lifetime1 < 0) {
-                  LoginMethodPreference.field_b.drawParagraph(id.field_d, 208, 237, td.field_c[this.field_i - 5].field_p - 20, 1024, 0, -1, 1, 0, LoginMethodPreference.field_b.field_x + LoginMethodPreference.field_b.field_s);
+                  LoginMethodPreference.field_b.drawParagraph(id.field_d, 208, 237, DialogTransitionPhase.field_c[this.field_i - 5].field_p - 20, 1024, 0, -1, 1, 0, LoginMethodPreference.field_b.field_x + LoginMethodPreference.field_b.field_s);
                 } else {
                   var13Lifetime2 = LoginMethodPreference.field_b.field_s + LoginMethodPreference.field_b.field_x;
                   var14Lifetime2 = 239;

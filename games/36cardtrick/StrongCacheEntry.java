@@ -38,7 +38,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           rc.field_o = param3;
           NetworkGameClient.field_u = param2;
           HuffmanDecoder.a(SoftwareRasterizer.field_g / 2, -2694, SoftwareRasterizer.field_l / 2);
-          kj.a(param2.field_q, param0.field_x + param0.field_q, param2.field_x + param2.field_q, -88, param0.field_q);
+          InheritableRenderProperties.a(param2.field_q, param0.field_x + param0.field_q, param2.field_x + param2.field_q, -88, param0.field_q);
           if (param1 != -114) {
             StrongCacheEntry.a((BitmapFont) null, (byte) -45, (BitmapFont) null, -84);
           }

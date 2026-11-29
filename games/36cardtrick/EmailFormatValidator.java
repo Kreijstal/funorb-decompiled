@@ -40,7 +40,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param0 <= 54) {
             field_j = (BitPacketBuffer) null;
           }
-          CommonUiResources.showAccountProgressDialog(kj.field_q, false, 16777215);
+          CommonUiResources.showAccountProgressDialog(InheritableRenderProperties.field_q, false, 16777215);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "rd.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -89,7 +89,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     final static void b(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (sd.field_c == null) {
+        if (DialogAndTextResources.field_c == null) {
           if (null != CardModelRenderer.field_a) {
             CardModelRenderer.field_a.freezeNormalProgressAnimation(true);
           }
@@ -97,7 +97,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           IntrusiveNodeHashTable.a((byte) 44);
           return;
         }
-        sd.field_c.snapAndPruneDialogs(true);
+        DialogAndTextResources.field_c.snapAndPruneDialogs(true);
         if (null != CardModelRenderer.field_a) {
           CardModelRenderer.field_a.freezeNormalProgressAnimation(true);
         }
@@ -115,7 +115,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(param0, -81) == ArchiveProvider.field_b) {
-            stackIn_2_0 = ha.field_c;
+            stackIn_2_0 = MeshMaterial.field_c;
             return stackIn_2_0;
           }
           if (param1) {

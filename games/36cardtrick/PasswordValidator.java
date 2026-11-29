@@ -79,7 +79,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_10_0 = InteractiveWidget.field_C;
             return stackIn_10_0;
           }
-          if (lc.isRepeatedCharacterString((byte) -33, var5)) {
+          if (StartupMusicState.isRepeatedCharacterString((byte) -33, var5)) {
             stackIn_13_0 = ContentTransitionDialog.field_fb;
             return stackIn_13_0;
           }
@@ -94,7 +94,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_34_0 = ll.field_g;
             return stackIn_34_0;
           }
-          if (SoundPlaybackNode.a(var5, -123, var6)) {
+          if (SoundPlaybackNode.containsTextOrReverse(var5, -123, var6)) {
             stackIn_23_0 = DraggableWidgetContainer.field_F;
             return stackIn_23_0;
           }
@@ -102,7 +102,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_27_0 = LoginDialogState.field_b;
             return stackIn_27_0;
           }
-          if (!DequeWidgetContainer.a(var6, var5, -1)) {
+          if (!DequeWidgetContainer.containsNameOrReverseWithoutUnderscores(var6, var5, -1)) {
             stackIn_32_0 = TextJustification.field_b;
             return stackIn_32_0;
           }
@@ -163,7 +163,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_4_0 = ArchiveProvider.field_b;
             return stackIn_4_0;
           }
-          if (!f.passesPasswordRestrictions(var4, 125, var3)) {
+          if (!LeaderboardResponseHandler.passesPasswordRestrictions(var4, 125, var3)) {
             stackIn_8_0 = ArchiveProvider.field_b;
             return stackIn_8_0;
           }

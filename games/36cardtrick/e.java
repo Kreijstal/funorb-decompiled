@@ -14,11 +14,11 @@ final class e {
 
     final static void a(byte param0) {
         if (param0 == 112) {
-          sd.field_c.closeAllDialogs(119);
+          DialogAndTextResources.field_c.closeAllDialogs(119);
           if (CardModelRenderer.field_a == null) {
-            CardModelRenderer.field_a = new ProgressDialog(sd.field_c, ProgressDialog.field_ab);
+            CardModelRenderer.field_a = new ProgressDialog(DialogAndTextResources.field_c, ProgressDialog.field_ab);
           }
-          sd.field_c.showDialog(CardModelRenderer.field_a, (byte) 6);
+          DialogAndTextResources.field_c.showDialog(CardModelRenderer.field_a, (byte) 6);
           return;
         }
     }

@@ -38,7 +38,7 @@ final class rc extends IntrusiveNode {
         this.field_j = false;
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean isLocalPlayerName(boolean param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;

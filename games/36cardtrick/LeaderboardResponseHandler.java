@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f {
+final class LeaderboardResponseHandler {
     static RgbSprite field_a;
 
     public static void a(int param0) {
         if (param0 != -663255224) {
           String var2 = (String) null;
-          f.passesPasswordRestrictions((String) null, 6, (String) null);
+          LeaderboardResponseHandler.passesPasswordRestrictions((String) null, 6, (String) null);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void handleLeaderboardResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -37,10 +37,10 @@ final class f {
           if (param0 == ~var2) {
             var4 = (LeaderboardDataRequest) (StrongCacheEntry.field_q.beginForward((byte) 74));
             if (var4 == null) {
-              mc.closeGameConnection((byte) -126);
+              GameConnectionCleanup.closeGameConnection((byte) -126);
               return;
             }
-            var5 = -var9.position + al.field_a;
+            var5 = -var9.position + IncomingPacketState.field_a;
             var11 = var4.field_i;
             var10 = var11;
             var6 = var10;
@@ -55,7 +55,7 @@ final class f {
           }
           if (1 != var2) {
             DebouncedFieldValidator.a((Throwable) null, (byte) 79, "LR1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-            mc.closeGameConnection((byte) -127);
+            GameConnectionCleanup.closeGameConnection((byte) -127);
             return;
           }
           var4_int = var9.readSignedSmart((byte) 59);
@@ -69,7 +69,7 @@ final class f {
             break;
           }
           if (var5_ref_gh == null) {
-            mc.closeGameConnection((byte) -128);
+            GameConnectionCleanup.closeGameConnection((byte) -128);
             return;
           }
           var5_ref_gh.unlink(param0 ^ -99);
@@ -93,7 +93,7 @@ final class f {
           if (hi.a(param0, 0)) {
             return false;
           }
-          if (lc.isRepeatedCharacterString((byte) -33, param0)) {
+          if (StartupMusicState.isRepeatedCharacterString((byte) -33, param0)) {
             return false;
           }
           if (param1 <= 86) {
@@ -105,13 +105,13 @@ final class f {
           if (param2.length() == 0) {
             return true;
           }
-          if (SoundPlaybackNode.a(param0, -123, param2)) {
+          if (SoundPlaybackNode.containsTextOrReverse(param0, -123, param2)) {
             return false;
           }
           if (ArchiveRequest.a(param2, (byte) -115, param0)) {
             return false;
           }
-          if (!DequeWidgetContainer.a(param2, param0, -1)) {
+          if (!DequeWidgetContainer.containsNameOrReverseWithoutUnderscores(param2, param0, -1)) {
             return true;
           }
           return false;

@@ -86,7 +86,7 @@ final class rh extends IntrusiveNode {
             }
             if (var2 != 4) {
               DebouncedFieldValidator.a((Throwable) null, (byte) -108, "F1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-              mc.closeGameConnection((byte) -125);
+              GameConnectionCleanup.closeGameConnection((byte) -125);
               return;
             }
             ii.field_c = 1;
@@ -251,7 +251,7 @@ final class rh extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static RgbSprite loadFirstRgbSprite(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         RgbSprite stackIn_2_0 = null;
         Object stackIn_7_0 = null;
@@ -265,7 +265,7 @@ final class rh extends IntrusiveNode {
             stackIn_2_0 = (RgbSprite) null;
             return stackIn_2_0;
           }
-          if (!tc.decodeSpriteSheetFromArchive(param2, param0, 25479, param1)) {
+          if (!OverlayFrameResources.decodeSpriteSheetFromArchive(param2, param0, 25479, param1)) {
             stackIn_7_0 = null;
             return (RgbSprite) (stackIn_7_0);
           }

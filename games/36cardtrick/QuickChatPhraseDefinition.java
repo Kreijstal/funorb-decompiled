@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class QuickChatPhraseDefinition extends DualLinkNode {
-    static cc field_q;
+    static ClientProtocolPhase field_q;
     static volatile int field_s;
     private int[][] field_v;
     private int[] field_t;
@@ -114,19 +114,19 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             MouseInputHandler.field_e = param10;
             MouseInputHandler.field_d = param4;
             nf.field_c = param0;
-            td.field_b = param12;
+            DialogTransitionPhase.field_b = param12;
             PasswordValidator.field_k = param6;
             BoundedRandomAccessFile.field_d = param3;
             AwtRasterBuffer.field_g = param9;
             ViewportSizingController.field_m = param2;
             RichTextWidget.field_F = param13;
-            kj.field_t = param1;
+            InheritableRenderProperties.field_t = param1;
             if (param5 < 44) {
               QuickChatPhraseDefinition.clearStaticReferences(65);
             }
-            if (null != td.field_b.field_x) {
+            if (null != DialogTransitionPhase.field_b.field_x) {
               try {
-                e.field_e = new BufferedRandomAccessFile(td.field_b.field_x, 64, 0);
+                e.field_e = new BufferedRandomAccessFile(DialogTransitionPhase.field_b.field_x, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;
@@ -247,7 +247,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
 
     static {
         field_s = -1;
-        field_q = new cc();
+        field_q = new ClientProtocolPhase();
         field_l = "Player";
         field_w = false;
         field_n = "Not yet achieved";

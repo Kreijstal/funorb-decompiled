@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class al {
+final class IncomingPacketState {
     static int field_a;
     static byte[][] field_b;
     static String field_c;
@@ -10,7 +10,7 @@ final class al {
         int var1;
         int var2;
         var2 = Main.field_T;
-        r.field_p = false;
+        OutlinedTextWidgetRenderer.field_p = false;
         if (param0 < -18) {
           ProgressDialog.field_ab = null;
           if (DirectByteArrayStore.field_e) {

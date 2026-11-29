@@ -18,7 +18,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         TextFieldValidator.field_f = true;
         DirectByteArrayStore.field_e = true;
-        sd.field_c.closeAllDialogs(117);
+        DialogAndTextResources.field_c.closeAllDialogs(117);
         CommonUiResources.showAccountProgressDialog(ni.field_e, false, 16777215);
     }
 
@@ -64,7 +64,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = mf.formatCompactExceptionTrace(param0, (byte) -3);
+              var3 = PlayerStatsRequest.formatCompactExceptionTrace(param0, (byte) -3);
             }
             if (param2 != null) {
               if (param0 != null) {

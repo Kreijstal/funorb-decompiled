@@ -10,13 +10,13 @@ final class CommonUiResources {
     final static void showAccountProgressDialog(String param0, boolean param1, int param2) {
         try {
           ij.field_g = param1;
-          r.field_p = true;
+          OutlinedTextWidgetRenderer.field_p = true;
           if (param2 != 16777215) {
             PcmStreamMixer var4 = (PcmStreamMixer) null;
             CommonUiResources.a((ResourceArchive) null, (PcmStreamMixer) null, -27, -28);
           }
-          Crc32Table.field_a = new ProgressMessageDialog(sd.field_c, QuickChatPhraseDefinition.field_p, param0, DirectByteArrayStore.field_e, ij.field_g);
-          sd.field_c.showDialog(Crc32Table.field_a, (byte) -98);
+          Crc32Table.field_a = new ProgressMessageDialog(DialogAndTextResources.field_c, QuickChatPhraseDefinition.field_p, param0, DirectByteArrayStore.field_e, ij.field_g);
+          DialogAndTextResources.field_c.showDialog(Crc32Table.field_a, (byte) -98);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -26,7 +26,7 @@ final class CommonUiResources {
         try {
           IntrusiveNodeHashTable.field_b = SecondaryNodeDeque.a(22018) * param2 / 1000;
           ArchiveNetworkClient.a(-114, param0);
-          kk.loadLogoMeshes(-16998, param0);
+          LogoMeshResources.loadLogoMeshes(-16998, param0);
           DiskArchiveRequest.a(param0, 0);
           pf.initializeSpecularTable(260);
           ri.a((byte) -124);
@@ -55,10 +55,10 @@ final class CommonUiResources {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          RadialSelectorWidget.field_G = ValidationStatusIcon.a("frame_top", param1, "commonui", -13244);
-          rc.field_k = ValidationStatusIcon.a("frame_bottom", param1, "commonui", param3 + 11944);
+          RadialSelectorWidget.field_G = ValidationStatusIcon.loadSpriteStripByName("frame_top", param1, "commonui", -13244);
+          rc.field_k = ValidationStatusIcon.loadSpriteStripByName("frame_bottom", param1, "commonui", param3 + 11944);
           PacketBuffer.field_k = DelegatingCanvas.a(param3 ^ 25118, "jagex_logo_grey", "commonui", param1);
-          eg.field_c = ValidationStatusIcon.a("button", param1, "commonui", -13244);
+          eg.field_c = ValidationStatusIcon.loadSpriteStripByName("button", param1, "commonui", -13244);
           gh.field_n = ProxyAuthenticationRequiredException.loadRgbSpritesByName("validation", "commonui", 0, param1);
           me.field_c = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo12", param1));
           ModalDialogHost.field_C = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14", param1));
