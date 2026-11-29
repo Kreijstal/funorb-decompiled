@@ -216,7 +216,7 @@ final class d extends LobbyWidget {
             }
           }
           if (param1.field_l != null) {
-            ca.field_i = param1.field_l;
+            LobbyRosterAndInterfaceSupport.field_i = param1.field_l;
             FullscreenFocusCanvas.field_f = param1.field_m;
             WeightedLruCache.field_b = param1.field_i;
             BufferedSocket.field_s = param1.field_k;

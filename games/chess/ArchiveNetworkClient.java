@@ -108,7 +108,7 @@ abstract class ArchiveNetworkClient {
           gf.field_a[4] = be.field_g;
           gf.field_a[1] = LobbyOverlayState.field_c;
           gf.field_a[3] = uc.field_f;
-          gf.field_a[2] = dn.field_a;
+          gf.field_a[2] = QuickChatMenuSupport.field_a;
           gf.field_a[0] = LobbyScrollbar.field_Jb;
           ArrayWidgetContainer.field_G = new LobbyWidget(0L, (LobbyWidget) null);
           IndexedSpriteState.field_c = new LobbyWidget(0L, bo.field_e, LobbyWidgetNode.field_s);
@@ -131,7 +131,7 @@ abstract class ArchiveNetworkClient {
           oh.field_a = new LobbyWidget(0L, DefaultTextWidgetRenderer.field_d);
           ue.field_d = new LobbyWidget(0L, bo.field_e, ByteArrayPoolSupport.field_b);
           in.field_b = new LobbyWidget(0L, DialogMessagePane.field_M, ChessScreenTransitionSupport.field_a);
-          ca.field_g = new LobbyWidget(0L, DialogMessagePane.field_M, IntrusiveDequeIterator.field_h);
+          LobbyRosterAndInterfaceSupport.field_g = new LobbyWidget(0L, DialogMessagePane.field_M, IntrusiveDequeIterator.field_h);
           NanoFrameTimer.field_l = new LobbyWidget(0L, DialogMessagePane.field_M, uj.field_l);
           lg.field_c = new LobbyWidget(0L, DialogMessagePane.field_M, vh.field_d);
           vk.field_i = new LobbyWidget(0L, DualLinkNode.field_j, RegistrationAgreementPane.field_R);
@@ -157,7 +157,7 @@ abstract class ArchiveNetworkClient {
           rb.field_c.addChildWidget((byte) 124, oh.field_a);
           oh.field_a.addChildWidget((byte) 126, ue.field_d);
           oh.field_a.addChildWidget((byte) 126, in.field_b);
-          oh.field_a.addChildWidget((byte) 124, ca.field_g);
+          oh.field_a.addChildWidget((byte) 124, LobbyRosterAndInterfaceSupport.field_g);
           if (bo.field_c) {
             oh.field_a.addChildWidget((byte) 126, NanoFrameTimer.field_l);
           }

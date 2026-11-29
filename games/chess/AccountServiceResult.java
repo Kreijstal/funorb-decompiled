@@ -27,20 +27,20 @@ final class AccountServiceResult {
         ModalDialogHost.field_T.addChildWidget((byte) 123, sc.field_d);
         RichTextLayout.field_i = new LobbyWidget(0L, ki.field_P);
         if (param1) {
-          dn.field_c = new LobbyWidget(0L, (LobbyWidget) null);
+          QuickChatMenuSupport.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);
-          RichTextLayout.field_i.addChildWidget((byte) 126, dn.field_c);
-          dn.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
-          dn.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
+          RichTextLayout.field_i.addChildWidget((byte) 126, QuickChatMenuSupport.field_c);
+          QuickChatMenuSupport.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
+          QuickChatMenuSupport.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
           LobbyContextMenu.layoutLobbyInterface(122, param0);
           return;
         }
         AccountServiceResult.a(false, true);
-        dn.field_c = new LobbyWidget(0L, (LobbyWidget) null);
+        QuickChatMenuSupport.field_c = new LobbyWidget(0L, (LobbyWidget) null);
         RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);
-        RichTextLayout.field_i.addChildWidget((byte) 126, dn.field_c);
-        dn.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
-        dn.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
+        RichTextLayout.field_i.addChildWidget((byte) 126, QuickChatMenuSupport.field_c);
+        QuickChatMenuSupport.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
+        QuickChatMenuSupport.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
         LobbyContextMenu.layoutLobbyInterface(122, param0);
     }
 

@@ -551,7 +551,7 @@ final class ChessTextAndInterfaceSupport {
           if (param1 != 0) {
             return;
           }
-          rh.field_c.addChildWidget((byte) 127, param0);
+          ArchiveLoadingProgress.field_c.addChildWidget((byte) 127, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

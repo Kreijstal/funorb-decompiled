@@ -185,7 +185,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[20] = sh.field_c;
         ModalDialogHost.field_R[28] = RichTextWidget.field_Z;
         ModalDialogHost.field_R[6] = BirthDateChatEnableForm.field_L;
-        ModalDialogHost.field_R[34] = ca.field_e;
+        ModalDialogHost.field_R[34] = LobbyRosterAndInterfaceSupport.field_e;
         ModalDialogHost.field_R[33] = qm.field_a;
         ModalDialogHost.field_R[13] = rc.field_b;
         ModalDialogHost.field_R[21] = PasswordLoginCredentials.field_g;

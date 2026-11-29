@@ -75,7 +75,7 @@ final class qf {
             var23Lifetime3 = var17;
             var32Lifetime3 = var23Lifetime3;
             var23Lifetime4 = var17;
-            var16 = lk.field_f;
+            var16 = AccountAndLobbyOverlaySupport.field_f;
             var15.field_b.addContextMenuItemWithIcon((byte) -110, var16, var17, 12);
             var18 = pi.field_d;
             var20 = StrongCacheEntry.field_z[2];

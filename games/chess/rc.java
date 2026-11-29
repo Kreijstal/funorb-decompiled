@@ -146,7 +146,7 @@ final class rc {
           }
           var5_int = param3.getGroupIdByName(param0, 0);
           var6 = param3.getFileIdByName(param2, 7, var5_int);
-          stackIn_4_0 = dn.a(var6, var5_int, (byte) 124, param3, param4);
+          stackIn_4_0 = QuickChatMenuSupport.loadAlphaBitmapFontById(var6, var5_int, (byte) 124, param3, param4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

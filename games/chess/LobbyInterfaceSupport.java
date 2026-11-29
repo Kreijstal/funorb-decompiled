@@ -129,16 +129,16 @@ final class LobbyInterfaceSupport {
           var10.field_cb = 1;
           var11.field_fb = 1;
           DequeWidgetContainer.field_G = new LobbyWidget(0L, var8);
-          DequeWidgetContainer.field_G.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "heading", 2993, "lobby"), param3 ^ 9527);
+          DequeWidgetContainer.field_G.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "heading", 2993, "lobby"), param3 ^ 9527);
           ContentTransitionDialog.field_eb = new LobbyWidget(0L, (LobbyWidget) null);
           ContentTransitionDialog.field_eb.field_Ab = il.a(param3 + 105, 4210752, 120, false, false, 8421504);
           ChessMatchState.field_o = new LobbyWidget(0L, (LobbyWidget) null);
           ChessMatchState.field_o.field_Ab = wh.a(93, 114, 3, 6316128, 6316128, 1);
           od.field_V = new LobbyWidget(0L, (LobbyWidget) null);
-          od.field_V.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "popup", 2993, "lobby"), -9568);
-          var12 = rh.a(ao.loadSpriteFramesByName(param0, "popup_mouseover", 2993, "lobby"), -9568);
+          od.field_V.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "popup", 2993, "lobby"), -9568);
+          var12 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "popup_mouseover", 2993, "lobby"), -9568);
           var13 = ao.loadSpriteFramesByName(param0, "button", 2993, "lobby");
-          var14 = rh.a(ao.loadSpriteFramesByName(param0, "tab_active", 2993, "lobby"), param3 - 9463);
+          var14 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "tab_active", 2993, "lobby"), param3 - 9463);
           dc.field_s = new LobbyWidget(0L, var8);
           dc.field_s.field_Ab = var14;
           SectorCacheStore.field_b = new LobbyWidget(0L, (LobbyWidget) null);
@@ -195,8 +195,8 @@ final class LobbyInterfaceSupport {
           GrowableIntArray.field_f.field_fb = 1;
           ao.field_a = new LobbyWidget(0L, sj.field_k);
           ao.field_a.field_fb = 1;
-          ao.field_a.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "tab_inactive", 2993, "lobby"), -9568);
-          ao.field_a.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "tab_mouseover", param3 ^ -3034, "lobby"), param3 - 9463);
+          ao.field_a.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "tab_inactive", 2993, "lobby"), -9568);
+          ao.field_a.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "tab_mouseover", param3 ^ -3034, "lobby"), param3 - 9463);
           ao.field_a.field_ab = var14;
           IndexedSpriteState.field_b = new LobbyWidget(0L, (LobbyWidget) null);
           IndexedSpriteState.field_b.field_Ab = wh.a(66, 206, 3, 1856141, 1127256, -1);
@@ -221,43 +221,43 @@ final class LobbyInterfaceSupport {
           GameConnectionStage.field_d = new LobbyWidget(0L, pa.field_m);
           fi.field_b = new LobbyWidget(0L, pa.field_m);
           BufferedRandomAccessFile.field_f = new LobbyWidget(0L, pa.field_m);
-          pa.field_m.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "smallbutton", 2993, "lobby"), -9568);
-          pa.field_m.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "smallbutton_mouseover", 2993, "lobby"), -9568);
-          dupTemp$0 = rh.a(ao.loadSpriteFramesByName(param0, "smallbutton_active", 2993, "lobby"), -9568);
+          pa.field_m.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton", 2993, "lobby"), -9568);
+          pa.field_m.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_mouseover", 2993, "lobby"), -9568);
+          dupTemp$0 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_active", 2993, "lobby"), -9568);
           pa.field_m.field_ab = dupTemp$0;
           pa.field_m.field_Z = dupTemp$0;
-          pa.field_m.field_D = rh.a(ao.loadSpriteFramesByName(param0, "smallbutton_disabled", 2993, "lobby"), -9568);
-          PacketBuffer.field_k.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "mediumbutton", 2993, "lobby"), param3 - 9463);
-          PacketBuffer.field_k.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseover", 2993, "lobby"), -9568);
-          PacketBuffer.field_k.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
-          StatefulWidgetRenderer.field_x.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton", 2993, "lobby"), -9568);
-          StatefulWidgetRenderer.field_x.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
-          StatefulWidgetRenderer.field_x.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
-          StatefulWidgetRenderer.field_x.field_D = rh.a(ao.loadSpriteFramesByName(param0, "bigbutton_disabled", param3 ^ -3034, "lobby"), -9568);
-          BrowserLoginMethod.field_b.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton", 2993, "lobby"), param3 - 9463);
-          BrowserLoginMethod.field_b.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
-          BrowserLoginMethod.field_b.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "greenbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
-          bo.field_b.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "redbutton", param3 ^ -3034, "lobby"), -9568);
-          bo.field_b.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "redbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
-          bo.field_b.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "redbutton_mouseheld", 2993, "lobby"), param3 ^ 9527);
-          sc.field_h.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "backbutton", 2993, "lobby"), param3 - 9463);
-          sc.field_h.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "backbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
-          sc.field_h.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "backbutton_mouseheld", 2993, "lobby"), param3 ^ 9527);
-          sc.field_h.field_D = rh.a(ao.loadSpriteFramesByName(param0, "backbutton_disabled", 2993, "lobby"), param3 - 9463);
-          BufferedRandomAccessFile.field_f.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "gameoptionbutton", 2993, "lobby"), -9568);
-          BufferedRandomAccessFile.field_f.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "gameoptionbutton_mouseover", param3 + 3098, "lobby"), -9568);
-          dupTemp$1 = rh.a(ao.loadSpriteFramesByName(param0, "gameoptionbutton_active", 2993, "lobby"), -9568);
+          pa.field_m.field_D = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_disabled", 2993, "lobby"), -9568);
+          PacketBuffer.field_k.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "mediumbutton", 2993, "lobby"), param3 - 9463);
+          PacketBuffer.field_k.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseover", 2993, "lobby"), -9568);
+          PacketBuffer.field_k.field_Z = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
+          StatefulWidgetRenderer.field_x.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "bigbutton", 2993, "lobby"), -9568);
+          StatefulWidgetRenderer.field_x.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "bigbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
+          StatefulWidgetRenderer.field_x.field_Z = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "bigbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
+          StatefulWidgetRenderer.field_x.field_D = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "bigbutton_disabled", param3 ^ -3034, "lobby"), -9568);
+          BrowserLoginMethod.field_b.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "greenbutton", 2993, "lobby"), param3 - 9463);
+          BrowserLoginMethod.field_b.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "greenbutton_mouseover", 2993, "lobby"), param3 ^ 9527);
+          BrowserLoginMethod.field_b.field_Z = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "greenbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
+          bo.field_b.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "redbutton", param3 ^ -3034, "lobby"), -9568);
+          bo.field_b.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "redbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
+          bo.field_b.field_Z = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "redbutton_mouseheld", 2993, "lobby"), param3 ^ 9527);
+          sc.field_h.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "backbutton", 2993, "lobby"), param3 - 9463);
+          sc.field_h.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "backbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
+          sc.field_h.field_Z = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "backbutton_mouseheld", 2993, "lobby"), param3 ^ 9527);
+          sc.field_h.field_D = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "backbutton_disabled", 2993, "lobby"), param3 - 9463);
+          BufferedRandomAccessFile.field_f.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "gameoptionbutton", 2993, "lobby"), -9568);
+          BufferedRandomAccessFile.field_f.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "gameoptionbutton_mouseover", param3 + 3098, "lobby"), -9568);
+          dupTemp$1 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "gameoptionbutton_active", 2993, "lobby"), -9568);
           BufferedRandomAccessFile.field_f.field_ab = dupTemp$1;
           BufferedRandomAccessFile.field_f.field_Z = dupTemp$1;
-          BufferedRandomAccessFile.field_f.field_D = rh.a(ao.loadSpriteFramesByName(param0, "gameoptionbutton_disabled", param3 + 3098, "lobby"), -9568);
-          GameConnectionStage.field_d.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton", param3 + 3098, "lobby"), param3 - 9463);
-          GameConnectionStage.field_d.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
-          dupTemp$2 = rh.a(ao.loadSpriteFramesByName(param0, "chatbutton_active", 2993, "lobby"), -9568);
+          BufferedRandomAccessFile.field_f.field_D = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "gameoptionbutton_disabled", param3 + 3098, "lobby"), -9568);
+          GameConnectionStage.field_d.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "chatbutton", param3 + 3098, "lobby"), param3 - 9463);
+          GameConnectionStage.field_d.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "chatbutton_mouseover", param3 ^ -3034, "lobby"), -9568);
+          dupTemp$2 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "chatbutton_active", 2993, "lobby"), -9568);
           GameConnectionStage.field_d.field_ab = dupTemp$2;
           GameConnectionStage.field_d.field_Z = dupTemp$2;
-          fi.field_b.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "chatfilterbutton", 2993, "lobby"), -9568);
-          fi.field_b.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "chatfilterbutton_mouseover", 2993, "lobby"), -9568);
-          dupTemp$3 = rh.a(ao.loadSpriteFramesByName(param0, "chatfilterbutton_active", 2993, "lobby"), -9568);
+          fi.field_b.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "chatfilterbutton", 2993, "lobby"), -9568);
+          fi.field_b.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "chatfilterbutton_mouseover", 2993, "lobby"), -9568);
+          dupTemp$3 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "chatfilterbutton_active", 2993, "lobby"), -9568);
           fi.field_b.field_ab = dupTemp$3;
           fi.field_b.field_Z = dupTemp$3;
           var17 = ao.loadSpriteFramesByName(param0, "checkbox", 2993, "lobby");
@@ -268,10 +268,10 @@ final class LobbyInterfaceSupport {
           ContentTransitionDialog.field_ob.field_Z = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion_mouseheld", "lobby"), 4);
           ContentTransitionDialog.field_ob.field_D = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion_disabled", "lobby"), 4);
           DateInputWidget.field_K = new LobbyWidget(0L, (LobbyWidget) null);
-          DateInputWidget.field_K.field_Ab = rh.a(ao.loadSpriteFramesByName(param0, "dragbar", 2993, "lobby"), -9568);
-          DateInputWidget.field_K.field_Q = rh.a(ao.loadSpriteFramesByName(param0, "dragbar_mouseover", 2993, "lobby"), param3 - 9463);
-          DateInputWidget.field_K.field_Z = rh.a(ao.loadSpriteFramesByName(param0, "dragbar_mouseheld", 2993, "lobby"), -9568);
-          DateInputWidget.field_K.field_D = rh.a(ao.loadSpriteFramesByName(param0, "dragbar_disabled", 2993, "lobby"), -9568);
+          DateInputWidget.field_K.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "dragbar", 2993, "lobby"), -9568);
+          DateInputWidget.field_K.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "dragbar_mouseover", 2993, "lobby"), param3 - 9463);
+          DateInputWidget.field_K.field_Z = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "dragbar_mouseheld", 2993, "lobby"), -9568);
+          DateInputWidget.field_K.field_D = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "dragbar_disabled", 2993, "lobby"), -9568);
           wk.field_f = new LobbyWidget(0L, (LobbyWidget) null);
           wk.field_f.field_jb = wk.a(param0, 1, "upbutton", "lobby");
           wk.field_f.field_Bb = wk.a(param0, 1, "upbutton_mouseover", "lobby");
@@ -430,7 +430,7 @@ final class LobbyInterfaceSupport {
         if (!an.field_c) {
           return;
         }
-        rh.field_c.updateRootWidgetInput(param0, (byte) 88);
+        ArchiveLoadingProgress.field_c.updateRootWidgetInput(param0, (byte) 88);
         int var4 = LobbyTextIconWidget.field_Fb.hasActiveQuickChatSelection(-90) ? 1 : 0;
         if (th.field_d != 0 &&
           var4 == 0) {
@@ -441,7 +441,7 @@ final class LobbyInterfaceSupport {
           LobbyTextIconWidget.field_Fb.processQuickChatPointerSelection((byte) -44, param3, param2);
         }
         if (var4 != 0) {
-          rh.field_c.updateRootWidgetInput(param0, (byte) 88);
+          ArchiveLoadingProgress.field_c.updateRootWidgetInput(param0, (byte) 88);
         }
         if (param1 <= 1) {
           int[] var6 = (int[]) null;

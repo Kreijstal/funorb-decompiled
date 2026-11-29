@@ -120,13 +120,13 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         if (param0 <= -124) {
           var1 = SoundCache.field_g + 2;
           ArrayWidgetContainer.field_G.setWidgetBounds(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1 : 0), bo.field_c ? var1 : 0);
-          dj.g(2);
+          QuickChatPhraseDefinition.layoutLobbyContactPane(2);
           LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
           he.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
           oh.field_a.setWidgetBounds(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
           ue.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
           in.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
-          ca.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
+          LobbyRosterAndInterfaceSupport.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
           NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
           var2 = !bo.field_c ? 200 : 250;
           lg.field_c.setWidgetBounds(5 + var2, -var2 + 363, -2147483648, 30, 5);
@@ -143,13 +143,13 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         field_M = (LobbyWidget) null;
         var1Lifetime1 = SoundCache.field_g + 2;
         ArrayWidgetContainer.field_G.setWidgetBounds(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1Lifetime1 : 0), bo.field_c ? var1Lifetime1 : 0);
-        dj.g(2);
+        QuickChatPhraseDefinition.layoutLobbyContactPane(2);
         LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
         he.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
         oh.field_a.setWidgetBounds(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
         ue.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
         in.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
-        ca.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
+        LobbyRosterAndInterfaceSupport.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
         NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
         var2Lifetime1 = !bo.field_c ? 200 : 250;
         lg.field_c.setWidgetBounds(5 + var2Lifetime1, -var2Lifetime1 + 363, -2147483648, 30, 5);

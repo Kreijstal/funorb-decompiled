@@ -617,7 +617,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           param0.removeKeyListener(lg.field_d);
           param0.removeFocusListener(lg.field_d);
-          lk.field_e = -1;
+          AccountAndLobbyOverlaySupport.field_e = -1;
           if (param1 != 20) {
             field_R = (MenuSelectionInput) null;
           }

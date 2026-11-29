@@ -66,7 +66,7 @@ final class WidgetAppearance {
             var5 = ArchiveRequest.removeFriendByName(param2, param1 + 21247, var4);
           }
           if (MatchPointerControl.field_b == 2) {
-            var5 = FullscreenFocusCanvas.a(param2, var4, (byte) 64);
+            var5 = FullscreenFocusCanvas.requestAddIgnore(param2, var4, (byte) 64);
           }
           if (3 == MatchPointerControl.field_b) {
             var5 = MenuSelectionInput.removeIgnoredPlayer(var4, param2, var4, -1);

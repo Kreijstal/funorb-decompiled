@@ -437,7 +437,7 @@ final class ResourceArchive {
           }
           var11 = -12 / ((49 - param1) / 41);
           try {
-            var37 = dj.decompressArchiveContainer(var9, -21);
+            var37 = QuickChatPhraseDefinition.decompressArchiveContainer(var9, -21);
             var28 = var37;
             var24 = var28;
             var44 = var24;
@@ -671,8 +671,8 @@ final class ResourceArchive {
           if (null == MusicPatchNode.field_w) {
             MusicPatchNode.field_w = new ChessBoardRenderer();
           }
-          MusicPatchPcmStream.field_q = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], dj.field_t, (RgbSprite) null);
-          hg.field_b = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], dj.field_t, (RgbSprite) null);
+          MusicPatchPcmStream.field_q = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
+          hg.field_b = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
           MusicPatchPcmStream.field_q.field_y = 80;
           hg.field_b.field_y = 80;
           if (param0 != 640) {

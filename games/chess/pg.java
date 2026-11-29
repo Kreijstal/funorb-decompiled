@@ -28,8 +28,8 @@ final class pg extends IntrusiveNode {
           return;
         }
         LobbyTextIconWidget.field_Fb = param1;
-        rh.field_c.field_I.clear(param0 ^ 31039);
-        rh.field_c.addChildWidget((byte) 126, LobbyTextIconWidget.field_Fb);
+        ArchiveLoadingProgress.field_c.field_I.clear(param0 ^ 31039);
+        ArchiveLoadingProgress.field_c.addChildWidget((byte) 126, LobbyTextIconWidget.field_Fb);
         if (param0 != -18) {
           return;
         }

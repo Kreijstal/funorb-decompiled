@@ -41,7 +41,7 @@ final class LobbyContextMenuController {
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(rh.a(var2, param0, (byte) -87), "_top");
+              param0.getAppletContext().showDocument(ArchiveLoadingProgress.applyAppletContextToNavigationUrl(var2, param0, (byte) -87), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -105,7 +105,7 @@ final class LobbyContextMenuController {
                 LobbyScrollbar.field_Rb.field_pc < 0) {
                 return;
               }
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyContactSupport.field_b, new String[]{var5}, (byte) -124), 1);
               return;
             }
             if (var9 != null &&
@@ -153,7 +153,7 @@ final class LobbyContextMenuController {
             LobbyScrollbar.field_Rb.field_pc < 0) {
             return;
           }
-          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyContactSupport.field_b, new String[]{var5}, (byte) -124), 1);
           return;
         }
         if (var8 == null) {
@@ -319,7 +319,7 @@ final class LobbyContextMenuController {
               }
             }
             if (var5 != null) {
-              if (!am.a(false, this.field_i) &&
+              if (!LobbyContactSupport.isActivePrivateChatRecipient(false, this.field_i) &&
                 !qf.field_b) {
                 if (!NanoFrameTimer.field_o) {
                   this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var8}, (byte) -57), 8);
@@ -639,7 +639,7 @@ final class LobbyContextMenuController {
           return true;
         }
         if (param1 == 6) {
-          var7 = FullscreenFocusCanvas.a(param2, this.field_i, (byte) 64);
+          var7 = FullscreenFocusCanvas.requestAddIgnore(param2, this.field_i, (byte) 64);
           if (var7 != null) {
             var5Lifetime2 = (String) null;
             BufferedRandomAccessFile.a(this.field_i, (String) null, 2, 0, var7, false);
@@ -679,11 +679,11 @@ final class LobbyContextMenuController {
 
     final static void c(int param0) {
         if (StripedProgressWidget.field_Q == 10) {
-          sh.a((byte) -59);
+          sh.openAccountProgressDialog((byte) -59);
           StripedProgressWidget.field_Q = 11;
         } else {
           if (!tb.a((byte) 87)) {
-            sh.a((byte) -59);
+            sh.openAccountProgressDialog((byte) -59);
             StripedProgressWidget.field_Q = 11;
           }
         }

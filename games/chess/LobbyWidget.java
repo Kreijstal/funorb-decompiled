@@ -766,7 +766,7 @@ class LobbyWidget extends LobbyWidgetNode {
         try {
           var4_int = -1;
           for (var5 = param2; var5 < param3; var5++) {
-            var4_int = dn.field_e[(param1[var5] ^ var4_int) & 255] ^ var4_int >>> 8;
+            var4_int = QuickChatMenuSupport.field_e[(param1[var5] ^ var4_int) & 255] ^ var4_int >>> 8;
           }
           if (param0 >= -31) {
             field_J = (String) null;

@@ -9,7 +9,7 @@ final class sh {
     static String field_c;
     static String field_d;
 
-    final static void a(byte param0) {
+    final static void openAccountProgressDialog(byte param0) {
         bo.a((byte) 33);
         if (param0 == -59) {
           SecondaryNodeHashTable.field_g = true;
@@ -29,14 +29,14 @@ final class sh {
           return;
         }
         byte[] var2 = (byte[]) null;
-        sh.a(113, (byte[]) null);
+        sh.createBitmapFontFromDecodedGlyphs(113, (byte[]) null);
         field_a = null;
         field_c = null;
         field_b = null;
         field_d = null;
     }
 
-    final static ResourceArchive a(int param0, int param1, boolean param2, int param3, boolean param4) {
+    final static ResourceArchive openCachedResourceArchive(int param0, int param1, boolean param2, int param3, boolean param4) {
         if (param3 != 935) {
           return (ResourceArchive) null;
         }
@@ -56,7 +56,7 @@ final class sh {
         MenuSelectionInput.resetTooltipState(-103);
     }
 
-    final static BinaryBitmapFont a(int param0, byte[] param1) {
+    final static BinaryBitmapFont createBitmapFontFromDecodedGlyphs(int param0, byte[] param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_4_0 = null;
@@ -67,7 +67,7 @@ final class sh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -1) {
-            sh.a(-117, -92, false, -84, false);
+            sh.openCachedResourceArchive(-117, -92, false, -84, false);
           }
           if (param1 == null) {
             stackIn_4_0 = null;
@@ -91,7 +91,7 @@ final class sh {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isLeapYear(int param0, int param1) {
         if (param1 < 0) {
           return (1 + param1) % 4 == 0 ? true : false;
         }
@@ -113,7 +113,7 @@ final class sh {
         return true;
     }
 
-    final static int b(int param0) {
+    final static int pollArchiveNetworkConnection(int param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_23_0 = 0;

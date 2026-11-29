@@ -210,7 +210,7 @@ final class ProxySocketConnector extends SocketConnector {
           var3 = "";
           if (2 != param1.field_k) {
             if (param1.field_k == 0 &&
-              dn.field_b) {
+              QuickChatMenuSupport.field_b) {
               var3 = "[" + DirectByteStorage.field_c + "] ";
             }
             if (param1.field_k == 1) {

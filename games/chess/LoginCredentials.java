@@ -105,7 +105,7 @@ abstract class LoginCredentials {
         var9 = Chess.field_G;
         try {
           var3_int = RichTextWidget.field_V;
-          rh.field_c = new LobbyWidget(0L, (LobbyWidget) null);
+          ArchiveLoadingProgress.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           if (param1 == null) {
             var10 = (Throwable) null;
             fg.a((Throwable) null, (byte) -77, "QC1");
@@ -136,7 +136,7 @@ abstract class LoginCredentials {
           }
           SoftwareRasterizer.setRasterBuffer(var16, var5, var6);
           ng.field_c = KeyboardInputHandler.a((byte) 88, AwtRasterBuffer.field_g, va.field_d, wk.field_c, var4);
-          rh.field_c.field_I = new IntrusiveDeque();
+          ArchiveLoadingProgress.field_c.field_I = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

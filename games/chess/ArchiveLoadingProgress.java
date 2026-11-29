@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class ArchiveLoadingProgress {
     private int field_h;
     private int field_g;
     private hf[] field_f;
@@ -12,7 +12,7 @@ final class rh {
     static String[] field_e;
     String field_d;
 
-    final static java.net.URL a(java.net.URL param0, java.applet.Applet param1, byte param2) {
+    final static java.net.URL applyAppletContextToNavigationUrl(java.net.URL param0, java.applet.Applet param1, byte param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_9_0 = null;
@@ -64,7 +64,7 @@ final class rh {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean pollArchiveLoadingProgress(int param0) {
         hf var2;
         int var3;
         hf var4;
@@ -73,24 +73,24 @@ final class rh {
           var4 = this.field_f[this.field_b];
           var2 = var4;
           if (!var4.field_c.ensureIndexLoaded((byte) 123)) {
-            this.a(var4, 0, param0 ^ 48);
+            this.updateDisplayedLoadProgress(var4, 0, param0 ^ 48);
             return false;
           }
           if (var4.field_f >= 0 &&
             !var4.field_c.tryLoadGroup(var4.field_f, (byte) -72)) {
-            this.a(var2, var4.field_c.getGroupLoadPercent(var4.field_f, -85), 118);
+            this.updateDisplayedLoadProgress(var2, var4.field_c.getGroupLoadPercent(var4.field_f, -85), 118);
             return false;
           }
           if (var4.field_e != null &&
             !var4.field_c.tryLoadGroupByName(var4.field_e, param0 ^ -101)) {
-            this.a(var2, var4.field_c.getGroupLoadPercentByName(var4.field_e, 0), param0 ^ 25);
+            this.updateDisplayedLoadProgress(var2, var4.field_c.getGroupLoadPercentByName(var4.field_e, 0), param0 ^ 25);
             return false;
           }
           if (var4.field_f < 0 &&
             null == var4.field_e &&
             var4.field_d != null &&
             !var4.field_c.tryLoadAllGroups((byte) -40)) {
-            this.a(var2, var4.field_c.getArchiveLoadPercent((byte) -72), 119);
+            this.updateDisplayedLoadProgress(var2, var4.field_c.getArchiveLoadPercent((byte) -72), 119);
             return false;
           }
           this.field_b = this.field_b + 1;
@@ -107,7 +107,7 @@ final class rh {
         var2.writeByte(param0, (byte) 45);
     }
 
-    private final void a(hf param0, int param1, int param2) {
+    private final void updateDisplayedLoadProgress(hf param0, int param1, int param2) {
         float var4_float = 0.0f;
         int var5 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -139,7 +139,7 @@ final class rh {
         }
     }
 
-    final static RgbSprite[] a(RgbSprite[] param0, int param1) {
+    final static RgbSprite[] useFullSpriteBounds(RgbSprite[] param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RgbSprite var3 = null;
@@ -161,7 +161,7 @@ final class rh {
           }
           if (param1 != -9568) {
             var5 = (BitmapFont) null;
-            rh.a(-18, 113, (BitmapFont) null, -30, 5, -1, -31, -128, (NineSlicePanelSprites) null, 37, (NineSlicePanelSprites) null, (NineSlicePanelSprites) null, 40, 88, 107, (BitmapFont) null, -119, (byte) -45, 84, -5);
+            ArchiveLoadingProgress.configureInterfaceTheme(-18, 113, (BitmapFont) null, -30, 5, -1, -31, -128, (NineSlicePanelSprites) null, 37, (NineSlicePanelSprites) null, (NineSlicePanelSprites) null, 40, 88, 107, (BitmapFont) null, -119, (byte) -45, 84, -5);
           }
           stackIn_7_0 = (RgbSprite[]) (param0);
           return stackIn_7_0;
@@ -185,15 +185,15 @@ final class rh {
         field_e = null;
         if (param0 <= 95) {
           BitmapFont var2 = (BitmapFont) null;
-          rh.a(32, 87, (BitmapFont) null, 23, -22, -34, -8, 31, (NineSlicePanelSprites) null, 115, (NineSlicePanelSprites) null, (NineSlicePanelSprites) null, 85, -66, 50, (BitmapFont) null, 94, (byte) 105, 6, 74);
+          ArchiveLoadingProgress.configureInterfaceTheme(32, 87, (BitmapFont) null, 23, -22, -34, -8, 31, (NineSlicePanelSprites) null, 115, (NineSlicePanelSprites) null, (NineSlicePanelSprites) null, 85, -66, 50, (BitmapFont) null, 94, (byte) 105, 6, 74);
         }
     }
 
-    private rh() throws Throwable {
+    private ArchiveLoadingProgress() throws Throwable {
         throw new Error();
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, int param3, int param4, int param5, int param6, int param7, NineSlicePanelSprites param8, int param9, NineSlicePanelSprites param10, NineSlicePanelSprites param11, int param12, int param13, int param14, BitmapFont param15, int param16, byte param17, int param18, int param19) {
+    final static void configureInterfaceTheme(int param0, int param1, BitmapFont param2, int param3, int param4, int param5, int param6, int param7, NineSlicePanelSprites param8, int param9, NineSlicePanelSprites param10, NineSlicePanelSprites param11, int param12, int param13, int param14, BitmapFont param15, int param16, byte param17, int param18, int param19) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -217,7 +217,7 @@ final class rh {
           LobbyPlayerRow.a(param19, (byte) -87, param7, param10);
           BoundedRandomAccessFile.configureNoticeChoiceFrames(param4, param12, param1, param8, param11, 4);
           AccountRequestState.a(param6, param18, (byte) -79);
-          ca.a(param16, (byte) 107, param14, param0);
+          LobbyRosterAndInterfaceSupport.setOverlayCenter(param16, (byte) 107, param14, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

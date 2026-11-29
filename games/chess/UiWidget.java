@@ -596,7 +596,7 @@ class UiWidget extends IntrusiveNode {
         if (param1 != 1) {
           return TextLineMetrics.field_f[param1];
         }
-        if (sh.a(14222, param0)) {
+        if (sh.isLeapYear(14222, param0)) {
           return 29;
         }
         return TextLineMetrics.field_f[param1];

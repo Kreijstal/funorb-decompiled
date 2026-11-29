@@ -631,7 +631,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           } else {
             stackIn_6_3 = 480 - var5_int;
           }
-          SoftwareRasterizer.fillRectangle(stackIn_5_0, stackIn_5_1, stackIn_5_2, stackIn_6_3, rh.field_a[qm.field_g]);
+          SoftwareRasterizer.fillRectangle(stackIn_5_0, stackIn_5_1, stackIn_5_2, stackIn_6_3, ArchiveLoadingProgress.field_a[qm.field_g]);
           if (0 != rn.field_b) {
             for (var6_int = -16; var6_int <= 16; var6_int += 4) {
               for (var7 = -16; var7 <= 16; var7 += 4) {
@@ -650,8 +650,8 @@ final class ChessBoardRenderer extends ChessBoardState {
                     if ((0 != var6_int ||
                       11 > var9) && (var6_int != 1 ||
                       var9 >= 11) && (var9 > 0 &&
-                      var9 < dn.field_h[qm.field_g])) {
-                      var13 = am.field_c[var9];
+                      var9 < QuickChatMenuSupport.field_h[qm.field_g])) {
+                      var13 = LobbyContactSupport.field_c[var9];
                       var14 = var13;
                       var14Lifetime1 = var13;
                       var11 = new int[]{var8 + param1 << 7, 42, var7 + param3 << 7, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};

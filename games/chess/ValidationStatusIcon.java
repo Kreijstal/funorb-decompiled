@@ -128,26 +128,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var16 = AccountNameAvailabilityValidator.field_p[0];
             var9 = var16.field_v << 1;
             var10 = var16.field_u << 1;
-            if (null == ca.field_a) {
-              ca.field_a = new RgbSprite(var9, var10);
-              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+            if (null == LobbyRosterAndInterfaceSupport.field_a) {
+              LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9, var10);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
             } else {
-              if (ca.field_a.field_w < var9) {
-                ca.field_a = new RgbSprite(var9, var10);
-                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+              if (LobbyRosterAndInterfaceSupport.field_a.field_w < var9) {
+                LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9, var10);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
               } else {
-                if (var10 <= ca.field_a.field_t) {
-                  LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+                if (var10 <= LobbyRosterAndInterfaceSupport.field_a.field_t) {
+                  LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
                   SoftwareRasterizer.clearRaster();
                 } else {
-                  ca.field_a = new RgbSprite(var9, var10);
-                  LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+                  LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9, var10);
+                  LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
                 }
               }
             }
             var16.drawRotatedAboutBilinear(112, 144, var16.field_v << 4, var16.field_u << 4, -this.field_N << 10, 4096);
             fd.restoreRasterTargetFromStack(28773);
-            ca.field_a.drawAdditive(var5 - var16.field_v, var6 - var16.field_u, 256);
+            LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5 - var16.field_v, var6 - var16.field_u, 256);
             return;
           }
           if (var8 != MouseWheelInput.field_d) {
@@ -166,18 +166,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var15 = AccountNameAvailabilityValidator.field_p[0];
           var9Lifetime3 = var15.field_v << 1;
           var10Lifetime3 = var15.field_u << 1;
-          if (null != ca.field_a &&
-            ca.field_a.field_w >= var9Lifetime3 &&
-            var10Lifetime3 <= ca.field_a.field_t) {
-            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+          if (null != LobbyRosterAndInterfaceSupport.field_a &&
+            LobbyRosterAndInterfaceSupport.field_a.field_w >= var9Lifetime3 &&
+            var10Lifetime3 <= LobbyRosterAndInterfaceSupport.field_a.field_t) {
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
             SoftwareRasterizer.clearRaster();
           } else {
-            ca.field_a = new RgbSprite(var9Lifetime3, var10Lifetime3);
-            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+            LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9Lifetime3, var10Lifetime3);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
           }
           var15.drawRotatedAboutBilinear(112, 144, var15.field_v << 4, var15.field_u << 4, -this.field_N << 10, 4096);
           fd.restoreRasterTargetFromStack(28773);
-          ca.field_a.drawAdditive(var5 - var15.field_v, var6 - var15.field_u, 256);
+          LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5 - var15.field_v, var6 - var15.field_u, 256);
           return;
         }
         this.drawWidget(-42, 127, 34, -25);
@@ -192,26 +192,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var20 = AccountNameAvailabilityValidator.field_p[0];
           var9Lifetime1 = var20.field_v << 1;
           var10Lifetime1 = var20.field_u << 1;
-          if (null == ca.field_a) {
-            ca.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+          if (null == LobbyRosterAndInterfaceSupport.field_a) {
+            LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
           } else {
-            if (ca.field_a.field_w < var9Lifetime1) {
-              ca.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
-              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+            if (LobbyRosterAndInterfaceSupport.field_a.field_w < var9Lifetime1) {
+              LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
             } else {
-              if (var10Lifetime1 <= ca.field_a.field_t) {
-                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+              if (var10Lifetime1 <= LobbyRosterAndInterfaceSupport.field_a.field_t) {
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
                 SoftwareRasterizer.clearRaster();
               } else {
-                ca.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
-                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+                LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
               }
             }
           }
           var20.drawRotatedAboutBilinear(112, 144, var20.field_v << 4, var20.field_u << 4, -this.field_N << 10, 4096);
           fd.restoreRasterTargetFromStack(28773);
-          ca.field_a.drawAdditive(var5Lifetime1 - var20.field_v, var6Lifetime1 - var20.field_u, 256);
+          LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5Lifetime1 - var20.field_v, var6Lifetime1 - var20.field_u, 256);
           return;
         }
         if (var8Lifetime1 != MouseWheelInput.field_d) {
@@ -230,22 +230,22 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var19 = AccountNameAvailabilityValidator.field_p[0];
         var9Lifetime2 = var19.field_v << 1;
         var10Lifetime2 = var19.field_u << 1;
-        if (null == ca.field_a) {
-          ca.field_a = new RgbSprite(var9Lifetime2, var10Lifetime2);
-          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+        if (null == LobbyRosterAndInterfaceSupport.field_a) {
+          LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9Lifetime2, var10Lifetime2);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
         } else {
-          if (ca.field_a.field_w >= var9Lifetime2 &&
-            var10Lifetime2 <= ca.field_a.field_t) {
-            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+          if (LobbyRosterAndInterfaceSupport.field_a.field_w >= var9Lifetime2 &&
+            var10Lifetime2 <= LobbyRosterAndInterfaceSupport.field_a.field_t) {
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
             SoftwareRasterizer.clearRaster();
           } else {
-            ca.field_a = new RgbSprite(var9Lifetime2, var10Lifetime2);
-            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
+            LobbyRosterAndInterfaceSupport.field_a = new RgbSprite(var9Lifetime2, var10Lifetime2);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
           }
         }
         var19.drawRotatedAboutBilinear(112, 144, var19.field_v << 4, var19.field_u << 4, -this.field_N << 10, 4096);
         fd.restoreRasterTargetFromStack(28773);
-        ca.field_a.drawAdditive(var5Lifetime1 - var19.field_v, var6Lifetime1 - var19.field_u, 256);
+        LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5Lifetime1 - var19.field_v, var6Lifetime1 - var19.field_u, 256);
     }
 
     final static void initializeNetworkState(boolean param0, PlatformTaskDispatcher param1, String param2, int param3, int param4, int param5, int param6, long param7, byte param8, int param9, boolean param10, int param11, int param12, int param13) {
@@ -269,7 +269,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             TextLayout.field_e = param3;
             NetworkGameClient.field_s = param13;
             fn.field_b = param12;
-            am.field_d = param2;
+            LobbyContactSupport.field_d = param2;
             TextHotspotBounds.field_n = param1;
             DiskCacheWorker.field_a = param10;
             qc.field_a = param7;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dn {
+final class QuickChatMenuSupport {
     static boolean field_b;
     static String field_d;
     static IndexedSprite[] field_g;
@@ -11,14 +11,14 @@ final class dn {
     static LobbyWidget field_c;
     static int[] field_e;
 
-    final static void a(boolean param0) {
+    final static void finishClientDialogTransitions(boolean param0) {
         if (!param0) {
           return;
         }
         sh.a(-65);
     }
 
-    final static QuickChatMenu a(LobbyWidget param0, int[] param1, LobbyWidget param2, LobbyWidget param3, int param4) {
+    final static QuickChatMenu buildQuickChatPhraseMenu(LobbyWidget param0, int[] param1, LobbyWidget param2, LobbyWidget param3, int param4) {
         int var10_int = 0;
         Object stackIn_9_0 = null;
         QuickChatMenu stackIn_11_0 = null;
@@ -39,7 +39,7 @@ final class dn {
         QuickChatMenu[] var8 = null;
         int var9 = 0;
         Exception var10 = null;
-        dj var11 = null;
+        QuickChatPhraseDefinition var11 = null;
         int var12 = 0;
         ResourceArchive var13 = null;
         char[] var14 = null;
@@ -54,13 +54,13 @@ final class dn {
           var8 = new QuickChatMenu[var5_int];
           if (param4 != 13911) {
             var13 = (ResourceArchive) null;
-            dn.a(21, -29, (byte) 51, (ResourceArchive) null, (ResourceArchive) null);
+            QuickChatMenuSupport.loadAlphaBitmapFontById(21, -29, (byte) 51, (ResourceArchive) null, (ResourceArchive) null);
           }
           var9 = 49;
           try {
             for (var10_int = 0; var10_int < var5_int; var10_int++) {
               var11 = ProxyAuthenticationRequiredException.field_b.a((byte) 79, param1[var10_int]);
-              var6[var10_int] = var11.e((byte) -107);
+              var6[var10_int] = var11.getPhrasePreviewText((byte) -107);
               var9 = (char)(var9 + 1);
               var7[var10_int] = (char)var9;
               var8[var10_int] = null;
@@ -105,7 +105,7 @@ final class dn {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void notifyBrowserOfResize(int param0, byte param1) {
         try {
           try {
             JavaScriptBridge.callWithArguments(ArrayWidgetContainer.getActiveApplet(81), true, new Object[]{new Integer(param0)}, "resizing");
@@ -132,7 +132,7 @@ final class dn {
         field_a = null;
     }
 
-    final static CoverageBitmapFont a(int param0, int param1, byte param2, ResourceArchive param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadAlphaBitmapFontById(int param0, int param1, byte param2, ResourceArchive param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -176,7 +176,7 @@ final class dn {
         var2.writeByte(1, (byte) -73);
         var2.writeByte(3, (byte) 124);
         if (param0 <= 10) {
-          dn.a(true);
+          QuickChatMenuSupport.finishClientDialogTransitions(true);
         }
     }
 

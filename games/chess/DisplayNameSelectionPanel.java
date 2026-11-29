@@ -650,7 +650,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 if (param1 == RichTextWidget.field_S &&
                   LobbyWidget.isLocalLobbyTableHost(-38)) {
                   if (var26Lifetime1 != 0) {
-                    var24 = var34 + "<br>" + ca.field_f + (String) (var25);
+                    var24 = var34 + "<br>" + LobbyRosterAndInterfaceSupport.field_f + (String) (var25);
                   } else {
                     var24 = var34 + "<br>" + MatchingFieldValidator.substituteIndexedPlaceholders(AccountNameAvailabilityValidator.field_o, new String[]{(String) (var25)}, (byte) -107);
                   }

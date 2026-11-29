@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dj extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     int[] field_u;
     private String[] field_v;
     static String field_q;
@@ -10,14 +10,14 @@ final class dj extends DualLinkNode {
     static String field_w;
     private int[][] field_r;
 
-    final static void a(boolean param0) {
+    final static void resetReflectionCheckQueue(boolean param0) {
         AwtRasterBuffer.field_c = new IntrusiveDeque();
         if (!param0) {
           field_q = (String) null;
         }
     }
 
-    final String e(byte param0) {
+    final String getPhrasePreviewText(byte param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -38,7 +38,7 @@ final class dj extends DualLinkNode {
         return var2.toString();
     }
 
-    final void a(PacketBuffer param0, boolean param1) {
+    final void decodeQuickChatPhrase(PacketBuffer param0, boolean param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -56,7 +56,7 @@ final class dj extends DualLinkNode {
             if (0 == var3_int) {
               return;
             }
-            this.a(var3_int, 80, param0);
+            this.decodeQuickChatPhraseTag(var3_int, 80, param0);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -141,15 +141,15 @@ final class dj extends DualLinkNode {
         }
     }
 
-    final static void g(int param0) {
+    final static void layoutLobbyContactPane(int param0) {
         IndexedSpriteState.field_c.setWidgetBounds(0, -(bo.field_c ? 44 + sc.field_e : 0) + ArrayWidgetContainer.field_G.field_M, -2147483648, 18, 0);
         ChessBoardState.field_c.setWidgetBounds(-40 + (ArrayWidgetContainer.field_G.field_M + (-sc.field_e - 2)), 42 + sc.field_e, -2147483648, 18, 0);
         ib.field_c.setScrollablePanelBounds(param0, ArrayWidgetContainer.field_G.field_pb - 20, 20, -3, sc.field_e, 0, ArrayWidgetContainer.field_G.field_M);
     }
 
-    final static FrameTimer h(int param0) {
+    final static FrameTimer createStartupLogoScreen(int param0) {
         if (param0 != -13154) {
-          dj.a(true);
+          QuickChatPhraseDefinition.resetReflectionCheckQueue(true);
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
@@ -283,7 +283,7 @@ final class dj extends DualLinkNode {
         }
     }
 
-    final void f(int param0) {
+    final void markRelatedPhrasesGlobal(int param0) {
         int var2 = 0;
         int var3 = Chess.field_G;
         if (param0 != 32768) {
@@ -296,16 +296,16 @@ final class dj extends DualLinkNode {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearPhraseSupportReferences(byte param0) {
         field_q = null;
         field_t = null;
         if (param0 > -25) {
-          dj.a(false);
+          QuickChatPhraseDefinition.resetReflectionCheckQueue(false);
         }
         field_w = null;
     }
 
-    private final void a(int param0, int param1, PacketBuffer param2) {
+    private final void decodeQuickChatPhraseTag(int param0, int param1, PacketBuffer param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -355,7 +355,7 @@ final class dj extends DualLinkNode {
           }
           if (param1 != 80) {
             var10 = (CharSequence) null;
-            dj.encodeCp1252Bytes((CharSequence) null, 106);
+            QuickChatPhraseDefinition.encodeCp1252Bytes((CharSequence) null, 106);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -372,7 +372,7 @@ final class dj extends DualLinkNode {
         }
     }
 
-    dj() {
+    QuickChatPhraseDefinition() {
     }
 
     static {

@@ -160,7 +160,7 @@ final class BrowserLoginMethod {
                 var4 = var4 + var2.substring(var3);
               }
               var5 = new java.net.URL(param1.getCodeBase(), var4);
-              param1.getAppletContext().showDocument(rh.a(var5, param1, (byte) -87), "_self");
+              param1.getAppletContext().showDocument(ArchiveLoadingProgress.applyAppletContextToNavigationUrl(var5, param1, (byte) -87), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

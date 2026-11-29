@@ -14,12 +14,12 @@ final class rf {
         return GameConnectionStage.field_h.readString(param0 ^ -54);
     }
 
-    final static void b(int param0, int param1) {
+    final static void setMasterVolumeFromLevel(int param0, int param1) {
         bc.field_b = param1;
         SpriteGeometry.field_q.setMasterVolume(64 * param1 / param0, (byte) -100);
     }
 
-    final static RgbSprite[] b(byte param0) {
+    final static RgbSprite[] buildDecodedRgbOrArgbSprites(byte param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -63,13 +63,13 @@ final class rf {
           }
         }
         if (param0 != 8) {
-          rf.b(-16, 25);
+          rf.setMasterVolumeFromLevel(-16, 25);
         }
         ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var1;
     }
 
-    final static void b(int param0) {
+    final static void applyMatchButtonStyle(int param0) {
         int var2 = Chess.field_G;
         PasswordLoginCredentials.field_d.field_C = true;
         if ((1 << MatchingFieldValidator.field_p.field_a & MatchingFieldValidator.field_p.field_B.field_m) != 0) {
@@ -91,7 +91,7 @@ final class rf {
 
     final static int a(int param0, int param1) {
         if (param1 != 255) {
-          rf.b(-79);
+          rf.applyMatchButtonStyle(-79);
         }
         param0 = param0 & 8191;
         if (4096 > param0) {

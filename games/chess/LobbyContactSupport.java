@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class am {
+final class LobbyContactSupport {
     static SoftwareModelMesh[] field_c;
     static String field_d;
     static String field_a;
     static String field_b;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedPlayerNameCharacter(int param0, char param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException decompiledCaughtException = null;
@@ -81,7 +81,7 @@ final class am {
         }
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean isActivePrivateChatRecipient(boolean param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
@@ -154,7 +154,7 @@ final class am {
         }
     }
 
-    final static String b(byte param0) {
+    final static String getCachedAccountIdentifier(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         String stackIn_2_0 = null;
@@ -175,7 +175,7 @@ final class am {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readContactRosterUpdate(byte param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_14_0 = 0;

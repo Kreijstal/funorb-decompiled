@@ -189,7 +189,7 @@ final class SectorCacheStore {
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
           if (null == LobbyTextIconWidget.field_Gb) {
-            LobbyTextIconWidget.field_Gb = TextHotspotBounds.field_n.requestDirectSocket(am.field_d, false, IntHashTable.field_a);
+            LobbyTextIconWidget.field_Gb = TextHotspotBounds.field_n.requestDirectSocket(LobbyContactSupport.field_d, false, IntHashTable.field_a);
           }
           if (0 == LobbyTextIconWidget.field_Gb.status) {
             return false;
@@ -212,7 +212,7 @@ final class SectorCacheStore {
               wc.field_u = param1 ? -2 : -1;
               hh.field_o = param1 ? -2 : -1;
               var5.position = 0;
-              tb.field_f = ca.field_h;
+              tb.field_f = LobbyRosterAndInterfaceSupport.field_h;
               LobbyContextMenuController.a(fn.field_b, 11, CacheEntry.field_u, TextLayout.field_e, EditableTextField.field_U);
               vh.a(-1, (byte) -35);
             } catch (IOException iOException) {
@@ -232,7 +232,7 @@ final class SectorCacheStore {
         if (param0 != 5) {
           return -100;
         }
-        return -WidgetAppearance.field_j + ca.field_j;
+        return -WidgetAppearance.field_j + LobbyRosterAndInterfaceSupport.field_j;
     }
 
     private final boolean writeSectorChain(byte[] param0, int param1, boolean param2, int param3, int param4) {

@@ -69,7 +69,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           ModalDialog.field_M = param10;
           TextFieldValidator.field_i[3] = 16736511;
-          dn.field_b = param8;
+          QuickChatMenuSupport.field_b = param8;
           TextFieldValidator.field_i[2] = 9474303;
           TextFieldValidator.field_i[4] = 16711935;
           TextFieldValidator.field_i[0] = 16764000;
@@ -122,7 +122,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               boolean decompiledFrameRemainder0 = true;
               if (stackIn_31_0 != var18) {
                 if (var18 == 1 &&
-                  dn.field_b) {
+                  QuickChatMenuSupport.field_b) {
                   var19 = sg.field_b;
                 } else {
                   decompiledFrameRemainder0 = (var18 == 2);
@@ -131,7 +131,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                   }
                 }
               } else {
-                if (!dn.field_b) {
+                if (!QuickChatMenuSupport.field_b) {
                   stackIn_27_0 = FullscreenNoticeType.field_e;
                 } else {
                   stackIn_27_0 = DirectByteStorage.field_c;
@@ -284,7 +284,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               return stackIn_9_0;
             }
           }
-          if (tb.field_f == ca.field_h) {
+          if (tb.field_f == LobbyRosterAndInterfaceSupport.field_h) {
             boolean decompiledFrameRemainder0 = true;
             EditableTextField.field_U.position = 0;
             uc.field_b = null;
@@ -310,7 +310,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 var11_ref_String = "";
               }
               EditableTextField.field_U.writeString(-104, var11_ref_String);
-              lk.a(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 86, RichTextWidget.field_M);
+              AccountAndLobbyOverlaySupport.writeEncryptedCredentialPayload(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 86, RichTextWidget.field_M);
               EditableTextField.field_U.backpatchShortLength(EditableTextField.field_U.position - var10, 70);
               decompiledFrameRemainder0 = (var13 != 0);
             }
@@ -337,7 +337,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               EditableTextField.field_U.writeByte(16, (byte) 63);
               EditableTextField.field_U.position = EditableTextField.field_U.position + 1;
               var9 = EditableTextField.field_U.position;
-              lk.a(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 55, RichTextWidget.field_M);
+              AccountAndLobbyOverlaySupport.writeEncryptedCredentialPayload(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 55, RichTextWidget.field_M);
               EditableTextField.field_U.backpatchByteLength(EditableTextField.field_U.position - var9, -1);
             }
             vh.a(-1, (byte) -27);

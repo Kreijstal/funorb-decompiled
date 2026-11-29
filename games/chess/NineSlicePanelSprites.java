@@ -25,7 +25,7 @@ final class NineSlicePanelSprites {
                 NineSlicePanelSprites.a(96);
               }
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-              param1.getAppletContext().showDocument(rh.a(var2, param1, (byte) -87), "_top");
+              param1.getAppletContext().showDocument(ArchiveLoadingProgress.applyAppletContextToNavigationUrl(var2, param1, (byte) -87), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -131,7 +131,7 @@ final class NineSlicePanelSprites {
               var10 != 0) {
               if (var6 == 0) {
                 if (LobbyScrollbar.field_Rb == null &&
-                  dn.field_b) {
+                  QuickChatMenuSupport.field_b) {
                   var4 = "[" + DirectByteStorage.field_c + "] ";
                 }
                 if (LobbyScrollbar.field_Rb != null) {

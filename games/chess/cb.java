@@ -44,13 +44,13 @@ final class cb {
           synchronized (var1) {
             EncodedNameLoginCredentials.field_h = ta.field_y;
             ImageProducerRasterBuffer.field_o = ImageProducerRasterBuffer.field_o + 1;
-            if (0 > lk.field_e) {
+            if (0 > AccountAndLobbyOverlaySupport.field_e) {
               for (var2 = 0; var2 < 112; var2++) {
                 ok.field_Jb[var2] = false;
               }
-              lk.field_e = sc.field_i;
+              AccountAndLobbyOverlaySupport.field_e = sc.field_i;
             } else {
-              while (sc.field_i != lk.field_e) {
+              while (sc.field_i != AccountAndLobbyOverlaySupport.field_e) {
                 var2 = IntrusiveNodeHashTable.field_h[sc.field_i];
                 sc.field_i = 1 + sc.field_i & 127;
                 if (0 <= var2) {

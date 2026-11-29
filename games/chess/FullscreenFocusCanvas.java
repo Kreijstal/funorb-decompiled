@@ -18,7 +18,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           LoginPanel.exitFullscreenFrame(this.fullscreenFrame, param0, param1 ^ -103);
           if (param1 != -3) {
-            FullscreenFocusCanvas.a((byte) 81, 'O', -12);
+            FullscreenFocusCanvas.repeatCharacter((byte) 81, 'O', -12);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "a.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -28,7 +28,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static String a(int param0, String param1, byte param2) {
+    final static String requestAddIgnore(int param0, String param1, byte param2) {
         RuntimeException var3 = null;
         int var4 = 0;
         BitPacketBuffer var5 = null;
@@ -138,21 +138,21 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         String var2 = (String) null;
-        FullscreenFocusCanvas.a(19, (String) null, (byte) 40);
+        FullscreenFocusCanvas.requestAddIgnore(19, (String) null, (byte) 40);
         field_a = null;
     }
 
-    final static java.awt.Container a(byte param0) {
+    final static java.awt.Container getActiveFrameOrAppletContainer(byte param0) {
         if (param0 != -110) {
           return (java.awt.Container) null;
         }
-        if (lk.field_a != null) {
-          return (java.awt.Container) ((Object) lk.field_a);
+        if (AccountAndLobbyOverlaySupport.field_a != null) {
+          return (java.awt.Container) ((Object) AccountAndLobbyOverlaySupport.field_a);
         }
         return (java.awt.Container) ((Object) ArrayWidgetContainer.getActiveApplet(81));
     }
 
-    final static String a(int param0, String param1, int param2) {
+    final static String getLobbyGameClosureMessage(int param0, String param1, int param2) {
         RuntimeException var3 = null;
         String[] var4 = null;
         String stackIn_2_0 = null;
@@ -190,7 +190,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return stackIn_17_0;
           }
           if (param0 == 10) {
-            stackIn_21_0 = dj.field_q;
+            stackIn_21_0 = QuickChatPhraseDefinition.field_q;
             return stackIn_21_0;
           }
           if (param0 == 11) {
@@ -250,7 +250,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     FullscreenFocusCanvas() {
     }
 
-    final static String a(byte param0, char param1, int param2) {
+    final static String repeatCharacter(byte param0, char param1, int param2) {
         int var4 = 0;
         int var5 = Chess.field_G;
         char[] var6 = new char[param2];

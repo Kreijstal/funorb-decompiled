@@ -10,11 +10,11 @@ final class qc {
     static int field_e;
     static String field_c;
 
-    final dj a(byte param0, int param1) {
-        dj var3;
+    final QuickChatPhraseDefinition a(byte param0, int param1) {
+        QuickChatPhraseDefinition var3;
         byte[] var4;
-        dj var3Lifetime1;
-        var3 = (dj) (this.field_f.get((byte) -77, (long)param1));
+        QuickChatPhraseDefinition var3Lifetime1;
+        var3 = (QuickChatPhraseDefinition) (this.field_f.get((byte) -77, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -24,14 +24,14 @@ final class qc {
           var4 = this.field_g.getFile(1, param1, 5847);
         }
         if (param0 != 79) {
-          return (dj) null;
+          return (QuickChatPhraseDefinition) null;
         }
-        var3Lifetime1 = new dj();
+        var3Lifetime1 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3Lifetime1.a(new PacketBuffer(var4), true);
+          var3Lifetime1.decodeQuickChatPhrase(new PacketBuffer(var4), true);
         }
         if (param1 >= 32768) {
-          var3Lifetime1.f(32768);
+          var3Lifetime1.markRelatedPhrasesGlobal(32768);
         }
         this.field_f.put((long)param1, param0 ^ 78, var3Lifetime1);
         return var3Lifetime1;
@@ -91,10 +91,10 @@ final class qc {
                 if (0 >= var5) {
                   return null;
                 }
-                stackIn_34_0 = am.field_a;
+                stackIn_34_0 = LobbyContactSupport.field_a;
                 return stackIn_34_0;
               }
-              stackIn_20_0 = am.field_a;
+              stackIn_20_0 = LobbyContactSupport.field_a;
               return stackIn_20_0;
             }
             stackIn_15_0 = sh.field_d;

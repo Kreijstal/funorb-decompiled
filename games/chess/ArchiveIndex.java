@@ -107,7 +107,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = Chess.field_G;
         try {
-          var17 = new PacketBuffer(dj.decompressArchiveContainer(param0, 119));
+          var17 = new PacketBuffer(QuickChatPhraseDefinition.decompressArchiveContainer(param0, 119));
           var4 = var17.readUnsignedByte(-117);
           if (var4 >= 5 &&
             7 >= var4) {

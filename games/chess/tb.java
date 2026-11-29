@@ -87,7 +87,7 @@ final class tb {
             !(0 >= cl.field_d) ||
             !(sk.field_t < 2) &&
             ok.field_Jb[12])) {
-            rh.a(0, param0);
+            ArchiveLoadingProgress.a(0, param0);
           }
           if (wj.field_g.field_L != 0) {
             if (1 == SocketConnector.field_d.length &&
@@ -117,14 +117,14 @@ final class tb {
         }
         if (0 != ImageProducerRasterBuffer.field_l.field_L) {
           if (AlphaWidgetContainer.field_U) {
-            rh.a(0, param0);
+            ArchiveLoadingProgress.a(0, param0);
           } else {
             if (0 < cl.field_d) {
-              rh.a(0, param0);
+              ArchiveLoadingProgress.a(0, param0);
             } else {
               if (sk.field_t >= 2 &&
                 ok.field_Jb[12]) {
-                rh.a(0, param0);
+                ArchiveLoadingProgress.a(0, param0);
               }
             }
           }

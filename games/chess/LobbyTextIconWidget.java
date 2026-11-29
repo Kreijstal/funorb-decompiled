@@ -27,7 +27,7 @@ final class LobbyTextIconWidget extends LobbyWidget {
           var6 = this.field_M;
         }
         if (param0 >= -122) {
-          LobbyTextIconWidget.a(-96, 21, -127, -74);
+          LobbyTextIconWidget.handleActiveLobbyInput(-96, 21, -127, -74);
         }
         if (this.field_fb == 1) {
           param2 = param2 + (this.field_M - var6) / 2;
@@ -67,11 +67,11 @@ final class LobbyTextIconWidget extends LobbyWidget {
         this.setWidgetBounds(param3, param0, param5 ^ 2147483626, param2, param4);
         this.layoutIconAndText(param5 ^ 107, param1, param6);
         if (param5 != -22) {
-          LobbyTextIconWidget.a(-18, 42, 89, 18);
+          LobbyTextIconWidget.handleActiveLobbyInput(-18, 42, 89, 18);
         }
     }
 
-    final static void a(boolean param0) {
+    final static void initializeLogoShadingTable(boolean param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -127,14 +127,14 @@ final class LobbyTextIconWidget extends LobbyWidget {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean handleActiveLobbyInput(int param0, int param1, int param2, int param3) {
         if (pi.field_d != null &&
           pi.field_d.shouldDismissContextMenu(4)) {
           fi.closeLobbyContextMenu(-393711775);
           return true;
         }
         if (GzipInflater.field_h != null &&
-          GzipInflater.field_h.f((byte) 95)) {
+          GzipInflater.field_h.checkReportPanelDismissal((byte) 95)) {
           GzipInflater.field_h = null;
           fi.closeLobbyContextMenu(-393711775);
           return true;
@@ -142,7 +142,7 @@ final class LobbyTextIconWidget extends LobbyWidget {
         if (ChessMatchState.handleActiveTextPromptKey((byte) 125)) {
           return true;
         }
-        if (fn.a(param0, 23012, param1, param3)) {
+        if (fn.routeLobbyKeyboardInput(param0, 23012, param1, param3)) {
           return true;
         }
         if (param2 <= 74) {
@@ -170,7 +170,7 @@ final class LobbyTextIconWidget extends LobbyWidget {
     final static void expireQueuedAchievementNotice(int param0) {
         int fieldTemp$0 = 0;
         if (param0 != 31553) {
-          LobbyTextIconWidget.a(-57, -23, 14, -33);
+          LobbyTextIconWidget.handleActiveLobbyInput(-57, -23, 14, -33);
         }
         if (IndexedSpriteState.field_l.beginBackward(-18110) != null) {
           fieldTemp$0 = InteractiveWidget.field_K + 1;

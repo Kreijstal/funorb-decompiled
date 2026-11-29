@@ -201,11 +201,11 @@ final class LobbyContextMenu extends LobbyWidget {
           }
           RichTextLayout.field_i.setWidgetBounds(SoftwareRasterizer.field_h - 360 >> 1, 360, -2147483648, -10 + (-120 + SoftwareRasterizer.field_c - 14), 10);
           qf.field_f.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, 24, 0);
-          dn.field_c.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, -24 + RichTextLayout.field_i.field_pb, 24);
-          dn.field_c.field_Ab = wh.a(67, dn.field_c.field_pb, 3, 11579568, 8421504, 1);
-          ArrayWidgetContainer.field_G.setWidgetBounds(5, -10 + dn.field_c.field_M, -2147483648, -2 + (-24 + (-10 + dn.field_c.field_pb)), 5);
-          BufferedSocket.field_d.setWidgetBounds((-80 + dn.field_c.field_M) / 2, 80, -2147483648, 24, -24 + dn.field_c.field_pb - 5);
-          dj.g(2);
+          QuickChatMenuSupport.field_c.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, -24 + RichTextLayout.field_i.field_pb, 24);
+          QuickChatMenuSupport.field_c.field_Ab = wh.a(67, QuickChatMenuSupport.field_c.field_pb, 3, 11579568, 8421504, 1);
+          ArrayWidgetContainer.field_G.setWidgetBounds(5, -10 + QuickChatMenuSupport.field_c.field_M, -2147483648, -2 + (-24 + (-10 + QuickChatMenuSupport.field_c.field_pb)), 5);
+          BufferedSocket.field_d.setWidgetBounds((-80 + QuickChatMenuSupport.field_c.field_M) / 2, 80, -2147483648, 24, -24 + QuickChatMenuSupport.field_c.field_pb - 5);
+          QuickChatPhraseDefinition.layoutLobbyContactPane(2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -315,7 +315,7 @@ final class LobbyContextMenu extends LobbyWidget {
             if (param0.length() <= var4) {
               return null;
             }
-            if (am.a(-16, param0.charAt(var4))) {
+            if (LobbyContactSupport.isAllowedPlayerNameCharacter(-16, param0.charAt(var4))) {
               var4++;
               continue;
             }

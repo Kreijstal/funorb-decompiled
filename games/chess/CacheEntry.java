@@ -18,11 +18,11 @@ abstract class CacheEntry extends DualLinkNode {
         int var1 = 0;
         int var1Lifetime1;
         if (bc.field_b <= 10) {
-          rf.b(80, 0);
+          rf.setMasterVolumeFromLevel(80, 0);
           var1 = 4 % ((-52 - param0) / 51);
           return;
         }
-        rf.b(80, bc.field_b - 10);
+        rf.setMasterVolumeFromLevel(80, bc.field_b - 10);
         var1Lifetime1 = 4 % ((-52 - param0) / 51);
     }
 

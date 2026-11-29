@@ -290,7 +290,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (null != lk.field_a) {
+        if (null != AccountAndLobbyOverlaySupport.field_a) {
           return null;
         }
         if (null != ChessBoardRenderer.field_B &&
@@ -311,7 +311,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        dj var6 = null;
+        QuickChatPhraseDefinition var6 = null;
         Exception var6_ref = null;
         int var7 = 0;
         var7 = Chess.field_G;
@@ -357,7 +357,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             ArrayWidgetContainer.field_H = var2.readString(0);
           }
           if (!param1) {
-            HuffmanCodec.field_g = am.readHuffmanCompressedText(var2, 80, (byte) 89);
+            HuffmanCodec.field_g = LobbyContactSupport.readHuffmanCompressedText(var2, 80, (byte) 89);
             mk.field_d = null;
           }
           if (param1 ||
@@ -365,7 +365,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             var5 = var2.readUnsignedShort(674914976);
             try {
               var6 = ProxyAuthenticationRequiredException.field_b.a((byte) 79, var5);
-              HuffmanCodec.field_g = var6.e((byte) -125);
+              HuffmanCodec.field_g = var6.getPhrasePreviewText((byte) -125);
               if (!oh.field_e.equals(LobbyWidget.field_J)) {
                 stackIn_39_0 = var6.field_u;
               } else {
@@ -511,7 +511,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.recreateAppletCanvas((byte) 125);
                 EncodedNameLoginCredentials.field_j = DualLinkDeque.createComponentRasterBuffer((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, LogoMeshData.field_O, DisplayMode.field_c);
                 this.initializeGame(2);
-                WeightedLruCache.field_e = dj.h(-13154);
+                WeightedLruCache.field_e = QuickChatPhraseDefinition.createStartupLogoScreen(-13154);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != mk.field_b) {
@@ -597,7 +597,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.applet.AppletContext stackIn_10_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (lk.field_a != null) {
+          if (AccountAndLobbyOverlaySupport.field_a != null) {
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
@@ -622,7 +622,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.net.URL stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (lk.field_a != null) {
+          if (AccountAndLobbyOverlaySupport.field_a != null) {
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
@@ -681,7 +681,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
           }
           this.releaseGameResources((byte) 53);
-          if (lk.field_a != null) {
+          if (AccountAndLobbyOverlaySupport.field_a != null) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -843,14 +843,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             od.field_W = true;
             DirectByteStorage.field_h.setSize(DisplayMode.field_c, LogoMeshData.field_O);
             DirectByteStorage.field_h.setVisible(true);
-            boolean decompiledSharedTail0 = (null != lk.field_a &&
+            boolean decompiledSharedTail0 = (null != AccountAndLobbyOverlaySupport.field_a &&
               null == PasswordLoginCredentials.field_e);
             if (!decompiledSharedTail0) {
               DirectByteStorage.field_h.setLocation(ConfirmedEmailAvailabilityValidator.field_p, ka.field_c);
               decompiledSharedTail0 = (Chess.field_G != 0);
             }
             if (decompiledSharedTail0) {
-              var6 = lk.field_a.getInsets();
+              var6 = AccountAndLobbyOverlaySupport.field_a.getInsets();
               DirectByteStorage.field_h.setLocation(var6.left + ConfirmedEmailAvailabilityValidator.field_p, var6.top + ka.field_c);
             }
           }
@@ -903,8 +903,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           boolean decompiledFrameRemainder0 = true;
           if (PasswordLoginCredentials.field_e == null) {
-            if (lk.field_a != null) {
-              var2 = lk.field_a;
+            if (AccountAndLobbyOverlaySupport.field_a != null) {
+              var2 = AccountAndLobbyOverlaySupport.field_a;
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -929,13 +929,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DirectByteStorage.field_h));
           DirectByteStorage.field_h.setSize(DisplayMode.field_c, LogoMeshData.field_O);
           DirectByteStorage.field_h.setVisible(true);
-          boolean decompiledSharedTail0 = (var2 == lk.field_a);
+          boolean decompiledSharedTail0 = (var2 == AccountAndLobbyOverlaySupport.field_a);
           if (!decompiledSharedTail0) {
             DirectByteStorage.field_h.setLocation(ConfirmedEmailAvailabilityValidator.field_p, ka.field_c);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
-            var3 = lk.field_a.getInsets();
+            var3 = AccountAndLobbyOverlaySupport.field_a.getInsets();
             DirectByteStorage.field_h.setLocation(var3.left + ConfirmedEmailAvailabilityValidator.field_p, ka.field_c + var3.top);
           }
           DirectByteStorage.field_h.addFocusListener((java.awt.event.FocusListener) (this));
@@ -966,7 +966,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (lk.field_a != null) {
+          if (AccountAndLobbyOverlaySupport.field_a != null) {
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }

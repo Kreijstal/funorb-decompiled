@@ -121,7 +121,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var41 = var49;
           var8 = var41;
           var64 = new int[param1.field_t];
-          var62 = lk.field_c;
+          var62 = AccountAndLobbyOverlaySupport.field_c;
           var63 = ArchiveRequest.field_r;
           var61 = pa.field_o;
           if (param4 != 29521) {
@@ -159,19 +159,19 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var15Lifetime1 = param1.field_g[var14Lifetime1];
             var16 = param1.field_A[var14Lifetime1];
             var17 = param1.field_J[var14Lifetime1];
-            if (param1.field_l[var14Lifetime1] >= lk.field_c.length) {
+            if (param1.field_l[var14Lifetime1] >= AccountAndLobbyOverlaySupport.field_c.length) {
               stackIn_27_0 = -1;
             } else {
               stackIn_27_0 = param1.field_l[var14Lifetime1];
             }
             var18 = stackIn_27_0;
-            if (lk.field_c.length > param1.field_C[var14Lifetime1]) {
+            if (AccountAndLobbyOverlaySupport.field_c.length > param1.field_C[var14Lifetime1]) {
               stackIn_30_0 = param1.field_C[var14Lifetime1];
             } else {
               stackIn_30_0 = -1;
             }
             var19 = stackIn_30_0;
-            if (lk.field_c.length > param1.field_E[var14Lifetime1]) {
+            if (AccountAndLobbyOverlaySupport.field_c.length > param1.field_E[var14Lifetime1]) {
               stackIn_33_0 = param1.field_E[var14Lifetime1];
             } else {
               stackIn_33_0 = -1;

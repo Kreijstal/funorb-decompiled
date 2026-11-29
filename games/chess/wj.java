@@ -3,7 +3,7 @@
  */
 final class wj implements WidgetRenderer {
     private BitmapFont field_a;
-    static rh field_c;
+    static ArchiveLoadingProgress field_c;
     static int[] field_d;
     private int field_b;
     static String field_e;

@@ -235,7 +235,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           do {
             var4 = param1.nextInt();
           } while (var3_int <= var4);
-          stackIn_12_0 = am.a(var4, param2, (byte) -40);
+          stackIn_12_0 = LobbyContactSupport.a(var4, param2, (byte) -40);
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

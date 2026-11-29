@@ -377,7 +377,7 @@ final class QuickChatMenu extends LobbyWidget {
           var12 = "</col>";
           for (var13 = 0; this.field_Sb > var13; var13++) {
             if (0 < this.field_Lb[var13]) {
-              param6[var13] = var11 + sc.a(this.field_Lb[var13], 123).toUpperCase() + ": " + var12 + param6[var13];
+              param6[var13] = var11 + sc.characterToString(this.field_Lb[var13], 123).toUpperCase() + ": " + var12 + param6[var13];
             }
             var14 = null;
             if (null != this.field_Mb[var13] ||
@@ -490,7 +490,7 @@ final class QuickChatMenu extends LobbyWidget {
         if (param0 > -18) {
           QuickChatMenu.isAsciiDigit(42, 'ￖ');
         }
-        if (lk.a((byte) 81)) {
+        if (AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 81)) {
           param1 = false;
         }
         DefaultTextWidgetRenderer.a(-416228287, param1);

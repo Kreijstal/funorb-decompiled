@@ -16,7 +16,7 @@ final class ReportPlayerPanel extends LobbyWidget {
     private StringBuilder field_Pb;
     static String field_Mb;
 
-    private final int a(LobbyWidget param0, int param1, int param2, byte param3, LobbyWidget param4) {
+    private final int appendReportReasonButton(LobbyWidget param0, int param1, int param2, byte param3, LobbyWidget param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int stackIn_3_0 = 0;
@@ -29,7 +29,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         try {
           param1 += 8;
           if (param3 != -42) {
-            this.a(false);
+            this.getReportComment(false);
           }
           var6_int = param4.field_xb.textHeight(param4.field_db, -(param4.field_z * 2) + param2, param4.field_K);
           param4.setWidgetBounds(0, param2, -2147483648, var6_int, param1);
@@ -251,31 +251,31 @@ final class ReportPlayerPanel extends LobbyWidget {
             }
             var18Lifetime2 = 0;
             var18Lifetime3 = 0;
-            var18Lifetime3 = this.a(cl.field_h, (byte) 108, param6, var18Lifetime3, var16Lifetime2, var28[0]);
-            var18Lifetime3 = this.a(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[6]);
-            var18Lifetime3 = this.a(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[9]);
-            var18Lifetime3 = this.a(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[5]);
-            var18Lifetime3 = this.a(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[7]);
-            var18Lifetime3 = this.a(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[15]);
-            var18Lifetime3 = this.a(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[4]);
+            var18Lifetime3 = this.appendReportReasonHeading(cl.field_h, (byte) 108, param6, var18Lifetime3, var16Lifetime2, var28[0]);
+            var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[6]);
+            var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[9]);
+            var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[5]);
+            var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[7]);
+            var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[15]);
+            var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[4]);
             if (var17Lifetime4 < var18Lifetime3) {
               var17Lifetime4 = var18Lifetime3;
             }
             var18Lifetime4 = 0;
-            var18Lifetime4 = this.a(ScrollableLobbyPanel.field_Gb, (byte) 108, param6, var18Lifetime4, var16Lifetime2, var28[1]);
-            var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[16]);
-            var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[17]);
-            var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[18]);
-            var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[19]);
-            var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[20]);
+            var18Lifetime4 = this.appendReportReasonHeading(ScrollableLobbyPanel.field_Gb, (byte) 108, param6, var18Lifetime4, var16Lifetime2, var28[1]);
+            var18Lifetime4 = this.appendReportReasonButton(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[16]);
+            var18Lifetime4 = this.appendReportReasonButton(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[17]);
+            var18Lifetime4 = this.appendReportReasonButton(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[18]);
+            var18Lifetime4 = this.appendReportReasonButton(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[19]);
+            var18Lifetime4 = this.appendReportReasonButton(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[20]);
             if (var18Lifetime4 > var17Lifetime4) {
               var17Lifetime4 = var18Lifetime4;
             }
             var18Lifetime5 = 0;
-            var18Lifetime5 = this.a(IntHashTable.field_d, (byte) 108, param6, var18Lifetime5, var16Lifetime2, var28[2]);
-            var18Lifetime5 = this.a(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[13]);
-            var18Lifetime5 = this.a(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[21]);
-            var18Lifetime5 = this.a(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[11]);
+            var18Lifetime5 = this.appendReportReasonHeading(IntHashTable.field_d, (byte) 108, param6, var18Lifetime5, var16Lifetime2, var28[2]);
+            var18Lifetime5 = this.appendReportReasonButton(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[13]);
+            var18Lifetime5 = this.appendReportReasonButton(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[21]);
+            var18Lifetime5 = this.appendReportReasonButton(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[11]);
             if (var17Lifetime4 < var18Lifetime5) {
               var17Lifetime4 = var18Lifetime5;
             }
@@ -386,14 +386,14 @@ final class ReportPlayerPanel extends LobbyWidget {
         }
     }
 
-    final String a(boolean param0) {
+    final String getReportComment(boolean param0) {
         if (!param0) {
           this.field_Pb = (StringBuilder) null;
         }
         return this.field_Pb.toString();
     }
 
-    private final int a(String param0, byte param1, LobbyWidget param2, int param3, int param4, LobbyWidget param5) {
+    private final int appendReportReasonHeading(String param0, byte param1, LobbyWidget param2, int param3, int param4, LobbyWidget param5) {
         LobbyWidget var7 = null;
         RuntimeException var7_ref = null;
         int stackIn_3_0 = 0;
@@ -440,7 +440,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         }
     }
 
-    final int b(boolean param0, byte param1) {
+    final int pollReportReasonSelection(boolean param0, byte param1) {
         he stackIn_6_0 = null;
         boolean stackIn_7_1 = false;
         LobbyWidget stackIn_15_0 = null;
@@ -493,7 +493,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         return -1;
     }
 
-    final boolean f(byte param0) {
+    final boolean checkReportPanelDismissal(byte param0) {
         if (this.field_Gb != -2) {
           return false;
         }
@@ -507,7 +507,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         return true;
     }
 
-    final boolean b(boolean param0) {
+    final boolean isReportMuteSelected(boolean param0) {
         boolean stackIn_6_0 = false;
         if (param0) {
           ReportPlayerPanel.a(false, 126, false, false, 82);

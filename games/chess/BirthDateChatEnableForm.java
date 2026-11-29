@@ -52,7 +52,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         try {
           var4_int = 76 / ((param0 - 9) / 61);
           if (EmailFormatValidator.a(param3, param1, param2, (byte) 83)) {
-            return rf.b((byte) 8);
+            return rf.buildDecodedRgbOrArgbSprites((byte) 8);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

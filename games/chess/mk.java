@@ -479,7 +479,7 @@ final class mk {
                 var31 = var31 + SoundCache.field_g;
               }
             }
-            var33 = FullscreenFocusCanvas.a(var12.field_jc, var32, -3);
+            var33 = FullscreenFocusCanvas.getLobbyGameClosureMessage(var12.field_jc, var32, -3);
             if (var33 != null) {
               var34_intLifetime1 = var12.field_Sb.field_xb.lineCount(var33, var12.field_M - BirthDateValidator.field_g - BirthDateValidator.field_g);
               var12.field_Sb.field_db = var33;

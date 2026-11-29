@@ -24,7 +24,7 @@ final class fh {
             return false;
           }
           for (var3_int = 0; param0.length() > var3_int; var3_int++) {
-            if (!am.a(-36, param0.charAt(var3_int))) {
+            if (!LobbyContactSupport.isAllowedPlayerNameCharacter(-36, param0.charAt(var3_int))) {
               return false;
             }
           }

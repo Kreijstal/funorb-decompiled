@@ -1065,7 +1065,7 @@ final class ChessScreenController {
                               break regionExit2;
                             }
                           }
-                          ca.a(0, WeightedLruCache.field_j.field_t + (WeightedLruCache.field_j.field_H - 2), WeightedLruCache.field_j.field_H, gh.field_b, (byte) 113, 320, 240, gh.field_b, an.field_d, 8, 2, WeightedLruCache.field_j, param0, 8, true);
+                          LobbyRosterAndInterfaceSupport.configureInterfaceThemeFromSprites(0, WeightedLruCache.field_j.field_t + (WeightedLruCache.field_j.field_H - 2), WeightedLruCache.field_j.field_H, gh.field_b, (byte) 113, 320, 240, gh.field_b, an.field_d, 8, 2, WeightedLruCache.field_j, param0, 8, true);
                           if (var11 == 0) {
                             break regionExit2;
                           }
@@ -1339,31 +1339,31 @@ final class ChessScreenController {
                   (decompiledFrameRemainder1)) {
                   var5Lifetime1 = bc.field_b;
                   if (this.field_e.isHomePressed((byte) 94)) {
-                    rf.b(80, 0);
+                    rf.setMasterVolumeFromLevel(80, 0);
                   }
                   if (this.field_e.isEndPressed(true)) {
-                    rf.b(80, 80);
+                    rf.setMasterVolumeFromLevel(80, 80);
                   }
                   if (this.field_e.isPointerHeld(false)) {
                     hg.field_b.c((byte) 90);
                     if (hg.field_b.field_d) {
-                      rf.b(80, hg.field_b.field_x);
+                      rf.setMasterVolumeFromLevel(80, hg.field_b.field_x);
                       if (var11 != 0) {
                         if (hg.field_b.field_i > BufferedSocket.field_k) {
-                          rf.b(param1 ^ 82, 0);
-                          rf.b(param1 + 78, 80);
+                          rf.setMasterVolumeFromLevel(param1 ^ 82, 0);
+                          rf.setMasterVolumeFromLevel(param1 + 78, 80);
                         } else {
-                          rf.b(param1 + 78, 80);
+                          rf.setMasterVolumeFromLevel(param1 + 78, 80);
                         }
                       }
                     } else {
                       if (hg.field_b.field_i > BufferedSocket.field_k) {
-                        rf.b(param1 ^ 82, 0);
+                        rf.setMasterVolumeFromLevel(param1 ^ 82, 0);
                         if (var11 != 0) {
-                          rf.b(param1 + 78, 80);
+                          rf.setMasterVolumeFromLevel(param1 + 78, 80);
                         }
                       } else {
-                        rf.b(param1 + 78, 80);
+                        rf.setMasterVolumeFromLevel(param1 + 78, 80);
                       }
                     }
                   }
@@ -1954,7 +1954,7 @@ final class ChessScreenController {
             var15_ref = null;
             if (var14_int != 0) {
               me.field_c[var13Lifetime1].draw(var10Lifetime1, var11);
-              var15_ref_String = ca.field_d;
+              var15_ref_String = LobbyRosterAndInterfaceSupport.field_d;
             } else {
               ArchiveIndex.field_n.draw(var10Lifetime1, var11);
               var15_ref_String = hm.field_d;

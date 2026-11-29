@@ -221,7 +221,7 @@ final class vg {
               if (!ud.field_b) {
                 NetworkArchiveRequest.a((byte) 81, param1);
               } else {
-                dn.a((byte) 72, param1);
+                QuickChatMenuSupport.a((byte) 72, param1);
               }
             }
             NameSuggestionsPanel.a(ib.field_d, true, param1, true);

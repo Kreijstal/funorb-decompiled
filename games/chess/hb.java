@@ -13,7 +13,7 @@ final class hb {
           if (param0 != 2) {
             field_a = (LobbyWidget) null;
           }
-          stackIn_4_0 = new BrowserLoginMethod[]{EncodedNameLoginCredentials.field_g, NineSlicePanelSprites.field_g, dn.field_f};
+          stackIn_4_0 = new BrowserLoginMethod[]{EncodedNameLoginCredentials.field_g, NineSlicePanelSprites.field_g, QuickChatMenuSupport.field_f};
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -116,13 +116,13 @@ final class hb {
               stackIn_63_1 = -51;
               if (var30 != 0) {
                 if (stackIn_63_0 > stackIn_63_1) {
-                  if (lk.field_c.length <= var18) {
+                  if (AccountAndLobbyOverlaySupport.field_c.length <= var18) {
                     break scanLoop1;
                   }
                   var19 = param5.field_b[var18];
                   var20 = param5.field_f[var18];
                   var21 = param5.field_F[var18];
-                  lk.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
+                  AccountAndLobbyOverlaySupport.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
                   ArchiveRequest.field_r[var18] = var19 * var10 + var20 * var13 + var16 * var21 >> 16;
                   pa.field_o[var18] = var21 * var17 + var14 * var20 + var19 * var11 >> 16;
                   var18++;
@@ -209,13 +209,13 @@ final class hb {
               if (stackIn_63_0 <= stackIn_63_1) {
                 break;
               }
-              if (lk.field_c.length <= var18) {
+              if (AccountAndLobbyOverlaySupport.field_c.length <= var18) {
                 break;
               }
               var19 = param5.field_b[var18];
               var20 = param5.field_f[var18];
               var21 = param5.field_F[var18];
-              lk.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
+              AccountAndLobbyOverlaySupport.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
               ArchiveRequest.field_r[var18] = var19 * var10 + var20 * var13 + var16 * var21 >> 16;
               pa.field_o[var18] = var21 * var17 + var14 * var20 + var19 * var11 >> 16;
               var18++;

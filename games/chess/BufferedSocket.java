@@ -253,8 +253,8 @@ final class BufferedSocket implements Runnable {
         IndexedSprite[] var5 = qm.loadIndexedSpriteFramesByName(1, "commonui", "screen_options", param3);
         UiWidget.field_s = new IndexedSprite[4];
         Bzip2State.field_e = new IndexedSprite[4];
-        dn.field_g = new IndexedSprite[4];
-        IndexedSprite[][] var6 = new IndexedSprite[][]{dn.field_g, UiWidget.field_s, Bzip2State.field_e};
+        QuickChatMenuSupport.field_g = new IndexedSprite[4];
+        IndexedSprite[][] var6 = new IndexedSprite[][]{QuickChatMenuSupport.field_g, UiWidget.field_s, Bzip2State.field_e};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;

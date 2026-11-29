@@ -61,7 +61,7 @@ final class eb extends MatchPointerControl {
         }
         if (0 != param0) {
           ib.field_a = bc.field_b;
-          rf.b(80, bc.field_b / 3);
+          rf.setMasterVolumeFromLevel(80, bc.field_b / 3);
           UiWidget.a(gl.field_b, 0);
         } else {
           if (param1 != 0) {

@@ -145,7 +145,7 @@ final class ie {
         String var5_ref_String = null;
         int var5 = 0;
         int var6 = 0;
-        ContactListRow var3 = ca.a(param0, param2, -128);
+        ContactListRow var3 = LobbyRosterAndInterfaceSupport.a(param0, param2, -128);
         LobbyContextMenuController var4_ref_dhLifetime1;
         if (var3 != null) {
           pi.field_d.addPlayerTableActions(0, false);

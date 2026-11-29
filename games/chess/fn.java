@@ -11,7 +11,7 @@ final class fn {
     static int field_c;
 
     final static void a(byte param0, boolean param1) {
-        if (lk.a((byte) 114)) {
+        if (AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 114)) {
           param1 = false;
         }
         if (param0 == -119) {
@@ -108,7 +108,7 @@ final class fn {
         field_d = null;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean routeLobbyKeyboardInput(int param0, int param1, int param2, int param3) {
         if (qf.field_b) {
           return AccountRegistrationPanel.field_O.processKeyInput(d.field_Ib, 73, vg.field_a);
         }

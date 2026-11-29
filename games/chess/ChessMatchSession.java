@@ -881,7 +881,7 @@ final class ChessMatchSession {
               if ((1 << var8 & this.field_A) == 0) {
                 if (0 != (1 << var8 & this.field_B.field_c)) {
                   if (!this.field_m) {
-                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(dn.field_d, new String[]{var20}, (byte) -93);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatMenuSupport.field_d, new String[]{var20}, (byte) -93);
                   } else {
                     var9 = MatchingFieldValidator.substituteIndexedPlaceholders(sl.field_f, new String[]{var20}, (byte) -55);
                   }
@@ -963,7 +963,7 @@ final class ChessMatchSession {
           PasswordLoginCredentials.field_d.field_i = wc.field_s.field_i - (-wc.field_s.field_l + PasswordLoginCredentials.field_d.field_l);
           PasswordLoginCredentials.field_d.field_k = IntHashTable.field_b.field_k;
           if (PasswordLoginCredentials.field_d.field_q == null) {
-            rf.b(-124);
+            rf.applyMatchButtonStyle(-124);
           }
           WhirlpoolHasher.applyMatchButtonStyle(PasswordLoginCredentials.field_d, param0 - 16777215);
           PasswordLoginCredentials.field_d.d((byte) 126);
@@ -1074,7 +1074,7 @@ final class ChessMatchSession {
               this.field_y = ((ChessBoardRenderer) (Object) stackIn_13_1).stepCameraTowardsOrbit(stackIn_13_2, (byte) stackIn_13_3, stackIn_14_4);
             }
           }
-          if (!lk.a((byte) 113) &&
+          if (!AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 113) &&
             th.field_d == 1) {
             this.field_o = this.field_o ^ 5 << this.field_x;
             this.field_E = this.field_E - ag.field_f;
@@ -1200,7 +1200,7 @@ final class ChessMatchSession {
           IndexedSpriteState.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
           rf.field_d = new ta(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
           b.field_b = new ta(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
-          ScrollableLobbyPanel.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], dj.field_t, (RgbSprite) null);
+          ScrollableLobbyPanel.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
           this.field_a = param3;
           this.field_C = param4;
           stackIn_13_1 = (param0);

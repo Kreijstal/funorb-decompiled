@@ -62,7 +62,7 @@ final class sc {
         }
     }
 
-    final static String a(char param0, int param1) {
+    final static String characterToString(char param0, int param1) {
         if (param1 <= 117) {
           sc.a(28);
           return String.valueOf(param0);
@@ -81,7 +81,7 @@ final class sc {
           field_h = null;
           return;
         }
-        sc.a('ﾸ', 103);
+        sc.characterToString('ﾸ', 103);
         field_h = null;
     }
 
@@ -123,13 +123,13 @@ final class sc {
         return var5;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void selectLocalizedLoadingMessages(int param0, boolean param1) {
         SocketArchiveNetworkClient.field_z = ArchiveNetworkClient.field_n[param0];
         ChessBoardState.field_a = bi.field_c[param0];
         if (param1) {
           return;
         }
-        DialogMessagePane.field_T = rh.field_e[param0];
+        DialogMessagePane.field_T = ArchiveLoadingProgress.field_e[param0];
     }
 
     final static void a(int param0, int param1) {

@@ -497,7 +497,7 @@ final class NanoFrameTimer extends FrameTimer {
           fd.loadLogoAudio((byte) -103, param3);
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
           ChessReplayButton.loadLogoFinalFrame((byte) 127, param3);
-          LobbyTextIconWidget.a(false);
+          LobbyTextIconWidget.initializeLogoShadingTable(false);
           ie.b(540);
           if (param0 > -121) {
             NanoFrameTimer.clearStaticReferences(115);

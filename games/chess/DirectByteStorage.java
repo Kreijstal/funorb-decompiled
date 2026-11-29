@@ -294,7 +294,7 @@ final class DirectByteStorage extends ByteStorage {
         try {
           var2 = DraggableWidgetContainer.getCookieValue(-2147483648, param1, "jagex-last-login-method");
           if (var2 == null) {
-            stackIn_3_0 = dn.field_f;
+            stackIn_3_0 = QuickChatMenuSupport.field_f;
             return stackIn_3_0;
           }
           if (param0 < 126) {
@@ -317,7 +317,7 @@ final class DirectByteStorage extends ByteStorage {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            stackIn_17_0 = dn.field_f;
+            stackIn_17_0 = QuickChatMenuSupport.field_f;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

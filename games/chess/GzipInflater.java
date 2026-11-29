@@ -95,7 +95,7 @@ final class GzipInflater {
           if (null != AlphaWidgetContainer.field_N) {
             EditableTextField.field_U.writePrefixedString(true, AlphaWidgetContainer.field_N);
           }
-          lk.a(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 91, RichTextWidget.field_M);
+          AccountAndLobbyOverlaySupport.writeEncryptedCredentialPayload(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 91, RichTextWidget.field_M);
           EditableTextField.field_U.backpatchShortLength(EditableTextField.field_U.position - var5_int, 111);
           vh.a(-1, (byte) -42);
           return;

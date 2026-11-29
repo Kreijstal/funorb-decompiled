@@ -30,7 +30,7 @@ final class od extends InteractiveWidget {
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = rh.a(var4, param1, (byte) -87).getFile();
+              var3 = ArchiveLoadingProgress.applyAppletContextToNavigationUrl(var4, param1, (byte) -87).getFile();
               JavaScriptBridge.callWithArguments(param1, true, new Object[]{"home", var3 + "home.ws"}, "updatelinks");
               JavaScriptBridge.callWithArguments(param1, true, new Object[]{"gamelist", var3 + "togamelist.ws"}, "updatelinks");
               stackIn_2_0 = (java.applet.Applet) (param1);

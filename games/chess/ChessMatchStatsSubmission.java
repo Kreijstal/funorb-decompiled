@@ -115,7 +115,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
                 var3 = (Object) null;
                 ChessMatchStatsSubmission.postAwtWakeupEvent((PlatformTaskDispatcher) null, (byte) 6, (Object) null);
               }
-              param1.getAppletContext().showDocument(rh.a(var2, param1, (byte) -87), "_top");
+              param1.getAppletContext().showDocument(ArchiveLoadingProgress.applyAppletContextToNavigationUrl(var2, param1, (byte) -87), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

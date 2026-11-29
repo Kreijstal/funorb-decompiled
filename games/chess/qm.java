@@ -454,7 +454,7 @@ final class qm {
           hm.field_g = true;
         }
         if (hm.field_g) {
-          dn.a(true);
+          QuickChatMenuSupport.finishClientDialogTransitions(true);
           WhirlpoolHasher.configureMatchScreenMenus((byte) 102);
           if (6 == IntrusiveDeque.field_f &&
             vk.field_b == 0) {

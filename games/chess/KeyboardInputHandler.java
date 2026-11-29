@@ -46,12 +46,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             } else {
               var2_int = -1;
             }
-            if (0 <= lk.field_e &&
+            if (0 <= AccountAndLobbyOverlaySupport.field_e &&
               0 <= var2_int) {
-              IntrusiveNodeHashTable.field_h[lk.field_e] = ~var2_int;
-              lk.field_e = 1 + lk.field_e & 127;
-              if (sc.field_i == lk.field_e) {
-                lk.field_e = -1;
+              IntrusiveNodeHashTable.field_h[AccountAndLobbyOverlaySupport.field_e] = ~var2_int;
+              AccountAndLobbyOverlaySupport.field_e = 1 + AccountAndLobbyOverlaySupport.field_e & 127;
+              if (sc.field_i == AccountAndLobbyOverlaySupport.field_e) {
+                AccountAndLobbyOverlaySupport.field_e = -1;
               }
             }
           }
@@ -96,12 +96,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             } else {
               var2_int = -1;
             }
-            if (lk.field_e >= 0 &&
+            if (AccountAndLobbyOverlaySupport.field_e >= 0 &&
               var2_int >= 0) {
-              IntrusiveNodeHashTable.field_h[lk.field_e] = var2_int;
-              lk.field_e = lk.field_e + 1 & 127;
-              if (sc.field_i == lk.field_e) {
-                lk.field_e = -1;
+              IntrusiveNodeHashTable.field_h[AccountAndLobbyOverlaySupport.field_e] = var2_int;
+              AccountAndLobbyOverlaySupport.field_e = AccountAndLobbyOverlaySupport.field_e + 1 & 127;
+              if (sc.field_i == AccountAndLobbyOverlaySupport.field_e) {
+                AccountAndLobbyOverlaySupport.field_e = -1;
               }
             }
             if (var2_int >= 0) {
@@ -138,7 +138,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != lg.field_d) {
-            lk.field_e = -1;
+            AccountAndLobbyOverlaySupport.field_e = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "vc.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -197,7 +197,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var4 = fg.field_d.field_Fb.field_I;
           if (2 != LobbyChatMessage.field_g &&
             LobbyChatMessage.field_g != 1) {
-            fg.field_d.field_Kb.field_Jb.field_db = ca.field_c;
+            fg.field_d.field_Kb.field_Jb.field_db = LobbyRosterAndInterfaceSupport.field_c;
             fg.field_d.field_tb = false;
             ModalDialogHost.a(fg.field_d.field_Fb, -120);
             return;
@@ -315,7 +315,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         j var13_ref_j = null;
         int var13 = 0;
         int var15 = 0;
-        dj var16 = null;
+        QuickChatPhraseDefinition var16 = null;
         int var17 = 0;
         int[] var18 = null;
         char[] var19 = null;
@@ -363,7 +363,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var15 = param4.field_t[var14];
               if (-1 != var15) {
                 var16 = ProxyAuthenticationRequiredException.field_b.a((byte) 79, var15);
-                var8[var12Lifetime1 + var14] = var16.e((byte) -119);
+                var8[var12Lifetime1 + var14] = var16.getPhrasePreviewText((byte) -119);
                 var9[var12Lifetime1 + var14] = param4.field_s[var14];
                 if (var9[var12Lifetime1 + var14] <= 0) {
                   var13 = (char)(var13 + 1);

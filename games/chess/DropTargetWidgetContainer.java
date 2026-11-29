@@ -159,7 +159,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
-            if (tb.field_f == ca.field_h) {
+            if (tb.field_f == LobbyRosterAndInterfaceSupport.field_h) {
               if (!param1) {
                 ModalDialog.field_K = BitPacketBuffer.createLoginRequest(false, param2, param3, true);
               } else {

@@ -19,13 +19,13 @@ final class kj {
         if (param2 != 4239) {
           kj.clearStaticReferences((byte) -55);
           if (GzipInflater.field_h != null) {
-            var3 = GzipInflater.field_h.b(param0, (byte) -95);
+            var3 = GzipInflater.field_h.pollReportReasonSelection(param0, (byte) -95);
             if (var3 == -2) {
               return;
             }
             if (var3 != -1) {
-              var4 = GzipInflater.field_h.b(false) ? 1 : 0;
-              ng.a(param1, var4 != 0, GzipInflater.field_h.field_Lb, var3, GzipInflater.field_h.a(true), 79);
+              var4 = GzipInflater.field_h.isReportMuteSelected(false) ? 1 : 0;
+              ng.a(param1, var4 != 0, GzipInflater.field_h.field_Lb, var3, GzipInflater.field_h.getReportComment(true), 79);
             }
             GzipInflater.field_h = null;
             fi.closeLobbyContextMenu(-393711775);
@@ -35,11 +35,11 @@ final class kj {
         if (GzipInflater.field_h == null) {
           return;
         }
-        var3Lifetime1 = GzipInflater.field_h.b(param0, (byte) -95);
+        var3Lifetime1 = GzipInflater.field_h.pollReportReasonSelection(param0, (byte) -95);
         if (var3Lifetime1 != -2) {
           if (var3Lifetime1 != -1) {
-            var4Lifetime1 = GzipInflater.field_h.b(false) ? 1 : 0;
-            ng.a(param1, var4Lifetime1 != 0, GzipInflater.field_h.field_Lb, var3Lifetime1, GzipInflater.field_h.a(true), 79);
+            var4Lifetime1 = GzipInflater.field_h.isReportMuteSelected(false) ? 1 : 0;
+            ng.a(param1, var4Lifetime1 != 0, GzipInflater.field_h.field_Lb, var3Lifetime1, GzipInflater.field_h.getReportComment(true), 79);
           }
           GzipInflater.field_h = null;
           fi.closeLobbyContextMenu(-393711775);

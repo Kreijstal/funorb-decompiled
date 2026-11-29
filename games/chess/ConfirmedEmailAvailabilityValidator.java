@@ -22,7 +22,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         if (param0 <= -9) {
           if (MatchingFieldValidator.field_p.field_m) {
             if ((1 << MatchingFieldValidator.field_p.field_a & MatchingFieldValidator.field_p.field_B.field_c) != 0) {
-              ModalDialogHost.field_R[36] = dj.field_w;
+              ModalDialogHost.field_R[36] = QuickChatPhraseDefinition.field_w;
               return;
             }
             if (MatchingFieldValidator.field_p.field_B.field_c != 0) {
@@ -54,7 +54,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         ConfirmedEmailAvailabilityValidator.clearStaticReferences(false);
         if (MatchingFieldValidator.field_p.field_m) {
           if ((1 << MatchingFieldValidator.field_p.field_a & MatchingFieldValidator.field_p.field_B.field_c) != 0) {
-            ModalDialogHost.field_R[36] = dj.field_w;
+            ModalDialogHost.field_R[36] = QuickChatPhraseDefinition.field_w;
             return;
           }
           if (MatchingFieldValidator.field_p.field_B.field_c != 0) {

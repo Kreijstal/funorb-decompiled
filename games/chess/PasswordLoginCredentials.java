@@ -21,7 +21,7 @@ final class PasswordLoginCredentials extends LoginCredentials {
             var1 = ResourceArchive.field_b.getAccountIdentifier((byte) 52);
           }
           if (var1.length() == 0) {
-            var1 = am.b((byte) -84);
+            var1 = LobbyContactSupport.getCachedAccountIdentifier((byte) -84);
           }
           if (var1.length() == 0) {
             var1 = ByteArrayPoolSupport.field_e;
@@ -34,7 +34,7 @@ final class PasswordLoginCredentials extends LoginCredentials {
           var1Lifetime1 = ResourceArchive.field_b.getAccountIdentifier((byte) 52);
         }
         if (var1Lifetime1.length() == 0) {
-          var1Lifetime1 = am.b((byte) -84);
+          var1Lifetime1 = LobbyContactSupport.getCachedAccountIdentifier((byte) -84);
         }
         if (var1Lifetime1.length() == 0) {
           var1Lifetime1 = ByteArrayPoolSupport.field_e;

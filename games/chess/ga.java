@@ -13,7 +13,7 @@ final class ga {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        rh.field_c.setWidgetBounds(param0, param1, -2147483648, param5, param2);
+        ArchiveLoadingProgress.field_c.setWidgetBounds(param0, param1, -2147483648, param5, param2);
         if (param3 != 22478) {
           field_a = (java.awt.Image) null;
         }
@@ -40,12 +40,12 @@ final class ga {
         if (0 < cl.field_d) {
           if (null != ProgressDialog.field_gb) {
             StripedProgressWidget.field_R = ProgressDialog.field_gb.enterFullscreen((byte) 101);
-            dn.a(2, (byte) -96);
+            QuickChatMenuSupport.notifyBrowserOfResize(2, (byte) -96);
           } else {
             StripedProgressWidget.field_R = fn.createFullscreenCanvas(0, 480, 0, 21, 640, MatchingFieldValidator.field_l);
           }
           if (StripedProgressWidget.field_R != null) {
-            ca.a(13369344, StripedProgressWidget.field_R);
+            LobbyRosterAndInterfaceSupport.attachCanvasInputListeners(13369344, StripedProgressWidget.field_R);
             var2 = 2;
           } else {
             var2 = 3;

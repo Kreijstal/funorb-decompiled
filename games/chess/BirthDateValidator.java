@@ -24,7 +24,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var2_int = this.field_j.getDay(false);
           var3 = this.field_j.getMonthIndex(-1);
           var4 = this.field_j.getYear(93);
-          var5 = ca.a(13421568);
+          var5 = LobbyRosterAndInterfaceSupport.getCurrentCalendarYear(13421568);
           if (1890 <= var4 &&
             var4 <= -3 + var5) {
             if (tn.a(var2_int, var3, -25042, var4)) {
@@ -75,7 +75,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var2_int = this.field_j.getDay(false);
           var3 = this.field_j.getMonthIndex(-1);
           var4 = this.field_j.getYear(110);
-          var5 = ca.a(13421568);
+          var5 = LobbyRosterAndInterfaceSupport.getCurrentCalendarYear(13421568);
           if (param0 != 4) {
             var6 = (EditableTextField) null;
             this.onTextChanged((EditableTextField) null, -75);

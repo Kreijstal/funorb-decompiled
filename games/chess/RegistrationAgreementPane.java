@@ -174,7 +174,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var8 = "";
           if (vk.field_g == 0) {
             if (null == LobbyScrollbar.field_Rb) {
-              if (!dn.field_b) {
+              if (!QuickChatMenuSupport.field_b) {
                 if (null == LobbyScrollbar.field_Rb) {
                   var23 = var8 + var19 + ": ";
                   var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var23);

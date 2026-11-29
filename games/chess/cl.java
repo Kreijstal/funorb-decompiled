@@ -25,11 +25,11 @@ final class cl {
         int var1 = 0;
         int var1Lifetime1;
         if (bc.field_b >= 70) {
-          rf.b(80, 80);
+          rf.setMasterVolumeFromLevel(80, 80);
           var1 = -102 % ((param0 + 89) / 32);
           return;
         }
-        rf.b(80, 10 + bc.field_b);
+        rf.setMasterVolumeFromLevel(80, 10 + bc.field_b);
         var1Lifetime1 = -102 % ((param0 + 89) / 32);
     }
 

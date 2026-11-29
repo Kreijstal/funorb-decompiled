@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lk {
+final class AccountAndLobbyOverlaySupport {
     static int[] field_c;
     static int field_e;
     static String field_b;
@@ -9,7 +9,7 @@ final class lk {
     static String field_f;
     static String field_d;
 
-    final static void a(java.math.BigInteger param0, PacketBuffer param1, PacketBuffer param2, int param3, java.math.BigInteger param4) {
+    final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, PacketBuffer param1, PacketBuffer param2, int param3, java.math.BigInteger param4) {
         if (param3 <= 53) {
           return;
         }
@@ -28,11 +28,11 @@ final class lk {
         field_d = null;
         if (param0 != 0) {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
-          lk.a((java.math.BigInteger) null, (PacketBuffer) null, (PacketBuffer) null, 110, (java.math.BigInteger) null);
+          AccountAndLobbyOverlaySupport.writeEncryptedCredentialPayload((java.math.BigInteger) null, (PacketBuffer) null, (PacketBuffer) null, 110, (java.math.BigInteger) null);
         }
     }
 
-    final static void a(String[] args, int param1, int param2, String param3) {
+    final static void completeAccountCreationRequest(String[] args, int param1, int param2, String param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         int stackIn_4_0 = 0;
@@ -79,7 +79,7 @@ final class lk {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isLobbyOverlayActive(byte param0) {
         if (param0 < 77) {
           return true;
         }

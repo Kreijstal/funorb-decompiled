@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ca {
+final class LobbyRosterAndInterfaceSupport {
     static int[] field_i;
     static RgbSprite field_a;
     static int field_j;
@@ -15,13 +15,13 @@ final class ca {
     static LobbyWidget field_g;
     static String field_d;
 
-    final static void a(int param0, byte param1, int param2, int param3) {
+    final static void setOverlayCenter(int param0, byte param1, int param2, int param3) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
           qb.field_b = param2;
           if (param1 != 107) {
-            ca.a(-24);
+            LobbyRosterAndInterfaceSupport.getCurrentCalendarYear(-24);
           }
           ni.field_d = param0;
           CacheEntry.field_w = param3;
@@ -33,7 +33,7 @@ final class ca {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -63,7 +63,7 @@ final class ca {
         }
     }
 
-    final static int a(int param0) {
+    final static int getCurrentCalendarYear(int param0) {
         RuntimeException var1 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -241,7 +241,7 @@ final class ca {
                       var16 = var7.field_Fb;
                       DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, 68, ValidationStatusWidget.field_bb.field_Kb, -1, var7, (int[]) null, -1, var16);
                       if (var7.field_Lb != null &&
-                        !am.a(false, pi.field_d.field_i) &&
+                        !LobbyContactSupport.isActivePrivateChatRecipient(false, pi.field_d.field_i) &&
                         !qf.field_b) {
                         if (!NanoFrameTimer.field_o) {
                           var17 = pi.field_d;
@@ -290,7 +290,7 @@ final class ca {
         }
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite[] param3, byte param4, int param5, int param6, RgbSprite[] param7, String param8, int param9, int param10, BitmapFont param11, boolean param12, int param13, boolean param14) {
+    final static void configureInterfaceThemeFromSprites(int param0, int param1, int param2, RgbSprite[] param3, byte param4, int param5, int param6, RgbSprite[] param7, String param8, int param9, int param10, BitmapFont param11, boolean param12, int param13, boolean param14) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -306,7 +306,7 @@ final class ca {
           if (param4 != 113) {
             field_e = (String) null;
           }
-          rh.a(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, qb.field_b, param11, ni.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
+          ArchiveLoadingProgress.configureInterfaceTheme(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, qb.field_b, param11, ni.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
           cg.a((byte) -25, param8, param0, param14, param12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

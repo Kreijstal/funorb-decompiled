@@ -97,7 +97,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             if (var2 != 11 &&
                               12 != var2) {
                               if (13 == var2) {
-                                am.a((byte) 115);
+                                LobbyContactSupport.readContactRosterUpdate((byte) 115);
                                 return;
                               }
                               if (var2 == 17) {
@@ -405,7 +405,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var5 = Chess.field_G;
         if (null != ProgressDialog.field_gb) {
           if (null == StripedProgressWidget.field_R) {
-            var6 = FullscreenFocusCanvas.a((byte) -110);
+            var6 = FullscreenFocusCanvas.getActiveFrameOrAppletContainer((byte) -110);
             var4_ref_java_awt_Dimension = var6.getSize();
             ProgressDialog.field_gb.setRequestedSize(var4_ref_java_awt_Dimension.width, -83, var4_ref_java_awt_Dimension.height);
           }
@@ -518,9 +518,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (RichTextWidget.field_V != 0) {
             qa.field_c = BirthDateValidator.a(LobbyContextMenuController.field_c, (byte) 127);
           }
-          ReflectionCheckRequest.field_m = sh.a(1, BitPacketBuffer.field_q, true, 935, false);
-          Chess.field_B = sh.a(1, m.field_b, true, 935, false);
-          bi.field_a = sh.a(1, MusicPatch.field_u, true, 935, false);
+          ReflectionCheckRequest.field_m = sh.openCachedResourceArchive(1, BitPacketBuffer.field_q, true, 935, false);
+          Chess.field_B = sh.openCachedResourceArchive(1, m.field_b, true, 935, false);
+          bi.field_a = sh.openCachedResourceArchive(1, MusicPatch.field_u, true, 935, false);
           hm.field_e = ReflectionCheckRequest.field_m;
           ByteStorage.field_b = Chess.field_B;
           il.field_a = 2;
@@ -548,7 +548,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           NetworkGameClient.e(-5);
           ag.a((byte) -119);
           vh.field_e = false;
-          NumericDateInputWidget.field_T = ca.field_c;
+          NumericDateInputWidget.field_T = LobbyRosterAndInterfaceSupport.field_c;
           n.a(ReflectionCheckRequest.field_m, bi.field_a, LobbyTableRow.field_Kb, 0, Chess.field_B);
           if (gf.field_e ||
             LabeledWidgetContainer.field_O != null) {
@@ -598,7 +598,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (il.field_a == 13) {
           var4Lifetime1 = 1;
           if (null != wj.field_c) {
-            stackIn_134_0 = (!wj.field_c.b(-1)) ? 0 : 1;
+            stackIn_134_0 = (!wj.field_c.pollArchiveLoadingProgress(-1)) ? 0 : 1;
             var4Lifetime1 = stackIn_134_0;
             StatefulWidgetRenderer.a(-20, wj.field_c.field_d, wj.field_c.field_i);
           }
@@ -610,7 +610,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           hf.field_a) {
           IntrusiveNodeHashTable.a(DirectByteStorage.field_h, (byte) -114);
           this.recreateAppletCanvas((byte) 125);
-          ca.a(13369344, DirectByteStorage.field_h);
+          LobbyRosterAndInterfaceSupport.attachCanvasInputListeners(13369344, DirectByteStorage.field_h);
         }
         if (wc.field_t[8]) {
           jj.c(8);
@@ -634,12 +634,12 @@ abstract class NetworkGameClient extends GameAppletShell {
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         RichTextWidget.field_V = this.field_v;
-        sc.a(RichTextWidget.field_V, false);
+        sc.selectLocalizedLoadingMessages(RichTextWidget.field_V, false);
         ValidationStatusIcon.initializeNetworkState(this.field_u, MatchingFieldValidator.field_l, this.field_w, RichTextWidget.field_V, this.field_r, 5000, this.field_x, this.field_p, (byte) -121, 5000, param5, this.field_m, param4, this.field_q);
         DebouncedFieldValidator.initializeAppletClientComponents(350, this.field_w, RichTextWidget.field_V, param4, this.field_r, MatchingFieldValidator.field_l, this.field_q, this.field_x, this.field_m);
         DateInputWidget.initializePunctuationKeyMappings((byte) 69);
         GuestPlayConfirmationForm.field_L = EmailSyntaxResult.createMouseWheelInput(param6 + 28);
-        ca.a(13369344, DirectByteStorage.field_h);
+        LobbyRosterAndInterfaceSupport.attachCanvasInputListeners(13369344, DirectByteStorage.field_h);
         BitPacketBuffer.field_q = param2;
         MusicPatch.field_u = param0;
         LobbyContextMenuController.field_c = param3;
@@ -693,7 +693,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = StatefulWidgetRenderer.pollAccountCreation(true, SocketArchiveNetworkClient.d((byte) -126), this.field_y, od.a(-5), DebouncedFieldValidator.getActiveAccountIdentifier(-127), Chess.getRegistrationAge(0), ImageProducerRasterBuffer.f(1633075718));
             if (var5_intLifetime1 != -1) {
-              lk.a(EmailSyntaxResult.field_b, 255, var5_intLifetime1, n.field_c);
+              AccountAndLobbyOverlaySupport.completeAccountCreationRequest(EmailSyntaxResult.field_b, 255, var5_intLifetime1, n.field_c);
               n.field_c = null;
               EmailSyntaxResult.field_b = null;
             }
