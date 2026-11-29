@@ -135,7 +135,7 @@ final class ml {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -110) {
-            stackIn_4_0 = gm.a(param1, -116, false);
+            stackIn_4_0 = WidgetStyleLayer.getDisplayNameValidationError(param1, -116, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

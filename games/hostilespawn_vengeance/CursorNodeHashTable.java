@@ -155,7 +155,7 @@ final class CursorNodeHashTable {
             var15 = null;
             var16 = (-var13 + var8) * (-var13 + var8) + (-var11 + var6) * (var6 - var11);
             for (var30 = 0; var30 < rc.field_e; var30++) {
-              var31 = re.field_n[var30];
+              var31 = GameMenuController.field_n[var30];
               var15 = var31;
               var15 = var31;
               var32 = var31.field_i;

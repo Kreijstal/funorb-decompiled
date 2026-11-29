@@ -58,7 +58,7 @@ final class m extends IntrusiveNode {
               var16 = (String) null;
               m.a(90, false, (PlatformTaskDispatcher) null, 122, -120, -27, -1, 13, 18, -21L, (String) null, 69, -50, true);
             }
-            le.field_bb = param12;
+            MenuWidget.field_bb = param12;
             DualLinkNodeHashTable.field_c = param3;
             SubtilePosition.field_c = param0;
             rl.field_b = param5;

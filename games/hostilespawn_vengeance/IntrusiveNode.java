@@ -67,7 +67,7 @@ class IntrusiveNode {
             decompiledFrameRemainder0 = (null == eb.field_d);
           }
           if (decompiledFrameRemainder0) {
-            if (!re.field_k) {
+            if (!GameMenuController.field_k) {
               if (DualLinkDeque.field_e <= HostileRevenantMissionScript.field_l) {
                 stackIn_17_0 = (PositionalAmbientSoundLoop.field_u + DualLinkDeque.field_e > HostileRevenantMissionScript.field_l) ? 1 : 0;
               } else {
@@ -80,7 +80,7 @@ class IntrusiveNode {
             if (param0 == null) {
               HostileRevenantMissionScript.field_l = 0;
             } else {
-              if (!re.field_k &&
+              if (!GameMenuController.field_k &&
                 var2_int == 0) {
                 HostileRevenantMissionScript.field_l = 0;
               } else {
@@ -90,15 +90,15 @@ class IntrusiveNode {
             qh.field_q = hn.field_b;
             l.field_d = qh.field_s;
             if (param0 != null) {
-              re.field_k = false;
+              GameMenuController.field_k = false;
             } else {
               if (var2_int != 0) {
-                re.field_k = true;
+                GameMenuController.field_k = true;
               }
             }
           }
           eb.field_d = param0;
-          if (!re.field_k &&
+          if (!GameMenuController.field_k &&
             HostileRevenantMissionScript.field_l < DualLinkDeque.field_e &&
             SectorCacheStore.field_d) {
             qh.field_q = hn.field_b;
@@ -109,10 +109,10 @@ class IntrusiveNode {
           if (param1 != -82) {
             return;
           }
-          if (re.field_k &&
+          if (GameMenuController.field_k &&
             SoundCache.field_h == HostileRevenantMissionScript.field_l) {
             HostileRevenantMissionScript.field_l = 0;
-            re.field_k = false;
+            GameMenuController.field_k = false;
           }
           qh.field_s = -1;
           return;
@@ -173,13 +173,13 @@ class IntrusiveNode {
             } else {
               var3 = 3000;
             }
-            if (!(var3 >= le.field_D) ||
-              0 == le.field_D) {
-              le.field_D = var3;
+            if (!(var3 >= MenuWidget.field_D) ||
+              0 == MenuWidget.field_D) {
+              MenuWidget.field_D = var3;
             }
           }
           r.field_a = 0;
-          if (ha.field_t == 1) {
+          if (StatefulWidgetRenderer.field_t == 1) {
             FullscreenFocusCanvas.a(250, false);
             var3Lifetime1 = 1;
             for (var4_int = 0; var4_int < ProxySocketFactory.field_j; var4_int++) {
@@ -190,7 +190,7 @@ class IntrusiveNode {
               break;
             }
             if (var3Lifetime1 == 0) {
-              ha.field_t = -1;
+              StatefulWidgetRenderer.field_t = -1;
               CrossfadingMidiPcmStream.a(1, 1);
             } else {
               if (bm.field_c == 0 &&

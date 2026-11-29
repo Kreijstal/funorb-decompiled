@@ -324,20 +324,20 @@ final class SoundCache {
             if (FullscreenNoticeType.field_c == 0) {
               var11 = var10.field_e;
               var12 = var10.field_g;
-              if (ha.field_t != 5) {
-                if (ha.field_t == 6 &&
+              if (StatefulWidgetRenderer.field_t != 5) {
+                if (StatefulWidgetRenderer.field_t == 6 &&
                   var11 >= LabeledWidgetContainer.field_E.field_e &&
                   LabeledWidgetContainer.field_E.field_g <= var12 &&
                   LabeledWidgetContainer.field_E.field_e + 2 >= var11 &&
                   var12 <= 2 + LabeledWidgetContainer.field_E.field_g) {
                   CrossfadingMidiPcmStream.a(9, 1);
                 } else {
-                  if ((ha.field_t == 0 &&
+                  if ((StatefulWidgetRenderer.field_t == 0 &&
                     var11 >= LabeledWidgetContainer.field_E.field_e &&
                     var12 >= LabeledWidgetContainer.field_E.field_g &&
                     LabeledWidgetContainer.field_E.field_e + 2 >= var11 &&
                     var12 <= 2 + LabeledWidgetContainer.field_E.field_g ||
-                    ha.field_t == 14 &&
+                    StatefulWidgetRenderer.field_t == 14 &&
                     !(LabeledWidgetContainer.field_E.field_e > var11) &&
                     !(var12 < -3 + LabeledWidgetContainer.field_E.field_g) &&
                     !(var11 > LabeledWidgetContainer.field_E.field_e + 4) &&
@@ -421,7 +421,7 @@ final class SoundCache {
                 if ((var22 >> 8 != 4 ||
                   bm.field_c != 0 ||
                   rl.field_c != 2 ||
-                  ha.field_t == 14) && (-1 == var39[var7] ||
+                  StatefulWidgetRenderer.field_t == 14) && (-1 == var39[var7] ||
                   !(0 >= DisplayMode.field_b[var22].field_a)) && (!LockdownMissionScript.field_d ||
                   var16[var7] ||
                   !var17[var7]) && PlanetsideMissionScript.field_d[var40[var7]] != null) {
@@ -532,7 +532,7 @@ final class SoundCache {
               }
               if (bm.field_c == 0 &&
                 8 == rl.field_c &&
-                3 == ha.field_t &&
+                3 == StatefulWidgetRenderer.field_t &&
                 TextLineMetrics.field_a) {
                 var21Lifetime2 = 0;
               }

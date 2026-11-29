@@ -543,7 +543,7 @@ class PacketBuffer extends IntrusiveNode {
               break;
             }
             if (var4 == null) {
-              le.c((byte) 83);
+              MenuWidget.closeGameConnection((byte) 83);
               return;
             }
             var5 = var28.readUnsignedByte(32270);
@@ -642,7 +642,7 @@ class PacketBuffer extends IntrusiveNode {
               break;
             }
             if (var6_ref_jd == null) {
-              le.c((byte) 127);
+              MenuWidget.closeGameConnection((byte) 127);
               return;
             }
             var6_ref_jd.field_k = var4_long;
@@ -650,7 +650,7 @@ class PacketBuffer extends IntrusiveNode {
             return;
           }
           PendingHighscoreLookup.a((byte) -125, "HS1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
-          le.c((byte) 58);
+          MenuWidget.closeGameConnection((byte) 58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

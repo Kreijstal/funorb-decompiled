@@ -195,7 +195,7 @@ final class AsyncUrlDownload implements Runnable {
         u.field_f[16] = AudioPresetFader.field_d;
         u.field_f[1] = hn.field_d;
         u.field_f[14] = NightmareMissionScript.field_E;
-        u.field_f[12] = na.field_q;
+        u.field_f[12] = WidgetTheme.field_q;
         u.field_f[0] = NanoFrameTimer.field_l;
         u.field_f[2] = NanoFrameTimer.field_h;
         u.field_f[6] = ArchiveNetworkClient.field_o;
@@ -283,7 +283,7 @@ final class AsyncUrlDownload implements Runnable {
             for (var6 = 1; rc.field_e > var6; var6++) {
               var7 = 0;
               var8 = 0;
-              var9 = re.field_n[var6];
+              var9 = GameMenuController.field_n[var6];
               var10 = var9.field_i;
               var8Lifetime1 = (int)(((double)var9.field_j.field_g + var9.field_l.field_a - (double)param1.field_j.field_g - param1.field_l.field_a) * 24.0);
               var7Lifetime1 = (int)(24.0 * ((double)var9.field_j.field_e + var9.field_l.field_f - (double)param1.field_j.field_e - param1.field_l.field_f));

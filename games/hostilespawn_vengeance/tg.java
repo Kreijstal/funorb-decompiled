@@ -60,7 +60,7 @@ final class tg {
           field_a = false;
         }
         if (var1 == null) {
-          le.c((byte) 113);
+          MenuWidget.closeGameConnection((byte) 113);
           return;
         }
         CipherPacketBuffer var2 = AsyncUrlDownload.field_g;
@@ -423,7 +423,7 @@ final class tg {
             s.field_b.writeCipheredByte(19319, 1);
             RichTextLayout.d(0, -22370);
           }
-          le.c((byte) 99);
+          MenuWidget.closeGameConnection((byte) 99);
           return;
         }
     }

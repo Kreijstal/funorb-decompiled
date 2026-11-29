@@ -67,7 +67,7 @@ final class MidiNoteMask extends IntrusiveNode {
             }
             if (var17 <= 53 && (var15_ref_oj.field_i == 30 ||
               40 >= var18)) {
-              re.field_n[rc.field_e] = var15_ref_oj;
+              GameMenuController.field_n[rc.field_e] = var15_ref_oj;
               rc.field_e = rc.field_e + 1;
             }
           }

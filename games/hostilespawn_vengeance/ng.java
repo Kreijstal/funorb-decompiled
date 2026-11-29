@@ -171,7 +171,7 @@ final class ng extends IntrusiveNode {
             var17 = null;
             var18 = (-var13 + var7) * (-var13 + var7) + (var9 - var15) * (var9 - var15);
             for (var32 = 1; rc.field_e > var32; var32++) {
-              var33_ref_oj = re.field_n[var32];
+              var33_ref_oj = GameMenuController.field_n[var32];
               var17 = var33_ref_oj;
               var17 = var33_ref_oj;
               var34 = var33_ref_oj.field_i;

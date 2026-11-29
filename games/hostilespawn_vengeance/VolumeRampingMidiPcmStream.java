@@ -28,7 +28,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         Object var4_ref = null;
         RuntimeException var4_ref2 = null;
         try {
-          if (ha.field_w != null) {
+          if (StatefulWidgetRenderer.field_w != null) {
             r.a(1048576, 14654, param0, param1, param3);
           }
           if (param2 != -105) {

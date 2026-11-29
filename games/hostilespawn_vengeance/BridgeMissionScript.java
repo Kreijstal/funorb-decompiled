@@ -20,7 +20,7 @@ final class BridgeMissionScript extends MissionScript {
         if (param0) {
           this.getMissionBriefingText(false);
         }
-        if (9 == ha.field_t) {
+        if (9 == StatefulWidgetRenderer.field_t) {
           return jk.field_a;
         }
         return MusicPatchPcmStream.field_m;
@@ -447,7 +447,7 @@ final class BridgeMissionScript extends MissionScript {
               ModalDialog.field_L = 14;
             }
             if (ModalDialog.field_L == 13 &&
-              ha.field_t == 0) {
+              StatefulWidgetRenderer.field_t == 0) {
               ModalDialog.field_L = 14;
             }
           } else if (rl.field_c == 1 &&
@@ -614,7 +614,7 @@ final class BridgeMissionScript extends MissionScript {
             }
           }
         }
-        if (9 == ha.field_t &&
+        if (9 == StatefulWidgetRenderer.field_t &&
           !this.field_g) {
           var3Lifetime2 = SocketArchiveNetworkClient.a(var8, (byte) -117, this.field_l);
           if (var3Lifetime2 < 2) {
@@ -622,7 +622,7 @@ final class BridgeMissionScript extends MissionScript {
             LoginCredentials.a((double)(this.field_l.field_e + 1), 0, (double)this.field_l.field_g + 1.5, true, 128);
           }
         } else {
-          if (ha.field_t == 9 &&
+          if (StatefulWidgetRenderer.field_t == 9 &&
             this.field_g &&
             ClientLookupTables.field_d != WeightedObjectCache.field_i) {
             ti.a(236, (byte) 103, 19);
@@ -637,13 +637,13 @@ final class BridgeMissionScript extends MissionScript {
             }
           }
         }
-        if (9 == ha.field_t) {
+        if (9 == StatefulWidgetRenderer.field_t) {
           this.field_e[1].field_I = this.field_e[1].field_x;
           this.field_e[7].field_I = this.field_e[7].field_x;
           this.field_e[8].field_I = this.field_e[8].field_x;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (~ha.field_t == param0) {
+        if (~StatefulWidgetRenderer.field_t == param0) {
           if (LabeledWidgetContainer.field_E.field_g - 1 > var8.field_g) {
             if ((((ng.field_u & 15) == 0)) &&
               (!(this.field_g))) {

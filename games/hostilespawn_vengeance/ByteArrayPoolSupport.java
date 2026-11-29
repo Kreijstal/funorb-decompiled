@@ -87,11 +87,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&
-          gm.field_f > 0) {
-          fieldTemp$7 = gm.field_f - 1;
-          gm.field_f = gm.field_f - 1;
+          WidgetStyleLayer.field_f > 0) {
+          fieldTemp$7 = WidgetStyleLayer.field_f - 1;
+          WidgetStyleLayer.field_f = WidgetStyleLayer.field_f - 1;
           var2_ref_byte__Lifetime2 = DefaultTextWidgetRenderer.field_m[fieldTemp$7];
-          DefaultTextWidgetRenderer.field_m[gm.field_f] = null;
+          DefaultTextWidgetRenderer.field_m[WidgetStyleLayer.field_f] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (null != KerrusDebriefAndSceneryResources.field_c) {

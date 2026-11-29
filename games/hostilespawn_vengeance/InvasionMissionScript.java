@@ -31,7 +31,7 @@ final class InvasionMissionScript extends MissionScript {
         int var3Lifetime1;
         var4 = HostileSpawn.field_I ? 1 : 0;
         var2 = -51 % ((param0 - 38) / 53);
-        var3 = ha.field_t;
+        var3 = StatefulWidgetRenderer.field_t;
         if (var3 == 15) {
           for (var3 = 0; var3 < this.field_x.length; var3++) {
             if (null != this.field_x[var3]) {
@@ -82,7 +82,7 @@ final class InvasionMissionScript extends MissionScript {
               boolean decompiledFrameRemainder0 = true;
               ImageProducerRasterBuffer.field_p = ImageProducerRasterBuffer.field_p + 1;
               if (this.field_m + ImageProducerRasterBuffer.field_p >= 3 &&
-                15 == ha.field_t) {
+                15 == StatefulWidgetRenderer.field_t) {
                 CrossfadingMidiPcmStream.a(16, 1);
                 LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
                 var5 = this.field_x[var4];
@@ -142,7 +142,7 @@ final class InvasionMissionScript extends MissionScript {
         if (param0) {
           InvasionMissionScript.sleepMillis(85L, (byte) 61);
         }
-        var2 = ha.field_t;
+        var2 = StatefulWidgetRenderer.field_t;
         if (var2 == 15) {
           return PlanetsideMissionScript.field_n;
         }
@@ -211,7 +211,7 @@ final class InvasionMissionScript extends MissionScript {
         }
         var3 = 81 / ((-48 - param0) / 38);
         if (this.field_m > 0 ||
-          ha.field_t == 16) {
+          StatefulWidgetRenderer.field_t == 16) {
           SoftwareRasterizer.fillRectangleAlpha(410, 40, 140, 20, 0, 128);
           SoftwareRasterizer.drawRectangleOutline(410, 40, 140, 20, 16776960);
           MissionMap.field_A.drawString(KeyboardInput.field_a + this.field_m, 415, 55, 16776960, -1);
@@ -314,15 +314,15 @@ final class InvasionMissionScript extends MissionScript {
               this.field_r.field_l = 24 * var4_ref_oc.field_e;
             }
           }
-          if (le.field_D == 0) {
-            le.field_D = 15000;
+          if (MenuWidget.field_D == 0) {
+            MenuWidget.field_D = 15000;
             AccountNameAvailabilityValidator.field_o = true;
           }
           this.field_n = -1;
         }
         if (~this.field_n > param0 &&
-          ImageProducerRasterBuffer.field_p > 0 && (ha.field_t == 15 ||
-          ha.field_t == 16)) {
+          ImageProducerRasterBuffer.field_p > 0 && (StatefulWidgetRenderer.field_t == 15 ||
+          StatefulWidgetRenderer.field_t == 16)) {
           var8 = 0;
           var5_intLifetime1 = var8;
           while (this.field_k.length > var8) {

@@ -192,19 +192,19 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
           }
           TormentMissionScript.field_n.setAsRasterTarget((byte) -111);
-          le.field_D = 0;
+          MenuWidget.field_D = 0;
           if (!om.field_b) {
             if (bm.field_c == 0 &&
               rl.field_c == 9) {
-              le.field_D = 7500;
+              MenuWidget.field_D = 7500;
             } else {
               if (0 == bm.field_c &&
                 3 == rl.field_c) {
-                le.field_D = 12000;
+                MenuWidget.field_D = 12000;
               }
             }
           } else {
-            le.field_D = 100 * AccountConnectionPhase.field_a[bm.field_c][rl.field_c] + 1500;
+            MenuWidget.field_D = 100 * AccountConnectionPhase.field_a[bm.field_c][rl.field_c] + 1500;
           }
           if (om.field_b &&
             0 == bm.field_c) {
@@ -232,7 +232,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
           }
           AccountSessionSnapshot.field_a.updateLocalLightingAndCollision(-2, 1);
-          ha.field_t = -1;
+          StatefulWidgetRenderer.field_t = -1;
           FullscreenFocusCanvas.field_d = 0;
           if (bm.field_c == 0) {
             if (rl.field_c != 3) {
@@ -313,7 +313,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             var9Lifetime1++;
           }
           q.field_g = null;
-          re.field_l = true;
+          GameMenuController.field_l = true;
           if (bm.field_c == 1 &&
             rl.field_c != -1) {
             var9Lifetime2 = rl.field_c;

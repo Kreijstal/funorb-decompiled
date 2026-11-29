@@ -102,7 +102,7 @@ final class vf extends InteractiveWidget {
               if ((var16 >> 8 != 4 ||
                 0 != bm.field_c ||
                 2 != rl.field_c ||
-                ha.field_t == 14) && var16 >= 0) {
+                StatefulWidgetRenderer.field_t == 14) && var16 >= 0) {
                 var17 = var16 & 255;
                 if (3 == var17) {
                   SoftwareRasterizer.fillRectangleAlpha(var8, var9, 24, 24, 0, 50);

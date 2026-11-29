@@ -60,10 +60,10 @@ final class PendingHighscoreLookup extends IntrusiveNode {
               var3 = var3 + param1;
             }
             FullscreenNoticeType.a(var3, (byte) 19);
-            var7 = re.a(var3, ":", "%3a", -125);
-            var8 = re.a(var7, "@", "%40", -124);
-            var9 = re.a(var8, "&", "%26", -113);
-            var10 = re.a(var9, "#", "%23", -113);
+            var7 = GameMenuController.replaceLiteralText(var3, ":", "%3a", -125);
+            var8 = GameMenuController.replaceLiteralText(var7, "@", "%40", -124);
+            var9 = GameMenuController.replaceLiteralText(var8, "&", "%26", -113);
+            var10 = GameMenuController.replaceLiteralText(var9, "#", "%23", -113);
             if (HostileSpawn.field_B == null) {
               return;
             }

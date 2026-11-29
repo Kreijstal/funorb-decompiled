@@ -41,11 +41,11 @@ final class wl {
         }
     }
 
-    final static na getDefaultWidgetTheme(int param0) {
+    final static WidgetTheme getDefaultWidgetTheme(int param0) {
         if (param0 == 11) {
           if (q.field_j == null) {
-            q.field_j = new na();
-            q.field_j.a(PendingScoreSubmission.field_s, (byte) 99);
+            q.field_j = new WidgetTheme();
+            q.field_j.initializeDefaultStyles(PendingScoreSubmission.field_s, (byte) 99);
             q.field_j.field_a = 2763306;
             q.field_j.field_f = 7697781;
             q.field_j.field_i = AlphaWidgetContainer.field_G;
@@ -57,7 +57,7 @@ final class wl {
           }
           return q.field_j;
         }
-        return (na) null;
+        return (WidgetTheme) null;
     }
 
     static {

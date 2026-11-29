@@ -207,7 +207,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           cg.field_a = param2;
           WeightedCacheEntry.field_u = param1;
-          na.field_c = param3;
+          WidgetTheme.field_c = param3;
           if (param0 <= 125) {
             DefaultTextWidgetRenderer.clearStaticReferences(122);
           }
@@ -467,7 +467,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
             TextInputField.pushAndIntersectClip(param1.field_v + (param4 + param1.field_s), param1.field_m + param0, param1.field_x + (param0 + param1.field_m), param1.field_v + param4, true);
-            GamePacketDiagnostics.field_e.a(1077952576, var10, var12, var10, this.field_o, var11);
+            GamePacketDiagnostics.field_e.drawLine(1077952576, var10, var12, var10, this.field_o, var11);
             eh.popRasterState(false);
           }
           return;
@@ -714,7 +714,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_21_0;
-              GamePacketDiagnostics.field_e.a(this.getUnalignedTextOriginX(param3, param0, var14, -26318), var15 - var14, this.field_d >>> 24, this.field_d, var13.field_f, this.field_n + param3.field_m + (param4 + (param3.field_o + var13.field_i)), 11776);
+              GamePacketDiagnostics.field_e.fillRectangleWithAlpha(this.getUnalignedTextOriginX(param3, param0, var14, -26318), var15 - var14, this.field_d >>> 24, this.field_d, var13.field_f, this.field_n + param3.field_m + (param4 + (param3.field_o + var13.field_i)), 11776);
             }
             eh.popRasterState(false);
             return;

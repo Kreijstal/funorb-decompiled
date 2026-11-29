@@ -215,7 +215,7 @@ final class RichTextLayout extends TextLayout {
           if (var2 == 0) {
             var4 = (PendingScoreLookup) (ke.field_B.beginForward(-76));
             if (var4 == null) {
-              le.c((byte) 122);
+              MenuWidget.closeGameConnection((byte) 122);
               return;
             }
             var5 = -var10.field_i + PendingScoreSubmission.field_q;
@@ -234,7 +234,7 @@ final class RichTextLayout extends TextLayout {
           }
           if (1 != var2) {
             PendingHighscoreLookup.a((byte) -116, "LR1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
-            le.c((byte) 93);
+            MenuWidget.closeGameConnection((byte) 93);
             return;
           }
           var4_int = var10.readSignedSmart(param0 - 1);
@@ -248,7 +248,7 @@ final class RichTextLayout extends TextLayout {
             break;
           }
           if (var5_ref_ne == null) {
-            le.c((byte) 76);
+            MenuWidget.closeGameConnection((byte) 76);
             return;
           }
           var5_ref_ne.unlink(param0 + 61);
@@ -345,7 +345,7 @@ final class RichTextLayout extends TextLayout {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                le.c((byte) 81);
+                MenuWidget.closeGameConnection((byte) 81);
               }
               s.field_b.field_i = 0;
             }

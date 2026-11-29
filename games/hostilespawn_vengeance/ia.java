@@ -155,7 +155,7 @@ final class ia {
           var6Lifetime1 = param0.field_j.field_e;
           var7Lifetime1 = param0.field_j.field_g;
           for (var8 = 0; var8 < rc.field_e; var8++) {
-            var9 = re.field_n[var8];
+            var9 = GameMenuController.field_n[var8];
             stackIn_30_0 = (var9.field_I <= 0) ? 0 : 1;
             var10 = stackIn_30_0;
             var11 = var9.field_I;

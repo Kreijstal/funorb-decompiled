@@ -74,7 +74,7 @@ final class IntHashTable {
             break;
           }
           if (var3 == null) {
-            le.c((byte) 41);
+            MenuWidget.closeGameConnection((byte) 41);
             return;
           }
           var4 = var14.readUnsignedByte(32270);

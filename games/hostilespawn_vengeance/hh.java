@@ -111,7 +111,7 @@ final class hh {
               FullscreenNoticeType.field_b[-1 + var4] = 0;
               FullscreenFocusCanvas.field_k[0] = 5;
             } else if (4 == MenuSelectionInput.field_e) {
-              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, WeightedCacheEntry.field_u, ha.field_y);
+              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, WeightedCacheEntry.field_u, StatefulWidgetRenderer.field_y);
               var4 = 2 + var3_int;
               FullscreenNoticeType.field_b = new int[var4];
               ByteArrayPoolSupport.field_d = new String[var4];

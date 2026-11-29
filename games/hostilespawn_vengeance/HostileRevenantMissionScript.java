@@ -24,7 +24,7 @@ final class HostileRevenantMissionScript extends MissionScript {
     final boolean suppressSpecialEntityUpdates(byte param0) {
         int var2;
         if (!this.field_s &&
-          ha.field_t == 3) {
+          StatefulWidgetRenderer.field_t == 3) {
           var2 = -24 % ((57 - param0) / 47);
           return true;
         }
@@ -85,7 +85,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           this.field_o.field_l.offsetAlongHeading(25, (byte) 94, var11.field_c);
           this.field_o.normalizeSubtilePosition((byte) 117);
         }
-        if (ha.field_t == 3 &&
+        if (StatefulWidgetRenderer.field_t == 3 &&
           !this.field_s) {
           this.field_i.field_n = false;
           var4 = -this.field_k.field_e + var3.field_e;
@@ -137,9 +137,9 @@ final class HostileRevenantMissionScript extends MissionScript {
               CrossfadingMidiPcmStream.a(17, param0 + 2);
               LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_r);
             }
-            le.field_D = 9000;
+            MenuWidget.field_D = 9000;
             this.field_h = 500;
-            tb.field_N = le.field_D;
+            tb.field_N = MenuWidget.field_D;
             ti.a(235, (byte) 86, 20);
             this.field_s = false;
             if (TextLineMetrics.field_h &&
@@ -160,7 +160,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             }
           }
         }
-        if (ha.field_t == 16 &&
+        if (StatefulWidgetRenderer.field_t == 16 &&
           null == this.field_o &&
           0 > this.field_g) {
           var4Lifetime2 = SocketArchiveNetworkClient.a(var3, (byte) -90, this.field_p);
@@ -217,7 +217,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         if (param0 != -1) {
           return;
         }
-        if (ha.field_t == 17 &&
+        if (StatefulWidgetRenderer.field_t == 17 &&
           var3.field_e >= this.field_r.field_e - 7 &&
           this.field_r.field_e + 4 > var3.field_e) {
           var4Lifetime4 = 24 * (this.field_r.field_g - 5);
@@ -274,7 +274,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             TextHotspotBounds.field_m[fieldTemp$3] = var10;
           }
         }
-        if (ha.field_t == 14) {
+        if (StatefulWidgetRenderer.field_t == 14) {
           if (var3.field_g < this.field_q.field_g + 7 &&
             this.field_q.field_e + 10 > var3.field_e) {
             var4Lifetime5 = -640 + 24 * (this.field_q.field_e + 10);
@@ -303,7 +303,7 @@ final class HostileRevenantMissionScript extends MissionScript {
     }
 
     final void drawMissionPrompts(byte param0) {
-        if (17 == ha.field_t &&
+        if (17 == StatefulWidgetRenderer.field_t &&
           0 < this.field_h) {
           this.field_m.field_d = -this.field_m.field_h + (480 + uj.field_p.field_g - 50);
           this.field_m.field_l = (-this.field_m.field_m + 640) / 2 + uj.field_p.field_e;
@@ -418,7 +418,7 @@ final class HostileRevenantMissionScript extends MissionScript {
     }
 
     final String getMissionBriefingText(boolean param0) {
-        if (3 != ha.field_t) {
+        if (3 != StatefulWidgetRenderer.field_t) {
           return RichTextWidget.field_K;
         }
         if (this.field_s) {

@@ -165,7 +165,7 @@ final class InfestStationMissionScript extends MissionScript {
               CrossfadingMidiPcmStream.a(4, param0 ^ -2);
               LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
               if (var3Lifetime1 == 3) {
-                le.field_D = 5;
+                MenuWidget.field_D = 5;
               }
               var5 = this.field_h;
               for (var6 = 0; var5.length > var6; var6++) {
@@ -202,11 +202,11 @@ final class InfestStationMissionScript extends MissionScript {
             }
           }
           if (3 > var3Lifetime1) {
-            le.field_D = 0;
+            MenuWidget.field_D = 0;
           }
           if (!this.field_n &&
             0 <= this.field_k.field_l &&
-            ha.field_t == 4 &&
+            StatefulWidgetRenderer.field_t == 4 &&
             SocketArchiveNetworkClient.a(var10, (byte) -93, this.field_j) <= 2) {
             this.field_n = true;
           }
@@ -395,7 +395,7 @@ final class InfestStationMissionScript extends MissionScript {
           if (param0) {
             InfestStationMissionScript.c((byte) 57);
           }
-          if (4 == ha.field_t) {
+          if (4 == StatefulWidgetRenderer.field_t) {
             stackIn_6_0 = q.field_l;
             return stackIn_6_0;
           }
@@ -416,7 +416,7 @@ final class InfestStationMissionScript extends MissionScript {
         int var2_intLifetime1;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (ha.field_t != 4) {
+          if (StatefulWidgetRenderer.field_t != 4) {
             var2_int = -72 / ((param0 - 38) / 53);
             return true;
           }

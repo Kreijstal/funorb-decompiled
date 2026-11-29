@@ -177,20 +177,20 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int[] stackIn_247_2 = null;
         boolean stackIn_251_2 = false;
         boolean stackIn_254_3 = false;
-        re stackIn_255_0 = null;
-        re stackIn_255_1 = null;
-        re stackIn_257_0 = null;
-        re stackIn_257_1 = null;
+        GameMenuController stackIn_255_0 = null;
+        GameMenuController stackIn_255_1 = null;
+        GameMenuController stackIn_257_0 = null;
+        GameMenuController stackIn_257_1 = null;
         int stackIn_257_2 = 0;
         int[][] stackIn_285_0 = null;
         int stackIn_285_1 = 0;
         int[] stackIn_286_2 = null;
         boolean stackIn_290_2 = false;
         boolean stackIn_293_3 = false;
-        re stackIn_295_0 = null;
-        re stackIn_295_1 = null;
-        re stackIn_296_0 = null;
-        re stackIn_296_1 = null;
+        GameMenuController stackIn_295_0 = null;
+        GameMenuController stackIn_295_1 = null;
+        GameMenuController stackIn_296_0 = null;
+        GameMenuController stackIn_296_1 = null;
         int stackIn_296_2 = 0;
         RuntimeException decompiledCaughtException = null;
         boolean stackOut_103_0;
@@ -225,20 +225,20 @@ final class ValidationStatusIcon extends InteractiveWidget {
         boolean[] var22 = null;
         int[] var23 = null;
         boolean[] var24 = null;
-        re stackIn_255_0Lifetime1;
-        re stackIn_255_1Lifetime1;
-        re stackIn_257_0Lifetime1;
-        re stackIn_257_1Lifetime1;
-        re stackIn_295_0Lifetime1;
-        re stackIn_295_1Lifetime1;
-        re stackIn_296_0Lifetime1;
-        re stackIn_296_1Lifetime1;
-        re stackIn_255_0Lifetime1Lifetime1;
-        re stackIn_255_1Lifetime1Lifetime1;
-        re stackIn_295_0Lifetime1Lifetime1;
-        re stackIn_295_0Lifetime1Lifetime2;
-        re stackIn_295_1Lifetime1Lifetime1;
-        re stackIn_295_1Lifetime1Lifetime2;
+        GameMenuController stackIn_255_0Lifetime1;
+        GameMenuController stackIn_255_1Lifetime1;
+        GameMenuController stackIn_257_0Lifetime1;
+        GameMenuController stackIn_257_1Lifetime1;
+        GameMenuController stackIn_295_0Lifetime1;
+        GameMenuController stackIn_295_1Lifetime1;
+        GameMenuController stackIn_296_0Lifetime1;
+        GameMenuController stackIn_296_1Lifetime1;
+        GameMenuController stackIn_255_0Lifetime1Lifetime1;
+        GameMenuController stackIn_255_1Lifetime1Lifetime1;
+        GameMenuController stackIn_295_0Lifetime1Lifetime1;
+        GameMenuController stackIn_295_0Lifetime1Lifetime2;
+        GameMenuController stackIn_295_1Lifetime1Lifetime1;
+        GameMenuController stackIn_295_1Lifetime1Lifetime2;
         int stackIn_162_0Lifetime1;
         int stackIn_205_0Lifetime1;
         int stackIn_205_1Lifetime1;
@@ -273,8 +273,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (NanoFrameTimer.field_f > 0) {
             NanoFrameTimer.field_f = NanoFrameTimer.field_f - 1;
           }
-          if (le.field_gb > 0) {
-            le.field_gb = le.field_gb - 1;
+          if (MenuWidget.field_gb > 0) {
+            MenuWidget.field_gb = MenuWidget.field_gb - 1;
           }
           if (0 < RegistrationAgreementPane.field_K) {
             RegistrationAgreementPane.field_K = RegistrationAgreementPane.field_K - 1;
@@ -354,7 +354,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var10_int = ((MissionScript) (Object) stackIn_63_0).isAlternateMusicRegion(var6, ni.field_e, (byte) 109) ? 1 : 0;
             if ((ni.field_e ? 1 : 0) != var10_int) {
               ni.field_e = (var10_int != 0);
-              stackIn_69_0 = ha.field_w;
+              stackIn_69_0 = StatefulWidgetRenderer.field_w;
               if (ni.field_e) {
                 stackIn_70_1 = -4;
               } else {
@@ -380,7 +380,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
           }
           var10 = var5.field_l;
-          if (5 == ha.field_t) {
+          if (5 == StatefulWidgetRenderer.field_t) {
             var11_int = -var7 + LabeledWidgetContainer.field_E.field_e;
             if (var11_int < 0) {
               var11_int = -var11_int;
@@ -484,10 +484,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
               return;
             }
-            if (le.field_D > 0 &&
+            if (MenuWidget.field_D > 0 &&
               j.field_c != -1) {
-              le.field_D = le.field_D - 1;
-              if (512.0 * Math.random() > (double)le.field_D) {
+              MenuWidget.field_D = MenuWidget.field_D - 1;
+              if (512.0 * Math.random() > (double)MenuWidget.field_D) {
                 var13_ref_oc = new GridPoint(var6);
                 var13_ref_oc.field_e = var13_ref_oc.field_e + (int)(-25.0 + 50.0 * Math.random());
                 var13_ref_oc.field_g = var13_ref_oc.field_g + (int)(-25.0 + Math.random() * 50.0);
@@ -515,11 +515,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 if (uj.field_l == 1 &&
                   ArchiveNetworkClient.d((byte) 116)) {
-                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, EncodedNameCredentials.field_i * (128 - le.field_D / 4) / 128);
+                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, EncodedNameCredentials.field_i * (128 - MenuWidget.field_D / 4) / 128);
                 }
               }
               for (var13_intLifetime1Lifetime1 = 0; var13_intLifetime1Lifetime1 < 5; var13_intLifetime1Lifetime1++) {
-                stackIn_162_0 = compareDoublesNaNResultNegative(Math.random() * 512.0, (double)le.field_D);
+                stackIn_162_0 = compareDoublesNaNResultNegative(Math.random() * 512.0, (double)MenuWidget.field_D);
                 if (stackIn_162_0 > 0) {
                   AlphaWidgetContainer.field_F[ib.field_c].field_c = Math.random() * 255.0;
                   AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, var6);
@@ -535,7 +535,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
               }
             }
-            stackIn_162_0Lifetime1 = ~le.field_D;
+            stackIn_162_0Lifetime1 = ~MenuWidget.field_D;
             if (stackIn_162_0Lifetime1 == -2) {
               if (uj.field_l == 1 &&
                 ArchiveNetworkClient.d((byte) 57)) {
@@ -544,7 +544,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               mf.a(false, 5);
             }
           }
-          if (le.field_D == 1 &&
+          if (MenuWidget.field_D == 1 &&
             1 == uj.field_l &&
             ArchiveNetworkClient.d((byte) 102)) {
             eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, EncodedNameCredentials.field_i * 3 / 2);
@@ -574,7 +574,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (InfestStationMissionScript.field_e == 13 &&
               hg.field_e == 1 &&
               0 == FullscreenNoticeType.field_c) {
-              ClientLookupTables.field_h = new re(true);
+              ClientLookupTables.field_h = new GameMenuController(true);
               return;
             }
             if (InfestStationMissionScript.field_e == 84 &&
@@ -625,7 +625,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (4 > NameSuggestionsPanel.field_I) {
               FullscreenNoticeType.field_c = FullscreenNoticeType.field_c + 6;
             }
-            if (le.field_D == 1) {
+            if (MenuWidget.field_D == 1) {
               FullscreenNoticeType.field_c = FullscreenNoticeType.field_c + 6;
             }
             if (FullscreenNoticeType.field_c == 128) {
@@ -677,23 +677,23 @@ final class ValidationStatusIcon extends InteractiveWidget {
                     stackIn_257_1Lifetime1 = null;
                     stackIn_257_2 = 10;
                   }
-                  ClientLookupTables.field_h = new re(stackIn_257_2);
+                  ClientLookupTables.field_h = new GameMenuController(stackIn_257_2);
                   u.field_f[26] = FullscreenStatusDialog.field_bb;
                   return;
                 }
                 if (hg.field_e == 1) {
-                  le.field_D = 0;
+                  MenuWidget.field_D = 0;
                   StandardContentDialog.a((byte) -95, rl.field_c);
-                  ClientLookupTables.field_h = new re(8);
+                  ClientLookupTables.field_h = new GameMenuController(8);
                   return;
                 }
               }
               if (NameSuggestionsPanel.field_I == 2) {
                 ScoreLookupAndRoutefindingState.a(bm.field_c, 0, rl.field_c);
-                le.field_D = 0;
+                MenuWidget.field_D = 0;
                 StandardContentDialog.a((byte) 127, rl.field_c + 1);
                 AccountNameAvailabilityValidator.b(false, (byte) -97);
-                ClientLookupTables.field_h = new re(11);
+                ClientLookupTables.field_h = new GameMenuController(11);
                 return;
               }
               if (NameSuggestionsPanel.field_I == 3) {
@@ -703,32 +703,32 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   rl.field_c > 9) {
                   rl.field_c = 0;
                   FullscreenNoticeType.field_d = 50;
-                  le.field_D = 0;
+                  MenuWidget.field_D = 0;
                   AccountNameAvailabilityValidator.b(true, (byte) -89);
-                  ClientLookupTables.field_h = new re(13);
+                  ClientLookupTables.field_h = new GameMenuController(13);
                   ArchiveProvider.field_e = 0;
                   return;
                 }
                 if (bm.field_c == 0 &&
                   rl.field_c <= 2) {
                   FullscreenNoticeType.field_d = 50;
-                  le.field_D = 0;
+                  MenuWidget.field_D = 0;
                   StandardContentDialog.a((byte) -100, 3);
-                  ClientLookupTables.field_h = new re(12);
+                  ClientLookupTables.field_h = new GameMenuController(12);
                   ArchiveProvider.field_e = 0;
                   AccountNameAvailabilityValidator.b(false, (byte) -114);
                   return;
                 }
                 FullscreenNoticeType.field_d = 50;
-                le.field_D = 0;
+                MenuWidget.field_D = 0;
                 rl.field_c = 0;
                 AccountNameAvailabilityValidator.b(true, (byte) -93);
                 ArchiveProvider.field_e = 0;
-                ClientLookupTables.field_h = new re(13);
+                ClientLookupTables.field_h = new GameMenuController(13);
                 return;
               }
               if (NameSuggestionsPanel.field_I >= 4) {
-                le.field_D = 0;
+                MenuWidget.field_D = 0;
                 hg.field_e = 0;
                 if (FullscreenStatusDialog.field_ab == 1) {
                   ja.a((byte) -127, ProgressDialog.field_ab, true);
@@ -777,7 +777,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   stackIn_296_1Lifetime1 = null;
                   stackIn_296_2 = 10;
                 }
-                ClientLookupTables.field_h = new re(stackIn_296_2);
+                ClientLookupTables.field_h = new GameMenuController(stackIn_296_2);
                 return;
               }
             }

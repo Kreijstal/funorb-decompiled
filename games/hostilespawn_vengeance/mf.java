@@ -19,8 +19,8 @@ final class mf {
             NameSuggestionsPanel.field_I = param1;
             FullscreenNoticeType.field_c = 1;
             RichTextLayout.field_s.fadeToDefaultPreset(500, 8000);
-            le.field_D = 0;
-            ha.field_w.field_l = false;
+            MenuWidget.field_D = 0;
+            StatefulWidgetRenderer.field_w.field_l = false;
             if (param1 != 3 &&
               param1 != 2) {
               return;

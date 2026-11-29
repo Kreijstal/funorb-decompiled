@@ -174,8 +174,8 @@ final class NightmareMissionScript extends MissionScript {
           }
           if (this.field_f == 0) {
             r.field_a = 0;
-            le.field_D = 500;
-            tb.field_N = le.field_D;
+            MenuWidget.field_D = 500;
+            tb.field_N = MenuWidget.field_D;
           } else {
             r.field_a = 1;
             TextLineMetrics.field_d = TextLineMetrics.field_d - 7;

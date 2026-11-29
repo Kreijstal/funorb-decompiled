@@ -310,7 +310,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               ArchiveSourceManager.field_a = 0;
               RegistrationAgreementPane.field_E = this;
               ByteArrayPoolSupport.field_h = param1;
-              gm.field_m = param1;
+              WidgetStyleLayer.field_m = param1;
               bb.field_d = 0;
               HostileSpawn.field_B = BufferedRandomAccessFile.c(-1);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param5, param4, true);
@@ -532,7 +532,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           DefaultTextWidgetRenderer.a(126, param0, param12, param2);
           AccountConnectionPhase.setOverlayRowGeometry(param9, param17, param10, param13, (byte) -127);
           ArchiveIndex.a(param14, param19, -1);
-          re.a(param15 - 3996, param6, param7, param1, param11, param3);
+          GameMenuController.a(param15 - 3996, param6, param7, param1, param11, param3);
           MouseWheelInput.a(param20, 126, param5, param16);
           MusicPatchNode.a(param8, param18, param4, true);
           if (param15 != 4000) {
@@ -925,7 +925,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               hn.correctedCurrentTimeMillis((byte) 80) - uc.field_c > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
-                if (var2.width < gm.field_m) {
+                if (var2.width < WidgetStyleLayer.field_m) {
                   return;
                 }
                 if (var2.height < MissionMusicFader.field_x) {

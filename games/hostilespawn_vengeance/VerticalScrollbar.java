@@ -3,25 +3,25 @@
  */
 import java.io.*;
 
-final class VerticalScrollbar extends le {
+final class VerticalScrollbar extends MenuWidget {
     static long field_Rb;
-    private le field_Fb;
-    private le field_Gb;
+    private MenuWidget field_Fb;
+    private MenuWidget field_Gb;
     static rc field_Tb;
-    private le field_Qb;
+    private MenuWidget field_Qb;
     static String field_Sb;
     static int field_Lb;
     private int field_Hb;
-    private le field_Nb;
+    private MenuWidget field_Nb;
     static int field_Jb;
     static RgbSprite[] field_Kb;
-    private le field_Ib;
+    private MenuWidget field_Ib;
     static double field_Pb;
-    private le field_Mb;
+    private MenuWidget field_Mb;
     static int field_Ob;
 
-    VerticalScrollbar(long param0, le param1, le param2, le param3, le param4) {
-        super(param0, (le) null);
+    VerticalScrollbar(long param0, MenuWidget param1, MenuWidget param2, MenuWidget param3, MenuWidget param4) {
+        super(param0, (MenuWidget) null);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -33,26 +33,26 @@ final class VerticalScrollbar extends le {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var7 = null;
-        le var9 = null;
-        le var10 = null;
+        MenuWidget var9 = null;
+        MenuWidget var10 = null;
         try {
-          this.field_Fb = new le(0L, param1);
-          this.field_Gb = new le(0L, param2);
-          this.a(false, this.field_Fb);
-          this.a(false, this.field_Gb);
-          this.field_Qb = new le(0L, (le) null);
-          this.a(false, this.field_Qb);
-          this.field_Nb = new le(0L, param3);
-          this.field_Ib = new le(0L, param3);
+          this.field_Fb = new MenuWidget(0L, param1);
+          this.field_Gb = new MenuWidget(0L, param2);
+          this.addChild(false, this.field_Fb);
+          this.addChild(false, this.field_Gb);
+          this.field_Qb = new MenuWidget(0L, (MenuWidget) null);
+          this.addChild(false, this.field_Qb);
+          this.field_Nb = new MenuWidget(0L, param3);
+          this.field_Ib = new MenuWidget(0L, param3);
           this.field_Ib.field_B = true;
           var9 = this.field_Nb;
           var10 = var9;
           var10.field_B = true;
-          this.field_Qb.a(false, this.field_Nb);
-          this.field_Qb.a(false, this.field_Ib);
-          this.field_Mb = new le(0L, param4);
+          this.field_Qb.addChild(false, this.field_Nb);
+          this.field_Qb.addChild(false, this.field_Ib);
+          this.field_Mb = new MenuWidget(0L, param4);
           this.field_Mb.field_Db = true;
-          this.field_Qb.a(false, this.field_Mb);
+          this.field_Qb.addChild(false, this.field_Mb);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,18 +123,18 @@ final class VerticalScrollbar extends le {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
-        le var14 = null;
-        le var15 = null;
-        le var16 = null;
-        le var17 = null;
-        le var18 = null;
-        le var19 = null;
-        le var14Lifetime1;
-        le var15Lifetime1;
-        le var16Lifetime1;
-        le var17Lifetime1;
-        le var18Lifetime1;
-        le var19Lifetime1;
+        MenuWidget var14 = null;
+        MenuWidget var15 = null;
+        MenuWidget var16 = null;
+        MenuWidget var17 = null;
+        MenuWidget var18 = null;
+        MenuWidget var19 = null;
+        MenuWidget var14Lifetime1;
+        MenuWidget var15Lifetime1;
+        MenuWidget var16Lifetime1;
+        MenuWidget var17Lifetime1;
+        MenuWidget var18Lifetime1;
+        MenuWidget var19Lifetime1;
         int var9Lifetime1;
         int var10Lifetime1;
         int var11Lifetime1;
@@ -242,7 +242,7 @@ final class VerticalScrollbar extends le {
 
     final boolean pollLineUp(int param0) {
         if (param0 != 2) {
-          this.field_Mb = (le) null;
+          this.field_Mb = (MenuWidget) null;
           if (0 != this.field_Fb.field_Q) {
             this.field_Hb = 20;
             return true;

@@ -68,15 +68,15 @@ final class we {
           var6 = this.field_d.field_g * 24 - var3;
           var5 = -var2 + 24 * this.field_d.field_e;
           if (bm.field_c == 0) {
-            if (ha.field_t == 0) {
+            if (StatefulWidgetRenderer.field_t == 0) {
               var5 += 24;
             }
             var6 += 56;
-            if (ha.field_t == 1) {
+            if (StatefulWidgetRenderer.field_t == 1) {
               var5 += 8;
             }
             var6 -= 40;
-            if (2 == ha.field_t) {
+            if (2 == StatefulWidgetRenderer.field_t) {
               var6 -= 24;
             }
           }

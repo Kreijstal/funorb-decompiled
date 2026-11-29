@@ -69,7 +69,7 @@ final class GameCanvas extends java.awt.Canvas {
                 for (var5Lifetime1 = 1; var5Lifetime1 < rc.field_e; var5Lifetime1++) {
                   var6 = 0;
                   var7 = 0;
-                  var8 = re.field_n[var5Lifetime1];
+                  var8 = GameMenuController.field_n[var5Lifetime1];
                   var9 = var8.field_i;
                   var10 = (double)var8.field_j.field_e + var8.field_l.field_f;
                   var12 = (double)var8.field_j.field_g + var8.field_l.field_a;

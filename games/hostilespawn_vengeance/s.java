@@ -19,13 +19,13 @@ final class s {
           oa.field_b = new PcmStreamMixer();
           MusicPatchNode.field_v = param2;
           eb.field_e.setRootStream(oa.field_b);
-          ha.field_w = param4;
+          StatefulWidgetRenderer.field_w = param4;
           if (param7 >= -84) {
             java.awt.Component var9 = (java.awt.Component) null;
             s.a(-53, (PlatformTaskDispatcher) null, 23, -48, (CrossfadingMidiPcmStream) null, (java.awt.Component) null, false, -17);
           }
-          ha.field_w.setVolume(PackedByteArrayReader.field_b, true);
-          uj.field_m.setRootStream(ha.field_w);
+          StatefulWidgetRenderer.field_w.setVolume(PackedByteArrayReader.field_b, true);
+          uj.field_m.setRootStream(StatefulWidgetRenderer.field_w);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "s.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ')');
         }

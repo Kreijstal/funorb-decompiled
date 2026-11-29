@@ -126,7 +126,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return var2;
         }
-        if (!na.field_b) {
+        if (!WidgetTheme.field_b) {
           this.showErrorPage(3904, "reconnect");
         }
         if (param0 != -75) {
@@ -301,7 +301,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = VerticalScrollbar.a(CursorNodeHashTable.a((byte) 93), this.field_A, vf.l(-1), q.c(-1), SecondaryNodeDequeIterator.a(param1 - 125), (byte) -8, SpriteGeometry.d(param1 ^ -750938500));
             if (var5_intLifetime1 != -1) {
-              gm.a(26991, km.field_x, ea.field_a, var5_intLifetime1);
+              WidgetStyleLayer.showAccountCreationResult(26991, km.field_x, ea.field_a, var5_intLifetime1);
               km.field_x = null;
               ea.field_a = null;
             }
@@ -479,7 +479,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               PendingHighscoreLookup.a((byte) -121, "MGS1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -123), (Throwable) null);
-                              le.c((byte) 81);
+                              MenuWidget.closeGameConnection((byte) 81);
                               return;
                             }
                             stackIn_22_0 = true;
@@ -504,7 +504,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         PendingHighscoreLookup.a((byte) -122, "MGS2: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -125), (Throwable) null);
-        le.c((byte) 77);
+        MenuWidget.closeGameConnection((byte) 77);
     }
 
     private final void initializePacketLengths(int param0) {
@@ -561,7 +561,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(ProxySocketFactory.c(9) <= var3) &&
             !(mf.a(36) <= var3)) {
             this.field_w = false;
-            le.c((byte) 68);
+            MenuWidget.closeGameConnection((byte) 68);
             cf.b(true);
             TextIdentifierCredentials.a(2, vf.field_G, (byte) 110);
             PositionalAmbientSoundLoop.b((byte) 111);

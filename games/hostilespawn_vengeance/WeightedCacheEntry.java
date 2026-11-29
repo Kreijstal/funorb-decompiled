@@ -169,7 +169,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             var13 = null;
             param3.field_i = -1;
             for (var26 = 0; var26 < rc.field_e; var26++) {
-              var27 = re.field_n[var26];
+              var27 = GameMenuController.field_n[var26];
               var43 = var27;
               var43Lifetime1 = var27;
               var28 = var27.field_I;

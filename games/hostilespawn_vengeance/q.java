@@ -8,7 +8,7 @@ final class q {
     static RgbSprite field_c;
     static BufferedRandomAccessFile field_b;
     static String field_l;
-    static na field_j;
+    static WidgetTheme field_j;
     static MissionScript field_g;
     static String field_a;
     static int[][] field_e;

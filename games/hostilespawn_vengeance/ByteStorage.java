@@ -139,7 +139,7 @@ abstract class ByteStorage {
                               var12 != 30) {
                               switch (var12) {
                                 case 5:
-                                  ha.a(var2, param0 ^ -896, var8_ref_p, var3);
+                                  StatefulWidgetRenderer.drawFadingBeamEffect(var2, param0 ^ -896, var8_ref_p, var3);
                                   break regionExit1;
                                 case 7:
                                   if (var7 >= var15.length) {

@@ -356,7 +356,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
             } else {
               this.field_x = this.field_x + 10;
-              var3 = ha.field_y;
+              var3 = StatefulWidgetRenderer.field_y;
               if (CrossfadingMidiPcmStream.a((byte) -114)) {
                 this.field_x = this.field_x + 20;
                 var3 = ByteStorage.field_b;

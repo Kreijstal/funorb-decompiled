@@ -107,7 +107,7 @@ final class MedicalMissionScript extends MissionScript {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ha.field_t != 0 &&
+          if (StatefulWidgetRenderer.field_t != 0 &&
             param0.field_j.hasSameCoordinates(SocketArchiveNetworkClient.field_y[2], 108)) {
             return true;
           }
@@ -150,7 +150,7 @@ final class MedicalMissionScript extends MissionScript {
         if (param0) {
           IntrusiveNode var3 = (IntrusiveNode) null;
           MedicalMissionScript.a((IntrusiveNode) null, (IntrusiveNode) null, (byte) 16);
-          var2 = ha.field_t;
+          var2 = StatefulWidgetRenderer.field_t;
           if (var2 != 6) {
             if (var2 == 9) {
               return AwtRasterBuffer.field_a;
@@ -162,7 +162,7 @@ final class MedicalMissionScript extends MissionScript {
           }
           return vb.field_Fb;
         }
-        var2Lifetime1 = ha.field_t;
+        var2Lifetime1 = StatefulWidgetRenderer.field_t;
         if (var2Lifetime1 != 6) {
           if (var2Lifetime1 == 9) {
             return AwtRasterBuffer.field_a;
@@ -271,7 +271,7 @@ final class MedicalMissionScript extends MissionScript {
         if (param0 != -1) {
           return;
         }
-        if (0 == ha.field_t) {
+        if (0 == StatefulWidgetRenderer.field_t) {
           super.updateMission(param0 + 0);
           return;
         }

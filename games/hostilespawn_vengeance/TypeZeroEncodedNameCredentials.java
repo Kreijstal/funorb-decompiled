@@ -40,9 +40,9 @@ final class TypeZeroEncodedNameCredentials extends EncodedNameCredentials {
     final bl getCredentialKind(boolean param0) {
         if (param0) {
           this.getCredentialKind(false);
-          return re.field_i;
+          return GameMenuController.field_i;
         }
-        return re.field_i;
+        return GameMenuController.field_i;
     }
 
     public static void clearStaticReferences(int param0) {

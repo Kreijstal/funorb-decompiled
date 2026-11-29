@@ -314,7 +314,7 @@ class UiWidget extends IntrusiveNode {
         var6 = 55 % ((87 - param2) / 35);
         var5 = ii.c((byte) 72);
         if (var5 != null) {
-          GamePacketDiagnostics.field_e.a(qh.field_q, var5, l.field_d, 94);
+          GamePacketDiagnostics.field_e.drawTooltip(qh.field_q, var5, l.field_d, 94);
         }
     }
 

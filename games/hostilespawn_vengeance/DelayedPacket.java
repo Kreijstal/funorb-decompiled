@@ -317,7 +317,7 @@ final class DelayedPacket extends IntrusiveNode {
                         var23 = var22_ref_bd____[5].length;
                       }
                       if (param9.field_z >= var23) {
-                        if (3 == ha.field_t &&
+                        if (3 == StatefulWidgetRenderer.field_t &&
                           param9.field_i == 8 &&
                           0 == bm.field_c) {
                           CrossfadingMidiPcmStream.a(0, 1);

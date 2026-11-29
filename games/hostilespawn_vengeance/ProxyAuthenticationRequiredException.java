@@ -146,7 +146,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                     } else {
                       if (var21 != 192) {
                         for (var21 = 0; var21 < rc.field_e; var21++) {
-                          var25 = re.field_n[var21];
+                          var25 = GameMenuController.field_n[var21];
                           if ((0 == var25.field_i ||
                             var25.field_b &&
                             (var25.field_i != 27 ||
@@ -178,7 +178,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted0)) {
                   for (var21Lifetime4 = 0; var21Lifetime4 < rc.field_e; var21Lifetime4++) {
-                    var26 = re.field_n[var21Lifetime4];
+                    var26 = GameMenuController.field_n[var21Lifetime4];
                     if ((0 == var26.field_i ||
                       var26.field_b &&
                       (var26.field_i != 27 ||

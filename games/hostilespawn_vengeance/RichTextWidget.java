@@ -138,7 +138,7 @@ class RichTextWidget extends InteractiveWidget {
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
           var11 = (CharSequence) ((Object) param0);
-          var3_int = gm.a(var11, param2, (byte) 125);
+          var3_int = WidgetStyleLayer.countCharacterOccurrences(var11, param2, (byte) 125);
           var4 = new String[1 + var3_int];
           var5 = 0;
           var6 = 0;

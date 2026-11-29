@@ -1148,7 +1148,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V2_found_key", (byte) -122);
                 if (var2 != null) {
-                  re.field_B = PcmResampler.a(125, var2);
+                  GameMenuController.field_B = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V2_lift_fixed", (byte) -123);
                 if (null != var2) {
@@ -1400,7 +1400,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("desc_powerup_security_pass", (byte) -119);
                 if (null != var2) {
-                  ha.field_x = PcmResampler.a(127, var2);
+                  StatefulWidgetRenderer.field_x = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("poweruptitle", (byte) -119);
                 if (var2 != null) {
@@ -1444,7 +1444,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("usethemouseudunce", (byte) -119);
                 if (var2 != null) {
-                  re.field_I = PcmResampler.a(125, var2);
+                  GameMenuController.field_I = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("openpause", (byte) -124);
                 if (null != var2) {

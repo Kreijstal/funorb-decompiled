@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gm {
+final class WidgetStyleLayer {
     static int field_f;
     static IntrusiveDeque field_d;
     private boolean field_b;
@@ -16,7 +16,7 @@ final class gm {
     private int field_e;
     private int field_g;
 
-    final static void a(int param0, String param1, String[] param2, int param3) {
+    final static void showAccountCreationResult(int param0, String param1, String[] param2, int param3) {
         int var5 = 0;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_17_0 = null;
@@ -48,7 +48,7 @@ final class gm {
             return;
           }
           var6 = (String[]) null;
-          gm.a(58, (String) null, (String[]) null, -3);
+          WidgetStyleLayer.showAccountCreationResult(58, (String) null, (String[]) null, -3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -70,7 +70,7 @@ final class gm {
         }
     }
 
-    final static int a(CharSequence param0, char param1, byte param2) {
+    final static int countCharacterOccurrences(CharSequence param0, char param1, byte param2) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
@@ -88,7 +88,7 @@ final class gm {
           var4 = param0.length();
           if (param2 != 125) {
             var7 = (CharSequence) null;
-            gm.a((CharSequence) null, '7', (byte) 37);
+            WidgetStyleLayer.countCharacterOccurrences((CharSequence) null, '7', (byte) 37);
           }
           for (var5 = 0; var4 > var5; var5++) {
             if (param1 == param0.charAt(var5)) {
@@ -111,7 +111,7 @@ final class gm {
         }
     }
 
-    final void b(int param0) {
+    final void resetStyle(int param0) {
         this.field_g = 0;
         this.field_l = -1;
         this.field_c = null;
@@ -126,7 +126,7 @@ final class gm {
         this.field_h = 0;
     }
 
-    final gm a(boolean param0, RgbSprite[] param1) {
+    final WidgetStyleLayer setFrameSprites(boolean param0, RgbSprite[] param1) {
         RuntimeException var3 = null;
         CharSequence var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -136,7 +136,7 @@ final class gm {
         try {
           if (param0) {
             var4 = (CharSequence) null;
-            gm.a((CharSequence) null, 89, true);
+            WidgetStyleLayer.getDisplayNameValidationError((CharSequence) null, 89, true);
           }
           this.field_c = param1;
           return this;
@@ -154,15 +154,15 @@ final class gm {
         }
     }
 
-    final gm a(int param0, boolean param1) {
+    final WidgetStyleLayer setTextColor(int param0, boolean param1) {
         this.field_i = param0;
         if (!param1) {
-          return (gm) null;
+          return (WidgetStyleLayer) null;
         }
         return this;
     }
 
-    final void a(ha param0, int param1, int param2, UiWidget param3, int param4) {
+    final void drawLayer(StatefulWidgetRenderer param0, int param1, int param2, UiWidget param3, int param4) {
         BitmapFont stackIn_21_0 = null;
         String stackIn_21_1 = null;
         int stackIn_21_2 = 0;
@@ -260,7 +260,7 @@ final class gm {
         }
     }
 
-    final void a(UiWidget param0, gm param1, byte param2, ha param3, int param4, int param5) {
+    final void applyToLayer(UiWidget param0, WidgetStyleLayer param1, byte param2, StatefulWidgetRenderer param3, int param4, int param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -272,8 +272,8 @@ final class gm {
         RuntimeException var7 = null;
         try {
           if (this.field_b) {
-            param1.a(param3, 126, param5, param0, param4);
-            param1.b(125);
+            param1.drawLayer(param3, 126, param5, param0, param4);
+            param1.resetStyle(125);
           }
           if (-2147483648 != this.field_e) {
             param1.field_e = this.field_e;
@@ -327,7 +327,7 @@ final class gm {
         }
     }
 
-    final void a(gm param0, byte param1) {
+    final void copyTo(WidgetStyleLayer param0, byte param1) {
         try {
           param0.field_g = this.field_g;
           param0.field_b = this.field_b;
@@ -345,7 +345,7 @@ final class gm {
         }
     }
 
-    final gm a(int param0, int param1) {
+    final WidgetStyleLayer setTextShadowColor(int param0, int param1) {
         if (param0 != -2147483648) {
           field_f = -11;
           this.field_l = param1;
@@ -355,7 +355,7 @@ final class gm {
         return this;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_j = null;
         field_d = null;
         field_k = null;
@@ -363,10 +363,10 @@ final class gm {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        gm.a((CharSequence) null, 54, false);
+        WidgetStyleLayer.getDisplayNameValidationError((CharSequence) null, 54, false);
     }
 
-    final static String a(CharSequence param0, int param1, boolean param2) {
+    final static String getDisplayNameValidationError(CharSequence param0, int param1, boolean param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -386,7 +386,7 @@ final class gm {
           }
           var4 = 0;
           if (param1 >= -115) {
-            gm.a(-73);
+            WidgetStyleLayer.clearStaticReferences(-73);
           }
           while (true) {
             if (param0.length() <= var4) {
@@ -414,35 +414,35 @@ final class gm {
         }
     }
 
-    final gm a(byte param0, int param1) {
+    final WidgetStyleLayer setVerticalOffset(byte param0, int param1) {
         this.field_g = param1;
         if (param0 < 23) {
-          this.a((byte) 13, false);
+          this.setDrawUnderlyingLayer((byte) 13, false);
           return this;
         }
         return this;
     }
 
-    final gm b(int param0, int param1) {
+    final WidgetStyleLayer setHorizontalOffset(int param0, int param1) {
         this.field_h = param0;
         if (param1 != 16802) {
-          this.a(107, -107);
+          this.setTextShadowColor(107, -107);
           return this;
         }
         return this;
     }
 
-    final gm a(byte param0, boolean param1) {
+    final WidgetStyleLayer setDrawUnderlyingLayer(byte param0, boolean param1) {
         this.field_b = param1 ? true : false;
         if (param0 <= -26) {
           return this;
         }
         CharSequence var4 = (CharSequence) null;
-        gm.a((CharSequence) null, '\'', (byte) -41);
+        WidgetStyleLayer.countCharacterOccurrences((CharSequence) null, '\'', (byte) -41);
         return this;
     }
 
-    gm() {
+    WidgetStyleLayer() {
         this.field_b = false;
         this.field_i = -2;
         this.field_c = null;

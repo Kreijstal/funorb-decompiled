@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class le extends cf {
+class MenuWidget extends cf {
     private boolean field_C;
     String field_fb;
     int field_W;
@@ -65,12 +65,12 @@ class le extends cf {
     private boolean field_lb;
     int field_tb;
 
-    final void a(int param0, boolean param1) {
+    final void drawRootWidget(int param0, boolean param1) {
         int var3 = 44 / ((29 - param0) / 41);
-        this.a(false, 0, param1, (byte) 82, true, SoftwareRasterizer.field_e, false, 0, false, false, SoftwareRasterizer.field_k);
+        this.drawWidgetTree(false, 0, param1, (byte) 82, true, SoftwareRasterizer.field_e, false, 0, false, false, SoftwareRasterizer.field_k);
     }
 
-    final static void c(byte param0) {
+    final static void closeGameConnection(byte param0) {
         if (null != UiWidget.field_t) {
           UiWidget.field_t.close(-98);
           UiWidget.field_t = null;
@@ -80,7 +80,7 @@ class le extends cf {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void setBoundsImmediately(int param0, int param1, int param2, int param3, int param4) {
         this.field_X = 0;
         this.field_z = 0;
         int var6 = -67 / ((50 - param3) / 45);
@@ -92,7 +92,7 @@ class le extends cf {
         this.field_sb = param2;
     }
 
-    private final void a(int param0, int param1, int param2, boolean param3, byte param4, int param5) {
+    private final void updateWidgetTree(int param0, int param1, int param2, boolean param3, byte param4, int param5) {
         boolean stackIn_36_1 = false;
         boolean stackIn_41_1 = false;
         int var7;
@@ -101,9 +101,9 @@ class le extends cf {
         int var10;
         int var11;
         int var12;
-        le var13;
+        MenuWidget var13;
         int var14;
-        le var15;
+        MenuWidget var15;
         int var7Lifetime1;
         int var7Lifetime2;
         int var7Lifetime3;
@@ -130,8 +130,8 @@ class le extends cf {
         this.field_qb = this.field_qb + var7Lifetime2;
         this.field_X = this.field_X - var7Lifetime2;
         if (param4 != 48) {
-          var15 = (le) null;
-          this.a((le) null, 87);
+          var15 = (MenuWidget) null;
+          this.inheritDefinedStyleProperties((MenuWidget) null, 87);
         }
         if (this.field_N > 0) {
           var7Lifetime3 = -(-this.field_N >> 2);
@@ -175,10 +175,10 @@ class le extends cf {
         stackIn_41_1 = (this.field_Eb) && (EditableTextField.field_L == this.field_W) && (param3);
         this.field_S = stackIn_41_1;
         if (this.field_I != null) {
-          var13 = (le) (this.field_I.beginBackward((byte) 117));
+          var13 = (MenuWidget) (this.field_I.beginBackward((byte) 117));
           while (var13 != null) {
-            var13.a(this.field_K, this.field_sb, this.field_mb, param3, (byte) 48, this.field_qb);
-            var13 = (le) (this.field_I.nextBackward((byte) 110));
+            var13.updateWidgetTree(this.field_K, this.field_sb, this.field_mb, param3, (byte) 48, this.field_qb);
+            var13 = (MenuWidget) (this.field_I.nextBackward((byte) 110));
           }
         }
         if (this.field_Eb) {
@@ -211,7 +211,7 @@ class le extends cf {
         }
     }
 
-    private final void a(boolean param0, int param1, boolean param2, byte param3, boolean param4, int param5, boolean param6, int param7, boolean param8, boolean param9, int param10) {
+    private final void drawWidgetTree(boolean param0, int param1, boolean param2, byte param3, boolean param4, int param5, boolean param6, int param7, boolean param8, boolean param9, int param10) {
         boolean stackIn_4_0 = false;
         int var12;
         int var13;
@@ -227,7 +227,7 @@ class le extends cf {
         int var23;
         int var24_int;
         String var24;
-        le var24_ref;
+        MenuWidget var24_ref;
         int var25;
         int var26;
         String var27;
@@ -384,10 +384,10 @@ class le extends cf {
           }
         }
         if (this.field_I != null) {
-          var24_ref = (le) (this.field_I.beginForward(-24));
+          var24_ref = (MenuWidget) (this.field_I.beginForward(-24));
           while (var24_ref != null) {
-            var24_ref.a(param0, var21 + this.field_mb, param2, (byte) -88, param4, this.field_qb, this.field_lb, this.field_K + var20, param8, param9, this.field_sb);
-            var24_ref = (le) (this.field_I.nextForward(12684));
+            var24_ref.drawWidgetTree(param0, var21 + this.field_mb, param2, (byte) -88, param4, this.field_qb, this.field_lb, this.field_K + var20, param8, param9, this.field_sb);
+            var24_ref = (MenuWidget) (this.field_I.nextForward(12684));
           }
         }
         SoftwareRasterizer.setClip(var12, var13, var15, var16);
@@ -401,13 +401,13 @@ class le extends cf {
         }
     }
 
-    final void a(boolean param0, le param1) {
+    final void addChild(boolean param0, MenuWidget param1) {
         try {
           if (this.field_I == null) {
             this.field_I = new IntrusiveDeque();
           }
           if (param0) {
-            this.a(true, false);
+            this.updateRootWidget(true, false);
           }
           this.field_I.addLast(param1, 92);
         } catch (RuntimeException runtimeException) {
@@ -415,14 +415,14 @@ class le extends cf {
         }
     }
 
-    private final void a(le param0, int param1) {
+    private final void inheritDefinedStyleProperties(MenuWidget param0, int param1) {
         boolean stackIn_68_1 = false;
         RuntimeException stackIn_100_0 = null;
         StringBuilder stackIn_100_1 = null;
         String stackIn_101_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
-        le var4 = null;
+        MenuWidget var4 = null;
         try {
           if (param0 != null) {
             if (null != param0.field_fb) {
@@ -540,8 +540,8 @@ class le extends cf {
             }
           }
           if (param1 != 7957) {
-            var4 = (le) null;
-            this.a(false, (le) null);
+            var4 = (MenuWidget) null;
+            this.addChild(false, (MenuWidget) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -558,17 +558,17 @@ class le extends cf {
         }
     }
 
-    le(long param0, le param1) {
+    MenuWidget(long param0, MenuWidget param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void updateRootWidget(boolean param0, boolean param1) {
         ArchiveIndex.field_u = !param0 ? true : false;
         NightmareMissionScript.field_n = !param0 ? true : false;
-        this.a(0, SoftwareRasterizer.field_k, 0, param1, (byte) 48, SoftwareRasterizer.field_e);
+        this.updateWidgetTree(0, SoftwareRasterizer.field_k, 0, param1, (byte) 48, SoftwareRasterizer.field_e);
     }
 
-    private le(long param0, le param1, int param2, int param3, int param4, int param5, String param6) {
+    private MenuWidget(long param0, MenuWidget param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_M = -2147483648;
         this.field_hb = -2147483648;
         this.field_x = -2147483648;
@@ -590,7 +590,7 @@ class le extends cf {
           this.field_zb = param3;
           this.field_qb = param4;
           this.field_c = param0;
-          this.a(param1, 7957);
+          this.inheritDefinedStyleProperties(param1, 7957);
           if (param6 != null) {
             this.field_fb = param6;
           }

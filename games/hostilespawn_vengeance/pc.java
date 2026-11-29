@@ -166,7 +166,7 @@ final class pc {
                         } else {
                             /* Inlined CFG state: 12. */
                             {
-                                var9_ref_oj = re.field_n[var8_int];
+                                var9_ref_oj = GameMenuController.field_n[var8_int];
                                 stackIn_24_0 = var9_ref_oj.field_j;
                                 stackIn_13_0 = stackIn_24_0;
                                 if (var26 != 0) {
@@ -912,7 +912,7 @@ final class pc {
                         } else {
                             /* Inlined CFG state: 86. */
                             {
-                                var22_ref_oj = re.field_n[var21];
+                                var22_ref_oj = GameMenuController.field_n[var21];
                                 var23 = var22_ref_oj.field_j.getClampedTileIndex(param0 ^ -2);
                                 if (var26 != 0) {
                                     statePc = 158;
@@ -1857,7 +1857,7 @@ final class pc {
                         } else {
                             /* Inlined CFG state: 225. */
                             {
-                                var22_ref_oj = re.field_n[var21];
+                                var22_ref_oj = GameMenuController.field_n[var21];
                                 stackOut_225_0 = DropTargetWidgetContainer.a(var22_ref_oj.field_i, 1);
                                 stackIn_241_0 = stackOut_225_0 ? 1 : 0;
                                 stackIn_226_0 = stackOut_225_0;

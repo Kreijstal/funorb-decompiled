@@ -2086,7 +2086,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("sound_colon", 24);
                 if (null != var2) {
-                  na.field_q = PcmResampler.a(123, var2);
+                  WidgetTheme.field_q = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.a("music_colon", 24);
                 if (var2 != null) {
@@ -2888,7 +2888,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("fs_focus", 24);
                 if (var2 != null) {
-                  ha.field_y = PcmResampler.a(124, var2);
+                  StatefulWidgetRenderer.field_y = PcmResampler.a(124, var2);
                 }
                 var2 = InvasionMissionScript.a("fs_focus_or_resolution", 24);
                 if (var2 != null) {

@@ -22,7 +22,7 @@ final class BreachMissionScript extends MissionScript {
         int var2;
         boolean stackIn_7_0 = false;
         var2 = -81 / ((38 - param0) / 53);
-        if (9 == ha.field_t) {
+        if (9 == StatefulWidgetRenderer.field_t) {
           this.field_k[0].a((byte) -46);
           this.field_k[1].a((byte) -46);
           return false;
@@ -98,7 +98,7 @@ final class BreachMissionScript extends MissionScript {
           }
           break;
         }
-        if (9 == ha.field_t) {
+        if (9 == StatefulWidgetRenderer.field_t) {
           for (var3Lifetime1 = 0; 2 > var3Lifetime1; var3Lifetime1++) {
             stackIn_19_0 = this.field_e[var3Lifetime1].field_e;
             if (stackIn_19_0 >= 0) {
@@ -167,7 +167,7 @@ final class BreachMissionScript extends MissionScript {
           this.field_o = false;
           tb.field_N = 150;
         }
-        if (0 == ha.field_t) {
+        if (0 == StatefulWidgetRenderer.field_t) {
           super.updateMission(-1);
         }
         return;
@@ -240,7 +240,7 @@ final class BreachMissionScript extends MissionScript {
         if (param0) {
           return (String) null;
         }
-        var2 = ha.field_t;
+        var2 = StatefulWidgetRenderer.field_t;
         if (var2 == 9) {
           return SocketArchiveNetworkClient.field_u;
         }

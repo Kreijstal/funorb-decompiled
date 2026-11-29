@@ -453,7 +453,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             var7 = null;
             try {
-              var10 = DropTargetWidgetContainer.field_F.newInstance(new Object[]{new Integer(var5.field_z), new Integer(var5.field_A), new Integer(le.field_eb)});
+              var10 = DropTargetWidgetContainer.field_F.newInstance(new Object[]{new Integer(var5.field_z), new Integer(var5.field_A), new Integer(MenuWidget.field_eb)});
               var8 = var10;
               aa.field_e.invoke(var8, new Object[]{new Integer(0), new Integer(0), new Integer(var5.field_z), new Integer(var5.field_A), var6, new Integer(0), new Integer(var5.field_z)});
               var7_ref = (java.awt.Cursor) (VolumeRampingMidiPcmStream.field_eb.invoke((Object) (((java.awt.Canvas) (var4)).getToolkit()), new Object[]{var10, new java.awt.Point(var2_int, var3), "FunOrb Custom Cursor"}));

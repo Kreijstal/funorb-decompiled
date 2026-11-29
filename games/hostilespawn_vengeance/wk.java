@@ -65,7 +65,7 @@ final class wk {
         }
         var5 = var8.readUnsignedShort(8);
         try {
-          var9 = le.field_ub.a(var5, 1);
+          var9 = MenuWidget.field_ub.a(var5, 1);
           DirectByteStorage.field_f = var9.d((byte) -53);
           if (!PositionalAmbientSoundLoop.field_o.equals(PositionalAmbientSoundLoop.field_r)) {
             stackIn_24_0 = var9.field_w;

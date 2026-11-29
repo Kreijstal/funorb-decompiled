@@ -147,7 +147,7 @@ final class cg {
               if (uj.field_l == 1) {
                 eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
               }
-              ClientLookupTables.field_h.f((byte) 90);
+              ClientLookupTables.field_h.activateMenuSelection((byte) 90);
             }
           }
           if (ClientLookupTables.field_h != null) {

@@ -68,7 +68,7 @@ class WorldEntity extends WorldObject {
           return ia.field_l[10];
         }
         if (var2 == 8) {
-          return re.field_D[this.field_w][this.field_z % re.field_D[this.field_w].length];
+          return GameMenuController.field_D[this.field_w][this.field_z % GameMenuController.field_D[this.field_w].length];
         }
         if (26 == var2) {
           return FullscreenStatusDialog.field_eb[this.field_w][this.field_z % FullscreenStatusDialog.field_eb[this.field_w].length];
@@ -1338,7 +1338,7 @@ class WorldEntity extends WorldObject {
           return WhirlpoolHasher.field_f;
         }
         if (var2 == 8) {
-          return re.field_D;
+          return GameMenuController.field_D;
         }
         if (var2 == 26) {
           return FullscreenStatusDialog.field_eb;
@@ -1408,10 +1408,10 @@ class WorldEntity extends WorldObject {
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             FullscreenFocusCanvas.a(25, false);
-            if (ha.field_t != 2) {
+            if (StatefulWidgetRenderer.field_t != 2) {
               return;
             }
-            ha.field_t = -1;
+            StatefulWidgetRenderer.field_t = -1;
             CrossfadingMidiPcmStream.a(2, 1);
           }
           return;

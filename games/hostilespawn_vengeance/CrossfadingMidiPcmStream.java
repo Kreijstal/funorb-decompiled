@@ -95,7 +95,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         int var6Lifetime1;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (ha.field_t == param0) {
+          if (StatefulWidgetRenderer.field_t == param0) {
             return;
           }
           var2_int = AccountSessionSnapshot.field_a.field_d;
@@ -104,9 +104,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             field_v = (ReverbPcmStream) null;
           }
           LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
-          ha.field_t = param0;
+          StatefulWidgetRenderer.field_t = param0;
           var5 = new GridPoint();
-          var6 = ha.field_t;
+          var6 = StatefulWidgetRenderer.field_t;
           if (0 != var6 &&
             var6 != 6) {
             if (var6 == 1) {

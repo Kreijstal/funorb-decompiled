@@ -274,10 +274,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           return;
         }
         eh.field_g = eh.field_g - param0;
-        if (!(le.field_gb > 0)) {
+        if (!(MenuWidget.field_gb > 0)) {
           var2 = (int)(15.0 * Math.random());
           eh.field_c.playSample(fg.field_b[1 + var2], (int)(30.0 * Math.random()) + 85, 2 * EncodedNameCredentials.field_i);
-          le.field_gb = 50 + (int)(50.0 * Math.random());
+          MenuWidget.field_gb = 50 + (int)(50.0 * Math.random());
         }
         if (NanoFrameTimer.field_f < 25) {
           NanoFrameTimer.field_f = 25;

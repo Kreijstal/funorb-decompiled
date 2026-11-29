@@ -257,18 +257,18 @@ final class rc {
                 break;
               }
               if (var4 == null) {
-                le.c((byte) 60);
+                MenuWidget.closeGameConnection((byte) 60);
                 return;
               }
               var4.unlink(-80);
             } else {
               PendingHighscoreLookup.a((byte) -119, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -122), (Throwable) null);
-              le.c((byte) 117);
+              MenuWidget.closeGameConnection((byte) 117);
             }
           } else {
             var3_ref_uj = (uj) (ve.field_b.beginForward(param0 ^ -65));
             if (var3_ref_uj == null) {
-              le.c((byte) 51);
+              MenuWidget.closeGameConnection((byte) 51);
               return;
             }
             var4_int = var9.readUnsignedByte(32270);
@@ -280,7 +280,7 @@ final class rc {
             }
             var9.field_i = var9.field_i + 4;
             if (!var9.verifyTrailingCrc32((byte) -4)) {
-              le.c((byte) 119);
+              MenuWidget.closeGameConnection((byte) 119);
               return;
             }
             var3_ref_uj.field_j = true;

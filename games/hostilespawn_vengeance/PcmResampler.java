@@ -147,7 +147,7 @@ final class PcmResampler {
             return;
           }
           for (var2_int = 0; rc.field_e > var2_int; var2_int++) {
-            var8 = re.field_n[var2_int];
+            var8 = GameMenuController.field_n[var2_int];
             var9 = var8.field_j.getClampedTileIndex(-4);
             var3 = -var5 + (int)((var8.field_l.field_f + (double)var8.field_j.field_e) * 24.0);
             var4 = -var6 + (int)(24.0 * ((double)var8.field_j.field_g + var8.field_l.field_a));
@@ -240,7 +240,7 @@ final class PcmResampler {
                         } else {
                           if (var11Lifetime1 != 4) {
                             if (var11Lifetime1 == 8) {
-                              var23 = re.field_D[var8.field_w][var8.field_z % re.field_D[var8.field_w].length];
+                              var23 = GameMenuController.field_D[var8.field_w][var8.field_z % GameMenuController.field_D[var8.field_w].length];
                               var23.a(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
                             } else {
                               if (var11Lifetime1 != 12 &&
@@ -377,7 +377,7 @@ final class PcmResampler {
           StartupAudioAndSamplePlayback.preloadStartupLogoAudio(true, param1);
           ConfirmedEmailAvailabilityValidator.a(param1, false);
           ResourceArchive.loadFinalFrameSprites(param1, -11310);
-          ha.b(255);
+          StatefulWidgetRenderer.initializeLogoGammaTable(255);
           MusicPatchEnvelope.a(-16183);
           StartupAudioAndSamplePlayback.field_e = -StartupAudioAndSamplePlayback.field_d + 0;
         } catch (RuntimeException runtimeException) {

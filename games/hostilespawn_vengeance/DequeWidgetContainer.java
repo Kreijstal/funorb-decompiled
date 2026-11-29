@@ -239,7 +239,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             while (!(rc.field_e <= var2_int)) {
               var3 = 0;
               var4 = 0;
-              var5 = re.field_n[var2_int];
+              var5 = GameMenuController.field_n[var2_int];
               var3Lifetime1 = (int)((-param0.field_l.field_f + ((double)(-param0.field_j.field_e) + ((double)var5.field_j.field_e + var5.field_l.field_f))) * 24.0);
               var4Lifetime1 = (int)((-param0.field_l.field_a + ((double)(-param0.field_j.field_g) + (var5.field_l.field_a + (double)var5.field_j.field_g))) * 24.0);
               stackIn_54_0 = -48;

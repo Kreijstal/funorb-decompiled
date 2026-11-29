@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb extends le {
+final class vb extends MenuWidget {
     String field_Mb;
     static String field_Fb;
     String field_Ib;
@@ -22,7 +22,7 @@ final class vb extends le {
     }
 
     vb() {
-        super(0L, (le) null);
+        super(0L, (MenuWidget) null);
     }
 
     final static int a(int param0, int param1, int param2, boolean param3) {

@@ -18,7 +18,7 @@ final class LockdownMissionScript extends MissionScript {
           WorldEntity var3 = (WorldEntity) null;
           this.isDoorLocked((WorldEntity) null, (byte) 32);
         }
-        if (ha.field_t == 10) {
+        if (StatefulWidgetRenderer.field_t == 10) {
           return ac.field_f;
         }
         return aa.field_c;
@@ -135,7 +135,7 @@ final class LockdownMissionScript extends MissionScript {
               var21 = (-var18 + var11) * (-var18 + var11) + (var9 - var16) * (-var16 + var9);
               for (var35 = 1; var35 < rc.field_e; var35++) {
                 boolean decompiledFrameRemainder1 = true;
-                var56 = re.field_n[var35];
+                var56 = GameMenuController.field_n[var35];
                 var20 = var56;
                 var20 = var56;
                 var37 = var56.field_i;
@@ -460,7 +460,7 @@ final class LockdownMissionScript extends MissionScript {
         }
         CrossfadingMidiPcmStream.a(10, param0 ^ 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
-        this.field_j = new MissionTextPrompt(re.field_B, 0, 0, 200, false);
+        this.field_j = new MissionTextPrompt(GameMenuController.field_B, 0, 0, 200, false);
         this.field_j.field_l = 0;
         this.field_k = new MissionTextPrompt(AccountServiceResult.field_h, 0, 0, 200, false);
         this.field_k.field_l = 0;
@@ -480,7 +480,7 @@ final class LockdownMissionScript extends MissionScript {
         boolean stackIn_14_0 = false;
         var6 = HostileSpawn.field_I ? 1 : 0;
         var2 = -86 / ((param0 - 38) / 53);
-        if (10 != ha.field_t) {
+        if (10 != StatefulWidgetRenderer.field_t) {
           stackIn_14_0 = (ClientLookupTables.field_d != WeightedObjectCache.field_i);
           return stackIn_14_0;
         }
@@ -522,7 +522,7 @@ final class LockdownMissionScript extends MissionScript {
         regionExit1: {
           var13 = TextHotspotBounds.field_m[0];
           var3 = var13.field_j;
-          if (ha.field_t == 10) {
+          if (StatefulWidgetRenderer.field_t == 10) {
             LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
             var5 = 0;
             var6 = -1;
@@ -619,7 +619,7 @@ final class LockdownMissionScript extends MissionScript {
           this.field_e.field_d = -180 + var3.field_g * 24;
           this.field_e.field_l = -60 + var3.field_e * 24;
         }
-        if (ha.field_t == 0) {
+        if (StatefulWidgetRenderer.field_t == 0) {
           super.updateMission(-1);
         }
     }

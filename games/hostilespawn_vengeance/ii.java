@@ -106,7 +106,7 @@ final class ii {
         int var1 = 0;
         int var1Lifetime1;
         int var1Lifetime2;
-        if (re.field_k) {
+        if (GameMenuController.field_k) {
           var1 = -97 / ((param0 - 1) / 40);
           return null;
         }

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th extends le {
-    le field_Ib;
+final class th extends MenuWidget {
+    MenuWidget field_Ib;
     static int[] field_Fb;
     static int[] field_Jb;
     static int field_Lb;
     static RgbSprite[] field_Hb;
-    le field_Kb;
+    MenuWidget field_Kb;
     private pb field_Gb;
     private pb field_Mb;
 
@@ -122,42 +122,42 @@ final class th extends le {
         var6 = stackIn_6_0;
         if (var4 != 0 &&
           var6 != 0) {
-          this.a(false, this.field_Mb);
-          this.a(false, this.field_Gb);
+          this.addChild(false, this.field_Mb);
+          this.addChild(false, this.field_Gb);
           this.field_Kb.field_qb = this.field_Kb.field_qb - (param1 + param0);
           this.field_Kb.field_sb = this.field_Kb.field_sb - (param1 + param0);
-          this.field_Mb.a(this.field_sb - param0, this.field_qb - param0, param0, 99, 0);
+          this.field_Mb.setBoundsImmediately(this.field_sb - param0, this.field_qb - param0, param0, 99, 0);
           this.field_Mb.b(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
-          this.field_Gb.a(0, param0, -param0 + this.field_sb, -13, this.field_qb - param0);
+          this.field_Gb.setBoundsImmediately(0, param0, -param0 + this.field_sb, -13, this.field_qb - param0);
           this.field_Gb.b(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
         } else {
           if (var4 != 0) {
-            this.a(false, this.field_Mb);
+            this.addChild(false, this.field_Mb);
             this.field_Kb.field_sb = this.field_Kb.field_sb - (param0 + param1);
-            this.field_Mb.a(-param0 + this.field_sb, this.field_qb, param0, 104, 0);
+            this.field_Mb.setBoundsImmediately(-param0 + this.field_sb, this.field_qb, param0, 104, 0);
             this.field_Mb.b(this.field_Kb.field_qb, this.field_Ib.field_qb, -this.field_Ib.field_tb, false);
           } else {
             if (var6 != 0) {
-              this.a(false, this.field_Gb);
+              this.addChild(false, this.field_Gb);
               this.field_Kb.field_qb = this.field_Kb.field_qb - (param0 + param1);
-              this.field_Gb.a(0, param0, this.field_sb, 127, -param0 + this.field_qb);
+              this.field_Gb.setBoundsImmediately(0, param0, this.field_sb, 127, -param0 + this.field_qb);
               this.field_Gb.b(this.field_Kb.field_sb, this.field_Ib.field_sb, -this.field_Ib.field_zb, false);
             }
           }
         }
     }
 
-    th(long param0, le param1, le param2, pb param3) {
-        super(param0, (le) null);
+    th(long param0, MenuWidget param1, MenuWidget param2, pb param3) {
+        super(param0, (MenuWidget) null);
         try {
-          this.field_Kb = new le(0L, param2);
+          this.field_Kb = new MenuWidget(0L, param2);
           this.field_Gb = new pb(0L, param3, true);
           this.field_Mb = new pb(0L, param3, false);
-          this.a(false, this.field_Kb);
-          this.a(false, this.field_Gb);
-          this.a(false, this.field_Mb);
+          this.addChild(false, this.field_Kb);
+          this.addChild(false, this.field_Gb);
+          this.addChild(false, this.field_Mb);
           this.field_Ib = param1;
-          this.field_Kb.a(false, param1);
+          this.field_Kb.addChild(false, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "th.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

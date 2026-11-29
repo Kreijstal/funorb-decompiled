@@ -157,14 +157,14 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           EncodedNameCredentials.field_l.setMasterVolume((byte) -93, param0);
         }
         if (param1 < -80) {
-          if (null != ha.field_w) {
-            ha.field_w.setVolume(param0, true);
+          if (null != StatefulWidgetRenderer.field_w) {
+            StatefulWidgetRenderer.field_w.setVolume(param0, true);
           }
           return;
         }
         field_J = -51;
-        if (null != ha.field_w) {
-          ha.field_w.setVolume(param0, true);
+        if (null != StatefulWidgetRenderer.field_w) {
+          StatefulWidgetRenderer.field_w.setVolume(param0, true);
         }
     }
 

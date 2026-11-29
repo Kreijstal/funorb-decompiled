@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb extends le {
-    private le field_Pb;
-    private le field_Mb;
+final class pb extends MenuWidget {
+    private MenuWidget field_Pb;
+    private MenuWidget field_Mb;
     private boolean field_Gb;
     private int field_Ib;
-    private le field_Lb;
+    private MenuWidget field_Lb;
     static int field_Kb;
-    private le field_Fb;
+    private MenuWidget field_Fb;
     static int[] field_Ob;
-    private le field_Nb;
-    private le field_Jb;
+    private MenuWidget field_Nb;
+    private MenuWidget field_Jb;
     static int field_Hb;
 
     final boolean h(int param0) {
@@ -119,14 +119,14 @@ final class pb extends le {
         if (!this.field_Gb) {
           this.a(param2, param0, param1, true);
           if (param3) {
-            this.field_Nb = (le) null;
+            this.field_Nb = (MenuWidget) null;
             return;
           }
           return;
         }
         this.a(param2, param1, (byte) -87, param0);
         if (param3) {
-          this.field_Nb = (le) null;
+          this.field_Nb = (MenuWidget) null;
           return;
         }
     }
@@ -276,25 +276,25 @@ final class pb extends le {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
-        le var15 = null;
-        le var16 = null;
-        le var17 = null;
-        le var18 = null;
-        le var19 = null;
-        le var20 = null;
+        MenuWidget var15 = null;
+        MenuWidget var16 = null;
+        MenuWidget var17 = null;
+        MenuWidget var18 = null;
+        MenuWidget var19 = null;
+        MenuWidget var20 = null;
         int var14 = HostileSpawn.field_I ? 1 : 0;
-        le var15Lifetime1;
-        le var15Lifetime2;
-        le var16Lifetime1;
-        le var16Lifetime2;
-        le var17Lifetime1;
-        le var17Lifetime2;
-        le var18Lifetime1;
-        le var18Lifetime2;
-        le var19Lifetime1;
-        le var19Lifetime2;
-        le var20Lifetime1;
-        le var20Lifetime2;
+        MenuWidget var15Lifetime1;
+        MenuWidget var15Lifetime2;
+        MenuWidget var16Lifetime1;
+        MenuWidget var16Lifetime2;
+        MenuWidget var17Lifetime1;
+        MenuWidget var17Lifetime2;
+        MenuWidget var18Lifetime1;
+        MenuWidget var18Lifetime2;
+        MenuWidget var19Lifetime1;
+        MenuWidget var19Lifetime2;
+        MenuWidget var20Lifetime1;
+        MenuWidget var20Lifetime2;
         int var9Lifetime1;
         int var9Lifetime2;
         int var10Lifetime1;
@@ -489,8 +489,8 @@ final class pb extends le {
         return var5;
     }
 
-    pb(long param0, le param1, le param2, le param3, le param4, boolean param5) {
-        super(param0, (le) null);
+    pb(long param0, MenuWidget param1, MenuWidget param2, MenuWidget param3, MenuWidget param4, boolean param5) {
+        super(param0, (MenuWidget) null);
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -503,28 +503,28 @@ final class pb extends le {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var8 = null;
-        le var10 = null;
-        le var11 = null;
+        MenuWidget var10 = null;
+        MenuWidget var11 = null;
         try {
           stackIn_4_1 = (param5);
           this.field_Gb = stackIn_4_1;
-          this.field_Jb = new le(0L, param1);
-          this.field_Fb = new le(0L, param2);
-          this.a(false, this.field_Jb);
-          this.a(false, this.field_Fb);
-          this.field_Lb = new le(0L, (le) null);
-          this.a(false, this.field_Lb);
-          this.field_Pb = new le(0L, param3);
-          this.field_Nb = new le(0L, param3);
+          this.field_Jb = new MenuWidget(0L, param1);
+          this.field_Fb = new MenuWidget(0L, param2);
+          this.addChild(false, this.field_Jb);
+          this.addChild(false, this.field_Fb);
+          this.field_Lb = new MenuWidget(0L, (MenuWidget) null);
+          this.addChild(false, this.field_Lb);
+          this.field_Pb = new MenuWidget(0L, param3);
+          this.field_Nb = new MenuWidget(0L, param3);
           this.field_Nb.field_B = true;
           var10 = this.field_Pb;
           var11 = var10;
           var11.field_B = true;
-          this.field_Lb.a(false, this.field_Pb);
-          this.field_Lb.a(false, this.field_Nb);
-          this.field_Mb = new le(0L, param4);
+          this.field_Lb.addChild(false, this.field_Pb);
+          this.field_Lb.addChild(false, this.field_Nb);
+          this.field_Mb = new MenuWidget(0L, param4);
           this.field_Mb.field_Db = true;
-          this.field_Lb.a(false, this.field_Mb);
+          this.field_Lb.addChild(false, this.field_Mb);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -600,31 +600,31 @@ final class pb extends le {
         int var12;
         int var14;
         int var15;
-        le var16;
-        le var17;
-        le var18;
-        le var19;
-        le var20;
-        le var21;
-        le stackIn_13_0 = null;
-        le stackIn_13_1 = null;
-        le stackIn_13_2 = null;
+        MenuWidget var16;
+        MenuWidget var17;
+        MenuWidget var18;
+        MenuWidget var19;
+        MenuWidget var20;
+        MenuWidget var21;
+        MenuWidget stackIn_13_0 = null;
+        MenuWidget stackIn_13_1 = null;
+        MenuWidget stackIn_13_2 = null;
         boolean stackIn_14_3 = false;
-        le stackIn_21_0 = null;
-        le stackIn_21_1 = null;
-        le stackIn_21_2 = null;
+        MenuWidget stackIn_21_0 = null;
+        MenuWidget stackIn_21_1 = null;
+        MenuWidget stackIn_21_2 = null;
         boolean stackIn_22_3 = false;
         int var9Lifetime1;
         int var10Lifetime1;
         int var11Lifetime1;
         int var12Lifetime1;
         int var14Lifetime1;
-        le var16Lifetime1;
-        le var17Lifetime1;
-        le var18Lifetime1;
-        le var19Lifetime1;
-        le var20Lifetime1;
-        le var21Lifetime1;
+        MenuWidget var16Lifetime1;
+        MenuWidget var17Lifetime1;
+        MenuWidget var18Lifetime1;
+        MenuWidget var19Lifetime1;
+        MenuWidget var20Lifetime1;
+        MenuWidget var21Lifetime1;
         var15 = HostileSpawn.field_I ? 1 : 0;
         if (this.field_qb * 2 > this.field_sb) {
           var6 = this.field_sb / 2;

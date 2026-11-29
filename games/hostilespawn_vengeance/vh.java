@@ -103,7 +103,7 @@ final class vh {
               wh.a(true, var12 + var10Lifetime1);
               wh.a(true, var12 + (var10Lifetime1 + var11));
             }
-            if (re.field_D[4].length <= param2.field_z) {
+            if (GameMenuController.field_D[4].length <= param2.field_z) {
               param2.field_z = 0;
               param2.field_w = 1;
             }
@@ -135,7 +135,7 @@ final class vh {
             param2.field_z = 0;
           }
           if (param1 == param2.field_w) {
-            if (param2.field_z != re.field_D[5].length) {
+            if (param2.field_z != GameMenuController.field_D[5].length) {
               return;
             }
             param2.switchToDeathSprite((byte) -86);

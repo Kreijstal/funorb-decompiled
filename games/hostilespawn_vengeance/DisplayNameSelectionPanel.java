@@ -342,7 +342,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (param0 != 496) {
           return;
         }
-        ha.a((byte) 126, this.field_G.field_n);
+        StatefulWidgetRenderer.setAccountIdentifierAndOpenLogin((byte) 126, this.field_G.field_n);
     }
 
     public final void onNameSuggestionsRefreshRequested(boolean param0) {

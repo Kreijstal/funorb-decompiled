@@ -6,7 +6,7 @@ final class GamePacketDiagnostics {
     static AccountValidationError field_f;
     static int field_j;
     static String[] field_c;
-    static na field_e;
+    static WidgetTheme field_e;
     static RgbSprite field_g;
     static PlatformTaskDispatcher field_b;
     static int field_i;

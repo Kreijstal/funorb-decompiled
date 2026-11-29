@@ -190,7 +190,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               var19 = var18 + var17;
               if (var19 <= 50) {
                 if (bm.field_c == 0 &&
-                  ha.field_t == 4 &&
+                  StatefulWidgetRenderer.field_t == 4 &&
                   var39Lifetime2.field_i == 125 &&
                   var19 < 5) {
                   var5.field_c = ProxySocketFactory.a((double)var10, (double)LabeledWidgetContainer.field_E.field_e, 16, (double)var11, (double)LabeledWidgetContainer.field_E.field_g);
@@ -347,9 +347,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                             }
                                           } else {
                                             if (var26 == 7) {
-                                              if ((ha.field_t == 0 ||
-                                                14 == ha.field_t ||
-                                                ha.field_t == 17)) {
+                                              if ((StatefulWidgetRenderer.field_t == 0 ||
+                                                14 == StatefulWidgetRenderer.field_t ||
+                                                StatefulWidgetRenderer.field_t == 17)) {
                                                 var39Lifetime2.field_I = 10;
                                                 var39Lifetime2.field_b = true;
                                                 var39Lifetime2.field_i = 1;
@@ -579,7 +579,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (var12 == 0 &&
-            3 == ha.field_t) {
+            3 == StatefulWidgetRenderer.field_t) {
             CrossfadingMidiPcmStream.a(0, 1);
           }
           for (var13Lifetime2 = 0; DualLinkNode.field_o > var13Lifetime2; var13Lifetime2++) {
@@ -594,7 +594,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 var16Lifetime1 = -var16Lifetime1;
               }
               var17Lifetime1 = var16Lifetime1 + var15;
-              if (ha.field_t == 10 &&
+              if (StatefulWidgetRenderer.field_t == 10 &&
                 var43.field_j.hasSameCoordinates(LabeledWidgetContainer.field_E, -126) &&
                 var17Lifetime1 < 3) {
                 r.field_a = 1;
@@ -644,9 +644,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             if (32 > eh.field_g) {
               var14Lifetime1++;
             }
-            if (le.field_D > 0 &&
-              le.field_D < 6000) {
-              var14Lifetime1 = var14Lifetime1 + 6000 / le.field_D;
+            if (MenuWidget.field_D > 0 &&
+              MenuWidget.field_D < 6000) {
+              var14Lifetime1 = var14Lifetime1 + 6000 / MenuWidget.field_D;
             }
             if (var14Lifetime1 >= RichTextLayout.field_s.field_g.length) {
               var14Lifetime1 = -1 + RichTextLayout.field_s.field_g.length;
@@ -669,7 +669,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (eh.field_g > 0 &&
             1 == hg.field_e) {
             if (nl.field_b < 100 &&
-              ha.field_t == 3) {
+              StatefulWidgetRenderer.field_t == 3) {
               nl.field_b = 100;
             }
             if (nl.field_b > RichTextLayout.field_s.field_u) {
@@ -942,7 +942,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                     if (!qh.field_m[VerticalScrollbar.field_Ob]) {
                       if (qh.field_m[AccountSessionSnapshot.field_q]) {
                         VerticalScrollbar.field_Pb = 0.0;
-                        if (qh.field_m[ha.field_v]) {
+                        if (qh.field_m[StatefulWidgetRenderer.field_v]) {
                           VerticalScrollbar.field_Pb = VerticalScrollbar.field_Pb + 32.0;
                         }
                         if (qh.field_m[DualLinkNodeDeque.field_b]) {
@@ -951,7 +951,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                         var6Lifetime4 = 1;
                       } else {
                         if (!qh.field_m[VerticalScrollbar.field_Jb]) {
-                          if (qh.field_m[ha.field_v]) {
+                          if (qh.field_m[StatefulWidgetRenderer.field_v]) {
                             var6Lifetime4 = 1;
                             VerticalScrollbar.field_Pb = 64.0;
                           } else {
@@ -962,7 +962,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                           }
                         } else {
                           VerticalScrollbar.field_Pb = 128.0;
-                          if (qh.field_m[ha.field_v]) {
+                          if (qh.field_m[StatefulWidgetRenderer.field_v]) {
                             VerticalScrollbar.field_Pb = VerticalScrollbar.field_Pb - 32.0;
                           }
                           if (qh.field_m[DualLinkNodeDeque.field_b]) {
@@ -1195,7 +1195,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               }
             }
             param2.field_p = param2.field_p + 1;
-            if (re.field_l) {
+            if (GameMenuController.field_l) {
               wk.b(192);
             }
             nd.a(AccountSessionSnapshot.field_a.field_h[param3], param2, param4 + 18459);

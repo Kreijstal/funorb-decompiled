@@ -41,7 +41,7 @@ final class lb {
             }
             var13 = (PendingIntegerArrayRequest) (DelayedPacket.field_h.beginForward(-63));
             if (var13 == null) {
-              le.c((byte) 53);
+              MenuWidget.closeGameConnection((byte) 53);
               return;
             }
             var13.field_j = var3;
@@ -53,7 +53,7 @@ final class lb {
             if (var2 == 2) {
               var15 = (PendingIntegerArrayRequest) (DelayedPacket.field_h.beginForward(param0 ^ 20755));
               if (var15 == null) {
-                le.c((byte) 66);
+                MenuWidget.closeGameConnection((byte) 66);
                 return;
               }
               var15.field_j = MusicPatch.a(false);
@@ -61,12 +61,12 @@ final class lb {
               var15.unlink(param0 ^ 20777);
             } else {
               PendingHighscoreLookup.a((byte) -118, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -125), (Throwable) null);
-              le.c((byte) 78);
+              MenuWidget.closeGameConnection((byte) 78);
             }
           } else {
             var12 = (hm) (SocketArchiveNetworkClient.field_x.beginForward(-117));
             if (var12 == null) {
-              le.c((byte) 81);
+              MenuWidget.closeGameConnection((byte) 81);
               return;
             }
             var12.unlink(-76);
@@ -198,10 +198,10 @@ final class lb {
               s.field_b.patchByteLength(-var9 + s.field_b.field_i, -19720);
             }
             RichTextLayout.d(-1, -22370);
-            rc.field_a = re.field_r;
+            rc.field_a = GameMenuController.field_r;
           }
-          if (re.field_r == rc.field_a &&
-            re.c((byte) 33, 1)) {
+          if (GameMenuController.field_r == rc.field_a &&
+            GameMenuController.c((byte) 33, 1)) {
             var9Lifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
             AsyncUrlDownload.field_g.field_i = 0;
             if (var9Lifetime1 >= 100 &&
@@ -212,13 +212,13 @@ final class lb {
               if (var9Lifetime1 == 248) {
                 RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.c(-1), 0);
                 km.field_x = ArchiveSourceManager.field_g;
-                le.c((byte) 119);
+                MenuWidget.closeGameConnection((byte) 119);
                 AlphaWidgetContainer.field_C = false;
                 stackIn_36_0 = var9Lifetime1;
                 return stackIn_36_0;
               }
               if (99 == var9Lifetime1) {
-                re.c((byte) 33, NightmareMissionScript.c((byte) -79));
+                GameMenuController.c((byte) 33, NightmareMissionScript.c((byte) -79));
                 ii.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
                 AsyncUrlDownload.field_g.field_i = 0;
               } else {
@@ -230,15 +230,15 @@ final class lb {
           }
           if (rc.field_a == gj.field_b) {
             var9Lifetime2 = 2;
-            if (re.c((byte) 33, var9Lifetime2)) {
+            if (GameMenuController.c((byte) 33, var9Lifetime2)) {
               var10Lifetime1 = AsyncUrlDownload.field_g.readUnsignedShort(8);
               AsyncUrlDownload.field_g.field_i = 0;
-              if (re.c((byte) 33, var10Lifetime1)) {
+              if (GameMenuController.c((byte) 33, var10Lifetime1)) {
                 var11 = ea.field_a.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   ea.field_a[var12] = AsyncUrlDownload.field_g.readCircumfixedString(-31298);
                 }
-                le.c((byte) 98);
+                MenuWidget.closeGameConnection((byte) 98);
                 AlphaWidgetContainer.field_C = false;
                 stackIn_46_0 = var11 + 100;
                 return stackIn_46_0;
@@ -255,7 +255,7 @@ final class lb {
             } else {
               km.field_x = AsyncUrlDownload.field_g.readString(32);
             }
-            le.c((byte) 84);
+            MenuWidget.closeGameConnection((byte) 84);
             AlphaWidgetContainer.field_C = false;
             stackIn_57_0 = ImageProducerRasterBuffer.field_k;
             return stackIn_57_0;

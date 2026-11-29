@@ -264,7 +264,7 @@ final class pf {
         if (param0 >= -109) {
           field_j = (int[]) null;
         }
-        na.field_b = true;
+        WidgetTheme.field_b = true;
         DiskCacheWorker.field_c = 15000L + hn.correctedCurrentTimeMillis((byte) 80);
         return 11 == fa.field_c ? true : false;
     }

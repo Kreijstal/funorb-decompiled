@@ -82,7 +82,7 @@ final class DualLinkDeque implements Iterable {
               while (var30 < rc.field_e) {
                 var17 = 0;
                 var18 = 0;
-                var19 = re.field_n[var30];
+                var19 = GameMenuController.field_n[var30];
                 var20 = var19.field_i;
                 if (var19.field_I > 0 && (var20 < 12 ||
                   var20 >= 18)) {

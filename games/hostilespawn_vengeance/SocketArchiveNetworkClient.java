@@ -405,7 +405,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           for (var2_int = 0; rc.field_e > var2_int; var2_int++) {
             boolean decompiledFrameRemainder0 = true;
-            var7 = re.field_n[var2_int];
+            var7 = GameMenuController.field_n[var2_int];
             var3 = -var5 + (int)(24.0 * ((double)var7.field_j.field_e + var7.field_l.field_f));
             var4 = -var6 + (int)((var7.field_l.field_a + (double)var7.field_j.field_g) * 24.0);
             if (var3 >= -96 &&

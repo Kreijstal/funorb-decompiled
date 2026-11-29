@@ -76,11 +76,11 @@ final class FullscreenNoticeType {
 
     final static void a(String param0, byte param1) {
         if (param1 == 19) {
-          System.out.println("Error: " + re.a(param0, "%0a", "\n", param1 - 139));
+          System.out.println("Error: " + GameMenuController.replaceLiteralText(param0, "%0a", "\n", param1 - 139));
           return;
         }
         field_d = 100;
-        System.out.println("Error: " + re.a(param0, "%0a", "\n", param1 - 139));
+        System.out.println("Error: " + GameMenuController.replaceLiteralText(param0, "%0a", "\n", param1 - 139));
     }
 
     static {

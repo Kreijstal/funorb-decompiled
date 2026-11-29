@@ -253,7 +253,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             stackIn_6_0 = WeightedCacheEntry.field_u.stringWidth(param2);
             return stackIn_6_0;
           }
-          stackIn_4_0 = na.field_c.stringWidth(param2);
+          stackIn_4_0 = WidgetTheme.field_c.stringWidth(param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

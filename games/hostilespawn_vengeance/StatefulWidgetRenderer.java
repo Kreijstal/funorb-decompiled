@@ -1,39 +1,39 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha extends DefaultTextWidgetRenderer {
+final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     static CrossfadingMidiPcmStream field_w;
     static String field_x;
     static int field_v;
     static String field_y;
-    private gm field_u;
+    private WidgetStyleLayer field_u;
     static int field_t;
-    private gm[] field_s;
+    private WidgetStyleLayer[] field_s;
 
-    public ha() {
-        this.field_s = new gm[6];
-        this.field_u = new gm();
-        gm dupTemp$0 = new gm();
+    public StatefulWidgetRenderer() {
+        this.field_s = new WidgetStyleLayer[6];
+        this.field_u = new WidgetStyleLayer();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_s[0] = dupTemp$0;
-        gm var1 = dupTemp$0;
-        var1.b(122);
+        WidgetStyleLayer var1 = dupTemp$0;
+        var1.resetStyle(122);
     }
 
-    final gm a(int param0, boolean param1) {
+    final WidgetStyleLayer createStateStyle(int param0, boolean param1) {
         if (!param1) {
-          return (gm) null;
+          return (WidgetStyleLayer) null;
         }
-        gm dupTemp$0 = new gm();
+        WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_s[param0] = dupTemp$0;
         return dupTemp$0;
     }
 
-    final void a(boolean param0, RgbSprite param1) {
+    final void setOverlaySpriteForAllStates(boolean param0, RgbSprite param1) {
         int var4 = 0;
-        gm[] var3 = null;
-        gm var5 = null;
+        WidgetStyleLayer[] var3 = null;
+        WidgetStyleLayer var5 = null;
         int var6 = 0;
-        gm[] var7 = null;
+        WidgetStyleLayer[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -67,7 +67,7 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void setAccountIdentifierAndOpenLogin(byte param0, String param1) {
         try {
           int var2_int = 40 / ((-19 - param0) / 41);
           hj.a(param1, 91);
@@ -77,27 +77,27 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    ha(ha param0, boolean param1) {
+    StatefulWidgetRenderer(StatefulWidgetRenderer param0, boolean param1) {
         this();
         try {
-          param0.a(param1, 0, this);
+          param0.copyStylesTo(param1, 0, this);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ha.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    private final void a(boolean param0, int param1, ha param2) {
+    private final void copyStylesTo(boolean param0, int param1, StatefulWidgetRenderer param2) {
         int var4_int = 0;
-        gm dupTemp$0 = null;
-        gm stackIn_10_0 = null;
-        gm stackIn_11_1 = null;
+        WidgetStyleLayer dupTemp$0 = null;
+        WidgetStyleLayer stackIn_10_0 = null;
+        WidgetStyleLayer stackIn_11_1 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        gm var5 = null;
-        gm var6 = null;
+        WidgetStyleLayer var5 = null;
+        WidgetStyleLayer var6 = null;
         int var7 = 0;
         var7 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -116,11 +116,11 @@ final class ha extends DefaultTextWidgetRenderer {
                 if (var6 != null) {
                   stackIn_11_1 = var6;
                 } else {
-                  dupTemp$0 = new gm();
+                  dupTemp$0 = new WidgetStyleLayer();
                   param2.field_s[var4_int] = dupTemp$0;
                   stackIn_11_1 = dupTemp$0;
                 }
-                ((gm) (Object) stackIn_10_0).a(stackIn_11_1, (byte) 33);
+                ((WidgetStyleLayer) (Object) stackIn_10_0).copyTo(stackIn_11_1, (byte) 33);
               }
             }
             return;
@@ -141,7 +141,7 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, WorldObject param2, int param3) {
+    final static void drawFadingBeamEffect(int param0, int param1, WorldObject param2, int param3) {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -183,7 +183,7 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void b(int param0) {
+    final static void initializeLogoGammaTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -219,12 +219,12 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(int param0, RgbSprite[] param1, byte param2) {
+    final void setFrameSpritesForState(int param0, RgbSprite[] param1, byte param2) {
         int var4_int = 0;
         try {
           var4_int = param0;
           if (this.field_s[var4_int] == null) {
-            this.field_s[var4_int] = new gm();
+            this.field_s[var4_int] = new WidgetStyleLayer();
           }
           if (param2 >= -4) {
             field_w = (CrossfadingMidiPcmStream) null;
@@ -235,10 +235,10 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(boolean param0, RgbSprite[] param1) {
-        gm[] var3 = null;
+    final void setFrameSpritesForAllStates(boolean param0, RgbSprite[] param1) {
+        WidgetStyleLayer[] var3 = null;
         int var4 = 0;
-        gm var5 = null;
+        WidgetStyleLayer var5 = null;
         int var6 = 0;
         UiWidget var7 = null;
         RuntimeException stackIn_11_0 = null;
@@ -328,14 +328,14 @@ final class ha extends DefaultTextWidgetRenderer {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        gm var7 = null;
-        gm var9 = null;
+        WidgetStyleLayer var7 = null;
+        WidgetStyleLayer var9 = null;
         RgbSprite[] var10 = null;
         InteractiveWidget var11 = null;
-        gm var12 = null;
-        gm var13 = null;
-        gm var14 = null;
-        gm var15 = null;
+        WidgetStyleLayer var12 = null;
+        WidgetStyleLayer var13 = null;
+        WidgetStyleLayer var14 = null;
+        WidgetStyleLayer var15 = null;
         try {
           if (!(param3 instanceof InteractiveWidget)) {
             stackIn_3_0 = null;
@@ -348,24 +348,24 @@ final class ha extends DefaultTextWidgetRenderer {
             param4 = param4 & var11.field_D;
           }
           var7 = this.field_s[0];
-          this.field_u.b(param2 - 15305);
-          var7.a(param3, this.field_u, (byte) 88, this, param0, param1);
+          this.field_u.resetStyle(param2 - 15305);
+          var7.applyToLayer(param3, this.field_u, (byte) 88, this, param0, param1);
           if (var11 != null) {
             if (var11.field_A) {
               var12 = this.field_s[1];
               if (var12 != null) {
-                var12.a(param3, this.field_u, (byte) 95, this, param0, param1);
+                var12.applyToLayer(param3, this.field_u, (byte) 95, this, param0, param1);
               }
             }
             if (var11.field_u) {
               var13 = this.field_s[3];
               if (var11.field_r != 0 &&
                 var13 != null) {
-                var13.a(param3, this.field_u, (byte) 57, this, param0, param1);
+                var13.applyToLayer(param3, this.field_u, (byte) 57, this, param0, param1);
               } else {
                 var9 = this.field_s[2];
                 if (var9 != null) {
-                  var9.a(param3, this.field_u, (byte) 106, this, param0, param1);
+                  var9.applyToLayer(param3, this.field_u, (byte) 106, this, param0, param1);
                 }
               }
             }
@@ -373,19 +373,19 @@ final class ha extends DefaultTextWidgetRenderer {
           if (param3.isFocused(param2 ^ -8049)) {
             var14 = this.field_s[5];
             if (var14 != null) {
-              var14.a(param3, this.field_u, (byte) 81, this, param0, param1);
+              var14.applyToLayer(param3, this.field_u, (byte) 81, this, param0, param1);
             }
           }
           if (!param4) {
             var15 = this.field_s[4];
             if (var15 != null) {
-              var15.a(param3, this.field_u, (byte) 82, this, param0, param1);
+              var15.applyToLayer(param3, this.field_u, (byte) 82, this, param0, param1);
             }
           }
-          this.field_u.a(this, 126, param1, param3, param0);
+          this.field_u.drawLayer(this, 126, param1, param3, param0);
           if (param2 != 15430) {
             var10 = (RgbSprite[]) null;
-            this.a(-65, (RgbSprite[]) null, (byte) -86);
+            this.setFrameSpritesForState(-65, (RgbSprite[]) null, (byte) -86);
           }
           eh.popRasterState(false);
           return;

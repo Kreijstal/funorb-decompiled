@@ -4,7 +4,7 @@
 final class ClientLookupTables {
     static RgbSprite[][] field_c;
     static String field_b;
-    static re field_h;
+    static GameMenuController field_h;
     static int[] field_g;
     static CoverageBitmapFont field_e;
     static RgbSprite[] field_d;

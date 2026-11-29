@@ -97,7 +97,7 @@ class AudioPresetFader {
     }
 
     final static void a(byte param0) {
-        re.field_k = false;
+        GameMenuController.field_k = false;
         qh.field_q = -1;
         eb.field_d = null;
         if (param0 < 84) {

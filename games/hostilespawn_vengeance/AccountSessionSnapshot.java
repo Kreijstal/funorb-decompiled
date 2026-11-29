@@ -57,7 +57,7 @@ final class AccountSessionSnapshot {
           }
           s.field_b.field_i = s.field_b.field_i + 2;
           var5_int = s.field_b.field_i;
-          s.field_b.writeInt(le.field_bb, 25251);
+          s.field_b.writeInt(MenuWidget.field_bb, 25251);
           s.field_b.writeLong(9201, PacketBuffer.field_l);
           var6 = 0;
           if (ArchiveIndex.field_g) {

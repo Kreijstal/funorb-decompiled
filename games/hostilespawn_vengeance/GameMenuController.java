@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class re {
+final class GameMenuController {
     private int field_m;
     private int field_t;
     private int field_J;
@@ -11,11 +11,11 @@ final class re {
     private MenuSelectionInput field_C;
     static AccountConnectionPhase field_r;
     private RgbSprite field_H;
-    private le[] field_b;
+    private MenuWidget[] field_b;
     private int field_s;
     private int field_e;
     private pb field_z;
-    private le[][] field_w;
+    private MenuWidget[][] field_w;
     private int field_j;
     static RgbSprite[][] field_D;
     private boolean field_c;
@@ -223,7 +223,7 @@ final class re {
           TormentMissionScript.field_n.setAsRasterTarget((byte) 108);
           this.a(100, (byte) -55, 286, 72, 496);
           SoftwareRasterizer.setClip(72, 286, 568, 386);
-          this.field_F.a(103, false);
+          this.field_F.drawRootWidget(103, false);
           SoftwareRasterizer.resetClip();
           stackIn_35_0 = StandardContentDialog.p(3);
         }
@@ -321,7 +321,7 @@ final class re {
           if (0 >= EncodedNameCredentials.field_i) {
             EncodedNameCredentials.field_i = 0;
             if (1 == uj.field_l) {
-              this.f((byte) 76);
+              this.activateMenuSelection((byte) 76);
             }
           }
           IntrusiveNodeHashTable.a(EncodedNameCredentials.field_i, (byte) -99);
@@ -692,24 +692,24 @@ final class re {
     }
 
     private final void a(boolean param0) {
-        le var3 = null;
-        le var4 = null;
-        le var5 = null;
+        MenuWidget var3 = null;
+        MenuWidget var4 = null;
+        MenuWidget var5 = null;
         int var7 = 0;
         int var8 = 0;
-        le var9 = null;
+        MenuWidget var9 = null;
         int[] var13 = null;
         var8 = HostileSpawn.field_I ? 1 : 0;
         if (null != this.field_z) {
           return;
         }
-        var9 = new le(0L, (le) null);
+        var9 = new MenuWidget(0L, (MenuWidget) null);
         if (param0) {
           this.a(-34, 19, 26, -62);
         }
-        var3 = new le(0L, (le) null);
-        var4 = new le(0L, (le) null);
-        var5 = new le(0L, (le) null);
+        var3 = new MenuWidget(0L, (MenuWidget) null);
+        var4 = new MenuWidget(0L, (MenuWidget) null);
+        var5 = new MenuWidget(0L, (MenuWidget) null);
         var9.field_pb = PcmResampler.field_f.copy();
         var13 = var9.field_pb.field_D;
         var7 = 0;
@@ -803,7 +803,7 @@ final class re {
               this.a(146, (byte) -55, 216, 324, 235);
               this.a(146, (byte) -55, 216, 567, 20);
               if (null != this.field_G) {
-                this.field_G.a(106, false);
+                this.field_G.drawRootWidget(106, false);
               }
               ModalDialog.field_O = false;
             }
@@ -814,7 +814,7 @@ final class re {
           this.a(146, (byte) -55, 216, 324, 235);
           this.a(146, (byte) -55, 216, 567, 20);
           if (null != this.field_G) {
-            this.field_G.a(106, false);
+            this.field_G.drawRootWidget(106, false);
           }
           ModalDialog.field_O = false;
         }
@@ -822,7 +822,7 @@ final class re {
           this.a(70, (byte) -55, 74, 324, 235);
           ValidationStatusWidget.field_Z.drawParagraph(TextIdentifierCredentials.field_i.toUpperCase(), 334, 80, 215, 200, 16776960, -1, 0, 0, 16);
         }
-        this.field_E.a(124, false);
+        this.field_E.drawRootWidget(124, false);
     }
 
     private final void e(byte param0) {
@@ -924,14 +924,14 @@ final class re {
         boolean stackOut_16_0;
         boolean stackOut_32_0;
         boolean stackOut_39_0;
-        le var3 = null;
-        le var4 = null;
-        le var5 = null;
-        le var6 = null;
-        le var7 = null;
-        le var8 = null;
-        le var9 = null;
-        le var10 = null;
+        MenuWidget var3 = null;
+        MenuWidget var4 = null;
+        MenuWidget var5 = null;
+        MenuWidget var6 = null;
+        MenuWidget var7 = null;
+        MenuWidget var8 = null;
+        MenuWidget var9 = null;
+        MenuWidget var10 = null;
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
@@ -953,7 +953,7 @@ final class re {
         int var26 = 0;
         int var27 = 0;
         int var28 = 0;
-        le var29 = null;
+        MenuWidget var29 = null;
         int var30 = 0;
         int[] var31 = null;
         int[] var32 = null;
@@ -980,13 +980,13 @@ final class re {
         int var19Lifetime2;
         int var20Lifetime1;
         var30 = HostileSpawn.field_I ? 1 : 0;
-        var5 = new le(0L, (le) null);
-        var6 = new le(0L, (le) null);
-        var7 = new le(0L, (le) null);
-        var8 = new le(0L, (le) null);
+        var5 = new MenuWidget(0L, (MenuWidget) null);
+        var6 = new MenuWidget(0L, (MenuWidget) null);
+        var7 = new MenuWidget(0L, (MenuWidget) null);
+        var8 = new MenuWidget(0L, (MenuWidget) null);
         var33 = new pb(0L, var5, var6, var7, var8, false);
-        var3 = new le(0L, (le) null);
-        var4 = new le(0L, (le) null);
+        var3 = new MenuWidget(0L, (MenuWidget) null);
+        var4 = new MenuWidget(0L, (MenuWidget) null);
         this.field_F = new th(0L, var3, var4, var33);
         this.field_F.field_zb = 299;
         this.field_F.field_sb = 115;
@@ -1118,7 +1118,7 @@ final class re {
                 stackIn_40_0 = stackOut_39_0;
                 if (!stackIn_40_0 ||
                   var30 != 0) {
-                  var29 = new le(0L, (le) null);
+                  var29 = new MenuWidget(0L, (MenuWidget) null);
                   this.field_b[var28] = var29;
                   var29.field_Y = new RgbSprite(38, 38);
                   var29.field_sb = var29.field_Y.field_z;
@@ -1128,7 +1128,7 @@ final class re {
                   if (var21 < var12Lifetime2) {
                     var21 = var12Lifetime2;
                   }
-                  var10.a(false, var29);
+                  var10.addChild(false, var29);
                   var20Lifetime1++;
                   var12Lifetime2 = var12Lifetime2 + var15;
                   if (var19Lifetime2 == var20Lifetime1) {
@@ -1156,7 +1156,7 @@ final class re {
           }
           TormentMissionScript.field_n.setAsRasterTarget((byte) 123);
           this.field_F.a(16, 0, (byte) -105);
-          this.field_F.a(true, true);
+          this.field_F.updateRootWidget(true, true);
           return;
         }
     }
@@ -1232,7 +1232,7 @@ final class re {
         var2 = null;
         if (param0) {
           var13 = (vh) null;
-          re.a(-52, (vh) null, -73, -122, 75, (vh) null);
+          GameMenuController.a(-52, (vh) null, -73, -122, 75, (vh) null);
         }
         var3 = q.field_m[bm.field_c];
         var4 = var3;
@@ -2006,7 +2006,7 @@ final class re {
                 if (var4_int == 0) {
                   return;
                 }
-                le.field_D = 0;
+                MenuWidget.field_D = 0;
                 om.field_b = (var5 != 0);
                 u.field_f[7] = nl.field_f;
                 this.field_s = 8;
@@ -2064,7 +2064,7 @@ final class re {
             qb.field_k = qb.field_k + MidiPcmStream.field_r;
             MidiPcmStream.field_r = 0;
             rl.field_c = -1;
-            le.field_D = 0;
+            MenuWidget.field_D = 0;
             var14 = bm.field_b;
             var11 = var14;
             var8 = var11;
@@ -2252,7 +2252,7 @@ final class re {
             }
             if (0 > var2_int ||
               !(m.a(true) <= 30000L)) {
-              le.c((byte) 56);
+              MenuWidget.closeGameConnection((byte) 56);
             }
             if (param0 != 33) {
               field_r = (AccountConnectionPhase) null;
@@ -2261,7 +2261,7 @@ final class re {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            le.c((byte) 86);
+            MenuWidget.closeGameConnection((byte) 86);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -2272,7 +2272,7 @@ final class re {
     }
 
     private final void c(int param0, int param1) {
-        le dupTemp$0 = null;
+        MenuWidget dupTemp$0 = null;
         int stackIn_7_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -2302,7 +2302,7 @@ final class re {
         regionExit1: {
           boolean decompiledFrameCompleted0 = true;
           var9 = HostileSpawn.field_I ? 1 : 0;
-          this.field_E.a(true, true);
+          this.field_E.updateRootWidget(true, true);
           this.field_E.a((byte) -121, AccountValidationError.field_c * 50, 30, true);
           if (pf.field_o != 1 ||
             !this.field_E.field_S ||
@@ -2428,7 +2428,7 @@ final class re {
           }
         }
         if (0 <= rl.field_c) {
-          this.field_G.a(true, true);
+          this.field_G.updateRootWidget(true, true);
           this.field_G.a((byte) -115, AccountValidationError.field_c * 50, 30, true);
         }
         if (param1 != -10099) {
@@ -2746,31 +2746,31 @@ final class re {
     }
 
     private final void h(byte param0) {
-        le stackIn_16_0 = null;
+        MenuWidget stackIn_16_0 = null;
         int stackIn_16_1 = 0;
         int stackIn_17_2 = 0;
         int stackIn_19_0 = 0;
         int stackIn_19_1 = 0;
         int stackIn_24_0 = 0;
-        le stackIn_26_0 = null;
+        MenuWidget stackIn_26_0 = null;
         String stackIn_27_1 = null;
-        le stackIn_33_0 = null;
+        MenuWidget stackIn_33_0 = null;
         boolean stackIn_34_1 = false;
-        le var3 = null;
+        MenuWidget var3 = null;
         int var4_int = 0;
-        le var4 = null;
-        le var5 = null;
+        MenuWidget var4 = null;
+        MenuWidget var5 = null;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        le var12_ref_le = null;
+        MenuWidget var12_ref_le = null;
         int var12 = 0;
-        le var13 = null;
+        MenuWidget var13 = null;
         int var14 = 0;
-        le var15 = null;
+        MenuWidget var15 = null;
         var14 = HostileSpawn.field_I ? 1 : 0;
         this.a(false);
         rl.field_c = -1;
@@ -2785,8 +2785,8 @@ final class re {
           }
           break;
         }
-        var15 = new le(0L, (le) null);
-        var3 = new le(0L, (le) null);
+        var15 = new MenuWidget(0L, (MenuWidget) null);
+        var3 = new MenuWidget(0L, (MenuWidget) null);
         this.field_E = new th(0L, var15, var3, this.field_z);
         var4 = this.field_E.field_Kb;
         var4.field_qb = 234;
@@ -2823,7 +2823,7 @@ final class re {
             }
             stackIn_24_0 = (ViewportSizingController.field_k[var10] == 10) ? 11 : 10;
             var11 = stackIn_24_0;
-            var12_ref_le = new le(-1L, (le) null);
+            var12_ref_le = new MenuWidget(-1L, (MenuWidget) null);
             var12_ref_le.field_L = 22;
             var12_ref_le.field_R = 20;
             var12_ref_le.field_G = 2;
@@ -2842,11 +2842,11 @@ final class re {
             var12_ref_le.field_tb = var6;
             var12_ref_le.field_qb = var4.field_qb - 20;
             var12_ref_le.field_T = 0;
-            var5.a(false, var12_ref_le);
+            var5.addChild(false, var12_ref_le);
             var7 = var7 + (2 + (var12_ref_le.field_sb + 4 * var10));
             var12 = 0;
             while (var12 < var11) {
-              var13 = new le((long)var12, (le) null);
+              var13 = new MenuWidget((long)var12, (MenuWidget) null);
               var13.field_G = 2;
               var13.field_J = 4;
               var13.field_R = 20;
@@ -2877,7 +2877,7 @@ final class re {
               var13.field_tb = var6;
               var13.field_sb = 20;
               var13.field_qb = -20 + var4.field_qb;
-              var5.a(false, var13);
+              var5.addChild(false, var13);
               var7 = var7 + (var13.field_sb + 2);
               var5.field_sb = var7;
               this.field_w[var10][var12] = var13;
@@ -2895,7 +2895,7 @@ final class re {
         this.field_E.field_sb = 290;
         this.field_E.a(16, 0, param0);
         this.field_E.a((byte) -124, 0, 30, true);
-        this.field_E.a(true, true);
+        this.field_E.updateRootWidget(true, true);
         return;
     }
 
@@ -3002,10 +3002,10 @@ final class re {
         var3 = this.a(ValidationStatusWidget.field_O, 87, var3);
         var3 = this.a((RgbSprite) null, DropTargetWidgetContainer.field_B, var3, (String) null, (byte) 80, wk.field_b[1]);
         var3 = this.a((RgbSprite) null, mf.field_a, var3, (String) null, (byte) 80, wk.field_b[3]);
-        var3 = this.a((RgbSprite) null, ha.field_x, var3, (String) null, (byte) 80, wk.field_b[11]);
+        var3 = this.a((RgbSprite) null, StatefulWidgetRenderer.field_x, var3, (String) null, (byte) 80, wk.field_b[11]);
         SoftwareRasterizer.setClip(0, 0, 640, var4);
         if (null != this.field_h) {
-          this.field_h.a(param0 - 177, false);
+          this.field_h.drawRootWidget(param0 - 177, false);
         }
         SoftwareRasterizer.resetClip();
         return var3 - param1 - 94;
@@ -3054,7 +3054,7 @@ final class re {
         int var19 = 0;
         var19 = HostileSpawn.field_I ? 1 : 0;
         if (0 == MatchingFieldValidator.field_p) {
-          MatchingFieldValidator.field_p = Math.max(wh.field_d.stringWidth(na.field_q.toUpperCase()), AccountRegistrationPanel.field_L.stringWidth(ArchiveIndex.field_s.toUpperCase()));
+          MatchingFieldValidator.field_p = Math.max(wh.field_d.stringWidth(WidgetTheme.field_q.toUpperCase()), AccountRegistrationPanel.field_L.stringWidth(ArchiveIndex.field_s.toUpperCase()));
         }
         boolean decompiledFrameRemainder12 = true;
         if (param0 == this.field_d) {
@@ -3606,7 +3606,7 @@ final class re {
         if (3 == this.field_d) {
         }
         if (wl.field_b) {
-          this.f(-112);
+          this.refreshCampaignMenuAndScores(-112);
         }
         this.l(param0 - 33);
         this.e((byte) -29);
@@ -3733,7 +3733,7 @@ final class re {
         if (12 != this.field_f) {
           if (this.field_f == 13) {
             if (FullscreenStatusDialog.field_ab == 0) {
-              this.f((byte) 121);
+              this.activateMenuSelection((byte) 121);
             }
             PositionalAmbientSoundLoop.field_p = PositionalAmbientSoundLoop.field_p + 32;
             if (256 < PositionalAmbientSoundLoop.field_p) {
@@ -3742,7 +3742,7 @@ final class re {
             DialogMessagePane.b(PositionalAmbientSoundLoop.field_p, (byte) -99);
             if (var3 != 0) {
               if (uj.field_l == 0) {
-                this.f((byte) 110);
+                this.activateMenuSelection((byte) 110);
               }
               EncodedNameCredentials.field_i = EncodedNameCredentials.field_i + 8;
               if (64 < EncodedNameCredentials.field_i) {
@@ -3753,7 +3753,7 @@ final class re {
           }
         } else {
           if (uj.field_l == 0) {
-            this.f((byte) 110);
+            this.activateMenuSelection((byte) 110);
           }
           EncodedNameCredentials.field_i = EncodedNameCredentials.field_i + 8;
           if (64 < EncodedNameCredentials.field_i) {
@@ -4030,7 +4030,7 @@ final class re {
           param2 = param2 + var4_int;
           if (param1 <= 56) {
             var5 = (String) null;
-            re.a((String) null, (String) null, (String) null, 41);
+            GameMenuController.replaceLiteralText((String) null, (String) null, (String) null, 41);
           }
           stackIn_6_0 = param2;
           return stackIn_6_0;
@@ -4158,7 +4158,7 @@ final class re {
 
     private final void a(int param0, int param1) {
         if (param1 != -25345) {
-          this.field_b = (le[]) null;
+          this.field_b = (MenuWidget[]) null;
         }
     }
 
@@ -4170,7 +4170,7 @@ final class re {
         int var4 = 0;
         int var5 = 0;
         var5 = HostileSpawn.field_I ? 1 : 0;
-        this.field_F.a(true, true);
+        this.field_F.updateRootWidget(true, true);
         var3 = this.field_J;
         this.field_J = -1;
         if (param0 != -125) {
@@ -4329,7 +4329,7 @@ final class re {
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1)) {
-                this.d(3);
+                this.refreshMissionHighscoreResult(3);
                 decompiledFrameRemainder10 = (var9 != 0);
               }
               if ((decompiledFrameRemainder10) &&
@@ -4480,13 +4480,13 @@ final class re {
     }
 
     private final void i(int param0) {
-        le var2_ref = null;
+        MenuWidget var2_ref = null;
         if (0 > rl.field_c) {
           return;
         }
         Object var2 = null;
         if (null == this.field_G) {
-          var2_ref = new le(-1L, (le) null);
+          var2_ref = new MenuWidget(-1L, (MenuWidget) null);
         } else {
           var2_ref = this.field_G.field_Ib;
         }
@@ -4502,7 +4502,7 @@ final class re {
         var2_ref.field_L = 4;
         var2_ref.field_sb = Math.max(141, var2_ref.field_ab.textHeight(var2_ref.field_fb, var2_ref.field_qb - 2 * var2_ref.field_L, var2_ref.field_R));
         this.a(false);
-        le var3 = new le(-1L, (le) null);
+        MenuWidget var3 = new MenuWidget(-1L, (MenuWidget) null);
         var3.field_qb = 41 + var2_ref.field_qb;
         var3.field_sb = 140;
         this.field_G = new th(-1L, var2_ref, var3, this.field_z);
@@ -4514,7 +4514,7 @@ final class re {
         this.field_G.field_zb = 216;
         this.field_G.field_tb = 324;
         this.field_G.a(16, 16, (byte) -123);
-        this.field_G.a(true, true);
+        this.field_G.updateRootWidget(true, true);
     }
 
     private final void b(boolean param0) {
@@ -4636,7 +4636,7 @@ final class re {
           AudioPresetFader.field_q = 0;
         }
         if (wl.field_b) {
-          this.f(param3 ^ 31);
+          this.refreshCampaignMenuAndScores(param3 ^ 31);
         }
         this.l(-7);
         this.e((byte) -29);
@@ -4673,13 +4673,13 @@ final class re {
             NameSuggestionsPanel.field_I = 1;
             hg.field_e = 1;
             FullscreenNoticeType.field_c = 128;
-            le.field_D = 0;
+            MenuWidget.field_D = 0;
             return;
           }
         }
         if (this.field_d == 1 ||
           this.field_d == 7) {
-          this.field_h.a(true, true);
+          this.field_h.updateRootWidget(true, true);
           if (this.field_h.pollLineUp(2) ||
             GamePacketDiagnostics.field_i == 98) {
             this.field_v = this.field_v - 20;
@@ -4799,7 +4799,7 @@ final class re {
         }
     }
 
-    final static String a(String param0, String param1, String param2, int param3) {
+    final static String replaceLiteralText(String param0, String param1, String param2, int param3) {
         int var4 = 0;
         int var5 = 0;
         String stackIn_7_0 = null;
@@ -4820,23 +4820,23 @@ final class re {
     }
 
     private final void g(int param0) {
-        le var3 = null;
-        le var4 = null;
-        le var5 = null;
+        MenuWidget var3 = null;
+        MenuWidget var4 = null;
+        MenuWidget var5 = null;
         RgbSprite var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        le var11 = null;
+        MenuWidget var11 = null;
         var10 = HostileSpawn.field_I ? 1 : 0;
-        var11 = new le(0L, (le) null);
+        var11 = new MenuWidget(0L, (MenuWidget) null);
         if (param0 != 12169) {
           this.b((byte) -30);
         }
-        var3 = new le(0L, (le) null);
-        var4 = new le(0L, (le) null);
-        var5 = new le(0L, (le) null);
+        var3 = new MenuWidget(0L, (MenuWidget) null);
+        var4 = new MenuWidget(0L, (MenuWidget) null);
+        var5 = new MenuWidget(0L, (MenuWidget) null);
         var6 = new RgbSprite(16, 16);
         var6.bindAsRenderTarget();
         var7 = 2;
@@ -4867,7 +4867,7 @@ final class re {
         return;
     }
 
-    final void f(int param0) {
+    final void refreshCampaignMenuAndScores(int param0) {
         int[][] stackIn_8_0 = null;
         int stackIn_8_1 = 0;
         int[] stackIn_9_2 = null;
@@ -4971,7 +4971,7 @@ final class re {
         wl.field_b = false;
     }
 
-    final void f(byte param0) {
+    final void activateMenuSelection(byte param0) {
         if (param0 <= 57) {
           this.b(true);
         }
@@ -4987,7 +4987,7 @@ final class re {
         }
     }
 
-    private final void d(int param0) {
+    private final void refreshMissionHighscoreResult(int param0) {
         PendingHighscoreLookup var2 = null;
         if (!StandardContentDialog.p(param0)) {
           if (null == WorldObject.field_m[bm.field_c]) {
@@ -5108,10 +5108,10 @@ final class re {
         }
     }
 
-    re(boolean param0) {
+    GameMenuController(boolean param0) {
         this.field_J = -1;
-        this.field_b = new le[42];
-        this.field_w = new le[2][11];
+        this.field_b = new MenuWidget[42];
+        this.field_w = new MenuWidget[2][11];
         this.field_v = 0;
         this.field_x = -1;
         this.field_e = 0;
@@ -5148,10 +5148,10 @@ final class re {
         DisplayNameSelectionPanel.field_F = 448;
     }
 
-    re(int param0) {
+    GameMenuController(int param0) {
         this.field_J = -1;
-        this.field_b = new le[42];
-        this.field_w = new le[2][11];
+        this.field_b = new MenuWidget[42];
+        this.field_w = new MenuWidget[2][11];
         this.field_v = 0;
         this.field_x = -1;
         this.field_e = 0;

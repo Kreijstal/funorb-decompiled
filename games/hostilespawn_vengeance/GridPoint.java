@@ -148,7 +148,7 @@ final class GridPoint {
             }
             if (var2 != 4) {
               PendingHighscoreLookup.a((byte) -122, "F1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -123), (Throwable) null);
-              le.c((byte) 51);
+              MenuWidget.closeGameConnection((byte) 51);
               return;
             }
             DebouncedFieldValidator.field_b = 1;
@@ -181,7 +181,7 @@ final class GridPoint {
             fieldTemp$1 = rc.field_d;
             rc.field_d = rc.field_d + 1;
             var6_ref.field_Gb = fieldTemp$1;
-            gm.field_d.addLast(var6_ref, 103);
+            WidgetStyleLayer.field_d.addLast(var6_ref, 103);
           }
           if (var3Lifetime1 != null) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -189,7 +189,7 @@ final class GridPoint {
           var6_ref.field_Ib = var4_ref_StringLifetime1;
           var6_ref.field_Mb = (String) (var3Lifetime1);
           var6_ref.unlink(-23);
-          var7_ref = (vb) (gm.field_d.beginForward(-97));
+          var7_ref = (vb) (WidgetStyleLayer.field_d.beginForward(-97));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7_ref != null) {
@@ -197,7 +197,7 @@ final class GridPoint {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (BufferedSocket.a(stackIn_65_0, true, var6_ref))) {
-                var7_ref = (vb) (gm.field_d.nextForward(12684));
+                var7_ref = (vb) (WidgetStyleLayer.field_d.nextForward(12684));
                 continue;
               }
             }
@@ -213,7 +213,7 @@ final class GridPoint {
             }
             break;
           }
-          gm.field_d.addLast(var6_ref, 115);
+          WidgetStyleLayer.field_d.addLast(var6_ref, 115);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

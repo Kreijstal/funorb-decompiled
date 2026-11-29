@@ -41,7 +41,7 @@ final class ra implements WidgetRenderer {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ha.field_t == 0) {
+          if (StatefulWidgetRenderer.field_t == 0) {
             param1[param2] = 0;
             param1[1 + param2] = 0;
             param4[param2] = 1;

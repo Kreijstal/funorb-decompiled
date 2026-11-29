@@ -96,7 +96,7 @@ final class ec {
           VerticalScrollbar.field_Jb = 99;
           AccountSessionSnapshot.field_q = 98;
           TextIdentifierCredentials.field_g = MissionScript.field_c;
-          ha.field_v = 96;
+          StatefulWidgetRenderer.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
         } else {
           FullscreenStatusDialog.field_fb = 99;
@@ -105,7 +105,7 @@ final class ec {
           VerticalScrollbar.field_Ob = 97;
           AccountSessionSnapshot.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
-          ha.field_v = MenuSelectionInput.field_i;
+          StatefulWidgetRenderer.field_v = MenuSelectionInput.field_i;
           DualLinkNodeDeque.field_b = m.field_h;
         }
     }
@@ -154,7 +154,7 @@ final class ec {
           VerticalScrollbar.field_Jb = 99;
           AccountSessionSnapshot.field_q = 98;
           TextIdentifierCredentials.field_g = MissionScript.field_c;
-          ha.field_v = 96;
+          StatefulWidgetRenderer.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
         } else {
           FullscreenStatusDialog.field_fb = 99;
@@ -163,7 +163,7 @@ final class ec {
           VerticalScrollbar.field_Ob = 97;
           AccountSessionSnapshot.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
-          ha.field_v = MenuSelectionInput.field_i;
+          StatefulWidgetRenderer.field_v = MenuSelectionInput.field_i;
           DualLinkNodeDeque.field_b = m.field_h;
         }
     }

@@ -139,25 +139,25 @@ final class sj {
           if (ii.b((byte) 30)) {
             var1 = bb.field_b;
           }
-          ha.field_w.field_F.playTrack(param0, (byte) 123, var1);
-          ha.field_w.field_C.playTrack(true, (byte) 123, ArchiveProvider.field_d);
-          ha.field_w.field_B = var2;
-          ha.field_w.field_n.playTrack(true, (byte) 12, var2);
+          StatefulWidgetRenderer.field_w.field_F.playTrack(param0, (byte) 123, var1);
+          StatefulWidgetRenderer.field_w.field_C.playTrack(true, (byte) 123, ArchiveProvider.field_d);
+          StatefulWidgetRenderer.field_w.field_B = var2;
+          StatefulWidgetRenderer.field_w.field_n.playTrack(true, (byte) 12, var2);
           if (null == q.field_g) {
             stackIn_9_0 = FullscreenFocusCanvas.field_a;
           } else {
             stackIn_9_0 = q.field_g;
           }
           ni.field_e = ((MissionScript) (Object) stackIn_9_0).isAlternateMusicRegion(TextHotspotBounds.field_m[0].field_j, false, (byte) 109);
-          stackIn_11_0 = ha.field_w;
+          stackIn_11_0 = StatefulWidgetRenderer.field_w;
           if (!ni.field_e) {
             stackIn_12_1 = 1048576;
           } else {
             stackIn_12_1 = -1048576;
           }
           stackIn_11_0.field_w = stackIn_12_1;
-          ha.field_w.field_r = 128;
-          ha.field_w.field_l = true;
+          StatefulWidgetRenderer.field_w.field_r = 128;
+          StatefulWidgetRenderer.field_w.field_l = true;
           RichTextLayout.field_s.resetFade(256);
           for (var3 = 0; var3 < 16; var3++) {
             RichTextLayout.field_s.field_n.setChannelVolumeScale(0, var3, (byte) -95);
