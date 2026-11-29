@@ -211,7 +211,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (il.field_a.tryLoadGroupByName("", -123)) {
                 ValidationStatusIcon.loadSharedInterfaceText(il.field_a, -30);
                 il.field_a = null;
-                fleas.h((byte) 76);
+                fleas.resetFrameTiming((byte) 76);
               }
             }
           }
@@ -245,7 +245,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           oa.field_l = null;
           kc.field_d = null;
           bh.a(false, (java.applet.Applet) (this));
-          fleas.h((byte) -127);
+          fleas.resetFrameTiming((byte) -127);
           ib.field_k = 10;
         }
         if (10 == ib.field_k) {

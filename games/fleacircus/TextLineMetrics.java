@@ -8,7 +8,7 @@ final class TextLineMetrics {
     static String field_f;
     int[] field_d;
     static String field_e;
-    static t[] field_b;
+    static GameMenuController[] field_b;
 
     final static fi a(int param0, int param1, int param2, int param3) {
         fi var4 = new fi();
@@ -83,6 +83,6 @@ final class TextLineMetrics {
     static {
         field_f = "Open in popup window";
         field_g = new ed();
-        field_b = new t[11];
+        field_b = new GameMenuController[11];
     }
 }

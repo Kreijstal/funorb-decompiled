@@ -43,7 +43,7 @@ final class il {
             var6.draw(245, 199);
           }
           if (BufferedSocket.field_i < ByteStorage.field_c) {
-            var7 = WhirlpoolHasher.field_k[t.field_a];
+            var7 = WhirlpoolHasher.field_k[GameMenuController.field_a];
             if (var7 != null) {
               var2_int = BufferedSocket.field_i * (60 + var7.field_x) / ByteStorage.field_c;
               var3 = var2_int - 30;

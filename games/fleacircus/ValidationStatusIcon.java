@@ -1547,7 +1547,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("login_no_displayname", 0);
                 if (null != var2) {
-                  t.field_c = ab.a(0, var2);
+                  GameMenuController.field_c = ab.a(0, var2);
                 }
                 var2 = ad.a("create_username_tooltip", 0);
                 if (var2 != null) {
@@ -3141,7 +3141,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var8 = this.field_K.getValidationStatus(false);
           if (ea.field_b == var8 ||
             var8 == ArchiveNetworkClient.field_e) {
-            var7 = t.field_h[0];
+            var7 = GameMenuController.field_h[0];
             var9 = var7.field_x << 1;
             var10 = var7.field_r << 1;
             if (pb.field_c == null ||
@@ -3168,13 +3168,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (var8 != SocketConnector.field_b) {
               return;
             }
-            var7Lifetime1 = t.field_h[1];
+            var7Lifetime1 = GameMenuController.field_h[1];
             var7Lifetime1.drawAdditive(-(var7Lifetime1.field_w >> 1) + var5_int, var6 - (var7Lifetime1.field_t >> 1), 256);
             if (var11 == 0) {
               return;
             }
           }
-          var7Lifetime2 = t.field_h[2];
+          var7Lifetime2 = GameMenuController.field_h[2];
           var7Lifetime2.drawAdditive(-(var7Lifetime2.field_w >> 1) + var5_int, var6 - (var7Lifetime2.field_t >> 1), 256);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

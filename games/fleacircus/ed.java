@@ -156,7 +156,7 @@ final class ed {
               var9_intLifetime2 = -var8;
               pb.field_g.field_r = pb.field_g.field_r + var9_intLifetime2 * 2;
               pb.field_g.field_v = pb.field_g.field_v + var9_intLifetime2;
-              t.field_d = t.field_d - var9_intLifetime2;
+              GameMenuController.field_d = GameMenuController.field_d - var9_intLifetime2;
               IterableNodeHashTable.field_i = IterableNodeHashTable.field_i + var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime2 * 2;
               var8 = var8 + var9_intLifetime2;
@@ -166,7 +166,7 @@ final class ed {
               pb.field_g.field_v = pb.field_g.field_v + var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime3 * 2;
               var8 = var8 + var9_intLifetime3;
-              t.field_d = t.field_d - var9_intLifetime3;
+              GameMenuController.field_d = GameMenuController.field_d - var9_intLifetime3;
               IterableNodeHashTable.field_i = IterableNodeHashTable.field_i + var9_intLifetime3;
               pb.field_g.field_r = pb.field_g.field_r + var9_intLifetime3 * 2;
             }
@@ -179,7 +179,7 @@ final class ed {
             var9.draw(0, 0);
             ArchiveSourceManager.field_f = new RgbSprite(640, 480);
             ArchiveSourceManager.field_f.bindAsRenderTarget();
-            pb.field_g.drawRotated(aj.field_q + (pb.field_g.field_x >> 1), (pb.field_g.field_r >> 1) + t.field_d, kh.field_d, 4096);
+            pb.field_g.drawRotated(aj.field_q + (pb.field_g.field_x >> 1), (pb.field_g.field_r >> 1) + GameMenuController.field_d, kh.field_d, 4096);
             pb.field_g = null;
             ArchiveSourceManager.field_f.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);

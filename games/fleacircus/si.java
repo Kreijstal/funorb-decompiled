@@ -191,7 +191,7 @@ final class si {
               }
             }
             if (BufferedSocket.field_i >= ByteStorage.field_g) {
-              t.field_a = ql.field_o;
+              GameMenuController.field_a = ql.field_o;
               if (SecondaryNodeDequeIterator.field_i) {
                 ql.field_o = ql.field_o + 1;
                 if (var2_int <= ql.field_o) {

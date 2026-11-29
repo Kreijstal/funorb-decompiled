@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class t {
+final class GameMenuController {
     static String field_c;
     private MenuSelectionInput field_b;
     private int field_f;
@@ -14,7 +14,7 @@ final class t {
     private int field_i;
     static RgbSprite[] field_h;
 
-    private final boolean a(byte param0, int param1) {
+    private final boolean isMenuOptionEnabled(byte param0, int param1) {
         int var3;
         int var4;
         if (3 == this.field_i) {
@@ -41,7 +41,7 @@ final class t {
         return false;
     }
 
-    private final void h(int param0) {
+    private final void drawLevelCompleteSummary(int param0) {
         int var2 = 160;
         int var3 = 0;
         int var4 = 0;
@@ -61,7 +61,7 @@ final class t {
         MatchingFieldValidator.field_p.drawCentred(ModalDialog.substituteIndexedPlaceholders(var6, new String[]{"0"}, true), 320, var2 + MatchingFieldValidator.field_p.field_N, var3, var4);
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void initializeMenuSelection(boolean param0, boolean param1) {
         if (!param1) {
           return;
         }
@@ -81,14 +81,14 @@ final class t {
         if (this.field_i == 3) {
           var3 = 2;
         }
-        this.field_b.initializeSelection(this.a(ag.field_f, kc.field_b, (byte) -57), var3, param0, -60);
+        this.field_b.initializeSelection(this.findMenuOptionAt(ag.field_f, kc.field_b, (byte) -57), var3, param0, -60);
         this.field_f = -1;
         if (this.field_i == 7) {
           DiskArchiveRequest.a(param0, false);
         }
     }
 
-    private final void d(int param0) {
+    private final void drawHighscores(int param0) {
         int var9 = 0;
         int var13 = 0;
         String var2;
@@ -106,7 +106,7 @@ final class t {
         regionExit1: {
           var14 = fleas.field_A ? 1 : 0;
           var3 = StripedProgressWidget.field_Q;
-          this.b(2, nb.field_g);
+          this.drawMenuPreviewSprite(2, nb.field_g);
           if (!DiskArchiveRequest.c((byte) 122)) {
             if (m.field_b == null) {
               m.field_b = DialogMessagePane.a(false, 3, 1, 10, 40);
@@ -155,7 +155,7 @@ final class t {
         var4 = 115 - (-var3.field_H - 105);
         var3.drawCentred(var2, 320, var4, 0, -1);
         if (param0 != -1) {
-          this.d(73);
+          this.drawHighscores(73);
         }
         if (!DiskArchiveRequest.c((byte) 32)) {
           ve.field_d.drawParagraph(qi.field_a, 195, -31 + ia.field_j[2], 250, 100, 0, -1, 1, 0, ve.field_d.field_N);
@@ -164,7 +164,7 @@ final class t {
         }
     }
 
-    private final void b(int param0, int param1) {
+    private final void drawMenuPreviewSprite(int param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -179,7 +179,7 @@ final class t {
         ValidationStatusIcon.field_O[var5].drawTinted(var3, var4, 16, 13089168);
     }
 
-    final void e(int param0) {
+    final void advanceScrollingMenuSprites(int param0) {
         int var2 = 0;
         int dupTemp$1 = 0;
         int dupTemp$2 = 0;
@@ -191,21 +191,21 @@ final class t {
           b.field_d[var2] = dupTemp$1;
           if (dupTemp$1 > 640) {
             b.field_d[var2] = -400;
-            ContextualRuntimeException.field_g[var2] = ValidationStatusIcon.field_O[this.b(param0 + 399)];
+            ContextualRuntimeException.field_g[var2] = ValidationStatusIcon.field_O[this.pickUnusedMenuSpriteIndex(param0 + 399)];
           }
           dupTemp$2 = ByteStorage.field_h[var2] - (2 + var2);
           ByteStorage.field_h[var2] = dupTemp$2;
           if (dupTemp$2 < -400) {
             ByteStorage.field_h[var2] = 1040;
-            AccountCreationResultPanel.field_tb[var2] = ValidationStatusIcon.field_O[this.b(df.bitwiseXor(param0, 399))];
+            AccountCreationResultPanel.field_tb[var2] = ValidationStatusIcon.field_O[this.pickUnusedMenuSpriteIndex(df.bitwiseXor(param0, 399))];
           }
         }
         if (param0 != -400) {
-          discarded$0 = this.b((byte) -118, -47);
+          discarded$0 = this.getMenuOptionX((byte) -118, -47);
         }
     }
 
-    private final int b(byte param0, int param1) {
+    private final int getMenuOptionX(byte param0, int param1) {
         if (2 == this.field_i &&
           !DiskArchiveRequest.c((byte) 73)) {
           if (param1 < 3) {
@@ -222,7 +222,7 @@ final class t {
         return ia.field_t[this.field_i];
     }
 
-    private final void a(boolean param0) {
+    private final void drawGameCompletionScreen(boolean param0) {
         int discarded$0 = 0;
         int var2 = 150;
         MatchingFieldValidator.field_p.drawWaveText(bh.field_u[0], 320, var2 + 2 * MatchingFieldValidator.field_p.field_N, 0, -1, PacketBuffer.field_j / 3);
@@ -242,11 +242,11 @@ final class t {
         CrossfadingMidiPcmStream.field_z.a(1);
         mf.field_e.a(1);
         if (param0) {
-          discarded$0 = this.a(24, -60, (byte) 102);
+          discarded$0 = this.findMenuOptionAt(24, -60, (byte) 102);
         }
     }
 
-    private final void c(int param0) {
+    private final void drawGuestProgressNotice(int param0) {
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_16_0 = 0;
@@ -300,7 +300,7 @@ final class t {
         }
     }
 
-    private final void a(boolean param0, byte param1) {
+    private final void drawAwardsScreen(boolean param0, byte param1) {
         int discarded$0 = 0;
         int incrementValue$1 = 0;
         int var13 = 0;
@@ -329,12 +329,12 @@ final class t {
         int var9Lifetime2;
         var14 = fleas.field_A ? 1 : 0;
         if (param1 <= 2) {
-          discarded$0 = this.a(-16, 3, (byte) 34);
+          discarded$0 = this.findMenuOptionAt(-16, 3, (byte) 34);
         }
         var15 = MatchingFieldValidator.field_p;
         var4 = 164;
         var5 = 110;
-        this.b(2, AccountRequestState.field_e);
+        this.drawMenuPreviewSprite(2, AccountRequestState.field_e);
         RegistrationAgreementPane.a(var5 - pd.field_k[0].field_r, pd.field_k, 91, var4 - pd.field_k[0].field_x, pd.field_k[6].field_r + (pd.field_k[0].field_r + 80) - 8, 312 - (-pd.field_k[0].field_x - pd.field_k[2].field_x));
         if (!param0) {
           stackIn_5_0 = kh.field_b;
@@ -450,7 +450,7 @@ final class t {
         }
     }
 
-    final void f(int param0) {
+    final void drawMenuScreen(int param0) {
         int var2_int = 0;
         int stackIn_73_1 = 0;
         int stackIn_73_2 = 0;
@@ -532,17 +532,17 @@ final class t {
           ((RgbSprite) (var2Lifetime1)).draw((-((RgbSprite) (var2Lifetime1)).field_x + 640) / 2, 10);
         }
         if (this.field_i == 2) {
-          this.d(-1);
+          this.drawHighscores(-1);
         } else {
           if (this.field_i != 3) {
             if (this.field_i == 4) {
-              this.a(false, (byte) 60);
+              this.drawAwardsScreen(false, (byte) 60);
             } else {
               if (this.field_i == 5) {
-                this.a(true, (byte) 116);
+                this.drawAwardsScreen(true, (byte) 116);
               } else {
                 if (this.field_i == 6) {
-                  this.c(2758);
+                  this.drawGuestProgressNotice(2758);
                 } else {
                   if (this.field_i == 7) {
                     ed.c(param0 ^ -110);
@@ -551,23 +551,23 @@ final class t {
                   if (8 != this.field_i) {
                     if (this.field_i != 10) {
                       if (this.field_i == 9) {
-                        this.a(false);
+                        this.drawGameCompletionScreen(false);
                       }
                     } else {
-                      this.h(param0 ^ 98);
+                      this.drawLevelCompleteSummary(param0 ^ 98);
                     }
                   } else {
-                    this.a(-25155);
+                    this.drawLevelSelectionScreen(-25155);
                   }
                 }
               }
             }
           } else {
-            this.c((byte) -123);
+            this.drawInstructionsPage((byte) -123);
           }
         }
         for (var4Lifetime1 = 0; this.field_b.field_m > var4Lifetime1; var4Lifetime1++) {
-          if (this.a((byte) 120, var4Lifetime1)) {
+          if (this.isMenuOptionEnabled((byte) 120, var4Lifetime1)) {
             stackIn_73_1 = -1;
             stackIn_73_2 = var4Lifetime1;
             if (var4Lifetime1 != this.field_b.field_k) {
@@ -577,33 +577,33 @@ final class t {
               stackIn_74_0 = this;
               stackIn_74_3 = true;
             }
-            this.a(stackIn_73_1, stackIn_73_2, stackIn_74_3);
+            this.drawMenuOption(stackIn_73_1, stackIn_73_2, stackIn_74_3);
           }
         }
     }
 
-    private final int a(int param0, int param1) {
+    private final int getMenuOptionRight(int param0, int param1) {
         if (this.field_i == 2 &&
           !DiskArchiveRequest.c((byte) 32)) {
-          return 165 + this.b((byte) -13, param0);
+          return 165 + this.getMenuOptionX((byte) -13, param0);
         }
         if (param1 != -19631) {
-          this.a(52);
+          this.drawLevelSelectionScreen(52);
         }
         if (3 == this.field_i) {
-          return 150 + this.b((byte) -13, param0);
+          return 150 + this.getMenuOptionX((byte) -13, param0);
         }
         return ia.field_l[this.field_i];
     }
 
-    private final int c(int param0, int param1) {
+    private final int getMenuOptionHeight(int param0, int param1) {
         if (param1 != 1205) {
           this.field_e = -69;
         }
         return 30;
     }
 
-    private final void a(int param0) {
+    private final void drawLevelSelectionScreen(int param0) {
         int stackIn_6_0 = 0;
         int var2;
         int var3;
@@ -688,7 +688,7 @@ final class t {
         return;
     }
 
-    private final int b(int param0) {
+    private final int pickUnusedMenuSpriteIndex(int param0) {
         int var2;
         int var3;
         var3 = fleas.field_A ? 1 : 0;
@@ -705,7 +705,7 @@ final class t {
         }
     }
 
-    private final void a(int param0, int param1, boolean param2) {
+    private final void drawMenuOption(int param0, int param1, boolean param2) {
         int stackIn_17_0 = 0;
         int var5;
         int var6;
@@ -724,15 +724,15 @@ final class t {
         var16 = fleas.field_A ? 1 : 0;
         var17 = MatchingFieldValidator.field_p;
         var18 = var17;
-        var5 = this.a(param1, (byte) 118);
-        var6 = this.b((byte) -13, param1);
+        var5 = this.getMenuOptionY(param1, (byte) 118);
+        var6 = this.getMenuOptionX((byte) -13, param1);
         var7 = ia.field_p[this.field_i][param1];
         var8 = DualLinkNode.field_i[var7];
         if (var8 == null) {
           var8 = "ERROR: missing text";
         }
-        var9 = this.a(param1, -19631) - var6;
-        var10 = this.c(param1, 1205) + 2;
+        var9 = this.getMenuOptionRight(param1, -19631) - var6;
+        var10 = this.getMenuOptionHeight(param1, 1205) + 2;
         var11 = SpriteGeometry.field_z;
         if (param2) {
           var11 = a.field_b;
@@ -787,7 +787,7 @@ final class t {
         return;
     }
 
-    private final void a(boolean param0, byte param1, int param2) {
+    private final void handleMenuOptionInput(boolean param0, byte param1, int param2) {
         int stackIn_48_0 = 0;
         int stackIn_54_0 = 0;
         int stackIn_124_0 = 0;
@@ -803,7 +803,7 @@ final class t {
         int[] var11;
         var7 = fleas.field_A ? 1 : 0;
         if (param1 >= -24) {
-          this.a(-100, 39, false);
+          this.drawMenuOption(-100, 39, false);
         }
         var5 = ia.field_p[this.field_i][param2];
         if (this.field_b.isActivationRequested(120) &&
@@ -1016,7 +1016,7 @@ final class t {
                                   break;
                                 case 18:
                                   if (this.field_b.isActivationRequested(125)) {
-                                    if (!(!this.a((byte) -94, param2))) {
+                                    if (!(!this.isMenuOptionEnabled((byte) -94, param2))) {
                                       SocketArchiveNetworkClient.field_s = SocketArchiveNetworkClient.field_s + 1;
                                     }
                                     break regionExit1;
@@ -1024,7 +1024,7 @@ final class t {
                                   break;
                                 case 17:
                                   if (this.field_b.isActivationRequested(-23)) {
-                                    if (!(!this.a((byte) -97, param2))) {
+                                    if (!(!this.isMenuOptionEnabled((byte) -97, param2))) {
                                       SocketArchiveNetworkClient.field_s = SocketArchiveNetworkClient.field_s - 1;
                                     }
                                     break regionExit1;
@@ -1127,25 +1127,25 @@ final class t {
         }
     }
 
-    private final int a(int param0, int param1, byte param2) {
+    private final int findMenuOptionAt(int param0, int param1, byte param2) {
         int var5 = 0;
         int var6 = 0;
         int var7 = fleas.field_A ? 1 : 0;
         int var4 = -12 % ((param2 + 6) / 33);
         for (var5 = 0; var5 < ia.field_p[this.field_i].length; var5++) {
-          var6 = this.a(var5, (byte) 127);
-          if (this.a((byte) 87, var5) &&
-            !(this.b((byte) -13, var5) > param0) &&
-            !(this.a(var5, -19631) <= param0) &&
+          var6 = this.getMenuOptionY(var5, (byte) 127);
+          if (this.isMenuOptionEnabled((byte) 87, var5) &&
+            !(this.getMenuOptionX((byte) -13, var5) > param0) &&
+            !(this.getMenuOptionRight(var5, -19631) <= param0) &&
             param1 >= var6 &&
-            !(var6 + this.c(var5, 1205) <= param1)) {
+            !(var6 + this.getMenuOptionHeight(var5, 1205) <= param1)) {
             return var5;
           }
         }
         return -1;
     }
 
-    final void a(byte param0) {
+    final void updateMenuInput(byte param0) {
         StringBuilder discarded$0 = null;
         int stackIn_4_0 = 0;
         boolean stackIn_5_1 = false;
@@ -1153,7 +1153,7 @@ final class t {
         int var2;
         int var3;
         var3 = fleas.field_A ? 1 : 0;
-        this.e(-400);
+        this.advanceScrollingMenuSprites(-400);
         if (this.field_i == 7) {
           stackIn_4_0 = 26;
           stackIn_5_1 = (il.a((byte) 78)) ? false : true;
@@ -1208,11 +1208,11 @@ final class t {
         }
         while (SecondaryNodeDeque.b(-97)) {
           if (ji.field_a != 13) {
-            this.b((byte) 72);
+            this.handleMenuKeyEvent((byte) 72);
             if (-1 == this.field_b.field_k) {
               continue;
             }
-            this.a(false, (byte) -44, this.field_b.field_k);
+            this.handleMenuOptionInput(false, (byte) -44, this.field_b.field_k);
             continue;
           }
           if (1 == this.field_i) {
@@ -1226,12 +1226,12 @@ final class t {
           }
           oa.a(ImageProducerRasterBuffer.field_m, false, 126);
         }
-        this.field_b.updatePointerSelection(112, this.a(pb.field_d, ob.field_e, (byte) 41), this.a(ag.field_f, kc.field_b, (byte) 103));
+        this.field_b.updatePointerSelection(112, this.findMenuOptionAt(pb.field_d, ob.field_e, (byte) 41), this.findMenuOptionAt(ag.field_f, kc.field_b, (byte) 103));
         if (param0 != 26) {
-          this.b(-77, 70);
+          this.drawMenuPreviewSprite(-77, 70);
         }
         if (this.field_b.field_k != -1) {
-          this.a(true, (byte) -99, this.field_b.field_k);
+          this.handleMenuOptionInput(true, (byte) -99, this.field_b.field_k);
         }
         if (ProxySocketConnector.field_r != 0) {
           this.field_g = pb.field_d;
@@ -1247,7 +1247,7 @@ final class t {
         field_h = null;
     }
 
-    private final void b(byte param0) {
+    private final void handleMenuKeyEvent(byte param0) {
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
         ik stackIn_56_0 = null;
@@ -1336,7 +1336,7 @@ final class t {
         return;
     }
 
-    private final void c(byte param0) {
+    private final void drawInstructionsPage(byte param0) {
         int discarded$0 = 0;
         int stackIn_6_0 = 0;
         RgbSprite[] stackIn_14_0 = null;
@@ -1363,7 +1363,7 @@ final class t {
         var8 = fleas.field_A ? 1 : 0;
         var9 = ve.field_d;
         var10 = var9;
-        this.b(2, SocketArchiveNetworkClient.field_s);
+        this.drawMenuPreviewSprite(2, SocketArchiveNetworkClient.field_s);
         var10.drawRightAligned(NanoFrameTimer.a((byte) 85, 1 + SocketArchiveNetworkClient.field_s, kb.field_k.length), 530, 110, 1, 16777215);
         AgeValidator.field_s[6][3] = 310;
         MatchingFieldValidator.field_p.drawString(ValidationStatusWidget.field_R[SocketArchiveNetworkClient.field_s], 95, 145, 0, -1);
@@ -1374,7 +1374,7 @@ final class t {
         var3Lifetime1 = stackIn_6_0;
         var4 = (PacketBuffer.field_j >>> 5) % se.field_a.length;
         if (param0 > -82) {
-          discarded$0 = this.a(-42, 28);
+          discarded$0 = this.getMenuOptionRight(-42, 28);
         }
         if (SocketArchiveNetworkClient.field_s == 0) {
           DequeWidgetContainer.field_A.field_l = 265;
@@ -1479,7 +1479,7 @@ final class t {
         }
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getMenuOptionY(int param0, byte param1) {
         if (this.field_i == 2 &&
           !DiskArchiveRequest.c((byte) 97)) {
           if (param0 < 3) {
@@ -1496,7 +1496,7 @@ final class t {
         return ia.field_r[this.field_i] * param0 + ia.field_j[this.field_i];
     }
 
-    t(int param0) {
+    GameMenuController(int param0) {
         this.field_g = -1;
         this.field_f = -1;
         this.field_i = param0;

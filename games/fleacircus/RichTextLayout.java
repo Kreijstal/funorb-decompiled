@@ -128,7 +128,7 @@ final class RichTextLayout extends TextLayout {
         try {
           ha.field_i = kl.a(252, param0, "commonui", "jagex_logo_grey");
           SoundCache.field_h = of.a("button", "commonui", param0, 61);
-          t.field_h = bg.a("validation", param0, (byte) 7, "commonui");
+          GameMenuController.field_h = bg.a("validation", param0, (byte) 7, "commonui");
           nb.field_c = (BitmapFont) ((Object) fi.a(param0, param1, "commonui", "arezzo12", (byte) 82));
           ug.field_e = (BitmapFont) ((Object) fi.a(param0, param1, "commonui", "arezzo14", (byte) 82));
           rg.field_o = (BitmapFont) ((Object) fi.a(param0, param1, "commonui", "arezzo14bold", (byte) 82));

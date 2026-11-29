@@ -106,18 +106,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (ea.field_b != var6 &&
               var6 != ArchiveNetworkClient.field_e) {
               if (var6 == LabeledWidgetContainer.field_K) {
-                var19 = t.field_h[2];
+                var19 = GameMenuController.field_h[2];
                 var19.drawAdditive(var9, var10 - (var19.field_t >> 1), 256);
                 return;
               }
               if (SocketConnector.field_b != var6) {
                 return;
               }
-              var20 = t.field_h[1];
+              var20 = GameMenuController.field_h[1];
               var20.drawAdditive(var9, -(var20.field_t >> 1) + var10, 256);
               return;
             }
-            var21 = t.field_h[0];
+            var21 = GameMenuController.field_h[0];
             var11 = var21.field_x << 1;
             var12 = var21.field_r << 1;
             if (this.field_Q != null &&
@@ -142,18 +142,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (ea.field_b != var6 &&
             var6 != ArchiveNetworkClient.field_e) {
             if (var6 == LabeledWidgetContainer.field_K) {
-              var23 = t.field_h[2];
+              var23 = GameMenuController.field_h[2];
               var23.drawAdditive(var9Lifetime3, var10Lifetime3 - (var23.field_t >> 1), 256);
               return;
             }
             if (SocketConnector.field_b != var6) {
               return;
             }
-            var24 = t.field_h[1];
+            var24 = GameMenuController.field_h[1];
             var24.drawAdditive(var9Lifetime3, -(var24.field_t >> 1) + var10Lifetime3, 256);
             return;
           }
-          var25 = t.field_h[0];
+          var25 = GameMenuController.field_h[0];
           var11Lifetime4 = var25.field_x << 1;
           var12Lifetime4 = var25.field_r << 1;
           if (this.field_Q == null) {
@@ -195,18 +195,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (ea.field_b != var6Lifetime1 &&
             var6Lifetime1 != ArchiveNetworkClient.field_e) {
             if (var6Lifetime1 == LabeledWidgetContainer.field_K) {
-              var37 = t.field_h[2];
+              var37 = GameMenuController.field_h[2];
               var37.drawAdditive(var9Lifetime1, var10Lifetime1 - (var37.field_t >> 1), 256);
               return;
             }
             if (SocketConnector.field_b != var6Lifetime1) {
               return;
             }
-            var38 = t.field_h[1];
+            var38 = GameMenuController.field_h[1];
             var38.drawAdditive(var9Lifetime1, -(var38.field_t >> 1) + var10Lifetime1, 256);
             return;
           }
-          var39 = t.field_h[0];
+          var39 = GameMenuController.field_h[0];
           var11Lifetime1 = var39.field_x << 1;
           var12Lifetime1 = var39.field_r << 1;
           if (this.field_Q == null) {
@@ -239,7 +239,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9Lifetime2 = param1 + this.field_y;
         var10Lifetime2 = var42.getTextOriginY(param0, (UiComponent) (this), (byte) -59) + (var42.getTextLayout((UiComponent) (this), (byte) -35).getLayoutHeight(param2) >> 1);
         if (ea.field_b == var6Lifetime2) {
-          var27 = t.field_h[0];
+          var27 = GameMenuController.field_h[0];
           var11Lifetime2 = var27.field_x << 1;
           var12Lifetime2 = var27.field_r << 1;
           if (this.field_Q != null &&
@@ -258,18 +258,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         if (var6Lifetime2 != ArchiveNetworkClient.field_e) {
           if (var6Lifetime2 == LabeledWidgetContainer.field_K) {
-            var28 = t.field_h[2];
+            var28 = GameMenuController.field_h[2];
             var28.drawAdditive(var9Lifetime2, var10Lifetime2 - (var28.field_t >> 1), 256);
             return;
           }
           if (SocketConnector.field_b != var6Lifetime2) {
             return;
           }
-          var29 = t.field_h[1];
+          var29 = GameMenuController.field_h[1];
           var29.drawAdditive(var9Lifetime2, -(var29.field_t >> 1) + var10Lifetime2, 256);
           return;
         }
-        var30 = t.field_h[0];
+        var30 = GameMenuController.field_h[0];
         var16 = var30;
         var11Lifetime3 = var30.field_x << 1;
         var12Lifetime3 = var30.field_r << 1;

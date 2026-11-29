@@ -369,7 +369,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
         try {
           aj.field_q = param7;
-          t.field_d = param0;
+          GameMenuController.field_d = param0;
           kh.field_d = param5;
           WhirlpoolHasher.field_m = param4;
           pb.field_g = param3;

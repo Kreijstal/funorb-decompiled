@@ -73,7 +73,7 @@ final class ik extends wi {
           }
           var2 = (vh) (al.field_e.beginForward((byte) 47));
           while (var2 != null) {
-            fleas.a(param0, var2, param1 ^ 108);
+            fleas.writePendingControlRequest(param0, var2, param1 ^ 108);
             var2 = (vh) (al.field_e.nextForward((byte) -105));
           }
           return;
