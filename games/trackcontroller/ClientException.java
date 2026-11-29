@@ -22,7 +22,7 @@ final class ClientException extends RuntimeException {
         int stackIn_22_0 = 0;
         String stackIn_27_0 = null;
         String stackIn_33_0 = null;
-        na stackIn_45_0 = null;
+        NineSliceFrame stackIn_45_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -34,7 +34,7 @@ final class ClientException extends RuntimeException {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        na var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -104,7 +104,7 @@ final class ClientException extends RuntimeException {
             var7Lifetime1 = ib.a(!(var4 < 0), 10, var6);
             var8Lifetime1 = GuestPlayConfirmationForm.field_F - (var7Lifetime1 >> 1);
             if (0 <= var4) {
-              var1_int = var1_int + na.field_e;
+              var1_int = var1_int + NineSliceFrame.field_e;
               if (var4 == GzipDecompressor.field_f.field_e) {
                 stackIn_45_0 = nh.field_c;
               } else {
@@ -112,16 +112,16 @@ final class ClientException extends RuntimeException {
               }
               var9 = stackIn_45_0;
               if (var9 != null) {
-                var9.a((of.field_f << 1) + ArchiveIndex.field_m, var8Lifetime1 - mb.field_c, var1_int, (byte) 39, (mb.field_c << 1) + var7Lifetime1);
+                var9.drawFrame((AlternateBase37LoginCredentials.field_f << 1) + ArchiveIndex.field_m, var8Lifetime1 - SecondaryNodeQueueWithCursor.field_c, var1_int, (byte) 39, (SecondaryNodeQueueWithCursor.field_c << 1) + var7Lifetime1);
               }
-              var1_int = var1_int + of.field_f;
+              var1_int = var1_int + AlternateBase37LoginCredentials.field_f;
             }
             if (0 > var4) {
               r.field_k.drawString(var6, var8Lifetime1, ai.field_h + var1_int, var5, -1);
               var1_int = var1_int + dh.field_l;
             } else {
               FullscreenNoticeType.field_b.drawString(var6, var8Lifetime1, dk.field_a + var1_int, var5, -1);
-              var1_int = var1_int + (na.field_e + of.field_f + ArchiveIndex.field_m);
+              var1_int = var1_int + (NineSliceFrame.field_e + AlternateBase37LoginCredentials.field_f + ArchiveIndex.field_m);
             }
             var3++;
           }
@@ -136,7 +136,7 @@ final class ClientException extends RuntimeException {
     final static int b(byte param0) {
         ij.field_d.pollArchiveSources((byte) 95);
         if (!SecondaryNodeDeque.field_d.pollNetwork(29166)) {
-          return bl.a((byte) -124);
+          return LoginMethod.pollArchiveSocketConnection((byte) -124);
         }
         if (param0 <= 71) {
           ClientException.a(20);
@@ -277,7 +277,7 @@ final class ClientException extends RuntimeException {
           field_c = (String) null;
         }
         var13 = gj.a(2, 104, var13);
-        mb.field_d[var13].drawTransparent(-(mb.field_d[var13].field_t / 2) + var8, -(mb.field_d[var13].field_q / 2) + var9);
+        SecondaryNodeQueueWithCursor.field_d[var13].drawTransparent(-(SecondaryNodeQueueWithCursor.field_d[var13].field_t / 2) + var8, -(SecondaryNodeQueueWithCursor.field_d[var13].field_q / 2) + var9);
         return new u(var8, var9);
     }
 

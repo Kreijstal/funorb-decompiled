@@ -5,7 +5,7 @@ final class oj {
     static java.security.SecureRandom field_b;
     static IntrusiveDeque field_d;
     static String field_c;
-    static aa field_a;
+    static QuickChatParameterType field_a;
 
     final static void a(int param0, boolean param1, boolean param2, Model param3, int[] param4, int[] param5, boolean param6) {
         int stackIn_62_0 = 0;
@@ -286,6 +286,6 @@ final class oj {
 
     static {
         field_c = "Connection lost - attempting to reconnect";
-        field_a = new aa(15, 0, 1, 0);
+        field_a = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

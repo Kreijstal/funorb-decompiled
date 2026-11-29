@@ -6,7 +6,7 @@ final class ag {
     static boolean field_b;
     boolean field_i;
     String field_f;
-    static bj field_d;
+    static SecondaryNodeHashTableWithCursor field_d;
     static boolean field_e;
     static String field_g;
     String field_h;

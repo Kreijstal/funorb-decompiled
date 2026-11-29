@@ -41,7 +41,7 @@ final class StripedProgressWidget extends UiWidget {
         int var5Lifetime1;
         double var6Lifetime1;
         int var8Lifetime1;
-        mb.a((byte) -18, var3);
+        SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -18, var3);
         if (param0) {
           for (var4 = 0; this.field_u > var4; var4++) {
             for (var5 = 0; var2 > var5; var5++) {
@@ -94,7 +94,7 @@ final class StripedProgressWidget extends UiWidget {
           var6 = this.field_m + param2;
           this.drawStripeTexture(this.field_Q[0], -86, var5, var6);
           if (this.field_J < 65536) {
-            mb.a(var5 + (this.field_x * this.field_J >> 16), var6, var6 + this.field_u, (byte) -41, this.field_x + var5);
+            SecondaryNodeQueueWithCursor.pushRasterClip(var5 + (this.field_x * this.field_J >> 16), var6, var6 + this.field_u, (byte) -41, this.field_x + var5);
             this.drawStripeTexture(this.field_Q[1], -70, var5, var6);
             GameShell.m(param3 ^ -29281);
           }
@@ -123,13 +123,13 @@ final class StripedProgressWidget extends UiWidget {
             return;
           }
           var5_int = this.field_x + param2;
-          mb.a(param2 + this.field_O.field_t, param3, param3 + this.field_u, (byte) -103, var5_int - this.field_O.field_t);
+          SecondaryNodeQueueWithCursor.pushRasterClip(param2 + this.field_O.field_t, param3, param3 + this.field_u, (byte) -103, var5_int - this.field_O.field_t);
           for (var6 = -this.field_M + param2; var5_int > var6; var6 = var6 + param0.field_t) {
             param0.drawTransparent(var6, param3);
           }
           GameShell.m(40);
           if (SoftwareRasterizer.clipLeft <= param2 + this.field_O.field_t) {
-            mb.a((byte) -72, this.field_G);
+            SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -72, this.field_G);
             param0.drawTransparent(-this.field_M, 0);
             param0.drawTransparent(2 * this.field_K - this.field_M, 0);
             this.field_R.drawMultiply(0, 0);
@@ -139,7 +139,7 @@ final class StripedProgressWidget extends UiWidget {
           if (var5_int - this.field_O.field_t > SoftwareRasterizer.clipRight) {
             return;
           }
-          mb.a((byte) -57, this.field_G);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -57, this.field_G);
           for (var7 = this.field_x - this.field_O.field_t + this.field_M; var7 > this.field_K * 2; var7 = var7 - this.field_K * 2) {
           }
           param0.drawTransparent(-var7, 0);
@@ -177,7 +177,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9Lifetime1;
         int var12Lifetime1;
         if (param1) {
-          mb.a((byte) -72, var14);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -72, var14);
           var5 = this.field_u >> 1;
           for (var6 = 0; this.field_u > var6; var6++) {
             var7 = (var6 >> 1) * (-1 + 2 * this.field_K) % (this.field_K * 2);

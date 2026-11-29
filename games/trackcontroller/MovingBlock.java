@@ -18,14 +18,14 @@ final class MovingBlock extends IntrusiveNode {
 
     final static IndexedSprite[] d(int param0) {
         int var4 = TrackController.field_F ? 1 : 0;
-        IndexedSprite[] var1 = new IndexedSprite[gi.field_o];
+        IndexedSprite[] var1 = new IndexedSprite[StatefulWidgetTheme.field_o];
         int var2 = 0;
         int var3 = 112 / ((-44 - param0) / 39);
-        while (var2 < gi.field_o) {
+        while (var2 < StatefulWidgetTheme.field_o) {
           var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], cf.field_p[var2], j.field_f[var2], qk.field_M[var2], CrossfadingMidiPcmStream.field_z);
           var2++;
         }
-        ff.b(112);
+        HuffmanTextDecoder.clearSpriteDecodeBuffers(112);
         return var1;
     }
 
@@ -160,7 +160,7 @@ final class MovingBlock extends IntrusiveNode {
             return stackIn_5_0;
           }
           if (SoundCache.field_a == gk.field_a) {
-            qi.field_c = null;
+            SpriteBackedWidgetStyle.field_c = null;
             LevelView.field_C.position = 0;
             if (param0 == null) {
               PasswordValidator.field_p.position = 0;
@@ -183,7 +183,7 @@ final class MovingBlock extends IntrusiveNode {
               LevelView.field_C.writeByte(16, (byte) -87);
               LevelView.field_C.position = LevelView.field_C.position + 1;
               var9 = LevelView.field_C.position;
-              NodeHashTableIterator.a(sc.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
+              NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
               LevelView.field_C.backpatchByteLength(true, -var9 + LevelView.field_C.position);
             } else {
               var9 = 0;
@@ -208,7 +208,7 @@ final class MovingBlock extends IntrusiveNode {
                 var11_ref_StringLifetime4 = "";
               }
               LevelView.field_C.writeString((byte) -57, var11_ref_StringLifetime4);
-              NodeHashTableIterator.a(sc.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
+              NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
               LevelView.field_C.backpatchShortLength(-var10 + LevelView.field_C.position, (byte) -96);
             }
             MovingBlock.a(-1, -1);
@@ -216,16 +216,16 @@ final class MovingBlock extends IntrusiveNode {
           }
           if (SoundCache.field_a == EmailFormatValidator.field_m &&
             DiskArchiveStore.a(1, false)) {
-            var9Lifetime1 = ne.field_a.readUnsignedByte(16383);
-            ne.field_a.position = 0;
+            var9Lifetime1 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
+            HyperlinkRenderer.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               ca.field_a = new String[var9Lifetime1 - 100];
               SoundCache.field_a = kl.field_a;
             } else {
               if (var9Lifetime1 == 248) {
-                ob.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
-                TextHotspotBounds.field_t = gh.field_c;
+                QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
+                TextHotspotBounds.field_t = RotarySelectorRenderer.field_c;
                 GameKeyHandler.a((byte) 125);
                 kg.field_f = false;
                 stackIn_33_0 = var9Lifetime1;
@@ -233,8 +233,8 @@ final class MovingBlock extends IntrusiveNode {
               }
               if (var9Lifetime1 == 99) {
                 DiskArchiveStore.a(TextLineMetrics.a(93), false);
-                qi.field_c = new Boolean(bg.a(ne.field_a, -2));
-                ne.field_a.position = 0;
+                SpriteBackedWidgetStyle.field_c = new Boolean(bg.a(HyperlinkRenderer.field_a, -2));
+                HyperlinkRenderer.field_a.position = 0;
               } else {
                 uk.field_c = var9Lifetime1;
                 SoundCache.field_a = GuestPlayConfirmationForm.field_D;
@@ -245,12 +245,12 @@ final class MovingBlock extends IntrusiveNode {
           if (kl.field_a == SoundCache.field_a) {
             var9Lifetime2 = 2;
             if (DiskArchiveStore.a(var9Lifetime2, false)) {
-              var10Lifetime1 = ne.field_a.readUnsignedShort((byte) -94);
-              ne.field_a.position = 0;
+              var10Lifetime1 = HyperlinkRenderer.field_a.readUnsignedShort((byte) -94);
+              HyperlinkRenderer.field_a.position = 0;
               if (DiskArchiveStore.a(var10Lifetime1, false)) {
                 var11 = ca.field_a.length;
                 for (var12 = 0; var11 > var12; var12++) {
-                  ca.field_a[var12] = ne.field_a.readPrefixedString(-1);
+                  ca.field_a[var12] = HyperlinkRenderer.field_a.readPrefixedString(-1);
                 }
                 GameKeyHandler.a((byte) 121);
                 kg.field_f = false;
@@ -263,12 +263,12 @@ final class MovingBlock extends IntrusiveNode {
           if (SoundCache.field_a == GuestPlayConfirmationForm.field_D &&
             ByteStorage.a(520)) {
             if (255 == uk.field_c) {
-              var10_ref_String = ne.field_a.readOptionalString(19016);
+              var10_ref_String = HyperlinkRenderer.field_a.readOptionalString(19016);
               if (var10_ref_String != null) {
                 dh.writeAppletSettingsCookie(-19136, var10_ref_String, CachedArchiveSource.b((byte) 77));
               }
             } else {
-              TextHotspotBounds.field_t = ne.field_a.readString(0);
+              TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);
             }
             GameKeyHandler.a((byte) 115);
             kg.field_f = false;
@@ -277,7 +277,7 @@ final class MovingBlock extends IntrusiveNode {
           }
           if (null == r.field_i) {
             if (kg.field_f) {
-              if (bj.b(-21676) <= 30000L) {
+              if (SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676) <= 30000L) {
                 TextHotspotBounds.field_t = cf.field_m;
               } else {
                 TextHotspotBounds.field_t = nk.field_j;

@@ -49,9 +49,9 @@ abstract class AsyncRequest extends DualLinkNode {
             !(qf.field_a.length >= param0)) {
             qf.field_a = new int[param0 * 2];
           }
-          if (qi.field_b == null ||
-            !(param0 <= qi.field_b.length)) {
-            qi.field_b = new int[param0 * 2];
+          if (SpriteBackedWidgetStyle.field_b == null ||
+            !(param0 <= SpriteBackedWidgetStyle.field_b.length)) {
+            SpriteBackedWidgetStyle.field_b = new int[param0 * 2];
           }
           if (null == TextLineMetrics.field_e ||
             !(TextLineMetrics.field_e.length >= param0)) {
@@ -84,9 +84,9 @@ abstract class AsyncRequest extends DualLinkNode {
               !(qf.field_a.length >= param0)) {
               qf.field_a = new int[param0 * 2];
             }
-            if (qi.field_b == null ||
-              !(param0 <= qi.field_b.length)) {
-              qi.field_b = new int[param0 * 2];
+            if (SpriteBackedWidgetStyle.field_b == null ||
+              !(param0 <= SpriteBackedWidgetStyle.field_b.length)) {
+              SpriteBackedWidgetStyle.field_b = new int[param0 * 2];
             }
             if (null == TextLineMetrics.field_e ||
               !(TextLineMetrics.field_e.length >= param0)) {
@@ -133,9 +133,9 @@ abstract class AsyncRequest extends DualLinkNode {
             }
             if (null == qf.field_a) {
               qf.field_a = new int[param0 * 2];
-              if (qi.field_b == null ||
-                !(param0 <= qi.field_b.length)) {
-                qi.field_b = new int[param0 * 2];
+              if (SpriteBackedWidgetStyle.field_b == null ||
+                !(param0 <= SpriteBackedWidgetStyle.field_b.length)) {
+                SpriteBackedWidgetStyle.field_b = new int[param0 * 2];
               }
               if (null == TextLineMetrics.field_e ||
                 !(TextLineMetrics.field_e.length >= param0)) {
@@ -154,9 +154,9 @@ abstract class AsyncRequest extends DualLinkNode {
               }
             } else {
               if (qf.field_a.length >= param0) {
-                if (qi.field_b == null ||
-                  !(param0 <= qi.field_b.length)) {
-                  qi.field_b = new int[param0 * 2];
+                if (SpriteBackedWidgetStyle.field_b == null ||
+                  !(param0 <= SpriteBackedWidgetStyle.field_b.length)) {
+                  SpriteBackedWidgetStyle.field_b = new int[param0 * 2];
                 }
                 if (null == TextLineMetrics.field_e ||
                   !(TextLineMetrics.field_e.length >= param0)) {
@@ -175,9 +175,9 @@ abstract class AsyncRequest extends DualLinkNode {
                 }
               } else {
                 qf.field_a = new int[param0 * 2];
-                if (qi.field_b == null ||
-                  !(param0 <= qi.field_b.length)) {
-                  qi.field_b = new int[param0 * 2];
+                if (SpriteBackedWidgetStyle.field_b == null ||
+                  !(param0 <= SpriteBackedWidgetStyle.field_b.length)) {
+                  SpriteBackedWidgetStyle.field_b = new int[param0 * 2];
                 }
                 if (null == TextLineMetrics.field_e ||
                   !(TextLineMetrics.field_e.length >= param0)) {

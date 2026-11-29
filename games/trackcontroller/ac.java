@@ -24,7 +24,7 @@ final class ac {
             return false;
           }
           if (param0 != null &&
-            param0.length() >= wl.field_j &&
+            param0.length() >= MidiInstrumentNoteUsage.field_j &&
             param0.length() <= SocketArchiveRequestConnection.field_m) {
             return false;
           }

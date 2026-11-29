@@ -54,11 +54,11 @@ final class pl {
         if (null != kb.field_a) {
           kb.field_a.closeDialog(20252);
         }
-        ne.field_d = new DisplayNameSelectionPanel();
+        HyperlinkRenderer.field_d = new DisplayNameSelectionPanel();
         if (param0 != 0) {
           field_d = (String) null;
         }
-        GameApplet.field_g.replaceContent(ne.field_d, -113);
+        GameApplet.field_g.replaceContent(HyperlinkRenderer.field_d, -113);
     }
 
     final static void b(int param0) {
@@ -102,7 +102,7 @@ final class pl {
         int var25Lifetime2;
         var26 = TrackController.field_F ? 1 : 0;
         try {
-          var27 = ne.field_a;
+          var27 = HyperlinkRenderer.field_a;
           var2 = var27.readUnsignedByte(16383);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort((byte) -48);

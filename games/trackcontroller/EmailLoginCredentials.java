@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc extends kd {
+final class EmailLoginCredentials extends LoginCredentials {
     static int field_h;
     static java.math.BigInteger field_d;
     private String field_e;
@@ -9,7 +9,7 @@ final class sc extends kd {
     static int field_g;
     static int field_f;
 
-    final static java.awt.Frame a(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_3_0 = null;
         Object stackIn_7_0 = null;
@@ -58,10 +58,10 @@ final class sc extends kd {
           }
           var11 = param0.requestFullscreenEnter(86, param1, param2, param5, param4);
           if (param3 <= 85) {
-            sc.clearStaticReferences(-111);
+            EmailLoginCredentials.clearStaticReferences(-111);
           }
           while (var11.status == 0) {
-            wl.sleepMillis(10L, false);
+            MidiInstrumentNoteUsage.sleepMillis(10L, false);
           }
           var7 = (java.awt.Frame) (var11.result);
           if (var7 == null) {
@@ -88,7 +88,7 @@ final class sc extends kd {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeCredentials(byte param0, PacketBuffer param1) {
         try {
           if (param0 != -6) {
             field_g = 54;
@@ -112,21 +112,21 @@ final class sc extends kd {
         param0 = (858993459 & param0) + (param0 >>> 2 & 858993459);
         param0 = (param0 >>> 4) + param0 & 252645135;
         if (param1 != -1) {
-          sc.clearStaticReferences(-83);
+          EmailLoginCredentials.clearStaticReferences(-83);
         }
         param0 = param0 + (param0 >>> 8);
         param0 = param0 + (param0 >>> 16);
         return param0 & 255;
     }
 
-    final nh a(boolean param0) {
+    final nh getCredentialKind(boolean param0) {
         if (param0) {
           return (nh) null;
         }
         return NameSuggestionsPanel.field_M;
     }
 
-    sc(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_e = param1;
           this.field_c = param0;

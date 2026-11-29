@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ff {
+final class HuffmanTextDecoder {
     static Archive field_b;
     static String[] field_c;
     private int[] field_a;
@@ -9,14 +9,14 @@ final class ff {
     public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 != -1) {
-          ff.clearStaticReferences(-90);
+          HuffmanTextDecoder.clearStaticReferences(-90);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static void b(int param0) {
+    final static void clearSpriteDecodeBuffers(int param0) {
         cf.field_p = null;
         ka.field_f = null;
         CrossfadingMidiPcmStream.field_z = null;
@@ -31,7 +31,7 @@ final class ff {
         j.field_f = null;
     }
 
-    final int a(byte[] param0, int param1, int param2, int param3, int param4, byte[] param5) {
+    final int decodeHuffmanBytes(byte[] param0, int param1, int param2, int param3, int param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -234,7 +234,7 @@ final class ff {
         }
     }
 
-    private ff() throws Throwable {
+    private HuffmanTextDecoder() throws Throwable {
         throw new Error();
     }
 

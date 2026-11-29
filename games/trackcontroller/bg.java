@@ -83,11 +83,11 @@ final class bg {
               stackIn_14_0 = (String) null;
               return stackIn_14_0;
             }
-            if (of.field_g == null) {
+            if (AlternateBase37LoginCredentials.field_g == null) {
               stackIn_19_0 = param0.getParameter("settings");
               return stackIn_19_0;
             }
-            stackIn_17_0 = of.field_g;
+            stackIn_17_0 = AlternateBase37LoginCredentials.field_g;
             return stackIn_17_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

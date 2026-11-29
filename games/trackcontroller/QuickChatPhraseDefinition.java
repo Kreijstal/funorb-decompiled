@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     static String field_v;
     static String field_o;
     static BufferedSocket field_u;
@@ -13,7 +13,7 @@ final class ob extends DualLinkNode {
     static String field_x;
     private int[] field_p;
 
-    private final void a(PacketBuffer param0, int param1, boolean param2) {
+    private final void decodePhraseField(PacketBuffer param0, int param1, boolean param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -24,7 +24,7 @@ final class ob extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        aa var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = TrackController.field_F ? 1 : 0;
         try {
@@ -61,7 +61,7 @@ final class ob extends DualLinkNode {
             }
           }
           if (param2) {
-            ob.publishKeyState(-53);
+            QuickChatPhraseDefinition.publishKeyState(-53);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -108,13 +108,13 @@ final class ob extends DualLinkNode {
         }
     }
 
-    final String a(byte param0) {
+    final String formatPhrasePreview(byte param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         int var4 = TrackController.field_F ? 1 : 0;
         if (param0 != 2) {
-          this.a((byte) 10);
+          this.formatPhrasePreview((byte) 10);
         }
         StringBuilder var5 = new StringBuilder(80);
         StringBuilder var2 = var5;
@@ -129,7 +129,7 @@ final class ob extends DualLinkNode {
         return var2.toString();
     }
 
-    final void a(boolean param0, PacketBuffer param1) {
+    final void decode(boolean param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -147,7 +147,7 @@ final class ob extends DualLinkNode {
             if (var3_int == 0) {
               return;
             }
-            this.a(param1, var3_int, false);
+            this.decodePhraseField(param1, var3_int, false);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -163,7 +163,7 @@ final class ob extends DualLinkNode {
         }
     }
 
-    final static void a(boolean param0, int param1, float param2, String param3) {
+    final static void showLoadingProgressDialog(boolean param0, int param1, float param2, String param3) {
         if (param1 != 209) {
           return;
         }
@@ -180,7 +180,7 @@ final class ob extends DualLinkNode {
         }
     }
 
-    final void f(int param0) {
+    final void markLinkedPhrasesAsExtended(int param0) {
         int var2 = 0;
         int var3 = TrackController.field_F ? 1 : 0;
         if (param0 != 32768) {
@@ -228,7 +228,7 @@ final class ob extends DualLinkNode {
             stackIn_10_0 = null;
             return (ve) (stackIn_10_0);
           }
-          var4 = (ve) (ag.field_d.a(-1, (long)var3.hashCode()));
+          var4 = (ve) (ag.field_d.getFirstNodeWithMatchingKey(-1, (long)var3.hashCode()));
           while (true) {
             if (var4 == null) {
               return null;
@@ -236,7 +236,7 @@ final class ob extends DualLinkNode {
             var8 = (CharSequence) ((Object) var4.field_jb);
             var5 = r.a(var8, -11133);
             if (!var5.equals(var3)) {
-              var4 = (ve) (ag.field_d.a(-1));
+              var4 = (ve) (ag.field_d.nextNodeWithMatchingKey(-1));
               continue;
             }
             break;
@@ -257,7 +257,7 @@ final class ob extends DualLinkNode {
         }
     }
 
-    final static boolean g(int param0) {
+    final static boolean beginSessionRetryAndCheckStageEleven(int param0) {
         if (param0 != -26998) {
           return false;
         }
@@ -275,11 +275,11 @@ final class ob extends DualLinkNode {
         var4 = TrackController.field_F ? 1 : 0;
         try {
           if (param0 != 16473) {
-            ob.g(-53);
+            QuickChatPhraseDefinition.beginSessionRetryAndCheckStageEleven(-53);
           }
           var1 = RichTextLayout.field_o;
           synchronized (var1) {
-            mb.field_f = mb.field_f + 1;
+            SecondaryNodeQueueWithCursor.field_f = SecondaryNodeQueueWithCursor.field_f + 1;
             GameKeyHandler.field_d = IntrusiveNode.field_d;
             if (GameScreen.keyQueueWrite < 0) {
               for (var2 = 0; var2 < 112; var2++) {
@@ -307,7 +307,7 @@ final class ob extends DualLinkNode {
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String formatCanonicalDisplayName(byte param0, CharSequence param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_2_0 = null;
@@ -341,7 +341,7 @@ final class ob extends DualLinkNode {
         }
     }
 
-    ob() {
+    QuickChatPhraseDefinition() {
     }
 
     static {

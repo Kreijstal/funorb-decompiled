@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class na {
+final class NineSliceFrame {
     static int field_b;
     static String field_d;
     static Sprite field_c;
@@ -16,7 +16,7 @@ final class na {
         field_d = null;
     }
 
-    final static byte[] a(int param0, BitPacketBuffer param1, byte[] param2, int param3) {
+    final static byte[] readPackedByteArray(int param0, BitPacketBuffer param1, byte[] param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -78,12 +78,12 @@ final class na {
         }
     }
 
-    final void a(int param0, int param1, int param2, byte param3, int param4) {
+    final void drawFrame(int param0, int param1, int param2, byte param3, int param4) {
         cl.a(this.field_a, param1, param0, param2, param4, 4);
         int var6 = -101 / ((-65 - param3) / 57);
     }
 
-    na(Sprite[] param0) {
+    NineSliceFrame(Sprite[] param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {

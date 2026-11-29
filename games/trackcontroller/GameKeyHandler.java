@@ -22,7 +22,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (null == RichTextLayout.field_o) {
             return;
           }
-          mb.field_f = 0;
+          SecondaryNodeQueueWithCursor.field_f = 0;
           var2_int = param0.getKeyCode();
           if (0 <= var2_int &&
             pb.field_c.length > var2_int) {
@@ -80,7 +80,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException decompiledCaughtException = null;
         try {
           if (RichTextLayout.field_o != null) {
-            mb.field_f = 0;
+            SecondaryNodeQueueWithCursor.field_f = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               pb.field_c.length > var2_int) {

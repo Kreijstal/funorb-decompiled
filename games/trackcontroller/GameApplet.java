@@ -72,7 +72,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (f.field_c == this &&
             !jk.field_a) {
             DebouncedFieldValidator.field_a = qg.correctedCurrentTimeMillis(false);
-            wl.sleepMillis(5000L, false);
+            MidiInstrumentNoteUsage.sleepMillis(5000L, false);
             field_f = null;
             this.shutdownApplet(-121, false);
             return;
@@ -577,7 +577,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.f(-121);
                 ia.field_b = tf.a(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) ki.field_f));
                 this.initialise((byte) 122);
-                wl.field_i = qk.j(-17514);
+                MidiInstrumentNoteUsage.field_i = qk.j(-17514);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != DebouncedFieldValidator.field_a) {
@@ -589,7 +589,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    DebouncedFieldValidator.field_f = wl.field_i.waitAndCountTicks((byte) 120, ba.field_f);
+                    DebouncedFieldValidator.field_f = MidiInstrumentNoteUsage.field_i.waitAndCountTicks((byte) 120, ba.field_f);
                     stackIn_97_0 = 0;
                   }
                   var3 = stackIn_97_0;
@@ -794,7 +794,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var8 = rg.field_c.requestThreadStart(1, (Runnable) (this), 64);
               while (true) {
                 if (var8.status == 0) {
-                  wl.sleepMillis(10L, false);
+                  MidiInstrumentNoteUsage.sleepMillis(10L, false);
                   if (var9 == 0) {
                     continue;
                   }

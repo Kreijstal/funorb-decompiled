@@ -3,7 +3,7 @@
  */
 final class nh {
     int field_b;
-    static na field_c;
+    static NineSliceFrame field_c;
     static int field_a;
     static String field_d;
 

@@ -37,7 +37,7 @@ class ug extends ii {
     private String field_J;
     private int field_fb;
     private Sprite field_A;
-    static bj field_cb;
+    static SecondaryNodeHashTableWithCursor field_cb;
     private int field_B;
     private Sprite field_O;
     private int field_gb;

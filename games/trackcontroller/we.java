@@ -18,11 +18,11 @@ abstract class we {
         }
     }
 
-    final static void a(int param0, int param1, int param2, na param3) {
+    final static void a(int param0, int param1, int param2, NineSliceFrame param3) {
         try {
           if (param1 <= 64) {
-            na var5 = (na) null;
-            we.a(-85, 1, -73, (na) null);
+            NineSliceFrame var5 = (NineSliceFrame) null;
+            we.a(-85, 1, -73, (NineSliceFrame) null);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "we.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

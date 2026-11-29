@@ -92,7 +92,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_6_0 = DiskArchiveStore.field_a;
             return stackIn_6_0;
           }
-          stackIn_4_0 = ob.field_v;
+          stackIn_4_0 = QuickChatPhraseDefinition.field_v;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -167,7 +167,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (LoginPanel.field_N == 11) {
             rg.clearStaticReferences(false);
           }
-          ob.a(GrowableIntArray.field_i, 209, pb.field_a, qi.field_k);
+          QuickChatPhraseDefinition.showLoadingProgressDialog(GrowableIntArray.field_i, 209, pb.field_a, SpriteBackedWidgetStyle.field_k);
           if (param0 <= 52) {
             java.awt.Canvas var3 = (java.awt.Canvas) null;
             EmailFormatValidator.a((byte) 125, (java.awt.Canvas) null);
@@ -186,13 +186,13 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException var2_ref = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          var4 = (cf) (kd.field_b.first(param0 + 30424));
+          var4 = (cf) (LoginCredentials.field_b.first(param0 + 30424));
           if (param0 != -30422) {
             return;
           }
           while (var4 != null) {
             md.a(param1, var4, 99);
-            var4 = (cf) (kd.field_b.next(10));
+            var4 = (cf) (LoginCredentials.field_b.next(10));
           }
           var2 = ByteStorage.field_b.first(2);
           while (var2 != null) {

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class bl {
+final class LoginMethod {
     static oi field_c;
     private String field_e;
     static String field_d;
@@ -34,7 +34,7 @@ final class bl {
         }
     }
 
-    final static void a(int param0, int param1, PlatformTaskDispatcher param2, PacketBuffer param3) {
+    final static void decodeAndQueueReflectionCheck(int param0, int param1, PlatformTaskDispatcher param2, PacketBuffer param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -183,7 +183,7 @@ final class bl {
         throw new IllegalStateException();
     }
 
-    final static int a(byte param0) {
+    final static int pollArchiveSocketConnection(byte param0) {
         try {
           int stackIn_17_0 = 0;
           int stackIn_30_0 = 0;
@@ -221,23 +221,23 @@ final class bl {
               field_a = (Sprite) null;
             }
             if (rf.field_c == 2) {
-              ob.field_u = new BufferedSocket((java.net.Socket) (FullscreenStatusDialog.field_V.result), kb.field_d);
+              QuickChatPhraseDefinition.field_u = new BufferedSocket((java.net.Socket) (FullscreenStatusDialog.field_V.result), kb.field_d);
               var2 = new PacketBuffer(13);
               ModalDialog.a(kf.field_a, var2, 17, LabeledWidgetContainer.field_T, GameStringTable.field_j);
               var2.writeByte(15, (byte) -100);
-              var2.writeInt(false, gi.field_r);
-              ob.field_u.enqueueWrite(-128, var2.payload, 13, 0);
+              var2.writeInt(false, StatefulWidgetTheme.field_r);
+              QuickChatPhraseDefinition.field_u.enqueueWrite(-128, var2.payload, 13, 0);
               rf.field_c = rf.field_c + 1;
               ma.field_b = qg.correctedCurrentTimeMillis(false) + 30000L;
             }
             if (rf.field_c == 3) {
-              if (0 >= ob.field_u.availableBytes(0)) {
+              if (0 >= QuickChatPhraseDefinition.field_u.availableBytes(0)) {
                 if (ma.field_b < qg.correctedCurrentTimeMillis(false)) {
                   stackIn_35_0 = AsyncUrlDownload.a(116, -2);
                   return stackIn_35_0;
                 }
               } else {
-                var1_int = ob.field_u.readByteOrEof(-85);
+                var1_int = QuickChatPhraseDefinition.field_u.readByteOrEof(-85);
                 if (0 != var1_int) {
                   stackIn_30_0 = AsyncUrlDownload.a(39, var1_int);
                   return stackIn_30_0;
@@ -249,8 +249,8 @@ final class bl {
               stackIn_40_0 = -1;
               return stackIn_40_0;
             }
-            SecondaryNodeDeque.field_d.attachSocket((byte) 121, ai.field_b, ob.field_u);
-            ob.field_u = null;
+            SecondaryNodeDeque.field_d.attachSocket((byte) 121, ai.field_b, QuickChatPhraseDefinition.field_u);
+            QuickChatPhraseDefinition.field_u = null;
             FullscreenStatusDialog.field_V = null;
             rf.field_c = 0;
             stackIn_38_0 = 0;
@@ -267,7 +267,7 @@ final class bl {
         }
     }
 
-    bl(String param0) {
+    LoginMethod(String param0) {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
@@ -275,7 +275,7 @@ final class bl {
         }
     }
 
-    final boolean a(String param0, boolean param1) {
+    final boolean matchesLoginMethod(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

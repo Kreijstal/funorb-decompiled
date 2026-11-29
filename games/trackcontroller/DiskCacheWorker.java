@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static int field_b;
-    private mb field_f;
+    private SecondaryNodeQueueWithCursor field_f;
     static BufferedCacheFile field_c;
     private boolean field_g;
     static int[] field_d;
@@ -91,7 +91,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_g) {
             var2 = this.field_f;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_f.a(-58));
+              var7 = (DiskArchiveRequest) (this.field_f.removeFirst(-58));
               if (var7 == null) {
                 try {
                   this.field_f.wait();
@@ -201,7 +201,7 @@ final class DiskCacheWorker implements Runnable {
 
     private final void enqueue(boolean param0, DiskArchiveRequest param1) {
         DiskArchiveStore var5 = null;
-        mb stackIn_3_0 = null;
+        SecondaryNodeQueueWithCursor stackIn_3_0 = null;
         DiskArchiveRequest stackIn_3_1 = null;
         boolean stackIn_4_2 = false;
         RuntimeException stackIn_13_0 = null;
@@ -216,7 +216,7 @@ final class DiskCacheWorker implements Runnable {
             stackIn_3_0 = this.field_f;
             stackIn_3_1 = (DiskArchiveRequest) (param1);
             stackIn_4_2 = !(param0);
-            ((mb) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_4_2);
+            ((SecondaryNodeQueueWithCursor) (Object) stackIn_3_0).addLast(stackIn_3_1, stackIn_4_2);
             this.field_a = this.field_a + 1;
             this.field_f.notifyAll();
             if (param0) {
@@ -259,7 +259,7 @@ final class DiskCacheWorker implements Runnable {
           var5 = this.field_f;
           synchronized (var5) {
             var6 = -96 / ((-57 - param0) / 47);
-            var7 = (DiskArchiveRequest) (this.field_f.b(48));
+            var7 = (DiskArchiveRequest) (this.field_f.beginQueueTraversal(48));
             while (var7 != null) {
               if (var7.field_m == (long)param1 &&
                 var7.field_A == param2 &&
@@ -269,7 +269,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_9_0 = var4;
                 return stackIn_9_0;
               }
-              var7 = (DiskArchiveRequest) (this.field_f.a((byte) 77));
+              var7 = (DiskArchiveRequest) (this.field_f.nextQueuedNode((byte) 77));
             }
           }
           var4.field_z = param2.read((byte) -123, param1);
@@ -337,13 +337,13 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_f = new mb();
+        this.field_f = new SecondaryNodeQueueWithCursor();
         this.field_a = 0;
         this.field_g = false;
         try {
           var2 = param0.requestThreadStart(5, (Runnable) (this), 94);
           while (var2.status == 0) {
-            wl.sleepMillis(10L, false);
+            MidiInstrumentNoteUsage.sleepMillis(10L, false);
           }
           if (var2.status == 2) {
             throw new RuntimeException();

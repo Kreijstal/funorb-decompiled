@@ -4,12 +4,12 @@
 final class ie {
     static String field_a;
 
-    final static kd a(long param0, String param1, boolean param2, String param3, byte param4) {
+    final static LoginCredentials a(long param0, String param1, boolean param2, String param3, byte param4) {
         RuntimeException var6 = null;
-        kd stackIn_2_0 = null;
-        of stackIn_9_0 = null;
-        sc stackIn_11_0 = null;
-        ec stackIn_13_0 = null;
+        LoginCredentials stackIn_2_0 = null;
+        AlternateBase37LoginCredentials stackIn_9_0 = null;
+        EmailLoginCredentials stackIn_11_0 = null;
+        Base37LoginCredentials stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -18,20 +18,20 @@ final class ie {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4 >= -107) {
-            stackIn_2_0 = (kd) null;
+            stackIn_2_0 = (LoginCredentials) null;
             return stackIn_2_0;
           }
           if (0L == param0 &&
             param3 != null) {
-            stackIn_11_0 = new sc(param3, param1);
-            return (kd) ((Object) stackIn_11_0);
+            stackIn_11_0 = new EmailLoginCredentials(param3, param1);
+            return (LoginCredentials) ((Object) stackIn_11_0);
           }
           if (param2) {
-            stackIn_9_0 = new of(param0, param1);
-            return (kd) ((Object) stackIn_9_0);
+            stackIn_9_0 = new AlternateBase37LoginCredentials(param0, param1);
+            return (LoginCredentials) ((Object) stackIn_9_0);
           }
-          stackIn_13_0 = new ec(param0, param1);
-          return (kd) ((Object) stackIn_13_0);
+          stackIn_13_0 = new Base37LoginCredentials(param0, param1);
+          return (LoginCredentials) ((Object) stackIn_13_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
@@ -80,14 +80,14 @@ final class ie {
           }
           return 80;
         }
-        if (null != ff.field_b) {
-          if (!ff.field_b.ensureIndexLoaded(123)) {
+        if (null != HuffmanTextDecoder.field_b) {
+          if (!HuffmanTextDecoder.field_b.ensureIndexLoaded(123)) {
             return 14;
           }
-          if (!ff.field_b.hasGroupName("", (byte) -113)) {
+          if (!HuffmanTextDecoder.field_b.hasGroupName("", (byte) -113)) {
             return 29;
           }
-          if (!ff.field_b.tryLoadGroupByName("", (byte) -3)) {
+          if (!HuffmanTextDecoder.field_b.tryLoadGroupByName("", (byte) -3)) {
             return 29;
           }
         }
@@ -177,7 +177,7 @@ final class ie {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 2) {
-            stackIn_6_0 = (null != ob.a(param1 + 47, param0));
+            stackIn_6_0 = (null != QuickChatPhraseDefinition.a(param1 + 47, param0));
             return stackIn_6_0;
           }
           return false;

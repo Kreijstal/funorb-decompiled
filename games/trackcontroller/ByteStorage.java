@@ -91,15 +91,15 @@ abstract class ByteStorage {
             if (!DiskArchiveStore.a(1, false)) {
               return false;
             }
-            ConfirmedEmailAvailabilityValidator.field_o = ne.field_a.readUnsignedByte(16383);
-            ne.field_a.position = 0;
+            ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedByte(16383);
+            HyperlinkRenderer.field_a.position = 0;
           }
           if (ConfirmedEmailAvailabilityValidator.field_o == -2) {
             if (!DiskArchiveStore.a(2, false)) {
               return false;
             }
-            ConfirmedEmailAvailabilityValidator.field_o = ne.field_a.readUnsignedShort((byte) -76);
-            ne.field_a.position = 0;
+            ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedShort((byte) -76);
+            HyperlinkRenderer.field_a.position = 0;
           }
           return DiskArchiveStore.a(ConfirmedEmailAvailabilityValidator.field_o, false);
         }
@@ -107,15 +107,15 @@ abstract class ByteStorage {
           if (!DiskArchiveStore.a(1, false)) {
             return false;
           }
-          ConfirmedEmailAvailabilityValidator.field_o = ne.field_a.readUnsignedByte(16383);
-          ne.field_a.position = 0;
+          ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedByte(16383);
+          HyperlinkRenderer.field_a.position = 0;
         }
         if (ConfirmedEmailAvailabilityValidator.field_o == -2) {
           if (!DiskArchiveStore.a(2, false)) {
             return false;
           }
-          ConfirmedEmailAvailabilityValidator.field_o = ne.field_a.readUnsignedShort((byte) -76);
-          ne.field_a.position = 0;
+          ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedShort((byte) -76);
+          HyperlinkRenderer.field_a.position = 0;
         }
         return DiskArchiveStore.a(ConfirmedEmailAvailabilityValidator.field_o, false);
     }

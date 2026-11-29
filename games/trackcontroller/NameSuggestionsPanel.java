@@ -34,7 +34,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
               var3_int = param2;
             }
             var4 = new byte[var3_int];
-            param1.position = param1.position + MidiPlayer.field_v.a(param1.payload, param1.position, 0, 0, var3_int, var4);
+            param1.position = param1.position + MidiPlayer.field_v.decodeHuffmanBytes(param1.payload, param1.position, 0, 0, var3_int, var4);
             var5 = ka.decodeCp1252String(0, -129, var4, var3_int);
             stackIn_6_0 = var5;
             return stackIn_6_0;
@@ -186,7 +186,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        ne var4 = null;
+        HyperlinkRenderer var4 = null;
         int var6 = 0;
         PacketBuffer var7 = null;
         var6 = TrackController.field_F ? 1 : 0;
@@ -197,9 +197,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
             var3_int = param0.length;
             this.field_D = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_D[var4_int] = ob.a((byte) 100, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
+              this.field_D[var4_int] = QuickChatPhraseDefinition.formatCanonicalDisplayName((byte) 100, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
-            var4 = new ne(gk.field_c, 0, 1);
+            var4 = new HyperlinkRenderer(gk.field_c, 0, 1);
             this.field_K = new ButtonWidget[1 + var3_int];
             if (param1 != -58) {
               var7 = (PacketBuffer) null;

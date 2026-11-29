@@ -29,7 +29,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         Sprite var6 = new Sprite(this.field_B.field_x, this.field_B.field_u);
         if (param3 == 29221) {
-          mb.a((byte) -12, var6);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -12, var6);
           this.field_B.drawWidget(param0, 0, 0, param3 + 0);
           GameShell.m(param3 - 29294);
           var6.drawTransparentWithOpacity(this.field_p + param1, this.field_m + param2, this.field_H);

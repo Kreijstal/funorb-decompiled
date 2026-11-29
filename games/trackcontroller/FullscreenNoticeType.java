@@ -3,7 +3,7 @@
  */
 final class FullscreenNoticeType {
     static BitmapFont field_b;
-    static na field_a;
+    static NineSliceFrame field_a;
     static boolean field_c;
 
     final static String a(int param0, Archive param1, String param2, String param3, byte param4) {

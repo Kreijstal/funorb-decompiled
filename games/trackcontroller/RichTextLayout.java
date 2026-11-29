@@ -253,7 +253,7 @@ final class RichTextLayout extends TextLayout {
         int var4 = TrackController.field_F ? 1 : 0;
         try {
           var1 = new Sprite(540, 140);
-          mb.a((byte) 124, var1);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 124, var1);
           ig.a();
           SoftwareRasterizer.clearRaster();
           fb.field_a = 0;

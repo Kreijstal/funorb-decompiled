@@ -15,12 +15,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private boolean field_I;
     private ButtonWidget field_J;
 
-    final static kd a(int param0, boolean param1, String param2, String param3) {
+    final static LoginCredentials a(int param0, boolean param1, String param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        kd stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -135,7 +135,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        bl var9 = null;
+        LoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -171,7 +171,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           } else {
             this.field_G = new ButtonWidget(ib.field_c, (WidgetEventListener) null);
-            this.field_J = new ButtonWidget(cg.field_b, (WidgetEventListener) null);
+            this.field_J = new ButtonWidget(MeshMaterial.field_b, (WidgetEventListener) null);
             this.field_H.field_B = false;
           }
           this.field_H.field_y = (WidgetRenderer) ((Object) new dd(10000536));
@@ -190,10 +190,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_L) {
             if (!this.field_I) {
-              this.field_J.field_y = (WidgetRenderer) ((Object) new ne());
+              this.field_J.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
             } else {
               this.field_J.field_n = kh.field_b;
-              this.field_J.field_y = (WidgetRenderer) ((Object) new ne());
+              this.field_J.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
             }
           } else {
             this.field_J.field_n = DialogMessagePane.field_E;
@@ -206,7 +206,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = ai.field_i;
           var9 = gj.readRememberedLoginMethod(100, CachedArchiveSource.b((byte) 77));
           if (rd.field_o != var9) {
-            if (qi.field_f == var9) {
+            if (SpriteBackedWidgetStyle.field_f == var9) {
               var8 = MidiPlayer.field_q;
             }
           } else {

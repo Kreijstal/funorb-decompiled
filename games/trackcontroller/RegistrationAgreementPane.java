@@ -186,14 +186,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var2_long = qg.correctedCurrentTimeMillis(param1);
           if (s.field_b != 0 &&
             AccountRegistrationPanel.field_K < 0) {
-            var4_ref_wa = (wa) (cg.field_f.first(2));
+            var4_ref_wa = (wa) (MeshMaterial.field_f.first(2));
             if (var4_ref_wa != null &&
               var4_ref_wa.field_l < var2_long) {
               var4_ref_wa.unlink(-60);
               ConfirmedEmailAvailabilityValidator.field_o = var4_ref_wa.field_m.length;
-              ne.field_a.position = 0;
+              HyperlinkRenderer.field_a.position = 0;
               for (var5_int = 0; ConfirmedEmailAvailabilityValidator.field_o > var5_int; var5_int++) {
-                ne.field_a.payload[var5_int] = var4_ref_wa.field_m[var5_int];
+                HyperlinkRenderer.field_a.payload[var5_int] = var4_ref_wa.field_m[var5_int];
               }
               o.field_a = u.field_o;
               u.field_o = DropTargetWidgetContainer.field_L;
@@ -204,12 +204,12 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           }
           while (true) {
             if (AccountRegistrationPanel.field_K < 0) {
-              ne.field_a.position = 0;
+              HyperlinkRenderer.field_a.position = 0;
               if (!DiskArchiveStore.a(1, false)) {
                 return false;
               }
-              AccountRegistrationPanel.field_K = ne.field_a.readCipheredByte(false);
-              ne.field_a.position = 0;
+              AccountRegistrationPanel.field_K = HyperlinkRenderer.field_a.readCipheredByte(false);
+              HyperlinkRenderer.field_a.position = 0;
               ConfirmedEmailAvailabilityValidator.field_o = param0[AccountRegistrationPanel.field_K];
             }
             if (!ByteStorage.a(520)) {
@@ -232,9 +232,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             }
             var5 = new wa((long)var4 + var2_long, AccountRegistrationPanel.field_K, new byte[ConfirmedEmailAvailabilityValidator.field_o]);
             for (var6 = 0; var6 < ConfirmedEmailAvailabilityValidator.field_o; var6++) {
-              var5.field_m[var6] = ne.field_a.payload[var6];
+              var5.field_m[var6] = HyperlinkRenderer.field_a.payload[var6];
             }
-            cg.field_f.addLast((byte) -110, var5);
+            MeshMaterial.field_f.addLast((byte) -110, var5);
             AccountRegistrationPanel.field_K = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

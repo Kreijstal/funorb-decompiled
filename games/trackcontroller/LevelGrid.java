@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class LevelGrid {
-    static aa field_e;
+    static QuickChatParameterType field_e;
     int tickCount;
     private int field_k;
     int[][] targetLayout;
@@ -285,6 +285,6 @@ abstract class LevelGrid {
     }
 
     static {
-        field_e = new aa(8, 0, 4, 1);
+        field_e = new QuickChatParameterType(8, 0, 4, 1);
     }
 }

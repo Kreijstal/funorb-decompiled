@@ -679,7 +679,7 @@ class PacketBuffer extends IntrusiveNode {
               ba.field_a[var18] = ba.field_a[var18] + kc.field_c[var15][var18];
             }
             oj.a(9, true, false, var17, ba.field_a, ByteArrayPoolSupport.field_a, false);
-            qi.a(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);
+            SpriteBackedWidgetStyle.a(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -117,11 +117,11 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime4 = DualLinkNode.a("button_pause_options", -523);
           if (var2Lifetime4 != null) {
-            na.field_d = ta.a(param0 + 32197, var2Lifetime4);
+            NineSliceFrame.field_d = ta.a(param0 + 32197, var2Lifetime4);
           }
           var2Lifetime5 = DualLinkNode.a("button_esc_key", param0 ^ -522);
           if (null != var2Lifetime5) {
-            bl.field_d = ta.a(param0 ^ 32203, var2Lifetime5);
+            LoginMethod.field_d = ta.a(param0 ^ 32203, var2Lifetime5);
           }
           var2Lifetime6 = DualLinkNode.a("button_restart_level", -523);
           if (var2Lifetime6 != null) {
@@ -133,7 +133,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime8 = DualLinkNode.a("level_bonus", param0 ^ -522);
           if (null != var2Lifetime8) {
-            ob.field_o = ta.a(32200, var2Lifetime8);
+            QuickChatPhraseDefinition.field_o = ta.a(32200, var2Lifetime8);
           }
           var2Lifetime9 = DualLinkNode.a("level_bonus_doubled", param0 - 526);
           if (null != var2Lifetime9) {
@@ -412,7 +412,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime77 = DualLinkNode.a("instructions2", -523);
           if (null != var2Lifetime77) {
-            gh.field_e = ta.a(32200, var2Lifetime77);
+            RotarySelectorRenderer.field_e = ta.a(32200, var2Lifetime77);
           }
           var2Lifetime78 = DualLinkNode.a("congrats_free", -523);
           if (var2Lifetime78 != null) {

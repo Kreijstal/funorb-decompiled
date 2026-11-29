@@ -194,7 +194,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_q.field_b = true;
             while (field_q.field_e) {
-              wl.sleepMillis(50L, false);
+              MidiInstrumentNoteUsage.sleepMillis(50L, false);
             }
             field_q = null;
           }

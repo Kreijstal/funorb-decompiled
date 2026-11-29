@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bj {
+final class SecondaryNodeHashTableWithCursor {
     private long field_e;
     static String field_c;
     private DualLinkNode[] field_d;
     private int field_a;
     private DualLinkNode field_b;
 
-    final static long b(int param0) {
+    final static long getGameSocketIdleMillis(int param0) {
         if (param0 != -21676) {
-          bj.b(-19);
+          SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-19);
         }
         return -he.field_a + qg.correctedCurrentTimeMillis(false);
     }
@@ -41,11 +41,11 @@ final class bj {
     public static void a(boolean param0) {
         field_c = null;
         if (param0) {
-          bj.a(84, -97);
+          SecondaryNodeHashTableWithCursor.a(84, -97);
         }
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode nextNodeWithMatchingKey(int param0) {
         DualLinkNode var3 = null;
         int var4 = TrackController.field_F ? 1 : 0;
         if (null == this.field_b) {
@@ -64,7 +64,7 @@ final class bj {
         return null;
     }
 
-    final void a(DualLinkNode param0, long param1, int param2) {
+    final void put(DualLinkNode param0, long param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (null != param0.field_j) {
@@ -82,7 +82,7 @@ final class bj {
         }
     }
 
-    final DualLinkNode a(int param0, long param1) {
+    final DualLinkNode getFirstNodeWithMatchingKey(int param0, long param1) {
         DualLinkNode var5 = null;
         int var6 = TrackController.field_F ? 1 : 0;
         this.field_e = param1;
@@ -100,7 +100,7 @@ final class bj {
         return null;
     }
 
-    bj(int param0) {
+    SecondaryNodeHashTableWithCursor(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

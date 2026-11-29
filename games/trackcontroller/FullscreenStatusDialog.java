@@ -109,7 +109,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Butto
             if (param1 != DelegatingCanvas.field_b) {
               if (param1 == AsyncUrlDownload.field_e) {
                 this.field_u = this.field_u + 30;
-                var3 = cg.field_e;
+                var3 = MeshMaterial.field_e;
               }
             } else {
               var3 = DraggableWidgetContainer.field_O;

@@ -140,7 +140,7 @@ final class q {
                 var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
               }
               var5 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-              param0.getAppletContext().showDocument(of.a(param0, var5, false), "_self");
+              param0.getAppletContext().showDocument(AlternateBase37LoginCredentials.applySessionOverridesToUrl(param0, var5, false), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

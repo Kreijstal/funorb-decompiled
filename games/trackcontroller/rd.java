@@ -14,7 +14,7 @@ final class rd {
     static MouseWheelInput field_l;
     int field_p;
     WidgetRenderer field_g;
-    static bl field_o;
+    static LoginMethod field_o;
     int field_a;
     private boolean field_r;
     static int field_b;
@@ -159,7 +159,7 @@ final class rd {
           GameKeyHandler.a((byte) 114);
           return;
         }
-        BitPacketBuffer var2 = ne.field_a;
+        BitPacketBuffer var2 = HyperlinkRenderer.field_a;
         var2.readInt((byte) 113);
         var2.readInt((byte) 113);
         var2.readInt((byte) 113);
@@ -190,7 +190,7 @@ final class rd {
             var5 = 0;
             var6 = 0;
             if (param0 != 8058) {
-              field_o = (bl) null;
+              field_o = (LoginMethod) null;
             }
             var7 = param2.length();
             for (var8 = 0; var7 > var8; var8++) {
@@ -294,32 +294,32 @@ final class rd {
 
     final void a(int param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var17 = null;
-        gi var4 = null;
+        StatefulWidgetTheme var4 = null;
         Sprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        gi var6 = null;
-        gi var7 = null;
-        gh discarded$0 = null;
+        StatefulWidgetTheme var6 = null;
+        StatefulWidgetTheme var7 = null;
+        RotarySelectorRenderer discarded$0 = null;
         jd discarded$1 = null;
-        gi var8 = null;
+        StatefulWidgetTheme var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
         Sprite dupTemp$2 = null;
-        gi var11 = null;
-        gi var12 = null;
+        StatefulWidgetTheme var11 = null;
+        StatefulWidgetTheme var12 = null;
         Sprite var13 = null;
-        gi var14 = null;
-        gi var19 = null;
+        StatefulWidgetTheme var14 = null;
+        StatefulWidgetTheme var19 = null;
         int var15 = TrackController.field_F ? 1 : 0;
-        gi var14Lifetime1;
-        gi var14Lifetime2;
+        StatefulWidgetTheme var14Lifetime1;
+        StatefulWidgetTheme var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param1, 2, 2, 2236962, 1, 1, 1, 2 + (param1.field_G + param1.field_u));
           var17.field_i = 16777215;
           this.field_k = (WidgetRenderer) ((Object) var17);
-          var4 = new gi();
+          var4 = new StatefulWidgetTheme();
           var17.copyStyleTo(-19397, var4);
           var4.field_j = 11711154;
           this.field_d = 3;
@@ -332,9 +332,9 @@ final class rd {
           var4.field_c = 15658734;
           this.field_t = 5592405;
           this.field_u = -1;
-          var4.a((byte) 118, 0).a(15658734, false).a(param0 ^ 13421731, CrossfadingMidiPcmStream.a(8947848, 7829367, 10066329, param0 - 13421771));
-          var4.a((byte) 118, 1).a(param0 - 13421653, CrossfadingMidiPcmStream.a(11184810, 13421772, 10066329, param0 ^ 13421773));
-          var4.a((byte) 118, 3).a(125, CrossfadingMidiPcmStream.a(8947848, 10066329, 7829367, 1)).a(255, 1).a((byte) 85, 1);
+          var4.createStateStyle((byte) 118, 0).a(15658734, false).setFrameSprites(param0 ^ 13421731, CrossfadingMidiPcmStream.a(8947848, 7829367, 10066329, param0 - 13421771));
+          var4.createStateStyle((byte) 118, 1).setFrameSprites(param0 - 13421653, CrossfadingMidiPcmStream.a(11184810, 13421772, 10066329, param0 ^ 13421773));
+          var4.createStateStyle((byte) 118, 3).setFrameSprites(125, CrossfadingMidiPcmStream.a(8947848, 10066329, 7829367, 1)).a(255, 1).a((byte) 85, 1);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -342,22 +342,22 @@ final class rd {
             var16.pixels[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.a((byte) 118, 4).a(true, 19749).a(param0 ^ 13421758, var5);
-          var4.a((byte) 118, 5).a(113, qi.a(65793, 0, (byte) 116, 0, 0)).a(true, 19749).a(-1, false);
+          var4.createStateStyle((byte) 118, 4).setFlushBeforeApply(true, 19749).setFrameSprites(param0 ^ 13421758, var5);
+          var4.createStateStyle((byte) 118, 5).setFrameSprites(113, SpriteBackedWidgetStyle.a(65793, 0, (byte) 116, 0, 0)).setFlushBeforeApply(true, 19749).a(-1, false);
           this.field_h = (WidgetRenderer) ((Object) var4);
-          var6 = new gi(var4, true);
+          var6 = new StatefulWidgetTheme(var4, true);
           var6.field_f = 0;
-          var7 = new gi(var4, true);
+          var7 = new StatefulWidgetTheme(var4, true);
           var7.field_f = 0;
-          var7.a(-75, GameApplet.a((byte) 125, 8947848));
-          var7.a((byte) 118, 1).a(124, GameApplet.a((byte) 121, 11184810)).a(2236962, false);
+          var7.setSharedFrameSprites(-75, GameApplet.a((byte) 125, 8947848));
+          var7.createStateStyle((byte) 118, 1).setFrameSprites(124, GameApplet.a((byte) 121, 11184810)).a(2236962, false);
           this.field_j = (WidgetRenderer) ((Object) new ij(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new gh(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new RotarySelectorRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new jd(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new gi();
+          var8 = new StatefulWidgetTheme();
           var17.copyStyleTo(param0 - 13441169, var8);
-          var8.a((byte) 118, 0).a(112, CrossfadingMidiPcmStream.a(15658734, 10066329, 7829367, 1)).a(1118481, false).b(-1, 113);
-          var8.a((byte) 118, 4).a(true, 19749).a(110, var5);
+          var8.createStateStyle((byte) 118, 0).setFrameSprites(112, CrossfadingMidiPcmStream.a(15658734, 10066329, 7829367, 1)).a(1118481, false).b(-1, 113);
+          var8.createStateStyle((byte) 118, 4).setFlushBeforeApply(true, 19749).setFrameSprites(110, var5);
           this.field_e = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
           var10 = new Sprite[9];
@@ -366,23 +366,23 @@ final class rd {
           dupTemp$2 = var9[4];
           dupTemp$2.pixels = new int[]{6710886, 7829367};
           var10[4].pixels = new int[]{6710886, 7829367};
-          var11 = new gi();
-          var12 = new gi();
-          var11.a(0, var9, (byte) -33);
-          var12.a(0, var10, (byte) -33);
+          var11 = new StatefulWidgetTheme();
+          var12 = new StatefulWidgetTheme();
+          var11.setStateFrameSprites(0, var9, (byte) -33);
+          var12.setStateFrameSprites(0, var10, (byte) -33);
           var13 = new Sprite(7, 4);
           var13.pixels = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, param0, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new gi(var4, true);
-          var14.a(var13.copy(), -112);
+          var14 = new StatefulWidgetTheme(var4, true);
+          var14.setSharedContentSprite(var13.copy(), -112);
           var13.rotateClockwise();
-          var14Lifetime1 = new gi(var4, true);
-          var14Lifetime1.a(var13.copy(), param0 ^ -13421731);
+          var14Lifetime1 = new StatefulWidgetTheme(var4, true);
+          var14Lifetime1.setSharedContentSprite(var13.copy(), param0 ^ -13421731);
           var13.rotateClockwise();
-          var14Lifetime2 = new gi(var4, true);
-          var14Lifetime2.a(var13.copy(), -116);
+          var14Lifetime2 = new StatefulWidgetTheme(var4, true);
+          var14Lifetime2.setSharedContentSprite(var13.copy(), -116);
           var13.rotateClockwise();
-          var19 = new gi(var4, true);
-          var19.a(var13, -119);
+          var19 = new StatefulWidgetTheme(var4, true);
+          var19.setSharedContentSprite(var13, -119);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "rd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -419,7 +419,7 @@ final class rd {
 
     static {
         field_f = new int[]{1, 2, 3, 5, 2, 3, 5, 10, 1, 2, 3, 5, 3};
-        field_o = new bl("email");
+        field_o = new LoginMethod("email");
         field_s = new int[8192];
         field_i = "Discard";
     }

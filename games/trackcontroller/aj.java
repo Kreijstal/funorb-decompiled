@@ -67,9 +67,9 @@ final class aj extends IntrusiveNode {
     final static String a(byte param0) {
         if (param0 != 107) {
           field_m = 13;
-          return ne.field_a.readString(0);
+          return HyperlinkRenderer.field_a.readString(0);
         }
-        return ne.field_a.readString(0);
+        return HyperlinkRenderer.field_a.readString(0);
     }
 
     final static void a(byte param0, String param1) {

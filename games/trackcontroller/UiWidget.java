@@ -154,7 +154,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (0 == SecondaryNodeDeque.mouseButton &&
-            sc.field_h != 0) {
+            EmailLoginCredentials.field_h != 0) {
             this.pointerReleased(this, false, fg.mouseY, param3, kf.mouseX, param0);
             var6 = rf.field_e;
             if (var6 != null) {
@@ -170,7 +170,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(-24174);
           }
         }
-        sc.field_h = SecondaryNodeDeque.mouseButton;
+        EmailLoginCredentials.field_h = SecondaryNodeDeque.mouseButton;
         aj.a((byte) -127, this.getTooltipText(0));
         return param1;
     }

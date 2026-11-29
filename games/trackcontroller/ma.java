@@ -214,7 +214,7 @@ final class ma implements WidgetRenderer {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-              param1.getAppletContext().showDocument(of.a(param1, var2, false), "_top");
+              param1.getAppletContext().showDocument(AlternateBase37LoginCredentials.applySessionOverridesToUrl(param1, var2, false), "_top");
               if (param0 != -9969) {
                 field_a = (String) null;
               }

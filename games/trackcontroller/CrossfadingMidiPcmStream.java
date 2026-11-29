@@ -17,7 +17,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private MidiFile field_o;
     private boolean field_D;
     private int[] field_B;
-    static aa field_n;
+    static QuickChatParameterType field_n;
     private MidiFile field_x;
     static int field_p;
 
@@ -394,6 +394,6 @@ final class CrossfadingMidiPcmStream extends PcmStream {
 
     static {
         field_C = new ba();
-        field_n = new aa(7, 0, 1, 1);
+        field_n = new QuickChatParameterType(7, 0, 1, 1);
     }
 }

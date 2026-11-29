@@ -433,7 +433,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(var8, (byte) -36);
             var11 = var18.getLineIndexForTextOffset(var9, (byte) -36);
-            mb.a(param0 + param5.field_p, param5.field_m + param1, param5.field_u + (param5.field_m + param1), (byte) -84, param0 + param5.field_p + param5.field_x);
+            SecondaryNodeQueueWithCursor.pushRasterClip(param0 + param5.field_p, param5.field_m + param1, param5.field_u + (param5.field_m + param1), (byte) -84, param0 + param5.field_p + param5.field_x);
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_b[var12];
               if (var10 != var12) {
@@ -514,7 +514,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var13 = TrackController.field_F ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          mb.a(param0.field_p + param4, param0.field_m + param5, param0.field_u + param0.field_m + param5, (byte) -64, param4 + param0.field_p + param0.field_x);
+          SecondaryNodeQueueWithCursor.pushRasterClip(param0.field_p + param4, param0.field_m + param5, param0.field_u + param0.field_m + param5, (byte) -64, param4 + param0.field_p + param0.field_x);
           var9_int = this.getTextAreaWidth(param0, 103);
           var10 = this.getTextAreaHeight(17910, param0);
           if (!this.field_a) {
@@ -636,7 +636,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_4_3 = var14.field_b[1 + var7].field_c;
             }
             var12 = stackIn_3_0 + Math.min(stackIn_3_1, Math.min(stackIn_3_2, stackIn_4_3));
-            mb.a(param1.field_p + param4, param3 + param1.field_m, param3 + (param1.field_m + param1.field_u), (byte) -69, param4 + param1.field_p + param1.field_x);
+            SecondaryNodeQueueWithCursor.pushRasterClip(param1.field_p + param4, param3 + param1.field_m, param3 + (param1.field_m + param1.field_u), (byte) -69, param4 + param1.field_p + param1.field_x);
             EditableTextField.field_O.a(94, var10, var12, this.field_c, var11, var10);
             GameShell.m(88);
           }

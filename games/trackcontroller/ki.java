@@ -46,11 +46,11 @@ final class ki {
         field_c = null;
     }
 
-    final ob a(int param0, int param1) {
-        ob var3;
+    final QuickChatPhraseDefinition a(int param0, int param1) {
+        QuickChatPhraseDefinition var3;
         byte[] var4;
-        ob var5;
-        var3 = (ob) (this.field_d.a((long)param1, (byte) 102));
+        QuickChatPhraseDefinition var5;
+        var3 = (QuickChatPhraseDefinition) (this.field_d.a((long)param1, (byte) 102));
         if (var3 != null) {
           return var3;
         }
@@ -59,15 +59,15 @@ final class ki {
         } else {
           var4 = this.field_b.getFile(1, param1 & 32767, (byte) -67);
         }
-        var5 = new ob();
+        var5 = new QuickChatPhraseDefinition();
         if (param0 < 91) {
           field_c = (int[]) null;
         }
         if (var4 != null) {
-          var5.a(false, new PacketBuffer(var4));
+          var5.decode(false, new PacketBuffer(var4));
         }
         if (param1 >= 32768) {
-          var5.f(32768);
+          var5.markLinkedPhrasesAsExtended(32768);
         }
         this.field_d.a(-60, var5, (long)param1);
         return var5;

@@ -22,7 +22,7 @@ final class ud {
           if (param0 != 128) {
             field_a = (int[][]) null;
           }
-          qi.field_k = param2;
+          SpriteBackedWidgetStyle.field_k = param2;
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ud.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

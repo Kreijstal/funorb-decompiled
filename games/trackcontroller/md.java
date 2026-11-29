@@ -9,7 +9,7 @@ final class md {
     static double field_a;
     static ba field_e;
 
-    final static void a(kd param0, int param1, boolean param2, int param3, boolean param4) {
+    final static void a(LoginCredentials param0, int param1, boolean param2, int param3, boolean param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -30,7 +30,7 @@ final class md {
           PasswordValidator.field_p.writeInt(false, pl.field_a[3]);
           AccountRegistrationPanel.a(PasswordValidator.field_p, (byte) -69);
           PasswordValidator.field_p.writeShort(param1, (byte) -124);
-          param0.a((byte) -6, PasswordValidator.field_p);
+          param0.writeCredentials((byte) -6, PasswordValidator.field_p);
           LevelView.field_C.position = 0;
           if (!param2) {
             LevelView.field_C.writeByte(16, (byte) -96);
@@ -63,7 +63,7 @@ final class md {
           if (null != kg.field_a) {
             LevelView.field_C.writePrefixedString(kg.field_a, 126);
           }
-          NodeHashTableIterator.a(sc.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, ~param3, PasswordValidator.field_p);
+          NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, ~param3, PasswordValidator.field_p);
           LevelView.field_C.backpatchShortLength(LevelView.field_C.position - var5_int, (byte) -96);
           MovingBlock.a(param3, -1);
           return;
@@ -110,8 +110,8 @@ final class md {
         keyQueue = null;
         field_c = null;
         if (param0) {
-          kd var2 = (kd) null;
-          md.a((kd) null, -5, false, 89, true);
+          LoginCredentials var2 = (LoginCredentials) null;
+          md.a((LoginCredentials) null, -5, false, 89, true);
         }
     }
 

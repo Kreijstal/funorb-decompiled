@@ -120,11 +120,11 @@ final class dh extends IntrusiveNode {
         int[] var21;
         byte[] var22;
         var8 = TrackController.field_F ? 1 : 0;
-        var1 = new Sprite[gi.field_o];
+        var1 = new Sprite[StatefulWidgetTheme.field_o];
         if (param0 != 2) {
           field_p = -49;
         }
-        for (var2 = 0; var2 < gi.field_o; var2++) {
+        for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
           var3 = cf.field_p[var2] * j.field_f[var2];
           var20 = qk.field_M[var2];
           if (!IterableNodeHashTable.field_b[var2]) {
@@ -145,7 +145,7 @@ final class dh extends IntrusiveNode {
             var1[var2] = (Sprite) ((Object) new ArgbSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], cf.field_p[var2], j.field_f[var2], var16));
           }
         }
-        ff.b(param0 + 46);
+        HuffmanTextDecoder.clearSpriteDecodeBuffers(param0 + 46);
         return var1;
     }
 
@@ -170,7 +170,7 @@ final class dh extends IntrusiveNode {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            of.field_g = param1;
+            AlternateBase37LoginCredentials.field_g = param1;
             try {
               if (param0 != -19136) {
                 return;

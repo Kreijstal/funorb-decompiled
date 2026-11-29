@@ -33,12 +33,12 @@ class ii extends DualLinkNode {
           NodeHashTable.field_e = NodeHashTable.field_e - 1;
           if (0 == NodeHashTable.field_e) {
             NodeHashTable.field_e = 200;
-            var1 = (li) (kd.field_a.first(2));
+            var1 = (li) (LoginCredentials.field_a.first(2));
             while (var1 != null) {
               if (!var1.field_k.isLinked(10000536)) {
                 var1.unlink(-40);
               }
-              var1 = (li) (kd.field_a.next(10));
+              var1 = (li) (LoginCredentials.field_a.next(10));
             }
             if (jk.field_c != null) {
               var1Lifetime1 = (li) (jk.field_c.first(2));

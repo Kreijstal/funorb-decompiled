@@ -187,7 +187,7 @@ final class BufferedSocket implements Runnable {
             BufferedSocket.encodeCp1252Bytes((byte) -122, (CharSequence) null);
           }
           var2 = new CoverageBitmapFont(param1, ka.field_f, vb.field_a, cf.field_p, j.field_f, CrossfadingMidiPcmStream.field_z, qk.field_M);
-          ff.b(26);
+          HuffmanTextDecoder.clearSpriteDecodeBuffers(26);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -285,7 +285,7 @@ final class BufferedSocket implements Runnable {
           }
           if (null != this.field_f) {
             while (this.field_f.status == 0) {
-              wl.sleepMillis(1L, false);
+              MidiInstrumentNoteUsage.sleepMillis(1L, false);
             }
             if (this.field_f.status == 1) {
               try {

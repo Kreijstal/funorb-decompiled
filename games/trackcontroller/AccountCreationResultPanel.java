@@ -42,7 +42,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 != -83) {
           return;
         }
-        ne.field_a.readUnsignedByte(16383);
+        HyperlinkRenderer.field_a.readUnsignedByte(16383);
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
@@ -94,7 +94,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             } else {
               if (param1.statusCode == 5) {
                 var5.addActionButton(-17040, dh.field_r, 11);
-                var5.addActionButton(-17040, cg.field_b, 17);
+                var5.addActionButton(-17040, MeshMaterial.field_b, 17);
               } else {
                 var5.addActionButton(param2 ^ -17033, LevelData.field_p, -1);
               }

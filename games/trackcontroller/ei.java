@@ -78,8 +78,8 @@ final class ei extends IntrusiveNode {
         if (!(AlphaWidgetContainer.field_I >= 2)) {
           return NodeHashTableIterator.field_f;
         }
-        if (null != ff.field_b) {
-          if (!ff.field_b.ensureIndexLoaded(96)) {
+        if (null != HuffmanTextDecoder.field_b) {
+          if (!HuffmanTextDecoder.field_b.ensureIndexLoaded(96)) {
             return ArchiveIndex.field_t;
           }
           return jb.field_c;

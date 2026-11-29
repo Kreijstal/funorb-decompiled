@@ -50,7 +50,7 @@ final class mf {
         int[] var12 = null;
         var9 = TrackController.field_F ? 1 : 0;
         try {
-          var10 = ne.field_a;
+          var10 = HyperlinkRenderer.field_a;
           var2 = var10.readUnsignedByte(16383);
           var3 = var10.readUnsignedByte(16383);
           var4 = -16 / ((38 - param0) / 45);

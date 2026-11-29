@@ -29,10 +29,10 @@ final class sg {
           while (true) {
             var3 = param2.requestFullscreenExit(param0, -59);
             while (var3.status == 0) {
-              wl.sleepMillis(10L, false);
+              MidiInstrumentNoteUsage.sleepMillis(10L, false);
             }
             if (var3.status != 1) {
-              wl.sleepMillis(100L, false);
+              MidiInstrumentNoteUsage.sleepMillis(100L, false);
               continue;
             }
             break;
@@ -75,7 +75,7 @@ final class sg {
         }
         ii.field_q[IntHashTable.field_c] = param0;
         qf.field_a[IntHashTable.field_c] = param2;
-        qi.field_b[IntHashTable.field_c] = param3;
+        SpriteBackedWidgetStyle.field_b[IntHashTable.field_c] = param3;
         int var6 = param3 + (param2 + param0);
         int var7 = var6 == 0 ? 0 : param0 * 1000 / var6;
         TextLineMetrics.field_e[IntHashTable.field_c] = var7;

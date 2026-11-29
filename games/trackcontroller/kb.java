@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kb {
-    static aa field_e;
+    static QuickChatParameterType field_e;
     static PlatformTaskDispatcher field_d;
     static ProgressMessageDialog field_a;
     static boolean[] field_f;
@@ -49,7 +49,7 @@ final class kb {
     }
 
     static {
-        field_e = new aa(14, 0, 4, 1);
+        field_e = new QuickChatParameterType(14, 0, 4, 1);
         field_f = new boolean[64];
         field_c = "Not yet achieved";
     }

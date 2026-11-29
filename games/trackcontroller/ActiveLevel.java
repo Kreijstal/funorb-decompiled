@@ -209,7 +209,7 @@ final class ActiveLevel extends LevelGrid {
           var5 = this.level.field_v + var4;
           this.field_R = this.field_R + var5;
           this.score = this.score + var5;
-          this.field_y = dh.substituteIndexedPlaceholders((byte) -127, new String[]{Integer.toString(this.level.field_v), Integer.toString(var4), Integer.toString(var5)}, ob.field_o);
+          this.field_y = dh.substituteIndexedPlaceholders((byte) -127, new String[]{Integer.toString(this.level.field_v), Integer.toString(var4), Integer.toString(var5)}, QuickChatPhraseDefinition.field_o);
           this.field_Y = 156;
           var6 = DisplayNameSelectionPanel.font.stringWidth(this.field_y) + 4;
           if (this.field_Y < var6) {
@@ -433,7 +433,7 @@ final class ActiveLevel extends LevelGrid {
           if (var4Lifetime1 != 0) {
             this.field_T = Math.abs(this.score);
             ModalDialog.a(10, 0);
-            sc.field_g = -2;
+            EmailLoginCredentials.field_g = -2;
           }
         }
     }
@@ -489,7 +489,7 @@ final class ActiveLevel extends LevelGrid {
           j.field_b[1].drawTransparent(466, var6);
           cl.a(NameSuggestionsPanel.field_L, 457, 124, var6 + 71, 176, 4);
           var7Lifetime1 = this.field_s;
-          var8Lifetime1 = sc.countSetBits(var7Lifetime1, -1);
+          var8Lifetime1 = EmailLoginCredentials.countSetBits(var7Lifetime1, -1);
           var9 = (-var3 + var2) / 300;
           var10 = var9 - 1;
           if (0 > var9) {
@@ -612,19 +612,19 @@ final class ActiveLevel extends LevelGrid {
         if (!ProgressMessageDialog.s(24)) {
           this.g(18);
           if (IntHashTable.field_e != 0) {
-            sc.field_g = 16;
+            EmailLoginCredentials.field_g = 16;
           } else {
             if (0 != this.score) {
-              sc.field_g = 11;
+              EmailLoginCredentials.field_g = 11;
             } else {
-              sc.field_g = 1;
+              EmailLoginCredentials.field_g = 1;
             }
           }
         } else {
           if ((this.score | IntHashTable.field_e) == 0) {
-            sc.field_g = 0;
+            EmailLoginCredentials.field_g = 0;
           } else {
-            sc.field_g = 15;
+            EmailLoginCredentials.field_g = 15;
           }
         }
     }
@@ -728,7 +728,7 @@ final class ActiveLevel extends LevelGrid {
             var4_int >= 0) {
             si.playIndexedSoundEffectWithIntGuard(-68, 5);
             stackIn_20_0 = (!ProgressMessageDialog.s(29)) ? 12 : 13;
-            sc.field_g = stackIn_20_0;
+            EmailLoginCredentials.field_g = stackIn_20_0;
             return;
           }
           var4_intLifetime1 = ArchiveSourceManager.clickY - 178;
@@ -737,14 +737,14 @@ final class ActiveLevel extends LevelGrid {
             156 > var3 &&
             var4_intLifetime1 >= 0) {
             si.playIndexedSoundEffectWithIntGuard(-68, 5);
-            sc.field_g = -2;
+            EmailLoginCredentials.field_g = -2;
             return;
           }
         }
         if (1 == SpriteState.field_p &&
           1 == this.phase) {
           si.playIndexedSoundEffectWithIntGuard(-68, 5);
-          sc.field_g = -2;
+          EmailLoginCredentials.field_g = -2;
           return;
         }
         if (2 == this.phase) {
@@ -1533,7 +1533,7 @@ final class ActiveLevel extends LevelGrid {
             this.field_cb = this.field_cb - 1;
             if (this.level.levelIndex >= gj.levels.length) {
               this.c(0, 114);
-              sc.field_g = 14;
+              EmailLoginCredentials.field_g = 14;
             } else {
               this.loadLevel(gj.levels[this.level.levelIndex], param0 ^ 120);
             }
@@ -1881,12 +1881,12 @@ final class ActiveLevel extends LevelGrid {
           field_P = -65;
         }
         AsyncRequest.field_r = null;
-        gh.field_k = false;
+        RotarySelectorRenderer.field_k = false;
         if (!vg.field_o) {
           var1 = si.field_d;
           if (var1 > 0) {
             if (var1 == 1) {
-              AsyncRequest.field_r = ob.field_x;
+              AsyncRequest.field_r = QuickChatPhraseDefinition.field_x;
             } else {
               AsyncRequest.field_r = dh.substituteIndexedPlaceholders((byte) -75, new String[]{Integer.toString(var1)}, PacketBuffer.field_l);
             }

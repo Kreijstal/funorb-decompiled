@@ -13,7 +13,7 @@ final class DiskArchiveStore {
     static byte[][] field_b;
     static int field_d;
 
-    final static void a(BitmapFont param0, int param1, int param2, int param3, boolean param4, int param5, int param6, BitmapFont param7, int param8, int param9, na param10, int param11, int param12, int param13, na param14, int param15, int param16, int param17, na param18, int param19, int param20) {
+    final static void a(BitmapFont param0, int param1, int param2, int param3, boolean param4, int param5, int param6, BitmapFont param7, int param8, int param9, NineSliceFrame param10, int param11, int param12, int param13, NineSliceFrame param14, int param15, int param16, int param17, NineSliceFrame param18, int param19, int param20) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -27,7 +27,7 @@ final class DiskArchiveStore {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
-        na var22 = null;
+        NineSliceFrame var22 = null;
         try {
           ha.a(param7, 2, param2, param0);
           vb.a(param1, param16, -74, param11, param5);
@@ -36,8 +36,8 @@ final class DiskArchiveStore {
           we.a(param19, 104, param15, param18);
           he.a(param9, 0, param3, param6);
           if (param4) {
-            var22 = (na) null;
-            DiskArchiveStore.a((BitmapFont) null, 9, -29, 58, false, 115, 108, (BitmapFont) null, 122, -19, (na) null, -127, 114, -93, (na) null, -79, 80, -6, (na) null, 93, 114);
+            var22 = (NineSliceFrame) null;
+            DiskArchiveStore.a((BitmapFont) null, 9, -29, 58, false, 115, 108, (BitmapFont) null, 122, -19, (NineSliceFrame) null, -127, 114, -93, (NineSliceFrame) null, -79, 80, -6, (NineSliceFrame) null, 93, 114);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -83,7 +83,7 @@ final class DiskArchiveStore {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
-          if (ne.field_a.position >= param0) {
+          if (HyperlinkRenderer.field_a.position >= param0) {
             return true;
           }
           if (null == r.field_i) {
@@ -95,20 +95,20 @@ final class DiskArchiveStore {
             }
             var2_int = r.field_i.availableBytes(0);
             if (var2_int > 0) {
-              if (var2_int > param0 - ne.field_a.position) {
-                var2_int = -ne.field_a.position + param0;
+              if (var2_int > param0 - HyperlinkRenderer.field_a.position) {
+                var2_int = -HyperlinkRenderer.field_a.position + param0;
               }
-              r.field_i.readFully(ne.field_a.payload, 0, var2_int, ne.field_a.position);
+              r.field_i.readFully(HyperlinkRenderer.field_a.payload, 0, var2_int, HyperlinkRenderer.field_a.position);
               he.field_a = qg.correctedCurrentTimeMillis(false);
-              ne.field_a.position = ne.field_a.position + var2_int;
-              if (ne.field_a.position < param0) {
+              HyperlinkRenderer.field_a.position = HyperlinkRenderer.field_a.position + var2_int;
+              if (HyperlinkRenderer.field_a.position < param0) {
                 return false;
               }
-              ne.field_a.position = 0;
+              HyperlinkRenderer.field_a.position = 0;
               return true;
             }
             if (var2_int >= 0 &&
-              30000L >= bj.b(-21676)) {
+              30000L >= SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676)) {
               return false;
             }
             GameKeyHandler.a((byte) 113);
@@ -260,8 +260,8 @@ final class DiskArchiveStore {
     public static void a(int param0) {
         field_b = (byte[][]) null;
         if (param0 != 6) {
-          na var2 = (na) null;
-          DiskArchiveStore.a((BitmapFont) null, 27, 98, -128, true, -24, 31, (BitmapFont) null, 112, -78, (na) null, -60, 114, 126, (na) null, -28, 7, 29, (na) null, -35, -108);
+          NineSliceFrame var2 = (NineSliceFrame) null;
+          DiskArchiveStore.a((BitmapFont) null, 27, 98, -128, true, -24, 31, (BitmapFont) null, 112, -78, (NineSliceFrame) null, -60, 114, 126, (NineSliceFrame) null, -28, 7, 29, (NineSliceFrame) null, -35, -108);
         }
         field_a = null;
         field_f = null;

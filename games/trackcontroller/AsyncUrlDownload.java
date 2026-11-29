@@ -36,7 +36,7 @@ final class AsyncUrlDownload implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = mb.canParseIntInRadix(55, param1, 10, true);
+            stackIn_4_0 = SecondaryNodeQueueWithCursor.canParseIntInRadix(55, param1, 10, true);
             return stackIn_4_0;
           }
           return false;
@@ -167,7 +167,7 @@ final class AsyncUrlDownload implements Runnable {
         int var2;
         int var3;
         var3 = TrackController.field_F ? 1 : 0;
-        ob.field_u = null;
+        QuickChatPhraseDefinition.field_u = null;
         FullscreenStatusDialog.field_V = null;
         rf.field_c = 0;
         var2 = IterableNodeHashTable.field_e;

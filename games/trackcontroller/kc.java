@@ -54,7 +54,7 @@ final class kc {
           if (param0 > -83) {
             field_c = (int[][]) null;
           }
-          var12 = ne.field_a;
+          var12 = HyperlinkRenderer.field_a;
           var2 = var12.readUnsignedByte(16383);
           if (var2 == 0) {
             var10 = DialogMessagePane.b(false);
@@ -80,7 +80,7 @@ final class kc {
             return;
           }
           if (var2 == 1) {
-            var11 = (cf) (kd.field_b.first(2));
+            var11 = (cf) (LoginCredentials.field_b.first(2));
             if (var11 != null) {
               var11.unlink(-77);
               return;

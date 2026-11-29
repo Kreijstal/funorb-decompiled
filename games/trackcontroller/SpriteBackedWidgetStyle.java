@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qi {
+final class SpriteBackedWidgetStyle {
     private int field_h;
     static String field_k;
-    static bl field_f;
+    static LoginMethod field_f;
     private int field_d;
     static int[] field_b;
     private boolean field_j;
@@ -15,7 +15,7 @@ final class qi {
     private int field_l;
     static Boolean field_c;
 
-    final void a(int param0, int param1, UiWidget param2, int param3, gi param4) {
+    final void drawWidgetAppearance(int param0, int param1, UiWidget param2, int param3, StatefulWidgetTheme param4) {
         BitmapFont stackIn_18_0 = null;
         String stackIn_18_1 = null;
         int stackIn_19_2 = 0;
@@ -113,7 +113,7 @@ final class qi {
         }
     }
 
-    final void a(boolean param0, qi param1) {
+    final void copyStyleTo(boolean param0, SpriteBackedWidgetStyle param1) {
         try {
           param1.field_e = this.field_e;
           param1.field_d = this.field_d;
@@ -138,7 +138,7 @@ final class qi {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        cg stackIn_39_0 = null;
+        MeshMaterial stackIn_39_0 = null;
         int stackIn_45_0 = 0;
         int stackIn_49_0 = 0;
         RuntimeException stackIn_54_0 = null;
@@ -155,7 +155,7 @@ final class qi {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        cg var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -224,7 +224,7 @@ final class qi {
             }
             var14Lifetime2 = stackIn_15_0;
             var15 = var64[var13] * param4 + (param6 * var62[var13] + param0 * var63[var13]) >> 8;
-            stackIn_17_0 = ec.field_d;
+            stackIn_17_0 = Base37LoginCredentials.field_d;
             if (var15 < 0) {
               stackIn_18_1 = -var15;
             } else {
@@ -334,15 +334,15 @@ final class qi {
         }
     }
 
-    final qi a(byte param0, int param1) {
+    final SpriteBackedWidgetStyle a(byte param0, int param1) {
         this.field_l = param1;
         if (param0 < 68) {
-          qi.clearStaticReferences(-25);
+          SpriteBackedWidgetStyle.clearStaticReferences(-25);
         }
         return this;
     }
 
-    final qi a(boolean param0, int param1) {
+    final SpriteBackedWidgetStyle setFlushBeforeApply(boolean param0, int param1) {
         this.field_j = param0 ? true : false;
         if (param1 != 19749) {
           this.field_d = -64;
@@ -350,19 +350,19 @@ final class qi {
         return this;
     }
 
-    final static void b(int param0) {
+    final static void persistSessionSeedBytes(int param0) {
         try {
           if (param0 != 8770) {
-            qi.d(77);
+            SpriteBackedWidgetStyle.resetFrameTimingHistory(77);
           }
           if (pl.field_b != null) {
             try {
               pl.field_b.seek(0L, true);
-              pl.field_b.write(24, param0 ^ -8771, ne.field_a.payload, ne.field_a.position);
+              pl.field_b.write(24, param0 ^ -8771, HyperlinkRenderer.field_a.payload, HyperlinkRenderer.field_a.position);
             } catch (Exception exception) {
             }
           }
-          ne.field_a.position = ne.field_a.position + 24;
+          HyperlinkRenderer.field_a.position = HyperlinkRenderer.field_a.position + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -370,23 +370,23 @@ final class qi {
         }
     }
 
-    final qi b(int param0, int param1) {
+    final SpriteBackedWidgetStyle b(int param0, int param1) {
         this.field_d = param0;
         int var3 = -68 % ((28 - param1) / 38);
         return this;
     }
 
-    final static bl[] c(int param0) {
+    final static LoginMethod[] getKnownLoginMethods(int param0) {
         if (param0 != 19664) {
-          qi.a(-67, -64, (byte) 51, -120, 50);
+          SpriteBackedWidgetStyle.a(-67, -64, (byte) 51, -120, 50);
         }
-        return new bl[]{rd.field_o, field_f, oi.field_a};
+        return new LoginMethod[]{rd.field_o, field_f, oi.field_a};
     }
 
     final static void a(String param0, int param1) {
         try {
           if (param1 != 0) {
-            qi.b(-93);
+            SpriteBackedWidgetStyle.persistSessionSeedBytes(-93);
           }
           WhirlpoolDigest.a((byte) -26, param0);
           MidiPlayer.a(ProgressDialog.field_Z, false, -16257);
@@ -395,16 +395,16 @@ final class qi {
         }
     }
 
-    final qi a(int param0, Sprite[] param1) {
+    final SpriteBackedWidgetStyle setFrameSprites(int param0, Sprite[] param1) {
         RuntimeException var3 = null;
-        qi stackIn_2_0 = null;
+        SpriteBackedWidgetStyle stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 108) {
-            stackIn_2_0 = (qi) null;
+            stackIn_2_0 = (SpriteBackedWidgetStyle) null;
             return stackIn_2_0;
           }
           this.field_i = param1;
@@ -423,13 +423,13 @@ final class qi {
         }
     }
 
-    final static void d(int param0) {
+    final static void resetFrameTimingHistory(int param0) {
         int var2 = 0;
         int var3 = TrackController.field_F ? 1 : 0;
         int var2Lifetime1;
         try {
           int var1_int = -103 % ((-24 - param0) / 34);
-          wl.field_i.resetTiming(-19635);
+          MidiInstrumentNoteUsage.field_i.resetTiming(-19635);
           for (var2 = 0; var2 < 32; var2++) {
             BufferedSocket.field_a[var2] = 0L;
           }
@@ -442,7 +442,7 @@ final class qi {
         }
     }
 
-    final void a(byte param0) {
+    final void resetStyleDefaults(byte param0) {
         this.field_h = 0;
         this.field_e = 0;
         this.field_l = 0;
@@ -455,15 +455,15 @@ final class qi {
         this.field_i = null;
     }
 
-    final qi a(int param0, boolean param1) {
+    final SpriteBackedWidgetStyle a(int param0, boolean param1) {
         this.field_e = param0;
         if (param1) {
-          return (qi) null;
+          return (SpriteBackedWidgetStyle) null;
         }
         return this;
     }
 
-    final void a(gi param0, int param1, UiWidget param2, int param3, qi param4, int param5) {
+    final void applyStyleOverrides(StatefulWidgetTheme param0, int param1, UiWidget param2, int param3, SpriteBackedWidgetStyle param4, int param5) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -475,8 +475,8 @@ final class qi {
         RuntimeException var7 = null;
         try {
           if (this.field_j) {
-            param4.a(param5, param1, param2, -16711924, param0);
-            param4.a((byte) 58);
+            param4.drawWidgetAppearance(param5, param1, param2, -16711924, param0);
+            param4.resetStyleDefaults((byte) 58);
           }
           if (this.field_h != -2147483648) {
             param4.field_h = this.field_h;
@@ -529,12 +529,12 @@ final class qi {
     final static Sprite[] a(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 < 114) {
           Model var6 = (Model) null;
-          qi.a(-47, 76, (byte) -78, -114, -61, 88, -14, (Model) null);
+          SpriteBackedWidgetStyle.a(-47, 76, (byte) -78, -114, -61, 88, -14, (Model) null);
         }
         return SpriteState.a(param4, 1, 1, param3, param1, param0, 1, 3, -119);
     }
 
-    final qi a(int param0, int param1) {
+    final SpriteBackedWidgetStyle a(int param0, int param1) {
         this.field_h = param1;
         if (param0 != 255) {
           this.field_a = 9;
@@ -542,7 +542,7 @@ final class qi {
         return this;
     }
 
-    qi() {
+    SpriteBackedWidgetStyle() {
         this.field_j = false;
         this.field_g = null;
         this.field_a = -2147483648;
@@ -564,6 +564,6 @@ final class qi {
     }
 
     static {
-        field_f = new bl("usename");
+        field_f = new LoginMethod("usename");
     }
 }

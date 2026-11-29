@@ -71,7 +71,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_L.setFieldValidator(1, new AgeValidator(this.field_L));
         this.field_C.field_B = false;
         this.field_C.field_y = (WidgetRenderer) ((Object) new dc());
-        this.field_H.field_y = (WidgetRenderer) ((Object) new ne());
+        this.field_H.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
         this.field_F.field_y = (WidgetRenderer) ((Object) new dd(10000536));
         dd dupTemp$0 = new dd(10000536);
         this.field_I.field_y = (WidgetRenderer) ((Object) dupTemp$0);
@@ -86,7 +86,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(170, we.field_b, 5, var3, this.field_M);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", 20, kl.field_b, this.field_I, 170, -1, var3) + 5);
         var3 = var3 + this.addLabeledField(170, rf.field_d, 5, var3, this.field_J);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, ti.field_r, 127, 170, bj.field_c, this.field_E) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, ti.field_r, 127, 170, SecondaryNodeHashTableWithCursor.field_c, this.field_E) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, pb.field_b, 127, 170, rg.field_a, this.field_F) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon((byte) -128, 170, this.field_L, var3, TextFieldValidator.field_j);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_O, true, -120 + this.field_x, 5, fk.field_a, 11579568, GameKeyHandler.field_c);
@@ -303,7 +303,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             }
             return;
           }
-          GameScreen.field_b.processPointerInput(FullscreenStatusDialog.field_T, true, false, bl.field_b);
+          GameScreen.field_b.processPointerInput(FullscreenStatusDialog.field_T, true, false, LoginMethod.field_b);
           GameScreen.field_b.advanceDialogs(true);
           while (mh.e(127)) {
             GameScreen.field_b.processKeyInput(md.field_d, 3931, kg.field_d);

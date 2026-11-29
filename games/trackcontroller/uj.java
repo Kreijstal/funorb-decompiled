@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class uj {
-    static aa field_a;
+    static QuickChatParameterType field_a;
     static jb field_b;
     static rd field_c;
 
@@ -93,7 +93,7 @@ final class uj {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            ne.field_a = new BitPacketBuffer(param7);
+            HyperlinkRenderer.field_a = new BitPacketBuffer(param7);
             LevelView.field_C = new BitPacketBuffer(param4);
             ByteArrayPoolSupport.field_c = param6;
             dc.field_o = param0;
@@ -146,7 +146,7 @@ final class uj {
     }
 
     static {
-        field_a = new aa(13, 0, 1, 0);
+        field_a = new QuickChatParameterType(13, 0, 1, 0);
         field_b = new jb();
     }
 }

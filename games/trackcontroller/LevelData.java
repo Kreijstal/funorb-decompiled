@@ -141,15 +141,15 @@ final class LevelData extends LevelGrid {
           }
           ig.a();
           ArchiveSource.field_b = 11;
-          ec.field_d = new int[260];
+          Base37LoginCredentials.field_d = new int[260];
           for (var1_int = 0; 256 > var1_int; var1_int++) {
             var2 = 15.0;
-            ec.field_d[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
+            Base37LoginCredentials.field_d[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (var5 < ec.field_d.length) {
-            ec.field_d[var5] = 255;
+          while (var5 < Base37LoginCredentials.field_d.length) {
+            Base37LoginCredentials.field_d[var5] = 255;
             var5++;
           }
           return;

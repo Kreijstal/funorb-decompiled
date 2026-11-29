@@ -4,7 +4,7 @@
 final class lg {
     static char[] field_b;
     static long field_a;
-    static cg[] field_d;
+    static MeshMaterial[] field_d;
     static String field_c;
 
     final static boolean c(int param0) {

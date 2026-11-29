@@ -3,7 +3,7 @@
  */
 final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static String field_n;
-    static kd field_o;
+    static LoginCredentials field_o;
     private boolean nameAvailable;
     private String checkedName;
 
@@ -86,7 +86,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(of.a(param0, var2, false), "_top");
+              param0.getAppletContext().showDocument(AlternateBase37LoginCredentials.applySessionOverridesToUrl(param0, var2, false), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -120,7 +120,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          gh.field_k = false;
+          RotarySelectorRenderer.field_k = false;
           u.field_i = false;
           if (kb.field_a != null &&
             kb.field_a.field_E) {

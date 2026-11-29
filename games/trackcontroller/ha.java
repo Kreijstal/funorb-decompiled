@@ -199,7 +199,7 @@ final class ha extends IntrusiveNode {
         try {
           FullscreenNoticeType.field_b = param0;
           r.field_k = param3;
-          sc.field_f = param2;
+          EmailLoginCredentials.field_f = param2;
           jk.a(SoftwareRasterizer.field_k / param1, -120, SoftwareRasterizer.stride / 2);
           vb.a(param3.field_H, param0.field_H + param0.field_u, param1 - 107, param0.field_H, param3.field_H + param3.field_u);
         } catch (RuntimeException runtimeException) {

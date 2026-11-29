@@ -5,7 +5,7 @@ final class oi {
     static String field_d;
     static int field_b;
     static String field_c;
-    static bl field_a;
+    static LoginMethod field_a;
     static String field_e;
 
     public final String toString() {
@@ -32,7 +32,7 @@ final class oi {
     static {
         field_d = "By clicking Create, you agree to the <%0><hotspot=0>Terms of Use</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
         field_c = "Quit";
-        field_a = new bl("");
+        field_a = new LoginMethod("");
         field_e = "Service unavailable";
     }
 }

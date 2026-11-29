@@ -20,7 +20,7 @@ final class gk {
           try {
             try {
               var3 = new java.net.URL(param1.getCodeBase(), param0);
-              var3 = of.a(param1, var3, false);
+              var3 = AlternateBase37LoginCredentials.applySessionOverridesToUrl(param1, var3, false);
               ib.a(true, var3.toString(), param1, (byte) -25);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -90,7 +90,7 @@ final class gk {
         int var11Lifetime1;
         var12 = TrackController.field_F ? 1 : 0;
         try {
-          var13 = ne.field_a;
+          var13 = HyperlinkRenderer.field_a;
           var15 = var13;
           var2 = var15.readUnsignedByte(16383);
           var3 = (jf) (ei.field_m.first(param0 + 128));
@@ -124,7 +124,7 @@ final class gk {
                 sg.a(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, nh.field_a, -733);
               }
             }
-            bj.a(0, var5);
+            SecondaryNodeHashTableWithCursor.a(0, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = IntHashTable.field_c;
@@ -136,9 +136,9 @@ final class gk {
               var19[0][var10 * 4] = SpriteState.field_u[var11];
               var19[0][1 + 4 * var10] = ii.field_q[var11];
               var19[0][4 * var10 + 2] = qf.field_a[var11];
-              var19[0][3 + var10 * 4] = qi.field_b[var11];
+              var19[0][3 + var10 * 4] = SpriteBackedWidgetStyle.field_b[var11];
               if (TextLayout.a(false, Model.field_C[var11]) &&
-                qf.field_a[var11] + ii.field_q[var11] + qi.field_b[var11] == 0) {
+                qf.field_a[var11] + ii.field_q[var11] + SpriteBackedWidgetStyle.field_b[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -154,9 +154,9 @@ final class gk {
               var19[1][4 * var14] = SpriteState.field_u[var11Lifetime1];
               var19[1][var14 * 4 + 1] = ii.field_q[var11Lifetime1];
               var19[1][2 + var14 * 4] = qf.field_a[var11Lifetime1];
-              var19[1][var14 * 4 + 3] = qi.field_b[var11Lifetime1];
+              var19[1][var14 * 4 + 3] = SpriteBackedWidgetStyle.field_b[var11Lifetime1];
               if (TextLayout.a(false, Model.field_C[var11Lifetime1]) &&
-                qf.field_a[var11Lifetime1] + ii.field_q[var11Lifetime1] + qi.field_b[var11Lifetime1] == 0) {
+                qf.field_a[var11Lifetime1] + ii.field_q[var11Lifetime1] + SpriteBackedWidgetStyle.field_b[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }
@@ -188,8 +188,8 @@ final class gk {
           if (param1 >= -24) {
             gk.a(117);
           }
-          if (null != ne.field_d) {
-            ne.field_d.field_I.setNameSuggestions(args, (byte) -58);
+          if (null != HyperlinkRenderer.field_d) {
+            HyperlinkRenderer.field_d.field_I.setNameSuggestions(args, (byte) -58);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

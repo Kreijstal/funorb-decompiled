@@ -70,7 +70,7 @@ final class PcmOutputWorker implements Runnable {
                   var2.serviceOutput();
                 }
               }
-              wl.sleepMillis(10L, false);
+              MidiInstrumentNoteUsage.sleepMillis(10L, false);
               f.postAwtWakeupEvent((Object) null, (byte) -127, this.field_d);
             }
             decompiledRegionSelector0 = 0;

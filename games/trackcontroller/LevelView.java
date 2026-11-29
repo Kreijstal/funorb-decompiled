@@ -32,7 +32,7 @@ final class LevelView extends LevelGrid {
             this.field_x.addFirst(this.field_p, (byte) -78);
           }
           var2 = he.field_e.nextInt() & 16777215;
-          this.field_A = this.tickCount + 8 + sc.countSetBits(var2, -1);
+          this.field_A = this.tickCount + 8 + EmailLoginCredentials.countSetBits(var2, -1);
         }
         u var4 = (u) (this.field_x.first(2));
         while (var4 != null) {
@@ -120,7 +120,7 @@ final class LevelView extends LevelGrid {
           if (param0 != -502) {
             field_v = 93;
           }
-          ff.b(126);
+          HuffmanTextDecoder.clearSpriteDecodeBuffers(126);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -362,7 +362,7 @@ final class LevelView extends LevelGrid {
         int var7Lifetime1;
         int var8Lifetime1;
         var11 = TrackController.field_F ? 1 : 0;
-        var5 = sc.countSetBits(param0, -1);
+        var5 = EmailLoginCredentials.countSetBits(param0, -1);
         if (var5 < 2) {
           return param0;
         }

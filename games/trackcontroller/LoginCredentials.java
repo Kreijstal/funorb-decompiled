@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class kd {
+abstract class LoginCredentials {
     static IntrusiveDeque field_b;
     static IntrusiveDeque field_a;
 
-    final static void a(String param0, byte param1) {
+    final static void onCountryListResponse(String param0, byte param1) {
         try {
           if (param1 <= 30) {
             field_a = (IntrusiveDeque) null;
@@ -15,7 +15,7 @@ abstract class kd {
         }
     }
 
-    abstract void a(byte param0, PacketBuffer param1);
+    abstract void writeCredentials(byte param0, PacketBuffer param1);
 
     public static void clearStaticReferences(byte param0) {
         field_a = null;
@@ -25,7 +25,7 @@ abstract class kd {
         }
     }
 
-    abstract nh a(boolean param0);
+    abstract nh getCredentialKind(boolean param0);
 
     static {
         field_b = new IntrusiveDeque();

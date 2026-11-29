@@ -253,7 +253,7 @@ final class ij implements WidgetRenderer {
           TextFieldValidator.field_h = param1;
           mh.field_i = true;
           if (TextFieldValidator.field_h == 0) {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, s.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, s.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 3;
             LabeledWidgetContainer.field_I = new String[var4];
             mj.field_b = new int[var4];
@@ -272,7 +272,7 @@ final class ij implements WidgetRenderer {
             mj.field_b[-1 + var4] = 1;
             ac.field_c[1] = 5;
           } else if (TextFieldValidator.field_h == 1) {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, s.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, s.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 2;
             LabeledWidgetContainer.field_I = new String[var4];
             mj.field_b = new int[var4];
@@ -290,9 +290,9 @@ final class ij implements WidgetRenderer {
           } else if (TextFieldValidator.field_h != 2) {
             if (TextFieldValidator.field_h == 3) {
               if (!rg.field_c.privilegedTasksEnabled) {
-                var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, WhirlpoolDigest.field_c, SingleChildWidgetContainer.field_C);
+                var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, WhirlpoolDigest.field_c, SingleChildWidgetContainer.field_C);
               } else {
-                var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, GameKeyHandler.field_b, SingleChildWidgetContainer.field_C);
+                var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, GameKeyHandler.field_b, SingleChildWidgetContainer.field_C);
               }
               var4 = var3_int + 2;
               mj.field_b = new int[var4];
@@ -309,7 +309,7 @@ final class ij implements WidgetRenderer {
               mj.field_b[var4 - 1] = 0;
               ac.field_c[0] = 5;
             } else if (TextFieldValidator.field_h == 4) {
-              var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, DraggableWidgetContainer.field_O, SingleChildWidgetContainer.field_C);
+              var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, DraggableWidgetContainer.field_O, SingleChildWidgetContainer.field_C);
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_I = new String[var4];
               mj.field_b = new int[var4];
@@ -328,7 +328,7 @@ final class ij implements WidgetRenderer {
               if (TextFieldValidator.field_h != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, cg.field_e, SingleChildWidgetContainer.field_C);
+              var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, MeshMaterial.field_e, SingleChildWidgetContainer.field_C);
               var4 = var3_int + 3;
               LabeledWidgetContainer.field_I = new String[var4];
               mj.field_b = new int[var4];
@@ -348,7 +348,7 @@ final class ij implements WidgetRenderer {
               ac.field_c[1] = 5;
             }
           } else {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, dh.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, dh.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {
@@ -364,7 +364,7 @@ final class ij implements WidgetRenderer {
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, 0, RichTextWidget.field_O, 0, var4);
             DisplayNameSelectionPanel.field_J = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, var4 + 1, DisplayNameSelectionPanel.field_J, 0, var3_int - var4 - 1);
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, dh.substituteIndexedPlaceholders((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, dh.substituteIndexedPlaceholders((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {
@@ -463,7 +463,7 @@ final class ij implements WidgetRenderer {
           }
           cd.field_b = var3_intLifetime1 + (GuestPlayConfirmationForm.field_F - (var3_intLifetime1 >> 1));
           DisplayNameSelectionPanel.field_D = -(var3_intLifetime1 >> 1) + GuestPlayConfirmationForm.field_F;
-          oi.field_b = GzipDecompressor.field_f.field_i * (na.field_e + of.field_f << 1);
+          oi.field_b = GzipDecompressor.field_f.field_i * (NineSliceFrame.field_e + AlternateBase37LoginCredentials.field_f << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < LabeledWidgetContainer.field_I.length; var4Lifetime2++) {
             stackIn_110_0 = oi.field_b;
             if (mj.field_b[var4Lifetime2] < 0) {
@@ -487,13 +487,13 @@ final class ij implements WidgetRenderer {
             } else {
               var7Lifetime2 = ib.a(true, 10, LabeledWidgetContainer.field_I[var4Lifetime3]);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + GuestPlayConfirmationForm.field_F;
-              var5Lifetime3 = var5Lifetime3 + na.field_e;
+              var5Lifetime3 = var5Lifetime3 + NineSliceFrame.field_e;
               ud.field_a[var4Lifetime3] = new int[4];
-              ud.field_a[var4Lifetime3][0] = -mb.field_c + var8Lifetime1;
+              ud.field_a[var4Lifetime3][0] = -SecondaryNodeQueueWithCursor.field_c + var8Lifetime1;
               ud.field_a[var4Lifetime3][1] = var5Lifetime3;
-              ud.field_a[var4Lifetime3][2] = (mb.field_c << 1) + var7Lifetime2;
-              ud.field_a[var4Lifetime3][3] = ArchiveIndex.field_m + (of.field_f << 1);
-              var5Lifetime3 = var5Lifetime3 + (na.field_e + ((of.field_f << 1) + ArchiveIndex.field_m));
+              ud.field_a[var4Lifetime3][2] = (SecondaryNodeQueueWithCursor.field_c << 1) + var7Lifetime2;
+              ud.field_a[var4Lifetime3][3] = ArchiveIndex.field_m + (AlternateBase37LoginCredentials.field_f << 1);
+              var5Lifetime3 = var5Lifetime3 + (NineSliceFrame.field_e + ((AlternateBase37LoginCredentials.field_f << 1) + ArchiveIndex.field_m));
             }
             var4Lifetime3++;
           }

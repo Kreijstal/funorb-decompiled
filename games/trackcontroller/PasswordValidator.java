@@ -4,7 +4,7 @@
 final class PasswordValidator extends TextFieldValidator {
     private EditableTextField field_q;
     static String field_n;
-    static aa field_m;
+    static QuickChatParameterType field_m;
     static int[] field_r;
     private EditableTextField field_o;
     static PacketBuffer field_p;
@@ -103,7 +103,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (param0 != -19050) {
             return false;
           }
-          var6 = ob.field_q;
+          var6 = QuickChatPhraseDefinition.field_q;
           var2 = var6;
           for (var3 = 0; var3 < var6.length; var3++) {
             var4 = var6[var3];
@@ -194,7 +194,7 @@ final class PasswordValidator extends TextFieldValidator {
         try {
           param1 = DebouncedFieldValidator.replaceCharacter('_', (byte) -31, "", param1);
           if (param2 <= 77) {
-            field_m = (aa) null;
+            field_m = (QuickChatParameterType) null;
           }
           var3 = TextLayout.reverseString(22479, param1);
           stackIn_7_0 = (param0.indexOf(param1) != -1) || (-1 != param0.indexOf(var3));
@@ -239,7 +239,7 @@ final class PasswordValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 426) {
-            field_m = (aa) null;
+            field_m = (QuickChatParameterType) null;
           }
           var6 = this.field_q.field_s.toLowerCase();
           var4 = param0.toLowerCase();
@@ -317,7 +317,7 @@ final class PasswordValidator extends TextFieldValidator {
 
     static {
         field_n = "Congratulations! You've completed the full game!";
-        field_m = new aa(12, 0, 1, 0);
+        field_m = new QuickChatParameterType(12, 0, 1, 0);
         field_r = new int[8192];
         field_p = new PacketBuffer(256);
     }

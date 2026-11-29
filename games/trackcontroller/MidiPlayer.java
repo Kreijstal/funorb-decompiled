@@ -18,7 +18,7 @@ final class MidiPlayer extends PcmStream {
     int[] field_I;
     private MidiFileReader field_P;
     private int[] field_y;
-    static ff field_v;
+    static HuffmanTextDecoder field_v;
     private int[] field_T;
     private int[] field_K;
     private int[] field_x;
@@ -195,7 +195,7 @@ final class MidiPlayer extends PcmStream {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -22) {
-            field_v = (ff) null;
+            field_v = (HuffmanTextDecoder) null;
           }
           if (param1.field_l != null) {
             return false;
@@ -980,12 +980,12 @@ final class MidiPlayer extends PcmStream {
         int[] var5 = null;
         int var6 = 0;
         int var7 = TrackController.field_F ? 1 : 0;
-        Sprite[] var1 = new Sprite[gi.field_o];
+        Sprite[] var1 = new Sprite[StatefulWidgetTheme.field_o];
         if (param0 >= -40) {
           String var8 = (String) null;
           MidiPlayer.a((String) null, false, 38);
         }
-        for (var2 = 0; var2 < gi.field_o; var2++) {
+        for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
           var3 = j.field_f[var2] * cf.field_p[var2];
           var4 = qk.field_M[var2];
           var5 = new int[var3];
@@ -994,7 +994,7 @@ final class MidiPlayer extends PcmStream {
           }
           var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], cf.field_p[var2], j.field_f[var2], var5);
         }
-        ff.b(119);
+        HuffmanTextDecoder.clearSpriteDecodeBuffers(119);
         return var1;
     }
 
@@ -1024,7 +1024,7 @@ final class MidiPlayer extends PcmStream {
 
     final static void a(String param0, boolean param1, int param2) {
         try {
-          gh.field_k = true;
+          RotarySelectorRenderer.field_k = true;
           ArchiveIndex.field_h = param1 ? true : false;
           kb.field_a = new ProgressMessageDialog(AlphaWidgetContainer.field_E, p.field_a, param0, vg.field_o, ArchiveIndex.field_h);
           if (param2 != -16257) {
@@ -1198,7 +1198,7 @@ final class MidiPlayer extends PcmStream {
         int var6_int = 0;
         RuntimeException var6 = null;
         Object var7 = null;
-        wl var8 = null;
+        MidiInstrumentNoteUsage var8 = null;
         int var9 = 0;
         int var11 = 0;
         mh var12 = null;
@@ -1207,14 +1207,14 @@ final class MidiPlayer extends PcmStream {
         try {
           param4.buildPatchUsage();
           if (param1 != -27) {
-            field_v = (ff) null;
+            field_v = (HuffmanTextDecoder) null;
           }
           var6_int = 1;
           var7 = null;
           if (param2 > 0) {
             var7 = new int[]{param2};
           }
-          var8 = (wl) (param4.field_i.first(-35));
+          var8 = (MidiInstrumentNoteUsage) (param4.field_i.first(-35));
           while (var8 != null) {
             boolean decompiledFrameRemainder0 = true;
             var9 = (int)var8.key;
@@ -1235,7 +1235,7 @@ final class MidiPlayer extends PcmStream {
             if (decompiledFrameRemainder0) {
               var6_int = 0;
             }
-            var8 = (wl) (param4.field_i.next((byte) 91));
+            var8 = (MidiInstrumentNoteUsage) (param4.field_i.next((byte) 91));
           }
           if (var6_int != 0) {
             param4.releasePatchUsage();

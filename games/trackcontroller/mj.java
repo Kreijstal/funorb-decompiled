@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class mj {
-    static aa field_e;
+    static QuickChatParameterType field_e;
     static String field_a;
     static volatile boolean field_c;
     static int field_d;
@@ -40,14 +40,14 @@ final class mj {
           var1_ref = decompiledCaughtException;
           throw LevelGrid.toClientException((Throwable) ((Object) var1_ref), "mj.A(" + param0 + ')');
         }
-        stackIn_5_0 = mb.field_d;
+        stackIn_5_0 = SecondaryNodeQueueWithCursor.field_d;
         try {
           while (stackIn_5_0.length > var3) {
-            mb.field_d[var3] = new Sprite(var2, var2);
-            mb.field_d[var3].bindAsRenderTarget();
+            SecondaryNodeQueueWithCursor.field_d[var3] = new Sprite(var2, var2);
+            SecondaryNodeQueueWithCursor.field_d[var3].bindAsRenderTarget();
             var1.drawRotatedAbout(208, 208, var2 << 3, var2 << 3, (int)(0.5 + 16384.0 * (double)var3 / 26.0), 4096);
             var3++;
-            stackIn_5_0 = mb.field_d;
+            stackIn_5_0 = SecondaryNodeQueueWithCursor.field_d;
           }
           ia.field_b.setAsRasterTarget(-91);
           return;
@@ -62,6 +62,6 @@ final class mj {
         field_a = "This password contains repeated characters, and would be easy to guess";
         field_f = "All";
         field_c = false;
-        field_e = new aa(1, 2, 2, 0);
+        field_e = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

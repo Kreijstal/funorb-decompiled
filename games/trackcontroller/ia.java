@@ -3,7 +3,7 @@
  */
 final class ia {
     static RasterBuffer field_b;
-    static aa field_a;
+    static QuickChatParameterType field_a;
 
     public static void clearStaticReferences(boolean param0) {
         field_b = null;
@@ -42,7 +42,7 @@ final class ia {
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }
-          if (gh.field_k) {
+          if (RotarySelectorRenderer.field_k) {
             stackIn_12_0 = 3;
             return stackIn_12_0;
           }
@@ -76,6 +76,6 @@ final class ia {
     }
 
     static {
-        field_a = new aa(2, 4, 4, 0);
+        field_a = new QuickChatParameterType(2, 4, 4, 0);
     }
 }

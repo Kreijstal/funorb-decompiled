@@ -50,7 +50,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
             }
           } else {
             var6.addActionButton(param2 - 17030, dh.field_r, 11);
-            var6.addActionButton(-17040, cg.field_b, 17);
+            var6.addActionButton(-17040, MeshMaterial.field_b, 17);
           }
           if (3 != param0) {
             if (param0 != 4) {

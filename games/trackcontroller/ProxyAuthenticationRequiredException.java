@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class ProxyAuthenticationRequiredException extends IOException {
-    static aa field_b;
+    static QuickChatParameterType field_b;
     static String field_a;
 
     ProxyAuthenticationRequiredException(String param0) {
@@ -23,7 +23,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = sc.a(param4, param0, param5, 124, param1, param2);
+          var9 = EmailLoginCredentials.openFullscreenFrame(param4, param0, param5, 124, param1, param2);
           var6 = var9;
           if (var9 == null) {
             return null;
@@ -61,7 +61,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     static {
-        field_b = new aa(6, 0, 4, 2);
+        field_b = new QuickChatParameterType(6, 0, 4, 2);
         field_a = "Okay";
     }
 }

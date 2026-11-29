@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ec extends kd {
+class Base37LoginCredentials extends LoginCredentials {
     private String field_c;
     static int[] field_d;
     private long field_e;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeCredentials(byte param0, PacketBuffer param1) {
         try {
           if (param0 != -6) {
-            ec.clearDeclaredStaticReferences((byte) 6);
+            Base37LoginCredentials.clearDeclaredStaticReferences((byte) 6);
           }
           param1.writeLong(this.field_e, 2147483647);
           param1.writeBase38String(this.field_c, param0 + 27939);
@@ -18,7 +18,7 @@ class ec extends kd {
         }
     }
 
-    final static Sprite a(int param0) {
+    final static Sprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         int var5 = TrackController.field_F ? 1 : 0;
         int var1 = cf.field_p[0] * j.field_f[0];
@@ -28,25 +28,25 @@ class ec extends kd {
           var3[var4_int] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var2[var4_int], 255)];
         }
         Sprite var4 = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[0], vb.field_a[0], cf.field_p[0], j.field_f[0], var3);
-        ff.b(76);
+        HuffmanTextDecoder.clearSpriteDecodeBuffers(76);
         return var4;
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {
         field_d = null;
         if (param0 > -12) {
-          ec.clearDeclaredStaticReferences((byte) -1);
+          Base37LoginCredentials.clearDeclaredStaticReferences((byte) -1);
         }
     }
 
-    nh a(boolean param0) {
+    nh getCredentialKind(boolean param0) {
         if (param0) {
           return (nh) null;
         }
         return DisplayMode.field_a;
     }
 
-    ec(long param0, String param1) {
+    Base37LoginCredentials(long param0, String param1) {
         try {
           this.field_e = param0;
           this.field_c = param1;

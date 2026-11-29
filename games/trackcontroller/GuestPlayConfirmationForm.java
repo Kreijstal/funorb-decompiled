@@ -66,7 +66,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
             var5.field_e = DebouncedFieldValidator.a(16, var5.field_e, param0, 78);
           }
           if (ValidatedTextField.a((byte) -68, param0)) {
-            var5.field_x = na.a(-26947, param0, var5.field_x, 16);
+            var5.field_x = NineSliceFrame.readPackedByteArray(-26947, param0, var5.field_x, 16);
             var6 = 0;
             var7 = 0;
             while (true) {
@@ -231,7 +231,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "create_unable");
                 if (var2 != null) {
-                  gh.field_c = ta.a(32200, var2);
+                  RotarySelectorRenderer.field_c = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "create_ineligible");
                 if (var2 != null) {
@@ -259,7 +259,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "ticketing_oneunread");
                 if (var2 != null) {
-                  ob.field_x = ta.a(32200, var2);
+                  QuickChatPhraseDefinition.field_x = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "ticketing_xunread");
                 if (null != var2) {
@@ -1293,7 +1293,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "quittowebsite");
                 if (null != var2) {
-                  cg.field_b = ta.a(32200, var2);
+                  MeshMaterial.field_b = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "connectionrestored");
                 if (null != var2) {
@@ -1685,7 +1685,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "create_password_hint");
                 if (null != var2) {
-                  bj.field_c = ta.a(32200, var2);
+                  SecondaryNodeHashTableWithCursor.field_c = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "create_password_confirm_tooltip");
                 if (var2 != null) {
@@ -1785,7 +1785,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "create_alert_invalidemail");
                 if (null != var2) {
-                  ob.field_v = ta.a(32200, var2);
+                  QuickChatPhraseDefinition.field_v = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "create_alert_email_unavailable");
                 if (var2 != null) {
@@ -1929,7 +1929,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "waitingfor_music");
                 if (var2 != null) {
-                  ob.field_w = ta.a(32200, var2);
+                  QuickChatPhraseDefinition.field_w = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "waitingfor_instruments");
                 if (var2 != null) {
@@ -2001,7 +2001,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "unpacking_graphics");
                 if (var2 != null) {
-                  cg.field_d = ta.a(32200, var2);
+                  MeshMaterial.field_d = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "unpacking_models");
                 if (var2 != null) {
@@ -2419,7 +2419,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "achieved");
                 if (var2 != null) {
-                  mb.field_a = ta.a(32200, var2);
+                  SecondaryNodeQueueWithCursor.field_a = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "orbpoints");
                 if (null != var2) {
@@ -2856,7 +2856,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "fs_timeout");
                 if (var2 != null) {
-                  cg.field_e = ta.a(32200, var2);
+                  MeshMaterial.field_e = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "fs_button_tryagain");
                 if (var2 != null) {

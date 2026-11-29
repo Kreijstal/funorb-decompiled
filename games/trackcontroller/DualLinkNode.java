@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class DualLinkNode extends IntrusiveNode {
-    static aa field_n;
+    static QuickChatParameterType field_n;
     DualLinkNode field_j;
     DualLinkNode field_k;
     long field_m;
@@ -23,12 +23,12 @@ class DualLinkNode extends IntrusiveNode {
             var4 = (ei) (DraggableWidgetContainer.field_H.next(10));
           }
           if (param0 != 4) {
-            field_n = (aa) null;
+            field_n = (QuickChatParameterType) null;
           }
-          var2 = ne.field_b.first(2);
+          var2 = HyperlinkRenderer.field_b.first(2);
           while (var2 != null) {
             RichTextLayout.a(param1, false);
-            var2 = ne.field_b.next(10);
+            var2 = HyperlinkRenderer.field_b.next(10);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -95,7 +95,7 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     static {
-        field_n = new aa(9, 0, 4, 1);
+        field_n = new QuickChatParameterType(9, 0, 4, 1);
         field_i = 0;
     }
 }

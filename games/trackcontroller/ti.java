@@ -33,7 +33,7 @@ final class ti extends IntrusiveNode {
           if (param1 < 17) {
             ti.setTargetFrameRate(-51, -77);
           }
-          kd.field_b.addLast((byte) -120, param2);
+          LoginCredentials.field_b.addLast((byte) -120, param2);
           md.a(param0, param2, 118);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ti.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

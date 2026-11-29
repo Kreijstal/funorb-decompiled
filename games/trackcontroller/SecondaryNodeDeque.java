@@ -47,7 +47,7 @@ final class SecondaryNodeDeque implements Iterable {
                 return;
               }
               var4 = param0.getCodeBase();
-              var3 = of.a(param0, var4, false).getFile();
+              var3 = AlternateBase37LoginCredentials.applySessionOverridesToUrl(param0, var4, false).getFile();
               JavaScriptBridge.callWithArguments(param0, new Object[]{"home", var3 + "home.ws"}, 7648, "updatelinks");
               JavaScriptBridge.callWithArguments(param0, new Object[]{"gamelist", var3 + "togamelist.ws"}, 7648, "updatelinks");
               JavaScriptBridge.callWithArguments(param0, new Object[]{"serverlist", var3 + "toserverlist.ws"}, 7648, "updatelinks");

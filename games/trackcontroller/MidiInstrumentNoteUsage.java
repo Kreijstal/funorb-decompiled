@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wl extends IntrusiveNode {
+final class MidiInstrumentNoteUsage extends IntrusiveNode {
     static Archive field_l;
     byte[] field_k;
     static int field_j;
@@ -9,7 +9,7 @@ final class wl extends IntrusiveNode {
 
     final static void sleepMillis(long param0, boolean param1) {
         if (param1) {
-          wl.clearStaticReferences(78);
+          MidiInstrumentNoteUsage.clearStaticReferences(78);
           if (0L >= param0) {
             return;
           }
@@ -32,7 +32,7 @@ final class wl extends IntrusiveNode {
         Model.sleepIgnoringInterrupts(3, 1L);
     }
 
-    wl(byte[] param0) {
+    MidiInstrumentNoteUsage(byte[] param0) {
         try {
           this.field_k = param0;
         } catch (RuntimeException runtimeException) {

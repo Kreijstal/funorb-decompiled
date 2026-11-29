@@ -20,7 +20,7 @@ final class bd {
             stackIn_2_0 = (li) null;
             return stackIn_2_0;
           }
-          kd.field_a.addLast((byte) -122, var2);
+          LoginCredentials.field_a.addLast((byte) -122, var2);
           ProxySocketConnector.field_e.addChildStream(param1);
           stackIn_4_0 = var2;
           return stackIn_4_0;

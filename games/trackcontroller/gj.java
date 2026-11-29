@@ -29,17 +29,17 @@ final class gj {
         }
     }
 
-    final static bl readRememberedLoginMethod(int param0, java.applet.Applet param1) {
+    final static LoginMethod readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        bl[] var3 = null;
-        bl var5 = null;
+        LoginMethod[] var3 = null;
+        LoginMethod var5 = null;
         int var6 = 0;
-        bl stackIn_4_0 = null;
-        bl stackIn_10_0 = null;
-        bl stackIn_14_0 = null;
-        bl stackIn_16_0 = null;
+        LoginMethod stackIn_4_0 = null;
+        LoginMethod stackIn_10_0 = null;
+        LoginMethod stackIn_14_0 = null;
+        LoginMethod stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -51,10 +51,10 @@ final class gj {
             stackIn_4_0 = oi.field_a;
             return stackIn_4_0;
           }
-          var3 = qi.c(19664);
+          var3 = SpriteBackedWidgetStyle.getKnownLoginMethods(19664);
           for (var4 = 0; var4 < var3.length; var4++) {
             var5 = var3[var4];
-            if (var5.a(var2, false)) {
+            if (var5.matchesLoginMethod(var2, false)) {
               stackIn_10_0 = var5;
               return stackIn_10_0;
             }
@@ -63,7 +63,7 @@ final class gj {
             stackIn_16_0 = oi.field_a;
             return stackIn_16_0;
           }
-          stackIn_14_0 = (bl) null;
+          stackIn_14_0 = (LoginMethod) null;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

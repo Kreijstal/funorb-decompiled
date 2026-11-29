@@ -96,13 +96,13 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
               LevelView.field_C.position = 0;
               LevelView.field_C.writeByte(14, (byte) -72);
-              LevelView.field_C.writeByte(AccountNameAvailabilityValidator.field_o.a(false).field_b, (byte) -100);
+              LevelView.field_C.writeByte(AccountNameAvailabilityValidator.field_o.getCredentialKind(false).field_b, (byte) -100);
               MovingBlock.a(-1, -1);
               SoundCache.field_a = sg.field_d;
             }
             if (SoundCache.field_a == sg.field_d &&
               DiskArchiveStore.a(1, false)) {
-              var6_int = ne.field_a.readUnsignedByte(16383);
+              var6_int = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               if (var6_int == 0) {
                 SoundCache.field_a = md.field_e;
               } else {
@@ -110,22 +110,22 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 uk.field_c = var6_int;
                 SoundCache.field_a = ij.field_j;
               }
-              ne.field_a.position = 0;
+              HyperlinkRenderer.field_a.position = 0;
             }
             if (SoundCache.field_a == md.field_e &&
               DiskArchiveStore.a(8, false)) {
-              MouseWheelInput.field_d = ne.field_a.readLong((byte) 110);
-              ne.field_a.position = 0;
+              MouseWheelInput.field_d = HyperlinkRenderer.field_a.readLong((byte) 110);
+              HyperlinkRenderer.field_a.position = 0;
               md.a(AccountNameAvailabilityValidator.field_o, param5, param1, -1, param0);
               SoundCache.field_a = ca.field_b;
             }
             boolean decompiledFrameRemainder0 = true;
             if (ca.field_b == SoundCache.field_a &&
               DiskArchiveStore.a(1, false)) {
-              var6_intLifetime1 = ne.field_a.readUnsignedByte(16383);
+              var6_intLifetime1 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               kg.field_a = null;
               uk.field_c = var6_intLifetime1;
-              ne.field_a.position = 0;
+              HyperlinkRenderer.field_a.position = 0;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (8 != var6_intLifetime1) {
@@ -147,14 +147,14 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             }
             if (SoundCache.field_a == CrossfadingMidiPcmStream.field_C &&
               ByteStorage.a(520)) {
-              ClientException.field_e = ne.field_a.readLong((byte) 28);
-              LevelGrid.field_j = ne.field_a.readUnsignedByte(16383);
-              ne.field_a.readUnsignedByte(16383);
-              SocketConnector.field_d = ne.field_a.readUnsignedShort((byte) -67);
-              var6 = ne.field_a.readOptionalString(19016);
-              var7 = ne.field_a.readUnsignedByte(16383);
+              ClientException.field_e = HyperlinkRenderer.field_a.readLong((byte) 28);
+              LevelGrid.field_j = HyperlinkRenderer.field_a.readUnsignedByte(16383);
+              HyperlinkRenderer.field_a.readUnsignedByte(16383);
+              SocketConnector.field_d = HyperlinkRenderer.field_a.readUnsignedShort((byte) -67);
+              var6 = HyperlinkRenderer.field_a.readOptionalString(19016);
+              var7 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               if ((1 & var7) != 0) {
-                qi.b(8770);
+                SpriteBackedWidgetStyle.persistSessionSeedBytes(8770);
               }
               if (!param1) {
                 stackIn_47_0 = ((4 & var7) != 0);
@@ -165,23 +165,23 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 }
               }
               if (FullscreenNoticeType.field_c) {
-                ne.field_a.readUnsignedByte(16383);
-                ne.field_a.readUnsignedByte(16383);
-                ne.field_a.readInt((byte) 113);
-                jd.field_d = ne.field_a.readUnsignedShort((byte) -118);
+                HyperlinkRenderer.field_a.readUnsignedByte(16383);
+                HyperlinkRenderer.field_a.readUnsignedByte(16383);
+                HyperlinkRenderer.field_a.readInt((byte) 113);
+                jd.field_d = HyperlinkRenderer.field_a.readUnsignedShort((byte) -118);
                 qa.field_a = new byte[jd.field_d];
                 for (var8 = 0; jd.field_d > var8; var8++) {
-                  qa.field_a[var8] = ne.field_a.readByte(-127);
+                  qa.field_a[var8] = HyperlinkRenderer.field_a.readByte(-127);
                 }
               }
-              IntrusiveDequeCursor.field_a = ne.field_a.readString(0);
+              IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(0);
               var11 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
               dd.field_p = r.a(var11, -11133);
-              si.field_d = ne.field_a.readUnsignedByte(16383);
+              si.field_d = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               SoundCache.field_a = ka.field_b;
-              if (AccountNameAvailabilityValidator.field_o.a(false) != NameSuggestionsPanel.field_M) {
-                if (AccountNameAvailabilityValidator.field_o.a(false) == DisplayMode.field_a) {
-                  qi.field_f.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
+              if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) != NameSuggestionsPanel.field_M) {
+                if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) == DisplayMode.field_a) {
+                  SpriteBackedWidgetStyle.field_f.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
                 }
               } else {
                 rd.field_o.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
@@ -213,7 +213,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 pl.field_a[var8Lifetime1] = pl.field_a[var8Lifetime1] + 50;
               }
-              ne.field_a.setCipherSeed((byte) -83, pl.field_a);
+              HyperlinkRenderer.field_a.setCipherSeed((byte) -83, pl.field_a);
               stackIn_79_0 = uk.field_c;
               return stackIn_79_0;
             }
@@ -229,14 +229,14 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               if (uk.field_c == 7) {
                 uk.field_c = 3;
               }
-              TextHotspotBounds.field_t = ne.field_a.readString(0);
+              TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);
               kg.field_f = false;
               stackIn_90_0 = uk.field_c;
               return stackIn_90_0;
             }
             if (r.field_i == null) {
               if (kg.field_f) {
-                if (bj.b(-21676) <= 30000L) {
+                if (SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676) <= 30000L) {
                   TextHotspotBounds.field_t = cf.field_m;
                 } else {
                   TextHotspotBounds.field_t = nk.field_j;
@@ -350,7 +350,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
         var3 = TrackController.field_F ? 1 : 0;
         try {
           qd.field_d = param0;
-          var2 = (li) (kd.field_a.first(2));
+          var2 = (li) (LoginCredentials.field_a.first(2));
           if (param1 != -74) {
             avatarSprites = (Sprite[][]) null;
           }
@@ -360,7 +360,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             } else {
               var2.unlink(-76);
             }
-            var2 = (li) (kd.field_a.next(param1 ^ -68));
+            var2 = (li) (LoginCredentials.field_a.next(param1 ^ -68));
           }
           if (jk.field_c != null) {
             var2Lifetime1 = (li) (jk.field_c.first(2));
@@ -453,17 +453,17 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             this.field_l = null;
             this.field_a.position = 0;
             while (true) {
-              var4_ref = (NetworkArchiveRequest) (this.field_c.a(-58));
+              var4_ref = (NetworkArchiveRequest) (this.field_c.removeFirst(-58));
               if (var4_ref != null) {
-                this.field_f.a(var4_ref, true);
+                this.field_f.addLast(var4_ref, true);
                 continue;
               }
               break;
             }
             while (true) {
-              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_k.a(-58));
+              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_k.removeFirst(-58));
               if (var4_refLifetime1 != null) {
-                this.field_h.a(var4_refLifetime1, true);
+                this.field_h.addLast(var4_refLifetime1, true);
                 continue;
               }
               break;
@@ -573,23 +573,23 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
           }
           try {
             this.field_q.checkWriteError(true);
-            var2 = (NetworkArchiveRequest) (this.field_f.b(48));
+            var2 = (NetworkArchiveRequest) (this.field_f.beginQueueTraversal(48));
             while (var2 != null) {
               this.field_g.position = 0;
               this.field_g.writeByte(1, (byte) -96);
               this.field_g.writeLong40(2488, var2.field_m);
               this.field_q.enqueueWrite(-124, this.field_g.payload, this.field_g.payload.length, 0);
-              this.field_c.a(var2, true);
-              var2 = (NetworkArchiveRequest) (this.field_f.a((byte) 108));
+              this.field_c.addLast(var2, true);
+              var2 = (NetworkArchiveRequest) (this.field_f.nextQueuedNode((byte) 108));
             }
-            var2Lifetime1 = (NetworkArchiveRequest) (this.field_h.b(48));
+            var2Lifetime1 = (NetworkArchiveRequest) (this.field_h.beginQueueTraversal(48));
             while (var2Lifetime1 != null) {
               this.field_g.position = 0;
               this.field_g.writeByte(0, (byte) -74);
               this.field_g.writeLong40(2488, var2Lifetime1.field_m);
               this.field_q.enqueueWrite(-106, this.field_g.payload, this.field_g.payload.length, 0);
-              this.field_k.a(var2Lifetime1, true);
-              var2Lifetime1 = (NetworkArchiveRequest) (this.field_h.a((byte) 113));
+              this.field_k.addLast(var2Lifetime1, true);
+              var2Lifetime1 = (NetworkArchiveRequest) (this.field_h.nextQueuedNode((byte) 113));
             }
             for (var2_int = 0; var2_int < 100; var2_int++) {
               var3_int = this.field_q.availableBytes(0);
@@ -643,24 +643,24 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                       var12 = (long)var7 + ((long)var6 << 32);
                       var14 = null;
                       if (var11 == 0) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_c.b(48));
+                        var14_ref = (NetworkArchiveRequest) (this.field_c.beginQueueTraversal(48));
                         while (var14_ref != null) {
                           if (var12 == var14_ref.field_m) {
                             decompiledFrameCompleted0 = false;
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_c.a((byte) 118));
+                          var14_ref = (NetworkArchiveRequest) (this.field_c.nextQueuedNode((byte) 118));
                         }
                         decompiledFrameRemainder0 = !(decompiledFrameCompleted0);
                       }
                       if ((decompiledFrameRemainder0) &&
                         (decompiledFrameCompleted0)) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_k.b(48));
+                        var14_ref = (NetworkArchiveRequest) (this.field_k.beginQueueTraversal(48));
                         while (var14_ref != null) {
                           if (~var12 == ~var14_ref.field_m) {
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_k.a((byte) 109));
+                          var14_ref = (NetworkArchiveRequest) (this.field_k.nextQueuedNode((byte) 109));
                         }
                       }
                       if (var14_ref == null) {

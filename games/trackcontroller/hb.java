@@ -75,7 +75,7 @@ final class hb {
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_14_0).requestUrlStream(stackIn_14_1, new java.net.URL(stackIn_14_4, ((StringBuilder) (Object) stackIn_14_5).append(stackIn_15_6).append("&v1=").append(PlatformTaskDispatcher.field_e).append("&v2=").append(PlatformTaskDispatcher.field_g).append("&e=").append(var10).toString()));
             while (0 == var4.status) {
-              wl.sleepMillis(1L, false);
+              MidiInstrumentNoteUsage.sleepMillis(1L, false);
             }
             if (var4.status == 1) {
               var5 = (DataInputStream) (var4.result);
@@ -93,9 +93,9 @@ final class hb {
         }
     }
 
-    final static cg[] a(int param0, BitPacketBuffer param1) {
+    final static MeshMaterial[] a(int param0, BitPacketBuffer param1) {
         int var5 = 0;
-        cg[] stackIn_12_0 = null;
+        MeshMaterial[] stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -103,8 +103,8 @@ final class hb {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        cg[] var4 = null;
-        cg var6 = null;
+        MeshMaterial[] var4 = null;
+        MeshMaterial var6 = null;
         int var6_int = 0;
         int var7 = 0;
         var7 = TrackController.field_F ? 1 : 0;
@@ -114,10 +114,10 @@ final class hb {
             return null;
           }
           var3 = param1.readBits(0, param0);
-          var4 = new cg[var3];
+          var4 = new MeshMaterial[var3];
           for (var5 = 0; var3 > var5; var5++) {
             if (ValidatedTextField.a((byte) -68, param1)) {
-              var6 = new cg();
+              var6 = new MeshMaterial();
               param1.readBits(0, 24);
               param1.readBits(0, 24);
               var6.field_a = param1.readBits(param0 ^ 12, 24);

@@ -236,7 +236,7 @@ final class SoundCache {
           var1 = var6 + ":";
           for (var2 = 0; var2 < ConfirmedEmailAvailabilityValidator.field_o; var2++) {
             var7 = var1 + ' ';
-            var3 = ne.field_a.payload[var2] & 255;
+            var3 = HyperlinkRenderer.field_a.payload[var2] & 255;
             var4 = var3 >> 4;
             var3 = var3 & 15;
             if (var4 < 10) {

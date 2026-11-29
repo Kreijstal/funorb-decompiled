@@ -101,7 +101,7 @@ final class jd implements WidgetRenderer {
             return stackIn_4_0;
           }
           if (param1 < var2_int) {
-            stackIn_8_0 = bl.field_c;
+            stackIn_8_0 = LoginMethod.field_c;
             return stackIn_8_0;
           }
           var3 = DelegatingCanvas.a(param0, '.', (byte) -67);

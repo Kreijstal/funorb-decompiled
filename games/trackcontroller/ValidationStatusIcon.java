@@ -88,26 +88,26 @@ final class ValidationStatusIcon extends ButtonWidget {
           var16 = TrackController.field_D[0];
           var9 = var16.field_s << 1;
           var10 = var16.field_v << 1;
-          if (bl.field_a == null) {
-            bl.field_a = new Sprite(var9, var10);
-            mb.a((byte) 122, bl.field_a);
+          if (LoginMethod.field_a == null) {
+            LoginMethod.field_a = new Sprite(var9, var10);
+            SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 122, LoginMethod.field_a);
           } else {
-            if (var9 > bl.field_a.field_t) {
-              bl.field_a = new Sprite(var9, var10);
-              mb.a((byte) 122, bl.field_a);
+            if (var9 > LoginMethod.field_a.field_t) {
+              LoginMethod.field_a = new Sprite(var9, var10);
+              SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 122, LoginMethod.field_a);
             } else {
-              if (bl.field_a.field_q >= var10) {
-                mb.a((byte) -103, bl.field_a);
+              if (LoginMethod.field_a.field_q >= var10) {
+                SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -103, LoginMethod.field_a);
                 SoftwareRasterizer.clearRaster();
               } else {
-                bl.field_a = new Sprite(var9, var10);
-                mb.a((byte) 122, bl.field_a);
+                LoginMethod.field_a = new Sprite(var9, var10);
+                SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 122, LoginMethod.field_a);
               }
             }
           }
           var16.drawRotatedAbout(112, 144, var16.field_s << 4, var16.field_v << 4, -this.field_J << 10, 4096);
           GameShell.m(-74);
-          bl.field_a.drawAdditiveWithIntensity(-var16.field_s + var5, -var16.field_v + var6, 256);
+          LoginMethod.field_a.drawAdditiveWithIntensity(-var16.field_s + var5, -var16.field_v + var6, 256);
           return;
         }
         if (AsyncRequest.field_t != var8) {
@@ -126,26 +126,26 @@ final class ValidationStatusIcon extends ButtonWidget {
         var15 = TrackController.field_D[0];
         var9Lifetime1 = var15.field_s << 1;
         var10Lifetime1 = var15.field_v << 1;
-        if (bl.field_a == null) {
-          bl.field_a = new Sprite(var9Lifetime1, var10Lifetime1);
-          mb.a((byte) 122, bl.field_a);
+        if (LoginMethod.field_a == null) {
+          LoginMethod.field_a = new Sprite(var9Lifetime1, var10Lifetime1);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 122, LoginMethod.field_a);
         } else {
-          if (var9Lifetime1 > bl.field_a.field_t) {
-            bl.field_a = new Sprite(var9Lifetime1, var10Lifetime1);
-            mb.a((byte) 122, bl.field_a);
+          if (var9Lifetime1 > LoginMethod.field_a.field_t) {
+            LoginMethod.field_a = new Sprite(var9Lifetime1, var10Lifetime1);
+            SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 122, LoginMethod.field_a);
           } else {
-            if (bl.field_a.field_q >= var10Lifetime1) {
-              mb.a((byte) -103, bl.field_a);
+            if (LoginMethod.field_a.field_q >= var10Lifetime1) {
+              SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -103, LoginMethod.field_a);
               SoftwareRasterizer.clearRaster();
             } else {
-              bl.field_a = new Sprite(var9Lifetime1, var10Lifetime1);
-              mb.a((byte) 122, bl.field_a);
+              LoginMethod.field_a = new Sprite(var9Lifetime1, var10Lifetime1);
+              SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 122, LoginMethod.field_a);
             }
           }
         }
         var15.drawRotatedAbout(112, 144, var15.field_s << 4, var15.field_v << 4, -this.field_J << 10, 4096);
         GameShell.m(-74);
-        bl.field_a.drawAdditiveWithIntensity(-var15.field_s + var5, -var15.field_v + var6, 256);
+        LoginMethod.field_a.drawAdditiveWithIntensity(-var15.field_s + var5, -var15.field_v + var6, 256);
     }
 
     ValidationStatusIcon(FieldValidator param0) {

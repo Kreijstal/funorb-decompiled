@@ -272,21 +272,21 @@ final class ve extends ug {
         try {
           var2 = new PacketBuffer(param1);
           var2.position = -2 + param1.length;
-          gi.field_o = var2.readUnsignedShort((byte) -46);
-          fk.field_d = new byte[gi.field_o][];
-          ka.field_f = new int[gi.field_o];
-          j.field_f = new int[gi.field_o];
-          cf.field_p = new int[gi.field_o];
-          IterableNodeHashTable.field_b = new boolean[gi.field_o];
-          qk.field_M = new byte[gi.field_o][];
-          vb.field_a = new int[gi.field_o];
-          var2.position = -(gi.field_o * 8) + (param1.length - 7);
+          StatefulWidgetTheme.field_o = var2.readUnsignedShort((byte) -46);
+          fk.field_d = new byte[StatefulWidgetTheme.field_o][];
+          ka.field_f = new int[StatefulWidgetTheme.field_o];
+          j.field_f = new int[StatefulWidgetTheme.field_o];
+          cf.field_p = new int[StatefulWidgetTheme.field_o];
+          IterableNodeHashTable.field_b = new boolean[StatefulWidgetTheme.field_o];
+          qk.field_M = new byte[StatefulWidgetTheme.field_o][];
+          vb.field_a = new int[StatefulWidgetTheme.field_o];
+          var2.position = -(StatefulWidgetTheme.field_o * 8) + (param1.length - 7);
           ab.field_a = var2.readUnsignedShort((byte) -57);
           CrossfadingMidiPcmStream.field_p = var2.readUnsignedShort((byte) -119);
           var3 = (var2.readUnsignedByte(16383) & 255) + 1;
           var4 = 0;
           do {
-            if (!(var4 < gi.field_o)) {
+            if (!(var4 < StatefulWidgetTheme.field_o)) {
               var4 = 0;
               break;
             }
@@ -294,7 +294,7 @@ final class ve extends ug {
             var4++;
           } while (var15 == 0);
           do {
-            if (!(gi.field_o > var4)) {
+            if (!(StatefulWidgetTheme.field_o > var4)) {
               var4 = 0;
               break;
             }
@@ -302,7 +302,7 @@ final class ve extends ug {
             var4++;
           } while (var15 == 0);
           do {
-            if (!(gi.field_o > var4)) {
+            if (!(StatefulWidgetTheme.field_o > var4)) {
               var4 = 0;
               break;
             }
@@ -310,8 +310,8 @@ final class ve extends ug {
             var4++;
           } while (var15 == 0);
           do {
-            if (!(var4 < gi.field_o)) {
-              var2.position = param1.length - 7 - gi.field_o * 8 + 3 - var3 * 3;
+            if (!(var4 < StatefulWidgetTheme.field_o)) {
+              var2.position = param1.length - 7 - StatefulWidgetTheme.field_o * 8 + 3 - var3 * 3;
               CrossfadingMidiPcmStream.field_z = new int[var3];
               break;
             }
@@ -344,7 +344,7 @@ final class ve extends ug {
           var4 = 0;
           scanLoop1: while (true) {
             stackIn_47_0 = var4;
-            if (stackIn_47_0 < gi.field_o) {
+            if (stackIn_47_0 < StatefulWidgetTheme.field_o) {
               var5 = cf.field_p[var4];
               var6 = j.field_f[var4];
               var7 = var6 * var5;

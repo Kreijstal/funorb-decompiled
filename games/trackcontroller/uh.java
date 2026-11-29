@@ -36,13 +36,13 @@ final class uh {
         return (String) null;
     }
 
-    final static void a(int param0, na param1, int param2, int param3, int param4, na param5) {
+    final static void a(int param0, NineSliceFrame param1, int param2, int param3, int param4, NineSliceFrame param5) {
         try {
-          of.field_f = param0;
+          AlternateBase37LoginCredentials.field_f = param0;
           FullscreenNoticeType.field_a = param5;
           int var6_int = 43 % ((49 - param3) / 32);
-          mb.field_c = param4;
-          na.field_e = param2;
+          SecondaryNodeQueueWithCursor.field_c = param4;
+          NineSliceFrame.field_e = param2;
           nh.field_c = param1;
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "uh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');

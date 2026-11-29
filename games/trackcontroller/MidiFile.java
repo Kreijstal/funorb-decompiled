@@ -18,8 +18,8 @@ final class MidiFile extends IntrusiveNode {
         int var11;
         int var12;
         int var13;
-        wl var14;
-        wl var15;
+        MidiInstrumentNoteUsage var14;
+        MidiInstrumentNoteUsage var15;
         int[] var16;
         int[] var18;
         int[] var19;
@@ -91,9 +91,9 @@ final class MidiFile extends IntrusiveNode {
               var12Lifetime1 = var8 >> 16 & 127;
               if (var12Lifetime1 > 0) {
                 var13 = var19[var10Lifetime2];
-                var14 = (wl) (this.field_i.get(8434, (long)var13));
+                var14 = (MidiInstrumentNoteUsage) (this.field_i.get(8434, (long)var13));
                 if (var14 == null) {
-                  var15 = new wl(new byte[128]);
+                  var15 = new MidiInstrumentNoteUsage(new byte[128]);
                   var14 = var15;
                   this.field_i.put(false, (long)var13, var15);
                 }

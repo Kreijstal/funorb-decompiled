@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ModalDialog extends DequeWidgetContainer {
-    static aa field_C;
+    static QuickChatParameterType field_C;
     static int field_F;
     boolean field_E;
     private ModalDialogHost field_D;
@@ -56,7 +56,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 > 126) {
           return !this.field_E ? 0 : this != this.field_D.getTopOpenDialog(-6121) ? 0 : 256;
         }
-        field_C = (aa) null;
+        field_C = (QuickChatParameterType) null;
         return !this.field_E ? 0 : this != this.field_D.getTopOpenDialog(-6121) ? 0 : 256;
     }
 
@@ -120,7 +120,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (CachedArchiveSource.field_p == null) {
           CachedArchiveSource.field_p = new Sprite(this.field_x, this.field_u);
-          mb.a((byte) -116, CachedArchiveSource.field_p);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -116, CachedArchiveSource.field_p);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 20, 0);
           super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
@@ -130,7 +130,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (this.field_x > CachedArchiveSource.field_p.field_t) {
           CachedArchiveSource.field_p = new Sprite(this.field_x, this.field_u);
-          mb.a((byte) -116, CachedArchiveSource.field_p);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -116, CachedArchiveSource.field_p);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 20, 0);
           super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
@@ -140,7 +140,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (this.field_u > CachedArchiveSource.field_p.field_q) {
           CachedArchiveSource.field_p = new Sprite(this.field_x, this.field_u);
-          mb.a((byte) -116, CachedArchiveSource.field_p);
+          SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -116, CachedArchiveSource.field_p);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 20, 0);
           super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
@@ -148,7 +148,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           CachedArchiveSource.field_p.drawTransparentWithOpacity(param1 + this.field_p, param2 + this.field_m, this.field_G);
           return;
         }
-        mb.a((byte) -116, CachedArchiveSource.field_p);
+        SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -116, CachedArchiveSource.field_p);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 20, 0);
         super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
@@ -193,6 +193,6 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     static {
-        field_C = new aa(0, 2, 2, 1);
+        field_C = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

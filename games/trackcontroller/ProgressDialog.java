@@ -102,8 +102,8 @@ final class ProgressDialog extends ResizableModalDialog {
             return false;
           }
           if (param1 > 60) {
-            var4 = qi.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-            var5 = qi.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+            var4 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
+            var5 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
             if (var4 < var5) {
               return true;
             }
@@ -113,8 +113,8 @@ final class ProgressDialog extends ResizableModalDialog {
             return !(param2 <= param0);
           }
           ProgressDialog.s(-40);
-          var4Lifetime3 = qi.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-          var5Lifetime3 = qi.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+          var4Lifetime3 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
+          var5Lifetime3 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
           if (var4Lifetime3 < var5Lifetime3) {
             return true;
           }
@@ -136,8 +136,8 @@ final class ProgressDialog extends ResizableModalDialog {
           return false;
         }
         if (param1 > 60) {
-          var4Lifetime1 = qi.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-          var5Lifetime1 = qi.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+          var4Lifetime1 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
+          var5Lifetime1 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
           if (var4Lifetime1 < var5Lifetime1) {
             return true;
           }
@@ -147,8 +147,8 @@ final class ProgressDialog extends ResizableModalDialog {
           return !(param2 <= param0);
         }
         ProgressDialog.s(-40);
-        var4Lifetime2 = qi.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-        var5Lifetime2 = qi.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+        var4Lifetime2 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
+        var5Lifetime2 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
         if (var4Lifetime2 < var5Lifetime2) {
           return true;
         }

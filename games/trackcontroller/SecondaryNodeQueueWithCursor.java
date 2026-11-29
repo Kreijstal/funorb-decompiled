@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb {
+final class SecondaryNodeQueueWithCursor {
     static Sprite[] field_d;
     static volatile int field_f;
     static int field_b;
@@ -10,7 +10,7 @@ final class mb {
     static int field_c;
     private DualLinkNode field_g;
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode beginQueueTraversal(int param0) {
         DualLinkNode var2 = this.field_e.field_k;
         if (this.field_e == var2) {
           this.field_g = null;
@@ -23,14 +23,14 @@ final class mb {
         return var2;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_e.field_k;
         if (this.field_e == var2) {
           return null;
         }
         var2.unlinkSecondary(0);
         if (param0 != -58) {
-          mb.a(-120, -63, -45, (byte) 19, 80);
+          SecondaryNodeQueueWithCursor.pushRasterClip(-120, -63, -45, (byte) 19, 80);
         }
         return var2;
     }
@@ -126,13 +126,13 @@ final class mb {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void pushRasterClip(int param0, int param1, int param2, byte param3, int param4) {
         nk.b(false);
         SoftwareRasterizer.intersectClip(param0, param1, param4, param2);
         int var5 = -22 % ((param3 - 51) / 54);
     }
 
-    final static void a(byte param0, Sprite param1) {
+    final static void pushSpriteRasterTarget(byte param0, Sprite param1) {
         try {
           int var2_int = 45 / ((64 - param0) / 53);
           nk.b(false);
@@ -142,7 +142,7 @@ final class mb {
         }
     }
 
-    final void a(DualLinkNode param0, boolean param1) {
+    final void addLast(DualLinkNode param0, boolean param1) {
         try {
           if (null != param0.field_j) {
             param0.unlinkSecondary(0);
@@ -159,10 +159,10 @@ final class mb {
         }
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode nextQueuedNode(byte param0) {
         if (param0 <= 70) {
           DualLinkNode var3 = (DualLinkNode) null;
-          this.a((DualLinkNode) null, true);
+          this.addLast((DualLinkNode) null, true);
         }
         DualLinkNode var2 = this.field_g;
         if (var2 == this.field_e) {
@@ -173,13 +173,13 @@ final class mb {
         return var2;
     }
 
-    public mb() {
+    public SecondaryNodeQueueWithCursor() {
         this.field_e = new DualLinkNode();
         this.field_e.field_j = this.field_e;
         this.field_e.field_k = this.field_e;
     }
 
-    final int c(byte param0) {
+    final int size(byte param0) {
         int var4 = TrackController.field_F ? 1 : 0;
         int var2 = 0;
         if (param0 > -42) {

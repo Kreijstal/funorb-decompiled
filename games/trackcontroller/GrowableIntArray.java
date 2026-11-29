@@ -196,7 +196,7 @@ final class GrowableIntArray {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "toserverlist.ws");
-              param1.getAppletContext().showDocument(of.a(param1, var2, param0), "_top");
+              param1.getAppletContext().showDocument(AlternateBase37LoginCredentials.applySessionOverridesToUrl(param1, var2, param0), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

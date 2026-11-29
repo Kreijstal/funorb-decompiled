@@ -76,7 +76,7 @@ abstract class GameShell extends GameApplet {
                             qg.a(var4, true);
                           }
                         } else {
-                          bl.a(0, ConfirmedEmailAvailabilityValidator.field_o, rg.field_c, ne.field_a);
+                          LoginMethod.decodeAndQueueReflectionCheck(0, ConfirmedEmailAvailabilityValidator.field_o, rg.field_c, HyperlinkRenderer.field_a);
                         }
                       }
                     }
@@ -164,14 +164,14 @@ abstract class GameShell extends GameApplet {
     }
 
     private final void k(int param0) {
-        int var2 = ne.field_a.readUnsignedByte(16383);
+        int var2 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
         int var3 = (var2 & 1) != 0 ? 1 : 0;
         if (param0 != -6) {
           this.pollAccountUiActions(true, 26);
         }
         int var4 = ConfirmedEmailAvailabilityValidator.field_o - 1;
         byte[] var5 = new byte[var4];
-        ne.field_a.readCipheredBytes(var4, false, 0, var5);
+        HyperlinkRenderer.field_a.readCipheredBytes(var4, false, 0, var5);
         ib.a(var3 != 0, ta.a(32200, var5), CachedArchiveSource.b((byte) 77), (byte) -25);
     }
 
@@ -448,10 +448,10 @@ abstract class GameShell extends GameApplet {
                 var12 = he.field_c.getDownloadedResponse(-5);
                 if (var12 == null) {
                   var9 = (String) null;
-                  kd.a((String) null, (byte) 110);
+                  LoginCredentials.onCountryListResponse((String) null, (byte) 110);
                 } else {
                   var7 = ka.decodeCp1252String(0, -129, var12.payload, var12.position);
-                  kd.a(var7, (byte) 92);
+                  LoginCredentials.onCountryListResponse(var7, (byte) 92);
                 }
                 he.field_c = null;
               }
@@ -460,7 +460,7 @@ abstract class GameShell extends GameApplet {
               var5 = (Exception) (Object) decompiledCaughtException;
               hb.reportClientError((Throwable) ((Object) var5), 0, "S1");
               var10 = (String) null;
-              kd.a((String) null, (byte) 42);
+              LoginCredentials.onCountryListResponse((String) null, (byte) 42);
               he.field_c = null;
             }
           }
@@ -558,8 +558,8 @@ abstract class GameShell extends GameApplet {
           }
           AsyncRequest.field_u.updateViewport(true);
         }
-        ob.publishKeyState(16473);
-        of.publishInputState((byte) 66);
+        QuickChatPhraseDefinition.publishKeyState(16473);
+        AlternateBase37LoginCredentials.publishInputState((byte) 66);
         if (!IterableNodeHashTable.a(-107) &&
           LoginPanel.field_N != 11) {
           AccountRegistrationPanel.k(123);
@@ -567,7 +567,7 @@ abstract class GameShell extends GameApplet {
         if (null != rd.field_l) {
           NodeHashTableIterator.field_c = rd.field_l.pollRotation(86);
         }
-        if (gh.a(3100)) {
+        if (RotarySelectorRenderer.isGameSessionConnected(3100)) {
           var4 = BufferedCacheFile.c(-14496) * 1200;
           if (this.field_s ||
             !(GameScreen.a((byte) -29) <= var4) &&
@@ -662,9 +662,9 @@ abstract class GameShell extends GameApplet {
         }
         if (AlphaWidgetContainer.field_I == 1) {
           if (ModalDialog.field_F != 0) {
-            ff.field_b = mf.a(tf.field_a, (byte) -70);
+            HuffmanTextDecoder.field_b = mf.a(tf.field_a, (byte) -70);
           }
-          ei.field_i = vh.a(cg.field_c, 98, false, 1, true);
+          ei.field_i = vh.a(MeshMaterial.field_c, 98, false, 1, true);
           ha.field_x = vh.a(rf.field_b, 98, false, 1, true);
           SingleChildWidgetContainer.field_G = vh.a(fk.field_b, 98, false, 1, true);
           fb.field_b = ha.field_x;
@@ -672,19 +672,19 @@ abstract class GameShell extends GameApplet {
           AlphaWidgetContainer.field_I = 2;
         }
         if (AlphaWidgetContainer.field_I == 2) {
-          if (null != ff.field_b &&
-            ff.field_b.ensureIndexLoaded(-25)) {
-            if (ff.field_b.hasGroupName("", (byte) -125)) {
-              if (ff.field_b.tryLoadGroupByName("", (byte) -3)) {
-                GuestPlayConfirmationForm.loadSharedInterfaceText((byte) -114, ff.field_b);
-                ff.field_b = null;
-                qi.d(83);
+          if (null != HuffmanTextDecoder.field_b &&
+            HuffmanTextDecoder.field_b.ensureIndexLoaded(-25)) {
+            if (HuffmanTextDecoder.field_b.hasGroupName("", (byte) -125)) {
+              if (HuffmanTextDecoder.field_b.tryLoadGroupByName("", (byte) -3)) {
+                GuestPlayConfirmationForm.loadSharedInterfaceText((byte) -114, HuffmanTextDecoder.field_b);
+                HuffmanTextDecoder.field_b = null;
+                SpriteBackedWidgetStyle.resetFrameTimingHistory(83);
               }
             } else {
-              ff.field_b = null;
+              HuffmanTextDecoder.field_b = null;
             }
           }
-          if (ff.field_b == null) {
+          if (HuffmanTextDecoder.field_b == null) {
             AlphaWidgetContainer.field_I = 3;
           }
         }
@@ -693,7 +693,7 @@ abstract class GameShell extends GameApplet {
           RasterBuffer.a(-25, SingleChildWidgetContainer.field_G)) {
           AccountServiceResult.b((byte) -98);
           LevelGrid.b((byte) -51);
-          qi.field_k = gj.field_a;
+          SpriteBackedWidgetStyle.field_k = gj.field_a;
           BufferedSocket.field_d = false;
           IntHashTable.a(oc.field_i, ei.field_i, ha.field_x, SingleChildWidgetContainer.field_G, -28484);
           if (StripedProgressWidget.field_B ||
@@ -715,7 +715,7 @@ abstract class GameShell extends GameApplet {
           ha.field_x = null;
           ei.field_i = null;
           ButtonWidget.a((java.applet.Applet) (this), (byte) 33);
-          qi.d(-80);
+          SpriteBackedWidgetStyle.resetFrameTimingHistory(-80);
           AlphaWidgetContainer.field_I = 10;
         }
         if (10 == AlphaWidgetContainer.field_I) {
@@ -783,7 +783,7 @@ abstract class GameShell extends GameApplet {
         rd.field_l = lg.createMouseWheelInput(124);
         DelegatingCanvas.a(true, ki.field_f);
         rf.field_b = param4;
-        cg.field_c = param1;
+        MeshMaterial.field_c = param1;
         fk.field_b = param6;
         SecondaryNodeDeque.field_b = param2;
         tf.field_a = param7;

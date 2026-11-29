@@ -29,8 +29,8 @@ class RichTextWidget extends ButtonWidget {
     }
 
     final static Boolean j(int param0) {
-        Boolean var1 = qi.field_c;
-        qi.field_c = null;
+        Boolean var1 = SpriteBackedWidgetStyle.field_c;
+        SpriteBackedWidgetStyle.field_c = null;
         if (param0 != 2) {
           field_J = (String) null;
         }

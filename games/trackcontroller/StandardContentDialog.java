@@ -14,12 +14,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        ob var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = TrackController.field_F ? 1 : 0;
         if (param1 != 21552) {
           return (q) null;
         }
-        var8 = ne.field_a;
+        var8 = HyperlinkRenderer.field_a;
         var2 = var8;
         var3 = var8.readUnsignedByte(16383);
         IndexedSpriteState.field_e = 127 & var3;
@@ -59,7 +59,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         var5 = var8.readUnsignedShort((byte) -67);
         try {
           var9 = od.field_a.a(98, var5);
-          li.field_l = var9.a((byte) 2);
+          li.field_l = var9.formatPhrasePreview((byte) 2);
           if (o.field_b.equals(IntrusiveDequeCursor.field_a)) {
             stackIn_24_0 = null;
           } else {

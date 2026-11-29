@@ -33,7 +33,7 @@ final class kj extends IntrusiveNode {
         if (param0 < 51) {
           return (IndexedSprite) null;
         }
-        ff.b(60);
+        HuffmanTextDecoder.clearSpriteDecodeBuffers(60);
         return var1;
     }
 

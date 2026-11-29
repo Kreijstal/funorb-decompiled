@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne implements WidgetRenderer {
+final class HyperlinkRenderer implements WidgetRenderer {
     static IntrusiveDeque field_b;
     private BitmapFont field_e;
     private int field_c;
@@ -80,13 +80,13 @@ final class ne implements WidgetRenderer {
         }
     }
 
-    public ne() {
+    public HyperlinkRenderer() {
         this.field_e = gk.field_c;
         this.field_c = 1;
         this.field_f = 1;
     }
 
-    ne(BitmapFont param0, int param1, int param2) {
+    HyperlinkRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_c = param1;
           this.field_e = param0;

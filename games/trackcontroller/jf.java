@@ -9,7 +9,7 @@ final class jf extends IntrusiveNode {
     static FullscreenNoticeType field_l;
 
     final static void e(int param0) {
-        gh.field_k = false;
+        RotarySelectorRenderer.field_k = false;
         vg.field_o = false;
         ProxySocketConnector.b(-1, (byte) -42);
         if (param0 != 640) {

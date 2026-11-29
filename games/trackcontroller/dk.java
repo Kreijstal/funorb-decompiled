@@ -19,17 +19,17 @@ final class dk {
         dk.a(99, (byte) 15);
     }
 
-    final static aa a(int param0, byte param1) {
-        aa[] var2;
+    final static QuickChatParameterType a(int param0, byte param1) {
+        QuickChatParameterType[] var2;
         int var3;
         int var4;
-        aa[] var5;
+        QuickChatParameterType[] var5;
         var4 = TrackController.field_F ? 1 : 0;
         var5 = TextHotspotBounds.e(0);
         var2 = var5;
         var3 = 0;
         if (param1 != 25) {
-          return (aa) null;
+          return (QuickChatParameterType) null;
         }
         while (var5.length > var3) {
           if (param0 == var5[var3].field_c) {

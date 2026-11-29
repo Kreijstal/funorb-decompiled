@@ -360,7 +360,7 @@ final class ld {
           return;
         }
         ArchiveIndex.field_t = LevelData.field_u[param0];
-        jb.field_c = ff.field_c[param0];
+        jb.field_c = HuffmanTextDecoder.field_c[param0];
     }
 
     static {

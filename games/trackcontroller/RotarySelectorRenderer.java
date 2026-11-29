@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gh implements WidgetRenderer {
+final class RotarySelectorRenderer implements WidgetRenderer {
     static boolean field_k;
     static String field_c;
     private int field_g;
@@ -14,15 +14,15 @@ final class gh implements WidgetRenderer {
     private int field_i;
     private int field_h;
 
-    public static void b(int param0) {
+    public static void clearRotaryRendererReferences(int param0) {
         field_e = null;
         field_c = null;
         if (param0 != 8462) {
-          gh.a(-64);
+          RotarySelectorRenderer.isGameSessionConnected(-64);
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameSessionConnected(int param0) {
         if (param0 != 3100) {
           return false;
         }
@@ -75,7 +75,7 @@ final class gh implements WidgetRenderer {
         }
     }
 
-    gh(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    RotarySelectorRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_b = param1;
           this.field_h = param7;

@@ -139,7 +139,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_K.setFieldValidator(1, new AccountNameAvailabilityValidator(this.field_K));
         this.field_F.field_B = false;
         this.field_F.field_y = (WidgetRenderer) ((Object) new dc());
-        this.field_H.field_y = (WidgetRenderer) ((Object) new ne());
+        this.field_H.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
         this.field_K.field_y = (WidgetRenderer) ((Object) new dd(10000536));
         int var3 = 20;
         int var4 = 4;
@@ -211,11 +211,11 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           return;
         }
         if (param0 < -12) {
-          qi.a(this.field_K.field_s, 0);
+          SpriteBackedWidgetStyle.a(this.field_K.field_s, 0);
           return;
         }
         field_G = (String) null;
-        qi.a(this.field_K.field_s, 0);
+        SpriteBackedWidgetStyle.a(this.field_K.field_s, 0);
     }
 
     private final boolean isFieldValid(FieldValidatorProvider param0, byte param1) {
@@ -261,7 +261,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     }
 
     final static void j(int param0) {
-        IntrusiveDequeCursor.field_a = ne.field_a.readString(param0 + param0);
+        IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(param0 + param0);
         CharSequence var2 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
         dd.field_p = r.a(var2, param0 - 11133);
     }

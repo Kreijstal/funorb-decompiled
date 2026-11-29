@@ -12,7 +12,7 @@ abstract class FrameTimer {
     final static void a(int param0, PlatformTaskDispatcher param1, int param2, int param3, String param4, int param5, int param6, int param7, int param8) {
         try {
           kb.field_d = param1;
-          gi.field_r = param3;
+          StatefulWidgetTheme.field_r = param3;
           DraggableWidgetContainer.field_T = param8;
           LabeledWidgetContainer.field_T = param6;
           kf.field_a = param5;
@@ -34,14 +34,14 @@ abstract class FrameTimer {
         if (param0 >= 105) {
           var4 = this.getDelayMillis(-27042);
           if (var4 > 0L) {
-            wl.sleepMillis(var4, false);
+            MidiInstrumentNoteUsage.sleepMillis(var4, false);
           }
           return this.advanceTicks(119, param1);
         }
         field_a = (Sprite[]) null;
         var4Lifetime1 = this.getDelayMillis(-27042);
         if (var4Lifetime1 > 0L) {
-          wl.sleepMillis(var4Lifetime1, false);
+          MidiInstrumentNoteUsage.sleepMillis(var4Lifetime1, false);
         }
         return this.advanceTicks(119, param1);
     }

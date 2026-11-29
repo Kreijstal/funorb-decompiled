@@ -67,11 +67,11 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (param0 != 128) {
             field_b = (String) null;
           }
-          var1 = ne.field_a;
+          var1 = HyperlinkRenderer.field_a;
           var2 = var1.readUnsignedByte(param0 ^ 16255);
           if (0 == var2) {
             if (ug.field_cb == null) {
-              ug.field_cb = new bj(128);
+              ug.field_cb = new SecondaryNodeHashTableWithCursor(128);
               SoundCache.field_c = 0;
             }
             stackIn_15_0 = (var1.readUnsignedByte(16383) != 1) ? 0 : 1;
@@ -89,12 +89,12 @@ final class SecondaryNodeDequeIterator implements Iterator {
             if (var5_ref == null) {
               var5_ref = AccountServiceResult.a((byte) 124, var6_ref);
               if (var5_ref != null) {
-                ug.field_cb.a(var5_ref, (long)var7_ref.hashCode(), param0 ^ -182);
+                ug.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ -182);
               }
             }
             if (var5_ref == null) {
               var5_ref = new ve();
-              ug.field_cb.a(var5_ref, (long)var7_ref.hashCode(), param0 ^ 240);
+              ug.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ 240);
               fieldTemp$1 = SoundCache.field_c;
               SoundCache.field_c = SoundCache.field_c + 1;
               var5_ref.field_R = fieldTemp$1;
@@ -129,7 +129,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             return;
           }
           if (ag.field_d == null) {
-            ag.field_d = new bj(128);
+            ag.field_d = new SecondaryNodeHashTableWithCursor(128);
             ei.field_o = 0;
           }
           var3Lifetime1 = var1.readString(0);
@@ -138,16 +138,16 @@ final class SecondaryNodeDequeIterator implements Iterator {
           }
           var4_ref_StringLifetime1 = var1.readString(0);
           var5 = var1.readString(0);
-          var6 = ob.a(param0 - 218, var4_ref_StringLifetime1);
+          var6 = QuickChatPhraseDefinition.a(param0 - 218, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = ob.a(param0 - 78, var5);
+            var6 = QuickChatPhraseDefinition.a(param0 - 78, var5);
             if (var6 != null) {
-              ag.field_d.a(var6, (long)r.a((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
+              ag.field_d.put(var6, (long)r.a((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
             }
           }
           if (var6 == null) {
             var6 = new ve();
-            ag.field_d.a(var6, (long)r.a((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
+            ag.field_d.put(var6, (long)r.a((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
             fieldTemp$0 = ei.field_o;
             ei.field_o = ei.field_o + 1;
             var6.field_R = fieldTemp$0;

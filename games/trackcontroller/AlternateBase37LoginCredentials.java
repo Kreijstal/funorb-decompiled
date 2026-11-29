@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of extends ec {
+final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
     static String field_g;
     static int field_f;
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, boolean param2) {
+    final static java.net.URL applySessionOverridesToUrl(java.applet.Applet param0, java.net.URL param1, boolean param2) {
         Object var3 = null;
         Object var4 = null;
         java.applet.Applet var5 = null;
@@ -19,7 +19,7 @@ final class of extends ec {
         try {
           if (param2) {
             var5 = (java.applet.Applet) null;
-            of.openSubscriptionPage(-79, (java.applet.Applet) null);
+            AlternateBase37LoginCredentials.openSubscriptionPage(-79, (java.applet.Applet) null);
           }
           var3 = null;
           var4 = null;
@@ -65,7 +65,7 @@ final class of extends ec {
           pa.idleTicks = pa.idleTicks + 1;
           if (param0 != 66) {
             var3 = (java.net.URL) null;
-            of.a((java.applet.Applet) null, (java.net.URL) null, false);
+            AlternateBase37LoginCredentials.applySessionOverridesToUrl((java.applet.Applet) null, (java.net.URL) null, false);
           }
           kf.mouseX = BitPacketBuffer.liveMouseX;
           fg.mouseY = ArchiveSource.liveMouseY;
@@ -85,13 +85,13 @@ final class of extends ec {
         field_g = null;
     }
 
-    of(long param0, String param1) {
+    AlternateBase37LoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final nh a(boolean param0) {
+    final nh getCredentialKind(boolean param0) {
         if (param0) {
-          of.publishInputState((byte) 60);
+          AlternateBase37LoginCredentials.publishInputState((byte) 60);
           return PacketBuffer.field_m;
         }
         return PacketBuffer.field_m;
@@ -110,7 +110,7 @@ final class of extends ec {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(of.a(param1, var2, false), "_top");
+              param1.getAppletContext().showDocument(AlternateBase37LoginCredentials.applySessionOverridesToUrl(param1, var2, false), "_top");
               var3 = 10 % ((27 - param0) / 32);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

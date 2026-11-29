@@ -59,7 +59,7 @@ final class AccountServiceResult {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (ve) (ug.field_cb.a(-1, (long)var2.hashCode()));
+          var3 = (ve) (ug.field_cb.getFirstNodeWithMatchingKey(-1, (long)var2.hashCode()));
           while (true) {
             if (var3 == null) {
               return null;
@@ -70,7 +70,7 @@ final class AccountServiceResult {
               var4 = var3.field_jb;
             }
             if (!var4.equals(var2)) {
-              var3 = (ve) (ug.field_cb.a(-1));
+              var3 = (ve) (ug.field_cb.nextNodeWithMatchingKey(-1));
               continue;
             }
             break;

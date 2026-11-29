@@ -4,9 +4,9 @@
 final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.event.MouseMotionListener, java.awt.event.FocusListener {
     static ag[] field_c;
     static String field_e;
-    static aa field_b;
+    static QuickChatParameterType field_b;
     static String field_a;
-    static aa field_d;
+    static QuickChatParameterType field_d;
 
     final static boolean a(String param0, String param1, byte param2) {
         String var3 = null;
@@ -304,10 +304,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         var7 = TrackController.field_F ? 1 : 0;
         try {
           var2 = -37 / ((-10 - param0) / 56);
-          var10 = ne.field_a;
+          var10 = HyperlinkRenderer.field_a;
           var3 = var10.readUnsignedByte(16383);
           if (var3 == 0) {
-            var9 = (r) (ne.field_b.first(2));
+            var9 = (r) (HyperlinkRenderer.field_b.first(2));
             if (var9 == null) {
               GameKeyHandler.a((byte) 113);
               return;
@@ -403,7 +403,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
         field_e = "Visit the Account Management section on the main site to view.";
         field_a = "Please try again in a few minutes.";
-        field_b = new aa(4, 1, 1, 1);
-        field_d = new aa(10, 2, 2, 0);
+        field_b = new QuickChatParameterType(4, 1, 1, 1);
+        field_d = new QuickChatParameterType(10, 2, 2, 0);
     }
 }
