@@ -38,7 +38,7 @@ final class UsernameLoginAndArchiveState {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAccountNameValidationPending(int param0) {
         if (param0 <= 84) {
           return false;
         }

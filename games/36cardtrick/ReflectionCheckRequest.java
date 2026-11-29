@@ -42,7 +42,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         return false;
     }
 
-    final static int a(int param0) {
+    final static int getStartupLogoDelayMillis(int param0) {
         if (param0 != -28506) {
           field_g = (int[]) null;
           return AccountRegistrationPanel.field_E;

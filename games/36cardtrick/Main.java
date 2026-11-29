@@ -298,7 +298,7 @@ public final class Main extends NetworkGameClient {
                         return;
                       }
                     }
-                    if (!LeaderboardDataRequest.d(0)) {
+                    if (!LeaderboardDataRequest.isGuestSessionMode(0)) {
                       ClientRequestAndOverlayState.field_d = LogoMeshAndViewportState.queueAchievementProgressRequest(4, (byte) 125);
                       if (0 < AgeValidator.field_m &&
                         !ImageProducerRasterBuffer.field_n) {
@@ -315,7 +315,7 @@ public final class Main extends NetworkGameClient {
                       return;
                     }
                     VertexNormal.field_a = 0;
-                    LoginAndMenuTextResources.a(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, true, 9414, 240, OverlayFrameResources.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
+                    LoginAndMenuTextResources.applyDefaultAccountUiTheme(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, true, 9414, 240, OverlayFrameResources.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
                     if (var3 == 0) {
                       return;
                     }
@@ -323,13 +323,13 @@ public final class Main extends NetworkGameClient {
                   if (MenuTransitionAndSpriteState.field_d != 32) {
                     return;
                   }
-                  if (RasterStateSnapshot.d(19314)) {
-                    AccountUiSupport.b(-122);
+                  if (RasterStateSnapshot.isPopupMenuActive(19314)) {
+                    AccountUiSupport.beginStandardLoginFromGameMenu(-122);
                     if (var3 != 0) {
-                      PendingAchievementDataRequest.b((byte) 127);
+                      PendingAchievementDataRequest.beginLoginFromGameMenu((byte) 127);
                     }
                   } else {
-                    PendingAchievementDataRequest.b((byte) 127);
+                    PendingAchievementDataRequest.beginLoginFromGameMenu((byte) 127);
                   }
                   ProgressDialog.field_X = ProgressDialog.field_X | 1073741824;
                   if (var3 == 0) {
@@ -362,7 +362,7 @@ public final class Main extends NetworkGameClient {
                 if (decompiledFrameRemainder3) {
                   if (MenuTransitionAndSpriteState.field_d == 1) {
                     if (5 == ProgressDialog.field_X &&
-                      !LeaderboardDataRequest.d(param0 + 97283608)) {
+                      !LeaderboardDataRequest.isGuestSessionMode(param0 + 97283608)) {
                       this.field_cb = NodeHashTableIterator.getOrQueueLeaderboardRequest(8, 3, 25404, LeaderboardModeAndSpriteResources.field_c[this.field_C], 1);
                     }
                     if (LoginCredentials.field_b == 3) {
@@ -380,7 +380,7 @@ public final class Main extends NetworkGameClient {
                 }
                 if (MenuTransitionAndSpriteState.field_d == 1) {
                   if (ProgressDialog.field_X == 5 &&
-                    !LeaderboardDataRequest.d(0)) {
+                    !LeaderboardDataRequest.isGuestSessionMode(0)) {
                     this.field_cb = NodeHashTableIterator.getOrQueueLeaderboardRequest(8, 3, 25404, LeaderboardModeAndSpriteResources.field_c[this.field_C], 1);
                   }
                   SecondaryLinkDeque.field_h = VertexNormal.field_a;
@@ -462,7 +462,7 @@ public final class Main extends NetworkGameClient {
           if (null != DiskCacheWorker.field_a) {
             PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
           }
-          SecondaryNodeHashTable.c(1);
+          SecondaryNodeHashTable.shutDownGameClientServices(1);
           if (param0 >= -36) {
             this.setCountdownText(53, -62);
           }
@@ -591,7 +591,7 @@ public final class Main extends NetworkGameClient {
           if (null != DiskCacheWorker.field_a &&
             DiskCacheWorker.field_a.focusLost) {
             PcmOutputWorker.exitFullscreenAndRestoreFocus(!param0);
-            DequeWidgetContainer.k(4);
+            DequeWidgetContainer.rebuildActivePopupMenu(4);
           }
           stackIn_15_1 = -71;
           stackIn_16_2 = (DiskCacheWorker.field_a != null);
@@ -602,9 +602,9 @@ public final class Main extends NetworkGameClient {
           }
           stackIn_24_0 = !param0;
           boolean decompiledFrameRemainder0 = true;
-          if (CardFaceAndAchievementSupport.a(stackIn_24_0)) {
+          if (CardFaceAndAchievementSupport.shouldDrawStartupLoadingScreen(stackIn_24_0)) {
             this.updateLoginFlow((byte) -100);
-            decompiledFrameRemainder0 = !(!PlayerNameAndInterfaceText.b((byte) 38));
+            decompiledFrameRemainder0 = !(!PlayerNameAndInterfaceText.isMainUiReady((byte) 38));
             if (decompiledFrameRemainder0) {
               discarded$0 = this.loadStartupAssetsStep(false, (byte) -59);
               decompiledFrameRemainder0 = (var3 != 0);
@@ -635,12 +635,12 @@ public final class Main extends NetworkGameClient {
                 if (VertexNormal.field_a == 10) {
                   VertexNormal.field_a = 5;
                 }
-                AccountAgeAndContactCount.b(55);
+                AccountAgeAndContactCount.settleAccountDialogTransitions(55);
                 decompiledFrameRemainder0 = (var3 != 0);
               }
               if (decompiledFrameRemainder0) {
-                if (!RasterStateSnapshot.d(19314)) {
-                  if (!MouseInputHandler.b(-109)) {
+                if (!RasterStateSnapshot.isPopupMenuActive(19314)) {
+                  if (!MouseInputHandler.scheduleLoginRetryAndCheckProgress(-109)) {
                     AchievementSubmission.field_m = AchievementSubmission.field_m + 20L;
                     if (LoginCredentials.field_b == -1) {
                       if (VertexNormal.field_a != -1) {
@@ -694,10 +694,10 @@ public final class Main extends NetworkGameClient {
                 }
                 if (decompiledFrameRemainder0) {
                   if (LoginCredentials.field_b == -1) {
-                    var2_int = PointerAndMeshState.a(true);
+                    var2_int = PointerAndMeshState.pollPopupMenuAction(true);
                     switch (var2_int) {
                       case 3:
-                        LoginAndMenuTextResources.a(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, true, 9414, 240, OverlayFrameResources.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
+                        LoginAndMenuTextResources.applyDefaultAccountUiTheme(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, true, 9414, 240, OverlayFrameResources.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
                       default:
                         break;
                       case 4:
@@ -709,19 +709,19 @@ public final class Main extends NetworkGameClient {
                         PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
                         break;
                     }
-                    if (!RasterStateSnapshot.d(19314)) {
+                    if (!RasterStateSnapshot.isPopupMenuActive(19314)) {
                       this.field_E[VertexNormal.field_a].initializeMenuPageSelection(-31102, true);
                     }
                   }
                   if (LoginCredentials.field_b == 9) {
                     this.advancePendingScreenTransition(-97283608);
                     if (var3 != 0) {
-                      AccountNameAvailabilityValidator.a(2, ButtonSpritesAndOverlayState.field_f);
+                      AccountNameAvailabilityValidator.updateAccountDialogInput(2, ButtonSpritesAndOverlayState.field_f);
                       var2_int = this.loadStartupAssetsStep(true, (byte) -51);
                       if (2 == var2_int) {
                         ScoreRowDecoder.field_a = -2073859829;
                         FullscreenStatusDialog.field_W = -2073859829;
-                        AccountAgeAndContactCount.b(63);
+                        AccountAgeAndContactCount.settleAccountDialogTransitions(63);
                         this.enterTitleScreen(256);
                         MatchingFieldValidator.field_k = true;
                       }
@@ -734,12 +734,12 @@ public final class Main extends NetworkGameClient {
                 }
               }
             } else {
-              AccountNameAvailabilityValidator.a(2, ButtonSpritesAndOverlayState.field_f);
+              AccountNameAvailabilityValidator.updateAccountDialogInput(2, ButtonSpritesAndOverlayState.field_f);
               var2_int = this.loadStartupAssetsStep(true, (byte) -51);
               if (2 == var2_int) {
                 ScoreRowDecoder.field_a = -2073859829;
                 FullscreenStatusDialog.field_W = -2073859829;
-                AccountAgeAndContactCount.b(63);
+                AccountAgeAndContactCount.settleAccountDialogTransitions(63);
                 this.enterTitleScreen(256);
                 MatchingFieldValidator.field_k = true;
               }
@@ -767,7 +767,7 @@ public final class Main extends NetworkGameClient {
               MarkerSliderRenderer.resendPendingAchievementRequests(4, 78);
             }
             if (2 == var2_int) {
-              OutlinedTextWidgetRenderer.a(18, 6, -250, 320, LoginMethodPreference.field_b.field_s * 3 >> 1, DequeWidgetContainer.field_C, 2, LoginMethodPreference.field_b, 6, OverlayFrameResources.field_a, 240);
+              OutlinedTextWidgetRenderer.refreshLoginUiAfterReconnect(18, 6, -250, 320, LoginMethodPreference.field_b.field_s * 3 >> 1, DequeWidgetContainer.field_C, 2, LoginMethodPreference.field_b, 6, OverlayFrameResources.field_a, 240);
             }
           }
           return;
@@ -954,7 +954,7 @@ public final class Main extends NetworkGameClient {
           var11 = -240 + (param3 + 32);
           var12 = (int)(AchievementSubmission.field_m - param5);
           if (var12 < 300) {
-            KeyQueueAndRankingState.a(0, var11, 512, var9_int, 0, (var12 << 10) / 300, 0, 0);
+            KeyQueueAndRankingState.drawCardModelPerspective(0, var11, 512, var9_int, 0, (var12 << 10) / 300, 0, 0);
             if (var14 == 0) {
               return;
             }
@@ -975,12 +975,12 @@ public final class Main extends NetworkGameClient {
           var12Lifetime1 = 300 + (int)(-param4 + AchievementSubmission.field_m);
           if (this.field_H[this.field_A] == this.field_H[this.field_N]) {
             var13 = 512 + var12Lifetime1 * 1536 / 300;
-            KeyQueueAndRankingState.a(0, var11 * var13 >> 9, var13, var13 * var9_int >> 9, 0, 0, 0, 2047 & (var12Lifetime1 << 10) / 300);
+            KeyQueueAndRankingState.drawCardModelPerspective(0, var11 * var13 >> 9, var13, var13 * var9_int >> 9, 0, 0, 0, 2047 & (var12Lifetime1 << 10) / 300);
             if (var14 == 0) {
               return;
             }
           }
-          KeyQueueAndRankingState.a(0, var11, 512, var9_int, 0, (var12Lifetime1 << 10) / 300 + 1024, 0, 0);
+          KeyQueueAndRankingState.drawCardModelPerspective(0, var11, 512, var9_int, 0, (var12Lifetime1 << 10) / 300 + 1024, 0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1093,7 +1093,7 @@ public final class Main extends NetworkGameClient {
           }
           if (AgeValidator.field_m > 0 &&
             !ImageProducerRasterBuffer.field_n &&
-            !LeaderboardDataRequest.d(0)) {
+            !LeaderboardDataRequest.isGuestSessionMode(0)) {
             this.field_P = LeaderboardSubmissionAndLabels.queueLeaderboardSubmission(LeaderboardModeAndSpriteResources.field_c[this.field_C], new int[]{(AgeValidator.field_m << 8) + RichTextWidget.field_J}, ProgressMessageDialog.field_ob, IntrusiveNodeHashTable.field_a[this.field_C], ByteArrayStore.field_b, SampledMusicTrack.field_p, BufferedRandomAccessFile.field_c, (byte) 70, 3);
           }
           AccountRequestState.restartMusicStream((byte) 53, StartupMusicState.field_a[0]);
@@ -1467,7 +1467,7 @@ public final class Main extends NetworkGameClient {
           }
           SoftwareMeshGeometry.rebuildMenuLayoutsAndSprites(50, true);
           AccountRequestState.restartMusicStream((byte) 42, StartupMusicState.field_a[0]);
-          if (!LeaderboardDataRequest.d(0)) {
+          if (!LeaderboardDataRequest.isGuestSessionMode(0)) {
             ClientRequestAndOverlayState.field_d = LogoMeshAndViewportState.queueAchievementProgressRequest(4, (byte) 125);
           }
           return;
@@ -1583,7 +1583,7 @@ public final class Main extends NetworkGameClient {
                           stackIn_50_0 = 1;
                           return stackIn_50_0;
                         }
-                        AccountAgeAndContactCount.b(69);
+                        AccountAgeAndContactCount.settleAccountDialogTransitions(69);
                         DialRenderer.setLoadingProgress(80.0f, 122, AccountRequestState.field_c);
                         this.renderClientFrame((byte) 59);
                         BufferedSocket.field_c[0] = SynthesizedSoundEffect.loadByName(LoginAndSoundState.field_g, "", "turnover_card").toPcmSample();
@@ -1841,7 +1841,7 @@ public final class Main extends NetworkGameClient {
           var14Lifetime1 = var13.field_c;
           var13.field_f = var13.field_b;
           var13.field_c = 0;
-          TextLineMetrics.a(var13, 4997716, 0, 5000797, 13449, var14Lifetime1);
+          TextLineMetrics.drawClippedGradientIndexedMask(var13, 4997716, 0, 5000797, 13449, var14Lifetime1);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 316, 640, 164, 5066333, 9336387);
           var15 = DelegatingCanvas.loadRgbSpriteByName(-127, "cloud1mask", "", AccountResponseAndChatArchive.field_c);
           var16 = DelegatingCanvas.loadRgbSpriteByName(-127, "cloud2mask", "", AccountResponseAndChatArchive.field_c);
@@ -1881,7 +1881,7 @@ public final class Main extends NetworkGameClient {
           SoftwareMeshGeometry.field_j[4].drawOpaque(0, 0);
           SoftwareRasterizer.resetClip();
           SoftwareRasterizer.fillRectangle(169, 121, 308, 261, 16777215);
-          DefaultTextWidgetRenderer.a((byte) 92, 11173684, 2955525, 5122825, 103, 8475405, 296, 151, 342);
+          DefaultTextWidgetRenderer.drawLayeredBeveledBorder((byte) 92, 11173684, 2955525, 5122825, 103, 8475405, 296, 151, 342);
           TextFieldValidator.field_i.draw(174, 128);
           TextFieldValidator.field_i.draw(461, 128);
           TextFieldValidator.field_i.draw(176, 363);
@@ -1896,7 +1896,7 @@ public final class Main extends NetworkGameClient {
           var24.bindAsRenderTarget();
           SoftwareMeshGeometry.field_j[4].drawOpaque(0, 0);
           SoftwareRasterizer.fillRectangle(18, 18, 604, 444, 16777215);
-          DefaultTextWidgetRenderer.a((byte) 92, 11173684, 2955525, 5122825, 0, 8475405, 480, 0, 640);
+          DefaultTextWidgetRenderer.drawLayeredBeveledBorder((byte) 92, 11173684, 2955525, 5122825, 0, 8475405, 480, 0, 640);
           TextFieldValidator.field_i.draw(23, 25);
           TextFieldValidator.field_i.draw(-TextFieldValidator.field_i.field_p + 617, 25);
           TextFieldValidator.field_i.draw(23, 455 - TextFieldValidator.field_i.field_o);
@@ -1938,7 +1938,7 @@ public final class Main extends NetworkGameClient {
           SoftwareMeshGeometry.field_j[4].drawOpaque(0, 0);
           SoftwareRasterizer.resetClip();
           SoftwareRasterizer.fillRectangle(236, 103, 343, 291, 16777215);
-          DefaultTextWidgetRenderer.a((byte) 92, 11173684, 2955525, 5122825, 91, 8475405, 318, 223, 368);
+          DefaultTextWidgetRenderer.drawLayeredBeveledBorder((byte) 92, 11173684, 2955525, 5122825, 91, 8475405, 318, 223, 368);
           TextFieldValidator.field_i.draw(242, 109);
           TextFieldValidator.field_i.draw(562, 109);
           TextFieldValidator.field_i.draw(243, 374);
@@ -1955,7 +1955,7 @@ public final class Main extends NetworkGameClient {
           DelegatingCanvas.loadRgbSpriteByName(-128, "ropeout", "", AccountResponseAndChatArchive.field_c).draw(0, 0);
           DelegatingCanvas.loadRgbSpriteByName(-128, "ropein", "", AccountResponseAndChatArchive.field_c).drawWithOpacity(0, 0, 116);
           SoftwareRasterizer.fillRectangle(198, 33, 415, 415, 1);
-          DefaultTextWidgetRenderer.a((byte) 92, 10274800, 269877, 538209, 31, 5671872, 419, 196, 419);
+          DefaultTextWidgetRenderer.drawLayeredBeveledBorder((byte) 92, 10274800, 269877, 538209, 31, 5671872, 419, 196, 419);
           SocketArchiveNetworkClient.drawTextWithGlow(16777215, ChatMessage.field_j, -1, 39, 6697779, 113);
           SocketArchiveNetworkClient.drawTextWithGlow(16777215, GuestPlayConfirmationForm.field_D, -1, 98, 6697779, 162);
           SocketArchiveNetworkClient.drawTextWithGlow(16777215, ScoreAndDisplayNameResources.field_b, -1, 15, 6697779, 262);
@@ -1970,7 +1970,7 @@ public final class Main extends NetworkGameClient {
           var23.draw(0, -38);
           var27.draw(-5, 0);
           SoftwareRasterizer.fillRectangle(198, 33, 415, 415, 1);
-          DefaultTextWidgetRenderer.a((byte) 92, 10274800, 269877, 538209, 31, 5671872, 419, 196, 419);
+          DefaultTextWidgetRenderer.drawLayeredBeveledBorder((byte) 92, 10274800, 269877, 538209, 31, 5671872, 419, 196, 419);
           ArchiveLoadProgress.field_e.setAsRasterTarget(200);
           OverlayFrameResources.field_a = new RgbSprite[9];
           var28 = new RgbSprite(2, 2);
@@ -2321,7 +2321,7 @@ public final class Main extends NetworkGameClient {
             stackIn_7_0 = DiskCacheWorker.field_a;
           }
           var2 = stackIn_7_0;
-          if (CardFaceAndAchievementSupport.a(true)) {
+          if (CardFaceAndAchievementSupport.shouldDrawStartupLoadingScreen(true)) {
             stackIn_13_0 = var2;
             stackIn_13_1 = false;
             if (DiskCacheWorker.field_a == null) {
@@ -2362,14 +2362,14 @@ public final class Main extends NetworkGameClient {
               this.field_E[VertexNormal.field_a].drawMenuPage(0, param0 ^ 59, 0);
             }
           }
-          if (!RasterStateSnapshot.d(19314)) {
-            if (MouseInputHandler.b(-128)) {
+          if (!RasterStateSnapshot.isPopupMenuActive(19314)) {
+            if (MouseInputHandler.scheduleLoginRetryAndCheckProgress(-128)) {
               if (null == DiskCacheWorker.field_a) {
                 stackIn_48_0 = OutlinedTextWidgetRenderer.field_q;
               } else {
                 stackIn_48_0 = true;
               }
-              FullscreenAndLoginResources.a(stackIn_48_0, (byte) -8);
+              FullscreenAndLoginResources.drawAccountOverlayForFrame(stackIn_48_0, (byte) -8);
               if (var6 != 0) {
                 SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g);
                 OverlayFrameResources.setOverlayFrameStyle(param0 ^ -17180, Crc32Table.field_d, 26 + TextFieldValidator.field_i.field_o, 1 + (23 + TextFieldValidator.field_i.field_p));

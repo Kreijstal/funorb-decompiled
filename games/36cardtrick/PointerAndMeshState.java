@@ -11,7 +11,7 @@ final class PointerAndMeshState {
     final static void drawLoadingProgressToCanvas(java.awt.Canvas param0, int param1) {
         try {
           if (SecondaryLinkDeque.field_e == 11) {
-            SpriteGeometry.f(-11);
+            SpriteGeometry.checkLoginRequirementIfRequested(-11);
           }
           int var2_int = -107 % ((param1 + 26) / 62);
           ScoreAndDisplayNameResources.updateLoadingProgressDialog(DualLinkNode.field_g, (byte) 54, LabeledWidgetContainer.field_G, ValidationResultCode.field_b);
@@ -26,11 +26,11 @@ final class PointerAndMeshState {
         field_c = null;
         field_a = null;
         if (param0 != 10000) {
-          PointerAndMeshState.a(false);
+          PointerAndMeshState.pollPopupMenuAction(false);
         }
     }
 
-    final static int a(boolean param0) {
+    final static int pollPopupMenuAction(boolean param0) {
         int stackIn_28_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

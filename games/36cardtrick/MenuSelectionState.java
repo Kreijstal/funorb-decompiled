@@ -191,17 +191,17 @@ final class MenuSelectionState {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < LoginMessagesAndChatCount.field_c; var2_intLifetime1++) {
             if (param1.field_k == MenuThemeAndChatHistory.field_b[var2_intLifetime1].field_k) {
-              dupTemp$3 = MenuThemeAndChatHistory.field_b[var2_intLifetime1].b(2);
+              dupTemp$3 = MenuThemeAndChatHistory.field_b[var2_intLifetime1].getChatMessageDisplayCategory(2);
               DiskArchiveRequest.field_u[dupTemp$3] = DiskArchiveRequest.field_u[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param1.b(2);
+          dupTemp$0 = param1.getChatMessageDisplayCategory(2);
           DiskArchiveRequest.field_u[dupTemp$0] = DiskArchiveRequest.field_u[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < LoginMessagesAndChatCount.field_c; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (MenuThemeAndChatHistory.field_b[var3].field_k == param1.field_k) {
-              var4 = MenuThemeAndChatHistory.field_b[var3].b(2);
+              var4 = MenuThemeAndChatHistory.field_b[var3].getChatMessageDisplayCategory(2);
               if (TextLayout.field_e < DiskArchiveRequest.field_u[var4]) {
                 DiskArchiveRequest.field_u[var4] = DiskArchiveRequest.field_u[var4] - 1;
                 decompiledFrameRemainder0 = false;

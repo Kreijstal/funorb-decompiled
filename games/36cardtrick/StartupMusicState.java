@@ -16,7 +16,7 @@ final class StartupMusicState {
 
     final static void showLoadingProgressWithNoticeType(int param0) {
         FaceNormal.showLoadingProgressDialog((byte) 112);
-        PendingLeaderboardAcknowledgement.a(param0, 31888);
+        PendingLeaderboardAcknowledgement.setPendingAccountDialogAction(param0, 31888);
     }
 
     final static boolean hasStartupDelayElapsed(byte param0) {
@@ -62,7 +62,7 @@ final class StartupMusicState {
         }
     }
 
-    final static void a(int param0, int param1, NineSliceFrame param2, int param3, NineSliceFrame param4, int param5) {
+    final static void configurePopupMenuFrameStyles(int param0, int param1, NineSliceFrame param2, int param3, NineSliceFrame param4, int param5) {
         FaceNormal.field_i = param5;
         SocketArchiveNetworkClient.field_o = param3;
         if (param1 != 4) {

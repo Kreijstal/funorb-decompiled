@@ -14,7 +14,7 @@ final class FullscreenAndLoginResources {
         field_d = null;
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void drawAccountOverlayForFrame(boolean param0, byte param1) {
         StandardContentDialog.drawAccountDialogBackdrop(true, (byte) 55, param0);
         if (param1 != -8) {
           byte[] var3 = (byte[]) null;

@@ -21,7 +21,7 @@ final class MeshMaterial {
         RuntimeException var3_ref = null;
         var5 = Main.field_T;
         try {
-          var3 = EmailLoginCredentials.a(false, param0, param2);
+          var3 = EmailLoginCredentials.getDisplayNameFormatError(false, param0, param2);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

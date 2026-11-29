@@ -13,9 +13,9 @@ final class AccountAgeAndContactCount {
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void settleAccountDialogTransitions(int param0) {
         int var1 = 106 % ((param0 + 19) / 61);
-        EmailFormatValidator.b((byte) -88);
+        EmailFormatValidator.snapAccountDialogsAndResetTooltip((byte) -88);
     }
 
     final static void discardCountryListResponse(int param0, String param1) {

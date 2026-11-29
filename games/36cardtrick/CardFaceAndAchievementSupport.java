@@ -17,14 +17,14 @@ final class CardFaceAndAchievementSupport {
         field_a = 85;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean shouldDrawStartupLoadingScreen(boolean param0) {
         if (!param0) {
           return true;
         }
         if (DequeWidgetContainer.field_A < 20) {
           return true;
         }
-        if (!PlayerNameAndInterfaceText.b((byte) 64)) {
+        if (!PlayerNameAndInterfaceText.isMainUiReady((byte) 64)) {
           return true;
         }
         if (IntrusiveNode.field_b <= 0) {
@@ -57,8 +57,8 @@ final class CardFaceAndAchievementSupport {
         if (ImageProducerRasterBuffer.field_n) {
           return true;
         }
-        if (!LeaderboardDataRequest.d(0)) {
-          HighscoreRequest.a(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, EmailLoginCredentials.field_h, ScoreRowDecoder.field_a);
+        if (!LeaderboardDataRequest.isGuestSessionMode(0)) {
+          HighscoreRequest.queueAndSendAchievementUnlock(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, EmailLoginCredentials.field_h, ScoreRowDecoder.field_a);
           return true;
         }
         AchievementQueueAndOverlayResources.field_h.addLast(new AchievementSubmission(param2, param0, BufferedRandomAccessFile.field_a, EmailLoginCredentials.field_h, FullscreenStatusDialog.field_W, ScoreRowDecoder.field_a), 27362);

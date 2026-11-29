@@ -77,9 +77,9 @@ final class RasterStateSnapshot extends IntrusiveNode {
         return null;
     }
 
-    final static boolean d(int param0) {
+    final static boolean isPopupMenuActive(int param0) {
         if (param0 != 19314) {
-          RasterStateSnapshot.d(-9);
+          RasterStateSnapshot.isPopupMenuActive(-9);
           return PendingLeaderboardAcknowledgement.field_g;
         }
         return PendingLeaderboardAcknowledgement.field_g;

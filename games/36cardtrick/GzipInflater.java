@@ -94,24 +94,24 @@ final class GzipInflater {
         String var1Lifetime1;
         if (param0 != -23339) {
           field_b = (String[]) null;
-          var1 = AchievementQueueAndOverlayResources.a((byte) 114);
+          var1 = AchievementQueueAndOverlayResources.getEffectiveLoginNameText((byte) 114);
           if (var1 != null) {
             if (!(var1.indexOf('@') < 0)) {
               var1 = "";
             }
-            return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
+            return new AccountRequestText(AchievementQueueAndOverlayResources.getEffectiveLoginNameText((byte) 122), RichTextWidget.isEmailLoginSelected(0));
           }
-          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.getEffectiveLoginNameText((byte) 122), RichTextWidget.isEmailLoginSelected(0));
         }
-        var1Lifetime1 = AchievementQueueAndOverlayResources.a((byte) 114);
+        var1Lifetime1 = AchievementQueueAndOverlayResources.getEffectiveLoginNameText((byte) 114);
         if (var1Lifetime1 == null) {
-          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.getEffectiveLoginNameText((byte) 122), RichTextWidget.isEmailLoginSelected(0));
         }
         if (var1Lifetime1.indexOf('@') >= 0) {
           var1Lifetime1 = "";
-          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.getEffectiveLoginNameText((byte) 122), RichTextWidget.isEmailLoginSelected(0));
         }
-        return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
+        return new AccountRequestText(AchievementQueueAndOverlayResources.getEffectiveLoginNameText((byte) 122), RichTextWidget.isEmailLoginSelected(0));
     }
 
     final static boolean pollKeyboardEvent(byte param0) {

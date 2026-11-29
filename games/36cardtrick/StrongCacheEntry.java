@@ -63,7 +63,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static void a(boolean param0, int param1, SoftwareMeshGeometry param2, byte param3, int param4) {
+    final static void drawMeshFacesInDepthOrder(boolean param0, int param1, SoftwareMeshGeometry param2, byte param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_33_0 = 0;

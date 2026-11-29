@@ -6,7 +6,7 @@ final class LoginMethodPreference {
     static int field_c;
     private String field_a;
 
-    final static int a(boolean param0, String param1, String param2, int param3, String param4, boolean param5, int param6) {
+    final static int advanceAccountRegistrationRequest(boolean param0, String param1, String param2, int param3, String param4, boolean param5, int param6) {
         AccountRequestText var7 = null;
         RuntimeException var7_ref = null;
         AccountRequestText var8 = null;
@@ -25,7 +25,7 @@ final class LoginMethodPreference {
             field_b = (BinaryBitmapFont) null;
           }
           var8 = new AccountRequestText(param2);
-          stackIn_3_0 = ValidationStatusWidget.a(param4, var7, var8, param6, param3, 18, param0);
+          stackIn_3_0 = ValidationStatusWidget.advanceAccountServiceRequest(param4, var7, var8, param6, param3, 18, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -120,7 +120,7 @@ final class LoginMethodPreference {
           var2 = var6;
           if (param0 > -32) {
             var5 = (String) null;
-            LoginMethodPreference.a(false, (String) null, (String) null, -53, (String) null, true, -83);
+            LoginMethodPreference.advanceAccountRegistrationRequest(false, (String) null, (String) null, -53, (String) null, true, -83);
           }
           for (var3 = 0; var3 < param1.length; var3++) {
             var6[var3] = ScoreRowDecoder.bitwiseAnd(65535, (int) param1[var3]);

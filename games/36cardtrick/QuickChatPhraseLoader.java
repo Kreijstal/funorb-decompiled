@@ -10,7 +10,7 @@ final class QuickChatPhraseLoader {
     private ResourceArchive field_g;
     private WeightedObjectCache field_f;
 
-    final static String a(int param0) {
+    final static String getRequestedAccountNameText(int param0) {
         if (AchievementNotification.field_g == ResizableModalDialog.field_P) {
           return MenuSelectionState.field_c;
         }

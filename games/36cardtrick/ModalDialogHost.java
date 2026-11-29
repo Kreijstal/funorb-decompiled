@@ -57,8 +57,8 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_y = (UiWidget) ((Object) this.getTopOpenDialog((byte) 61));
     }
 
-    final static void i(int param0) {
-        PendingLeaderboardAcknowledgement.a(17, 31888);
+    final static void queueAccountDialogAction(int param0) {
+        PendingLeaderboardAcknowledgement.setPendingAccountDialogAction(17, 31888);
         if (param0 <= 91) {
           ModalDialogHost.resetAccountUiFlow(50);
         }
@@ -144,7 +144,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final static void resetAccountUiFlow(int param0) {
         OutlinedTextWidgetRenderer.field_p = false;
         DirectByteArrayStore.field_e = false;
-        PendingLeaderboardAcknowledgement.a(-1, 31888);
+        PendingLeaderboardAcknowledgement.setPendingAccountDialogAction(-1, 31888);
         ResizableModalDialog.field_P = GuestPlayConfirmationForm.field_F;
         if (param0 != -23687) {
           field_A = (String) null;

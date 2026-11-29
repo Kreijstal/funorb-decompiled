@@ -61,7 +61,7 @@ final class WidgetStyleDefinition {
         this.field_b = null;
     }
 
-    final WidgetStyleDefinition a(boolean param0, byte param1) {
+    final WidgetStyleDefinition setResolveInheritedStyleDefaults(boolean param0, byte param1) {
         if (param1 < -18) {
           this.field_g = param0 ? true : false;
           return this;

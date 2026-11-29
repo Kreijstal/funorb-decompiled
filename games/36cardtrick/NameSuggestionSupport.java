@@ -4,7 +4,7 @@
 final class NameSuggestionSupport {
     static AccountNameValidationResult field_a;
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean hasContactInSecondaryList(String param0, boolean param1) {
         RuntimeException var2 = null;
         String var3 = null;
         boolean stackIn_5_0 = false;
@@ -15,7 +15,7 @@ final class NameSuggestionSupport {
         try {
           if (param1) {
             var3 = (String) null;
-            NameSuggestionSupport.a((String) null, false);
+            NameSuggestionSupport.hasContactInSecondaryList((String) null, false);
           }
           stackIn_5_0 = (null != ImageProducerRasterBuffer.findContactInSecondaryListByName(0, param0));
           return stackIn_5_0;

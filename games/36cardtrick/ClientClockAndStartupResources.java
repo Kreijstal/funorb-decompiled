@@ -25,7 +25,7 @@ final class ClientClockAndStartupResources {
         field_d = null;
     }
 
-    final static void a(byte param0) {
+    final static void decreaseMenuMusicVolume(byte param0) {
         if (PlayerStatsRequest.field_i <= 10) {
           MusicVolumeAndNamedTextResources.setMusicVolume(0, -12);
           if (param0 <= 96) {
@@ -52,7 +52,7 @@ final class ClientClockAndStartupResources {
           IntrusiveNode.field_c = var1;
           return NanoFrameTimer.field_m + var1;
         }
-        ClientClockAndStartupResources.a((byte) -72);
+        ClientClockAndStartupResources.decreaseMenuMusicVolume((byte) -72);
         var1Lifetime1 = System.currentTimeMillis();
         if (!(var1Lifetime1 >= IntrusiveNode.field_c)) {
           NanoFrameTimer.field_m = NanoFrameTimer.field_m + (IntrusiveNode.field_c - var1Lifetime1);

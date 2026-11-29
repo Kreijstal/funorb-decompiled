@@ -62,7 +62,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(int param0) {
+    final static void readQueuedConnectionCloseReply(int param0) {
         BitPacketBuffer var2 = null;
         GameConnectionState var1 = (GameConnectionState) (MeshMaterial.field_d.beginForward((byte) 74));
         BitPacketBuffer var2Lifetime1;

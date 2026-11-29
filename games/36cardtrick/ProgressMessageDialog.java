@@ -56,7 +56,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     public void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, int param4) {
         try {
           if (this.field_qb) {
-            PendingLeaderboardAcknowledgement.a(3, 31888);
+            PendingLeaderboardAcknowledgement.setPendingAccountDialogAction(3, 31888);
             this.closeDialog(13);
           } else {
             ValidationStatusWidget.openAppletRelativePage(PasswordValidator.getActiveApplet(-125), "tochangedisplayname.ws", -61);
@@ -118,7 +118,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_E = false;
         if (this.field_lb) {
-          MouseInputHandler.a(-9145);
+          MouseInputHandler.replaceLoginDialogWithSavedNameForm(-9145);
         } else {
           if (this.field_nb) {
             LoginCredentials.reopenLoginFormWithSavedName(-96);

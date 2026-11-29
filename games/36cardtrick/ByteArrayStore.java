@@ -31,7 +31,7 @@ abstract class ByteArrayStore {
         return new String(var6);
     }
 
-    final static int b(byte param0) {
+    final static int pollAccountDialogInputResult(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -52,7 +52,7 @@ abstract class ByteArrayStore {
           }
           if (FullscreenNoticeType.field_a != -1) {
             var1_int = FullscreenNoticeType.field_a;
-            PendingLeaderboardAcknowledgement.a(-1, 31888);
+            PendingLeaderboardAcknowledgement.setPendingAccountDialogAction(-1, 31888);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

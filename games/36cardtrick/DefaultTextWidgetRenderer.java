@@ -126,7 +126,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void drawLayeredBeveledBorder(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         SoftwareRasterizer.drawHorizontalLine(param7, param4, param8, param1);
         SoftwareRasterizer.drawVerticalLine(param7, 1 + param4, param6 - 1, param1);
         if (param0 != 92) {

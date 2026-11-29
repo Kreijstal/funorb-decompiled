@@ -253,7 +253,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               if (param3 == this.field_H) {
                 if (this.field_G) {
-                  ModalDialogHost.i(92);
+                  ModalDialogHost.queueAccountDialogAction(92);
                 } else {
                   if (this.field_E) {
                     SocketArchiveNetworkClient.showBrowserLinkPanel((byte) 74);

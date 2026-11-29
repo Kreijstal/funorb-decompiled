@@ -23,7 +23,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean scheduleLoginRetryAndCheckProgress(int param0) {
         StartupFlagsAndSoundState.field_e = true;
         if (param0 < -81) {
           PlayerStatsRequest.field_j = ClientClockAndStartupResources.correctedCurrentTimeMillis(62) + 15000L;
@@ -92,7 +92,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(int param0) {
+    final static void replaceLoginDialogWithSavedNameForm(int param0) {
         if (!DirectByteArrayStore.field_e) {
           throw new IllegalStateException();
         }

@@ -17,7 +17,7 @@ final class LeaderboardDataRequest extends IntrusiveNode {
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean isGuestSessionMode(int param0) {
         if (param0 != 0) {
           return false;
         }

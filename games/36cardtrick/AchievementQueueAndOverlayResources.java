@@ -12,7 +12,7 @@ final class AchievementQueueAndOverlayResources {
     static String field_b;
     static NineSliceFrame field_f;
 
-    final static String a(byte param0) {
+    final static String getEffectiveLoginNameText(byte param0) {
         if (ResizableModalDialog.field_P == AchievementNotification.field_g) {
           return CardModelRenderer.field_b;
         }

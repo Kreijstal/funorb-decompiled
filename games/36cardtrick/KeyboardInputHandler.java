@@ -165,7 +165,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectStartupLoadingMessages(int param0, int param1) {
         ScoreAndDisplayNameResources.field_c = ArchiveLoadProgress.field_h[param1];
         FullscreenFocusCanvas.field_d = PlayerNameAndInterfaceText.field_a[param1];
         int var2 = -109 / ((-56 - param0) / 40);

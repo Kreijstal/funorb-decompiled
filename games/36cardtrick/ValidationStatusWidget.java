@@ -67,7 +67,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static int a(String param0, AccountRequestText param1, AccountRequestText param2, int param3, int param4, int param5, boolean param6) {
+    final static int advanceAccountServiceRequest(String param0, AccountRequestText param1, AccountRequestText param2, int param3, int param4, int param5, boolean param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_10_0 = null;
@@ -191,7 +191,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 IncomingPacketState.field_a = -1;
                 WeightedCacheEntry.field_l = var9Lifetime1;
               } else {
-                OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(MenuAssetsAndLoginText.b(param5 - 23), (byte) 119);
+                OutlinedTextWidgetRenderer.fillIncomingPacketBuffer(MenuAssetsAndLoginText.getAccountValidationReplyByteCount(param5 - 23), (byte) 119);
                 LoginStatusAndMusicResources.field_f = new Boolean(FlatCheckboxRenderer.readBooleanByte(-2, EmailFormatValidator.field_j));
                 EmailFormatValidator.field_j.position = 0;
               }

@@ -191,7 +191,7 @@ final class MenuThemeAndChatHistory {
             }
             break;
           }
-          StrongCacheEntry.a(stackIn_67_0 != 0, stackIn_67_1, param4, (byte) 23, var7_int);
+          StrongCacheEntry.drawMeshFacesInDepthOrder(stackIn_67_0 != 0, stackIn_67_1, param4, (byte) 23, var7_int);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -254,8 +254,8 @@ final class MenuThemeAndChatHistory {
           if (param12 != -26024) {
             return;
           }
-          StartupMusicState.a(param17, 4, param16, param14, param7, param5);
-          ClientRequestAndOverlayState.a(param3, param20, (byte) -106, param4);
+          StartupMusicState.configurePopupMenuFrameStyles(param17, 4, param16, param14, param7, param5);
+          ClientRequestAndOverlayState.configureOverlayFrameStyle(param3, param20, (byte) -106, param4);
           ButtonRenderer.setMenuTextLayoutMetrics(param13, (byte) -90, param18, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

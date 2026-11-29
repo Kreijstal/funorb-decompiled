@@ -7,11 +7,11 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
 
     final static void setFallbackTooltipAnchorIfRequested(int param0) {
         if (param0 != -9636) {
-          DropTargetWidgetContainer.a(-106, -89, 43);
+          DropTargetWidgetContainer.setTooltipAnchor(-106, -89, 43);
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         CommonUiResources.field_a = param2;
         DialRenderer.field_h = param0;
         if (param1 != -16923) {

@@ -48,7 +48,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         return StrongCacheEntry.field_o;
     }
 
-    final static String a(boolean param0, CharSequence param1, boolean param2) {
+    final static String getDisplayNameFormatError(boolean param0, CharSequence param1, boolean param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;

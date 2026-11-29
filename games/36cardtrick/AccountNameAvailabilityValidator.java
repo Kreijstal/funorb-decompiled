@@ -161,7 +161,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (param1 >= -58) {
-            AccountNameAvailabilityValidator.a(-78, 71);
+            AccountNameAvailabilityValidator.updateAccountDialogInput(-78, 71);
           }
           if (!param0.equals(this.checkedName)) {
             var3 = AccountResponseAndChatArchive.pollAccountNameCheck(-63, param0);
@@ -211,7 +211,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = false;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3 = EditableTextField.a(var5, (byte) 36);
+          var3 = EditableTextField.getDisplayNameValidationError(var5, (byte) 36);
           if (var3 != null) {
             stackIn_5_0 = var3;
             return stackIn_5_0;
@@ -247,12 +247,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateAccountDialogInput(int param0, int param1) {
         if (param0 != 2) {
           String var3 = (String) null;
           AccountNameAvailabilityValidator.measureMenuTextWidth(true, false, (String) null);
         }
-        ByteArrayStore.b((byte) 99);
+        ByteArrayStore.pollAccountDialogInputResult((byte) 99);
     }
 
     static {

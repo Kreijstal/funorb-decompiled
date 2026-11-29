@@ -83,7 +83,7 @@ class EditableTextField extends InteractiveWidget {
           }
           if (param10 < 124) {
             var16 = (CharSequence) null;
-            EditableTextField.a((CharSequence) null, (byte) 65);
+            EditableTextField.getDisplayNameValidationError((CharSequence) null, (byte) 65);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -454,7 +454,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String getDisplayNameValidationError(CharSequence param0, byte param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -633,7 +633,7 @@ class EditableTextField extends InteractiveWidget {
         field_H = null;
         if (param0 != -31141) {
           CharSequence var2 = (CharSequence) null;
-          EditableTextField.a((CharSequence) null, (byte) 102);
+          EditableTextField.getDisplayNameValidationError((CharSequence) null, (byte) 102);
         }
     }
 

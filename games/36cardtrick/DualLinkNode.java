@@ -79,7 +79,7 @@ class DualLinkNode extends IntrusiveNode {
     final static void queuePolicyPageNavigation(int param0, String param1) {
         try {
           LeaderboardSubmissionAndLabels.field_a = param1;
-          PendingLeaderboardAcknowledgement.a(12, 31888);
+          PendingLeaderboardAcknowledgement.setPendingAccountDialogAction(12, 31888);
           if (param0 != 0) {
             field_g = -1.2815539836883545f;
           }

@@ -79,7 +79,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     public final void onNameSuggestionsRefreshRequested(boolean param0) {
         ((AccountNameAvailabilityValidator) (this.field_D.getFieldValidator(109))).invalidateCheckedName(102);
         if (!param0) {
-          AccountRegistrationPanel.b(-18, 20, -112, 46, -45);
+          AccountRegistrationPanel.drawGradientFieldBorder(-18, 20, -112, 46, -45);
         }
     }
 
@@ -166,7 +166,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           return false;
         }
         if (param0 != 20) {
-          AccountRegistrationPanel.b(113, 1, -15, 15, -70);
+          AccountRegistrationPanel.drawGradientFieldBorder(113, 1, -15, 15, -70);
         }
         int var2 = -1;
         try {
@@ -406,7 +406,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         return "</col></u>";
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawGradientFieldBorder(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;

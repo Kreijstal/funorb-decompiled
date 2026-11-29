@@ -203,8 +203,8 @@ final class TooltipStyle {
             var16.field_r[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var18);
-          var4.createStyleAtIndex((byte) -1, 4).a(true, (byte) -74).setFrameSprites(var5, true);
-          var4.createStyleAtIndex((byte) -1, 5).setFrameSprites(MusicVolumeAndNamedTextResources.createColoredNineSliceFrame(0, 1, 0, 0, 65793), true).a(true, (byte) -104).setTextColor(-1, (byte) 73);
+          var4.createStyleAtIndex((byte) -1, 4).setResolveInheritedStyleDefaults(true, (byte) -74).setFrameSprites(var5, true);
+          var4.createStyleAtIndex((byte) -1, 5).setFrameSprites(MusicVolumeAndNamedTextResources.createColoredNineSliceFrame(0, 1, 0, 0, 65793), true).setResolveInheritedStyleDefaults(true, (byte) -104).setTextColor(-1, (byte) 73);
           this.field_i = (WidgetRenderer) ((Object) var4);
           var6 = new LayeredWidgetRenderer(var4, true);
           var6.field_i = 0;
@@ -218,7 +218,7 @@ final class TooltipStyle {
           var8 = new LayeredWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -101);
           var8.createStyleAtIndex((byte) -1, 0).setFrameSprites(LeaderboardModeAndSpriteResources.createBeveledFrameSprites(18457, 15658734, 7829367, 10066329), true).setTextColor(1118481, (byte) 68).setTextShadowColor(-1, (byte) -118);
-          var8.createStyleAtIndex((byte) -1, 4).a(true, (byte) -93).setFrameSprites(var5, true);
+          var8.createStyleAtIndex((byte) -1, 4).setResolveInheritedStyleDefaults(true, (byte) -93).setFrameSprites(var5, true);
           this.field_r = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
           var9[4] = new RgbSprite(2, 1);

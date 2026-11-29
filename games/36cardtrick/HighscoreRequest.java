@@ -16,7 +16,7 @@ final class HighscoreRequest extends IntrusiveNode {
     int field_k;
     static Random field_l;
 
-    final static AchievementSubmission a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static AchievementSubmission queueAndSendAchievementUnlock(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         AchievementSubmission var8 = new AchievementSubmission(param5, param3, param0, param6, param4, param7);
         IntrusiveNodeHashTable.field_c.addLast(var8, 27362);
         if (param1 > 49) {

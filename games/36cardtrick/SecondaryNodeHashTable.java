@@ -58,7 +58,7 @@ final class SecondaryNodeHashTable {
         return var5Lifetime1;
     }
 
-    final static void c(int param0) {
+    final static void shutDownGameClientServices(int param0) {
         PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
         if (MarkerSliderRenderer.field_c != null) {
           AccountCreationResultPanel.detachCanvasInputListeners(MarkerSliderRenderer.field_c, (byte) -76);

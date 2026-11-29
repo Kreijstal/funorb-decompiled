@@ -29,7 +29,7 @@ final class MenuAssetsAndLoginText {
         return false;
     }
 
-    final static int b(int param0) {
+    final static int getAccountValidationReplyByteCount(int param0) {
         if (param0 != -5) {
           return 0;
         }

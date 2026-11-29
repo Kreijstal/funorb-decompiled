@@ -6,7 +6,7 @@ final class DialogAndTextResources {
     static ModalDialogHost field_c;
     static ResourceArchive field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7, int param8, int param9) {
+    final static void drawClippedTintedPattern(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7, int param8, int param9) {
         int var12 = 0;
         int var12Lifetime1;
         if (param3 <= 0) {
@@ -53,7 +53,7 @@ final class DialogAndTextResources {
           if (var10 <= (param1 + param9 - 1) % param8) {
             param1 = param1 - (-var10 + 1 + (-1 + (param1 + param9)) % param8);
           }
-          IntHashTable.a(param1, SoftwareRasterizer.field_l - param4, param5 % param8, param0, -84, param2, SoftwareRasterizer.field_l * param9 + param5, param4, SoftwareRasterizer.field_j, param9 % param8, var10, param7, param3);
+          IntHashTable.blitTintedRepeatingPattern(param1, SoftwareRasterizer.field_l - param4, param5 % param8, param0, -84, param2, SoftwareRasterizer.field_l * param9 + param5, param4, SoftwareRasterizer.field_j, param9 % param8, var10, param7, param3);
           return;
         }
     }

@@ -16,7 +16,7 @@ class AccountResponseAndChatArchive {
         field_d = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void openFullscreenAndBuildOptionsMenu(int param0, boolean param1) {
         int var2;
         int var3;
         var3 = Main.field_T;
@@ -34,7 +34,7 @@ class AccountResponseAndChatArchive {
             var2 = 3;
           }
         } else {
-          var2 = (!LeaderboardDataRequest.d(0)) ? 1 : 0;
+          var2 = (!LeaderboardDataRequest.isGuestSessionMode(0)) ? 1 : 0;
         }
         if (null == DropTargetWidgetContainer.field_A &&
           SecondaryNodeDequeIterator.field_a) {
@@ -151,7 +151,7 @@ class AccountResponseAndChatArchive {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -63) {
-            AccountResponseAndChatArchive.a(125, true);
+            AccountResponseAndChatArchive.openFullscreenAndBuildOptionsMenu(125, true);
           }
           if (DirectByteArrayStore.field_d == AchievementNotification.field_g) {
             stackIn_4_0 = null;

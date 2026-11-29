@@ -15,7 +15,7 @@ final class ChatMessage {
     static QuickChatDynamicCommand field_e;
     private boolean field_f;
 
-    final int b(int param0) {
+    final int getChatMessageDisplayCategory(int param0) {
         if (this.field_f) {
           return 2;
         }
@@ -26,7 +26,7 @@ final class ChatMessage {
           if (ClientFocusAndValidationState.field_c != param0) {
             return 0;
           }
-          if (NameSuggestionSupport.a(this.field_g, false)) {
+          if (NameSuggestionSupport.hasContactInSecondaryList(this.field_g, false)) {
             return 1;
           }
           return 0;
@@ -40,7 +40,7 @@ final class ChatMessage {
         if (ClientFocusAndValidationState.field_c != param0) {
           return 0;
         }
-        if (!NameSuggestionSupport.a(this.field_g, false)) {
+        if (!NameSuggestionSupport.hasContactInSecondaryList(this.field_g, false)) {
           return 0;
         }
         return 1;

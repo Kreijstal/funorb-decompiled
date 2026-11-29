@@ -9,7 +9,7 @@ final class AccountUiSupport {
           if (!param12) {
             AccountUiSupport.initializeDialogHost(-28);
           }
-          AccountResponseAndChatArchive.a(0, param13);
+          AccountResponseAndChatArchive.openFullscreenAndBuildOptionsMenu(0, param13);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "we.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + (param10 != null ? "{...}" : "null") + ',' + param11 + ',' + param12 + ',' + param13 + ',' + (param14 != null ? "{...}" : "null") + ')');
         }
@@ -131,20 +131,20 @@ final class AccountUiSupport {
         return ClientClockAndStartupResources.correctedCurrentTimeMillis(85) - IndexedSpriteState.field_a;
     }
 
-    final static void b(int param0) {
+    final static void beginStandardLoginFromGameMenu(int param0) {
         if (!NineSliceFrame.field_d) {
           throw new IllegalStateException();
         }
         if (param0 < -117) {
           GuestPlayConfirmationForm.field_K = true;
-          PendingLeaderboardAcknowledgement.a((byte) 59, false);
+          PendingLeaderboardAcknowledgement.openLoginDialogWithGuestOption((byte) 59, false);
           SecondaryLinkDeque.field_e = 0;
           return;
         }
         String var2 = (String) null;
         AccountUiSupport.validateEmailLocalPart((String) null, 15);
         GuestPlayConfirmationForm.field_K = true;
-        PendingLeaderboardAcknowledgement.a((byte) 59, false);
+        PendingLeaderboardAcknowledgement.openLoginDialogWithGuestOption((byte) 59, false);
         SecondaryLinkDeque.field_e = 0;
     }
 

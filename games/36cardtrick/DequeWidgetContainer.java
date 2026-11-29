@@ -24,8 +24,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void k(int param0) {
-        if (!RasterStateSnapshot.d(19314)) {
+    final static void rebuildActivePopupMenu(int param0) {
+        if (!RasterStateSnapshot.isPopupMenuActive(19314)) {
           return;
         }
         AccountRequestState.buildPopupMenu(param0, (byte) 122, false);

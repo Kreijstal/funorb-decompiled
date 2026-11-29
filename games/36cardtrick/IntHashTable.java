@@ -6,7 +6,7 @@ final class IntHashTable {
     private int[] field_a;
     static String field_b;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10, int param11, int param12) {
+    final static void blitTintedRepeatingPattern(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10, int param11, int param12) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         RuntimeException stackIn_20_0 = null;

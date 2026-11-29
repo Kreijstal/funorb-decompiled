@@ -7,7 +7,7 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     public static void clearDeclaredStaticReferences(boolean param0) {
         if (!param0) {
-          EmailFormatValidator.b((byte) 56);
+          EmailFormatValidator.snapAccountDialogsAndResetTooltip((byte) 56);
           field_k = (byte[][]) null;
           field_j = null;
           return;
@@ -86,7 +86,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static void b(byte param0) {
+    final static void snapAccountDialogsAndResetTooltip(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (DialogAndTextResources.field_c == null) {

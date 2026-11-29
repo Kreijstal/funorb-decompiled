@@ -162,7 +162,7 @@ final class GameMenuScreen {
         int[][] var19;
         int[][] var19Lifetime1;
         var16 = Main.field_T;
-        if (LeaderboardDataRequest.d(0)) {
+        if (LeaderboardDataRequest.isGuestSessionMode(0)) {
           var2 = ModalDialogHost.field_F + "<br><br>" + MouseInputHandler.field_g;
         } else {
           if (null == this.field_d.field_cb) {
@@ -438,7 +438,7 @@ final class GameMenuScreen {
             var3 = AccountUiResourceNode.field_l[this.field_i];
           }
         } else {
-          if (LeaderboardDataRequest.d(0)) {
+          if (LeaderboardDataRequest.isGuestSessionMode(0)) {
             var3 = AccountUiResourceNode.field_l[this.field_i];
           } else {
             if (param0 >= 3) {
@@ -491,7 +491,7 @@ final class GameMenuScreen {
           return;
         }
         if (this.field_i == 5 &&
-          !LeaderboardDataRequest.d(0)) {
+          !LeaderboardDataRequest.isGuestSessionMode(0)) {
           if (this.field_f.isPointerPressActive((byte) -63)) {
             this.field_f.resetMenuInputSample(107);
           } else {
@@ -660,7 +660,7 @@ final class GameMenuScreen {
                                         DequeWidgetContainer.increaseMusicVolume(-114);
                                       }
                                       if (this.field_f.isPreviousOptionRequested(2)) {
-                                        ClientClockAndStartupResources.a((byte) 100);
+                                        ClientClockAndStartupResources.decreaseMenuMusicVolume((byte) 100);
                                       }
                                       if (this.field_f.isHomePressed((byte) 68)) {
                                         MusicVolumeAndNamedTextResources.setMusicVolume(0, -124);
@@ -768,7 +768,7 @@ final class GameMenuScreen {
                                   }
                                 } else {
                                   if ((param2)) {
-                                    if (!LeaderboardDataRequest.d(0)) {
+                                    if (!LeaderboardDataRequest.isGuestSessionMode(0)) {
                                       return;
                                     }
                                     if (this.field_i != 4 &&
@@ -804,7 +804,7 @@ final class GameMenuScreen {
                             }
                             break regionExit1;
                           }
-                          if (LeaderboardDataRequest.d(0)) {
+                          if (LeaderboardDataRequest.isGuestSessionMode(0)) {
                             if (LinkButtonRenderer.field_e <= 0 &&
                               AgeValidator.field_m <= 0) {
                               this.field_d.startMenuTransition(11246, 0, 5, param0);
@@ -829,7 +829,7 @@ final class GameMenuScreen {
                             PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
                           } else {
                             var8 = param0 ? 1 : 0;
-                            LoginAndMenuTextResources.a(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, var8 != 0, 9414, 240, OverlayFrameResources.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
+                            LoginAndMenuTextResources.applyDefaultAccountUiTheme(LoginMethodPreference.field_b.field_s * 3 >> 1, 18, DequeWidgetContainer.field_C, var8 != 0, 9414, 240, OverlayFrameResources.field_a, 6, 320, 2, 18, LoginMethodPreference.field_b);
                           }
                         }
                       }
@@ -839,7 +839,7 @@ final class GameMenuScreen {
               } else {
                 if (param2) {
                   this.field_d.setRoundState(76, 0);
-                  if (!LeaderboardDataRequest.d(0)) {
+                  if (!LeaderboardDataRequest.isGuestSessionMode(0)) {
                     if (0 >= LinkButtonRenderer.field_e) {
                       if (AgeValidator.field_m == 0) {
                         this.field_d.startMenuTransition(11246, 0, 6, param0);
@@ -929,12 +929,12 @@ final class GameMenuScreen {
             var18 = 7619584;
             var17 = 12217600;
             var15 = 3548426;
-            DialogAndTextResources.a(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -111, 0, 32, var6);
+            DialogAndTextResources.drawClippedTintedPattern(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -111, 0, 32, var6);
             var16 = 5059597;
           } else {
             var17 = 3548426;
             var16 = 7619584;
-            DialogAndTextResources.a(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -122, 16777215, 32, var6);
+            DialogAndTextResources.drawClippedTintedPattern(38, var11.field_o, var9, param0, var11.field_p, var8, (byte) -122, 16777215, 32, var6);
             var15 = 12217600;
             var18 = 5059597;
           }
@@ -1025,7 +1025,7 @@ final class GameMenuScreen {
           var2 = var2 + (var3 * LoginMethodPreference.field_b.lineCount(ArchiveIndex.field_e, 389) + 6);
           var2 = var2 + (LoginMethodPreference.field_b.lineCount(AchievementSubmission.getSaveResultsLoginPromptWithIntGuard(0 != LinkButtonRenderer.field_e ? true : false, -94, false, AgeValidator.field_m != 0 ? true : false), 389) * var3 + 6);
           AccountUiResourceNode.field_l[this.field_i] = var2 - 33;
-          DialogLayoutAndSpriteOffsets.field_b[this.field_i] = this.getMenuItemHeight(0, (byte) 17) + 12 + LoginMethodPreference.field_b.lineCount(PasswordValidator.a(110, AgeValidator.field_m != 0 ? true : false, 0 != LinkButtonRenderer.field_e ? true : false, false), 389) * var3;
+          DialogLayoutAndSpriteOffsets.field_b[this.field_i] = this.getMenuItemHeight(0, (byte) 17) + 12 + LoginMethodPreference.field_b.lineCount(PasswordValidator.getLoginRequiredPromptLine(110, AgeValidator.field_m != 0 ? true : false, 0 != LinkButtonRenderer.field_e ? true : false, false), 389) * var3;
         }
         var2Lifetime1 = -26 / ((param0 - 2) / 51);
     }
@@ -1217,7 +1217,7 @@ final class GameMenuScreen {
                   }
                 } else {
                   LoginMethodPreference.field_b.drawCentred(ClientClockAndStartupResources.field_d, 407, param2 + 226, 0, -1);
-                  if (LeaderboardDataRequest.d(0)) {
+                  if (LeaderboardDataRequest.isGuestSessionMode(0)) {
                     LoginMethodPreference.field_b.drawParagraph(MouseInputHandler.field_g, 248, param2 + (2 * (LoginMethodPreference.field_b.field_x + LoginMethodPreference.field_b.field_s) + 226), 319, 1024, 0, -1, 1, 0, LoginMethodPreference.field_b.field_x + LoginMethodPreference.field_b.field_s);
                     break regionExit1;
                   }
@@ -1246,7 +1246,7 @@ final class GameMenuScreen {
                   stackIn_78_3 = 116;
                   stackIn_79_4 = (0 != AgeValidator.field_m);
                   stackIn_82_5 = (0 != LinkButtonRenderer.field_e);
-                  var4Lifetime1Lifetime1 = stackIn_78_0 + (stackIn_78_1 * ((BinaryBitmapFont) (Object) stackIn_78_2).drawParagraph(PasswordValidator.a(stackIn_78_3, stackIn_79_4, stackIn_82_5, false), 211, var4Lifetime1Lifetime1, 389, 1000, 0, -1, 1, 0, var5Lifetime1) + 6);
+                  var4Lifetime1Lifetime1 = stackIn_78_0 + (stackIn_78_1 * ((BinaryBitmapFont) (Object) stackIn_78_2).drawParagraph(PasswordValidator.getLoginRequiredPromptLine(stackIn_78_3, stackIn_79_4, stackIn_82_5, false), 211, var4Lifetime1Lifetime1, 389, 1000, 0, -1, 1, 0, var5Lifetime1) + 6);
                   var4Lifetime1Lifetime1 = var4Lifetime1Lifetime1 + (6 + this.getMenuItemHeight(1, (byte) 17));
                   stackIn_84_0 = LoginMethodPreference.field_b;
                   stackIn_84_1 = 43;
@@ -1432,7 +1432,7 @@ final class GameMenuScreen {
             var3 = AccountServiceResult.field_a[this.field_i];
           }
         } else {
-          if (!LeaderboardDataRequest.d(0)) {
+          if (!LeaderboardDataRequest.isGuestSessionMode(0)) {
             if (3 > param0) {
               var3 = AccountServiceResult.field_a[this.field_i] + (-1 + param0) * 136;
             } else {

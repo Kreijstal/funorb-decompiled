@@ -8,7 +8,7 @@ final class ClientRequestAndOverlayState {
     static ClientProtocolPhase field_b;
     static int field_c;
 
-    final static void a(int param0, NineSliceFrame param1, byte param2, int param3) {
+    final static void configureOverlayFrameStyle(int param0, NineSliceFrame param1, byte param2, int param3) {
         try {
           AchievementSubmission.field_k = param0;
           if (param2 != -106) {

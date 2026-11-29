@@ -13,7 +13,7 @@ final class CommonUiResources {
           OutlinedTextWidgetRenderer.field_p = true;
           if (param2 != 16777215) {
             PcmStreamMixer var4 = (PcmStreamMixer) null;
-            CommonUiResources.a((ResourceArchive) null, (PcmStreamMixer) null, -27, -28);
+            CommonUiResources.initializeStartupLogoResources((ResourceArchive) null, (PcmStreamMixer) null, -27, -28);
           }
           Crc32Table.field_a = new ProgressMessageDialog(DialogAndTextResources.field_c, QuickChatPhraseDefinition.field_p, param0, DirectByteArrayStore.field_e, AchievementQueueAndOverlayResources.field_g);
           DialogAndTextResources.field_c.showDialog(Crc32Table.field_a, (byte) -98);
@@ -22,14 +22,14 @@ final class CommonUiResources {
         }
     }
 
-    final static void a(ResourceArchive param0, PcmStreamMixer param1, int param2, int param3) {
+    final static void initializeStartupLogoResources(ResourceArchive param0, PcmStreamMixer param1, int param2, int param3) {
         try {
           IntrusiveNodeHashTable.field_b = SecondaryNodeDeque.getConfiguredTickRate(22018) * param2 / 1000;
           ArchiveNetworkClient.loadStartupLogoJingle(-114, param0);
           LogoMeshResources.loadLogoMeshes(-16998, param0);
           DiskArchiveRequest.loadStartupFinalFrameSlices(param0, 0);
           PendingAchievementDataRequest.initializeSpecularTable(260);
-          PlayerNameAndInterfaceText.a((byte) -124);
+          PlayerNameAndInterfaceText.renderStartupLogoGlow((byte) -124);
           MarkerSliderWidget.field_F = param3 - IntrusiveNodeHashTable.field_b;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

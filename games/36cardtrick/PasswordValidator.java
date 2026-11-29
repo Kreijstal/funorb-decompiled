@@ -127,7 +127,7 @@ final class PasswordValidator extends TextFieldValidator {
           return HighscoreRequest.field_i;
         }
         if (param0 >= -116) {
-          PasswordValidator.a(-119, false, true, false);
+          PasswordValidator.getLoginRequiredPromptLine(-119, false, true, false);
           return (java.applet.Applet) ((Object) AppletInstance.field_a);
         }
         return (java.applet.Applet) ((Object) AppletInstance.field_a);
@@ -236,7 +236,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static String a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static String getLoginRequiredPromptLine(int param0, boolean param1, boolean param2, boolean param3) {
         int var4;
         int var4Lifetime1;
         if (param0 >= 106) {

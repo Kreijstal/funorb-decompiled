@@ -513,7 +513,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, int param2, byte param3, int param4, java.math.BigInteger param5, byte[] param6) {
+    final static void writeHybridEncryptedPayload(PacketBuffer param0, java.math.BigInteger param1, int param2, byte param3, int param4, java.math.BigInteger param5, byte[] param6) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -625,7 +625,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           field_r = null;
           field_o = null;
           if (param0 != 0) {
-            CachedArchiveSource.a((PacketBuffer) null, (java.math.BigInteger) null, 16, (byte) 108, 83, (java.math.BigInteger) null, (byte[]) null);
+            CachedArchiveSource.writeHybridEncryptedPayload((PacketBuffer) null, (java.math.BigInteger) null, 16, (byte) 108, 83, (java.math.BigInteger) null, (byte[]) null);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "uc.I(" + param0 + ')');

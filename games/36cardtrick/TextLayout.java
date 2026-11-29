@@ -105,7 +105,7 @@ abstract class TextLayout {
             return this.field_d[0].findNearestCharacterIndex(1, param1);
           }
           if (param2 > -26) {
-            TextLayout.a(42, 19, true, true);
+            TextLayout.pollAccountDialogActionWhenEnabled(42, 19, true, true);
           }
           var4 = 0;
           for (var5 = 0; this.field_d.length > var5; var5++) {
@@ -130,7 +130,7 @@ abstract class TextLayout {
         field_a = null;
         field_c = null;
         if (param0 < 109) {
-          TextLayout.a(9, 26, false, false);
+          TextLayout.pollAccountDialogActionWhenEnabled(9, 26, false, false);
         }
     }
 
@@ -205,11 +205,11 @@ abstract class TextLayout {
         }
     }
 
-    final static int a(int param0, int param1, boolean param2, boolean param3) {
+    final static int pollAccountDialogActionWhenEnabled(int param0, int param1, boolean param2, boolean param3) {
         if (!param3) {
           return -86;
         }
-        return ByteArrayStore.b((byte) 103);
+        return ByteArrayStore.pollAccountDialogInputResult((byte) 103);
     }
 
     final int getLineIndexForTextOffset(int param0, int param1) {

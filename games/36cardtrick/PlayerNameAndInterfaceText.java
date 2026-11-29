@@ -7,7 +7,7 @@ final class PlayerNameAndInterfaceText {
     static String field_c;
     static String field_b;
 
-    final static boolean b(byte param0) {
+    final static boolean isMainUiReady(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 < 5) {
           return false;
@@ -16,7 +16,7 @@ final class PlayerNameAndInterfaceText {
         return stackIn_6_0;
     }
 
-    final static void a(byte param0) {
+    final static void renderStartupLogoGlow(byte param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;

@@ -363,7 +363,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(int[] param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7, byte[] param8, int param9, int param10, int param11, int param12) {
+    final static void blitVerticalGradientThroughMask(int[] param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7, byte[] param8, int param9, int param10, int param11, int param12) {
         int var13_int = 0;
         int var17 = 0;
         int incrementValue$0 = 0;

@@ -180,7 +180,7 @@ final class DialogTransitionPhase {
         if (param0 != -11) {
           DialogTransitionPhase.getLoginPasswordText(64);
         }
-        PendingLeaderboardAcknowledgement.a(4, 31888);
+        PendingLeaderboardAcknowledgement.setPendingAccountDialogAction(4, 31888);
     }
 
     static {

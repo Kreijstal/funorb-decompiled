@@ -26,7 +26,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return null;
           }
           if (null != this.field_n) {
-            DropTargetWidgetContainer.a(AchievementQueueAndOverlayResources.field_e, -16923, ButtonSpritesAndOverlayState.field_b + (-this.field_E + this.field_h));
+            DropTargetWidgetContainer.setTooltipAnchor(AchievementQueueAndOverlayResources.field_e, -16923, ButtonSpritesAndOverlayState.field_b + (-this.field_E + this.field_h));
             return this.field_n;
           }
           return null;
@@ -35,7 +35,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (null != this.field_n) {
-          DropTargetWidgetContainer.a(AchievementQueueAndOverlayResources.field_e, -16923, ButtonSpritesAndOverlayState.field_b + (-this.field_E + this.field_h));
+          DropTargetWidgetContainer.setTooltipAnchor(AchievementQueueAndOverlayResources.field_e, -16923, ButtonSpritesAndOverlayState.field_b + (-this.field_E + this.field_h));
           return this.field_n;
         }
         return null;

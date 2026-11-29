@@ -11,7 +11,7 @@ final class PendingLeaderboardAcknowledgement extends IntrusiveNode {
     static String field_i;
     int field_l;
 
-    final static void a(byte param0, boolean param1) {
+    final static void openLoginDialogWithGuestOption(byte param0, boolean param1) {
         AccountScreenAndDateResources.openLoginDialogWithoutPrefill(param1, (byte) -2, false);
         if (param0 != 59) {
           field_g = true;
@@ -32,10 +32,10 @@ final class PendingLeaderboardAcknowledgement extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0, int param1) {
+    final static void setPendingAccountDialogAction(int param0, int param1) {
         FullscreenNoticeType.field_a = param0;
         if (param1 != 31888) {
-          PendingLeaderboardAcknowledgement.a((byte) -106, false);
+          PendingLeaderboardAcknowledgement.openLoginDialogWithGuestOption((byte) -106, false);
         }
     }
 

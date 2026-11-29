@@ -262,7 +262,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5, int param6, BitmapFont param7, int param8, RgbSprite[] param9, int param10) {
+    final static void refreshLoginUiAfterReconnect(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5, int param6, BitmapFont param7, int param8, RgbSprite[] param9, int param10) {
         try {
           RankingAndAccountDialogSupport.refreshLoginScreenForReconnect(31668);
           if (param2 != -250) {
@@ -276,7 +276,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
     public final void paintWidget(int param0, UiWidget param1, int param2, int param3, boolean param4) {
         try {
           if (param4) {
-            AccountRegistrationPanel.b(param1.field_q, param3 + param1.field_i, param0 + param1.field_o, 48, param1.field_h);
+            AccountRegistrationPanel.drawGradientFieldBorder(param1.field_q, param3 + param1.field_i, param0 + param1.field_o, 48, param1.field_h);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {

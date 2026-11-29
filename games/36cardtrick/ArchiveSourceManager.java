@@ -128,7 +128,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static EmailValidationError a(int param0, String param1) {
+    final static EmailValidationError validateNameSuffixContainsNonDigit(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

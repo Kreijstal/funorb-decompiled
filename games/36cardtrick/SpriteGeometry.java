@@ -87,7 +87,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final static void f(int param0) {
+    final static void checkLoginRequirementIfRequested(int param0) {
         if (param0 != -11) {
           SpriteGeometry.shouldPromptForAccountLogin((byte) 44);
         }

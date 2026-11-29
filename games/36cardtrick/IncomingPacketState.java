@@ -6,7 +6,7 @@ final class IncomingPacketState {
     static byte[][] field_b;
     static String field_c;
 
-    final static void a(int param0) {
+    final static void showUnreadMessagesNotice(int param0) {
         int var1;
         int var2;
         var2 = Main.field_T;

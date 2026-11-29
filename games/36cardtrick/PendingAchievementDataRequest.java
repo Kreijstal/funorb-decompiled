@@ -115,12 +115,12 @@ final class PendingAchievementDataRequest extends IntrusiveNode {
         }
     }
 
-    final static void b(byte param0) {
+    final static void beginLoginFromGameMenu(byte param0) {
         if (!NineSliceFrame.field_d) {
           throw new IllegalStateException();
         }
         GuestPlayConfirmationForm.field_K = true;
-        PendingLeaderboardAcknowledgement.a((byte) 59, true);
+        PendingLeaderboardAcknowledgement.openLoginDialogWithGuestOption((byte) 59, true);
         SecondaryLinkDeque.field_e = 0;
         if (param0 <= 126) {
           field_g = (String) null;

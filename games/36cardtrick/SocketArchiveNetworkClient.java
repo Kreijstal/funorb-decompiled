@@ -12,7 +12,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 != 48) {
           field_n = (ValidationResultCode) null;
         }
-        return new AccountRequestText(QuickChatPhraseLoader.a(-7705), UsernameLoginAndArchiveState.a(104));
+        return new AccountRequestText(QuickChatPhraseLoader.getRequestedAccountNameText(-7705), UsernameLoginAndArchiveState.isAccountNameValidationPending(104));
     }
 
     public static void resetStaticState(int param0) {

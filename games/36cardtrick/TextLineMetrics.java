@@ -99,7 +99,7 @@ final class TextLineMetrics {
         return 0;
     }
 
-    final static void a(IndexedSprite param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawClippedGradientIndexedMask(IndexedSprite param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -148,7 +148,7 @@ final class TextLineMetrics {
           var11Lifetime2 = -var10 + SoftwareRasterizer.field_l;
           var12 = -var10 + param0.field_g;
           var13 = param5 * SoftwareRasterizer.field_l + param2;
-          ProxySocketConnector.a(SoftwareRasterizer.field_j, (byte) 122, param3, var13, var6_intLifetime1, var10, var8, var7, param0.field_i, var9, var11Lifetime2, var12, param1);
+          ProxySocketConnector.blitVerticalGradientThroughMask(SoftwareRasterizer.field_j, (byte) 122, param3, var13, var6_intLifetime1, var10, var8, var7, param0.field_i, var9, var11Lifetime2, var12, param1);
           if (param4 != 13449) {
             field_d = (AsyncUrlDownload) null;
           }
@@ -175,7 +175,7 @@ final class TextLineMetrics {
         IntrusiveNodeHashTable.field_h.replaceContent(ScoreAndDisplayNameResources.field_e, (byte) 57);
         if (param0 != 1) {
           IndexedSprite var2 = (IndexedSprite) null;
-          TextLineMetrics.a((IndexedSprite) null, -23, -72, 49, -91, 49);
+          TextLineMetrics.drawClippedGradientIndexedMask((IndexedSprite) null, -23, -72, 49, -91, 49);
         }
     }
 
@@ -249,7 +249,7 @@ final class TextLineMetrics {
         try {
           if (param0 >= -49) {
             var3 = (IndexedSprite) null;
-            TextLineMetrics.a((IndexedSprite) null, -19, -90, -105, -40, -114);
+            TextLineMetrics.drawClippedGradientIndexedMask((IndexedSprite) null, -19, -90, -105, -40, -114);
           }
           stackIn_5_0 = (1 == param1.readBits(1, -1));
           return stackIn_5_0;
