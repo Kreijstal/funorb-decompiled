@@ -54,7 +54,7 @@ final class nn {
           EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
           DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
           qd.field_i = qd.field_i.toUpperCase();
-          ud.field_l = ud.field_l.toUpperCase();
+          ShadowMaskContribution.field_l = ShadowMaskContribution.field_l.toUpperCase();
           ol.field_b = ol.field_b.toUpperCase();
           return;
         }
@@ -96,7 +96,7 @@ final class nn {
         EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
         DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
         qd.field_i = qd.field_i.toUpperCase();
-        ud.field_l = ud.field_l.toUpperCase();
+        ShadowMaskContribution.field_l = ShadowMaskContribution.field_l.toUpperCase();
         ol.field_b = ol.field_b.toUpperCase();
     }
 

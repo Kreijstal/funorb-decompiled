@@ -26,7 +26,7 @@ final class in {
               in.a(116, false, (String) null, -116, -96, -98, 5, (PlatformTaskDispatcher) null, false, -9, 28, 96L, 103, -78);
             }
             SocketConnector.field_d = param0;
-            vg.field_j = param4;
+            PlayerBall.field_j = param4;
             ea.field_t = param9;
             rj.field_w = param6;
             ql.field_t = param8;

@@ -11,7 +11,7 @@ final class Level {
     private int field_b;
     private int field_j;
     private byte[][] field_o;
-    tl[] field_q;
+    LevelObject[] field_q;
     private double[] field_p;
     private int field_w;
     private Model field_y;
@@ -27,7 +27,7 @@ final class Level {
     static PacketBuffer field_c;
     private Model field_t;
     static String field_u;
-    ti[] field_k;
+    TriangleShadowMask[] field_k;
     private int field_v;
 
     final int getTimeLimitMillis(int param0) {
@@ -58,7 +58,7 @@ final class Level {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        tl[] var21 = null;
+        LevelObject[] var21 = null;
         int var22 = 0;
         int var23 = 0;
         double[] var23_ref_double__ = null;
@@ -90,7 +90,7 @@ final class Level {
         double[] var54 = null;
         double[] var55 = null;
         double[] var56 = null;
-        tl var57 = null;
+        LevelObject var57 = null;
         LitModelMesh var58 = null;
         double[] var65 = null;
         double[] var66 = null;
@@ -350,7 +350,7 @@ final class Level {
         long var2;
         lm var4;
         int var4_int;
-        ti var5;
+        TriangleShadowMask var5;
         int var6;
         long var2Lifetime1;
         var6 = Torquing.field_u;
@@ -391,8 +391,8 @@ final class Level {
             }
             var5 = this.field_k[this.field_n];
             if (var5 != null) {
-              if (var5.a((byte) 112) != 0) {
-                if (var5.a(-3)) {
+              if (var5.getShadowCoverageState((byte) 112) != 0) {
+                if (var5.collapseShadowContributions(-3)) {
                   var4_int++;
                 }
               } else {
@@ -561,7 +561,7 @@ final class Level {
         }
         incrementValue$8 = var2;
         var2++;
-        this.field_q = new tl[lk.a(this.field_i.charAt(incrementValue$8), 97)];
+        this.field_q = new LevelObject[lk.a(this.field_i.charAt(incrementValue$8), 97)];
         for (var3Lifetime2 = 0; var3Lifetime2 < this.field_q.length; var3Lifetime2++) {
           incrementValue$29 = var2;
           var2++;

@@ -127,7 +127,7 @@ final class s extends am {
               var5 = param0.readUnsignedByte((byte) -101);
               var6 = var5;
               if (0 == var6) {
-                this.field_v[var4_int] = (kj) ((Object) tl.a(param0, (byte) -51));
+                this.field_v[var4_int] = (kj) ((Object) LevelObject.readScaledLineShape(param0, (byte) -51));
               } else {
                 if (var6 != 1) {
                   if (var6 == 2) {

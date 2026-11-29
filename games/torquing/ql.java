@@ -152,7 +152,7 @@ final class ql extends am {
             field_u = (RotationQuaternion) null;
           }
           TextHotspotBounds.field_l.addChildStream(Torquing.field_v);
-          ti.field_e = param1;
+          TriangleShadowMask.field_e = param1;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ql.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

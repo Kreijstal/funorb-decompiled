@@ -2038,7 +2038,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  ud.field_j = SecondaryNodeDeque.a(var2, false);
+                  ShadowMaskContribution.field_j = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "create_email_tooltip");
                 if (null != var2) {
@@ -2720,7 +2720,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "unreachedlevel_createtip");
                 if (null != var2) {
-                  ti.field_f = SecondaryNodeDeque.a(var2, false);
+                  TriangleShadowMask.field_f = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "unreachedlevel_createtip_line1");
                 if (null != var2) {
@@ -2772,7 +2772,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "orbpoints");
                 if (var2 != null) {
-                  tl.field_s = SecondaryNodeDeque.a(var2, false);
+                  LevelObject.field_s = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "orbcoins");
                 if (var2 != null) {
@@ -3208,7 +3208,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "fs_button_tryagain");
                 if (null != var2) {
-                  ud.field_l = SecondaryNodeDeque.a(var2, false);
+                  ShadowMaskContribution.field_l = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "graphics_ui_fs_countdown");
                 if (null != var2) {
@@ -3216,7 +3216,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "mb_caption_title");
                 if (null != var2) {
-                  eh.field_e = SecondaryNodeDeque.a(var2, false);
+                  LevelEntity.field_e = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "mb_including_gamename");
                 if (null != var2) {
@@ -3328,7 +3328,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "createtouse");
                 if (null != var2) {
-                  ti.field_m = SecondaryNodeDeque.a(var2, false);
+                  TriangleShadowMask.field_m = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "achievementsoffline");
                 if (var2 != null) {

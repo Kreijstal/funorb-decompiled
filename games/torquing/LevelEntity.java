@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class eh {
+abstract class LevelEntity {
     int field_c;
     lm field_d;
     SceneMeshBatch field_h;
@@ -12,11 +12,11 @@ abstract class eh {
     Level field_a;
     static String field_e;
 
-    eh() {
+    LevelEntity() {
         this(0.0, 0.0, 0.0);
     }
 
-    final static void c(byte param0) {
+    final static void closeValidationAndSetDialogMode(byte param0) {
         if (param0 != 90) {
           field_b = (IntrusiveDeque) null;
           ValidatedTextField.j((byte) -34);
@@ -34,11 +34,11 @@ abstract class eh {
         field_e = null;
     }
 
-    abstract lm a(byte param0);
+    abstract lm createCollisionShape(byte param0);
 
-    final void b(int param0) {
+    final void refreshCollisionShape(int param0) {
         lm var2;
-        var2 = this.a((byte) -57);
+        var2 = this.createCollisionShape((byte) -57);
         if (this.field_d == null) {
           this.field_h.a(var2);
         } else {
@@ -54,7 +54,7 @@ abstract class eh {
         field_i = (bc) null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void drawBenefitsButtonFrame(int param0, int param1, int param2, boolean param3) {
         int var4;
         int var4Lifetime1;
         if (param2 == 0) {
@@ -76,7 +76,7 @@ abstract class eh {
           DebouncedFieldValidator.a(jg.field_t, 0, 1, var4, param1, param0, 80, 0, 30);
           return;
         }
-        eh.clearDeclaredStaticReferences((byte) -115);
+        LevelEntity.clearDeclaredStaticReferences((byte) -115);
         jg.field_t.draw(param1, param0);
         if (!param3) {
           return;
@@ -95,7 +95,7 @@ abstract class eh {
         DebouncedFieldValidator.a(jg.field_t, 0, 1, var4Lifetime1, param1, param0, 80, 0, 30);
     }
 
-    eh(double param0, double param1, double param2) {
+    LevelEntity(double param0, double param1, double param2) {
         this.field_g = new double[13];
         this.field_f = new int[]{0, 0, 0, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
         this.field_g[2] = param2;
@@ -104,7 +104,7 @@ abstract class eh {
         this.field_g[0] = param0;
     }
 
-    final void a(int param0) {
+    final void removeFromScene(int param0) {
         if (this.field_c < 0) {
           return;
         }
@@ -118,7 +118,7 @@ abstract class eh {
         this.field_h.b(this.field_d);
     }
 
-    final void c(int param0) {
+    final void updateMeshTransformFromPose(int param0) {
         IntrusiveDeque.field_c.field_e = this.field_g[9];
         IntrusiveDeque.field_c.field_b = this.field_g[8];
         IntrusiveDeque.field_c.field_d = this.field_g[7];

@@ -123,21 +123,21 @@ final class hb extends am {
     }
 
     final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5) {
-        uk.field_a[vg.field_o] = param5;
-        lp.field_g[vg.field_o] = vg.field_o;
-        AccountNameAvailabilityValidator.field_o[vg.field_o] = param0;
+        uk.field_a[PlayerBall.field_o] = param5;
+        lp.field_g[PlayerBall.field_o] = PlayerBall.field_o;
+        AccountNameAvailabilityValidator.field_o[PlayerBall.field_o] = param0;
         if (param0 > mc.field_l) {
           qd.field_g = param0;
         }
         if (param0 < ClientException.field_c) {
           SecondaryNodeDeque.field_d = param0;
         }
-        wh.field_y[vg.field_o] = param1;
-        vo.field_d[vg.field_o] = param4;
-        NameSuggestionsPanel.field_F[vg.field_o] = param3;
+        wh.field_y[PlayerBall.field_o] = param1;
+        vo.field_d[PlayerBall.field_o] = param4;
+        NameSuggestionsPanel.field_F[PlayerBall.field_o] = param3;
         int var6 = param1 + param4 + param3;
         int var7 = var6 != 0 ? 1000 * param1 / var6 : 0;
-        ji.field_a[vg.field_o] = var7;
+        ji.field_a[PlayerBall.field_o] = var7;
         if (param2) {
           field_s = 26;
         }
@@ -147,7 +147,7 @@ final class hb extends am {
         if (var7 < SecondaryNodeDeque.field_d) {
           SecondaryNodeDeque.field_d = var7;
         }
-        vg.field_o = vg.field_o + 1;
+        PlayerBall.field_o = PlayerBall.field_o + 1;
     }
 
     public static void clearStaticReferences(int param0) {

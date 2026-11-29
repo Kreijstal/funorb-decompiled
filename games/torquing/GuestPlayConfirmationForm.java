@@ -156,7 +156,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (this.field_D != param1) {
             if (param1 != this.field_C) {
               if (this.field_B == param1) {
-                eh.c((byte) 90);
+                LevelEntity.closeValidationAndSetDialogMode((byte) 90);
               }
             } else {
               ViewportSizingController.openRegistrationPanel(11);

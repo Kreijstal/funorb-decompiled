@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sb extends IntrusiveNode {
+final class FloatingLevelText extends IntrusiveNode {
     private int field_m;
     private int field_k;
     private String field_o;
@@ -10,16 +10,16 @@ final class sb extends IntrusiveNode {
     private int field_l;
     static String[] field_n;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != 31238) {
-          sb.b(-114);
+          FloatingLevelText.pollArchiveMasterIndex(-114);
           field_n = null;
           return;
         }
         field_n = null;
     }
 
-    final void a(byte param0) {
+    final void advanceFadeAndRise(byte param0) {
         if (param0 <= -77) {
           this.field_j = this.field_j - 2;
           this.field_m = this.field_m - this.field_l;
@@ -30,19 +30,19 @@ final class sb extends IntrusiveNode {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean pollArchiveMasterIndex(int param0) {
         if (param0 != -80) {
           return true;
         }
         return BufferedSocket.field_n.loadMasterIndex((byte) -74);
     }
 
-    final void c(int param0) {
+    final void draw(int param0) {
         int var2 = 60 % ((param0 + 38) / 54);
         dd.field_c.drawParagraphAlpha(this.field_o, -80 + this.field_k, this.field_m, 160, 1000, 16776960, -1, this.field_j, 1, 0, dd.field_c.field_t + dd.field_c.field_x);
     }
 
-    sb(String param0, int param1, int param2, int param3) {
+    FloatingLevelText(String param0, int param1, int param2, int param3) {
         try {
           this.field_m = param2;
           this.field_j = 255;

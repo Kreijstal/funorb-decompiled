@@ -170,7 +170,7 @@ final class vd {
               var15.unlink(0);
             }
           } else {
-            var11 = (AchievementProgressUpdate) (tl.field_p.beginBackward(0));
+            var11 = (AchievementProgressUpdate) (LevelObject.field_p.beginBackward(0));
             if (var11 == null) {
               ih.b(true);
               return;

@@ -32,7 +32,7 @@ final class tp {
         if (this.field_k == this.field_p) {
           stackIn_6_1 = (null == this.field_c[param0]);
           this.field_b = stackIn_6_1;
-          this.field_c[param0] = tl.field_l;
+          this.field_c[param0] = LevelObject.field_l;
           return this.field_f[param0];
         }
         if (this.field_k == 1) {
@@ -139,7 +139,7 @@ final class tp {
           throw new RuntimeException("Can only retrieve a full image cache");
         }
         for (var2 = param0; this.field_k > var2; var2++) {
-          this.field_c[var2] = tl.field_l;
+          this.field_c[var2] = LevelObject.field_l;
         }
         return this.field_f;
     }

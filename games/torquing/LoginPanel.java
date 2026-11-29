@@ -154,7 +154,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var8 = GrowableIntArray.field_c;
           var9 = go.readRememberedLoginMethod(false, ip.a(9));
           if (var9 != mf.field_u) {
-            if (h.field_l == var9) {
+            if (IntArrayReadRequest.field_l == var9) {
               var8 = ProxySocketConnector.field_g;
             }
           } else {
@@ -352,7 +352,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     private final void submitLogin(byte param0) {
-        if (vg.d(0) ||
+        if (PlayerBall.allowsEmptyCredentials(0) ||
           !(this.field_C.text.length() <= 0) &&
           !(0 >= this.field_L.text.length())) {
           AudioService.a(this.field_C.text, 122, this.field_L.text);

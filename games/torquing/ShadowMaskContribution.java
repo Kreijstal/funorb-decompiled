@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ud extends IntrusiveNode {
+final class ShadowMaskContribution extends IntrusiveNode {
     boolean field_p;
     static int[] field_k;
     lm field_m;
     static String field_l;
-    private ti field_n;
+    private TriangleShadowMask field_n;
     static String field_j;
     long[] field_o;
 
-    final static String b(int param0) {
+    final static String getHoveredControlTooltip(int param0) {
         if (!DropTargetWidgetContainer.field_E &&
           lp.field_b >= MatchingFieldValidator.field_l &&
           MatchingFieldValidator.field_l + TooltipPanel.field_g > lp.field_b) {
@@ -19,23 +19,23 @@ final class ud extends IntrusiveNode {
         if (param0 == 0) {
           return null;
         }
-        ud.b(-7);
+        ShadowMaskContribution.getHoveredControlTooltip(-7);
         return null;
     }
 
-    final ud a(boolean param0, ti param1) {
-        ud var3 = null;
+    final ShadowMaskContribution copyForTriangle(boolean param0, TriangleShadowMask param1) {
+        ShadowMaskContribution var3 = null;
         RuntimeException var3_ref = null;
-        ud stackIn_3_0 = null;
+        ShadowMaskContribution stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new ud(param1, this.field_m);
+          var3 = new ShadowMaskContribution(param1, this.field_m);
           var3.field_p = this.field_p;
           if (!param0) {
-            ud.clearStaticReferences((byte) -23);
+            ShadowMaskContribution.clearStaticReferences((byte) -23);
           }
           var3.field_o = this.field_o;
           stackIn_3_0 = var3;
@@ -61,7 +61,7 @@ final class ud extends IntrusiveNode {
         field_j = null;
     }
 
-    final void a(int param0) {
+    final void rasterizeShapeMask(int param0) {
         int var2;
         int var3;
         int var4;
@@ -124,7 +124,7 @@ final class ud extends IntrusiveNode {
         }
     }
 
-    ud(ti param0, lm param1) {
+    ShadowMaskContribution(TriangleShadowMask param0, lm param1) {
         try {
           this.field_m = param1;
           this.field_n = param0;
@@ -133,7 +133,7 @@ final class ud extends IntrusiveNode {
         }
     }
 
-    ud(long[] param0) {
+    ShadowMaskContribution(long[] param0) {
         try {
           this.field_m = null;
           this.field_n = null;

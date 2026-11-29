@@ -29,7 +29,7 @@ final class l {
         }
     }
 
-    final static tl a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final static LevelObject a(int param0, int param1, int param2, byte param3, int param4, int param5) {
         int var6 = 0;
         if (param3 == 83) {
           if (param2 == 0) {
@@ -38,9 +38,9 @@ final class l {
               param2 = 1000;
             }
           }
-          return new tl(param0, param5, param4, param1, param2);
+          return new LevelObject(param0, param5, param4, param1, param2);
         }
-        return (tl) null;
+        return (LevelObject) null;
     }
 
     public static void clearStaticReferences(byte param0) {

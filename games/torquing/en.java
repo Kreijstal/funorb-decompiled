@@ -75,7 +75,7 @@ final class en extends d {
             SocketConnector.a(8191, var5);
             var6 = new String[2][var5];
             var18 = new int[2][var5 * 4];
-            var8 = vg.field_o;
+            var8 = PlayerBall.field_o;
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {

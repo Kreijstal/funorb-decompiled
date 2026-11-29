@@ -51,15 +51,15 @@ final class IntHashTable {
             }
             if (ef.field_a == TextHotspotBounds.field_o) {
               if (!param3) {
-                eh.field_i = AgeValidator.a(param1, param0, 130, false);
+                LevelEntity.field_i = AgeValidator.a(param1, param0, 130, false);
               }
               if (param3 ||
                 var9 != 0) {
-                eh.field_i = tp.a((byte) -51, false, param0, (String) null, qd.field_e);
+                LevelEntity.field_i = tp.a((byte) -51, false, param0, (String) null, qd.field_e);
               }
               wa.field_d.position = 0;
               wa.field_d.writeByte(90, 14);
-              wa.field_d.writeByte(90, eh.field_i.a(false).field_a);
+              wa.field_d.writeByte(90, LevelEntity.field_i.a(false).field_a);
               DropTargetWidgetContainer.a((byte) -122, -1);
               ef.field_a = en.field_v;
             }
@@ -81,7 +81,7 @@ final class IntHashTable {
               BufferedSocket.a(8, 0)) {
               PasswordValidator.field_l = kj.field_d.readLong(48);
               kj.field_d.position = 0;
-              LoginRequestBuilder.buildLoginRequest(eh.field_i, param5, param3, 19, param4);
+              LoginRequestBuilder.buildLoginRequest(LevelEntity.field_i, param5, param3, 19, param4);
               ef.field_a = qi.field_a;
             }
             if (ef.field_a == qi.field_a &&
@@ -151,9 +151,9 @@ final class IntHashTable {
                 pa.field_c = kj.field_d.readUnsignedByte((byte) -101);
                 ef.field_a = w.field_cb;
               }
-              if (eh.field_i.a(false) != ResizableModalDialog.field_J) {
-                if (eh.field_i.a(false) == hg.field_f) {
-                  h.field_l.rememberLoginMethod(ip.a(param2 ^ 18), false);
+              if (LevelEntity.field_i.a(false) != ResizableModalDialog.field_J) {
+                if (LevelEntity.field_i.a(false) == hg.field_f) {
+                  IntArrayReadRequest.field_l.rememberLoginMethod(ip.a(param2 ^ 18), false);
                   if (var9 != 0) {
                     mf.field_u.rememberLoginMethod(ip.a(param2 - 18), false);
                   }
@@ -458,7 +458,7 @@ final class IntHashTable {
               if (param6) {
                 dj.field_c[var23] = var27 >> oe.field_b;
                 gi.field_a[var23] = var28 >> oe.field_b;
-                ud.field_k[var23] = var29;
+                ShadowMaskContribution.field_k[var23] = var29;
               }
               var23++;
               continue;

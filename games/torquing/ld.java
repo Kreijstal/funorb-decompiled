@@ -135,7 +135,7 @@ final class ld implements WidgetRenderer {
               fieldTemp$0 = vf.field_d;
               vf.field_d = vf.field_d + 1;
               var5.field_kb = fieldTemp$0;
-              eh.field_b.addFirst((byte) 54, var5);
+              LevelEntity.field_b.addFirst((byte) 54, var5);
             }
             var5.field_ob = var4_ref_String;
             return;

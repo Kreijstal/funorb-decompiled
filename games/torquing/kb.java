@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kb implements WidgetRenderer {
-    static h field_f;
+    static IntArrayReadRequest field_f;
     static boolean field_h;
     static int field_b;
     static MenuSelectionInput field_g;

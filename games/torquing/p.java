@@ -122,8 +122,8 @@ final class p extends DualLinkNode {
         int[] var5 = null;
         int var6 = 0;
         int var7 = Torquing.field_u;
-        Sprite[] var1 = new Sprite[ti.field_g];
-        for (var2 = 0; ti.field_g > var2; var2++) {
+        Sprite[] var1 = new Sprite[TriangleShadowMask.field_g];
+        for (var2 = 0; TriangleShadowMask.field_g > var2; var2++) {
           var3 = PasswordValidator.field_o[var2] * vo.field_b[var2];
           var4 = pn.field_b[var2];
           var5 = new int[var3];

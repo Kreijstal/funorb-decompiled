@@ -128,10 +128,10 @@ final class ProxySocketConnector extends SocketConnector {
           k.field_e = rn.field_b;
           he.field_a = n.field_x;
           n.field_x = false;
-          DualLinkNode.field_o = vg.field_l;
+          DualLinkNode.field_o = PlayerBall.field_l;
           wh.field_s = SocketJs5Transport.field_u;
           re.field_c = pf.field_r;
-          vg.field_l = 0;
+          PlayerBall.field_l = 0;
         }
     }
 

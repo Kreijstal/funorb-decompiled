@@ -246,8 +246,8 @@ final class pg {
         pd.field_c = 0;
         up.field_a = null;
         rd.field_x = null;
-        var2 = tl.field_u;
-        tl.field_u = gi.field_c;
+        var2 = LevelObject.field_u;
+        LevelObject.field_u = gi.field_c;
         if (param0 == 51) {
           nn.field_c.field_k = 2;
         } else {

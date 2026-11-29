@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti {
-    private ja field_d;
+final class TriangleShadowMask {
+    private ShadowTexture field_d;
     static TooltipPanel[] field_l;
     static String field_m;
     private int field_j;
@@ -18,11 +18,11 @@ final class ti {
     static int field_g;
     int[] field_a;
 
-    final TextureProvider a(int param0, int param1, TextureProvider param2) {
+    final TextureProvider getShadedTexture(int param0, int param1, TextureProvider param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
-        ja stackIn_6_1 = null;
-        ja stackIn_8_0 = null;
+        ShadowTexture stackIn_6_1 = null;
+        ShadowTexture stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -31,9 +31,9 @@ final class ti {
           if (null == this.field_d ||
             !this.field_i) {
             if (2 != this.field_j) {
-              stackIn_6_1 = ja.a(this.field_n, param2, param1);
+              stackIn_6_1 = ShadowTexture.createPartiallyShadedTexture(this.field_n, param2, param1);
             } else {
-              stackIn_6_1 = ja.a(param2, param1);
+              stackIn_6_1 = ShadowTexture.getFullyShadedTexture(param2, param1);
             }
             this.field_d = stackIn_6_1;
             this.field_i = true;
@@ -55,8 +55,8 @@ final class ti {
         }
     }
 
-    final void a(lm param0, int param1) {
-        ud var3 = null;
+    final void removeOccluder(lm param0, int param1) {
+        ShadowMaskContribution var3 = null;
         int var4 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -65,7 +65,7 @@ final class ti {
         RuntimeException var3_ref = null;
         var4 = Torquing.field_u;
         try {
-          var3 = (ud) (this.field_o.beginBackward(param1 ^ param1));
+          var3 = (ShadowMaskContribution) (this.field_o.beginBackward(param1 ^ param1));
           while (var3 != null) {
             if (param0.a(var3.field_m)) {
               var3.unlink(0);
@@ -77,9 +77,9 @@ final class ti {
                 this.field_n = null;
               }
               this.field_j = -1;
-              this.b((byte) 62);
+              this.releaseShadedTexture((byte) 62);
             }
-            var3 = (ud) (this.field_o.nextBackward(-24059));
+            var3 = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -96,30 +96,30 @@ final class ti {
         }
     }
 
-    final TextureProvider a(int param0, int param1) {
+    final TextureProvider getShadedFlatColorTexture(int param0, int param1) {
         if (null == this.field_d) {
-          this.field_d = ja.a(this.field_n, param0);
+          this.field_d = ShadowTexture.createShadedFlatColorTexture(this.field_n, param0);
           this.field_i = false;
         } else {
           if (this.field_i) {
-            this.field_d = ja.a(this.field_n, param0);
+            this.field_d = ShadowTexture.createShadedFlatColorTexture(this.field_n, param0);
             this.field_i = false;
           }
         }
         if (param1 < -41) {
           return (TextureProvider) ((Object) this.field_d);
         }
-        this.a(126, -79);
+        this.getShadedFlatColorTexture(126, -79);
         return (TextureProvider) ((Object) this.field_d);
     }
 
-    final ti c(byte param0) {
+    final TriangleShadowMask copyShadowState(byte param0) {
         int var4 = Torquing.field_u;
-        ti var2 = new ti(this.field_b, this.field_h, this.field_a, this.field_c);
-        ud var3 = (ud) (this.field_o.beginBackward(0));
+        TriangleShadowMask var2 = new TriangleShadowMask(this.field_b, this.field_h, this.field_a, this.field_c);
+        ShadowMaskContribution var3 = (ShadowMaskContribution) (this.field_o.beginBackward(0));
         while (var3 != null) {
-          var2.field_o.addFirst((byte) 54, var3.a(true, var2));
-          var3 = (ud) (this.field_o.nextBackward(-24059));
+          var2.field_o.addFirst((byte) 54, var3.copyForTriangle(true, var2));
+          var3 = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
         }
         if (param0 >= 54) {
           if (null != this.field_n) {
@@ -129,7 +129,7 @@ final class ti {
           var2.field_j = this.field_j;
           return var2;
         }
-        this.c((byte) -48);
+        this.copyShadowState((byte) -48);
         if (null != this.field_n) {
           var2.field_n = ee.b(-114);
           ArrayBlockSupport.copyLongArrayRange(this.field_n, 0, var2.field_n, 0, this.field_n.length);
@@ -138,20 +138,20 @@ final class ti {
         return var2;
     }
 
-    private final void c(int param0) {
+    private final void rebuildCombinedShadowMask(int param0) {
         Object var2;
-        ud var2_ref;
+        ShadowMaskContribution var2_ref;
         int var4;
         int var3;
         var2 = null;
         var4 = Torquing.field_u;
         if (null == this.field_n) {
           this.field_j = -1;
-          var2_ref = (ud) (this.field_o.beginBackward(0));
+          var2_ref = (ShadowMaskContribution) (this.field_o.beginBackward(0));
           while (var2_ref != null) {
             regionExit1: {
               if (var2_ref.field_o == null) {
-                var2_ref.a(param0 - 4682);
+                var2_ref.rasterizeShapeMask(param0 - 4682);
                 if (var2_ref.field_p) {
                   je.a((byte) -43, var2_ref.field_o);
                   var2_ref.unlink(param0 ^ 4803);
@@ -167,17 +167,17 @@ final class ti {
                 ArrayBlockSupport.copyLongArrayRange(var2_ref.field_o, 0, this.field_n, 0, 64);
               }
             }
-            var2_ref = (ud) (this.field_o.nextBackward(-24059));
+            var2_ref = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
           }
         } else {
           je.a((byte) -43, this.field_n);
           this.field_n = null;
           this.field_j = -1;
-          var2_ref = (ud) (this.field_o.beginBackward(0));
+          var2_ref = (ShadowMaskContribution) (this.field_o.beginBackward(0));
           while (var2_ref != null) {
             boolean decompiledFrameRemainder0 = true;
             if (var2_ref.field_o == null) {
-              var2_ref.a(param0 - 4682);
+              var2_ref.rasterizeShapeMask(param0 - 4682);
               if (var2_ref.field_p) {
                 je.a((byte) -43, var2_ref.field_o);
                 var2_ref.unlink(param0 ^ 4803);
@@ -194,21 +194,21 @@ final class ti {
                 ArrayBlockSupport.copyLongArrayRange(var2_ref.field_o, 0, this.field_n, 0, 64);
               }
             }
-            var2_ref = (ud) (this.field_o.nextBackward(-24059));
+            var2_ref = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
           }
         }
         if (param0 == 4803) {
           return;
         }
-        this.a(-93, 64);
+        this.getShadedFlatColorTexture(-93, 64);
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void predecodeLogoAudio(ResourceArchive param0, int param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param0.getFileByName(-125, "", "headers.packvorbis"));
           if (param1 != 28922) {
-            ti.clearStaticReferences(true);
+            TriangleShadowMask.clearStaticReferences(true);
           }
           var2 = VorbisSample.loadByName(param0, "jagex logo2.packvorbis", "");
           var2.decodeAllToPcm();
@@ -217,7 +217,7 @@ final class ti {
         }
     }
 
-    final static void b(int param0) {
+    final static void readAndNormalizeAccountName(int param0) {
         if (param0 != 1) {
           return;
         }
@@ -226,21 +226,21 @@ final class ti {
         tj.field_j = hf.a(var2, 112);
     }
 
-    final void a(boolean param0, lm param1) {
+    final void addOccluder(boolean param0, lm param1) {
         int var4 = Torquing.field_u;
         if (this.field_j == 2 &&
           this.field_o.size(false) == 1 &&
-          ((ud) (this.field_o.beginBackward(0))).field_m == null) {
+          ((ShadowMaskContribution) (this.field_o.beginBackward(0))).field_m == null) {
           return;
         }
-        ud var3 = (ud) (this.field_o.beginBackward(0));
+        ShadowMaskContribution var3 = (ShadowMaskContribution) (this.field_o.beginBackward(0));
         while (var3 != null) {
           if (param1.a(var3.field_m)) {
             return;
           }
-          var3 = (ud) (this.field_o.nextBackward(-24059));
+          var3 = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
         }
-        this.field_o.addFirst((byte) 54, new ud(this, param1));
+        this.field_o.addFirst((byte) 54, new ShadowMaskContribution(this, param1));
         if (null != this.field_n) {
           je.a((byte) -43, this.field_n);
           this.field_n = null;
@@ -249,24 +249,24 @@ final class ti {
           return;
         }
         try {
-          this.b((byte) 62);
+          this.releaseShadedTexture((byte) 62);
           this.field_j = -1;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ti.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void b(byte param0) {
+    final void releaseShadedTexture(byte param0) {
         if (param0 == 62) {
           if (this.field_d != null) {
-            this.field_d.b();
+            this.field_d.returnToReuseQueue();
           }
           this.field_d = null;
           return;
         }
         field_k = false;
         if (this.field_d != null) {
-          this.field_d.b();
+          this.field_d.returnToReuseQueue();
         }
         this.field_d = null;
     }
@@ -281,37 +281,37 @@ final class ti {
         field_m = null;
     }
 
-    final boolean a(int param0) {
+    final boolean collapseShadowContributions(int param0) {
         long[] var2;
         Object var3;
-        ud var3_ref;
+        ShadowMaskContribution var3_ref;
         int var4;
         long[] var5;
         var3 = null;
         var4 = Torquing.field_u;
         if (param0 != -3) {
-          this.b((byte) -91);
+          this.releaseShadedTexture((byte) -91);
         }
         if (1 >= this.field_o.size(false)) {
           return false;
         }
-        var5 = ((ud) (this.field_o.beginBackward(0))).field_o;
+        var5 = ((ShadowMaskContribution) (this.field_o.beginBackward(0))).field_o;
         var2 = var5;
         ArrayBlockSupport.copyLongArrayRange(this.field_n, 0, var5, 0, 64);
-        var3_ref = (ud) (this.field_o.beginBackward(0));
+        var3_ref = (ShadowMaskContribution) (this.field_o.beginBackward(0));
         while (var3_ref != null) {
           if (null != var3_ref.field_o &&
             var3_ref.field_o != var5) {
             je.a((byte) -43, var3_ref.field_o);
           }
-          var3_ref = (ud) (this.field_o.nextBackward(-24059));
+          var3_ref = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
         }
         this.field_o.clear(0);
-        this.field_o.addFirst((byte) 54, new ud(var5));
+        this.field_o.addFirst((byte) 54, new ShadowMaskContribution(var5));
         return true;
     }
 
-    ti(int[] param0, int[] param1, int[] param2, int param3) {
+    TriangleShadowMask(int[] param0, int[] param1, int[] param2, int param3) {
         this.field_j = -1;
         try {
           this.field_b = param0;
@@ -324,7 +324,7 @@ final class ti {
         }
     }
 
-    final int a(byte param0) {
+    final int getShadowCoverageState(byte param0) {
         int var2;
         long var3;
         int var5;
@@ -334,7 +334,7 @@ final class ti {
           return this.field_j;
         }
         if (null == this.field_n) {
-          this.c(4803);
+          this.rebuildCombinedShadowMask(4803);
         }
         if (this.field_o.size(false) == 0) {
           this.field_j = 0;
@@ -347,7 +347,7 @@ final class ti {
             if (param0 > 82) {
               return this.field_j;
             }
-            this.a((byte) 76);
+            this.getShadowCoverageState((byte) 76);
             return this.field_j;
           }
           var5 = this.field_c;

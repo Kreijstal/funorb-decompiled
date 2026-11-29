@@ -218,7 +218,7 @@ final class ByteArrayPoolSupport {
     }
 
     final static void a(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5, String param6, int param7, int param8) {
-        tl.field_u = param7;
+        LevelObject.field_u = param7;
         MatchingFieldValidator.field_r = param1;
         if (param0 != -1) {
           return;

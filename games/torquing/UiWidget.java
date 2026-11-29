@@ -657,7 +657,7 @@ class UiWidget extends IntrusiveNode {
             }
             break;
           }
-          var5 = ud.b(0);
+          var5 = ShadowMaskContribution.getHoveredControlTooltip(0);
           if (null != var5) {
             ah.field_c.a(FrameTimer.field_a, var5, ll.field_i, 105);
           }

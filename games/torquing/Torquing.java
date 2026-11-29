@@ -164,14 +164,14 @@ public final class Torquing extends NetworkGameClient {
           dd.clearStaticReferences((byte) -127);
           g.clearStaticReferences();
           Model.a(param0 ^ 24993);
-          ti.clearStaticReferences(false);
+          TriangleShadowMask.clearStaticReferences(false);
           jn.clearStaticReferences((byte) 60);
           oh.clearStaticReferences(20269);
           eo.clearStaticReferences(6);
           dc.clearStaticReferences(false);
           sh.clearStaticReferences(-127);
-          vg.clearStaticReferences((byte) -97);
-          eh.clearDeclaredStaticReferences((byte) -106);
+          PlayerBall.clearStaticReferences((byte) -97);
+          LevelEntity.clearDeclaredStaticReferences((byte) -106);
           RotationQuaternion.clearStaticReferences((byte) -30);
           ArchiveIndex.resetStaticState(76);
           GzipDecompressor.resetStaticState((byte) -12);
@@ -192,7 +192,7 @@ public final class Torquing extends NetworkGameClient {
           LoginPanel.g((byte) -122);
           DisplayNameSelectionPanel.clearStaticReferences(2147483647);
           a.clearStaticReferences(param0 ^ 4);
-          tl.resetStaticState((byte) -110);
+          LevelObject.resetStaticState((byte) -110);
           IntrusiveNodeHashTable.clearStaticReferences((byte) -31);
           jl.clearStaticReferences(2);
           VectorMath3D.clearStaticReferences();
@@ -276,9 +276,9 @@ public final class Torquing extends NetworkGameClient {
           NanoFrameTimer.clearDeclaredStaticReferences(0);
           mk.a(115);
           qm.clearStaticReferences(param0 ^ 35);
-          ja.clearStaticReferences();
+          ShadowTexture.clearStaticReferences();
           wi.clearStaticReferences(-126);
-          sb.a(31238);
+          FloatingLevelText.clearStaticReferences(31238);
           nf.clearStaticReferences();
           ej.clearStaticReferences();
           ug.clearStaticReferences(false);
@@ -369,9 +369,9 @@ public final class Torquing extends NetworkGameClient {
           rp.clearStaticReferences(-28607);
           nh.a(false);
           AchievementProgressUpdate.clearStaticReferences(-39);
-          h.a(13809);
+          IntArrayReadRequest.clearStaticReferences(13809);
           LevelCompletionUpdate.clearStaticReferences((byte) 109);
-          ud.clearStaticReferences((byte) -128);
+          ShadowMaskContribution.clearStaticReferences((byte) -128);
           ii.a(param0 ^ -28451);
           up.clearStaticReferences(-108);
           ce.clearStaticReferences((byte) -55);
@@ -440,7 +440,7 @@ public final class Torquing extends NetworkGameClient {
             var5 = (LevelCompletionUpdate) (ArchiveSourceManager.field_l.nextBackward(-24059));
           }
           MeshSlotEffect.field_c = ip.a(4, -127);
-          kb.field_f = tl.a(5, 0, 1, 0);
+          kb.field_f = LevelObject.queueIntArrayRead(5, 0, 1, 0);
           if (wp.field_w > 0) {
             ee.field_s = false;
             lp.field_f = false;
@@ -935,8 +935,8 @@ public final class Torquing extends NetworkGameClient {
             }
             nn.field_a = new MenuLayer[12][];
             var10_ref = LevelRun.createIndexedSpriteLayer(var43, 81);
-            var11 = new TranslucentSpriteLayer(vg.a(new IndexedSprite[]{var42[3], var42[2], var42[4]}, 52), 0, 0, 76);
-            var44 = vg.a(new IndexedSprite[]{var7_ref_sm, var35[2], var35[4]}, 122);
+            var11 = new TranslucentSpriteLayer(PlayerBall.compositeIndexedSprites(new IndexedSprite[]{var42[3], var42[2], var42[4]}, 52), 0, 0, 76);
+            var44 = PlayerBall.compositeIndexedSprites(new IndexedSprite[]{var7_ref_sm, var35[2], var35[4]}, 122);
             var13 = LevelRun.createIndexedSpriteLayer(var44, param1 - 7);
             nn.field_a[0] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) var8_ref_ia), (MenuLayer) ((Object) var11), var13, (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], -115)};
             var45 = DelegatingCanvas.a("pause_title", param1 ^ -30996, rg.field_v, "");
@@ -1202,7 +1202,7 @@ public final class Torquing extends NetworkGameClient {
                 wi.field_a[incrementValue$3] = var9Lifetime1Lifetime2;
               }
             }
-            ti.field_l = null;
+            TriangleShadowMask.field_l = null;
             eg.field_t = null;
             cf.a(6639);
             return false;
@@ -2320,16 +2320,16 @@ public final class Torquing extends NetworkGameClient {
             rd.field_z = null;
             cf.a(6639);
           }
-          rl.field_a = vg.a(param0 ^ -3280, 1);
-          rg.field_v = vg.a(-27646, 2);
-          NameSuggestionsPanel.field_D = vg.a(-27646, 3);
-          DisplayNameSelectionPanel.field_C = vg.a(-27646, 4);
-          vd.field_e = vg.a(-27646, 5);
-          EmailValidationError.field_c = vg.a(param0 - 54064, 6);
-          TooltipPanel.field_l = vg.a(-27646, 8);
-          he.field_b = vg.a(-27646, 12);
-          eg.field_t = vg.a(-27646, 13);
-          n.field_q = vg.a(-27646, 14);
+          rl.field_a = PlayerBall.openIndexedResourceArchive(param0 ^ -3280, 1);
+          rg.field_v = PlayerBall.openIndexedResourceArchive(-27646, 2);
+          NameSuggestionsPanel.field_D = PlayerBall.openIndexedResourceArchive(-27646, 3);
+          DisplayNameSelectionPanel.field_C = PlayerBall.openIndexedResourceArchive(-27646, 4);
+          vd.field_e = PlayerBall.openIndexedResourceArchive(-27646, 5);
+          EmailValidationError.field_c = PlayerBall.openIndexedResourceArchive(param0 - 54064, 6);
+          TooltipPanel.field_l = PlayerBall.openIndexedResourceArchive(-27646, 8);
+          he.field_b = PlayerBall.openIndexedResourceArchive(-27646, 12);
+          eg.field_t = PlayerBall.openIndexedResourceArchive(-27646, 13);
+          n.field_q = PlayerBall.openIndexedResourceArchive(-27646, 14);
           kc.a(1, rp.field_d, e.field_b);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "Torquing.NA(" + param0 + ')');

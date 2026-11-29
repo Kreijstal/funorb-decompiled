@@ -81,14 +81,14 @@ final class NanoFrameTimer extends FrameTimer {
             param0.g();
           }
           if (null != vd.field_c) {
-            ti.field_e.removeOwnedListener(vd.field_c);
+            TriangleShadowMask.field_e.removeOwnedListener(vd.field_c);
           }
           vd.field_c = param0;
           qd.field_b.flushAndMarkDrainCheck();
           if (param2 <= 117) {
             NanoFrameTimer.clearDeclaredStaticReferences(61);
           }
-          ti.field_e.addListener(vd.field_c);
+          TriangleShadowMask.field_e.addListener(vd.field_c);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "np.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

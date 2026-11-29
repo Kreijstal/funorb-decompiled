@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg extends eh {
+final class PlayerBall extends LevelEntity {
     static PacketBuffer field_k;
     static int field_j;
     private boolean field_m;
@@ -140,15 +140,15 @@ final class vg extends eh {
         }
     }
 
-    final void e(int param0) {
+    final void enableSpikeAttachment(int param0) {
         this.field_m = true;
-        this.b(0, this.field_h.field_g[this.field_c]);
+        this.setSceneModel(0, this.field_h.field_g[this.field_c]);
         if (param0 <= 43) {
           this.field_n = (double[]) null;
         }
     }
 
-    final static IndexedSprite a(IndexedSprite[] param0, int param1) {
+    final static IndexedSprite compositeIndexedSprites(IndexedSprite[] param0, int param1) {
         int var7_int = 0;
         int var8 = 0;
         IndexedSprite stackIn_3_0 = null;
@@ -274,7 +274,7 @@ final class vg extends eh {
         }
     }
 
-    final void a(double param0, double param1, int param2, double param3) {
+    final void accumulateRepulsionImpulse(double param0, double param1, int param2, double param3) {
         double var8 = -param3 + this.field_g[0];
         double var10 = -param0 + this.field_g[param2];
         double var12 = this.field_g[2] - param1;
@@ -284,7 +284,7 @@ final class vg extends eh {
         this.field_n[2] = this.field_n[2] + var14 * var12;
     }
 
-    final SceneMeshBatch a(int param0, Level param1) {
+    final SceneMeshBatch initializeLevelScene(int param0, Level param1) {
         int var4_int = 0;
         int var6 = 0;
         int stackIn_17_0 = 0;
@@ -297,8 +297,8 @@ final class vg extends eh {
         Model var4 = null;
         int var5 = 0;
         int var7 = 0;
-        tl[] var8 = null;
-        tl[] var9 = null;
+        LevelObject[] var8 = null;
+        LevelObject[] var9 = null;
         int var5Lifetime1;
         var7 = Torquing.field_u;
         try {
@@ -306,19 +306,19 @@ final class vg extends eh {
           var9 = var8;
           param1.applyTerrainRenderMode(-18916);
           for (var4_int = 0; var4_int < var8.length; var4_int++) {
-            var8[var4_int].d(-2).field_q.field_r = 0;
+            var8[var4_int].getObjectModel(-2).field_q.field_r = 0;
           }
           var4 = param1.getTerrainModel(-100, true);
           this.field_h = new SceneMeshBatch(3 + var9.length);
           this.field_h.a(0, var4);
           this.field_h.a(1, tp.field_a);
           if (param0 >= -52) {
-            this.e(19);
+            this.enableSpikeAttachment(19);
           }
           this.field_c = 1;
           this.field_h.a(var9.length + 2, param1.getTerrainSkirtModel(-20561));
           for (var5 = 0; var5 < var9.length; var5++) {
-            this.field_h.a(2 + var5, var9[var5].d(-2));
+            this.field_h.a(2 + var5, var9[var5].getObjectModel(-2));
             var9[var5].field_c = var5 + 2;
           }
           if (param1.field_k != null) {
@@ -334,10 +334,10 @@ final class vg extends eh {
           for (var6 = 0; var9.length > var6; var6++) {
             var9[var6].field_a = param1;
             var9[var6].field_h = this.field_h;
-            var9[var6].e((byte) -91);
+            var9[var6].resetToLevelPlacement((byte) -91);
           }
-          this.a(param1.getStartPose(50), 18910);
-          this.b(1);
+          this.resetPlayerPose(param1.getStartPose(50), 18910);
+          this.refreshCollisionShape(1);
           if (var5Lifetime1 != 0) {
             param1.field_k = this.field_h.copyTriangleOverrides(0);
           }
@@ -357,14 +357,14 @@ final class vg extends eh {
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean allowsEmptyCredentials(int param0) {
         if (param0 != 0) {
           field_l = 85;
         }
         return ff.field_a;
     }
 
-    final void a(boolean param0, int[] param1) {
+    final void copyPositionTo(boolean param0, int[] param1) {
         try {
           param1[2] = this.field_f[2];
           param1[0] = this.field_f[0];
@@ -377,13 +377,13 @@ final class vg extends eh {
         }
     }
 
-    final void b(int param0, Model param1) {
+    final void setSceneModel(int param0, Model param1) {
         try {
           if (param0 != 0) {
             field_k = (PacketBuffer) null;
           }
           if (this.field_m) {
-            param1 = this.a(-1, param1);
+            param1 = this.createModelWithSpikes(-1, param1);
           }
           this.field_h.a(this.field_c, param1);
         } catch (RuntimeException runtimeException) {
@@ -391,7 +391,7 @@ final class vg extends eh {
         }
     }
 
-    final double a(double[] param0, boolean param1, double param2, boolean param3, int param4, boolean param5) {
+    final double stepPlayerPhysics(double[] param0, boolean param1, double param2, boolean param3, int param4, boolean param5) {
         RuntimeException var8 = null;
         Object stackIn_2_0;
         double stackIn_2_1;
@@ -428,7 +428,7 @@ final class vg extends eh {
           this.field_n[param4] = 0.0;
           this.field_n[1] = 0.0;
           this.field_n[2] = 0.0;
-          this.c(param4 ^ 0);
+          this.updateMeshTransformFromPose(param4 ^ 0);
           this.field_h.a(this.field_h.field_g[this.field_c], this.field_f);
           stackIn_4_0 = VectorMath3D.dotProduct3(this.field_g, 0, re.field_d, 0);
           return stackIn_4_0;
@@ -446,7 +446,7 @@ final class vg extends eh {
         }
     }
 
-    private final Model a(int param0, Model param1) {
+    private final Model createModelWithSpikes(int param0, Model param1) {
         Model var3 = null;
         RuntimeException var3_ref = null;
         Model stackIn_2_0 = null;
@@ -484,14 +484,14 @@ final class vg extends eh {
         field_k = null;
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openIndexedResourceArchive(int param0, int param1) {
         if (param0 != -27646) {
           return (ResourceArchive) null;
         }
         return Level.openIndexedResourceArchive(false, true, param1, 8505, false, 1);
     }
 
-    private final void a(double[] param0, int param1) {
+    private final void resetPlayerPose(double[] param0, int param1) {
         double[] var5 = null;
         double[] var4 = null;
         try {
@@ -504,21 +504,21 @@ final class vg extends eh {
           var4[1] = 0.0;
           var5[0] = 0.0;
           he.a(this.field_a, 0.08, this.field_g, 16777215, 30.0);
-          this.c(param1 ^ param1);
+          this.updateMeshTransformFromPose(param1 ^ param1);
           this.field_h.a(tp.field_a, this.field_f);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "vg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final lm a(byte param0) {
+    final lm createCollisionShape(byte param0) {
         if (param0 > -24) {
-          vg.clearStaticReferences((byte) -59);
+          PlayerBall.clearStaticReferences((byte) -59);
         }
         return (lm) ((Object) new ej(this.field_g[0], this.field_g[1], this.field_g[2], 30.0));
     }
 
-    vg() {
+    PlayerBall() {
         this.field_n = new double[3];
     }
 

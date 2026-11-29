@@ -742,12 +742,12 @@ final class MenuScreen {
         int var11 = 0;
         int var12 = 0;
         int var14 = 0;
-        tl var15 = null;
+        LevelObject var15 = null;
         int var16 = 0;
         int[] var17 = null;
-        ti[] var18 = null;
-        ti var19 = null;
-        tl[] var20 = null;
+        TriangleShadowMask[] var18 = null;
+        TriangleShadowMask var19 = null;
+        LevelObject[] var20 = null;
         int[] var21 = null;
         int[] var22 = null;
         var16 = Torquing.field_u;
@@ -773,7 +773,7 @@ final class MenuScreen {
         var6 = new Sprite(160, 120);
         var6.bindAsRenderTarget();
         var7 = ol.field_f[param1];
-        var8 = ResizableModalDialog.field_L.a(-58, var7);
+        var8 = ResizableModalDialog.field_L.initializeLevelScene(-58, var7);
         var9_ref_kh__ = MouseWheelInput.field_c;
         var10 = 0;
         while (var10 < var9_ref_kh__.length) {
@@ -790,24 +790,24 @@ final class MenuScreen {
         var9 = 0;
         do {
           if (!(var8.field_y > var9)) {
-            h.field_j = var7.getViewPresetIndex(false);
-            VectorMath3D.buildFixedPointRotation(ne.field_a, AccountNameAvailabilityValidator.field_m[h.field_j]);
-            ResizableModalDialog.field_L.a(true, ne.field_a);
-            var9 = vf.field_j[h.field_j][0];
-            var10 = vf.field_j[h.field_j][1];
+            IntArrayReadRequest.field_j = var7.getViewPresetIndex(false);
+            VectorMath3D.buildFixedPointRotation(ne.field_a, AccountNameAvailabilityValidator.field_m[IntArrayReadRequest.field_j]);
+            ResizableModalDialog.field_L.copyPositionTo(true, ne.field_a);
+            var9 = vf.field_j[IntArrayReadRequest.field_j][0];
+            var10 = vf.field_j[IntArrayReadRequest.field_j][1];
             break;
           }
           var8.a(var9, 80, 1365, -1, -12, 12);
           var9++;
         } while (var16 == 0);
-        var11 = vf.field_j[h.field_j][2];
+        var11 = vf.field_j[IntArrayReadRequest.field_j][2];
         ne.field_a[1] = ne.field_a[1] + (ne.field_a[10] * var11 + (ne.field_a[7] * var10 + var9 * ne.field_a[4]) >> 16);
         ne.field_a[0] = ne.field_a[0] + (ne.field_a[9] * var11 + ne.field_a[3] * var9 + ne.field_a[6] * var10 >> 16);
         ne.field_a[2] = ne.field_a[2] + (ne.field_a[11] * var11 + (var10 * ne.field_a[8] + var9 * ne.field_a[5]) >> 16);
         ne.field_a[10] = ne.field_a[10] << 2;
         ne.field_a[11] = ne.field_a[11] << 2;
         ne.field_a[9] = ne.field_a[9] << 2;
-        ResizableModalDialog.field_L.b(1);
+        ResizableModalDialog.field_L.refreshCollisionShape(1);
         SoftwareRasterizer.setClip(0, 0, 160, 120);
         var12 = wi.field_a[param1];
         if (var7.getViewPresetIndex(false) != 1 ||
@@ -827,7 +827,7 @@ final class MenuScreen {
           while (var18.length > var14) {
             var19 = var18[var14];
             if (var19 != null) {
-              var19.b((byte) 62);
+              var19.releaseShadedTexture((byte) 62);
             }
             var14++;
             if (var16 == 0) {
@@ -1336,7 +1336,7 @@ final class MenuScreen {
         if (var7 == -1) {
           if (je.a((byte) 59)) {
             FullscreenStatusDialog.field_Q.drawCentred(nh.field_p, 320, 230, 0, -1);
-            FullscreenStatusDialog.field_Q.drawParagraph(ti.field_m, 47, 270, 534, 1000, 0, -1, 1, 0, 3 * MatchingFieldValidator.field_m.field_x / 2);
+            FullscreenStatusDialog.field_Q.drawParagraph(TriangleShadowMask.field_m, 47, 270, 534, 1000, 0, -1, 1, 0, 3 * MatchingFieldValidator.field_m.field_x / 2);
             if (var19 == 0) {
               return;
             }
@@ -1397,7 +1397,7 @@ final class MenuScreen {
         if (var16 != 0) {
           var17 = MenuLayer.field_b;
         }
-        qh.field_c.drawString(tl.field_s + var17, 401, var14 - 3 + qh.field_c.field_q, 0, -1);
+        qh.field_c.drawString(LevelObject.field_s + var17, 401, var14 - 3 + qh.field_c.field_q, 0, -1);
         var14 = var14 + var13Lifetime1;
         var3Lifetime1 = 401;
         qh.field_c.drawString(am.field_j, var3Lifetime1, var14 + (-3 + qh.field_c.field_x), 0, -1);
@@ -2589,18 +2589,18 @@ final class MenuScreen {
             } else {
               if (this.field_h == 9) {
                 var14 = ol.field_f[rn.field_j];
-                if (ti.field_l == null) {
-                  ti.field_l = new TooltipPanel[hg.field_d.length];
+                if (TriangleShadowMask.field_l == null) {
+                  TriangleShadowMask.field_l = new TooltipPanel[hg.field_d.length];
                 }
                 dupTemp$0 = new TooltipPanel(qh.field_c, 0, 359, 166, (IndexedSprite) null, 0, 0);
-                ti.field_l[rn.field_j] = dupTemp$0;
+                TriangleShadowMask.field_l[rn.field_j] = dupTemp$0;
                 var10 = dupTemp$0;
                 var13 = var10;
                 var13.addFlexibleVerticalSpace((byte) 85, 30);
                 this.field_c.populateLevelDescription(0, var14, var13);
                 var13.addFlexibleVerticalSpace((byte) -109, 30);
                 var10.justifyPanelContents(0);
-                ti.field_l[rn.field_j].drawPanel(51, -116, 195);
+                TriangleShadowMask.field_l[rn.field_j].drawPanel(51, -116, 195);
                 this.e(param0 ^ 733, rn.field_j).drawOpaque(414, 216);
                 SoftwareRasterizer.drawRectangleOutline(414, 216, 160, 120, 16777215);
                 SoftwareRasterizer.drawRectangleOutline(413, 215, 162, 122, 0);
@@ -2744,7 +2744,7 @@ final class MenuScreen {
         int var2Lifetime1;
         var4 = Torquing.field_u;
         if (e.field_f == 70) {
-          ti.field_k = ti.field_k ^ true;
+          TriangleShadowMask.field_k = TriangleShadowMask.field_k ^ true;
           return;
         }
         try {
@@ -2969,7 +2969,7 @@ final class MenuScreen {
           var3 = 90 + param0;
           qh.field_c.drawCentred(rd.field_v, 320, var3 + qh.field_c.field_x, 0, -1);
           var3 = var3 + qh.field_c.field_x * 3;
-          qh.field_c.drawParagraph(ti.field_m, 130, var3, 380, 1000, 0, -1, 1, 0, qh.field_c.field_x * 3 / 2);
+          qh.field_c.drawParagraph(TriangleShadowMask.field_m, 130, var3, 380, 1000, 0, -1, 1, 0, qh.field_c.field_x * 3 / 2);
           return;
         }
         if (null == IterableNodeHashTable.field_c) {

@@ -111,7 +111,7 @@ final class mo extends am {
               UrlRequest.field_d = !param1 ? -1 : -2;
               IntrusiveNodeHashTable.field_f = !param1 ? -1 : -2;
               wk.field_h = !param1 ? -1 : -2;
-              IntrusiveNode.a(vg.field_j, 107, tp.field_i, wa.field_d, SocketConnector.field_d);
+              IntrusiveNode.a(PlayerBall.field_j, 107, tp.field_i, wa.field_d, SocketConnector.field_d);
               DropTargetWidgetContainer.a((byte) -95, -1);
             } catch (IOException iOException) {
               ef.field_a = wj.field_i;

@@ -143,7 +143,7 @@ final class ka extends IntrusiveNode {
                 wh.field_z[var5] = dd.field_e[var5];
               }
               wh.field_z[var4 - 3] = "";
-              wh.field_z[-2 + var4] = ud.field_l;
+              wh.field_z[-2 + var4] = ShadowMaskContribution.field_l;
               ProgressMessageDialog.field_Z[-2 + var4] = 0;
               IndexedSpriteLayer.field_e[0] = 3;
               wh.field_z[var4 - 1] = qd.field_i;
@@ -553,7 +553,7 @@ final class ka extends IntrusiveNode {
         int var7 = ne.field_b.get(11);
         int var8 = ne.field_b.get(12);
         int var9 = ne.field_b.get(13);
-        return sb.field_n[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + nh.field_j[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return FloatingLevelText.field_n[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + nh.field_j[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     ka(int param0, int param1) {

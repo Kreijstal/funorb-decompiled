@@ -9,7 +9,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     private int field_G;
     private int field_M;
     private int field_K;
-    static vg field_L;
+    static PlayerBall field_L;
     static int field_E;
 
     void drawDialogBackground(int param0, int param1, byte param2) {
@@ -219,7 +219,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     static {
         field_J = new gq(3);
-        field_L = new vg();
+        field_L = new PlayerBall();
         field_E = -1;
     }
 }

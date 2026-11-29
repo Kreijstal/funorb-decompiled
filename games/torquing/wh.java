@@ -152,7 +152,7 @@ final class wh extends am {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        h var4_ref_h = null;
+        IntArrayReadRequest var4_ref_h = null;
         LevelCompletionUpdate var5 = null;
         int var5_int = 0;
         int[] var6 = null;
@@ -169,7 +169,7 @@ final class wh extends am {
           var2 = var10.readUnsignedByte((byte) -101);
           var3 = var10.readUnsignedByte((byte) -101);
           if (var2 == 0) {
-            var4_ref_h = (h) (to.field_s.beginBackward(0));
+            var4_ref_h = (IntArrayReadRequest) (to.field_s.beginBackward(0));
             if (var4_ref_h == null) {
               ih.b(true);
               return;

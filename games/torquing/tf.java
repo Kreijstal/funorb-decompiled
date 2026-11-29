@@ -47,34 +47,34 @@ final class tf {
           var16 = new PacketBuffer(param1);
           var17 = var16;
           var17.position = -2 + param1.length;
-          ti.field_g = var17.readUnsignedShort(7088);
-          AlphaWidgetContainer.field_G = new byte[ti.field_g][];
-          PacketBuffer.field_o = new int[ti.field_g];
-          PasswordValidator.field_o = new int[ti.field_g];
-          pn.field_b = new byte[ti.field_g][];
-          LabeledWidgetContainer.field_G = new int[ti.field_g];
-          lp.field_e = new boolean[ti.field_g];
-          vo.field_b = new int[ti.field_g];
-          var17.position = -(8 * ti.field_g) - 7 + param1.length;
+          TriangleShadowMask.field_g = var17.readUnsignedShort(7088);
+          AlphaWidgetContainer.field_G = new byte[TriangleShadowMask.field_g][];
+          PacketBuffer.field_o = new int[TriangleShadowMask.field_g];
+          PasswordValidator.field_o = new int[TriangleShadowMask.field_g];
+          pn.field_b = new byte[TriangleShadowMask.field_g][];
+          LabeledWidgetContainer.field_G = new int[TriangleShadowMask.field_g];
+          lp.field_e = new boolean[TriangleShadowMask.field_g];
+          vo.field_b = new int[TriangleShadowMask.field_g];
+          var17.position = -(8 * TriangleShadowMask.field_g) - 7 + param1.length;
           GuestPlayConfirmationForm.field_E = var17.readUnsignedShort(7088);
           rh.field_d = var17.readUnsignedShort(7088);
           var3 = (255 & var17.readUnsignedByte((byte) -101)) + 1;
           if (param0 < 101) {
             return;
           }
-          for (var4 = 0; ti.field_g > var4; var4++) {
+          for (var4 = 0; TriangleShadowMask.field_g > var4; var4++) {
             PacketBuffer.field_o[var4] = var16.readUnsignedShort(7088);
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < ti.field_g; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < TriangleShadowMask.field_g; var4Lifetime1++) {
             LabeledWidgetContainer.field_G[var4Lifetime1] = var17.readUnsignedShort(7088);
           }
-          for (var4Lifetime2 = 0; ti.field_g > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; TriangleShadowMask.field_g > var4Lifetime2; var4Lifetime2++) {
             vo.field_b[var4Lifetime2] = var17.readUnsignedShort(7088);
           }
-          for (var4Lifetime3 = 0; ti.field_g > var4Lifetime3; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; TriangleShadowMask.field_g > var4Lifetime3; var4Lifetime3++) {
             PasswordValidator.field_o[var4Lifetime3] = var17.readUnsignedShort(7088);
           }
-          var17.position = param1.length - (7 + ti.field_g * 8 + 3 * (-1 + var3));
+          var17.position = param1.length - (7 + TriangleShadowMask.field_g * 8 + 3 * (-1 + var3));
           cq.field_y = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
             cq.field_y[var4Lifetime4] = var17.readUnsignedMedium((byte) 62);
@@ -83,7 +83,7 @@ final class tf {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; ti.field_g > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; TriangleShadowMask.field_g > var4Lifetime5; var4Lifetime5++) {
             var5 = vo.field_b[var4Lifetime5];
             var6 = PasswordValidator.field_o[var4Lifetime5];
             var7 = var6 * var5;

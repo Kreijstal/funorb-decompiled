@@ -34,12 +34,12 @@ final class TextHotspotBounds extends IntrusiveNode {
         int[] var21;
         byte[] var22;
         var8 = Torquing.field_u;
-        var1 = new Sprite[ti.field_g];
+        var1 = new Sprite[TriangleShadowMask.field_g];
         var2 = 0;
         if (!param0) {
           TextHotspotBounds.a(-48, -115);
         }
-        while (ti.field_g > var2) {
+        while (TriangleShadowMask.field_g > var2) {
           var3 = PasswordValidator.field_o[var2] * vo.field_b[var2];
           var20 = pn.field_b[var2];
           if (!lp.field_e[var2]) {

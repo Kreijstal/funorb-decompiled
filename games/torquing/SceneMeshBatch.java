@@ -7,7 +7,7 @@ final class SceneMeshBatch {
     private static int[] field_l;
     private static int[] field_z;
     static int field_f;
-    private ti[] field_D;
+    private TriangleShadowMask[] field_D;
     private static int[] field_d;
     private static int[] field_t;
     static Sprite[] field_e;
@@ -47,22 +47,22 @@ final class SceneMeshBatch {
         this.field_i[param0] = param3;
     }
 
-    final void setTriangleOverrides(int param0, ti[] param1) {
+    final void setTriangleOverrides(int param0, TriangleShadowMask[] param1) {
         int var4 = 0;
-        ti[] var3;
-        ti[] stackIn_6_0 = null;
+        TriangleShadowMask[] var3;
+        TriangleShadowMask[] stackIn_6_0 = null;
         int stackIn_6_1 = 0;
-        ti stackIn_7_2 = null;
+        TriangleShadowMask stackIn_7_2 = null;
         if (param1 == null) {
           this.field_D[param0] = null;
         } else {
-          var3 = new ti[param1.length];
+          var3 = new TriangleShadowMask[param1.length];
           this.field_D = var3;
           for (var4 = 0; var4 < param1.length; var4++) {
             stackIn_6_0 = var3;
             stackIn_6_1 = var4;
             if (param1[var4] != null) {
-              stackIn_7_2 = param1[var4].c((byte) 90);
+              stackIn_7_2 = param1[var4].copyShadowState((byte) 90);
             } else {
               stackIn_7_2 = null;
             }
@@ -75,7 +75,7 @@ final class SceneMeshBatch {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
-        ti stackIn_24_0 = null;
+        TriangleShadowMask stackIn_24_0 = null;
         int stackIn_41_0 = 0;
         int stackIn_41_1 = 0;
         boolean stackIn_42_2 = false;
@@ -103,7 +103,7 @@ final class SceneMeshBatch {
         TextureProvider var14;
         int var15;
         int var16_int;
-        ti var16;
+        TriangleShadowMask var16;
         int var17;
         int var15Lifetime1;
         int var16_intLifetime1;
@@ -178,7 +178,7 @@ final class SceneMeshBatch {
         boolean decompiledFrameRemainder0 = true;
         var16 = stackIn_24_0;
         if (var16 != null) {
-          var17 = var16.a((byte) 91);
+          var17 = var16.getShadowCoverageState((byte) 91);
           if (var17 != 1 && (var17 != 2 ||
             var5 == -1)) {
             if (var17 != 2) {
@@ -208,7 +208,7 @@ final class SceneMeshBatch {
             } else {
               if (var5 == -1 &&
                 var6 == 0) {
-                TriangleRasterizer.field_c = var16.a(var11, -114);
+                TriangleRasterizer.field_c = var16.getShadedFlatColorTexture(var11, -114);
                 var11 = 128;
                 if (var15Lifetime1 == 0) {
                   g.a(field_k, field_n, field_d, new int[]{415, 415, 3680}, new int[]{415, 3680, 3680});
@@ -216,7 +216,7 @@ final class SceneMeshBatch {
                   decompiledFrameRemainder0 = false;
                 }
               } else {
-                TriangleRasterizer.field_c = var16.a(122, var7, var14);
+                TriangleRasterizer.field_c = var16.getShadedTexture(122, var7, var14);
               }
               if (decompiledFrameRemainder0) {
                 var5 = 0;
@@ -297,7 +297,7 @@ final class SceneMeshBatch {
         return;
     }
 
-    private final ti extractMeshTriangle(int param0) {
+    private final TriangleShadowMask extractMeshTriangle(int param0) {
         LitModelMesh var2 = this.field_g[0].field_k;
         int var3 = var2.field_p[param0];
         int var4 = var2.field_u[param0];
@@ -310,7 +310,7 @@ final class SceneMeshBatch {
         int[] var11 = new int[]{var24[var3], var24[var4], var24[var5]};
         int[] var12 = new int[]{var25[var3], var25[var4], var25[var5]};
         int var13 = var6.field_u[param0];
-        return new ti(var10, var11, var12, var13);
+        return new TriangleShadowMask(var10, var11, var12, var13);
     }
 
     private final static int a(int param0, int param1, boolean param2) {
@@ -322,8 +322,8 @@ final class SceneMeshBatch {
 
     final void b(lm param0) {
         int var3 = 0;
-        ti[] var2;
-        ti var4;
+        TriangleShadowMask[] var2;
+        TriangleShadowMask var4;
         if (this.field_D == null) {
           return;
         }
@@ -331,7 +331,7 @@ final class SceneMeshBatch {
         for (var3 = 0; var3 < var2.length; var3++) {
           var4 = var2[var3];
           if (var4 != null) {
-            var4.a(param0, 2);
+            var4.removeOccluder(param0, 2);
           }
         }
     }
@@ -582,7 +582,7 @@ final class SceneMeshBatch {
         var10 = var45.length;
         var11 = var46.length;
         if (this.field_D == null) {
-          this.field_D = new ti[var11];
+          this.field_D = new TriangleShadowMask[var11];
         }
         if (field_w == null ||
           !(field_w.length >= var10)) {
@@ -619,7 +619,7 @@ final class SceneMeshBatch {
                 if (this.field_D[var26] == null) {
                   this.field_D[var26] = this.extractMeshTriangle(var26);
                 }
-                this.field_D[var26].a(true, param0);
+                this.field_D[var26].addOccluder(true, param0);
                 decompiledFrameRemainder0 = false;
               }
               else {
@@ -627,7 +627,7 @@ final class SceneMeshBatch {
                   if (this.field_D[var26] == null) {
                     this.field_D[var26] = this.extractMeshTriangle(var26);
                   }
-                  this.field_D[var26].a(true, param0);
+                  this.field_D[var26].addOccluder(true, param0);
                 }
               }
             }
@@ -636,15 +636,15 @@ final class SceneMeshBatch {
         }
     }
 
-    final ti[] copyTriangleOverrides(int param0) {
+    final TriangleShadowMask[] copyTriangleOverrides(int param0) {
         int var4 = 0;
-        ti[] var2 = this.field_D;
+        TriangleShadowMask[] var2 = this.field_D;
         if (var2 == null) {
           return null;
         }
-        ti[] var3 = new ti[var2.length];
+        TriangleShadowMask[] var3 = new TriangleShadowMask[var2.length];
         for (var4 = 0; var4 < var3.length; var4++) {
-          var3[var4] = var2[var4] == null ? null : var2[var4].c((byte) 56);
+          var3[var4] = var2[var4] == null ? null : var2[var4].copyShadowState((byte) 56);
         }
         return var3;
     }

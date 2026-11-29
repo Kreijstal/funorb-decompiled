@@ -199,12 +199,12 @@ abstract class NetworkGameClient extends GameApplet {
           MenuScreen.field_g = false;
         }
         if (b.field_x == 0 &&
-          sb.b(-80)) {
+          FloatingLevelText.pollArchiveMasterIndex(-80)) {
           b.field_x = 1;
         }
         if (1 == b.field_x) {
           if (ImageProducerRasterBuffer.field_i != 0) {
-            je.field_f = vg.a(-27646, b.field_w);
+            je.field_f = PlayerBall.openIndexedResourceArchive(-27646, b.field_w);
           }
           lp.field_a = sd.a(true, 1, (byte) -125, tp.field_g, false);
           eg.field_v = sd.a(true, 1, (byte) -84, ug.field_b, false);
@@ -246,7 +246,7 @@ abstract class NetworkGameClient extends GameApplet {
             IntHashTable.a(stackIn_100_0, stackIn_102_1, stackIn_103_2, param0 ^ 4818);
           }
           if (ii.field_n) {
-            eh.c((byte) 90);
+            LevelEntity.closeValidationAndSetDialogMode((byte) 90);
           }
           if (kb.field_d == null) {
             kb.field_d = rg.a(true);
@@ -262,7 +262,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (b.field_x == 10) {
           if (0 != ImageProducerRasterBuffer.field_i) {
-            rd.field_z = vg.a(-27646, TooltipPanel.field_p);
+            rd.field_z = PlayerBall.openIndexedResourceArchive(-27646, TooltipPanel.field_p);
           }
           b.field_x = 11;
         }
@@ -374,7 +374,7 @@ abstract class NetworkGameClient extends GameApplet {
                           nh.a(ArchiveRequest.field_u, oo.field_a, kj.field_d, (byte) -126);
                         } else {
                           if (var2 == 16) {
-                            ti.b(1);
+                            TriangleShadowMask.readAndNormalizeAccountName(1);
                           } else {
                             if (11 != var2 &&
                               var2 != 12) {

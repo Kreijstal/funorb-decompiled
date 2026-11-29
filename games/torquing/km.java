@@ -24,7 +24,7 @@ final class km {
         int var3 = 0;
         int var4 = 0;
         LevelCompletionUpdate var5 = null;
-        h var6 = null;
+        IntArrayReadRequest var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = Torquing.field_u;
@@ -35,10 +35,10 @@ final class km {
             var5 = (LevelCompletionUpdate) (kc.field_z.nextBackward(-24059));
           }
           var3 = -31 % ((-90 - param0) / 35);
-          var6 = (h) (to.field_s.beginBackward(0));
+          var6 = (IntArrayReadRequest) (to.field_s.beginBackward(0));
           while (var6 != null) {
             RadialSelectorWidget.a(var6, (byte) 125, param1);
-            var6 = (h) (to.field_s.nextBackward(-24059));
+            var6 = (IntArrayReadRequest) (to.field_s.nextBackward(-24059));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -29,7 +29,7 @@ final class cl {
             field_c = (String) null;
           }
           pf.field_A = n.c((byte) 57) * param0 / 1000;
-          ti.a(param3, 28922);
+          TriangleShadowMask.predecodeLogoAudio(param3, 28922);
           le.a(6, param3);
           DelayedPcmStream.a((byte) 66, param3);
           nb.g((byte) 96);

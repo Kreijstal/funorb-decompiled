@@ -271,7 +271,7 @@ final class wb extends am {
             var9.draw(0, 0);
             MouseWheelInput.field_b = new Sprite(640, 480);
             MouseWheelInput.field_b.bindAsRenderTarget();
-            Bzip2State.field_F.drawRotated((Bzip2State.field_F.field_w >> 1) + gi.field_d, Torquing.field_x + (Bzip2State.field_F.field_u >> 1), tl.field_n, 4096);
+            Bzip2State.field_F.drawRotated((Bzip2State.field_F.field_w >> 1) + gi.field_d, Torquing.field_x + (Bzip2State.field_F.field_u >> 1), LevelObject.field_n, 4096);
             Bzip2State.field_F = null;
             MouseWheelInput.field_b.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
@@ -300,12 +300,12 @@ final class wb extends am {
             var2Lifetime3 = SoftwareRasterizer.field_j;
             var3Lifetime3 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(mo.field_w);
-            var4 = 6 + DelayedPcmStream.field_o.maxLineWidth(eh.field_e, 640);
+            var4 = 6 + DelayedPcmStream.field_o.maxLineWidth(LevelEntity.field_e, 640);
             var5Lifetime1 = var4 - (-kj.field_b.field_w - 20);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
             var7Lifetime2 = 20 + var6Lifetime2 + kj.field_b.field_w;
             DropTargetWidgetContainer.field_D.bindAsRenderTarget();
-            DelayedPcmStream.field_o.drawString(eh.field_e, -DropTargetWidgetContainer.field_D.field_v + var7Lifetime2, DelayedPcmStream.field_o.field_x + (155 - (DropTargetWidgetContainer.field_D.field_r - DelayedPcmStream.field_o.field_t)), 16777215, -1);
+            DelayedPcmStream.field_o.drawString(LevelEntity.field_e, -DropTargetWidgetContainer.field_D.field_v + var7Lifetime2, DelayedPcmStream.field_o.field_x + (155 - (DropTargetWidgetContainer.field_D.field_r - DelayedPcmStream.field_o.field_t)), 16777215, -1);
             hb.a(var7Lifetime2 + (-DropTargetWidgetContainer.field_D.field_v - 4), false, DropTargetWidgetContainer.field_D, 50, var4, 1, 155 - DropTargetWidgetContainer.field_D.field_r, 3);
             var8Lifetime1 = -((-DelayedPcmStream.field_o.field_t + (-DelayedPcmStream.field_o.field_x + kj.field_b.field_u) - 3) / 2) + (-DropTargetWidgetContainer.field_D.field_r + 155);
             kj.field_b.draw(var6Lifetime2 - DropTargetWidgetContainer.field_D.field_v, var8Lifetime1);
@@ -356,7 +356,7 @@ final class wb extends am {
             stackIn_58_1 = LabeledWidgetContainer.field_E;
             stackIn_58_2 = 0;
             stackIn_59_3 = (sd.field_s.field_g == 0);
-            eh.a(stackIn_58_0, stackIn_58_1, stackIn_58_2, stackIn_59_3);
+            LevelEntity.drawBenefitsButtonFrame(stackIn_58_0, stackIn_58_1, stackIn_58_2, stackIn_59_3);
           }
           if (vk.field_s != null &&
             null != jg.field_t) {
@@ -369,7 +369,7 @@ final class wb extends am {
             stackIn_66_1 = MenuSelectionInput.field_j;
             stackIn_66_2 = 0;
             stackIn_67_3 = (1 == sd.field_s.field_g);
-            eh.a(stackIn_66_0, stackIn_66_1, stackIn_66_2, stackIn_67_3);
+            LevelEntity.drawBenefitsButtonFrame(stackIn_66_0, stackIn_66_1, stackIn_66_2, stackIn_67_3);
           }
           if (StandardContentDialog.field_db != null) {
             var1_int = 357 - StandardContentDialog.field_db.field_u / 2;

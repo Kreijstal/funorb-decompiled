@@ -19,7 +19,7 @@ final class ae extends w {
         String var3 = null;
         long var4 = 0L;
         try {
-          sb.field_p = true;
+          FloatingLevelText.field_p = true;
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;

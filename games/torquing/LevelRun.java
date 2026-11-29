@@ -15,7 +15,7 @@ final class LevelRun {
     private double field_h;
     private int field_E;
     Model field_i;
-    private tl[] field_D;
+    private LevelObject[] field_D;
     private int field_S;
     private int field_U;
     private int field_o;
@@ -23,7 +23,7 @@ final class LevelRun {
     private double field_K;
     private int field_N;
     private String field_T;
-    vg field_P;
+    PlayerBall field_P;
     private boolean field_w;
     private SceneMeshBatch field_C;
     private int field_H;
@@ -53,7 +53,7 @@ final class LevelRun {
         int var6 = 0;
         boolean stackIn_30_1 = false;
         RuntimeException decompiledCaughtException = null;
-        tl[] var2 = null;
+        LevelObject[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         int var4_int = 0;
@@ -63,7 +63,7 @@ final class LevelRun {
         Model[] var6_ref_kh__ = null;
         Model var8 = null;
         int var9 = 0;
-        tl[] var10 = null;
+        LevelObject[] var10 = null;
         int var11 = 0;
         int var4_intLifetime1;
         int var5_intLifetime1;
@@ -75,11 +75,11 @@ final class LevelRun {
           re.field_d[0] = 0.0;
           var10 = this.field_d.field_q;
           var2 = var10;
-          this.field_D = new tl[var10.length];
+          this.field_D = new LevelObject[var10.length];
           ArrayBlockSupport.copyObjectRange(var2, 0, this.field_D, 0, this.field_D.length);
           var3 = 0;
           for (var4_int = 0; var4_int < this.field_D.length; var4_int++) {
-            if (this.field_D[var4_int].f(25468)) {
+            if (this.field_D[var4_int].isMovingRepulsionObject(25468)) {
               var3++;
             }
           }
@@ -87,14 +87,14 @@ final class LevelRun {
           var11 = 0;
           var4_intLifetime1 = var11;
           while (var11 < this.field_D.length) {
-            if (this.field_D[var11].f(25468)) {
+            if (this.field_D[var11].isMovingRepulsionObject(25468)) {
               var3--;
               this.field_m[var3] = var11;
             }
             var11++;
           }
-          this.field_C = this.field_P.a(-63, this.field_d);
-          this.field_P.b(0, this.field_i);
+          this.field_C = this.field_P.initializeLevelScene(-63, this.field_d);
+          this.field_P.setSceneModel(0, this.field_i);
           var4 = new int[]{0, 0, 0, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
           var5_int = 42 % ((-34 - param0) / 44);
           var6_ref_kh__ = MouseWheelInput.field_c;
@@ -144,7 +144,7 @@ final class LevelRun {
         int var3 = 0;
         int var4 = 0;
         int var5_int = 0;
-        tl[] var5 = null;
+        LevelObject[] var5 = null;
         int var6 = 0;
         int var7 = 0;
         int var9 = 0;
@@ -298,17 +298,17 @@ final class LevelRun {
 
     final void advanceToNextLevel(int param0) {
         RuntimeException decompiledCaughtException = null;
-        ti[] var2 = null;
-        tl[] var2_array = null;
+        TriangleShadowMask[] var2 = null;
+        LevelObject[] var2_array = null;
         int var2_int = 0;
         RuntimeException var2_ref = null;
         int var3 = 0;
-        tl var4 = null;
+        LevelObject var4 = null;
         int var5 = 0;
-        ti[] var6 = null;
-        tl[] var7 = null;
+        TriangleShadowMask[] var6 = null;
+        LevelObject[] var7 = null;
         int var8 = 0;
-        ti var9 = null;
+        TriangleShadowMask var9 = null;
         int var3Lifetime1;
         var5 = Torquing.field_u;
         try {
@@ -319,7 +319,7 @@ final class LevelRun {
             for (var3 = 0; var3 < var6.length; var3++) {
               var9 = var6[var3];
               if (var9 != null) {
-                var9.b((byte) 62);
+                var9.releaseShadedTexture((byte) 62);
               }
             }
           }
@@ -442,7 +442,7 @@ final class LevelRun {
           }
           this.field_H = param3;
           this.field_E = param2;
-          this.field_P.b(0, param1);
+          this.field_P.setSceneModel(0, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -564,9 +564,9 @@ final class LevelRun {
     }
 
     private final void setObjectType31FaceValues(boolean param0, int param1) {
-        tl[] var3 = null;
+        LevelObject[] var3 = null;
         int var4 = 0;
-        tl var5 = null;
+        LevelObject var5 = null;
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
@@ -582,7 +582,7 @@ final class LevelRun {
             var5 = var3[var4];
             if (null != var5 &&
               31 == var5.field_r) {
-              var6 = var5.d(-2).field_k;
+              var6 = var5.getObjectModel(-2).field_k;
               gq.a(var6.field_f, 4, param1);
               gq.a(var6.field_s, 4, param1);
               gq.a(var6.field_l, 4, param1);
@@ -691,7 +691,7 @@ final class LevelRun {
             fieldTemp$3 = this.field_c - 1;
             this.field_c = this.field_c - 1;
             if (fieldTemp$3 < 0) {
-              this.field_P.a(param5 + 80);
+              this.field_P.removeFromScene(param5 + 80);
               this.addMeshSlotEffect(538, 16, param3, this.field_P.field_c);
               DisplayNameSelectionPanel.a(param5 ^ 100, DisplayNameSelectionPanel.field_F[14]);
               DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[15]);
@@ -701,7 +701,7 @@ final class LevelRun {
           if (decompiledFrameRemainder0) {
             DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[16]);
           }
-          this.field_P.a(param1, param4, param5 + 1, param2);
+          this.field_P.accumulateRepulsionImpulse(param1, param4, param5 + 1, param2);
           this.addMeshSlotEffect(538, 0, param3, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -845,7 +845,7 @@ final class LevelRun {
           if (param0 < 121) {
             this.incrementRepulsionCharges(-53);
           }
-          this.field_P.e(66);
+          this.field_P.enableSpikeAttachment(66);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "bi.S(" + param0 + ')');
         }
@@ -912,7 +912,7 @@ final class LevelRun {
         int var8 = 0;
         int[] var9 = null;
         Model var10 = null;
-        sb var11 = null;
+        FloatingLevelText var11 = null;
         int[] var12 = null;
         int[] var13 = null;
         int var3Lifetime1;
@@ -944,7 +944,7 @@ final class LevelRun {
             UiWidget.field_r[7].drawTransparent(0, 0);
           }
           if (this.field_K < 0.0) {
-            this.field_P.a(true, ProxySocketConnector.field_i);
+            this.field_P.copyPositionTo(true, ProxySocketConnector.field_i);
             var3 = vf.field_j[this.field_v][0];
             var4 = vf.field_j[this.field_v][1];
             var5_int = vf.field_j[this.field_v][2];
@@ -959,7 +959,7 @@ final class LevelRun {
           this.field_C.a(this.field_P.field_c, this.field_H, this.field_E, -1, -12, 12);
           if (!this.field_J &&
             this.field_c >= 0) {
-            this.field_P.b(1);
+            this.field_P.refreshCollisionShape(1);
           }
           var13 = this.field_m;
           var12 = var13;
@@ -968,7 +968,7 @@ final class LevelRun {
           for (var4Lifetime1 = 0; var13.length > var4Lifetime1; var4Lifetime1++) {
             var5_intLifetime1 = var13[var4Lifetime1];
             if (null != this.field_D[var5_intLifetime1]) {
-              this.field_D[var5_intLifetime1].b(1);
+              this.field_D[var5_intLifetime1].refreshCollisionShape(1);
               this.field_C.a(this.field_D[var5_intLifetime1].field_c, 80, 1365, -1, -12, 12);
             }
           }
@@ -988,12 +988,12 @@ final class LevelRun {
             SceneMeshBatch.a(MouseWheelInput.field_c[var3Lifetime1], 80, 1365, -1, -12, 12);
           }
           this.field_C.a(ProxySocketConnector.field_i);
-          var11 = (sb) (this.field_e.beginBackward(0));
+          var11 = (FloatingLevelText) (this.field_e.beginBackward(0));
           while (var11 != null) {
-            var11.c(-103);
-            var11 = (sb) (this.field_e.nextBackward(-24059));
+            var11.draw(-103);
+            var11 = (FloatingLevelText) (this.field_e.nextBackward(-24059));
           }
-          if (!ti.field_k) {
+          if (!TriangleShadowMask.field_k) {
             bd.field_w.drawWithOpacity(-bd.field_w.field_s + 640, 0, 162);
             var3_ref_String = wh.a(this.field_k, (byte) -119);
             if (this.field_d != ig.field_q) {
@@ -1060,7 +1060,7 @@ final class LevelRun {
     final void updateLevelRun(int param0) {
         boolean stackIn_117_0 = false;
         double stackIn_185_0 = 0.0;
-        vg stackIn_194_0;
+        PlayerBall stackIn_194_0;
         double[] stackIn_194_1;
         int stackIn_194_2;
         double stackIn_194_3;
@@ -1093,11 +1093,11 @@ final class LevelRun {
         short[] var10_ref_short__ = null;
         double var10_double = 0.0;
         int var11_int = 0;
-        tl var11 = null;
+        LevelObject var11 = null;
         double var12_double = 0.0;
         MeshSlotEffect var12 = null;
         double var14_double = 0.0;
-        tl var14 = null;
+        LevelObject var14 = null;
         RotationQuaternion var16 = null;
         double var17 = 0.0;
         double var19 = 0.0;
@@ -1113,7 +1113,7 @@ final class LevelRun {
         double[] var36 = null;
         int[] var37 = null;
         Model var38 = null;
-        sb var39 = null;
+        FloatingLevelText var39 = null;
         var22 = null;
         var23 = null;
         var21 = Torquing.field_u;
@@ -1228,7 +1228,7 @@ final class LevelRun {
             }
             var7_int = po.field_z;
             if (var7_int == 70) {
-              ti.field_k = ti.field_k ^ true;
+              TriangleShadowMask.field_k = TriangleShadowMask.field_k ^ true;
               continue;
             }
             if (var7_int == 51) {
@@ -1304,10 +1304,10 @@ final class LevelRun {
             this.field_o = this.field_o ^ var11_int << 3;
           }
           this.setObjectType31FaceValues(false, var7_int);
-          var39 = (sb) (this.field_e.beginBackward(0));
+          var39 = (FloatingLevelText) (this.field_e.beginBackward(0));
           while (var39 != null) {
-            var39.a((byte) -114);
-            var39 = (sb) (this.field_e.nextBackward(-24059));
+            var39.advanceFadeAndRise((byte) -114);
+            var39 = (FloatingLevelText) (this.field_e.nextBackward(-24059));
           }
           if (var2_int != 0) {
             this.field_A.transitionGameScreen(true, 1, 2, false);
@@ -1374,7 +1374,7 @@ final class LevelRun {
             stackIn_194_4 = var6;
             stackIn_194_5 = 0;
             stackIn_195_6 = (this.field_d == ig.field_q);
-            var9_double = ((vg) (Object) stackIn_194_0).a(stackIn_194_1, stackIn_194_2 != 0, stackIn_194_3, stackIn_194_4 != 0, stackIn_194_5, stackIn_195_6);
+            var9_double = ((PlayerBall) (Object) stackIn_194_0).stepPlayerPhysics(stackIn_194_1, stackIn_194_2 != 0, stackIn_194_3, stackIn_194_4 != 0, stackIn_194_5, stackIn_195_6);
             if (this.field_y &&
               this.field_P.field_g[2] <= 1400.0 &&
               0.0 <= this.field_P.field_g[5]) {
@@ -1389,7 +1389,7 @@ final class LevelRun {
             var8 = stackIn_210_0;
           } else {
             if (UrlRequest.field_h) {
-              this.field_P.c(0);
+              this.field_P.updateMeshTransformFromPose(0);
             }
             var8 = 1;
             if (this.field_J) {
@@ -1433,7 +1433,7 @@ final class LevelRun {
               this.field_P.field_g[6] = var16.field_a;
               this.field_P.field_g[7] = var16.field_d;
               this.field_P.field_g[9] = var16.field_e;
-              this.field_P.c(0);
+              this.field_P.updateMeshTransformFromPose(0);
               this.field_P.field_h.a(this.field_P.field_h.field_g[this.field_P.field_c], this.field_P.field_f);
             }
           }
@@ -1446,7 +1446,7 @@ final class LevelRun {
           for (var10 = 0; var37.length > var10; var10++) {
             var11_int = var37[var10];
             if (this.field_D[var11_int] != null) {
-              var12_double = this.field_D[var11_int].a(0, 0.08);
+              var12_double = this.field_D[var11_int].stepObjectMotion(0, 0.08);
               if (var12_double > this.field_h + 100000.0) {
                 var14 = this.field_D[var11_int];
                 this.addMeshSlotEffect(538, 0, var14.field_h, var14.field_c);
@@ -1567,16 +1567,16 @@ final class LevelRun {
               var11 = this.field_D[var10];
               if (null != var11 &&
                 var11.field_r != 3 && (!(var11.field_r >= 25) ||
-                !(var11.field_r <= 31)) && var11.a(0, this.field_P.field_g)) {
-                var11.field_t = (tl) (var9);
+                !(var11.field_r <= 31)) && var11.overlapsPlayerSphere(0, this.field_P.field_g)) {
+                var11.field_t = (LevelObject) (var9);
                 var9 = var11;
-                var11.a(80);
+                var11.removeFromScene(80);
                 this.field_D[var10] = null;
               }
             }
             while (null != var9) {
-              ((tl) (var9)).a(this, 19);
-              var9 = ((tl) (var9)).field_t;
+              ((LevelObject) (var9)).applyContactEffect(this, 19);
+              var9 = ((LevelObject) (var9)).field_t;
             }
           }
           if (jb.field_d == 10 &&
@@ -1673,7 +1673,7 @@ final class LevelRun {
           }
           this.field_d = ol.field_f[param1];
           this.field_q = 1 + wi.field_a[param1];
-          this.field_P = new vg();
+          this.field_P = new PlayerBall();
           this.initializeLevelRun(104);
           IterableNodeHashTable.field_c = null;
           IsaacCipher.field_l = null;

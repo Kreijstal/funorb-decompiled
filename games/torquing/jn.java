@@ -47,7 +47,7 @@ final class jn {
         qd.field_g = -2147483648;
         ClientException.field_c = 2147483647;
         mc.field_l = -2147483648;
-        vg.field_o = 0;
+        PlayerBall.field_o = 0;
     }
 
     public static void clearStaticReferences(byte param0) {

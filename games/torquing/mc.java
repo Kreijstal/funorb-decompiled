@@ -86,7 +86,7 @@ final class mc extends IntrusiveNode {
           RuntimeException var2_ref2 = null;
           var7 = Torquing.field_u;
           try {
-            if (sb.field_p) {
+            if (FloatingLevelText.field_p) {
               return true;
             }
             try {

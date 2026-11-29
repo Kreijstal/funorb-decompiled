@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tl extends eh {
+final class LevelObject extends LevelEntity {
     static ui field_l;
     int field_r;
     private int field_o;
     private int field_j;
     private lm field_q;
     static IntrusiveDeque field_p;
-    tl field_t;
+    LevelObject field_t;
     private int field_k;
     static String field_s;
     static int field_n;
     private int field_m;
     static int field_u;
 
-    final static ak a(PacketBuffer param0, byte param1) {
+    final static ak readScaledLineShape(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         ak stackIn_1_0 = null;
@@ -41,7 +41,7 @@ final class tl extends eh {
         }
     }
 
-    tl(int param0, int param1, int param2, int param3, int param4) {
+    LevelObject(int param0, int param1, int param2, int param3, int param4) {
         super((double)param0, (double)param1, (double)param2);
         this.field_j = param2;
         this.field_r = param3;
@@ -50,7 +50,7 @@ final class tl extends eh {
         this.field_k = param4;
     }
 
-    final boolean f(int param0) {
+    final boolean isMovingRepulsionObject(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 25468) {
           return false;
@@ -68,14 +68,14 @@ final class tl extends eh {
         field_p = null;
     }
 
-    final lm a(byte param0) {
+    final lm createCollisionShape(byte param0) {
         if (param0 > -24) {
-          this.field_t = (tl) null;
+          this.field_t = (LevelObject) null;
         }
-        return (lm) ((Object) new ej(this.field_g[0], this.field_g[1], this.field_g[2], (double)this.e(-109)));
+        return (lm) ((Object) new ej(this.field_g[0], this.field_g[1], this.field_g[2], (double)this.getHorizontalBoundingRadius(-109)));
     }
 
-    final Model d(int param0) {
+    final Model getObjectModel(int param0) {
         int var5 = 0;
         Model var2;
         int var3;
@@ -170,11 +170,11 @@ final class tl extends eh {
         return var2Lifetime1;
     }
 
-    final static h a(int param0, int param1, int param2, int param3) {
+    final static IntArrayReadRequest queueIntArrayRead(int param0, int param1, int param2, int param3) {
         if (param3 != 0) {
-          tl.a(44, -118, 22, -115);
+          LevelObject.queueIntArrayRead(44, -118, 22, -115);
         }
-        h var4 = new h();
+        IntArrayReadRequest var4 = new IntArrayReadRequest();
         var4.field_k = new int[param2];
         var4.field_m = param1;
         to.field_s.addFirst((byte) 54, var4);
@@ -182,26 +182,26 @@ final class tl extends eh {
         return var4;
     }
 
-    final void a(LevelRun param0, int param1) {
+    final void applyContactEffect(LevelRun param0, int param1) {
         IntrusiveDeque stackIn_43_0;
         int stackIn_43_1;
-        sb stackIn_43_2;
-        sb stackIn_43_3;
+        FloatingLevelText stackIn_43_2;
+        FloatingLevelText stackIn_43_3;
         String stackIn_43_4;
         int stackIn_43_5;
         int stackIn_43_6;
-        sb stackIn_44_2;
-        sb stackIn_44_3;
+        FloatingLevelText stackIn_44_2;
+        FloatingLevelText stackIn_44_3;
         int stackIn_44_7;
         IntrusiveDeque stackIn_47_0;
         int stackIn_47_1;
-        sb stackIn_47_2;
-        sb stackIn_47_3;
+        FloatingLevelText stackIn_47_2;
+        FloatingLevelText stackIn_47_3;
         String stackIn_47_4;
         int stackIn_47_5;
         int stackIn_47_6;
-        sb stackIn_48_2;
-        sb stackIn_48_3;
+        FloatingLevelText stackIn_48_2;
+        FloatingLevelText stackIn_48_3;
         int stackIn_48_7;
         RuntimeException stackIn_59_0 = null;
         StringBuilder stackIn_59_1 = null;
@@ -259,12 +259,12 @@ final class tl extends eh {
                   stackIn_48_3 = null;
                   stackIn_48_7 = 3;
                 }
-                ((IntrusiveDeque) (Object) stackIn_47_0).addFirst((byte) stackIn_47_1, new sb(stackIn_47_4, stackIn_47_5, stackIn_47_6, stackIn_48_7));
+                ((IntrusiveDeque) (Object) stackIn_47_0).addFirst((byte) stackIn_47_1, new FloatingLevelText(stackIn_47_4, stackIn_47_5, stackIn_47_6, stackIn_48_7));
                 DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[7]);
               } else {
                 if (var9 == 4) {
                   param0.enableSpikes((byte) 122);
-                  param0.field_e.addFirst((byte) 54, new sb(gi.field_b, var7, var8, 3));
+                  param0.field_e.addFirst((byte) 54, new FloatingLevelText(gi.field_b, var7, var8, 3));
                   DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[9]);
                 } else {
                   if (var9 == 5) {
@@ -276,7 +276,7 @@ final class tl extends eh {
                       if (var9 != 6) {
                         if (var9 == 8) {
                           param0.incrementRepulsionCharges(0);
-                          param0.field_e.addFirst((byte) 54, new sb(je.field_i, var7, var8, 3));
+                          param0.field_e.addFirst((byte) 54, new FloatingLevelText(je.field_i, var7, var8, 3));
                           DisplayNameSelectionPanel.a(param1 + 81, DisplayNameSelectionPanel.field_F[18]);
                         } else {
                           if (9 != var9 &&
@@ -287,7 +287,7 @@ final class tl extends eh {
                             var9 != 14 &&
                             var9 != 15) {
                             if (var9 == 16) {
-                              param0.field_e.addFirst((byte) 54, new sb(Integer.toString(1000), var7, var8, 2));
+                              param0.field_e.addFirst((byte) 54, new FloatingLevelText(Integer.toString(1000), var7, var8, 2));
                               param0.addRunScore((byte) 124, 1000);
                               param0.markOrbCollected(-9 + this.field_r, -73);
                               return;
@@ -303,7 +303,7 @@ final class tl extends eh {
                               return;
                             }
                             param0.addRunScore((byte) 113, 1000);
-                            param0.field_e.addFirst((byte) 54, new sb(nc.field_c, var7, var8, 3));
+                            param0.field_e.addFirst((byte) 54, new FloatingLevelText(nc.field_c, var7, var8, 3));
                             param0.setPlayerModel((byte) -68, MouseWheelInput.field_c[this.field_r], 1092, 72);
                             param0.field_i = MouseWheelInput.field_c[this.field_r];
                             param0.field_z = param0.field_z | 1 << param0.field_d.id;
@@ -311,13 +311,13 @@ final class tl extends eh {
                             SingleChildWidgetContainer.a(ResourceArchive.field_k[10], 0);
                             return;
                           }
-                          param0.field_e.addFirst((byte) 54, new sb(Integer.toString(1000), var7, var8, 2));
+                          param0.field_e.addFirst((byte) 54, new FloatingLevelText(Integer.toString(1000), var7, var8, 2));
                           param0.addRunScore((byte) 124, 1000);
                           param0.markOrbCollected(-9 + this.field_r, -73);
                         }
                       } else {
                         param0.enableGyroBrake(-7045);
-                        param0.field_e.addFirst((byte) 54, new sb(ea.field_u, var7, var8, 3));
+                        param0.field_e.addFirst((byte) 54, new FloatingLevelText(ea.field_u, var7, var8, 3));
                         DisplayNameSelectionPanel.a(param1 ^ 119, DisplayNameSelectionPanel.field_F[19]);
                         DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[10]);
                       }
@@ -346,7 +346,7 @@ final class tl extends eh {
                 stackIn_44_3 = null;
                 stackIn_44_7 = 2;
               }
-              ((IntrusiveDeque) (Object) stackIn_43_0).addFirst((byte) stackIn_43_1, new sb(stackIn_43_4, stackIn_43_5, stackIn_43_6, stackIn_44_7));
+              ((IntrusiveDeque) (Object) stackIn_43_0).addFirst((byte) stackIn_43_1, new FloatingLevelText(stackIn_43_4, stackIn_43_5, stackIn_43_6, stackIn_44_7));
               DisplayNameSelectionPanel.a(param1 + 81, DisplayNameSelectionPanel.field_F[19]);
               DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[6]);
             }
@@ -366,7 +366,7 @@ final class tl extends eh {
         }
     }
 
-    final boolean a(int param0, double[] param1) {
+    final boolean overlapsPlayerSphere(int param0, double[] param1) {
         double var3_double = 0.0;
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
@@ -376,7 +376,7 @@ final class tl extends eh {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_double = VectorMath3D.distanceBetweenPoints(param1, param0, this.field_g, 0) - 30.0;
-          stackIn_3_0 = !(!((double)this.e(param0 ^ -127) > var3_double));
+          stackIn_3_0 = !(!((double)this.getHorizontalBoundingRadius(param0 ^ -127) > var3_double));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -392,7 +392,7 @@ final class tl extends eh {
         }
     }
 
-    private final int e(int param0) {
+    private final int getHorizontalBoundingRadius(int param0) {
         int var5 = 0;
         int var2;
         MeshGeometry var3;
@@ -404,7 +404,7 @@ final class tl extends eh {
         var9 = Torquing.field_u;
         var2 = -108 % ((-61 - param0) / 36);
         if (0 == al.field_e[this.field_r]) {
-          var3 = this.d(-2).field_l;
+          var3 = this.getObjectModel(-2).field_l;
           var4 = 0;
           for (var5 = 0; var3.field_f > var5; var5++) {
             var6 = var3.field_M[var5];
@@ -419,19 +419,19 @@ final class tl extends eh {
         return al.field_e[this.field_r];
     }
 
-    final double a(int param0, double param1) {
+    final double stepObjectMotion(int param0, double param1) {
         if (param0 != 0) {
-          this.d(-97);
+          this.getObjectModel(-97);
         }
-        if (this.f(25468)) {
+        if (this.isMovingRepulsionObject(25468)) {
           this.field_g = hl.a(param1, qd.field_h, false, param0 - 6076, false, false, 30.0, 0.0, this.field_a, this.field_g, qd.field_h);
-          this.c(0);
-          this.field_h.a(this.d(-2), this.field_f);
+          this.updateMeshTransformFromPose(0);
+          this.field_h.a(this.getObjectModel(-2), this.field_f);
         }
         return VectorMath3D.dotProduct3(this.field_g, 0, re.field_d, 0);
     }
 
-    final void e(byte param0) {
+    final void resetToLevelPlacement(byte param0) {
         this.field_g = new double[13];
         this.field_g[2] = (double)this.field_j;
         this.field_g[1] = (double)this.field_o;
@@ -444,12 +444,12 @@ final class tl extends eh {
           this.field_r > 31)) {
           he.a(this.field_a, 0.08, this.field_g, 16777215, 30.0);
         }
-        this.c(0);
+        this.updateMeshTransformFromPose(0);
         this.field_d = null;
         if (null != this.field_q) {
           this.field_d = this.field_q;
         } else {
-          this.b(1);
+          this.refreshCollisionShape(1);
           this.field_q = this.field_d;
         }
     }
