@@ -77,7 +77,7 @@ final class ig {
                   var25 = var3[var5Lifetime1].field_i;
                   var15.readBytes(109, 307200, 0, var21);
                   if (var8 == 3) {
-                    dupTemp$0 = ui.a(480, var21, -29165).payload;
+                    dupTemp$0 = WidgetStyleProperties.transposePixelBytes(480, var21, -29165).payload;
                     var7_ref_byte__ = dupTemp$0;
                     var3[var6].field_i = dupTemp$0;
                   }
@@ -93,7 +93,7 @@ final class ig {
               else {
                 var15.readBytes(122, 307200, 0, var22);
                 var5Lifetime1 = var6;
-                var3[var6].field_i = ui.a(480, var21, -29165).payload;
+                var3[var6].field_i = WidgetStyleProperties.transposePixelBytes(480, var21, -29165).payload;
               }
             }
           }

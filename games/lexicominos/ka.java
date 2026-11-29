@@ -56,7 +56,7 @@ final class ka {
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }
-          if (gb.field_d) {
+          if (AccountRequestValue.field_d) {
             stackIn_12_0 = 3;
             return stackIn_12_0;
           }
@@ -64,7 +64,7 @@ final class ka {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
-          if (!qa.field_c.b(12)) {
+          if (!qa.field_c.hasValidationResult(12)) {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }

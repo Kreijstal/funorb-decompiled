@@ -49,7 +49,7 @@ abstract class LoginCredentials {
                 this.var4 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                hc.field_eb = param1;
+                SocialContactEntry.field_eb = param1;
                 var2 = StandardContentDialog.a(33, "loginm3");
                 if (var2 != null) {
                   NetworkGameClient.field_t = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
@@ -124,7 +124,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "ticketing_gotowebsite");
                 if (null != var2) {
-                  gj.field_u = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  StrongCacheEntry.field_u = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "ticketing_waitingformessages");
                 if (null != var2) {
@@ -1055,7 +1055,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "toserverlist");
                 if (var2 != null) {
-                  pa.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  SocialUpdateHandler.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "tocustomersupport");
                 if (null != var2) {
@@ -1139,7 +1139,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "retry");
                 if (var2 != null) {
-                  og.field_j = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  SliderWidgetPainter.field_j = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "back");
                 if (var2 != null) {
@@ -1155,7 +1155,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "connectionrestored");
                 if (null != var2) {
-                  la.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LoginIdentifier.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "warning_ifyouquit");
                 if (var2 != null) {
@@ -1411,7 +1411,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_displayname");
                 if (null != var2) {
-                  hc.field_kb = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  SocialContactEntry.field_kb = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_password");
                 if (var2 != null) {
@@ -2509,27 +2509,27 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "quickchat_shortcut_keys,0");
                 if (var2 != null) {
-                  ce.field_a[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LocalizedGameTextLoader.field_a[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "quickchat_shortcut_keys,1");
                 if (var2 != null) {
-                  ce.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LocalizedGameTextLoader.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "quickchat_shortcut_keys,2");
                 if (null != var2) {
-                  ce.field_a[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LocalizedGameTextLoader.field_a[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "quickchat_shortcut_keys,3");
                 if (null != var2) {
-                  ce.field_a[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LocalizedGameTextLoader.field_a[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "quickchat_shortcut_keys,4");
                 if (var2 != null) {
-                  ce.field_a[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LocalizedGameTextLoader.field_a[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "quickchat_shortcut_keys,5");
                 if (null != var2) {
-                  ce.field_a[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LocalizedGameTextLoader.field_a[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "keychar_the_character_under_questionmark");
                 if (null != var2) {
@@ -2669,7 +2669,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "fs_button_cancel");
                 if (null != var2) {
-                  pa.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  SocialUpdateHandler.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "fs_accept_aftercancel");
                 if (var2 != null) {
@@ -3033,7 +3033,7 @@ abstract class LoginCredentials {
                 if (var2 != null) {
                   AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
-                hc.field_eb = null;
+                SocialContactEntry.field_eb = null;
             }
             void run() {
                 var4 = Lexicominos.field_L ? 1 : 0;

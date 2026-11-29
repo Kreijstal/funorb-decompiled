@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nc extends IntrusiveNode {
+final class PendingHighScoreSubmission extends IntrusiveNode {
     int field_j;
     int field_l;
     int[] field_m;
@@ -15,7 +15,7 @@ final class nc extends IntrusiveNode {
     int field_q;
     int field_i;
 
-    final static tf a(int param0, String param1) {
+    final static tf validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -76,7 +76,7 @@ final class nc extends IntrusiveNode {
         field_n = null;
     }
 
-    nc(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    PendingHighScoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_q = param3;

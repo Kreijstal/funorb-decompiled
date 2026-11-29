@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la {
+final class LoginIdentifier {
     private String field_d;
     static String field_a;
     private boolean field_c;
     private boolean field_b;
 
-    final static void a(byte param0, int param1, PacketBuffer param2, int param3, int param4) {
+    final static void writeAccountServiceHandshakeHeader(byte param0, int param1, PacketBuffer param2, int param3, int param4) {
         try {
           param2.writeByte(12, param0 + 47);
           param2.writeShort(106, 17);
@@ -22,7 +22,7 @@ final class la {
         }
     }
 
-    final String a(boolean param0) {
+    final String getIdentifier(boolean param0) {
         if (param0) {
           this.field_d = (String) null;
           return this.field_d;
@@ -30,13 +30,13 @@ final class la {
         return this.field_d;
     }
 
-    final void a(byte param0, boolean param1) {
+    final void setValidationResult(byte param0, boolean param1) {
         this.field_c = param1 ? true : false;
         if (param0 == 121) {
           this.field_b = true;
           return;
         }
-        this.b(10);
+        this.hasValidationResult(10);
         this.field_b = true;
     }
 
@@ -49,15 +49,15 @@ final class la {
         field_a = null;
     }
 
-    final boolean b(int param0) {
+    final boolean hasValidationResult(int param0) {
         if (param0 != 12) {
-          this.b(13);
+          this.hasValidationResult(13);
           return this.field_b;
         }
         return this.field_b;
     }
 
-    final boolean a(int param0) {
+    final boolean isIdentifierValid(int param0) {
         if (param0 != 12) {
           return true;
         }
@@ -106,7 +106,7 @@ final class la {
         }
     }
 
-    la(String param0) {
+    LoginIdentifier(String param0) {
         this.field_c = false;
         this.field_b = false;
         try {

@@ -13,7 +13,7 @@ final class sc {
     final static void a(int param0, byte param1, String param2) {
         int var4 = 0;
         try {
-          gb.field_d = false;
+          AccountRequestValue.field_d = false;
           SectorCacheStore.field_g = false;
           int var3_int = 38 / ((-9 - param1) / 61);
           if (null != jj.field_a &&

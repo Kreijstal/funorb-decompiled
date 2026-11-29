@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hc extends ui {
+final class SocialContactEntry extends WidgetStyleProperties {
     String field_jb;
     int field_hb;
     static int field_db;
@@ -12,7 +12,7 @@ final class hc extends ui {
     static String field_kb;
     String field_R;
 
-    final static int a(int param0, int param1, gb param2, int param3, gb param4, String param5, boolean param6) {
+    final static int pollAccountRequest(int param0, int param1, AccountRequestValue param2, int param3, AccountRequestValue param4, String param5, boolean param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_11_0 = null;
@@ -50,8 +50,8 @@ final class hc extends ui {
         int var9Lifetime3;
         var13 = Lexicominos.field_L ? 1 : 0;
         try {
-          var14 = param4.b(25545);
-          var8 = param2.b(25545);
+          var14 = param4.getText(25545);
+          var8 = param2.getText(25545);
           if (null == DelegatingCanvas.field_b &&
             !ClientStateMarker.pollDirectSocketRequest(false, true)) {
             stackIn_5_0 = -1;
@@ -91,7 +91,7 @@ final class hc extends ui {
               TileDropGraphBuilder.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
               stackIn_11_0 = TileDropGraphBuilder.field_a;
               stackIn_11_1 = -38;
-              if (!param4.a(15738)) {
+              if (!param4.shouldIncludeValue(15738)) {
                 stackIn_12_2 = "";
               } else {
                 stackIn_12_2 = var14;
@@ -99,7 +99,7 @@ final class hc extends ui {
               ((PacketBuffer) (Object) stackIn_11_0).writePrefixedString((byte) stackIn_11_1, stackIn_12_2);
               stackIn_14_0 = TileDropGraphBuilder.field_a;
               stackIn_14_1 = -38;
-              if (param2.a(15738)) {
+              if (param2.shouldIncludeValue(15738)) {
                 stackIn_15_2 = var8;
               } else {
                 stackIn_15_2 = "";
@@ -115,7 +115,7 @@ final class hc extends ui {
             AgeValidator.field_m = TextLayout.field_e;
           }
           if (param3 != -30762) {
-            hc.releaseDeclaredStaticReferences(-12);
+            SocialContactEntry.releaseDeclaredStaticReferences(-12);
           }
           if (AgeValidator.field_m == TextLayout.field_e &&
             EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
@@ -221,7 +221,7 @@ final class hc extends ui {
         }
     }
 
-    final static PalettedBitmapFont a(byte param0, ResourceArchive param1, ResourceArchive param2, int param3, int param4) {
+    final static PalettedBitmapFont loadCoverageBitmapFontById(byte param0, ResourceArchive param1, ResourceArchive param2, int param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         PalettedBitmapFont stackIn_6_0 = null;
@@ -261,7 +261,7 @@ final class hc extends ui {
         }
     }
 
-    final static int f(int param0) {
+    final static int getOverlayDialogHeight(int param0) {
         if (param0 != -1980) {
           field_eb = (ResourceArchive) null;
         }
@@ -278,7 +278,7 @@ final class hc extends ui {
         field_kb = null;
     }
 
-    final static void h(int param0) {
+    final static void clearMouseInputHandler(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (DraggableWidgetContainer.field_M != null) {
@@ -292,8 +292,8 @@ final class hc extends ui {
         }
     }
 
-    hc() {
-        super(0L, (ui) null);
+    SocialContactEntry() {
+        super(0L, (WidgetStyleProperties) null);
     }
 
     static {

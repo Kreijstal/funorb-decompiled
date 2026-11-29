@@ -271,7 +271,7 @@ final class GameMenuController {
             stackIn_16_0 = (var5 == 0) ? 1 : 0;
           }
           var6 = stackIn_16_0;
-          KeyboardInputHandler.field_a.drawCentred(df.field_d[this.field_e], 155, 58, 0, -1);
+          KeyboardInputHandler.field_a.drawCentred(ChatMessage.field_d[this.field_e], 155, 58, 0, -1);
           var7 = KeyboardInputHandler.field_a.field_C;
           var8 = 58 + var7;
           if (var5 == 0) {
@@ -282,7 +282,7 @@ final class GameMenuController {
             this.drawBrightnessLimitedSprite(LoginCredentialsFactory.field_d[this.field_e], 0, 91, var8);
           }
           var8 = var8 + (128 + KeyboardInputHandler.field_a.field_E);
-          var9 = hc.field_ib[this.field_e];
+          var9 = SocialContactEntry.field_ib[this.field_e];
           if (var6 != 0) {
             var9 = TileDropGraphBuilder.field_b;
             var10 = var9;
@@ -868,7 +868,7 @@ final class GameMenuController {
           if (param1 != 640) {
             field_a = 35;
           }
-          for (var11 = 0; df.field_d.length > var11; var11++) {
+          for (var11 = 0; ChatMessage.field_d.length > var11; var11++) {
             stackIn_27_0 = ((var8 & 1 << var11) != 0) ? 1 : 0;
             var12 = stackIn_27_0;
             if (var12 != 0 ||
@@ -964,15 +964,15 @@ final class GameMenuController {
         }
     }
 
-    final static hc findSecondaryContactByName(byte param0, String param1) {
+    final static SocialContactEntry findSecondaryContactByName(byte param0, String param1) {
         String var2 = null;
-        hc var3 = null;
+        SocialContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_14_0 = null;
-        hc stackIn_20_0 = null;
+        SocialContactEntry stackIn_20_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -996,9 +996,9 @@ final class GameMenuController {
           var2 = ProxyAuthenticationRequiredException.a(var6, (byte) -48);
           if (var2 == null) {
             stackIn_14_0 = null;
-            return (hc) (stackIn_14_0);
+            return (SocialContactEntry) (stackIn_14_0);
           }
-          var3 = (hc) (AlternateBase37LoginCredentials.field_n.get((long)var2.hashCode(), true));
+          var3 = (SocialContactEntry) (AlternateBase37LoginCredentials.field_n.get((long)var2.hashCode(), true));
           while (true) {
             if (var3 == null) {
               return null;
@@ -1006,7 +1006,7 @@ final class GameMenuController {
             var7 = (CharSequence) ((Object) var3.field_R);
             var4 = ProxyAuthenticationRequiredException.a(var7, (byte) -48);
             if (!var4.equals(var2)) {
-              var3 = (hc) (AlternateBase37LoginCredentials.field_n.nextMatchingKey(-109));
+              var3 = (SocialContactEntry) (AlternateBase37LoginCredentials.field_n.nextMatchingKey(-109));
               continue;
             }
             break;
@@ -1414,7 +1414,7 @@ final class GameMenuController {
           boolean decompiledFrameRemainder1 = true;
           if (this.field_d == 1) {
             boolean decompiledFrameRemainder0 = true;
-            var3 = pa.field_d + (pa.field_d >> 1);
+            var3 = SocialUpdateHandler.field_d + (SocialUpdateHandler.field_d >> 1);
             if (!AccountRequestState.a((byte) -108)) {
               if (DraggableWidgetContainer.field_N == null) {
                 DraggableWidgetContainer.field_N = ud.a(1, -68, 10, 3, 9);
@@ -1432,20 +1432,20 @@ final class GameMenuController {
                       var10 = id.field_w[63 & var19[var8_int]].field_h;
                       stackIn_88_0 = (var6 != var8_int) ? 0 : 10161935;
                       var11 = stackIn_88_0;
-                      KeyboardInputHandler.field_a.drawString(var9, 66, pa.field_d + (var7 + (24 - pa.field_d) / 2), var11, -1);
-                      KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(var19[var8_int] >> 6), 301, pa.field_d + (var7 + (24 - pa.field_d) / 2), var11, -1);
+                      KeyboardInputHandler.field_a.drawString(var9, 66, SocialUpdateHandler.field_d + (var7 + (24 - SocialUpdateHandler.field_d) / 2), var11, -1);
+                      KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(var19[var8_int] >> 6), 301, SocialUpdateHandler.field_d + (var7 + (24 - SocialUpdateHandler.field_d) / 2), var11, -1);
                       this.drawBrightnessLimitedSpriteWithAlpha(-(var10.field_u / 2) + var7 + 12, param0 ^ -109, 64, var10, -(var10.field_p / 2) + 36);
                       var2 = "";
-                      KeyboardInputHandler.field_a.drawRightAligned(1 + var8_int + ".", 50, var7 - (-pa.field_d - (24 - pa.field_d) / 2), var11, -1);
+                      KeyboardInputHandler.field_a.drawRightAligned(1 + var8_int + ".", 50, var7 - (-SocialUpdateHandler.field_d - (24 - SocialUpdateHandler.field_d) / 2), var11, -1);
                     }
                     var7 += 27;
                   }
                   if (((null != IntHashTable.field_c)) &&
                     ((var6 == -1))) {
-                    var8 = og.field_c;
+                    var8 = SliderWidgetPainter.field_c;
                     var16 = IntHashTable.field_c.field_m.field_h;
-                    KeyboardInputHandler.field_a.drawString(var8, 66, var7 + pa.field_d + (-pa.field_d + 24) / 2, 10161935, -1);
-                    KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(IntHashTable.field_c.field_J), 301, pa.field_d + var7 + (-pa.field_d + 24) / 2, 10161935, -1);
+                    KeyboardInputHandler.field_a.drawString(var8, 66, var7 + SocialUpdateHandler.field_d + (-SocialUpdateHandler.field_d + 24) / 2, 10161935, -1);
+                    KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(IntHashTable.field_c.field_J), 301, SocialUpdateHandler.field_d + var7 + (-SocialUpdateHandler.field_d + 24) / 2, 10161935, -1);
                     this.drawBrightnessLimitedSpriteWithAlpha(12 + var7 - var16.field_u / 2, param0 ^ -102, 64, var16, 36 - var16.field_p / 2);
                   }
                   decompiledFrameRemainder0 = false;
@@ -1556,25 +1556,25 @@ final class GameMenuController {
                     if (this.field_d != 4 &&
                       this.field_d != 13) {
                       if (this.field_d == 8) {
-                        var2_intLifetime1 = pa.field_d + (pa.field_d >> 1);
+                        var2_intLifetime1 = SocialUpdateHandler.field_d + (SocialUpdateHandler.field_d >> 1);
                         var3 = 40;
                         jh.field_d.drawParagraph(RichTextLayout.field_n, 40, -jh.field_d.field_E + var3, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
                         TileFallConstraint.field_h.drawRightAligned(MusicPatchNode.field_D, 294, SoftwareRasterizer.field_a - 10, 0, -1);
                       } else {
                         if (this.field_d == 9) {
-                          var2_intLifetime1 = (pa.field_d >> 1) + pa.field_d;
+                          var2_intLifetime1 = (SocialUpdateHandler.field_d >> 1) + SocialUpdateHandler.field_d;
                           var3 = 40;
                           jh.field_d.drawParagraph(TriangleMesh.field_D, 40, -jh.field_d.field_E + var3, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
                           TileFallConstraint.field_h.drawRightAligned(NanoFrameTimer.field_k, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
                         } else {
                           if (this.field_d == 10) {
-                            var2_intLifetime1 = pa.field_d + (pa.field_d >> 1);
+                            var2_intLifetime1 = SocialUpdateHandler.field_d + (SocialUpdateHandler.field_d >> 1);
                             var3 = 40;
                             jh.field_d.drawParagraph(tf.field_b, 40, var3 - jh.field_d.field_E, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
                             TileFallConstraint.field_h.drawRightAligned(bl.field_a, 294, SoftwareRasterizer.field_a - 10, 0, -1);
                           } else {
                             if ((this.field_d == 11)) {
-                              var2_intLifetime1 = (pa.field_d >> 1) + pa.field_d;
+                              var2_intLifetime1 = (SocialUpdateHandler.field_d >> 1) + SocialUpdateHandler.field_d;
                               var3 = 40;
                               jh.field_d.drawParagraph(RichTextLayout.field_q, 40, -jh.field_d.field_E + var3, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
                               TileFallConstraint.field_h.drawRightAligned(ModalDialogHost.field_E, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
@@ -1682,7 +1682,7 @@ final class GameMenuController {
                   this.field_d != 13) {
                   if (((this.field_d == 1)) &&
                     (!(AccountRequestState.a((byte) -114)))) {
-                    var2_int = (pa.field_d >> 1) + pa.field_d;
+                    var2_int = (SocialUpdateHandler.field_d >> 1) + SocialUpdateHandler.field_d;
                     jh.field_d.drawParagraph(fl.field_b, 12, -jh.field_d.field_E + 370, 278, 1000, 0, -1, 0, 0, var2_int);
                   }
                 } else {
@@ -1724,7 +1724,7 @@ final class GameMenuController {
               if (200 < var2_intLifetime1) {
                 var2_intLifetime1 = 200;
               }
-              eh.a(0, SocketConnector.field_c, 10 + 24 * ((12 - sj.field_l.length()) / 2), 0, sj.field_l, var2_intLifetime1);
+              eh.a(0, SocketConnector.field_c, 10 + 24 * ((12 - HighScoreTable.field_l.length()) / 2), 0, HighScoreTable.field_l, var2_intLifetime1);
               eh.a(0, SocketConnector.field_c, 10 + (-PackedWordDictionary.field_a.length() + 12) / 2 * 24, 0, PackedWordDictionary.field_a, 24 + var2_intLifetime1);
               eh.a(0, SocketConnector.field_c, 10 + 24 * ((-ArchiveLoadingProgress.field_g.length() + 12) / 2), param0 - 48, ArchiveLoadingProgress.field_g, 48 + var2_intLifetime1);
               var11 = (FloatingScoreLabel) (this.field_m.field_j.beginForward(true));

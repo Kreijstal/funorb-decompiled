@@ -26,7 +26,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
 
     final static String a(byte param0) {
         if (PacketBuffer.field_i < 2) {
-          return ui.field_w;
+          return WidgetStyleProperties.field_w;
         }
         if (eh.field_d != null) {
           if (!eh.field_d.ensureIndexLoaded(81)) {
@@ -304,7 +304,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var10;
         String var11;
         int var13;
-        de var14;
+        ClientRuntimeException var14;
         StringWriter var15;
         String var16;
         String var17;
@@ -331,11 +331,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         String var2Lifetime3Lifetime12;
         String var11Lifetime3Lifetime1;
         var13 = Lexicominos.field_L ? 1 : 0;
-        if (!(param1 instanceof de)) {
+        if (!(param1 instanceof ClientRuntimeException)) {
           var2 = "";
           var11 = var2;
         } else {
-          var14 = (de) ((Object) param1);
+          var14 = (ClientRuntimeException) ((Object) param1);
           var2 = var14.field_a + " | ";
           param1 = var14.field_c;
         }

@@ -18,7 +18,7 @@ final class jh {
     }
 
     final static void a(int param0, int param1) {
-        ui.field_w = ArchiveIndex.field_p[param1];
+        WidgetStyleProperties.field_w = ArchiveIndex.field_p[param1];
         if (param0 != 14221) {
           return;
         }

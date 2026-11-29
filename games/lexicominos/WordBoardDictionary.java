@@ -291,7 +291,7 @@ final class WordBoardDictionary {
           this.field_e = stackIn_18_1;
           this.field_k = (String) (var5);
           var13 = (CharSequence) ((Object) ("flag_" + (String) (var5)));
-          this.field_h = df.a("", LoginCredentialsFactory.normalizeResourceName(var13, (byte) -14), param0, (byte) -92);
+          this.field_h = ChatMessage.loadRgbSpriteByName("", LoginCredentialsFactory.normalizeResourceName(var13, (byte) -14), param0, (byte) -92);
           if (var6 == null) {
             stackIn_21_1 = KeyboardInputHandler.field_a;
           } else {
@@ -311,7 +311,7 @@ final class WordBoardDictionary {
             if (var6 != null) {
               stackIn_31_1 = this.field_f.field_E;
             } else {
-              stackIn_31_1 = pa.field_d;
+              stackIn_31_1 = SocialUpdateHandler.field_d;
             }
           } else {
             stackIn_31_1 = var8;

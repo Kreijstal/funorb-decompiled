@@ -25,7 +25,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_l instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_l)).getFieldValidator((byte) -106);
             if (var3 != null &&
-              var3.getValidationStatus((byte) 124) != rh.field_p) {
+              var3.getValidationStatus((byte) 124) != WeightedCacheEntry.field_p) {
               stackIn_8_0 = AccountTextSupport.field_b;
               return stackIn_8_0;
             }
@@ -33,7 +33,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param1.equals(this.field_l.field_u)) {
             stackIn_12_0 = AccountTextSupport.field_b;
           } else {
-            stackIn_12_0 = rh.field_p;
+            stackIn_12_0 = WeightedCacheEntry.field_p;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -79,7 +79,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_l instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_l)).getFieldValidator((byte) 125);
             if (var3 != null) {
-              if (var3.getValidationStatus((byte) 122) == rh.field_p &&
+              if (var3.getValidationStatus((byte) 122) == WeightedCacheEntry.field_p &&
                 !param1.equals(this.field_l.field_u)) {
                 stackIn_6_0 = ContentTransitionDialog.field_cb;
                 return stackIn_6_0;
@@ -153,24 +153,24 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static void a(int param0, byte param1) {
         int var3 = 0;
-        sj var4 = null;
-        nc var5 = null;
+        HighScoreTable var4 = null;
+        PendingHighScoreSubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          var5 = (nc) (Bzip2State.field_b.beginForward(true));
+          var5 = (PendingHighScoreSubmission) (Bzip2State.field_b.beginForward(true));
           if (param1 >= -38) {
             field_m = (AsyncUrlDownload) null;
           }
           while (var5 != null) {
-            ga.a(var5, param0, 74);
-            var5 = (nc) (Bzip2State.field_b.nextForward(2));
+            ClientCanvasRenderer.writeHighScoreSubmission(var5, param0, 74);
+            var5 = (PendingHighScoreSubmission) (Bzip2State.field_b.nextForward(2));
           }
-          var4 = (sj) (il.field_b.beginForward(true));
+          var4 = (HighScoreTable) (il.field_b.beginForward(true));
           while (var4 != null) {
             CrossfadingMidiPcmStream.a(var4, (byte) -123, param0);
-            var4 = (sj) (il.field_b.nextForward(2));
+            var4 = (HighScoreTable) (il.field_b.nextForward(2));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

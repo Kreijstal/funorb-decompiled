@@ -98,7 +98,7 @@ final class NamedFontLoader {
           }
           var5_int = param0.getGroupIdByName(param2, (byte) -89);
           var6 = param0.getFileIdByName(param1, -27964, var5_int);
-          stackIn_3_0 = hc.a((byte) 110, param0, param3, var6, var5_int);
+          stackIn_3_0 = SocialContactEntry.loadCoverageBitmapFontById((byte) 110, param0, param3, var6, var5_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

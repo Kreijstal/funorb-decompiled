@@ -97,13 +97,13 @@ final class ByteArrayPoolSupport {
           0 < ValidationStatusWidget.field_S) {
           fieldTemp$5 = ValidationStatusWidget.field_S - 1;
           ValidationStatusWidget.field_S = ValidationStatusWidget.field_S - 1;
-          var2_ref_byte__Lifetime2 = gj.field_s[fieldTemp$5];
-          gj.field_s[ValidationStatusWidget.field_S] = null;
+          var2_ref_byte__Lifetime2 = StrongCacheEntry.field_s[fieldTemp$5];
+          StrongCacheEntry.field_s[ValidationStatusWidget.field_S] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (null != vg.field_a) {
-          for (var2 = 0; var2 < ui.field_D.length; var2++) {
-            if (ui.field_D[var2] == param1 &&
+          for (var2 = 0; var2 < WidgetStyleProperties.field_D.length; var2++) {
+            if (WidgetStyleProperties.field_D[var2] == param1 &&
               0 < d.field_e[var2]) {
               dupTemp$6 = d.field_e[var2] - 1;
               arrayValue$7 = vg.field_a[var2];

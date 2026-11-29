@@ -145,17 +145,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12 = var18.field_x << 1;
           if (null == this.field_Q) {
             this.field_Q = new RgbSprite(var11, var12);
-            de.a(this.field_Q, 6);
+            ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
           } else {
             if (var11 > this.field_Q.field_p) {
               this.field_Q = new RgbSprite(var11, var12);
-              de.a(this.field_Q, 6);
+              ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
             } else {
               if (var12 > this.field_Q.field_u) {
                 this.field_Q = new RgbSprite(var11, var12);
-                de.a(this.field_Q, 6);
+                ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
               } else {
-                de.a(this.field_Q, 6);
+                ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -171,7 +171,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var15.drawAdditive(var9, var10 - (var15.field_u >> 1), 256);
             return;
           }
-          if (rh.field_p == var6Lifetime1) {
+          if (WeightedCacheEntry.field_p == var6Lifetime1) {
             var16 = BufferedRandomAccessFile.field_b[1];
             var16.drawAdditive(var9, var10 - (var16.field_u >> 1), 256);
           }
@@ -182,17 +182,17 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime1 = var17.field_x << 1;
         if (null == this.field_Q) {
           this.field_Q = new RgbSprite(var11Lifetime1, var12Lifetime1);
-          de.a(this.field_Q, 6);
+          ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
         } else {
           if (var11Lifetime1 > this.field_Q.field_p) {
             this.field_Q = new RgbSprite(var11Lifetime1, var12Lifetime1);
-            de.a(this.field_Q, 6);
+            ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
           } else {
             if (var12Lifetime1 > this.field_Q.field_u) {
               this.field_Q = new RgbSprite(var11Lifetime1, var12Lifetime1);
-              de.a(this.field_Q, 6);
+              ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
             } else {
-              de.a(this.field_Q, 6);
+              ClientRuntimeException.pushSpriteRasterTarget(this.field_Q, 6);
               SoftwareRasterizer.clearRaster();
             }
           }

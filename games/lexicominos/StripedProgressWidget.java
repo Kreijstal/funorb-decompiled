@@ -31,7 +31,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        de.a(var14, 6);
+        ClientRuntimeException.pushSpriteRasterTarget(var14, 6);
         int var5 = this.field_v >> 1;
         if (param2 > -38) {
           return (RgbSprite) null;
@@ -78,7 +78,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = Lexicominos.field_L ? 1 : 0;
         int var2 = this.field_v >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_v);
-        de.a(var3, 6);
+        ClientRuntimeException.pushSpriteRasterTarget(var3, 6);
         for (var4 = 0; var4 < this.field_v; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((this.field_v - var4) * var4);
@@ -220,7 +220,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           pd.a(-22949);
           if (SoftwareRasterizer.field_g <= param3 + this.field_H.field_p) {
-            de.a(this.field_D, param2 - 16711929);
+            ClientRuntimeException.pushSpriteRasterTarget(this.field_D, param2 - 16711929);
             param0.draw(-this.field_y, 0);
             param0.draw(-this.field_y + 2 * this.field_I, 0);
             this.field_z.drawMultiply(0, 0);
@@ -228,7 +228,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_D.draw(param3, param1);
           }
           if (SoftwareRasterizer.field_e >= var5_int - this.field_H.field_p) {
-            de.a(this.field_D, 6);
+            ClientRuntimeException.pushSpriteRasterTarget(this.field_D, 6);
             for (var7 = this.field_j - this.field_H.field_p + this.field_y; 2 * this.field_I < var7; var7 = var7 - 2 * this.field_I) {
             }
             param0.draw(-var7, 0);

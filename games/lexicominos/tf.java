@@ -5,11 +5,11 @@ final class tf {
     static String field_b;
     static boolean field_a;
     static int field_c;
-    static df[] field_d;
+    static ChatMessage[] field_d;
 
     final static boolean a(byte param0) {
         if (param0 != -101) {
-          field_d = (df[]) null;
+          field_d = (ChatMessage[]) null;
           return DisplayMode.field_d;
         }
         return DisplayMode.field_d;

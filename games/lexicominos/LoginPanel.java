@@ -222,7 +222,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               if (this.field_E == param4) {
                 if (!this.field_J) {
                   if (this.field_D) {
-                    ga.b(0);
+                    ClientCanvasRenderer.showAccountEntryPanel(0);
                   } else {
                     ValidationStatusIcon.i(param2 ^ -215531225);
                   }
@@ -298,7 +298,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_G = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_B = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_J) {
-            this.field_N = new InteractiveWidget(og.field_j, (WidgetEventListener) null);
+            this.field_N = new InteractiveWidget(SliderWidgetPainter.field_j, (WidgetEventListener) null);
             this.field_E = new InteractiveWidget(jd.field_d, (WidgetEventListener) null);
             this.field_G.field_D = false;
           } else {

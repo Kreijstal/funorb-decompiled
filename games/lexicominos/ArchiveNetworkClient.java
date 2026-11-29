@@ -45,7 +45,7 @@ abstract class ArchiveNetworkClient {
         int var2;
         var2 = Lexicominos.field_L ? 1 : 0;
         jj.field_d = null;
-        gb.field_d = false;
+        AccountRequestValue.field_d = false;
         if (DualLinkNode.field_k) {
           jj.field_a.showConnectionFailure(15);
           if (param0 == 50) {
@@ -61,7 +61,7 @@ abstract class ArchiveNetworkClient {
           } else {
             jj.field_d = MouseInputHandler.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, mc.field_m, false);
           }
-          jj.field_d = LoginCredentialsFactory.joinText(new CharSequence[]{(CharSequence) ((Object) jj.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) gj.field_u)}, 0);
+          jj.field_d = LoginCredentialsFactory.joinText(new CharSequence[]{(CharSequence) ((Object) jj.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) StrongCacheEntry.field_u)}, 0);
         }
         jj.field_a.closeDialog(true);
         vg.a(113);

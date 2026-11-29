@@ -11,7 +11,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private String field_W;
 
     final static void a(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, byte param5, int param6, int param7, String param8) {
-        qd.field_b = param2;
+        ChatPacketDecoder.field_b = param2;
         if (param5 != -92) {
           return;
         }

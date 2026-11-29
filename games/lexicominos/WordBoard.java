@@ -332,7 +332,7 @@ final class WordBoard {
         if (param0 != -2) {
           this.field_f = 49;
         }
-        return rh.a(param0 ^ -14817, this.field_I, param1);
+        return WeightedCacheEntry.nextIntBelowBound(param0 ^ -14817, this.field_I, param1);
     }
 
     final void advanceBoardTick(int param0) {
@@ -892,7 +892,7 @@ final class WordBoard {
         if (AccountRequestState.a((byte) -102)) {
           rb.field_b.addLast(104, new PendingAchievementSubmission(param2, param1, this.field_U, this.field_P, this.field_W, this.field_N));
         } else {
-          qd.a(this.field_N, 11803, this.field_W, this.field_P, param1, param2, 4, this.field_U);
+          ChatPacketDecoder.queueAchievementSubmission(this.field_N, 11803, this.field_W, this.field_P, param1, param2, 4, this.field_U);
         }
     }
 
@@ -1107,7 +1107,7 @@ final class WordBoard {
           break;
         }
         if (this.field_K == 4) {
-          var15 = ga.field_b;
+          var15 = ClientCanvasRenderer.field_b;
           var5Lifetime2 = 34;
           var6Lifetime2 = 200;
           var7Lifetime2 = 4 * this.field_n - 832;
@@ -1122,7 +1122,7 @@ final class WordBoard {
                 stackIn_33_1 = stackOut_32_1;
                 if (stackIn_38_0 != stackIn_33_1) {
                   SocketConnector.field_c.drawWithOpacity(var5Lifetime2, var6Lifetime2, var7Lifetime2);
-                  KeyboardInputHandler.field_a.drawCentredCharacterAlpha(var15.charAt(var8), var5Lifetime2 + SocketConnector.field_c.field_p / 2, (SocketConnector.field_c.field_u + pa.field_d) / 2 + var6Lifetime2, 0, var7Lifetime2);
+                  KeyboardInputHandler.field_a.drawCentredCharacterAlpha(var15.charAt(var8), var5Lifetime2 + SocketConnector.field_c.field_p / 2, (SocketConnector.field_c.field_u + SocialUpdateHandler.field_d) / 2 + var6Lifetime2, 0, var7Lifetime2);
                 }
                 var5Lifetime2 += 24;
               }
@@ -1165,8 +1165,8 @@ final class WordBoard {
         }
         SoftwareRasterizer.resetClip();
         if (this.field_D) {
-          KeyboardInputHandler.field_a.drawString("FPS: " + TextFieldValidator.field_i, 10, 3 * pa.field_d + 20, 0, -1);
-          KeyboardInputHandler.field_a.drawString("LPS: " + TileDropComponent.field_j, 10, pa.field_d * 4 + 25, 0, -1);
+          KeyboardInputHandler.field_a.drawString("FPS: " + TextFieldValidator.field_i, 10, 3 * SocialUpdateHandler.field_d + 20, 0, -1);
+          KeyboardInputHandler.field_a.drawString("LPS: " + TileDropComponent.field_j, 10, SocialUpdateHandler.field_d * 4 + 25, 0, -1);
         }
         return;
     }
@@ -1331,7 +1331,7 @@ final class WordBoard {
           }
           if (var4 == 0) {
             LoginCredentialsFactory.field_d[var10.field_h].drawQuarterSizeAveraged(265, var3Lifetime2);
-            KeyboardInputHandler.field_a.drawRightAligned(df.field_d[var10.field_h], 260, var3Lifetime2 + KeyboardInputHandler.field_a.field_E, 0, -1);
+            KeyboardInputHandler.field_a.drawRightAligned(ChatMessage.field_d[var10.field_h], 260, var3Lifetime2 + KeyboardInputHandler.field_a.field_E, 0, -1);
           }
         }
     }

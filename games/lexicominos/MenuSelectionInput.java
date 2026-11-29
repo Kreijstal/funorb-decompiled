@@ -82,15 +82,15 @@ final class MenuSelectionInput {
         try {
           ArrayBlockSupport.fillInts(GameAppletShell.field_b, 0, 307200, -1);
           for (var1_int = 0; 41 > var1_int; var1_int += 40) {
-            var2 = og.field_f[var1_int][0];
+            var2 = SliderWidgetPainter.field_f[var1_int][0];
             var3 = DisplayMode.field_b[var1_int][0];
             var4 = SecondaryNodeDeque.field_f[var1_int][0];
             var5 = 0;
             for (var6 = 1; var6 < 10; var6++) {
-              var7 = og.field_f[var1_int][var6];
+              var7 = SliderWidgetPainter.field_f[var1_int][var6];
               var8 = DisplayMode.field_b[var1_int][var6];
               var9 = SecondaryNodeDeque.field_f[var1_int][var6];
-              var10 = ce.field_c[-1 + var6];
+              var10 = LocalizedGameTextLoader.field_c[-1 + var6];
               var11 = var7 - (var2 - 1);
               if (var11 > 0) {
                 var14 = var3 << 20;
@@ -253,7 +253,7 @@ final class MenuSelectionInput {
             field_j = -68;
           }
           if (DequeWidgetContainer.a(param3, param1, (byte) 126, param0)) {
-            return df.a((byte) 91);
+            return ChatMessage.buildDecodedRgbOrArgbSprites((byte) 91);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

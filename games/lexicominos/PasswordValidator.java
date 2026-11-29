@@ -181,12 +181,12 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = AccountTextSupport.field_b;
             return stackIn_3_0;
           }
-          if (!ui.a(var3, var4, (byte) -118)) {
+          if (!WidgetStyleProperties.passesPasswordRestrictions(var3, var4, (byte) -118)) {
             stackIn_7_0 = AccountTextSupport.field_b;
             return stackIn_7_0;
           }
           if (!this.containsEmailComponent(param1, true)) {
-            return rh.field_p;
+            return WeightedCacheEntry.field_p;
           }
           stackIn_11_0 = AccountTextSupport.field_b;
           return stackIn_11_0;

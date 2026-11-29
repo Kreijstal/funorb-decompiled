@@ -106,7 +106,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               SecondaryNodeDeque.a(false);
             } else {
               if (param4 == this.field_C) {
-                ui.d(param2 ^ 215535462);
+                WidgetStyleProperties.showProgressDialogWithResult(param2 ^ 215535462);
               }
             }
           } else {

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi extends InteractiveWidget {
+final class SliderWidget extends InteractiveWidget {
     private int field_F;
     int field_G;
     int field_H;
     private GrowableIntArray field_E;
 
-    final int a(int param0, byte param1) {
+    final int getTickValue(int param0, byte param1) {
         if (param1 != -37) {
           return -43;
         }
@@ -18,14 +18,14 @@ final class wi extends InteractiveWidget {
         return this.field_E.get(param0, -116);
     }
 
-    final int i(int param0) {
+    final int getMaximumValue(int param0) {
         if (param0 != -1) {
           return 59;
         }
         return this.field_F;
     }
 
-    final int e(boolean param0) {
+    final int getTickCount(boolean param0) {
         if (param0) {
           return -53;
         }
@@ -44,7 +44,7 @@ final class wi extends InteractiveWidget {
         try {
           if (param1 >= -47) {
             var4 = (String) null;
-            wi.createAccountErrorResult(20, (byte) 18, (String) null);
+            SliderWidget.createAccountErrorResult(20, (byte) 18, (String) null);
           }
           var3 = new AccountServiceResult(false);
           var3.message = param2;
@@ -127,11 +127,11 @@ final class wi extends InteractiveWidget {
         }
     }
 
-    private wi() throws Throwable {
+    private SliderWidget() throws Throwable {
         throw new Error();
     }
 
-    final static void a(int param0, int param1, byte param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, RgbSprite[] param9, RgbSprite[] param10) {
+    final static void requestClientLoadingOverlay(int param0, int param1, byte param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, RgbSprite[] param9, RgbSprite[] param10) {
         try {
           AlphaWidgetContainer.a((byte) 46);
           int var11_int = -27 % ((param2 + 35) / 52);

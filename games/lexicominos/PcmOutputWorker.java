@@ -36,7 +36,7 @@ final class PcmOutputWorker implements Runnable {
             var8.showAccountCreationConnectionFailure((byte) -92);
             return true;
           }
-          ce.field_d = param0;
+          LocalizedGameTextLoader.field_d = param0;
           Lexicominos.field_H = param3;
           cg.field_l = param2;
           wa.field_k = param5;

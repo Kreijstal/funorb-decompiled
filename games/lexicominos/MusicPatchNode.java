@@ -74,7 +74,7 @@ final class MusicPatchNode extends IntrusiveNode {
 
     final static void a(byte param0) {
         CachedArchiveSource.field_m = 0;
-        nc.field_p = null;
+        PendingHighScoreSubmission.field_p = null;
         af.field_b = false;
         WordTileAnimation.field_r = -1;
         if (param0 != -52) {

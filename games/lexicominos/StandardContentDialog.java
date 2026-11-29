@@ -30,7 +30,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         String var7;
         String var8;
         var5 = Lexicominos.field_L ? 1 : 0;
-        var6 = "(" + vh.field_b + " " + df.field_a + " " + TextHotspotBounds.field_i + ") " + ArchiveSourceManager.field_d;
+        var6 = "(" + vh.field_b + " " + ChatMessage.field_a + " " + TextHotspotBounds.field_i + ") " + ArchiveSourceManager.field_d;
         var1 = var6;
         if (param0 > -83) {
           return (String) null;
@@ -82,7 +82,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (param0 != 33) {
             StandardContentDialog.clearStaticReferences(true);
           }
-          stackIn_3_0 = hc.field_eb.getFileByName((byte) 127, param1, "");
+          stackIn_3_0 = SocialContactEntry.field_eb.getFileByName((byte) 127, param1, "");
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

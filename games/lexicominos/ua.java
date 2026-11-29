@@ -309,16 +309,16 @@ final class ua {
         return (byte) var2;
     }
 
-    final static la a(String param0, int param1) {
+    final static LoginIdentifier a(String param0, int param1) {
         RuntimeException var2 = null;
-        la stackIn_6_0 = null;
+        LoginIdentifier stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (qa.field_c.b(12) &&
-            !param0.equals(qa.field_c.a(false))) {
+          if (qa.field_c.hasValidationResult(12) &&
+            !param0.equals(qa.field_c.getIdentifier(false))) {
             qa.field_c = AccountServiceResult.a((byte) -63, param0);
           }
           if (param1 <= 51) {

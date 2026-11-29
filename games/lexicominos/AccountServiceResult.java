@@ -9,9 +9,9 @@ final class AccountServiceResult {
     boolean field_b;
     int statusCode;
 
-    final static la a(byte param0, String param1) {
+    final static LoginIdentifier a(byte param0, String param1) {
         RuntimeException var2 = null;
-        la stackIn_3_0 = null;
+        LoginIdentifier stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -20,7 +20,7 @@ final class AccountServiceResult {
           if (param0 != -63) {
             field_a = (String) null;
           }
-          stackIn_3_0 = new la(param1);
+          stackIn_3_0 = new LoginIdentifier(param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -64,11 +64,11 @@ final class AccountServiceResult {
             return;
           }
           if (100 > param1) {
-            WidgetStateStyle.field_k = wi.createAccountErrorResult(param1, (byte) -108, param2);
+            WidgetStateStyle.field_k = SliderWidget.createAccountErrorResult(param1, (byte) -108, param2);
             return;
           }
           if (param1 > 105) {
-            WidgetStateStyle.field_k = wi.createAccountErrorResult(param1, (byte) -108, param2);
+            WidgetStateStyle.field_k = SliderWidget.createAccountErrorResult(param1, (byte) -108, param2);
             return;
           }
           var8 = param3;

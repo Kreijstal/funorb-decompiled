@@ -9,12 +9,12 @@ final class ClientStateMarker {
           ClientStateMarker.getCurrentAccountIdentifier(false);
         }
         if (bk.field_c == DualLinkNode.field_i) {
-          return ce.field_d;
+          return LocalizedGameTextLoader.field_d;
         }
         if (MouseWheelInput.field_c == DualLinkNode.field_i) {
           return LoginCredentialsFactory.field_b;
         }
-        if (!qa.field_c.b(12)) {
+        if (!qa.field_c.hasValidationResult(12)) {
           return LoginCredentialsFactory.field_b;
         }
         return AwtRasterBuffer.field_d;
@@ -44,7 +44,7 @@ final class ClientStateMarker {
         IntrusiveDequeCursor.field_e = dupTemp$2;
         if (ModalDialog.field_H.status != 1) {
         }
-        AgeValidator.field_m = rh.field_r;
+        AgeValidator.field_m = WeightedCacheEntry.field_r;
         ModalDialog.field_H = null;
         return true;
     }
@@ -53,7 +53,7 @@ final class ClientStateMarker {
         int var3 = 0;
         int var4 = Lexicominos.field_L ? 1 : 0;
         RgbSprite var1 = new RgbSprite(540, 140);
-        de.a(var1, 6);
+        ClientRuntimeException.pushSpriteRasterTarget(var1, 6);
         MeshRasterState.b();
         SoftwareRasterizer.clearRaster();
         mc.field_k = 0;

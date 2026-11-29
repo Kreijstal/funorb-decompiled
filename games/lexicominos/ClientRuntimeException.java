@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de extends RuntimeException {
+final class ClientRuntimeException extends RuntimeException {
     String field_a;
     Throwable field_c;
     static PcmStreamMixer field_b;
 
-    final static void a(RgbSprite param0, int param1) {
+    final static void pushSpriteRasterTarget(RgbSprite param0, int param1) {
         try {
           if (param1 != 6) {
             field_b = (PcmStreamMixer) null;
@@ -18,7 +18,7 @@ final class de extends RuntimeException {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoMeshesAndMaterials(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
         TriangleMesh var5 = null;
@@ -72,7 +72,7 @@ final class de extends RuntimeException {
         }
     }
 
-    final static void a(boolean param0, float param1, String param2, boolean param3) {
+    final static void showLoadingProgressDialog(boolean param0, float param1, String param2, boolean param3) {
         try {
           if (null == StandardContentDialog.field_fb) {
             StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, jj.field_d);
@@ -93,7 +93,7 @@ final class de extends RuntimeException {
         field_b = null;
     }
 
-    de(Throwable param0, String param1) {
+    ClientRuntimeException(Throwable param0, String param1) {
         this.field_a = param1;
         this.field_c = param0;
     }

@@ -84,27 +84,27 @@ final class WeightedLruCache {
     }
 
     final Object get(long param0, int param1) {
-        rh var9 = null;
+        WeightedCacheEntry var9 = null;
         Object var10 = null;
-        gj var6 = null;
-        gj var6Lifetime1;
+        StrongCacheEntry var6 = null;
+        StrongCacheEntry var6Lifetime1;
         if (param1 != 0) {
-          rh var7 = (rh) null;
-          this.unlinkCacheEntryAndRestoreWeight((rh) null, (byte) 68);
-          var9 = (rh) (this.field_b.get((byte) 42, param0));
+          WeightedCacheEntry var7 = (WeightedCacheEntry) null;
+          this.unlinkCacheEntryAndRestoreWeight((WeightedCacheEntry) null, (byte) 68);
+          var9 = (WeightedCacheEntry) (this.field_b.get((byte) 42, param0));
           if (var9 == null) {
             return null;
           }
-          var10 = var9.c((byte) 30);
+          var10 = var9.getCachedValue((byte) 30);
           if (var10 != null) {
-            if (!var9.d((byte) -90)) {
+            if (!var9.isSoftReference((byte) -90)) {
               this.field_c.addLast(var9, (byte) 25);
               var9.field_j = 0L;
             } else {
-              var6 = new gj(var10, var9.field_q);
+              var6 = new StrongCacheEntry(var10, var9.field_q);
               this.field_b.put(var6, 1, var9.key);
               this.field_c.addLast(var6, (byte) 25);
-              ((rh) ((Object) var6)).field_j = 0L;
+              ((WeightedCacheEntry) ((Object) var6)).field_j = 0L;
               var9.unlink((byte) -122);
               var9.unlinkSecondary(12);
             }
@@ -115,20 +115,20 @@ final class WeightedLruCache {
           this.field_d = this.field_d + var9.field_q;
           return null;
         }
-        rh var11 = (rh) (this.field_b.get((byte) 42, param0));
+        WeightedCacheEntry var11 = (WeightedCacheEntry) (this.field_b.get((byte) 42, param0));
         if (var11 == null) {
           return null;
         }
-        Object var12 = var11.c((byte) 30);
+        Object var12 = var11.getCachedValue((byte) 30);
         if (var12 != null) {
-          if (!var11.d((byte) -90)) {
+          if (!var11.isSoftReference((byte) -90)) {
             this.field_c.addLast(var11, (byte) 25);
             var11.field_j = 0L;
           } else {
-            var6Lifetime1 = new gj(var12, var11.field_q);
+            var6Lifetime1 = new StrongCacheEntry(var12, var11.field_q);
             this.field_b.put(var6Lifetime1, 1, var11.key);
             this.field_c.addLast(var6Lifetime1, (byte) 25);
-            ((rh) ((Object) var6Lifetime1)).field_j = 0L;
+            ((WeightedCacheEntry) ((Object) var6Lifetime1)).field_j = 0L;
             var11.unlink((byte) -122);
             var11.unlinkSecondary(12);
           }
@@ -141,8 +141,8 @@ final class WeightedLruCache {
     }
 
     private final void putWeighted(long param0, byte param1, int param2, Object param3) {
-        rh var6 = null;
-        gj var6_ref = null;
+        WeightedCacheEntry var6 = null;
+        StrongCacheEntry var6_ref = null;
         int var7 = Lexicominos.field_L ? 1 : 0;
         try {
           if (this.field_e < param2) {
@@ -151,23 +151,23 @@ final class WeightedLruCache {
           this.removeByKey(param0, 111);
           this.field_d = this.field_d - param2;
           while (this.field_d < 0) {
-            var6 = (rh) (this.field_c.removeFirst((byte) 112));
+            var6 = (WeightedCacheEntry) (this.field_c.removeFirst((byte) 112));
             this.unlinkCacheEntryAndRestoreWeight(var6, (byte) 9);
           }
-          var6_ref = new gj(param3, param2);
+          var6_ref = new StrongCacheEntry(param3, param2);
           this.field_b.put(var6_ref, 1, param0);
           this.field_c.addLast(var6_ref, (byte) 25);
           if (param1 != 62) {
             WeightedLruCache.clearCacheSupportReferences((byte) 17);
           }
-          ((rh) ((Object) var6_ref)).field_j = 0L;
+          ((WeightedCacheEntry) ((Object) var6_ref)).field_j = 0L;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "bf.G(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
     private final void removeByKey(long param0, int param1) {
-        rh var4 = (rh) (this.field_b.get((byte) 42, param0));
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_b.get((byte) 42, param0));
         if (param1 <= 46) {
           return;
         }
@@ -187,7 +187,7 @@ final class WeightedLruCache {
         }
     }
 
-    private final void unlinkCacheEntryAndRestoreWeight(rh param0, byte param1) {
+    private final void unlinkCacheEntryAndRestoreWeight(WeightedCacheEntry param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

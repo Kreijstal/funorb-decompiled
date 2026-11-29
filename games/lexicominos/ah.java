@@ -143,7 +143,7 @@ final class ah {
         if (param0 != -55) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{gj.field_w, IndexedSpriteState.field_d, NanoFrameTimer.field_n, PendingAchievementSubmission.field_l, NanoFrameTimer.field_d, uj.field_c, TextLineMetrics.field_b, ValidationStatusWidget.field_R, ByteStorage.field_b, DualLinkHashTable.field_c, UiWidget.field_n, WordTileAnimation.field_m, fb.field_l, GameAppletShell.field_d};
+        return new QuickChatParameterType[]{StrongCacheEntry.field_w, IndexedSpriteState.field_d, NanoFrameTimer.field_n, PendingAchievementSubmission.field_l, NanoFrameTimer.field_d, uj.field_c, TextLineMetrics.field_b, ValidationStatusWidget.field_R, ByteStorage.field_b, DualLinkHashTable.field_c, UiWidget.field_n, WordTileAnimation.field_m, fb.field_l, GameAppletShell.field_d};
     }
 
     static {

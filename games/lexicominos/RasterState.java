@@ -346,7 +346,7 @@ final class RasterState extends IntrusiveNode {
         }
     }
 
-    final static int findSubmittedScoreRow(nc param0, sj param1, int param2, int param3) {
+    final static int findSubmittedScoreRow(PendingHighScoreSubmission param0, HighScoreTable param1, int param2, int param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -452,7 +452,7 @@ final class RasterState extends IntrusiveNode {
         try {
           LoginPanel.field_I = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "frame_top", param0, 22306);
           DisplayMode.field_i = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "frame_bottom", param0, 22306);
-          Lexicominos.field_I = df.a("commonui", "jagex_logo_grey", param0, (byte) -123);
+          Lexicominos.field_I = ChatMessage.loadRgbSpriteByName("commonui", "jagex_logo_grey", param0, (byte) -123);
           ProgressMessageDialog.field_hb = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "button", param0, 22306);
           BufferedRandomAccessFile.field_b = ProgressDialog.a("validation", "commonui", -909811167, param0);
           ValidatedTextField.field_T = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo12", false, param1, param0));

@@ -5,16 +5,16 @@ final class MidiNoteMask extends IntrusiveNode {
     static volatile int field_i;
     byte[] field_h;
 
-    final static hc a(byte param0, String param1) {
+    final static SocialContactEntry a(byte param0, String param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        hc var3 = null;
+        SocialContactEntry var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        hc stackIn_15_0 = null;
+        SocialContactEntry stackIn_15_0 = null;
         Object stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -30,7 +30,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (hc) (ValidatedTextField.field_P.get((long)var2.hashCode(), true));
+          var3 = (SocialContactEntry) (ValidatedTextField.field_P.get((long)var2.hashCode(), true));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_R);
             var4_ref_String = ProxyAuthenticationRequiredException.a(var7, (byte) -48);
@@ -41,11 +41,11 @@ final class MidiNoteMask extends IntrusiveNode {
               stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (hc) (ValidatedTextField.field_P.nextMatchingKey(-99));
+            var3 = (SocialContactEntry) (ValidatedTextField.field_P.nextMatchingKey(-99));
           }
           var4 = -88 % ((-51 - param0) / 52);
           stackIn_18_0 = null;
-          return (hc) (stackIn_18_0);
+          return (SocialContactEntry) (stackIn_18_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;

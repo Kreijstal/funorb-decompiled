@@ -45,7 +45,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = false;
           }
           if (this.nameAvailable) {
-            stackIn_15_0 = rh.field_p;
+            stackIn_15_0 = WeightedCacheEntry.field_p;
           } else {
             stackIn_15_0 = AccountTextSupport.field_b;
           }

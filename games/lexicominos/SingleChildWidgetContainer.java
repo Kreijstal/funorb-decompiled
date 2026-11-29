@@ -127,7 +127,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static int a(int param0, gb param1, gb param2) {
+    final static int a(int param0, AccountRequestValue param1, AccountRequestValue param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -142,7 +142,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             field_z = (String) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = hc.a(0, 0, param1, -30762, param2, (String) null, false);
+          stackIn_3_0 = SocialContactEntry.pollAccountRequest(0, 0, param1, -30762, param2, (String) null, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

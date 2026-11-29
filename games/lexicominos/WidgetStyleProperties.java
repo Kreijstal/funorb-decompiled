@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ui extends cf {
+class WidgetStyleProperties extends cf {
     private int field_ab;
     private int field_bb;
     private boolean field_M;
@@ -42,7 +42,7 @@ class ui extends cf {
     private String field_O;
     private int field_G;
 
-    final static tf a(byte param0, String param1) {
+    final static tf validateEmailAddress(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -91,7 +91,7 @@ class ui extends cf {
         }
     }
 
-    final static boolean a(String param0, String param1, byte param2) {
+    final static boolean passesPasswordRestrictions(String param0, String param1, byte param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
@@ -145,7 +145,7 @@ class ui extends cf {
         }
     }
 
-    final static PacketBuffer a(int param0, byte[] param1, int param2) {
+    final static PacketBuffer transposePixelBytes(int param0, byte[] param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         PacketBuffer var3 = null;
@@ -188,12 +188,12 @@ class ui extends cf {
         }
     }
 
-    final static void d(int param0) {
+    final static void showProgressDialogWithResult(int param0) {
         vg.a(113);
         AccountTextSupport.setAccountDialogResult(param0 ^ -122, param0);
     }
 
-    private final void a(byte param0, ui param1) {
+    private final void inheritDefinedStyleProperties(byte param0, WidgetStyleProperties param1) {
         RuntimeException stackIn_99_0 = null;
         StringBuilder stackIn_99_1 = null;
         String stackIn_100_2 = null;
@@ -316,7 +316,7 @@ class ui extends cf {
           }
           if (param0 != -74) {
             var4 = (byte[]) null;
-            ui.a(-111, (byte[]) null, 17);
+            WidgetStyleProperties.transposePixelBytes(-111, (byte[]) null, 17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -333,7 +333,7 @@ class ui extends cf {
         }
     }
 
-    ui(long param0, ui param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
@@ -345,7 +345,7 @@ class ui extends cf {
         field_w = null;
     }
 
-    private ui(long param0, ui param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_p = -1;
         this.field_J = -2147483648;
         this.field_bb = -2147483648;
@@ -361,7 +361,7 @@ class ui extends cf {
         this.field_s = false;
         try {
           this.key = param0;
-          this.a((byte) -74, param1);
+          this.inheritDefinedStyleProperties((byte) -74, param1);
           if (param6 != null) {
             this.field_O = param6;
           }

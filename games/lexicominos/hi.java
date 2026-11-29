@@ -172,7 +172,7 @@ final class hi {
             }
             if (var4 < 0) {
               pb.field_i.drawString(var6, var8Lifetime1, var1_int + sb.field_f, var5, -1);
-              var1_int = var1_int + hc.field_fb;
+              var1_int = var1_int + SocialContactEntry.field_fb;
             } else {
               fb.field_m.drawString(var6, var8Lifetime1, var1_int + RichTextLayout.field_o, var5, -1);
               var1_int = var1_int + (oh.field_b + DisplayMode.field_l + fb.field_g);

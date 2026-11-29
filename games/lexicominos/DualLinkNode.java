@@ -17,7 +17,7 @@ class DualLinkNode extends IntrusiveNode {
           field_i = (AccountRequestState) null;
           if (null == CachedArchiveSource.field_y) {
             rg.a(-124);
-            hc.h(249);
+            SocialContactEntry.clearMouseInputHandler(249);
             wa.a(-45);
             if (!IntHashTable.a(1)) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
@@ -30,7 +30,7 @@ class DualLinkNode extends IntrusiveNode {
           }
           jd.a(CachedArchiveSource.field_y, 160);
           rg.a(-124);
-          hc.h(249);
+          SocialContactEntry.clearMouseInputHandler(249);
           wa.a(-45);
           if (IntHashTable.a(1)) {
             SpriteGeometry.field_q.writeCipheredByte(1, 0);
@@ -44,7 +44,7 @@ class DualLinkNode extends IntrusiveNode {
         if (null != CachedArchiveSource.field_y) {
           jd.a(CachedArchiveSource.field_y, 160);
           rg.a(-124);
-          hc.h(249);
+          SocialContactEntry.clearMouseInputHandler(249);
           wa.a(-45);
           if (!IntHashTable.a(1)) {
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
@@ -56,7 +56,7 @@ class DualLinkNode extends IntrusiveNode {
           return;
         }
         rg.a(-124);
-        hc.h(249);
+        SocialContactEntry.clearMouseInputHandler(249);
         wa.a(-45);
         if (!IntHashTable.a(1)) {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
@@ -168,7 +168,7 @@ class DualLinkNode extends IntrusiveNode {
         var3 = Lexicominos.field_L ? 1 : 0;
         lj.field_b = null;
         ContentTransitionDialog.field_X = null;
-        gj.field_t = 0;
+        StrongCacheEntry.field_t = 0;
         var2 = MusicPatchEnvelope.field_i;
         MusicPatchEnvelope.field_i = DelegatingCanvas.field_c;
         if (param1 == 51) {

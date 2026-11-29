@@ -225,7 +225,7 @@ class id extends DefaultTextWidgetRenderer {
             AccountTextSupport.field_a[1] = 0;
             DefaultTextWidgetRenderer.field_g[1] = 2;
             MouseWheelInput.field_g[5] = "";
-            MouseWheelInput.field_g[3] = pa.field_c;
+            MouseWheelInput.field_g[3] = SocialUpdateHandler.field_c;
             DefaultTextWidgetRenderer.field_g[0] = 5;
             MouseWheelInput.field_g[4] = sb.field_b;
             AccountTextSupport.field_a[3] = 1;
@@ -290,7 +290,7 @@ class id extends DefaultTextWidgetRenderer {
           for (var5Lifetime2 = 0; var5Lifetime2 < MouseWheelInput.field_g.length; var5Lifetime2++) {
             stackIn_112_0 = ByteArrayPoolSupport.field_b;
             if (AccountTextSupport.field_a[var5Lifetime2] < 0) {
-              stackIn_113_1 = hc.field_fb;
+              stackIn_113_1 = SocialContactEntry.field_fb;
             } else {
               stackIn_113_1 = fb.field_g;
             }
@@ -303,7 +303,7 @@ class id extends DefaultTextWidgetRenderer {
           while (MouseWheelInput.field_g.length > var5Lifetime3) {
             var7Lifetime1 = AccountTextSupport.field_a[var5Lifetime3];
             if (var7Lifetime1 < 0) {
-              var6Lifetime3 = var6Lifetime3 + hc.field_fb;
+              var6Lifetime3 = var6Lifetime3 + SocialContactEntry.field_fb;
             } else {
               var8Lifetime2 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var5Lifetime3], true, 0);
               var9 = -(var8Lifetime2 >> 1) + CrossfadingMidiPcmStream.field_D;

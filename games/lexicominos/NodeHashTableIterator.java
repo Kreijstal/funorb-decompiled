@@ -85,7 +85,7 @@ final class NodeHashTableIterator implements Iterator {
         try {
           tf.field_c = ValidatedTextField.p(-124) * param3 / 1000;
           SpriteGeometry.a(param1 ^ param1, param0);
-          de.a(0, param0);
+          ClientRuntimeException.loadStartupLogoMeshesAndMaterials(0, param0);
           WordTileAnimation.loadStartupLogoFinalFrameSlices(false, param0);
           MusicPatchNode.b(-110);
           ClientStateMarker.prepareStartupLogoGlow(19681);

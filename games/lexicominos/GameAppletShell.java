@@ -84,7 +84,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.showErrorPage("alreadyloaded", 123);
                 return;
               }
-              ga.field_c = 0;
+              ClientCanvasRenderer.field_c = 0;
               bk.field_d = param3;
               TextHotspotBounds.field_m = param3;
               c.field_j = this;
@@ -414,12 +414,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           CachedArchiveSource.field_y.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == ProxyAuthenticationRequiredException.field_d);
           if (!decompiledSharedTail0) {
-            CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e, ga.field_c);
+            CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e, ClientCanvasRenderer.field_c);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = ProxyAuthenticationRequiredException.field_d.getInsets();
-            CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e + var3.left, var3.top + ga.field_c);
+            CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e + var3.left, var3.top + ClientCanvasRenderer.field_c);
           }
           CachedArchiveSource.field_y.addFocusListener((java.awt.event.FocusListener) (this));
           CachedArchiveSource.field_y.requestFocus();
@@ -771,9 +771,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_o = (RgbSprite[]) null;
           }
           var2_long = rf.correctedCurrentTimeMillis(param0 - 24344);
-          var4 = MusicPatchPcmStream.field_q[gb.field_a];
-          MusicPatchPcmStream.field_q[gb.field_a] = var2_long;
-          gb.field_a = 31 & gb.field_a + 1;
+          var4 = MusicPatchPcmStream.field_q[AccountRequestValue.field_a];
+          MusicPatchPcmStream.field_q[AccountRequestValue.field_a] = var2_long;
+          AccountRequestValue.field_a = 31 & AccountRequestValue.field_a + 1;
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
@@ -789,12 +789,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             boolean decompiledSharedTail0 = (null != ProxyAuthenticationRequiredException.field_d &&
               DraggableWidgetContainer.field_G == null);
             if (!decompiledSharedTail0) {
-              CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e, ga.field_c);
+              CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e, ClientCanvasRenderer.field_c);
               decompiledSharedTail0 = (Lexicominos.field_L);
             }
             if (decompiledSharedTail0) {
               var6 = ProxyAuthenticationRequiredException.field_d.getInsets();
-              CachedArchiveSource.field_y.setLocation(var6.left + LoginCredentialsFactory.field_e, var6.top + ga.field_c);
+              CachedArchiveSource.field_y.setLocation(var6.left + LoginCredentialsFactory.field_e, var6.top + ClientCanvasRenderer.field_c);
             }
           }
           this.renderClientFrame(18380);

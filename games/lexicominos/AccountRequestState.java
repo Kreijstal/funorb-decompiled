@@ -6,7 +6,7 @@ import java.util.*;
 final class AccountRequestState {
     static IntrusiveDeque field_b;
     static int field_f;
-    static nc field_d;
+    static PendingHighScoreSubmission field_d;
     static int field_g;
     static wh field_a;
     static RgbSprite field_c;
@@ -23,7 +23,7 @@ final class AccountRequestState {
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
           do {
-            var3_int = rh.a(14817, param1, 4);
+            var3_int = WeightedCacheEntry.nextIntBelowBound(14817, param1, 4);
           } while (ArchiveIndex.field_q == var3_int ||
             StandardContentDialog.field_gb == var3_int);
           StandardContentDialog.field_gb = ArchiveIndex.field_q;

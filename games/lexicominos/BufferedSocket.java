@@ -116,7 +116,7 @@ final class BufferedSocket implements Runnable {
           var4 = var15.readUnsignedByte(true);
           if (var4 != 0) {
             var5 = var3.field_j;
-            ByteArrayPoolSupport.field_a[0] = og.field_c;
+            ByteArrayPoolSupport.field_a[0] = SliderWidgetPainter.field_c;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               ByteArrayPoolSupport.field_a[var6_int] = var13.readString(false);
             }
@@ -475,7 +475,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void f(int param0) {
-        int var1 = hc.f(-1980);
+        int var1 = SocialContactEntry.getOverlayDialogHeight(-1980);
         if (param0 < 55) {
           field_e = (String) null;
         }

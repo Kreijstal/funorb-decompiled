@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa {
+final class SocialUpdateHandler {
     static RgbSprite field_a;
     static int field_d;
     static String field_c;
     static String field_b;
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean isPowerOfTwoOrZero(int param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_7_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -24,7 +24,7 @@ final class pa {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearSocialSupportReferences(int param0) {
         try {
           field_a = null;
           field_c = null;
@@ -37,7 +37,7 @@ final class pa {
         }
     }
 
-    final static void a(int param0) {
+    final static void handleSocialUpdatePacket(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_11_0 = 0;
@@ -50,10 +50,10 @@ final class pa {
         int var4 = 0;
         String var4_ref_String = null;
         String var5 = null;
-        hc var5_ref = null;
-        hc var6 = null;
+        SocialContactEntry var5_ref = null;
+        SocialContactEntry var6 = null;
         String var6_ref = null;
-        hc var7 = null;
+        SocialContactEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -86,7 +86,7 @@ final class pa {
               }
             }
             if (null == var5_ref) {
-              var5_ref = new hc();
+              var5_ref = new SocialContactEntry();
               ValidatedTextField.field_P.put(var5_ref, (long)var7_ref.hashCode(), (byte) 64);
               fieldTemp$1 = sc.field_b;
               sc.field_b = sc.field_b + 1;
@@ -120,7 +120,7 @@ final class pa {
             uj.a("F1: " + StandardContentDialog.h(-124), (Throwable) null, param0 ^ 14);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-45);
             if (param0 != 15) {
-              pa.b(35);
+              SocialUpdateHandler.clearSocialSupportReferences(35);
             }
             return;
           }
@@ -142,7 +142,7 @@ final class pa {
             }
           }
           if (var6 == null) {
-            var6 = new hc();
+            var6 = new SocialContactEntry();
             AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             fieldTemp$0 = ad.field_c;
             ad.field_c = ad.field_c + 1;
@@ -155,10 +155,10 @@ final class pa {
           var6.field_jb = (String) (var3Lifetime1);
           var6.field_R = var4_ref_StringLifetime1;
           var6.unlink((byte) -117);
-          var7 = (hc) (SecondaryNodeDequeIterator.field_e.beginForward(true));
+          var7 = (SocialContactEntry) (SecondaryNodeDequeIterator.field_e.beginForward(true));
           while (var7 != null) {
             if (bl.a((byte) 111, var7, var6)) {
-              var7 = (hc) (SecondaryNodeDequeIterator.field_e.nextForward(2));
+              var7 = (SocialContactEntry) (SecondaryNodeDequeIterator.field_e.nextForward(2));
               if (var8 == 0) {
                 continue;
               }

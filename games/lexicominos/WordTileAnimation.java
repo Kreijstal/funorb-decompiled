@@ -65,17 +65,17 @@ final class WordTileAnimation extends IntrusiveNode {
         int var3 = var2.field_p;
         int var4 = var2.field_u;
         SoundCache.pushRasterState((byte) -126);
-        nc.field_n = new RgbSprite(var3, var4 * 3 / 4);
+        PendingHighScoreSubmission.field_n = new RgbSprite(var3, var4 * 3 / 4);
         if (param0) {
           return;
         }
         try {
-          nc.field_n.bindAsRenderTarget();
+          PendingHighScoreSubmission.field_n.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ConfirmedEmailAvailabilityValidator.field_m = new RgbSprite(var3, -nc.field_n.field_u + var4);
+          ConfirmedEmailAvailabilityValidator.field_m = new RgbSprite(var3, -PendingHighScoreSubmission.field_n.field_u + var4);
           ConfirmedEmailAvailabilityValidator.field_m.bindAsRenderTarget();
-          var2.drawOpaque(0, -nc.field_n.field_u);
-          ConfirmedEmailAvailabilityValidator.field_m.field_w = nc.field_n.field_u;
+          var2.drawOpaque(0, -PendingHighScoreSubmission.field_n.field_u);
+          ConfirmedEmailAvailabilityValidator.field_m.field_w = PendingHighScoreSubmission.field_n.field_u;
           pd.a(-22949);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "vf.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

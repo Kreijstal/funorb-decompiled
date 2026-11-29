@@ -30,7 +30,7 @@ final class WidgetThemeAndTooltipStyle {
         StatefulSpriteWidgetStyle var6 = null;
         StatefulSpriteWidgetStyle var7 = null;
         ib discarded$0 = null;
-        og discarded$1 = null;
+        SliderWidgetPainter discarded$1 = null;
         StatefulSpriteWidgetStyle var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
@@ -60,9 +60,9 @@ final class WidgetThemeAndTooltipStyle {
           this.field_d = 3;
           this.field_e = 3;
           this.field_k = 3;
-          var4.createStateStyle(false, 0).setTextColor(15658734, (byte) -81).setFrameSprites((byte) -114, gj.a(10066329, 8947848, false, 7829367));
-          var4.createStateStyle(false, 1).setFrameSprites((byte) -123, gj.a(10066329, 11184810, false, 13421772));
-          var4.createStateStyle(false, 3).setFrameSprites((byte) -126, gj.a(7829367, 8947848, false, 10066329)).setHorizontalContentOffset(1, -94).setVerticalContentOffset((byte) 68, 1);
+          var4.createStateStyle(false, 0).setTextColor(15658734, (byte) -81).setFrameSprites((byte) -114, StrongCacheEntry.buildWidgetFrameSprites(10066329, 8947848, false, 7829367));
+          var4.createStateStyle(false, 1).setFrameSprites((byte) -123, StrongCacheEntry.buildWidgetFrameSprites(10066329, 11184810, false, 13421772));
+          var4.createStateStyle(false, 3).setFrameSprites((byte) -126, StrongCacheEntry.buildWidgetFrameSprites(7829367, 8947848, false, 10066329)).setHorizontalContentOffset(1, -94).setVerticalContentOffset((byte) 68, 1);
           var5 = new RgbSprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -81,10 +81,10 @@ final class WidgetThemeAndTooltipStyle {
           var7.createStateStyle(false, 1).setFrameSprites((byte) -119, ConfirmedEmailAvailabilityValidator.a(11184810, 4)).setTextColor(2236962, (byte) -86);
           this.field_b = (WidgetRenderer) ((Object) new fb(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ib(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new og(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new SliderWidgetPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulSpriteWidgetStyle();
           var18.copyStyleTo(var8, false);
-          var8.createStateStyle(false, 0).setFrameSprites((byte) -114, gj.a(7829367, 15658734, false, 10066329)).setTextColor(1118481, (byte) -127).setTextShadowColor((byte) 101, -1);
+          var8.createStateStyle(false, 0).setFrameSprites((byte) -114, StrongCacheEntry.buildWidgetFrameSprites(7829367, 15658734, false, 10066329)).setTextColor(1118481, (byte) -127).setTextShadowColor((byte) 101, -1);
           var8.createStateStyle(false, 4).setFlushPreviousLayer(true, 115).setFrameSprites((byte) -115, var5);
           this.field_a = (WidgetRenderer) ((Object) var8);
           int var11 = 103 % ((param1 - 10) / 32);

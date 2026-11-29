@@ -168,7 +168,7 @@ abstract class ByteStorage {
               ValidationStatusWidget.field_T = oe.createAccountSuggestionsResult(124, param3);
               return;
             }
-            ValidationStatusWidget.field_T = wi.createAccountErrorResult(param0, (byte) -65, param2);
+            ValidationStatusWidget.field_T = SliderWidget.createAccountErrorResult(param0, (byte) -65, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

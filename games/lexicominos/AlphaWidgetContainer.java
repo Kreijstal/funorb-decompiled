@@ -49,7 +49,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (this.field_E != 256) {
           var6 = new RgbSprite(this.field_A.field_j, this.field_A.field_v);
-          de.a(var6, 6);
+          ClientRuntimeException.pushSpriteRasterTarget(var6, 6);
           this.field_A.drawWidget(param0, 0, 0, param3);
           pd.a(-22949);
           var6.drawWithOpacity(this.field_t + param2, param1 + this.field_o, this.field_E);

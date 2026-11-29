@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class df {
+final class ChatMessage {
     private long field_f;
     static String[] field_d;
     int field_k;
@@ -14,7 +14,7 @@ final class df {
     int field_i;
     int[] field_b;
 
-    final int a(int param0) {
+    final int getChatHistoryCategory(int param0) {
         if (!this.field_e && (2 != this.field_g ||
           this.field_c <= 0)) {
           if (Base37LoginCredentials.field_h == this.field_f) {
@@ -34,7 +34,7 @@ final class df {
         return 2;
     }
 
-    final static RgbSprite[] a(byte param0) {
+    final static RgbSprite[] buildDecodedRgbOrArgbSprites(byte param0) {
         int var2 = 0;
         int var6_int = 0;
         int var7 = 0;
@@ -85,7 +85,7 @@ final class df {
         field_d = null;
     }
 
-    final static RgbSprite a(String param0, String param1, ResourceArchive param2, byte param3) {
+    final static RgbSprite loadRgbSpriteByName(String param0, String param1, ResourceArchive param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -101,7 +101,7 @@ final class df {
         try {
           var4_int = param2.getGroupIdByName(param0, (byte) -89);
           if (param3 > -36) {
-            df.resetStaticState(true);
+            ChatMessage.resetStaticState(true);
           }
           var5 = param2.getFileIdByName(param1, -27964, var4_int);
           stackIn_3_0 = CrossfadingMidiPcmStream.a(param2, var4_int, (byte) -108, var5);
@@ -132,7 +132,7 @@ final class df {
         }
     }
 
-    df(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_c = EditableTextField.field_E;
         this.field_k = WhirlpoolHasher.field_c;
         this.field_g = LoginCredentials.field_a;

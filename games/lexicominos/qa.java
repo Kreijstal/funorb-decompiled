@@ -4,7 +4,7 @@
 final class qa {
     static String field_b;
     private int[] field_a;
-    static la field_c;
+    static LoginIdentifier field_c;
 
     public static void clearStaticReferences(int param0) {
         field_c = null;

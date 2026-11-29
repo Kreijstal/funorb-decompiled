@@ -112,7 +112,7 @@ final class ArchiveLoadStep {
             java.applet.Applet var3 = (java.applet.Applet) null;
             ArchiveLoadStep.setAppletStartupMarker((byte) 6, (java.applet.Applet) null);
           }
-          og.field_b = param1;
+          SliderWidgetPainter.field_b = param1;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "sa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

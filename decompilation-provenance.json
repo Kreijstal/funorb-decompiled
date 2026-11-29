@@ -10828,17 +10828,17 @@
       "inputTreeSha256": "22949af4d35aeb01947ba88fae8abd75fe844e3600f8cbc9d8c2d882e5f86ef0",
       "sources": {
         "files": 297,
-        "sha256": "20db79e0b2ed8e5a9420fd700a85e415cd953173d8fa92b4ad009ededae96f82"
+        "sha256": "948ef0930452a15b0c39e41024b96af6a0891feb04ce668c4cf5afda4e34b392"
       },
       "dictionary": {
         "path": "decompilation/lexicominos-naming.json",
-        "sha256": "8f77b5054f57d838469d34c8fbcce24db30117dfe91ceac0d9a7d6a5eb251a85"
+        "sha256": "1f3b74d3edc7c36552fd2a501d7a0e02bb9bd4cefe484bc0da42bf9d80b9a76b"
       },
       "readingGuide": {
         "path": "games/lexicominos/README.md",
-        "sha256": "a9be3dc07e2cf8047fc98ac515c1799e0715e4a077773d3d050ecf7ebca04539"
+        "sha256": "620543af3db641c47adab10cdceedcbed4a66a76b80ac03cfcd059f4aa4f5733"
       },
-      "rulesSha256": "59a2d109281e280ccd56db579202a83f950bf34e5467e81b8435709dedb3d574",
+      "rulesSha256": "1223d801af687e7f075c4eab6b50b4226f7cc58d887544691623c1d52437053d",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12628,7 +12628,7 @@
         },
         "publishedSources": {
           "files": 297,
-          "sha256": "20db79e0b2ed8e5a9420fd700a85e415cd953173d8fa92b4ad009ededae96f82"
+          "sha256": "948ef0930452a15b0c39e41024b96af6a0891feb04ce668c4cf5afda4e34b392"
         }
       },
       "minerdisturbance": {

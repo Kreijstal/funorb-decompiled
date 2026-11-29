@@ -31,7 +31,7 @@ final class uj implements WidgetRenderer {
           if (11 == IntrusiveDequeCursor.field_g) {
             MouseWheelInput.b(95);
           }
-          de.a(WidgetThemeAndTooltipStyle.field_i, PieceAxisMotion.field_g, pb.field_j, true);
+          ClientRuntimeException.showLoadingProgressDialog(WidgetThemeAndTooltipStyle.field_i, PieceAxisMotion.field_g, pb.field_j, true);
           lj.drawRasterToCanvas(0, param1, 0, (byte) -128);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

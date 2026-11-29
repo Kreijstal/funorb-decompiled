@@ -5,7 +5,7 @@ class bl {
     static int field_b;
     static String field_a;
 
-    final static boolean a(byte param0, hc param1, hc param2) {
+    final static boolean a(byte param0, SocialContactEntry param1, SocialContactEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

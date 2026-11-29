@@ -89,7 +89,7 @@ final class PackedWordDictionary {
           return null;
         }
         if (!(DefaultTextWidgetRenderer.field_j + dj.field_b <= CachedArchiveSource.field_m)) {
-          return nc.field_p;
+          return PendingHighScoreSubmission.field_p;
         }
         return null;
     }
@@ -346,7 +346,7 @@ final class PackedWordDictionary {
                 case 13: {
                     try {
                         var7 = stackIn_13_0[stackIn_13_1];
-                        var5_int = 255 & var7[rh.a(param3 + 14561, param1, var7.length)];
+                        var5_int = 255 & var7[WeightedCacheEntry.nextIntBelowBound(param3 + 14561, param1, var7.length)];
                         param0[var6] = IntHashTable.decodeCp1252Byte((byte)var5_int, (byte) 26);
                         var6++;
                         statePc = 9;

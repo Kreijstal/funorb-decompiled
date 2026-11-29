@@ -43,7 +43,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         if (mc.field_k > 200) {
           var5 = (250 - mc.field_k << 8) / 50;
         }
-        de.a(BufferedRandomAccessFile.field_d, param1 ^ 144);
+        ClientRuntimeException.pushSpriteRasterTarget(BufferedRandomAccessFile.field_d, param1 ^ 144);
         MeshRasterState.b();
         SoftwareRasterizer.clearRaster();
         rg.b(0);
@@ -51,7 +51,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_a, 0, -var5 + 256);
           pd.a(param1 ^ -22835);
           if (param1 <= mc.field_k) {
-            nc.field_n.drawWithOpacity(var3 + 15, var4 + 10, var5);
+            PendingHighScoreSubmission.field_n.drawWithOpacity(var3 + 15, var4 + 10, var5);
           } else {
             BufferedRandomAccessFile.field_d.drawHalfSize(var3, var4);
           }
@@ -118,7 +118,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           return;
         }
-        nc.field_n.drawWithOpacity(var3 + 15, var4 + 10, var5);
+        PendingHighScoreSubmission.field_n.drawWithOpacity(var3 + 15, var4 + 10, var5);
         var6Lifetime2 = mc.field_k - 125;
         if (var6Lifetime2 <= 0) {
           var6Lifetime2 = mc.field_k - 140;

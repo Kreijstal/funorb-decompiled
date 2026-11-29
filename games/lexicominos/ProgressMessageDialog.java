@@ -77,15 +77,15 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (!this.field_ib) {
                 stackIn_12_1 = EmailLoginCredentials.field_e;
               } else {
-                stackIn_12_1 = og.field_j;
+                stackIn_12_1 = SliderWidgetPainter.field_j;
               }
               ((DialogMessagePane) (Object) stackIn_11_0).addActionButton(stackIn_12_1, -1, 111);
             } else {
-              var5.addListenerButton(-1, og.field_j, (WidgetEventListener) (this));
+              var5.addListenerButton(-1, SliderWidgetPainter.field_j, (WidgetEventListener) (this));
             }
           }
           if (param1 == 3) {
-            var5.addActionButton(pa.field_b, 7, 112);
+            var5.addActionButton(SocialUpdateHandler.field_b, 7, 112);
           } else {
             if (4 != param1) {
               if (6 != param1) {
@@ -188,7 +188,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_gb.setColours(4210752, 2121792, 120);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_jb, la.field_a);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_jb, LoginIdentifier.field_a);
         var2.addActionButton(ArchiveIndex.field_e, param0, 124);
         this.replaceContent(117, var2);
     }

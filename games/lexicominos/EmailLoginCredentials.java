@@ -66,10 +66,10 @@ final class EmailLoginCredentials extends LoginCredentials {
         if (param0 != -1) {
           return (String) null;
         }
-        if (null == og.field_c) {
+        if (null == SliderWidgetPainter.field_c) {
           return "";
         }
-        return og.field_c;
+        return SliderWidgetPainter.field_c;
     }
 
     final LoginCredentialKind getCredentialKind(byte param0) {

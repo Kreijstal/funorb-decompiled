@@ -75,7 +75,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(sj param0, byte param1, int param2) {
+    final static void a(HighScoreTable param0, byte param1, int param2) {
         BitPacketBuffer var3 = null;
         if (param1 > -91) {
           return;
@@ -444,8 +444,8 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           field_v = null;
           return;
         }
-        sj var2 = (sj) null;
-        CrossfadingMidiPcmStream.a((sj) null, (byte) 38, -34);
+        HighScoreTable var2 = (HighScoreTable) null;
+        CrossfadingMidiPcmStream.a((HighScoreTable) null, (byte) 38, -34);
         field_l = null;
         field_C = null;
         field_n = null;

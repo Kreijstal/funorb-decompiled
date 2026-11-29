@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sj extends IntrusiveNode {
+final class HighScoreTable extends IntrusiveNode {
     long[][] field_i;
     boolean field_k;
     int[][] field_n;
@@ -11,7 +11,7 @@ final class sj extends IntrusiveNode {
     int field_h;
     int field_o;
 
-    final static void a(int param0, String param1) {
+    final static void updateTooltipState(int param0, String param1) {
         int stackIn_16_0 = 0;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
@@ -30,9 +30,9 @@ final class sj extends IntrusiveNode {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(nc.field_p));
+            decompiledFrameRemainder0 = !(param1.equals(PendingHighScoreSubmission.field_p));
           } else {
-            decompiledFrameRemainder0 = (nc.field_p == null);
+            decompiledFrameRemainder0 = (PendingHighScoreSubmission.field_p == null);
           }
           if (decompiledFrameRemainder0) {
             if (!af.field_b) {
@@ -75,7 +75,7 @@ final class sj extends IntrusiveNode {
             WordTileAnimation.field_r = Base37LoginCredentials.field_e;
             WeightedLruCache.field_g = ProxySocketConnector.field_e;
           }
-          nc.field_p = param1;
+          PendingHighScoreSubmission.field_p = param1;
           Base37LoginCredentials.field_e = -1;
           if (af.field_b &&
             CachedArchiveSource.field_m == v.field_u) {
@@ -101,11 +101,11 @@ final class sj extends IntrusiveNode {
     public static void clearStaticReferences(byte param0) {
         field_l = null;
         if (param0 <= 3) {
-          sj.clearStaticReferences((byte) -96);
+          HighScoreTable.clearStaticReferences((byte) -96);
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
+    final static boolean isPointInsideRectangle(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
         if (!param5) {
           return false;
         }
@@ -124,7 +124,7 @@ final class sj extends IntrusiveNode {
         return false;
     }
 
-    sj() {
+    HighScoreTable() {
     }
 
     static {

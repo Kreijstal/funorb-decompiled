@@ -11,7 +11,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     private int field_C;
     static MouseInputHandler field_M;
     private boolean field_F;
-    static sj field_N;
+    static HighScoreTable field_N;
     static ResourceArchive field_L;
     private int field_E;
     private boolean field_D;
@@ -75,7 +75,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         field_G = null;
         field_L = null;
         if (param0 != 225) {
-          field_N = (sj) null;
+          field_N = (HighScoreTable) null;
         }
     }
 

@@ -39,13 +39,13 @@ final class MusicPatchEnvelope {
               var6 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var3_int], true, 0);
               var4 = var4 + DisplayMode.field_l;
               var7 = -(var6 >> 1) + CrossfadingMidiPcmStream.field_D;
-              if (sj.a(param2, (oh.field_b << 1) + fb.field_g, var4, var6 + (jh.field_e << 1), param0, true, -jh.field_e + var7)) {
+              if (HighScoreTable.isPointInsideRectangle(param2, (oh.field_b << 1) + fb.field_g, var4, var6 + (jh.field_e << 1), param0, true, -jh.field_e + var7)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
               var4 = var4 + (fb.field_g + (oh.field_b << 1) + DisplayMode.field_l);
             } else {
-              var4 = var4 + hc.field_fb;
+              var4 = var4 + SocialContactEntry.field_fb;
             }
             var3_int++;
           }

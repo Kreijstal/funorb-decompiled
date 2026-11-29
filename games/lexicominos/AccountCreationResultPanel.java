@@ -233,7 +233,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
             if (param2.statusCode == 3) {
-              var5.addActionButton(pa.field_b, 7, -35);
+              var5.addActionButton(SocialUpdateHandler.field_b, 7, -35);
             } else {
               if (6 != param2.statusCode) {
                 this.replaceContent(127, var5);
@@ -344,7 +344,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(byte param0) {
         int var2 = 88 % ((param0 + 27) / 57);
-        this.showAccountCreationResult(true, (byte) -120, wi.createAccountErrorResult(248, (byte) -113, DualLinkHashTable.field_b));
+        this.showAccountCreationResult(true, (byte) -120, SliderWidget.createAccountErrorResult(248, (byte) -113, DualLinkHashTable.field_b));
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {

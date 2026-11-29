@@ -29,7 +29,7 @@ final class oh {
             return null;
           }
           if (param4 == 0) {
-            var10 = gb.enumerateDisplayModes((byte) -127, param5);
+            var10 = AccountRequestValue.enumerateDisplayModes((byte) -127, param5);
             var6 = var10;
             if (var6 == null) {
               return null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class ChatPacketDecoder {
     static int field_b;
     static int[] field_a;
 
@@ -12,28 +12,28 @@ final class qd {
         }
     }
 
-    final static gb a(boolean param0) {
+    final static AccountRequestValue createIdentifierRequestValue(boolean param0) {
         String var1 = ClientStateMarker.getCurrentAccountIdentifier(param0);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new gb(ClientStateMarker.getCurrentAccountIdentifier(false), DualLinkNode.a((byte) 81));
+        return new AccountRequestValue(ClientStateMarker.getCurrentAccountIdentifier(false), DualLinkNode.a((byte) 81));
     }
 
-    final static PendingAchievementSubmission a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static PendingAchievementSubmission queueAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         PendingAchievementSubmission var8 = new PendingAchievementSubmission(param5, param4, param7, param3, param2, param0);
         jl.field_a.addLast(param1 - 11680, var8);
         if (param1 == 11803) {
           PendingAchievementQuery.writeRequestPacketWithChecksum(param6, var8, 1);
           return var8;
         }
-        qd.a(false);
+        ChatPacketDecoder.createIdentifierRequestValue(false);
         PendingAchievementQuery.writeRequestPacketWithChecksum(param6, var8, 1);
         return var8;
     }
 
-    final static df a(int param0, boolean param1) {
+    final static ChatMessage decodeIncomingChatMessage(int param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_22_0 = null;
@@ -82,13 +82,13 @@ final class qd {
         if (!param1) {
           oe.field_b = TileDropComponent.readHuffmanCompressedText(80, -22651, var8);
           PackedWordDictionary.field_d = null;
-          return new df(param1);
+          return new ChatMessage(param1);
         }
         var5 = var8.readUnsignedShort(-1698573656);
         try {
           var9 = hi.field_d.getPhrase(param0 + 27467, var5);
           oe.field_b = var9.getPreviewText(-97);
-          if (GzipDecompressor.field_c.equals(og.field_c)) {
+          if (GzipDecompressor.field_c.equals(SliderWidgetPainter.field_c)) {
             stackIn_22_0 = null;
           } else {
             stackIn_22_0 = var9.field_r;
@@ -100,9 +100,9 @@ final class qd {
           uj.a("CC1", (Throwable) ((Object) var6), 1);
           PackedWordDictionary.field_d = null;
           oe.field_b = null;
-          return new df(param1);
+          return new ChatMessage(param1);
         }
-        return new df(param1);
+        return new ChatMessage(param1);
     }
 
     static {

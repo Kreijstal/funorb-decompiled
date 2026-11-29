@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ga {
+final class ClientCanvasRenderer {
     static int field_c;
     static String field_b;
     static ResourceArchive field_a;
 
-    final static void a(nc param0, int param1, int param2) {
+    final static void writeHighScoreSubmission(PendingHighScoreSubmission param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = Lexicominos.field_L ? 1 : 0;
@@ -49,7 +49,7 @@ final class ga {
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
           if (PacketBuffer.field_i >= 10) {
-            if (og.a(23440)) {
+            if (SliderWidgetPainter.hasStartupLogoIntroElapsed(23440)) {
               if (IntrusiveDequeCursor.field_g != 0) {
                 uj.a(param0 - 126, param2);
               } else {
@@ -88,19 +88,19 @@ final class ga {
         }
     }
 
-    final static void b(int param0) {
+    final static void showAccountEntryPanel(int param0) {
         if (param0 != 0) {
           return;
         }
         di.field_x.replaceContent(123, new GuestPlayConfirmationForm());
     }
 
-    public static void a(int param0) {
+    public static void clearCanvasSupportReferences(int param0) {
         field_b = null;
         field_a = null;
         if (param0 != 0) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          ga.drawClientCanvasWithIntGuard(-81, true, (java.awt.Canvas) null);
+          ClientCanvasRenderer.drawClientCanvasWithIntGuard(-81, true, (java.awt.Canvas) null);
         }
     }
 
@@ -121,7 +121,7 @@ final class ga {
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
           if (PacketBuffer.field_i >= 10) {
-            if (og.a(23440)) {
+            if (SliderWidgetPainter.hasStartupLogoIntroElapsed(23440)) {
               if (IntrusiveDequeCursor.field_g != 0) {
                 uj.a(param0 - 126, param2);
               } else {

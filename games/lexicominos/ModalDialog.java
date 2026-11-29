@@ -32,7 +32,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (AccountRequestState.field_c == null) {
           AccountRequestState.field_c = new RgbSprite(this.field_j, this.field_v);
-          de.a(AccountRequestState.field_c, param0 + 121);
+          ClientRuntimeException.pushSpriteRasterTarget(AccountRequestState.field_c, param0 + 121);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 115, 0);
           super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);
@@ -42,7 +42,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (AccountRequestState.field_c.field_p < this.field_j) {
           AccountRequestState.field_c = new RgbSprite(this.field_j, this.field_v);
-          de.a(AccountRequestState.field_c, param0 + 121);
+          ClientRuntimeException.pushSpriteRasterTarget(AccountRequestState.field_c, param0 + 121);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 115, 0);
           super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);
@@ -51,7 +51,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         if (this.field_v <= AccountRequestState.field_c.field_u) {
-          de.a(AccountRequestState.field_c, param0 + 121);
+          ClientRuntimeException.pushSpriteRasterTarget(AccountRequestState.field_c, param0 + 121);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 115, 0);
           super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);
@@ -60,7 +60,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         AccountRequestState.field_c = new RgbSprite(this.field_j, this.field_v);
-        de.a(AccountRequestState.field_c, param0 + 121);
+        ClientRuntimeException.pushSpriteRasterTarget(AccountRequestState.field_c, param0 + 121);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) 115, 0);
         super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);

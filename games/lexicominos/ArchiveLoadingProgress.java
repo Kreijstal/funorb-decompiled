@@ -97,8 +97,8 @@ final class ArchiveLoadingProgress {
               for (var5_int = 0; EmailLoginCredentials.field_c > var5_int; var5_int++) {
                 ig.field_a.payload[var5_int] = var4_ref_c.field_h[var5_int];
               }
-              vh.field_b = df.field_a;
-              df.field_a = TextHotspotBounds.field_i;
+              vh.field_b = ChatMessage.field_a;
+              ChatMessage.field_a = TextHotspotBounds.field_i;
               TextHotspotBounds.field_i = ArchiveSourceManager.field_d;
               ArchiveSourceManager.field_d = var4_ref_c.field_k;
               return true;
@@ -118,8 +118,8 @@ final class ArchiveLoadingProgress {
               return false;
             }
             if (sc.field_f == 0) {
-              vh.field_b = df.field_a;
-              df.field_a = TextHotspotBounds.field_i;
+              vh.field_b = ChatMessage.field_a;
+              ChatMessage.field_a = TextHotspotBounds.field_i;
               TextHotspotBounds.field_i = ArchiveSourceManager.field_d;
               ArchiveSourceManager.field_d = RichTextLayout.field_r;
               RichTextLayout.field_r = -1;

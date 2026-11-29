@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class og implements WidgetRenderer {
+final class SliderWidgetPainter implements WidgetRenderer {
     private int field_d;
     static String field_c;
     static String field_b;
@@ -34,15 +34,15 @@ final class og implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        wi var12 = null;
+        SliderWidget var12 = null;
         var11 = Lexicominos.field_L ? 1 : 0;
         try {
-          if (!(param3 instanceof wi)) {
+          if (!(param3 instanceof SliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param3);
           }
-          var12 = (wi) (stackIn_4_0);
+          var12 = (SliderWidget) (stackIn_4_0);
           if (var12 != null) {
           }
           SoftwareRasterizer.fillRectangle(param3.field_t + param1, param3.field_o + param0, param3.field_j, param3.field_v, this.field_d);
@@ -53,8 +53,8 @@ final class og implements WidgetRenderer {
             this.field_g = 108;
           }
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_h);
-          for (var10 = -1 + var12.e(false); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var12.a(var10, (byte) -37) * var7 / var12.i(-1) + var8, var9, this.field_a, this.field_k);
+          for (var10 = -1 + var12.getTickCount(false); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var12.getTickValue(var10, (byte) -37) * var7 / var12.getMaximumValue(-1) + var8, var9, this.field_a, this.field_k);
           }
           if (this.field_i == null) {
             return;
@@ -75,14 +75,14 @@ final class og implements WidgetRenderer {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasStartupLogoIntroElapsed(int param0) {
         if (param0 != 23440) {
           return false;
         }
         return 250 < mc.field_k ? true : false;
     }
 
-    og(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderWidgetPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_d = param4;
           this.field_e = param1;

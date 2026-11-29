@@ -738,9 +738,9 @@ final class MidiPcmStream extends PcmStream {
         int var2 = 0;
         int var3 = 0;
         long var4_long = 0L;
-        sj var4 = null;
+        HighScoreTable var4 = null;
         int var5 = 0;
-        nc var6_ref_nc = null;
+        PendingHighScoreSubmission var6_ref_nc = null;
         int var6 = 0;
         int var7 = 0;
         int var8_int = 0;
@@ -785,7 +785,7 @@ final class MidiPcmStream extends PcmStream {
             }
             var3 = var28.readUnsignedShort(-1698573656);
             var4_long = var28.readLong((byte) -102);
-            var6_ref_nc = (nc) (Bzip2State.field_b.beginForward(true));
+            var6_ref_nc = (PendingHighScoreSubmission) (Bzip2State.field_b.beginForward(true));
             while (true) {
               boolean decompiledFrameRemainder0 = true;
               if (var6_ref_nc != null) {
@@ -793,7 +793,7 @@ final class MidiPcmStream extends PcmStream {
                 decompiledFrameRemainder0 = (var26 == 0);
                 if ((decompiledFrameRemainder0) &&
                   (stackIn_14_0 != ~var6_ref_nc.field_j)) {
-                  var6_ref_nc = (nc) (Bzip2State.field_b.nextForward(param0 + 2));
+                  var6_ref_nc = (PendingHighScoreSubmission) (Bzip2State.field_b.nextForward(param0 + 2));
                   continue;
                 }
               }
@@ -813,7 +813,7 @@ final class MidiPcmStream extends PcmStream {
             }
           }
           var3Lifetime1 = var28.readUnsignedShort(param0 - 1698573656);
-          var4 = (sj) (il.field_b.beginForward(true));
+          var4 = (HighScoreTable) (il.field_b.beginForward(true));
           scanLoop1: while (true) {
             if (var4 != null) {
               stackIn_27_0 = ~var3Lifetime1;
@@ -822,7 +822,7 @@ final class MidiPcmStream extends PcmStream {
               }
               if (stackIn_27_0 != ~var4.field_h ||
                 var26 != 0) {
-                var4 = (sj) (il.field_b.nextForward(param0 + 2));
+                var4 = (HighScoreTable) (il.field_b.nextForward(param0 + 2));
                 continue;
               }
             }
@@ -835,7 +835,7 @@ final class MidiPcmStream extends PcmStream {
                 var7 = var4.field_m;
                 f.field_l[0].field_b = false;
                 f.field_l[0].field_f = null;
-                f.field_l[0].field_d = og.field_c;
+                f.field_l[0].field_d = SliderWidgetPainter.field_c;
                 var8_int = 1;
                 while (var5 > var8_int) {
                   f.field_l[var8_int].field_d = var27.readString(false);
@@ -895,7 +895,7 @@ final class MidiPcmStream extends PcmStream {
                       }
                       if (var21 != null &&
                         StripedProgressWidget.a(var21, -105)) {
-                        var8[1][var13] = og.field_c;
+                        var8[1][var13] = SliderWidgetPainter.field_c;
                         var9[1][var13] = null;
                         var10[1][var13] = var22;
                         var13++;

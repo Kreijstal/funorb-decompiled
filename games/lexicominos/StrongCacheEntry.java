@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gj extends rh {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static QuickChatParameterType field_w;
     static int field_t;
     private Object field_v;
@@ -9,15 +9,15 @@ final class gj extends rh {
     static String field_u;
     static byte[][] field_s;
 
-    final Object c(byte param0) {
+    final Object getCachedValue(byte param0) {
         if (param0 != 30) {
-          gj.releaseDeclaredStaticReferences(70);
+          StrongCacheEntry.releaseDeclaredStaticReferences(70);
           return this.field_v;
         }
         return this.field_v;
     }
 
-    final static RgbSprite[] a(int param0, int param1, boolean param2, int param3) {
+    final static RgbSprite[] buildWidgetFrameSprites(int param0, int param1, boolean param2, int param3) {
         if (!param2) {
           return ArchiveNetworkClient.a(param0, param1, 1, param3, 3);
         }
@@ -25,7 +25,7 @@ final class gj extends rh {
         return ArchiveNetworkClient.a(param0, param1, 1, param3, 3);
     }
 
-    final boolean d(byte param0) {
+    final boolean isSoftReference(byte param0) {
         int var2 = -20 % ((-6 - param0) / 48);
         return false;
     }
@@ -35,14 +35,14 @@ final class gj extends rh {
         field_s = (byte[][]) null;
         field_u = null;
         if (param0 != -8601) {
-          gj.releaseDeclaredStaticReferences(-12);
+          StrongCacheEntry.releaseDeclaredStaticReferences(-12);
           field_x = null;
           return;
         }
         field_x = null;
     }
 
-    gj(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_v = param0;

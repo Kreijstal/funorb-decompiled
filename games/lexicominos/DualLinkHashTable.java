@@ -117,11 +117,11 @@ final class DualLinkHashTable {
               }
               if (!stackIn_12_0 ||
                 !(-(var16 * var15) + var14 * var17 >= 0)) {
-                var12Lifetime1 = qd.field_a[var9];
+                var12Lifetime1 = ChatPacketDecoder.field_a[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = qd.field_a[var10];
+                  var13Lifetime1 = ChatPacketDecoder.field_a[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = qd.field_a[var11];
+                    var14 = ChatPacketDecoder.field_a[var11];
                     if (-2147483648 != var14) {
                       var15 = -var6 + var14 + (var13Lifetime1 + var12Lifetime1);
                       if (0 > var7) {

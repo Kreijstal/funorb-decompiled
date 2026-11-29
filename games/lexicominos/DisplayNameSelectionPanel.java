@@ -194,8 +194,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           param0.removeFocusListener(AccountNameAvailabilityValidator.field_l);
           vg.field_b = -1;
           if (param1 != 20) {
-            df var3 = (df) null;
-            DisplayNameSelectionPanel.a((df) null, -73);
+            ChatMessage var3 = (ChatMessage) null;
+            DisplayNameSelectionPanel.a((ChatMessage) null, -73);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "r.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -218,7 +218,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           var4 = var3.getValidationStatus((byte) 126);
           if (param0 == 4293) {
-            stackIn_10_0 = (var4 == rh.field_p);
+            stackIn_10_0 = (var4 == WeightedCacheEntry.field_p);
             return stackIn_10_0;
           }
           return true;
@@ -236,7 +236,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(df param0, int param1) {
+    final static void a(ChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -259,17 +259,17 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < AccountRegistrationPanel.field_H; var2_intLifetime1++) {
             if (tf.field_d[var2_intLifetime1].field_g == param0.field_g) {
-              dupTemp$3 = tf.field_d[var2_intLifetime1].a(-1);
+              dupTemp$3 = tf.field_d[var2_intLifetime1].getChatHistoryCategory(-1);
               Bzip2State.field_G[dupTemp$3] = Bzip2State.field_G[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a(-1);
+          dupTemp$0 = param0.getChatHistoryCategory(-1);
           Bzip2State.field_G[dupTemp$0] = Bzip2State.field_G[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; AccountRegistrationPanel.field_H > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_g == tf.field_d[var3].field_g) {
-              var4 = tf.field_d[var3].a(-1);
+              var4 = tf.field_d[var3].getChatHistoryCategory(-1);
               if (Bzip2State.field_G[var4] > ArchiveRequest.field_s) {
                 Bzip2State.field_G[var4] = Bzip2State.field_G[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -319,7 +319,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds(50, 270, true, var3, 20);
         var3 += 50;
         this.addChild((byte) 106, var2);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(NetworkGameClient.field_C, hc.field_kb, this.field_E, 11271, 170, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(NetworkGameClient.field_C, SocialContactEntry.field_kb, this.field_E, 11271, 170, var3));
         this.field_G.setBounds(40, var5, true, var3, 496 - var5 >> 1);
         this.field_B.setBounds(40, 60, true, 15 + var3, var4 + 3);
         this.field_B.field_r = (WidgetEventListener) (this);

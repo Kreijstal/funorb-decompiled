@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class LocalizedGameTextLoader {
     static int[] field_c;
     static String field_d;
     static String[] field_a;
     static AudioOutput field_b;
 
-    final static void b(int param0) {
+    final static void showGameOverlayIfEnabled(int param0) {
         if (!FullscreenFocusCanvas.a(-17977)) {
           return;
         }
@@ -18,7 +18,7 @@ final class ce {
         }
     }
 
-    final static PendingAchievementQuery a(int param0, int param1) {
+    final static PendingAchievementQuery queueAchievementQuery(int param0, int param1) {
         PendingAchievementQuery stackIn_1_0 = null;
         RuntimeException decompiledCaughtException = null;
         PendingAchievementQuery var2 = null;
@@ -162,156 +162,156 @@ final class ce {
           }
           var2Lifetime4 = ArchiveIndex.a("achievement_names,0", true);
           if (var2Lifetime4 != null) {
-            df.field_d[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime4);
+            ChatMessage.field_d[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime4);
           }
           if (param0) {
-            ce.a(-91, 19);
+            LocalizedGameTextLoader.queueAchievementQuery(-91, 19);
           }
           var2Lifetime5 = ArchiveIndex.a("achievement_names,1", true);
           if (null != var2Lifetime5) {
-            df.field_d[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime5);
+            ChatMessage.field_d[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime5);
           }
           var2Lifetime6 = ArchiveIndex.a("achievement_names,2", true);
           if (null != var2Lifetime6) {
-            df.field_d[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime6);
+            ChatMessage.field_d[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime6);
           }
           var2Lifetime7 = ArchiveIndex.a("achievement_names,3", true);
           if (null != var2Lifetime7) {
-            df.field_d[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime7);
+            ChatMessage.field_d[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime7);
           }
           var2Lifetime8 = ArchiveIndex.a("achievement_names,4", true);
           if (null != var2Lifetime8) {
-            df.field_d[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime8);
+            ChatMessage.field_d[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime8);
           }
           var2Lifetime9 = ArchiveIndex.a("achievement_names,5", true);
           if (null != var2Lifetime9) {
-            df.field_d[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime9);
+            ChatMessage.field_d[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime9);
           }
           var2Lifetime10 = ArchiveIndex.a("achievement_names,6", true);
           if (var2Lifetime10 != null) {
-            df.field_d[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime10);
+            ChatMessage.field_d[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime10);
           }
           stackIn_44_0 = "achievement_names,7";
           stackIn_45_1 = !(param0);
           var2Lifetime11 = ArchiveIndex.a(stackIn_44_0, stackIn_45_1);
           if (null != var2Lifetime11) {
-            df.field_d[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime11);
+            ChatMessage.field_d[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime11);
           }
           var2Lifetime12 = ArchiveIndex.a("achievement_names,8", true);
           if (null != var2Lifetime12) {
-            df.field_d[8] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime12);
+            ChatMessage.field_d[8] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime12);
           }
           stackIn_55_0 = "achievement_names,9";
           stackIn_56_1 = !(param0);
           var2Lifetime13 = ArchiveIndex.a(stackIn_55_0, stackIn_56_1);
           if (var2Lifetime13 != null) {
-            df.field_d[9] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime13);
+            ChatMessage.field_d[9] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime13);
           }
           var2Lifetime14 = ArchiveIndex.a("achievement_names,10", true);
           if (null != var2Lifetime14) {
-            df.field_d[10] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime14);
+            ChatMessage.field_d[10] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime14);
           }
           var2Lifetime15 = ArchiveIndex.a("achievement_names,11", true);
           if (var2Lifetime15 != null) {
-            df.field_d[11] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime15);
+            ChatMessage.field_d[11] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime15);
           }
           var2Lifetime16 = ArchiveIndex.a("achievement_names,12", true);
           if (null != var2Lifetime16) {
-            df.field_d[12] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime16);
+            ChatMessage.field_d[12] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime16);
           }
           var2Lifetime17 = ArchiveIndex.a("achievement_names,13", true);
           if (var2Lifetime17 != null) {
-            df.field_d[13] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime17);
+            ChatMessage.field_d[13] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime17);
           }
           stackIn_77_0 = "achievement_names,14";
           stackIn_78_1 = !(param0);
           var2Lifetime18 = ArchiveIndex.a(stackIn_77_0, stackIn_78_1);
           if (var2Lifetime18 != null) {
-            df.field_d[14] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime18);
+            ChatMessage.field_d[14] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime18);
           }
           stackIn_84_0 = "achievement_names,15";
           stackIn_85_1 = !(param0);
           var2Lifetime19 = ArchiveIndex.a(stackIn_84_0, stackIn_85_1);
           if (null != var2Lifetime19) {
-            df.field_d[15] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime19);
+            ChatMessage.field_d[15] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime19);
           }
           var2Lifetime20 = ArchiveIndex.a("achievement_criteria,0", true);
           if (var2Lifetime20 != null) {
-            hc.field_ib[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime20);
+            SocialContactEntry.field_ib[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime20);
           }
           var2Lifetime21 = ArchiveIndex.a("achievement_criteria,1", true);
           if (var2Lifetime21 != null) {
-            hc.field_ib[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime21);
+            SocialContactEntry.field_ib[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime21);
           }
           var2Lifetime22 = ArchiveIndex.a("achievement_criteria,2", true);
           if (null != var2Lifetime22) {
-            hc.field_ib[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime22);
+            SocialContactEntry.field_ib[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime22);
           }
           var2Lifetime23 = ArchiveIndex.a("achievement_criteria,3", true);
           if (var2Lifetime23 != null) {
-            hc.field_ib[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime23);
+            SocialContactEntry.field_ib[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime23);
           }
           stackIn_106_0 = "achievement_criteria,4";
           stackIn_107_1 = !(param0);
           var2Lifetime24 = ArchiveIndex.a(stackIn_106_0, stackIn_107_1);
           if (var2Lifetime24 != null) {
-            hc.field_ib[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime24);
+            SocialContactEntry.field_ib[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime24);
           }
           stackIn_114_0 = "achievement_criteria,5";
           stackIn_115_1 = !(param0);
           var2Lifetime25 = ArchiveIndex.a(stackIn_114_0, stackIn_115_1);
           if (var2Lifetime25 != null) {
-            hc.field_ib[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime25);
+            SocialContactEntry.field_ib[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime25);
           }
           var2Lifetime26 = ArchiveIndex.a("achievement_criteria,6", true);
           if (var2Lifetime26 != null) {
-            hc.field_ib[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime26);
+            SocialContactEntry.field_ib[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime26);
           }
           stackIn_126_0 = "achievement_criteria,7";
           stackIn_127_1 = !(param0);
           var2Lifetime27 = ArchiveIndex.a(stackIn_126_0, stackIn_127_1);
           if (null != var2Lifetime27) {
-            hc.field_ib[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime27);
+            SocialContactEntry.field_ib[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime27);
           }
           var2Lifetime28 = ArchiveIndex.a("achievement_criteria,8", true);
           if (null != var2Lifetime28) {
-            hc.field_ib[8] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime28);
+            SocialContactEntry.field_ib[8] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime28);
           }
           var2Lifetime29 = ArchiveIndex.a("achievement_criteria,9", true);
           if (var2Lifetime29 != null) {
-            hc.field_ib[9] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime29);
+            SocialContactEntry.field_ib[9] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime29);
           }
           stackIn_141_0 = "achievement_criteria,10";
           stackIn_142_1 = !(param0);
           var2Lifetime30 = ArchiveIndex.a(stackIn_141_0, stackIn_142_1);
           if (null != var2Lifetime30) {
-            hc.field_ib[10] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime30);
+            SocialContactEntry.field_ib[10] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime30);
           }
           var2Lifetime31 = ArchiveIndex.a("achievement_criteria,11", true);
           if (null != var2Lifetime31) {
-            hc.field_ib[11] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime31);
+            SocialContactEntry.field_ib[11] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime31);
           }
           stackIn_151_0 = "achievement_criteria,12";
           stackIn_152_1 = !(param0);
           var2Lifetime32 = ArchiveIndex.a(stackIn_151_0, stackIn_152_1);
           if (var2Lifetime32 != null) {
-            hc.field_ib[12] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime32);
+            SocialContactEntry.field_ib[12] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime32);
           }
           var2Lifetime33 = ArchiveIndex.a("achievement_criteria,13", true);
           if (var2Lifetime33 != null) {
-            hc.field_ib[13] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime33);
+            SocialContactEntry.field_ib[13] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime33);
           }
           var2Lifetime34 = ArchiveIndex.a("achievement_criteria,14", true);
           if (var2Lifetime34 != null) {
-            hc.field_ib[14] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime34);
+            SocialContactEntry.field_ib[14] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime34);
           }
           var2Lifetime35 = ArchiveIndex.a("achievement_criteria,15", true);
           if (null != var2Lifetime35) {
-            hc.field_ib[15] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime35);
+            SocialContactEntry.field_ib[15] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime35);
           }
           var2Lifetime36 = ArchiveIndex.a("gameover", true);
           if (var2Lifetime36 != null) {
-            ga.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime36);
+            ClientCanvasRenderer.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime36);
           }
           var2Lifetime37 = ArchiveIndex.a("instructions_p1,0", true);
           if (var2Lifetime37 != null) {
@@ -389,7 +389,7 @@ final class ce {
           }
           var2Lifetime53 = ArchiveIndex.a("END", true);
           if (var2Lifetime53 != null) {
-            sj.field_l = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime53);
+            HighScoreTable.field_l = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime53);
           }
           var2Lifetime54 = ArchiveIndex.a("OF", true);
           if (null != var2Lifetime54) {
@@ -453,13 +453,13 @@ final class ce {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearLocalizedTextSupportReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           field_c = null;
           if (param0 != -5602) {
-            ce.b(52);
+            LocalizedGameTextLoader.showGameOverlayIfEnabled(52);
           }
           field_a = null;
           field_b = null;

@@ -16,9 +16,9 @@ final class TileDropComponent extends IntrusiveNode {
     TileDropComponent field_m;
     TileDropComponent field_r;
 
-    final static void appendUniqueChatMessage(df param0, int param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, int param1) {
         int var2_int = 0;
-        df var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         PacketBuffer var5 = null;
         RuntimeException stackIn_23_0 = null;

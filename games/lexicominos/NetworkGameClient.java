@@ -95,7 +95,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         } else {
           if (10 > PacketBuffer.field_i) {
           } else {
-            if (!og.a(23440)) {
+            if (!SliderWidgetPainter.hasStartupLogoIntroElapsed(23440)) {
               IntrusiveDequeCursor.advanceStartupLogoTick(-108);
             } else {
               if (IntrusiveDequeCursor.field_g == 0) {
@@ -174,33 +174,33 @@ abstract class NetworkGameClient extends GameAppletShell {
             mc.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
           }
         }
-        if (nc.field_r == -1 ||
-          nc.field_r == 0) {
-          stackIn_25_0 = (nc.field_r != -1) ? 0 : 1;
+        if (PendingHighScoreSubmission.field_r == -1 ||
+          PendingHighScoreSubmission.field_r == 0) {
+          stackIn_25_0 = (PendingHighScoreSubmission.field_r != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_25_0;
-          nc.field_r = BoundedRandomAccessFile.a((byte) 105);
+          PendingHighScoreSubmission.field_r = BoundedRandomAccessFile.a((byte) 105);
           if (var3Lifetime1 != 0 &&
-            0 == nc.field_r &&
+            0 == PendingHighScoreSubmission.field_r &&
             IntrusiveDequeCursor.field_g == 11 &&
             !d.a((byte) 117)) {
             ArchiveNetworkClient.b((byte) 50);
           }
-          if (-1 != nc.field_r &&
-            0 != nc.field_r) {
+          if (-1 != PendingHighScoreSubmission.field_r &&
+            0 != PendingHighScoreSubmission.field_r) {
             mc.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
           }
         }
-        if (nc.field_r != -1 &&
-          nc.field_r != 0) {
+        if (PendingHighScoreSubmission.field_r != -1 &&
+          PendingHighScoreSubmission.field_r != 0) {
           if (PacketBuffer.field_i < 10) {
-            if (3 == nc.field_r) {
+            if (3 == PendingHighScoreSubmission.field_r) {
               this.showErrorPage("js5crc", 78);
             } else {
-              if (nc.field_r != 4) {
-                if (2 == nc.field_r) {
+              if (PendingHighScoreSubmission.field_r != 4) {
+                if (2 == PendingHighScoreSubmission.field_r) {
                   this.showErrorPage("js5connect_full", 118);
                 } else {
-                  if (nc.field_r == 5) {
+                  if (PendingHighScoreSubmission.field_r == 5) {
                     this.showErrorPage("outofdate", 90);
                   } else {
                     this.showErrorPage("js5connect", 80);
@@ -213,14 +213,14 @@ abstract class NetworkGameClient extends GameAppletShell {
           } else {
             if (IntrusiveDequeCursor.field_g >= 10) {
               AlphaWidgetContainer.a((byte) 103);
-              if (nc.field_r == 3) {
+              if (PendingHighScoreSubmission.field_r == 3) {
                 sc.a(256, (byte) -98, GuestPlayConfirmationForm.field_H);
               } else {
-                if (nc.field_r != 4) {
-                  if (nc.field_r == 2) {
+                if (PendingHighScoreSubmission.field_r != 4) {
+                  if (PendingHighScoreSubmission.field_r == 2) {
                     sc.a(256, (byte) -93, ib.field_b);
                   } else {
-                    if (nc.field_r != 5) {
+                    if (PendingHighScoreSubmission.field_r != 5) {
                       sc.a(256, (byte) 111, ArchiveIndex.field_g);
                     } else {
                       sc.a(5, (byte) 96, DebouncedFieldValidator.field_f);
@@ -234,18 +234,18 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
         }
-        if ((nc.field_r != -1 &&
-          nc.field_r != 0 ||
+        if ((PendingHighScoreSubmission.field_r != -1 &&
+          PendingHighScoreSubmission.field_r != 0 ||
           d.a((byte) -24)) &&
           mc.field_i <= rf.correctedCurrentTimeMillis(0)) {
           MusicPatchPcmStream.field_o = false;
-          if (nc.field_r != -1 &&
-            nc.field_r != 0) {
-            nc.field_r = -1;
+          if (PendingHighScoreSubmission.field_r != -1 &&
+            PendingHighScoreSubmission.field_r != 0) {
+            PendingHighScoreSubmission.field_r = -1;
             ArchiveRequest.e((byte) 13);
           }
         }
-        if (nc.field_r == 0 &&
+        if (PendingHighScoreSubmission.field_r == 0 &&
           !d.a((byte) 112)) {
           WidgetThemeAndTooltipStyle.field_i = false;
         }
@@ -297,13 +297,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             rb.a(stackIn_102_0, stackIn_103_1, stackIn_106_2, param1 + 14636);
           }
           if (Lexicominos.field_M) {
-            ui.d(4);
+            WidgetStyleProperties.showProgressDialogWithResult(4);
           }
-          if (null == de.field_b) {
-            de.field_b = fb.b(12898);
+          if (null == ClientRuntimeException.field_b) {
+            ClientRuntimeException.field_b = fb.b(12898);
             jh.field_c = InteractiveWidget.g(0);
           }
-          NodeHashTableIterator.prepareStartupLogoAnimation(ej.field_d, param1 ^ 0, de.field_b, jh.field_c);
+          NodeHashTableIterator.prepareStartupLogoAnimation(ej.field_d, param1 ^ 0, ClientRuntimeException.field_b, jh.field_c);
           GzipDecompressor.field_a = null;
           DisplayMode.field_h = null;
           ej.field_d = null;
@@ -489,7 +489,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (IntrusiveDequeCursor.field_g != 11) {
           return var2;
         }
-        if (nc.field_r != 0) {
+        if (PendingHighScoreSubmission.field_r != 0) {
           return var2;
         }
         ArchiveNetworkClient.b((byte) 50);
@@ -544,7 +544,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (1 == var4) {
-            var5_int = SingleChildWidgetContainer.a(0, Base37LoginCredentials.createPasswordLoginValue(85), qd.a(false));
+            var5_int = SingleChildWidgetContainer.a(0, Base37LoginCredentials.createPasswordLoginValue(85), ChatPacketDecoder.createIdentifierRequestValue(false));
             if (var5_int != -1) {
               AccountServiceResult.a(105, var5_int, MusicPatch.field_p, WordBoard.field_S);
               MusicPatch.field_p = null;
@@ -564,9 +564,9 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 3) {
-            if (nc.field_r != -1 &&
-              0 != nc.field_r) {
-              nc.field_r = -1;
+            if (PendingHighScoreSubmission.field_r != -1 &&
+              0 != PendingHighScoreSubmission.field_r) {
+              PendingHighScoreSubmission.field_r = -1;
               ArchiveRequest.e((byte) 86);
             }
             if (!param0) {
@@ -608,7 +608,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             lj.a(RichTextLayout.c(-14047), (byte) 123);
           }
           if (var4 == 9) {
-            la.openSupportPage(RichTextLayout.c(-14047), true);
+            LoginIdentifier.openSupportPage(RichTextLayout.c(-14047), true);
           }
           if (var4 == 10) {
             SpriteGeometry.field_q.writeCipheredByte(17, 0);
@@ -673,7 +673,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int stackIn_30_0 = 0;
         boolean stackIn_31_1 = false;
         int var2;
-        df var3;
+        ChatMessage var3;
         int var4;
         var4 = Lexicominos.field_L ? 1 : 0;
         if (param0 != -6721) {
@@ -709,7 +709,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             if (var2 != 11 &&
                               var2 != 12) {
                               if (13 == var2) {
-                                pa.a(15);
+                                SocialUpdateHandler.handleSocialUpdatePacket(15);
                                 return;
                               }
                               if (var2 == 17) {
@@ -726,7 +726,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             }
                             stackIn_30_0 = 0;
                             stackIn_31_1 = (var2 == 12);
-                            var3 = qd.a(stackIn_30_0, stackIn_31_1);
+                            var3 = ChatPacketDecoder.decodeIncomingChatMessage(stackIn_30_0, stackIn_31_1);
                             TileDropComponent.appendUniqueChatMessage(var3, param0 + 6833);
                           }
                         } else {

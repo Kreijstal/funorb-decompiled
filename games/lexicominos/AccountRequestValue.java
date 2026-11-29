@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb {
+final class AccountRequestValue {
     private String field_c;
     private boolean field_b;
     static int field_a;
     static boolean field_d;
 
-    gb(String param0, boolean param1) {
+    AccountRequestValue(String param0, boolean param1) {
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -39,7 +39,7 @@ final class gb {
         }
     }
 
-    final static QuickChatParameterType a(int param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
         QuickChatParameterType[] var2;
         int var4;
@@ -48,7 +48,7 @@ final class gb {
         var5 = ah.a((byte) -55);
         var2 = var5;
         if (param1 != 2121865922) {
-          gb.a(71, -115);
+          AccountRequestValue.findQuickChatParameterType(71, -115);
         }
         for (var3 = 0; var3 < var5.length; var3++) {
           if (var5[var3].field_a == param0) {
@@ -80,7 +80,7 @@ final class gb {
         try {
           if (param0 >= -66) {
             var8 = (PlatformTaskDispatcher) null;
-            gb.enumerateDisplayModes((byte) 108, (PlatformTaskDispatcher) null);
+            AccountRequestValue.enumerateDisplayModes((byte) 108, (PlatformTaskDispatcher) null);
           }
           if (!param1.isFullscreenAvailable(0)) {
             stackIn_6_0 = new DisplayMode[]{};
@@ -122,18 +122,18 @@ final class gb {
         }
     }
 
-    gb(String param0) {
+    AccountRequestValue(String param0) {
         this(param0, false);
     }
 
-    final boolean a(int param0) {
+    final boolean shouldIncludeValue(int param0) {
         if (param0 != 15738) {
           field_a = -125;
         }
         return this.field_b;
     }
 
-    final String b(int param0) {
+    final String getText(int param0) {
         if (param0 != 25545) {
           return (String) null;
         }

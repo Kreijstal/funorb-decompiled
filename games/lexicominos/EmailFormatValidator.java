@@ -41,14 +41,14 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (ui.a((byte) -100, param1) != null) ? 0 : 1;
+          stackIn_3_0 = (WidgetStyleProperties.validateEmailAddress((byte) -100, param1) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 != 0) {
             stackIn_5_0 = (sc) null;
             return stackIn_5_0;
           }
           if (var3_int != 0) {
-            stackIn_10_0 = rh.field_p;
+            stackIn_10_0 = WeightedCacheEntry.field_p;
             return stackIn_10_0;
           }
           stackIn_8_0 = AccountTextSupport.field_b;
@@ -122,30 +122,30 @@ final class EmailFormatValidator extends TextFieldValidator {
             return 4;
           }
           try {
-            if (gj.field_t == param0) {
+            if (StrongCacheEntry.field_t == param0) {
               lj.field_b = ArchiveLoadStep.field_g.requestDirectSocket(MusicPatchEnvelope.field_i, (byte) 121, fl.field_d);
-              gj.field_t = gj.field_t + 1;
+              StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
             }
-            if (gj.field_t == 1) {
+            if (StrongCacheEntry.field_t == 1) {
               if (lj.field_b.status == 2) {
                 stackIn_13_0 = DualLinkNode.a(-51, -1);
                 return stackIn_13_0;
               }
               if (lj.field_b.status == 1) {
-                gj.field_t = gj.field_t + 1;
+                StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
               }
             }
-            if (gj.field_t == 2) {
+            if (StrongCacheEntry.field_t == 2) {
               ContentTransitionDialog.field_X = new BufferedSocket((java.net.Socket) (lj.field_b.result), ArchiveLoadStep.field_g);
               var2 = new PacketBuffer(13);
-              la.a((byte) -48, AccountTextSupport.field_e, var2, WordBoard.field_q, qd.field_b);
+              LoginIdentifier.writeAccountServiceHandshakeHeader((byte) -48, AccountTextSupport.field_e, var2, WordBoard.field_q, ChatPacketDecoder.field_b);
               var2.writeByte(15, ~param0);
               var2.writeInt(AsyncUrlDownload.field_e, -32287);
               ContentTransitionDialog.field_X.queueWrite(var2.payload, 13, 111, 0);
-              gj.field_t = gj.field_t + 1;
+              StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
               IntrusiveDequeCursor.field_f = rf.correctedCurrentTimeMillis(0) + 30000L;
             }
-            if (3 == gj.field_t) {
+            if (3 == StrongCacheEntry.field_t) {
               if (0 >= ContentTransitionDialog.field_X.availableBytes(-6448)) {
                 if (rf.correctedCurrentTimeMillis(0) > IntrusiveDequeCursor.field_f) {
                   stackIn_26_0 = DualLinkNode.a(-51, -2);
@@ -157,17 +157,17 @@ final class EmailFormatValidator extends TextFieldValidator {
                   stackIn_22_0 = DualLinkNode.a(-51, var1_int);
                   return stackIn_22_0;
                 }
-                gj.field_t = gj.field_t + 1;
+                StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
               }
             }
-            if (gj.field_t != 4) {
+            if (StrongCacheEntry.field_t != 4) {
               stackIn_31_0 = -1;
               return stackIn_31_0;
             }
             LoginCredentials.field_b.attachSocket(Lexicominos.field_E, param0 - 110, ContentTransitionDialog.field_X);
             lj.field_b = null;
             ContentTransitionDialog.field_X = null;
-            gj.field_t = 0;
+            StrongCacheEntry.field_t = 0;
             stackIn_29_0 = 0;
             return stackIn_29_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {

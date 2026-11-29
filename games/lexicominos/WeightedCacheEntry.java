@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-abstract class rh extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     int field_q;
     static ClientStateMarker field_r;
     static sc field_p;
@@ -18,7 +18,7 @@ abstract class rh extends DualLinkNode {
         field_r = null;
     }
 
-    final static int a(int param0, Random param1, int param2) {
+    final static int nextIntBelowBound(int param0, Random param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -33,14 +33,14 @@ abstract class rh extends DualLinkNode {
           if (param2 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (pa.a(param2, (byte) 65)) {
+          if (SocialUpdateHandler.isPowerOfTwoOrZero(param2, (byte) 65)) {
             stackIn_6_0 = (int)((long)param2 * ((long)param1.nextInt() & 4294967295L) >> 32);
             return stackIn_6_0;
           }
           var3_int = -(int)(4294967296L % (long)param2) + -2147483648;
           if (param0 != 14817) {
             var5 = (String) null;
-            rh.a((ResourceArchive) null, (byte) -41, (String) null, (String) null, (String) null);
+            WeightedCacheEntry.formatArchiveGroupLoadingProgress((ResourceArchive) null, (byte) -41, (String) null, (String) null, (String) null);
           }
           do {
             var4 = param1.nextInt();
@@ -61,11 +61,11 @@ abstract class rh extends DualLinkNode {
         }
     }
 
-    abstract Object c(byte param0);
+    abstract Object getCachedValue(byte param0);
 
-    abstract boolean d(byte param0);
+    abstract boolean isSoftReference(byte param0);
 
-    final static String a(ResourceArchive param0, byte param1, String param2, String param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(ResourceArchive param0, byte param1, String param2, String param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
@@ -123,7 +123,7 @@ abstract class rh extends DualLinkNode {
         }
     }
 
-    rh(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_q = param0;
     }
 

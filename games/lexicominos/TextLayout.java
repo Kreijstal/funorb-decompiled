@@ -147,7 +147,7 @@ abstract class TextLayout {
               var6_intLifetime1 = ig.field_a.readUnsignedByte(true);
               ig.field_a.position = 0;
               ArchiveSourceManager.field_d = var6_intLifetime1;
-              og.field_b = null;
+              SliderWidgetPainter.field_b = null;
               if (0 != var6_intLifetime1 &&
                 var6_intLifetime1 != 1) {
                 if (8 != var6_intLifetime1) {
@@ -196,8 +196,8 @@ abstract class TextLayout {
                   WhirlpoolHasher.field_d[var8] = ig.field_a.readByte(true);
                 }
               }
-              og.field_c = ig.field_a.readString(false);
-              var11 = (CharSequence) ((Object) og.field_c);
+              SliderWidgetPainter.field_c = ig.field_a.readString(false);
+              var11 = (CharSequence) ((Object) SliderWidgetPainter.field_c);
               MusicPatchNode.field_t = ProxyAuthenticationRequiredException.a(var11, (byte) -48);
               BufferedRandomAccessFile.field_l = ig.field_a.readUnsignedByte(true);
               AgeValidator.field_m = gg.field_b;
@@ -415,14 +415,14 @@ abstract class TextLayout {
         if (bk.field_c == DualLinkNode.field_i) {
           return Lexicominos.field_H;
         }
-        if (!qa.field_c.b(param0 ^ 25590)) {
-          return qa.field_c.a(false);
+        if (!qa.field_c.hasValidationResult(param0 ^ 25590)) {
+          return qa.field_c.getIdentifier(false);
         }
         if (param0 != 25594) {
           return (String) null;
         }
         if (DualLinkNode.field_i == MouseWheelInput.field_c) {
-          return qa.field_c.a(false);
+          return qa.field_c.getIdentifier(false);
         }
         return AwtRasterBuffer.field_d;
     }

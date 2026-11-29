@@ -84,10 +84,10 @@ final class SoundCache {
 
     final static boolean a(int param0) {
         if (param0 == -2116060060) {
-          return !qa.field_c.b(12) ? true : false;
+          return !qa.field_c.hasValidationResult(12) ? true : false;
         }
         field_b = (int[]) null;
-        return !qa.field_c.b(12) ? true : false;
+        return !qa.field_c.hasValidationResult(12) ? true : false;
     }
 
     final PcmSample loadSoundEffectById(int param0, int[] param1, int param2) {

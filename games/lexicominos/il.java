@@ -9,9 +9,9 @@ final class il {
     static IntrusiveDeque field_b;
 
     final static int a(int param0, String param1, String param2, String param3, boolean param4, int param5, int param6) {
-        gb var7 = null;
+        AccountRequestValue var7 = null;
         RuntimeException var7_ref = null;
-        gb var8 = null;
+        AccountRequestValue var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -22,12 +22,12 @@ final class il {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new gb(param1);
-          var8 = new gb(param3);
+          var7 = new AccountRequestValue(param1);
+          var8 = new AccountRequestValue(param3);
           if (param5 < 88) {
             il.clearStaticReferences(40);
           }
-          stackIn_3_0 = hc.a(param6, param0, var8, -30762, var7, param2, param4);
+          stackIn_3_0 = SocialContactEntry.pollAccountRequest(param6, param0, var8, -30762, var7, param2, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

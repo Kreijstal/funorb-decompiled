@@ -498,18 +498,18 @@ class UiWidget extends IntrusiveNode {
         if (!param1) {
           if (var5 == 0) {
             ArchiveSourceManager.field_f = RasterState.field_o;
-            sj.a(0, this.getTooltipText(param3 - 2));
+            HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           if (NetworkGameClient.field_z == 0) {
             ArchiveSourceManager.field_f = RasterState.field_o;
-            sj.a(0, this.getTooltipText(param3 - 2));
+            HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           this.blur((byte) -122);
           if (var7 == 0) {
             ArchiveSourceManager.field_f = RasterState.field_o;
-            sj.a(0, this.getTooltipText(param3 - 2));
+            HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
         }
@@ -529,7 +529,7 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               ArchiveSourceManager.field_f = RasterState.field_o;
-              sj.a(0, this.getTooltipText(param3 - 2));
+              HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
               return param1;
             }
             if (this.pointerPressed(-4808, NetworkGameClient.field_z, this, ProxyAuthenticationRequiredException.field_a, param2, param0, LoginCredentialsFactory.field_a)) {
@@ -538,12 +538,12 @@ class UiWidget extends IntrusiveNode {
             }
             if (0 != RasterState.field_o) {
               ArchiveSourceManager.field_f = RasterState.field_o;
-              sj.a(0, this.getTooltipText(param3 - 2));
+              HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
               return param1;
             }
             if (0 == ArchiveSourceManager.field_f) {
               ArchiveSourceManager.field_f = RasterState.field_o;
-              sj.a(0, this.getTooltipText(param3 - 2));
+              HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
               return param1;
             }
             this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
@@ -556,7 +556,7 @@ class UiWidget extends IntrusiveNode {
               ArchiveRequest.field_t = null;
             }
             ArchiveSourceManager.field_f = RasterState.field_o;
-            sj.a(0, this.getTooltipText(param3 - 2));
+            HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           this.handleWheel(bk.field_b, param0, ResourceArchive.field_e, param2, this, -29771, FloatingScoreLabel.field_l);
@@ -564,12 +564,12 @@ class UiWidget extends IntrusiveNode {
         if (0 == NetworkGameClient.field_z) {
           if (0 != RasterState.field_o) {
             ArchiveSourceManager.field_f = RasterState.field_o;
-            sj.a(0, this.getTooltipText(param3 - 2));
+            HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           if (0 == ArchiveSourceManager.field_f) {
             ArchiveSourceManager.field_f = RasterState.field_o;
-            sj.a(0, this.getTooltipText(param3 - 2));
+            HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
@@ -582,7 +582,7 @@ class UiWidget extends IntrusiveNode {
             ArchiveRequest.field_t = null;
           }
           ArchiveSourceManager.field_f = RasterState.field_o;
-          sj.a(0, this.getTooltipText(param3 - 2));
+          HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
           return param1;
         }
         if (this.pointerPressed(-4808, NetworkGameClient.field_z, this, ProxyAuthenticationRequiredException.field_a, param2, param0, LoginCredentialsFactory.field_a)) {
@@ -594,12 +594,12 @@ class UiWidget extends IntrusiveNode {
               param1 = false;
               if (0 != RasterState.field_o) {
                 ArchiveSourceManager.field_f = RasterState.field_o;
-                sj.a(0, this.getTooltipText(param3 - 2));
+                HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
                 return param1;
               }
               if (0 == ArchiveSourceManager.field_f) {
                 ArchiveSourceManager.field_f = RasterState.field_o;
-                sj.a(0, this.getTooltipText(param3 - 2));
+                HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
                 return param1;
               }
               this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
@@ -611,19 +611,19 @@ class UiWidget extends IntrusiveNode {
                 ArchiveRequest.field_t = null;
               }
               ArchiveSourceManager.field_f = RasterState.field_o;
-              sj.a(0, this.getTooltipText(param3 - 2));
+              HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
               return param1;
             }
           }
         }
         if (0 != RasterState.field_o) {
           ArchiveSourceManager.field_f = RasterState.field_o;
-          sj.a(0, this.getTooltipText(param3 - 2));
+          HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
           return param1;
         }
         if (0 == ArchiveSourceManager.field_f) {
           ArchiveSourceManager.field_f = RasterState.field_o;
-          sj.a(0, this.getTooltipText(param3 - 2));
+          HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
           return param1;
         }
         this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
@@ -635,7 +635,7 @@ class UiWidget extends IntrusiveNode {
           ArchiveRequest.field_t = null;
         }
         ArchiveSourceManager.field_f = RasterState.field_o;
-        sj.a(0, this.getTooltipText(param3 - 2));
+        HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
         return param1;
     }
 

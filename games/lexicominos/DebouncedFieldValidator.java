@@ -138,7 +138,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (param0) {
             var6 = var6 | 8;
           }
-          if (null != og.field_b) {
+          if (null != SliderWidgetPainter.field_b) {
             var6 = var6 | 16;
           }
           SpriteGeometry.field_q.writeByte(var6, -1);
@@ -147,8 +147,8 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             var7 = "";
           }
           SpriteGeometry.field_q.writeTerminatedString(var7, (byte) 0);
-          if (null != og.field_b) {
-            SpriteGeometry.field_q.writePrefixedString((byte) -38, og.field_b);
+          if (null != SliderWidgetPainter.field_b) {
+            SpriteGeometry.field_q.writePrefixedString((byte) -38, SliderWidgetPainter.field_b);
           }
           wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
           SpriteGeometry.field_q.backpatchShortLength(-var5_int + SpriteGeometry.field_q.position, (byte) 26);

@@ -204,8 +204,8 @@ class InteractiveWidget extends UiWidget {
         if (param0 != -1) {
           return;
         }
-        og.field_c = ig.field_a.readString(false);
-        CharSequence var2 = (CharSequence) ((Object) og.field_c);
+        SliderWidgetPainter.field_c = ig.field_a.readString(false);
+        CharSequence var2 = (CharSequence) ((Object) SliderWidgetPainter.field_c);
         MusicPatchNode.field_t = ProxyAuthenticationRequiredException.a(var2, (byte) -48);
     }
 

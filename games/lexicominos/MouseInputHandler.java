@@ -535,12 +535,12 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;
                   }
-                  qd.field_a[var23Lifetime2] = var29Lifetime1;
+                  ChatPacketDecoder.field_a[var23Lifetime2] = var29Lifetime1;
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
                   }
                 } else {
-                  qd.field_a[var23Lifetime2] = -2147483648;
+                  ChatPacketDecoder.field_a[var23Lifetime2] = -2147483648;
                 }
                 if (param3) {
                   pd.field_l[var23Lifetime2] = var27Lifetime1 >> sb.field_d;

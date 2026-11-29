@@ -52,7 +52,7 @@ final class m {
 
     final static void a(String param0, int param1, boolean param2) {
         try {
-          gb.field_d = true;
+          AccountRequestValue.field_d = true;
           StatefulSpriteWidgetStyle.field_w = param2 ? true : false;
           int var3_int = -67 / ((param1 + 72) / 33);
           jj.field_a = new ProgressMessageDialog(CachedArchiveSource.field_A, FullscreenFocusCanvas.field_c, param0, DualLinkNode.field_k, StatefulSpriteWidgetStyle.field_w);

@@ -86,7 +86,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final sc getValidationStatus(int param0, String param1) {
-        la var3 = null;
+        LoginIdentifier var3 = null;
         RuntimeException var3_ref = null;
         sc stackIn_3_0 = null;
         sc stackIn_7_0 = null;
@@ -102,15 +102,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param1.equals(this.field_n)) {
             var3 = ua.a(param1, 99);
-            if (!var3.b(12)) {
+            if (!var3.hasValidationResult(12)) {
               stackIn_7_0 = BufferedRandomAccessFile.field_q;
               return stackIn_7_0;
             }
             this.field_n = param1;
-            this.field_l = var3.a(12);
+            this.field_l = var3.isIdentifierValid(12);
           }
           if (this.field_l) {
-            stackIn_12_0 = rh.field_p;
+            stackIn_12_0 = WeightedCacheEntry.field_p;
           } else {
             stackIn_12_0 = AccountTextSupport.field_b;
           }

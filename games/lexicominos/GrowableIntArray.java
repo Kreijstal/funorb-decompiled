@@ -10,18 +10,18 @@ final class GrowableIntArray {
     private int[] field_d;
     private boolean field_c;
 
-    final static nc a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
-        nc var9 = null;
+    final static PendingHighScoreSubmission a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
+        PendingHighScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        nc stackIn_3_0 = null;
+        PendingHighScoreSubmission stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new nc(param1, param0, param4, param2, param6, param8, param7);
+          var9 = new PendingHighScoreSubmission(param1, param0, param4, param2, param6, param8, param7);
           Bzip2State.field_b.addLast(114, var9);
-          ga.a(var9, param3, 104);
+          ClientCanvasRenderer.writeHighScoreSubmission(var9, param3, 104);
           if (param5 != 56) {
             field_b = (String) null;
           }
